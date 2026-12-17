@@ -149,6 +149,13 @@ def by_pos(d, word, pos):
     stresses = {stress_of(e) for e in vs}
     if len(stresses) < 2:
         return vs[0], 'entries share one stress pattern, so not a heteronym'
+    if sum(1 for ph in vs[0].split() if ph[-1].isdigit()) > 2:
+        # the noun-first / verb-second rule is about two-syllable heteronyms
+        # (record, present, object). On a longer word a variant with different
+        # stress is an alternate saying, not the other part of speech:
+        # effectiveness is IH0 F EH1 K T IH0 V N AH0 S, stress on syllable 2,
+        # and the (2) entry IY1 F EH0 ... is not its noun stress.
+        return vs[0], 'more than two syllables, so not a two-syllable heteronym'
     verb = (pos or '').lower().startswith('verb')
     want = 1 if verb else 0
     for e in vs:

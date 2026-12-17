@@ -1,0 +1,681 @@
+{
+    "unit": "C1U12",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U12-1-natural.mp3",
+            "text": "autonomy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɔːtˈɑːnəmi"
+        },
+        {
+            "file": "public/wordaudio/C1U12-1-slow.mp3",
+            "text": "autonomy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɔːtˈɑːnəmi"
+        },
+        {
+            "file": "public/wordaudio/C1U12-2-natural.mp3",
+            "text": "clinical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈɪnɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U12-2-slow.mp3",
+            "text": "clinical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈɪnɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U12-3-natural.mp3",
+            "text": "experimental",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkspˌɛɹɪmˈɛntəl"
+        },
+        {
+            "file": "public/wordaudio/C1U12-3-slow.mp3",
+            "text": "experimental",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkspˌɛɹɪmˈɛntəl"
+        },
+        {
+            "file": "public/wordaudio/C1U12-4-natural.mp3",
+            "text": "deprive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻpɹˈaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U12-4-slow.mp3",
+            "text": "deprive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻpɹˈaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U12-5-natural.mp3",
+            "text": "confine",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənfˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U12-5-slow.mp3",
+            "text": "confine",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənfˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U12-6-natural.mp3",
+            "text": "documentation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɑːkjuːməntˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U12-6-slow.mp3",
+            "text": "documentation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɑːkjuːməntˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U12-8-natural.mp3",
+            "text": "equality",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "iːkwˈɔlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U12-8-slow.mp3",
+            "text": "equality",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "iːkwˈɔlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U12-9-natural.mp3",
+            "text": "conscience",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːnʃəns"
+        },
+        {
+            "file": "public/wordaudio/C1U12-9-slow.mp3",
+            "text": "conscience",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːnʃəns"
+        },
+        {
+            "file": "public/wordaudio/C1U12-10-natural.mp3",
+            "text": "competence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmpɪtəns"
+        },
+        {
+            "file": "public/wordaudio/C1U12-10-slow.mp3",
+            "text": "competence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmpɪtəns"
+        },
+        {
+            "file": "public/wordaudio/C1U12-11-natural.mp3",
+            "text": "collaborate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəlˈæbɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-11-slow.mp3",
+            "text": "collaborate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəlˈæbɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-12-natural.mp3",
+            "text": "coordinate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "koʊˈɔːɹdɪnˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-12-slow.mp3",
+            "text": "coordinate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "koʊˈɔːɹdɪnˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-13-natural.mp3",
+            "text": "distress",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪstɹˈɛs"
+        },
+        {
+            "file": "public/wordaudio/C1U12-13-slow.mp3",
+            "text": "distress",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪstɹˈɛs"
+        },
+        {
+            "file": "public/wordaudio/C1U12-14-natural.mp3",
+            "text": "exploitation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛksplɔɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U12-14-slow.mp3",
+            "text": "exploitation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛksplɔɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U12-7-natural.mp3",
+            "text": "effectiveness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪfˈɛktɪvnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U12-7-slow.mp3",
+            "text": "effectiveness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪfˈɛktɪvnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U12-15-natural.mp3",
+            "text": "adhere",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdhˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-15-slow.mp3",
+            "text": "adhere",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdhˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-16-natural.mp3",
+            "text": "entitle",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛntˈaɪɾəl"
+        },
+        {
+            "file": "public/wordaudio/C1U12-16-slow.mp3",
+            "text": "entitle",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛntˈaɪɾəl"
+        },
+        {
+            "file": "public/wordaudio/C1U12-17-natural.mp3",
+            "text": "bind",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈaɪnd"
+        },
+        {
+            "file": "public/wordaudio/C1U12-17-slow.mp3",
+            "text": "bind",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈaɪnd"
+        },
+        {
+            "file": "public/wordaudio/C1U12-18-natural.mp3",
+            "text": "dispose",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪspˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C1U12-18-slow.mp3",
+            "text": "dispose",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪspˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C1U12-19-natural.mp3",
+            "text": "discharge",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪstʃˈɑːɹdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-19-slow.mp3",
+            "text": "discharge",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪstʃˈɑːɹdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-20-natural.mp3",
+            "text": "embody",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛmbˈɑːdi"
+        },
+        {
+            "file": "public/wordaudio/C1U12-20-slow.mp3",
+            "text": "embody",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛmbˈɑːdi"
+        },
+        {
+            "file": "public/wordaudio/C1U12-21-natural.mp3",
+            "text": "abstract",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæbstɹækt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-21-slow.mp3",
+            "text": "abstract",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæbstɹækt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-22-natural.mp3",
+            "text": "analyst",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈænɐlˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U12-22-slow.mp3",
+            "text": "analyst",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈænɐlˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U12-23-natural.mp3",
+            "text": "attachment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐtˈætʃmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-23-slow.mp3",
+            "text": "attachment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐtˈætʃmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-24-natural.mp3",
+            "text": "accidentally",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌæksɪdˈɛntəli"
+        },
+        {
+            "file": "public/wordaudio/C1U12-24-slow.mp3",
+            "text": "accidentally",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌæksɪdˈɛntəli"
+        },
+        {
+            "file": "public/wordaudio/C1U12-25-natural.mp3",
+            "text": "accommodate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐkˈɑːmədˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-25-slow.mp3",
+            "text": "accommodate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐkˈɑːmədˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-26-natural.mp3",
+            "text": "accomplish",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐkˈɑːmplɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-26-slow.mp3",
+            "text": "accomplish",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐkˈɑːmplɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-27-natural.mp3",
+            "text": "biological",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˌaɪəlˈɑːdʒɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U12-27-slow.mp3",
+            "text": "biological",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˌaɪəlˈɑːdʒɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U12-28-natural.mp3",
+            "text": "classify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈæsᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-28-slow.mp3",
+            "text": "classify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈæsᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-29-natural.mp3",
+            "text": "comprehensive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːmpɹihˈɛnsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U12-29-slow.mp3",
+            "text": "comprehensive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːmpɹihˈɛnsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U12-30-natural.mp3",
+            "text": "differ",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪfɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-30-slow.mp3",
+            "text": "differ",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪfɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U12-31-natural.mp3",
+            "text": "opt out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːpt ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-31-slow.mp3",
+            "text": "opt out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːpt ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-32-natural.mp3",
+            "text": "spell out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɛl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-32-slow.mp3",
+            "text": "spell out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɛl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-33-natural.mp3",
+            "text": "pull out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʊl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-33-slow.mp3",
+            "text": "pull out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʊl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U12-36-natural.mp3",
+            "text": "barely",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɛɹli"
+        },
+        {
+            "file": "public/wordaudio/C1U12-36-slow.mp3",
+            "text": "barely",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɛɹli"
+        },
+        {
+            "file": "public/wordaudio/C1U12-37-natural.mp3",
+            "text": "considerably",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈɪdɚɹəbli"
+        },
+        {
+            "file": "public/wordaudio/C1U12-37-slow.mp3",
+            "text": "considerably",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈɪdɚɹəbli"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U12S-1-sentence.mp3",
+            "text": "The form promises the participants their autonomy.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-2-sentence.mp3",
+            "text": "The clinical trial began before the committee met.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-3-sentence.mp3",
+            "text": "The experimental group was told less than the control group.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-4-sentence.mp3",
+            "text": "Nobody may be deprived of the usual treatment for a trial.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-5-sentence.mp3",
+            "text": "The harm was confined to one group and one month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-6-sentence.mp3",
+            "text": "The documentation promised to participants was never written.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-8-sentence.mp3",
+            "text": "Equality between the two groups was promised in the protocol.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-9-sentence.mp3",
+            "text": "One member of the committee voted against her conscience.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-10-sentence.mp3",
+            "text": "The committee questioned the competence of the second team.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-11-sentence.mp3",
+            "text": "The two hospitals collaborate on the same trial.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-12-sentence.mp3",
+            "text": "Nobody coordinated the consent forms between the sites.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-13-sentence.mp3",
+            "text": "The interview caused distress that nobody had expected.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-14-sentence.mp3",
+            "text": "The report names the exploitation of the second group.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-7-sentence.mp3",
+            "text": "Effectiveness was measured and the harm was not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-15-sentence.mp3",
+            "text": "Both sites failed to adhere to the protocol.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-16-sentence.mp3",
+            "text": "The letter entitles each participant to see the findings.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-17-sentence.mp3",
+            "text": "The protocol binds the researcher and not the sponsor.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-18-sentence.mp3",
+            "text": "The samples must be disposed of after the study.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-19-sentence.mp3",
+            "text": "Patients were discharged before the second interview.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-20-sentence.mp3",
+            "text": "The consent form embodies the promise made in the meeting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-21-sentence.mp3",
+            "text": "The abstract promised data that the paper never gives.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-22-sentence.mp3",
+            "text": "The analyst was told to remove two rows.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-23-sentence.mp3",
+            "text": "The consent form was an attachment nobody opened.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-24-sentence.mp3",
+            "text": "Two names were accidentally left in the file.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-25-sentence.mp3",
+            "text": "The second site could not accommodate the whole group.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-26-sentence.mp3",
+            "text": "The team accomplished the first stage and stopped.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-27-sentence.mp3",
+            "text": "The biological samples were kept for ten years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-28-sentence.mp3",
+            "text": "The committee classified the trial as low risk.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-29-sentence.mp3",
+            "text": "The committee asked for a comprehensive account of the harm.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-30-sentence.mp3",
+            "text": "The two forms differ on the point that matters.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-31-sentence.mp3",
+            "text": "Participants may opt out at any time.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-32-sentence.mp3",
+            "text": "The form does not spell out what will be done with the samples.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-33-sentence.mp3",
+            "text": "Two participants pulled out after the first interview.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-36-sentence.mp3",
+            "text": "The harm was barely measured before the report was written.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U12S-37-sentence.mp3",
+            "text": "The second group was considerably larger than the first.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

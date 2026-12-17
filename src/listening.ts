@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D249: [
+        { q: "What did the committee see as the first problem?", options: ["The trial began before the committee met.", "The consent form was much too long to read.", "The samples were kept in a locked room.", "The sponsor wrote the abstract without the committee."], answer: 0, why: "\"The clinical trial began before the committee met, and that is the first problem.\"" },
+        { q: "What was measured and what was not?", options: ["Effectiveness was measured and the harm was not.", "The harm was measured and the cost was not.", "Nothing was measured.", "Both were measured twice."], answer: 0, why: "\"Effectiveness was measured and the harm was not.\"" },
+        { q: "Who does the protocol bind?", options: ["The researcher, not the sponsor.", "The sponsor, not the researcher.", "Both of them.", "Neither of them."], answer: 0, why: "\"The protocol binds the researcher and not the sponsor.\"" },
+    ],
+    D250: [
+        { q: "In Listening 2, who was told to remove two rows?", options: ["The analyst.", "The sponsor.", "The participant.", "The chair."], answer: 0, why: "\"The analyst was told to remove two rows.\"" },
+        { q: "What caused distress nobody expected?", options: ["The interview.", "The samples.", "The abstract.", "The consent form."], answer: 0, why: "\"The interview caused distress that nobody had expected.\"" },
+        { q: "Who carries the benefit?", options: ["The sponsor.", "The second group.", "The committee.", "The analyst."], answer: 0, why: "\"Then the sponsor is carrying the benefit and not the harm.\"" },
+    ],
+    D251: [
+        { q: "In Listening 3, where should the promise be written?", options: ["In the second paragraph.", "In the last paragraph.", "In the attachment.", "In the abstract."], answer: 0, why: "\"Then write the sentence in the second paragraph, not the last.\"" },
+        { q: "What was accidentally left in the file?", options: ["Two names.", "Two rows.", "Two forms.", "Two dates."], answer: 0, why: "\"Two names were accidentally left in the file.\"" },
+        { q: "Why did two participants stop?", options: ["They pulled out after the first interview.", "They were discharged.", "They moved site.", "They were not asked."], answer: 0, why: "\"Two participants pulled out after the first interview.\"" },
+    ],
     D246: [
         { q: "In Listening 1, where does the reader say the spin was?", options: ["In the headline.", "In the paragraph.", "In the archive.", "In the filing."], answer: 0, why: "\"The spin was in the headline, not in the paragraph.\"" },
         { q: "Who owns the second channel?", options: ["The shareholder.", "The donor.", "The anchor.", "The columnist."], answer: 0, why: "\"The shareholder also owns the second channel.\"" },
@@ -2208,6 +2223,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D246: { a: 'المحرّرة', b: 'القارئ' },
     D247: { a: 'المحرّر', b: 'المراسلة' },
     D248: { a: 'مديرة التحرير', b: 'الباحثة' },
+    D249: { a: 'رئيسة المجلس', b: 'الباحث' },
+    D250: { a: 'الباحثة', b: 'عضو المجلس' },
+    D251: { a: 'الباحثة', b: 'المسؤول المالي' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

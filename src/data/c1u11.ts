@@ -466,7 +466,7 @@ export const C1U11_PATTERNS = [
         "title_ar": "يميّع",
         "en": "The editor watered down the finding and kept the headline.",
         "ar": "ميّع المحرّر النتيجة وأبقى العنوان.",
-        "when_ar": "نستخدم water down حين نُضعف خبرًا أوclaimًا حتى يفقد قوّته. المفعول يأتي بين الفعل والحرف أو بعده، والضمير بينهما: watered it down.",
+        "when_ar": "نستخدم water down حين نُضعف خبرًا أو ادعاءً حتى يفقد قوّته. المفعول يأتي بين الفعل والحرف أو بعده، والضمير بينهما: watered it down.",
         "examples": [
             {
                 "en": "The editor watered down the finding and kept the headline.",
