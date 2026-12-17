@@ -75,39 +75,39 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The rule must have been written before the second office opened.",
-            "The rule must have wrote before the second office opened.",
-            "The rule must been written before the second office opened.",
-            "The rule must have be written before the second office opened."
+            "The forms must have been checked before June.",
+            "The forms must have checked before June.",
+            "The forms must have been check before June.",
+            "The forms must been checked before June."
         ],
         "answer": 0,
-        "why": "must have takes the past participle: must have been written."
+        "why": "must have takes the past participle: must have been checked."
     },
     {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The guidance can't have reached the north in time.",
-            "The guidance can't have reach the north in time.",
-            "The guidance can't has reached the north in time.",
-            "The guidance can't reached the north in time."
+            "The clerk can't have read the second line.",
+            "The clerk can't have readed the second line.",
+            "The clerk can't has read the second line.",
+            "The clerk can't read have the second line."
         ],
         "answer": 0,
-        "why": "can't have takes the past participle: can't have reached."
+        "why": "can't have takes the past participle: can't have read."
     },
     {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "They needn't have printed two million forms.",
-            "They needn't have print two million forms.",
-            "They needn't printed two million forms.",
-            "They didn't need have printed two million forms."
+            "We needn't have reprinted the whole form.",
+            "We needn't have reprint the whole form.",
+            "We needn't reprinted the whole form.",
+            "We didn't need have reprinted the whole form."
         ],
         "answer": 0,
-        "why": "needn't have takes the past participle, and the printing happened."
+        "why": "needn't have takes the past participle, and the reprinting happened."
     },
     {
         "kind": "pattern",

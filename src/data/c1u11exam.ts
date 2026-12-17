@@ -3,7 +3,7 @@ export const C1U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The story quoted an ___ official for every claim.",
+        "prompt": "Every claim in the story came from an ___ official.",
         "options": [
             "anonymous",
             "influential",
@@ -75,10 +75,10 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The paper accused the ministry of hiding the second report.",
-            "The paper accused the ministry to hide the second report.",
-            "The paper accused that the ministry hid the second report.",
-            "The paper accused of the ministry hiding the second report."
+            "The review accused the office of ignoring the second warning.",
+            "The review accused the office to ignore the second warning.",
+            "The review accused that the office ignored the second warning.",
+            "The review accused of the office ignoring the second warning."
         ],
         "answer": 0,
         "why": "Accuse takes the body, then of + -ing."
@@ -88,10 +88,10 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The editor denied knowing who paid for the section.",
-            "The editor denied of knowing who paid for the section.",
-            "The editor denied to know who paid for the section.",
-            "The editor denied that knowing who paid for the section."
+            "The chair denied signing the second letter.",
+            "The chair denied of signing the second letter.",
+            "The chair denied to sign the second letter.",
+            "The chair denied sign the second letter."
         ],
         "answer": 0,
         "why": "Deny takes -ing with no preposition."
@@ -101,13 +101,13 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "They admitted printing the figure without a source.",
-            "They admitted to print the figure without a source.",
-            "They admitted of printing the figure without a source.",
-            "They admitted print the figure without a source."
+            "The clerk admitted losing the first file.",
+            "The clerk admitted to lose the first file.",
+            "The clerk admitted of losing the first file.",
+            "The clerk admitted lose the first file."
         ],
         "answer": 0,
-        "why": "Admit takes -ing: admitted printing."
+        "why": "Admit takes -ing: admitted losing."
     },
     {
         "kind": "pattern",

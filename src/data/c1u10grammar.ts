@@ -8,12 +8,16 @@ export const C1U10_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "شبه الجملة للمرجع والنتيجة",
         "title_en": "Participle clauses of reason and result",
-        "rule_ar": "نستخدم شبه الجملة بـ -ing لبيان المرجع: Having read the review twice, I agree with the first half of it. ونستخدمها لبيان النتيجة: The figures were checked in June, leaving two errors in the second table. ونستخدم -ed حين يكون فاعل شبه الجملة هو المفعول: Written in March, the rule reached the north in June. والفاعل في شبه الجملة هو فاعل الجملة الرئيسية نفسه، وإلا صار المعنى مضحكًا.",
-        "pattern": "-ing for reason, -ing for result, -ed for a passive subject",
-        "pattern_ar": "شبه جملة بـ -ing للمرجع أو النتيجة، وبـ -ed حين يكون الفاعل مفعولًا",
+        "rule_ar": "نستخدم شبه الجملة بـ -ing لبيان السبب: Reading the review twice, I found the same error in both tables. ونستخدم Having + التصريف الثالث حين يكون السبب أسبق من النتيجة: Having read the review twice, I agree with the first half of it. ونستخدمها لبيان النتيجة: The figures were checked in June, leaving two errors in the second table. ونستخدم -ed حين يكون فاعل شبه الجملة هو المفعول: Written in March, the rule reached the north in June. والفاعل في شبه الجملة هو فاعل الجملة الرئيسية نفسه، وإلا صار المعنى مضحكًا.",
+        "pattern": "-ing or having + past participle for reason, -ing for result, -ed for a passive subject",
+        "pattern_ar": "شبه جملة بـ -ing أو having + التصريف الثالث للسبب، وبـ -ing للنتيجة، وبـ -ed حين يكون الفاعل مفعولًا",
         "forms": [
             {
-                "label": "المرجع",
+                "label": "السبب بـ -ing",
+                "example": "Reading the review twice, I found the same error in both tables."
+            },
+            {
+                "label": "السبب",
                 "example": "Having read the review twice, I agree with the first half of it."
             },
             {
@@ -26,12 +30,13 @@ export const C1U10_GRAMMAR = [
             }
         ],
         "examples": [
+            "Reading the review twice, I found the same error in both tables.",
             "Having read the review twice, I agree with the first half of it.",
             "The figures were checked in June, leaving two errors in the second table.",
             "Written in March, the rule reached the north in June."
         ],
-        "example": "Having read the review twice, I agree with the first half of it. / The figures were checked in June, leaving two errors in the second table. / Written in March, the rule reached the north in June.",
-        "common_mistake_ar": "صياغة يتبع فيها شبه الجملة فاعلًا آخر|\\nHaving read the review twice, the figures were wrong.\\nصياغة يكون فاعل شبه الجملة فاعل الجملة نفسه|\\nHaving read the review twice, I found the figures were wrong.\\n",
+        "example": "Reading the review twice, I found the same error in both tables. / Having read the review twice, I agree with the first half of it. / The figures were checked in June, leaving two errors in the second table. / Written in March, the rule reached the north in June.",
+        "common_mistake_ar": "صياغة يختلف فيها فاعل شبه الجملة عن فاعل الجملة الرئيسية|\\nHaving read the review twice, the figures were wrong.\\nصياغة يكون فاعل شبه الجملة فاعل الجملة نفسه|\\nHaving read the review twice, I found the figures were wrong.\\n",
         "words_used": [
             "C1U10-4",
             "C1U10-16"

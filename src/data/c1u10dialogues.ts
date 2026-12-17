@@ -10,7 +10,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The report alleges that the form was changed in June, and it gives no figures.",
-                "ar": "يزعم التقرير أن النموذج غُيّر في يونيو، ولا يعطي أرقامًا."
+                "ar": "يزعم التقرير أن الاستمارة غُيّرت في يونيو، ولا يعطي أرقامًا."
             },
             {
                 "who": "B",
@@ -35,7 +35,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The answer has to be diplomatic and still clear.",
-                "ar": "يجب أن يكون الجواب دبلوماسيًا وما زال واضحًا."
+                "ar": "يجب أن يكون الجواب دبلوماسيًا ومع ذلك واضحًا."
             },
             {
                 "who": "A",
@@ -70,7 +70,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The public discourse moved on before the review ended.",
-                "ar": "انتقل الخطاب العام قبل أن تنتهي المراجعة."
+                "ar": "انتقل الخطاب العام إلى موضوع آخر قبل أن تنتهي المراجعة."
             },
             {
                 "who": "B",
@@ -85,7 +85,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then write the letter of appreciation to the clerk before the reply.",
-                "ar": "إذن اكتبي خطاب العرفان إلى الموظف قبل الرد."
+                "ar": "إذن اكتبي رسالة التقدير إلى الموظف قبل الرد."
             },
             {
                 "who": "A",
@@ -95,7 +95,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Good. Then the claim that nobody noticed is absurd, and you can say so.",
-                "ar": "جيد. إذن الزعم بأن أحدًا لم يلاحظ منافٍ للعقل، ويمكنك قوله."
+                "ar": "جيد. إذن الزعم بأن أحدًا لم يلاحظ منافٍ للعقل، ويمكنك قول ذلك."
             },
             {
                 "who": "A",
@@ -134,7 +134,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The team asked for recognition, not for an apology.",
-                "ar": "طلب الفريق تكريمًا، لا اعتذارًا."
+                "ar": "طلب الفريق اعترافًا بالفضل، لا اعتذارًا."
             },
             {
                 "who": "A",
@@ -144,17 +144,17 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The perception mattered as much as the facts, and we ignored it.",
-                "ar": "كان الانطباع لا يقل أهمية عن الوقائع، وقد تجاهلناه."
+                "ar": "كان للانطباع وزن الوقائع نفسها، وقد تجاهلناه."
             },
             {
                 "who": "A",
                 "en": "An outside observer would have seen the gap in April.",
-                "ar": "كان مراقب من الخارج سيرى الفجوة في أبريل."
+                "ar": "لو كان هناك مراقب خارجي لرأى الفجوة في أبريل."
             },
             {
                 "who": "B",
                 "en": "Then say that we should have had one.",
-                "ar": "إذن قولي إنه كان يجب أن يكون لدينا واحد."
+                "ar": "إذن قولي إنه كان يجب أن يكون لدينا مراقب خارجي."
             },
             {
                 "who": "A",
@@ -174,7 +174,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And wrong about the clerk.",
-                "ar": "وخاطئًا في حق الموظف."
+                "ar": "وخاطئًا في شأن الموظف."
             },
             {
                 "who": "A",
@@ -222,13 +222,13 @@ export const C1U10_DIALOGUES = [
         "id": "D245",
         "title_ar": "نصحّح ونشكر",
         "title_en": "Correcting, and crediting",
-        "scene_ar": "مديرة ومسؤول يكتبان الرد النهائي: تصحيح بالدليل، وشكر لمن يستحق، بلا هوّن ولا تهويل.",
+        "scene_ar": "مديرة ومسؤول يكتبان الرد النهائي: تصحيح بالدليل، وتقدير لمن يستحق، بلا تهوين ولا تهويل.",
         "book_ref": "",
         "lines": [
             {
                 "who": "A",
                 "en": "The first reply played down the delay, and it made the second week worse.",
-                "ar": "هوّن الرد الأول من التأخير، وزاد الأسبوع الثاني سوءًا."
+                "ar": "هوّن الرد الأول من شأن التأخير، وزاد الأمر سوءًا في الأسبوع الثاني."
             },
             {
                 "who": "B",
@@ -238,7 +238,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Having checked the two tables, I found the error was ours in both.",
-                "ar": "بعد فحص الجدولين، وجدت أن الخطأ خطؤنا في الاثنين."
+                "ar": "بعد فحص الجدولين، وجدت أن الخطأ خطؤنا في كليهما."
             },
             {
                 "who": "B",
@@ -278,7 +278,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The review deserves credit for finding it.",
-                "ar": "المراجعة تستحق التقدير لأنها وجدته."
+                "ar": "المراجعة تستحق الفضل لأنها وجدته."
             },
             {
                 "who": "B",
@@ -288,7 +288,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A reply that corrects and credits is harder to dismiss.",
-                "ar": "الرد الذي يصحّح ويشكر أصعب في التجاهل."
+                "ar": "الرد الذي يصحّح ويعطي التقدير يصعب تجاهله."
             },
             {
                 "who": "B",

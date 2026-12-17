@@ -3,7 +3,7 @@ export const C1U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The chair ended six months of argument with one ___ sentence.",
+        "prompt": "Nobody has priced the ___ of a second delay, and the board has not asked.",
         "options": [
             "decisive",
             "balanced",

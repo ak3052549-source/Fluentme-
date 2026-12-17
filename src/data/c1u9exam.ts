@@ -75,39 +75,39 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The board recommends that the pilot commence in September.",
-            "The board recommends that the pilot commences in September.",
-            "The board recommends that the pilot to commence in September.",
-            "The board recommends that the pilot will commences in September."
+            "The panel recommends that the trial begin in March.",
+            "The panel recommends that the trial begins in March.",
+            "The panel recommends that the trial to begin in March.",
+            "The panel recommends that the trial will begins in March."
         ],
         "answer": 0,
-        "why": "After recommend that, the verb is the base form: commence."
+        "why": "After recommend that, the verb is the base form: begin."
     },
     {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "I suggest that he present the second option first.",
-            "I suggest that he presents the second option first.",
-            "I suggest that he to present the second option first.",
-            "I suggest him present the second option first."
+            "I suggest that the second site be closed.",
+            "I suggest that the second site is closed.",
+            "I suggest that the second site to be closed.",
+            "I suggest that the second site been closed."
         ],
         "answer": 0,
-        "why": "The subjunctive after suggest takes the base form, with no s."
+        "why": "The subjunctive of be is be."
     },
     {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "She insisted that the condition be written into the text.",
-            "She insisted that the condition is written into the text.",
-            "She insisted that the condition to be written into the text.",
-            "She insisted that the condition was wrote into the text."
+            "They insisted that the report remain unpublished.",
+            "They insisted that the report remains unpublished.",
+            "They insisted the report to remain unpublished.",
+            "They insisted that the report remaining unpublished."
         ],
         "answer": 0,
-        "why": "The subjunctive of be is be, whatever the tense of the main verb."
+        "why": "After insist that, the verb is the base form: remain."
     },
     {
         "kind": "pattern",

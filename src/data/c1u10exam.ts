@@ -75,44 +75,44 @@ export const C1U10_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "Having read the review twice, I agree with the first half of it.",
-            "Having read the review twice, the first half of it is right.",
-            "Having read the review twice, it agrees with the first half.",
-            "Having read the review twice, the first half agreed with me."
+            "Walking into the room, the chair asked for the file.",
+            "Walking into the room, the file was on the table.",
+            "Walked into the room, the chair asked for the file.",
+            "Walking into the room, the file asked for the chair."
         ],
         "answer": 0,
-        "why": "The subject of the participle clause is the subject of the sentence."
+        "why": "The subject of the participle clause is the subject of the sentence: the chair walked in."
     },
     {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The figures were checked in June, leaving two errors in the second table.",
-            "The figures were checked in June, left two errors in the second table.",
-            "The figures were checked in June, leave two errors in the second table.",
-            "The figures were checked in June, having left two errors in the second table."
+            "The rule was written in March, leaving two offices unprepared.",
+            "The rule was written in March, left two offices unprepared.",
+            "The rule was written in March, leave two offices unprepared.",
+            "The rule was written in March, leaves two offices unprepared."
         ],
         "answer": 0,
-        "why": "A result is expressed with -ing: leaving two errors."
+        "why": "A result is expressed with -ing: leaving."
     },
     {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "Written in March, the rule reached the north in June.",
-            "Writing in March, the rule reached the north in June.",
-            "Written in March, the north reached the rule in June.",
-            "Wrote in March, the rule reached the north in June."
+            "Written in a hurry, the notice contained two errors.",
+            "Writing in a hurry, the notice contained two errors.",
+            "Wrote in a hurry, the notice contained two errors.",
+            "Written in a hurry, the notice was contained two errors."
         ],
         "answer": 0,
-        "why": "The rule was written, so the clause is passive: written in March."
+        "why": "The notice was written, so the clause is passive: written in a hurry."
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The team defended the clerk when the claim was made. Which sentence says this?",
+        "prompt": "The chair defended the clerk when the claim was made. Which sentence says this?",
         "options": [
             "The chair stood up for the clerk.",
             "The chair stood the clerk up for.",
