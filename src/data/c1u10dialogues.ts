@@ -15,7 +15,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Is the assertion checkable?",
-                "ar": "هل الجزم قابل للتحقق؟"
+                "ar": "هل الزعم الجازم قابل للتحقق؟"
             },
             {
                 "who": "A",
@@ -90,7 +90,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The checks were done in accordance with the guidance, and that is in the file.",
-                "ar": "أُجريت الفحوص وفق الإرشادات، وذلك في الملف."
+                "ar": "أُجريت الفحوص بمطابقة تامة للإرشادات، وذلك في الملف."
             },
             {
                 "who": "B",
@@ -119,7 +119,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Contrary to the first report, the forms were checked in May.",
-                "ar": "مناقضًا للتقرير الأول، فُحصت النماذج في مايو."
+                "ar": "خلافًا للتقرير الأول، فُحصت النماذج في مايو."
             },
             {
                 "who": "B",
@@ -139,12 +139,12 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The office perceived the review as an attack, and I understand why.",
-                "ar": "أدرك المكتب المراجعة كأنها هجوم، وأفهم لماذا."
+                "ar": "نظر المكتب إلى المراجعة على أنها هجوم، وأفهم لماذا."
             },
             {
                 "who": "B",
                 "en": "The perception mattered as much as the facts, and we ignored it.",
-                "ar": "كان الإدراك بمنزلة الوقائع، وقد تجاهلناه."
+                "ar": "كان الانطباع لا يقل أهمية عن الوقائع، وقد تجاهلناه."
             },
             {
                 "who": "A",
@@ -164,12 +164,12 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The review read the figures critically and found two errors.",
-                "ar": "قرأت المراجعة الأرقام نقديًا فوجدت خطأين."
+                "ar": "فحصت المراجعة الأرقام فحصًا نقديًا فوجدت خطأين."
             },
             {
                 "who": "A",
                 "en": "Broadly, the criticism was right about the timing.",
-                "ar": "على نطاق واسع، كان النقد محقًا في التوقيت."
+                "ar": "على وجه العموم، كان النقد محقًا في التوقيت."
             },
             {
                 "who": "B",
@@ -288,7 +288,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A reply that corrects and credits is harder to dismiss.",
-                "ar": "الرد الذي يصحّح ويشكر أصعب في التصريف."
+                "ar": "الرد الذي يصحّح ويشكر أصعب في التجاهل."
             },
             {
                 "who": "B",

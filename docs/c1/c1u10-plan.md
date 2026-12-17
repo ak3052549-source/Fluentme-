@@ -28,8 +28,12 @@ admission's). reinforce is يقوّي rather than يدعّم, which was one lett
 
 ## What the standing checks changed
 
-- **perceive** and realise both gloss يدرك. The pair is declared in docs/gloss-synonyms.md,
-  because يدرك is the word for both and the reader's word was the natural one.
+- **perceive** first glossed يدرك against realise's, and the pair was declared. That was wrong:
+  perceive X as Y is ينظر إلى / يعتبر, and declaring the pair hid a mistranslation rather than
+  resolving a collision. perceive is ينظر إلى and perception is الانطباع, and the pair row is gone.
+- The main reader's pass moved seven more: broadly بوجه عام (على نطاق واسع is "widely"), contrary
+  خلافًا لـ as a preposition rather than an adjective, assertion زعم جازم (تأكيد قاطع shared
+  assurance's first word), critically فحصًا نقديًا, accordance مطابقة, and D245's أصعب في التجاهل.
 - The pilot test counted installed clips with a prefix glob, so `C1U1*` also matched every
   C1U10 clip and the first unit's count doubled the day the tenth was built. The glob is now
   `C1U1-*.mp3` plus `C1U1S-*.mp3`, in all ten pilot tests.
