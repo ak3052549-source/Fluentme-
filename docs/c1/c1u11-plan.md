@@ -1,37 +1,19 @@
-# C1U11 plan | تقييم مصدر إعلامي (Judging a news source)
+# C1 unit 11: تقييم مصدر إعلامي / Judging a news source
 
-From the C1 spine (row 11):
-- Grammar: **reporting verb patterns** (accuse of + -ing, deny + -ing, admit + -ing).
-- Pattern boxes (2): **water down**, **talk up**.
-- Full phrasal-verb cards (3): **water down**, **talk up**, **play up**.
-- Listening situations (3): Who owns it and who funds it, Reporting or opinion, What that source cannot know.
-- Single words: 32, so 35 cards in total.
+Written after the unit was built and committed, from what the commit contains. It is a
+record, not a design session.
 
-## Word selection
-
-20 are C1 and 12 are B2, every headword checked against the whole tree before writing. Most of the
-obvious media vocabulary is already taught - bias, credibility, transparency, allegation, verify,
-misleading - so the unit is built on what the pool still holds: ownership and funding (donor,
-shareholder, sponsorship, ownership), the newsroom (columnist, commentary, anchor, archive,
-circulation), and judgement (sceptical, spin, manipulation, stereotype).
-
-Four glosses moved off collisions before a card was written: revelation كشف مفاجئ (كشف is
-detection's), norm المعتاد (معيار is criterion's), water down يميّع (يخفّف is mitigate's), and
-spokesperson ناطقة باسم الجهة (متحدثة was one letter from spokesman's متحدث).
-
-## Sections
-
-| section | Arabic title | cards | words |
-|---|---|---|---|
-| C1U11S1 | من يملكها ومن يموّلها | 7 | anonymous, circulation, columnist, commentary, spin, donor, shareholder |
-| C1U11S2 | تقرير أم رأي | 7 | revelation, sceptical, faction, hierarchy, ideology, influential, manipulation |
-| C1U11S3 | ما لا يمكنها معرفته | 7 | stereotype, quest, curiosity, anchor, archive, ally, spokesman |
-| C1U11S4 | نزن الكلمة | 7 | spokesperson, ethic, norm, coverage, ownership, speculation, sponsorship |
-| C1U11S5 | نقول ما لا نعرفه | 7 | unity, pursuit, essentially, convention, water down, talk up, play up |
-
-## What the standing checks changed
-
-- **sceptical** is not in CMUdict, which has only the American spelling; it carries a phoneme
-  exception, like semi-final and prioritise.
-- The four gloss collisions above, all caught before any audio was made.
-- Exam item 13's key was the clear longest option and its distractors were rewritten.
+- Theme in both languages: تقييم مصدر إعلامي / Judging a news source.
+- 35 cards, 20 C1 plus 12 B2 stretch plus 3 phrasal. The B2 slots are deliberate and are
+  the same twelve-per-unit shape every C1 unit carries; they are not a level fault.
+- Five sections of seven: من يملكها ومن يموّلها، تقرير أم رأي، ما لا يمكنها معرفته، نزن الكلمة،
+  نقول ما لا نعرفه.
+- Grammar box C1G11: reporting verb patterns (accuse of + -ing, deny + -ing, admit + -ing),
+  with three forms and three exercises on sentences that do not repeat the box.
+- Two pattern boxes: water down and talk up, taken from the unit's own phrasal cards.
+- Three dialogues of twenty lines, D246 to D248, English and Arabic on every line, recorded
+  and assembled with computed duration equal to measured.
+- A thirteen-item exam: five word, three grammar, two pattern, three listening.
+- Two reader lists were applied after the first commit: thirteen Arabic items and fifteen
+  English items, plus the pattern lines in units 7 and 11 that were correct passives
+  labelled ركيكة.
