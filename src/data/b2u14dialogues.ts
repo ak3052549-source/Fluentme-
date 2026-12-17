@@ -293,8 +293,8 @@ export const B2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is a different number, and it is smaller.",
-                "ar": "هذا رقم مختلف، وهو أصغر."
+                "en": "That is a different number, and it is a smaller decrease.",
+                "ar": "هذا رقم مختلف، وهو انخفاض أصغر."
             },
             {
                 "who": "A",

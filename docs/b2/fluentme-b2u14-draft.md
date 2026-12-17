@@ -173,7 +173,7 @@ _The last Friday of the month, and the discount that was meant to bring people i
 10. Hala: A reasonable customer is the one I want, and he is not the one who buys three jars. | الزبون المعقول هو الذي أريده، وليس من يشتري ثلاثة برطمانات.
 11. Bassem: So what do you want from me? | إذن ماذا تريد مني؟
 12. Hala: I want the discount on the pallet, not on the jar. | أريد الخصم على المنصّة، لا على البرطمان.
-13. Bassem: That is a different number, and it is smaller. | هذا رقم مختلف، وهو أصغر.
+13. Bassem: That is a different number, and it is a smaller decrease. | هذا رقم مختلف، وهو انخفاض أصغر.
 14. Hala: It is smaller and it is mine to decide where it goes. | إنه أصغر وهو لي لأقرّر أين يذهب.
 15. Bassem: Then take five per cent on two pallets and stop the jar offer. | إذن خذ خمسة في المئة على منصّتين وأوقف عرض البرطمان.
 16. Hala: Five per cent, and the price holds until the season ends. | خمسة في المئة، والسعر ثابت حتى ينتهي الموسم.
