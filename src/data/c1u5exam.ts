@@ -31,7 +31,7 @@ export const C1U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The finance officer set a ___ of two hires per department.",
+        "prompt": "The region was given a ___ of forty new posts.",
         "options": [
             "quota",
             "levy",
@@ -39,7 +39,7 @@ export const C1U5_EXAM = [
             "stake"
         ],
         "answer": 0,
-        "why": "A quota is a fixed amount someone is allowed or required.",
+        "why": "A quota is a fixed amount someone is allowed or required to have.",
         "asked": true
     },
     {

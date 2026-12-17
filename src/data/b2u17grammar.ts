@@ -8,7 +8,7 @@ export const B2U17_GRAMMAR = [
     "guide_before_practice": true,
     "title_ar": "جملة السبب بـ -ing",
     "title_en": "the -ing clause of reason",
-    "rule_ar": "نستخدم جملة تبدأ بـ -ing لبيان سبب الحدث في الجملة الرئيسية، بمعنى «إذ» أو «لأنه». وفاعلها هو فاعل الجملة الرئيسية نفسه. وتأتي في أول الجملة أو بعدها، ولا تُقدَّم عليها because: نقول Because the tank was low, they restricted use، أو Knowing the tank was low, they restricted use، ولا نقول Because knowing the tank was low.",
+    "rule_ar": "نستخدم جملة تبدأ بـ -ing لبيان سبب الحدث في الجملة الرئيسية، بمعنى «إذ» أو «لأنه». وفاعلها هو فاعل الجملة الرئيسية نفسه. وتأتي في أول الجملة أو بعدها، ولا تُقدَّم عليها because: نقول Knowing the tank was low, they restricted use to four hours a day.",
         "pattern": "-ing clause, main clause",
         "pattern_ar": "جملة -ing، ثم الجملة الرئيسية",
     "forms": [

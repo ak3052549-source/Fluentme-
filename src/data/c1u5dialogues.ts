@@ -44,7 +44,7 @@ export const C1U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Strictly speaking, the surplus belongs to next year and we are spending it.",
-                "ar": "بشكل صارم، الفائض يخصّ السنة القادمة ونحن ننفقه."
+                "ar": "بالمعنى الدقيق، الفائض يعود إلى السنة القادمة ونحن ننفقه."
             },
             {
                 "who": "A",
@@ -208,7 +208,7 @@ export const C1U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "They scaled back the launch to two cities in the same week.",
-                "ar": "صغّروا الإطلاق إلى مدينتين في الأسبوع نفسه."
+                "ar": "قلّصوا الإطلاق إلى مدينتين في الأسبوع نفسه."
             },
             {
                 "who": "B",

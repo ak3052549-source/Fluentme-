@@ -30,10 +30,13 @@ risk review produces and guarding against something is what the unit asks the le
 - **adverse** — the stress gate refused the clip: the generator read CMUdict's first entry and put
   the primary stress on the second syllable, while the adjective is stressed on the first. The
   word stays, with a phoneme exception recording the adjective's own string.
-- **audit** — its gloss تدقيق was already scrutiny's (C1U1). The card now glosses as مراجعة
-  الحسابات, which is what the audit in this unit actually is.
+- **audit** — its gloss تدقيق was already scrutiny's (C1U1). It first moved to مراجعة الحسابات
+  to keep the glosses apart, and the Arabic reader put it back: تدقيق is the word, so the pair
+  with scrutiny is declared in docs/gloss-synonyms.md with the difference between a close
+  examination and an examination of accounts.
 - **suspend** — يوقف مؤقتًا read as one gloss with halt (C1U5) once the diacritics came off, and
   يعلّق read as one gloss with hang (B1U7). It is now يُجمّد, and the dialogue line that used it
-  says جمّدنا الإطلاق الثاني.
-- **fragile** — هشّ was already vulnerable's (C1U4). It is now قابل للانكسار, which is the point
-  the line makes about the schedule.
+  says جمّدنا الإطلاق الثاني حتى يُغلق التدقيق.
+- **fragile** — هشّ was already vulnerable's (C1U4). The pair is declared in
+  docs/gloss-synonyms.md and the card keeps هشّ, because that is the word a speaker uses for
+  fragile; the phrase that first replaced it described the word instead of being it.

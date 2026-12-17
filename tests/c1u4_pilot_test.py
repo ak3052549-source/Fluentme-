@@ -51,8 +51,27 @@ if len({c['id'] for c in cards}) != len(cards):
     fail('card ids repeat')
 if len({canon(c['en']) for c in cards}) != len(cards):
     fail('headwords repeat inside the unit')
-if len({canon(c['ar']) for c in cards}) != len(cards):
-    fail('Arabic glosses repeat inside the unit')
+# A gloss may repeat inside a unit only where the pair is declared. cut back and
+# scale back both gloss as يقلّص, which is the word for both; the row in
+# docs/gloss-synonyms.md is the record of that decision.
+DOC = ROOT / 'docs/gloss-synonyms.md'
+listed = set()
+for line in io.open(DOC, encoding='utf-8'):
+    if line.startswith('|'):
+        cells = [c.strip() for c in line.strip().strip('|').split('|')]
+        if len(cells) >= 3:
+            listed.add(frozenset((cells[0].lower(), cells[1].lower())))
+repeats = []
+bygloss = {}
+for c in cards:
+    bygloss.setdefault(canon(c['ar']), []).append(c)
+for key, group in bygloss.items():
+    for i, a in enumerate(group):
+        for b in group[i + 1:]:
+            if frozenset((a['en'].lower(), b['en'].lower())) not in listed:
+                repeats.append((key, a['en'], b['en']))
+if repeats:
+    fail('Arabic glosses repeat inside the unit: %s' % repeats)
 if Counter(c['section'] for c in cards) != {'C1U4S%d' % i: 7 for i in range(1, 6)}:
     fail('sections are not five groups of seven: %r' % Counter(c['section'] for c in cards).most_common())
 for c in cards:

@@ -8,7 +8,7 @@ export const C1U5_GRAMMAR = [
     "guide_before_practice": true,
     "title_ar": "الشرط بالقلب: Had we known",
     "title_en": "Conditional inversion",
-    "rule_ar": "نستخدم Had + التصريف الثالث + الفاعل بدل if + had، بلا if وبلا did: Had we known the payment was late, the order would have been different. والقلب هو ما يجعل الجملة رسمية، وهو شائع في التقارير والاجتماعات. وفي المضارع نستعمل Should + الفاعل + الفعل المجرّد.",
+    "rule_ar": "نستخدم Had + الفاعل + التصريف الثالث بدل if + had، بلا if وبلا did: Had we known the payment was late, the order would have been different. والقلب هو ما يجعل الجملة رسمية، وهو شائع في التقارير والاجتماعات. وفي المضارع نستعمل Should + الفاعل + الفعل المجرّد.",
     "pattern": "Had + subject + past participle, subject + would have + past participle",
     "pattern_ar": "Had + الفاعل + التصريف الثالث، ثم would have + التصريف الثالث",
     "forms": [

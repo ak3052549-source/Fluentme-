@@ -228,3 +228,32 @@ second language is adding a file rather than migrating every card.
 
 U2 onward are built this way. A1 to B1 still carry `ar` on the card, and moving them
 is part of the interface-language work, not a content rewrite.
+
+## A gloss is the word, or the pair is declared
+
+Set 17 December 2026, on Ahmed's correction after the C1U6 build. Where the natural
+Arabic word for a card is the word an earlier card already carries, the pair is
+declared in `docs/gloss-synonyms.md` and the natural word stays. A phrase built to
+keep two glosses apart is not a gloss: it describes the word instead of being it, and
+a learner who meets the description will not use the word.
+
+fragile is the case that settled it. هشّ is what an Arabic speaker says for fragile;
+قابل للانكسار is a description of it. The first teaches the word, the second teaches
+about the word. audit as مراجعة الحسابات is the other kind of change and stays,
+because it is better Arabic for the audit this unit is about than تدقيق was.
+
+So the test is not "are the glosses different" but "is this the word a person would
+say". When the answer is yes and it collides, declare the pair.
+
+## A rule must agree with the lines printed under it
+
+Set 17 December 2026, on the English reader's findings for units 5 and 6. Three of the
+eight findings were a rule, or the note under a bad line, that does not survive being
+read against the box's own examples: C1G5 printed the inversion formula with the
+participle before the subject over an example that has the subject first, C1U5-P1 said
+cut back on takes no passive, C1U6-P1 limited the subject to the plan or the budget
+over its own imperative example.
+
+`tests/rule_example_test.py` holds the part a machine can: every English sentence a
+rule prints is one the box prints, and no rule prints a line the box marks wrong. The
+rest is the reader's, and a reader goes over every pair of units.

@@ -130,6 +130,7 @@ for t in \
     arabic_carry_test \
     spelling_ise_test \
     month_case_test \
+    rule_example_test \
     c1_sense_shape_test \
     c1_gloss_crosslevel_test \
     c1u1_pilot_test \

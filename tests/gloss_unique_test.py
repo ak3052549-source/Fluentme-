@@ -240,11 +240,16 @@ def main():
             pair = frozenset((a['en'], b['en']))
             if not (sa == sb or (len(sa) >= 3 and len(sb) >= 3 and (sa.startswith(sb) or sb.startswith(sa)))):
                 continue
-            # Within one level a shared stem always fails: no doc entry can excuse it.
-            # Across levels it is a warning, and the decision is recorded in the doc.
+            # A shared stem inside one level used to fail with no way to excuse it,
+            # which pushed the build towards phrases: scale back took يصغّر to keep
+            # away from cut back's يقلّص, and the gloss stopped being a word. The
+            # declared pair is the way out now, the same as for a shared gloss, so
+            # an approved pair passes and an undeclared one fails.
+            if pair in ok or pair in look:
+                continue
             if level(a) == level(b):
                 overlap.append((a['ar'], b['ar'], a['en'], a['id'], b['en'], b['id']))
-            elif pair not in ok and pair not in look:
+            else:
                 cross.append((a['ar'], b['ar'], a['en'], a['id'], b['en'], b['id']))
     print('stem pass: %d pair(s) inside one level, %d across levels, %d pairs reviewed'
           % (len(overlap), len(cross), len(look)))

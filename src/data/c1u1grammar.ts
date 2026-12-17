@@ -8,7 +8,7 @@ export const C1U1_GRAMMAR = [
     "guide_before_practice": true,
     "title_ar": "القلب بعد الظرف المنفي: Not only … did she …",
     "title_en": "Inversion after a negative adverbial",
-    "rule_ar": "إذا بدأت الجملة بظرف منفي مثل Not only أو Rarely أو Hardly أو At no point أو Never، انتقل الفعل المساعد قبل الفاعل: Rarely have I seen a clearer table. وإذا لم يكن في الجملة فعل مساعد أضفنا do أو does أو did: Not only did she dispute the figure. ولا يحدث القلب إذا بقي الظرف في موضعه الطبيعي داخل الجملة.",
+    "rule_ar": "إذا بدأت الجملة بظرف منفي مثل Not only أو Rarely أو Hardly أو At no point أو Never، انتقل الفعل المساعد قبل الفاعل: Rarely have two accounts of one meeting differed so completely. وإذا لم يكن في الجملة فعل مساعد أضفنا do أو does أو did: Not only did she dispute the figure. ولا يحدث القلب إذا بقي الظرف في موضعه الطبيعي داخل الجملة.",
     "pattern": "Not only + auxiliary + subject + verb",
     "pattern_ar": "Not only + فعل مساعد + الفاعل + الفعل",
     "forms": [

@@ -3,7 +3,7 @@ export const C1U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Nobody has priced the ___ of a second delay.",
+        "prompt": "The ___ that the second supplier withdraws is higher than we said.",
         "options": [
             "likelihood",
             "sanction",

@@ -103,7 +103,7 @@ export const C1U5 = [
         "en": "quota",
         "ar": "حصة محدّدة",
         "pos": "اسم",
-        "sense": "a fixed amount someone is allowed or required",
+        "sense": "a fixed amount someone is allowed or required to have",
         "ex_en": "The finance officer set a fixed quota of two hires per department.",
         "ex_ar": "وضع الموظف المالي حصة محدّدة بتعيينين لكل إدارة.",
         "section": "C1U5S2",
@@ -161,7 +161,7 @@ export const C1U5 = [
         "id": "C1U5-14",
         "unit": "C1U5",
         "en": "offset",
-        "ar": "تعويض جزئي",
+        "ar": "تعويض",
         "pos": "اسم",
         "sense": "a cost or an amount that balances another",
         "ex_en": "The second hire is a partial offset against the first contract, but only in year two.",
@@ -185,11 +185,11 @@ export const C1U5 = [
         "id": "C1U5-16",
         "unit": "C1U5",
         "en": "minimal",
-        "ar": "أدنى",
+        "ar": "ضئيل",
         "pos": "صفة",
         "sense": "as small as possible",
         "ex_en": "The effect on the service is minimal for two quarters.",
-        "ex_ar": "الأثر على الخدمة أدنى لمدة ربعين.",
+        "ex_ar": "الأثر على الخدمة ضئيل لمدة ربعين.",
         "section": "C1U5S3",
         "src": "c1-pool-selection"
     },
@@ -257,11 +257,11 @@ export const C1U5 = [
         "id": "C1U5-22",
         "unit": "C1U5",
         "en": "scale back",
-        "ar": "يصغّر",
+        "ar": "يقلّص",
         "pos": "فعل مركب",
         "sense": "make a plan smaller",
         "ex_en": "They scaled back the launch to two cities.",
-        "ex_ar": "صغّروا الإطلاق إلى مدينتين.",
+        "ex_ar": "قلّصوا الإطلاق إلى مدينتين.",
         "section": "C1U5S4",
         "src": "c1-pool-selection"
     },
@@ -341,11 +341,11 @@ export const C1U5 = [
         "id": "C1U5-29",
         "unit": "C1U5",
         "en": "strictly",
-        "ar": "بشكل صارم",
+        "ar": "بالمعنى الدقيق",
         "pos": "ظرف",
-        "sense": "in a way that allows no exception",
+        "sense": "in an exact sense",
         "ex_en": "Strictly speaking, the surplus belongs to next year.",
-        "ex_ar": "بشكل صارم، الفائض يخصّ السنة القادمة.",
+        "ex_ar": "بالمعنى الدقيق، الفائض يعود إلى السنة القادمة.",
         "section": "C1U5S5",
         "src": "c1-pool-selection"
     },
@@ -393,7 +393,7 @@ export const C1U5 = [
         "pos": "اسم",
         "sense": "the people who work for an organisation",
         "ex_en": "A third of the workforce is on a temporary contract.",
-        "ex_ar": "ثلث القوى العاملة على عقد مؤقت.",
+        "ex_ar": "ثلث القوى العاملة يعمل بعقد مؤقت.",
         "section": "C1U5S5",
         "src": "c1-pool-selection"
     },
@@ -431,7 +431,7 @@ export const C1U5_PATTERNS = [
         "title_ar": "يقلّص الإنفاق",
         "en": "We cut back on travel before we cut back on people.",
         "ar": "قلّصنا السفر قبل أن نقلّص الأشخاص.",
-        "when_ar": "نستخدم cut back on حين نقلّص ما ننفقه على شيء. تأتي on قبل ما قُلِّل، والفعل لازم في هذا المعنى فلا يُبنى للمجهول.",
+        "when_ar": "نستخدم cut back on حين نقلِّص ما ننفقه على شيء. تأتي on قبل ما قُلِّل، ويجوز بناؤه للمجهول: Travel has been cut back on.",
         "examples": [
             {
                 "en": "We cut back on travel before we cut back on people.",
@@ -451,9 +451,13 @@ export const C1U5_PATTERNS = [
                 "why_ar": "on تأتي قبل ما قُلِّل: cut back on travel"
             },
             {
-                "en": "Travel was cut back on by the department.",
+                "en": "Travel has been cut back on.",
+                "ok": true
+            },
+            {
+                "en": "We cut back travel in June.",
                 "ok": false,
-                "why_ar": "cut back on لا تُبنى للمجهول بهذا الشكل؛ الصواب The department cut back on travel"
+                "why_ar": "cut back on travel، لا cut back travel: on تأتي قبل ما قُلِّل"
             }
         ],
         "src": "added"

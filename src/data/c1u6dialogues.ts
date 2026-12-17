@@ -118,7 +118,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The schedule is fragile for the first two months.",
-                "ar": "الجدول قابل للانكسار في الشهرين الأولين."
+                "ar": "الجدول هشّ في الشهرين الأولين."
             },
             {
                 "who": "B",
@@ -153,7 +153,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The specification says two signatures, and we have one.",
-                "ar": "المواصفة تقول توقيعان، ولدينا واحد."
+                "ar": "المواصفة تقول توقيعين، ولدينا واحد."
             },
             {
                 "who": "A",
@@ -198,7 +198,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "An adverse finding would stop the launch.",
-                "ar": "نتيجة معاكسة ستوقف الإطلاق."
+                "ar": "نتيجة سلبية ستوقف الإطلاق."
             },
             {
                 "who": "B",
@@ -257,17 +257,17 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A letter in March would have headed off the whole problem.",
-                "ar": "خطاب في مارس كان سيتجنّب المشكلة كلها."
+                "ar": "خطاب في مارس كان سيتفادى المشكلة كلها."
             },
             {
                 "who": "B",
                 "en": "We suspended the second launch until the audit closes.",
-                "ar": "جمّدنا الإطلاق الثاني حتى تُغلق مراجعة الحسابات."
+                "ar": "جمّدنا الإطلاق الثاني حتى يُغلق التدقيق."
             },
             {
                 "who": "A",
                 "en": "The audit found the gap and named the month.",
-                "ar": "وجدت مراجعة الحسابات الفجوة وسمّت الشهر."
+                "ar": "وجد التدقيق الفجوة وسمّى الشهر."
             },
             {
                 "who": "B",
@@ -307,7 +307,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The risk is primarily about the second payment.",
-                "ar": "الخطر يتعلّق بشكل أساسي بالدفعة الثانية."
+                "ar": "الخطر يتعلّق أساسًا بالدفعة الثانية."
             },
             {
                 "who": "B",
@@ -317,7 +317,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is remarkable how little the second plan changed.",
-                "ar": "من اللافت كم تغيّرت الخطة الثانية قليلًا."
+                "ar": "من اللافت مدى ضآلة ما تغيّر في الخطة الثانية."
             },
             {
                 "who": "B",
