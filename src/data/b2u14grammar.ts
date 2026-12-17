@@ -21,7 +21,7 @@ export const B2U14_GRAMMAR = [
         "example": "As many as three pallets arrived on the same day."
       },
       {
-        "label": "مع كمية المخزون",
+        "label": "as much as + كمية",
         "example": "The decrease was as much as half the stock."
       }
     ],

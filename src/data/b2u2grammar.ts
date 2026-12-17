@@ -23,7 +23,7 @@ export const B2U2_GRAMMAR = [
         "example": "We checked every door damaged in the move."
       },
       {
-        "label": "الفاعل بعد by مرة أخرى",
+        "label": "who/which محذوفة",
         "example": "The shelves put up by the owner are still in the hall."
       }
     ],

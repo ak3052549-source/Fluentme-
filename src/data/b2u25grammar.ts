@@ -17,7 +17,7 @@ export const B2U25_GRAMMAR = [
                 "example": "If the line had been repaired, we would not be on this coach."
             },
             {
-                "label": "سبب ماضٍ ونتيجة حاضرة",
+                "label": "سبب ماضٍ بفعل بسيط",
                 "example": "If they had printed the diversion, I would know where I am."
             },
             {
