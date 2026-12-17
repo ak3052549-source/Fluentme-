@@ -160,7 +160,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "C",
                 "en": "There is a paper for January. The regulation says every six months.",
-                "ar": "هناك ورقة لشهر يناير. واللائحة تقول كل ستة أشهر."
+                "ar": "هناك ورقة لشهر يناير. والقاعدة تقول كل ستة أشهر."
             },
             {
                 "who": "B",
@@ -180,7 +180,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The water is the same, but the rule is the rule, and the environment does not answer to it.",
-                "ar": "الماء نفسه، لكن اللائحة لائحة، والبيئة لا تخضع لها."
+                "ar": "الماء نفسه، لكن القاعدة قاعدة، والبيئة لا تخضع لها."
             },
             {
                 "who": "B",

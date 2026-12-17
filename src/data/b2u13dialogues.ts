@@ -81,7 +81,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the rival on the corner, the competitor who has been there twelve years?",
-                "ar": "والمنافس عند الناصية، ذلك المنافس القريب الموجود هناك منذ اثني عشر عامًا؟"
+                "ar": "والمنافس عند الزاوية، ذلك المنافس القريب الموجود هناك منذ اثني عشر عامًا؟"
             },
             {
                 "who": "A",
@@ -111,7 +111,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The outlet on the corner sells the same fridge, and it is two streets closer to the bus.",
-                "ar": "المنفذ على الناصية يبيع الثلاجة نفسها، وهو أقرب إلى الحافلة بشارعين."
+                "ar": "المنفذ على الزاوية يبيع الثلاجة نفسها، وهو أقرب إلى الحافلة بشارعين."
             }
         ]
     },

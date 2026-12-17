@@ -81,7 +81,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The workshop on the corner, and I will watch them do it.",
-                "ar": "الورشة عند الناصية، وسأراقبهم وهم يفعلون."
+                "ar": "الورشة عند الزاوية، وسأراقبهم وهم يفعلون."
             },
             {
                 "who": "B",
@@ -125,12 +125,12 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "This one. The frame has a bend at the corner.",
-                "ar": "هذه. الإطار فيه انحناء عند الناصية."
+                "ar": "هذه. الإطار فيه انحناء عند الزاوية."
             },
             {
                 "who": "C",
                 "en": "And this is the reinforced corner?",
-                "ar": "وهذه هي الناصية المقوّاة؟"
+                "ar": "وهذه هي الزاوية المقوّاة؟"
             },
             {
                 "who": "A",
@@ -334,7 +334,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then the trial notes need one more page, and I will hammer the corner flat before Thursday.",
-                "ar": "إذن ملاحظات التجربة تحتاج صفحة أخرى، وسأطرق الناصية حتى تستوي قبل الخميس."
+                "ar": "إذن ملاحظات التجربة تحتاج صفحة أخرى، وسأطرق الزاوية حتى تستوي قبل الخميس."
             },
             {
                 "who": "B",

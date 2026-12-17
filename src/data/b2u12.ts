@@ -182,9 +182,9 @@ export const B2U12 = [
         "unit": "B2U12",
         "en": "budget",
         "pos": "صفة",
-        "sense": "cheap, at the lowest end of the price range",
-        "ex_en": "We booked a budget hotel and put the difference into the tickets.",
-        "ex_ar": "حجزنا فندقًا اقتصاديًا ووضعنا الفرق في التذاكر.",
+        "sense": "the money set aside for a purpose",
+        "ex_en": "Our food budget goes down when we cook at home.",
+        "ex_ar": "ميزانية الطعام تنخفض حين نطبخ في البيت.",
         "section": "B2U12S3",
         "src": "open-profile-selection"
     },

@@ -149,9 +149,9 @@ export const B2U17 = [
         "unit": "B2U17",
         "en": "rule",
         "pos": "فعل",
-        "sense": "decide officially",
-        "ex_en": "The court ruled that the meter readings must be published monthly.",
-        "ex_ar": "قضت المحكمة بأن تُنشر قراءات العدّاد شهريًا.",
+        "sense": "a statement of what is allowed",
+        "ex_en": "The rule says the readings are published every month.",
+        "ex_ar": "القاعدة تقول إن قراءات العدّاد تُنشر كل شهر.",
         "section": "B2U17S2",
         "src": "open-profile-selection"
     },
