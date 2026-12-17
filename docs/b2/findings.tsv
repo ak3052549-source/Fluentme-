@@ -261,14 +261,14 @@ seventh-grammar	B2G21	B2G21 (u21). Nothing found.	clean-verdict		1
 seventh-grammar	B2G22	B2G22 (u22). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G23	B2G23 (u23). As written, example 1: "I am used to the punctuality the early shift needs." Wrong because a shift does not need punctuality, so the one form teach	open		1	
 seventh-grammar	B2G24	B2G24 (u24). Nothing found.	clean-verdict		1	
-seventh-grammar	B2G25	B2G25 (u25). As written, common mistake: "If the line had been repaired, we would not have been on this coach", corrected to "we would not be". Wrong because th	open		1	
+seventh-grammar	B2G25	B2G25 (u25). As written, common mistake: "If the line had been repaired, we would not have been on this coach", corrected to "we would not be". Wrong because th	closed-inferred		1	read: the mistake line is an error as it stands
 seventh-grammar	B2G26	B2G26 (u26). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G27	B2G27 (u27). As written, rule: "ولا نحذف إذا كانت الجملة في الماضي التام أو في المبني للمجهول". Wrong because a passive relative clause does reduce, with a past	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G28	B2G28 (u28). As written, exercise 1: "Which sentence describes an appearance that is not true now?" with key B "he built the wall" and distractor A "he had buil	open		1	
-seventh-grammar	B2G29	B2G29 (u29). As written, common mistake: "You didn't need to come yesterday; the appointment was moved." Wrong because with nothing saying you came, that senten	open		1	
+seventh-grammar	B2G29	B2G29 (u29). As written, common mistake: "You didn't need to come yesterday; the appointment was moved." Wrong because with nothing saying you came, that senten	verified	9287d126	1	now: You needn't have came yesterday; the appointment was moved.
 seventh-grammar	B2G30	B2G30 (u30). As written, exercise 2 key A repeats example 2 word for word: "The scheme costs forty thousand, whereas the alternative costs nine." Wrong because 	verified	b930b7d0	1	read: the key no longer repeats the example
 seventh-grammar	B2G31	Batch 4: B2G31 to B2G40	clean-verdict		1	
-seventh-grammar	B2G31	B2G31 (u31). As written, common mistake: "I count out loud so that everybody hears", corrected to "so that everybody can hear", and exercise 1 distractor B "so 	open		1	
+seventh-grammar	B2G31	B2G31 (u31). As written, common mistake: "I count out loud so that everybody hears", corrected to "so that everybody can hear", and exercise 1 distractor B "so 	closed-inferred		1	read: the mistake line is an error as it stands
 seventh-grammar	B2G32	B2G32 (u32). As written, rule: "ونستخدم hope + المضارع لما هو ممكن في المستقبل", against its own example "I hope she will read the second message." Wrong becaus	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G33	B2G33 (u33). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G34	B2G34 (u34). As written, exercise 1: "Which sentence is correct?" with key C "The scarf is not worth taking a two-hour trip" and A "The scarf is not worth a two	open		1	
@@ -599,7 +599,7 @@ eighth-grammar-a	B2G1	B2G1 (U1) forms — labels "قرائن قوية / احتم
 eighth-grammar-a	B2G2	B2G2 (U2) form 3 — "الفاعل بعد by مرة أخرى" labels the same structure as form 1 (agent after by). Replace with the phrasal verb its own example shows: "فعل مركّ	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-a	B2G3	B2G3 (U3) rule — "وعندما يكونون أكثر من اثنين نستخدم one another" states a split English does not enforce; both are used for two or more, one another slightly m	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G4	B2G4 (U4) mistake — "We would live in a small flat near the school." carries no time expression, so nothing in it forces the state reading that makes would wron	clean-verdict		1	
-eighth-grammar-a	B2G5	B2G5 (U5) mistake — "The regulations require that every applicant attends the induction." is standard British English (indicative after require), so the pair ma	open		1	
+eighth-grammar-a	B2G5	B2G5 (U5) mistake — "The regulations require that every applicant attends the induction." is standard British English (indicative after require), so the pair ma	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G6	B2G6 (U6) form 2 — label "الجمع" marks the subject's number, not a structure. Replace with the question form and its example: "السؤال: Will you have finished th	open		1	
 eighth-grammar-a	B2G7	B2G7 (U7) rule — "وتأتي في بداية الجملة فاعلًا أو مفعولًا، ويتبعها فعل يعود عليها" does not cover example 2, where whoever follows a preposition mid-sentence, o	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G8	B2G8 (U8) forms 1-2 — "الجمع / المفرد" mark the subject's number. Replace form 2 with "النفي: The doors are not due to open until six thirty."	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
@@ -620,12 +620,12 @@ eighth-grammar-a	B2G19	B2G19 (U19) rule — "وهذا هو الشكل المطل
 eighth-grammar-a	B2G20	B2G20 (U20) exercise 1 — the stem "Which sentence reports without naming who said it?" is satisfied by option B "it says that the lift fails twice a year" as we	open		1	
 eighth-grammar-a	B2G17	B2G17 (U17): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G21	3/4 B2G21-B2G30	open		1	
-eighth-grammar-a	B2G22	B2G22 (U22) mistake — "If they had told the members, the dismissal would be legal." is a correct mixed conditional (past cause, present result), the very struct	open		1	
+eighth-grammar-a	B2G22	B2G22 (U22) mistake — "If they had told the members, the dismissal would be legal." is a correct mixed conditional (past cause, present result), the very struct	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G24	B2G24 (U24) form 3 — "الجملة كاملة بين فاصلتين" describes no structure; all three forms are one clause between commas. Replace with "whose بين فاصلتين: The mana	open		1	
 eighth-grammar-a	B2G25	B2G25 (U25) forms 1-2 — both carry the identical label "سبب ماضٍ ونتيجة حاضرة", so nothing distinguishes them. Relabel form 1 as "السبب بالمبني للمجهول: had bee	clean-verdict		1	
-eighth-grammar-a	B2G25	B2G25 (U25) mistake — "If the line had been repaired, we would not have been on this coach then." is a correct third conditional with a different meaning (we wo	open		1	
+eighth-grammar-a	B2G25	B2G25 (U25) mistake — "If the line had been repaired, we would not have been on this coach then." is a correct third conditional with a different meaning (we wo	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G27	B2G27 (U27) rule — "ولا نحذف إذا كان الفعل في الماضي التام: the hall which has been sold" names the past perfect, but its example is the present perfect, and ex	verified	2b07f305	1	read: the rule now says what its own examples show
-eighth-grammar-a	B2G28	B2G28 (U28) mistake — "He talks as if he owns the bridge." is correct English: as if takes the present when the speaker thinks the situation may be true. Replac	open		1	
+eighth-grammar-a	B2G28	B2G28 (U28) mistake — "He talks as if he owns the bridge." is correct English: as if takes the present when the speaker thinks the situation may be true. Replac	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G29	B2G29 (U29) form 3 — "نفي الحدث كله" describes nothing, and the sentence has the same structure and meaning as form 1. Delete form 3 and keep two.	clean-verdict		1	
 eighth-grammar-a	B2G30	B2G30 (U30) forms — the labels "موقفان في جملة / مقابل بين رقمين / مقابل بين حيّين" name the content, and all three sentences are the same structure. Replace fo	open		1	
 eighth-grammar-a	B2G30	B2G30 (U30) exercise 2 — key A "The scheme costs thirty thousand, whereas the alternative costs seven." is example 2 with two numbers changed (0.91). Replace wi	verified	b930b7d0	1	read: the key no longer repeats the example
@@ -634,8 +634,8 @@ eighth-grammar-a	B2G23	B2G23 (U23): nothing found.	clean-verdict		1
 eighth-grammar-a	B2G26	B2G26 (U26): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G31	4/4 B2G31-B2G40	open		1	
 eighth-grammar-a	B2G31	B2G31 (U31) exercise 1 — option B "I stand at the front so that the back row see the movement." uses the present simple the rule explicitly allows, with the plu	open		1	
-eighth-grammar-a	B2G32	B2G32 (U32) mistake — "I wish I didn't say that." is correct English for a habit ("I wish I didn't say that every time"), so the pair never shows why it is wron	open		1	
-eighth-grammar-a	B2G33	B2G33 (U33) mistake — "Even though the hall opens tonight, we have no beds." is correct when the opening is a known fact, so the pair has no error in it. Replac	open		1	
+eighth-grammar-a	B2G32	B2G32 (U32) mistake — "I wish I didn't say that." is correct English for a habit ("I wish I didn't say that every time"), so the pair never shows why it is wron	refused		1	refused: with yesterday the reference is one past event, so the past perfect is required
+eighth-grammar-a	B2G33	B2G33 (U33) mistake — "Even though the hall opens tonight, we have no beds." is correct when the opening is a known fact, so the pair has no error in it. Replac	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G35	B2G35 (U35) rule — the rule gives "None of the guests eats meat" and then says "والفعل بعد none of يأتي جمعًا في هذا المعنى", contradicting itself in adjacent s	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G36	B2G36 (U36) rule — "وتأتي in case بعد الأمر أو الفعل الرئيسي، ويصحّ تقديمها في أول الجملة" contradicts itself in one sentence: it cannot both follow the main ve	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G36	B2G36 (U36) exercise 1 — key A "Leave the keys by the door in case you need them." is the rule's own inline example reordered, and example 3 with its last claus	open		1	
@@ -652,7 +652,7 @@ eighth-grammar-b	B2G1	B2G1 (u1). nothing found.	clean-verdict		1
 eighth-grammar-b	B2G2	B2G2 (u2). form "المكان: We checked every door damaged in the move." -> "بعد حرف جر لا مكان: We checked every door damaged in the move." ("in the move" is an ev	open		1	
 eighth-grammar-b	B2G2	B2G2 (u2). form label "الفاعل بعد by مرة أخرى" -> "who/which محذوفة: The shelves put up by the owner are still in the hall." (repeats form 1's label, marks noth	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G3	B2G3 (u3). rule "وعندما يكونون أكثر من اثنين نستخدم one another" -> "ومع أكثر من اثنين يكثر one another، وeach other صحيحة مع أي عدد." (rule makes correct Engli	verified	2b07f305	1	read: the rule now says what its own examples show
-eighth-grammar-b	B2G4	B2G4 (u4). mistake "We would live in a small flat near the school." -> "When we first moved here, we would live in a small flat near the school." (the line is c	open		1	
+eighth-grammar-b	B2G4	B2G4 (u4). mistake "We would live in a small flat near the school." -> "When we first moved here, we would live in a small flat near the school." (the line is c	refused		1	refused: would does not carry a past state, which is what the box teaches
 eighth-grammar-b	B2G5	B2G5 (u5). exercise 2 option B "the faculty requires that a student doesn't submit late work." -> "the faculty requires that a student not submits late work." (	open		1	
 eighth-grammar-b	B2G6	B2G6 (u6). form "الجمع: will have: By the end of the week we will have cleared the backlog." -> "الإثبات: By the end of the week we will have cleared the backlo	open		1	
 eighth-grammar-b	B2G7	B2G7 (u7). rule "وتأتي في بداية الجملة فاعلًا أو مفعولًا" -> "وتأتي فاعلًا أو مفعولًا، في أول الجملة أو بعد حرف جرّ." (the rule excludes its own example 2, "Giv	verified	2b07f305	1	read: the rule now says what its own examples show
@@ -674,16 +674,16 @@ eighth-grammar-b	B2G18	B2G18 (u18). rule "وفي الماضي (was supposed to) 
 eighth-grammar-b	B2G19	B2G19 (u19). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G20	B2G20 (u20). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G21	B2G21 (u21). form "do + المصدر مع الجمع: They do deny it, and the denial is the story." -> "الإثبات: They do deny it, and the denial is the story." (label marks	verified	ca2f0242	1	read: the label now names the structure
-eighth-grammar-b	B2G22	B2G22 (u22). mistake "If they had told the members, the dismissal would be legal." -> "If they would have told the members, the dismissal would have been legal.	open		1	
+eighth-grammar-b	B2G22	B2G22 (u22). mistake "If they had told the members, the dismissal would be legal." -> "If they would have told the members, the dismissal would have been legal.	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-b	B2G23	B2G23 (u23). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G24	B2G24 (u24). form "الجملة كاملة بين فاصلتين: The letter, which two hundred people signed, asked for one thing." -> "whose: The manager, whose office is upstairs	open		1	
-eighth-grammar-b	B2G25	B2G25 (u25). mistake "If the line had been repaired, we would not have been on this coach then." -> "If the line would have been repaired, we would not be on th	open		1	
+eighth-grammar-b	B2G25	B2G25 (u25). mistake "If the line had been repaired, we would not have been on this coach then." -> "If the line would have been repaired, we would not be on th	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-b	B2G25	B2G25 (u25). form "سبب ماضٍ ونتيجة حاضرة: If they had printed the diversion, I would know where I am." repeats the label of form 1 -> "سبب ماضٍ منفٍ: If they ha	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G26	B2G26 (u26). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G27	B2G27 (u27). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G28	B2G28 (u28). exercise 1 option A "The visitor speaks as though he had built the wall himself." -> "The visitor speaks as though he is building the wall." (A is 	open		1	
 eighth-grammar-b	B2G29	B2G29 (u29). form "نفي الحدث كله: We needn't have waited three weeks for a letter that was never sent." -> "المبني للمجهول: The scan needn't have been booked." 	open		1	
-eighth-grammar-b	B2G29	B2G29 (u29). mistake pair "You needn't have come yesterday, so you stayed at home." -> "You needn't have come yesterday, and you didn't." (the wrong line is a c	open		1	
+eighth-grammar-b	B2G29	B2G29 (u29). mistake pair "You needn't have come yesterday, so you stayed at home." -> "You needn't have come yesterday, and you didn't." (the wrong line is a c	verified	9287d126	1	now: You needn't have came yesterday; the appointment was moved.
 eighth-grammar-b	B2G30	B2G30 (u30). forms "موقفان في جملة / مقابل بين رقمين / مقابل بين حيّين" -> "بعد فاصلة: The council wants the car park, whereas the residents want the trees." / 	open		1	
 eighth-grammar-b	B2G30	B2G30 (u30). exercise 2 option A "The scheme costs thirty thousand, whereas the alternative costs seven." -> "The night shift gets a bonus, whereas the day shif	open		1	
 eighth-grammar-b	B2G31	B2G31 (u31). nothing found.	clean-verdict		1	

@@ -38,7 +38,7 @@ export const B2U36_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct about the keys?",
                 "options": [
-                    "Leave the keys by the door in case you need them.",
+                    "Take a spare battery in case the radio dies.",
                     "Leave the keys by the door in case you will need them.",
                     "In case you will need them, leave the keys by the door.",
                     "Leave the keys by the door in case you needed them."

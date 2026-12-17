@@ -52,7 +52,7 @@ export const B2U13_GRAMMAR = [
         "kind": "choice",
         "q": "“They were going to print it on Friday.” What does this tell us?",
         "options": [
-          "the plan was dropped or blocked.",
+          "the plan probably did not happen or it changed.",
           "the printing certainly happened on Friday.",
           "they print it every Friday.",
           "they are printing it now."
