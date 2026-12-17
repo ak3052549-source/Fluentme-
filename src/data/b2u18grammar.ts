@@ -8,7 +8,7 @@ export const B2U18_GRAMMAR = [
     "guide_before_practice": true,
     "title_ar": "be supposed to + المصدر",
     "title_en": "be supposed to + infinitive",
-    "rule_ar": "تركيب be supposed to + المصدر يعني أن شيئًا متوقّع أو مفروض أن يحدث حسب خطة أو قاعدة أو اتفاق. وفي الماضي (was supposed to) يعني أنه كان مفروضًا أن يحدث ولم يحدث، وهو أكثر ما يُستخدم له في الشكوى.",
+    "rule_ar": "تركيب be supposed to + المصدر يعني أن شيئًا متوقّع أو مفروض أن يحدث حسب خطة أو قاعدة أو اتفاق. وفي الماضي (was supposed to) غالبًا يعني أنه كان مفروضًا أن يحدث ولم يحدث، وهو أكثر ما يُستخدم له في الشكوى.",
         "pattern": "be supposed to + infinitive",
         "pattern_ar": "be supposed to + المصدر",
     "forms": [
