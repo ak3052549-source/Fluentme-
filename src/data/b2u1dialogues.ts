@@ -59,7 +59,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "A",
                 "en": "How should I interpret the arrow next to Room 21?",
-                "ar": "كيف أفهم السهم بجوار القاعة ٢١؟"
+                "ar": "كيف أفسّر السهم بجوار القاعة ٢١؟"
             },
             {
                 "who": "B",
@@ -143,7 +143,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Take your time. I can investigate it once I have the number.",
-                "ar": "خذي وقتك. يمكنني التحقّق من الأمر عندما أعرف الرقم."
+                "ar": "خذي وقتك. يمكنني التحرّي في الأمر عندما أعرف الرقم."
             },
             {
                 "who": "A",
@@ -173,7 +173,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It's a useful clue, but I wouldn't dismiss the email based on that alone.",
-                "ar": "إنها قرينة مفيدة، لكنني لن أستبعد الرسالة بناءً على ذلك وحده."
+                "ar": "إنها قرينة مفيدة، لكنني لن أرفض الرسالة بناءً على ذلك وحده بناءً على ذلك وحده."
             },
             {
                 "who": "A",
@@ -352,7 +352,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I'll check. I underestimated how quickly these would sell this week.",
-                "ar": "سأتحقّق. لم أتوقّع أن تُباع هذه الشواحن بهذه السرعة هذا الأسبوع."
+                "ar": "سأتحقّق. قدّرت سرعة بيعها بأقلّ من اللازم هذا الأسبوع."
             },
             {
                 "who": "A",

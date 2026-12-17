@@ -56,7 +56,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "C",
                 "en": "That works if we take turns every Sunday. Otherwise I seldom have a free evening.",
-                "ar": "هذا يناسبني إن تناوبنا كل يوم أحد. وإلا فنادرًا ما تكون أمسياتي فارغة."
+                "ar": "هذا يناسبني إن تناوبنا كل يوم أحد. وإلا فقلّما تكون أمسياتي فارغة."
             },
             {
                 "who": "B",
@@ -200,7 +200,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we have a resolution and no one had to raise their voice.",
-                "ar": "إذن لدينا حل ولم يضطر أحد إلى رفع صوته."
+                "ar": "إذن لدينا قرار يُنهي الخلاف ولم يضطر أحد إلى رفع صوته."
             },
             {
                 "who": "B",
@@ -329,7 +329,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Not this time. We compromised, and neither of us lost.",
-                "ar": "ليس هذه المرة. توصلنا إلى حل وسط، ولم يخسر أحد منّا."
+                "ar": "ليس هذه المرة. تنازل كل منّا قليلًا، ولم يخسر أحد منّا."
             },
             {
                 "who": "B",

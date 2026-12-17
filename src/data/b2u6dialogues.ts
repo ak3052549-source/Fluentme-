@@ -17,7 +17,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Two people were ill. Our output halved, and the client calls still came.",
-                "ar": "مرض شخصان. انخفض إنتاجنا إلى النصف، واستمرت اتصالات العملاء."
+                "ar": "مرض شخصان. انخفضت حصيلة عملنا إلى النصف، واستمرت اتصالات العملاء."
             },
             {
                 "who": "A",
@@ -57,7 +57,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I do, but there is no backup for me while I supervise the new starters.",
-                "ar": "أراجعها، لكن لا يوجد بديل عني حين أشرف على الموظفين الجدد."
+                "ar": "أراجعها، لكن لا توجد خطة احتياطية لي حين أشرف على الموظفين الجدد."
             },
             {
                 "who": "A",

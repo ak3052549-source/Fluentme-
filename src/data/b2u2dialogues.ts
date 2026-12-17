@@ -42,7 +42,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The flat features a small balcony off the kitchen, and the surroundings are quiet in the evening.",
-                "ar": "تتضمّن الشقة شرفة صغيرة قرب المطبخ، والمنطقة المحيطة هادئة في المساء."
+                "ar": "تتضمّن الشقة شرفة صغيرة قرب المطبخ، ومحيط المكان هادئ في المساء."
             },
             {
                 "who": "C",
