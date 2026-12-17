@@ -1377,3 +1377,44 @@ ninth-arabic-a	B2U29-33		refused	f51ea443	ninth pass Arabic A	refused: أما ب
 ninth-arabic-a	B2U37-3		refused	f51ea443	ninth pass Arabic A	refused: الإقرار الذي يترك الحلي إقرار ستندم عليه is the English A declaration that leaves out the jewellery is a declaration you will regret, nominal sentence and all. The repetition is the point.		
 ninth-arabic-a	B2U31-7		refused	f51ea443	ninth pass Arabic A	refused: اليوغا الصف الوحيد الذي... is a standard Arabic nominal sentence with no copula needed. B2U26-11 gained هو for clarity in a longer sentence; that is a difference of length, not a rule that one of them breaks.		
 ninth-arabic-a	B2U30 theme		unmeasured	f51ea443	ninth pass Arabic A	unmeasured: the reading turns on the English theme line, which the packet prints only in Arabic, so the two readings cannot be separated from the tree. It needs the English theme or a decision from the writer, and it is not guessed.	1	theme line without an English source
+ninth-arabic-b	D99.5		verified	3c395ce0	ninth pass Arabic B	The line now reads حوّل المالك المرآب إلى مكتب قبل عامين.		
+ninth-arabic-b	D103.1		verified	3c395ce0	ninth pass Arabic B	The line now reads آسفة على الطرق في هذا الوقت المتأخر.		
+ninth-arabic-b	D103.17		verified	3c395ce0	ninth pass Arabic B	The line now reads الطرق ليلًا مقاطعة، والنقاش فيه أسهل صباحًا.		
+ninth-arabic-b	D104.18		verified	3c395ce0	ninth pass Arabic B	The line now reads انتهت فجأة بصفق الباب.		
+ninth-arabic-b	D105.18		verified	3c395ce0	ninth pass Arabic B	The line now reads حين أنظر إلى تلك السنوات أصبحت متأمّلة وأتذكّر الضجيج، لا الدروس.		
+ninth-arabic-b	D107.10		verified	3c395ce0	ninth pass Arabic B	The redundant أجل is gone: تغيّرت. وانتهى بي الأمر في مستشفى...		
+ninth-arabic-b	D107.17		verified	3c395ce0	ninth pass Arabic B	The line now reads هذه طريقة لطيفة لقول ذلك. عندما أستعيد ذكريات المدرسة، أتذكّر الملل.		
+ninth-arabic-b	D111.10		verified	3c395ce0	ninth pass Arabic B	The line now reads لكن لا أحد يغطّي مكاني حين أشرف على الموظفين الجدد.		
+ninth-arabic-b	D114.5		verified	3c395ce0	ninth pass Arabic B	The line now reads المجلس يوفّر القاعة والجمعية توفّر الطعام.		
+ninth-arabic-b	D114.9		verified	3c395ce0	ninth pass Arabic B	The line now reads بصورة للقاعة المليئة بالصناديق.		
+ninth-arabic-b	D117.2		verified	3c395ce0	ninth pass Arabic B	The line now reads التقني يتولّى ذلك. مضخّم الصوت مشغّل.		
+ninth-arabic-b	D119.3		verified	3c395ce0	ninth pass Arabic B	The line now reads فلا يمكننا أن نتجاوز وقتها.		
+ninth-arabic-b	D120.19		verified	3c395ce0	ninth pass Arabic B	The line now reads أتنحّى عن إدارة الجدول قبلها بأسبوع.		
+ninth-arabic-b	D122.2		verified	3c395ce0	ninth pass Arabic B	The line now reads أتنحّى عن إدارة الجدول قبلها بأسبوع.		
+ninth-arabic-b	D123.10		verified	3c395ce0	ninth pass Arabic B	The imperative now addresses a woman: اجعليه مترابطًا.		
+ninth-arabic-b	D124.20		verified	3c395ce0	ninth pass Arabic B	The line now reads تجاوزت المدة الموعد بثلاث دقائق.		
+ninth-arabic-b	D125.12		verified	3c395ce0	ninth pass Arabic B	The line now reads سأرتّبه مرة أخرى بتسميات أقل.		
+ninth-arabic-b	D126.10		verified	3c395ce0	ninth pass Arabic B	The line now reads شرطنا الوحيد أن يبدأ العمل قبل يونيو.		
+ninth-arabic-b	D127.9		verified	3c395ce0	ninth pass Arabic B	The line now reads تنازلي أنا هو الغرامة.		
+ninth-arabic-b	D128.2		verified	3c395ce0	ninth pass Arabic B	The line now reads النسخة المكوّنة من صفحة واحدة التي اتفقنا عليها.		
+ninth-arabic-b	D130.2		verified	3c395ce0	ninth pass Arabic B	The line now reads المبلغ المتبقي عليّ من قرض السيارة.		
+ninth-arabic-b	D131.11		verified	3c395ce0	ninth pass Arabic B	The line now reads التوفير قائم على أرقام صغيرة، لا كبيرة.		
+ninth-arabic-b	D132.13		verified	3c395ce0	ninth pass Arabic B	The line now reads والثلاجة الثانية بلا مقبس تُوصَل به.		
+ninth-arabic-b	D132.15		verified	3c395ce0	ninth pass Arabic B	The line now reads والمنافس عند الزاوية، ذلك الذي هو هناك منذ اثني عشر عامًا.		
+ninth-arabic-b	D136.9		verified	3c395ce0	ninth pass Arabic B	The line now reads خلف قسم المجمّدات مكان تذهب إليه البضاعة لتُنسى.		
+ninth-arabic-b	b2u10 unit title		verified	3c395ce0	ninth pass Arabic B	The title now reads بناء عرض شفهي, with the three drafts that print it moved in the same commit.		
+ninth-arabic-b	D123.20		verified	3c395ce0	ninth pass Arabic B	read: افعلي ذلك، وسيتبعك الحاضرون في الدقائق التسع الأخرى. The feminine imperative the reader asked for was already there; the reader had quoted a fragment.		
+ninth-arabic-b	D97.10		verified	3c395ce0	ninth pass Arabic B	closed by ninth-arabic-a at 5ddd9658: the duplicate is gone.		
+ninth-arabic-b	D101.18		verified	3c395ce0	ninth pass Arabic B	closed by ninth-arabic-a at 5ddd9658: بالكاد فرّغت أغراضي من الصناديق.		
+ninth-arabic-b	D106.18		verified	3c395ce0	ninth pass Arabic B	closed by the revert at eb20e265: أرى فتاة كانت تخاف أن يسخر منها أحد.		
+ninth-arabic-b	D107.8		verified	3c395ce0	ninth pass Arabic B	closed by ninth-arabic-a at 5ddd9658: ممرض. كان طموحي في الخامسة عشرة أن أصبح مصوّرًا.		
+ninth-arabic-b	D120.11		verified	3c395ce0	ninth pass Arabic B	closed by ninth-arabic-a at 5ddd9658: هي لك الآن، ومن هو أعلى منك رتبةً هو مدير المخزن، لا أنا، من الاثنين.		
+ninth-arabic-b	D130.15		verified	3c395ce0	ninth pass Arabic B	closed by ninth-arabic-a at 5ddd9658: ارتفاع النسبة العام الماضي هو ما جعل الأمر أهم الآن.		
+ninth-arabic-b	D132.10		verified	3c395ce0	ninth pass Arabic B	closed by ninth-arabic-a at 5ddd9658: الوكيل قال تجاري.		
+ninth-arabic-b	B2G3 pattern (Arabic)		verified	3c395ce0	ninth pass Arabic B	closed by ninth-arabic-a at 5ddd9658: the pattern now says في موضع المفعول بعد الفعل.		
+ninth-arabic-b	b2u5 card 34 Arabic example		verified	3c395ce0	ninth pass Arabic B	closed by ninth-arabic-a at f51ea443: سجّلت في دورة المساء في مارس.		
+ninth-arabic-b	b2u6 card 15 Arabic gloss		verified	3c395ce0	ninth pass Arabic B	closed by ninth-arabic-a at f51ea443: the gloss now reads نسخة احتياطية, matching its example.		
+ninth-arabic-b	b2u8 card 27 part of speech		verified	3c395ce0	ninth pass Arabic B	closed by eb20e265: permit is اسم, which is what its gloss ترخيص and its sense say.		
+ninth-arabic-b	b2u9 card 11 part of speech		verified	3c395ce0	ninth pass Arabic B	closed by eb20e265: delegate is فعل.		
+ninth-arabic-b	b2u12 card 17 part of speech		verified	3c395ce0	ninth pass Arabic B	closed by eb20e265: budget is اسم.		
+ninth-arabic-b	b2u17 card 14 part of speech		verified	3c395ce0	ninth pass Arabic B	closed by eb20e265: rule is اسم.		
