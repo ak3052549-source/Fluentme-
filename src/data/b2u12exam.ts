@@ -71,7 +71,7 @@ export const B2U12_EXAM = [
         "en": true,
         "prompt": "Within a year he had ___ a debt he could not put a number on.",
         "options": [
-            "ran up",
+            "run up",
             "set aside",
             "factored in",
             "went down"

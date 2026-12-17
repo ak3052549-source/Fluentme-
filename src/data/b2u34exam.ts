@@ -12,7 +12,7 @@ export const B2U34_EXAM = [
             "impatient"
         ],
         "answer": 0,
-        "why": "Identical means the same in every part, which is how two umbrellas come in on one wet day and only one is hers."
+        "why": "Identical means the same in every part, which is how two coats look on the rack until you write your name inside."
     },
     {
         "kind": "word",

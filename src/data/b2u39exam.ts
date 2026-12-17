@@ -64,7 +64,7 @@ export const B2U39_EXAM = [
             "destiny"
         ],
         "answer": 2,
-        "why": "Courage is what a character finds in the chapter they were dreading, and his lasts one page."
+        "why": "Courage is what a character finds in the chapter they were dreading, and hers lasts one page."
     },
     {
         "kind": "word",
