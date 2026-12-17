@@ -64,10 +64,10 @@ export const C1U4_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "it was in march that the payment failed.",
-          "it was in march the payment failed.",
-          "it was in march that the payment fail.",
-          "it was march that the payment failed in."
+          "it was in March that the payment failed.",
+          "it was in March the payment failed.",
+          "it was in March that the payment fail.",
+          "it was March that the payment failed in."
         ],
         "answer": 0,
         "why": "The time phrase goes straight after was, and that introduces the clause."

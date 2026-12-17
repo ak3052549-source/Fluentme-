@@ -129,6 +129,7 @@ for t in \
     prefer_shadda_test \
     arabic_carry_test \
     spelling_ise_test \
+    month_case_test \
     c1_sense_shape_test \
     c1_gloss_crosslevel_test \
     c1u1_pilot_test \

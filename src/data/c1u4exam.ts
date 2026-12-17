@@ -45,7 +45,7 @@ export const C1U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ arrived after the story, which is why nobody believed it.",
+        "prompt": "The ___ came only when a journalist asked, and by then nobody believed it.",
         "options": [
             "disclosure",
             "propaganda",
@@ -101,10 +101,10 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it was in june that the second team was paid.",
-            "it was in june the second team was paid.",
-            "it was in june that the second team were paid.",
-            "it was june that the second team was paid in."
+            "it was in June that the second team was paid.",
+            "it was in June the second team was paid.",
+            "it was in June that the second team were paid.",
+            "it was June that the second team was paid in."
         ],
         "answer": 0,
         "why": "The time phrase follows was directly, and that introduces the clause."
@@ -170,7 +170,7 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what will happen before the finding is published?",
         "options": [
-            "He will resign.",
+            "He will be dismissed.",
             "The panel will meet.",
             "The letter will go out.",
             "The team will be paid."

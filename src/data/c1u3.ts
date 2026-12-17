@@ -500,7 +500,7 @@ export const C1U3_UNIT = {
     "title_ar": "كتابة تقرير قرار",
     "title_en": "Writing a decision report",
     "goal_ar": "تكتب تقرير قرار: تقول ما قُرّر ولماذا، وتذكر الاعتراضات التي رُفضت، وتحدّد ما سيُقاس عليه النجاح.",
-    "goal_en": "Write a decision report: say what was decided and why, record the objections that were turned down, and set what success will be measured against.",
+    "goal_en": "Write a decision report: say what was decided and why, record the objections that were turned down, and state what success will be measured against.",
     "vocab_ids": C1U3.map((w) => w.id),
     "sections": [
         { "id": "C1U3S1", "title_ar": "نكتب القرار", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S1").map((w) => w.id) },

@@ -59,7 +59,7 @@ export const C1U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The minutes ___ what was decided, in the order it was decided.",
+        "prompt": "The minutes ___ each objection in the order it was raised.",
         "options": [
             "set out",
             "draw up",
@@ -131,7 +131,7 @@ export const C1U3_EXAM = [
             "The report sets out the decision and the rejected objection in order.",
             "The report sets out it in order, decision first and objection second.",
             "The report sets it out what was decided and what was rejected.",
-            "The report sets out to record the decision and the objection."
+            "The report sets out it to record the decision and the objection."
         ],
         "answer": 0,
         "why": "Set out takes the object after it; a pronoun goes between set and out.",

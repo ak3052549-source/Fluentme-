@@ -63,7 +63,7 @@ export const C1U3_GRAMMAR = [
           "it is generally agreed that the second signature is mandatory to sign."
         ],
         "answer": 0,
-        "why": "Agreed is the participle, and mandatory needs is before it."
+        "why": "Agreed is the participle, mandatory needs is before it, and it cannot take to sign."
       },
       {
         "kind": "choice",
@@ -81,10 +81,10 @@ export const C1U3_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "it is said that the decision was taken in june.",
-          "it is say that the decision was taken in june.",
-          "it is said that the decision taken in june.",
-          "it is said that the decision was took in june."
+          "it is said that the decision was taken in June.",
+          "it is say that the decision was taken in June.",
+          "it is said that the decision taken in June.",
+          "it is said that the decision was took in June."
         ],
         "answer": 0,
         "why": "The participle is said, and the clause after that needs its own passive verb."

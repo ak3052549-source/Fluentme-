@@ -137,8 +137,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "He called the second contract ignorance, and the panel did not accept it.",
-                "ar": "سمّى العقد الثاني جهلًا، ولم تقبل اللجنة ذلك."
+                "en": "He put the second contract down to ignorance, and the panel did not accept it.",
+                "ar": "أرجع العقد الثاني إلى الجهل، ولم تقبل اللجنة ذلك."
             },
             {
                 "who": "B",

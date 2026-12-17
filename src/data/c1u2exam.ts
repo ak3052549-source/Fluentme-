@@ -75,10 +75,10 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the delay might well cost us the june date.",
-            "the delay might well costs us the june date.",
-            "the delay might costs us the june date well.",
-            "the delay might well to cost us the june date."
+            "the delay might well cost us the June date.",
+            "the delay might well costs us the June date.",
+            "the delay might costs us the June date well.",
+            "the delay might well to cost us the June date."
         ],
         "answer": 0,
         "why": "After might the verb takes no -s and no to."
