@@ -269,7 +269,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "A nurse. My aspiration at fifteen was to be a photographer.",
-                "ar": "ممرض. كان طموحي في الخامسة عشرة أن أصبح مصوّرًا."
+                "ar": "ممرض. كان تطلّعي في الخامسة عشرة أن أصبح مصوّرًا في الخامسة عشرة أن أصبح مصوّرًا."
             },
             {
                 "who": "A",
@@ -279,7 +279,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It did. I wound up in a hospital, then in a nursery, because of one summer job I took on impulse.",
-                "ar": "تغيّرت. أجل. انتهيت في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته بدافع اللحظة."
+                "ar": "تغيّرت. أجل. وانتهى بي الأمر في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته بدافع اللحظة."
             },
             {
                 "who": "A",

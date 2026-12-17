@@ -303,7 +303,7 @@ export const B2U2 = [
         "pos": "فعل",
         "sense": "send an official document to be checked",
         "ex_en": "I submitted the signed contract on Monday morning.",
-        "ex_ar": "قدّمت العقد الموقّع صباح الاثنين.",
+        "ex_ar": "سلّمت العقد الموقّع صباح الاثنين.",
         "section": "B2U2S4",
         "src": "open-profile-selection"
     },

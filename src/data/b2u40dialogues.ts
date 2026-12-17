@@ -126,7 +126,7 @@ export const B2U40_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Agreed, and then we shrink the promise to one city.",
-                "ar": "موافق، ثم نصغّر الوعد إلى مدينة واحدة."
+                "ar": "موافقة، ثم نصغّر الوعد إلى مدينة واحدة."
             },
             {
                 "who": "B",

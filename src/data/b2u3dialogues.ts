@@ -91,7 +91,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Agreed. A thoughtful guest goes home before midnight.",
-                "ar": "موافق. الضيف المراعي لحاجات الآخرين يعود قبل منتصف الليل."
+                "ar": "موافق. الضيف المراعي لمشاعر الآخرين يعود قبل منتصف الليل."
             },
             {
                 "who": "A",
@@ -274,7 +274,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "So let us set a limit now. What can you tolerate?",
-                "ar": "فلنضع حدًّا الآن. ما الذي تستطيع تحمّله؟"
+                "ar": "فلنضع حدًّا الآن. ما الذي تستطيعين تحمّله؟"
             },
             {
                 "who": "A",

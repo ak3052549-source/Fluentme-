@@ -141,7 +141,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we open the second hall even if the heating is off, and we call it a refuge for the night.",
-                "ar": "إذن نفتح القاعة الثانية ولو كانت التدفئة مطفأة، ونسمّيها ملجأ لليلة."
+                "ar": "إذن نفتح القاعة الثانية ولو كانت التدفئة مطفأة، ونسمّيها ملاذًا لليلة."
             },
             {
                 "who": "B",
