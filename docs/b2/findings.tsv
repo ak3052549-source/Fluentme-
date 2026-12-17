@@ -594,7 +594,7 @@ eighth-exam-b	B2U12 item 6	u12, item 6, section underived (word): the key "ran u
 eighth-exam-b	B2U38 item 13	u38, item 13, section underived (listen): the keyed option makes the photograph part of the cost, but the script says the pond "cost us an hour and gave us the 	open		1	
 eighth-exam-b	B2U39 item 5	u39, item 5, section B2U39S3: cruelty, persistence and courage all fit "Her ___ lasts one page, and that is enough", so nothing in the item selects courage. Rep	open		1	
 eighth-grammar-a	B2G1	1/4 B2G1-B2G10	clean-verdict		1	clean verdict: not a finding
-eighth-grammar-a	B2G1	Packet-wide: every option in B2G1-B2G24 starts with a lowercase letter ("the technician must have replaced the cable."); every option in B2G26-B2G40 starts with	open		1	
+eighth-grammar-a	B2G1	Packet-wide: every option in B2G1-B2G24 starts with a lowercase letter ("the technician must have replaced the cable."); every option in B2G26-B2G40 starts with	refused		1	refused: presentation, consistent across the packet, teaches no wrong answer
 eighth-grammar-a	B2G1	B2G1 (U1) forms — labels "قرائن قوية / احتمال / استبعاد" name the evidence, so no label names the modal the box teaches. Replace with "must have + التصريف الثال	verified	c9fbe949	1	read: the label now names the form, not the content
 eighth-grammar-a	B2G2	B2G2 (U2) form 3 — "الفاعل بعد by مرة أخرى" labels the same structure as form 1 (agent after by). Replace with the phrasal verb its own example shows: "فعل مركّ	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-a	B2G3	B2G3 (U3) rule — "وعندما يكونون أكثر من اثنين نستخدم one another" states a split English does not enforce; both are used for two or more, one another slightly m	verified	2b07f305	1	read: the rule now says what its own examples show
@@ -607,7 +607,7 @@ eighth-grammar-a	B2G9	B2G9 (U9) form 3 — "ترتيب رسمي" shows the same 
 eighth-grammar-a	B2G10	B2G10 (U10) exercise 1 — key A "what the corridor remembers is one number" is example 1 with one noun changed (0.90 by measurement). Replace with "what the ledg	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G10	B2G10 (U10) rule, addition — "ويكون be مفردًا لأن What تعني «الشيء الذي»" is too absolute: with a plural complement, "What we need are four slides" is also stan	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G11	2/4 B2G11-B2G20	clean-verdict		1	clean verdict: not a finding
-eighth-grammar-a	B2G11	B2G11 (U11) form 3 — label "في الماضي" describes the main clause's tense, not a structure, and form 1 is the same structure. Replace with "بعدها نفي: Provided t	open		1	
+eighth-grammar-a	B2G11	B2G11 (U11) form 3 — label "في الماضي" describes the main clause's tense, not a structure, and form 1 is the same structure. Replace with "بعدها نفي: Provided t	verified	a3d14723	1	read: the label names the form
 eighth-grammar-a	B2G12	B2G12 (U12) rule — "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" does not describe its own examples: "The more you set aside" is comparative + sub	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G12	B2G12 (U12) form 2 — label "وصف مكانيّ في الجزء الثاني" describes nothing in "The more we cook at home, the less the monthly total is." Replace with "الجزء الثا	clean-verdict		1	
 eighth-grammar-a	B2G13	B2G13 (U13) forms — labels "مع we / مع I / مع they" mark the person, not a structure; all three sentences are identical in form. Replace with "الإثبات", "النفي:	verified	c9fbe949	1	read: the label now names the form, not the content
@@ -621,7 +621,7 @@ eighth-grammar-a	B2G20	B2G20 (U20) exercise 1 — the stem "Which sentence repor
 eighth-grammar-a	B2G17	B2G17 (U17): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G21	3/4 B2G21-B2G30	clean-verdict		1	clean verdict: not a finding
 eighth-grammar-a	B2G22	B2G22 (U22) mistake — "If they had told the members, the dismissal would be legal." is a correct mixed conditional (past cause, present result), the very struct	closed-inferred		1	read: the mistake line is an error as it stands
-eighth-grammar-a	B2G24	B2G24 (U24) form 3 — "الجملة كاملة بين فاصلتين" describes no structure; all three forms are one clause between commas. Replace with "whose بين فاصلتين: The mana	open		1	
+eighth-grammar-a	B2G24	B2G24 (U24) form 3 — "الجملة كاملة بين فاصلتين" describes no structure; all three forms are one clause between commas. Replace with "whose بين فاصلتين: The mana	verified	a3d14723	1	read: the label names the form
 eighth-grammar-a	B2G25	B2G25 (U25) forms 1-2 — both carry the identical label "سبب ماضٍ ونتيجة حاضرة", so nothing distinguishes them. Relabel form 1 as "السبب بالمبني للمجهول: had bee	clean-verdict		1	
 eighth-grammar-a	B2G25	B2G25 (U25) mistake — "If the line had been repaired, we would not have been on this coach then." is a correct third conditional with a different meaning (we wo	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G27	B2G27 (U27) rule — "ولا نحذف إذا كان الفعل في الماضي التام: the hall which has been sold" names the past perfect, but its example is the present perfect, and ex	verified	2b07f305	1	read: the rule now says what its own examples show
@@ -649,18 +649,18 @@ eighth-grammar-a	B2G40	B2G40 (U40) forms 1 and 3 — "اسم بعدها" and "ا
 eighth-grammar-a	B2G40	B2G40 (U40) exercise 2 — key B "In spite of losing two weeks, they finished." is example 2 with its last two words cut (0.88). Replace with "In spite of the noi	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G34	B2G34 (U34): nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G1	B2G1 (u1). nothing found.	clean-verdict		1	
-eighth-grammar-b	B2G2	B2G2 (u2). form "المكان: We checked every door damaged in the move." -> "بعد حرف جر لا مكان: We checked every door damaged in the move." ("in the move" is an ev	open		1	
+eighth-grammar-b	B2G2	B2G2 (u2). form "المكان: We checked every door damaged in the move." -> "بعد حرف جر لا مكان: We checked every door damaged in the move." ("in the move" is an ev	verified	a3d14723	1	read: the label names the form
 eighth-grammar-b	B2G2	B2G2 (u2). form label "الفاعل بعد by مرة أخرى" -> "who/which محذوفة: The shelves put up by the owner are still in the hall." (repeats form 1's label, marks noth	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G3	B2G3 (u3). rule "وعندما يكونون أكثر من اثنين نستخدم one another" -> "ومع أكثر من اثنين يكثر one another، وeach other صحيحة مع أي عدد." (rule makes correct Engli	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G4	B2G4 (u4). mistake "We would live in a small flat near the school." -> "When we first moved here, we would live in a small flat near the school." (the line is c	refused		1	refused: would does not carry a past state, which is what the box teaches
-eighth-grammar-b	B2G5	B2G5 (u5). exercise 2 option B "the faculty requires that a student doesn't submit late work." -> "the faculty requires that a student not submits late work." (	open		1	
+eighth-grammar-b	B2G5	B2G5 (u5). exercise 2 option B "the faculty requires that a student doesn't submit late work." -> "the faculty requires that a student not submits late work." (	refused		1	refused: the distractor is the indicative, which is what the item tests
 eighth-grammar-b	B2G6	B2G6 (u6). form "الجمع: will have: By the end of the week we will have cleared the backlog." -> "الإثبات: By the end of the week we will have cleared the backlo	open		1	
 eighth-grammar-b	B2G7	B2G7 (u7). rule "وتأتي في بداية الجملة فاعلًا أو مفعولًا" -> "وتأتي فاعلًا أو مفعولًا، في أول الجملة أو بعد حرف جرّ." (the rule excludes its own example 2, "Giv	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G8	B2G8 (u8). forms "الجمع: are due to" and "المفرد: is due to" -> one form "الحاضر: are/is due to: The doors are due to open at six thirty." plus "النفي: The door	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 eighth-grammar-b	B2G9	B2G9 (u9). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G10	B2G10 (u10). rule "ويكون be مفردًا لأن What تعني الشيء الذي" -> "ويكون be مفردًا مع الاسم المفرد، ويجوز جمعه مع الجمع: What we need are four slides." (rule forb	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G10	B2G10 (u10). exercise 1 option A "what the corridor remembers is one number." -> "what the last page shows is one date." (key repeats example 1 with one noun ch	verified	b930b7d0	1	read: the key no longer repeats the example
-eighth-grammar-b	B2G11	B2G11 (u11). form "في الماضي: They signed, provided that the warranty covers two years." -> "شرط في الحاضر بعد فعل ماضٍ: They signed, provided that the warranty	open		1	
+eighth-grammar-b	B2G11	B2G11 (u11). form "في الماضي: They signed, provided that the warranty covers two years." -> "شرط في الحاضر بعد فعل ماضٍ: They signed, provided that the warranty	verified	a3d14723	1	read: the label names the form
 eighth-grammar-b	B2G12	B2G12 (u12). form "وصف مكانيّ في الجزء الثاني: The more we cook at home, the less the monthly total is." -> "الجزء الثاني باسم: The more we cook at home, the le	open		1	
 eighth-grammar-b	B2G12	B2G12 (u12). rule "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" -> "يأتي بعده صفة أو ظرف في صيغة المقارنة، أو اسم بعد more/less: the less the mont	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G13	B2G13 (u13). forms "مع we / مع I / مع they" -> "الإثبات: We were going to open in April, but the licence came late." / "بعدها المصدر: I was going to print the p	open		1	
@@ -676,13 +676,13 @@ eighth-grammar-b	B2G20	B2G20 (u20). nothing found.	clean-verdict		1
 eighth-grammar-b	B2G21	B2G21 (u21). form "do + المصدر مع الجمع: They do deny it, and the denial is the story." -> "الإثبات: They do deny it, and the denial is the story." (label marks	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G22	B2G22 (u22). mistake "If they had told the members, the dismissal would be legal." -> "If they would have told the members, the dismissal would have been legal.	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-b	B2G23	B2G23 (u23). nothing found.	clean-verdict		1	
-eighth-grammar-b	B2G24	B2G24 (u24). form "الجملة كاملة بين فاصلتين: The letter, which two hundred people signed, asked for one thing." -> "whose: The manager, whose office is upstairs	open		1	
+eighth-grammar-b	B2G24	B2G24 (u24). form "الجملة كاملة بين فاصلتين: The letter, which two hundred people signed, asked for one thing." -> "whose: The manager, whose office is upstairs	verified	a3d14723	1	read: the label names the form
 eighth-grammar-b	B2G25	B2G25 (u25). mistake "If the line had been repaired, we would not have been on this coach then." -> "If the line would have been repaired, we would not be on th	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-b	B2G25	B2G25 (u25). form "سبب ماضٍ ونتيجة حاضرة: If they had printed the diversion, I would know where I am." repeats the label of form 1 -> "سبب ماضٍ منفٍ: If they ha	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G26	B2G26 (u26). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G27	B2G27 (u27). nothing found.	clean-verdict		1	
-eighth-grammar-b	B2G28	B2G28 (u28). exercise 1 option A "The visitor speaks as though he had built the wall himself." -> "The visitor speaks as though he is building the wall." (A is 	open		1	
-eighth-grammar-b	B2G29	B2G29 (u29). form "نفي الحدث كله: We needn't have waited three weeks for a letter that was never sent." -> "المبني للمجهول: The scan needn't have been booked." 	open		1	
+eighth-grammar-b	B2G28	B2G28 (u28). exercise 1 option A "The visitor speaks as though he had built the wall himself." -> "The visitor speaks as though he is building the wall." (A is 	refused		1	refused: the past perfect names an appearance about the past, not about now
+eighth-grammar-b	B2G29	B2G29 (u29). form "نفي الحدث كله: We needn't have waited three weeks for a letter that was never sent." -> "المبني للمجهول: The scan needn't have been booked." 	refused		1	refused: form 3 is needn't have again, not a passive
 eighth-grammar-b	B2G29	B2G29 (u29). mistake pair "You needn't have come yesterday, so you stayed at home." -> "You needn't have come yesterday, and you didn't." (the wrong line is a c	verified	9287d126	1	now: You needn't have came yesterday; the appointment was moved.
 eighth-grammar-b	B2G30	B2G30 (u30). forms "موقفان في جملة / مقابل بين رقمين / مقابل بين حيّين" -> "بعد فاصلة: The council wants the car park, whereas the residents want the trees." / 	open		1	
 eighth-grammar-b	B2G30	B2G30 (u30). exercise 2 option A "The scheme costs thirty thousand, whereas the alternative costs seven." -> "The night shift gets a bonus, whereas the day shif	open		1	
