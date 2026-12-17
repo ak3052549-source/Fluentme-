@@ -126,6 +126,7 @@ for t in \
     unit_identity_test \
     unit_goal_language_test \
     c1_coverage_test \
+    prefer_shadda_test \
     c1_sense_shape_test \
     c1_gloss_crosslevel_test \
     c1u1_pilot_test \

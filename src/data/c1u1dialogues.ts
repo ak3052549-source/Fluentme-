@@ -143,7 +143,7 @@ export const C1U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then change it. I would rather lose the number than defend it.",
-                "ar": "إذن غيّريه. أفضل أن أخسر الرقم على أن أدافع عنه."
+                "ar": "إذن غيّريه. أفضّل أن أخسر الرقم على أن أدافع عنه."
             },
             {
                 "who": "A",
