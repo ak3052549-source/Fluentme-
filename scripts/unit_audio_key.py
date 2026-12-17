@@ -57,7 +57,12 @@ def spoken(text):
 def inputs_of(unit):
     """The inputs the audio must match, in bank order, in their spoken form."""
     return {
-        'cards': [[c['id'], spoken(c['en']), spoken(c.get('ex_en', ''))]
+        # The sentence clip speaks the Arabic example, so the Arabic is in the
+        # key. Hashing the English example instead was the same fault as the
+        # dialogue key: a card whose Arabic changed kept a clip that said the old
+        # sentence and no check saw it.
+        'cards': [[c['id'], spoken(c['en']), spoken(c.get('ex_en', '')),
+                   spoken(c.get('ex_ar', ''))]
                   for c in cards_of(unit)],
         # The Arabic is what the voice actually says, so it is what the key has
         # to cover. Until this line, only the English was hashed, and a slice of
