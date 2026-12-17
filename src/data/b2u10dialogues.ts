@@ -265,7 +265,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Move it earlier and you engage the first half before it drifts.",
-                "ar": "حرّكيه إلى البداية فتشدّين النصف الأول قبل أن يشرد."
+                "ar": "حرّكيه إلى البداية فتجذبين النصف الأول قبل أن يشرد."
             },
             {
                 "who": "A",

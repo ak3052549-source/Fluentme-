@@ -66,7 +66,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Who is briefed on the timing?",
-                "ar": "من اطّلع على التوقيت؟"
+                "ar": "من أُحيط علمًا بالتوقيت؟"
             },
             {
                 "who": "A",
@@ -76,7 +76,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The workshop at nine needs thirty chairs, and the hall has forty.",
-                "ar": "ورشة التاسعة تحتاج ثلاثين كرسيًّا، وفي القاعة أربعون."
+                "ar": "ورشة الساعة التاسعة تحتاج ثلاثين كرسيًّا، وفي القاعة أربعون."
             },
             {
                 "who": "A",
@@ -249,7 +249,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The supervisor wants the closure of the hall by ten, and the catering leaves at ten.",
-                "ar": "المشرف يريد إغلاق القاعة في العاشرة، والتموين يغادر في العاشرة."
+                "ar": "المشرف يريد إغلاق القاعة في العاشرة، وتقديم الطعام يغادر في العاشرة."
             },
             {
                 "who": "A",

@@ -22,7 +22,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You are to keep the codes in the safe, not in the log. That is the rule, and it is administration, not a note for the log.",
-                "ar": "عليك أن تحفظ الرموز في الخزنة، لا في السجل. هذه هي القاعدة، وهي إدارة، لا ملاحظة في السجل."
+                "ar": "عليك أن تحفظ الرموز في الخزنة، لا في السجل. هذه هي القاعدة، وهي من الأعمال الإدارية، لا ملاحظة في السجل."
             },
             {
                 "who": "B",
@@ -62,7 +62,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is now, and your superior is the depot manager, not me, from Monday.",
-                "ar": "هي لك الآن، ورئيسك المباشر هو مدير المخزن لا أنا، من الاثنين."
+                "ar": "هي لك الآن، ومن هو أعلى منك رتبةً مدير المخزن لا أنا، من الاثنين."
             },
             {
                 "who": "B",

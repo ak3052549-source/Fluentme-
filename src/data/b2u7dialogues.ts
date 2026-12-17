@@ -97,7 +97,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I will team up with Samir on the doors, and you keep the table.",
-                "ar": "سأعمل مع سمير على الأبواب، وأنتِ تبقين على الطاولة."
+                "ar": "سأتشارك مع سمير على الأبواب، وأنتِ تبقين على الطاولة."
             },
             {
                 "who": "A",
@@ -310,7 +310,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I will write to the council on Monday about storage, and I will safeguard the record of every family we turn away.",
-                "ar": "سأكتب إلى المجلس الاثنين عن التخزين، وسأحفظ سجل كل أسرة نردّها."
+                "ar": "سأكتب إلى المجلس الاثنين عن التخزين، وسأصون سجل كل أسرة نردّها."
             },
             {
                 "who": "A",

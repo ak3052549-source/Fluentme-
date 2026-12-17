@@ -206,7 +206,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Agreed. I will put the three terms in one page, with no withdrawal after signing.",
-                "ar": "اتفقنا. سأضع البنود الثلاثة في صفحة واحدة، بلا تراجع بعد التوقيع."
+                "ar": "اتفقنا. سأضع البنود الثلاثة في صفحة واحدة، بلا انسحاب بعد التوقيع."
             },
             {
                 "who": "A",
