@@ -1,0 +1,681 @@
+{
+    "unit": "C1U8",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U8-1-natural.mp3",
+            "text": "deficiency",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻfˈɪʃənsi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-1-slow.mp3",
+            "text": "deficiency",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻfˈɪʃənsi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-2-natural.mp3",
+            "text": "inadequate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnˈædɪkwət"
+        },
+        {
+            "file": "public/wordaudio/C1U8-2-slow.mp3",
+            "text": "inadequate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnˈædɪkwət"
+        },
+        {
+            "file": "public/wordaudio/C1U8-3-natural.mp3",
+            "text": "inappropriate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪnɐpɹˈoʊpɹiət"
+        },
+        {
+            "file": "public/wordaudio/C1U8-3-slow.mp3",
+            "text": "inappropriate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪnɐpɹˈoʊpɹiət"
+        },
+        {
+            "file": "public/wordaudio/C1U8-4-natural.mp3",
+            "text": "defect",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈiːfɛkt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-4-slow.mp3",
+            "text": "defect",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈiːfɛkt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-6-natural.mp3",
+            "text": "enforce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛnfˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C1U8-6-slow.mp3",
+            "text": "enforce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛnfˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C1U8-7-natural.mp3",
+            "text": "enforcement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛnfˈɔːɹsmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-7-slow.mp3",
+            "text": "enforcement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛnfˈɔːɹsmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-8-natural.mp3",
+            "text": "diagnose",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌaɪəɡnˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C1U8-8-slow.mp3",
+            "text": "diagnose",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌaɪəɡnˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C1U8-9-natural.mp3",
+            "text": "diagnosis",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌaɪəɡnˈoʊsɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U8-9-slow.mp3",
+            "text": "diagnosis",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌaɪəɡnˈoʊsɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U8-10-natural.mp3",
+            "text": "reform",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻfˈɔːɹm"
+        },
+        {
+            "file": "public/wordaudio/C1U8-10-slow.mp3",
+            "text": "reform",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻfˈɔːɹm"
+        },
+        {
+            "file": "public/wordaudio/C1U8-11-natural.mp3",
+            "text": "amendment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐmˈɛndmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-11-slow.mp3",
+            "text": "amendment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐmˈɛndmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-12-natural.mp3",
+            "text": "clarity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈæɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-12-slow.mp3",
+            "text": "clarity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈæɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-13-natural.mp3",
+            "text": "interpretation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˌɜːpɹɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U8-13-slow.mp3",
+            "text": "interpretation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˌɜːpɹɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U8-14-natural.mp3",
+            "text": "inability",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnɐbˈɪləɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-14-slow.mp3",
+            "text": "inability",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnɐbˈɪləɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-15-natural.mp3",
+            "text": "capability",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌeɪpəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-15-slow.mp3",
+            "text": "capability",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌeɪpəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-16-natural.mp3",
+            "text": "violation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vaɪəlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U8-16-slow.mp3",
+            "text": "violation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vaɪəlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U8-17-natural.mp3",
+            "text": "align",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐlˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U8-17-slow.mp3",
+            "text": "align",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐlˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U8-18-natural.mp3",
+            "text": "alignment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐlˈaɪnmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-18-slow.mp3",
+            "text": "alignment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐlˈaɪnmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-19-natural.mp3",
+            "text": "consistency",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈɪstənsi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-19-slow.mp3",
+            "text": "consistency",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈɪstənsi"
+        },
+        {
+            "file": "public/wordaudio/C1U8-20-natural.mp3",
+            "text": "amend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐmˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/C1U8-20-slow.mp3",
+            "text": "amend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐmˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/C1U8-21-natural.mp3",
+            "text": "hypothesis",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "haɪpˈɑːθəsˌɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U8-21-slow.mp3",
+            "text": "hypothesis",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "haɪpˈɑːθəsˌɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U8-22-natural.mp3",
+            "text": "thoroughly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θˈʌɹoʊli"
+        },
+        {
+            "file": "public/wordaudio/C1U8-22-slow.mp3",
+            "text": "thoroughly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θˈʌɹoʊli"
+        },
+        {
+            "file": "public/wordaudio/C1U8-23-natural.mp3",
+            "text": "seemingly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːmɪŋli"
+        },
+        {
+            "file": "public/wordaudio/C1U8-23-slow.mp3",
+            "text": "seemingly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːmɪŋli"
+        },
+        {
+            "file": "public/wordaudio/C1U8-24-natural.mp3",
+            "text": "isolated",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaɪsəlˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/C1U8-24-slow.mp3",
+            "text": "isolated",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaɪsəlˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/C1U8-25-natural.mp3",
+            "text": "distinct",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪstˈɪŋkt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-25-slow.mp3",
+            "text": "distinct",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪstˈɪŋkt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-26-natural.mp3",
+            "text": "distinguish",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪstˈɪŋɡwɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U8-26-slow.mp3",
+            "text": "distinguish",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪstˈɪŋɡwɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U8-27-natural.mp3",
+            "text": "evaluation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪvˌæljuːˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U8-27-slow.mp3",
+            "text": "evaluation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪvˌæljuːˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U8-28-natural.mp3",
+            "text": "considerable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈɪdɚɹəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U8-28-slow.mp3",
+            "text": "considerable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈɪdɚɹəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U8-29-natural.mp3",
+            "text": "dependent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻpˈɛndənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-29-slow.mp3",
+            "text": "dependent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻpˈɛndənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-30-natural.mp3",
+            "text": "exposure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkspˈoʊʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U8-30-slow.mp3",
+            "text": "exposure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkspˈoʊʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U8-31-natural.mp3",
+            "text": "regulate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛɡjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-31-slow.mp3",
+            "text": "regulate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛɡjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-32-natural.mp3",
+            "text": "recruitment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻkɹˈuːtmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-32-slow.mp3",
+            "text": "recruitment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻkɹˈuːtmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-33-natural.mp3",
+            "text": "phase in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪz ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U8-33-slow.mp3",
+            "text": "phase in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪz ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U8-34-natural.mp3",
+            "text": "phase out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪz ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-34-slow.mp3",
+            "text": "phase out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪz ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-35-natural.mp3",
+            "text": "iron out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaɪɚn ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-35-slow.mp3",
+            "text": "iron out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaɪɚn ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U8-5-natural.mp3",
+            "text": "detection",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪtˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U8-5-slow.mp3",
+            "text": "detection",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪtˈɛkʃən"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U8S-1-sentence.mp3",
+            "text": "The deficiency was in the design, not in the delivery.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-2-sentence.mp3",
+            "text": "The training was inadequate for the number of staff.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-3-sentence.mp3",
+            "text": "The wording was inappropriate for a public notice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-4-sentence.mp3",
+            "text": "The defect appeared in every form printed after June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-6-sentence.mp3",
+            "text": "Nobody was paid to enforce the rule in the north.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-7-sentence.mp3",
+            "text": "Enforcement stopped in April and nobody recorded why.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-8-sentence.mp3",
+            "text": "We diagnosed the failure as a fault in delivery.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-9-sentence.mp3",
+            "text": "The diagnosis was right and the remedy was wrong.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-10-sentence.mp3",
+            "text": "The reform changed the form and left the rule alone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-11-sentence.mp3",
+            "text": "One amendment would have covered the second site.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-12-sentence.mp3",
+            "text": "The policy failed on clarity before it failed on money.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-13-sentence.mp3",
+            "text": "Two offices read the same line and reached a different interpretation.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-14-sentence.mp3",
+            "text": "The inability to check the forms was the whole problem.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-15-sentence.mp3",
+            "text": "The office had the capability and not the staff.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-16-sentence.mp3",
+            "text": "Every violation was recorded and none was answered.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-17-sentence.mp3",
+            "text": "The guidance did not align with the rule it explained.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-18-sentence.mp3",
+            "text": "There was no alignment between the two offices.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-19-sentence.mp3",
+            "text": "Consistency mattered more than the wording of any one form.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-20-sentence.mp3",
+            "text": "They amended the notice after the first complaints.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-21-sentence.mp3",
+            "text": "The hypothesis was that the form was too long.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-22-sentence.mp3",
+            "text": "The second review was done thoroughly and late.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-23-sentence.mp3",
+            "text": "A seemingly small change stopped two thousand claims.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-24-sentence.mp3",
+            "text": "It was not an isolated mistake; it happened in four offices.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-25-sentence.mp3",
+            "text": "Design and delivery are two distinct faults.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-26-sentence.mp3",
+            "text": "The report did not distinguish the two faults.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-27-sentence.mp3",
+            "text": "The evaluation came a year after the policy ended.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-28-sentence.mp3",
+            "text": "A considerable number of forms were never checked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-29-sentence.mp3",
+            "text": "The outcome was dependent on one clerk reading the guidance.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-30-sentence.mp3",
+            "text": "The exposure was in the first month and nobody saw it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-31-sentence.mp3",
+            "text": "The rule was meant to regulate the second market.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-32-sentence.mp3",
+            "text": "Recruitment stopped and the checks stopped with it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-33-sentence.mp3",
+            "text": "They phased in the rule over two years and never finished.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-34-sentence.mp3",
+            "text": "The old form was phased out before the new one worked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-35-sentence.mp3",
+            "text": "Nobody ironed out the differences between the two offices.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U8S-5-sentence.mp3",
+            "text": "Detection failed in the first month, and nobody noticed.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

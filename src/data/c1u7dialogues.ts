@@ -2,7 +2,7 @@
 export const C1U7_DIALOGUES = [
     {
         "id": "D234",
-        "title_ar": "القرار الذي لم يريده أحد",
+        "title_ar": "القرار الذي لم يُرِدْه أحد",
         "title_en": "The decision nobody wanted",
         "scene_ar": "مديرة الفرع تعلن إغلاق موقعين أمام فريق معادٍ، وتقول الثمن بصوت عالٍ قبل أن يسألها أحد.",
         "book_ref": "",
@@ -308,7 +308,7 @@ export const C1U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I want restraint from both sides, including mine.",
-                "ar": "أريد ضبط النفس من الطرفين، ومنهم أنا."
+                "ar": "أريد من الطرفين ضبط النفس، بما في ذلك طرفي."
             },
             {
                 "who": "B",

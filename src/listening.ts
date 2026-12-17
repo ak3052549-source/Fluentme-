@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D237: [
+        { q: "In Listening 1, what is the deficiency in the design?", options: ["The rule asks for a document nobody can produce.", "The form is too short.", "The training was late.", "The office has no staff."], answer: 0, why: "\"The design has a deficiency: the rule asks for a document nobody can produce.\"" },
+        { q: "Where is the defect?", options: ["In the form itself.", "In the guidance.", "In the training.", "In the second office."], answer: 0, why: "\"The defect is in the form itself, and it appears in every copy printed after June.\"" },
+        { q: "What does the analyst need to test her hypothesis?", options: ["Two versions of the form and an hour with the clerk.", "A new rule.", "The board minutes.", "The evaluation."], answer: 0, why: "\"The two versions of the form, and one hour with the clerk who printed them.\"" },
+    ],
+    D238: [
+        { q: "In Listening 2, what was left out of the guidance?", options: ["One line.", "A form.", "A signature.", "A date."], answer: 0, why: "\"Detection failed on one line left out of the guidance, and I did not see it.\"" },
+        { q: "Why did the clerk miss it?", options: ["The training was inadequate for the number of staff.", "He skipped the training.", "He was never told.", "He did not read English."], answer: 0, why: "\"It was inadequate for the number of staff, and I did not skip it.\"" },
+        { q: "What could not have been known?", options: ["That the second market would close in the same month.", "That the guidance was wrong.", "That the forms were printed late.", "That the checks stopped."], answer: 0, why: "\"That the second market would close in the same month. Nobody could have known that.\"" },
+    ],
+    D239: [
+        { q: "In Listening 3, what did the reform change?", options: ["The form, and not the rule.", "The rule, and not the form.", "The guidance only.", "The recruitment."], answer: 0, why: "\"The reform changed the form and left the rule alone.\"" },
+        { q: "When did the evaluation reach them?", options: ["A year after the policy ended.", "A month after it started.", "In the same quarter.", "Never."], answer: 0, why: "\"A year after the policy ended, and by then a considerable number of forms were gone.\"" },
+        { q: "What could not be prevented?", options: ["The market closing in the same month.", "The fault in design.", "The fault in delivery.", "The missing amendment."], answer: 0, why: "\"Those we can fix. The market closing in the same month we cannot.\"" },
+    ],
     D234: [
         { q: "In Listening 1, what does the decision cost the manager?", options: ["The team's trust, for a while.", "Her post.", "The northern branch.", "The savings."], answer: 0, why: "\"It costs the northern branch its second shift, and it costs me your trust for a while.\"" },
         { q: "What is the point of contention?", options: ["The timing.", "The money.", "The savings.", "The review date."], answer: 0, why: "\"The point of contention is the timing, and I will take that one.\"" },
@@ -2136,6 +2151,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D234: { a: 'مديرة الفرع', b: 'عضو الفريق' },
     D235: { a: 'مديرة المالية', b: 'زميلها' },
     D236: { a: 'مديرة الفرع', b: 'المسؤول القانوني' },
+    D237: { a: 'مديرة المكتب', b: 'المحلّلة' },
+    D238: { a: 'المدير', b: 'موظف الفحص' },
+    D239: { a: 'المديرة', b: 'المسؤول القانوني' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
