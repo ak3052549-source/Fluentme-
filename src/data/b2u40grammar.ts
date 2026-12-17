@@ -51,7 +51,7 @@ export const B2U40_GRAMMAR = [
                 "q": "Which sentence is correct about the two weeks?",
                 "options": [
                     "In spite of they lost two weeks, they finished.",
-                    "In spite of losing two weeks, they finished.",
+                    "In spite of the strike, they finished on time.",
                     "In spite losing two weeks, they finished.",
                     "In spite of lose two weeks, they finished."
                 ],

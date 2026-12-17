@@ -38,6 +38,13 @@ REPORTS = [
     ('eighth-arabic-a-batch3', '/downloads/report3-85e4324c.txt'),
     ('eighth-arabic-a-batch4', '/downloads/report4-61c8cf7f.txt'),
     ('eighth-arabic-a', '/downloads/b2-arabic-eighth-read-u1-u40-7d23ad7b.md'),
+    ('eighth-arabic-b', '/downloads/b2-arabic-read-u1-u40-60631925.md'),
+    ('eighth-english-a', '/downloads/b2-english-eighth-read-u1-u40-b1092a99.md'),
+    ('eighth-english-b', '/downloads/b2-english-confirming-read-u1-u40-264e8ca6.txt'),
+    ('eighth-exam-a', '/downloads/b2-exam-confirming-read-u1-u40-7ce2c701.md'),
+    ('eighth-exam-b', '/downloads/b2-exam-eighth-pass-B-u1-u40-09b67f26-f9686ceb.md'),
+    ('eighth-grammar-a', '/downloads/b2-grammar-confirming-read-b2g1-b2g40-42ad09cb.md'),
+    ('eighth-grammar-b', '/downloads/b2-grammar-confirming-read-40-boxes-ffb5dac2.md'),
 ]
 
 CARD = re.compile(r'\bu(\d{1,2})\s+c(\d{1,2})\b')

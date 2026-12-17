@@ -31,7 +31,7 @@ export const B2U22_GRAMMAR = [
       "If the union had been told, the hearing would not have been needed."
     ],
     "example": "If they had told the members, the dismissal would have been legal. / If she had seen the list, she would have walked out sooner. / If the union had been told, the hearing would not have been needed.",
-    "common_mistake_ar": "الخطأ|\nIf they had told the members, the dismissal would be legal.\nالصواب|\nIf they had told the members, the dismissal would have been legal.\n",
+    "common_mistake_ar": "الخطأ|\nIf they would have told the members, the dismissal would have been legal.\nالصواب|\nIf they had told the members, the dismissal would have been legal.\n",
     "words_used": [
       "B2U22-8",
       "B2U22-15",
