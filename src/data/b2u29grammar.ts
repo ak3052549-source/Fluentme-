@@ -31,7 +31,7 @@ export const B2U29_GRAMMAR = [
             "We needn't have waited three weeks for a letter that was never sent."
         ],
         "example": "You needn't have booked the scan; the clinic had a slot. / I didn't need to book; they took me the same day. / We needn't have waited three weeks for a letter that was never sent.",
-        "common_mistake_ar": "الخطأ|\nYou needn't have come yesterday, so you stayed at home.\nالصواب|\nYou needn't have booked the scan; the clinic had a slot.",
+        "common_mistake_ar": "الخطأ|\nYou needn't have came yesterday; the appointment was moved.\nالصواب|\nYou needn't have booked the scan; the clinic had a slot.",
         "words_used": [],
         "exercises": [
             {
