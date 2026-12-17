@@ -12,15 +12,15 @@ export const B2U1_GRAMMAR = [
         "pattern_ar": "must / might / can't have + التصريف الثالث",
     "forms": [
       {
-        "label": "قرائن قوية",
+        "label": "must have + التصريف الثالث",
         "example": "They must have changed the room, because the new sign has our group name on it."
       },
       {
-        "label": "احتمال",
+        "label": "might have + التصريف الثالث",
         "example": "I might have saved the old version, because I downloaded it before lunch."
       },
       {
-        "label": "استبعاد",
+        "label": "can't have + التصريف الثالث",
         "example": "I can't have signed for the parcel at the office at ten, because I was on the train then."
       }
     ],

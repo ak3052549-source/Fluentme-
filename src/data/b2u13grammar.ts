@@ -13,15 +13,15 @@ export const B2U13_GRAMMAR = [
         "pattern_ar": "was / were going to + المصدر",
     "forms": [
       {
-        "label": "مع we: were going to",
+        "label": "were going to",
         "example": "We were going to open in April, but the licence came late."
       },
       {
-        "label": "مع I: was going to",
+        "label": "was going to",
         "example": "I was going to print the price list, and then the printer stopped."
       },
       {
-        "label": "مع they: were going to",
+        "label": "were going to",
         "example": "They were going to take the bigger room, but the landlord refused."
       }
     ],

@@ -21,7 +21,7 @@ export const B2U15_GRAMMAR = [
         "example": "I got the bracket tightened at the workshop."
       },
       {
-        "label": "مع التجميع كله",
+        "label": "have + مفعول طويل + تصريف ثالث",
         "example": "They had the whole assembly rebuilt after the flaw."
       }
     ],

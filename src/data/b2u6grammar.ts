@@ -18,11 +18,11 @@ export const B2U6_GRAMMAR = [
         "example": "By Friday I will have finished the three overdue reports."
       },
       {
-        "label": "الجمع: will have",
+        "label": "الإثبات مع نهاية محدّدة",
         "example": "By the end of the week we will have cleared the backlog."
       },
       {
-        "label": "النفي: will not have",
+        "label": "النفي",
         "example": "She will not have replied by Monday, so call her instead."
       }
     ],
