@@ -292,8 +292,12 @@ def main():
         news[:] = ['"ar": "%s", ⏎ "en": "%s",' % (w[n - 1]['ar'], w[n - 1]['en'])]
 
     readers = ledger_readers()
-    order = ['Grammar boxes', 'Dialogue lines', 'Cards', 'Card glosses',
-             'Exam items', 'Legacy listening list']
+    for i, r in enumerate(rows):
+        if re.match(r'B2U\d+ unit (goal_en|goal_ar|title_en|title_ar)$', r[2]):
+            rows[i] = ('Unit titles and themes',) + r[1:]
+
+    order = ['Unit titles and themes', 'Grammar boxes', 'Dialogue lines', 'Cards',
+             'Card glosses', 'Exam items', 'Legacy listening list']
     out = []
     out.append('# Ninth pass: every line the pass changed')
     out.append('')
@@ -307,6 +311,8 @@ def main():
     out.append('')
     out.append('**Cells are complete.** Nothing here is truncated: what is in the cell is the')
     out.append('whole old value and the whole new value, including long rules and long options.')
+    out.append('Where a line did not exist before the pass the old cell says so rather than')
+    out.append('standing empty.')
     out.append('')
     out.append('**Exam items are numbered by their real position in the unit exam**, counting from')
     out.append('one, so a reader who opens `src/data/b2u12exam.ts` and counts finds the item this')
@@ -341,6 +347,8 @@ def main():
         out.append('|---|---|---|---|---|')
         for s, unit, locator, olds, news in sec_rows:
             def cell(frags):
+                if not frags:
+                    return '(nothing - the line did not exist)'
                 if len(frags) == 1:
                     return frags[0]
                 return ' ⏎ '.join('%d) %s' % (i + 1, f) for i, f in enumerate(frags))
