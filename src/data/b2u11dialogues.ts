@@ -155,8 +155,8 @@ export const B2U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is two concessions from us and one from you.",
-                "ar": "هذا تنازلان منّا وتنازل واحد منكم."
+                "en": "That is one concession from us and one from you.",
+                "ar": "هذا تنازل واحد منّا وتنازل واحد منكم."
             },
             {
                 "who": "A",

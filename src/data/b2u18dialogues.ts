@@ -278,8 +278,8 @@ export const B2U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the visit came at an inconvenient time for them and the fault is inconvenient for you, and neither is an emergency.",
-                "ar": "إذن جاءت الزيارة في وقت غير مناسب لهم والعطل غير مناسب لك، وليس أي منهما طارئًا."
+                "en": "Then the visit was at an inconvenient time for them and the fault is inconvenient for you, and neither is an emergency.",
+                "ar": "إذن كانت الزيارة في وقت غير مناسب لهم والعطل غير مناسب لك، وليس أي منهما طارئًا."
             },
             {
                 "who": "A",
