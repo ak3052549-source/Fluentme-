@@ -54,7 +54,7 @@ export const B2U6_GRAMMAR = [
         "q": "Which sentence uses by correctly?",
         "options": [
           "by the end of term we will have read four plays.",
-          "by the end of term we will have reading four plays.",
+          "until the end of term we will have read four plays.",
           "by the end of term we will read four plays already.",
           "by the end of term we will be read four plays."
         ],

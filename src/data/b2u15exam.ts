@@ -12,7 +12,7 @@ export const B2U15_EXAM = [
             "model"
         ],
         "answer": 0,
-        "why": "A component is one part of a larger device, and this is the one part the firm does not make."
+        "why": "A component is one part of a larger device, and the motor is the one part the firm does not make."
     },
     {
         "kind": "word",

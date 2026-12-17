@@ -172,7 +172,7 @@ export const B2U22_EXAM = [
             "The settlement figure agreed in June last year."
         ],
         "answer": 0,
-        "why": "\"Fourteen days, the list with it, and the settlement in writing.\"",
+        "why": "\"Fourteen days, the list with it, and the settlement in writing.\" The list is what the chair asks them to produce.",
         "listenIndex": 3
     }
 ];

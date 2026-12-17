@@ -69,7 +69,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The orders are full and the wages still bounce, because the cash ___ is the problem.",
+        "prompt": "The order book is full and the cheques still bounce, because the cash ___ is the problem.",
         "options": [
             "flow",
             "stock",

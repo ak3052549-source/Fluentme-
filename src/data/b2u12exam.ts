@@ -122,7 +122,7 @@ export const B2U12_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The heating built up into a debt over one month. Which sentence says this?",
+        "prompt": "The unpaid heating bills built up into a debt over one month. Which sentence says this?",
         "options": [
             "We ran up a bill on the heating.",
             "We ran up to a bill on the heating.",

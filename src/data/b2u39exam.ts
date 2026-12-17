@@ -108,7 +108,7 @@ export const B2U39_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The photograph is on the last page, and by then the trip means something else. Which sentence says this?",
+        "prompt": "The photograph appears again on the last page, and by then the trip means something else. Which sentence says this?",
         "options": [
             "The photograph comes back on the last page.",
             "They come back the letter in the last chapter.",

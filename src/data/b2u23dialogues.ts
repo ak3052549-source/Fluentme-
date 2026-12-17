@@ -61,8 +61,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then I cover, and she stands in with me, and I prepare her on Thursday.",
-                "ar": "إذن أغطّي أنا، وتنوب معي، وأُعدّها يوم الخميس."
+                "en": "Then I cover, and she stands in for the senior person with me, and I prepare her on Thursday.",
+                "ar": "إذن أغطّي أنا، وتنوب عن الأقدم معي، وأُعدّها يوم الخميس."
             },
             {
                 "who": "B",

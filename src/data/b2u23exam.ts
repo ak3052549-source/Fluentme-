@@ -122,7 +122,7 @@ export const B2U23_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "He was given the day shift in June. Which sentence says this?",
+        "prompt": "He was given a higher post, the day shift, in June. Which sentence says this?",
         "options": [
             "He moved up to the day shift in June.",
             "He moved up the day shift.",

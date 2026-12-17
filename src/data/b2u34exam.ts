@@ -110,7 +110,7 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "The van left before anyone wrote the number down. Which sentence says this?",
         "options": [
-            "The van got away quickly.",
+            "The van got away.",
             "The van got away the number.",
             "The van got away to the number.",
             "The van got the number away with."
