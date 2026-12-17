@@ -32,7 +32,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The pantry costs you nothing. The council supplies the hall and the charity supplies the food.",
-                "ar": "المخزن لا يكلّفك شيئًا. المجلس يوفّر القاعة والجمعية توفّر الطعام."
+                "ar": "المخزن لا يكلّفك شيئًا. المجلس يورّد القاعة والجمعية تورّد الطعام."
             },
             {
                 "who": "B",

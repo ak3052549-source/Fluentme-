@@ -126,7 +126,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Thanks. My belongings are in the van, so I would like to move in today.",
-                "ar": "شكرًا. أغراضي في الشاحنة، وأريد الانتقال للسكن اليوم."
+                "ar": "شكرًا. أشيائي الشخصية في الشاحنة، وأريد الانتقال للسكن اليوم."
             },
             {
                 "who": "A",

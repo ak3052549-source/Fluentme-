@@ -300,7 +300,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is how a memorial becomes a monument and then a wall.",
-                "ar": "هكذا يصير النصبُ معلمًا ثم جدارًا."
+                "ar": "هكذا يصير النصب التذكاري معلمًا ثم جدارًا."
             },
             {
                 "who": "A",

@@ -32,7 +32,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Why pottery? You could have taken up something with a chair.",
-                "ar": "لمَ الفخّار؟ كان يمكنك اختيار شيء فيه كرسي."
+                "ar": "لمَ الفخّار؟ كان يمكنك أن تبدأ في ممارسة شيء فيه كرسي."
             },
             {
                 "who": "B",

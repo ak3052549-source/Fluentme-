@@ -279,7 +279,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It did. I wound up in a hospital, then in a nursery, because of one summer job I took on impulse.",
-                "ar": "تغيّرت. أجل. وانتهى بي الأمر في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته بدافع اللحظة."
+                "ar": "تغيّرت. أجل. وانتهى بي الأمر في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته باندفاع."
             },
             {
                 "who": "A",

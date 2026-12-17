@@ -211,7 +211,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then sit near the front and consult the handbook afterwards. It repeats everything.",
-                "ar": "اجلس قرب المقدّمة وراجع الدليل بعدها. فهو يكرّر كل شيء."
+                "ar": "اجلس قرب المقدّمة واستشر الدليل بعدها. فهو يكرّر كل شيء."
             },
             {
                 "who": "B",

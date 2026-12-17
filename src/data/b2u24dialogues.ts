@@ -47,7 +47,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "B",
                 "en": "There is a slope at the side.",
-                "ar": "هناك منحدر جانبي."
+                "ar": "هناك ميل جانبي."
             },
             {
                 "who": "A",

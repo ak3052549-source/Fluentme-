@@ -165,7 +165,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The distributor drops off on Tuesdays only, so the gap lasts a week.",
-                "ar": "الموزّع يسلّم الثلاثاء فقط، فالفراغ يستمر أسبوعًا."
+                "ar": "الموزّع يوصّل الثلاثاء فقط، فالفراغ يستمر أسبوعًا."
             },
             {
                 "who": "A",
