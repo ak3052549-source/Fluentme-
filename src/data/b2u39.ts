@@ -406,7 +406,7 @@ export const B2U39_UNIT = {
     "id": "B2U39",
     "level": "B2",
     "title_ar": "تتبّع أحداث قصة",
-    "title_en": "Explain how a story develops",
+    "title_en": "Follow how a story develops",
     "goal_ar": "تتبّع أحداث قصة: تقول من يرويها ومن أي زاوية، وتذكر الدافع والصراع، وتتبع الشخصية في وسط الحكاية، وتقول ما تفعله النهاية.",
     "goal_en": "Follow a story: say who tells it and from what angle, name the motive and the conflict, follow the character through the middle, and say what the ending does.",
     "vocab_ids": [

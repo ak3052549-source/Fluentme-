@@ -1,4 +1,4 @@
-## B2 Unit 23 | الترقّي وتبديل الورديات
+## B2 Unit 23 | الترقّي وتغطية الورديات
 **Learner goal:** Discuss promotion and cover: read the rota, say who covers whom, and explain what you are still getting used to in a new post.
 
 ### Section 1 | الوردية

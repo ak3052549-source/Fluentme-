@@ -59,7 +59,7 @@ def check(no_audio):
         assert shows_en(word['ex_en'], word['en']), word
     unit_block = (DATA / 'b2u21.ts').read_text()
     assert '"title_ar": "إجراء مقابلة نقدية"' in unit_block
-    assert '"title_en": "Challenge a claim in an interview"' in unit_block
+    assert '"title_en": "Conduct a hard interview"' in unit_block
     assert [d['title_ar'] for d in dialogues] == ['المقابلة', 'التحدّي', 'التوضيح']
     print('Identity: the unit names itself, and its three dialogues are its own.')
     print('Vocabulary: 35 cards (32 single, 3 phrasal), 36 Arabic glosses in the language file,'

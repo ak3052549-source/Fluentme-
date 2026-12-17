@@ -474,7 +474,7 @@ export const B2U17_UNIT = {
     "title_ar": "شرح الاستجابة للجفاف",
     "title_en": "Explain drought responses",
     "goal_ar": "تشرح كيف تتعامل مدينة مع الجفاف: حالة الماء، والقيود ومن ينفّذها، وثمنها على الأرض، وما تفعله المدينة حيالها.",
-    "goal_en": "Explain how a city deals with drought: the state of the water, the restrictions and who enforces them, what they cost the land, and what the city does about it.",
+    "goal_en": "Explain how a city deals with drought: the state of the water supply, the restrictions and who enforces them, what they cost the land, and what the city does about it.",
     "vocab_ids": [
         "B2U17-1",
         "B2U17-2",

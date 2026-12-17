@@ -1,5 +1,5 @@
 ## B2 Unit 39 | تتبّع أحداث قصة
-**Learner goal:** Explain how a story develops: say who tells it and from where, name the motive and the conflict that move it, follow the character through the middle, and say what the ending does.
+**Learner goal:** Follow how a story develops: say who tells it and from where, name the motive and the conflict that move it, follow the character through the middle, and say what the ending does.
 
 ### Section 1 | الحكاية
 Format: headword (POS) | intended sense | Arabic gloss | example.

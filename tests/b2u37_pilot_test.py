@@ -59,7 +59,7 @@ def check(no_audio):
         assert canonical(word['en']) not in prior_en, word
         assert shows_en(word['ex_en'], word['en']), word
     unit_block = (DATA / 'b2u37.ts').read_text()
-    assert '"title_ar": "مراجعة تأمين المنزل"' in unit_block
+    assert '"title_ar": "مقارنة شروط تأمين المنزل"' in unit_block
     assert '"title_en": "Compare home-insurance terms"' in unit_block
     assert [d['title_ar'] for d in dialogues] == ['العرض', 'العاصفة', 'المطالبة']
     print('Identity: the unit names itself, and its three dialogues are its own.')

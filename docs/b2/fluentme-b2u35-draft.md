@@ -1,5 +1,5 @@
 ## B2 Unit 35 | إعداد وجبة جماعية
-**Learner goal:** Coordinate a shared meal: agree who does what, buy the right amount, cook it together and say what happens to the rest.
+**Learner goal:** Cook a meal for a group: agree who does what, buy the right amount, cook it together and say what happens to the rest.
 
 ### Section 1 | الدعوة
 Format: headword (POS) | intended sense | Arabic gloss | example.

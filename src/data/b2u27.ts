@@ -430,7 +430,7 @@ export const B2U27_UNIT = {
     "title_ar": "من التمرين إلى خشبة المسرح",
     "title_en": "Rehearse a performance",
     "goal_ar": "تتدرّب على عرض مسرحي: تأخذ الملاحظة، وتحفظ الإشارة، وتدخل حين يقول الضوء ادخل لا حين تقول الأعصاب انتظر.",
-    "goal_en": "Rehearse a stage performance: take the note, hold the cue, and go on when the light says go, not when your nerves say wait.",
+    "goal_en": "Rehearse a stage performance: take the note, hold for your cue, and go on when the light says go, not when your nerves say wait.",
     "vocab_ids": [
         "B2U27-1",
         "B2U27-2",

@@ -1,4 +1,4 @@
-# B2U37 plan | مراجعة تأمين المنزل (Compare home-insurance terms)
+# B2U37 plan | مقارنة شروط تأمين المنزل (Compare home-insurance terms)
 
 From the spine (/tmp/fluentme-b2-spine.md row 37):
 - Grammar: **report negative instructions** with told + object + not to.

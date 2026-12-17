@@ -1,4 +1,4 @@
-# B2U35 plan | إعداد وجبة جماعية (Coordinate a shared meal)
+# B2U35 plan | إعداد وجبة جماعية (Cook a meal for a group)
 
 From the spine (/tmp/fluentme-b2-spine.md row 35):
 - Grammar: **quantifier scope** — not all + plural noun versus none of.

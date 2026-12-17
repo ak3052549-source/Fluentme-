@@ -428,9 +428,9 @@ export const B2U26_UNIT = {
     "id": "B2U26",
     "level": "B2",
     "title_ar": "هوايات في عطلة الأسبوع",
-    "title_en": "Talk about weekend preferences",
+    "title_en": "Talk about your weekend hobbies",
     "goal_ar": "تتحدث عن هواياتك في عطلة الأسبوع: ما تفعله للمتعة، وما يكلّفك، وأيّ أمرين جيّدين تفضّل.",
-    "goal_en": "Talk about your weekend hobbies: what you do for pleasure, what it costs you, and which of two good things you would rather do.",
+    "goal_en": "Talk about your weekend hobbies: what you do for pleasure, what it costs you, and which of the two good things you would rather do.",
     "vocab_ids": [
         "B2U26-1",
         "B2U26-2",

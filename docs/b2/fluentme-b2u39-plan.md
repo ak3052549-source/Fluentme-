@@ -1,4 +1,4 @@
-# B2U39 plan | تتبّع أحداث قصة (Explain how a story develops)
+# B2U39 plan | تتبّع أحداث قصة (Follow how a story develops)
 
 From the spine (/tmp/fluentme-b2-spine.md row 39):
 - Grammar: **past perfect continuous** for activity already in progress before a past event.

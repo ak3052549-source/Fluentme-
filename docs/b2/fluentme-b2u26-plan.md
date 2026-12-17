@@ -1,4 +1,4 @@
-# B2U26 plan | هوايات في عطلة الأسبوع (Talk about weekend preferences)
+# B2U26 plan | هوايات في عطلة الأسبوع (Talk about your weekend hobbies)
 
 From the spine (/tmp/fluentme-b2-spine.md row 26):
 - Grammar: **would rather + bare infinitive** — a preference between two good things.

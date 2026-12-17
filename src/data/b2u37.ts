@@ -405,7 +405,7 @@ export const B2U37_PATTERNS = [
 export const B2U37_UNIT = {
     "id": "B2U37",
     "level": "B2",
-    "title_ar": "مراجعة تأمين المنزل",
+    "title_ar": "مقارنة شروط تأمين المنزل",
     "title_en": "Compare home-insurance terms",
     "goal_ar": "تقارن شروط تأمين المنزل: تقرأ العرض، وتسمّي ما تستبعده الوثيقة، وتمرّ بالعاصفة، وتقدّم مطالبة بمستنداتها.",
     "goal_en": "Compare home insurance terms: read the offer, name what the policy leaves out, get through the storm, and make a claim with its documents.",

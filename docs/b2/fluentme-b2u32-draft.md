@@ -1,5 +1,5 @@
 ## B2 Unit 32 | إدارة خلاف بين الأصدقاء
-**Learner goal:** Address a friendship conflict: say what you understood, say what you wish you had said, and say where the line is now.
+**Learner goal:** Handle a quarrel between two friends: say what you understood, say what you wish you had said, and say where the line is now.
 
 ### Section 1 | الخلاف
 Format: headword (POS) | intended sense | Arabic gloss | example.

@@ -1,4 +1,4 @@
-# B2U23 plan | الترقّي وتبديل الورديات (Discuss promotion and cover)
+# B2U23 plan | الترقّي وتغطية الورديات (Discuss promotion and cover)
 
 From the spine (/tmp/fluentme-b2-spine.md row 23):
 - Grammar: **be/get used to + noun or -ing** for adaptation.

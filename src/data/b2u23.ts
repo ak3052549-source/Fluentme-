@@ -427,7 +427,7 @@ export const B2U23_PATTERNS = [
 export const B2U23_UNIT = {
     "id": "B2U23",
     "level": "B2",
-    "title_ar": "الترقّي وتبديل الورديات",
+    "title_ar": "الترقّي وتغطية الورديات",
     "title_en": "Discuss promotion and cover",
     "goal_ar": "تناقش الترقّي وتغطية الورديات: تقرأ الجدول، وتقول من يغطّي من، وتشرح ما زلت تتعوّد عليه في منصب جديد.",
     "goal_en": "Discuss promotion and covering shifts: read the rota, say who covers for whom, and explain what you are still getting used to in a new post.",

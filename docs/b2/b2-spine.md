@@ -19,25 +19,25 @@
 | 18. عطل في الأجهزة | Explain device failures | Be supposed to + infinitive for expected operation | open up, clean up | shut down, break down, turn off | Failure, Diagnostics, Restart | 33 |
 | 19. البحث عن مصادر موثوقة | Find and cite evidence | Preposition fronting in relative clauses: on which / to whom | go back | look up, find out, seek out | Library, Archive, Citation | 32 |
 | 20. التحقّق من خبر متداول | Check a developing story | Impersonal passive reporting: It is reported that … | light up | come out, turn out, pop up | Headline, Footage, Correction | 32 |
-| 21. إجراء مقابلة نقدية | Challenge a claim in an interview | Emphatic do/does/did + bare verb in affirmative clauses | go away | point out, bring up, shoot down | Interview, Challenge, Clarification | 32 |
+| 21. إجراء مقابلة نقدية | Conduct a hard interview | Emphatic do/does/did + bare verb in affirmative clauses | go away | point out, bring up, shoot down | Interview, Challenge, Clarification | 32 |
 | 22. حقوق العاملين عند الاستغناء عنهم | Discuss workplace rights | Third conditional: past condition and past counterfactual outcome | throw out | lay off, walk out, fight back | Dismissal, Union, Hearing | 33 |
-| 23. الترقّي وتبديل الورديات | Discuss promotion and cover | Be/get used to + noun or -ing for adaptation | get up | stand in, move up, sit in | Rota, Shadowing, Promotion | 32 |
+| 23. الترقّي وتغطية الورديات | Discuss promotion and cover | Be/get used to + noun or -ing for adaptation | get up | stand in, move up, sit in | Rota, Shadowing, Promotion | 32 |
 | 24. إتاحة الأماكن للجميع | Discuss venue accessibility | Non-defining relative clauses with commas | go in | step in, back up | Entrance, Auditorium, Assistance | 33 |
 | 25. التصرّف عند تعطل الرحلة | Handle a travel disruption | Mixed conditional: past counterfactual cause and present consequence | get off, pass through | run out, end up, run over | Breakdown, Detour, Crossing | 32 |
-| 26. هوايات في عطلة الأسبوع | Talk about weekend preferences | Would rather + bare infinitive to give a preference | wake up | take up, show off, sleep in | Hobby, Club, Weekend | 32 |
+| 26. هوايات في عطلة الأسبوع | Talk about your weekend hobbies | Would rather + bare infinitive to give a preference | wake up | take up, show off, sleep in | Hobby, Club, Weekend | 32 |
 | 27. من التمرين إلى خشبة المسرح | Rehearse a performance | Reduced active relative clauses with -ing | stand up | call out, stand out, walk through | Rehearsal, Cue, Stage | 32 |
 | 28. تراث المدينة في معرض | Explain a heritage display | As if / as though + past form for a non-literal appearance | take down | date back, bring back, pass away | Museum, Restoration, Memorial | 32 |
 | 29. التعافي بعد إصابة | Explain recovery decisions | Needn't have + past participle for completed but unnecessary action | stay away | bounce back, come through, go through | Clinic, Recovery, Checkup | 32 |
 | 30. المشاركة في اجتماع عام | Take part in a public meeting | Whereas + clause to contrast two positions | vote in | speak out, turn up, work out | Forum, Ballot, Motion | 32 |
 | 31. توجيه نشاط رياضي | Lead a group exercise session | So that + modal for intended purpose | slow down | warm up, work through, hand out | Warmup, Instructions, Practice | 32 |
-| 32. إدارة خلاف بين الأصدقاء | Address a friendship conflict | Wish + past perfect for past regret | walk away | break up, put out | Argument, Apology, Boundary | 33 |
+| 32. إدارة خلاف بين الأصدقاء | Handle a quarrel between two friends | Wish + past perfect for past regret | walk away | break up, put out | Argument, Apology, Boundary | 33 |
 | 33. إيواء من يحتاج إلى المساعدة | Arrange temporary shelter | Even if + clause for a concession that doesn't change the outcome | live in, keep in | take in, pick up | Intake, Shelter, Supplies | 33 |
-| 34. البحث عن ممتلكات ضائعة | Recover lost property | Worth + -ing for value of an action | give back, get away | get back, run away | Reception, Kennel, Return | 33 |
-| 35. إعداد وجبة جماعية | Coordinate a shared meal | Quantifier scope: not all + plural noun versus none of | take out | get together, make up | Menu, Kitchen, Serving | 33 |
-| 36. التصرّف عند نشوب حريق | Describe precaution and response | In case + present clause for a precaution | get out, go off | break out, cut off, step up | Alarm, Evacuation, Briefing | 32 |
-| 37. مراجعة تأمين المنزل | Compare home-insurance terms | Report negative instructions with told + object + not to | break in, fall in | lock in, go over | Quote, Storm, Claim | 33 |
+| 34. البحث عن ممتلكات ضائعة | Look for lost property | Worth + -ing for value of an action | give back, get away | get back, run away | Reception, Kennel, Return | 33 |
+| 35. إعداد وجبة جماعية | Cook a meal for a group | Quantifier scope: not all + plural noun versus none of | take out | get together, make up | Menu, Kitchen, Serving | 33 |
+| 36. التصرّف عند نشوب حريق | Deal with a fire | In case + present clause for a precaution | get out, go off | break out, cut off, step up | Alarm, Evacuation, Briefing | 32 |
+| 37. مقارنة شروط تأمين المنزل | Compare home-insurance terms | Report negative instructions with told + object + not to | break in, fall in | lock in, go over | Quote, Storm, Claim | 33 |
 | 38. تنسيق نزهة خارج المدينة | Coordinate an excursion | Need + -ing with passive meaning, e.g. the route needs checking | go out, get in | come along, show up | Departure, Pickup, Arrival | 33 |
-| 39. تتبّع أحداث قصة | Explain how a story develops | Past perfect continuous for activity already in progress before a past event | lead up, come back | come up, play out | Plot, Climax, Ending | 33 |
+| 39. تتبّع أحداث قصة | Follow how a story develops | Past perfect continuous for activity already in progress before a past event | lead up, come back | come up, play out | Plot, Climax, Ending | 33 |
 | 40. إنقاذ مشروع متعثّر | Propose a project turnaround | Despite / in spite of + noun or -ing for concession | hold in, take away | give up, turn around | Review, Reset, Debrief | 33 |
 
 | Check | Result |

@@ -1,4 +1,4 @@
-# B2U32 plan | إدارة خلاف بين الأصدقاء (Address a friendship conflict)
+# B2U32 plan | إدارة خلاف بين الأصدقاء (Handle a quarrel between two friends)
 
 From the spine (/tmp/fluentme-b2-spine.md row 32):
 - Grammar: **wish + past perfect** — regret about something that already happened.

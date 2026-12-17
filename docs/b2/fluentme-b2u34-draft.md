@@ -1,5 +1,5 @@
 ## B2 Unit 34 | البحث عن ممتلكات ضائعة
-**Learner goal:** Recover lost property: describe what is missing well enough to be found, prove it is yours, and know when it is worth the trip.
+**Learner goal:** Look for lost property: describe what is missing well enough to be found, prove it is yours, and know when it is worth the trip.
 
 ### Section 1 | الاستقبال
 Format: headword (POS) | intended sense | Arabic gloss | example.

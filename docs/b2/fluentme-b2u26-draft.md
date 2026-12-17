@@ -1,5 +1,5 @@
 ## B2 Unit 26 | هوايات في عطلة الأسبوع
-**Learner goal:** Talk about weekend preferences: say what you do for pleasure, what it costs you, and which of two good things you would rather do.
+**Learner goal:** Talk about your weekend hobbies: say what you do for pleasure, what it costs you, and which of the two good things you would rather do.
 
 ### Section 1 | هواية
 Format: headword (POS) | intended sense | Arabic gloss | example.

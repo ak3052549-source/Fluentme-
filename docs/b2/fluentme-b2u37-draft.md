@@ -1,4 +1,4 @@
-## B2 Unit 37 | مراجعة تأمين المنزل
+## B2 Unit 37 | مقارنة شروط تأمين المنزل
 **Learner goal:** Compare home-insurance terms: read the quote, name what the policy leaves out, weather the storm, and make a claim with the documents behind it.
 
 ### Section 1 | العرض

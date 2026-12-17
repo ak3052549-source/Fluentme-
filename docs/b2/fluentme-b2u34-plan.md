@@ -1,4 +1,4 @@
-# B2U34 plan | البحث عن ممتلكات ضائعة (Recover lost property)
+# B2U34 plan | البحث عن ممتلكات ضائعة (Look for lost property)
 
 From the spine (/tmp/fluentme-b2-spine.md row 34):
 - Grammar: **worth + -ing** — the value of an action, not the value of a thing.

@@ -417,7 +417,7 @@ export const B2U34_UNIT = {
     "id": "B2U34",
     "level": "B2",
     "title_ar": "البحث عن ممتلكات ضائعة",
-    "title_en": "Recover lost property",
+    "title_en": "Look for lost property",
     "goal_ar": "تبحث عن ممتلكات ضائعة: تصف المفقود وصفًا يكفي لإيجاده، وتثبت أنه لك، وتعرف متى تستحق الرحلة.",
     "goal_en": "Look for lost property: describe what is missing well enough for it to be found, prove it is yours, and know when the journey is worth making.",
     "vocab_ids": [

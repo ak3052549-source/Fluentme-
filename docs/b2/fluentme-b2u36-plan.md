@@ -1,4 +1,4 @@
-# B2U36 plan | التصرّف عند نشوب حريق (Describe precaution and response)
+# B2U36 plan | التصرّف عند نشوب حريق (Deal with a fire)
 
 From the spine (/tmp/fluentme-b2-spine.md row 36):
 - Grammar: **in case + present clause** for a precaution.
