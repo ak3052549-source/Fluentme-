@@ -29,7 +29,7 @@ export const C1U1_DIALOGUES = [
             {
                 "who": "A",
                 "en": "He did, and then he was explicit: no vote without them.",
-                "ar": "فعل، ثم كان صريحًا: لا تصويت بدونها."
+                "ar": "أجل، ثم كان صريحًا: لا تصويت بدونها."
             },
             {
                 "who": "B",
@@ -74,7 +74,7 @@ export const C1U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I contend that he was protecting the finance officer, and I cannot prove it.",
-                "ar": "أحتجّ بأنه كان يحمي الموظف المالي، ولا أستطيع إثبات ذلك."
+                "ar": "أجادل بأنه كان يحمي الموظف المالي، ولا أستطيع إثبات ذلك."
             },
             {
                 "who": "A",
@@ -173,7 +173,7 @@ export const C1U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The council's letter disputes the finding and asks for accountability by name.",
-                "ar": "خطاب المجلس ينازع في النتيجة ويطلب مساءلة باسم صريح."
+                "ar": "خطاب المجلس يطعن في النتيجة ويطالب بمساءلة تُسمّى فيها الأسماء."
             },
             {
                 "who": "A",
@@ -262,7 +262,7 @@ export const C1U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Narrower. It holds for the two years it measured and no further.",
-                "ar": "أضيق. تصحّ للسنتين التي قاستهما ولا تتجاوزها."
+                "ar": "أضيق. تصحّ للسنتين اللتين قاستهما ولا تتجاوزها."
             },
             {
                 "who": "A",
@@ -281,8 +281,8 @@ export const C1U1_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Not only would I drop it, I would replace it with supported by two years of data.",
-                "ar": "لن أحذفها فقط، بل سأستبدلها بـ مؤيّدة ببيانات سنتين."
+                "en": "Not only would I drop it, I would replace it with \"supported by two years of data\".",
+                "ar": "لن أحذفها فقط، بل سأستبدلها بعبارة «مدعومة ببيانات سنتين»."
             },
             {
                 "who": "A",

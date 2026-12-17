@@ -17,7 +17,7 @@ export const C1U1 = [
         "en": "conviction",
         "ar": "قناعة راسخة",
         "pos": "اسم",
-        "sense": "a strong belief that you are sure about",
+        "sense": "a strong belief or opinion you hold firmly, especially a moral or religious one",
         "ex_en": "He argued with the conviction of someone who had checked the numbers himself.",
         "ex_ar": "جادل بقناعة من راجع الأرقام بنفسه.",
         "section": "C1U1S1",
@@ -67,7 +67,7 @@ export const C1U1 = [
         "pos": "اسم",
         "sense": "a statement given by a witness",
         "ex_en": "The testimony of the two witnesses does not agree on the time.",
-        "ex_ar": "إفادة الشاهدين لا تتفقان على الوقت.",
+        "ex_ar": "إفادتا الشاهدين لا تتفقان على الوقت.",
         "section": "C1U1S1",
         "src": "c1-pool-selection"
     },
@@ -87,11 +87,11 @@ export const C1U1 = [
         "id": "C1U1-8",
         "unit": "C1U1",
         "en": "articulate",
-        "ar": "يصوغ",
+        "ar": "يعبّر بوضوح",
         "pos": "فعل",
         "sense": "express an idea clearly in words",
         "ex_en": "She articulated the objection in one sentence.",
-        "ex_ar": "صاغت الاعتراض في جملة واحدة.",
+        "ex_ar": "عبّرت عن الاعتراض بوضوح في جملة واحدة.",
         "section": "C1U1S2",
         "src": "c1-pool-selection"
     },
@@ -159,11 +159,11 @@ export const C1U1 = [
         "id": "C1U1-14",
         "unit": "C1U1",
         "en": "contend",
-        "ar": "يحتجّ بأنّ",
+        "ar": "يجادل بأنّ",
         "pos": "فعل",
         "sense": "argue that something is true",
         "ex_en": "The author contends that the shortage began before the war.",
-        "ex_ar": "يحتجّ الكاتب بأن النقص بدأ قبل الحرب.",
+        "ex_ar": "يجادل الكاتب بأن النقص بدأ قبل الحرب.",
         "section": "C1U1S2",
         "src": "c1-pool-selection"
     },
@@ -171,11 +171,11 @@ export const C1U1 = [
         "id": "C1U1-15",
         "unit": "C1U1",
         "en": "presume",
-        "ar": "نفترض ابتداءً",
+        "ar": "يفترض ابتداءً",
         "pos": "فعل",
         "sense": "believe something is true because nothing suggests otherwise",
         "ex_en": "We presumed the figures were audited because the report said so.",
-        "ex_ar": "نفترض ابتداءً أن الأرقام مدقّقة لأن التقرير قال ذلك.",
+        "ex_ar": "افترضنا أن الأرقام مدقّقة لأن التقرير قال ذلك.",
         "section": "C1U1S3",
         "src": "c1-pool-selection"
     },
@@ -223,7 +223,7 @@ export const C1U1 = [
         "pos": "فعل",
         "sense": "check that something is true",
         "ex_en": "Verify the total against the invoices before you sign.",
-        "ex_ar": "تحقّق من الإجمالي مقابل الفواتير قبل أن توقّع.",
+        "ex_ar": "تحقّق من الإجمالي بمقارنته بالفواتير قبل أن توقّع.",
         "section": "C1U1S3",
         "src": "c1-pool-selection"
     },
@@ -245,7 +245,7 @@ export const C1U1 = [
         "en": "integrity",
         "ar": "سلامة",
         "pos": "اسم",
-        "sense": "honesty, and being whole and undamaged",
+        "sense": "the state of being whole, complete and not tampered with",
         "ex_en": "The integrity of the data matters more than the size of the sample.",
         "ex_ar": "سلامة البيانات أهم من حجم العيّنة.",
         "section": "C1U1S3",
@@ -307,7 +307,7 @@ export const C1U1 = [
         "pos": "فعل",
         "sense": "guess about something without evidence",
         "ex_en": "We can speculate about the cause, but the log will tell us.",
-        "ex_ar": "يمكننا أن نتكهّن في السبب، لكن السجل سيقول لنا.",
+        "ex_ar": "يمكننا أن نتكهّن بالسبب، لكن السجل سيقول لنا.",
         "section": "C1U1S4",
         "src": "c1-pool-selection"
     },
@@ -419,7 +419,7 @@ export const C1U1 = [
         "section": "C1U1S5",
         "src": "c1-pool-selection"
     }
-];
+];;
 
 export const C1U1_PATTERNS = [
     {

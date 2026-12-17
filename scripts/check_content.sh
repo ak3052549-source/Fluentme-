@@ -126,7 +126,10 @@ for t in \
     unit_identity_test \
     unit_goal_language_test \
     c1_coverage_test \
+    c1_sense_shape_test \
+    c1_gloss_crosslevel_test \
     c1u1_pilot_test \
+    c1u2_pilot_test \
     tool_shape_test
 do
     # The exam count sweep is the one test here that compiles and builds: twenty

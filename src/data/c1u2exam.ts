@@ -3,7 +3,7 @@ export const C1U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The objection is ___ : two of the four checks were never run.",
+        "prompt": "The gap is ___ : eleven of the forty files were never opened.",
         "options": [
             "substantial",
             "timely",
@@ -17,7 +17,7 @@ export const C1U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ problem is the deadline, not the wording.",
+        "prompt": "The ___ cause was a signature nobody had checked.",
         "options": [
             "underlying",
             "substantial",
@@ -31,7 +31,7 @@ export const C1U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Two missed payments cross the ___ for escalation.",
+        "prompt": "The committee's ___ for a full review is two missed payments.",
         "options": [
             "threshold",
             "remedy",
@@ -45,11 +45,11 @@ export const C1U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "I want to ___ an alternative before we vote.",
+        "prompt": "Nobody wanted to ___ the objection while the director was in the room.",
         "options": [
             "put forward",
             "hold off",
-            "back down",
+            "step back",
             "tackle"
         ],
         "answer": 0,
@@ -59,7 +59,7 @@ export const C1U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "There is no ___ for the second payment yet.",
+        "prompt": "The file offers no ___ for the second payment.",
         "options": [
             "justification",
             "assurance",

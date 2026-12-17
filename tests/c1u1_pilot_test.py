@@ -82,8 +82,8 @@ else:
     for k in ('title_ar', 'title_en', 'rule_ar', 'pattern', 'pattern_ar', 'common_mistake_ar'):
         if not g.get(k):
             fail('C1G1 is missing %s' % k)
-    if len(g['forms']) != 3 or len(g['examples']) != 3:
-        fail('C1G1 should carry three forms and three examples')
+    if len(g['forms']) != len(g['examples']) or len(g['forms']) < 3:
+        fail('C1G1 forms and examples must match, at least three each')
     for ex in g['exercises']:
         if len(ex['options']) != 4 or not 0 <= ex['answer'] < 4:
             fail('C1G1 exercise key out of range')

@@ -52,13 +52,13 @@ export const C1U2_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "that reading is arguably fair to both teams.",
-          "that reading is arguably fair at both teams.",
-          "that reading is arguably fair with both teams.",
-          "that reading is arguably fair to both team."
+          "the panel might well reject the second review.",
+          "the panel might well rejects the second review.",
+          "the panel might rejects the second review well.",
+          "the panel might well to reject the second review."
         ],
         "answer": 0,
-        "why": "Both teams is plural, and at and with are the wrong prepositions here."
+        "why": "After might the verb stays bare, and the adverb sits between the modal and the verb."
       },
       {
         "kind": "choice",

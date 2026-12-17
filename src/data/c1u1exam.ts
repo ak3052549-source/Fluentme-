@@ -3,7 +3,7 @@ export const C1U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her ___ that the figure was wrong came after the meeting, and it changed the room.",
+        "prompt": "His ___ that the payment was late came only after the audit.",
         "options": [
             "admission",
             "conviction",
@@ -17,7 +17,7 @@ export const C1U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The editor was ___ : no number without a source.",
+        "prompt": "The instruction was ___ : no payment without two signatures.",
         "options": [
             "explicit",
             "authentic",
@@ -31,7 +31,7 @@ export const C1U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Under ___, the report's central table turned out to be an estimate.",
+        "prompt": "The contract collapsed under ___ , and two clauses had never been read.",
         "options": [
             "scrutiny",
             "tendency",
@@ -45,7 +45,7 @@ export const C1U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The committee ___ the delay for an hour, and the answer changed twice.",
+        "prompt": "She ___ the numbers until the pattern was impossible to miss.",
         "options": [
             "probed",
             "invoked",
@@ -59,7 +59,7 @@ export const C1U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The paper lost ___ when it named a source that does not exist.",
+        "prompt": "One invented source cost the paper more ___ than ten corrections.",
         "options": [
             "credibility",
             "conviction",

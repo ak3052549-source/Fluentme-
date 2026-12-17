@@ -13,8 +13,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Go ahead, and be precisely as short as you like.",
-                "ar": "تفضّلي، وكوني بالضبط بقدر ما تريدين من الاختصار."
+                "en": "Go ahead, and keep it as short as you can.",
+                "ar": "تفضّلي، وكوني مختصرة كما تشائين تمامًا."
             },
             {
                 "who": "A",
@@ -54,7 +54,7 @@ export const C1U2_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Is it viable with the team we have?",
-                "ar": "هل هو قابل للتطبيق بالفريق الذي لدينا؟"
+                "ar": "هل هو قابل للتطبيق مع الفريق الذي لدينا؟"
             },
             {
                 "who": "A",
@@ -78,8 +78,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two extra days, and two extra days would mitigate most of the risk.",
-                "ar": "يومان إضافيان، ويومان إضافيان يخفّفان معظم الخطر."
+                "en": "Two extra days, and they would mitigate most of the risk.",
+                "ar": "يومان إضافيان، وهما يخفّفان معظم الخطر."
             },
             {
                 "who": "B",
@@ -118,7 +118,7 @@ export const C1U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Read the draft and tell me what an outsider would hear.",
-                "ar": "اقرأ المسوّدة وقل لي ماذا سيسمع منها من هو خارج الموضوع."
+                "ar": "اقرأ المسوّدة وقل لي ماذا سيفهم منها شخص من الخارج."
             },
             {
                 "who": "B",
@@ -162,8 +162,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then say that, and say it once.",
-                "ar": "قولي ذلك، وقوليه مرة واحدة."
+                "en": "Then say precisely that, and say it once.",
+                "ar": "إذن قولي ذلك بالضبط، وقوليه مرة واحدة."
             },
             {
                 "who": "A",
@@ -247,7 +247,7 @@ export const C1U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "He did, and he left himself room, which is what I asked for.",
-                "ar": "فعل، وترك لنفسه مجالًا، وهذا ما طلبته."
+                "ar": "أجل، وترك لنفسه مجالًا، وهذا ما طلبته."
             },
             {
                 "who": "B",
