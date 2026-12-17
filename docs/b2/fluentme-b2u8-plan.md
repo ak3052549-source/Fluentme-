@@ -1,4 +1,4 @@
-# B2U8 plan | إدارة فعالية من البداية للنهاية (Host a live event)
+# B2U8 plan | إدارة فعالية من البداية للنهاية (Running a live event)
 
 From the spine (row 8):
 - Grammar: **be due to + infinitive** for scheduled events.

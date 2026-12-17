@@ -1,5 +1,5 @@
 ## B2 Unit 14 | تغيّر الأسعار والمخزون
-**Learner goal:** Describe sales and price change: say which way a price moved, how much of it there is on the shelf, what made it move, and how the discount ended.
+**Learner goal:** Describe price and stock changes: say which way a price moved, how much of it there is on the shelf, what made it move, and how the discount ended.
 
 ### Section 1 | الأسعار تتحرك
 Format: headword (POS) | intended sense | Arabic gloss | example.

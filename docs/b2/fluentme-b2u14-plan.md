@@ -1,4 +1,4 @@
-# B2U14 plan | تغيّر الأسعار والمخزون (Describe sales and price change)
+# B2U14 plan | تغيّر الأسعار والمخزون (Describe price and stock changes)
 
 From the spine (/tmp/fluentme-b2-spine.md row 14):
 - Grammar: **as much as / as many as** to mark a surprisingly high amount.

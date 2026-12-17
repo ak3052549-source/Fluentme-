@@ -474,7 +474,7 @@ export const B2U7_UNIT = {
     "title_ar": "تنظيم المتطوّعين",
     "title_en": "Organising volunteers",
     "goal_ar": "تنظّم متطوّعين لمشروع في الحي: تجد الناس، وتتّفق على ما يفعله كل واحد، وتحفظ الجدول بدقّة، وتقول ما ينقص المخزن.",
-    "goal_en": "Organise volunteers for a neighbourhood project: find the people, agree what each one does, keep the schedule accurate, and say what the store cupboard is short of.",
+    "goal_en": "Organise volunteers for a neighbourhood project: find the people, agree what each one does, keep the schedule accurate, and say which supplies are running short.",
     "vocab_ids": [
         "B2U7-1",
         "B2U7-2",

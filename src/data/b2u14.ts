@@ -472,7 +472,7 @@ export const B2U14_UNIT = {
     "id": "B2U14",
     "level": "B2",
     "title_ar": "تغيّر الأسعار والمخزون",
-    "title_en": "Describe sales and price change",
+    "title_en": "Describe price and stock changes",
     "goal_ar": "تصف تغيّر الأسعار والمخزون: أي جهة تحرّك السعر، وكم بقي على الرف، وما الذي حرّكه، وكيف انتهى الخصم.",
     "goal_en": "Describe price and stock changes: which side moves the price, how much is left on the shelf, what moved it, and how the discount ended.",
     "vocab_ids": [

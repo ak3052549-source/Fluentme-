@@ -5,14 +5,14 @@
 | 4. الطفولة وتغيّر الخطط | Explain how plans changed | Habitual would for repeated past actions, not past states | look back | grow up, believe in, wind up | Photo, School, Reunion | 32 |
 | 5. التسجيل في دورة | Join a course | Mandative that-clause with bare verb after require | file in, line up | sign up, sign in, fill in | Enrollment, Reception, Induction | 33 |
 | 6. اللحاق بما فات من العمل | Plan a catch-up week | Future perfect with by a deadline | speed up | catch up, keep up, get through | Backlog, Deadline, Progress | 32 |
-| 7. تنظيم المتطوّعين | Organize volunteers | Free-choice fused relative whoever + clause | come together, send out | help out, team up, reach out | Outreach, Roster, Pantry | 33 |
-| 8. إدارة فعالية من البداية للنهاية | Host a live event | Be due to + infinitive for scheduled events | come in, sit down | kick off, go ahead, wrap up | Opening, Seating, Closing | 32 |
+| 7. تنظيم المتطوّعين | Organising volunteers | Free-choice fused relative whoever + clause | come together, send out | help out, team up, reach out | Outreach, Roster, Pantry | 33 |
+| 8. إدارة فعالية من البداية للنهاية | Running a live event | Be due to + infinitive for scheduled events | come in, sit down | kick off, go ahead, wrap up | Opening, Seating, Closing | 32 |
 | 9. تسليم مسؤوليات الفريق | Hand over responsibilities | Formal be to + infinitive for instructions | call in | take over, hand over, step down | Handover, Briefing, Succession | 32 |
 | 10. بناء عرض شفهي | Structure a presentation | What-cleft with what-clause as subject | set out | run through, put together, lay out | Slides, Delivery, Feedback | 32 |
 | 11. التفاوض على اتفاق | Negotiate terms | Provided that for a negotiated condition | push back | win over, back down, turn down | Offer, Objection, Agreement | 33 |
 | 12. إدارة مصروفات الشهر | Manage a monthly budget | Comparative correlative the more … the less | go down | factor in, run up, set aside | Budget, Debt, Savings | 33 |
 | 13. شرح مشروع صغير | Explain a small business | Was/were going to for a past plan that changed | walk in | set up, start up, pay off | Location, Permit, Opening | 33 |
-| 14. تغيّر الأسعار والمخزون | Describe sales and price change | As much as / as many as to mark a surprisingly high amount | come down, bring down | go up, sell out, drop off | Pricing, Stock, Discount | 33 |
+| 14. تغيّر الأسعار والمخزون | Describe price and stock changes | As much as / as many as to mark a surprisingly high amount | come down, bring down | go up, sell out, drop off | Pricing, Stock, Discount | 33 |
 | 15. ترتيب إصلاح نموذج أولي | Arrange prototype repairs | Causative have/get + object + past participle | come off, put in | build in, hold up, pull off | Prototype, Condition, Repair | 33 |
 | 16. تنسيق إطلاق برنامج | Coordinate a software release | Future continuous for work in progress at a future time | work in | roll out, look out, bring in | Testing, Release, Support | 32 |
 | 17. شرح الاستجابة للجفاف | Explain drought responses | Initial -ing participle clause giving a reason | set in | ramp up, carry out, build up | Reservoir, Inspection, Restrictions | 33 |

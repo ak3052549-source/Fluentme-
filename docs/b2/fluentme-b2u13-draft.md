@@ -1,5 +1,5 @@
 ## B2 Unit 13 | شرح مشروع صغير
-**Learner goal:** Explain a small business: what the idea is, who else sells the same thing, where the money comes from, what the place has to provide, and how the first month went.
+**Learner goal:** Explain a small business: what the idea is, who your competitors are, where the money comes from, what the place has to provide, and how the first month went.
 
 ### Section 1 | الفكرة والسوق
 Format: headword (POS) | intended sense | Arabic gloss | example.

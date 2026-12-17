@@ -1,4 +1,4 @@
-# B2U7 plan | التطوّع في الحي (Organize volunteers)
+# B2U7 plan | التطوّع في الحي (Organising volunteers)
 
 From the spine (/tmp/fluentme-b2-spine.md row 7), not from memory:
 - Grammar point: free-choice fused relative **whoever + clause**.

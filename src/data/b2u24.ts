@@ -430,7 +430,7 @@ export const B2U24_UNIT = {
     "title_ar": "إتاحة الأماكن للجميع",
     "title_en": "Discuss venue accessibility",
     "goal_ar": "تناقش إتاحة الأماكن: تقيس المدخل، وتقول من يُستثنى منه، وتطلب التغيير دون أن تطلبه مرتين.",
-    "goal_en": "Discuss access to a venue: measure the entrance, say who it leaves out, and ask for the change without having to ask twice.",
+    "goal_en": "Discuss access to places: measure the entrance, say who it leaves out, and ask for the change without having to ask twice.",
     "vocab_ids": [
         "B2U24-1",
         "B2U24-2",
