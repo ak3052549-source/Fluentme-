@@ -7,7 +7,7 @@ export const C1U3 = [
         "en": "constitute",
         "ar": "يشكّل",
         "pos": "فعل",
-        "sense": "be the parts that together make something",
+        "sense": "be or count as something",
         "ex_en": "Three late payments constitute a breach of the agreement.",
         "ex_ar": "ثلاث دفعات متأخرة تشكّل خرقًا للاتفاق.",
         "section": "C1U3S1",
@@ -31,9 +31,9 @@ export const C1U3 = [
         "en": "formulate",
         "ar": "يصوغ",
         "pos": "فعل",
-        "sense": "write or state a plan carefully",
-        "ex_en": "We formulated the decision in one sentence before the meeting.",
-        "ex_ar": "صُغنا القرار في جملة واحدة قبل الاجتماع.",
+        "sense": "express a plan or idea in a clear, exact way",
+        "ex_en": "We formulated the recommendation in one sentence before the meeting.",
+        "ex_ar": "صُغنا التوصية في جملة واحدة قبل الاجتماع.",
         "section": "C1U3S1",
         "src": "c1-pool-selection"
     },
@@ -208,12 +208,12 @@ export const C1U3 = [
     {
         "id": "C1U3-18",
         "unit": "C1U3",
-        "en": "prioritize",
+        "en": "prioritise",
         "ar": "يرتّب الأولويات",
         "pos": "فعل",
         "sense": "decide what matters most",
-        "ex_en": "We prioritized the two payments over the new office.",
-        "ex_ar": "رتّبنا الأولويتين: الدفعتان قبل المكتب الجديد.",
+        "ex_en": "We prioritised the two payments over the new office.",
+        "ex_ar": "رتّبنا الأولويات فوضعنا الدفعتين قبل المكتب الجديد.",
         "section": "C1U3S3",
         "src": "c1-pool-selection"
     },
@@ -357,7 +357,7 @@ export const C1U3 = [
         "pos": "فعل",
         "sense": "have to pay or suffer something as a result",
         "ex_en": "The delay will incur a charge we did not plan for.",
-        "ex_ar": "التأخير سيتكبّد رسمًا لم نخطّط له.",
+        "ex_ar": "سنتكبّد بسبب التأخير رسمًا لم نخطّط له.",
         "section": "C1U3S5",
         "src": "c1-pool-selection"
     },
@@ -405,7 +405,7 @@ export const C1U3 = [
         "pos": "اسم",
         "sense": "the shape or arrangement of a document",
         "ex_en": "The format is fixed by the council, so the headings stay.",
-        "ex_ar": "الصيغة تحدّدها المجلس، لذا تبقى العناوين.",
+        "ex_ar": "الصيغة يحدّدها المجلس، لذا تبقى العناوين.",
         "section": "C1U3S5",
         "src": "c1-pool-selection"
     },
@@ -421,7 +421,7 @@ export const C1U3 = [
         "section": "C1U3S5",
         "src": "c1-pool-selection"
     }
-];;
+];;;;
 
 export const C1U3_PATTERNS = [
     {
@@ -431,7 +431,7 @@ export const C1U3_PATTERNS = [
         "title_ar": "يبيّن بترتيب",
         "en": "The report sets out what was decided and what was rejected.",
         "ar": "يبيّن التقرير ما قُرّر وما رُفض.",
-        "when_ar": "نستخدم set out حين نبيّن شيئًا مكتوبًا بترتيب واضح: أسبابًا أو شروطًا أو خطة. المفعول يأتي بعدها، ولا تُفصل.",
+        "when_ar": "نستخدم set out حين نبيّن شيئًا مكتوبًا بترتيب واضح: أسبابًا أو شروطًا أو خطة. المفعول الاسمي يأتي بعدها عادةً، والضمير بين الفعل والحرف: sets it out.",
         "examples": [
             {
                 "en": "The report sets out what was decided and what was rejected.",

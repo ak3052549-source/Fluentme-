@@ -189,25 +189,25 @@
   "text": "the word is endorsement"
  },
  "C1U3-18-natural.mp3": {
-  "bytes": 18434,
-  "key": "b601b701fd7f69744c06d5aa7397c590",
-  "sha256": "bef37d8683a50144f5e2b04e2a49c5dac0dae117d97649a5e8369a2fac1dac1f",
+  "bytes": 18016,
+  "key": "b950ac086dba67d5d5cb621db2cc7dd6",
+  "sha256": "fda8e125305e8573abc1a458c36a60df2971355f372a24c9c533fafc650129c1",
   "slot": "natural",
-  "text": "prioritize"
+  "text": "prioritise"
  },
  "C1U3-18-slow.mp3": {
-  "bytes": 22613,
-  "key": "bda683e166638c75ce47aac716ba9e4e",
-  "sha256": "376321995118d90be77c086854c1ea0803d6a830f63a5b8bac76eb9a5984fb39",
+  "bytes": 20942,
+  "key": "512696c9cceb8002ea5b75025b0e3feb",
+  "sha256": "e58aa1475878ec82bea8d88be4d4ef3ddc8baa0d017075ee2ba3e8573f8d4c19",
   "slot": "slow",
-  "text": "prioritize"
+  "text": "prioritise"
  },
  "C1U3-18.carrier.wav": {
   "bytes": 0,
-  "key": "ef65bb7744d063981723453659397701",
+  "key": "44426ec1771d91864e17bc6027711a15",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is prioritize"
+  "text": "the word is prioritise"
  },
  "C1U3-19-natural.mp3": {
   "bytes": 15508,
@@ -799,10 +799,10 @@
  },
  "C1U3S-18-sentence.mp3": {
   "bytes": 46855,
-  "key": "94503663aa389804ed4e3cb891b74665",
+  "key": "275daf1ace5f082630a1f8d71f88f112",
   "sha256": "3a1d86131bc9f38b9a35ff51b9e4409528669f31b4e389a817545d556679eb00",
   "slot": "sentence",
-  "text": "We prioritized the two payments over the new office."
+  "text": "We prioritised the two payments over the new office."
  },
  "C1U3S-19-sentence.mp3": {
   "bytes": 48109,
@@ -889,11 +889,11 @@
   "text": "Notify the panel in writing before the date moves."
  },
  "C1U3S-3-sentence.mp3": {
-  "bytes": 54796,
-  "key": "73034701cbeffb88cb62c16a6a2a0736",
-  "sha256": "a5e49a88d1a9af1b86f3b818d7f2f294651134c7c14eab2fe66616a533b75f54",
+  "bytes": 61902,
+  "key": "2f1d3f2ccb0d1d86fb84bca926681264",
+  "sha256": "a2146891e80292f9aab796262c8c373cc92be2ee25b1b97ec60aaf36cfa5ad98",
   "slot": "sentence",
-  "text": "We formulated the decision in one sentence before the meeting."
+  "text": "We formulated the recommendation in one sentence before the meeting."
  },
  "C1U3S-30-sentence.mp3": {
   "bytes": 45601,

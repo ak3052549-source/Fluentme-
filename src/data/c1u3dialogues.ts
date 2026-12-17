@@ -33,8 +33,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Set out the reasons in the order they were given, not the order we like.",
-                "ar": "بيّني الأسباب بالترتيب الذي قيلت به، لا بالترتيب الذي يعجبنا."
+                "en": "Set out the reasons in the order they were given, not in the order we would like.",
+                "ar": "بيّني الأسباب بالترتيب الذي قيلت به، لا بالترتيب الذي نحبّه."
             },
             {
                 "who": "A",
@@ -48,8 +48,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Should I name who designated the reviewer?",
-                "ar": "هل أذكر من عيّن المراجع؟"
+                "en": "Should I say who designated the reviewer?",
+                "ar": "هل أقول من عيّن المراجع؟"
             },
             {
                 "who": "B",
@@ -142,18 +142,18 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It would, and the proportion is small enough to carry.",
-                "ar": "سيتجاوزها، والنسبة صغيرة بما يكفي لتحمّلها."
+                "en": "It would, but the overspend is small enough to carry.",
+                "ar": "سيتجاوزها، لكن الزيادة صغيرة بما نستطيع تحمّله."
             },
             {
                 "who": "A",
-                "en": "We prioritized the two payments over the new office, which is why it holds.",
-                "ar": "رتّبنا الأولويات فوضعنا الدفعتين قبل المكتب الجديد، ولهذا يصحّ ذلك."
+                "en": "We prioritised the two payments over the new office, and that is why the decision holds.",
+                "ar": "رتّبنا الأولويات فوضعنا الدفعتين قبل المكتب الجديد، ولهذا يصحّ القرار."
             },
             {
                 "who": "B",
-                "en": "Say that, and say the objection was rejected on that ground.",
-                "ar": "قولي ذلك، وقولي إن الاعتراض رُفض على هذا الأساس."
+                "en": "Say that the proportion is small, and that the objection was rejected on that ground.",
+                "ar": "قولي إن النسبة صغيرة، وإن الاعتراض رُفض على هذا الأساس."
             },
             {
                 "who": "A",
@@ -167,8 +167,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That review was rejected as well, and subsequently printed in full.",
-                "ar": "رُفضت تلك المراجعة أيضًا، وطُبعت لاحقًا بالكامل."
+                "en": "The objection was rejected as well, and subsequently printed in full.",
+                "ar": "رُفض الاعتراض أيضًا، وطُبع لاحقًا بالكامل."
             },
             {
                 "who": "B",
@@ -188,7 +188,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Will the delay incur a charge?",
-                "ar": "هل سيتكبّد التأخير رسمًا؟"
+                "ar": "هل سنتكبّد بسبب التأخير رسمًا؟"
             },
             {
                 "who": "B",
@@ -242,7 +242,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Remove it, or mark it as provisional.",
-                "ar": "احذفيه، أو ضعيه مؤقتًا."
+                "ar": "احذفيه، أو علّميه مؤقتًا."
             },
             {
                 "who": "A",
@@ -251,8 +251,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the right measure, because the signature is the money.",
-                "ar": "هذا هو المقياس الصحيح، لأن التوقيع هو المال."
+                "en": "That is the right measure, because the signature is what releases the money.",
+                "ar": "هذا هو المقياس الصحيح، لأن التوقيع هو ما يطلق المال."
             },
             {
                 "who": "A",

@@ -241,17 +241,17 @@
         },
         {
             "file": "public/wordaudio/C1U3-18-natural.mp3",
-            "text": "prioritize",
+            "text": "prioritise",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pɹaɪˈɔːɹɪtˌaɪz"
+            "phonemes": "pɹaɪˈɒɹɪtaɪz"
         },
         {
             "file": "public/wordaudio/C1U3-18-slow.mp3",
-            "text": "prioritize",
+            "text": "prioritise",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pɹaɪˈɔːɹɪtˌaɪz"
+            "phonemes": "pɹaɪˈɒɹɪtaɪz"
         },
         {
             "file": "public/wordaudio/C1U3-19-natural.mp3",
@@ -506,7 +506,7 @@
         },
         {
             "file": "public/wordaudio/C1U3S-3-sentence.mp3",
-            "text": "We formulated the decision in one sentence before the meeting.",
+            "text": "We formulated the recommendation in one sentence before the meeting.",
             "voice": "af_heart"
         },
         {
@@ -581,7 +581,7 @@
         },
         {
             "file": "public/wordaudio/C1U3S-18-sentence.mp3",
-            "text": "We prioritized the two payments over the new office.",
+            "text": "We prioritised the two payments over the new office.",
             "voice": "af_heart"
         },
         {

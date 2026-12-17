@@ -1,2 +1,3 @@
 word	phonemes	why
 semi-final	sˌɛmɪfˈaɪnəl	CMUdict IPA for semifinal is ˌsɛmiːˈfaɪnəl and the model renders it with an extra schwa, heard as 'semia final'. This string is what the model says for the written word, and the recogniser confirms it.
+prioritise	pɹaɪˈɒɹɪtaɪz	CMUdict has only the -ize spelling, prioritize, and the level writes British -ise everywhere. This is the phonemes of the word as written, and the recogniser confirms the clip.

@@ -23,14 +23,19 @@ export const C1U3_GRAMMAR = [
       {
         "label": "بالفاعل بدل that",
         "example": "The date is widely held to have slipped in March."
+      },
+      {
+        "label": "فعل نقل صريح",
+        "example": "It is said that the decision was taken in June."
       }
     ],
     "examples": [
       "It is widely held that the constraint was the budget.",
       "It is generally agreed among the panel that the date slipped.",
-      "The date is widely held to have slipped in March."
+      "The date is widely held to have slipped in March.",
+      "It is said that the decision was taken in June."
     ],
-    "example": "It is widely held that the constraint was the budget. / It is generally agreed among the panel that the date slipped. / The date is widely held to have slipped in March.",
+    "example": "It is widely held that the constraint was the budget. / It is generally agreed among the panel that the date slipped. / The date is widely held to have slipped in March. / It is said that the decision was taken in June.",
     "common_mistake_ar": "الخطأ|\nIt is widely hold that the constraint was the budget.\nالصواب|\nIt is widely held that the constraint was the budget.\n",
     "words_used": [
       "C1U3-11"
@@ -64,13 +69,25 @@ export const C1U3_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the date is widely held to have slipped in march.",
-          "the date is widely held to has slipped in march.",
-          "the date is widely hold to have slipped in march.",
-          "the date widely held to have slipped in march."
+          "the date is widely held to have slipped in March.",
+          "the date is widely held to has slipped in March.",
+          "the date is widely hold to have slipped in March.",
+          "the date widely held to have slipped in March."
         ],
         "answer": 0,
         "why": "Held takes to + perfect infinitive, and the passive needs is."
+      },
+      {
+        "kind": "choice",
+        "q": "Which sentence is correct?",
+        "options": [
+          "it is said that the decision was taken in june.",
+          "it is say that the decision was taken in june.",
+          "it is said that the decision taken in june.",
+          "it is said that the decision was took in june."
+        ],
+        "answer": 0,
+        "why": "The participle is said, and the clause after that needs its own passive verb."
       }
     ]
   }

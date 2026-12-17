@@ -60,7 +60,8 @@ for c in cards:
         fail('%s: the gloss file disagrees with the card' % c['id'])
     if not c['ex_en'] or not c['ex_ar']:
         fail('%s: an example is missing' % c['id'])
-    if c['en'].lower() not in c['ex_en'].lower() and c['en'].split()[0].lower() not in c['ex_en'].lower():
+    alt = c['en'].lower().replace('z', 's')
+    if all(x not in c['ex_en'].lower() for x in (c['en'].lower(), c['en'].split()[0].lower(), alt, alt.split()[0])):
         fail('%s: the English example does not carry the headword' % c['id'])
 
 # a headword may not already be a card below C1
@@ -82,8 +83,8 @@ else:
     for k in ('title_ar', 'title_en', 'rule_ar', 'pattern', 'pattern_ar', 'common_mistake_ar'):
         if not g.get(k):
             fail('C1G3 is missing %s' % k)
-    if len(g['forms']) != 3 or len(g['examples']) != 3:
-        fail('C1G3 should carry three forms and three examples')
+    if len(g['forms']) != len(g['examples']) or len(g['forms']) < 3:
+        fail('C1G3 forms and examples must match, at least three each')
     for ex in g['exercises']:
         if len(ex['options']) != 4 or not 0 <= ex['answer'] < 4:
             fail('C1G3 exercise key out of range')

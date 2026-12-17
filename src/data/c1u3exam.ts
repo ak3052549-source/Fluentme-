@@ -3,15 +3,15 @@ export const C1U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Two unanswered letters ___ a refusal in the council's own rules.",
+        "prompt": "Under the council's own rules, two unanswered letters ___ a refusal.",
         "options": [
             "constitute",
             "formulate",
             "comply",
-            "prioritize"
+            "prioritise"
         ],
         "answer": 0,
-        "why": "Constitute means to be the parts that together make something.",
+        "why": "Constitute means to be or count as something.",
         "asked": true
     },
     {
@@ -75,13 +75,13 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it is widely held that the review caused the delay.",
-            "it is widely hold that the review caused the delay.",
-            "it is widely held that the review cause the delay.",
-            "it is widely held that the review was caused the delay."
+            "it is widely held that the budget was the constraint.",
+            "it is widely hold that the budget was the constraint.",
+            "it is widely held that the budget the constraint.",
+            "it is widely held that the budget was constrained the plan."
         ],
         "answer": 0,
-        "why": "The participle is held, and the clause after that keeps its own tense."
+        "why": "The participle is held, and the clause after that needs a verb of its own."
     },
     {
         "kind": "grammar",
@@ -128,13 +128,13 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "The report describes in order what was decided and what was rejected. Which sentence says this?",
         "options": [
-            "The report sets out what was decided.",
-            "The report sets out it.",
-            "The report sets it out what was decided.",
-            "The report sets out what was decided to."
+            "The report sets out the decision and the rejected objection in order.",
+            "The report sets out it in order, decision first and objection second.",
+            "The report sets it out what was decided and what was rejected.",
+            "The report sets out to record the decision and the objection."
         ],
         "answer": 0,
-        "why": "Set out takes the object after it and needs nothing else.",
+        "why": "Set out takes the object after it; a pronoun goes between set and out.",
         "target": "set out"
     },
     {
@@ -162,21 +162,21 @@ export const C1U3_EXAM = [
             "The budget was never approved."
         ],
         "answer": 0,
-        "why": "\"It would, and the proportion is small enough to carry.\"",
+        "why": "\"It would, but the overspend is small enough to carry.\"",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what is completion measured by?",
+        "prompt": "In Listening 3, who measures the numbers the report needs?",
         "options": [
-            "The second signature.",
-            "The launch date.",
-            "The July report.",
-            "The first milestone."
+            "The panel.",
+            "The director.",
+            "The board.",
+            "The finance officer."
         ],
         "answer": 0,
-        "why": "\"Completion is measured by the second signature, not the launch.\"",
+        "why": "\"The panel measures it, and the report comes in July.\"",
         "listenIndex": 3
     }
 ];

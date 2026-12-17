@@ -11,7 +11,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What is the constraint, and when was it set?", options: ["The budget, set before the plan.", "The date, set in April.", "The format, set by the panel.", "The mandate, set in June."], answer: 0, why: "\"The constraint is the budget, and it was set before the plan.\"" },
     ],
     D223: [
-        { q: "In Listening 2, why was the objection rejected?", options: ["The cost is small enough to carry.", "The numbers changed after March.", "The panel never read the objection.", "The budget was never approved."], answer: 0, why: "\"It would, and the proportion is small enough to carry.\"" },
+        { q: "In Listening 2, why was the objection rejected?", options: ["The cost is small enough to carry.", "The numbers changed after March.", "The panel never read the objection.", "The budget was never approved."], answer: 0, why: "\"It would, but the overspend is small enough to carry.\"" },
         { q: "What does transparency mean in this report?", options: ["The rejected objection is printed too.", "The report is one page long.", "The panel signs every page.", "The numbers are left out."], answer: 0, why: "\"Then record it, because transparency here means the rejected objection is printed too.\"" },
         { q: "What did the subsequent review find?", options: ["The same gap in two other files.", "A larger budget than planned.", "No gaps at all.", "That the panel was wrong."], answer: 0, why: "\"A subsequent review found the same gap in two other files.\"" },
     ],
