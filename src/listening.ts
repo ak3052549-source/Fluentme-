@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D222: [
+        { q: "In Listening 1, how far did the first milestone slip?", options: ["By three weeks.", "By two quarters.", "By one month.", "It did not slip."], answer: 0, why: "\"The first milestone was the signed contract, and it slipped by three weeks.\"" },
+        { q: "What does the protocol say about who reads the submission?", options: ["The panel, not the director.", "The director, not the panel.", "Both, on the same day.", "Nobody before April."], answer: 0, why: "\"The protocol says the panel reads it, not the director.\"" },
+        { q: "What is the constraint, and when was it set?", options: ["The budget, set before the plan.", "The date, set in April.", "The format, set by the panel.", "The mandate, set in June."], answer: 0, why: "\"The constraint is the budget, and it was set before the plan.\"" },
+    ],
+    D223: [
+        { q: "In Listening 2, why was the objection rejected?", options: ["The cost is small enough to carry.", "The numbers changed after March.", "The panel never read the objection.", "The budget was never approved."], answer: 0, why: "\"It would, and the proportion is small enough to carry.\"" },
+        { q: "What does transparency mean in this report?", options: ["The rejected objection is printed too.", "The report is one page long.", "The panel signs every page.", "The numbers are left out."], answer: 0, why: "\"Then record it, because transparency here means the rejected objection is printed too.\"" },
+        { q: "What did the subsequent review find?", options: ["The same gap in two other files.", "A larger budget than planned.", "No gaps at all.", "That the panel was wrong."], answer: 0, why: "\"A subsequent review found the same gap in two other files.\"" },
+    ],
+    D224: [
+        { q: "In Listening 3, what is completion measured by?", options: ["The second signature.", "The launch date.", "The July report.", "The first milestone."], answer: 0, why: "\"Completion is measured by the second signature, not the launch.\"" },
+        { q: "Who measures the rest, and when do they report?", options: ["The panel, in July.", "The director, in April.", "The team, in March.", "Nobody has been named."], answer: 0, why: "\"The panel measures it, and the report comes in July.\"" },
+        { q: "What will happen to the one date nobody has agreed to?", options: ["It is removed or marked provisional.", "It stays as the main measure.", "It moves to March.", "The panel will sign it."], answer: 0, why: "\"Remove it, or mark it as provisional.\"" },
+    ],
     D219: [
         { q: "In Listening 1, what does the objection say was never run?", options: ["Two of the four checks.", "Two of the four payments.", "The second review.", "The launch date."], answer: 0, why: "\"The objection is substantial: two of the four checks were never run.\"" },
         { q: "What does the director say the objection has?", options: ["Merit.", "No evidence behind it.", "A cost the team cannot pay.", "A date attached to it."], answer: 0, why: "\"That is a fair point, and it has merit.\"" },
@@ -2046,6 +2061,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D219: { a: 'مديرة المشروع', b: 'المدير' },
     D220: { a: 'كاتبة الاعتراض', b: 'المراجع' },
     D221: { a: 'صاحبة الاعتراض', b: 'رئيس اللجنة' },
+    D222: { a: 'كاتبة التقرير', b: 'المدير' },
+    D223: { a: 'المحقّقة', b: 'رئيس اللجنة' },
+    D224: { a: 'كاتبة التقرير', b: 'المدير' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
