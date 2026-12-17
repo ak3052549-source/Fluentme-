@@ -52,7 +52,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The inspector detected it last month. He says it is only on the surface.",
-                "ar": "رصده الفاحص الشهر الماضي. يقول إنه على السطح فقط."
+                "ar": "رصده الفاحص الشهر الماضي. يقول إن العيب على السطح الخارجي فقط."
             },
             {
                 "who": "B",

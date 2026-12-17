@@ -270,7 +270,7 @@ export const B2U34_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It wants to know how it was lost, and people lie in that line.",
-                "ar": "تريدين أن تعرفي كيف ضاع، والناس يكذبون في ذلك السطر."
+                "ar": "تريد أن تعرف كيف ضاع، والناس يكذبون في ذلك السطر."
             },
             {
                 "who": "A",

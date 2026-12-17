@@ -151,7 +151,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Eleven stairs at the side and no ramp, so a performer in a chair cannot get up there at all.",
-                "ar": "أحد عشر درجة جانبية وبلا منحدر، فالفنان على كرسي لا يستطيع الصعود إطلاقًا."
+                "ar": "إحدى عشرة درجة جانبية وبلا منحدر، فالفنان على كرسي لا يستطيع الصعود إطلاقًا."
             },
             {
                 "who": "B",

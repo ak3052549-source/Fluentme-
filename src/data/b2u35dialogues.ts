@@ -41,7 +41,7 @@ export const B2U35_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Rice is sufficient at two kilos, and a dozen eggs covers the rest.",
-                "ar": "الأرز كافٍ بكيلوين، ودستة بيض تغطي الباقي."
+                "ar": "الأرز كافٍ بكيلوين، ودستة بيضات تغطي الباقي."
             },
             {
                 "who": "B",

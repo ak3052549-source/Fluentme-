@@ -66,7 +66,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then the inspection is the next thing, and the venture starts paying rent before it sells anything.",
-                "ar": "إذن التفتيش هو الخطوة التالية، والمشروع يبدأ دفع الإيجار قبل أن يبيع شيئًا."
+                "ar": "إذن التفتيش هو الخطوة التالية، والمشروع يبدأ بدفع الإيجار قبل أن يبيع شيئًا."
             },
             {
                 "who": "B",
@@ -180,7 +180,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then I will put the sink in this week, I will set up the second shelf at the same time, and the investor will see both on Friday.",
-                "ar": "إذن أضع المغسلة هذا الأسبوع، وأجهّز الرف الثاني في الوقت نفسه، والمستثمر سيرى الاثنين الجمعة."
+                "ar": "إذن أضع المغسلة هذا الأسبوع، وأجهّز الرف الثاني في الوقت نفسه، والمستثمر سيرى كليهما الجمعة."
             },
             {
                 "who": "C",
@@ -339,7 +339,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Loyalty comes later, he said. He has had the same tenants for nine years.",
-                "ar": "الولاء يأتي لاحقًا، قال. عنده المستأجرون أنفسهم تسع سنوات."
+                "ar": "الولاء يأتي لاحقًا، قال. عنده المستأجرون أنفسهم منذ تسع سنوات."
             },
             {
                 "who": "A",

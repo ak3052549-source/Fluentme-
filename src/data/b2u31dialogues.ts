@@ -17,7 +17,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I did not want to walk in when the room was full, and I am a beginner at this.",
-                "ar": "لم أرد الدخول والغرفة مليئة، وأنا مبتدئ في هذا."
+                "ar": "لم أرد الدخول والغرفة مليئة، وأنا مبتدئة في هذا."
             },
             {
                 "who": "A",
@@ -285,7 +285,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Take it at the wrist, not the throat, so that the neck is left alone.",
-                "ar": "خُذه عند الرسغ لا الحلق، حتى تُترك الرقبة."
+                "ar": "خُذه عند الرسغ لا الحلق، حتى تبقى الرقبة حرّة."
             },
             {
                 "who": "B",
@@ -295,7 +295,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Four sessions a week, and three is what people actually reach, and a list on the wall motivates better than a speech.",
-                "ar": "أربع حصص في الأسبوع، وثلاث هو ما يصل إليه الناس فعلًا، وقائمة على الحائط تحفّز أكثر من خطاب."
+                "ar": "أربع حصص في الأسبوع، وثلاث هي ما يصل إليه الناس فعلًا، وقائمة على الحائط تحفّز أكثر من خطاب."
             },
             {
                 "who": "B",

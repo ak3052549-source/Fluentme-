@@ -12,7 +12,7 @@ export const B2U39_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I had been reading for an hour before I noticed the narrator never names himself.",
-                "ar": "كنت أقرأ منذ ساعة قبل أن أنتبه إلى أن الراوي لا يذكر اسمه أبدًا."
+                "ar": "كنت أقرأ منذ ساعة حين انتبهت إلى أن الراوي لا يذكر اسمه أبدًا."
             },
             {
                 "who": "B",

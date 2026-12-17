@@ -67,7 +67,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then write it down as a rule, not as a hope, and reduce the takeaway line to zero, because that line is the wasteful one.",
-                "ar": "إذن اكتبيه قاعدة لا أملًا، وخفّضي بند الوجبات الجاهزة إلى صفر، لأن ذلك البند هو المُهدر."
+                "ar": "إذن اكتبيه قاعدة لا أملًا، وخفّضي بند الوجبات الجاهزة إلى صفر، لأن ذلك البند هو المُسرِف."
             },
             {
                 "who": "A",

@@ -17,7 +17,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I have read the last three months. It is complete, but the codes are not in it.",
-                "ar": "قرأت الأشهر الثلاثة الأخيرة. الدفتر كامل، لكن الأرقام السرّية ليست فيه."
+                "ar": "قرأت الأشهر الثلاثة الأخيرة. الدفتر كامل، لكن الرموز ليست فيه."
             },
             {
                 "who": "A",
