@@ -31,16 +31,16 @@ Where no row exists it says (inferred).
 | B2U3 | B2U3 unit goal_en | (nothing - the line did not exist) | "goal_en": "Agree clear expectations with the people you live with, raise a problem early and gently, and settle on a limit everyone can accept.", | (inferred) |
 | B2U4 | B2U4 unit goal_en | (nothing - the line did not exist) | "goal_en": "Talk about what you did regularly as a child, what you expected then, and why the future you imagined did not happen.", | (inferred) |
 | B2U5 | B2U5 unit goal_en | (nothing - the line did not exist) | "goal_en": "Ask about a course, check its conditions and its paperwork, and know what is required and what is optional before you pay.", | (inferred) |
-| B2U6 | B2U6 unit goal_en | (nothing - the line did not exist) | "goal_en": "Describe the work that has fallen behind, assess what can wait, promise a date you can keep, and at the end judge your progress honestly.", | (inferred) |
+| B2U6 | B2U6 unit goal_en | (nothing - the line did not exist) | "goal_en": "Describe what has fallen behind in your work, assess what can wait, promise a date you can keep, and at the end judge your progress honestly.", | (inferred) |
 | B2U7 | B2U7 unit goal_en | (nothing - the line did not exist) | "goal_en": "Organise volunteers for a neighbourhood project: find the people, agree what each one does, keep the schedule accurate, and say which supplies are running short.", | (inferred) |
 | B2U7 | B2U7 unit title_en | "title_en": "Organizing volunteers", | "title_en": "Organising volunteers", | (inferred) |
-| B2U8 | B2U8 unit goal_en | (nothing - the line did not exist) | "goal_en": "Run an event from the first arrangement to the last chair: what is due to happen and when, who comes in and where they sit, and how it ends.", | (inferred) |
+| B2U8 | B2U8 unit goal_en | (nothing - the line did not exist) | "goal_en": "Run an event from the first plan to the last chair: what is due to happen and when, who comes in and where they sit, and how it ends.", | (inferred) |
 | B2U8 | B2U8 unit title_en | "title_en": "Hosting a live event", | "title_en": "Running a live event", | (inferred) |
 | B2U9 | B2U9 unit goal_en | (nothing - the line did not exist) | "goal_en": "Hand over your responsibilities in full: say what has to be done and who does it, pass the work on without losing the thread, and step back without leaving a gap.", | (inferred) |
 | B2U10 | B2U10 unit goal_en | (nothing - the line did not exist) | "goal_en": "Prepare and give a short presentation: settle on your one point, build four slides that carry it, speak at a speed the room can follow, and take comments without defending everything.", | (inferred) |
 | B2U10 | B2U10 unit title_ar | "title_ar": "التحضير لعرض شفهي", | "title_ar": "بناء عرض شفهي", | (inferred) |
 | B2U11 | B2U11 unit goal_ar | "goal_ar": "تتفاوض على الشروط وتثبّتها: تقول ما تحتاجه، وتدفع بموقف مضاد من رقم لا تقبله، وتقايض شرطًا بشرط، وتضع الاتفاق كتابةً.", | "goal_ar": "تتفاوض على الشروط وتثبّتها: تقول ما تحتاجه، وتدفع بموقف مضاد بدءًا من رقم لا تقبله، وتقايض شرطًا بشرط، وتضع الاتفاق كتابةً.", | (inferred) |
-| B2U11 | B2U11 unit goal_en | (nothing - the line did not exist) | "goal_en": "Negotiate terms and pin them down: say what you need, argue back from a number you will not accept, trade one term for another, and put the agreement in writing.", | (inferred) |
+| B2U11 | B2U11 unit goal_en | (nothing - the line did not exist) | "goal_en": "Negotiate terms and pin them down: say what you need, push back from a number you will not accept, trade one term for another, and put the agreement in writing.", | (inferred) |
 | B2U12 | B2U12 unit goal_en | (nothing - the line did not exist) | "goal_en": "Manage the month's money: see what comes in and what goes out, set money aside before it disappears, and talk about debt and savings without guessing.", | (inferred) |
 | B2U13 | B2U13 unit goal_en | (nothing - the line did not exist) | "goal_en": "Explain a small business: what the idea is, who your competitors are, where the money comes from, what the place has to provide, and how the first month went.", | (inferred) |
 | B2U13 | B2U13 unit title_ar | "title_ar": "بدء مشروع صغير", | "title_ar": "شرح مشروع صغير", | (inferred) |
@@ -48,7 +48,7 @@ Where no row exists it says (inferred).
 | B2U14 | B2U14 unit goal_en | (nothing - the line did not exist) | "goal_en": "Describe price and stock changes: which side moves the price, how much is left on the shelf, what moved it, and how the discount ended.", | (inferred) |
 | B2U14 | B2U14 unit title_en | "title_en": "Describe sales and price change", | "title_en": "Describe price and stock changes", | (inferred) |
 | B2U15 | B2U15 unit goal_en | (nothing - the line did not exist) | "goal_en": "Arrange a prototype repair: describe the device and what went wrong with it, say who repairs it and what they were asked to do, and decide whether the repair is good enough to go into production.", | (inferred) |
-| B2U16 | B2U16 unit goal_en | (nothing - the line did not exist) | "goal_en": "Coordinate a software release: what goes out and when, what is tested and what broke, who is on support, and what you will do when it happens.", | (inferred) |
+| B2U16 | B2U16 unit goal_en | (nothing - the line did not exist) | "goal_en": "Coordinate a software release: what goes out and when, what is tested and what broke, who is on support, and what you will do when something goes wrong.", | (inferred) |
 | B2U17 | B2U17 unit goal_en | (nothing - the line did not exist) | "goal_en": "Explain how a city deals with drought: the state of the water supply, the restrictions and who enforces them, what they cost the land, and what the city does about it.", | (inferred) |
 | B2U18 | B2U18 unit goal_en | (nothing - the line did not exist) | "goal_en": "Explain a device failure: what stopped and how, what should have happened, what you did about it, and what it cost you in time and stress.", | (inferred) |
 | B2U19 | B2U19 unit goal_en | (nothing - the line did not exist) | "goal_en": "Find evidence and cite it: say where a claim came from, judge the source, find the page, and give the reference so that someone else can check it.", | (inferred) |
@@ -62,8 +62,8 @@ Where no row exists it says (inferred).
 | B2U25 | B2U25 unit goal_en | (nothing - the line did not exist) | "goal_en": "Handle a disrupted journey: say what has stopped, work out what it costs you, and choose the other route before the announcement chooses it for you.", | (inferred) |
 | B2U26 | B2U26 unit goal_en | (nothing - the line did not exist) | "goal_en": "Talk about your weekend hobbies: what you do for pleasure, what it costs you, and which of the two good things you would rather do.", | (inferred) |
 | B2U26 | B2U26 unit title_en | "title_en": "Talk about weekend preferences", | "title_en": "Talk about your weekend hobbies", | (inferred) |
-| B2U27 | B2U27 unit goal_en | (nothing - the line did not exist) | "goal_en": "Rehearse a stage performance: take the note, hold for your cue, and go on when the light says go, not when your nerves say wait.", | (inferred) |
-| B2U28 | B2U28 unit goal_en | (nothing - the line did not exist) | "goal_en": "Explain a town's heritage in a display: say what the piece is, how old it is, and why it is in a case rather than where it was found.", | (inferred) |
+| B2U27 | B2U27 unit goal_en | (nothing - the line did not exist) | "goal_en": "Rehearse a stage performance: take the note, memorise your cue, and go on when the light says go, not when your nerves say wait.", | (inferred) |
+| B2U28 | B2U28 unit goal_en | (nothing - the line did not exist) | "goal_en": "Explain a town's heritage in an exhibition: say what the piece is, how old it is, and why it is in a case rather than where it was found.", | (inferred) |
 | B2U29 | B2U29 unit goal_en | (nothing - the line did not exist) | "goal_en": "Explain recovery decisions: say what was injured, what the clinic decided, and why the sensible week was the right week rather than the brave one.", | (inferred) |
 | B2U30 | B2U30 unit goal_en | (nothing - the line did not exist) | "goal_en": "Take part in a public meeting: say what each side wants, what it costs, and which of the two proposals you vote for and why.", | (inferred) |
 | B2U30 | B2U30 unit title_en | "title_en": "Compare civic proposals", | "title_en": "Take part in a public meeting", | (inferred) |
@@ -82,7 +82,7 @@ Where no row exists it says (inferred).
 | B2U38 | B2U38 unit goal_en | (nothing - the line did not exist) | "goal_en": "Coordinate an excursion: choose the option, say what the route needs, fit everyone into the cars, and end the day properly.", | (inferred) |
 | B2U39 | B2U39 unit goal_en | (nothing - the line did not exist) | "goal_en": "Follow a story: say who tells it and from what angle, name the motive and the conflict, follow the character through the middle, and say what the ending does.", | (inferred) |
 | B2U39 | B2U39 unit title_en | "title_en": "Explain how a story develops", | "title_en": "Follow how a story develops", | (inferred) |
-| B2U40 | B2U40 unit goal_en | (nothing - the line did not exist) | "goal_en": "Propose a way to save a project in trouble: name the obstacle honestly, put the delay in numbers, make the promise smaller, and leave the meeting with decisions rather than blame.", | (inferred) |
+| B2U40 | B2U40 unit goal_en | (nothing - the line did not exist) | "goal_en": "Propose a way to save a project in trouble: name the obstacle honestly, quantify the delay, make the promise smaller, and leave the meeting with decisions rather than blame.", | (inferred) |
 
 ## Grammar boxes
 
