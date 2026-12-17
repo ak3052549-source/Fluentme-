@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D246: [
+        { q: "In Listening 1, where does the reader say the spin was?", options: ["In the headline.", "In the paragraph.", "In the archive.", "In the filing."], answer: 0, why: "\"The spin was in the headline, not in the paragraph.\"" },
+        { q: "Who owns the second channel?", options: ["The shareholder.", "The donor.", "The anchor.", "The columnist."], answer: 0, why: "\"The shareholder also owns the second channel.\"" },
+        { q: "What does the archive hold?", options: ["The first version of the story.", "The filing.", "The correction.", "The headline."], answer: 0, why: "\"The archive holds the first version of the story.\"" },
+    ],
+    D247: [
+        { q: "In Listening 2, what is the norm in that newsroom?", options: ["Two sources.", "One source.", "No sources.", "A filing."], answer: 0, why: "\"The norm in this newsroom is two sources.\"" },
+        { q: "Who decides what the reporter may say?", options: ["The hierarchy.", "The reader.", "The archive.", "The faction."], answer: 0, why: "\"The hierarchy decides what the reporter may say.\"" },
+        { q: "What did the spokesperson decline to do?", options: ["Name the source.", "Confirm the figure.", "Print the report.", "Answer the paper."], answer: 0, why: "\"The spokesperson declined to name the source.\"" },
+    ],
+    D248: [
+        { q: "In Listening 3, what did the editor do to the finding?", options: ["Watered it down and kept the headline.", "Cut the headline.", "Named the source.", "Printed the filing."], answer: 0, why: "\"The editor watered down the finding and kept the headline.\"" },
+        { q: "What did the sponsorship pay for?", options: ["The section that covers the sponsor.", "The archive.", "The correction.", "The second source."], answer: 0, why: "\"The sponsorship pays for the section that covers the sponsor.\"" },
+        { q: "What can the source not know?", options: ["The reason for the delay.", "The figure.", "The date.", "The headline."], answer: 0, why: "\"Then say what the source cannot know: the reason.\"" },
+    ],
     D243: [
         { q: "In Listening 1, how many checkable claims does the critique contain?", options: ["One.", "Two.", "Three.", "None."], answer: 0, why: "\"Then the critique has one checkable claim and one piece of rhetoric.\"" },
         { q: "Who will testify that the guidance never arrived?", options: ["Two clerks.", "The chair.", "The reviewer.", "The office."], answer: 0, why: "\"Two clerks will testify that the guidance never arrived.\"" },
@@ -2190,6 +2205,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D243: { a: 'المديرة', b: 'المسؤول' },
     D244: { a: 'مسؤول أول', b: 'مسؤول ثانٍ' },
     D245: { a: 'المديرة', b: 'المسؤول' },
+    D246: { a: 'المحرّرة', b: 'القارئ' },
+    D247: { a: 'المحرّر', b: 'المراسلة' },
+    D248: { a: 'مديرة التحرير', b: 'الباحثة' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

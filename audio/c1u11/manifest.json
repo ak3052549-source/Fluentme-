@@ -1,0 +1,681 @@
+{
+    "unit": "C1U11",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U11-1-natural.mp3",
+            "text": "anonymous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐnˈɑːnəməs"
+        },
+        {
+            "file": "public/wordaudio/C1U11-1-slow.mp3",
+            "text": "anonymous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐnˈɑːnəməs"
+        },
+        {
+            "file": "public/wordaudio/C1U11-2-natural.mp3",
+            "text": "circulation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɜːkjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-2-slow.mp3",
+            "text": "circulation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɜːkjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-3-natural.mp3",
+            "text": "columnist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːləmnˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U11-3-slow.mp3",
+            "text": "columnist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːləmnˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U11-4-natural.mp3",
+            "text": "commentary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːməntˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U11-4-slow.mp3",
+            "text": "commentary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːməntˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U11-5-natural.mp3",
+            "text": "spin",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U11-5-slow.mp3",
+            "text": "spin",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U11-6-natural.mp3",
+            "text": "donor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈoʊnɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-6-slow.mp3",
+            "text": "donor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈoʊnɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-7-natural.mp3",
+            "text": "shareholder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɛɹhoʊldɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-7-slow.mp3",
+            "text": "shareholder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɛɹhoʊldɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-8-natural.mp3",
+            "text": "revelation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛvɪlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-8-slow.mp3",
+            "text": "revelation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛvɪlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-10-natural.mp3",
+            "text": "faction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-10-slow.mp3",
+            "text": "faction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-11-natural.mp3",
+            "text": "hierarchy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪɚɹɑːɹki"
+        },
+        {
+            "file": "public/wordaudio/C1U11-11-slow.mp3",
+            "text": "hierarchy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪɚɹɑːɹki"
+        },
+        {
+            "file": "public/wordaudio/C1U11-12-natural.mp3",
+            "text": "ideology",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌaɪdɪˈɑːlədʒi"
+        },
+        {
+            "file": "public/wordaudio/C1U11-12-slow.mp3",
+            "text": "ideology",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌaɪdɪˈɑːlədʒi"
+        },
+        {
+            "file": "public/wordaudio/C1U11-13-natural.mp3",
+            "text": "influential",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪnfluːˈɛnʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U11-13-slow.mp3",
+            "text": "influential",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪnfluːˈɛnʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U11-14-natural.mp3",
+            "text": "manipulation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mənˌɪpjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-14-slow.mp3",
+            "text": "manipulation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mənˌɪpjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-9-natural.mp3",
+            "text": "sceptical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈskɛptɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U11-9-slow.mp3",
+            "text": "sceptical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈskɛptɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U11-15-natural.mp3",
+            "text": "stereotype",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛɹɪˌoʊtaɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U11-15-slow.mp3",
+            "text": "stereotype",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛɹɪˌoʊtaɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U11-16-natural.mp3",
+            "text": "quest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈɛst"
+        },
+        {
+            "file": "public/wordaudio/C1U11-16-slow.mp3",
+            "text": "quest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈɛst"
+        },
+        {
+            "file": "public/wordaudio/C1U11-17-natural.mp3",
+            "text": "curiosity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kjˌʊɹɹɪˈɔsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U11-17-slow.mp3",
+            "text": "curiosity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kjˌʊɹɹɪˈɔsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U11-18-natural.mp3",
+            "text": "anchor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæŋkɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-18-slow.mp3",
+            "text": "anchor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæŋkɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-19-natural.mp3",
+            "text": "archive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːɹkaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U11-19-slow.mp3",
+            "text": "archive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːɹkaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U11-20-natural.mp3",
+            "text": "ally",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈælaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-20-slow.mp3",
+            "text": "ally",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈælaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-21-natural.mp3",
+            "text": "spokesman",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈoʊksmən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-21-slow.mp3",
+            "text": "spokesman",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈoʊksmən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-22-natural.mp3",
+            "text": "spokesperson",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈoʊkspɚsən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-22-slow.mp3",
+            "text": "spokesperson",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈoʊkspɚsən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-23-natural.mp3",
+            "text": "ethic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛθɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U11-23-slow.mp3",
+            "text": "ethic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛθɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U11-24-natural.mp3",
+            "text": "norm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɔːɹm"
+        },
+        {
+            "file": "public/wordaudio/C1U11-24-slow.mp3",
+            "text": "norm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɔːɹm"
+        },
+        {
+            "file": "public/wordaudio/C1U11-25-natural.mp3",
+            "text": "coverage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌvɚɹɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-25-slow.mp3",
+            "text": "coverage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌvɚɹɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U11-26-natural.mp3",
+            "text": "ownership",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈoʊnɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U11-26-slow.mp3",
+            "text": "ownership",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈoʊnɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U11-27-natural.mp3",
+            "text": "speculation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˌɛkjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-27-slow.mp3",
+            "text": "speculation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˌɛkjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-28-natural.mp3",
+            "text": "sponsorship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɑːnsɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U11-28-slow.mp3",
+            "text": "sponsorship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɑːnsɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U11-29-natural.mp3",
+            "text": "unity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˈuːnɪɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U11-29-slow.mp3",
+            "text": "unity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˈuːnɪɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U11-30-natural.mp3",
+            "text": "pursuit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚsˈuːt"
+        },
+        {
+            "file": "public/wordaudio/C1U11-30-slow.mp3",
+            "text": "pursuit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚsˈuːt"
+        },
+        {
+            "file": "public/wordaudio/C1U11-31-natural.mp3",
+            "text": "essentially",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ᵻsˈɛnʃəli"
+        },
+        {
+            "file": "public/wordaudio/C1U11-31-slow.mp3",
+            "text": "essentially",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ᵻsˈɛnʃəli"
+        },
+        {
+            "file": "public/wordaudio/C1U11-32-natural.mp3",
+            "text": "convention",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənvˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-32-slow.mp3",
+            "text": "convention",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənvˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U11-33-natural.mp3",
+            "text": "water down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːɾɚ dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U11-33-slow.mp3",
+            "text": "water down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːɾɚ dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U11-34-natural.mp3",
+            "text": "talk up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɔːk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U11-34-slow.mp3",
+            "text": "talk up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɔːk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U11-35-natural.mp3",
+            "text": "play up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈeɪ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U11-35-slow.mp3",
+            "text": "play up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈeɪ ˈʌp"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U11S-1-sentence.mp3",
+            "text": "The story quoted an anonymous official for every claim.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-2-sentence.mp3",
+            "text": "The paper's circulation fell after the correction.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-3-sentence.mp3",
+            "text": "The columnist writes opinion, not reporting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-4-sentence.mp3",
+            "text": "The commentary was clear and was still opinion.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-5-sentence.mp3",
+            "text": "The spin was in the headline, not in the paragraph.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-6-sentence.mp3",
+            "text": "The funder is a donor to the party it covers.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-7-sentence.mp3",
+            "text": "The shareholder also owns the second channel.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-8-sentence.mp3",
+            "text": "The revelation came from a filing, not from a leak.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-10-sentence.mp3",
+            "text": "One faction in the party briefs one paper only.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-11-sentence.mp3",
+            "text": "The hierarchy decides what the reporter may say.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-12-sentence.mp3",
+            "text": "The paper has an ideology and does not hide it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-13-sentence.mp3",
+            "text": "The most influential page is not the most read.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-14-sentence.mp3",
+            "text": "The manipulation was in the order of the facts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-9-sentence.mp3",
+            "text": "Be sceptical of a number with no source.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-15-sentence.mp3",
+            "text": "The report repeated a stereotype it never checked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-16-sentence.mp3",
+            "text": "The quest for a second source took two days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-17-sentence.mp3",
+            "text": "Curiosity is the reporter's first tool.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-18-sentence.mp3",
+            "text": "The anchor read the correction without comment.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-19-sentence.mp3",
+            "text": "The archive holds the first version of the story.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-20-sentence.mp3",
+            "text": "The paper is an ally of the ministry it reports on.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-21-sentence.mp3",
+            "text": "A spokesman confirmed the figure and nothing else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-22-sentence.mp3",
+            "text": "The spokesperson declined to name the source.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-23-sentence.mp3",
+            "text": "The first ethic is to name what you cannot know.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-24-sentence.mp3",
+            "text": "The norm in this newsroom is two sources.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-25-sentence.mp3",
+            "text": "The coverage was wide and the checking was thin.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-26-sentence.mp3",
+            "text": "Ownership is public and the funding is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-27-sentence.mp3",
+            "text": "The speculation filled the space where a source should be.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-28-sentence.mp3",
+            "text": "The sponsorship pays for the section that covers the sponsor.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-29-sentence.mp3",
+            "text": "The story was about unity and quoted only one faction.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-30-sentence.mp3",
+            "text": "The pursuit of the second source cost a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-31-sentence.mp3",
+            "text": "The piece is essentially an opinion column.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-32-sentence.mp3",
+            "text": "The convention is to label the comment as comment.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-33-sentence.mp3",
+            "text": "The editor watered down the finding and kept the headline.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-34-sentence.mp3",
+            "text": "The paper talked up the plan for three weeks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U11S-35-sentence.mp3",
+            "text": "The report played up the delay and dropped the reason.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
