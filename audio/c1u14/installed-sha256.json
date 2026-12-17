@@ -882,11 +882,11 @@
   "text": "Presumably the missing month is in the appendix."
  },
  "C1U14S-29-sentence.mp3": {
-  "bytes": 40586,
-  "key": "9edf6da9d921be5fd9dad4cb61e44d13",
-  "sha256": "d68dd978da13949fc095bfe269b92f762472ecf7f30b395f3bc2993370295a4e",
+  "bytes": 44765,
+  "key": "8b5794d6e6095d563a5bd2e971bc6c8c",
+  "sha256": "5eb18ab04c99d84cf34cc384829d907132bc89355735f7a80cefbb3bd894349d",
   "slot": "sentence",
-  "text": "Elaborate the method before you show the number."
+  "text": "Elaborate on the method before you show the number."
  },
  "C1U14S-3-sentence.mp3": {
   "bytes": 55632,
@@ -952,11 +952,11 @@
   "text": "The notable exception is the one the summary leaves out."
  },
  "C1U14S-6-sentence.mp3": {
-  "bytes": 49363,
-  "key": "f07b01d4e57e34142bfb337334f49717",
-  "sha256": "9991664afe6f706056ce75c9934528afc4f024f877a8d5fc9a48ec7ca2b3dc1a",
+  "bytes": 55632,
+  "key": "4f12fba6011cc8f41db74d4d04fec7d7",
+  "sha256": "d1e21e24d8b29dc75640399a0c4e7453dfc8a6bb70334b47d7f8ad4dd42f89de",
   "slot": "sentence",
-  "text": "The precision of the figure is false; it is an estimate."
+  "text": "The precision of the figure suggests a measurement nobody made."
  },
  "C1U14S-7-sentence.mp3": {
   "bytes": 61484,

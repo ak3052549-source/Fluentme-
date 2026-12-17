@@ -10,12 +10,12 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The first figure is a ratio, and the second is a total, and they are printed side by side.",
-                "ar": "الرقم الأول نسبة حسابية والثاني إجمالي، وهما مطبوعان جنبًا إلى جنب."
+                "ar": "الرقم الأول نسبة والثاني إجمالي، وهما مطبوعان جنبًا إلى جنب."
             },
             {
                 "who": "B",
                 "en": "A ratio beside a total is how a small difference looks large.",
-                "ar": "النسبة الحسابية بجانب الإجمالي هي كيف يبدو الفرق الصغير كبيرًا."
+                "ar": "النسبة بجانب الإجمالي هي ما يجعل الفرق الصغير يبدو كبيرًا."
             },
             {
                 "who": "A",
@@ -70,7 +70,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The sample is two hundred people and the claim is national.",
-                "ar": "العيّنة مئتا شخص والدعوى وطنية."
+                "ar": "العيّنة مئتا شخص والادّعاء وطني."
             },
             {
                 "who": "B",
@@ -169,7 +169,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A different configuration of the same numbers tells another story.",
-                "ar": "تشكيل مختلف للأرقام نفسها يحكي قصة أخرى."
+                "ar": "ترتيب مختلف للأرقام نفسها يحكي قصة أخرى."
             },
             {
                 "who": "B",
@@ -233,7 +233,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then it is not a demonstration of the year, it is a demonstration of March.",
-                "ar": "إذن ليس عرضًا للسنة، بل عرضًا لمارس."
+                "ar": "إذن ليس عرضًا للسنة، بل عرضٌ لمارس."
             },
             {
                 "who": "A",
@@ -313,7 +313,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then they do not add up, and we say so before anyone else does.",
-                "ar": "إذن لا يتجمّع معناها، ونقول ذلك قبل أن يقوله غيرنا."
+                "ar": "إذن لا تتّسق، ونقول ذلك قبل أن يقوله غيرنا."
             },
             {
                 "who": "A",

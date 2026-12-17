@@ -221,7 +221,7 @@ export const C1U3 = [
         "id": "C1U3-19",
         "unit": "C1U3",
         "en": "proportion",
-        "ar": "نسبة",
+        "ar": "حصة من الإجمالي",
         "pos": "اسم",
         "sense": "a part of a whole",
         "ex_en": "A large proportion of the cost is the second review.",
@@ -421,8 +421,23 @@ export const C1U3 = [
         "section": "C1U3S5",
         "src": "c1-pool-selection"
     }
-];;;;
-
+];
+export const C1U3_UNIT = {
+    "id": "C1U3",
+    "level": "C1",
+    "title_ar": "كتابة تقرير قرار",
+    "title_en": "Writing a decision report",
+    "goal_ar": "تكتب تقرير قرار: تقول ما قُرّر ولماذا، وتذكر الاعتراضات التي رُفضت، وتحدّد ما سيُقاس عليه النجاح.",
+    "goal_en": "Write a decision report: say what was decided and why, record the objections that were turned down, and state what success will be measured against.",
+    "vocab_ids": C1U3.map((w) => w.id),
+    "sections": [
+        { "id": "C1U3S1", "title_ar": "نكتب القرار", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S1").map((w) => w.id) },
+        { "id": "C1U3S2", "title_ar": "نذكر ما يُلزمنا", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S2").map((w) => w.id) },
+        { "id": "C1U3S3", "title_ar": "نكتب الاعتراض المرفوض", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S3").map((w) => w.id) },
+        { "id": "C1U3S4", "title_ar": "نقيس النجاح", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S4").map((w) => w.id) },
+        { "id": "C1U3S5", "title_ar": "نلتزم بما كُتب", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S5").map((w) => w.id) }
+    ]
+};
 export const C1U3_PATTERNS = [
     {
         "id": "C1U3-P1",
@@ -494,19 +509,3 @@ export const C1U3_PATTERNS = [
     }
 ];
 
-export const C1U3_UNIT = {
-    "id": "C1U3",
-    "level": "C1",
-    "title_ar": "كتابة تقرير قرار",
-    "title_en": "Writing a decision report",
-    "goal_ar": "تكتب تقرير قرار: تقول ما قُرّر ولماذا، وتذكر الاعتراضات التي رُفضت، وتحدّد ما سيُقاس عليه النجاح.",
-    "goal_en": "Write a decision report: say what was decided and why, record the objections that were turned down, and state what success will be measured against.",
-    "vocab_ids": C1U3.map((w) => w.id),
-    "sections": [
-        { "id": "C1U3S1", "title_ar": "نكتب القرار", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S1").map((w) => w.id) },
-        { "id": "C1U3S2", "title_ar": "نذكر ما يُلزمنا", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S2").map((w) => w.id) },
-        { "id": "C1U3S3", "title_ar": "نكتب الاعتراض المرفوض", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S3").map((w) => w.id) },
-        { "id": "C1U3S4", "title_ar": "نقيس النجاح", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S4").map((w) => w.id) },
-        { "id": "C1U3S5", "title_ar": "نلتزم بما كُتب", "vocab_ids": C1U3.filter((w) => w.section === "C1U3S5").map((w) => w.id) }
-    ]
-};

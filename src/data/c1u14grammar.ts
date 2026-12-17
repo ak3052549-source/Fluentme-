@@ -8,7 +8,7 @@ export const C1U14_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "التقريب: in the order of و roughly و some",
         "title_en": "Approximation and rounding",
-        "rule_ar": "نقرّب حين لا نحتاج الرقم الدقيق أو لا نملكه. in the order of + رقم للتقريب الكبير: The cost was in the order of two million. و roughly ظرف قبل الرقم أو بعده: roughly forty per cent، و forty per cent roughly. و some قبل الرقم للتقريب نفسه: some two hundred people. والتقريب لا يجوز أن يخفي فرقًا هو صلب الخبر.",
+        "rule_ar": "نقرّب حين لا نحتاج الرقم الدقيق أو لا نملكه. in the order of + رقم للتقريب الكبير: The cost was in the order of two million. و roughly ظرف يأتي قبل الكمية: roughly forty per cent. و some قبل الرقم للتقريب نفسه: some two hundred people. والتقريب لا يجوز أن يخفي فرقًا هو صلب الخبر.",
         "pattern": "in the order of + number; roughly + number; some + number",
         "pattern_ar": "in the order of + رقم، و roughly + رقم، و some + رقم",
         "forms": [
@@ -52,10 +52,10 @@ export const C1U14_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "roughly a third of the sample answered twice.",
-                    "roughly of a third the sample answered twice.",
-                    "roughly a third of sample answered twice the.",
-                    "a third roughly of the sample answered twice."
+                    "roughly a third of the sample replied.",
+                    "roughly of a third the sample replied.",
+                    "roughly a third of sample replied the.",
+                    "a third roughly of the sample replied."
                 ],
                 "answer": 0,
                 "why": "Roughly stands before the quantity and takes no of of its own."

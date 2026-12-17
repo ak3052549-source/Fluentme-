@@ -4,11 +4,11 @@ export const C1U14 = [
         "id": "C1U14-1",
         "unit": "C1U14",
         "en": "ratio",
-        "ar": "علاقة كمّية",
+        "ar": "نسبة",
         "pos": "اسم",
         "sense": "the relation in size between two amounts",
         "ex_en": "The ratio of staff to patients fell in every region.",
-        "ex_ar": "العلاقة الكمّية بين الموظفين والمرضى انخفضت في كل منطقة.",
+        "ex_ar": "نسبة الموظفين إلى المرضى انخفضت في كل منطقة.",
         "section": "C1U14S1",
         "src": "c1-pool-selection"
     },
@@ -17,7 +17,7 @@ export const C1U14 = [
         "unit": "C1U14",
         "en": "statistical",
         "ar": "إحصائي",
-        "pos": "اسم",
+        "pos": "صفة",
         "sense": "relating to numbers collected and analysed",
         "ex_en": "The statistical difference is small and the political one is not.",
         "ex_ar": "الفرق الإحصائي صغير والسياسي ليس كذلك.",
@@ -67,8 +67,8 @@ export const C1U14 = [
         "ar": "دقّة",
         "pos": "اسم",
         "sense": "the quality of being exact",
-        "ex_en": "The precision of the figure is false; it is an estimate.",
-        "ex_ar": "دقّة الرقم زائفة؛ فهو تقدير.",
+        "ex_en": "The precision of the figure suggests a measurement nobody made.",
+        "ex_ar": "دقّة الرقم توحي بقياس لم يُجرِه أحد.",
         "section": "C1U14S1",
         "src": "c1-pool-selection"
     },
@@ -116,7 +116,7 @@ export const C1U14 = [
         "pos": "اسم",
         "sense": "a small group taken to represent the whole",
         "ex_en": "The sample is two hundred people and the claim is national.",
-        "ex_ar": "العيّنة مئتا شخص والدعوى وطنية.",
+        "ex_ar": "العيّنة مئتا شخص والادّعاء وطني.",
         "section": "C1U14S2",
         "src": "c1-pool-selection"
     },
@@ -150,7 +150,7 @@ export const C1U14 = [
         "en": "classification",
         "ar": "تصنيف",
         "pos": "اسم",
-        "sense": "the act of putting things into groups",
+        "sense": "the way things are put into groups",
         "ex_en": "The classification decides which region looks worst.",
         "ex_ar": "التصنيف يحدّد أي منطقة تبدو الأسوأ.",
         "section": "C1U14S2",
@@ -164,7 +164,7 @@ export const C1U14 = [
         "pos": "اسم",
         "sense": "close watching of people or activity",
         "ex_en": "The surveillance data is kept for ten years and never published.",
-        "ex_ar": "بيانات المراقبة تُحفظ عشر سنوات ولا تُنشر قطّ.",
+        "ex_ar": "بيانات المراقبة تُحفظ لمدة عشر سنوات ولا تُنشر قطّ.",
         "section": "C1U14S2",
         "src": "c1-pool-selection"
     },
@@ -184,11 +184,11 @@ export const C1U14 = [
         "id": "C1U14-16",
         "unit": "C1U14",
         "en": "configuration",
-        "ar": "تشكيل",
+        "ar": "ترتيب",
         "pos": "اسم",
         "sense": "the way parts are arranged",
         "ex_en": "A different configuration of the same numbers tells another story.",
-        "ex_ar": "تشكيل مختلف للأرقام نفسها يحكي قصة أخرى.",
+        "ex_ar": "ترتيب مختلف للأرقام نفسها يحكي قصة أخرى.",
         "section": "C1U14S3",
         "src": "c1-pool-selection"
     },
@@ -198,7 +198,7 @@ export const C1U14 = [
         "en": "charter",
         "ar": "ميثاق",
         "pos": "اسم",
-        "sense": "a formal document granting rights",
+        "sense": "a document that sets out what an organisation must do",
         "ex_en": "The charter says what the office must publish and it does not.",
         "ex_ar": "الميثاق يقول ما يجب أن ينشره المكتب ولا يفعل.",
         "section": "C1U14S3",
@@ -258,7 +258,7 @@ export const C1U14 = [
         "en": "demonstration",
         "ar": "عرض توضيحي",
         "pos": "اسم",
-        "sense": "a showing of how something works",
+        "sense": "a showing of how something works, often with data",
         "ex_en": "The demonstration used one month and called it a year.",
         "ex_ar": "العرض التوضيحي استعمل شهرًا وسمّاه سنة.",
         "section": "C1U14S4",
@@ -343,7 +343,7 @@ export const C1U14 = [
         "ar": "يفصّل",
         "pos": "فعل",
         "sense": "explain in more detail",
-        "ex_en": "Elaborate the method before you show the number.",
+        "ex_en": "Elaborate on the method before you show the number.",
         "ex_ar": "فصّل المنهج قبل أن تعرض الرقم.",
         "section": "C1U14S5",
         "src": "c1-pool-selection"
@@ -352,11 +352,11 @@ export const C1U14 = [
         "id": "C1U14-30",
         "unit": "C1U14",
         "en": "add up",
-        "ar": "يتجمّع معناه",
+        "ar": "تتفق",
         "pos": "فعل مركب",
         "sense": "make sense when the parts are put together",
         "ex_en": "The figures add up only if the second month is counted twice.",
-        "ex_ar": "لا يتجمّع معنى الأرقام إلا إذا حُسب الشهر الثاني مرتين.",
+        "ex_ar": "لا تتفق الأرقام إلا إذا حُسب الشهر الثاني مرتين.",
         "section": "C1U14S5",
         "src": "c1-pool-selection"
     },
@@ -376,11 +376,11 @@ export const C1U14 = [
         "id": "C1U14-32",
         "unit": "C1U14",
         "en": "tally with",
-        "ar": "يطابق",
+        "ar": "تتّسق مع",
         "pos": "فعل مركب",
         "sense": "agree with another set of numbers",
         "ex_en": "The second table does not tally with the first, and nobody asked why.",
-        "ex_ar": "الجدول الثاني لا يطابق الأول، ولم يسأل أحد لماذا.",
+        "ex_ar": "الجدول الثاني لا يتّسق مع الأول، ولم يسأل أحد لماذا.",
         "section": "C1U14S5",
         "src": "c1-pool-selection"
     },
@@ -442,7 +442,7 @@ export const C1U14_PATTERNS = [
         "id": "C1U14-P1",
         "unit": "C1U14",
         "frame": "add up",
-        "title_ar": "يتجمّع معناه",
+        "title_ar": "تتّسق",
         "en": "The figures add up only if the second month is counted twice.",
         "ar": "لا يتجمّع معنى الأرقام إلا إذا حُسب الشهر الثاني مرتين.",
         "when_ar": "نستخدم add up حين نريد أن نقول إن الأرقام تتفق أو لا تتفق. الفعل لازم في هذا المعنى فلا يأخذ مفعولًا، والفاعل هو الأرقام نفسها: Nothing in the second table adds up.",
@@ -467,7 +467,7 @@ export const C1U14_PATTERNS = [
             {
                 "en": "The totals are added up by the correction.",
                 "ok": false,
-                "why_ar": "لا يُبنى للمجهول في هذا المعنى: the totals add up once the correction is in"
+                "why_ar": "هذا التركيب لا يُستعمل للمجهول في هذا المعنى؛ الصواب The totals add up once the correction is in"
             }
         ],
         "src": "added"
@@ -501,7 +501,7 @@ export const C1U14_PATTERNS = [
             {
                 "en": "The line is levelled off by the report.",
                 "ok": false,
-                "why_ar": "لا يُستعمل level off للمجهول: the line levels off"
+                "why_ar": "هذا التركيب لا يُستعمل للمجهول في هذا المعنى؛ الصواب The line levels off in June"
             }
         ],
         "src": "added"
