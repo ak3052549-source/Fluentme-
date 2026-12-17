@@ -152,6 +152,13 @@ def main():
         report, loc, finding, status = r[0], r[1], r[2], r[3]
         lanes, cleared = r[5], ''
         current = cards.get(loc) or lines.get(loc) or ''
+        if status in ('verified', 'refused', 'clean-verdict', 'unmeasured'):
+            # A hand-made decision outranks a matcher. Reading a row and closing
+            # it, or refusing it with a reason, is not something a string
+            # comparison may undo on the next run.
+            counts[status] = counts.get(status, 0) + 1
+            out.append('\t'.join([report, loc, finding, status, r[4], lanes, r[6]]))
+            continue
         if status == 'clean-verdict':
             counts['clean-verdict'] = counts.get('clean-verdict', 0) + 1
             out.append('\t'.join([report, loc, finding, status, r[4], lanes, r[6]]))
