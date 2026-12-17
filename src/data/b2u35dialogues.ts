@@ -66,7 +66,7 @@ export const B2U35_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then assign the jobs before Friday, not at the door.",
-                "ar": "إذن كلّف بالمهام قبل الجمعة، لا عند الباب."
+                "ar": "إذن كلّفي بالمهام قبل الجمعة، لا عند الباب."
             },
             {
                 "who": "A",
@@ -170,7 +170,7 @@ export const B2U35_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Stir it slowly, or it will catch at the bottom.",
-                "ar": "حرّكيه ببطء، وإلا التصق بالقاع."
+                "ar": "حرّكه ببطء، وإلا التصق بالقاع."
             },
             {
                 "who": "B",

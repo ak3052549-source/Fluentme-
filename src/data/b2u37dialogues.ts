@@ -121,7 +121,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The hail took the greenhouse and both windows on the landing.",
-                "ar": "أخذ البَرَد البيت المحمي والنافذتين في بسطة السلّم."
+                "ar": "أخذ البَرَد الدفيئة والنافذتين في بسطة السلّم."
             },
             {
                 "who": "B",

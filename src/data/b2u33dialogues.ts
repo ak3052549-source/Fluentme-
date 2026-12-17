@@ -191,7 +191,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is a promise the shelter can keep, and the shelter is us tonight.",
-                "ar": "هذا وعد يستطيع الملجأ الوفاء به، والملجأ نحن الليلة."
+                "ar": "هذا وعد يستطيع الملجأ الوفاء به، والملاذ نحن الليلة."
             },
             {
                 "who": "B",

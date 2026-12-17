@@ -295,7 +295,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "A",
                 "en": "So you oppose the motion.",
-                "ar": "إذن تعترض على الاقتراح."
+                "ar": "إذن تعارض الاقتراح."
             },
             {
                 "who": "B",

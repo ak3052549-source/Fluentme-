@@ -151,7 +151,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Now watch. I demonstrate it facing you, so that both hands are seen.",
-                "ar": "انظر الآن. أُؤدّيها وأنا في مواجهتك، حتى تُرى اليدان."
+                "ar": "انظر الآن. أوضّحها عمليًا وأنا في مواجهتك، حتى تُرى اليدان."
             },
             {
                 "who": "B",
@@ -206,12 +206,12 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the stopwatch?",
-                "ar": "وساعة التوقيت؟"
+                "ar": "وساعة الإيقاف؟"
             },
             {
                 "who": "A",
                 "en": "The stopwatch decides the rest, not the faces, and we work through the whole set even when the room is tired.",
-                "ar": "الساعة تقرّر الراحة لا الوجوه، ونُكمل المجموعة كلها ولو تعبت الغرفة."
+                "ar": "ساعة الإيقاف تقرّر الراحة لا الوجوه، ونُكمل المجموعة كلها ولو تعبت الغرفة."
             },
             {
                 "who": "B",
