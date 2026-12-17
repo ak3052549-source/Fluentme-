@@ -149,6 +149,7 @@ for t in \
     card_dialogue_echo_test \
     card_headword_unique_test \
     exam_reuse_test \
+    packet_exam_test \
     tool_shape_test
 do
     # The exam count sweep is the one test here that compiles and builds: twenty
