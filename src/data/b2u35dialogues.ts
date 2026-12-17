@@ -30,8 +30,8 @@ export const B2U35_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The recipe says four, and I cannot double it twice over.",
-                "ar": "تقول الوصفة أربعة، ولا أستطيع مضاعفتها مرتين على التوالي."
+                "en": "The recipe says four, and I cannot double it even once.",
+                "ar": "تقول الوصفة أربعة، ولا أستطيع مضاعفتها ولو مرة."
             },
             {
                 "who": "B",

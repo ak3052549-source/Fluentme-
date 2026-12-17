@@ -304,8 +304,8 @@ export const B2U31_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two is not a failure. It is still two more than last month, and sweating is what the room is for, whether you are a beginner or intermediate. Nutrition is the other half of it.",
-                "ar": "اثنتان ليستا فشلًا. ما زالتا اثنتين أكثر من الشهر الماضي، والتعرّق هو الغرض من الغرفة، سواء كنت مبتدئًا أو في المستوى المتوسط. والتغذية هي النصف الآخر."
+                "en": "Two is not a failure. It is still two more than last month, and the room is there for sweating, whether you are a beginner or intermediate. Nutrition is the other half of it.",
+                "ar": "اثنتان ليستا فشلًا. ما زالتا اثنتين أكثر من الشهر الماضي، الغرفة موجودة للتعرّق، سواء كنت مبتدئًا أو في المستوى المتوسط. والتغذية هي النصف الآخر."
             },
             {
                 "who": "B",

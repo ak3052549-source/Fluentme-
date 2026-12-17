@@ -179,8 +179,8 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The water is the same, but the rule is the rule, and the environment does not answer to it.",
-                "ar": "الماء نفسه، لكن القاعدة قاعدة، والبيئة لا تخضع لها."
+                "en": "The water is the same, but the rule is the rule, and the environment does not answer to the rule.",
+                "ar": "الماء نفسه، لكن القاعدة قاعدة، والبيئة لا تخضع للقاعدة."
             },
             {
                 "who": "B",
