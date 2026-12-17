@@ -10,7 +10,8 @@ export const C1U13_EXAM = [
             "intervention"
         ],
         "answer": 0,
-        "why": "A marker is a sign that shows where something starts."
+        "why": "A marker is a sign that shows where something starts.",
+        "q": "The first sentence is a ___ of where the argument begins, and the third section proves it."
     },
     {
         "kind": "word",
@@ -22,7 +23,8 @@ export const C1U13_EXAM = [
             "inclusion"
         ],
         "answer": 0,
-        "why": "A fraction is a small part of a whole, which is what repeats here."
+        "why": "A fraction is a small part of a whole, which is what repeats here.",
+        "q": "The ___ of the second table repeats the first, and nobody cut it."
     },
     {
         "kind": "word",
@@ -34,7 +36,8 @@ export const C1U13_EXAM = [
             "graphic"
         ],
         "answer": 0,
-        "why": "A mechanism is the way something works, which the piece leaves out."
+        "why": "A mechanism is the way something works, which the piece leaves out.",
+        "q": "The piece names the result and never the ___ that produced it."
     },
     {
         "kind": "word",
@@ -46,7 +49,8 @@ export const C1U13_EXAM = [
             "parallel"
         ],
         "answer": 0,
-        "why": "An intervention is the act of getting involved to change something."
+        "why": "An intervention is the act of getting involved to change something.",
+        "q": "Her ___ came in the last paragraph, where she stopped reporting."
     },
     {
         "kind": "word",
@@ -58,7 +62,8 @@ export const C1U13_EXAM = [
             "persistently"
         ],
         "answer": 0,
-        "why": "Literally means in the exact sense of the words."
+        "why": "Literally means in the exact sense of the words.",
+        "q": "The report says the figure doubled, ___, and it did."
     },
     {
         "kind": "grammar",
@@ -70,7 +75,8 @@ export const C1U13_EXAM = [
             "the first report said so and so did the second said."
         ],
         "answer": 0,
-        "why": "The auxiliary carries the first verb's tense, so a past verb takes did."
+        "why": "The auxiliary carries the first verb's tense, so a past verb takes did.",
+        "prompt": "Which sentence is correct?"
     },
     {
         "kind": "grammar",
@@ -82,7 +88,8 @@ export const C1U13_EXAM = [
             "the third section is dense and the fourth not."
         ],
         "answer": 0,
-        "why": "Not stands for the negated adjective after a positive one."
+        "why": "Not stands for the negated adjective after a positive one.",
+        "prompt": "Which sentence is correct?"
     },
     {
         "kind": "grammar",
@@ -94,7 +101,8 @@ export const C1U13_EXAM = [
             "the table the panel will read is the one which graphic."
         ],
         "answer": 0,
-        "why": "One is the head of its own clause, and the clause takes no second pronoun."
+        "why": "One is the head of its own clause, and the clause takes no second pronoun.",
+        "prompt": "Which sentence is correct?"
     },
     {
         "kind": "pattern",
@@ -107,7 +115,8 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "target": "sum up",
-        "why": "Sum up takes the pronoun between the verb and the particle: summed it up."
+        "why": "Sum up takes the pronoun between the verb and the particle: summed it up.",
+        "prompt": "The editor put the whole argument into five words. Which sentence says this?"
     },
     {
         "kind": "pattern",
@@ -120,7 +129,8 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "target": "leave out",
-        "why": "Leave out takes its object directly, and of only comes after the object when a source is named."
+        "why": "Leave out takes its object directly, and of only comes after the object when a source is named.",
+        "prompt": "The draft does not include the second reason anywhere. Which sentence says this?"
     },
     {
         "kind": "listen",
@@ -133,7 +143,8 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"Then the intent of the first line is to set the orientation of everything after it.\""
+        "why": "\"Then the intent of the first line is to set the orientation of everything after it.\"",
+        "q": "In Listening 1, what does the editor say the first line does?"
     },
     {
         "kind": "listen",
@@ -160,6 +171,7 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"One occurrence of the word is not a theme.\""
+        "why": "\"One occurrence of the word is not a theme.\"",
+        "q": "In Listening 3, what does the panel say one occurrence of a word is not?"
     }
 ];
