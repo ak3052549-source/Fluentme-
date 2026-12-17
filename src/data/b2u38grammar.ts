@@ -6,22 +6,22 @@ export const B2U38_GRAMMAR = [
         "level": "B2",
         "order": 135,
         "guide_before_practice": true,
-        "title_ar": "need + -ing",
+        "title_ar": "need + -ing: معنى المبني للمجهول",
         "title_en": "need + -ing with passive meaning",
         "rule_ar": "need + -ing تعني أن الشيء يحتاج إلى أن يُفعل به شيء، لا أنه يفعل شيئًا: the route needs checking. وهي بديل مبني للمجهول: الطريق لا يفحص نفسه. ولا نستخدم to + مصدر بهذا المعنى، ولا المصدر وحده بعد need.",
         "pattern": "need + -ing",
         "pattern_ar": "need + الفعل + ing",
         "forms": [
             {
-                "label": "المعنى المبني للمجهول",
+                "label": "need + -ing (معنى مبني للمجهول)",
                 "example": "The route needs checking before Friday."
             },
             {
-                "label": "ما يحتاج إلى تعبئة",
+                "label": "need + -ing مع مفعول غير معدود",
                 "example": "The car needs filling before the toll."
             },
             {
-                "label": "ما يحتاج إلى تفريغ",
+                "label": "need + -ing في الجمع",
                 "example": "The bags need unpacking at the cars and not at home."
             }
         ],

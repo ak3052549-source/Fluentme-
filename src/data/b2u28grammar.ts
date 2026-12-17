@@ -31,7 +31,7 @@ export const B2U28_GRAMMAR = [
             "It looks as if the frame were made for another picture."
         ],
         "example": "The guide talks as if the wall were still standing. / He described the market as though he had been there. / It looks as if the frame were made for another picture.",
-        "common_mistake_ar": "الخطأ|\nHe talks as if he own the bridge.\nالصواب|\nThe guide talks as if the wall were still standing.",
+        "common_mistake_ar": "الخطأ|\nHe talks as if he own the bridge.\nالصواب|\nHe talks as if he owned the bridge.",
         "words_used": [
             "B2U28-7"
         ],

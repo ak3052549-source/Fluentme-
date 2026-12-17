@@ -13,7 +13,7 @@ export const B2U40_GRAMMAR = [
         "pattern_ar": "Despite / in spite of + اسم أو -ing",
         "forms": [
             {
-                "label": "اسم بعد despite",
+                "label": "in spite of + اسم",
                 "example": "Despite the delay, the team kept the date."
             },
             {
@@ -21,16 +21,16 @@ export const B2U40_GRAMMAR = [
                 "example": "In spite of losing two weeks, they finished the review."
             },
             {
-                "label": "اسم بعد despite",
-                "example": "Despite the standstill, they gave us two people."
+                "label": "in spite of + اسم",
+                "example": "In spite of the standstill, they gave us two people."
             }
         ],
         "examples": [
             "Despite the delay, the team kept the date.",
             "In spite of losing two weeks, they finished the review.",
-            "Despite the standstill, they gave us two people."
+            "In spite of the standstill, they gave us two people."
         ],
-        "example": "Despite the delay, the team kept the date. / In spite of losing two weeks, they finished the review. / Despite the standstill, they gave us two people.",
+        "example": "Despite the delay, the team kept the date. / In spite of losing two weeks, they finished the review. / In spite of the standstill, they gave us two people.",
         "common_mistake_ar": "الخطأ|\nDespite the delay was serious, the team kept the date.\nالصواب|\nDespite the delay, the team kept the date.",
         "words_used": [],
         "exercises": [

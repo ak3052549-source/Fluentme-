@@ -6,7 +6,7 @@ export const B2U16_GRAMMAR = [
     "level": "B2",
     "order": 113,
     "guide_before_practice": true,
-    "title_ar": "the future continuous",
+    "title_ar": "المستقبل المستمر",
     "title_en": "the future continuous",
     "rule_ar": "نستخدم will be + الفعل + ing للحديث عن عمل سيكون جاريًا في وقت معيّن في المستقبل، بمعنى «سيكون يفعل». ولا نستخدمها لحدث ينتهي في لحظة، بل لعمل مستمر حول ذلك الوقت.",
         "pattern": "will be + -ing",
@@ -31,7 +31,7 @@ export const B2U16_GRAMMAR = [
       "This time tomorrow the team will be monitoring the crash reports."
     ],
     "example": "At nine on Thursday we will be rolling out the patch to the first group. / While you are at lunch, the server will be running the migration. / This time tomorrow the team will be monitoring the crash reports.",
-    "common_mistake_ar": "الخطأ|\nAt nine we will rolling out the patch.\nالصواب|\nAt nine on Thursday we will be rolling out the patch to the first group.",
+    "common_mistake_ar": "الخطأ|\nAt nine we will rolling out the patch.\nالصواب|\nAt nine we will be rolling out the patch.",
     "words_used": [
       "B2U16-5",
       "B2U16-6",
@@ -43,7 +43,7 @@ export const B2U16_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "at nine on Thursday we will be testing the second group.",
+          "at six on Friday we will be loading the van for the market.",
           "at nine on Thursday we will be test the second group.",
           "at nine on Thursday we will testing the second group.",
           "at nine on Thursday we will be tested the second group by us."

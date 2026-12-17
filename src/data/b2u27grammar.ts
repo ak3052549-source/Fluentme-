@@ -41,7 +41,7 @@ export const B2U27_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence reduces the relative clause correctly?",
                 "options": [
-                    "The woman singing the solo is my sister.",
+                    "The man holding the ladder is the stage manager.",
                     "The woman who singing the solo is my sister.",
                     "The woman sings the solo is my sister.",
                     "The woman sung the solo is my sister."

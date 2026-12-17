@@ -6,7 +6,7 @@ export const B2U13_GRAMMAR = [
     "level": "B2",
     "order": 110,
     "guide_before_practice": true,
-    "title_ar": "was/were going to",
+    "title_ar": "was/were going to: خطة في الماضي",
     "title_en": "was/were going to",
     "rule_ar": "نستخدم was/were going to لخطة في الماضي، وغالبًا لم تتحقق أو تغيّرت، بمعنى «كان ينوي أن». ويأتي بعدها الفعل في المصدر بلا to ثانية، ولا نستخدمها لخطة ما زالت قائمة.",
         "pattern": "was / were going to + infinitive",

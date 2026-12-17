@@ -6,7 +6,7 @@ export const B2U23_GRAMMAR = [
     "level": "B2",
     "order": 120,
     "guide_before_practice": true,
-    "title_ar": "be / get used to",
+    "title_ar": "be/get used to: المعتاد",
     "title_en": "be / get used to + noun or -ing",
     "rule_ar": "be used to + اسم أو -ing يعني أن شيئًا صار مألوفًا لك. وget used to يعني أنه يصير مألوفًا تدريجيًا، وهو ما يحدث في عمل جديد. ولا نستخدم المصدر بعدهما.",
         "pattern": "be / get used to + noun or -ing",

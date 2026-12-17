@@ -6,7 +6,7 @@ export const B2U34_GRAMMAR = [
         "level": "B2",
         "order": 131,
         "guide_before_practice": true,
-        "title_ar": "worth + -ing",
+        "title_ar": "worth + -ing: قيمة الفعل",
         "title_en": "worth + -ing",
         "rule_ar": "نستخدم worth + -ing للحديث عن قيمة الفعل. ونستخدم worth + اسم للحديث عن قيمة الشيء. وworthwhile صفة تعني أن الأمر يستحق الوقت. ولا نستخدم to + المصدر بعد worth.",
         "pattern": "worth + -ing / worth + noun",
@@ -31,7 +31,7 @@ export const B2U34_GRAMMAR = [
             "The trip was worthwhile, and the wait was not."
         ],
         "example": "It is worth asking the guard before the queue. / The purse is worth nothing and the cards are worth a week. / The trip was worthwhile, and the wait was not.",
-        "common_mistake_ar": "الخطأ|\nIt is worth to go to the second desk.\nالصواب|\nIt is worth asking the guard before the queue.",
+        "common_mistake_ar": "الخطأ|\nIt is worth to go to the second desk.\nالصواب|\nIt is worth going to the second desk.",
         "words_used": [],
         "exercises": [
             {

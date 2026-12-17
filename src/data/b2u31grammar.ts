@@ -31,7 +31,7 @@ export const B2U31_GRAMMAR = [
             "The room was so quiet that I heard my own counting."
         ],
         "example": "I demonstrate it slowly so that the newcomers can copy it. / He lowered the music so that the room would hear him. / The room was so quiet that I heard my own counting.",
-        "common_mistake_ar": "الخطأ|\nI count out loud so that everybody hearing.\nالصواب|\nI demonstrate it slowly so that the newcomers can copy it.",
+        "common_mistake_ar": "الخطأ|\nI count out loud so that everybody hearing.\nالصواب|\nI count out loud so that everybody can hear.",
         "words_used": [
             "B2U31-8"
         ],

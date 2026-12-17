@@ -6,9 +6,9 @@ export const B2U10_GRAMMAR = [
     "level": "B2",
     "order": 107,
     "guide_before_practice": true,
-    "title_ar": "what-cleft",
+    "title_ar": "التركيز بـ what",
     "title_en": "the what-cleft",
-    "rule_ar": "نستخدم what-cleft لتسليط الضوء على جزء من الجملة: نبدأ بـ What ثم جملة كاملة ثم فعل be ثم الجزء المهم، ويكون be مطابقًا للجزء المهم: مفردًا مع المفرد، وجمعًا مع الجمع، لأن What تعني «الشيء الذي».",
+    "rule_ar": "نستخدم what-cleft لتسليط الضوء على جزء من الجملة: نبدأ بـ What ثم جملة كاملة ثم فعل be ثم الجزء المهم، ويكون be مفردًا مع What حتى لو كان الجزء المهم جمعًا: What we need is four slides؛ ويجوز are إذا كان الجزء المهم جمعًا، لأن What تعني «الشيء الذي».",
         "pattern": "What + clause + be + noun",
         "pattern_ar": "What + جملة + be + الاسم",
     "forms": [

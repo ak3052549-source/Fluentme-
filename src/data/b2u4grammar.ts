@@ -18,8 +18,8 @@ export const B2U4_GRAMMAR = [
         "example": "Every summer we would walk to the river and stay until dark."
       },
       {
-        "label": "تكرار مع شخص",
-        "example": "My grandmother would tell the same story on every birthday."
+        "label": "used to + المصدر (البديل)",
+        "example": "We used to walk to the river every summer."
       },
       {
         "label": "حالة ثابتة: الماضي البسيط",
@@ -28,11 +28,11 @@ export const B2U4_GRAMMAR = [
     ],
     "examples": [
       "Every summer we would walk to the river and stay until dark.",
-      "My grandmother would tell the same story on every birthday.",
+      "We used to walk to the river every summer.",
       "We lived in a small flat for ten years."
     ],
-    "example": "Every summer we would walk to the river and stay until dark. / My grandmother would tell the same story on every birthday. / We lived in a small flat for ten years.",
-    "common_mistake_ar": "الخطأ|\nWe would live in a small flat near the school.\nالصواب|\nWe lived in a small flat for ten years.",
+    "example": "Every summer we would walk to the river and stay until dark. / We used to walk to the river every summer. / We lived in a small flat for ten years.",
+    "common_mistake_ar": "الخطأ|\nIn those years we would live in a small flat near the school.\nالصواب|\nIn those years we lived in a small flat near the school.",
     "words_used": [
       "B2U4-1"
     ],

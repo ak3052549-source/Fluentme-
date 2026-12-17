@@ -13,15 +13,15 @@ export const B2U35_GRAMMAR = [
         "pattern_ar": "not all + the + جمع / none of + the + جمع",
         "forms": [
             {
-                "label": "بعضهم لا",
+                "label": "not all + جمع بلا of",
                 "example": "Not all the guests eat meat."
             },
             {
-                "label": "لا أحد منهم",
+                "label": "none of + the + جمع + فعل مفرد",
                 "example": "None of the guests eats meat."
             },
             {
-                "label": "بعض الأرز لا كله",
+                "label": "not all of + the + غير معدود",
                 "example": "Not all of the rice was finished."
             }
         ],

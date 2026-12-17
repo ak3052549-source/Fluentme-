@@ -13,15 +13,15 @@ export const B2U36_GRAMMAR = [
         "pattern_ar": "in case + جملة في المضارع",
         "forms": [
             {
-                "label": "الاحتياط",
+                "label": "in case + مضارع",
                 "example": "Keep a torch by the door in case the lights go out."
             },
             {
-                "label": "النهي مع الاحتياط",
+                "label": "in case + مضارع بعد النهي",
                 "example": "Do not use the lift in case there is a fire."
             },
             {
-                "label": "الاستعداد للخروج",
+                "label": "in case + have to",
                 "example": "Leave the keys by the door in case you have to run."
             }
         ],

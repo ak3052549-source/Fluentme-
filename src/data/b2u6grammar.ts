@@ -18,8 +18,8 @@ export const B2U6_GRAMMAR = [
         "example": "By Friday I will have finished the three overdue reports."
       },
       {
-        "label": "الإثبات مع نهاية محدّدة",
-        "example": "By the end of the week we will have cleared the backlog."
+        "label": "will have + التصريف الثالث مع by the time",
+        "example": "By the time you arrive, we will have cleared the backlog."
       },
       {
         "label": "النفي",
@@ -28,10 +28,10 @@ export const B2U6_GRAMMAR = [
     ],
     "examples": [
       "By Friday I will have finished the three overdue reports.",
-      "By the end of the week we will have cleared the backlog.",
+      "By the time you arrive, we will have cleared the backlog.",
       "She will not have replied by Monday, so call her instead."
     ],
-    "example": "By Friday I will have finished the three overdue reports. / By the end of the week we will have cleared the backlog. / She will not have replied by Monday, so call her instead.",
+    "example": "By Friday I will have finished the three overdue reports. / By the time you arrive, we will have cleared the backlog. / She will not have replied by Monday, so call her instead.",
     "common_mistake_ar": "الخطأ|\nBy Friday I have finished the three overdue reports.\nالصواب|\nBy Friday I will have finished the three overdue reports.\n",
     "words_used": [
       "B2U6-1"

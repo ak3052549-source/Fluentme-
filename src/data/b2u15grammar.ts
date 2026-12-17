@@ -6,7 +6,7 @@ export const B2U15_GRAMMAR = [
     "level": "B2",
     "order": 112,
     "guide_before_practice": true,
-    "title_ar": "have/get + object + past participle",
+    "title_ar": "have/get + المفعول + التصريف الثالث",
     "title_en": "have/get + object + past participle",
     "rule_ar": "نستخدم have أو get مع المفعول والتصريف الثالث للفعل حين يقوم شخص آخر بالعمل لنا أو حين نطلب إنجازه. الفاعل هو من يطلب، والعمل يقع على المفعول، ولا نذكر من فعله إلا بـ by.",
         "pattern": "have / get + object + past participle",
@@ -21,17 +21,17 @@ export const B2U15_GRAMMAR = [
         "example": "I got the bracket tightened at the workshop."
       },
       {
-        "label": "have + مفعول طويل + تصريف ثالث",
-        "example": "They had the whole assembly rebuilt after the flaw."
+        "label": "have + مفعول + تصريف ثالث + by + الفاعل",
+        "example": "They had the whole assembly rebuilt by a specialist after the flaw."
       }
     ],
     "examples": [
       "We had the seal replaced before the trial.",
       "I got the bracket tightened at the workshop.",
-      "They had the whole assembly rebuilt after the flaw."
+      "They had the whole assembly rebuilt by a specialist after the flaw."
     ],
-    "example": "We had the seal replaced before the trial. / I got the bracket tightened at the workshop. / They had the whole assembly rebuilt after the flaw.",
-    "common_mistake_ar": "الخطأ|\nWe had replace the seal.\nالصواب|\nWe had the seal replaced before the trial.",
+    "example": "We had the seal replaced before the trial. / I got the bracket tightened at the workshop. / They had the whole assembly rebuilt by a specialist after the flaw.",
+    "common_mistake_ar": "الخطأ|\nWe had replace the seal.\nالصواب|\nWe had the seal replaced.",
     "words_used": [
       "B2U15-1",
       "B2U15-6",

@@ -13,15 +13,15 @@ export const B2U39_GRAMMAR = [
         "pattern_ar": "had been + الفعل + ing",
         "forms": [
             {
-                "label": "قراءة استمرت ساعة",
+                "label": "had been + -ing + مدة",
                 "example": "I had been reading for an hour before I noticed the narrator."
             },
             {
-                "label": "حمل استمر يومين",
+                "label": "had been + -ing + before",
                 "example": "She had been carrying the letter for two days before she opened it."
             },
             {
-                "label": "جدل استمر ساعة",
+                "label": "had been + -ing مع فاعل جمع",
                 "example": "We had been arguing about the ending for an hour before we gave up."
             }
         ],

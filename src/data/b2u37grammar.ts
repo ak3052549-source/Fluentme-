@@ -13,15 +13,15 @@ export const B2U37_GRAMMAR = [
         "pattern_ar": "tell + مفعول + not to + المصدر",
         "forms": [
             {
-                "label": "نقل النهي",
+                "label": "told + الشخص + not to + الفعل",
                 "example": "The broker told me not to sign before the survey."
             },
             {
-                "label": "المفعول بعد told",
+                "label": "told + مفعول بلا to",
                 "example": "She told the builder not to touch the chimney."
             },
             {
-                "label": "النهي عن إرسال شيء",
+                "label": "not to + الفعل بعد مفعول جمع",
                 "example": "He told us not to send the claim without the photographs."
             }
         ],

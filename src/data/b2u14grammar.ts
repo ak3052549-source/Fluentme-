@@ -6,7 +6,7 @@ export const B2U14_GRAMMAR = [
     "level": "B2",
     "order": 111,
     "guide_before_practice": true,
-    "title_ar": "as much as / as many as",
+    "title_ar": "as much as و as many as: المقدار",
     "title_en": "as much as / as many as",
     "rule_ar": "نستخدم as much as مع غير المعدود و as many as مع المعدود للمقارنة في المقدار، بمعنى «بقدر ما» أو «مثل ما»، وهذا هو المعنى الأساسي: I have as many books as you. ويمكن أن تحمل معنى المفاجأة أيضًا، بمعنى «حتى»: As many as three pallets arrived.",
         "pattern": "as much as / as many as + noun",
@@ -21,16 +21,16 @@ export const B2U14_GRAMMAR = [
         "example": "As many as three pallets arrived on the same day."
       },
       {
-        "label": "as much as + كمية",
-        "example": "The decrease was as much as half the stock."
+        "label": "as many as + اسم معدود (المقارنة)",
+        "example": "I have as many books as you."
       }
     ],
     "examples": [
       "The price went up as much as forty pounds in one week.",
       "As many as three pallets arrived on the same day.",
-      "The decrease was as much as half the stock."
+      "I have as many books as you."
     ],
-    "example": "The price went up as much as forty pounds in one week. / As many as three pallets arrived on the same day. / The decrease was as much as half the stock.",
+    "example": "The price went up as much as forty pounds in one week. / As many as three pallets arrived on the same day. / I have as many books as you.",
     "common_mistake_ar": "الخطأ|\nThe price went up as many as forty pounds.\nالصواب|\nThe price went up as much as forty pounds.\n",
     "words_used": [
       "B2U14-1"

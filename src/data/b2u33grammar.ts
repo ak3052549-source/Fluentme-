@@ -31,7 +31,7 @@ export const B2U33_GRAMMAR = [
             "Even though the translator came, the forms took two hours."
         ],
         "example": "Even if every volunteer comes, we cannot take forty tonight. / If the translator comes, the forms will take an hour. / Even though the translator came, the forms took two hours.",
-        "common_mistake_ar": "الخطأ|\nEven the hall opens tonight, we have no beds.\nالصواب|\nEven if every volunteer comes, we cannot take forty tonight.",
+        "common_mistake_ar": "الخطأ|\nEven the hall opens tonight, we have no beds.\nالصواب|\nEven if the hall opens tonight, we have no beds.",
         "words_used": [
             "B2U33-6",
             "B2U33-32"

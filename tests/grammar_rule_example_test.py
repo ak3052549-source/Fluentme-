@@ -60,12 +60,25 @@ def main():
         if exs and box.get('example') and box['example'] != ' / '.join(exs):
             problems.append('%s: the joined example is not its examples joined' % bid)
         cm = box.get('common_mistake_ar') or ''
+        wrong = re.search(r'الخطأ\|\s*\n?(.+)', cm)
         m = re.search(r'الصواب\|\s*\n?(.+)', cm)
-        if m:
+        if m and wrong:
             right = m.group(1).strip()
-            if right and not any(right[:30] in e for e in exs):
-                problems.append('%s: the correction %r is not a sentence the box teaches'
-                                % (bid, right[:60]))
+            bad = wrong.group(1).strip()
+            if right and right == bad:
+                problems.append('%s: the correction is the mistake again' % bid)
+            elif right and not any(right[:30] in e for e in exs):
+                # A correction that is not one of the examples has to repair the
+                # sentence in front of the learner. Nine readers in the ninth pass
+                # filed the opposite rule as a fault: a correction about another
+                # subject shows nothing about the words that were wrong. So an
+                # example is allowed but no longer required; two content words in
+                # common with the mistake is.
+                words = lambda t: set(w.lower() for w in re.findall(r"[A-Za-z']{4,}", t))
+                shared = words(right) & words(bad)
+                if len(shared) < 2 and len(shared) < len(words(bad)) - 1:
+                    problems.append('%s: the correction %r neither quotes an example '
+                                    'nor repairs the mistake %r' % (bid, right[:60], bad[:60]))
         pattern = (box.get('pattern') or '').lower()
         for name, test in SURFACE:
             if name in pattern and exs:

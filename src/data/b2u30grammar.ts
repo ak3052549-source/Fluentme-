@@ -17,20 +17,20 @@ export const B2U30_GRAMMAR = [
                 "example": "The council wants the car park, whereas the residents want the trees."
             },
             {
-                "label": "مقابل بين رقمين",
+                "label": "whereas + جملة تامة بعد فاصلة",
                 "example": "The scheme costs forty thousand, whereas the alternative costs nine."
             },
             {
-                "label": "مقابل بين حيّين",
-                "example": "The district gets a pool, whereas the next district gets a room with a roof."
+                "label": "whereas في أول الجملة (رسمي)",
+                "example": "Whereas the council wants the car park, the residents want the trees."
             }
         ],
         "examples": [
             "The council wants the car park, whereas the residents want the trees.",
             "The scheme costs forty thousand, whereas the alternative costs nine.",
-            "The district gets a pool, whereas the next district gets a room with a roof."
+            "Whereas the council wants the car park, the residents want the trees."
         ],
-        "example": "The council wants the car park, whereas the residents want the trees. / The scheme costs forty thousand, whereas the alternative costs nine. / The district gets a pool, whereas the next district gets a room with a roof.",
+        "example": "The council wants the car park, whereas the residents want the trees. / The scheme costs forty thousand, whereas the alternative costs nine. / Whereas the council wants the car park, the residents want the trees.",
         "common_mistake_ar": "الخطأ|\nWhereas the residents want the trees.\nالصواب|\nThe council wants the car park, whereas the residents want the trees.\n",
         "words_used": [
             "B2U30-4",
