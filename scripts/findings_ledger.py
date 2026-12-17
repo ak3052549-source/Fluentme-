@@ -33,6 +33,11 @@ REPORTS = [
     ('seventh-arabic', '/downloads/b2-arabic-read7-u1-u40-2629372d.md'),
     ('seventh-exam', '/downloads/b2-exam-seventh-pass-u1-u40-7cc14930.md'),
     ('seventh-grammar', '/downloads/b2-grammar-read-b2g1-b2g40-7da3e709.md'),
+    ('eighth-arabic-a-batch1', '/downloads/report1-bf9d6cc6.txt'),
+    ('eighth-arabic-a-batch2', '/downloads/report2-7b667ca4.txt'),
+    ('eighth-arabic-a-batch3', '/downloads/report3-85e4324c.txt'),
+    ('eighth-arabic-a-batch4', '/downloads/report4-61c8cf7f.txt'),
+    ('eighth-arabic-a', '/downloads/b2-arabic-eighth-read-u1-u40-7d23ad7b.md'),
 ]
 
 CARD = re.compile(r'\bu(\d{1,2})\s+c(\d{1,2})\b')
@@ -91,7 +96,11 @@ def rows_from(path, label):
 def build():
     sense = cards()
     seen = set()
-    lines = ['# report\tlocator\tfinding\tstatus\tcommit']
+    rows_all = []
+    for label, path in REPORTS:
+        rows_all.extend([(loc, label, finding, repl)
+                         for label, loc, finding, repl in rows_from(path, label)])
+    lines = ['# report\tlocator\tfinding\tstatus\tcommit\tlanes']
     for label, path in REPORTS:
         for label_, loc, finding, repl in rows_from(path, label):
             key = (label_, loc, finding[:60])
@@ -103,7 +112,9 @@ def build():
                 current = sense.get(loc, '')
                 if repl.strip().lower() in (current or '').lower():
                     status = 'applied'
-            lines.append('\t'.join([label_, loc, finding.replace('\t', ' '), status, '']))
+            lanes = len({l for l, _, _, _ in rows_all if l == loc})
+            lines.append('\t'.join([label_, loc, finding.replace('\t', ' '), status, '',
+                                     str(lanes)]))
     io.open(LEDGER, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
     print('ledger written: %d rows' % (len(lines) - 1))
 
@@ -131,6 +142,14 @@ def main():
         if p[3] == 'open':
             counts[p[0]] = counts.get(p[0], 0) + 1
     total = sum(counts.values())
+    lanes = {}
+    for p in rows:
+        if len(p) >= 6:
+            lanes[p[1]] = max(lanes.get(p[1], 0), int(p[5] or 0))
+    both = len([k for k, v in lanes.items() if v >= 2])
+    single = len([k for k, v in lanes.items() if v == 1])
+    print('locators named by two or more reports: %d' % both)
+    print('locators named by one report: %d' % single)
     for label in sorted(counts):
         print('%s: %d open' % (label, counts[label]))
     print('findings_ledger: %d open row(s) of %d' % (total, len(rows)))
