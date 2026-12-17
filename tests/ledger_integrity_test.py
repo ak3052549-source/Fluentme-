@@ -47,6 +47,13 @@ def main():
                                 % (report, loc, commit))
         if status == 'verified-read' and not r[6].startswith('read: '):
             problems.append('verified-read row with no quoted text: %s %s' % (report, loc))
+        if status == 'class':
+            cnt = r[7] if len(r) > 7 else ''
+            chk = r[8] if len(r) > 8 else ''
+            if not cnt.isdigit():
+                problems.append('class row with no count: %s %s' % (report, loc))
+            if not chk:
+                problems.append('class row naming no check: %s %s' % (report, loc))
         if status == 'open' and L.clean_verdict(finding):
             problems.append('clean verdict carried as an open defect: %s %s' % (report, loc))
 

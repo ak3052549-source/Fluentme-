@@ -287,6 +287,7 @@ def main():
     rows = read()
     opens, inferred, verified, clean = {}, 0, 0, 0
     other = {}
+    classes = []
     for p in rows:
         if p[3] == 'open':
             opens[p[0]] = opens.get(p[0], 0) + 1
@@ -296,12 +297,16 @@ def main():
             verified += 1
         elif p[3] == 'clean-verdict':
             clean += 1
+        elif p[3] == 'class':
+            classes.append('%s %s: %s' % (p[0], p[1], p[7] if len(p) > 7 else '?'))
         else:
             other[p[3]] = other.get(p[3], 0) + 1
     total = sum(opens.values())
     for label in sorted(opens):
         print('%s: %d open' % (label, opens[label]))
     extra = ', '.join('%d %s' % (v, k) for k, v in sorted(other.items()))
+    for c in classes:
+        print('class row %s' % c)
     print('findings_ledger: %d open, %d closed by inference (not read), %d verified, '
           '%d clean verdict%s, of %d'
           % (total, inferred, verified, clean, (', ' + extra) if extra else '', len(rows)))
