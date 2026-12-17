@@ -69,7 +69,7 @@ export const C1U2 = [
         "pos": "اسم",
         "sense": "the quality of being worth attention",
         "ex_en": "The concern has merit, and I would rather hear it now.",
-        "ex_ar": "للقلق ما يبرّره، وأفضل سماعه الآن.",
+        "ex_ar": "للقلق ما يبرّره، وأفضّل سماعه الآن.",
         "section": "C1U2S1",
         "src": "c1-pool-selection"
     },
@@ -321,7 +321,7 @@ export const C1U2 = [
         "pos": "ظرف",
         "sense": "as a result",
         "ex_en": "The supplier missed two dates and consequently lost the order.",
-        "ex_ar": "أخطأ المورّد موعدين، وبالتالي خسر الطلب.",
+        "ex_ar": "لم يلتزم المورّد بموعدين، وبالتالي خسر الطلب.",
         "section": "C1U2S4",
         "src": "c1-pool-selection"
     },

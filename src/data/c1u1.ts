@@ -51,11 +51,11 @@ export const C1U1 = [
         "id": "C1U1-5",
         "unit": "C1U1",
         "en": "premise",
-        "ar": "مقدّمة يُبنى عليها",
+        "ar": "الافتراض الذي يقوم عليه الاستدلال",
         "pos": "اسم",
         "sense": "the idea an argument starts from",
         "ex_en": "The whole plan rests on the premise that the price will not rise.",
-        "ex_ar": "الخطة كلها تقوم على مقدّمة أن السعر لن يرتفع.",
+        "ex_ar": "الخطة كلها تقوم على افتراض أن السعر لن يرتفع.",
         "section": "C1U1S1",
         "src": "c1-pool-selection"
     },
@@ -363,11 +363,11 @@ export const C1U1 = [
         "id": "C1U1-31",
         "unit": "C1U1",
         "en": "notion",
-        "ar": "تصوّر",
+        "ar": "فكرة",
         "pos": "اسم",
         "sense": "an idea or belief, often a vague one",
         "ex_en": "The notion that silence means agreement is doing a lot of work here.",
-        "ex_ar": "التصوّر القائل إن الصمت موافقة يحمل هنا أكثر مما ينبغي.",
+        "ex_ar": "فكرة أن الصمت موافقة تحمل هنا وزنًا أكبر مما تحتمل.",
         "section": "C1U1S5",
         "src": "c1-pool-selection"
     },
@@ -446,7 +446,7 @@ export const C1U1_PATTERNS = [
             {
                 "en": "We weighed up them.",
                 "ok": false,
-                "why_ar": "weigh up يحتاج مفعولًا يوضّح ما الذي وازنت بينه، والضمير لا يأتي بعد up."
+                "why_ar": "weigh up فعل قابل للفصل، والضمير يعود إلى المفعول فيجب أن يأتي بين weigh و up: We weighed them up."
             },
             {
                 "en": "We weighed up carefully.",

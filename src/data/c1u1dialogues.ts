@@ -242,7 +242,7 @@ export const C1U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then I want the premise in one sentence, and I could not find it.",
-                "ar": "حينها أريد المقدّمة في جملة واحدة، ولم أستطع أن أجدها."
+                "ar": "إذن أريد الافتراض الذي تقوم عليه الدراسة في جملة واحدة، ولم أستطع أن أجده."
             },
             {
                 "who": "A",
@@ -307,7 +307,7 @@ export const C1U1_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The notion that silence means agreement is doing a lot of work here too.",
-                "ar": "التصوّر القائل إن الصمت موافقة يحمل هنا أكثر مما ينبغي."
+                "ar": "فكرة أن الصمت موافقة تحمل هنا وزنًا أكبر مما تحتمل."
             },
             {
                 "who": "B",

@@ -39,7 +39,7 @@ export const C1U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Not on its own, but two missed payments cross the threshold.",
-                "ar": "ليس بمفرده، لكن دفعتين فائتتين تتجاوزان الحدّ."
+                "ar": "ليس بمفرده، لكن دفعتان فائتتان تتجاوزان العتبة."
             },
             {
                 "who": "B",
@@ -178,7 +178,7 @@ export const C1U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The supplier missed two dates and consequently lost the order.",
-                "ar": "أخطأ المورّد موعدين، وبالتالي خسر الطلب."
+                "ar": "لم يلتزم المورّد بموعدين، وبالتالي خسر الطلب."
             },
             {
                 "who": "B",
