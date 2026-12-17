@@ -38,7 +38,7 @@ export const B2U10_EXAM = [
             "highlight"
         ],
         "answer": 0,
-        "why": "A signpost is a spoken phrase that tells the listener where you are."
+        "why": "A signpost is a spoken phrase that tells the listener where the talk is going, such as a warning of a contrast."
     },
     {
         "kind": "word",

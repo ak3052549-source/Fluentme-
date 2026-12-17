@@ -100,7 +100,7 @@ export const B2U11_EXAM = [
             "The work starts on Monday whatever happens to the deposit.",
             "The deposit is paid on Monday, and the work starts the same day.",
             "The work starts on Monday only if the deposit is paid.",
-            "The work cannot start at all until somebody pays the deposit."
+            "The deposit is paid after the work has started."
         ],
         "answer": 2,
         "why": "Provided that names the condition the other clause depends on."

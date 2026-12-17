@@ -125,7 +125,7 @@ export const B2U22_EXAM = [
         "prompt": "The representative left the meeting in protest when the list was refused. Which sentence says this?",
         "options": [
             "He walked out of the meeting.",
-            "He walked out on the meeting.",
+            "He walked out from the meeting.",
             "He walked out the meeting.",
             "He walked out to the meeting."
         ],
