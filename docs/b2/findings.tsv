@@ -1505,3 +1505,65 @@ ninth-arabic-b	D196.18		refused	4749a340	ninth pass Arabic B	refused: the reader
 ninth-arabic-b	b2u37 card 27 and D205.13		refused	4749a340	ninth pass Arabic B	refused: the reader marked this row awkwardness, not a fault. The Arabic is defensible MSA and the replacement is a different way of writing the same thing, so it is a preference, and the parent rule is that a defensible line is not rewritten to satisfy a reader. The suggested wording is in the report if the writer wants it.		
 ninth-arabic-b	D210.3 and b2u39 card 3		refused	4749a340	ninth pass Arabic B	refused: the reader marked this row awkwardness, not a fault. The Arabic is defensible MSA and the replacement is a different way of writing the same thing, so it is a preference, and the parent rule is that a defensible line is not rewritten to satisfy a reader. The suggested wording is in the report if the writer wants it.		
 ninth-arabic-b	D212.1 and b2u39 card 28		refused	4749a340	ninth pass Arabic B	refused: the reader marked this row awkwardness, not a fault. The Arabic is defensible MSA and the replacement is a different way of writing the same thing, so it is a preference, and the parent rule is that a defensible line is not rewritten to satisfy a reader. The suggested wording is in the report if the writer wants it.		
+ninth-exam-a	A1 B2U11 item 6		verified	ad33bcdb	ninth pass exam	The prompt now reads The museum decided to ___ the exhibition by a month because of the queue, so the keyed form is grammatical.		
+ninth-exam-a	A2 B2U18 item 11		verified	ad33bcdb	ninth pass exam	Two options now say what D147 says: The repair costs more than a new machine, and The plug was loose and she mended it herself.		
+ninth-exam-a	A3 B2U38 item 13		verified	ad33bcdb	ninth pass exam	The keyed option now reads An hour, and it gave them the best photograph.		
+ninth-exam-a	A4 B2U39 item 11		verified	ad33bcdb	ninth pass exam	The prompt now asks why the woman accepts the meeting on the ferry.		
+ninth-exam-a	A5 B2U4 item 13		refused	ad33bcdb	ninth pass exam	refused by the parent decision: the key stands and the distractor that implied a woman is fixed (A teacher at his school). The doubled cast in D107 is real and is recorded here rather than acted on.		
+ninth-exam-a	B1 B2U20 item 11		verified	ad33bcdb	ninth pass exam	The reason now quotes the woman: The headline says thousands, and the story says four hundred. Then she says four hundred and says who counted.		
+ninth-exam-a	B2 B2U35 item 11		verified	ad33bcdb	ninth pass exam	The prompt now asks how the man says the shopping list should be made.		
+ninth-exam-a	B3 B2U13 item 13		verified	9f168c2d	ninth pass exam	The keyed option now reads The free coffee earns less than the sandwich it comes with, which is false for the reason the item is about. D134.5 keeps its donation clause because cutting it would leave the roaster card with no home in the unit.		
+ninth-exam-a	D the pattern items		verified	9f168c2d	ninth pass exam	Thirty pattern items keyed the card sentence word for word. Each now keys a new sentence in a new situation and its prompt describes that situation; the nine items that reached 0.70 similarity without being contained in the card are left as judgement, as the parent decision says.		
+ninth-exam-a	E1 B2U2 item 5		open	ad33bcdb	ninth pass exam	open: the item has a defensible second reading (move out as well as move in) because nothing in the prompt fixes the direction. The fix is a cue in the prompt, which is a content decision rather than a repair, so the row stays open and says why.		
+ninth-exam-a	C1 B2U12 item 1		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C2 B2U15 item 1		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C3 B2U15 item 5		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C4 B2U15 item 6		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C5 B2U17 item 3		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C6 B2U21 item 2		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C7 B2U27 item 6		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C8 B2U28 item 2		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C9 B2U29 item 2		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C10 B2U30 item 4		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C11 B2U31 item 1		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C12 B2U31 item 4		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C13 B2U31 item 6		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C14 B2U32 item 3		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C15 B2U34 item 2		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C16 B2U35 item 4		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C17 B2U35 item 5		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C18 B2U36 item 5		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C19 B2U37 item 6		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C20 B2U39 item 4		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-a	C21 B2U40 item 1		verified	ad33bcdb	ninth pass exam	The reason now explains the word against the item own words and drops the clause about something the prompt never mentions.		
+ninth-exam-b	1 B2U11 item 6		verified	ad33bcdb	ninth pass exam B	Closed by the same fix as A1: the prompt now asks about a museum that decided to extend the exhibition.		
+ninth-exam-b	2 B2U38 item 13		verified	ad33bcdb	ninth pass exam B	Closed by the same fix as A3: the keyed option now says the pond gave them the best photograph.		
+ninth-exam-b	3 B2U4 item 12		verified	eb20e265	ninth pass exam B	Closed by the D106.18 revert: the script now says a girl, so the item reference to her resolves.		
+ninth-exam-b	4 B2U22 item 13		verified	9f168c2d	ninth pass exam B	The prompt now asks what the chair asks the company to produce, and the reason quotes the line the chair speaks.		
+ninth-exam-b	5 B2U1 item 3		verified	9f168c2d	ninth pass exam B	The prompt now describes a new situation: We ___ one line of the contract, and the mistake cost us a week.		
+ninth-exam-b	6 B2U2 item 1		verified	9f168c2d	ninth pass exam B	The prompt now reads The brochure says two hours, but the ___ time, door to door, is three.		
+ninth-exam-b	7 B2U3 item 6		verified	9f168c2d	ninth pass exam B	The prompt no longer reuses the card frame: It was two months before I stopped feeling like a visitor and began to ___.		
+ninth-exam-b	8 B2U7 item 2		verified	9f168c2d	ninth pass exam B	The prompt now reads The clinic needs your ___ before it can share the results with your family.		
+ninth-exam-b	9 B2U13 item 6		verified	9f168c2d	ninth pass exam B	The prompt now reads The orders are full and the wages still bounce, because the cash ___ is the problem.		
+ninth-exam-b	10 B2U20 item 6		verified	9f168c2d	ninth pass exam B	The prompt now reads The paper had to print a ___ the next day, and it undid the front page.		
+ninth-exam-b	11 B2U27 item 1		verified	9f168c2d	ninth pass exam B	The prompt now reads The tenth show is as tight as the first because of ___.		
+ninth-exam-b	12 B2U35 item 2		verified	9f168c2d	ninth pass exam B	The prompt now reads The hall seats forty, and forty chairs are ___ for the meeting.		
+ninth-exam-b	13 B2U6 item 5		verified	9f168c2d	ninth pass exam B	The reason now explains the walking sense: Keep up is staying at the same speed as the person in front.		
+ninth-exam-b	14 B2U15 item 1		verified	ad33bcdb	ninth pass exam B	Closed by the same fix as C2: the reason no longer asserts a failure the item never mentions.		
+ninth-exam-b	15 B2U15 item 5		verified	ad33bcdb	ninth pass exam B	Closed by the same fix as C3: the reason no longer adds heat the prompt does not have.		
+ninth-exam-b	16 B2U15 item 6		verified	ad33bcdb	ninth pass exam B	Closed by the same fix as C4: the reason no longer adds a wrong page the prompt does not have.		
+ninth-exam-b	17 B2U27 item 4		verified	9f168c2d	ninth pass exam B	The reason now agrees with the prompt: A mask is worn over the face, which is why the body has to carry the expression.		
+ninth-exam-b	18 B2U35 item 5		verified	9f168c2d	ninth pass exam B	The reason now explains the word with the garden the prompt has, not bread.		
+ninth-exam-b	19 B2U37 item 1		verified	9f168c2d	ninth pass exam B	The reason no longer refers to a quote the prompt does not have.		
+ninth-exam-b	20 B2U37 item 2		verified	9f168c2d	ninth pass exam B	The reason now names flood damage, which is what the item says the exclusion is.		
+ninth-exam-b	21 B2U37 item 3		verified	9f168c2d	ninth pass exam B	The reason now says the burst pipe flooded the kitchen floor, which is what the item says.		
+ninth-exam-b	22 B2U37 item 5		verified	9f168c2d	ninth pass exam B	The reason now says there was no intruder, which is what the item says.		
+ninth-exam-b	23 B2U37 item 6		verified	9f168c2d	ninth pass exam B	The reason no longer adds a crack above a window the prompt does not have.		
+ninth-exam-b	24 B2U39 item 1		verified	9f168c2d	ninth pass exam B	The reason now names the fishing village in November the prompt gives.		
+ninth-exam-b	25 B2U13 item 1		verified	9f168c2d	ninth pass exam B	The four options now start with a capital, because the blank opens the sentence.		
+ninth-exam-b	26 B2U26 item 2		verified	9f168c2d	ninth pass exam B	The four options now start with a capital, because the blank opens the sentence.		
+ninth-exam-b	U1 B2U11 item 3		verified	9f168c2d	ninth pass exam B	Settled: the prompt now says a monthly charge for paying late, so penalty is the only noun that fits.		
+ninth-exam-b	U2 B2U18 item 4		verified	9f168c2d	ninth pass exam B	Settled: the prompt now carries the card contrast, The tyres are ___ but not broken.		
+ninth-exam-b	U3 B2U28 item 7		verified	9f168c2d	ninth pass exam B	Settled: the prompt now asks which sentence uses the past simple after as if because the claim is not true now.		
+ninth-exam-b	U4 B2U1 item 12		verified	9f168c2d	ninth pass exam B	Settled: the prompt now asks what the customer has already checked on her statement.		
+ninth-exam-b	option capitalisation across the ten word items		refused	9f168c2d	ninth pass exam B	refused as presentation, on the same reason as PKT-1: the packet prints mid-sentence options in lower case in most items and capitalised in ten, which is a house style applied unevenly, and no option is wrong English. The convention is a decision for the writer, not a repair.		
