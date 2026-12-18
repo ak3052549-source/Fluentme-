@@ -16,59 +16,55 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "Without the ___ , the fare would double in April.",
+        "prompt": "The training budget is the ___ we agreed to, and it shows next year.",
+        "q": "The training budget is the ___ we agreed to, and it shows next year.",
         "options": [
-            "subsidy",
-            "quota",
-            "levy",
-            "turnover"
-        ],
-        "answer": 0,
-        "why": "A subsidy is money paid to keep a price or a service low.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The region was given a ___ of forty new posts.",
-        "options": [
-            "quota",
-            "levy",
+            "sacrifice",
             "surplus",
-            "stake"
+            "quota",
+            "levy"
         ],
         "answer": 0,
-        "why": "A quota is a fixed amount someone is allowed or required to have.",
-        "asked": true
+        "why": "A sacrifice is something valuable given up for a purpose."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The ___ of the shortfall only became clear in March.",
+        "prompt": "The ___ on the second property pays for the service and nothing else.",
+        "q": "The ___ on the second property pays for the service and nothing else.",
         "options": [
-            "magnitude",
-            "tolerance",
-            "parameter",
-            "sacrifice"
+            "levy",
+            "quota",
+            "surplus",
+            "subsidy"
         ],
         "answer": 0,
-        "why": "Magnitude is the great size or importance of something.",
-        "asked": true
+        "why": "A levy is a tax or fee that is charged for a purpose."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "Without the second team, the service will ___ by June.",
+        "prompt": "Wages are the ___ cost in every department, whatever else we argue about.",
+        "q": "Wages are the ___ cost in every department, whatever else we argue about.",
         "options": [
-            "deteriorate",
-            "diminish",
-            "halt",
-            "plunge"
+            "dominant",
+            "minimal",
+            "strategic",
+            "excessive"
         ],
         "answer": 0,
-        "why": "To deteriorate is to become worse.",
-        "asked": true
+        "why": "Dominant means the largest or most important."
+    },
+    {
+        "kind": "word",
+        "prompt": "The bill has risen ___ for three years, without one jump.",
+        "q": "The bill has risen ___ for three years, without one jump.",
+        "options": [
+            "steadily",
+            "roughly",
+            "hence",
+            "strictly"
+        ],
+        "answer": 0,
+        "why": "Steadily means in a regular way over time."
     },
     {
         "kind": "grammar",
@@ -140,44 +136,41 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 1, what does the chair say is the dominant cost?",
+        "prompt": "In Listening 1, which cost does she call dominant?",
         "options": [
             "The wage bill.",
-            "The second review.",
-            "The travel budget.",
-            "The levy."
+            "The levy.",
+            "The subsidy.",
+            "The second van."
         ],
         "answer": 0,
-        "why": "\"Then the dominant cost is the wage bill, and everyone in this room knows it.\"",
-        "listenIndex": 1
+        "listenIndex": 1,
+        "why": "\"The wage bill is what dominates, and the order we cut it in gives every department a stake.\""
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 2, when does the second hire pay for itself?",
+        "prompt": "In Listening 2, in which year does the second hire pay for itself?",
         "options": [
-            "In year two.",
-            "In year one.",
-            "In two quarters.",
-            "Never."
+            "Year two.",
+            "Year one.",
+            "Both years.",
+            "Neither year."
         ],
         "answer": 0,
-        "why": "\"The second hire offsets the loss of the first contract, but only in year two.\"",
-        "listenIndex": 2
+        "listenIndex": 2,
+        "why": "\"Only in year two, which means the saving is imaginary when we need it.\""
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 3, what will the manager remember?",
+        "prompt": "In Listening 3, what does he say about Tuesday?",
         "options": [
-            "Who warned him.",
-            "The order of the cuts.",
-            "The second payment.",
-            "The minutes."
+            "That is when people stop reading.",
+            "That is when the review starts.",
+            "That is when the numbers arrive.",
+            "That is when the board signs."
         ],
         "answer": 0,
-        "why": "\"Then we undergo this whole meeting again, and I will remember who warned me.\"",
-        "listenIndex": 3
+        "listenIndex": 3,
+        "why": "\"Bring both on Monday. Tuesday is when people stop reading.\""
     }
 ];

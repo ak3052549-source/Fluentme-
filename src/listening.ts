@@ -309,19 +309,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What is remarkable about the second plan?", options: ["How little it changed.", "How much it cost.", "How fast it was written.", "How many people signed it."], answer: 0, why: "\"It is remarkable how little the second plan changed.\"" },
     ],
     D228: [
-        { q: "In Listening 1, what does the chair say is the dominant cost?", options: ["The wage bill.", "The second review.", "The travel budget.", "The levy."], answer: 0, why: "\"Then the dominant cost is the wage bill, and everyone in this room knows it.\"" },
-        { q: "What does a second missed payment do?", options: ["It triggers the review, which freezes hiring.", "It cancels the second team.", "It raises the levy.", "It moves the meeting to June."], answer: 0, why: "\"A second missed payment triggers the review, and the review freezes hiring.\"" },
-        { q: "Which line is ring-fenced?", options: ["The levy on the second property.", "The surplus from last year.", "The training budget.", "The travel budget."], answer: 0, why: "\"The levy on the second property funds the service, and it is ring-fenced.\"" },
+        { q: "In Listening 1, which cost does she call dominant?", options: ["The wage bill.", "The levy.", "The subsidy.", "The second van."], answer: 0, why: "\"The wage bill is what dominates, and the order we cut it in gives every department a stake.\"" },
     ],
     D229: [
-        { q: "In Listening 2, when does the second hire pay for itself?", options: ["In year two.", "In year one.", "In two quarters.", "Never."], answer: 0, why: "\"The second hire offsets the loss of the first contract, but only in year two.\"" },
-        { q: "What does the chair want a number on?", options: ["The deterioration.", "The travel budget.", "The wage bill.", "The second city."], answer: 0, why: "\"Count it. Put a number on the deterioration.\"" },
-        { q: "What happens to the launch in the same week?", options: ["It is scaled back to two cities.", "It is cancelled completely.", "It moves to March.", "It is sold to the second team."], answer: 0, why: "\"They scaled back the launch to two cities in the same week.\"" },
+        { q: "In Listening 2, in which year does the second hire pay for itself?", options: ["Year two.", "Year one.", "Both years.", "Neither year."], answer: 0, why: "\"Only in year two, which means the saving is imaginary when we need it.\"" },
     ],
     D230: [
-        { q: "In Listening 3, what will the manager remember?", options: ["Who warned him.", "The order of the cuts.", "The second payment.", "The minutes."], answer: 0, why: "\"Then we undergo this whole meeting again, and I will remember who warned me.\"" },
-        { q: "What does he say about the order he signs?", options: ["He did not choose it and will sign it.", "He chose it himself.", "He will refuse to sign it.", "He will change it in April."], answer: 0, why: "\"I did not choose that order, and I will sign it.\"" },
-        { q: "What will the second review undergo in April?", options: ["A full check.", "A new budget.", "A second launch.", "A pay rise."], answer: 0, why: "\"The second review will undergo a full check in April.\"" },
+        { q: "In Listening 3, what does he say about Tuesday?", options: ["That is when people stop reading.", "That is when the review starts.", "That is when the numbers arrive.", "That is when the board signs."], answer: 0, why: "\"Bring both on Monday. Tuesday is when people stop reading.\"" },
     ],
     D225: [
         { q: "In Listening 1, what does accountability mean here?", options: ["The name, not the department.", "The department, not the name.", "A statement to the newspaper.", "A review with no date."], answer: 0, why: "\"And accountability means the name is on the page, not the department.\"" },

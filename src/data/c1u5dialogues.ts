@@ -1,3 +1,4 @@
+// C1U5 dialogues.
 export const C1U5_DIALOGUES = [
     {
         "id": "D228",
@@ -8,103 +9,103 @@ export const C1U5_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "We allocated two thirds of the budget to the second team, and that is the first problem.",
-                "ar": "خصّصنا ثلثي الميزانية للفريق الثاني، وهذه هي المشكلة الأولى."
+                "en": "Before we cut anything, what does the second team actually cost us?",
+                "ar": "قبل أن نقطع أي شيء، كم يكلفنا الفريق الثاني فعلًا؟"
             },
             {
                 "who": "B",
-                "en": "The allocation was decided in June, before the second payment was late.",
-                "ar": "حُدّد التخصيص في يونيو، قبل أن تتأخر الدفعة الثانية."
+                "en": "Two thirds of the budget, which is why we allocated it there in the first place.",
+                "ar": "ثلثا الميزانية، ولهذا خصّصناها هناك من البداية."
             },
             {
                 "who": "A",
-                "en": "The surplus from last year pays for one of the two hires, not both.",
-                "ar": "الفائض من العام الماضي يدفع تكلفة تعيين واحد من الاثنين، لا كليهما."
+                "en": "And who agreed that allocation?",
+                "ar": "ومن وافق على ذلك التخصيص؟"
             },
             {
                 "who": "B",
-                "en": "Then the dominant cost is the wage bill, and everyone in this room knows it.",
-                "ar": "إذن التكلفة المهيمنة هي كتلة الأجور، والجميع في هذه القاعة يعرف ذلك."
+                "en": "The board, in June, and nobody has revisited it since.",
+                "ar": "المجلس، في يونيو، ولم يعد أحد إليه منذ ذلك الحين."
             },
             {
                 "who": "A",
-                "en": "Every department has a stake in the order of the cuts, so the order is the meeting.",
-                "ar": "لكل إدارة مصلحة في ترتيب التخفيضات، فالترتيب هو الاجتماع."
+                "en": "Is there a surplus anywhere to take it from?",
+                "ar": "وهل هناك فائض في أي مكان نأخذه منه؟"
             },
             {
                 "who": "B",
-                "en": "The parameter nobody argues about is the wage bill. Start there.",
-                "ar": "المُعامل الذي لا يجادل فيه أحد هو كتلة الأجور. ابدأي من هناك."
+                "en": "Last year's surplus covers one hire, not two, so we still choose.",
+                "ar": "فائض العام الماضي يغطي تعيينًا واحدًا لا اثنين، فما زلنا نختار."
             },
             {
                 "who": "A",
-                "en": "A second missed payment triggers the review, and the review freezes hiring.",
-                "ar": "دفعة ثانية فائتة تستدعي المراجعة، والمراجعة تجمّد التعيين."
+                "en": "Then which cost is the dominant one?",
+                "ar": "فأي كلفة هي المهيمنة؟"
             },
             {
                 "who": "B",
-                "en": "Strictly speaking, the surplus belongs to next year and we are spending it.",
-                "ar": "بالمعنى الدقيق، الفائض يعود إلى السنة القادمة ونحن ننفقه."
+                "en": "The wage bill is what dominates, and the order we cut it in gives every department a stake.",
+                "ar": "كلفة الأجور هي المهيمنة، وترتيب قطعها يمنح كل إدارة مصلحة."
             },
             {
                 "who": "A",
-                "en": "There is no tolerance left for a third delay.",
-                "ar": "لم يبقَ تحمّل لتأخير ثالث."
+                "en": "So the order is the meeting. What parameter do we set first?",
+                "ar": "فالترتيب هو الاجتماع. وأي مُعامل نضبطه أولًا؟"
             },
             {
                 "who": "B",
-                "en": "Then say that in the minutes, and say who said it.",
-                "ar": "إذن قولي ذلك في المحضر، وقولي من قاله."
+                "en": "That a second missed payment triggers a review, and the review freezes hiring.",
+                "ar": "أن الدفعة الفائتة الثانية تُطلق مراجعة، والمراجعة تجمّد التعيين."
             },
             {
                 "who": "A",
-                "en": "The levy on the second property funds the service, and it is ring-fenced.",
-                "ar": "رسم العقار الثاني يموّل الخدمة، وهو مخصّص لها لا يُمسّ."
+                "en": "Strictly speaking, is the freeze already in force?",
+                "ar": "وبالمعنى الدقيق، هل التجميد ساري بالفعل؟"
             },
             {
                 "who": "B",
-                "en": "Each department has a quota, and the quota is the argument, not the cut.",
-                "ar": "لكل إدارة حصة، والحصة هي محلّ الجدل، لا التخفيض."
+                "en": "Strictly, no. It starts when the payment is late twice, and once is not twice.",
+                "ar": "بالمعنى الدقيق، لا. يبدأ حين تتأخر الدفعة مرتين، ومرة ليست مرتين."
             },
             {
                 "who": "A",
-                "en": "The subsidy keeps the bus fare at half its cost.",
-                "ar": "الدعم يبقي أجرة الحافلة على نصف تكلفتها."
+                "en": "How much tolerance do we have left?",
+                "ar": "وكم بقي لنا من تحمّل؟"
             },
             {
                 "who": "B",
-                "en": "Cutting it would be the most strategic saving and the least popular one.",
-                "ar": "قطعُه سيكون أكثر توفير استراتيجي وأقلّه شعبية."
+                "en": "None. A third delay and the review arrives before we have written the minutes.",
+                "ar": "لا شيء. تأخير ثالث والمراجعة تصل قبل أن نكتب المحضر."
             },
             {
                 "who": "A",
-                "en": "Turnover fell in the second quarter and nobody said so.",
-                "ar": "انخفض رقم الأعمال في الربع الثاني ولم يقل أحد ذلك."
+                "en": "Can the levy cover the gap?",
+                "ar": "وهل يغطي الرسم المفروض الفجوة؟"
             },
             {
                 "who": "B",
-                "en": "Then it is in the minutes now.",
-                "ar": "إذن هو في المحضر الآن."
+                "en": "The levy is ring-fenced, and it is ring-fenced for a reason.",
+                "ar": "الرسم المفروض مخصص لغرضه، وهو مخصص لغرضه لسبب."
             },
             {
                 "who": "A",
-                "en": "The magnitude of the cut is four hundred thousand, roughly.",
-                "ar": "حجم التخفيض أربعمئة ألف، تقريبًا."
+                "en": "Then the subsidy?",
+                "ar": "فالدعم إذن؟"
             },
             {
                 "who": "B",
-                "en": "Then bring me the number, not the word.",
-                "ar": "إذن أحضري لي الرقم، لا الكلمة."
+                "en": "Cutting the subsidy halves the bus fare's cover, and turnover falls with the fares.",
+                "ar": "قطع الدعم ينصّف تغطية أجرة الحافلة، ورقم الأعمال يهبط مع الأجرة."
             },
             {
                 "who": "A",
-                "en": "We can make do with one van until March.",
-                "ar": "نستطيع أن نتدبّر بشاحنة واحدة حتى مارس."
+                "en": "And the second van, until March?",
+                "ar": "والشاحنة الثانية، إلى مارس؟"
             },
             {
                 "who": "B",
-                "en": "Write that down as a saving, and write down what it costs the drivers.",
-                "ar": "اكتبي ذلك كتوفير، واكتبي ما يكلّفه السائقين."
+                "en": "We make do, and each department takes a quota for the mileage it gives up.",
+                "ar": "نتدبّر، وكل إدارة تأخذ حصة محدّدة من المسافة التي تتخلى عنها."
             }
         ]
     },
@@ -117,103 +118,103 @@ export const C1U5_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "If we cut back on travel, the second team meets nobody for two quarters.",
-                "ar": "إن قلّصنا السفر، لن يقابل الفريق الثاني أحدًا لربعين."
+                "en": "What does the saving cost us in year two?",
+                "ar": "وماذا يكلفنا هذا التوفير في السنة الثانية؟"
             },
             {
                 "who": "B",
-                "en": "The training budget is the sacrifice, and it will show in a year.",
-                "ar": "ميزانية التدريب هي التضحية، وستظهر بعد سنة."
+                "en": "The training budget is the sacrifice, and it shows a year later, not now.",
+                "ar": "ميزانية التدريب هي التضحية، وتظهر بعد سنة لا الآن."
             },
             {
                 "who": "A",
-                "en": "The effect on the service is minimal for two quarters and then it is not.",
-                "ar": "الأثر على الخدمة أدنى لربعين ثم لا يكون."
+                "en": "How small is the effect on the service?",
+                "ar": "وما حجم الأثر على الخدمة؟"
             },
             {
                 "who": "B",
-                "en": "The case for the second team diminishes every month it waits.",
-                "ar": "تتضاءل حجّة الفريق الثاني كل شهر ينتظر فيه."
+                "en": "Minimal for two quarters, and then it is not small at all.",
+                "ar": "ضئيل لربعين، ثم لا يكون ضئيلًا إطلاقًا."
             },
             {
                 "who": "A",
-                "en": "We halted the second launch and kept the first, and that was a decision.",
-                "ar": "أوقفنا الإطلاق الثاني وأبقينا الأول، وكان ذلك قرارًا."
+                "en": "Why does it stop being small?",
+                "ar": "ولماذا يتوقف عن كونه ضئيلًا؟"
             },
             {
                 "who": "B",
-                "en": "Demand plunged in the week the price went up.",
-                "ar": "هبط الطلب بحدّة في الأسبوع الذي ارتفع فيه السعر."
+                "en": "Because every month of waiting diminishes the case for that team.",
+                "ar": "لأن كل شهر انتظار يُضيّق حجة ذلك الفريق."
             },
             {
                 "who": "A",
-                "en": "Costs surge every winter, and the plan never allows for it.",
-                "ar": "تقفز التكاليف كل شتاء، والخطة لا تضع لها حسابًا."
+                "en": "Should we halt the launch or delay it?",
+                "ar": "فهل نوقف الإطلاق أم نؤجله؟"
             },
             {
                 "who": "B",
-                "en": "The second hire offsets the loss of the first contract, but only in year two.",
-                "ar": "التعيين الثاني يعوّض خسارة العقد الأول، لكن في السنة الثانية فقط."
+                "en": "Halt it, and keep the first one running, which is what we decided.",
+                "ar": "أوقفه، وأبقِ الأول قائمًا، وهذا ما قررناه."
             },
             {
                 "who": "A",
-                "en": "So the saving is real in year one and imaginary in year two.",
-                "ar": "إذن التوفير حقيقي في السنة الأولى وخيالي في الثانية."
+                "en": "What did demand do when we raised the price?",
+                "ar": "وماذا فعل الطلب حين رفعنا السعر؟"
             },
             {
                 "who": "B",
-                "en": "Say it in that order, and the order is the argument.",
-                "ar": "قولي ذلك بهذا الترتيب، فالترتيب هو الحجّة."
+                "en": "It plunged in the week of the rise and never came back.",
+                "ar": "هبط بحدّة في أسبوع الزيادة ولم يعد قط."
             },
             {
                 "who": "A",
-                "en": "The wage bill has risen steadily for three years.",
-                "ar": "ارتفعت كتلة الأجور بثبات ثلاث سنوات."
+                "en": "And costs?",
+                "ar": "والكلفة؟"
             },
             {
                 "who": "B",
-                "en": "And the workforce is a third temporary, which is why it rises.",
-                "ar": "والقوى العاملة ثلثها مؤقت، ولهذا ترتفع."
+                "en": "Each winter they surge, and the plan has never made room for it.",
+                "ar": "كل شتاء تقفز، والخطة لم تفسح لها مجالًا قط."
             },
             {
                 "who": "A",
-                "en": "Welfare spending is the line nobody wants to defend out loud.",
-                "ar": "إنفاق الرفاه هو البند الذي لا يريد أحد الدفاع عنه بصوت عالٍ."
+                "en": "If we cut back on travel, what breaks first?",
+                "ar": "وإن قلّلنا السفر، فما الذي ينكسر أولًا؟"
             },
             {
                 "who": "B",
-                "en": "Then defend it quietly and keep it.",
-                "ar": "إذن دافعي عنه بهدوء وأبقيه."
+                "en": "The second team meets nobody for two quarters, and the contract goes quiet.",
+                "ar": "لا يلتقي الفريق الثاني بأحد ربعين، والعقد يصمت."
             },
             {
                 "who": "A",
-                "en": "The spend will exceed the plan by the end of March.",
-                "ar": "سيتجاوز الإنفاق الخطة بنهاية مارس."
+                "en": "Does the second hire offset the first loss?",
+                "ar": "وهل يعوّض التعيين الثاني الخسارة الأولى؟"
             },
             {
                 "who": "B",
-                "en": "By how much, and what happens if we do nothing?",
-                "ar": "بكم، وماذا يحدث إن لم نفعل شيئًا؟"
+                "en": "Only in year two, which means the saving is imaginary when we need it.",
+                "ar": "في السنة الثانية فقط، أي أن التوفير خيالي حين نحتاجه."
             },
             {
                 "who": "A",
-                "en": "The service deteriorates before it improves, and that is the cost nobody counts.",
-                "ar": "تتدهور الخدمة قبل أن تتحسّن، وهذه هي التكلفة التي لا يحسبها أحد."
+                "en": "Has the wage bill really risen for three years?",
+                "ar": "وهل ارتفعت كلفة الأجور فعلًا ثلاث سنوات؟"
             },
             {
                 "who": "B",
-                "en": "Count it. Put a number on the deterioration.",
-                "ar": "احسبيها. ضعي رقمًا للتدهور."
+                "en": "Steadily, and the workforce is a third temporary, which is why.",
+                "ar": "بثبات، والقوى العاملة ثلثها مؤقت، ولهذا."
             },
             {
                 "who": "A",
-                "en": "They scaled back the launch to two cities in the same week.",
-                "ar": "قلّصوا الإطلاق إلى مدينتين في الأسبوع نفسه."
+                "en": "Which line will nobody defend?",
+                "ar": "وأي بند لن يدافع عنه أحد؟"
             },
             {
                 "who": "B",
-                "en": "Then the second city is the first thing to go, and say why.",
-                "ar": "إذن المدينة الثانية هي أول ما يُحذف، وقولي لماذا."
+                "en": "Welfare spending, so we defend it quietly and scale back the launch instead.",
+                "ar": "الإنفاق على الرفاه، فندافع عنه بهدوء ونقلّص الإطلاق بدلًا منه."
             }
         ]
     },
@@ -226,103 +227,103 @@ export const C1U5_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The significance of the order is that the small cuts came first.",
-                "ar": "أهمية الترتيب أن التخفيضات الصغيرة جاءت أولًا."
+                "en": "What is the significance of the order we signed?",
+                "ar": "وما أهمية الترتيب الذي وقّعناه؟"
             },
             {
                 "who": "B",
-                "en": "I did not choose that order, and I will sign it.",
-                "ar": "لم أختر ذلك الترتيب، وسأوقّعه."
+                "en": "That the small cuts were made first, which is not the order I would have picked.",
+                "ar": "أن التخفيضات الصغيرة جاءت أولًا، وهذا ليس الترتيب الذي كنت سأختاره."
             },
             {
                 "who": "A",
-                "en": "Had we known the payment was late, the order would have been different.",
-                "ar": "لو عرفنا أن الدفعة متأخرة، لكان الترتيب مختلفًا."
+                "en": "Did you know that when you signed?",
+                "ar": "وهل كنت تعرف ذلك حين وقّعت؟"
             },
             {
                 "who": "B",
-                "en": "We know now, and the order is what we have.",
-                "ar": "نحن نعرف الآن، والترتيب هو ما لدينا."
+                "en": "No. And now the whole review has to undergo a check in April.",
+                "ar": "لا. والآن على المراجعة كلها أن تخضع لفحص في أبريل."
             },
             {
                 "who": "A",
-                "en": "The second review will undergo a full check in April.",
-                "ar": "ستخضع المراجعة الثانية لفحص كامل في أبريل."
+                "en": "Hence the freeze until then?",
+                "ar": "ولهذا التجميد إلى ذلك الحين؟"
             },
             {
                 "who": "B",
-                "en": "And hence the freeze on hiring until then.",
-                "ar": "ولذلك تجميد التعيين حتى ذلك الحين."
+                "en": "Hence the freeze, and hence my signature on it.",
+                "ar": "لذلك التجميد، ولذلك توقيعي عليه."
             },
             {
                 "who": "A",
-                "en": "The second review is not excessive; the first one was.",
-                "ar": "المراجعة الثانية ليست مفرطة؛ الأولى كانت."
+                "en": "Was the second review excessive?",
+                "ar": "وهل كانت المراجعة الثانية مفرطة؟"
             },
             {
                 "who": "B",
-                "en": "That is a sentence for the minutes, not for me.",
-                "ar": "تلك جملة للمحضر، لا لي."
+                "en": "No, the first one was, and that is why this one exists.",
+                "ar": "لا، الأولى كانت مفرطة، ولهذا وُجدت هذه."
             },
             {
                 "who": "A",
-                "en": "Do we offset the loss with the levy money?",
-                "ar": "هل نعوّض الخسارة بمال الرسم؟"
+                "en": "Roughly what does it cost?",
+                "ar": "وكم تكلف قرابة؟"
             },
             {
                 "who": "B",
-                "en": "No. The levy is ring-fenced, and that is the one line I will not move.",
-                "ar": "لا. الرسم مخصّص للخدمة، وهذا هو البند الوحيد الذي لن أحرّكه."
+                "en": "Roughly a third of the whole cut, which nobody says out loud.",
+                "ar": "قرابة ثلث التخفيض كله، ولا يقوله أحد بصوت عالٍ."
             },
             {
                 "who": "A",
-                "en": "Then the quota stands and the order stands.",
-                "ar": "إذن الحصة تبقى والترتيب يبقى."
+                "en": "Will the spend exceed the plan by March?",
+                "ar": "وهل يتجاوز الإنفاق الخطة بحلول مارس؟"
             },
             {
                 "who": "B",
-                "en": "Say both, and say I signed it knowing the cost.",
-                "ar": "قولي الاثنين، وقولي إنني وقّعته وأنا أعرف التكلفة."
+                "en": "It will exceed it by April, and the plan was never a forecast.",
+                "ar": "سيتجاوزها في أبريل، والخطة لم تكن تنبؤًا قط."
             },
             {
                 "who": "A",
-                "en": "The stake the smaller departments have is in the order, not the total.",
-                "ar": "مصلحة الإدارات الأصغر في الترتيب، لا في الإجمالي."
+                "en": "Which cut is the strategic one?",
+                "ar": "وأي تخفيض هو الاستراتيجي؟"
             },
             {
                 "who": "B",
-                "en": "Then give them the order in writing before the meeting.",
-                "ar": "إذن أعطيهم الترتيب كتابةً قبل الاجتماع."
+                "en": "The one that makes the service deteriorate slowest, and nobody wants to hear that.",
+                "ar": "الذي يجعل الخدمة تتدهور بأبطأ ما يمكن، ولا أحد يريد سماع ذلك."
             },
             {
                 "who": "A",
-                "en": "Roughly a third of the cost is the second review.",
-                "ar": "قرابة ثلث التكلفة هو المراجعة الثانية."
+                "en": "What is the magnitude of the gap?",
+                "ar": "وما حجم الفجوة؟"
             },
             {
                 "who": "B",
-                "en": "Then a third of the argument is the second review.",
-                "ar": "إذن ثلث الحجّة هو المراجعة الثانية."
+                "en": "Four hundred thousand, near enough, and it grows while we talk.",
+                "ar": "أربعمئة ألف، قريبًا من ذلك، وتكبر ونحن نتكلم."
             },
             {
                 "who": "A",
-                "en": "I will bring the numbers on Monday and the order on Tuesday.",
-                "ar": "سأحضر الأرقام الاثنين والترتيب الثلاثاء."
+                "en": "Does the workforce know?",
+                "ar": "وهل تعرف القوى العاملة؟"
+            },
+            {
+                "who": "B",
+                "en": "A third of them are on temporary contracts, so they knew before we did.",
+                "ar": "ثلثهم بعقود مؤقتة، فعرفوا قبلنا."
+            },
+            {
+                "who": "A",
+                "en": "Then I bring the numbers on Monday.",
+                "ar": "إذن أجلب الأرقام الاثنين."
             },
             {
                 "who": "B",
                 "en": "Bring both on Monday. Tuesday is when people stop reading.",
-                "ar": "أحضري الاثنين معًا يوم الاثنين. الثلاثاء هو اليوم الذي يتوقّف فيه الناس عن القراءة."
-            },
-            {
-                "who": "A",
-                "en": "And if the second payment arrives late again?",
-                "ar": "وإن وصلت الدفعة الثانية متأخرة مرة أخرى؟"
-            },
-            {
-                "who": "B",
-                "en": "Then we undergo this whole meeting again, and I will remember who warned me.",
-                "ar": "إذن نخضع لهذا الاجتماع كله مرة أخرى، وسأتذكّر من حذّرني."
+                "ar": "اجلب الاثنين معًا يوم الاثنين. الثلاثاء هو حين يتوقف الناس عن القراءة."
             }
         ]
     }
