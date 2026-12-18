@@ -1,4 +1,4 @@
-// C1U9 dialogues: D240-D242, twenty lines each, both languages.
+// C1U9 dialogues.
 export const C1U9_DIALOGUES = [
     {
         "id": "D240",
@@ -9,8 +9,8 @@ export const C1U9_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The guidance says which option to test first, and I want to follow it.",
-                "ar": "يقول الإرشاد أي خيار يُختبر أولًا، وأريد اتباعه."
+                "en": "The guidance tells us which option to test first, and I intend to follow it.",
+                "ar": "الإرشادات تخبرنا بأي خيار نختبر أولًا، وأنا أنوي اتباعها."
             },
             {
                 "who": "B",
@@ -19,8 +19,8 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Cost is one dimension; time is another, and the second is applicable here.",
-                "ar": "الكلفة بُعد واحد، والوقت بُعد آخر، والثاني منطبق هنا."
+                "en": "Cost is one dimension and time is another, and it is the second that is applicable here.",
+                "ar": "الكلفة بُعد والوقت بُعد آخر، والثاني هو المنطبق هنا."
             },
             {
                 "who": "B",
@@ -34,8 +34,8 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Nothing compels us to decide in June.",
-                "ar": "لا شيء يُلزمنا بالبتّ في يونيو."
+                "en": "There is nothing compelling us to decide in June.",
+                "ar": "لا شيء يلزمنا بأن نقرر في يونيو."
             },
             {
                 "who": "A",
@@ -49,8 +49,8 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I have, and the pilot would commence in September.",
-                "ar": "فعلت، ويبدأ الاختبار التجريبي في سبتمبر."
+                "en": "I have, and the pilot commences in September.",
+                "ar": "فعلت، والتجربة تبدأ في سبتمبر."
             },
             {
                 "who": "B",
@@ -69,8 +69,8 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The default is to keep what we have, and that is the worst option.",
-                "ar": "الافتراضي هو الإبقاء على ما لدينا، وذلك أسوأ خيار."
+                "en": "By default we keep what we have, and that is the worst of the four.",
+                "ar": "بالافتراض نُبقي ما لدينا، وهذا أسوأ الأربعة."
             },
             {
                 "who": "B",
@@ -118,18 +118,18 @@ export const C1U9_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "We would deploy the change in one region first, and the report should say why.",
-                "ar": "سننشر التغيير في منطقة واحدة أولًا، وينبغي أن يقول التقرير لماذا."
+                "en": "Deploying it in one region first is what we would do, and the report should say why.",
+                "ar": "نشر التغيير في إقليم واحد أولًا هو ما سنفعله، والتقرير يجب أن يقول لماذا."
             },
             {
                 "who": "B",
-                "en": "The report does not differentiate the two risks at all.",
-                "ar": "لا يفرّق التقرير بين الخطرين على الإطلاق."
+                "en": "The report does not differentiate between the two risks.",
+                "ar": "التقرير لا يفرّق بين الخطرين."
             },
             {
                 "who": "A",
-                "en": "Then make the distinction between a delay and a failure.",
-                "ar": "إذن اعمل التمييز بين التأخير والفشل."
+                "en": "Then draw the distinction for them: a delay and a failure are not the same.",
+                "ar": "فارسم لهم الفرق: التأخير والفشل ليسا شيئًا واحدًا."
             },
             {
                 "who": "B",
@@ -138,8 +138,8 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The proposal should encompass both sites, not only the northern one.",
-                "ar": "ينبغي أن يشمل المقترح الموقعين، لا الشمالي فقط."
+                "en": "The proposal should encompass the second site as well.",
+                "ar": "يجب أن يشمل المقترح الموقع الثاني أيضًا."
             },
             {
                 "who": "B",
@@ -148,13 +148,13 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "In essence, the choice is between speed and control.",
-                "ar": "في الجوهر، الخيار بين السرعة والضبط."
+                "en": "In essence it is speed against control.",
+                "ar": "في جوهره، السرعة في مقابل التحكم."
             },
             {
                 "who": "B",
-                "en": "And anything in excess of two weeks needs approval.",
-                "ar": "وكل ما يتجاوز أسبوعين يتطلّب موافقة."
+                "en": "Anything in excess of a fortnight needs a signature from above.",
+                "ar": "أي شيء يزيد على أسبوعين يحتاج توقيعًا من الأعلى."
             },
             {
                 "who": "A",
@@ -168,8 +168,8 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A short trial would foster agreement, and it costs almost nothing.",
-                "ar": "تجربة قصيرة تعزّز الاتفاق، ولا تكاد تكلّف شيئًا."
+                "en": "Trialling it for a month would foster agreement at negligible cost.",
+                "ar": "تجربته لشهر تعزز الاتفاق بكلفة ضئيلة."
             },
             {
                 "who": "B",
@@ -227,8 +227,8 @@ export const C1U9_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The new check would integrate into the existing form without a new system.",
-                "ar": "الفحص الجديد سيندمج في النموذج القائم دون نظام جديد."
+                "en": "The new check integrates into the form we already have.",
+                "ar": "الفحص الجديد يندمج في النموذج الذي لدينا."
             },
             {
                 "who": "B",
@@ -237,8 +237,8 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A comparative reading of the two proposals helps here.",
-                "ar": "القراءة المقارنة للمقترحين تساعد هنا."
+                "en": "A comparative reading of both proposals would settle it faster than another meeting.",
+                "ar": "القراءة المقارنة للمقترحين ستحسم الأمر أسرع من اجتماع آخر."
             },
             {
                 "who": "B",
@@ -252,13 +252,13 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The conventional choice is the safest and the slowest.",
-                "ar": "الخيار التقليدي هو الأكثر أمنًا والأبطأ."
+                "en": "The conventional choice is safe and slow.",
+                "ar": "الخيار التقليدي آمن وبطيء."
             },
             {
                 "who": "A",
-                "en": "The case for the third option is the most convincing.",
-                "ar": "حجة الخيار الثالث هي الأكثر إقناعًا."
+                "en": "The case for the third is the most convincing.",
+                "ar": "وحجة الخيار الثالث هي الأكثر إقناعًا من بينها."
             },
             {
                 "who": "B",
@@ -272,8 +272,8 @@ export const C1U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The review singled out the second site for a trial.",
-                "ar": "أفردت المراجعة الموقع الثاني تحديدًا لإجراء تجربة."
+                "en": "It singled out the second site, and for good reason.",
+                "ar": "خصّت الموقع الثاني بالذكر، ولسبب وجيه."
             },
             {
                 "who": "A",

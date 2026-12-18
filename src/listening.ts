@@ -250,13 +250,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D240: [
         { q: "In Listening 1, what does the manager say compels them to decide before September?", options: ["The money.", "The board.", "The guidance.", "The trial."], answer: 0, why: "\"No, but the money compels us to decide before September.\"" },
-        { q: "What is the default if nobody decides?", options: ["Keeping what they have.", "Closing the second site.", "Starting the pilot.", "Asking the board."], answer: 0, why: "\"The default is to keep what we have, and that is the worst option.\"" },
+        { q: "What is the default if nobody decides?", options: ["Keeping what they have.", "Closing the second site.", "Starting the pilot.", "Asking the board."], answer: 0, why: "\"By default we keep what we have, and that is the worst of the four.\"" },
         { q: "Where does the condition go?", options: ["Under the recommendation.", "In a footnote.", "In the minutes.", "On the last page."], answer: 0, why: "\"Then I will put the condition under the recommendation, not in a footnote.\"" },
     ],
     D241: [
-        { q: "In Listening 2, what does the report fail to do?", options: ["Differentiate the two risks.", "Name the condition.", "Give the cost.", "List the regions."], answer: 0, why: "\"The report does not differentiate the two risks at all.\"" },
+        { q: "In Listening 2, what does the report fail to do?", options: ["Differentiate the two risks.", "Name the condition.", "Give the cost.", "List the regions."], answer: 0, why: "\"The report does not differentiate between the two risks.\"" },
         { q: "What is the hardest test they have?", options: ["Equity between the regions.", "The cost of the trial.", "The board vote.", "The review date."], answer: 0, why: "\"Equity between the regions is the hardest test we have.\"" },
-        { q: "What needs approval?", options: ["Anything in excess of two weeks.", "Any trial at all.", "Any new region.", "Any second payment."], answer: 0, why: "\"And anything in excess of two weeks needs approval.\"" },
+        { q: "What needs approval?", options: ["Anything in excess of two weeks.", "Any trial at all.", "Any new region.", "Any second payment."], answer: 0, why: "\"Anything in excess of a fortnight needs a signature from above.\"" },
     ],
     D242: [
         { q: "In Listening 3, what can they eliminate today?", options: ["Two of the four options.", "The trial.", "The condition.", "The review."], answer: 0, why: "\"Then we can eliminate two of the four options today.\"" },

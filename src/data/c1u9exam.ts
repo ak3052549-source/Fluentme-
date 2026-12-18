@@ -16,59 +16,55 @@ export const C1U9_EXAM = [
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "Both trials used the same measures, so their results are directly ___.",
+        "prompt": "One ___ between the sites is enough: the second has no staff.",
+        "q": "One ___ between the sites is enough: the second has no staff.",
         "options": [
-            "comparable",
-            "applicable",
-            "favourable",
-            "forthcoming"
-        ],
-        "answer": 0,
-        "why": "Comparable means able to be compared.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The ___ in this office is to keep what we already have.",
-        "options": [
-            "default",
-            "dimension",
+            "differentiation",
+            "comparison",
             "distinction",
-            "essence"
+            "dimension"
         ],
-        "answer": 0,
-        "why": "The default is the choice made when nobody decides.",
-        "asked": true
+        "answer": 2,
+        "why": "A distinction is the difference you draw between two things."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "Anything in ___ of two weeks waits for the chair.",
+        "prompt": "The ___ cost is lower than the first estimate, which is why we can go on.",
+        "q": "The ___ cost is lower than the first estimate, which is why we can go on.",
         "options": [
-            "excess",
-            "essence",
-            "equity",
-            "backing"
+            "probable",
+            "equivalent",
+            "conventional",
+            "promising"
         ],
         "answer": 0,
-        "why": "In excess of means more than.",
-        "asked": true
+        "why": "Probable means likely."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The review ___ out the second site after one failed trial.",
+        "prompt": "The third option is still the most ___, so it stays in.",
+        "q": "The third option is still the most ___, so it stays in.",
         "options": [
-            "singled",
-            "narrowed",
-            "settled",
-            "deployed"
+            "promising",
+            "ultimate",
+            "principal",
+            "comparable"
         ],
         "answer": 0,
-        "why": "Single out means choose one from a group.",
-        "asked": true
+        "why": "Promising means showing signs of success."
+    },
+    {
+        "kind": "word",
+        "prompt": "We should ___ the second site and give it the trial.",
+        "q": "We should ___ the second site and give it the trial.",
+        "options": [
+            "single out",
+            "narrow down",
+            "settle on",
+            "integrate"
+        ],
+        "answer": 0,
+        "why": "To single out is to choose one from a group."
     },
     {
         "kind": "grammar",
