@@ -134,31 +134,31 @@ export const C1U13_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the editor say the first line does?",
+        "prompt": "In Listening 1, what does the editor say about the second table?",
         "options": [
-            "It sets the orientation of everything after it.",
-            "It names the second source in the first line.",
-            "It gives the date of the second payment there.",
-            "It repeats the last page word for word."
+            "It is irrelevant and runs to a full page.",
+            "It repeats the argument in two lines.",
+            "It names the source of the second table.",
+            "It is the only table with a figure."
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"Then the intent of the first line is to set the orientation of everything after it.\"",
-        "q": "In Listening 1, what does the editor say the first line does?"
+        "why": "\"The second table is irrelevant and it runs to a full page.\"",
+        "q": "In Listening 1, what does the editor say about the second table?"
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what does the editor say the lengthy version does?",
+        "prompt": "In Listening 2, what does the editor say the lengthy version never does?",
         "options": [
-            "It repeats one point and never names the source.",
-            "It names the source and leaves the point out.",
-            "It gives the guideline and the index first.",
-            "It shortens the whole draft to one page only."
+            "Name a source.",
+            "State the rule.",
+            "Give a date.",
+            "Quote the review."
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"The lengthy version repeats one point and never names the source.\"",
-        "q": "In Listening 2, what does the editor say the lengthy version does?"
+        "why": "\"A lengthy three pages say one thing three times and name nobody.\"",
+        "q": "In Listening 2, what does the editor say the lengthy version never does?"
     },
     {
         "kind": "listen",

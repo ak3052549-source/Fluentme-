@@ -1,4 +1,4 @@
-// C1U13 dialogues.
+// C1U13 dialogues: D252-D254, twenty lines each, both languages.
 export const C1U13_DIALOGUES = [
     {
         "id": "D252",
@@ -9,103 +9,103 @@ export const C1U13_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The report asserts a cause in its first line and never shows it.",
-                "ar": "يجزم التقرير بسبب في سطره الأول ولا يُظهره قطّ."
+                "en": "Six sections, one idea, and the idea sits in the first line of the first section.",
+                "ar": "ستة أقسام، وفكرة واحدة، والفكرة في السطر الأول من القسم الأول."
             },
             {
                 "who": "B",
-                "en": "Then the intent of the first line is to set the orientation of everything after it.",
-                "ar": "إذن قصد السطر الأول أن يحدّد توجيه كل ما يأتي بعده."
+                "en": "Then read it to me, and I will tell you whether the six sections earn it.",
+                "ar": "إذن اقرئيها لي، وسأخبرك هل تستحقها الأقسام الستة."
             },
             {
                 "who": "A",
-                "en": "A partial reading of it gives the wrong number, and that is what happened last week.",
-                "ar": "قراءة جزئية له تعطي الرقم الخطأ، وهذا ما حدث الأسبوع الماضي."
+                "en": "'The change caused the fall.' That is the intent, stated once and never argued.",
+                "ar": "«التغيير سبب السقوط». هذه هي النية، تُذكر مرة ولا تُبرَّر أبدًا."
             },
             {
                 "who": "B",
-                "en": "The same claim persists through all six sections, so it is not an accident.",
-                "ar": "الدعوى نفسها لا تنقطع في الأقسام الستة، فليست مصادفة."
+                "en": "Then the rest of the piece is decoration.",
+                "ar": "إذن بقية النص زينة."
             },
             {
                 "who": "A",
-                "en": "The inclusion of one example decides how the whole rule is read.",
-                "ar": "إدراج مثال واحد يحدّد كيف تُقرأ القاعدة كلها."
+                "en": "A partial reading of the second section gives a different number from the one in the title.",
+                "ar": "قراءة جزئية للقسم الثاني تعطي رقمًا مختلفًا عن رقم العنوان."
             },
             {
                 "who": "B",
-                "en": "And the last page proclaims a result that the first four deny.",
-                "ar": "وتعلن الصفحة الأخيرة نتيجة تنفيها الأقسام الأربعة الأولى."
+                "en": "Which is the number the board will quote.",
+                "ar": "وهو الرقم الذي سيقتبسه المجلس."
             },
             {
                 "who": "A",
-                "en": "Six examples overwhelm the reader and hide the rule.",
-                "ar": "ستة أمثلة تغرق القارئ وتخفي القاعدة."
+                "en": "The inclusion of one example in section four decides how the whole rule is read.",
+                "ar": "إدراج مثال واحد في القسم الرابع يحدد كيف تُقرأ القاعدة كلها."
             },
             {
                 "who": "B",
-                "en": "The second table is irrelevant to the argument and takes a whole page.",
-                "ar": "الجدول الثاني غير ذي صلة بالحجّة ويأخذ صفحة كاملة."
+                "en": "Then move that example to the front, where it can be argued with.",
+                "ar": "إذن انقلي ذلك المثال إلى المقدمة، حيث يمكن مجادلته."
             },
             {
                 "who": "A",
-                "en": "One source is insufficient for a claim this size.",
-                "ar": "مصدر واحد أقل من اللازم لدعوى بهذا الحجم."
+                "en": "Section five has six examples and they overwhelm the reader into agreement.",
+                "ar": "القسم الخامس فيه ستة أمثلة، وهي تغرق القارئ حتى يوافق."
             },
             {
                 "who": "B",
-                "en": "If the rule survives the cut intact, the example can go.",
-                "ar": "إن بقيت القاعدة سليمة بعد الحذف، يمكن أن يُحذف المثال."
+                "en": "Six examples and no rule is a mood, not an argument.",
+                "ar": "ستة أمثلة بلا قاعدة مزاج، لا حجة."
             },
             {
                 "who": "A",
-                "en": "The first sentence is a marker of where the argument begins.",
-                "ar": "الجملة الأولى علامة على حيث تبدأ الحجّة."
+                "en": "The second table is irrelevant and it runs to a full page.",
+                "ar": "الجدول الثاني لا صلة له بالموضوع ويمتد صفحة كاملة."
             },
             {
                 "who": "B",
-                "en": "Leave an interval between the two claims or they read as one.",
-                "ar": "اترك فاصلًا بين الدعويين وإلا قُرئتا دعوى واحدة."
+                "en": "Cut it, and sum up what is left in one sentence.",
+                "ar": "احذفه، ولخّص ما تبقى في جملة واحدة."
             },
             {
                 "who": "A",
-                "en": "The first sentence is the indicator of what the writer wants.",
-                "ar": "الجملة الأولى علامة قياس على ما يريده الكاتب."
+                "en": "After the cut the rule is still intact, and the example is gone.",
+                "ar": "بعد الحذف تبقى القاعدة سليمة، ويذهب المثال."
             },
             {
                 "who": "B",
-                "en": "Then we initiate the summary with that sentence and not with the date.",
-                "ar": "إذن نستهلّ الملخّص بتلك الجملة لا بالتاريخ."
+                "en": "Then the example was never carrying the rule.",
+                "ar": "إذن المثال لم يكن يحمل القاعدة قط."
             },
             {
                 "who": "A",
-                "en": "The graphic in the last paragraph is what a summary loses first.",
-                "ar": "الرسم البياني في الفقرة الأخيرة هو أول ما يفقده الملخّص."
+                "en": "One exceptional case is doing the work of a rule, which is the real fault.",
+                "ar": "حالة استثنائية واحدة تقوم بعمل القاعدة، وهذا هو الخطأ الحقيقي."
             },
             {
                 "who": "B",
-                "en": "The evidence obliges the writer to name the source, and it never does.",
-                "ar": "يفرض الدليل على الكاتب أن يسمّي المصدر، ولا يسمّيه قطّ."
+                "en": "And the graphic beside it says more than the paragraph does.",
+                "ar": "والرسم البياني إلى جانبه يقول أكثر مما تقوله الفقرة."
             },
             {
                 "who": "A",
-                "en": "A fraction of the second table repeats the first, which is exceptional in a report this size.",
-                "ar": "جزء صغير من الجدول الثاني يكرّر الأول، وهذا استثنائي في تقرير بهذا الحجم."
+                "en": "A fraction of the third table repeats the second, and nobody noticed.",
+                "ar": "جزء من الجدول الثالث يعيد الثاني، ولم يلاحظ أحد."
             },
             {
                 "who": "B",
-                "en": "Sum up the argument in one sentence before you answer it.",
-                "ar": "أوجز الحجّة في جملة واحدة قبل أن تجيب عنها."
+                "en": "Then the evidence forces the writer to name the table it came from.",
+                "ar": "إذن يفرض الدليل على الكاتب أن يسمي الجدول الذي جاء منه."
             },
             {
                 "who": "A",
-                "en": "It boils down to one question and the writer avoids it.",
-                "ar": "يختصر الأمر إلى سؤال واحد والكاتب يتجنّبه."
+                "en": "Where does the argument begin? The first sentence is its marker.",
+                "ar": "أين تبدأ الحجة؟ الجملة الأولى هي علامتها."
             },
             {
                 "who": "B",
-                "en": "Leave out the story and the rule still stands on its own.",
-                "ar": "استبعد الحكاية وتبقى القاعدة قائمة بذاتها."
+                "en": "Then initiate the summary there: boil it down to one line, and leave out everything that is not the rule.",
+                "ar": "إذن ابدئي الملخص هناك: اختصريه إلى سطر واحد، واتركي كل ما ليس القاعدة."
             }
         ]
     },
@@ -118,103 +118,103 @@ export const C1U13_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The draft opens with a declaration the rest of the piece never supports.",
-                "ar": "تفتتح المسوّدة بإقرار لا يسنده باقي النص قطّ."
+                "en": "Your draft is long in three places and thin in the same three places.",
+                "ar": "مسودتك طويلة في ثلاثة مواضع ورقيقة في المواضع نفسها."
             },
             {
                 "who": "B",
-                "en": "The logic breaks down at the third section, not the second.",
-                "ar": "المنطق ينهار عند القسم الثالث، لا عند الثاني."
+                "en": "Then tell me where the logic stops being a logic.",
+                "ar": "إذن أخبريني أين يتوقف المنطق عن أن يكون منطقًا."
             },
             {
                 "who": "A",
-                "en": "The lengthy version repeats one point and never names the source.",
-                "ar": "النسخة الطويلة تكرّر نقطة واحدة ولا تسمّي المصدر قطّ."
+                "en": "In section three the reasoning holds twice and then gives out.",
+                "ar": "في القسم الثالث يصمد الاستدلال مرتين ثم ينقطع."
             },
             {
                 "who": "B",
-                "en": "The second report does likewise and reaches the opposite end.",
-                "ar": "التقرير الثاني يفعل كذلك ويصل إلى النهاية المعاكسة."
+                "en": "That is where the parallel case would have carried it.",
+                "ar": "هناك كانت الحالة الموازية ستحمله."
             },
             {
                 "who": "A",
-                "en": "The figure doubled, literally, and the report says so twice.",
-                "ar": "تضاعف الرقم، حرفيًا، والتقرير يقول ذلك مرتين."
+                "en": "You drop the parallel case and keep the anecdote, which is the wrong trade.",
+                "ar": "أسقطت الحالة الموازية وأبقيت الحكاية، وهذه مقايضة خاطئة."
             },
             {
                 "who": "B",
-                "en": "The literary example is the first thing a summary drops.",
-                "ar": "المثال الأدبي هو أول ما يُسقطه الملخّص."
+                "en": "The literary one is the example I could not make short.",
+                "ar": "المثال الأدبي هو ما لم أستطع اختصاره."
             },
             {
                 "who": "A",
-                "en": "A parallel case in the third section is the one the writer drops.",
-                "ar": "حالة موازية في القسم الثالث هي ما يُسقطه الكاتب."
+                "en": "A lengthy three pages say one thing three times and name nobody.",
+                "ar": "ثلاث صفحات مطولة تقول شيئًا واحدًا ثلاث مرات ولا تسمي أحدًا."
             },
             {
                 "who": "B",
-                "en": "The implication is that the second figure was never checked.",
-                "ar": "المقتضى أن الرقم الثاني لم يُتحقّق منه قطّ."
+                "en": "Then cut the repetition and keep the source.",
+                "ar": "إذن احذفي التكرار واحتفظي بالمصدر."
             },
             {
                 "who": "A",
-                "en": "You can infer the reason from the order of the sections.",
-                "ar": "يمكنك أن تستنتج السبب من ترتيب الأقسام."
+                "en": "The second report does likewise, so the fault is in the brief.",
+                "ar": "التقرير الثاني يفعل الأمر نفسه، فالعيب في التكليف."
             },
             {
                 "who": "B",
-                "en": "The frequent use of the passive keeps the doer out of the sentence.",
-                "ar": "الاستعمال المتكرّر للمجهول يُخرج الفاعل من الجملة."
+                "en": "Was the figure doubled? It doubled, literally, and I can show the table.",
+                "ar": "هل تضاعف الرقم؟ تضاعف حرفيًا، وأستطيع أن أُظهر الجدول."
             },
             {
                 "who": "A",
-                "en": "The text recommends and never says who would implement it.",
-                "ar": "النص يوصي ولا يقول قطّ من سيطبّقه."
+                "en": "Then say it once with the table and stop saying it.",
+                "ar": "إذن قلها مرة مع الجدول وتوقف عن قولها."
             },
             {
                 "who": "B",
-                "en": "The persistent question in the piece is who pays.",
-                "ar": "السؤال المثابر في النص هو من يدفع."
+                "en": "An occasional repetition is style. Mine was not occasional.",
+                "ar": "التكرار العارض أسلوب. وتكراري لم يكن عارضًا."
             },
             {
                 "who": "A",
-                "en": "The review applauds the method and questions the conclusion.",
-                "ar": "تُثني المراجعة على المنهج وتشكّك في النتيجة."
+                "en": "It was frequent enough to look like padding.",
+                "ar": "كان متكررًا بما يكفي ليبدو حشوًا."
             },
             {
                 "who": "B",
-                "en": "The hidden premise is in the first clause of the second paragraph.",
-                "ar": "المقدّمة الخفيّة في أول عبارة من الفقرة الثانية."
+                "en": "The review will applaud the method and question the conclusion, and they will be right.",
+                "ar": "ستُشيد المراجعة بالمنهج وتشكك في النتيجة، وسيكونون محقين."
             },
             {
                 "who": "A",
-                "en": "An occasional repetition is style and a frequent one is padding, so the cut is easy.",
-                "ar": "التكرار المتفرّق أسلوب والمتكرّر حشو، فالحذف سهل."
+                "en": "The persistent question is who pays, and you answer it on the last line.",
+                "ar": "السؤال الملح هو من يدفع، وأنت تجيب عنه في السطر الأخير."
             },
             {
                 "who": "B",
-                "en": "The first section is long and the second is not.",
-                "ar": "القسم الأول طويل والثاني ليس كذلك."
+                "en": "I answered it late because the answer is uncomfortable.",
+                "ar": "أجبت متأخرًا لأن الجواب غير مريح."
             },
             {
                 "who": "A",
-                "en": "The renowned name on the cover is not the person who wrote the short version.",
-                "ar": "الاسم الواسع الشهرة على الغلاف ليس من كتب النسخة القصيرة."
+                "en": "A renowned name sits on the cover, and he did not write the sections.",
+                "ar": "اسم شهير على الغلاف، وهو لم يكتب الأقسام."
             },
             {
                 "who": "B",
-                "en": "The editor keeps one page and so does the analyst.",
-                "ar": "المحرّرة تبقي صفحة واحدة وكذلك المحلّل."
+                "en": "Then the cover should say whose work it is.",
+                "ar": "إذن يجب أن يقول الغلاف لمن هذا العمل."
             },
             {
                 "who": "A",
-                "en": "Then leave out the third reason and keep the second.",
-                "ar": "إذن استبعدي السبب الثالث وأبقي الثاني."
+                "en": "What you never state is hidden in the second paragraph: the second site agreed.",
+                "ar": "ما لا تذكره قط مخفي في الفقرة الثانية: أن الموقع الثاني وافق."
             },
             {
                 "who": "B",
-                "en": "And sum it up in four words before Monday.",
-                "ar": "وأوجزه في أربع كلمات قبل الاثنين."
+                "en": "Then I will make it visible, or take it out.",
+                "ar": "إذن سأجعلها ظاهرة، أو سأحذفها."
             }
         ]
     },
@@ -247,8 +247,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two figures defy the explanation the report gives, and a partial account hides that.",
-                "ar": "رقمان يتحدّيان التفسير الذي يعطيه التقرير، والسرد الجزئي يخفي ذلك."
+                "en": "Two figures defy what the report explains, and the partial account hides it.",
+                "ar": "رقمان يتحديان ما يفسره التقرير، والحساب الجزئي يخفي ذلك."
             },
             {
                 "who": "B",
@@ -257,8 +257,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "One quotation bolsters the claim and the other weakens it.",
-                "ar": "اقتباس واحد يدعم الدعوى بقوّة والآخر يضعفها."
+                "en": "The first quotation bolsters the claim; the second undoes it.",
+                "ar": "الاقتباس الأول يعزز الادعاء؛ والثاني يبطله."
             },
             {
                 "who": "B",
@@ -267,8 +267,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And the memorable line is the one the summary has to keep.",
-                "ar": "والسطر اللافت للذاكرة هو ما يجب أن يحتفظ به الملخّص."
+                "en": "One line in the piece is memorable, and the summary must keep it.",
+                "ar": "سطر واحد في النص جدير بالتذكر، ويجب أن يحفظه الملخص."
             },
             {
                 "who": "B",
@@ -277,8 +277,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The writer's intervention is in the last paragraph, where she stops reporting.",
-                "ar": "تدخّل الكاتبة في الفقرة الأخيرة، حيث تتوقف عن النقل."
+                "en": "Her intervention comes in the last paragraph, where the reporting stops.",
+                "ar": "تدخلها يأتي في الفقرة الأخيرة، حيث يتوقف التقرير."
             },
             {
                 "who": "B",

@@ -195,10 +195,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the manager want the reader left with?", options: ["One question.", "Five questions.", "A footnote.", "An appendix."], answer: 0, why: '"Then re-add it now and leave the reader one question, not five."' },
     ],
     D252: [
-        { q: "In Listening 1, what does the editor say the first line does?", options: ["It sets the orientation of everything after it.", "It names the second source.", "It gives the date of the second payment.", "It repeats the last page."], answer: 0, why: '"Then the intent of the first line is to set the orientation of everything after it."' },
+        { q: "In Listening 1, what does the editor say about the second table?", options: ["It is irrelevant and runs to a full page.", "It repeats the argument in two lines.", "It names the source of the second table.", "It is the only table with a figure."], answer: 0, why: '"The second table is irrelevant and it runs to a full page."' },
     ],
     D253: [
-        { q: "In Listening 2, what does the guideline say about length?", options: ["One page.", "Two pages.", "Four pages.", "No limit."], answer: 0, why: '"The guideline says one page and we are at four."' },
+        { q: "In Listening 2, what does the editor say the lengthy version never does?", options: ["Name a source.", "State the rule.", "Give a date.", "Quote the review."], answer: 0, why: '"A lengthy three pages say one thing three times and name nobody."' },
     ],
     D254: [
         { q: "In Listening 3, what does the panel say one occurrence of a word is not?", options: ["A theme.", "A summary.", "An index.", "A declaration."], answer: 0, why: '"One occurrence of the word is not a theme."' },
