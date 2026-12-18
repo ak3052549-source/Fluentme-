@@ -95,6 +95,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D302: [
         { q: "In Listening 3, what can the state seize?", options: ["The building.", "The records.", "The court.", "The files."], answer: 0, why: '"The building, yes. The records belong to the court."' },
     ],
+    D303: [
+        { q: "In Listening 1, where did the proceeds go?", options: ["To the pension fund.", "To the bank.", "To the owners.", "To the warehouse."], answer: 0, why: '"We sold the old line in June, and the proceeds paid off the pension gap."' },
+    ],
+    D304: [
+        { q: "In Listening 2, how long did the debt last?", options: ["Ten years.", "Two years.", "Five years.", "One quarter."], answer: 0, why: '"The boom gave us two good years, and the debt gave us ten."' },
+    ],
+    D305: [
+        { q: "In Listening 3, what did streaming make worthless?", options: ["The discs sitting in the warehouse.", "The franchise fee paid in March.", "The cargo waiting at the port.", "The genetic patent from abroad."], answer: 0, why: '"Streaming emptied the disc warehouse in a season."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2430,6 +2439,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D300: { a: 'صحافية', b: 'صحافية ثانية' },
     D301: { a: 'صحافية', b: 'صحافية ثانية' },
     D302: { a: 'صحافية', b: 'صحافية ثانية' },
+    D303: { a: 'محاسب', b: 'مؤسِّسة' },
+    D304: { a: 'محاسب', b: 'مؤسِّسة' },
+    D305: { a: 'محاسب', b: 'مؤسِّسة' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

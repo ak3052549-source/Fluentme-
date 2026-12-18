@@ -1,0 +1,681 @@
+{
+    "unit": "C1U30",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U30-1-natural.mp3",
+            "text": "transaction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹænsˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U30-1-slow.mp3",
+            "text": "transaction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹænsˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U30-2-natural.mp3",
+            "text": "proceeds",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈoʊsiːdz"
+        },
+        {
+            "file": "public/wordaudio/C1U30-2-slow.mp3",
+            "text": "proceeds",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈoʊsiːdz"
+        },
+        {
+            "file": "public/wordaudio/C1U30-3-natural.mp3",
+            "text": "earnings",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɜːnɪŋz"
+        },
+        {
+            "file": "public/wordaudio/C1U30-3-slow.mp3",
+            "text": "earnings",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɜːnɪŋz"
+        },
+        {
+            "file": "public/wordaudio/C1U30-4-natural.mp3",
+            "text": "dividend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪvɪdˌɛnd"
+        },
+        {
+            "file": "public/wordaudio/C1U30-4-slow.mp3",
+            "text": "dividend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪvɪdˌɛnd"
+        },
+        {
+            "file": "public/wordaudio/C1U30-5-natural.mp3",
+            "text": "billionaire",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˌɪliənˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-5-slow.mp3",
+            "text": "billionaire",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˌɪliənˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-6-natural.mp3",
+            "text": "carbon",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːɹbən"
+        },
+        {
+            "file": "public/wordaudio/C1U30-6-slow.mp3",
+            "text": "carbon",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːɹbən"
+        },
+        {
+            "file": "public/wordaudio/C1U30-7-natural.mp3",
+            "text": "composer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈoʊzɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-7-slow.mp3",
+            "text": "composer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈoʊzɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-8-natural.mp3",
+            "text": "start-up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈstɑːɹˌtʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U30-8-slow.mp3",
+            "text": "start-up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈstɑːɹˌtʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U30-9-natural.mp3",
+            "text": "set-up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈsɛˌtʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U30-9-slow.mp3",
+            "text": "set-up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈsɛˌtʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U30-10-natural.mp3",
+            "text": "enterprise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛntɚpɹˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U30-10-slow.mp3",
+            "text": "enterprise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛntɚpɹˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U30-11-natural.mp3",
+            "text": "franchise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈæntʃaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U30-11-slow.mp3",
+            "text": "franchise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈæntʃaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U30-12-natural.mp3",
+            "text": "cue",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kjˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U30-12-slow.mp3",
+            "text": "cue",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kjˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U30-13-natural.mp3",
+            "text": "dairy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U30-13-slow.mp3",
+            "text": "dairy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U30-14-natural.mp3",
+            "text": "electronics",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ᵻlɛktɹˈɑːnɪks"
+        },
+        {
+            "file": "public/wordaudio/C1U30-14-slow.mp3",
+            "text": "electronics",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ᵻlɛktɹˈɑːnɪks"
+        },
+        {
+            "file": "public/wordaudio/C1U30-15-natural.mp3",
+            "text": "monopoly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mənˈɑːpəli"
+        },
+        {
+            "file": "public/wordaudio/C1U30-15-slow.mp3",
+            "text": "monopoly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mənˈɑːpəli"
+        },
+        {
+            "file": "public/wordaudio/C1U30-16-natural.mp3",
+            "text": "boom",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈuːm"
+        },
+        {
+            "file": "public/wordaudio/C1U30-16-slow.mp3",
+            "text": "boom",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈuːm"
+        },
+        {
+            "file": "public/wordaudio/C1U30-17-natural.mp3",
+            "text": "dip",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U30-17-slow.mp3",
+            "text": "dip",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U30-18-natural.mp3",
+            "text": "drift",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɹˈɪft"
+        },
+        {
+            "file": "public/wordaudio/C1U30-18-slow.mp3",
+            "text": "drift",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɹˈɪft"
+        },
+        {
+            "file": "public/wordaudio/C1U30-19-natural.mp3",
+            "text": "fabric",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈæbɹɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U30-19-slow.mp3",
+            "text": "fabric",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈæbɹɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U30-21-natural.mp3",
+            "text": "genetic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒɪnˈɛɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U30-21-slow.mp3",
+            "text": "genetic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒɪnˈɛɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U30-22-natural.mp3",
+            "text": "shipping",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɪpɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-22-slow.mp3",
+            "text": "shipping",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɪpɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-23-natural.mp3",
+            "text": "warehouse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɛɹhaʊs"
+        },
+        {
+            "file": "public/wordaudio/C1U30-23-slow.mp3",
+            "text": "warehouse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɛɹhaʊs"
+        },
+        {
+            "file": "public/wordaudio/C1U30-24-natural.mp3",
+            "text": "bulk",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈʌlk"
+        },
+        {
+            "file": "public/wordaudio/C1U30-24-slow.mp3",
+            "text": "bulk",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈʌlk"
+        },
+        {
+            "file": "public/wordaudio/C1U30-25-natural.mp3",
+            "text": "cargo",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːɹɡoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-25-slow.mp3",
+            "text": "cargo",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːɹɡoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-26-natural.mp3",
+            "text": "globalization",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡlˌoʊbəlᵻzˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U30-26-slow.mp3",
+            "text": "globalization",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡlˌoʊbəlᵻzˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U30-27-natural.mp3",
+            "text": "grocery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈoʊsɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U30-27-slow.mp3",
+            "text": "grocery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈoʊsɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U30-28-natural.mp3",
+            "text": "highway",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪweɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-28-slow.mp3",
+            "text": "highway",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪweɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-29-natural.mp3",
+            "text": "subscriber",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səbskɹˈaɪbɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-29-slow.mp3",
+            "text": "subscriber",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səbskɹˈaɪbɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-30-natural.mp3",
+            "text": "subscribe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səbskɹˈaɪb"
+        },
+        {
+            "file": "public/wordaudio/C1U30-30-slow.mp3",
+            "text": "subscribe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səbskɹˈaɪb"
+        },
+        {
+            "file": "public/wordaudio/C1U30-31-natural.mp3",
+            "text": "streaming",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈiːmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-31-slow.mp3",
+            "text": "streaming",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈiːmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-32-natural.mp3",
+            "text": "niche",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɪtʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-32-slow.mp3",
+            "text": "niche",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɪtʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U30-33-natural.mp3",
+            "text": "run past",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌn pˈæst"
+        },
+        {
+            "file": "public/wordaudio/C1U30-33-slow.mp3",
+            "text": "run past",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌn pˈæst"
+        },
+        {
+            "file": "public/wordaudio/C1U30-34-natural.mp3",
+            "text": "sound out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈaʊnd ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U30-34-slow.mp3",
+            "text": "sound out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈaʊnd ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U30-35-natural.mp3",
+            "text": "bring down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈɪŋ dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U30-35-slow.mp3",
+            "text": "bring down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈɪŋ dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U30-20-natural.mp3",
+            "text": "flavour",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈeɪvə"
+        },
+        {
+            "file": "public/wordaudio/C1U30-20-slow.mp3",
+            "text": "flavour",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈeɪvə"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U30S-1-sentence.mp3",
+            "text": "Every transaction leaves two records, and they should match.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-2-sentence.mp3",
+            "text": "The proceeds went to the pension fund, not to the owners.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-3-sentence.mp3",
+            "text": "The earnings were good and the cash was not there.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-4-sentence.mp3",
+            "text": "The dividend was cut in March and restored in October.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-5-sentence.mp3",
+            "text": "One billionaire paid for the whole pilot.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-6-sentence.mp3",
+            "text": "The carbon figure was published before the audit.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-7-sentence.mp3",
+            "text": "The composer sold the rights in one transaction and regretted it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-8-sentence.mp3",
+            "text": "The start-up had four people and one customer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-9-sentence.mp3",
+            "text": "The set-up cost more than the first year of sales.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-10-sentence.mp3",
+            "text": "The enterprise began in a garage and stayed small on purpose.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-11-sentence.mp3",
+            "text": "The franchise fee is paid once and the share is paid monthly.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-12-sentence.mp3",
+            "text": "The cue to sell came from the bank, not the board.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-13-sentence.mp3",
+            "text": "The dairy side of the business pays for everything else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-14-sentence.mp3",
+            "text": "The electronics line lost money for three years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-15-sentence.mp3",
+            "text": "A monopoly is not illegal; using it to set prices is.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-16-sentence.mp3",
+            "text": "The boom lasted two years and the debt lasted ten.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-17-sentence.mp3",
+            "text": "A dip in the third quarter is normal in that trade.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-18-sentence.mp3",
+            "text": "The drift from one product to another took five years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-19-sentence.mp3",
+            "text": "The fabric is bought in one country and cut in another.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-21-sentence.mp3",
+            "text": "The genetic work was done abroad and patented at home.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-22-sentence.mp3",
+            "text": "Shipping costs doubled in one month and nobody explained why.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-23-sentence.mp3",
+            "text": "The warehouse is full of last year's model.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-24-sentence.mp3",
+            "text": "They buy in bulk so that the unit price stays low.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-25-sentence.mp3",
+            "text": "The cargo sat at the port for eleven days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-26-sentence.mp3",
+            "text": "Globalization moved the factory and left the town.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-27-sentence.mp3",
+            "text": "The grocery chain bought the warehouse and closed the shop.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-28-sentence.mp3",
+            "text": "The highway cut twenty minutes off the delivery.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-29-sentence.mp3",
+            "text": "The subscriber pays for a year and leaves after three months.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-30-sentence.mp3",
+            "text": "Fewer people subscribe when the price rises in winter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-31-sentence.mp3",
+            "text": "Streaming made the warehouse of discs worthless overnight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-32-sentence.mp3",
+            "text": "The niche was small enough that nobody competed for it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-33-sentence.mp3",
+            "text": "Run the plan past the bank before you sign anything.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-34-sentence.mp3",
+            "text": "Sound out two buyers before the price is announced.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-35-sentence.mp3",
+            "text": "Can we bring down the cost of shipping?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U30S-20-sentence.mp3",
+            "text": "The flavour was changed and nobody told the shops.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
