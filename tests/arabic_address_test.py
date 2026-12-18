@@ -152,22 +152,26 @@ def main():
                     elif not to_woman and fem in toks and masc not in toks:
                         bad.append((unit, d['id'], i, 'to a man: %s, not %s' % (fem, masc), line['ar'][:70]))
     print('arabic_address_test: %d pair(s), %d line(s) checked' % (len(prs), checked))
-    FIRST_ENFORCED = 20
-    def num(u):
-        m = re.search(r'(\d+)$', u)
-        return int(m.group(1)) if m else 0
-    known = [b for b in bad if not (b[0].startswith('C1U') and num(b[0]) >= FIRST_ENFORCED)]
-    strict = [b for b in bad if b not in known]
-    if known:
-        by_unit = {}
-        for b in known:
-            by_unit[b[0]] = by_unit.get(b[0], 0) + 1
-        for u in sorted(by_unit):
-            print('  known %s: %d line(s)' % (u, by_unit[u]))
-    for unit, did, i, why, text in strict:
+    # The allowance is per unit and written down in docs/c1/c1-gate-backlog.md.
+    # A listed unit may not go over its number, and a unit that is not listed has
+    # no allowance at all, so every unit written from 20 onward is enforced from
+    # its first commit.
+    ALLOWANCE = {'C1U4': 2, 'C1U6': 6, 'C1U8': 4,
+                 'B1U4': 3, 'B1U5': 8, 'B1U6': 4, 'B1U7': 4, 'B1U8': 1, 'B1U9': 1,
+                 'B2U9': 1, 'B2U19': 2}
+    counts = {}
+    for unit, did, i, why, text in bad:
+        counts[unit] = counts.get(unit, 0) + 1
+    for u in sorted(counts):
+        if u in ALLOWANCE:
+            print('  known %s: %d of %d allowed' % (u, counts[u], ALLOWANCE[u]))
+    over = [u for u, c in counts.items() if c > ALLOWANCE.get(u, 0)]
+    for unit, did, i, why, text in bad:
+        if counts.get(unit, 0) <= ALLOWANCE.get(unit, 0):
+            continue
         print('  %s %s:%d %s | %s' % (unit, did, i, why, text))
-    if strict:
-        print('FAIL: %d line(s) address the wrong gender' % len(strict))
+    if over:
+        print('FAIL: %d unit(s) with more address findings than the backlog allows' % len(over))
         return 1
     return 0
 

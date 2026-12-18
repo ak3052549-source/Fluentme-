@@ -66,10 +66,25 @@ def main():
                 bad.append(('C1U%d' % n, '%s has %d word item(s): %s'
                             % (sec, len(seen.get(sec, [])), ', '.join(seen.get(sec, [])) or 'none')))
     print('exam_section_test: %d C1 unit(s) checked' % len(units))
+    # The allowance is per unit and written down in docs/c1/c1-gate-backlog.md.
+    # Units 1 to 12 are the ones the one-per-section pass has not reached yet; a
+    # listed unit may not go over its number, and a unit that is not listed has no
+    # allowance at all, so unit 13 onward is enforced from its first commit.
+    ALLOWANCE = {'C1U1': 2, 'C1U2': 3, 'C1U3': 2, 'C1U4': 3, 'C1U5': 5, 'C1U6': 3,
+                 'C1U7': 2, 'C1U8': 5, 'C1U9': 4, 'C1U10': 6, 'C1U11': 6, 'C1U12': 3}
+    counts = {}
     for unit, why in bad:
+        counts[unit] = counts.get(unit, 0) + 1
+    for unit in sorted(counts):
+        if unit in ALLOWANCE:
+            print('  known %s: %d of %d allowed' % (unit, counts[unit], ALLOWANCE[unit]))
+    over = [(u, c, ALLOWANCE[u]) for u, c in counts.items() if c > ALLOWANCE.get(u, 0)]
+    for unit, why in bad:
+        if unit in counts and counts[unit] <= ALLOWANCE.get(unit, 0):
+            continue
         print('  %s: %s' % (unit, why))
-    if bad:
-        print('FAIL: %d section(s) without exactly one word item' % len(bad))
+    if over:
+        print('FAIL: %d unit(s) with more section findings than the backlog allows' % len(over))
         return 1
     return 0
 

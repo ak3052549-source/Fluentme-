@@ -159,6 +159,10 @@ for t in \
     card_dialogue_echo_test \
     card_headword_unique_test \
     arabic_address_test \
+    exercise_reuse_test \
+    field_language_test \
+    imperative_match_test \
+    exam_section_test \
     exam_reuse_test \
     packet_exam_test \
     tool_shape_test

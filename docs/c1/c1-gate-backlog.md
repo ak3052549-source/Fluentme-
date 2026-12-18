@@ -96,3 +96,63 @@ it: **780 pattern items come from another unit, and 400 prompts are asked twice 
 exam**, across all 86 units. Unit 20's own line is the "Which sentence is correct?" prompt that
 every grammar item shares, which is by design, so the fix has to separate the design from the
 fault before it changes anything.
+
+## The allowances the gate now carries, per unit, 18 December 2026
+
+Four checks went into `scripts/check_content.sh` today: `exercise_reuse_test`,
+`field_language_test`, `imperative_match_test` and `exam_section_test`, and the address
+check learned to read the scene. Two of them cannot be green on the tree as it stands, so
+they carry an allowance. It is per unit, it is this list, and it is the only place it
+lives: a listed unit may not go over its number, and a unit that is not listed has no
+allowance at all. Units 22 and up are enforced from their first commit.
+
+### `exam_section_test`: sections without exactly one word item
+
+| unit | findings allowed |
+| --- | --- |
+| C1U1 | 2 |
+| C1U2 | 3 |
+| C1U3 | 2 |
+| C1U4 | 3 |
+| C1U5 | 5 |
+| C1U6 | 3 |
+| C1U7 | 2 |
+| C1U8 | 5 |
+| C1U9 | 4 |
+| C1U10 | 6 |
+| C1U11 | 6 |
+| C1U12 | 3 |
+
+Total 44, which is the count this file has carried since the check was written.
+
+### `arabic_address_test`: lines addressing the wrong gender, now that the scene is read
+
+| unit | findings allowed |
+| --- | --- |
+| C1U4 | 2 |
+| C1U6 | 6 |
+| C1U8 | 4 |
+
+### The B2 findings from the same check, counted and not fixed
+
+The scene reading also found 24 lines below C1. They are not this pass's work and are not
+fixed; they are here so they are counted instead of living in a message.
+
+| unit | findings |
+| --- | --- |
+| B1U4 | 3 |
+| B1U5 | 8 |
+| B1U6 | 4 |
+| B1U7 | 4 |
+| B1U8 | 1 |
+| B1U9 | 1 |
+| B2U9 | 1 |
+| B2U19 | 2 |
+
+### Not wired, and why
+
+`plagiarism_test` stays out until its report is in. `dialogue_cast_test`,
+`pattern_discrimination_test`, `reason_scope_test`, `listen_test`, `drill_test`,
+`manifest_bank_test`, `export_parse_test`, `install_manifest_shape_test`,
+`merge_sig_test`, `seed_test`, `daycount_test`, `a2_level_test` and `b1_level_test` answer
+questions nothing has been bitten by yet, and the list stops growing here.
