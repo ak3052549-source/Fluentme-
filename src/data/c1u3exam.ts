@@ -16,8 +16,8 @@ export const C1U3_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Nobody disputes the ___ figures: the money is spent and the receipts exist.",
-        "q": "Nobody disputes the ___ figures: the money is spent and the receipts exist.",
+        "prompt": "The ___ for the year came to more than the whole grant.",
+        "q": "The ___ for the year came to more than the whole grant.",
         "options": [
             "expenditure",
             "completion",
@@ -25,12 +25,12 @@ export const C1U3_EXAM = [
             "subsequent"
         ],
         "answer": 0,
-        "why": "Expenditure is the money that is spent."
+        "why": "Expenditure is money that has actually been spent."
     },
     {
         "kind": "word",
-        "prompt": "The ___ for the whole plan is one number: what the council will pay.",
-        "q": "The ___ for the whole plan is one number: what the council will pay.",
+        "prompt": "The ___ on the whole plan is one number: what the council will pay.",
+        "q": "The ___ on the whole plan is one number: what the council will pay.",
         "options": [
             "constraint",
             "endorsement",
@@ -42,13 +42,13 @@ export const C1U3_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "There was no ___ that the stock had run down.",
-        "q": "There was no ___ that the stock had run down.",
+        "prompt": "There was no ___ that the stock had run low.",
+        "q": "There was no ___ that the stock had run low.",
         "options": [
             "indication",
-            "proportion",
-            "consultation",
-            "completion"
+            "assumption",
+            "suspicion",
+            "expectation"
         ],
         "answer": 0,
         "why": "An indication is a sign that something is true."
@@ -75,7 +75,7 @@ export const C1U3_EXAM = [
             "it is still widely held that the tender was decided in advance.",
             "it is still widely hold that the tender was decided in advance.",
             "it is still widely held that the tender the decision in advance.",
-            "it is still widely held that the tender was decided by them in advance."
+            "it is still widely held that the tender was deciding in advance."
         ],
         "answer": 0,
         "why": "The participle is held, and the clause after that needs a verb of its own."
@@ -85,13 +85,13 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it is now generally agreed that the minutes were taken down wrongly.",
-            "it is now generally agree that the minutes were taken down wrongly.",
-            "it is now generally agreed that the minutes taken down wrongly.",
-            "it is now generally agreed that the minutes were taken down wrongly by them wrongly."
+            "the minutes are now generally agreed to have been taken down incorrectly.",
+            "the minutes are now generally agree to have been taken down incorrectly.",
+            "the minutes are now generally agreed to have taken down incorrectly.",
+            "the minutes now generally agreed to have been taken down incorrectly."
         ],
         "answer": 0,
-        "why": "Agreed is the participle, and the passive clause needs were."
+        "why": "Agreed is the participle, the passive needs have been, and the subject needs are before it."
     },
     {
         "kind": "grammar",
@@ -101,10 +101,10 @@ export const C1U3_EXAM = [
             "the order is widely held to have been placed twice.",
             "the order is widely held to has been placed twice.",
             "the order is widely hold to have been placed twice.",
-            "the order widely held to have been placed twice."
+            "the order is widely held to have being placed twice."
         ],
         "answer": 0,
-        "why": "Held takes to + perfect infinitive, and the passive needs is."
+        "why": "Held takes to + perfect infinitive: to have been placed."
     },
     {
         "kind": "pattern",
@@ -117,21 +117,21 @@ export const C1U3_EXAM = [
             "She drew the recording up from the summary."
         ],
         "answer": 0,
-        "why": "Draw up takes the object after it, and the pronoun goes between draw and up.",
+        "why": "Draw up takes the object after it, but a pronoun goes between draw and up: drew it up, never drew up it.",
         "target": "draw up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The note lists in order what was agreed and what was held back. Which sentence says this?",
+        "prompt": "The note lists in order what was agreed and what was set aside. Which sentence says this?",
         "options": [
-            "The note sets out what was agreed and what was held back.",
-            "The note sets it out what was agreed and what was held back.",
-            "The note sets out it to record the agreement and the hold-back.",
-            "The note sets out them in order, agreement first and hold-back second."
+            "The note sets out the agreement and the exception in order.",
+            "The note sets it out in order, agreement first and exception second.",
+            "The note sets them out what was agreed and what was set aside.",
+            "The note sets out to record the agreement and the exception."
         ],
         "answer": 0,
-        "why": "Set out takes the object after it; a pronoun goes between set and out.",
+        "why": "Set out takes the object after it, and a pronoun goes between set and out: set them out, never set out them.",
         "target": "set out"
     },
     {
