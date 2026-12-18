@@ -1,0 +1,681 @@
+{
+    "unit": "C1U25",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U25-1-natural.mp3",
+            "text": "aesthetic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛsθˈɛɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-1-slow.mp3",
+            "text": "aesthetic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛsθˈɛɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-2-natural.mp3",
+            "text": "composition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːmpəzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U25-2-slow.mp3",
+            "text": "composition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːmpəzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U25-3-natural.mp3",
+            "text": "depict",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻpˈɪkt"
+        },
+        {
+            "file": "public/wordaudio/C1U25-3-slow.mp3",
+            "text": "depict",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻpˈɪkt"
+        },
+        {
+            "file": "public/wordaudio/C1U25-4-natural.mp3",
+            "text": "canvas",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈænvəs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-4-slow.mp3",
+            "text": "canvas",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈænvəs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-5-natural.mp3",
+            "text": "verse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɜːs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-5-slow.mp3",
+            "text": "verse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɜːs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-6-natural.mp3",
+            "text": "melody",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɛlədi"
+        },
+        {
+            "file": "public/wordaudio/C1U25-6-slow.mp3",
+            "text": "melody",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɛlədi"
+        },
+        {
+            "file": "public/wordaudio/C1U25-7-natural.mp3",
+            "text": "glimpse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡlˈɪmps"
+        },
+        {
+            "file": "public/wordaudio/C1U25-7-slow.mp3",
+            "text": "glimpse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡlˈɪmps"
+        },
+        {
+            "file": "public/wordaudio/C1U25-8-natural.mp3",
+            "text": "excellence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛksələns"
+        },
+        {
+            "file": "public/wordaudio/C1U25-8-slow.mp3",
+            "text": "excellence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛksələns"
+        },
+        {
+            "file": "public/wordaudio/C1U25-9-natural.mp3",
+            "text": "superb",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "suːpˈɜːb"
+        },
+        {
+            "file": "public/wordaudio/C1U25-9-slow.mp3",
+            "text": "superb",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "suːpˈɜːb"
+        },
+        {
+            "file": "public/wordaudio/C1U25-10-natural.mp3",
+            "text": "terrific",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɚɹˈɪfɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-10-slow.mp3",
+            "text": "terrific",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɚɹˈɪfɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-11-natural.mp3",
+            "text": "glorious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡlˈɔːɹiəs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-11-slow.mp3",
+            "text": "glorious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡlˈɔːɹiəs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-12-natural.mp3",
+            "text": "vibrant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈaɪbɹənt"
+        },
+        {
+            "file": "public/wordaudio/C1U25-12-slow.mp3",
+            "text": "vibrant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈaɪbɹənt"
+        },
+        {
+            "file": "public/wordaudio/C1U25-13-natural.mp3",
+            "text": "magnificent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mæɡnˈɪfɪsənt"
+        },
+        {
+            "file": "public/wordaudio/C1U25-13-slow.mp3",
+            "text": "magnificent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mæɡnˈɪfɪsənt"
+        },
+        {
+            "file": "public/wordaudio/C1U25-14-natural.mp3",
+            "text": "gorgeous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈɔːɹdʒəs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-14-slow.mp3",
+            "text": "gorgeous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈɔːɹdʒəs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-15-natural.mp3",
+            "text": "crude",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈuːd"
+        },
+        {
+            "file": "public/wordaudio/C1U25-15-slow.mp3",
+            "text": "crude",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈuːd"
+        },
+        {
+            "file": "public/wordaudio/C1U25-16-natural.mp3",
+            "text": "harmony",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːɹməni"
+        },
+        {
+            "file": "public/wordaudio/C1U25-16-slow.mp3",
+            "text": "harmony",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːɹməni"
+        },
+        {
+            "file": "public/wordaudio/C1U25-17-natural.mp3",
+            "text": "echo",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛkoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-17-slow.mp3",
+            "text": "echo",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛkoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-18-natural.mp3",
+            "text": "comic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-18-slow.mp3",
+            "text": "comic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-19-natural.mp3",
+            "text": "tragic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈædʒɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-19-slow.mp3",
+            "text": "tragic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈædʒɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-20-natural.mp3",
+            "text": "moving",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈuːvɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-20-slow.mp3",
+            "text": "moving",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈuːvɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-21-natural.mp3",
+            "text": "terrify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛɹᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-21-slow.mp3",
+            "text": "terrify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛɹᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-22-natural.mp3",
+            "text": "charm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɑːɹm"
+        },
+        {
+            "file": "public/wordaudio/C1U25-22-slow.mp3",
+            "text": "charm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɑːɹm"
+        },
+        {
+            "file": "public/wordaudio/C1U25-23-natural.mp3",
+            "text": "charming",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɑːɹmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-23-slow.mp3",
+            "text": "charming",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɑːɹmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-24-natural.mp3",
+            "text": "tremendous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹəmˈɛndəs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-24-slow.mp3",
+            "text": "tremendous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹəmˈɛndəs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-26-natural.mp3",
+            "text": "fantasy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈæntəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U25-26-slow.mp3",
+            "text": "fantasy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈæntəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U25-27-natural.mp3",
+            "text": "lyric",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪɹɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-27-slow.mp3",
+            "text": "lyric",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪɹɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U25-28-natural.mp3",
+            "text": "wisdom",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɪzdəm"
+        },
+        {
+            "file": "public/wordaudio/C1U25-28-slow.mp3",
+            "text": "wisdom",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɪzdəm"
+        },
+        {
+            "file": "public/wordaudio/C1U25-29-natural.mp3",
+            "text": "domain",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dəmˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U25-29-slow.mp3",
+            "text": "domain",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dəmˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U25-30-natural.mp3",
+            "text": "formula",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːɹmjʊlə"
+        },
+        {
+            "file": "public/wordaudio/C1U25-30-slow.mp3",
+            "text": "formula",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːɹmjʊlə"
+        },
+        {
+            "file": "public/wordaudio/C1U25-31-natural.mp3",
+            "text": "fabulous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈæbjʊləs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-31-slow.mp3",
+            "text": "fabulous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈæbjʊləs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-32-natural.mp3",
+            "text": "spectacular",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spɛktˈækjʊlɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-32-slow.mp3",
+            "text": "spectacular",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spɛktˈækjʊlɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U25-33-natural.mp3",
+            "text": "live up to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪv ˈʌp tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U25-33-slow.mp3",
+            "text": "live up to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪv ˈʌp tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U25-34-natural.mp3",
+            "text": "fall flat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːl flˈæt"
+        },
+        {
+            "file": "public/wordaudio/C1U25-34-slow.mp3",
+            "text": "fall flat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːl flˈæt"
+        },
+        {
+            "file": "public/wordaudio/C1U25-35-natural.mp3",
+            "text": "get across",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɛt əkɹˈɑːs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-35-slow.mp3",
+            "text": "get across",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɛt əkɹˈɑːs"
+        },
+        {
+            "file": "public/wordaudio/C1U25-25-natural.mp3",
+            "text": "romance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "rˈəʊmæns"
+        },
+        {
+            "file": "public/wordaudio/C1U25-25-slow.mp3",
+            "text": "romance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "rˈəʊmæns"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U25S-1-sentence.mp3",
+            "text": "The aesthetic argument of the book is stronger than its history.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-2-sentence.mp3",
+            "text": "The composition is careful: every chapter answers the one before.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-3-sentence.mp3",
+            "text": "The novel depicts a village that is already disappearing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-4-sentence.mp3",
+            "text": "The canvas is small and the crowd in it is enormous.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-5-sentence.mp3",
+            "text": "The verse is plain and the last line is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-6-sentence.mp3",
+            "text": "The melody returns in the third movement, slower.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-7-sentence.mp3",
+            "text": "The book gives a glimpse of the workshop and then leaves it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-8-sentence.mp3",
+            "text": "Its excellence is in the detail, not in the argument.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-9-sentence.mp3",
+            "text": "The second chapter is superb and the rest does not reach it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-10-sentence.mp3",
+            "text": "It is a terrific read and a weak piece of research.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-11-sentence.mp3",
+            "text": "The photographs are glorious and they carry the whole book.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-12-sentence.mp3",
+            "text": "The market scenes are vibrant and the offices are not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-13-sentence.mp3",
+            "text": "The final chapter is magnificent and slightly too long.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-14-sentence.mp3",
+            "text": "The design is gorgeous and the index is unusable.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-15-sentence.mp3",
+            "text": "The opening is crude, as if it were written in one night.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-16-sentence.mp3",
+            "text": "There is no harmony between the two halves of the book.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-17-sentence.mp3",
+            "text": "The last page is an echo of the first and adds nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-18-sentence.mp3",
+            "text": "The comic scenes work and the serious ones do not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-19-sentence.mp3",
+            "text": "The tragic ending is earned, which is rare.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-20-sentence.mp3",
+            "text": "The funeral scene is moving without being sentimental.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-21-sentence.mp3",
+            "text": "The chapter on the fire terrifies and explains at once.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-22-sentence.mp3",
+            "text": "Its charm comes from the voice, not from the plot.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-23-sentence.mp3",
+            "text": "A charming book that says less than it thinks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-24-sentence.mp3",
+            "text": "It took tremendous work and it shows on every page.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-26-sentence.mp3",
+            "text": "The fantasy is controlled, which is why it convinces.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-27-sentence.mp3",
+            "text": "The lyric passages are the ones worth reading twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-28-sentence.mp3",
+            "text": "There is wisdom in the book and it is not in the conclusion.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-29-sentence.mp3",
+            "text": "History is her domain and the economics is borrowed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-30-sentence.mp3",
+            "text": "The book follows a formula and follows it well.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-31-sentence.mp3",
+            "text": "The claims on the cover are fabulous and the text is sober.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-32-sentence.mp3",
+            "text": "The ending is spectacular and it solves nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-33-sentence.mp3",
+            "text": "The book does not live up to its first chapter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-34-sentence.mp3",
+            "text": "The joke falls flat because the scene has no air in it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-35-sentence.mp3",
+            "text": "The chapter gets its point across in four pages.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U25S-25-sentence.mp3",
+            "text": "The romance is the weakest thread in a strong book.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

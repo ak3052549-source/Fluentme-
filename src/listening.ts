@@ -50,6 +50,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D287: [
         { q: "In Listening 3, where was the strongest number?", options: ["In the appendix.", "In the summary.", "In the meeting.", "In the seminar."], answer: 0, why: '"The irony is that our strongest number was in the appendix."' },
     ],
+    D288: [
+        { q: "In Listening 1, what does the book show disappearing?", options: ["A trade.", "A village.", "A family.", "A language."], answer: 0, why: '"It shows a trade disappearing and refuses to mourn it."' },
+    ],
+    D289: [
+        { q: "In Listening 2, which part of the book is the weakest thread?", options: ["The romance.", "The fire chapter.", "The conclusion.", "The opening."], answer: 0, why: '"There is a romance in it, and it is the weakest thread."' },
+    ],
+    D290: [
+        { q: "In Listening 3, what is the review worth doing?", options: ["Reading, not quoting.", "Quoting, not reading.", "Neither reading nor quoting.", "Both, equally."], answer: 0, why: '"Then the review is: worth reading, not worth quoting."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2370,6 +2379,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D285: { a: 'معلنة', b: 'معلنة ثانية' },
     D286: { a: 'معلنة', b: 'معلنة ثانية' },
     D287: { a: 'معلنة', b: 'معلنة ثانية' },
+    D288: { a: 'ناقدة', b: 'ناقدة ثانية' },
+    D289: { a: 'ناقدة', b: 'ناقدة ثانية' },
+    D290: { a: 'ناقدة', b: 'ناقدة ثانية' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

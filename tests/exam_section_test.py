@@ -78,7 +78,7 @@ def main():
     for unit in sorted(counts):
         if unit in ALLOWANCE:
             print('  known %s: %d of %d allowed' % (unit, counts[unit], ALLOWANCE[unit]))
-    over = [(u, c, ALLOWANCE[u]) for u, c in counts.items() if c > ALLOWANCE.get(u, 0)]
+    over = [(u, c, ALLOWANCE.get(u, 0)) for u, c in counts.items() if c > ALLOWANCE.get(u, 0)]
     for unit, why in bad:
         if unit in counts and counts[unit] <= ALLOWANCE.get(unit, 0):
             continue

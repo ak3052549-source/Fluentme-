@@ -1,0 +1,19 @@
+[
+ "tragic: single entry",
+ "moving: single entry",
+ "terrify: single entry",
+ "charm: single entry",
+ "charming: single entry",
+ "tremendous: entries share one stress pattern, so not a heteronym",
+ "romance: exception list: hand-written phonemes, verified by the recogniser",
+ "fantasy: entries share one stress pattern, so not a heteronym",
+ "lyric: single entry",
+ "wisdom: single entry",
+ "domain: single entry",
+ "formula: single entry",
+ "fabulous: single entry",
+ "spectacular: single entry",
+ "live up to: phrasal: model phonemes, dictionary checks the parts",
+ "fall flat: phrasal: model phonemes, dictionary checks the parts",
+ "get across: phrasal: model phonemes, dictionary checks the parts"
+]
