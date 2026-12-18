@@ -142,7 +142,7 @@ export const C1U23_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, who decides a marriage now?",
+        "prompt": "In Listening 2, who decides a marriage on that street now?",
         "options": [
             "Neither the tribe nor the parents.",
             "The tribe, as it always did.",
@@ -151,7 +151,7 @@ export const C1U23_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"Who decides a marriage here now? Nothing unifies the two halves of this street.\""
+        "why": "\"Not the tribe, not the parents. And the tourists find it exotic, which pays for the roof.\""
     },
     {
         "kind": "listen",

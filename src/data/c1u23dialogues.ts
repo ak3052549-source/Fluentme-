@@ -15,7 +15,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The order of it. The ritual had a fixed order, and everyone knew their place.",
-                "ar": "بترتيبه. كانت للطقس ترتيب ثابت، وكان كل واحد يعرف موقعه."
+                "ar": "بترتيبه. كانت للطقس ترتيب ثابت، وكان كل فرد يعرف موقعه."
             },
             {
                 "who": "A",
@@ -25,7 +25,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Worship was in the courtyard, and the whole street could hear it.",
-                "ar": "كانت العبادة في الحوش، والشارع كله يسمعها."
+                "ar": "كانت العبادة في الفناء، والشارع كله يسمعها."
             },
             {
                 "who": "A",
@@ -74,13 +74,13 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The opera house was full in 1970 and empty by 1990, and nobody here went.",
-                "ar": "دار الأوبرا كانت ممتلئة في 1970 وفارغة في 1990، ولم يدخلها أحد من هنا."
+                "en": "There was none here: the opera house was full in 1970 and empty by 1990, and nobody from this street ever went in.",
+                "ar": "لم تكن فيه موسيقى: كانت دار الأوبرا ممتلئة في 1970 وفارغة في 1990، ولم يدخلها أحد من هذا الشارع."
             },
             {
                 "who": "A",
                 "en": "So what did people actually do differently from us?",
-                "ar": "إذن ما الذي كان الناس يفعلونه مختلفًا عنا؟"
+                "ar": "إذن ما الذي كان الناس يفعلونه على نحو مختلف عنا؟"
             },
             {
                 "who": "B",
@@ -163,23 +163,23 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The mother's outlook moved one winter at a time; the daughter's moved in a year.",
-                "ar": "نظرة الأم تحركت شتاءً شتاءً؛ ونظرة الابنة تحركت في سنة."
+                "en": "Their outlook was liberal about dress and nothing else, and the daughter came a generation later.",
+                "ar": "كانت نظرتهم ليبرالية في اللباس ولا شيء غيره، وجاءت الابنة بعد جيل."
             },
             {
                 "who": "A",
                 "en": "Did the school stay secular while the street changed?",
-                "ar": "وهل بقي المدرسة علمانية والشارع يتغير؟"
+                "ar": "وهل بقيت المدرسة علمانية والشارع يتغير؟"
             },
             {
                 "who": "B",
-                "en": "It kept its ethnic mix and the indigenous names on the shopfronts.",
-                "ar": "احتفظت بمزيجها العرقي وبالأسماء الأصلية على واجهات المحلات."
+                "en": "It stayed secular, and the street kept its ethnic mix and its indigenous names.",
+                "ar": "بقيت علمانية، واحتفظ الشارع بمزيجه العرقي وأسمائه الأصلية."
             },
             {
                 "who": "A",
-                "en": "Who decides a marriage here now? Nothing unifies the two halves of this street.",
-                "ar": "من يقرر الزواج هنا الآن؟ لا شيء يوحد نصفي هذا الشارع."
+                "en": "Who decides a marriage here now, with nothing to unify the two halves?",
+                "ar": "من يقرر الزواج هنا الآن، ولا شيء يوحد النصفين؟"
             },
             {
                 "who": "B",
@@ -204,7 +204,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The ones whose skill stopped being worth money were not counted at all.",
-                "ar": "ومن توقفت مهارتهم عن أن تساوي مالًا لم يُحصوا أصلًا."
+                "ar": "ومن توقفت مهارتهم عن أن تساوي مالًا لم يُحصَ أحد منهم أصلًا."
             },
             {
                 "who": "A",
@@ -213,8 +213,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Forty hours of recording. Between refusal and adoption there is a spectrum, and most of us are in the middle.",
-                "ar": "أربعون ساعة تسجيل. بين الرفض والتبني طيف، ومعظمنا في الوسط."
+                "en": "Forty hours of recording. Most of us sit on the spectrum between refusing the change and adopting it, and nobody has drawn the line.",
+                "ar": "أربعون ساعة تسجيل. معظمنا على طيف بين رفض التغيير وتبنيه، ولم يرسم أحد الخط."
             }
         ]
     },
@@ -233,7 +233,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The rebellion began over a wedding, and by June it was about the law.",
-                "ar": "التمرد بدأ بسبب عرس، وفي يونيو كان عن القانون."
+                "ar": "التمرد بدأ بسبب عرس، وبحلول يونيو كان عن القانون."
             },
             {
                 "who": "A",
@@ -253,7 +253,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The newspaper portrayed her as scandalous, and the photograph did the rest.",
-                "ar": "الصحيفة صوّرتها فاضحة، والصورة فعلت الباقي."
+                "ar": "الصحيفة صوّرتها على أنها فاضحة، والصورة فعلت الباقي."
             },
             {
                 "who": "A",
@@ -263,7 +263,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The ribbon was symbolic, since the road had been carrying traffic for a month.",
-                "ar": "الشريط كان رمزيًا، فالطريق كان يحمل الحركة منذ شهر."
+                "ar": "الشريط كان رمزيًا، فالطريق كان يحمل السيارات منذ شهر."
             },
             {
                 "who": "A",
@@ -292,8 +292,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Nowadays the ceremony is one hour and a rented hall.",
-                "ar": "اليوم الاحتفال ساعة واحدة وقاعة مستأجرة."
+                "en": "Nowadays the ceremony lasts one hour and happens in a rented hall.",
+                "ar": "اليوم يستمر الاحتفال ساعة واحدة ويقام في قاعة مستأجرة."
             },
             {
                 "who": "A",
@@ -303,7 +303,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The recipe survived because it was passed down by voice, not by book.",
-                "ar": "الوصفة بقيت لأنها تُنقل بالصوت لا بالكتاب."
+                "ar": "الوصفة بقيت لأنها نُقلت بالصوت لا بالكتاب."
             },
             {
                 "who": "A",
@@ -313,7 +313,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The mosque held on to its courtyard, and the loudspeaker went up into the minaret.",
-                "ar": "المسجد احتفظ بحوشه، وصعد مكبر الصوت إلى المئذنة."
+                "ar": "المسجد احتفظ بفنائه، وصعد مكبر الصوت إلى المئذنة."
             },
             {
                 "who": "A",
