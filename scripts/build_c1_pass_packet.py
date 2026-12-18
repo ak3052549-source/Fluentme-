@@ -70,7 +70,7 @@ def listening_entries(raw):
     return out
 
 
-def build(n, base, out_dir):
+def build(n, base, out_dir, exam_only=False):
     tag = 'c1u%d' % n
     lines = []
     lines.append('C1 unit %d, the pass packet' % n)
@@ -81,10 +81,11 @@ def build(n, base, out_dir):
     # 1. dialogues
     dlg_path = 'src/data/%sdialogues.ts' % tag
     dlg = arr_text(now(dlg_path), 'export const C1U%d_DIALOGUES = ' % n)
-    lines.append('=' * 78)
-    lines.append('1. THE THREE DIALOGUES AS THEY NOW STAND')
-    lines.append('=' * 78)
-    for d in dlg:
+    if not exam_only:
+        lines.append('=' * 78)
+        lines.append('1. THE THREE DIALOGUES AS THEY NOW STAND')
+        lines.append('=' * 78)
+    for d in (dlg if not exam_only else []):
         lines.append('')
         lines.append('%s  %s / %s' % (d['id'], d.get('title_en', ''), d.get('title_ar', '')))
         for i, l in enumerate(d['lines'], 1):
@@ -128,11 +129,12 @@ def build(n, base, out_dir):
     # 3. listening quotes changed
     old_l = listening_entries(at(base, 'src/listening.ts'))
     new_l = listening_entries(now('src/listening.ts'))
-    lines.append('=' * 78)
-    lines.append('3. LISTENING QUESTIONS WHOSE QUOTE CHANGED')
-    lines.append('=' * 78)
+    if not exam_only:
+        lines.append('=' * 78)
+        lines.append('3. LISTENING QUESTIONS WHOSE QUOTE CHANGED')
+        lines.append('=' * 78)
     changed_l = 0
-    for d in dlg:
+    for d in (dlg if not exam_only else []):
         did = d['id']
         olds = {q['q']: q for q in old_l.get(did, [])}
         for q in new_l.get(did, []):
@@ -150,7 +152,7 @@ def build(n, base, out_dir):
                 lines.append('  quoted      %s' % o.get('why'))
             else:
                 lines.append('  quoted      (this question is new)')
-    if not changed_l:
+    if not changed_l and not exam_only:
         lines.append('')
         lines.append('None. Every listening question in this unit quotes what it quoted before.')
     lines.append('')
@@ -165,9 +167,11 @@ def main():
     ap.add_argument('units', nargs='+', type=int)
     ap.add_argument('--base', default='412e7469')
     ap.add_argument('--out', default='/downloads')
+    ap.add_argument('--exam-only', action='store_true',
+                    help='the exam items alone, no dialogues and no listening quotes')
     a = ap.parse_args()
     for n in a.units:
-        path, count, ex, lq = build(n, a.base, a.out)
+        path, count, ex, lq = build(n, a.base, a.out, a.exam_only)
         print('%s  %d lines, %d exam item(s) changed, %d listening question(s) requoted'
               % (path, count, ex, lq))
 
