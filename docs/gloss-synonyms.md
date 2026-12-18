@@ -75,3 +75,7 @@ another is the fault this whole file exists to prevent.
 | back out | pull out | ينسحب against ينسحب بعد البدء | the two share their first word and both mean leaving an agreement. pull out keeps its gloss and back out declares the pair, because back out is the one that fits a deal signed but not started. |
 | dealer | merchant | تاجر | the reader's item 11 asks for تاجر on dealer, which is merchant's gloss. merchant keeps تاجر and dealer declares the pair. |
 | complication | complexity | تعقيد | the reader's item 29 asks for تعقيد on complication, which is complexity's gloss. complexity keeps تعقيد and complication declares the pair. |
+| inclusive | universal | شامل للجميع | the reader's item 17 asks for شامل للجميع on inclusive, which is universal's gloss. universal keeps it and inclusive declares the pair. |
+| astonishing | stunning | مذهل | the reader's item 23 asks for مذهل on astonishing, which is stunning's gloss. stunning keeps مذهل and astonishing declares the pair. |
+| opt | choose | يختار | the reader's item 3 asks for يختار on opt, which is choose's gloss on A2U2-38. choose keeps يختار and opt declares the pair. |
+| loop | episode | حلقة | حلقة is both a cycle and an episode of a series. episode keeps حلقة and loop declares the pair, since the unit uses the cycle sense. |

@@ -840,11 +840,11 @@
   "text": "It is frustrating to wait three days for a yes or a no."
  },
  "C1U27S-23-sentence.mp3": {
-  "bytes": 46019,
-  "key": "f0315cf9f435eba299d6fc00de49db13",
-  "sha256": "0476639a8c14fd1551630d4662562b79b8fa7d0de05b9c98b9c87461ea0a96c8",
+  "bytes": 53542,
+  "key": "64a576b856fa27ea882c2e598d131064",
+  "sha256": "d0151abea880c0b88928e969647d62a356bd177c3913bc756e99d58ca8d0dc7d",
   "slot": "sentence",
-  "text": "Her accent is the only thing the phone hides well."
+  "text": "Her accent is harder to follow on a call than in the room."
  },
  "C1U27S-24-sentence.mp3": {
   "bytes": 63155,
@@ -889,39 +889,39 @@
   "text": "I will get back to you before the end of my day, not yours."
  },
  "C1U27S-3-sentence.mp3": {
-  "bytes": 51453,
-  "key": "7bbfb7bb8471c3f408b6179a1440bd97",
-  "sha256": "d1c81605d27d2e9b463e5e3f9eed64243dc89fb3710e439fd8757ecce70e5ebd",
+  "bytes": 55632,
+  "key": "360123a47b12a4532f010a8effc90bed",
+  "sha256": "8a85c20cb521bd2b4ca983d6833e3a501d2a004b0a981c3acf6725d5658fb956",
   "slot": "sentence",
-  "text": "An inclusive meeting has an agenda before it starts."
+  "text": "An inclusive team asks the quiet people first, not last."
  },
  "C1U27S-30-sentence.mp3": {
-  "bytes": 53960,
-  "key": "6bcdc9cb40bab4aad7adf7a4dcdeced9",
-  "sha256": "ca89f07947a8fb26ca13f15f8f9d6663f31767cc45e224ab882749d1e211444a",
+  "bytes": 39750,
+  "key": "cfa8109831ff11b38f1e6446c5e36a8b",
+  "sha256": "5b35030dac4824427e9ad7c798e48fefe27024b4f64d16b5310598dcca15e777",
   "slot": "sentence",
-  "text": "The team watched ballet once and talked about timing for a week."
+  "text": "She trained in ballet before she ran a team."
  },
  "C1U27S-31-sentence.mp3": {
   "bytes": 49363,
-  "key": "85f3df7afdeb4c90e910ae097cd64832",
-  "sha256": "517a5984ea4129bdd67374eb07c1646e46dd2193b97fca751de1785e700ada6c",
+  "key": "1a66b3ebd0cb699c7161fd6030214c2e",
+  "sha256": "6068975f06f731dec5b07f519533e1d96ada41756979777227994c8d76b546f0",
   "slot": "sentence",
-  "text": "A balloon in the office is a better clock than the calendar."
+  "text": "The balloon from the launch party is still tied to a chair."
  },
  "C1U27S-32-sentence.mp3": {
-  "bytes": 41839,
-  "key": "77ca866bd8eb7786a89f62224300c081",
-  "sha256": "11deef756451fe59191db2fe0be9489b41af93c33eabe834aa1534a2969824d8",
+  "bytes": 48109,
+  "key": "5d03cc2c2aae7f18d3b6028524c78f2f",
+  "sha256": "67ca639f3f0f238f7cc41ff5d6d710c083e229f9614fcd1b79b11641d87d9e16",
   "slot": "sentence",
-  "text": "He keeps a bat by the desk and never uses it."
+  "text": "There is a cricket bat behind the door of the meeting room."
  },
  "C1U27S-33-sentence.mp3": {
-  "bytes": 36824,
-  "key": "7da2fe33761abbce2c6ac4e3bcb1113f",
-  "sha256": "4e3d4eee9b4108720a5fa6cd2c282a18546220a643d40ec905d9ec29491b9bf0",
+  "bytes": 53124,
+  "key": "33edb28673e6d747d5b19ad44b8a8b2a",
+  "sha256": "84a453234d964c885212b857954a4b178faeffb235fd1abf4c9e61b10eed51ae",
   "slot": "sentence",
-  "text": "Her window looks at a bay and a car park."
+  "text": "He works from a flat above a bay, with the tide as a clock."
  },
  "C1U27S-34-sentence.mp3": {
   "bytes": 50199,
@@ -938,11 +938,11 @@
   "text": "One brick missing and the whole wall is a sketch."
  },
  "C1U27S-4-sentence.mp3": {
-  "bytes": 50199,
-  "key": "5e581fd7551ba0176fb435e6eee317a7",
-  "sha256": "3511d87f0dcb9f030dde2dcdf999da09d864befd19aa3178a14ff09bfdbd712a",
+  "bytes": 45183,
+  "key": "f5c1b85184795c0e63f6da3629100cde",
+  "sha256": "6a190eca45dfe93d631780204a24deb59920ffbef59d5778af9612f0f4e83e14",
   "slot": "sentence",
-  "text": "Anyone can opt out of the Friday call and read the notes."
+  "text": "Most people opt for the written version, not the call."
  },
  "C1U27S-5-sentence.mp3": {
   "bytes": 56468,

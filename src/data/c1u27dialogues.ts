@@ -14,8 +14,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Who decides what, and how often we speak.",
-                "ar": "من يقرر ماذا، وكم مرة نتكلم."
+                "en": "Who decides what, and how often do we speak?",
+                "ar": "من يقرر ماذا، وكم مرة نتكلم؟"
             },
             {
                 "who": "A",
@@ -30,7 +30,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The big ones come to me, with a note of encouragement attached.",
-                "ar": "الكبيرة تأتي إليّ، ومعها كلمة تشجيع."
+                "ar": "الكبيرة تأتي إليّ، ومعها كلمة تشجيع مرفقة."
             },
             {
                 "who": "B",
@@ -80,7 +80,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And a handy one-page summary starts the meeting well.",
-                "ar": "وصفحة واحدة من الملخص تساعد في بداية الاجتماع."
+                "ar": "وملخص عملي من صفحة واحدة يبدأ الاجتماع جيدًا."
             },
             {
                 "who": "B",
@@ -90,7 +90,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It stops when someone decides, and that someone is you.",
-                "ar": "تتوقف حين يقرر أحد، وذلك الأحد أنت."
+                "ar": "تتوقف حين يقرر أحد، وذاك الشخص أنت."
             },
             {
                 "who": "B",
@@ -143,8 +143,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the answers nobody chased?",
-                "ar": "والأجوبة التي لم يتابعها أحد؟"
+                "en": "And the answers nobody chased up?",
+                "ar": "والأجوبة التي لم يتابعها أحد بالطلب؟"
             },
             {
                 "who": "A",
@@ -209,7 +209,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is astonishing for a team that plans everything.",
-                "ar": "هذا مذهل لفريق يخطط كل شيء."
+                "ar": "هذا مذهل لفريق يخطط لكل شيء."
             },
             {
                 "who": "B",
@@ -248,17 +248,17 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We watched ballet together once, and it taught us about timing.",
-                "ar": "شاهدنا الباليه معًا مرة، وعلّمنا التوقيت."
+                "ar": "شاهدنا الباليه معًا مرة، وعلّمنا شيئًا عن التوقيت."
             },
             {
                 "who": "B",
                 "en": "One brick missing and the wall is a drawing.",
-                "ar": "طوبة واحدة ناقصة ويصير الجدار رسمًا."
+                "ar": "قرميدة واحدة ناقصة ويصير الجدار رسمًا."
             },
             {
                 "who": "A",
                 "en": "Which brick?",
-                "ar": "أي طوبة؟"
+                "ar": "أي قرميدة؟"
             },
             {
                 "who": "B",
@@ -272,8 +272,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "She works from a flat above a bay.",
-                "ar": "تعمل من شقة فوق خليج."
+                "en": "Her flat looks over a bay, and the tide sets her hours.",
+                "ar": "شقتها تطل على خليج، والمدّ يضبط ساعاتها."
             },
             {
                 "who": "A",
@@ -293,7 +293,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "What habit would you take from the old office?",
-                "ar": "أي عادة ستأخذها من المكتب القديم؟"
+                "ar": "أي عادة ستأخذينها من المكتب القديم؟"
             },
             {
                 "who": "A",
@@ -312,8 +312,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And a meeting only when a message would be misread.",
-                "ar": "واجتماع فقط حين يمكن أن يُفهم الرسالة خطأ."
+                "en": "And we hold a meeting only when a message would be misread.",
+                "ar": "ونعقد اجتماعًا فقط حين يمكن أن تُفهم الرسالة خطأ."
             },
             {
                 "who": "A",

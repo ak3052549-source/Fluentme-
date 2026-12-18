@@ -63,7 +63,7 @@ export const C1U27_GRAMMAR = [
                     "I suggest that keeping the summary to one page."
                 ],
                 "answer": 0,
-                "why": "Suggest takes -ing and never to with the infinitive."
+                "why": "Suggest takes -ing; suggest that needs a full clause with a subject, so suggest that keeping is wrong."
             },
             {
                 "kind": "choice",

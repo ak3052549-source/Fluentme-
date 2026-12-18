@@ -41,8 +41,8 @@ export const C1U27_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "It is ___ to ask three times and hear nothing.",
-        "q": "It is ___ to ask three times and hear nothing.",
+        "prompt": "After the fourth unanswered message she called it ___ and stopped asking.",
+        "q": "After the fourth unanswered message she called it ___ and stopped asking.",
         "options": [
             "frustrating",
             "amusing",
@@ -54,8 +54,8 @@ export const C1U27_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Nobody ___ me about the change until Thursday.",
-        "q": "Nobody ___ me about the change until Thursday.",
+        "prompt": "Nobody will ___ me about the change until Thursday.",
+        "q": "Nobody will ___ me about the change until Thursday.",
         "options": [
             "get back to",
             "chase up",
@@ -69,7 +69,7 @@ export const C1U27_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "we asked the team to send the notes before noon.",
+            "we told the two leads to send their notes by noon.",
             "we asked the team sending the notes before noon.",
             "we asked the team send the notes before noon.",
             "we asked for the team to send the notes before noon."
@@ -81,19 +81,19 @@ export const C1U27_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "I suggest meeting on Thursday instead of Friday.",
+            "I suggest booking the room before Thursday.",
             "I suggest to meet on Thursday instead of Friday.",
             "I suggest meet on Thursday instead of Friday.",
             "I suggest that meeting on Thursday instead of Friday."
         ],
         "answer": 0,
-        "why": "Suggest takes -ing and never a to-infinitive."
+        "why": "Suggest takes -ing; suggest that needs a full clause with its own subject, so suggest that keeping is wrong."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "she avoided saying anything about the delay.",
+            "she avoided naming the person responsible.",
             "she avoided to say anything about the delay.",
             "she avoided say anything about the delay.",
             "she avoided that saying anything about the delay."
