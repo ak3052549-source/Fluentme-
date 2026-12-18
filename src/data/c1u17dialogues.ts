@@ -1,4 +1,4 @@
-// C1U17 dialogues.
+// C1U17 dialogues: D264-D266, twenty lines each, both languages.
 export const C1U17_DIALOGUES = [
     {
         "id": "D264",
@@ -9,103 +9,103 @@ export const C1U17_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The complaint arrived on 2 May and the notification on 6 May, two days late.",
-                "ar": "وصلت الشكوى في الثاني من مايو والإخطار في السادس منه متأخرًا يومين."
+                "en": "She wrote on 2 May; our notification only went out on the sixth, two days after the deadline.",
+                "ar": "كتبت في 2 مايو؛ ولم يخرج إشعارنا إلا في السادس، بعد الموعد بيومين."
             },
             {
                 "who": "B",
-                "en": "So one occurrence on 4 May, and the record shows a second on 9 May.",
-                "ar": "إذن حادثة في الرابع من مايو، والسجل يُظهر ثانية في التاسع منه."
+                "en": "Then we have two dates: 4 May, and a second occurrence on 9 May.",
+                "ar": "إذن لدينا تاريخان: 4 مايو، وحدوث ثانٍ في 9 مايو."
             },
             {
                 "who": "A",
                 "en": "The corresponding date in our own file is 6 May, not 4 May.",
-                "ar": "التاريخ المناظر في ملفنا هو السادس من مايو لا الرابع."
+                "ar": "التاريخ المقابل في ملفنا هو 6 مايو، لا 4 مايو."
             },
             {
                 "who": "B",
-                "en": "A memo on 7 May records the same hour, and nobody has read it since.",
-                "ar": "مذكرة في السابع من مايو تسجّل الساعة نفسها، ولم يقرأها أحد منذ ذلك الحين."
+                "en": "There is a memo from 7 May that records the same hour, unread since.",
+                "ar": "هناك مذكرة من 7 مايو تسجل الساعة نفسها، لم تُقرأ منذ ذلك الحين."
             },
             {
                 "who": "A",
-                "en": "The policy is reviewed annually, and this one was not reviewed at all.",
-                "ar": "تُراجَع السياسة سنويًّا، وهذه لم تُراجَع قطّ."
+                "en": "We review the policy annually; this one went four years untouched.",
+                "ar": "نراجع السياسة سنويًا؛ وهذه بقيت أربع سنوات بلا مراجعة."
             },
             {
                 "who": "B",
-                "en": "The desk formerly sat in the second office, and the file went with it.",
-                "ar": "كان المكتب سابقًا في الغرفة الثانية، وذهب الملف معها."
+                "en": "The desk that formerly handled this sat in the second office.",
+                "ar": "المكتب الذي كان يتولى هذا سابقًا كان في المكتب الثاني."
             },
             {
                 "who": "A",
                 "en": "The administrator who signed the letter has left the company.",
-                "ar": "المدير الإداري الذي وقّع الرسالة غادر الشركة."
+                "ar": "الموظف الإداري الذي وقّع الخطاب ترك الشركة."
             },
             {
                 "who": "B",
                 "en": "Then the personnel file is the only record we have.",
-                "ar": "إذن ملف شؤون الموظّفين هو السجل الوحيد الذي لدينا."
+                "ar": "إذن ملف الموظفين هو السجل الوحيد الذي لدينا."
             },
             {
                 "who": "A",
                 "en": "The contractor who removed the line was hired in March.",
-                "ar": "المتعاقد الذي أزال الخط عُيّن في مارس."
+                "ar": "المقاول الذي أزال السطر عُيّن في مارس."
             },
             {
                 "who": "B",
-                "en": "Our solicitor read the letter before it went out, so the wording is careful.",
-                "ar": "قرأ مستشارنا القانوني الرسالة قبل أن تخرج، فالصياغة محسوبة."
+                "en": "Our solicitor read the letter before it went out, so the wording was careful.",
+                "ar": "محامينا قرأ الخطاب قبل أن يخرج، فكانت الصياغة حذرة."
             },
             {
                 "who": "A",
                 "en": "The letter says a manager could authorize it, and no manager could.",
-                "ar": "لم يأذن أحد بالتوقيع في الرابع من مايو، والرسالة تقول إن مديرًا كان يستطيع أن يأذن."
+                "ar": "الخطاب يقول إن مديرًا كان يستطيع التصريح به، ولم يستطع أي مدير."
             },
             {
                 "who": "B",
                 "en": "That is the sentence that matters, and proceedings may follow from it.",
-                "ar": "تلك هي الجملة المهمة، وقد تتبعها إجراءات."
+                "ar": "تلك هي الجملة المهمة، وقد تتبعها إجراءات قضائية."
             },
             {
                 "who": "A",
                 "en": "The ruling in the other case says a reply of forty days counts as late.",
-                "ar": "القرار القضائي في القضية الأخرى يقول إن ردًّا بعد أربعين يومًا يُعدّ متأخرًا."
+                "ar": "الحكم في القضية الأخرى يقول إن ردًا بعد أربعين يومًا يُعد متأخرًا."
             },
             {
                 "who": "B",
-                "en": "The investigator asked for the same two dates, and she has them.",
-                "ar": "طلب المحقّقة التاريخين نفسهما، وهي عندها."
+                "en": "Our investigator has asked for both dates and now has them.",
+                "ar": "محققنا طلب التاريخين وباتا لديه."
             },
             {
                 "who": "A",
-                "en": "The remainder of the fee was paid in June, so money is not the issue.",
-                "ar": "دُفع الباقي من الرسم في يونيو، فالمال ليس المسألة."
+                "en": "The fee's remainder went out in June, so money is not the issue.",
+                "ar": "باقي الرسم خرج في يونيو، فالمال ليس المسألة."
             },
             {
                 "who": "B",
-                "en": "The removal of the line took four days and nobody told the customer.",
-                "ar": "استغرقت إزالة الخط أربعة أيام ولم يخبر أحد العميل."
+                "en": "Taking the line out took four days, and nobody told the customer.",
+                "ar": "إخراج السطر استغرق أربعة أيام، ولم يخبر أحد العميل."
             },
             {
                 "who": "A",
                 "en": "We could not retrieve the second message from the system.",
-                "ar": "لم نستطع استعادة الرسالة الثانية من النظام."
+                "ar": "لم نستطع استرجاع الرسالة الثانية من النظام."
             },
             {
                 "who": "B",
-                "en": "The second line is our largest asset and it was down for four days.",
-                "ar": "الخط الثاني أكبر أصل لدينا وقد سقط أربعة أيام."
+                "en": "Our largest asset is the second line, and it was down four days.",
+                "ar": "أكبر أصولنا هو الخط الثاني، وقد تعطل أربعة أيام."
             },
             {
                 "who": "A",
-                "en": "The reply was automatic, and nobody read what it said.",
-                "ar": "كان الردّ تلقائيًّا ولم يقرأ أحد ما قاله."
+                "en": "The reply that went out was automatic, and no one read it.",
+                "ar": "الرد الذي خرج كان آليًا، ولم يقرأه أحد."
             },
             {
                 "who": "B",
-                "en": "The file is deleted automatically after a year, so we have eight months.",
-                "ar": "يُحذف الملف تلقائيًّا بعد سنة، فلدينا ثمانية أشهر."
+                "en": "The system deletes the file automatically after a year, so we have eight months.",
+                "ar": "النظام يحذف الملف آليًا بعد سنة، فلديينا ثمانية أشهر."
             }
         ]
     },
@@ -118,103 +118,103 @@ export const C1U17_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The efficiency of the second desk was never measured, and the letter should say so.",
-                "ar": "لم تُقس نجاعة المكتب الثاني قطّ، والرسالة يجب أن تقول ذلك."
+                "en": "Nobody ever measured how efficient the second desk was, and the letter should say so.",
+                "ar": "لم يقس أحد قط مدى كفاءة المكتب الثاني، والخطاب يجب أن يقول ذلك."
             },
             {
                 "who": "B",
-                "en": "The customer enquired on 3 May and was told to wait, for our convenience, and that is in the log.",
-                "ar": "استفسر العميل في الثالث من مايو وقيل له أن ينتظر لراحتنا، وهذا في السجل."
+                "en": "On 3 May the customer enquired and was told to wait, and the log has it.",
+                "ar": "في 3 مايو استفسر العميل وقيل له أن ينتظر، والسجل يحمل ذلك."
             },
             {
                 "who": "A",
-                "en": "Nobody should interfere while the file is open, and two people did.",
-                "ar": "لا ينبغي أن يتدخّل أحد والملف مفتوح، وقد تدخّل اثنان."
+                "en": "We changed the form for our convenience, and never said so.",
+                "ar": "غيّرنا النموذج لراحتنا، ولم نقل ذلك قط."
             },
             {
                 "who": "B",
-                "en": "The line went down instantly and the page said nothing for a day.",
-                "ar": "انقطع الخط في الحال ولم تقل الصفحة شيئًا يومًا كاملًا."
+                "en": "Two people interfered while the file was open, and the rule forbids it.",
+                "ar": "شخصان تدخلا والملف مفتوح، والقاعدة تمنع ذلك."
             },
             {
                 "who": "A",
-                "en": "The second desk closed permanently in May, and the letter must not hide it.",
-                "ar": "أُغلق المكتب الثاني بشكل دائم في مايو، ولا يجوز أن تخفي الرسالة ذلك."
+                "en": "The second desk shut permanently in May, and the letter must not hide it.",
+                "ar": "أُغلق المكتب الثاني نهائيًا في مايو، والخطاب يجب ألا يخفي ذلك."
             },
             {
                 "who": "B",
-                "en": "The second office was severely affected, and we should say by how much.",
-                "ar": "تأثّر المكتب الثاني بشدّة، ويجب أن نقول إلى أي حدّ."
+                "en": "The page said nothing for a day while the line was down, which hit the second office severely.",
+                "ar": "لم تقل الصفحة شيئًا ليوم والخط معطل، وهذا أصاب المكتب الثاني بشدة."
             },
             {
                 "who": "A",
-                "en": "The first reply was altogether unacceptable, and I will write that word.",
-                "ar": "كان الردّ الأول غير مقبول تمامًا، وسأكتب تلك الكلمة."
+                "en": "The first reply was altogether unacceptable, and the outage was instantly visible to customers.",
+                "ar": "الرد الأول كان غير مقبول بالمرة، والانقطاع كان ظاهرًا للعملاء في الحال."
             },
             {
                 "who": "B",
-                "en": "We endeavour to reply within ten days, and we took forty.",
-                "ar": "نجتهد في الردّ خلال عشرة أيام، وقد أخذنا أربعين."
+                "en": "We endeavour to answer in ten days, and we took forty.",
+                "ar": "نسعى للرد في عشرة أيام، وقد أخذنا أربعين."
             },
             {
                 "who": "A",
-                "en": "The regulatory body asked for the file, so the letter may be read outside.",
-                "ar": "طلبت الجهة التنظيمية الملف، فقد تُقرأ الرسالة في الخارج."
+                "en": "The letter may be read outside the company, because the regulatory body has the file.",
+                "ar": "قد يُقرأ الخطاب خارج الشركة، لأن الجهة التنظيمية لديها الملف."
             },
             {
                 "who": "B",
                 "en": "Then the story will unfold in public, and we should be first with it.",
-                "ar": "إذن ستتكشّف القصة علنًا، وخير لنا أن نكون أول من يقولها."
+                "ar": "إذن ستتكشف القصة علنًا، ويجب أن نكون أول من يقولها."
             },
             {
                 "who": "A",
-                "en": "Delete the second paragraph and the letter is accurate.",
-                "ar": "احذف الفقرة الثانية وتصبح الرسالة دقيقة."
+                "en": "If you delete the second paragraph the letter is accurate.",
+                "ar": "إن حذفت الفقرة الثانية كان الخطاب دقيقًا."
             },
             {
                 "who": "B",
                 "en": "Do not delete it; move it after the facts and it reads as an admission.",
-                "ar": "لا تحذفيها؛ انقليها بعد الوقائع فتُقرأ اعترافًا."
+                "ar": "لا تحذفها؛ انقلها بعد الوقائع فتُقرأ كإقرار."
             },
             {
                 "who": "A",
                 "en": "We will look into the second date and answer it in the same letter.",
-                "ar": "سنبحث في التاريخ الثاني ونجيب عنه في الرسالة نفسها."
+                "ar": "سننظر في التاريخ الثاني ونجيب عنه في الخطاب نفسه."
             },
             {
                 "who": "B",
                 "en": "Look into it before Friday, because the regulator's date is Friday.",
-                "ar": "ابحثي في الأمر قبل الجمعة، لأن موعد الجهة التنظيمية هو الجمعة."
+                "ar": "انظري فيه قبل الجمعة، لأن موعد الجهة التنظيمية هو الجمعة."
             },
             {
                 "who": "A",
                 "en": "The second problem we sort out now, and the first one is history.",
-                "ar": "المشكلة الثانية نحسمها الآن، والأولى أصبحت ماضيًا."
+                "ar": "المشكلة الثانية نحلها الآن، والأولى أصبحت ماضيًا."
             },
             {
                 "who": "B",
                 "en": "Sort it out and put the date in writing, or it did not happen.",
-                "ar": "احسميها وضعي التاريخ كتابةً، وإلا فكأنها لم تحدث."
+                "ar": "حلها وضع التاريخ كتابة، وإلا فكأنها لم تحدث."
             },
             {
                 "who": "A",
-                "en": "Put the second line right and say so in writing.",
-                "ar": "صحّح الخط الثاني وقل ذلك كتابةً."
+                "en": "Put right the second line, and say in writing that you have.",
+                "ar": "أصلح الخط الثاني، وقل كتابة إنك أصلحته."
             },
             {
                 "who": "B",
                 "en": "The fee we can put right today, and the four days we cannot.",
-                "ar": "الرسم نستطيع تصحيحه اليوم، والأيام الأربعة لا."
+                "ar": "الرسم يمكننا إصلاحه اليوم، والأيام الأربعة لا يمكننا."
             },
             {
                 "who": "A",
                 "en": "Then the letter says what we owe and what we cannot give.",
-                "ar": "إذن تقول الرسالة ما علينا وما لا نستطيع تقديمه."
+                "ar": "إذن يقول الخطاب ما علينا وما لا نستطيع تقديمه."
             },
             {
                 "who": "B",
                 "en": "And it gives one date for the answer, which is what a complaint wants.",
-                "ar": "وتعطي موعدًا واحدًا للجواب، وهذا ما تريده الشكوى."
+                "ar": "ويعطي تاريخًا واحدًا للجواب، وهذا ما تريده الشكوى."
             }
         ]
     },
@@ -287,8 +287,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The efficiency of the second desk is measured from June, and the letter says that.",
-                "ar": "تُقاس نجاعة المكتب الثاني من يونيو، والرسالة تقول ذلك."
+                "en": "From June the second desk's efficiency is measured, and the letter says so.",
+                "ar": "من يونيو تُقاس كفاءة المكتب الثاني، والخطاب يقول ذلك."
             },
             {
                 "who": "B",

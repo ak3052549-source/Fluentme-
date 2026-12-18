@@ -159,10 +159,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the first line say the page carries?", options: ["Three dates.", "One date.", "Two dates.", "Five dates."], answer: 0, why: '"One page, three dates, and no sentence that begins with we are excited."' },
     ],
     D264: [
-        { q: "In Listening 1, what does the record show happened on 9 May?", options: ["A second occurrence.", "A second memo.", "A second payment.", "A second letter."], answer: 0, why: '"So one occurrence on 4 May, and the record shows a second on 9 May."' },
+        { q: "In Listening 1, what does the record show happened on 9 May?", options: ["A second occurrence.", "A second memo.", "A second payment.", "A second letter."], answer: 0, why: '"Then we have two dates: 4 May, and a second occurrence on 9 May."' },
     ],
     D265: [
-        { q: "In Listening 2, what did the first reply say for a whole day?", options: ["Nothing.", "The date.", "The fee.", "An apology."], answer: 0, why: '"The line went down instantly and the page said nothing for a day."' },
+        { q: "In Listening 2, what did the first reply say for a whole day?", options: ["Nothing.", "The date.", "The fee.", "An apology."], answer: 0, why: '"The page said nothing for a day while the line was down, which hit the second office severely."' },
     ],
     D266: [
         { q: "In Listening 3, where does the personnel file go?", options: ["To the solicitor.", "Into the letter.", "To the contractor.", "To the customer."], answer: 0, why: '"The personnel file goes to the solicitor and not into the letter."' },

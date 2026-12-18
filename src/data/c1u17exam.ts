@@ -138,7 +138,7 @@ export const C1U17_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"So one occurrence on 4 May, and the record shows a second on 9 May.\""
+        "why": "\"Then we have two dates: 4 May, and a second occurrence on 9 May.\""
     },
     {
         "kind": "listen",
@@ -151,7 +151,7 @@ export const C1U17_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"The line went down instantly and the page said nothing for a day.\"",
+        "why": "\"The page said nothing for a day while the line was down, which hit the second office severely.\"",
         "q": "In Listening 2, what did the page say while the line was down?"
     },
     {
