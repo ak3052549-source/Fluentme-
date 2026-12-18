@@ -1,4 +1,4 @@
-// C1U22 dialogues.
+// C1U22 dialogues: D279-D281, twenty lines each, both languages.
 export const C1U22_DIALOGUES = [
     {
         "id": "D279",
@@ -237,48 +237,48 @@ export const C1U22_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Only one prosecution reached a court, and it ended without a reason.",
-                "ar": "ملاحقة قضائية واحدة وصلت إلى المحكمة، وانتهت دون سبب."
+                "en": "Then why did only one prosecution reach a court, and end without a reason?",
+                "ar": "إذن لماذا وصلت ملاحقة واحدة فقط إلى المحكمة، وانتهت بلا سبب؟"
             },
             {
                 "who": "B",
-                "en": "Sovereignty was the word they used when the audit was refused.",
-                "ar": "السيادة كانت الكلمة التي استخدموها حين رُفض التدقيق."
+                "en": "Because sovereignty was the word they used when the audit was refused.",
+                "ar": "لأن السيادة كانت الكلمة التي استخدموها حين رُفض التدقيق."
             },
             {
                 "who": "A",
-                "en": "The stimulus went to the banks, and it stopped at the branch.",
-                "ar": "ذهبت حزمة التحفيز إلى المصارف وتوقفت عند الفرع."
+                "en": "And the stimulus? Did it reach the repair workshops in the old quarter?",
+                "ar": "وماذا عن التحفيز؟ هل وصل إلى ورش التصليح في الحي القديم؟"
             },
             {
                 "who": "B",
-                "en": "So the money meant for the repair workshops in the old quarter never left the city.",
-                "ar": "فالمال المخصص لورش التصليح في الحي القديم لم يخرج من المدينة."
+                "en": "The stimulus went to the banks and stopped at the branch, so the workshops never saw it.",
+                "ar": "التحفيز ذهب إلى المصارف وتوقف عند الفرع، فلم تر الورش منه شيئًا."
             },
             {
                 "who": "A",
-                "en": "The infrastructure money went to a road that was already funded.",
-                "ar": "ذهب مال البنية التحتية إلى طريق كان ممولًا أصلًا."
+                "en": "Where did the infrastructure money go?",
+                "ar": "وأين ذهب مال البنية التحتية؟"
             },
             {
                 "who": "B",
-                "en": "That is a transfer, not a project.",
-                "ar": "هذا تحويل، لا مشروع."
+                "en": "To a road that was already funded, which is a transfer and not a project.",
+                "ar": "إلى طريق كان ممولًا أصلًا، وهذا تحويل لا مشروع."
             },
             {
                 "who": "A",
-                "en": "Then the innovation: a form that three offices must stamp.",
-                "ar": "ثم الابتكار: استمارة يجب أن تختمها ثلاثة مكاتب."
+                "en": "And the innovation they announced, the form with three stamps?",
+                "ar": "والابتكار الذي أعلنوه، النموذج بثلاثة أختام؟"
             },
             {
                 "who": "B",
                 "en": "That is not an innovation; it is a queue with a logo.",
-                "ar": "هذا ليس ابتكارًا، إنه طابور له شعار."
+                "ar": "هذا ليس ابتكارًا؛ إنه طابور له شعار."
             },
             {
                 "who": "A",
-                "en": "Did the ministry deliver on any of the nine targets?",
-                "ar": "هل وفّت الوزارة بأي هدف من الأهداف التسعة؟"
+                "en": "So did the ministry deliver on any of the nine targets?",
+                "ar": "إذن هل أوفت الوزارة بأي من الأهداف التسعة؟"
             },
             {
                 "who": "B",
@@ -317,8 +317,8 @@ export const C1U22_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The governor gave a figure nobody could find, and the regime kept the timetable.",
-                "ar": "أعطى المحافظ رقمًا لم يجده أحد، وأبقى نظام الحكم الجدول نفسه."
+                "en": "And the governor? He gave a figure nobody could find, and the regime kept the timetable.",
+                "ar": "وماذا عن الحاكم؟ أعطى رقمًا لم يجده أحد، والنظام أبقى الجدول الزمني."
             },
             {
                 "who": "B",
