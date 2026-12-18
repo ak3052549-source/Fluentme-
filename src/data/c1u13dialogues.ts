@@ -10,7 +10,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Six sections, one idea, and the idea sits in the first line of the first section.",
-                "ar": "ستة أقسام، وفكرة واحدة، والفكرة في السطر الأول من القسم الأول."
+                "ar": "ستة أقسام، وفكرة واحدة، والفكرة تقع في السطر الأول من القسم الأول."
             },
             {
                 "who": "B",
@@ -20,7 +20,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "'The change caused the fall.' That is the intent, stated once and never argued.",
-                "ar": "«التغيير سبب السقوط». هذه هي النية، تُذكر مرة ولا تُبرَّر أبدًا."
+                "ar": "«التغيير سبب السقوط». هذه هي النية، تُقال مرة واحدة ولا تُناقَش."
             },
             {
                 "who": "B",
@@ -49,8 +49,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Section five has six examples and they overwhelm the reader into agreement.",
-                "ar": "القسم الخامس فيه ستة أمثلة، وهي تغرق القارئ حتى يوافق."
+                "en": "Section five has six examples, and the number of them overwhelms the point.",
+                "ar": "القسم الخامس فيه ستة أمثلة، وعددها يطغى على النقطة."
             },
             {
                 "who": "B",
@@ -65,17 +65,17 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Cut it, and sum up what is left in one sentence.",
-                "ar": "احذفه، ولخّص ما تبقى في جملة واحدة."
+                "ar": "احذفيه، ولخّصي ما تبقى في جملة واحدة."
             },
             {
                 "who": "A",
-                "en": "After the cut the rule is still intact, and the example is gone.",
-                "ar": "بعد الحذف تبقى القاعدة سليمة، ويذهب المثال."
+                "en": "After the cut the rule is still intact, and the exception is still doing its work.",
+                "ar": "بعد الحذف تبقى القاعدة سليمة، والاستثناء لا يزال يقوم بعمله."
             },
             {
                 "who": "B",
-                "en": "Then the example was never carrying the rule.",
-                "ar": "إذن المثال لم يكن يحمل القاعدة قط."
+                "en": "Then the exception was carrying the rule all along.",
+                "ar": "إذن كان الاستثناء يحمل القاعدة طوال الوقت."
             },
             {
                 "who": "A",
@@ -84,8 +84,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the graphic beside it says more than the paragraph does.",
-                "ar": "والرسم البياني إلى جانبه يقول أكثر مما تقوله الفقرة."
+                "en": "And the graphic on the same page says more than the paragraph does.",
+                "ar": "والرسم البياني في الصفحة نفسها يقول أكثر مما تقوله الفقرة."
             },
             {
                 "who": "A",
@@ -104,8 +104,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then initiate the summary there: boil it down to one line, and leave out everything that is not the rule.",
-                "ar": "إذن ابدئي الملخص هناك: اختصريه إلى سطر واحد، واتركي كل ما ليس القاعدة."
+                "en": "Then begin the summary there: boil it down to one line, and leave out everything that is not the rule.",
+                "ar": "إذن ابدئي الملخص من هناك: اختصريه إلى سطر واحد، واتركي كل ما ليس القاعدة."
             }
         ]
     },
@@ -123,8 +123,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then tell me where the logic stops being a logic.",
-                "ar": "إذن أخبريني أين يتوقف المنطق عن أن يكون منطقًا."
+                "en": "Then tell me where the argument stops holding together.",
+                "ar": "إذن أخبريني أين يتوقف الاستدلال عن التماسك."
             },
             {
                 "who": "A",
@@ -139,7 +139,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You drop the parallel case and keep the anecdote, which is the wrong trade.",
-                "ar": "أسقطت الحالة الموازية وأبقيت الحكاية، وهذه مقايضة خاطئة."
+                "ar": "تُسقط الحالة الموازية وتُبقي الحكاية، وهذه مقايضة خاطئة."
             },
             {
                 "who": "B",
@@ -148,13 +148,13 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A lengthy three pages say one thing three times and name nobody.",
-                "ar": "ثلاث صفحات مطولة تقول شيئًا واحدًا ثلاث مرات ولا تسمي أحدًا."
+                "en": "A lengthy opening says one thing three times and names nobody.",
+                "ar": "افتتاحية مطولة تقول الشيء نفسه ثلاث مرات ولا تسمي أحدًا."
             },
             {
                 "who": "B",
-                "en": "Then cut the repetition and keep the source.",
-                "ar": "إذن احذفي التكرار واحتفظي بالمصدر."
+                "en": "Then cut the repetition and name the source.",
+                "ar": "إذن احذفي التكرار وسمّي المصدر."
             },
             {
                 "who": "A",
@@ -163,8 +163,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Was the figure doubled? It doubled, literally, and I can show the table.",
-                "ar": "هل تضاعف الرقم؟ تضاعف حرفيًا، وأستطيع أن أُظهر الجدول."
+                "en": "It doubled, literally, and I can show you the table.",
+                "ar": "تضاعف حرفيًا، وأستطيع أن أُظهر لك الجدول."
             },
             {
                 "who": "A",
@@ -184,7 +184,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The review will applaud the method and question the conclusion, and they will be right.",
-                "ar": "ستُشيد المراجعة بالمنهج وتشكك في النتيجة، وسيكونون محقين."
+                "ar": "ستُشيد المراجعة بالمنهج وتشكك في النتيجة، وستكون محقة."
             },
             {
                 "who": "A",
@@ -199,7 +199,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A renowned name sits on the cover, and he did not write the sections.",
-                "ar": "اسم شهير على الغلاف، وهو لم يكتب الأقسام."
+                "ar": "اسم شهير يظهر على الغلاف، وهو لم يكتب الأقسام."
             },
             {
                 "who": "B",
@@ -213,8 +213,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then I will make it visible, or take it out.",
-                "ar": "إذن سأجعلها ظاهرة، أو سأحذفها."
+                "en": "Then I will state it plainly, or take it out.",
+                "ar": "إذن سأذكره صراحة، أو سأحذفه."
             }
         ]
     },
@@ -232,8 +232,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The reader is invited to contemplate a cause the piece never shows.",
-                "ar": "القارئ مدعوّ إلى أن يتأمّل سببًا لا يُظهره النص قطّ."
+                "en": "It asserts a cause it never shows, and leaves the reader to contemplate it.",
+                "ar": "يجزم بسبب لا يُظهره قطّ، ويترك القارئ ليتأمله."
             },
             {
                 "who": "A",
@@ -272,8 +272,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And one example is insufficient to carry the rule.",
-                "ar": "ومثال واحد أقل من اللازم لحمل القاعدة."
+                "en": "One example cannot carry that rule, and the piece does not add another.",
+                "ar": "مثال واحد لا يحمل تلك القاعدة، والنص لا يضيف آخر."
             },
             {
                 "who": "A",
@@ -282,8 +282,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "But only a fragment of the evidence is left.",
-                "ar": "لكن لا تبقى إلا شذرة من الدليل."
+                "en": "And only a fragment of the evidence that would settle it is in the piece.",
+                "ar": "ولا يبقى في النص إلا شذرة من الدليل الذي يحسم الأمر."
             },
             {
                 "who": "A",
@@ -292,8 +292,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That gap is the indicator that the writer changed her mind.",
-                "ar": "تلك الفجوة علامة قياس على أن الكاتبة غيّرت رأيها."
+                "en": "That gap is the clearest sign that the writer changed her mind.",
+                "ar": "تلك الفجوة أوضح دليل على أن الكاتبة غيّرت رأيها."
             },
             {
                 "who": "A",
@@ -313,7 +313,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "One occurrence of the word is not a theme.",
-                "ar": "وقوع الكلمة مرة واحدة ليس موضوعًا."
+                "ar": "وقوع الكلمة مرة واحدة ليس فكرة رئيسية."
             },
             {
                 "who": "A",
@@ -323,7 +323,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the logic of the piece stays where the writer put it.",
-                "ar": "ويبقى منطق النص حيث وضعه الكاتب."
+                "ar": "ويبقى منطق النص حيث وضعته الكاتبة."
             }
         ]
     }

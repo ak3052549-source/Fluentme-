@@ -2,7 +2,7 @@
 export const C1U13_EXAM = [
     {
         "kind": "word",
-        "prompt": "The opening line is a ___ for where the case starts, and the last section proves it.",
+        "prompt": "The opening line tells you where the case starts, and the last section proves it. That line is a ___.",
         "options": [
             "marker",
             "fraction",
@@ -11,7 +11,7 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "A marker is a sign that shows where something starts.",
-        "q": "The opening line is a ___ for where the case starts, and the last section proves it."
+        "q": "The opening line tells you where the case starts, and the last section proves it. That line is a ___."
     },
     {
         "kind": "word",
@@ -148,17 +148,17 @@ export const C1U13_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what does the editor say the lengthy version never does?",
+        "prompt": "In Listening 2, what does the editor say the lengthy opening never does?",
         "options": [
-            "Name a source.",
+            "Name anybody.",
             "State the rule.",
             "Give a date.",
             "Quote the review."
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"A lengthy three pages say one thing three times and name nobody.\"",
-        "q": "In Listening 2, what does the editor say the lengthy version never does?"
+        "why": "\"A lengthy opening says one thing three times and names nobody.\"",
+        "q": "In Listening 2, what does the editor say the lengthy opening never does?"
     },
     {
         "kind": "listen",

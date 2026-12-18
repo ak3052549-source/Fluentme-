@@ -198,7 +198,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the editor say about the second table?", options: ["It is irrelevant and runs to a full page.", "It repeats the argument in two lines.", "It names the source of the second table.", "It is the only table with a figure."], answer: 0, why: '"The second table is irrelevant and it runs to a full page."' },
     ],
     D253: [
-        { q: "In Listening 2, what does the editor say the lengthy version never does?", options: ["Name a source.", "State the rule.", "Give a date.", "Quote the review."], answer: 0, why: '"A lengthy three pages say one thing three times and name nobody."' },
+        { q: "In Listening 2, what does the editor say the lengthy opening never does?", options: ["Name anybody.", "State the rule.", "Give a date.", "Quote the review."], answer: 0, why: '"A lengthy opening says one thing three times and names nobody."' },
     ],
     D254: [
         { q: "In Listening 3, what does the panel say one occurrence of a word is not?", options: ["A theme.", "A summary.", "An index.", "A declaration."], answer: 0, why: '"One occurrence of the word is not a theme."' },
