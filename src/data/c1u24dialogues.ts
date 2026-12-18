@@ -50,7 +50,7 @@ export const C1U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And we stay humble about what our own numbers can carry.",
-                "ar": "ونبقى متواضعين في ما تستطيع أرقامنا حمله."
+                "ar": "ونبقى متواضعتين في ما تستطيع أرقامنا حمله."
             },
             {
                 "who": "B",
@@ -59,8 +59,8 @@ export const C1U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Which is why the illusion of choice matters more than the price.",
-                "ar": "ولهذا وهم الاختيار أهم من السعر."
+                "en": "Which is why the illusion of choice matters more than the discount he keeps quoting.",
+                "ar": "ولهذا وهم الاختيار أهم من الخصم الذي يظل يذكره."
             },
             {
                 "who": "B",
@@ -124,7 +124,7 @@ export const C1U24_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The intensity of it is a clue: he objects loudest to the date.",
-                "ar": "شدته دليل: أعلى اعتراضه على التاريخ."
+                "ar": "شدة اعتراضه دليل: أشدّ ما يعترض عليه هو التاريخ."
             },
             {
                 "who": "A",
@@ -169,7 +169,7 @@ export const C1U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The result is intriguing, and intriguing is not the same as shown.",
-                "ar": "النتيجة مثيرة للفضول، والمثير للفضول ليس مثل المُثبت."
+                "ar": "النتيجة مثيرة للفضول، والمثير للفضول ليس هو المُثبت."
             },
             {
                 "who": "B",
@@ -253,7 +253,7 @@ export const C1U24_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Nobody reached it, so the strongest evidence did the least work.",
-                "ar": "لم يصل إليه أحد، فأضعف الدليل عملًا كان أقواه."
+                "ar": "لم يصل إليه أحد، فأقوى دليل عمل أقل عمل."
             },
             {
                 "who": "A",

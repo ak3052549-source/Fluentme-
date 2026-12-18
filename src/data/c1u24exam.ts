@@ -2,8 +2,8 @@
 export const C1U24_EXAM = [
     {
         "kind": "word",
-        "prompt": "He could not ___ of a market without rules.",
-        "q": "He could not ___ of a market without rules.",
+        "prompt": "He could not ___ of a business that runs on trust alone.",
+        "q": "He could not ___ of a business that runs on trust alone.",
         "options": [
             "conceive",
             "correlate",
@@ -15,8 +15,8 @@ export const C1U24_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The two figures ___ so closely that he called one a cause.",
-        "q": "The two figures ___ so closely that he called one a cause.",
+        "prompt": "The two series ___ so closely that nobody can tell them apart.",
+        "q": "The two series ___ so closely that nobody can tell them apart.",
         "options": [
             "correlate",
             "intensify",
@@ -54,8 +54,8 @@ export const C1U24_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "He accepted a ___ answer even though it was unpopular.",
-        "q": "He accepted a ___ answer even though it was unpopular.",
+        "prompt": "He wanted the ruling to be ___, fair rather than popular.",
+        "q": "He wanted the ruling to be ___, fair rather than popular.",
         "options": [
             "just",
             "intimate",
@@ -69,7 +69,7 @@ export const C1U24_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "if you read the sample, the figure means far less.",
+            "if you look at the raw file, the figure means far less.",
             "if you will read the sample, the figure means far less.",
             "if you would read the sample, the figure means far less.",
             "if you are reading the sample, the figure meant far less."
@@ -93,17 +93,17 @@ export const C1U24_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "if I were the auditor, I would ask for the raw file.",
+            "if I were in her chair, I would demand the raw file.",
             "if I would be the auditor, I would ask for the raw file.",
-            "if I were the auditor, I will ask for the raw file.",
-            "if I am the auditor, I would ask for the raw file."
+            "if I were in her chair, I will ask for the raw file.",
+            "if I am in her chair, I would ask for the raw file."
         ],
         "answer": 0,
         "why": "A distant premise takes if + past and would in the main clause."
     },
     {
         "kind": "pattern",
-        "q": "The word fair means one thing here and another there. Which sentence says this?",
+        "q": "The same label carries two different meanings here. Which sentence says this?",
         "options": [
             "Fair stands for one thing here and another there.",
             "Fair stands to one thing here and another there.",
