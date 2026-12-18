@@ -9,13 +9,13 @@ export const C1U16_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Before we write a line, tell me what he did and not what he is like.",
-                "ar": "قبل أن نكتب سطرًا، أخبرني بما فعله لا بما هو عليه."
+                "en": "Before we write a line, tell me what he did, not the trait you would name.",
+                "ar": "قبل أن نكتب سطرًا، أخبرني بما فعله، لا بالسمة التي تسميها."
             },
             {
                 "who": "B",
-                "en": "The trait I would name is silence in meetings, and I have three dates for it.",
-                "ar": "السمة التي أسميها هي الصمت في الاجتماعات، ولديّ ثلاثة تواريخ لها."
+                "en": "What he does is stay silent in meetings, and I have three dates for it.",
+                "ar": "ما يفعله أنه يلتزم الصمت في الاجتماعات، وأمامي ثلاثة مواعيد تثبتها."
             },
             {
                 "who": "A",
@@ -25,7 +25,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then soften the wording, because client sensitivity is part of this job and the review must say so.",
-                "ar": "إذن خفف الصياغة، فحساسية التعامل مع العملاء جزء من هذا العمل ويجب أن يقولها التقييم."
+                "ar": "إذن خففي الصياغة، فحساسية التعامل مع العملاء جزء من هذا العمل، وعلى التقييم أن يذكرها."
             },
             {
                 "who": "A",
@@ -34,8 +34,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Generic praise tells him nothing; I want the hour and the case.",
-                "ar": "الثناء العام لا يقول له شيئًا؛ أريد الساعة والحالة."
+                "en": "A table tells him nothing either; I want the hour and the case.",
+                "ar": "الجدول لا يقول له شيئًا أيضًا؛ أريد الساعة والحالة."
             },
             {
                 "who": "A",
@@ -44,8 +44,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Decision-making improved once one person was named as owner.",
-                "ar": "تحسّن اتخاذ القرار حين سُمّي شخص واحد مالكًا للملف."
+                "en": "Then say that: a complaint handled the same day with no escalation is the evidence.",
+                "ar": "إذن قولي ذلك: شكوى حُلّت في اليوم نفسه بلا تصعيد هي الدليل."
             },
             {
                 "who": "A",
@@ -54,8 +54,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A written follow-up is what turns a promise into something you can check.",
-                "ar": "المتابعة المكتوبة هي ما يحول الوعد إلى شيء يمكن التحقق منه."
+                "en": "A generic promise cannot be checked; a written follow-up makes it one you can.",
+                "ar": "الوعد العام لا يمكن التحقق منه؛ والمتابعة المكتوبة تجعله وعدًا يمكن التحقق منه."
             },
             {
                 "who": "A",
@@ -64,13 +64,13 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The work was outstanding twice and ordinary the rest of the time.",
-                "ar": "كان العمل متميزًا مرتين وعاديًا في بقية الوقت."
+                "en": "Then the record will show the two outstanding weeks and the ordinary ones beside them.",
+                "ar": "إذن سيظهر السجل الأسبوعين المتميزين والعادية إلى جانبهما."
             },
             {
                 "who": "A",
-                "en": "Reliability is measured in weeks, and one good day is not a measurement.",
-                "ar": "الموثوقية تُقاس بالأسابيع، ويوم واحد جيد ليس قياسًا."
+                "en": "Decision-making and reliability are measured in weeks, and one good day is not a measurement.",
+                "ar": "اتخاذ القرار والموثوقية يُقاسان بالأسابيع، ويوم واحد جيد ليس قياسًا."
             },
             {
                 "who": "B",
@@ -84,8 +84,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Productivity rose after we cut the second meeting.",
-                "ar": "ارتفعت الإنتاجية بعد أن حذفنا الاجتماع الثاني."
+                "en": "Then the cost is the part the page has to carry, not the gain.",
+                "ar": "إذن الكلفة هي ما يجب أن تحمله الصفحة، لا المكسب."
             },
             {
                 "who": "A",
@@ -94,18 +94,18 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Put the two months side by side and the gap stops being a matter of opinion.",
-                "ar": "ضعي الشهرين جنبًا إلى جنب فيصبح الفرق بيّنًا لا رأيًا."
+                "en": "Put the two weeks side by side and the gap stops being a matter of opinion.",
+                "ar": "ضعي الأسبوعين جنبًا إلى جنب فيصبح الفرق بيّنًا لا مسألة رأي."
             },
             {
                 "who": "A",
                 "en": "Late replies fell dramatically after June.",
-                "ar": "الردود المتأخرة انخفضت انخفاضًا هائلًا بعد يونيو."
+                "ar": "الردود المتأخرة انخفضت انخفاضًا حادًا بعد يونيو."
             },
             {
                 "who": "B",
-                "en": "Write it plainly: he was genuinely glad for the other team.",
-                "ar": "اكتبيها بوضوح: كان مسرورًا حقًا للفريق الآخر."
+                "en": "Add this: he was genuinely glad for the other team.",
+                "ar": "أضيفي هذا: كان مسرورًا حقًا لنجاح الفريق الآخر."
             }
         ]
     },
@@ -119,7 +119,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The second case came out efficiently and the first did not, and the file shows both.",
-                "ar": "الحالة الثانية خرجت بكفاءة والأولى لم تخرج، والملف يظهر الاثنين."
+                "ar": "أُنجزت الحالة الثانية بكفاءة والأولى لم تُنجز، والملف يظهر الاثنين."
             },
             {
                 "who": "B",
@@ -133,8 +133,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Willingness matters more to me than results here, and I have shown it.",
-                "ar": "الاستعداد يهمني أكثر من النتائج هنا، وقد أظهرته."
+                "en": "The audit closed a week early, and willingness is what did it.",
+                "ar": "أُغلق التدقيق قبل أسبوع، والاستعداد هو ما فعل ذلك."
             },
             {
                 "who": "A",
@@ -144,7 +144,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Delegation broke down over one question: who owned the file.",
-                "ar": "التفويض انهار على سؤال واحد: من يملك الملف."
+                "ar": "تعطّل التفويض بسبب سؤال واحد: من يملك الملف."
             },
             {
                 "who": "A",
@@ -158,18 +158,18 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Ask the coordinator: she writes the single page both teams read.",
-                "ar": "اسأل المنسقة: هي تكتب الصفحة الواحدة التي يقرأها الفريقان."
+                "en": "Ask the coordinator: she writes the single page the two teams work from.",
+                "ar": "اسأل المنسقة: هي تكتب الصفحة الواحدة التي يعمل بها الفريقان."
             },
             {
                 "who": "B",
                 "en": "I am passionate about the work and I have been quiet about the credit.",
-                "ar": "أنا شغوف بالعمل وكنت صامتًا عن الفضل."
+                "ar": "أنا شغوف بالعمل ولم أطالب بالفضل."
             },
             {
                 "who": "A",
-                "en": "Your fix was innovative, but nobody can repeat it every month.",
-                "ar": "إصلاحك كان مبتكرًا، لكن لا أحد يستطيع تكراره كل شهر."
+                "en": "You should not have been quiet about it. The fix was innovative, and nobody can repeat it every month.",
+                "ar": "ما كان ينبغي أن تصمت عن ذلك. إصلاحك كان مبتكرًا، لكن لا أحد يستطيع تكراره كل شهر."
             },
             {
                 "who": "B",
@@ -178,8 +178,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "What a meaningful note does is say what changed; it does not say all is well.",
-                "ar": "ما تفعله الملاحظة ذات المعنى أنها تقول ما تغير؛ ولا تقول إن كل شيء بخير."
+                "en": "A note worth reading says what changed; it never says all is well.",
+                "ar": "الملاحظة التي تستحق القراءة تقول ما تغير؛ ولا تقول إن كل شيء بخير."
             },
             {
                 "who": "B",
@@ -194,7 +194,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Flag the missed deadline today, before it becomes permanent.",
-                "ar": "اذكر الموعد الفائت اليوم، قبل أن يصبح دائمًا."
+                "ar": "اذكري الموعد الفائت اليوم، قبل أن يصبح دائمًا."
             },
             {
                 "who": "A",
@@ -227,8 +227,8 @@ export const C1U16_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "One page, three sentences, and no adjective without an example beside it.",
-                "ar": "صفحة واحدة، ثلاث جمل، ولا صفة بلا مثال إلى جانبها."
+                "en": "One page, three sentences, and no adjective without a meaningful example beside it.",
+                "ar": "صفحة واحدة، ثلاث جمل، ولا صفة بلا مثال ذي معنى إلى جانبها."
             },
             {
                 "who": "B",
@@ -237,8 +237,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It improved in June and not in July; side by side the contrast is stark.",
-                "ar": "تحسّن في يونيو لا في يوليو؛ وجنبًا إلى جنب يكون التباين صارخًا."
+                "en": "Productivity improved in June and not in July; side by side the contrast is stark.",
+                "ar": "الإنتاجية تحسّنت في يونيو لا في يوليو؛ وجنبًا إلى جنب يكون التباين صارخًا."
             },
             {
                 "who": "B",
@@ -257,13 +257,13 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I will name the deadline in the same sentence so it cannot be missed.",
-                "ar": "سأذكر الموعد في الجملة نفسها حتى لا يفوت أحدًا."
+                "en": "I will name the deadline in the second sentence so it cannot be missed.",
+                "ar": "سأذكر الموعد في الجملة الثانية حتى لا يفوته أحد."
             },
             {
                 "who": "B",
-                "en": "Size the case up with me first, then we write.",
-                "ar": "قدّر الحالة معي أولًا، ثم نكتب."
+                "en": "Then we size it up together and only then write.",
+                "ar": "إذن نقدّر الحالة معًا، وبعد ذلك فقط نكتب."
             },
             {
                 "who": "A",
@@ -277,8 +277,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The page says the meeting happened, and gives the date.",
-                "ar": "الصفحة تقول إن الاجتماع حدث، وتذكر التاريخ."
+                "en": "The page will say the meeting happened, and give the date.",
+                "ar": "ستقول الصفحة إن الاجتماع حدث، وتذكر التاريخ."
             },
             {
                 "who": "B",

@@ -131,10 +131,10 @@ export const C1U16_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the speaker say the review must mention?",
         "options": [
-            "Sensitivity to the client.",
-            "The second meeting.",
-            "The wording of the review.",
-            "The three dates."
+            "That client sensitivity is part of the job.",
+            "The second meeting that was cut from the calendar.",
+            "The wording that the review uses for the second team.",
+            "The three dates the speaker has for the behaviour."
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -164,6 +164,6 @@ export const C1U16_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"One page, three sentences, and no adjective without an example beside it.\""
+        "why": "\"One page, three sentences, and no adjective without a meaningful example beside it.\""
     }
 ];
