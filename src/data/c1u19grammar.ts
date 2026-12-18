@@ -53,7 +53,7 @@ export const C1U19_GRAMMAR = [
                 "q": "Which sentence is correct?",
                 "options": [
                     "had the board met in March, the rule would have been different.",
-                    "had the board met in March, the rule would be different.",
+                    "had the board met in March, the rule would been different.",
                     "if had the board met in March, the rule would have been different.",
                     "had met the board in March, the rule would have been different."
                 ],

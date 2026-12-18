@@ -34,8 +34,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Two consecutive audits is the trigger, and that is in the text.",
-                "ar": "مراجعتان متتاليتان هما المُشغّل، وهذا في النص."
+                "en": "Two consecutive audits are the trigger, and that is in the text.",
+                "ar": "مراجعتان متتاليتان هما المُشغّل، وهذا مكتوب في النص."
             },
             {
                 "who": "A",
@@ -64,8 +64,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That the review coincided with the audit was luck, and I will say so.",
-                "ar": "تزامن المراجعة مع التدقيق كان حظًّا، وسأقول ذلك."
+                "en": "It was luck that the review coincided with the audit, and I will say so.",
+                "ar": "كان من حسن الحظ أن تزامنت المراجعة مع التدقيق، وسأقول ذلك."
             },
             {
                 "who": "A",
@@ -80,7 +80,7 @@ export const C1U19_DIALOGUES = [
             {
                 "who": "A",
                 "en": "What it relieved was the second office; what it cost was nothing.",
-                "ar": "ما رفعت القاعدة العبء عنه هو المكتب الثاني، وما كلّفته كان لا شيء."
+                "ar": "ما رفعت القاعدة العبء عنه هو المكتب الثاني، ولم تكلّف الأول شيئًا."
             },
             {
                 "who": "B",
@@ -94,8 +94,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Until the second audit is read there is a suspension, and then it lifts.",
-                "ar": "حتى تُقرأ المراجعة الثانية هناك تعليق، ثم يُرفع."
+                "en": "The suspension holds until the second audit is read, and then it lifts.",
+                "ar": "يبقى التعليق حتى تُقرأ المراجعة الثانية، ثم يُرفع."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C1U19_DIALOGUES = [
             {
                 "who": "B",
                 "en": "We did not attain the second target, and we said that first.",
-                "ar": "لم ننل الهدف الثاني، وقلنا ذلك أولًا."
+                "ar": "لم نحقّق الهدف الثاني، وقلنا ذلك أولًا."
             }
         ]
     },
@@ -123,23 +123,23 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "What is appealing about the cheaper option is also what makes it unlawful.",
-                "ar": "ما يجذب في الخيار الأرخص هو نفسه ما يجعله مخالفًا."
+                "en": "What is appealing about the cheaper option is also what makes it against the rules.",
+                "ar": "ما يجذب في الخيار الأرخص هو نفسه ما يجعله مخالفًا للقواعد."
             },
             {
                 "who": "A",
-                "en": "The fund is used exclusively for repairs, so it cannot pay for this.",
-                "ar": "الصندوق يُستخدم حصريًّا للإصلاحات، فلا يمكن أن يدفع لهذا."
+                "en": "The fund is used for repairs exclusively, so it cannot pay for this.",
+                "ar": "الصندوق يُستخدم للإصلاحات حصريًّا، فلا يمكن أن يدفع لهذا."
             },
             {
                 "who": "B",
                 "en": "Two offices and a depot comprise the second group.",
-                "ar": "مكتبان ومخزن يتكوّنان معًا المجموعة الثانية."
+                "ar": "تتكوّن المجموعة الثانية من مكتبين ومخزن."
             },
             {
                 "who": "A",
-                "en": "Besides the cost, every case gains a month.",
-                "ar": "إضافة إلى التكلفة، كل حالة تكسب شهرًا."
+                "en": "Besides the cost, every case takes a month longer.",
+                "ar": "إضافة إلى التكلفة، ويزيد كل حالة شهرًا."
             },
             {
                 "who": "B",
@@ -164,7 +164,7 @@ export const C1U19_DIALOGUES = [
             {
                 "who": "B",
                 "en": "There is no appeal after this stage because it is terminal.",
-                "ar": "لا استئناف بعد هذه المرحلة لأنها ختامية."
+                "ar": "لا استئناف بعد هذه المرحلة لأنها نهائية."
             },
             {
                 "who": "A",
@@ -183,8 +183,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Until the board meets, we stick to March.",
-                "ar": "حتى يجتمع المجلس، نلتزم بمارس."
+                "en": "Until the board meets, we stick to the March rule.",
+                "ar": "حتى يجتمع المجلس، نلتزم بقاعدة مارس."
             },
             {
                 "who": "A",
@@ -193,8 +193,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It is fair to weigh against the saving the month it adds.",
-                "ar": "من الإنصاف أن نقارن التوفير بالشهر الذي يضيفه."
+                "en": "It is fair to weigh the saving against the month it adds.",
+                "ar": "من الإنصاف أن نقارن التوفير بالشهر الذي يضيفه على كل حالة."
             },
             {
                 "who": "A",
@@ -252,8 +252,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The saving is two weeks a year, and both numbers are in the page.",
-                "ar": "التوفير أسبوعان في السنة، والرقمان في الصفحة."
+                "en": "The saving is two weeks a year, and both numbers are on the page.",
+                "ar": "التوفير أسبوعان في السنة، والرقمان على الصفحة."
             },
             {
                 "who": "A",
@@ -268,7 +268,7 @@ export const C1U19_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Nothing is terminal yet, and the page should say that too.",
-                "ar": "لا شيء ختامي بعد، والصفحة يجب أن تقول ذلك أيضًا."
+                "ar": "لا شيء نهائي بعد، والصفحة يجب أن تقول ذلك أيضًا."
             },
             {
                 "who": "B",
@@ -287,18 +287,18 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Besides the cost, the change adds a month to every case, and that is one sentence.",
-                "ar": "إضافة إلى التكلفة، يضيف التغيير شهرًا لكل حالة، وهذه جملة واحدة."
+                "en": "One sentence on cost: a month longer on every case, besides the money.",
+                "ar": "جملة واحدة عن التكلفة: شهر أطول على كل حالة، إضافة إلى المال."
             },
             {
                 "who": "B",
-                "en": "The trading loss is the ground and the fund is used exclusively for repairs.",
-                "ar": "الخسارة التجارية هي السند، والصندوق يُستخدم حصريًّا للإصلاحات."
+                "en": "The trading loss is the ground, and repairs are all the fund will pay for.",
+                "ar": "الخسارة التجارية هي السند، والإصلاحات وحدها ما يدفع له الصندوق."
             },
             {
                 "who": "A",
                 "en": "Two offices and a depot comprise the group, and the page names them.",
-                "ar": "مكتبان ومخزن يتكوّن منها المجموعة، والصفحة تسمّيها."
+                "ar": "تتكوّن المجموعة من مكتبين ومخزن، والصفحة تسمّيها."
             },
             {
                 "who": "B",

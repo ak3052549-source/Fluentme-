@@ -11,6 +11,7 @@ at a time makes the gate's history unreadable.
 | `tests/exam_section_test.py` | red | 44 sections with no one-per-section word item in units 1 to 12 |
 | prompt/q coverage (not yet a test) | red | 150 items in units 10 to 13, 670 tree-wide |
 | mood against the English (not yet a test) | to build | the imperative check compares a card with its box, so C1U17-34 and P2 agree while both are wrong: imperative English, indicative Arabic. A check has to compare the Arabic mood with the English, not the two Arabic lines with each other. Named by the reader on unit 17; not to be built before the backlog pass. |
+| `tests/dialogue_reuse_test.py` | green from unit 19 | the dialogue rule: no line may contain a card's example sentence. Units 1 to 18 break it 352 times and are the one-pass worklist; it is run with the unit numbers on the command line so only the units written to the rule fail. |
 | `tests/field_language_test.py` | green tree-wide | built after unit 17 shipped eight cards with an Arabic sentence in their English example; proved red by putting one back |
 | `tests/imperative_match_test.py` | green tree-wide | found 6 on its first run: C1U16's three phrasal cards and C1U5, C1U6 and C1U14 printing one English line two ways in Arabic |
 | `tests/exercise_reuse_test.py` | green tree-wide | found 3 on its first run: C1U15 exercises 2 and 3, and C1U8 exercise 2, which no reader had seen |

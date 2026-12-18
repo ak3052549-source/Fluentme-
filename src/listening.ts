@@ -9,7 +9,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
     D271: [
-        { q: "In Listening 2, what is the only condition that reopens the decision?", options: ["A second audit finding the same fault.", "A second supplier on the same terms.", "A new board and a new chair.", "A longer suspension of the rule."], answer: 0, why: '"A second audit finding the same fault is the only condition."' },
+        { q: "In Listening 2, what is the only condition that reopens the decision?", options: ["A second audit finding the same fault.", "A second supplier on the same terms.", "A new board and a new chair.", "A longer suspension of the rule."], answer: 0, why: '"The condition is one line: a second audit finding the same fault."' },
     ],
     D272: [
         { q: "In Listening 3, who writes the date beside the signature?", options: ["Whoever signs.", "The board.", "The auditor.", "The supplier."], answer: 0, why: '"Whoever signs the page writes the date beside the signature."' },

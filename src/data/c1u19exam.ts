@@ -69,10 +69,10 @@ export const C1U19_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "should the board ask for a review, the rule stays in force until it meets.",
-            "if should the board ask for a review, the rule stays in force until it meets.",
-            "should the board asks for a review, the rule stays in force until it meets.",
-            "should ask the board for a review, the rule stays in force until it meets."
+            "should the board ask for a review, the rule stays in force until it next meets.",
+            "if should the board ask for a review, the rule stays in force until it next meets.",
+            "should the board asks for a review, the rule stays in force until it next meets.",
+            "should ask the board for a review, the rule stays in force until it next meets."
         ],
         "answer": 0,
         "why": "Should + subject + infinitive replaces if in a formal condition."
@@ -82,7 +82,7 @@ export const C1U19_EXAM = [
         "q": "Which sentence is correct?",
         "options": [
             "had the second audit been read in March, the rule would have been different.",
-            "had the second audit been read in March, the rule would be different.",
+            "had the second audit been read in March, the rule would been different.",
             "if had the second audit been read in March, the rule would have been different.",
             "had been the second audit read in March, the rule would have been different."
         ],
@@ -108,7 +108,7 @@ export const C1U19_EXAM = [
             "They stuck to the published date all year.",
             "They stuck the published date to all year.",
             "They stuck to it the published date all year.",
-            "They were stuck to the published date all year."
+            "They stuck to it all year the published date."
         ],
         "answer": 0,
         "target": "stick to",
@@ -121,7 +121,7 @@ export const C1U19_EXAM = [
             "The board held to the decision for a year.",
             "The board held the decision to for a year.",
             "The board held to it the decision for a year.",
-            "The board was held to the decision for a year."
+            "The board held to it for a year the decision."
         ],
         "answer": 0,
         "target": "hold to",
@@ -151,7 +151,7 @@ export const C1U19_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"A second audit finding the same fault is the only condition.\""
+        "why": "\"The condition is one line: a second audit finding the same fault.\""
     },
     {
         "kind": "listen",
