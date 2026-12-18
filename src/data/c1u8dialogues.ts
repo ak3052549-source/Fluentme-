@@ -1,4 +1,4 @@
-// C1U8 dialogues: D237-D239, twenty lines each, both languages.
+// C1U8 dialogues.
 export const C1U8_DIALOGUES = [
     {
         "id": "D237",
@@ -133,8 +133,8 @@ export const C1U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It was inadequate for the number of staff, and I did not skip it.",
-                "ar": "كان غير كافٍ لعدد الموظفين، ولم أتجاوزه."
+                "en": "It was not enough for the number of staff we had, and no, I did not skip it.",
+                "ar": "لم يكن كافيًا لعدد الموظفين لدينا، ولا، لم أتخطّه."
             },
             {
                 "who": "A",
@@ -143,8 +143,8 @@ export const C1U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The wording was inappropriate for a public notice, and nobody was paid to enforce it.",
-                "ar": "كانت الصياغة غير مناسبة لإعلان عام، ولم يكن أحد يتقاضى أجرًا لإنفاذه."
+                "en": "That wording was inappropriate for a notice the public reads, and no one was paid to enforce it.",
+                "ar": "كانت تلك الصياغة غير لائقة لإشعار يقرأه الجمهور، ولم يُدفع لأحد لينفّذه."
             },
             {
                 "who": "A",
@@ -153,8 +153,8 @@ export const C1U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It stopped in April, and nobody recorded why.",
-                "ar": "توقّف في أبريل، ولم يسجّل أحد السبب."
+                "en": "It stopped in April and no one wrote down why.",
+                "ar": "توقف في أبريل ولم يكتب أحد السبب."
             },
             {
                 "who": "A",
@@ -163,23 +163,23 @@ export const C1U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Every violation was recorded and none was answered.",
-                "ar": "سُجّلت كل مخالفة ولم يُجب أحد عن واحدة."
+                "en": "All of them were recorded, and not one was answered.",
+                "ar": "سُجّلت كلها، ولم يُجب عن واحدة."
             },
             {
                 "who": "A",
-                "en": "The policy failed on clarity before it failed on money.",
-                "ar": "فشلت السياسة في الوضوح قبل أن تفشل في المال."
+                "en": "Clarity failed before money did.",
+                "ar": "فشل الوضوح قبل أن يفشل المال."
             },
             {
                 "who": "B",
-                "en": "Two offices read the same line and reached a different interpretation.",
-                "ar": "قرأ مكتبان السطر نفسه ووصلا إلى تفسير مختلف."
+                "en": "The same sentence, read in two offices, produced a different interpretation in each.",
+                "ar": "الجملة نفسها، قرأها مكتبان، فأعطى كل منهما تفسيرًا مختلفًا."
             },
             {
                 "who": "A",
-                "en": "The inability to check the forms was the whole problem, not the will.",
-                "ar": "كان العجز عن فحص النماذج هو المشكلة كلها، لا الرغبة."
+                "en": "The problem was never the will to check; it was an inability to check.",
+                "ar": "لم تكن المشكلة قط في الرغبة في الفحص؛ بل في عدم القدرة على الفحص."
             },
             {
                 "who": "B",
@@ -188,8 +188,8 @@ export const C1U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It had the capability and not the staff.",
-                "ar": "كانت لديه القدرة ولم يكن لديه الموظفون."
+                "en": "It had what it needed to check and not the people to do it.",
+                "ar": "كان لديها ما تحتاجه للفحص ولم يكن لديها من يقوم به."
             },
             {
                 "who": "B",
@@ -227,13 +227,13 @@ export const C1U8_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The reform changed the form and left the rule alone.",
-                "ar": "غيّر الإصلاح النموذج وترك القاعدة كما هي."
+                "en": "The reform rewrote the form and never touched the rule.",
+                "ar": "أعاد الإصلاح كتابة النموذج ولم يمسّ القاعدة."
             },
             {
                 "who": "B",
-                "en": "One amendment would have covered the second site.",
-                "ar": "تعديل واحد كان سيكفي للموقع الثاني."
+                "en": "A single amendment would have covered the other site as well.",
+                "ar": "تعديل واحد كان سيغطي الموقع الآخر أيضًا."
             },
             {
                 "who": "A",
@@ -242,18 +242,18 @@ export const C1U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The guidance did not align with the rule it explained.",
-                "ar": "لم تتوافق الإرشادات مع القاعدة التي شرحتها."
+                "en": "The guidance never aligned with the rule underneath it.",
+                "ar": "لم تتوافق الإرشادات قط مع القاعدة التي تحتها."
             },
             {
                 "who": "A",
-                "en": "There was no alignment between the two offices at all.",
-                "ar": "لم تكن هناك مواءمة بين المكتبين على الإطلاق."
+                "en": "The two offices worked with no alignment between them.",
+                "ar": "عمل المكتبان بلا توافق بينهما."
             },
             {
                 "who": "B",
-                "en": "And consistency mattered more than the wording of any one form.",
-                "ar": "وكان الاتّساق أهم من صياغة أي نموذج."
+                "en": "And consistency mattered more than the words on any form.",
+                "ar": "والاتساق كان يهم أكثر من كلمات أي نموذج."
             },
             {
                 "who": "A",
@@ -272,43 +272,43 @@ export const C1U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A year after the policy ended, and by then a considerable number of forms were gone.",
-                "ar": "بعد سنة من انتهاء السياسة، وكان عدد كبير من النماذج قد ضاع."
+                "en": "It reached us a year late; by then a considerable number of forms had gone missing.",
+                "ar": "وصلتنا بعد سنة؛ وكان عدد كبير من النماذج قد فُقد."
             },
             {
                 "who": "A",
-                "en": "So the outcome was dependent on one clerk reading the guidance.",
-                "ar": "إذن كانت النتيجة معتمدة على موظف واحد يقرأ الإرشادات."
+                "en": "So one clerk's reading of the guidance made the outcome dependent on her.",
+                "ar": "فقراءة موظف واحد للإرشادات جعلت النتيجة معتمدة عليها."
             },
             {
                 "who": "B",
-                "en": "The exposure was in the first month, and nobody saw it.",
-                "ar": "كان التعرّض في الشهر الأول، ولم يره أحد."
+                "en": "Nobody looked at the exposure in month one.",
+                "ar": "لم ينظر أحد إلى التعرض في الشهر الأول."
             },
             {
                 "who": "A",
-                "en": "The rule was meant to regulate the second market.",
-                "ar": "كان المقصود بالقاعدة تنظيم السوق الثاني."
+                "en": "The rule was intended to regulate the other market.",
+                "ar": "كانت القاعدة مقصودة لتنظيم السوق الآخر."
             },
             {
                 "who": "B",
-                "en": "And recruitment stopped, and the checks stopped with it.",
-                "ar": "وتوقّف التوظيف، وتوقّف الفحص معه."
+                "en": "Recruitment stopped with it, and the checks went with the recruitment.",
+                "ar": "توقف التوظيف معها، وذهبت الفحوص مع التوظيف."
             },
             {
                 "who": "A",
-                "en": "We phased in the rule over two years and never finished.",
-                "ar": "أدخلنا القاعدة تدريجيًا على مدى عامين ولم نكمل."
+                "en": "The rule was phased in over two years, and the phasing never finished.",
+                "ar": "أُدخلت القاعدة تدريجيًا على مدى عامين، ولم ينتهِ هذا الإدخال."
             },
             {
                 "who": "B",
-                "en": "The old form was phased out before the new one worked.",
-                "ar": "سُحب النموذج القديم تدريجيًا قبل أن يعمل الجديد."
+                "en": "They phased out the old form before the new one worked.",
+                "ar": "أخرجوا النموذج القديم من الاستعمال قبل أن يعمل الجديد."
             },
             {
                 "who": "A",
-                "en": "And nobody ironed out the differences between the two offices.",
-                "ar": "ولم يعالج أحد الفروق بين المكتبين."
+                "en": "And the differences between the offices were never settled.",
+                "ar": "ولم تُحسم الفروق بين المكتبين قط."
             },
             {
                 "who": "B",

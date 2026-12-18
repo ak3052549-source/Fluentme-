@@ -16,59 +16,55 @@ export const C1U8_EXAM = [
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The hall had enough space, but the number of chairs was ___: there were only two for five panellists.",
+        "prompt": "Two readings of one sentence is an ___ problem, not a moral one.",
+        "q": "Two readings of one sentence is an ___ problem, not a moral one.",
         "options": [
-            "inadequate",
-            "inappropriate",
+            "interpretation",
+            "amendment",
+            "reform",
+            "evaluation"
+        ],
+        "answer": 0,
+        "why": "Interpretation is the way something is understood."
+    },
+    {
+        "kind": "word",
+        "prompt": "The two offices were not ___ at all: one checked and one did not.",
+        "q": "The two offices were not ___ at all: one checked and one did not.",
+        "options": [
+            "isolated",
+            "distinct",
             "dependent",
             "considerable"
         ],
         "answer": 0,
-        "why": "Inadequate means not enough for the purpose.",
-        "asked": true
+        "why": "Isolated means single and separate."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "A second ___ turned up in the forms printed in July.",
+        "prompt": "The rule was meant to ___ a market nobody was watching.",
+        "q": "The rule was meant to ___ a market nobody was watching.",
         "options": [
-            "defect",
-            "capability",
-            "exposure",
-            "violation"
+            "regulate",
+            "distinguish",
+            "iron out",
+            "phase in"
         ],
         "answer": 0,
-        "why": "A defect is a fault in something made.",
-        "asked": true
+        "why": "To regulate is to control by rules."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The inspector found the locked fire exit to be a serious ___ of the safety regulations.",
+        "prompt": "Every ___ was written down, and not one was answered.",
+        "q": "Every ___ was written down, and not one was answered.",
         "options": [
             "violation",
-            "amendment",
             "hypothesis",
+            "amendment",
             "evaluation"
         ],
         "answer": 0,
-        "why": "A violation is the act of breaking a rule.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The old form was ___ over two years, and the new one worked.",
-        "options": [
-            "phased out",
-            "phased in",
-            "ironed out",
-            "regulated"
-        ],
-        "answer": 0,
-        "why": "Phase out means remove in stages.",
-        "asked": true
+        "why": "A violation is an act that breaks a rule."
     },
     {
         "kind": "grammar",

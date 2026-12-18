@@ -270,12 +270,12 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D238: [
         { q: "In Listening 2, what was left out of the guidance?", options: ["One line.", "A form.", "A signature.", "A date."], answer: 0, why: "\"Detection failed on one line left out of the guidance, and I did not see it.\"" },
-        { q: "Why did the clerk miss it?", options: ["The training was inadequate for the number of staff.", "He skipped the training.", "He was never told.", "He did not read English."], answer: 0, why: "\"It was inadequate for the number of staff, and I did not skip it.\"" },
+        { q: "Why did the clerk miss it?", options: ["The training was inadequate for the number of staff.", "He skipped the training.", "He was never told.", "He did not read English."], answer: 0, why: "\"It was not enough for the number of staff we had, and no, I did not skip it.\"" },
         { q: "What could not have been known?", options: ["That the second market would close in the same month.", "That the guidance was wrong.", "That the forms were printed late.", "That the checks stopped."], answer: 0, why: "\"That the second market would close in the same month. Nobody could have known that.\"" },
     ],
     D239: [
-        { q: "In Listening 3, what did the reform change?", options: ["The form, and not the rule.", "The rule, and not the form.", "The guidance only.", "The recruitment."], answer: 0, why: "\"The reform changed the form and left the rule alone.\"" },
-        { q: "When did the evaluation reach them?", options: ["A year after the policy ended.", "A month after it started.", "In the same quarter.", "Never."], answer: 0, why: "\"A year after the policy ended, and by then a considerable number of forms were gone.\"" },
+        { q: "In Listening 3, what did the reform change?", options: ["The form, and not the rule.", "The rule, and not the form.", "The guidance only.", "The recruitment."], answer: 0, why: "\"The reform rewrote the form and never touched the rule.\"" },
+        { q: "When did the evaluation reach them?", options: ["A year after the policy ended.", "A month after it started.", "In the same quarter.", "Never."], answer: 0, why: "\"It reached us a year late; by then a considerable number of forms had gone missing.\"" },
         { q: "What could not be prevented?", options: ["The market closing in the same month.", "The fault in design.", "The fault in delivery.", "The missing amendment."], answer: 0, why: "\"Those we can fix. The market closing in the same month we cannot.\"" },
     ],
     D234: [
