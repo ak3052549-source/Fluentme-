@@ -1,3 +1,4 @@
+// C1U3 dialogues.
 export const C1U3_DIALOGUES = [
     {
         "id": "D222",
@@ -53,13 +54,13 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Yes, and say the board designated one director to sign it.",
-                "ar": "نعم، وقولي إن المجلس عيّن مديرًا واحدًا ليوقّعه."
+                "en": "Yes: the board designated one director, and name him.",
+                "ar": "نعم: عيّن المجلس مديرًا واحدًا، فاذكر اسمه."
             },
             {
                 "who": "A",
-                "en": "Three late payments constitute a breach, so that part is not an opinion.",
-                "ar": "ثلاث دفعات متأخرة تشكّل خرقًا، فهذا الجزء ليس رأيًا."
+                "en": "Paying late three times over constitutes a breach, which is a fact and not an opinion.",
+                "ar": "الدفع المتأخر ثلاث مرات يشكّل خرقًا، وهذا واقع لا رأي."
             },
             {
                 "who": "B",
@@ -68,8 +69,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The format is fixed by the council, so the headings stay as they are.",
-                "ar": "الصيغة يحدّدها المجلس، لذا تبقى العناوين كما هي."
+                "en": "The council fixes the format, so the headings do not move.",
+                "ar": "المجلس يحدد الشكل، فالعناوين لا تتغير."
             },
             {
                 "who": "B",
@@ -78,13 +79,13 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Compliance is checked once a year, and I want that in the appendix.",
-                "ar": "الالتزام يُفحص مرة في السنة، وأريده في الملحق."
+                "en": "They check compliance yearly, and I want the appendix to say so.",
+                "ar": "يفحصون الالتزام سنويًا، وأريد أن يقول الملحق ذلك."
             },
             {
                 "who": "B",
-                "en": "Put it in, and add that the second signature is mandatory above ten thousand.",
-                "ar": "ضعيه، وأضيفي أن التوقيع الثاني إلزامي فوق العشرة آلاف."
+                "en": "Add it, and note that over ten thousand two signatures are mandatory.",
+                "ar": "أضفه، واذكر أن التوقيعين إلزاميان فوق عشرة آلاف."
             },
             {
                 "who": "A",
@@ -93,8 +94,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The constraint is the budget, and it was set before the plan.",
-                "ar": "القيد هو الميزانية، وقد حُدّدت قبل الخطة."
+                "en": "The constraint is the budget, and it was fixed before the plan was written.",
+                "ar": "القيد هو الميزانية، وقد ثُبّتت قبل كتابة الخطة."
             },
             {
                 "who": "A",
@@ -117,8 +118,8 @@ export const C1U3_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The consultation lasted three weeks and changed one clause.",
-                "ar": "استمرّ التشاور ثلاثة أسابيع وغيّر بندًا واحدًا."
+                "en": "The consultation ran three weeks and one clause came out different.",
+                "ar": "استمرت المشاورة ثلاثة أسابيع وخرج بند واحد مختلفًا."
             },
             {
                 "who": "B",
@@ -132,8 +133,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then record it, because transparency here means the rejected objection is printed too.",
-                "ar": "إذن سجّليه، لأن الشفافية هنا تعني أن يُطبع الاعتراض المرفوض أيضًا."
+                "en": "Then print it too, since transparency means showing the objection we turned down.",
+                "ar": "فاطبعه أيضًا، فالشفافية تعني إظهار الاعتراض الذي رفضناه."
             },
             {
                 "who": "A",
@@ -147,8 +148,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We prioritised the two payments over the new office, and that is why the decision holds.",
-                "ar": "رتّبنا الأولويات فوضعنا الدفعتين قبل المكتب الجديد، ولهذا يصحّ القرار."
+                "en": "We prioritised the payments and the office waited, which is why the decision holds.",
+                "ar": "أعطينا الدفعات الأولوية وانتظر المكتب، ولهذا يصمد القرار."
             },
             {
                 "who": "B",
@@ -157,13 +158,13 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "There is no indication that the numbers changed since March.",
-                "ar": "لا يوجد مؤشّر على أن الأرقام تغيّرت منذ مارس."
+                "en": "There is no indication the numbers moved since March.",
+                "ar": "لا يوجد ما يدل على أن الأرقام تحركت منذ مارس."
             },
             {
                 "who": "B",
-                "en": "A subsequent review found the same gap in two other files.",
-                "ar": "وجدت مراجعة لاحقة الفجوة نفسها في ملفين آخرين."
+                "en": "A subsequent check found the same gap twice more.",
+                "ar": "فحص لاحق وجد الثغرة نفسها مرتين أخريين."
             },
             {
                 "who": "A",
@@ -172,13 +173,13 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Good. The benchmark was last year's delivery time, and we beat it.",
-                "ar": "جيد. المعيار المرجعي كان زمن التسليم في السنة الماضية، وقد تجاوزناه."
+                "en": "Good. We beat last year's delivery time, which was the benchmark.",
+                "ar": "جيد. تجاوزنا زمن التسليم في العام الماضي، وهو المعيار."
             },
             {
                 "who": "A",
-                "en": "The plan went out with the director's endorsement on page one.",
-                "ar": "خرجت الخطة بتأييد المدير في الصفحة الأولى."
+                "en": "His endorsement is printed on page one of the plan.",
+                "ar": "تأييده مطبوع في الصفحة الأولى من الخطة."
             },
             {
                 "who": "B",
@@ -202,8 +203,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the input from the panel changed one number and nothing else.",
-                "ar": "ومساهمة اللجنة غيّرت رقمًا واحدًا ولا شيء غيره."
+                "en": "And the panel's input altered one number, nothing else.",
+                "ar": "ومدخلات اللجنة غيّرت رقمًا واحدًا ولا شيء غير ذلك."
             },
             {
                 "who": "A",
@@ -226,8 +227,8 @@ export const C1U3_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Implementation starts in April and takes two quarters.",
-                "ar": "يبدأ التنفيذ في أبريل ويستغرق ربعين."
+                "en": "Implementation begins in April and runs two quarters.",
+                "ar": "يبدأ التنفيذ في أبريل ويمتد ربعين."
             },
             {
                 "who": "B",
@@ -236,8 +237,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It has one date nobody has agreed to yet.",
-                "ar": "فيه موعد واحد لم يوافق عليه أحد بعد."
+                "en": "One date in it has never been agreed.",
+                "ar": "فيها تاريخ واحد لم يُتفق عليه قط."
             },
             {
                 "who": "B",
@@ -246,8 +247,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Completion is measured by the second signature, not the launch.",
-                "ar": "يُقاس الإتمام بالتوقيع الثاني، لا بالإطلاق."
+                "en": "What counts as completion here is the second signature, not the day we launch.",
+                "ar": "ما يُعد إنجازًا هنا هو التوقيع الثاني لا يوم الإطلاق."
             },
             {
                 "who": "B",
@@ -256,8 +257,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The team has met the date consistently since March.",
-                "ar": "التزم الفريق بالموعد باتّساق منذ مارس."
+                "en": "Since March they have hit every date, consistently.",
+                "ar": "منذ مارس أصابوا كل موعد، بانتظام."
             },
             {
                 "who": "B",

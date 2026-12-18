@@ -16,45 +16,42 @@ export const C1U3_EXAM = [
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The council will ___ one officer to answer every complaint.",
+        "prompt": "Nobody disputes the ___ figures: the money is spent and the receipts exist.",
+        "q": "Nobody disputes the ___ figures: the money is spent and the receipts exist.",
         "options": [
-            "designate",
-            "formulate",
-            "comply",
-            "incur"
+            "expenditure",
+            "completion",
+            "timeline",
+            "subsequent"
         ],
         "answer": 0,
-        "why": "To designate is to name someone officially for a purpose.",
-        "asked": true
+        "why": "Expenditure is the money that is spent."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "A second review is ___ before any payment over ten thousand.",
+        "prompt": "The ___ for the whole plan is one number: what the council will pay.",
+        "q": "The ___ for the whole plan is one number: what the council will pay.",
         "options": [
-            "mandatory",
-            "subsequent",
-            "accurately",
-            "consistently"
+            "constraint",
+            "endorsement",
+            "protocol",
+            "benchmark"
         ],
         "answer": 0,
-        "why": "Mandatory means required by a rule.",
-        "asked": true
+        "why": "A constraint is something that limits what can be done."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "A small ___ of the budget carried most of the risk.",
+        "prompt": "There is no ___ that the figures moved at all.",
+        "q": "There is no ___ that the figures moved at all.",
         "options": [
+            "indication",
             "proportion",
-            "format",
-            "input",
-            "milestone"
+            "consultation",
+            "completion"
         ],
         "answer": 0,
-        "why": "A proportion is a part of a whole.",
-        "asked": true
+        "why": "An indication is a sign that something is true."
     },
     {
         "kind": "word",
