@@ -1,0 +1,681 @@
+{
+    "unit": "C1U29",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U29-1-natural.mp3",
+            "text": "judicial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒuːdˈɪʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-1-slow.mp3",
+            "text": "judicial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒuːdˈɪʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-2-natural.mp3",
+            "text": "magistrate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈædʒɪstɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U29-2-slow.mp3",
+            "text": "magistrate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈædʒɪstɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U29-3-natural.mp3",
+            "text": "prosecutor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɑːsɪkjˌuːɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-3-slow.mp3",
+            "text": "prosecutor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɑːsɪkjˌuːɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-4-natural.mp3",
+            "text": "bail",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-4-slow.mp3",
+            "text": "bail",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-5-natural.mp3",
+            "text": "acid",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæsɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U29-5-slow.mp3",
+            "text": "acid",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæsɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U29-6-natural.mp3",
+            "text": "addiction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdˈɪkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-6-slow.mp3",
+            "text": "addiction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdˈɪkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-7-natural.mp3",
+            "text": "alien",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈeɪliən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-7-slow.mp3",
+            "text": "alien",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈeɪliən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-8-natural.mp3",
+            "text": "inmate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnmeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U29-8-slow.mp3",
+            "text": "inmate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnmeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U29-9-natural.mp3",
+            "text": "injustice",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪndʒˈʌstɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U29-9-slow.mp3",
+            "text": "injustice",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪndʒˈʌstɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U29-10-natural.mp3",
+            "text": "petition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pətˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-10-slow.mp3",
+            "text": "petition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pətˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-11-natural.mp3",
+            "text": "torture",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɔːɹtʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-11-slow.mp3",
+            "text": "torture",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɔːɹtʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-12-natural.mp3",
+            "text": "colony",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːləni"
+        },
+        {
+            "file": "public/wordaudio/C1U29-12-slow.mp3",
+            "text": "colony",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːləni"
+        },
+        {
+            "file": "public/wordaudio/C1U29-13-natural.mp3",
+            "text": "comedian",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmˈiːdiən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-13-slow.mp3",
+            "text": "comedian",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmˈiːdiən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-14-natural.mp3",
+            "text": "compose",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C1U29-14-slow.mp3",
+            "text": "compose",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C1U29-15-natural.mp3",
+            "text": "legislature",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛdʒɪslətʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-15-slow.mp3",
+            "text": "legislature",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛdʒɪslətʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-16-natural.mp3",
+            "text": "constitution",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːnstɪtˈuːʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-16-slow.mp3",
+            "text": "constitution",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːnstɪtˈuːʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U29-17-natural.mp3",
+            "text": "constitutional",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːnstɪtˈuːʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-17-slow.mp3",
+            "text": "constitutional",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːnstɪtˈuːʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-18-natural.mp3",
+            "text": "parliamentary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˌɑːɹləmˈɛntɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U29-18-slow.mp3",
+            "text": "parliamentary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˌɑːɹləmˈɛntɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U29-19-natural.mp3",
+            "text": "curriculum",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɜːɹˈɪkjʊləm"
+        },
+        {
+            "file": "public/wordaudio/C1U29-19-slow.mp3",
+            "text": "curriculum",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɜːɹˈɪkjʊləm"
+        },
+        {
+            "file": "public/wordaudio/C1U29-20-natural.mp3",
+            "text": "devote",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪvˈoʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U29-20-slow.mp3",
+            "text": "devote",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪvˈoʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U29-21-natural.mp3",
+            "text": "empire",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛmpaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-21-slow.mp3",
+            "text": "empire",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛmpaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-22-natural.mp3",
+            "text": "electoral",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ᵻlˈɛktɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-22-slow.mp3",
+            "text": "electoral",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ᵻlˈɛktɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-23-natural.mp3",
+            "text": "senator",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛnəɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-23-slow.mp3",
+            "text": "senator",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛnəɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-24-natural.mp3",
+            "text": "republic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻpˈʌblɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U29-24-slow.mp3",
+            "text": "republic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻpˈʌblɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U29-25-natural.mp3",
+            "text": "coup",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈuːp"
+        },
+        {
+            "file": "public/wordaudio/C1U29-25-slow.mp3",
+            "text": "coup",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈuːp"
+        },
+        {
+            "file": "public/wordaudio/C1U29-26-natural.mp3",
+            "text": "fossil",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɑːsəl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-26-slow.mp3",
+            "text": "fossil",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɑːsəl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-27-natural.mp3",
+            "text": "gene",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C1U29-27-slow.mp3",
+            "text": "gene",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C1U29-28-natural.mp3",
+            "text": "herb",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɜːb"
+        },
+        {
+            "file": "public/wordaudio/C1U29-28-slow.mp3",
+            "text": "herb",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɜːb"
+        },
+        {
+            "file": "public/wordaudio/C1U29-29-natural.mp3",
+            "text": "exile",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛɡzaɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-29-slow.mp3",
+            "text": "exile",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛɡzaɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U29-30-natural.mp3",
+            "text": "militia",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "məlˈɪʃə"
+        },
+        {
+            "file": "public/wordaudio/C1U29-30-slow.mp3",
+            "text": "militia",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "məlˈɪʃə"
+        },
+        {
+            "file": "public/wordaudio/C1U29-31-natural.mp3",
+            "text": "extremist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkstɹˈiːmɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U29-31-slow.mp3",
+            "text": "extremist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkstɹˈiːmɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U29-32-natural.mp3",
+            "text": "seize",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːz"
+        },
+        {
+            "file": "public/wordaudio/C1U29-32-slow.mp3",
+            "text": "seize",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːz"
+        },
+        {
+            "file": "public/wordaudio/C1U29-33-natural.mp3",
+            "text": "stand down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈænd dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U29-33-slow.mp3",
+            "text": "stand down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈænd dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U29-34-natural.mp3",
+            "text": "call for",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɔːl fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-34-slow.mp3",
+            "text": "call for",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɔːl fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U29-35-natural.mp3",
+            "text": "crack down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈæk dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U29-35-slow.mp3",
+            "text": "crack down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈæk dˈaʊn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U29S-1-sentence.mp3",
+            "text": "A judicial review can stop the order before it is enforced.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-2-sentence.mp3",
+            "text": "The magistrate read the file in nine minutes and asked one question.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-3-sentence.mp3",
+            "text": "The prosecutor withdrew the charge the day the witness arrived.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-4-sentence.mp3",
+            "text": "He was released on bail and came back for every hearing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-5-sentence.mp3",
+            "text": "The lab kept the acid behind two locks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-6-sentence.mp3",
+            "text": "The court heard that the addiction began after the injury.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-7-sentence.mp3",
+            "text": "The rule is alien to a system that never had juries.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-8-sentence.mp3",
+            "text": "An inmate wrote the letter that started the review.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-9-sentence.mp3",
+            "text": "The report names one injustice and gives it a date.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-10-sentence.mp3",
+            "text": "The petition gathered nine thousand names in a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-11-sentence.mp3",
+            "text": "The court ruled that evidence obtained under torture cannot be used.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-12-sentence.mp3",
+            "text": "The colony kept its own courts until 1961.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-13-sentence.mp3",
+            "text": "The comedian opened with a joke about the queue outside.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-14-sentence.mp3",
+            "text": "He composed the letter in the corridor and read it once.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-15-sentence.mp3",
+            "text": "The legislature meets twice a year and votes on the budget.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-16-sentence.mp3",
+            "text": "The constitution says the courts are independent, in one line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-17-sentence.mp3",
+            "text": "The lawyers argued that the order was not constitutional.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-18-sentence.mp3",
+            "text": "A parliamentary committee asked for the files in March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-19-sentence.mp3",
+            "text": "The curriculum says nothing about how courts work.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-20-sentence.mp3",
+            "text": "The report devotes four pages to the delay and none to the cause.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-21-sentence.mp3",
+            "text": "The empire wrote the code and left the courts behind.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-22-sentence.mp3",
+            "text": "The electoral map was redrawn before anyone could object.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-23-sentence.mp3",
+            "text": "A senator read the petition into the record.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-24-sentence.mp3",
+            "text": "The republic kept the old code and changed its name.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-25-sentence.mp3",
+            "text": "The coup closed the courts for eleven days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-26-sentence.mp3",
+            "text": "The fossil was found where the new road was planned.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-27-sentence.mp3",
+            "text": "One gene explains why the family lost hearing early.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-28-sentence.mp3",
+            "text": "The herb grows only on that slope and nowhere else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-29-sentence.mp3",
+            "text": "The judge spent nine years in exile and came back to the same court.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-30-sentence.mp3",
+            "text": "The militia controlled the road and the court could not sit.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-31-sentence.mp3",
+            "text": "An extremist group claimed the attack and named nobody.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-32-sentence.mp3",
+            "text": "The state can seize the building but not the records.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-33-sentence.mp3",
+            "text": "The chair will stand down at noon.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-34-sentence.mp3",
+            "text": "Three lawyers called for an inquiry into the delay.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U29S-35-sentence.mp3",
+            "text": "The state cracked down on trafficking at the border crossing.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
