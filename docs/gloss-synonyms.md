@@ -68,3 +68,5 @@ another is the fault this whole file exists to prevent.
 | indigenous | authentic | أصلي against أصلية | the two share their first word and the reader's ruling put indigenous at أصلي so its example carries الأصلية. authentic keeps أصلية and indigenous declares the pair. |
 | stand for | mean | يعني | the reader's item 1 changed stand for's sense to represent or mean, and its own example says ما يعنيه العدل, so the two read as one word. mean keeps يعني and stand for declares the pair. |
 | psychological | myself | نفسي | the reader's item 6 asks for نفسي on psychological, which is the same word as myself's gloss on a pronoun card. myself keeps نفسي and psychological declares the pair. |
+| depict | portray | يصوّر | the reader's item 12 asks for يصوّر on depict, which is portray's gloss. portray keeps يصوّر and depict declares the pair. |
+| formula | format | صيغة | the reader's item 14 asks for one rendering for formula, and D290 says صيغة, which is format's gloss. format keeps صيغة and formula declares the pair. |

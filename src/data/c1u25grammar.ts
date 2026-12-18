@@ -27,15 +27,25 @@ export const C1U25_GRAMMAR = [
             {
                 "label": "تقييم بجملة كاملة",
                 "example": "It is clear that the second half was written in a hurry."
+            },
+            {
+                "label": "تقييم بـ worth",
+                "example": "It is worth reading the last chapter twice."
+            },
+            {
+                "label": "تقييم باسم",
+                "example": "It is a pity that the index was never tested."
             }
         ],
         "examples": [
             "It is worth asking whether the sample was big enough.",
             "It is fair to say the book does what it promises.",
             "It is tempting to call the ending brave.",
-            "It is clear that the second half was written in a hurry."
+            "It is clear that the second half was written in a hurry.",
+            "It is worth reading the last chapter twice.",
+            "It is a pity that the index was never tested."
         ],
-        "example": "It is worth asking whether the sample was big enough. / It is fair to say the book does what it promises. / It is tempting to call the ending brave. / It is clear that the second half was written in a hurry.",
+        "example": "It is worth asking whether the sample was big enough. / It is fair to say the book does what it promises. / It is tempting to call the ending brave. / It is clear that the second half was written in a hurry. / It is worth reading the last chapter twice. / It is a pity that the index was never tested.",
         "common_mistake_ar": "مصدر بعد worth|\\nIt is worth to ask whether the sample was big enough.\\nصياغة صحيحة|\\nIt is worth asking whether the sample was big enough.\\n",
         "words_used": [
             "C1U25-2"
@@ -45,10 +55,10 @@ export const C1U25_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it is worth reading the last chapter twice.",
-                    "it is worth to read the last chapter twice.",
-                    "it is worth read the last chapter twice.",
-                    "it is worth for reading the last chapter twice."
+                    "it is worth checking the appendix first.",
+                    "it is worth to check the appendix first.",
+                    "it is worth check the appendix first.",
+                    "it is worth for checking the appendix first."
                 ],
                 "answer": 0,
                 "why": "Worth takes -ing, not to and not the bare infinitive."

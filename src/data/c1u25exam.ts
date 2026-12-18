@@ -60,7 +60,7 @@ export const C1U25_EXAM = [
             "get across",
             "falls flat",
             "lives up to",
-            "gets over"
+            "get over"
         ],
         "answer": 0,
         "why": "To get something across is to make it understood."
@@ -155,7 +155,7 @@ export const C1U25_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what is the review worth doing?",
+        "prompt": "In Listening 3, what does she say is worth doing with the review?",
         "options": [
             "Reading, not quoting.",
             "Quoting, not reading.",
@@ -164,6 +164,6 @@ export const C1U25_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"Then the review is: worth reading, not worth quoting.\""
+        "why": "\"Then my review says: worth reading, not worth quoting.\""
     }
 ];

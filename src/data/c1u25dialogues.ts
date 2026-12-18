@@ -15,7 +15,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It depicts one workshop over four years and never leaves it.",
-                "ar": "يصوّر ورشة واحدة على أربع سنوات ولا يغادرها."
+                "ar": "يصوّر ورشة واحدة على مدى أربع سنوات ولا يغادرها."
             },
             {
                 "who": "A",
@@ -24,8 +24,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the aesthetic choice is deliberate: no photographs at all.",
-                "ar": "والخيار الجمالي مقصود: لا صور إطلاقًا."
+                "en": "And the aesthetic choice is deliberate: no photographs until the appendix.",
+                "ar": "والخيار الجمالي مقصود: لا صور قبل الملحق."
             },
             {
                 "who": "A",
@@ -80,7 +80,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the last chapter is magnificent, if a little long.",
-                "ar": "والفصل الأخير فخم، وإن كان طويلًا قليلًا."
+                "ar": "والفصل الأخير مهيب، وإن كان طويلًا قليلًا."
             },
             {
                 "who": "B",
@@ -105,7 +105,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Describe, then place, then judge. In that order.",
-                "ar": "الوصف، ثم التموضع، ثم الحكم. بهذا الترتيب."
+                "ar": "صِفي، ثم ضَعي، ثم احكمي. بهذا الترتيب."
             }
         ]
     },
@@ -154,12 +154,12 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The fire chapter terrifies and explains at the same time.",
-                "ar": "فصل الحريق يُرعب ويفسّر في الوقت نفسه."
+                "ar": "فصل الحريق يُرعب القارئ ويفسّر السبب."
             },
             {
                 "who": "A",
-                "en": "Who is it for? Not for historians, and not for the trade either.",
-                "ar": "لمن هذا الكتاب؟ ليس للمؤرخين، ولا لأهل الحرفة أيضًا."
+                "en": "Who is it for? Not for historians, and not for the general reader.",
+                "ar": "لمن هذا الكتاب؟ ليس للمؤرخين، ولا للقارئ العام."
             },
             {
                 "who": "B",
@@ -168,13 +168,13 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It is a charming book that thinks it is a serious one.",
-                "ar": "كتاب ساحر يظن نفسه كتابًا جادًا."
+                "en": "It is charming, and it believes it is serious.",
+                "ar": "إنه ساحر، ويظن نفسه جادًا."
             },
             {
                 "who": "B",
                 "en": "And it took tremendous work, which you can see on every page.",
-                "ar": "وتطلب عملًا هائلًا، وهذا يظهر في كل صفحة."
+                "ar": "وتطلّب عملًا هائلًا، وهذا يظهر في كل صفحة."
             },
             {
                 "who": "A",
@@ -183,8 +183,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Its fantasy is kept on a short leash, and that is why it convinces.",
-                "ar": "خيالها مربوط بقيد قصير، ولهذا يقنع."
+                "en": "The fantasy is his: a market that corrects itself with nobody watching.",
+                "ar": "الخيال خياله: سوق يصحح نفسه دون أن يراقبه أحد."
             },
             {
                 "who": "A",
@@ -228,7 +228,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "A",
                 "en": "So give me the verdict in one sentence, and then defend it.",
-                "ar": "فأعطني الحكم في جملة واحدة، ثم دافعي عنه."
+                "ar": "فأعطيني الحكم في جملة واحدة، ثم دافعي عنه."
             },
             {
                 "who": "B",
@@ -287,8 +287,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then the review is: worth reading, not worth quoting.",
-                "ar": "فالمراجعة: يستحق القراءة، ولا يستحق الاقتباس."
+                "en": "Then my review says: worth reading, not worth quoting.",
+                "ar": "فمراجعتي تقول: يستحق القراءة، ولا يستحق الاقتباس."
             },
             {
                 "who": "B",
@@ -308,7 +308,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the other side: the fire chapter, the photographs, the last ten pages.",
-                "ar": "والجانب الآخر: فصل الحريق، والصور، والعشر صفحات الأخيرة."
+                "ar": "والجانب الآخر: فصل الحريق، والصور، والصفحات العشر الأخيرة."
             },
             {
                 "who": "B",
