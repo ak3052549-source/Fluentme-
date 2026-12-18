@@ -87,13 +87,21 @@ def exceptions():
 SCENE_WOMEN = {'معلنتان', 'معلنتين', 'معلنات', 'باحثتان', 'باحثتين', 'باحثات',
                'موظفتان', 'موظفتين', 'مديرتان', 'مديرتين', 'سيدتان', 'سيدتين',
                'صحفيتان', 'صحفيتين', 'معلمتان', 'معلمتين', 'طبيبتان', 'طبيبتين',
-               'ناقدتان', 'ناقدتين'}
+               'ناقدتان', 'ناقدتين', 'أختان', 'صديقتان', 'صديقتين'}
 SCENE_MEN = {'معلنان', 'معلنين', 'باحثان', 'باحثين', 'موظفان', 'موظفين',
              'مديران', 'مديرين', 'سيدان', 'سيدين', 'صحفيان', 'صحفيين',
              'معلمان', 'معلمين', 'طبيبان', 'طبيبين'}
 
 
-def scene_gender(scene):
+UNKNOWN = set()
+
+# A dual word in a scene is not always a participant: b2u20's scene names a desk
+# with two screens. A scene that names an unclassified dual word fails the check
+# until someone either classifies it or records here why it is not a person.
+NOT_A_PARTICIPANT = {'b2u20': 'بشاشتين is two screens on a desk, not two people'}
+
+
+def scene_gender(scene, dialogue=None):
     """Who the scene says is talking, when it says so in the dual or the plural.
 
     The voice map is a default, not a fact about this dialogue. Unit 21's three
@@ -107,6 +115,18 @@ def scene_gender(scene):
         return 'f'
     if toks & SCENE_MEN:
         return 'm'
+    # A scene that names a participant word this list does not know used to fall
+    # through to the voice map and read every line as addressed by the map's
+    # default. That is a silent pass: unit 25's sixty lines were read as addressed
+    # to a man because ناقدتان was not on the list. A scene that opens with a dual
+    # or plural participant word is now an error until the word is classified.
+    # Only the opening words of a scene name its participants; a تان elsewhere is
+    # a number, a verb or an adjective (ستين, يثبتان, مختلفتين).
+    if (dialogue or '') in NOT_A_PARTICIPANT:
+        return None
+    for tok in tokens(scene or '')[:3]:
+        if tok.endswith(('تان', 'تين')) and tok not in SCENE_WOMEN and tok not in SCENE_MEN:
+            UNKNOWN.add(tok)
     return None
 
 
@@ -159,7 +179,7 @@ def main():
                 who = line['who']
                 other = next((l['who'] for l in d['lines'] if l['who'] != who), who)
                 exc = excs.get(d['id'])
-                scene = scene_gender(d.get('scene_ar'))
+                scene = scene_gender(d.get('scene_ar'), unit.lower())
                 if scene and not exc:
                     to_woman = scene == 'f'
                 elif exc in ('f', 'm') and who in ('A', 'B', 'C'):
@@ -178,6 +198,11 @@ def main():
                     elif not to_woman and fem in toks and masc not in toks:
                         bad.append((unit, d['id'], i, 'to a man: %s, not %s' % (fem, masc), line['ar'][:70]))
     print('arabic_address_test: %d pair(s), %d line(s) checked' % (len(prs), checked))
+    # Proven red on purpose: an unclassified dual word in a scene must stop the build.
+    if UNKNOWN:
+        print('FAIL: scene participant word(s) this check cannot classify: %s' % ', '.join(sorted(UNKNOWN)))
+        print('      add each to SCENE_WOMEN or SCENE_MEN, or the scene reads as addressed to the default gender.')
+        return 1
     # The allowance is per unit and written down in docs/c1/c1-gate-backlog.md.
     # A listed unit may not go over its number, and a unit that is not listed has
     # no allowance at all, so every unit written from 20 onward is enforced from
