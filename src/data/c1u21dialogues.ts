@@ -1,4 +1,4 @@
-// C1U21 dialogues.
+// C1U21 dialogues: D276-D278, twenty lines each, both languages.
 export const C1U21_DIALOGUES = [
     {
         "id": "D276",
@@ -19,73 +19,73 @@ export const C1U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And the packaging is stunning, so the eye lands there first.",
-                "ar": "والعلبة مذهلة، فتقع العين هناك أولًا."
+                "en": "Begin with the photograph, because it is stunning and carries the argument.",
+                "ar": "ابدئي بالصورة، لأنها مذهلة وتحمل الحجة."
             },
             {
                 "who": "B",
-                "en": "It boasts a figure, and the figure came from one small study.",
-                "ar": "تتباهى الحملة برقم، والرقم جاء من دراسة صغيرة واحدة."
+                "en": "Then the leaflet boasts one result, and one small study produced it.",
+                "ar": "ثم يتبجح المنشور بنتيجة واحدة، ودراسة صغيرة واحدة أنتجتها."
             },
             {
                 "who": "A",
-                "en": "The poster proclaims a health benefit that the small print takes back.",
-                "ar": "تعلن الملصقة على الملأ فائدة صحية يسحبها النص الصغير."
+                "en": "The poster proclaims the drink healthy, and the small print disagrees.",
+                "ar": "الملصق يعلن أن الشراب صحي، والطباعة الصغيرة تناقضه."
             },
             {
                 "who": "B",
-                "en": "So the premium line costs double for a feature nobody asked for.",
-                "ar": "فخط المنتجات الممتازة يكلّف الضعف مقابل ميزة لم يطلبها أحد."
+                "en": "So the premium version costs double and adds one feature nobody asked for.",
+                "ar": "إذن النسخة الممتازة تكلف ضعفًا وتضيف ميزة لم يطلبها أحد."
             },
             {
                 "who": "A",
-                "en": "Who is left out of that picture? The people who cannot afford the table.",
-                "ar": "من يُستبعد من تلك الصورة؟ من لا يستطيعون تحمّل كلفة المائدة."
+                "en": "Who does that price leave out? The family that cannot afford the table in the picture.",
+                "ar": "من يستبعده ذلك السعر؟ الأسرة التي لا تستطيع تحمل ثمن الطاولة في الصورة."
             },
             {
                 "who": "B",
-                "en": "What it plays on is a real vulnerability, the fear of being ordinary.",
-                "ar": "ما تستغله هشاشة حقيقية، وهو الخوف من أن تكوني عادية."
+                "en": "And it works on a real vulnerability, the fear of being ordinary.",
+                "ar": "وهي تعمل على هشاشة حقيقية، الخوف من أن تكون عاديًا."
             },
             {
                 "who": "A",
-                "en": "The film exploits one habit: almost nobody reads the terms.",
-                "ar": "يستغل الفيلم عادة واحدة: أن أحدًا لا يكاد يقرأ الشروط."
+                "en": "The ad exploits something simple: nobody reads the second page.",
+                "ar": "الإعلان يستغل شيئًا بسيطًا: لا أحد يقرأ الصفحة الثانية."
             },
             {
                 "who": "B",
-                "en": "The vendor knows it and pays for the space anyway.",
-                "ar": "يعرف البائع ذلك ويدفع مقابل المساحة على أي حال."
+                "en": "The space is paid for by the vendor, and no warning sits beside it.",
+                "ar": "المساحة يدفع ثمنها البائع، ولا تحذير إلى جانبها."
             },
             {
                 "who": "A",
-                "en": "The merchant in the next street cannot buy that space, so the shelf is decided elsewhere.",
-                "ar": "التاجر في الشارع المجاور لا يستطيع شراء تلك المساحة، فالرف يُحسم في مكان آخر."
+                "en": "And the merchant in the next street cannot buy that space at all.",
+                "ar": "والتاجر في الشارع المجاور لا يستطيع شراء تلك المساحة أصلًا."
             },
             {
                 "who": "B",
-                "en": "In a marketplace like this, the louder claim wins, not the better product.",
-                "ar": "في سوق كهذا يفوز الادعاء الأعلى صوتًا لا المنتج الأفضل."
+                "en": "Which tells you what decides the shelf: in this marketplace the louder claim wins.",
+                "ar": "وهذا يخبرك بما يحدد الرف: في هذا السوق يفوز الادعاء الأعلى صوتًا."
             },
             {
                 "who": "A",
-                "en": "That banner has followed me across four sites, and the buzz is all paid.",
-                "ar": "هذه اللافتة الإعلانية تتبعني في أربعة مواقع، والضجة كلها مدفوعة."
+                "en": "The banner follows me from site to site, and the buzz lasted three weeks.",
+                "ar": "الشريط يتبعني من موقع إلى موقع، والضجيج دام ثلاثة أسابيع."
             },
             {
                 "who": "B",
-                "en": "Every figure on it is true, and the scale it uses hides the fall.",
-                "ar": "كل رقم فيه صحيح، والمقياس الذي يستخدمه يخفي الانخفاض."
+                "en": "And every figure on it is true; it is the scale that hides the fall.",
+                "ar": "وكل رقم عليه صحيح؛ المقياس هو ما يخفي الهبوط."
             },
             {
                 "who": "A",
-                "en": "Commerce here is a game with winners, and the viewer is the ball.",
-                "ar": "التجارة هنا لعبة لها فائزون، والمشاهد هو الكرة."
+                "en": "So commerce here is a sport, and the viewer is the ball.",
+                "ar": "إذن التجارة هنا رياضة، والمشاهد هو الكرة."
             },
             {
                 "who": "B",
-                "en": "And the claim is purely about how you feel, never about what you get.",
-                "ar": "والادعاء محض شعور، ولا شيء فيه عن الذي تحصلين عليه."
+                "en": "Which is why the promise is purely about feeling and says nothing about price.",
+                "ar": "ولهذا فالوعد عاطفي بحت ولا يقول شيئًا عن السعر."
             },
             {
                 "who": "A",
