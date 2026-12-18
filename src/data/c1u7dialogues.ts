@@ -1,4 +1,4 @@
-// C1U7 dialogues: D234-D236, twenty lines each, both languages.
+// C1U7 dialogues.
 export const C1U7_DIALOGUES = [
     {
         "id": "D234",
@@ -9,8 +9,8 @@ export const C1U7_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "I am closing the two smallest sites for the sake of the service, and I will not pretend it is good news.",
-                "ar": "أُغلق أصغر موقعين من أجل الخدمة، ولن أدّعي أنه خبر سار."
+                "en": "I am closing the two smallest sites, and I am doing it for the service, not for the budget.",
+                "ar": "أغلق أصغر موقعين، وأفعل ذلك من أجل الخدمة لا من أجل الميزانية."
             },
             {
                 "who": "B",
@@ -39,8 +39,8 @@ export const C1U7_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I knew. We have to face up to it: the decision was rational, and that is why it is hard to defend.",
-                "ar": "كنت أعرف. علينا أن نواجه الأمر: كان القرار عقلانيًا، ولهذا يصعب الدفاع عنه."
+                "en": "I did. We have to face up to it: it was rational, which is why it is hard to defend.",
+                "ar": "كنت أعرف. علينا أن نواجه الأمر: كان قرارًا عقلانيًا، ولهذا يصعب الدفاع عنه."
             },
             {
                 "who": "B",
@@ -163,8 +163,8 @@ export const C1U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "However much the savings grow, the cost falls on the same people.",
-                "ar": "مهما زاد التوفير، يقع الثمن على الأشخاص أنفسهم."
+                "en": "The savings will grow, however much we want them to, and the cost lands on the same people.",
+                "ar": "ستنمو الوفورات، مهما أردنا ذلك، والكلفة تقع على الأشخاص أنفسهم."
             },
             {
                 "who": "A",
@@ -193,8 +193,8 @@ export const C1U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The decision was balanced, and both sides disliked it.",
-                "ar": "كان القرار متوازنًا، ولم يُعجب الطرفين."
+                "en": "It was balanced, and neither side liked it.",
+                "ar": "كان متوازنًا، ولم يعجب أيًا من الطرفين."
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C1U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The board can overturn it, and a referendum can reverse it.",
-                "ar": "يمكن للمجلس أن يُبطله، ويمكن للاستفتاء أن ينقضه."
+                "en": "The board may overturn it, and a referendum may reverse it.",
+                "ar": "قد يبطله المجلس، وقد يعكسه استفتاء."
             },
             {
                 "who": "A",
@@ -277,8 +277,8 @@ export const C1U7_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The protesters were the people who voted for us.",
-                "ar": "كان المحتجون هم من صوّتوا لنا."
+                "en": "The people on that street are the ones who voted for us.",
+                "ar": "الناس في ذلك الشارع هم من صوّتوا لنا."
             },
             {
                 "who": "B",
@@ -292,8 +292,8 @@ export const C1U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Whilst the numbers improved, the complaints did not.",
-                "ar": "بينما تحسّنت الأرقام، لم تتحسّن الشكاوى."
+                "en": "Whilst the figures improved, the complaints held steady.",
+                "ar": "بينما تحسنت الأرقام، بقيت الشكاوى كما هي."
             },
             {
                 "who": "A",

@@ -16,59 +16,55 @@ export const C1U7_EXAM = [
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "Nobody objected, ___ from the timing.",
-        "options": [
-            "aside",
-            "moreover",
-            "whilst",
-            "sake"
-        ],
-        "answer": 0,
-        "why": "Aside from means apart from.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The second review was not a luxury; by June it had become a ___.",
-        "options": [
-            "necessity",
-            "contention",
-            "turnout",
-            "verdict"
-        ],
-        "answer": 0,
-        "why": "A necessity is something that has to happen.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The tribunal heard both sides and gave its ___ in March.",
+        "prompt": "The tribunal heard both sides for a week and gave its ___ in March.",
+        "q": "The tribunal heard both sides for a week and gave its ___ in March.",
         "options": [
             "verdict",
             "turnout",
-            "referendum",
-            "beneficiary"
+            "outrage",
+            "solidarity"
         ],
         "answer": 0,
-        "why": "A verdict is a decision by a court or a group.",
-        "asked": true
+        "why": "A verdict is a decision given by a court or a tribunal."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The savings were real, but so was the ___ in the north; the staff were furious.",
+        "prompt": "The savings were real, and so was the ___ in the north.",
+        "q": "The savings were real, and so was the ___ in the north.",
         "options": [
             "outrage",
             "turnout",
-            "solidarity",
-            "restraint"
+            "verdict",
+            "necessity"
         ],
         "answer": 0,
-        "why": "Outrage is great anger, and the north is where the anger was.",
-        "asked": true
+        "why": "Outrage is very strong anger."
+    },
+    {
+        "kind": "word",
+        "prompt": "Only nine people came to the meetings, and that ___ is the argument.",
+        "q": "Only nine people came to the meetings, and that ___ is the argument.",
+        "options": [
+            "turnout",
+            "solidarity",
+            "verdict",
+            "outrage"
+        ],
+        "answer": 0,
+        "why": "Turnout is the number of people who come."
+    },
+    {
+        "kind": "word",
+        "prompt": "Nobody objected, ___ from the timing, which nobody liked.",
+        "q": "Nobody objected, ___ from the timing, which nobody liked.",
+        "options": [
+            "aside",
+            "decisive",
+            "beneficial",
+            "collective"
+        ],
+        "answer": 0,
+        "why": "Aside from means except for."
     },
     {
         "kind": "grammar",
