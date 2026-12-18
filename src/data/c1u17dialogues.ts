@@ -105,7 +105,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The file is deleted automatically after a year, so we have eight months.",
-                "ar": "يُحذف الملف من تلقاء نفسه بعد سنة، فلدينا ثمانية أشهر."
+                "ar": "يُحذف الملف تلقائيًّا بعد سنة، فلدينا ثمانية أشهر."
             }
         ]
     },
@@ -119,7 +119,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The efficiency of the second desk was never measured, and the letter should say so.",
-                "ar": "لم تُقس فاعلية المكتب الثاني قطّ، والرسالة يجب أن تقول ذلك."
+                "ar": "لم تُقس نجاعة المكتب الثاني قطّ، والرسالة يجب أن تقول ذلك."
             },
             {
                 "who": "B",
@@ -283,12 +283,12 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the file is kept for a year instead of deleted automatically.",
-                "ar": "ويُحفظ الملف سنة بدل أن يُحذف من تلقاء نفسه."
+                "ar": "ويُحفظ الملف سنة بدل أن يُحذف تلقائيًّا."
             },
             {
                 "who": "A",
                 "en": "The efficiency of the second desk is measured from June, and the letter says that.",
-                "ar": "تُقاس فاعلية المكتب الثاني من يونيو، والرسالة تقول ذلك."
+                "ar": "تُقاس نجاعة المكتب الثاني من يونيو، والرسالة تقول ذلك."
             },
             {
                 "who": "B",

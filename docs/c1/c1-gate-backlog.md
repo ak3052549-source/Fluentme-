@@ -29,3 +29,17 @@ box's own form lines and the exam reuse check called the unit clean: that check
 compares exam items with the practice, never the practice with itself. The pass
 that cleaned units 1 to 12 was a pass, so the first new unit wrote the fault
 again. It also found a fault in unit 8 that the readers had passed.
+
+## The comparison beats the reading, counted
+
+Five times tonight a mechanical comparison found a stale or wrong line that two
+readers and the writer had all passed: the exam reuse check on units 13 to 15, the
+echo check after it learned to read every unit (14 lines), the exercise check on
+unit 8, the imperative check on units 5, 6 and 14, and the dialogue-quote
+comparison on units 10, 11 and 17. That is the argument for building the checks,
+and the reason none of them stays unwired past the backlog pass.
+
+A sixth catcher sits outside the gate because it is a habit, not a check: at the
+end of every batch, grep the whole unit for each old string the batch replaced and
+treat any non-zero count as a line that was missed. It has beaten the checks five
+times.
