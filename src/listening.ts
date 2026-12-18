@@ -294,10 +294,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "When will it go to the board?", options: ["On Thursday.", "In June.", "In March.", "After the review."], answer: 0, why: "\"I will push it through the board on Thursday.\"" },
     ],
     D231: [
-        { q: "In Listening 1, what does the plan put the probability at?", options: ["Point two.", "Point four.", "Point five.", "Point eight."], answer: 0, why: "\"Point two, and it is potentially worse if the second payment slips.\"" },
+        { q: "In Listening 1, what does the plan put the probability at?", options: ["One in five.", "One in three.", "One in eight.", "One in twenty."], answer: 0, why: "\"One in five, and potentially worse if the second payment slips.\"" },
     ],
     D232: [
-        { q: "In Listening 2, what has nobody measured?", options: ["The team's resilience.", "The third week's volume.", "The price of glass.", "The duration of the test."], answer: 0, why: "\"Their resilience is a variable nobody has measured, which is the risk.\"" },
+        { q: "In Listening 2, which figure does the plan leave out?", options: ["The team's resilience.", "The third week's volume.", "The number of delays in March.", "The duration of the test."], answer: 0, why: "\"Their resilience is the variable nobody has measured, and that is the risk.\"" },
     ],
     D233: [
         { q: "In Listening 3, what is the short-term cost?", options: ["Forty thousand and a week of silence.", "Twenty thousand and a suspension.", "One late payment and two dates.", "Two signatures and one date."], answer: 0, why: "\"Forty thousand and a week of silence from the regulator.\"" },

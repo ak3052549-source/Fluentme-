@@ -14,18 +14,18 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Higher than the last report said, and the odds were never the problem.",
-                "ar": "أعلى مما قاله التقرير الأخير، والاحتمالات لم تكن المشكلة قط."
+                "en": "Higher than the last report said. The odds were never the difficulty; the counting was.",
+                "ar": "أعلى مما قاله التقرير الأخير. والاحتمالات لم تكن الصعوبة، بل كان الإحصاء."
             },
             {
                 "who": "A",
-                "en": "Then what was?",
-                "ar": "فما كانت إذن؟"
+                "en": "Then what went wrong?",
+                "ar": "فما الذي أخطأنا فيه؟"
             },
             {
                 "who": "B",
-                "en": "The incidence of delays in that month, which nobody counted.",
-                "ar": "معدّل حدوث التأخيرات في ذلك الشهر، ولم يحصه أحد."
+                "en": "Nobody had measured the incidence. Two lines, and only one of them keeps a log.",
+                "ar": "لم يقس أحد معدّل الحدوث. خطّان، وواحد منهما فقط يحتفظ بسجل."
             },
             {
                 "who": "A",
@@ -34,18 +34,18 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Its prevalence is highest on the two lines we share with the other operator.",
-                "ar": "انتشاره أعلى على الخطين اللذين نتشاركهما مع المشغل الآخر."
+                "en": "No. The prevalence sits on the two lines we share with the other operator.",
+                "ar": "لا. الانتشار يتركّز على الخطين اللذين نتشاركهما مع المشغّل الآخر."
             },
             {
                 "who": "A",
-                "en": "So what probability do we put in the plan?",
-                "ar": "فأي احتمالية نضعها في الخطة؟"
+                "en": "So what probability goes into the plan?",
+                "ar": "فأي احتمالية تدخل في الخطة؟"
             },
             {
                 "who": "B",
-                "en": "Point two, and it is potentially worse if the second payment slips.",
-                "ar": "نقطتان، وقد يكون أسوأ ربما إذا تأخرت الدفعة الثانية."
+                "en": "One in five, and potentially worse if the second payment slips.",
+                "ar": "خمسٌ من كل مئة، وقد يكون أسوأ إن تأخّرت الدفعة الثانية."
             },
             {
                 "who": "A",
@@ -54,8 +54,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Predictable, yes. We have three years of the same pattern.",
-                "ar": "متوقّع، نعم. لدينا ثلاث سنوات من النمط نفسه."
+                "en": "It is predictable, yes. Three years of the same pattern, on the same two lines.",
+                "ar": "متوقّع، نعم. ثلاث سنوات من النمط نفسه، وعلى الخطين نفسهما."
             },
             {
                 "who": "A",
@@ -64,8 +64,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Two cancellations and a delivery that arrives late: that is the whole of it.",
-                "ar": "إلغاءان وتسليم متأخر: هذا كل الأمر."
+                "en": "Two cancellations and one late delivery. That is the whole of it, and it repeats.",
+                "ar": "إلغاءان وتسليم متأخر. هذا كل الأمر، ويتكرّر."
             },
             {
                 "who": "A",
@@ -74,8 +74,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One week, unless the second line disrupts the first, which it has before.",
-                "ar": "أسبوع، إلا إذا عطّل الخط الثاني الأول، وقد فعلها من قبل."
+                "en": "A week, unless the second line disrupts the first, which it did in March.",
+                "ar": "أسبوع، إلا إذا عطّل الخط الثاني الأول، وقد فعلها في مارس."
             },
             {
                 "who": "A",
@@ -84,8 +84,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Chronic, with acute weeks inside it, and the plan treats it as neither.",
-                "ar": "مزمنة، وفيها أسابيع حادّة، والخطة لا تعاملها كواحدة منهما."
+                "en": "Chronic, with acute weeks inside it, and the plan treats it as neither one.",
+                "ar": "مزمنة، وفيها أسابيع حادّة، والخطة لا تعاملها كواحدة من الاثنتين."
             },
             {
                 "who": "A",
@@ -94,18 +94,18 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Fragile enough that one sick driver makes it visible to everybody.",
-                "ar": "هشّ إلى حد أن سائقًا مريضًا واحدًا يجعله ظاهرًا للجميع."
+                "en": "Fragile enough that one sick driver makes it visible to the whole network.",
+                "ar": "هشّ إلى حد أن سائقًا مريضًا واحدًا يجعله ظاهرًا للشبكة كلها."
             },
             {
                 "who": "A",
-                "en": "Who signs that sentence?",
-                "ar": "ومن يوقّع تلك الجملة؟"
+                "en": "Who signs a claim like that?",
+                "ar": "ومن يوقّع على ادّعاء كهذا؟"
             },
             {
                 "who": "B",
-                "en": "I do, and I will date it.",
-                "ar": "أنا، وسأضع عليه تاريخًا."
+                "en": "I do, and I date it, so that the next review cannot read it as a rumour.",
+                "ar": "أنا، وأضع عليه تاريخًا، حتى لا تقرأه المراجعة القادمة كإشاعة."
             }
         ]
     },
@@ -119,12 +119,12 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Where does the launch plan actually break?",
-                "ar": "وأين تنكسر خطة الإطلاق فعلًا؟"
+                "ar": "أين تنكسر خطة الإطلاق فعلًا؟"
             },
             {
                 "who": "B",
-                "en": "At the third week, where nothing has been tested and everything is integral.",
-                "ar": "في الأسبوع الثالث، حيث لم يُختبر شيء وكل شيء أساسي."
+                "en": "At the third week, where nothing has been tested and everything is integral to the date.",
+                "ar": "في الأسبوع الثالث، حيث لم يُختبر شيء وكل شيء أساسي بالنسبة إلى الموعد."
             },
             {
                 "who": "A",
@@ -133,8 +133,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Nothing. It gives a duration for the whole thing and no week inside it.",
-                "ar": "لا شيء. تعطي مدة للكل ولا تعطي أسبوعًا داخله."
+                "en": "Nothing. It fixes a duration for the whole build and says nothing about the week inside it.",
+                "ar": "لا شيء. تحدّد مدة للبناء كله ولا تقول شيئًا عن الأسبوع الذي داخله."
             },
             {
                 "who": "A",
@@ -143,8 +143,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Robust in the first fortnight, and untested after that.",
-                "ar": "متين في الأسبوعين الأولين، وغير مختبر بعد ذلك."
+                "en": "Robust for the first fortnight, and untested after that.",
+                "ar": "متين طوال الأسبوعين الأولين، وغير مختبر بعد ذلك."
             },
             {
                 "who": "A",
@@ -153,8 +153,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Their resilience is a variable nobody has measured, which is the risk.",
-                "ar": "مرونتهم متغيّر لم يقسه أحد، وهذا هو الخطر."
+                "en": "Their resilience is the variable nobody has measured, and that is the risk.",
+                "ar": "مرونتهم متغيّر لم يقسه أحد، وذلك هو الخطر."
             },
             {
                 "who": "A",
@@ -163,18 +163,18 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "For one, yes. For two it depends on the second hire, and she is not confirmed.",
-                "ar": "لربع واحد، نعم. ولربعين يعتمد على التعيين الثاني، وهي لم تُثبت بعد."
+                "en": "For one, yes. For two it rests on the new analyst, who has not signed her contract.",
+                "ar": "لربع واحد، نعم. ولربعين تتوقّف على المحلّلة الجديدة، ولم توقّع عقدها بعد."
             },
             {
                 "who": "A",
                 "en": "What would you test first?",
-                "ar": "وما الذي تختبره أولًا؟"
+                "ar": "وما الذي تختبرينه أولًا؟"
             },
             {
                 "who": "B",
-                "en": "The third week, with half the volume, and no press anywhere near it.",
-                "ar": "الأسبوع الثالث، بنصف الحجم، وبلا صحافة قريبة منه."
+                "en": "The third week, at half the volume, and with no press anywhere near it.",
+                "ar": "الأسبوع الثالث، عند نصف الحجم، ومن غير صحافة قريبة منه."
             },
             {
                 "who": "A",
@@ -183,8 +183,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Nine days, and the duration is the only thing I am confident about.",
-                "ar": "تسعة أيام، والمدة هي الشيء الوحيد الذي أثق به."
+                "en": "Nine days. The duration is the one number I am sure of.",
+                "ar": "تسعة أيام. والمدة هي الرقم الوحيد الذي أثق به."
             },
             {
                 "who": "A",
@@ -193,8 +193,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The same person who signs the launch, so we should ask her now.",
-                "ar": "الشخص نفسه الذي يعتمد الإطلاق، فعلينا سؤالها الآن."
+                "en": "The delivery director, the same person who signs the launch. Ask her this week.",
+                "ar": "مديرة التسليم، وهي نفسها التي تعتمد الإطلاق. اسألها هذا الأسبوع."
             },
             {
                 "who": "A",

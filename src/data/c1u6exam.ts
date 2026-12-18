@@ -42,8 +42,8 @@ export const C1U6_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The two lines share a timetable, and that ___ is the whole story.",
-        "q": "The two lines share a timetable, and that ___ is the whole story.",
+        "prompt": "Late payments and late deliveries move together, and that ___ is the whole story.",
+        "q": "Late payments and late deliveries move together, and that ___ is the whole story.",
         "options": [
             "correlation",
             "reconstruction",
@@ -51,7 +51,7 @@ export const C1U6_EXAM = [
             "duration"
         ],
         "answer": 0,
-        "why": "A correlation is a connection between two things."
+        "why": "A correlation is a statistical connection between two things that move together."
     },
     {
         "kind": "word",
@@ -137,36 +137,36 @@ export const C1U6_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the plan put the probability at?",
         "options": [
-            "Point two.",
-            "Point four.",
-            "Point five.",
-            "Point eight."
+            "One in five.",
+            "One in three.",
+            "One in eight.",
+            "One in twenty."
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"Point two, and it is potentially worse if the second payment slips.\""
+        "why": "\"One in five, and potentially worse if the second payment slips.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what has nobody measured?",
+        "prompt": "In Listening 2, which figure does the plan leave out?",
         "options": [
             "The team's resilience.",
             "The third week's volume.",
-            "The price of glass.",
+            "The number of delays in March.",
             "The duration of the test."
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"Their resilience is a variable nobody has measured, which is the risk.\""
+        "why": "\"Their resilience is the variable nobody has measured, and that is the risk.\""
     },
     {
         "kind": "listen",
         "prompt": "In Listening 3, what is the short-term cost?",
         "options": [
-            "A fine of forty thousand and a week without an answer.",
-            "Twenty thousand, and a suspension of the licence.",
-            "One late payment and two suspended delivery dates.",
-            "Two signatures and one date carried over by hand."
+            "Forty thousand, and a week without an answer from them.",
+            "Twenty thousand, and a week without an answer from them.",
+            "Forty thousand, and a suspension of the second licence.",
+            "Two signatures, and a week without an answer from them."
         ],
         "answer": 0,
         "listenIndex": 3,
