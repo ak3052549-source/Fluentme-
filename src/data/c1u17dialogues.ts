@@ -35,7 +35,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The desk formerly sat in the second office, and the file went with it.",
-                "ar": "كان المكتب سابقًا في الغرفة الثانية، وذهب الملف معه."
+                "ar": "كان المكتب سابقًا في الغرفة الثانية، وذهب الملف معها."
             },
             {
                 "who": "A",
@@ -60,7 +60,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The letter says a manager could authorize it, and no manager could.",
-                "ar": "لم يأذن أحد بالتوقيع في الرابع من مايو، والرسالة تقول إن أحدًا أذن."
+                "ar": "لم يأذن أحد بالتوقيع في الرابع من مايو، والرسالة تقول إن مديرًا كان يستطيع أن يأذن."
             },
             {
                 "who": "B",
@@ -75,7 +75,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The investigator asked for the same two dates, and she has them.",
-                "ar": "طلب المحقّق التاريخين نفسيهما، وهي عنده."
+                "ar": "طلب المحقّقة التاريخين نفسهما، وهي عندها."
             },
             {
                 "who": "A",
@@ -90,7 +90,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We could not retrieve the second message from the system.",
-                "ar": "لم نستطع أن يستعيد النظام الرسالة الثانية."
+                "ar": "لم نستطع استعادة الرسالة الثانية من النظام."
             },
             {
                 "who": "B",
@@ -124,7 +124,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The customer enquired on 3 May and was told to wait, for our convenience, and that is in the log.",
-                "ar": "استفسر العميل في الثالث من مايو وقيل له أن ينتظر، وهذا في السجل."
+                "ar": "استفسر العميل في الثالث من مايو وقيل له أن ينتظر لراحتنا، وهذا في السجل."
             },
             {
                 "who": "A",
@@ -134,7 +134,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The line went down instantly and the page said nothing for a day.",
-                "ar": "سقط الخط في الحال ولم تقل الصفحة شيئًا يومًا كاملًا."
+                "ar": "انقطع الخط في الحال ولم تقل الصفحة شيئًا يومًا كاملًا."
             },
             {
                 "who": "A",
@@ -174,7 +174,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Do not delete it; move it after the facts and it reads as an admission.",
-                "ar": "لا تحذفها؛ انقلها بعد الوقائع فتُقرأ اعترافًا."
+                "ar": "لا تحذفيها؛ انقليها بعد الوقائع فتُقرأ اعترافًا."
             },
             {
                 "who": "A",
@@ -184,7 +184,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Look into it before Friday, because the regulator's date is Friday.",
-                "ar": "ابحث في الأمر قبل الجمعة، لأن موعد الجهة التنظيمية هو الجمعة."
+                "ar": "ابحثي في الأمر قبل الجمعة، لأن موعد الجهة التنظيمية هو الجمعة."
             },
             {
                 "who": "A",
@@ -194,7 +194,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Sort it out and put the date in writing, or it did not happen.",
-                "ar": "احسمها وضع التاريخ كتابةً، وإلا فكأنها لم تحدث."
+                "ar": "احسميها وضعي التاريخ كتابةً، وإلا فكأنها لم تحدث."
             },
             {
                 "who": "A",
@@ -273,7 +273,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The asset was down four days, and the number goes in the second paragraph.",
-                "ar": "سقط الأصل أربعة أيام، والرقم يدخل في الفقرة الثانية."
+                "ar": "انقطع الأصل أربعة أيام، والرقم يدخل في الفقرة الثانية."
             },
             {
                 "who": "A",
