@@ -9,18 +9,18 @@ export const C1U15_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Both teams plead for more time, and both have told me so twice.",
-                "ar": "الفريقان يلتمسان وقتًا أطول، وكلاهما أخبرني بذلك مرتين."
+                "en": "Both teams have pleaded with me twice, and neither is asking for the same thing.",
+                "ar": "الفريقان التمسا مني مرتين، وليسا يطلبان الشيء نفسه."
             },
             {
                 "who": "B",
-                "en": "Ours is time rather than money, and theirs is money.",
-                "ar": "التماسنا وقت لا مال، والتماسهم مال."
+                "en": "Our plea is time rather than money, and theirs is money.",
+                "ar": "التماسنا وقت لا مال، والتماسهم مال فحسب."
             },
             {
                 "who": "A",
-                "en": "Say what you need in your own words, and I will repeat it back before I answer.",
-                "ar": "قل ما تحتاجه بكلماتك، وسأعيده عليك قبل أن أجيب."
+                "en": "Say what you need in your own words, and I will repeat it back to you before I answer.",
+                "ar": "قل ما تحتاجه بكلماتك، وسأعيده إليك قبل أن أجيب."
             },
             {
                 "who": "B",
@@ -35,7 +35,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then send it to the right one today; the proposition itself does not change.",
-                "ar": "إذن أرسله إلى المدير الصحيح اليوم؛ فالاقتراح نفسه لا يتغير."
+                "ar": "إذن أرسليه إلى المدير الصحيح اليوم؛ فالاقتراح نفسه لا يتغير."
             },
             {
                 "who": "A",
@@ -55,7 +55,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The confusion is mine as well: I readily read the date as missed, and they read it as never set.",
-                "ar": "اللبس عندي أيضًا: قرأت الموعد فائتًا بسهولة، وقرأوه هم غير محدد أصلًا."
+                "ar": "اللبس عندي أيضًا: قرأت التاريخ فائتًا بسهولة، وقرأوه هم غير محدد أصلًا."
             },
             {
                 "who": "A",
@@ -79,8 +79,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Talk the whole hour through before anybody writes a word down.",
-                "ar": "تحدّث الساعة كلها قبل أن يكتب أحد كلمة."
+                "en": "Talk through the whole hour before anybody writes a word down.",
+                "ar": "تحدّث في الساعة كلها قبل أن يكتب أحد كلمة."
             },
             {
                 "who": "B",
@@ -124,7 +124,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It divides the two teams more profoundly than the schedule ever did.",
-                "ar": "إنه يفرّق بين الفريقين بعمق أكثر مما فرّق الجدول يومًا."
+                "ar": "إنه يفرّق بينهما تفريقًا أعمق مما فعله الجدول يومًا."
             },
             {
                 "who": "A",
@@ -148,8 +148,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "One of us should preside over the next hour, and it should not be either team.",
-                "ar": "على أحدنا أن يترأس الساعة القادمة، ولا ينبغي أن يكون من الفريقين."
+                "en": "One of us should preside over the next hour, and it should not be anyone from either team.",
+                "ar": "على أحدنا أن يترأس الساعة القادمة، ولا ينبغي أن يكون من أحد الفريقين."
             },
             {
                 "who": "B",
@@ -163,8 +163,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The minutes have it: a casual word in the corridor set the whole thing off.",
-                "ar": "المحضر يذكره: كلمة عابرة في الممر أشعلت الأمر كله."
+                "en": "Here is the line: the minutes record no agreed date, only a casual word in the corridor.",
+                "ar": "ها هو السطر: المحضر لا يذكر موعدًا متفقًا عليه، بل كلمة عابرة في الممر أشعلت الأمر كله."
             },
             {
                 "who": "A",
@@ -173,8 +173,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "After one honest hour the dynamic between the managers changed.",
-                "ar": "بعد ساعة صادقة واحدة تغيرت العلاقة بين المديرين."
+                "en": "The second team is exactly what changed the workload and the dynamic between the managers.",
+                "ar": "الفريق الثاني هو بالضبط ما غيّر عبء العمل وطبيعة العلاقة بين المديرين."
             },
             {
                 "who": "A",
@@ -188,8 +188,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The date was embraced by both teams; the wording was argued over.",
-                "ar": "قُبل التاريخ من الفريقين، وكان الجدل في الصياغة."
+                "en": "The need for a date was embraced by both teams; the wording was argued over.",
+                "ar": "قُبلت الحاجة إلى موعد من الفريقين، وكان الجدل في الصياغة."
             },
             {
                 "who": "B",
@@ -213,8 +213,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And leave them a week for reflection, and no more.",
-                "ar": "واترك لهما أسبوعًا للتفكير، ولا أكثر."
+                "en": "And put the date in the minutes before either of them leaves.",
+                "ar": "وضعي التاريخ في المحضر قبل أن يغادر أحدهما."
             }
         ]
     },
@@ -292,8 +292,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Their words are longer than ours and slower, and that is the point.",
-                "ar": "كلماتهم أطول من كلماتنا وأبطأ، وهذا هو المقصود."
+                "en": "Their words are longer than ours, and slower, and that is the point.",
+                "ar": "كلماتهم أطول من كلماتنا، وأبطأ، وهذا هو المقصود."
             },
             {
                 "who": "A",
@@ -322,8 +322,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I will send it, and we will read it out loud together.",
-                "ar": "سأرسلها، ونقرأها معًا بصوت عالٍ."
+                "en": "It goes at eight, and we will read it out loud together.",
+                "ar": "تخرج في الثامنة، ونقرأها معًا بصوت عالٍ."
             }
         ]
     }

@@ -151,7 +151,7 @@ export const C1U15_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"The minutes have it: a casual word in the corridor set the whole thing off.\""
+        "why": "\"Here is the line: the minutes record no agreed date, only a casual word in the corridor.\""
     },
     {
         "kind": "listen",
