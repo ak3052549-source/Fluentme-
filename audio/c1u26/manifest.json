@@ -1,0 +1,681 @@
+{
+    "unit": "C1U26",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U26-1-natural.mp3",
+            "text": "attorney",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐtˈɜːni"
+        },
+        {
+            "file": "public/wordaudio/C1U26-1-slow.mp3",
+            "text": "attorney",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐtˈɜːni"
+        },
+        {
+            "file": "public/wordaudio/C1U26-2-natural.mp3",
+            "text": "treaty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈiːɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U26-2-slow.mp3",
+            "text": "treaty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈiːɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U26-3-natural.mp3",
+            "text": "jurisdiction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˌʊɹɹɪsdˈɪkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-3-slow.mp3",
+            "text": "jurisdiction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˌʊɹɹɪsdˈɪkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-4-natural.mp3",
+            "text": "insert",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnsˈɜːt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-4-slow.mp3",
+            "text": "insert",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnsˈɜːt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-5-natural.mp3",
+            "text": "clerk",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈɜːk"
+        },
+        {
+            "file": "public/wordaudio/C1U26-5-slow.mp3",
+            "text": "clerk",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈɜːk"
+        },
+        {
+            "file": "public/wordaudio/C1U26-6-natural.mp3",
+            "text": "dot",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɑːt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-6-slow.mp3",
+            "text": "dot",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɑːt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-7-natural.mp3",
+            "text": "beside",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bᵻsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U26-7-slow.mp3",
+            "text": "beside",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bᵻsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U26-8-natural.mp3",
+            "text": "bizarre",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bᵻzˈɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U26-8-slow.mp3",
+            "text": "bizarre",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bᵻzˈɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U26-9-natural.mp3",
+            "text": "chaos",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈeɪɑːs"
+        },
+        {
+            "file": "public/wordaudio/C1U26-9-slow.mp3",
+            "text": "chaos",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈeɪɑːs"
+        },
+        {
+            "file": "public/wordaudio/C1U26-10-natural.mp3",
+            "text": "corrupt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɚɹˈʌpt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-10-slow.mp3",
+            "text": "corrupt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɚɹˈʌpt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-11-natural.mp3",
+            "text": "confrontation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɑːnfɹəntˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-11-slow.mp3",
+            "text": "confrontation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɑːnfɹəntˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-12-natural.mp3",
+            "text": "arrow",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæɹoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U26-12-slow.mp3",
+            "text": "arrow",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæɹoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U26-13-natural.mp3",
+            "text": "forbid",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɚbˈɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U26-13-slow.mp3",
+            "text": "forbid",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɚbˈɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U26-14-natural.mp3",
+            "text": "complication",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːmplɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-14-slow.mp3",
+            "text": "complication",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːmplɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-15-natural.mp3",
+            "text": "tenant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛnənt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-15-slow.mp3",
+            "text": "tenant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛnənt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-16-natural.mp3",
+            "text": "custody",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌstədi"
+        },
+        {
+            "file": "public/wordaudio/C1U26-16-slow.mp3",
+            "text": "custody",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌstədi"
+        },
+        {
+            "file": "public/wordaudio/C1U26-17-natural.mp3",
+            "text": "prosecute",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɑːsɪkjˌuːt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-17-slow.mp3",
+            "text": "prosecute",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɑːsɪkjˌuːt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-18-natural.mp3",
+            "text": "accused",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐkjˈuːzd"
+        },
+        {
+            "file": "public/wordaudio/C1U26-18-slow.mp3",
+            "text": "accused",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐkjˈuːzd"
+        },
+        {
+            "file": "public/wordaudio/C1U26-19-natural.mp3",
+            "text": "coalition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌoʊəlˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-19-slow.mp3",
+            "text": "coalition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌoʊəlˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-20-natural.mp3",
+            "text": "accountant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐkˈaʊntənt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-20-slow.mp3",
+            "text": "accountant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐkˈaʊntənt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-21-natural.mp3",
+            "text": "dealer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈiːlɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U26-21-slow.mp3",
+            "text": "dealer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈiːlɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U26-22-natural.mp3",
+            "text": "cancellation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌænsɪlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-22-slow.mp3",
+            "text": "cancellation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌænsɪlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-23-natural.mp3",
+            "text": "violate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈaɪəleɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-23-slow.mp3",
+            "text": "violate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈaɪəleɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-24-natural.mp3",
+            "text": "casualty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæʒuːəlɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U26-24-slow.mp3",
+            "text": "casualty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæʒuːəlɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U26-25-natural.mp3",
+            "text": "commodity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmˈɑːdᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U26-25-slow.mp3",
+            "text": "commodity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmˈɑːdᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U26-26-natural.mp3",
+            "text": "conversion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənvˈɜːʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-26-slow.mp3",
+            "text": "conversion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənvˈɜːʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-27-natural.mp3",
+            "text": "economics",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌiːkənˈɑːmɪks"
+        },
+        {
+            "file": "public/wordaudio/C1U26-27-slow.mp3",
+            "text": "economics",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌiːkənˈɑːmɪks"
+        },
+        {
+            "file": "public/wordaudio/C1U26-28-natural.mp3",
+            "text": "fortunate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːɹtʃənət"
+        },
+        {
+            "file": "public/wordaudio/C1U26-28-slow.mp3",
+            "text": "fortunate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːɹtʃənət"
+        },
+        {
+            "file": "public/wordaudio/C1U26-29-natural.mp3",
+            "text": "alliance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐlˈaɪəns"
+        },
+        {
+            "file": "public/wordaudio/C1U26-29-slow.mp3",
+            "text": "alliance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐlˈaɪəns"
+        },
+        {
+            "file": "public/wordaudio/C1U26-30-natural.mp3",
+            "text": "coordination",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "koʊˈɔːɹdᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-30-slow.mp3",
+            "text": "coordination",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "koʊˈɔːɹdᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U26-31-natural.mp3",
+            "text": "forum",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːɹəm"
+        },
+        {
+            "file": "public/wordaudio/C1U26-31-slow.mp3",
+            "text": "forum",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːɹəm"
+        },
+        {
+            "file": "public/wordaudio/C1U26-32-natural.mp3",
+            "text": "founder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈaʊndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U26-32-slow.mp3",
+            "text": "founder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈaʊndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U26-33-natural.mp3",
+            "text": "back out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈæk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-33-slow.mp3",
+            "text": "back out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈæk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U26-34-natural.mp3",
+            "text": "write off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈaɪt ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C1U26-34-slow.mp3",
+            "text": "write off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈaɪt ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C1U26-35-natural.mp3",
+            "text": "break off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈeɪk ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C1U26-35-slow.mp3",
+            "text": "break off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈeɪk ˈɔf"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U26S-1-sentence.mp3",
+            "text": "Our attorney read the clause and found two meanings.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-2-sentence.mp3",
+            "text": "The treaty says \"shall\", and neither side agrees what it binds.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-3-sentence.mp3",
+            "text": "The clause names a jurisdiction that neither party trades in.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-4-sentence.mp3",
+            "text": "Someone inserted a sentence after the signatures were collected.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-5-sentence.mp3",
+            "text": "The clerk stamped the page that nobody had read.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-6-sentence.mp3",
+            "text": "One dot separates the two readings: \"and\" or \"or\".",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-7-sentence.mp3",
+            "text": "Beside the price there is a note that changes it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-8-sentence.mp3",
+            "text": "A bizarre clause gives one side the right to change the price.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-9-sentence.mp3",
+            "text": "The ambiguity produced months of chaos and two lawyers.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-10-sentence.mp3",
+            "text": "One word corrupted the meaning of the whole paragraph.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-11-sentence.mp3",
+            "text": "The confrontation came before anyone read the annex.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-12-sentence.mp3",
+            "text": "An arrow in the margin points to the sentence in dispute.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-13-sentence.mp3",
+            "text": "The contract forbids a second reading but allows a third.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-14-sentence.mp3",
+            "text": "One complication: the annex is older than the contract.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-15-sentence.mp3",
+            "text": "The tenant read \"the end of the month\" as the last working day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-16-sentence.mp3",
+            "text": "Custody of the documents is not the same as owning them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-17-sentence.mp3",
+            "text": "They can prosecute a breach only if the clause names a court.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-18-sentence.mp3",
+            "text": "The accused read the same clause and understood the opposite.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-19-sentence.mp3",
+            "text": "A coalition of tenants asked for the wording to be rewritten.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-20-sentence.mp3",
+            "text": "The accountant found the figure the clause was hiding.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-21-sentence.mp3",
+            "text": "The dealer read \"delivery\" as the day the truck leaves.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-22-sentence.mp3",
+            "text": "Cancellation costs one month of fees, or nothing, depending on the comma.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-23-sentence.mp3",
+            "text": "Did the second delivery violate the clause or complete it?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-24-sentence.mp3",
+            "text": "The first casualty of the ambiguity was the schedule.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-25-sentence.mp3",
+            "text": "The contract calls the report a commodity and the advice a service.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-26-sentence.mp3",
+            "text": "The conversion of the price into dollars was left to the buyer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-27-sentence.mp3",
+            "text": "The economics of the deal depend on which reading you take.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-28-sentence.mp3",
+            "text": "It was fortunate that the two readings cost the same.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-29-sentence.mp3",
+            "text": "An alliance of small firms rewrote the clause together.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-30-sentence.mp3",
+            "text": "Coordination between the two offices is what the clause leaves out.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-31-sentence.mp3",
+            "text": "The forum where the dispute is heard is named in the annex.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-32-sentence.mp3",
+            "text": "The founder signed a version that the other side never saw.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-33-sentence.mp3",
+            "text": "Either side can back out within ten days, and both know it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-34-sentence.mp3",
+            "text": "Do not write off the first draft until the annex arrives.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U26S-35-sentence.mp3",
+            "text": "Nobody wants to break off talks over one sentence.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

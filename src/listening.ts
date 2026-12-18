@@ -59,6 +59,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D290: [
         { q: "In Listening 3, what is the review worth doing?", options: ["Reading, not quoting.", "Quoting, not reading.", "Neither reading nor quoting.", "Both, equally."], answer: 0, why: '"Then the review is: worth reading, not worth quoting."' },
     ],
+    D291: [
+        { q: "In Listening 1, what decides the reading of the two dates?", options: ["One dot.", "One signature.", "One arrow.", "One clerk."], answer: 0, why: "\"One dot decides it: 'and' makes both dates binding, 'or' makes neither.\"" },
+    ],
+    D292: [
+        { q: "In Listening 2, what did a single comma do?", options: ["It corrupted the whole paragraph.", "It added a second annex.", "It changed the delivery date.", "It removed a signature."], answer: 0, why: '"A single comma corrupted the whole paragraph."' },
+    ],
+    D293: [
+        { q: "In Listening 3, what was the second casualty?", options: ["Trust.", "The schedule.", "The deposit.", "The annex."], answer: 0, why: '"The first casualty was the schedule, and the second was trust."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2382,6 +2391,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D288: { a: 'ناقدة', b: 'ناقدة ثانية' },
     D289: { a: 'ناقدة', b: 'ناقدة ثانية' },
     D290: { a: 'ناقدة', b: 'ناقدة ثانية' },
+    D291: { a: 'محامية', b: 'محامية ثانية' },
+    D292: { a: 'محامية', b: 'محامية ثانية' },
+    D293: { a: 'محامية', b: 'محامية ثانية' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

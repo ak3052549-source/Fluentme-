@@ -70,3 +70,6 @@ another is the fault this whole file exists to prevent.
 | psychological | myself | نفسي | the reader's item 6 asks for نفسي on psychological, which is the same word as myself's gloss on a pronoun card. myself keeps نفسي and psychological declares the pair. |
 | depict | portray | يصوّر | the reader's item 12 asks for يصوّر on depict, which is portray's gloss. portray keeps يصوّر and depict declares the pair. |
 | formula | format | صيغة | the reader's item 14 asks for one rendering for formula, and D290 says صيغة, which is format's gloss. format keeps صيغة and formula declares the pair. |
+| attorney | lawyer | محامٍ | both name a lawyer, and the tree has no separate Arabic word for the formal American term. lawyer keeps محامٍ and attorney declares the pair. |
+| fortunate | lucky | محظوظ | the two are the same word in Arabic and both are adjectives. lucky keeps محظوظ and fortunate declares the pair. |
+| back out | pull out | ينسحب against ينسحب بعد البدء | the two share their first word and both mean leaving an agreement. pull out keeps its gloss and back out declares the pair, because back out is the one that fits a deal signed but not started. |
