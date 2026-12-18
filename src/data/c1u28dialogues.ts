@@ -1,4 +1,4 @@
-// C1U28 dialogues.
+// C1U28 dialogues: D297-D299, twenty lines each, both languages.
 export const C1U28_DIALOGUES = [
     {
         "id": "D297",
@@ -133,73 +133,73 @@ export const C1U28_DIALOGUES = [
             },
             {
                 "who": "B",
+                "en": "And who did the water take?",
+                "ar": "ومن أخذهم الماء؟"
+            },
+            {
+                "who": "A",
                 "en": "Two people drowned on a road they used every day.",
                 "ar": "غرق شخصان على طريق يستخدمانه كل يوم."
             },
             {
-                "who": "A",
-                "en": "Where did the families go?",
-                "ar": "إلى أين ذهبت العائلات؟"
+                "who": "B",
+                "en": "Where did their families go that night?",
+                "ar": "وأين ذهبت عائلاتهم تلك الليلة؟"
             },
             {
-                "who": "B",
+                "who": "A",
                 "en": "Into a cave, for two nights, with the animals.",
                 "ar": "إلى كهف، ليلتين، مع الحيوانات."
             },
             {
-                "who": "A",
-                "en": "And the rubble?",
-                "ar": "والأنقاض؟"
+                "who": "B",
+                "en": "And what was done with the rubble?",
+                "ar": "وماذا فُعل بالأنقاض؟"
             },
             {
-                "who": "B",
+                "who": "A",
                 "en": "It was dumped beside the river, where it floods.",
-                "ar": "أُلقيت بجانب النهر، حيث تغمر المياه كل ربيع."
-            },
-            {
-                "who": "A",
-                "en": "The order came from a commander at four in the morning.",
-                "ar": "جاء الأمر من قائد عسكري في الرابعة صباحًا."
+                "ar": "أُلقيت بجانب النهر، حيث يفيض."
             },
             {
                 "who": "B",
-                "en": "The raid lasted twenty minutes and nobody was charged.",
-                "ar": "استمرت المداهمة عشرين دقيقة ولم يُتهم أحد."
+                "en": "Who gave that order?",
+                "ar": "ومن أعطى ذلك الأمر؟"
             },
             {
                 "who": "A",
+                "en": "A commander, at four in the morning, and the raid lasted twenty minutes.",
+                "ar": "قائد، في الرابعة صباحًا، واستمرت المداهمة عشرين دقيقة."
+            },
+            {
+                "who": "B",
                 "en": "And the riot at the water point?",
-                "ar": "والشغب عند نقطة الماء؟"
+                "ar": "والشغب عند نقطة المياه؟"
             },
             {
-                "who": "B",
+                "who": "A",
                 "en": "One night. The water came back the next morning.",
                 "ar": "ليلة واحدة. وعاد الماء في الصباح التالي."
             },
             {
+                "who": "B",
+                "en": "Then what do we do with the massacre every year?",
+                "ar": "إذن ماذا نفعل بالمذبحة كل سنة؟"
+            },
+            {
                 "who": "A",
-                "en": "There is a date every year for the massacre, and a minute of silence.",
-                "ar": "هناك تاريخ كل عام للمذبحة، ودقيقة صمت."
+                "en": "There is a date for it, and a minute of silence.",
+                "ar": "هناك تاريخ لها، ودقيقة صمت."
             },
             {
                 "who": "B",
-                "en": "Three archives hold the record of the genocide, and none of them agree on numbers.",
-                "ar": "ثلاثة أرشيفات تحفظ سجل الإبادة الجماعية، ولا تتفق على الأرقام."
+                "en": "And who keeps the record of the genocide?",
+                "ar": "ومن يحفظ سجل الإبادة؟"
             },
             {
                 "who": "A",
-                "en": "Did anything come back?",
-                "ar": "هل عاد شيء؟"
-            },
-            {
-                "who": "B",
-                "en": "The habitat recovered before the village did.",
-                "ar": "تعافى الموطن الطبيعي قبل أن تتعافى القرية."
-            },
-            {
-                "who": "A",
-                "en": "And the ecosystem?",
-                "ar": "والنظام البيئي؟"
+                "en": "Three archives, and none of them agree on numbers.",
+                "ar": "ثلاثة أرشيفات، ولا واحد منها يتفق على الأرقام."
             },
             {
                 "who": "B",
@@ -208,13 +208,13 @@ export const C1U28_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Within two days the story was everywhere on the globe.",
-                "ar": "في يومين كانت القصة في كل مكان على الكرة الأرضية."
+                "en": "Did the habitat come back?",
+                "ar": "وهل عاد الموطن؟"
             },
             {
                 "who": "B",
-                "en": "And then it stopped, which is what usually happens.",
-                "ar": "ثم توقفت، وهذا ما يحدث عادة."
+                "en": "It came back before the village did. Within two days the story was on the globe, and then it stopped.",
+                "ar": "عاد قبل القرية. وفي يومين انتشرت القصة على الكرة الأرضية، ثم توقفت."
             }
         ]
     },
@@ -232,18 +232,18 @@ export const C1U28_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "In a closed room, that gas is lethal.",
-                "ar": "في غرفة مغلقة، ذلك الغاز فتّاك."
+                "en": "What was the mistake?",
+                "ar": "وما كان الخطأ؟"
             },
             {
                 "who": "A",
-                "en": "The treaty makes detention without a hearing illegal.",
-                "ar": "تجعل المعاهدة الاحتجاز بلا جلسة غير قانوني."
+                "en": "What was the mistake, in one sentence?",
+                "ar": "وما كان الخطأ، في جملة واحدة؟"
             },
             {
                 "who": "B",
-                "en": "Aid of a humanitarian kind reached the valley on day four.",
-                "ar": "وصلت مساعدات إنسانية إلى الوادي في اليوم الرابع."
+                "en": "A single fatal flaw in the design, which the second storm found. In a closed room the gas it let in is lethal, and the treaty makes detention without a hearing illegal.",
+                "ar": "عيب قاتل واحد في التصميم، وجدته العاصفة الثانية. وفي غرفة مغلقة الغاز الذي أدخله قاتل، والمعاهدة تجعل الاحتجاز بلا محاكمة غير قانوني."
             },
             {
                 "who": "A",
@@ -257,23 +257,23 @@ export const C1U28_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And why was the aid held back?",
-                "ar": "ولماذا حُجبت المساعدات؟"
+                "en": "Then why was the aid held back?",
+                "ar": "إذن لماذا أُوقف الدعم؟"
             },
             {
                 "who": "B",
-                "en": "A rule nobody could name, and nobody would change.",
-                "ar": "بقاعدة لم يستطع أحد تسميتها ولم يرد أحد تغييرها."
+                "en": "Because of a rule nobody could name and nobody would change.",
+                "ar": "بسبب قاعدة لم يستطع أحد تسميتها ولم يرد أحد تغييرها."
             },
             {
                 "who": "A",
-                "en": "Two ministers weighed in, and neither had read it.",
-                "ar": "أدلى وزيران برأيهما، ولم يكن أي منهما قد قرأه."
+                "en": "And the humanitarian aid that did arrive?",
+                "ar": "والمساعدات الإنسانية التي وصلت فعلًا؟"
             },
             {
                 "who": "B",
-                "en": "That is the part I would put in the first paragraph.",
-                "ar": "هذا هو الجزء الذي سأضعه في الفقرة الأولى."
+                "en": "It reached the valley on day four. Then two ministers weighed in, and neither had read the file.",
+                "ar": "وصلت إلى الوادي في اليوم الرابع. ثم تدخل وزيران، ولم يكن أي منهما قد قرأ الملف."
             },
             {
                 "who": "A",
