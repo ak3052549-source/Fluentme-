@@ -41,6 +41,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D284: [
         { q: "In Listening 3, what did the mosque keep?", options: ["Its courtyard.", "Its loudspeaker.", "Its minaret.", "Its name."], answer: 0, why: '"The mosque kept its courtyard and added a loudspeaker in the minaret."' },
     ],
+    D285: [
+        { q: "In Listening 1, what does he accept about the sample?", options: ["That the ministry's office chose it.", "That it was chosen at random by a computer.", "That it was far too large to check.", "That it was never actually taken."], answer: 0, why: '"He accepts that the sample was chosen by the ministry\'s own office."' },
+    ],
+    D286: [
+        { q: "In Listening 2, what is missing from the data?", options: ["One month.", "One district.", "One table.", "One source."], answer: 0, why: '"Which brings us to the puzzle: one month of data is simply absent."' },
+    ],
+    D287: [
+        { q: "In Listening 3, where was the strongest number?", options: ["In the appendix.", "In the summary.", "In the meeting.", "In the seminar."], answer: 0, why: '"The irony is that our strongest number was in the appendix."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2358,6 +2367,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D282: { a: 'باحثة', b: 'باحثة ثانية' },
     D283: { a: 'باحثة', b: 'باحثة ثانية' },
     D284: { a: 'باحثة', b: 'باحثة ثانية' },
+    D285: { a: 'معلنة', b: 'معلنة ثانية' },
+    D286: { a: 'معلنة', b: 'معلنة ثانية' },
+    D287: { a: 'معلنة', b: 'معلنة ثانية' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

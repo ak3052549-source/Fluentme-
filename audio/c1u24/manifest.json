@@ -1,0 +1,681 @@
+{
+    "unit": "C1U24",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U24-1-natural.mp3",
+            "text": "conceive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈiːv"
+        },
+        {
+            "file": "public/wordaudio/C1U24-1-slow.mp3",
+            "text": "conceive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈiːv"
+        },
+        {
+            "file": "public/wordaudio/C1U24-2-natural.mp3",
+            "text": "characterize",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæɹɪktɚɹˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U24-2-slow.mp3",
+            "text": "characterize",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæɹɪktɚɹˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U24-3-natural.mp3",
+            "text": "doctrine",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɑːktɹɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U24-3-slow.mp3",
+            "text": "doctrine",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɑːktɹɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U24-4-natural.mp3",
+            "text": "boundary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈaʊndɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U24-4-slow.mp3",
+            "text": "boundary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈaʊndɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U24-5-natural.mp3",
+            "text": "humble",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈʌmbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U24-5-slow.mp3",
+            "text": "humble",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈʌmbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U24-6-natural.mp3",
+            "text": "hint",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɪnt"
+        },
+        {
+            "file": "public/wordaudio/C1U24-6-slow.mp3",
+            "text": "hint",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɪnt"
+        },
+        {
+            "file": "public/wordaudio/C1U24-7-natural.mp3",
+            "text": "illusion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪlˈuːʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U24-7-slow.mp3",
+            "text": "illusion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪlˈuːʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U24-8-natural.mp3",
+            "text": "correlate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɔɹɪlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U24-8-slow.mp3",
+            "text": "correlate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɔɹɪlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U24-9-natural.mp3",
+            "text": "complexity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmplˈɛksᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U24-9-slow.mp3",
+            "text": "complexity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmplˈɛksᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U24-10-natural.mp3",
+            "text": "cognitive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːɡnᵻtˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U24-10-slow.mp3",
+            "text": "cognitive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːɡnᵻtˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U24-11-natural.mp3",
+            "text": "psychological",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "saɪkəlˈɑːdʒɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U24-11-slow.mp3",
+            "text": "psychological",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "saɪkəlˈɑːdʒɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U24-12-natural.mp3",
+            "text": "interact",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪntɚɹˈækt"
+        },
+        {
+            "file": "public/wordaudio/C1U24-12-slow.mp3",
+            "text": "interact",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪntɚɹˈækt"
+        },
+        {
+            "file": "public/wordaudio/C1U24-13-natural.mp3",
+            "text": "thesis",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θˈiːsɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U24-13-slow.mp3",
+            "text": "thesis",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θˈiːsɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U24-14-natural.mp3",
+            "text": "stand for",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈænd fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-14-slow.mp3",
+            "text": "stand for",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈænd fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-15-natural.mp3",
+            "text": "consciousness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːnʃəsnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U24-15-slow.mp3",
+            "text": "consciousness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːnʃəsnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U24-16-natural.mp3",
+            "text": "intensity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈɛnsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U24-16-slow.mp3",
+            "text": "intensity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈɛnsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U24-17-natural.mp3",
+            "text": "intensify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈɛnsᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-17-slow.mp3",
+            "text": "intensify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈɛnsᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-18-natural.mp3",
+            "text": "puzzle",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌzəl"
+        },
+        {
+            "file": "public/wordaudio/C1U24-18-slow.mp3",
+            "text": "puzzle",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌzəl"
+        },
+        {
+            "file": "public/wordaudio/C1U24-19-natural.mp3",
+            "text": "seminar",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛmɪnˌɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-19-slow.mp3",
+            "text": "seminar",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛmɪnˌɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-20-natural.mp3",
+            "text": "boil down to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɔɪl dˈaʊn tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U24-20-slow.mp3",
+            "text": "boil down to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɔɪl dˈaʊn tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U24-21-natural.mp3",
+            "text": "genius",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈiːnɪəs"
+        },
+        {
+            "file": "public/wordaudio/C1U24-21-slow.mp3",
+            "text": "genius",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈiːnɪəs"
+        },
+        {
+            "file": "public/wordaudio/C1U24-22-natural.mp3",
+            "text": "evoke",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪvˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/C1U24-22-slow.mp3",
+            "text": "evoke",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪvˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/C1U24-23-natural.mp3",
+            "text": "heighten",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪʔn"
+        },
+        {
+            "file": "public/wordaudio/C1U24-23-slow.mp3",
+            "text": "heighten",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪʔn"
+        },
+        {
+            "file": "public/wordaudio/C1U24-24-natural.mp3",
+            "text": "intriguing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntɹˈiːɡɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-24-slow.mp3",
+            "text": "intriguing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntɹˈiːɡɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-25-natural.mp3",
+            "text": "instinct",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnstɪŋkt"
+        },
+        {
+            "file": "public/wordaudio/C1U24-25-slow.mp3",
+            "text": "instinct",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnstɪŋkt"
+        },
+        {
+            "file": "public/wordaudio/C1U24-26-natural.mp3",
+            "text": "intervene",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪntɚvˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C1U24-26-slow.mp3",
+            "text": "intervene",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪntɚvˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C1U24-27-natural.mp3",
+            "text": "spectator",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spɛktˈeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-27-slow.mp3",
+            "text": "spectator",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spɛktˈeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-28-natural.mp3",
+            "text": "come across",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌm əkɹˈɑːs"
+        },
+        {
+            "file": "public/wordaudio/C1U24-28-slow.mp3",
+            "text": "come across",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌm əkɹˈɑːs"
+        },
+        {
+            "file": "public/wordaudio/C1U24-29-natural.mp3",
+            "text": "irony",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaɪɹəni"
+        },
+        {
+            "file": "public/wordaudio/C1U24-29-slow.mp3",
+            "text": "irony",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaɪɹəni"
+        },
+        {
+            "file": "public/wordaudio/C1U24-30-natural.mp3",
+            "text": "intimate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪntᵻmət"
+        },
+        {
+            "file": "public/wordaudio/C1U24-30-slow.mp3",
+            "text": "intimate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪntᵻmət"
+        },
+        {
+            "file": "public/wordaudio/C1U24-31-natural.mp3",
+            "text": "just",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈʌst"
+        },
+        {
+            "file": "public/wordaudio/C1U24-31-slow.mp3",
+            "text": "just",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈʌst"
+        },
+        {
+            "file": "public/wordaudio/C1U24-32-natural.mp3",
+            "text": "creativity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹiːˌeɪtˈɪvᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U24-32-slow.mp3",
+            "text": "creativity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹiːˌeɪtˈɪvᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U24-33-natural.mp3",
+            "text": "dare",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-33-slow.mp3",
+            "text": "dare",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U24-34-natural.mp3",
+            "text": "scholarship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈɑːlɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U24-34-slow.mp3",
+            "text": "scholarship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈɑːlɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U24-35-natural.mp3",
+            "text": "intellectual",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪntəlˈɛktʃuːəl"
+        },
+        {
+            "file": "public/wordaudio/C1U24-35-slow.mp3",
+            "text": "intellectual",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪntəlˈɛktʃuːəl"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U24S-1-sentence.mp3",
+            "text": "She cannot conceive of a market that is not regulated.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-2-sentence.mp3",
+            "text": "Critics characterize the scheme as a tax, and they may be right.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-3-sentence.mp3",
+            "text": "The doctrine says the market corrects itself, and he accepts it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-4-sentence.mp3",
+            "text": "They agree on the boundary of the question before they argue.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-5-sentence.mp3",
+            "text": "A humble opponent is easier to persuade than a confident one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-6-sentence.mp3",
+            "text": "He drops a hint that the figures came from his own office.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-7-sentence.mp3",
+            "text": "The illusion of choice keeps the customer from complaining.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-8-sentence.mp3",
+            "text": "Two things correlate and he calls it a cause.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-9-sentence.mp3",
+            "text": "The complexity is real, and it is not an excuse for doing nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-10-sentence.mp3",
+            "text": "The cognitive effort of reading the table is the reason nobody does.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-11-sentence.mp3",
+            "text": "The psychological effect of a number is stronger than the number.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-12-sentence.mp3",
+            "text": "Two causes interact, and neither works alone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-13-sentence.mp3",
+            "text": "Her thesis is one sentence and the rest is evidence.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-14-sentence.mp3",
+            "text": "Say what fair stands for before we go on.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-15-sentence.mp3",
+            "text": "The campaign raised consciousness and changed nothing else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-16-sentence.mp3",
+            "text": "The intensity of his objection tells you where the doubt is.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-17-sentence.mp3",
+            "text": "The doubt intensifies when the number has no source.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-18-sentence.mp3",
+            "text": "The missing month is the puzzle, not the total.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-19-sentence.mp3",
+            "text": "The seminar spent an hour on what the study did not measure.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-20-sentence.mp3",
+            "text": "The objection boils down to one question about the sample.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-21-sentence.mp3",
+            "text": "Calling it genius ends the argument instead of testing it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-22-sentence.mp3",
+            "text": "The photograph evokes a street that no longer exists.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-23-sentence.mp3",
+            "text": "A deadline heightens the fear and lowers the standard.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-24-sentence.mp3",
+            "text": "The result is intriguing, and that is not the same as true.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-25-sentence.mp3",
+            "text": "My instinct says the figure is right and the date is wrong.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-26-sentence.mp3",
+            "text": "The referee intervened before the argument became a fight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-27-sentence.mp3",
+            "text": "A spectator sees the foul that the player does not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-28-sentence.mp3",
+            "text": "He comes across as certain, and certainty is not evidence.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-29-sentence.mp3",
+            "text": "The irony is that the report was right and nobody read it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-30-sentence.mp3",
+            "text": "An intimate detail persuades where a statistic does not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-31-sentence.mp3",
+            "text": "A just rule is easier to defend than a popular one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-32-sentence.mp3",
+            "text": "Creativity is not evidence, however impressive it looks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-33-sentence.mp3",
+            "text": "Dare to say which number would change your mind.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-34-sentence.mp3",
+            "text": "The scholarship on this question is thin and the claims are loud.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U24S-35-sentence.mp3",
+            "text": "An intellectual objection deserves an answer, not a slogan.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
