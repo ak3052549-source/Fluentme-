@@ -2,8 +2,8 @@
 export const C1U28_EXAM = [
     {
         "kind": "word",
-        "prompt": "In the ___ of the storm, the phones stayed down for days.",
-        "q": "In the ___ of the storm, the phones stayed down for days.",
+        "prompt": "The phones stayed down for days after the storm had passed.",
+        "q": "Which word names the period the sentence describes? ___",
         "options": [
             "aftermath",
             "habitat",
@@ -15,8 +15,8 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ readings for the factory were published a year late.",
-        "q": "The ___ readings for the factory were published a year late.",
+        "prompt": "The factory readings reached the public twelve months after they were taken.",
+        "q": "Which word names what those readings measured? ___",
         "options": [
             "emission",
             "hostage",
@@ -28,8 +28,8 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The water was the ___ part of the storm, not the wind.",
-        "q": "The water was the ___ part of the storm, not the wind.",
+        "prompt": "Wind took the roofs; water took the roads, the cellars and the walls.",
+        "q": "Which word describes what the water did? ___",
         "options": [
             "destructive",
             "fatal",
@@ -41,8 +41,8 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "A ___ began at the water point and ended at dawn.",
-        "q": "A ___ began at the water point and ended at dawn.",
+        "prompt": "Crowds fought at the water point from midnight until first light.",
+        "q": "Which word names what happened there? ___",
         "options": [
             "riot",
             "raid",
@@ -54,8 +54,8 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The treaty bans ___ without a hearing.",
-        "q": "The treaty bans ___ without a hearing.",
+        "prompt": "Under the treaty a person may not be held for months with no hearing.",
+        "q": "Which word names that practice? ___",
         "options": [
             "detention",
             "rehabilitation",
@@ -72,7 +72,7 @@ export const C1U28_EXAM = [
             "the clinic got closed for two weeks after the flood.",
             "the clinic got close for two weeks after the flood.",
             "the clinic got closing for two weeks after the flood.",
-            "the clinic got to close for two weeks after the flood."
+            "the clinic got shut for two weeks after the flood."
         ],
         "answer": 0,
         "why": "The get-passive is get plus a past participle."
@@ -103,7 +103,7 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "The choice was delayed twice. Which sentence says this?",
+        "q": "Twice they moved the choice to a later date. Which sentence says this?",
         "options": [
             "They put off the choice twice.",
             "They put off to the choice twice.",

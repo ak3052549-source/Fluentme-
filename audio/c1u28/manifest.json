@@ -541,7 +541,7 @@
         },
         {
             "file": "public/wordaudio/C1U28S-10-sentence.mp3",
-            "text": "The shock shattered every window on the north side.",
+            "text": "The glass on the north side shattered in one second.",
             "voice": "af_heart"
         },
         {
@@ -576,7 +576,7 @@
         },
         {
             "file": "public/wordaudio/C1U28S-17-sentence.mp3",
-            "text": "The report calls the loss devastating and gives no figure.",
+            "text": "The report calls the loss devastating and puts a number on it.",
             "voice": "af_heart"
         },
         {

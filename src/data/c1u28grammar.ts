@@ -8,7 +8,7 @@ export const C1U28_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "المبني للمجهول بـ get",
         "title_en": "The get-passive",
-        "rule_ar": "نستعمل get + الاسم المفعول بدل be + الاسم المفعول حين يحدث الشيء لنا أو بنا، لا حين نفعلها: The village got evacuated at midnight. وThree streets got flooded twice. والفرق أن be تصف حالة، وget تصف ما جرى: The bridge was rebuilt (حالته الآن) وThe bridge got rebuilt (جرى إعادة بنائه، وقد كلّف ذلك). ولهذا تُستعمل get في الحكايات والكلام اليومي أكثر من التقرير الرسمي، ومعها نسمع من فعل ذلك ضمنا.",
+        "rule_ar": "نستعمل get + الاسم المفعول بدل be + الاسم المفعول حين يحدث الشيء لنا أو بنا، لا حين نفعلها: The village got evacuated at midnight. وThree streets got flooded twice. والفرق أن get تقول إن شيئًا جرى للفاعل نفسه، وغالبًا جرى عليه لا له: The village got evacuated أي أُخرج أهله، وThe roof got blown off أي ذهب السقف. وbe محايدة تصف ما وقع بلا أثر شخصي. ولهذا تنتمي get إلى الكلام والحكايات، وbe إلى التقرير الرسمي.",
         "pattern": "get + past participle (got evacuated, got rebuilt, got flooded)",
         "pattern_ar": "get + الاسم المفعول",
         "forms": [
@@ -48,7 +48,7 @@ export const C1U28_GRAMMAR = [
                     "the school got closed for three weeks.",
                     "the school got close for three weeks.",
                     "the school got closing for three weeks.",
-                    "the school got to close for three weeks."
+                    "the school got shut for three weeks."
                 ],
                 "answer": 0,
                 "why": "Get takes a past participle, and closed is the participle."

@@ -15,7 +15,7 @@ export const C1U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Not much. The street went a week without water, and that was the aftermath.",
-                "ar": "ليس كثيرًا. بقي الشارع أسبوعًا بلا ماء، وكان ذلك ما بعد الكارثة."
+                "ar": "ليس كثيرًا. أمضى الشارع أسبوعًا بلا ماء، وكان ذلك ما بعد الكارثة."
             },
             {
                 "who": "A",
@@ -34,8 +34,8 @@ export const C1U28_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Both, and the smoke was the deadly part.",
-                "ar": "الاثنان، وكان الدخان هو الجزء القاتل."
+                "en": "Both. And the smoke was the deadly part, which nobody counted.",
+                "ar": "الاثنان. وكان الدخان هو الجزء القاتل، ولم يعده أحد."
             },
             {
                 "who": "A",
@@ -45,12 +45,12 @@ export const C1U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It crushed one car and missed another.",
-                "ar": "سحق سيارة وأفلت أخرى."
+                "ar": "سحق سيارة ولم تصب أخرى."
             },
             {
                 "who": "A",
-                "en": "The glass on the north side shattered in one second.",
-                "ar": "تحطّم زجاج الجهة الشمالية في ثانية واحدة."
+                "en": "Every pane facing north shattered at the same moment.",
+                "ar": "تحطّم كل زجاج مواجه للشمال في اللحظة نفسها."
             },
             {
                 "who": "B",
@@ -64,8 +64,8 @@ export const C1U28_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Twice. It was dark by then.",
-                "ar": "مرتين. كان الظلام قد حلّ حينها."
+                "en": "Two divers did, and it was dark by then.",
+                "ar": "غاص غواصان، وكان الظلام قد حلّ حينها."
             },
             {
                 "who": "A",
@@ -104,8 +104,8 @@ export const C1U28_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the sentence the ministry repeats, and it is the only one.",
-                "ar": "تلك هي الجملة التي تكررها الوزارة، وهي الوحيدة."
+                "en": "That is the sentence I would expect from the ministry, and it is the only one.",
+                "ar": "تلك هي الجملة التي أتوقعها من الوزارة، وهي الوحيدة."
             }
         ]
     },
@@ -124,12 +124,12 @@ export const C1U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Which part was the most destructive, the wind or the water?",
-                "ar": "أي جزء كان الأكثر تخريرًا، الريح أم الماء؟"
+                "ar": "أي جزء كان الأكثر تدميرًا، الريح أم الماء؟"
             },
             {
                 "who": "A",
-                "en": "The wildfire came first and the water came after.",
-                "ar": "جاء الحريق الهائل أولًا ثم جاء الماء."
+                "en": "The water. The wildfire came first, but the water did the damage.",
+                "ar": "الماء. جاء الحريق الهائل أولًا، لكن الماء فعل الخراب."
             },
             {
                 "who": "B",
@@ -154,7 +154,7 @@ export const C1U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It was dumped beside the river, where it floods.",
-                "ar": "أُلقيت بجانب النهر، حيث تغمر المياه."
+                "ar": "أُلقيت بجانب النهر، حيث تغمر المياه كل ربيع."
             },
             {
                 "who": "A",
@@ -203,8 +203,8 @@ export const C1U28_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It changed course, and the ecosystem changed with it.",
-                "ar": "غيّر مجراه، وتغيّر النظام البيئي معه."
+                "en": "The river changed course, and the ecosystem changed with it.",
+                "ar": "غيّر النهر مجراه، وتغيّر النظام البيئي معه."
             },
             {
                 "who": "A",
@@ -228,7 +228,7 @@ export const C1U28_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The design had one fatal mistake, and the second storm found it.",
-                "ar": "كان في التصميم خطأ مهلك واحد، فوجده طوفان ثانٍ."
+                "ar": "كان في التصميم خطأ مهلك واحد، فوجدته العاصفة الثانية."
             },
             {
                 "who": "B",

@@ -742,11 +742,11 @@
   "text": "In the aftermath, three streets had no water for a week."
  },
  "C1U28S-10-sentence.mp3": {
-  "bytes": 40168,
-  "key": "70b3fb1f1ef8282203dda9d0e0fe9bba",
-  "sha256": "00058b032a21ecd34c3ecacf3cf37acc90bbeeaa8f4ea9f63ce8d61a040f2e99",
+  "bytes": 43929,
+  "key": "7ef6e35c323e977a4069a535736675c0",
+  "sha256": "4ef338d8c379e22c855c088ea3d2553e984da79d93cd60747ce47125e8d9a796",
   "slot": "sentence",
-  "text": "The shock shattered every window on the north side."
+  "text": "The glass on the north side shattered in one second."
  },
  "C1U28S-11-sentence.mp3": {
   "bytes": 35570,
@@ -792,10 +792,10 @@
  },
  "C1U28S-17-sentence.mp3": {
   "bytes": 56050,
-  "key": "fd0211df35ea30c8b899d19c285779c7",
-  "sha256": "28e897d105354a08f37113772edd96c6d20d3eda4dd17d711d9072eed23c1729",
+  "key": "18962225ea6a4821e4872cf9f02e2b82",
+  "sha256": "651821ada4237bae84ea1fbd05548e1d9989e0ff2ed0e7b3937b81350368f3da",
   "slot": "sentence",
-  "text": "The report calls the loss devastating and gives no figure."
+  "text": "The report calls the loss devastating and puts a number on it."
  },
  "C1U28S-18-sentence.mp3": {
   "bytes": 47691,

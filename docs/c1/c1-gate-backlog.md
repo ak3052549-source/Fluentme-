@@ -181,3 +181,14 @@ line alike, read as text because older units write those objects with bare keys.
 
 Those two are item 9 and item 10, which key on their boxes' model sentences. Units 1 to 19 are
 counted as known, as before. Unit 21 and unit 23 were rewritten and are at zero.
+
+## The dialogue criterion for the pass
+
+Added on the parent's instruction after the unit 28 read, and it applies to every unit, not
+only the later ones: a dialogue line must answer the line before it, and no line may exist only
+to carry a card. The failure is visible in D297 to D299, where a yes/no question is answered
+"Twice", an either/or question is answered "Both" and then abandoned, and three lines in D296
+were written to put ballet, balloon, bat and bay into the text and have no other work to do.
+
+The pass rewrites dialogue lines that fail either half of the test. It is a reading criterion,
+not a check: nothing in the gate can tell whether a line answers the one before it.
