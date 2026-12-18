@@ -2,21 +2,21 @@
 export const C1U11_EXAM = [
     {
         "kind": "word",
-        "prompt": "Every claim in the story came from an ___ official.",
-        "q": "Every claim in the story came from an ___ official.",
+        "prompt": "Every claim in the story came from an ___ official: no name, no title, no department.",
+        "q": "Every claim in the story came from an ___ official: no name, no title, no department.",
         "options": [
             "anonymous",
             "influential",
-            "essentially",
-            "sceptical"
+            "sceptical",
+            "reluctant"
         ],
         "answer": 0,
         "why": "Anonymous means with no name given."
     },
     {
         "kind": "word",
-        "prompt": "The company's own ___ confirmed one figure and would not go further.",
-        "q": "The company's own ___ confirmed one figure and would not go further.",
+        "prompt": "The company's own ___ gave its line to the press; his job is to speak for it.",
+        "q": "The company's own ___ gave its line to the press; his job is to speak for it.",
         "options": [
             "spokesman",
             "shareholder",
@@ -24,7 +24,7 @@ export const C1U11_EXAM = [
             "anchor"
         ],
         "answer": 0,
-        "why": "A spokesman speaks for an organisation."
+        "why": "A spokesman is the person whose job is to speak for an organisation."
     },
     {
         "kind": "word",
@@ -58,9 +58,9 @@ export const C1U11_EXAM = [
         "q": "Where a named source belonged, the piece carried ___.",
         "options": [
             "speculation",
-            "convention",
-            "unity",
-            "pursuit"
+            "correction",
+            "byline",
+            "footnote"
         ],
         "answer": 0,
         "why": "Speculation is a guess presented as fact."
@@ -110,7 +110,7 @@ export const C1U11_EXAM = [
         "prompt": "The magazine promoted the film enthusiastically for a month. Which sentence says this?",
         "options": [
             "The magazine talked the film up for a month.",
-            "The magazine talked up the film it for a month.",
+            "The magazine talked up it for a month.",
             "The magazine talked on the film up for a month.",
             "The magazine was talked up the film for a month."
         ],
@@ -125,7 +125,7 @@ export const C1U11_EXAM = [
         "prompt": "The summary gave the risk more weight than it deserved. Which sentence says this?",
         "options": [
             "The summary played up the risk.",
-            "The summary played the risk up it.",
+            "The summary played up it.",
             "The summary played on the risk up.",
             "The summary was played up the risk."
         ],
@@ -139,10 +139,10 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the editor say about the spin?",
         "options": [
-            "The headline carried it; the paragraph did not.",
-            "It was in the paragraph, not in the headline.",
-            "It was in the archive, not in the filing.",
-            "It was in the filing, not in the archive."
+            "It sat in the headline, and the paragraph was careful.",
+            "It sat in the paragraph, and the headline was careful.",
+            "It sat in the archive, and the filing was careful.",
+            "It sat in the filing, and the archive was careful."
         ],
         "answer": 0,
         "why": "\"The spin sat in the headline while the paragraph was careful.\"",

@@ -34,13 +34,13 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Twice is not a habit of accuracy, it is a habit of damage control.",
+                "en": "Twice is not a habit of accuracy; it is a habit of damage control.",
                 "ar": "المرتان ليستا عادة دقة، بل عادة احتواء للأضرار."
             },
             {
                 "who": "A",
-                "en": "The page you are reading is a columnist's, and nothing on it says opinion.",
-                "ar": "الصفحة التي تقرأها لكاتب رأي، ولا شيء عليها يقول إنها رأي."
+                "en": "The page you are reading carries a columnist's name, and nothing on the page says opinion.",
+                "ar": "الصفحة التي تقرأها تحمل اسم كاتب رأي، ولا شيء على الصفحة يقول إنها رأي."
             },
             {
                 "who": "B",
@@ -59,23 +59,23 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The largest donor to this paper gives money to the party it covers.",
-                "ar": "أكبر ممول لهذه الصحيفة يعطي مالًا للحزب الذي تغطيه."
+                "en": "Money from the largest donor reaches the party the paper covers, and one shareholder owns a second channel.",
+                "ar": "أكبر ممول يعطي مالًا للحزب الذي تغطيه الصحيفة، والمساهم نفسه يملك قناة ثانية."
             },
             {
                 "who": "B",
-                "en": "And the second channel?",
-                "ar": "وماذا عن القناة الثانية؟"
+                "en": "Then the donor and the channel are one interest, not two.",
+                "ar": "إذن الممول والقناة مصلحة واحدة، لا مصلحتان."
             },
             {
                 "who": "A",
-                "en": "The same shareholder holds the second channel and the paper.",
-                "ar": "المساهم نفسه يملك القناة الثانية والصحيفة."
+                "en": "The filing names both, and the filing is public.",
+                "ar": "المستند الرسمي يذكر الاثنين، والمستند علني."
             },
             {
                 "who": "B",
-                "en": "So ownership is easy to find and the money behind the page is not.",
-                "ar": "إذن الملكية سهلة الاكتشاف، والمال الذي خلف الصفحة ليس كذلك."
+                "en": "Then the ownership is public and the donor list is not.",
+                "ar": "إذن الملكية علنية، وقائمة الممولين ليست كذلك."
             },
             {
                 "who": "A",
@@ -104,8 +104,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the anchor will read the correction aloud, and the reader can compare the two.",
-                "ar": "إذن سيقرأ المذيع التصحيح بصوت عالٍ، ويستطيع القارئ أن يقارن الاثنين."
+                "en": "Then the correction goes out on air, and the reader can compare it with the first version.",
+                "ar": "إذن يُقرأ التصحيح على الهواء، ويستطيع القارئ أن يقارنه بالنسخة الأولى."
             }
         ]
     },
@@ -138,8 +138,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The hierarchy above me decides what I may print, and it refused the second source.",
-                "ar": "الهرم فوقي يقرر ما يجوز لي نشره، وقد رفض المصدر الثاني."
+                "en": "The hierarchy above me decides what I may print, and the person at the top refused the second source.",
+                "ar": "الهرم فوقي يقرر ما يجوز لي نشره، والشخص في القمة رفض المصدر الثاني."
             },
             {
                 "who": "B",
@@ -148,8 +148,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Its ideology is open, and openness is not the problem.",
-                "ar": "إيديولوجيتها معلنة، والإعلان ليس المشكلة."
+                "en": "The paper's ideology is declared, and being declared is not the problem.",
+                "ar": "إيديولوجية الصحيفة معلنة، والإعلان ليس المشكلة."
             },
             {
                 "who": "B",
@@ -193,18 +193,18 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the spokesperson for the party?",
-                "ar": "والمتحدث باسم الحزب؟"
+                "en": "And a spokesperson for the party?",
+                "ar": "ومتحدث باسم الحزب؟"
             },
             {
                 "who": "A",
-                "en": "The spokesperson declined to give a name, and gave a title instead.",
-                "ar": "رفض المتحدث ذكر الاسم، وأعطى مسمى وظيفيًا بدلًا منه."
+                "en": "That spokesperson declined to give a name, and gave a title instead.",
+                "ar": "ذلك المتحدث رفض ذكر الاسم، وأعطى مسمى وظيفيًا بدلًا منه."
             },
             {
                 "who": "B",
-                "en": "My quest for a second source ended after three weeks in a single phone call.",
-                "ar": "انتهى سعيي إلى مصدر ثانٍ بعد ثلاثة أسابيع بمكالمة واحدة."
+                "en": "My quest for a second source ended in a single phone call, after three weeks.",
+                "ar": "انتهى سعيي إلى مصدر ثانٍ بمكالمة واحدة، بعد ثلاثة أسابيع."
             },
             {
                 "who": "A",
@@ -213,8 +213,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then write the ethic into the piece: name what you could not know.",
-                "ar": "إذن اكتبي المبدأ في النص: سمّي ما لم تستطيعي معرفته."
+                "en": "Then say in the piece what you could not know, and write that ethic into the first line.",
+                "ar": "إذن قولي في النص ما لم تستطيعي معرفته، واكتبي ذلك المبدأ في السطر الأول."
             }
         ]
     },
@@ -262,8 +262,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then it says so, in the section, above the fold.",
-                "ar": "إذن فليقلها، في القسم، في أعلى الصفحة."
+                "en": "Then it says so, at the top of the section, in the first line.",
+                "ar": "إذن فليقلها، في أعلى القسم، في السطر الأول."
             },
             {
                 "who": "A",
@@ -287,8 +287,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The pursuit of the second source cost a week and changed the story twice.",
-                "ar": "السعي وراء المصدر الثاني كلف أسبوعًا وغيّر القصة مرتين."
+                "en": "The pursuit of the second source cost three weeks and changed the story twice.",
+                "ar": "السعي وراء المصدر الثاني كلف ثلاثة أسابيع وغيّر القصة مرتين."
             },
             {
                 "who": "B",
@@ -302,8 +302,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then label it, and the reader stops feeling tricked.",
-                "ar": "إذن وسّميه، ويتوقف القارئ عن الشعور بالخداع."
+                "en": "Then label it, so the reader is not left feeling tricked.",
+                "ar": "إذن وسّميه، حتى لا يُترك القارئ شاعرًا بالخداع."
             },
             {
                 "who": "A",

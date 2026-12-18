@@ -220,13 +220,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D246: [
         { q: "In Listening 1, where does the reader say the spin was?", options: ["In the headline.", "In the paragraph.", "In the archive.", "In the filing."], answer: 0, why: "\"The spin sat in the headline while the paragraph was careful.\"" },
-        { q: "Who owns the second channel?", options: ["The shareholder.", "The donor.", "The anchor.", "The columnist."], answer: 0, why: "\"The same shareholder holds the second channel and the paper.\"" },
+        { q: "Who owns the second channel?", options: ["The shareholder.", "The donor.", "The anchor.", "The columnist."], answer: 0, why: "\"Money from the largest donor reaches the party the paper covers, and one shareholder owns a second channel.\"" },
         { q: "What does the archive hold?", options: ["The first version of the story.", "The filing.", "The correction.", "The headline."], answer: 0, why: "\"The archive still has the first version, and it says something else.\"" },
     ],
     D247: [
         { q: "In Listening 2, what is the norm in that newsroom?", options: ["Two sources.", "One source.", "No sources.", "A filing."], answer: 0, why: "\"The norm in this building is two sources, and you had one.\"" },
-        { q: "Who decides what the reporter may say?", options: ["The hierarchy.", "The reader.", "The archive.", "The faction."], answer: 0, why: "\"The hierarchy above me decides what I may print, and it refused the second source.\"" },
-        { q: "What did the spokesperson decline to do?", options: ["Name the source.", "Confirm the figure.", "Print the report.", "Answer the paper."], answer: 0, why: "\"The spokesperson declined to give a name, and gave a title instead.\"" },
+        { q: "Who decides what the reporter may say?", options: ["The hierarchy.", "The reader.", "The archive.", "The faction."], answer: 0, why: "\"The hierarchy above me decides what I may print, and the person at the top refused the second source.\"" },
+        { q: "What did the spokesperson decline to do?", options: ["Name the source.", "Confirm the figure.", "Print the report.", "Answer the paper."], answer: 0, why: "\"That spokesperson declined to give a name, and gave a title instead.\"" },
     ],
     D248: [
         { q: "In Listening 3, what did the editor do to the finding?", options: ["Watered it down and kept the headline.", "Cut the headline.", "Named the source.", "Printed the filing."], answer: 0, why: "\"The finding was watered down by the editor, and the headline stayed.\"" },
