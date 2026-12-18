@@ -54,8 +54,8 @@ export const C1U16_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "A ___ update says what changed; a kind one says everything is fine.",
-        "q": "A ___ update says what changed; a kind one says everything is fine.",
+        "prompt": "An update that names the change is ___, and one that only reassures is kind.",
+        "q": "An update that names the change is ___, and one that only reassures is kind.",
         "options": [
             "meaningful",
             "passionate",
@@ -129,7 +129,7 @@ export const C1U16_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the HR officer say is part of the job and not a bonus?",
+        "prompt": "In Listening 1, what does the speaker say the review must mention?",
         "options": [
             "Sensitivity to the client.",
             "The second meeting.",

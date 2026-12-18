@@ -24,8 +24,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Client sensitivity is part of this job and the review must say so.",
-                "ar": "الحساسية تجاه العميل جزء من هذا العمل، والتقييم يجب أن يقول ذلك."
+                "en": "Then soften the wording, because client sensitivity is part of this job and the review must say so.",
+                "ar": "إذن خفف الصياغة، فحساسية التعامل مع العملاء جزء من هذا العمل ويجب أن يقولها التقييم."
             },
             {
                 "who": "A",
@@ -79,8 +79,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "What he gained was modest; what it cost him was not.",
-                "ar": "ما كسبه كان متواضعًا؛ وما كلفه لم يكن كذلك."
+                "en": "What he gained was modest; what the change cost him was not.",
+                "ar": "ما كسبه كان متواضعًا؛ وما كلفه التغيير لم يكن كذلك."
             },
             {
                 "who": "B",
@@ -94,8 +94,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The two months are stark when you put them side by side.",
-                "ar": "الشهران صارخان حين تضعهما جنبًا إلى جنب."
+                "en": "Put the two months side by side and the gap stops being a matter of opinion.",
+                "ar": "ضعي الشهرين جنبًا إلى جنب فيصبح الفرق بيّنًا لا رأيًا."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Write it plainly: he was genuinely glad for the other team.",
-                "ar": "اكتبها بوضوح: كان مسرورًا حقًا للفريق الآخر."
+                "ar": "اكتبيها بوضوح: كان مسرورًا حقًا للفريق الآخر."
             }
         ]
     },
@@ -133,8 +133,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Willingness matters more to me than results here, and he showed it.",
-                "ar": "الاستعداد يهمني هنا أكثر من النتائج، وقد أظهره."
+                "en": "Willingness matters more to me than results here, and I have shown it.",
+                "ar": "الاستعداد يهمني أكثر من النتائج هنا، وقد أظهرته."
             },
             {
                 "who": "A",
@@ -168,8 +168,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The fix you built was innovative and too slow to repeat every month.",
-                "ar": "الحل الذي بنيته كان مبتكرًا وأبطأ من أن يتكرر كل شهر."
+                "en": "Your fix was innovative, but nobody can repeat it every month.",
+                "ar": "إصلاحك كان مبتكرًا، لكن لا أحد يستطيع تكراره كل شهر."
             },
             {
                 "who": "B",
@@ -193,8 +193,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Flag the missed deadline up today, before it becomes permanent.",
-                "ar": "ارفع الموعد الفائت اليوم، قبل أن يصبح دائمًا."
+                "en": "Flag the missed deadline today, before it becomes permanent.",
+                "ar": "اذكر الموعد الفائت اليوم، قبل أن يصبح دائمًا."
             },
             {
                 "who": "A",
@@ -213,8 +213,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then we agree on one page, and you send it on Monday.",
-                "ar": "إذن نتفق على صفحة واحدة، وترسلها الاثنين."
+                "en": "Then we agree on one page, and I will bring it to you tonight.",
+                "ar": "إذن نتفق على صفحة واحدة، وأحضرها إليك الليلة."
             }
         ]
     },
@@ -237,8 +237,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It improved in June and not in July, and both months are in the file.",
-                "ar": "تحسّن في يونيو لا في يوليو، والشهران في الملف."
+                "en": "It improved in June and not in July; side by side the contrast is stark.",
+                "ar": "تحسّن في يونيو لا في يوليو؛ وجنبًا إلى جنب يكون التباين صارخًا."
             },
             {
                 "who": "B",
@@ -257,8 +257,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I will flag the deadline up in the same sentence so it cannot be missed.",
-                "ar": "سأرفع الموعد في الجملة نفسها حتى لا يفوت."
+                "en": "I will name the deadline in the same sentence so it cannot be missed.",
+                "ar": "سأذكر الموعد في الجملة نفسها حتى لا يفوت أحدًا."
             },
             {
                 "who": "B",
@@ -322,8 +322,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I will send it tonight, and nothing leaves before you have read it.",
-                "ar": "سأرسلها الليلة، ولا شيء يخرج قبل أن تقرئيها."
+                "en": "I will send his tonight, and hers on Tuesday, and nothing leaves before you have read them.",
+                "ar": "سأرسل صفحته الليلة، وصفحتها الثلاثاء، ولن يخرج شيء قبل أن تقرئيهما."
             }
         ]
     }
