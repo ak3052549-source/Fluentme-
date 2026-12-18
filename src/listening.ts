@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D270: [
+        { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
+    ],
+    D271: [
+        { q: "In Listening 2, what is the only condition that reopens the decision?", options: ["A second audit finding the same fault.", "A second supplier on the same terms.", "A new board and a new chair.", "A longer suspension of the rule."], answer: 0, why: '"A second audit finding the same fault is the only condition."' },
+    ],
+    D272: [
+        { q: "In Listening 3, who writes the date beside the signature?", options: ["Whoever signs.", "The board.", "The auditor.", "The supplier."], answer: 0, why: '"Whoever signs the page writes the date beside the signature."' },
+    ],
     D267: [
         { q: "In Listening 1, what does the manager say the structural change removes?", options: ["One layer.", "One office.", "One budget.", "One manager."], answer: 0, why: '"The structural change is one layer fewer, not one office fewer."' },
     ],
@@ -2298,6 +2307,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D267: { a: 'المديرة', b: 'قائد الفريق' },
     D268: { a: 'المديرة', b: 'قائد الفريق' },
     D269: { a: 'المديرة', b: 'قائد الفريق' },
+    D270: { a: 'المديرة', b: 'عضو المجلس' },
+    D271: { a: 'المديرة', b: 'عضو المجلس' },
+    D272: { a: 'المديرة', b: 'عضو المجلس' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

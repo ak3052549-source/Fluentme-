@@ -1,0 +1,681 @@
+{
+    "unit": "C1U19",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U19-1-natural.mp3",
+            "text": "devise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪvˈaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U19-1-slow.mp3",
+            "text": "devise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪvˈaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U19-2-natural.mp3",
+            "text": "enact",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛnˈækt"
+        },
+        {
+            "file": "public/wordaudio/C1U19-2-slow.mp3",
+            "text": "enact",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛnˈækt"
+        },
+        {
+            "file": "public/wordaudio/C1U19-3-natural.mp3",
+            "text": "administer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdmˈɪnɪstɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-3-slow.mp3",
+            "text": "administer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdmˈɪnɪstɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-4-natural.mp3",
+            "text": "solely",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈoʊlli"
+        },
+        {
+            "file": "public/wordaudio/C1U19-4-slow.mp3",
+            "text": "solely",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈoʊlli"
+        },
+        {
+            "file": "public/wordaudio/C1U19-5-natural.mp3",
+            "text": "consecutive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈɛkjuːtˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U19-5-slow.mp3",
+            "text": "consecutive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈɛkjuːtˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U19-6-natural.mp3",
+            "text": "behalf",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bᵻhˈæf"
+        },
+        {
+            "file": "public/wordaudio/C1U19-6-slow.mp3",
+            "text": "behalf",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bᵻhˈæf"
+        },
+        {
+            "file": "public/wordaudio/C1U19-7-natural.mp3",
+            "text": "firm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɜːm"
+        },
+        {
+            "file": "public/wordaudio/C1U19-7-slow.mp3",
+            "text": "firm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɜːm"
+        },
+        {
+            "file": "public/wordaudio/C1U19-8-natural.mp3",
+            "text": "cease",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːs"
+        },
+        {
+            "file": "public/wordaudio/C1U19-8-slow.mp3",
+            "text": "cease",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːs"
+        },
+        {
+            "file": "public/wordaudio/C1U19-9-natural.mp3",
+            "text": "persist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚsˈɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U19-9-slow.mp3",
+            "text": "persist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚsˈɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U19-10-natural.mp3",
+            "text": "continually",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəntˈɪnjuːəli"
+        },
+        {
+            "file": "public/wordaudio/C1U19-10-slow.mp3",
+            "text": "continually",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəntˈɪnjuːəli"
+        },
+        {
+            "file": "public/wordaudio/C1U19-11-natural.mp3",
+            "text": "coincide",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌoʊɪnsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U19-11-slow.mp3",
+            "text": "coincide",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌoʊɪnsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U19-12-natural.mp3",
+            "text": "ensue",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛnsˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U19-12-slow.mp3",
+            "text": "ensue",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛnsˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U19-13-natural.mp3",
+            "text": "dependence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻpˈɛndəns"
+        },
+        {
+            "file": "public/wordaudio/C1U19-13-slow.mp3",
+            "text": "dependence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻpˈɛndəns"
+        },
+        {
+            "file": "public/wordaudio/C1U19-14-natural.mp3",
+            "text": "relieve",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻlˈiːv"
+        },
+        {
+            "file": "public/wordaudio/C1U19-14-slow.mp3",
+            "text": "relieve",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻlˈiːv"
+        },
+        {
+            "file": "public/wordaudio/C1U19-15-natural.mp3",
+            "text": "bound",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈaʊnd"
+        },
+        {
+            "file": "public/wordaudio/C1U19-15-slow.mp3",
+            "text": "bound",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈaʊnd"
+        },
+        {
+            "file": "public/wordaudio/C1U19-16-natural.mp3",
+            "text": "dissolve",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsˈɑːlv"
+        },
+        {
+            "file": "public/wordaudio/C1U19-16-slow.mp3",
+            "text": "dissolve",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsˈɑːlv"
+        },
+        {
+            "file": "public/wordaudio/C1U19-17-natural.mp3",
+            "text": "suspension",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səspˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U19-17-slow.mp3",
+            "text": "suspension",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səspˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U19-18-natural.mp3",
+            "text": "terminate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːmᵻnˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U19-18-slow.mp3",
+            "text": "terminate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːmᵻnˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U19-19-natural.mp3",
+            "text": "attain",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐtˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U19-19-slow.mp3",
+            "text": "attain",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐtˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U19-20-natural.mp3",
+            "text": "inhibit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnhˈɪbɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U19-20-slow.mp3",
+            "text": "inhibit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnhˈɪbɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U19-21-natural.mp3",
+            "text": "appealing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐpˈiːlɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-21-slow.mp3",
+            "text": "appealing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐpˈiːlɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-22-natural.mp3",
+            "text": "exclusively",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛksklˈuːsɪvli"
+        },
+        {
+            "file": "public/wordaudio/C1U19-22-slow.mp3",
+            "text": "exclusively",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛksklˈuːsɪvli"
+        },
+        {
+            "file": "public/wordaudio/C1U19-23-natural.mp3",
+            "text": "comprise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpɹˈaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U19-23-slow.mp3",
+            "text": "comprise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpɹˈaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U19-24-natural.mp3",
+            "text": "besides",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bᵻsˈaɪdz"
+        },
+        {
+            "file": "public/wordaudio/C1U19-24-slow.mp3",
+            "text": "besides",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bᵻsˈaɪdz"
+        },
+        {
+            "file": "public/wordaudio/C1U19-25-natural.mp3",
+            "text": "greatly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈeɪtli"
+        },
+        {
+            "file": "public/wordaudio/C1U19-25-slow.mp3",
+            "text": "greatly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈeɪtli"
+        },
+        {
+            "file": "public/wordaudio/C1U19-26-natural.mp3",
+            "text": "reckon",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛkən"
+        },
+        {
+            "file": "public/wordaudio/C1U19-26-slow.mp3",
+            "text": "reckon",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛkən"
+        },
+        {
+            "file": "public/wordaudio/C1U19-27-natural.mp3",
+            "text": "defender",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻfˈɛndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-27-slow.mp3",
+            "text": "defender",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻfˈɛndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-28-natural.mp3",
+            "text": "trading",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈeɪdɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-28-slow.mp3",
+            "text": "trading",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈeɪdɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-29-natural.mp3",
+            "text": "terminal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːmɪnəl"
+        },
+        {
+            "file": "public/wordaudio/C1U19-29-slow.mp3",
+            "text": "terminal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːmɪnəl"
+        },
+        {
+            "file": "public/wordaudio/C1U19-30-natural.mp3",
+            "text": "somehow",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌmhaʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-30-slow.mp3",
+            "text": "somehow",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌmhaʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-31-natural.mp3",
+            "text": "whoever",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "huːˈɛvɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-31-slow.mp3",
+            "text": "whoever",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "huːˈɛvɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U19-32-natural.mp3",
+            "text": "unprecedented",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnpɹˈɛsᵻdəntᵻd"
+        },
+        {
+            "file": "public/wordaudio/C1U19-32-slow.mp3",
+            "text": "unprecedented",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnpɹˈɛsᵻdəntᵻd"
+        },
+        {
+            "file": "public/wordaudio/C1U19-33-natural.mp3",
+            "text": "stick to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɪk tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U19-33-slow.mp3",
+            "text": "stick to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɪk tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U19-34-natural.mp3",
+            "text": "hold to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈoʊld tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U19-34-slow.mp3",
+            "text": "hold to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈoʊld tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U19-35-natural.mp3",
+            "text": "weigh against",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈeɪ ɐɡˈɛnst"
+        },
+        {
+            "file": "public/wordaudio/C1U19-35-slow.mp3",
+            "text": "weigh against",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈeɪ ɐɡˈɛnst"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U19S-1-sentence.mp3",
+            "text": "We devised the rule in March, before the second audit.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-2-sentence.mp3",
+            "text": "The board enacted the rule and put it in writing the same day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-3-sentence.mp3",
+            "text": "We administer the fund and report on it twice a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-4-sentence.mp3",
+            "text": "The decision rests solely on the second audit.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-5-sentence.mp3",
+            "text": "Two consecutive audits found the same fault.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-6-sentence.mp3",
+            "text": "I signed on behalf of the board and not for myself.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-7-sentence.mp3",
+            "text": "The board was firm and the record shows why.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-8-sentence.mp3",
+            "text": "The practice ceased in March, which is the point.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-9-sentence.mp3",
+            "text": "The fault persisted for two quarters before we acted.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-10-sentence.mp3",
+            "text": "The rule was continually changed and nobody could follow it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-11-sentence.mp3",
+            "text": "The review coincided with the audit, and that was luck.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-12-sentence.mp3",
+            "text": "The delay that ensued cost two weeks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-13-sentence.mp3",
+            "text": "Dependence on one supplier was the risk we named in March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-14-sentence.mp3",
+            "text": "The rule relieved the second office and cost the first nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-15-sentence.mp3",
+            "text": "We are bound by the March rule until the board changes it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-16-sentence.mp3",
+            "text": "The committee was dissolved in June and its file closed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-17-sentence.mp3",
+            "text": "The suspension lasts until the second audit is read.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-18-sentence.mp3",
+            "text": "We terminated the second contract and told the supplier why.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-19-sentence.mp3",
+            "text": "We did not attain the second target and we said so first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-20-sentence.mp3",
+            "text": "The rule inhibited the second team and helped the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-21-sentence.mp3",
+            "text": "The cheaper option is appealing and it breaks the rule.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-22-sentence.mp3",
+            "text": "The fund is used exclusively for repairs.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-23-sentence.mp3",
+            "text": "The second group comprises two offices and one depot.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-24-sentence.mp3",
+            "text": "Besides the cost, the change adds a month to every case.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-25-sentence.mp3",
+            "text": "The second office was greatly helped by the change.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-26-sentence.mp3",
+            "text": "We reckon the saving at two weeks a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-27-sentence.mp3",
+            "text": "The rule's defender was the second office, not the board.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-28-sentence.mp3",
+            "text": "The trading loss was the ground, and it is in the file.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-29-sentence.mp3",
+            "text": "The second stage is terminal and no appeal follows it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-30-sentence.mp3",
+            "text": "Somehow the second letter reached the file unread.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-31-sentence.mp3",
+            "text": "Whoever signs must also write the date.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-32-sentence.mp3",
+            "text": "The second step is unprecedented in this office.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-33-sentence.mp3",
+            "text": "We stick to the March rule until the board meets.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-34-sentence.mp3",
+            "text": "The board holds to the decision and says why in one page.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U19S-35-sentence.mp3",
+            "text": "We weigh the saving against the month it adds.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
