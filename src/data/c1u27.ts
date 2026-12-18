@@ -412,11 +412,11 @@ export const C1U27 = [
         "id": "C1U27-35",
         "unit": "C1U27",
         "en": "brick",
-        "ar": "قرميدة",
+        "ar": "آجرة",
         "pos": "اسم",
         "sense": "a block used for building",
         "ex_en": "One brick missing and the whole wall is a sketch.",
-        "ex_ar": "قرميدة واحدة ناقصة ويصير الجدار كله رسمًا.",
+        "ex_ar": "آجرة واحدة ناقصة ويصير الجدار كله رسمًا.",
         "section": "C1U27S5",
         "src": "c1-pool-selection"
     }

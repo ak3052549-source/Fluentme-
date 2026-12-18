@@ -151,7 +151,7 @@ export const C1U27_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"Nine. And four of them need one person to be brought in.\""
+        "why": "\"Nine in all. And four of them need one person brought in.\""
     },
     {
         "kind": "listen",

@@ -44,8 +44,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I would rather opt for the written version than the call.",
-                "ar": "أفضّل النسخة المكتوبة على المكالمة."
+                "en": "I would rather have the written version than the call.",
+                "ar": "كنت أفضّل النسخة المكتوبة على المكالمة."
             },
             {
                 "who": "A",
@@ -75,7 +75,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is engaging, in a way a forty-line email is not.",
-                "ar": "هذا جاذب، على نحو لا تكونه رسالة من أربعين سطرًا."
+                "ar": "وهو جاذب، بخلاف رسالة من أربعين سطرًا."
             },
             {
                 "who": "A",
@@ -128,8 +128,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Nine. And four of them need one person to be brought in.",
-                "ar": "تسع. وأربع منها تحتاج أن يُدرج فيها شخص واحد."
+                "en": "Nine in all. And four of them need one person brought in.",
+                "ar": "تسع في المجموع. وأربع منها تحتاج إلى إشراك شخص واحد."
             },
             {
                 "who": "B",
@@ -138,8 +138,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The two offices that own the file. Bring them in today.",
-                "ar": "المكتبان اللذان يملكان الملف. أدرجهما في الحلقة اليوم."
+                "en": "The two offices that own the file, which between them cover all four.",
+                "ar": "المكتبان اللذان يملكان الملف، وهما يغطيان الأربع معًا."
             },
             {
                 "who": "B",
@@ -164,7 +164,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the board beside it stays interactive, so anyone can move a card.",
-                "ar": "واللوحة إلى جانبها تبقى تفاعلية، ليستطيع أي أحد تحريك بطاقة."
+                "ar": "واللوحة إلى جانبها تبقى تفاعلية، ليتمكن أي شخص من تحريك بطاقة."
             },
             {
                 "who": "A",
@@ -208,13 +208,13 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then we make one short animation for the training and stop repeating it.",
-                "ar": "إذن نصنع للتدريب رسمًا متحركًا واحدًا قصيرًا ونتوقف عن تكراره."
+                "en": "Then we make one short animation for the training, so nobody has to follow her live. And we sold the old kit at auction, which is astonishing for a team that plans everything.",
+                "ar": "إذن نصنع للتدريب رسمًا متحركًا واحدًا قصيرًا، حتى لا يضطر أحد إلى متابعتها مباشرة. وبعنا المعدات القديمة في مزاد، وهذا مذهل لفريق يخطط لكل شيء."
             },
             {
                 "who": "B",
-                "en": "The artwork came first and the script last, and we sold the old equipment at auction, which is astonishing for a team that plans everything.",
-                "ar": "العمل الفني جاء أولًا والنص أخيرًا، وبعنا المعدات القديمة في مزاد، وهذا مذهل لفريق يخطط لكل شيء."
+                "en": "It is. The artwork came first and the script last, and nobody planned either.",
+                "ar": "هو كذلك. العمل الفني جاء أولًا والنص أخيرًا، ولم يخطط أحد لأي منهما."
             }
         ]
     },
@@ -233,7 +233,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Last time nobody got back to me at all.",
-                "ar": "في المرة الماضية لم يعد إليّ أحد بالرد إطلاقًا."
+                "ar": "في المرة الماضية لم يردّ عليّ أحد إطلاقًا."
             },
             {
                 "who": "A",
@@ -257,8 +257,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The room nobody books, the one with the loose brick by the window.",
-                "ar": "الغرفة التي لا يحجزها أحد، ذات القرميدة المخلخلة قرب النافذة."
+                "en": "The room nobody books, the one with the loose brick.",
+                "ar": "الغرفة التي لا يحجزها أحد، ذات الآجرة المخلخلة."
             },
             {
                 "who": "B",
@@ -268,22 +268,22 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we say it on Monday, in three lines.",
-                "ar": "فنقولها يوم الاثنين، في ثلاثة أسطر."
+                "ar": "فنقول ذلك يوم الاثنين، في ثلاثة أسطر."
             },
             {
                 "who": "B",
-                "en": "Three lines is what she manages already; she came to this from ballet, and you can see it in how she waits.",
-                "ar": "ثلاثة أسطر هي ما تنجزه هي أصلًا؛ جاءت إلى هذا من الباليه، وهذا يظهر في طريقة انتظارها."
+                "en": "Three lines is what the new analyst manages already; she came to this from ballet, and you can see it in how she waits.",
+                "ar": "ثلاثة أسطر هي ما تنجزه المحلّلة الجديدة أصلًا؛ جاءت إلى هذا من الباليه، وهذا يظهر في طريقة انتظارها."
             },
             {
                 "who": "A",
-                "en": "And the other one works from a flat over a bay, and the tide is his clock.",
-                "ar": "والآخر يعمل من شقة فوق خليج، والمد والجزر ساعته."
+                "en": "And the other one, the man from the flat over the bay, works with the tide as his clock.",
+                "ar": "والآخر، الرجل الذي يعمل من شقة فوق خليج، ساعته المد والجزر."
             },
             {
                 "who": "B",
-                "en": "Then the old cricket bat behind that door is the only thing in the room older than the team.",
-                "ar": "إذن مضرب الكريكيت القديم خلف ذلك الباب هو الشيء الوحيد في الغرفة الأقدم من الفريق."
+                "en": "And the room has one thing older than the team: the old cricket bat behind the door.",
+                "ar": "وفي الغرفة شيء واحد أقدم من الفريق: مضرب الكريكيت القديم خلف الباب."
             },
             {
                 "who": "A",
