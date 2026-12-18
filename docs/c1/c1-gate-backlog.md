@@ -87,3 +87,12 @@ tightened rule. The counts above are what the pass has to work through; the
 measurement is repeatable with `python3 tests/dialogue_reuse_test.py` and
 `python3 tests/exam_reuse_test.py`, which print a known count per unit below the
 threshold and fail above it.
+
+## Sixth item, measured 18 December 2026: pattern_pool_test
+
+`tests/pattern_pool_test.py` stays out of the gate because it builds ten times and takes
+about twenty seconds, but it is not green and its count belongs here so the one-pass fix sees
+it: **780 pattern items come from another unit, and 400 prompts are asked twice inside one
+exam**, across all 86 units. Unit 20's own line is the "Which sentence is correct?" prompt that
+every grammar item shares, which is by design, so the fix has to separate the design from the
+fault before it changes anything.

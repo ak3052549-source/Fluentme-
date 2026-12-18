@@ -232,8 +232,8 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One disorder takes the money and the other takes the queue, and that is the unfairness in a line.",
-                "ar": "أحد الاضطرابين يأخذ المال والآخر يأخذ الطابور، وهذا هو الظلم في سطر."
+                "en": "The money goes to one disorder and the queue to the other, and that is the unfairness in a line.",
+                "ar": "المال يذهب إلى أحد الاضطربين والطابور إلى الآخر، وهذا هو الظلم في سطر."
             },
             {
                 "who": "A",

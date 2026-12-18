@@ -2,8 +2,8 @@
 export const C1U20_EXAM = [
     {
         "kind": "word",
-        "prompt": "He came to work ill and ___ three of his colleagues.",
-        "q": "He came to work ill and ___ three of his colleagues.",
+        "prompt": "A worker who comes in ill can ___ three colleagues before anyone notices.",
+        "q": "A worker who comes in ill can ___ three colleagues before anyone notices.",
         "options": [
             "infect",
             "reside",
