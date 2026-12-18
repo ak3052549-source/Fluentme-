@@ -41,7 +41,7 @@ export const C1U31_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "A set of steps run by machine found a pattern in nine files.",
+        "prompt": "A set of steps run by machine found a pattern in nine files. It is an ___.",
         "q": "Which word names that set of steps? ___",
         "options": [
             "algorithm",

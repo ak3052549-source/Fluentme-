@@ -15,7 +15,7 @@ export const C1U29_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "By Friday the sheet of names had reached nine thousand.",
+        "prompt": "By Friday the sheet of names had reached nine thousand. It was a ___.",
         "q": "Which word names that sheet? ___",
         "options": [
             "petition",
@@ -41,7 +41,7 @@ export const C1U29_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "For eleven days nobody could bring a case at all.",
+        "prompt": "For eleven days nobody could bring a case at all. It followed a ___.",
         "q": "Which word names what had happened? ___",
         "options": [
             "coup",
@@ -54,7 +54,7 @@ export const C1U29_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Armed men who were not soldiers held the road for a week.",
+        "prompt": "Armed men who were not soldiers held the road for a week. They were a ___.",
         "q": "Which word names them? ___",
         "options": [
             "militia",

@@ -168,6 +168,7 @@ for t in \
     c1u32_pilot_test \
     c1u33_pilot_test \
     unit_blocks_test \
+    word_stem_blank_test \
     dialogue_reuse_test \
     card_dialogue_echo_test \
     card_headword_unique_test \

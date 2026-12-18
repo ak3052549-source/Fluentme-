@@ -2,7 +2,7 @@
 export const C1U32_EXAM = [
     {
         "kind": "word",
-        "prompt": "Attention arrived in March and was gone by June.",
+        "prompt": "Attention arrived in March and was gone by June. She was in the ___.",
         "q": "Which word names that attention? ___",
         "options": [
             "spotlight",
@@ -15,7 +15,7 @@ export const C1U32_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "People tell stories about his temper as if it were a myth.",
+        "prompt": "People tell stories about his temper as if it were a myth. His temper is ___.",
         "q": "Which word describes a fame of that kind? ___",
         "options": [
             "legendary",
@@ -28,7 +28,7 @@ export const C1U32_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The man on the microphone got the street wrong twice.",
+        "prompt": "The man on the microphone got the street wrong twice. He is a ___.",
         "q": "Which word names his job? ___",
         "options": [
             "commentator",
@@ -41,7 +41,7 @@ export const C1U32_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ticket took the money and gave nothing back.",
+        "prompt": "The ticket took the money and gave nothing back. It was a ___.",
         "q": "Which word names what it was? ___",
         "options": [
             "scam",
@@ -54,7 +54,7 @@ export const C1U32_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Her name went forward for a prize in a year nobody watched.",
+        "prompt": "Her name went forward for a prize in a year nobody watched. It was a ___.",
         "q": "Which word names that? ___",
         "options": [
             "nomination",

@@ -15,7 +15,7 @@ export const C1U30_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Three people in a rented room sold their first order last week.",
+        "prompt": "Three people in a rented room sold their first order last week. They are a ___.",
         "q": "Which word names what they had started? ___",
         "options": [
             "start-up",
@@ -28,7 +28,7 @@ export const C1U30_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "One firm sells nine tenths of the market and decides what it costs.",
+        "prompt": "One firm sells nine tenths of the market and decides what it costs. That is a ___.",
         "q": "Which word names that position? ___",
         "options": [
             "monopoly",
@@ -41,7 +41,7 @@ export const C1U30_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Eleven days passed before the goods left the port.",
+        "prompt": "Eleven days passed before the ___ left the port.",
         "q": "Which word names the goods that waited? ___",
         "options": [
             "cargo",
@@ -54,7 +54,7 @@ export const C1U30_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "She paid for twelve months in January and stopped using it in April.",
+        "prompt": "She paid for twelve months in January and stopped using it in April. She was a ___.",
         "q": "Which word names her? ___",
         "options": [
             "subscriber",

@@ -2,7 +2,7 @@
 export const C1U28_EXAM = [
     {
         "kind": "word",
-        "prompt": "The phones stayed down for days after the storm had passed.",
+        "prompt": "The phones stayed down for days in the ___ of the storm.",
         "q": "Which word names the period the sentence describes? ___",
         "options": [
             "aftermath",
@@ -15,7 +15,7 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The factory readings reached the public twelve months after they were taken.",
+        "prompt": "The factory readings reached the public twelve months after they were taken; the ___ report was never published.",
         "q": "Which word names what those readings measured? ___",
         "options": [
             "emission",
@@ -28,7 +28,7 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Wind took the roofs; water took the roads, the cellars and the walls.",
+        "prompt": "Wind took the roofs; water took the roads, the cellars and the walls. The storm was ___.",
         "q": "Which word describes what the water did? ___",
         "options": [
             "destructive",
@@ -41,7 +41,7 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Crowds fought at the water point from midnight until first light.",
+        "prompt": "Crowds fought at the water point from midnight until first light. It was a ___.",
         "q": "Which word names what happened there? ___",
         "options": [
             "riot",
@@ -54,7 +54,7 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Under the treaty a person may not be held for months with no hearing.",
+        "prompt": "Under the treaty a person may not be held in ___ for months with no hearing.",
         "q": "Which word names that practice? ___",
         "options": [
             "detention",
