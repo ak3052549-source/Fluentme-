@@ -3,7 +3,7 @@ export const C1U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Missing two inspections is a ___ of the licence.",
+        "prompt": "Trading after the deadline was a ___ of the agreement.",
         "options": [
             "breach",
             "pledge",
@@ -108,12 +108,12 @@ export const C1U4_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "They hid a delay that a letter would have explained. Which sentence says this?",
+        "prompt": "The manager kept the complaint out of the monthly report. Which sentence says this?",
         "options": [
-            "They covered up the delay.",
-            "They covered the delay up it.",
-            "They covered up it.",
-            "They were covered up the delay."
+            "The manager covered up the complaint.",
+            "The manager covered up it.",
+            "The manager covered the complaint up it.",
+            "The manager was covered up the complaint."
         ],
         "answer": 0,
         "why": "Cover up takes the object after it, and a pronoun goes between cover and up.",
@@ -122,12 +122,12 @@ export const C1U4_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Someone admitted that they had missed the inspections. Which sentence says this?",
+        "prompt": "The supplier admitted that the batch had been late. Which sentence says this?",
         "options": [
-            "Someone owned up to the missed inspections.",
-            "Someone owned up the missed inspections.",
-            "Someone owned up to them missed inspections.",
-            "Someone was owned up to the missed inspections."
+            "The supplier owned up to the late batch.",
+            "The supplier owned up the late batch.",
+            "The supplier owned up to it the late batch.",
+            "The supplier was owned up to the late batch."
         ],
         "answer": 0,
         "why": "Own up takes to before what was admitted, and it is not used in the passive.",

@@ -108,15 +108,15 @@ export const C1U6_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The plan expects one delay and has money for it. Which sentence says this?",
+        "prompt": "The schedule expects two extra nights and has room for them. Which sentence says this?",
         "options": [
-            "The plan allows for one delay.",
-            "The plan allows one delay for.",
-            "The plan allows for it one delay.",
-            "The plan is allowed for one delay."
+            "The schedule allows for two extra nights.",
+            "The schedule allows two extra nights for.",
+            "The schedule allows for them two extra nights.",
+            "The schedule is allowed for two extra nights."
         ],
         "answer": 0,
-        "why": "Allow for takes the thing planned for after it, and the plan is the subject.",
+        "why": "Allow for takes the thing planned for after it, and the schedule is the subject.",
         "target": "allow for"
     },
     {
@@ -163,10 +163,10 @@ export const C1U6_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what is the short-term cost?",
         "options": [
-            "Forty thousand and a week of silence.",
-            "Twenty thousand and a suspension.",
-            "One late payment and two dates.",
-            "Two signatures and one date."
+            "A fine of forty thousand and a week without an answer.",
+            "Twenty thousand, and a suspension of the licence.",
+            "One late payment and two suspended delivery dates.",
+            "Two signatures and one date carried over by hand."
         ],
         "answer": 0,
         "listenIndex": 3,

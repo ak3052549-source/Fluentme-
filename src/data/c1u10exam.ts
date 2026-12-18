@@ -2,8 +2,8 @@
 export const C1U10_EXAM = [
     {
         "kind": "word",
-        "prompt": "The report ___ that the form changed in June, and gives no figure.",
-        "q": "The report ___ that the form changed in June, and gives no figure.",
+        "prompt": "The article ___ that the fee rose in July, and gives no evidence.",
+        "q": "The article ___ that the fee rose in July, and gives no evidence.",
         "options": [
             "alleges",
             "testifies",
@@ -15,8 +15,8 @@ export const C1U10_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The minutes prove the date, and one clerk will ___ to the guidance that never came.",
-        "q": "The minutes prove the date, and one clerk will ___ to the guidance that never came.",
+        "prompt": "The log proves the time, and one driver will ___ to the instruction that never arrived.",
+        "q": "The log proves the time, and one driver will ___ to the instruction that never arrived.",
         "options": [
             "testify",
             "assert",
@@ -28,8 +28,8 @@ export const C1U10_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Add a line of ___ for the clerk who took the calls.",
-        "q": "Add a line of ___ for the clerk who took the calls.",
+        "prompt": "One line of ___ is owed to the driver who worked through the night.",
+        "q": "One line of ___ is owed to the driver who worked through the night.",
         "options": [
             "compassion",
             "recognition",
@@ -41,8 +41,8 @@ export const C1U10_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The reviewers read the figures ___: two errors, both in our table.",
-        "q": "The reviewers read the figures ___: two errors, both in our table.",
+        "prompt": "The board read the proposal ___: two gaps, both in our figures.",
+        "q": "The board read the proposal ___: two gaps, both in our figures.",
         "options": [
             "critically",
             "openly",
@@ -54,8 +54,8 @@ export const C1U10_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The rule ___ paying twice before June.",
-        "q": "The rule ___ paying twice before June.",
+        "prompt": "The policy ___ booking twice in one month.",
+        "q": "The policy ___ booking twice in one month.",
         "options": [
             "prohibits",
             "precedes",
@@ -83,10 +83,10 @@ export const C1U10_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The rule was written in March, leaving two offices unprepared.",
-            "The rule was written in March, left two offices unprepared.",
-            "The rule was written in March, leave two offices unprepared.",
-            "The rule was written in March, leaves two offices unprepared."
+            "The notice was sent in May, leaving two depots uninformed.",
+            "The notice was sent in May, left two depots uninformed.",
+            "The notice was sent in May, leave two depots uninformed.",
+            "The notice was sent in May, leaves two depots uninformed."
         ],
         "answer": 0,
         "why": "A result is expressed with -ing: leaving."
@@ -107,30 +107,30 @@ export const C1U10_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The chair defended the clerk when the claim was made. Which sentence says this?",
+        "prompt": "The director defended the driver in front of the board. Which sentence says this?",
         "options": [
-            "The chair stood up for the clerk.",
-            "The chair stood the clerk up for.",
-            "The chair stood for up the clerk.",
-            "The chair was stood up for the clerk."
+            "The director stood up for the driver.",
+            "The director stood the driver up for.",
+            "The director stood for up the driver.",
+            "The director was stood up for the driver."
         ],
         "answer": 0,
-        "why": "Stand up for means defend: stood up for the clerk.",
+        "why": "Stand up for means defend: stood up for the driver.",
         "asked": true,
         "target": "stand up for"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The first reply made the delay seem smaller than it was. Which sentence says this?",
+        "prompt": "The spokesman made the loss seem smaller than it was. Which sentence says this?",
         "options": [
-            "The first reply played the delay down.",
-            "The first reply played down it the delay.",
-            "The first reply played on the delay down.",
-            "The first reply was played down the delay."
+            "The spokesman played the loss down.",
+            "The spokesman played down it the loss.",
+            "The spokesman played on the loss down.",
+            "The spokesman was played down the loss."
         ],
         "answer": 0,
-        "why": "Play down takes its object between the verb and down, or after it: played the delay down.",
+        "why": "Play down takes its object between the verb and down, or after it: played the loss down.",
         "asked": true,
         "target": "play down"
     },

@@ -207,15 +207,23 @@ def main():
     # A listed unit may not go over its number, and a unit that is not listed has
     # no allowance at all, so every unit written from 20 onward is enforced from
     # its first commit.
-    ALLOWANCE = {'C1U4': 2, 'C1U6': 8, 'C1U8': 4, 'C1U11': 2,
-                 'B1U4': 3, 'B1U5': 8, 'B1U6': 4, 'B1U7': 3, 'B1U8': 1, 'B1U9': 1,
+    ALLOWANCE = {'B1U4': 3, 'B1U5': 8, 'B1U6': 4, 'B1U7': 3, 'B1U8': 1, 'B1U9': 1,
                  'B2U5': 1, 'B2U9': 1}
     counts = {}
     for unit, did, i, why, text in bad:
         counts[unit] = counts.get(unit, 0) + 1
-    for u in sorted(counts):
-        if u in ALLOWANCE:
-            print('  known %s: %d of %d allowed' % (u, counts[u], ALLOWANCE[u]))
+    # Named out loud on every run, including a passing one: a finding this check
+    # does not enforce is still a finding, and the word "known" made it read as
+    # background. The C1 units here are older than the C1 pass and were not in its
+    # scope; the B1 and B2 units are outside C1 altogether.
+    exempt = {u: c for u, c in counts.items() if u in ALLOWANCE}
+    for u in sorted(exempt):
+        print('  EXEMPT %s: %d finding(s) not enforced, backlog records %d'
+              % (u, exempt[u], ALLOWANCE[u]))
+    if exempt:
+        print('arabic_address_test: %d finding(s) exempt in %d unit(s): %s'
+              % (sum(exempt.values()), len(exempt),
+                 ', '.join('%s %d' % (u, exempt[u]) for u in sorted(exempt))))
     over = [u for u, c in counts.items() if c > ALLOWANCE.get(u, 0)]
     for unit, did, i, why, text in bad:
         if counts.get(unit, 0) <= ALLOWANCE.get(unit, 0):

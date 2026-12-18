@@ -1,0 +1,138 @@
+{
+  "10": {
+    "3": {
+      "prompt": "One line of ___ is owed to the driver who worked through the night.",
+      "why": "Compassion is sympathy for someone's difficulty."
+    }
+  },
+  "13": {
+    "1": {
+      "prompt": "The opening line is a ___ for where the case starts, and the last section proves it.",
+      "why": "A marker is a sign that shows where something starts."
+    }
+  },
+  "14": {
+    "2": {
+      "prompt": "The daily count ___ by a tenth, and the average hides it.",
+      "why": "Fluctuate means rise and fall repeatedly."
+    },
+    "4": {
+      "prompt": "The ___ supplied the figures it is then judged by.",
+      "why": "A corporation is a large company, and it supplied the figures."
+    },
+    "5": {
+      "prompt": "___ the figures before you show the total, or the total is a guess.",
+      "why": "Elaborate means explain in more detail."
+    },
+    "9": {
+      "prompt": "The two columns agree once the correction is made. Which sentence says this?",
+      "options": [
+        "The two columns add up once the correction is made.",
+        "The two columns add up them once the correction is made.",
+        "The two columns add up of once the correction is made.",
+        "The two columns are added up by the correction."
+      ],
+      "why": "Add up takes no object in this sense: the two columns add up."
+    },
+    "10": {
+      "prompt": "Rents stopped rising after the first year. Which sentence says this?",
+      "options": [
+        "Rents levelled off after the first year.",
+        "Rents levelled off it after the first year.",
+        "Rents levelled off of after the first year.",
+        "Rents were levelled off after the first year."
+      ],
+      "why": "Level off is intransitive here: the subject is the thing that stops moving."
+    }
+  },
+  "16": {
+    "5": {
+      "prompt": "A ___ update says what changed; a kind one says everything is fine.",
+      "why": "A meaningful note has real content rather than comfort."
+    }
+  },
+  "17": {
+    "1": {
+      "prompt": "The log shows one ___ on 4 June and nothing else that week.",
+      "why": "An occurrence is something that happens, and the dates are what happened."
+    },
+    "5": {
+      "prompt": "Every ___ was made to reply within a week, and two went unanswered.",
+      "why": "To endeavour is to try hard to do something."
+    },
+    "8": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "the caller was told that the parcel had been returned.",
+        "the caller told that the parcel had been returned.",
+        "the caller was told that the parcel had returned.",
+        "the caller was told that the parcel had been returning."
+      ],
+      "why": "The receiver is the subject and the clause follows that."
+    },
+    "10": {
+      "prompt": "They dealt with the refund in a single call. Which sentence says this?",
+      "options": [
+        "They sorted the refund out in a single call.",
+        "They sorted out it in a single call.",
+        "They sorted out the refund it in a single call.",
+        "They were sorted out the refund in a single call."
+      ],
+      "why": "Sort out is separable: the object follows the particle or sits between them."
+    }
+  },
+  "18": {
+    "4": {
+      "prompt": "Nothing about how decisions are made moves, because the ___ stays with the trustees.",
+      "why": "Governance is the way decisions are made and controlled."
+    },
+    "8": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "how long will the new branch have been trading by April?",
+        "how long will the new branch have traded by April?",
+        "how long the new branch will have been trading by April?",
+        "how long will have the new branch been trading by April?"
+      ],
+      "why": "The question keeps the subject after will and takes have been + -ing."
+    },
+    "10": {
+      "prompt": "The old terms moved into the new contract for a year. Which sentence says this?",
+      "options": [
+        "They carried the old terms over for a year.",
+        "They carried over them for a year.",
+        "They carried over the old terms it for a year.",
+        "They were carried over the old terms for a year."
+      ],
+      "why": "Carry over is separable: the object follows the particle or sits between them."
+    }
+  },
+  "19": {
+    "2": {
+      "prompt": "The same error ___ for three months before anyone noticed.",
+      "why": "To persist is to continue beyond the expected time."
+    },
+    "4": {
+      "prompt": "The northern region ___ three depots and a warehouse.",
+      "why": "To comprise is to be made up of."
+    },
+    "7": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "had the later audit been seen in April, the order would have been reversed.",
+        "had the later audit been seen in April, the order would been reversed.",
+        "if had the later audit been seen in April, the order would have been reversed.",
+        "had been the later audit seen in April, the order would have been reversed."
+      ],
+      "why": "Had + subject + past participle carries the unfulfilled past condition."
+    },
+    "12": {
+      "options": [
+        "Another audit turning up the same fault.",
+        "A second supplier on the same terms.",
+        "A new board and a new chair.",
+        "A longer suspension of the rule."
+      ]
+    }
+  }
+}

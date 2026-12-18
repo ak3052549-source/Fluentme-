@@ -41,8 +41,8 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Nothing about decision-making moves, because the ___ stays with the board.",
-        "q": "Nothing about decision-making moves, because the ___ stays with the board.",
+        "prompt": "Nothing about how decisions are made moves, because the ___ stays with the trustees.",
+        "q": "Nothing about how decisions are made moves, because the ___ stays with the trustees.",
         "options": [
             "governance",
             "deployment",
@@ -93,10 +93,10 @@ export const C1U18_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "how long will the second desk have been running by December?",
-            "how long will the second desk have run by December?",
-            "how long the second desk will have been running by December?",
-            "how long will have the second desk been running by December?"
+            "how long will the new branch have been trading by April?",
+            "how long will the new branch have traded by April?",
+            "how long the new branch will have been trading by April?",
+            "how long will have the new branch been trading by April?"
         ],
         "answer": 0,
         "why": "The question keeps the subject after will and takes have been + -ing."
@@ -116,12 +116,12 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "The old rules moved into the new arrangement for six months. Which sentence says this?",
+        "q": "The old terms moved into the new contract for a year. Which sentence says this?",
         "options": [
-            "They carried the old rules over for six months.",
-            "They carried over them for six months.",
-            "They carried over the old rules it for six months.",
-            "They were carried over the old rules for six months."
+            "They carried the old terms over for a year.",
+            "They carried over them for a year.",
+            "They carried over the old terms it for a year.",
+            "They were carried over the old terms for a year."
         ],
         "answer": 0,
         "target": "carry over",

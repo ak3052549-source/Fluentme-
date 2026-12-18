@@ -15,8 +15,8 @@ export const C1U19_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The same fault ___ for two quarters before anyone acted.",
-        "q": "The same fault ___ for two quarters before anyone acted.",
+        "prompt": "The same error ___ for three months before anyone noticed.",
+        "q": "The same error ___ for three months before anyone noticed.",
         "options": [
             "persisted",
             "coincided",
@@ -41,8 +41,8 @@ export const C1U19_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The second group ___ two offices and a depot.",
-        "q": "The second group ___ two offices and a depot.",
+        "prompt": "The northern region ___ three depots and a warehouse.",
+        "q": "The northern region ___ three depots and a warehouse.",
         "options": [
             "comprises",
             "reckons",
@@ -81,10 +81,10 @@ export const C1U19_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "had the second audit been read in March, the rule would have been different.",
-            "had the second audit been read in March, the rule would been different.",
-            "if had the second audit been read in March, the rule would have been different.",
-            "had been the second audit read in March, the rule would have been different."
+            "had the later audit been seen in April, the order would have been reversed.",
+            "had the later audit been seen in April, the order would been reversed.",
+            "if had the later audit been seen in April, the order would have been reversed.",
+            "had been the later audit seen in April, the order would have been reversed."
         ],
         "answer": 0,
         "why": "Had + subject + past participle carries the unfulfilled past condition."
@@ -144,7 +144,7 @@ export const C1U19_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what is the only condition that reopens the decision?",
         "options": [
-            "A second audit finding the same fault.",
+            "Another audit turning up the same fault.",
             "A second supplier on the same terms.",
             "A new board and a new chair.",
             "A longer suspension of the rule."

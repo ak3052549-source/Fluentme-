@@ -1,0 +1,214 @@
+{
+  "1": {
+    "7": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "at no point were the figures checked against the ledger.",
+        "at no point the figures were checked against the ledger.",
+        "at no point were the figures check against the ledger.",
+        "at no point did the figures were checked against the ledger."
+      ],
+      "why": "After at no point the verb be comes before the subject: were the figures checked."
+    },
+    "9": {
+      "prompt": "She thought carefully about the pros and cons of the offer before she answered. Which sentence says this?",
+      "options": [
+        "She weighed up the offer before she answered.",
+        "She weighed up it before she answered.",
+        "She weighed the offer up on before she answered.",
+        "She weighed up to the offer before she answered."
+      ],
+      "why": "Weigh up takes the thing you are considering directly; a pronoun goes between weigh and up."
+    },
+    "10": {
+      "prompt": "The missing signature explains the gap in the file. Which sentence says this?",
+      "options": [
+        "The missing signature accounts for the gap in the file.",
+        "The missing signature accounts the gap in the file for.",
+        "The missing signature accounts for to the gap in the file.",
+        "The missing signature accounts on the gap in the file."
+      ],
+      "why": "Account for keeps for attached to the verb and takes the object after it."
+    },
+    "12": {
+      "options": [
+        "The number takes in far more than the one project.",
+        "The auditor would not confirm the figure in writing.",
+        "The council asked for the figure to be taken out.",
+        "The reporter could not say where the figure came from."
+      ]
+    },
+    "13": {
+      "options": [
+        "Its reach stops at the period the study looked at.",
+        "It proves the assumption the study started from.",
+        "It should be withdrawn until the sample is larger.",
+        "It settles the question the paper's title raises."
+      ]
+    }
+  },
+  "2": {
+    "3": {
+      "prompt": "Whether we publish early is left to our ___.",
+      "why": "Discretion is the right to decide something yourself."
+    },
+    "5": {
+      "prompt": "No ___ was offered for the change of supplier.",
+      "why": "A justification is a good reason for something."
+    },
+    "6": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "the review might well delay the March launch.",
+        "the review might well delays the March launch.",
+        "the review might delays the March launch well.",
+        "the review might well to delay the March launch."
+      ],
+      "why": "After might the verb takes no -s and no to."
+    },
+    "12": {
+      "options": [
+        "Acting now would come across as a warning.",
+        "The draft is not finished yet.",
+        "The director is away until Thursday morning.",
+        "The supplier has not answered."
+      ]
+    }
+  },
+  "3": {
+    "4": {
+      "prompt": "There was no ___ that the stock had run down.",
+      "why": "An indication is a sign that something is true."
+    },
+    "6": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "it is widely held that the tender was decided in advance.",
+        "it is widely hold that the tender was decided in advance.",
+        "it is widely held that the tender the decision in advance.",
+        "it is widely held that the tender was decided by them in advance."
+      ],
+      "why": "The participle is held, and the clause after that needs a verb of its own."
+    },
+    "7": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "it is generally agreed that the minutes were taken down wrongly.",
+        "it is generally agree that the minutes were taken down wrongly.",
+        "it is generally agreed that the minutes taken down wrongly.",
+        "it is generally agreed that the minutes were taken down wrongly by them wrongly."
+      ],
+      "why": "Agreed is the participle, and the passive clause needs were."
+    },
+    "8": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "the order is widely held to have been placed twice.",
+        "the order is widely held to has been placed twice.",
+        "the order is widely hold to have been placed twice.",
+        "the order widely held to have been placed twice."
+      ],
+      "why": "Held takes to + perfect infinitive, and the passive needs is."
+    },
+    "9": {
+      "prompt": "She wrote the summary from the recording. Which sentence says this?",
+      "options": [
+        "She drew up the summary from the recording.",
+        "She drew up it from the recording.",
+        "She drawn up the summary from the recording.",
+        "She drew the recording up from the summary."
+      ],
+      "why": "Draw up takes the object after it, and the pronoun goes between draw and up."
+    },
+    "10": {
+      "prompt": "The note lists in order what was agreed and what was held back. Which sentence says this?",
+      "options": [
+        "The note sets out what was agreed and what was held back.",
+        "The note sets it out what was agreed and what was held back.",
+        "The note sets out it to record the agreement and the hold-back.",
+        "The note sets out them in order, agreement first and hold-back second."
+      ],
+      "why": "Set out takes the object after it; a pronoun goes between set and out."
+    }
+  },
+  "4": {
+    "1": {
+      "prompt": "Trading after the deadline was a ___ of the agreement.",
+      "why": "A breach is a failure to keep a rule or an agreement."
+    },
+    "9": {
+      "prompt": "The manager kept the complaint out of the monthly report. Which sentence says this?",
+      "options": [
+        "The manager covered up the complaint.",
+        "The manager covered up it.",
+        "The manager covered the complaint up it.",
+        "The manager was covered up the complaint."
+      ],
+      "why": "Cover up takes the object after it, and a pronoun goes between cover and up."
+    },
+    "10": {
+      "prompt": "The supplier admitted that the batch had been late. Which sentence says this?",
+      "options": [
+        "The supplier owned up to the late batch.",
+        "The supplier owned up the late batch.",
+        "The supplier owned up to it the late batch.",
+        "The supplier was owned up to the late batch."
+      ],
+      "why": "Own up takes to before what was admitted, and it is not used in the passive."
+    }
+  },
+  "5": {
+    "2": {
+      "prompt": "The extra shift is the ___ we accepted, and the gain comes next year.",
+      "why": "A sacrifice is something valuable given up for a purpose."
+    },
+    "3": {
+      "prompt": "The ___ on every ticket pays for the venue and nothing else.",
+      "why": "A levy is a tax or fee that is charged for a purpose."
+    },
+    "5": {
+      "prompt": "The price has climbed ___ since spring, without one jump.",
+      "why": "Steadily means in a regular way over time."
+    },
+    "6": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "had the goods arrived on time, the contract would have been signed.",
+        "if had the goods arrived on time, the contract would have been signed.",
+        "had the goods arrive on time, the contract would have been signed.",
+        "had the goods arrived on time, the contract would be signed."
+      ],
+      "why": "Had + subject + participle replaces if had, and the result takes would have."
+    },
+    "9": {
+      "prompt": "The department reduced what it spends on printing. Which sentence says this?",
+      "options": [
+        "The department cut back on printing.",
+        "The department cut back printing on.",
+        "The department cut on back printing.",
+        "The department was cut back on printing."
+      ],
+      "why": "Cut back takes on before what was reduced, and it is not used in the passive."
+    }
+  },
+  "6": {
+    "9": {
+      "prompt": "The budget expects two extra nights and has room for them. Which sentence says this?",
+      "options": [
+        "The budget allows for two extra nights.",
+        "The budget allows two extra nights for.",
+        "The budget allows for them two extra nights.",
+        "The budget is allowed for two extra nights."
+      ],
+      "why": "Allow for takes the thing planned for after it, and the budget is the subject."
+    },
+    "13": {
+      "options": [
+        "A fine of forty thousand and a week without an answer.",
+        "Twenty thousand and a suspension.",
+        "One late payment and two dates.",
+        "Two signatures and one date."
+      ]
+    }
+  }
+}

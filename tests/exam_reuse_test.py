@@ -20,9 +20,11 @@ stem. The comparison is now two questions - is the source sentence inside the
 item, or does the item share six or more consecutive words with it - because
 swapping one word leaves the rest of the sentence in place.
 
-Units 1 to 18 are printed as known counts rather than enforced, because the
-tightened comparison finds the same fault there and those units are fixed in one
-pass elsewhere. Unit 19 is the first unit written under the tightened rule.
+There is no exempt range. Units 1 to 19 were once printed as known counts on the
+argument that the tightened comparison found the same fault there and a later pass
+would fix it; that made the check report green over nineteen units nobody was
+watching, and 68 items sat in that gap until an unrelated question turned them up.
+Every unit is enforced now, and the fix pass cleared the 68.
 """
 import glob
 import io
@@ -99,10 +101,9 @@ RUN = 6
 
 
 def main():
-    # The allowance is per unit and written in docs/c1/c1-gate-backlog.md: a
-    # listed unit may not exceed its number, an unlisted unit has none, so unit
-    # 21 onward is enforced from its first commit.
-    ALLOWANCE = {'C1U20': 2}
+    # No allowance and no exempt range: every unit is enforced. A unit that
+    # cannot be clean does not get a number here, it gets fixed.
+    ALLOWANCE = {}
     named = set(int(a) for a in sys.argv[1:] if a.isdigit())
     strict = named if named else None
     bad = []
@@ -131,9 +132,7 @@ def main():
                     if strict:
                         enforced = n in strict
                     else:
-                        # Units 1 to 19 are the pass's work and are counted, not
-                        # enforced. From 20 the only allowance is the one listed.
-                        enforced = n >= 20 and ('C1U%d' % n) not in ALLOWANCE
+                        enforced = True
                     (bad if enforced else known).append((n, i, src.get(what, what), stem[:70]))
                     break
     print('exam_reuse_test: %d unit(s) checked' % len(units))

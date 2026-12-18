@@ -15,8 +15,8 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The monthly figure ___ by a fifth, and the average hides it.",
-        "q": "The monthly figure ___ by a fifth, and the average hides it.",
+        "prompt": "The daily count ___ by a tenth, and the average hides it.",
+        "q": "The daily count ___ by a tenth, and the average hides it.",
         "options": [
             "fluctuates",
             "accelerates",
@@ -41,8 +41,8 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ supplied the numbers it is then judged by.",
-        "q": "The ___ supplied the numbers it is then judged by.",
+        "prompt": "The ___ supplied the figures it is then judged by.",
+        "q": "The ___ supplied the figures it is then judged by.",
         "options": [
             "corporation",
             "collaboration",
@@ -54,8 +54,8 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "___ the method before you show the number, or the number is a rumour.",
-        "q": "___ the method before you show the number, or the number is a rumour.",
+        "prompt": "___ the figures before you show the total, or the total is a guess.",
+        "q": "___ the figures before you show the total, or the total is a guess.",
         "options": [
             "Elaborate",
             "Accumulate",
@@ -103,25 +103,25 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "The totals agree once the correction is in. Which sentence says this?",
+        "q": "The two sets of figures agree after the correction. Which sentence says this?",
         "options": [
-            "The totals add up once the correction is in.",
-            "The totals add up them once the correction is in.",
-            "The totals add up of once the correction is in.",
-            "The totals are added up by the correction."
+            "The two sets of figures add up after the correction.",
+            "The two sets of figures add up them after the correction.",
+            "The two sets of figures add up of after the correction.",
+            "The two sets of figures added up by the correction."
         ],
         "answer": 0,
         "target": "add up",
-        "why": "Add up takes no object in this sense: the totals add up."
+        "why": "Add up takes no object in this sense: the two sets of figures add up."
     },
     {
         "kind": "pattern",
-        "q": "Prices stopped rising after the second quarter. Which sentence says this?",
+        "q": "Rents stopped rising after the first year. Which sentence says this?",
         "options": [
-            "Prices levelled off after the second quarter.",
-            "Prices levelled off it after the second quarter.",
-            "Prices levelled off of after the second quarter.",
-            "Prices were levelled off after the second quarter."
+            "Rents levelled off after the first year.",
+            "Rents levelled off it after the first year.",
+            "Rents levelled off of after the first year.",
+            "Rents were levelled off after the first year."
         ],
         "answer": 0,
         "target": "level off",

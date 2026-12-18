@@ -100,7 +100,7 @@ export const C1U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then write the rule you would have written in January.",
-                "ar": "إذن اكتبي القاعدة التي كنت ستكتبينها في يناير."
+                "ar": "إذن اكتب القاعدة التي كنت ستكتبها في يناير."
             },
             {
                 "who": "B",
@@ -214,7 +214,7 @@ export const C1U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then write that down, and put it in the report as a fact, not as an excuse.",
-                "ar": "إذن اكتب ذلك، وضعه في التقرير كواقع، لا كعذر."
+                "ar": "إذن اكتبي ذلك، وضعيه في التقرير كواقع، لا كعذر."
             }
         ]
     },

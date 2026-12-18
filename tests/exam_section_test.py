@@ -70,8 +70,7 @@ def main():
     # Units 1 to 12 are the ones the one-per-section pass has not reached yet; a
     # listed unit may not go over its number, and a unit that is not listed has no
     # allowance at all, so unit 13 onward is enforced from its first commit.
-    ALLOWANCE = {'C1U1': 2, 'C1U2': 3, 'C1U3': 2, 'C1U4': 3, 'C1U5': 5, 'C1U6': 3,
-                 'C1U7': 2, 'C1U8': 5, 'C1U9': 4, 'C1U10': 6, 'C1U11': 6, 'C1U12': 3}
+    ALLOWANCE = {}
     counts = {}
     for unit, why in bad:
         counts[unit] = counts.get(unit, 0) + 1

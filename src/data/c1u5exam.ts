@@ -16,8 +16,8 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The training budget is the ___ we agreed to, and it shows next year.",
-        "q": "The training budget is the ___ we agreed to, and it shows next year.",
+        "prompt": "The extra shift is the ___ we accepted, and the gain comes next year.",
+        "q": "The extra shift is the ___ we accepted, and the gain comes next year.",
         "options": [
             "sacrifice",
             "surplus",
@@ -29,8 +29,8 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ on the second property pays for the service and nothing else.",
-        "q": "The ___ on the second property pays for the service and nothing else.",
+        "prompt": "The ___ on every ticket pays for the venue and nothing else.",
+        "q": "The ___ on every ticket pays for the venue and nothing else.",
         "options": [
             "levy",
             "quota",
@@ -55,8 +55,8 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The bill has risen ___ for three years, without one jump.",
-        "q": "The bill has risen ___ for three years, without one jump.",
+        "prompt": "The price has climbed ___ since spring, without one jump.",
+        "q": "The price has climbed ___ since spring, without one jump.",
         "options": [
             "steadily",
             "roughly",
@@ -71,10 +71,10 @@ export const C1U5_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "had the payment arrived on time, the order would have been different.",
-            "if had the payment arrived on time, the order would have been different.",
-            "had the payment arrive on time, the order would have been different.",
-            "had the payment arrived on time, the order would be different."
+            "had the goods arrived on time, the contract would have been signed.",
+            "if had the goods arrived on time, the contract would have been signed.",
+            "had the goods arrive on time, the contract would have been signed.",
+            "had the goods arrived on time, the contract would be signed."
         ],
         "answer": 0,
         "why": "Had + subject + participle replaces if had, and the result takes would have."
@@ -108,12 +108,12 @@ export const C1U5_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "We reduced what we spend on travel. Which sentence says this?",
+        "prompt": "The department reduced what it spends on printing. Which sentence says this?",
         "options": [
-            "We cut back on travel.",
-            "We cut back travel on.",
-            "We cut on back travel.",
-            "We were cut back on travel."
+            "The department cut back on printing.",
+            "The department cut back printing on.",
+            "The department cut on back printing.",
+            "The department was cut back on printing."
         ],
         "answer": 0,
         "why": "Cut back takes on before what was reduced, and it is not used in the passive.",

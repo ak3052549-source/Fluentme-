@@ -29,8 +29,8 @@ export const C1U9_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ cost is lower than the first estimate, which is why we can go on.",
-        "q": "The ___ cost is lower than the first estimate, which is why we can go on.",
+        "prompt": "The ___ saving is larger than the first forecast, so we can continue.",
+        "q": "The ___ saving is larger than the first forecast, so we can continue.",
         "options": [
             "probable",
             "equivalent",

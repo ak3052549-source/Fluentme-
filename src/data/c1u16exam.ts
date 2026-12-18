@@ -54,8 +54,8 @@ export const C1U16_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "A ___ note says what changed; a kind note says everything is fine.",
-        "q": "A ___ note says what changed; a kind note says everything is fine.",
+        "prompt": "A ___ update says what changed; a kind one says everything is fine.",
+        "q": "A ___ update says what changed; a kind one says everything is fine.",
         "options": [
             "meaningful",
             "passionate",

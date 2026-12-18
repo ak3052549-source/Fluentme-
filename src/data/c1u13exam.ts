@@ -2,7 +2,7 @@
 export const C1U13_EXAM = [
     {
         "kind": "word",
-        "prompt": "The first sentence is a ___ of where the argument begins, and the third section proves it.",
+        "prompt": "The opening line is a ___ for where the case starts, and the last section proves it.",
         "options": [
             "marker",
             "fraction",
@@ -11,7 +11,7 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "A marker is a sign that shows where something starts.",
-        "q": "The first sentence is a ___ of where the argument begins, and the third section proves it."
+        "q": "The opening line is a ___ for where the case starts, and the last section proves it."
     },
     {
         "kind": "word",
@@ -54,7 +54,7 @@ export const C1U13_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Her ___ came in the last paragraph, where she stopped reporting.",
+        "prompt": "Her ___ came in the closing section, where she stopped reporting.",
         "options": [
             "intervention",
             "inclusion",
@@ -63,7 +63,7 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "An intervention is the act of getting involved to change something.",
-        "q": "Her ___ came in the last paragraph, where she stopped reporting."
+        "q": "Her ___ came in the closing section, where she stopped reporting."
     },
     {
         "kind": "grammar",

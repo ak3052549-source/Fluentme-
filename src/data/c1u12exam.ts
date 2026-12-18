@@ -15,8 +15,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The report names the ___ of the second group, who did the work and got nothing.",
-        "q": "The report names the ___ of the second group, who did the work and got nothing.",
+        "prompt": "The review names the ___ of the night shift, who worked and were not paid.",
+        "q": "The review names the ___ of the night shift, who worked and were not paid.",
         "options": [
             "exploitation",
             "documentation",
@@ -28,8 +28,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Neither site ___ to the protocol on consent, and both knew it.",
-        "q": "Neither site ___ to the protocol on consent, and both knew it.",
+        "prompt": "Neither depot ___ to the safety code, and both knew it.",
+        "q": "Neither depot ___ to the safety code, and both knew it.",
         "options": [
             "adhered",
             "entitled",
@@ -41,8 +41,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The second site could ___ only half the group.",
-        "q": "The second site could ___ only half the group.",
+        "prompt": "The second hall could ___ only half the guests.",
+        "q": "The second hall could ___ only half the guests.",
         "options": [
             "accommodate",
             "accomplish",
@@ -54,8 +54,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The form does not ___ out what will happen to the samples.",
-        "q": "The form does not ___ out what will happen to the samples.",
+        "prompt": "The contract does not ___ out who owns the equipment.",
+        "q": "The contract does not ___ out who owns the equipment.",
         "options": [
             "spell",
             "opt",
@@ -140,7 +140,7 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what did the committee see as the first problem?",
         "options": [
-            "The trial began before the committee met.",
+            "Work had already started when the committee first sat.",
             "The consent form was much too long to read.",
             "The samples were kept in a locked room.",
             "The sponsor wrote the abstract without the committee."

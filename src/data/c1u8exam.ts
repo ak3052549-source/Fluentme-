@@ -42,8 +42,8 @@ export const C1U8_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The rule was meant to ___ a market nobody was watching.",
-        "q": "The rule was meant to ___ a market nobody was watching.",
+        "prompt": "The licence was meant to ___ an industry nobody was watching.",
+        "q": "The licence was meant to ___ an industry nobody was watching.",
         "options": [
             "regulate",
             "distinguish",
@@ -108,15 +108,15 @@ export const C1U8_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The office introduced the rule in three stages over two years. Which sentence says this?",
+        "prompt": "The company brought the system in three stages over a year. Which sentence says this?",
         "options": [
-            "They phased in the rule over two years.",
-            "They phased the rule in over two years it.",
-            "They phased on the rule over two years.",
-            "They were phased in the rule over two years."
+            "They phased in the system over a year.",
+            "They phased the system in over a year it.",
+            "They phased on the system over a year.",
+            "They were phased in the system over a year."
         ],
         "answer": 0,
-        "why": "Phase in means introduce in stages: phased in the rule.",
+        "why": "Phase in means introduce in stages: phased in the system.",
         "asked": true,
         "target": "phase in"
     },
@@ -154,10 +154,10 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what could not have been known?",
         "options": [
-            "That the second market would close.",
-            "That the guidance was out of date.",
-            "That the forms were printed late.",
-            "That the checks had stopped in April."
+            "The closure of the other exchange in the same month.",
+            "That the guidance had been out of date since spring.",
+            "That the printed forms had gone out a week late.",
+            "That the monthly checks had stopped back in April."
         ],
         "answer": 0,
         "why": "\"That the second market would close in the same month. Nobody could have known that.\"",

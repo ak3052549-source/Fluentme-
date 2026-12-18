@@ -248,7 +248,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Run me the scenario you would present.",
-                "ar": "اعرضي عليّ السيناريو الذي ستقدمينه."
+                "ar": "اعرض عليّ السيناريو الذي ستقدمه."
             },
             {
                 "who": "B",

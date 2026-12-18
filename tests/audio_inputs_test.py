@@ -84,6 +84,13 @@ def main():
               '%d drifted, %d unstamped' % (len(units), len(stale), len(unlisted),
                                             len(drift), len(missing)))
         return 1
+    # The baseline is a worklist, not a licence to be quiet: every unit carrying
+    # clips made from older inputs is named on every run, passing or failing.
+    for row in stale:
+        print('  STALE %s' % row)
+    if stale:
+        print('audio_inputs_test: %d unit(s) of the worklist still carry stale clips'
+              % len(stale))
     print('audio_inputs_test: %d unit(s), %d carrying known stale clips, every clip set '
           'accounted for against the cards and scripts it was made from'
           % (len(units), len(stale)))

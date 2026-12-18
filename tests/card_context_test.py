@@ -158,6 +158,17 @@ def main():
         return 1
     total = sum(len(r[2]) for r in scripted)
     cards = sum(r[1] for r in rows)
+    # The baseline is a worklist, not a licence to be quiet. A row that stays
+    # unmet reports green for as long as nobody reads the file, which is the same
+    # silence as a check that enforces from a later unit. Every unmet row is named
+    # with its count on every run, passing or failing.
+    unmet_rows = [r for r in rows if r[2]]
+    for unit, count, missing in unmet_rows:
+        print('  UNMET %s: %d of %d card(s) met nowhere but their own drill'
+              % (unit, len(missing), count))
+    if unmet_rows:
+        print('card_context_test: %d unmet card(s) in %d unit(s) of the worklist'
+              % (sum(len(r[2]) for r in unmet_rows), len(unmet_rows)))
     if failures:
         print('card_context_test: %d units with a script, %d cards, %d unmet, %d unit(s) over baseline'
               % (len(scripted), cards, total, len(failures)))

@@ -2,8 +2,8 @@
 export const C1U17_EXAM = [
     {
         "kind": "word",
-        "prompt": "The log shows one ___ on 4 May and nothing else that week.",
-        "q": "The log shows one ___ on 4 May and nothing else that week.",
+        "prompt": "The log shows one ___ on 4 June and nothing else that week.",
+        "q": "The log shows one ___ on 4 June and nothing else that week.",
         "options": [
             "occurrence",
             "convenience",
@@ -54,8 +54,8 @@ export const C1U17_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Every ___ was made to answer in ten days, and two went unanswered.",
-        "q": "Every ___ was made to answer in ten days, and two went unanswered.",
+        "prompt": "Every ___ was made to reply within a week, and two went unanswered.",
+        "q": "Every ___ was made to reply within a week, and two went unanswered.",
         "options": [
             "endeavour",
             "notification",
@@ -93,10 +93,10 @@ export const C1U17_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the customer was told that the fee had been refunded.",
-            "the customer told that the fee had been refunded.",
-            "the customer was told that the fee had refunded.",
-            "the customer was told that the fee had been refunding."
+            "the caller was told that the parcel had been returned.",
+            "the caller told that the parcel had been returned.",
+            "the caller was told that the parcel had returned.",
+            "the caller was told that the parcel had been returning."
         ],
         "answer": 0,
         "why": "The receiver is the subject and the clause follows that."
@@ -116,12 +116,12 @@ export const C1U17_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "They dealt with the fee in one call. Which sentence says this?",
+        "q": "They dealt with the refund in a single call. Which sentence says this?",
         "options": [
-            "They sorted the fee out in one call.",
-            "They sorted out it in one call.",
-            "They sorted out the fee it in one call.",
-            "They were sorted out the fee in one call."
+            "They sorted the refund out in a single call.",
+            "They sorted out it in a single call.",
+            "They sorted out the refund it in a single call.",
+            "They were sorted out the refund in a single call."
         ],
         "answer": 0,
         "target": "sort out",

@@ -1,0 +1,200 @@
+{
+  "3": {
+    "6": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "it is still widely held that the tender was decided in advance.",
+        "it is still widely hold that the tender was decided in advance.",
+        "it is still widely held that the tender the decision in advance.",
+        "it is still widely held that the tender was decided by them in advance."
+      ],
+      "why": "The participle is held, and the clause after that needs a verb of its own."
+    },
+    "7": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "it is now generally agreed that the minutes were taken down wrongly.",
+        "it is now generally agree that the minutes were taken down wrongly.",
+        "it is now generally agreed that the minutes taken down wrongly.",
+        "it is now generally agreed that the minutes were taken down wrongly by them wrongly."
+      ],
+      "why": "Agreed is the participle, and the passive clause needs were."
+    }
+  },
+  "6": {
+    "9": {
+      "prompt": "The schedule expects two extra nights and has room for them. Which sentence says this?",
+      "options": [
+        "The schedule allows for two extra nights.",
+        "The schedule allows two extra nights for.",
+        "The schedule allows for them two extra nights.",
+        "The schedule is allowed for two extra nights."
+      ],
+      "why": "Allow for takes the thing planned for after it, and the schedule is the subject."
+    }
+  },
+  "8": {
+    "4": {
+      "prompt": "The licence was meant to ___ an industry nobody was watching.",
+      "why": "To regulate is to control by rules."
+    },
+    "9": {
+      "prompt": "The company brought the system in three stages over a year. Which sentence says this?",
+      "options": [
+        "They phased in the system over a year.",
+        "They phased the system in over a year it.",
+        "They phased on the system over a year.",
+        "They were phased in the system over a year."
+      ],
+      "why": "Phase in means introduce in stages: phased in the system."
+    },
+    "12": {
+      "options": [
+        "The closure of the other exchange in the same month.",
+        "That the guidance was out of date.",
+        "That the forms were printed late.",
+        "That the checks had stopped in April."
+      ]
+    }
+  },
+  "9": {
+    "3": {
+      "prompt": "The ___ saving is larger than the first forecast, so we can continue.",
+      "why": "Probable means likely."
+    }
+  },
+  "10": {
+    "1": {
+      "prompt": "The article ___ that the fee rose in July, and gives no evidence.",
+      "why": "To allege is to say something is true without proof."
+    },
+    "2": {
+      "prompt": "The log proves the time, and one driver will ___ to the instruction that never arrived.",
+      "why": "To testify is to give evidence."
+    },
+    "3": {
+      "prompt": "Add a line of ___ for the driver who worked through the night.",
+      "why": "Compassion is sympathy for someone's difficulty."
+    },
+    "4": {
+      "prompt": "The board read the proposal ___: two gaps, both in our figures.",
+      "why": "Critically means judging what is good or bad."
+    },
+    "5": {
+      "prompt": "The policy ___ booking twice in one month.",
+      "why": "To prohibit is to forbid."
+    },
+    "7": {
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The notice was sent in May, leaving two depots uninformed.",
+        "The notice was sent in May, left two depots uninformed.",
+        "The notice was sent in May, leave two depots uninformed.",
+        "The notice was sent in May, leaves two depots uninformed."
+      ],
+      "why": "A result is expressed with -ing: leaving."
+    },
+    "9": {
+      "prompt": "The director defended the driver in front of the board. Which sentence says this?",
+      "options": [
+        "The director stood up for the driver.",
+        "The director stood the driver up for.",
+        "The director stood for up the driver.",
+        "The director was stood up for the driver."
+      ],
+      "why": "Stand up for means defend: stood up for the driver."
+    },
+    "10": {
+      "prompt": "The spokesman made the loss seem smaller than it was. Which sentence says this?",
+      "options": [
+        "The spokesman played the loss down.",
+        "The spokesman played down it the loss.",
+        "The spokesman played on the loss down.",
+        "The spokesman was played down the loss."
+      ],
+      "why": "Play down takes its object between the verb and down, or after it: played the loss down."
+    }
+  },
+  "11": {
+    "2": {
+      "prompt": "The company's own ___ confirmed one figure and would not go further.",
+      "why": "A spokesman speaks for an organisation."
+    },
+    "3": {
+      "prompt": "The ___ above me decides which stories run.",
+      "why": "A hierarchy is a system ranked by level."
+    },
+    "4": {
+      "prompt": "The ___ here is to mark opinion as opinion, and this page does not.",
+      "why": "A convention is what is usually done."
+    },
+    "5": {
+      "prompt": "Where a named source belonged, the piece carried ___.",
+      "why": "Speculation is a guess presented as fact."
+    },
+    "9": {
+      "prompt": "The magazine promoted the film enthusiastically for a month. Which sentence says this?",
+      "options": [
+        "The magazine talked the film up for a month.",
+        "The magazine talked up the film it for a month.",
+        "The magazine talked on the film up for a month.",
+        "The magazine was talked up the film for a month."
+      ],
+      "why": "Talk up takes its object between the verb and up, or after it: talked the film up."
+    },
+    "10": {
+      "prompt": "The summary gave the risk more weight than it deserved. Which sentence says this?",
+      "options": [
+        "The summary played up the risk.",
+        "The summary played the risk up it.",
+        "The summary played on the risk up.",
+        "The summary was played up the risk."
+      ],
+      "why": "Play up means emphasise: played up the risk."
+    },
+    "11": {
+      "options": [
+        "The headline carried it; the paragraph did not.",
+        "It was in the paragraph, not in the headline.",
+        "It was in the archive, not in the filing.",
+        "It was in the filing, not in the archive."
+      ]
+    }
+  },
+  "12": {
+    "2": {
+      "prompt": "The review names the ___ of the night shift, who worked and were not paid.",
+      "why": "Exploitation is using someone unfairly."
+    },
+    "3": {
+      "prompt": "Neither depot ___ to the safety code, and both knew it.",
+      "why": "To adhere to a rule is to follow it."
+    },
+    "4": {
+      "prompt": "The second hall could ___ only half the guests.",
+      "why": "To accommodate is to have room for."
+    },
+    "5": {
+      "prompt": "The contract does not ___ out who owns the equipment.",
+      "why": "To spell out is to explain in full."
+    },
+    "11": {
+      "options": [
+        "Work had already started when the committee first sat.",
+        "The consent form was much too long to read.",
+        "The samples were kept in a locked room.",
+        "The sponsor wrote the abstract without the committee."
+      ]
+    }
+  },
+  "13": {
+    "1": {
+      "prompt": "The opening line is a ___ of where the case starts, and the last section proves it.",
+      "why": "A marker is a sign that shows where something starts."
+    },
+    "5": {
+      "prompt": "Her ___ came in the closing section, where she stopped reporting.",
+      "why": "An intervention is the act of getting involved to change something."
+    }
+  }
+}

@@ -29,8 +29,8 @@ export const C1U2_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The board left the new date to our ___.",
-        "q": "The board left the new date to our ___.",
+        "prompt": "Whether we publish early is left to our ___.",
+        "q": "Whether we publish early is left to our ___.",
         "options": [
             "discretion",
             "certainty",
@@ -57,7 +57,7 @@ export const C1U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The file offers no ___ for the second payment.",
+        "prompt": "No ___ was offered for the change of supplier.",
         "options": [
             "justification",
             "assurance",
@@ -73,10 +73,10 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the delay might well cost us the June date.",
-            "the delay might well costs us the June date.",
-            "the delay might costs us the June date well.",
-            "the delay might well to cost us the June date."
+            "the review might well delay the March launch.",
+            "the review might well delays the March launch.",
+            "the review might delays the March launch well.",
+            "the review might well to delay the March launch."
         ],
         "answer": 0,
         "why": "After might the verb takes no -s and no to."
@@ -154,7 +154,7 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the reviewer say to hold off?",
         "options": [
-            "An escalation on Monday reads as a threat.",
+            "Acting now would come across as a warning.",
             "The draft is not finished yet.",
             "The director is away until Thursday morning.",
             "The supplier has not answered."

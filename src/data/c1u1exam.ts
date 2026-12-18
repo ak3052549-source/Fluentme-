@@ -88,13 +88,13 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "at no point was the source named in the report.",
-            "at no point the source was named in the report.",
-            "at no point was the source name in the report.",
-            "at no point did the source was named in the report."
+            "at no point were the figures checked against the ledger.",
+            "at no point the figures were checked against the ledger.",
+            "at no point were the figures check against the ledger.",
+            "at no point did the figures were checked against the ledger."
         ],
         "answer": 0,
-        "why": "After at no point the verb be comes before the subject: was the source named.",
+        "why": "After at no point the verb be comes before the subject: were the figures checked.",
         "target": "inversion"
     },
     {
@@ -114,12 +114,12 @@ export const C1U1_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You considered the good and bad points of both accounts before deciding. Which sentence says this?",
+        "prompt": "She thought carefully about the pros and cons of the offer before she answered. Which sentence says this?",
         "options": [
-            "We weighed up the two accounts.",
-            "We weighed up them.",
-            "We weighed the two accounts up on.",
-            "We weighed up to the two accounts."
+            "She weighed up the offer before she answered.",
+            "She weighed up it before she answered.",
+            "She weighed the offer up on before she answered.",
+            "She weighed up to the offer before she answered."
         ],
         "answer": 0,
         "why": "Weigh up takes the thing you are considering directly; a pronoun goes between weigh and up.",
@@ -128,12 +128,12 @@ export const C1U1_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The delay explains the missing page. Which sentence says this?",
+        "prompt": "The missing signature explains the gap in the file. Which sentence says this?",
         "options": [
-            "The delay accounts for the missing page.",
-            "The delay accounts the missing page for.",
-            "The delay accounts for to the missing page.",
-            "The delay accounts on the missing page."
+            "The missing signature accounts for the gap in the file.",
+            "The missing signature accounts the gap in the file for.",
+            "The missing signature accounts for to the gap in the file.",
+            "The missing signature accounts on the gap in the file."
         ],
         "answer": 0,
         "why": "Account for keeps for attached to the verb and takes the object after it.",
@@ -158,7 +158,7 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the editor want the headline changed?",
         "options": [
-            "It covers three years and four projects, not one.",
+            "The number takes in far more than the one project.",
             "The auditor would not confirm the figure in writing.",
             "The council asked for the figure to be taken out.",
             "The reporter could not say where the figure came from."
@@ -172,7 +172,7 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the lecturer say the finding is worth?",
         "options": [
-            "It holds for the two years it measured, no further.",
+            "Its reach stops at the period the study looked at.",
             "It proves the assumption the study started from.",
             "It should be withdrawn until the sample is larger.",
             "It settles the question the paper's title raises."

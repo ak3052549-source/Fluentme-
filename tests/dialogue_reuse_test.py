@@ -111,7 +111,7 @@ def main():
                         break
         if hits:
             total += len(hits)
-            enforced = (strict is None and n >= FIRST_ENFORCED) or bool(strict and n in strict)
+            enforced = (strict is None) or bool(strict and n in strict)
             if enforced:
                 strict_total += len(hits)
             print('%s c1u%d: %d line(s) built from a sentence the unit already prints' % (

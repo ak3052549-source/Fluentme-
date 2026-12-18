@@ -42,8 +42,8 @@ export const C1U3_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "There is no ___ that the figures moved at all.",
-        "q": "There is no ___ that the figures moved at all.",
+        "prompt": "There was no ___ that the stock had run down.",
+        "q": "There was no ___ that the stock had run down.",
         "options": [
             "indication",
             "proportion",
@@ -72,10 +72,10 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it is widely held that the budget was the constraint.",
-            "it is widely hold that the budget was the constraint.",
-            "it is widely held that the budget the constraint.",
-            "it is widely held that the budget was constrained the plan."
+            "it is still widely held that the tender was decided in advance.",
+            "it is still widely hold that the tender was decided in advance.",
+            "it is still widely held that the tender the decision in advance.",
+            "it is still widely held that the tender was decided by them in advance."
         ],
         "answer": 0,
         "why": "The participle is held, and the clause after that needs a verb of its own."
@@ -85,10 +85,10 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it is generally agreed that the terms were read aloud.",
-            "it is generally agree that the terms were read aloud.",
-            "it is generally agreed that the terms read aloud.",
-            "it is generally agreed that the terms were read aloud by them aloud."
+            "it is now generally agreed that the minutes were taken down wrongly.",
+            "it is now generally agree that the minutes were taken down wrongly.",
+            "it is now generally agreed that the minutes taken down wrongly.",
+            "it is now generally agreed that the minutes were taken down wrongly by them wrongly."
         ],
         "answer": 0,
         "why": "Agreed is the participle, and the passive clause needs were."
@@ -98,10 +98,10 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the milestone is widely held to have slipped again.",
-            "the milestone is widely held to has slipped again.",
-            "the milestone is widely hold to have slipped again.",
-            "the milestone widely held to have slipped again."
+            "the order is widely held to have been placed twice.",
+            "the order is widely held to has been placed twice.",
+            "the order is widely hold to have been placed twice.",
+            "the order widely held to have been placed twice."
         ],
         "answer": 0,
         "why": "Held takes to + perfect infinitive, and the passive needs is."
@@ -109,12 +109,12 @@ export const C1U3_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You prepared the report from the minutes. Which sentence says this?",
+        "prompt": "She wrote the summary from the recording. Which sentence says this?",
         "options": [
-            "We drew up the report from the minutes.",
-            "We drew up it from the minutes.",
-            "We drawn up the report from the minutes.",
-            "We drew the minutes up from the report."
+            "She drew up the summary from the recording.",
+            "She drew up it from the recording.",
+            "She drawn up the summary from the recording.",
+            "She drew the recording up from the summary."
         ],
         "answer": 0,
         "why": "Draw up takes the object after it, and the pronoun goes between draw and up.",
@@ -123,12 +123,12 @@ export const C1U3_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The report describes in order what was decided and what was rejected. Which sentence says this?",
+        "prompt": "The note lists in order what was agreed and what was held back. Which sentence says this?",
         "options": [
-            "The report sets out the decision and the rejected objection in order.",
-            "The report sets out it in order, decision first and objection second.",
-            "The report sets it out what was decided and what was rejected.",
-            "The report sets out it to record the decision and the objection."
+            "The note sets out what was agreed and what was held back.",
+            "The note sets it out what was agreed and what was held back.",
+            "The note sets out it to record the agreement and the hold-back.",
+            "The note sets out them in order, agreement first and hold-back second."
         ],
         "answer": 0,
         "why": "Set out takes the object after it; a pronoun goes between set and out.",

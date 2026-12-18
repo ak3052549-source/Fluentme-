@@ -15,8 +15,8 @@ export const C1U11_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ministry's own ___ confirmed one figure and stopped there.",
-        "q": "The ministry's own ___ confirmed one figure and stopped there.",
+        "prompt": "The company's own ___ confirmed one figure and would not go further.",
+        "q": "The company's own ___ confirmed one figure and would not go further.",
         "options": [
             "spokesman",
             "shareholder",
@@ -28,8 +28,8 @@ export const C1U11_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ above me decides what I may print.",
-        "q": "The ___ above me decides what I may print.",
+        "prompt": "The ___ above me decides which stories run.",
+        "q": "The ___ above me decides which stories run.",
         "options": [
             "hierarchy",
             "faction",
@@ -41,8 +41,8 @@ export const C1U11_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ here is to label comment as comment, and this page does not.",
-        "q": "The ___ here is to label comment as comment, and this page does not.",
+        "prompt": "The ___ here is to mark opinion as opinion, and this page does not.",
+        "q": "The ___ here is to mark opinion as opinion, and this page does not.",
         "options": [
             "convention",
             "hierarchy",
@@ -54,8 +54,8 @@ export const C1U11_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Where a second source belonged, the page carried ___.",
-        "q": "Where a second source belonged, the page carried ___.",
+        "prompt": "Where a named source belonged, the piece carried ___.",
+        "q": "Where a named source belonged, the piece carried ___.",
         "options": [
             "speculation",
             "convention",
@@ -107,30 +107,30 @@ export const C1U11_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The paper promoted the plan enthusiastically for three weeks. Which sentence says this?",
+        "prompt": "The magazine promoted the film enthusiastically for a month. Which sentence says this?",
         "options": [
-            "The paper talked the plan up for three weeks.",
-            "The paper talked up the plan it for three weeks.",
-            "The paper talked on the plan up for three weeks.",
-            "The paper was talked up the plan for three weeks."
+            "The magazine talked the film up for a month.",
+            "The magazine talked up the film it for a month.",
+            "The magazine talked on the film up for a month.",
+            "The magazine was talked up the film for a month."
         ],
         "answer": 0,
-        "why": "Talk up takes its object between the verb and up, or after it: talked the plan up.",
+        "why": "Talk up takes its object between the verb and up, or after it: talked the film up.",
         "asked": true,
         "target": "talk up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The report gave the delay more weight than it deserved. Which sentence says this?",
+        "prompt": "The summary gave the risk more weight than it deserved. Which sentence says this?",
         "options": [
-            "The report played up the delay.",
-            "The report played the delay up it.",
-            "The report played on the delay up.",
-            "The report was played up the delay."
+            "The summary played up the risk.",
+            "The summary played the risk up it.",
+            "The summary played on the risk up.",
+            "The summary was played up the risk."
         ],
         "answer": 0,
-        "why": "Play up means emphasise: played up the delay.",
+        "why": "Play up means emphasise: played up the risk.",
         "asked": true,
         "target": "play up"
     },
@@ -139,7 +139,7 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the editor say about the spin?",
         "options": [
-            "It was in the headline, not in the paragraph.",
+            "The headline carried it; the paragraph did not.",
             "It was in the paragraph, not in the headline.",
             "It was in the archive, not in the filing.",
             "It was in the filing, not in the archive."
