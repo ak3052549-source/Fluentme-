@@ -25,7 +25,7 @@ export const C1U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The board allocated it in June, and nobody has revisited it since.",
-                "ar": "المجلس خصّصها في يونيو، ولم يعد أحد إليه منذ ذلك الحين."
+                "ar": "المجلس خصّصه في يونيو، ولم يعد أحد إليه منذ ذلك الحين."
             },
             {
                 "who": "A",
@@ -49,8 +49,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "So the order is the meeting. What parameter do we set first?",
-                "ar": "فالترتيب هو الاجتماع. وأي مُعامل نضبطه أولًا؟"
+                "en": "So the order is what this meeting is about. What parameter do we set first?",
+                "ar": "فالترتيب هو ما يدور حوله هذا الاجتماع. وأي مُعامل نضبطه أولًا؟"
             },
             {
                 "who": "B",
@@ -94,13 +94,13 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Cutting the subsidy halves the bus fare's cover, and turnover falls with the fares.",
-                "ar": "قطع الدعم ينصّف تغطية أجرة الحافلة، ورقم الأعمال يهبط مع الأجرة."
+                "en": "Cutting the subsidy takes away the half of the bus fare it covers, and turnover falls as the fare rises.",
+                "ar": "قطع الدعم يزيل النصف الذي يغطيه من أجرة الحافلة، ورقم الأعمال يهبط مع ارتفاع الأجرة."
             },
             {
                 "who": "A",
-                "en": "And the second van, until March?",
-                "ar": "والشاحنة الثانية، إلى مارس؟"
+                "en": "And the second van, which we have until March?",
+                "ar": "والعربة الثانية، التي نملكها إلى مارس؟"
             },
             {
                 "who": "B",
@@ -153,8 +153,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Halt it, and keep the first one running, which is what we decided.",
-                "ar": "أوقفه، وأبقِ الأول قائمًا، وهذا ما قررناه."
+                "en": "Halt it, and keep the first launch running, which is what we decided.",
+                "ar": "أوقفه، وأبقِ الإطلاق الأول قائمًا، وهذا ما قررناه."
             },
             {
                 "who": "A",
@@ -188,8 +188,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Does the second hire offset the first loss?",
-                "ar": "وهل يعوّض التعيين الثاني الخسارة الأولى؟"
+                "en": "Does the second hire offset the year-one loss?",
+                "ar": "وهل يعوّض التعيين الثاني خسارة السنة الأولى؟"
             },
             {
                 "who": "B",
@@ -213,8 +213,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Welfare spending, and nobody will defend it; the launch was halted last week.",
-                "ar": "الإنفاق على الرفاه، ولن يدافع عنه أحد؛ وقد أُوقف الإطلاق الأسبوع الماضي."
+                "en": "Welfare spending, and nobody will defend it.",
+                "ar": "الإنفاق على الرفاه، ولن يدافع عنه أحد."
             }
         ]
     },
@@ -268,7 +268,7 @@ export const C1U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Roughly what does it cost?",
-                "ar": "وكم تكلف قرابة؟"
+                "ar": "وكم تكلف تقريبًا؟"
             },
             {
                 "who": "B",
@@ -312,8 +312,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A third of them are on temporary contracts, and the notices went out before our meeting.",
-                "ar": "ثلثهم بعقود مؤقتة، وقد خرجت الإشعارات قبل اجتماعنا."
+                "en": "They do. A third of them are on temporary contracts, and the notices went out before our meeting.",
+                "ar": "يعرفون. ثلثهم بعقود مؤقتة، وقد خرجت الإشعارات قبل اجتماعنا."
             },
             {
                 "who": "A",
@@ -322,8 +322,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Bring both on Monday. Tuesday is when people stop reading.",
-                "ar": "اجلب الاثنين معًا يوم الاثنين. الثلاثاء هو حين يتوقف الناس عن القراءة."
+                "en": "Bring both figures on Monday. Tuesday is when people stop reading.",
+                "ar": "اجلب الرقمين معًا يوم الاثنين. الثلاثاء هو حين يتوقف الناس عن القراءة."
             }
         ]
     }

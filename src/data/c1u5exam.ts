@@ -55,8 +55,8 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The price has climbed ___ since spring, without one jump.",
-        "q": "The price has climbed ___ since spring, without one jump.",
+        "prompt": "The price has climbed ___ since spring, without a single jump.",
+        "q": "The price has climbed ___ since spring, without a single jump.",
         "options": [
             "steadily",
             "roughly",
@@ -74,7 +74,7 @@ export const C1U5_EXAM = [
             "had the goods arrived on time, the contract would have been signed.",
             "if had the goods arrived on time, the contract would have been signed.",
             "had the goods arrive on time, the contract would have been signed.",
-            "had the goods arrived on time, the contract would be signed."
+            "had the goods arrived on time, the contract will be signed."
         ],
         "answer": 0,
         "why": "Had + subject + participle replaces if had, and the result takes would have."
@@ -136,7 +136,7 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, which cost does she call dominant?",
+        "prompt": "In Listening 1, which cost does the speaker call dominant?",
         "options": [
             "The wage bill.",
             "The levy.",
@@ -171,6 +171,6 @@ export const C1U5_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"Bring both on Monday. Tuesday is when people stop reading.\""
+        "why": "\"Bring both figures on Monday. Tuesday is when people stop reading.\""
     }
 ];

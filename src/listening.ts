@@ -309,7 +309,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, in which year does the second hire pay for itself?", options: ["Year two.", "Year one.", "Both years.", "Neither year."], answer: 0, why: "\"Only in year two, which means the saving is imaginary when we need it.\"" },
     ],
     D230: [
-        { q: "In Listening 3, what does he say about Tuesday?", options: ["That is when people stop reading.", "That is when the review starts.", "That is when the numbers arrive.", "That is when the board signs."], answer: 0, why: "\"Bring both on Monday. Tuesday is when people stop reading.\"" },
+        { q: "In Listening 3, what does he say about Tuesday?", options: ["That is when people stop reading.", "That is when the review starts.", "That is when the numbers arrive.", "That is when the board signs."], answer: 0, why: "\"Bring both figures on Monday. Tuesday is when people stop reading.\"" },
     ],
     D225: [
         { q: "In Listening 1, what does accountability mean here?", options: ["The name, not the department.", "The department, not the name.", "A statement to the newspaper.", "A review with no date."], answer: 0, why: "\"And accountability means the name is on the page, not the department.\"" },
