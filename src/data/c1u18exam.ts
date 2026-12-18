@@ -1,0 +1,169 @@
+// C1U18 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+export const C1U18_EXAM = [
+    {
+        "kind": "word",
+        "prompt": "Two firms became one on 1 June, and the ___ took a year to agree.",
+        "q": "Two firms became one on 1 June, and the ___ took a year to agree.",
+        "options": [
+            "merger",
+            "segment",
+            "line-up",
+            "deployment"
+        ],
+        "answer": 0,
+        "why": "A merger is the joining of two organisations into one."
+    },
+    {
+        "kind": "word",
+        "prompt": "Work already under way is in the ___, and the change does not touch it.",
+        "q": "Work already under way is in the ___, and the change does not touch it.",
+        "options": [
+            "pipeline",
+            "succession",
+            "orientation",
+            "resistance"
+        ],
+        "answer": 0,
+        "why": "The pipeline is the work that is under way and not finished."
+    },
+    {
+        "kind": "word",
+        "prompt": "The move is ___, so each office changes on its own date.",
+        "q": "The move is ___, so each office changes on its own date.",
+        "options": [
+            "progressive",
+            "instant",
+            "functional",
+            "inclined"
+        ],
+        "answer": 0,
+        "why": "Progressive means happening in steps rather than at once."
+    },
+    {
+        "kind": "word",
+        "prompt": "Who decides stays with the board, because the ___ does not move.",
+        "q": "Who decides stays with the board, because the ___ does not move.",
+        "options": [
+            "governance",
+            "deployment",
+            "expansion",
+            "cooperation"
+        ],
+        "answer": 0,
+        "why": "Governance is the way decisions are made and controlled."
+    },
+    {
+        "kind": "word",
+        "prompt": "___ was planned in May, so nobody was surprised in September.",
+        "q": "___ was planned in May, so nobody was surprised in September.",
+        "options": [
+            "succession",
+            "integration",
+            "adaptation",
+            "emergence"
+        ],
+        "answer": 0,
+        "why": "Succession is the process of one person following another."
+    },
+    {
+        "kind": "grammar",
+        "q": "Which sentence is correct?",
+        "options": [
+            "by June the team will have been working in one office for a year.",
+            "by June the team will have worked in one office for a year been.",
+            "by June the team will have been work in one office for a year.",
+            "by June the team will been working in one office for a year."
+        ],
+        "answer": 0,
+        "why": "A duration up to a future point takes will have been + -ing."
+    },
+    {
+        "kind": "grammar",
+        "q": "Which sentence is correct?",
+        "options": [
+            "by October the two records will have been merged into one.",
+            "by October the two records will have been merging into one.",
+            "by October the two records will have merge into one.",
+            "by October the two records will has been merged into one."
+        ],
+        "answer": 0,
+        "why": "A completed result takes will have + past participle, not the continuous."
+    },
+    {
+        "kind": "grammar",
+        "q": "Which sentence is correct?",
+        "options": [
+            "how long will the second desk have been running by December?",
+            "how long will the second desk have run by December been?",
+            "how long the second desk will have been running by December?",
+            "how long will the second desk have been run by December?"
+        ],
+        "answer": 0,
+        "why": "The question keeps the subject after will and takes have been + -ing."
+    },
+    {
+        "kind": "pattern",
+        "q": "They reduced the old team gradually until it stopped in June. Which sentence says this?",
+        "options": [
+            "They wound the old team down.",
+            "They wound down it.",
+            "They wound down the old team it.",
+            "They were wound down the old team."
+        ],
+        "answer": 0,
+        "target": "wind down",
+        "why": "Wind down is separable: the object follows the particle or sits between them."
+    },
+    {
+        "kind": "pattern",
+        "q": "The old rules moved into the new arrangement for six months. Which sentence says this?",
+        "options": [
+            "They carried the old rules over for six months.",
+            "They carried over them for six months.",
+            "They carried over the old rules it for six months.",
+            "They were carried over the old rules for six months."
+        ],
+        "answer": 0,
+        "target": "carry over",
+        "why": "Carry over is separable: the object follows the particle or sits between them."
+    },
+    {
+        "kind": "listen",
+        "prompt": "In Listening 1, what does the director say the structural change removes?",
+        "options": [
+            "One layer.",
+            "One office.",
+            "One budget.",
+            "One manager."
+        ],
+        "answer": 0,
+        "listenIndex": 1,
+        "why": "\"The structural change is one layer fewer, not one office fewer.\""
+    },
+    {
+        "kind": "listen",
+        "prompt": "In Listening 2, where does the director say the resistance came from?",
+        "options": [
+            "The middle.",
+            "The top.",
+            "The board.",
+            "The client."
+        ],
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"The resistance came from the middle and not the top, and it is fair.\""
+    },
+    {
+        "kind": "listen",
+        "prompt": "In Listening 3, how many dates does the page carry?",
+        "options": [
+            "Three.",
+            "One.",
+            "Two.",
+            "Five."
+        ],
+        "answer": 0,
+        "listenIndex": 3,
+        "why": "\"One page, three dates, and no sentence that begins with we are excited.\""
+    }
+];

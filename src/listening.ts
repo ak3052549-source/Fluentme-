@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D267: [
+        { q: "In Listening 1, what does the director say the structural change removes?", options: ["One layer.", "One office.", "One budget.", "One manager."], answer: 0, why: '"The structural change is one layer fewer, not one office fewer."' },
+    ],
+    D268: [
+        { q: "In Listening 2, where does the director say the resistance came from?", options: ["The middle.", "The top.", "The board.", "The client."], answer: 0, why: '"The resistance came from the middle and not the top, and it is fair."' },
+    ],
+    D269: [
+        { q: "In Listening 3, how many dates does the page carry?", options: ["Three.", "One.", "Two.", "Five."], answer: 0, why: '"One page, three dates, and no sentence that begins with we are excited."' },
+    ],
     D264: [
         { q: "In Listening 1, what does the record show happened on 9 May?", options: ["A second occurrence.", "A second memo.", "A second payment.", "A second letter."], answer: 0, why: '"So one occurrence on 4 May, and the record shows a second on 9 May."' },
     ],
@@ -2286,6 +2295,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D264: { a: 'مسؤولة الشكاوى', b: 'المدير' },
     D265: { a: 'مسؤولة الشكاوى', b: 'المدير' },
     D266: { a: 'مسؤولة الشكاوى', b: 'المدير' },
+    D267: { a: 'المديرة', b: 'قائد الفريق' },
+    D268: { a: 'المديرة', b: 'قائد الفريق' },
+    D269: { a: 'المديرة', b: 'قائد الفريق' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

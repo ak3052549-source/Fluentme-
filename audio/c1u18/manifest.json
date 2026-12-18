@@ -1,0 +1,681 @@
+{
+    "unit": "C1U18",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U18-1-natural.mp3",
+            "text": "merger",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɜːdʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-1-slow.mp3",
+            "text": "merger",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɜːdʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-2-natural.mp3",
+            "text": "merge",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɜːdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-2-slow.mp3",
+            "text": "merge",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɜːdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-3-natural.mp3",
+            "text": "integration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪntᵻɡɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-3-slow.mp3",
+            "text": "integration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪntᵻɡɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-4-natural.mp3",
+            "text": "integrated",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪntᵻɡɹˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/C1U18-4-slow.mp3",
+            "text": "integrated",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪntᵻɡɹˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/C1U18-5-natural.mp3",
+            "text": "deployment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻplˈɔɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-5-slow.mp3",
+            "text": "deployment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻplˈɔɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-6-natural.mp3",
+            "text": "activate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæktᵻvˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-6-slow.mp3",
+            "text": "activate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæktᵻvˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-7-natural.mp3",
+            "text": "newly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈuːli"
+        },
+        {
+            "file": "public/wordaudio/C1U18-7-slow.mp3",
+            "text": "newly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈuːli"
+        },
+        {
+            "file": "public/wordaudio/C1U18-8-natural.mp3",
+            "text": "structural",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈʌktʃɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-8-slow.mp3",
+            "text": "structural",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈʌktʃɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-9-natural.mp3",
+            "text": "segment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛɡmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-9-slow.mp3",
+            "text": "segment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛɡmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-10-natural.mp3",
+            "text": "functional",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈʌŋkʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-10-slow.mp3",
+            "text": "functional",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈʌŋkʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-11-natural.mp3",
+            "text": "pipeline",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈaɪplaɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U18-11-slow.mp3",
+            "text": "pipeline",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈaɪplaɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U18-12-natural.mp3",
+            "text": "institutional",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪnstɪtˈuːʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-12-slow.mp3",
+            "text": "institutional",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪnstɪtˈuːʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-14-natural.mp3",
+            "text": "carry over",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæɹi ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-14-slow.mp3",
+            "text": "carry over",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæɹi ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-15-natural.mp3",
+            "text": "emergence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmˈɜːdʒəns"
+        },
+        {
+            "file": "public/wordaudio/C1U18-15-slow.mp3",
+            "text": "emergence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmˈɜːdʒəns"
+        },
+        {
+            "file": "public/wordaudio/C1U18-16-natural.mp3",
+            "text": "orientation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɔːɹiəntˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-16-slow.mp3",
+            "text": "orientation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɔːɹiəntˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-17-natural.mp3",
+            "text": "adaptation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌædæptˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-17-slow.mp3",
+            "text": "adaptation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌædæptˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-18-natural.mp3",
+            "text": "progressive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəɡɹˈɛsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U18-18-slow.mp3",
+            "text": "progressive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəɡɹˈɛsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U18-19-natural.mp3",
+            "text": "absorb",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐbsˈɔːɹb"
+        },
+        {
+            "file": "public/wordaudio/C1U18-19-slow.mp3",
+            "text": "absorb",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐbsˈɔːɹb"
+        },
+        {
+            "file": "public/wordaudio/C1U18-20-natural.mp3",
+            "text": "expansion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkspˈænʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-20-slow.mp3",
+            "text": "expansion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkspˈænʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-21-natural.mp3",
+            "text": "wind down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈaɪnd dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U18-21-slow.mp3",
+            "text": "wind down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈaɪnd dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U18-22-natural.mp3",
+            "text": "resistance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻsˈɪstəns"
+        },
+        {
+            "file": "public/wordaudio/C1U18-22-slow.mp3",
+            "text": "resistance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻsˈɪstəns"
+        },
+        {
+            "file": "public/wordaudio/C1U18-23-natural.mp3",
+            "text": "governance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈʌvɚnəns"
+        },
+        {
+            "file": "public/wordaudio/C1U18-23-slow.mp3",
+            "text": "governance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈʌvɚnəns"
+        },
+        {
+            "file": "public/wordaudio/C1U18-24-natural.mp3",
+            "text": "organizational",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɔːɹɡɐnᵻzˈeɪʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-24-slow.mp3",
+            "text": "organizational",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɔːɹɡɐnᵻzˈeɪʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-25-natural.mp3",
+            "text": "stimulate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɪmjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-25-slow.mp3",
+            "text": "stimulate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɪmjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-26-natural.mp3",
+            "text": "unite",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "juːnˈaɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-26-slow.mp3",
+            "text": "unite",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "juːnˈaɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-27-natural.mp3",
+            "text": "reporting",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻpˈɔːɹɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-27-slow.mp3",
+            "text": "reporting",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻpˈɔːɹɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-28-natural.mp3",
+            "text": "instant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnstənt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-28-slow.mp3",
+            "text": "instant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnstənt"
+        },
+        {
+            "file": "public/wordaudio/C1U18-29-natural.mp3",
+            "text": "succession",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səksˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-29-slow.mp3",
+            "text": "succession",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səksˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-30-natural.mp3",
+            "text": "successor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səksˈɛsɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-30-slow.mp3",
+            "text": "successor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səksˈɛsɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U18-31-natural.mp3",
+            "text": "large-scale",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɑːɹdʒskˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-31-slow.mp3",
+            "text": "large-scale",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɑːɹdʒskˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U18-32-natural.mp3",
+            "text": "line-up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈlaɪˌnʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U18-32-slow.mp3",
+            "text": "line-up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈlaɪˌnʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U18-33-natural.mp3",
+            "text": "sophisticated",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səfˈɪstᵻkˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/C1U18-33-slow.mp3",
+            "text": "sophisticated",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səfˈɪstᵻkˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/C1U18-34-natural.mp3",
+            "text": "inclined",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪŋklˈaɪnd"
+        },
+        {
+            "file": "public/wordaudio/C1U18-34-slow.mp3",
+            "text": "inclined",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪŋklˈaɪnd"
+        },
+        {
+            "file": "public/wordaudio/C1U18-35-natural.mp3",
+            "text": "free up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈiː ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U18-35-slow.mp3",
+            "text": "free up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈiː ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U18-13-natural.mp3",
+            "text": "cooperation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌoʊɒpəˈɹeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-13-slow.mp3",
+            "text": "cooperation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌoʊɒpəˈɹeɪʃən"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U18S-1-sentence.mp3",
+            "text": "The merger takes effect on 1 June and nobody loses a job.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-2-sentence.mp3",
+            "text": "The two support desks merge into one in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-3-sentence.mp3",
+            "text": "Integration of the two systems is the hard part.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-4-sentence.mp3",
+            "text": "The two files become one integrated record in July.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-5-sentence.mp3",
+            "text": "Deployment starts with the second office and not the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-6-sentence.mp3",
+            "text": "We activate the new account on the first of June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-7-sentence.mp3",
+            "text": "The newly created team has no manager yet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-8-sentence.mp3",
+            "text": "The structural change is one layer fewer, not one office fewer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-9-sentence.mp3",
+            "text": "The service segment keeps its own budget.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-10-sentence.mp3",
+            "text": "The functional split stays as it is for a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-11-sentence.mp3",
+            "text": "The pipeline is untouched by the change.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-12-sentence.mp3",
+            "text": "The institutional memory sits in two people.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-14-sentence.mp3",
+            "text": "We carry over the old rules for six months.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-15-sentence.mp3",
+            "text": "The emergence of a second problem delayed the first step.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-16-sentence.mp3",
+            "text": "Every new team gets two days of orientation.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-17-sentence.mp3",
+            "text": "Adaptation takes longer than the plan allows.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-18-sentence.mp3",
+            "text": "The progressive move to one system ends in December.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-19-sentence.mp3",
+            "text": "The larger team absorbs the smaller one in July.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-20-sentence.mp3",
+            "text": "The expansion adds one desk and no new layer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-21-sentence.mp3",
+            "text": "We wind down the old desk over two months.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-22-sentence.mp3",
+            "text": "The resistance came from the middle and not the top.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-23-sentence.mp3",
+            "text": "The governance stays with the board and does not move.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-24-sentence.mp3",
+            "text": "The organizational chart changes in one place only.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-25-sentence.mp3",
+            "text": "A named owner stimulates the first week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-26-sentence.mp3",
+            "text": "One page of rules unites the two desks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-27-sentence.mp3",
+            "text": "Reporting lines change once and then stay.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-28-sentence.mp3",
+            "text": "The change is not instant, whatever the memo says.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-29-sentence.mp3",
+            "text": "Succession is planned now so June is boring.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-30-sentence.mp3",
+            "text": "Her successor starts in September and shadows her.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-31-sentence.mp3",
+            "text": "A large-scale change needs a year and not a quarter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-32-sentence.mp3",
+            "text": "The new line-up has the same work and one fewer layer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-33-sentence.mp3",
+            "text": "The sophisticated system is the reason the move is slow.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-34-sentence.mp3",
+            "text": "The board is inclined to keep the second office open.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-35-sentence.mp3",
+            "text": "Two hours a week free up when the second meeting goes.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U18S-13-sentence.mp3",
+            "text": "Cooperation between the two desks is what makes the merger work.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

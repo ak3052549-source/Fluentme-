@@ -60,7 +60,22 @@ def main():
                 v = c.get(f)
                 if isinstance(v, str) and LATIN.search(v):
                     bad.append((os.path.basename(path), c.get('id', '?'), f, 'Latin letters in an Arabic field', v[:60]))
-    print('field_language_test: %d card(s) checked' % cards)
+    # Dialogue lines are the same pair of languages and fail the same way: unit
+    # 18 was written with an Arabic phrase inside an English line.
+    lines = 0
+    for path in sorted(glob.glob(os.path.join(DATA, '*dialogues.ts'))):
+        raw = io.open(path, encoding='utf-8').read()
+        m = re.search(r'export const ([A-Z0-9]+)_DIALOGUES = \[', raw)
+        if not m:
+            continue
+        for d in json.JSONDecoder().raw_decode(raw[m.end() - 1:])[0]:
+            for i, line in enumerate(d['lines'], 1):
+                lines += 1
+                if ARABIC.search(line.get('en', '')):
+                    bad.append((os.path.basename(path), '%s:%d' % (d['id'], i), 'en', 'Arabic in an English line', line['en'][:60]))
+                if LATIN.search(line.get('ar', '')):
+                    bad.append((os.path.basename(path), '%s:%d' % (d['id'], i), 'ar', 'Latin letters in an Arabic line', line['ar'][:60]))
+    print('field_language_test: %d card(s) and %d dialogue line(s) checked' % (cards, lines))
     for name, cid, f, what, v in bad:
         print('  %s %s .%s: %s: %s' % (name, cid, f, what, v))
     if bad:

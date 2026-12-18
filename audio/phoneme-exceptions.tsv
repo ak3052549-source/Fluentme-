@@ -4,3 +4,4 @@ prioritise	pɹaɪˈɒɹɪtaɪz	CMUdict has only the -ize spelling, prioritize, a
 adverse	ˈædˌvɜːɹs	CMUdict lists three pronunciations of adverse: AE0 D V ER1 S, AE1 D V ER2 S and AH0 D V ER1 S. The card is the adjective, which is stressed on the first syllable, and this is that string. The generator read the first entry and put the stress on the second syllable.
 excess	ˈɛksɛs	CMUdict marks the noun with the stress on the second syllable (IH0 K S EH1 S), which is the verb and the adjective; the noun in "in excess of" is stressed on the first. This is that string.
 sceptical	ˈskɛptɪkəl	CMUdict has only the American spelling, skeptical, and the level writes British -ical everywhere. This is the phonemes of the word as written.
+cooperation	kˌoʊɒpəˈɹeɪʃən	CMUdict gives K OW0 AA2 P ER0 EY1 SH AH0 N: the secondary stress on the second syllable is what the generator read as primary. The noun is stressed on the fourth syllable, and this is that string.
