@@ -209,13 +209,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Who does the protocol bind?", options: ["The researcher, not the sponsor.", "The sponsor, not the researcher.", "Both of them.", "Neither of them."], answer: 0, why: "\"The protocol binds us and leaves the sponsor free, which is the second problem.\"" },
     ],
     D250: [
-        { q: "In Listening 2, who was told to remove two rows?", options: ["The analyst.", "The sponsor.", "The participant.", "The chair."], answer: 0, why: "\"The analyst was told to take two rows out, by the sponsor's office.\"" },
+        { q: "In Listening 2, who was told to remove two rows?", options: ["The analyst.", "The sponsor.", "The participant.", "The chair."], answer: 0, why: "\"The sponsor's office told the analyst to take two rows out.\"" },
         { q: "What caused distress nobody expected?", options: ["The interview.", "The samples.", "The abstract.", "The consent form."], answer: 0, why: "\"The second one, and the interview left distress nobody had planned for.\"" },
         { q: "Who carries the benefit?", options: ["The sponsor.", "The second group.", "The committee.", "The analyst."], answer: 0, why: "\"Then the sponsor takes the benefit and carries none of the harm.\"" },
     ],
     D251: [
         { q: "In Listening 3, where should the promise be written?", options: ["In the second paragraph.", "In the last paragraph.", "In the attachment.", "In the abstract."], answer: 0, why: "\"Then the promise goes in the second paragraph, not the last.\"" },
-        { q: "What was accidentally left in the file?", options: ["Two names.", "Two rows.", "Two forms.", "Two dates."], answer: 0, why: "\"Then it carried two names accidentally, and neither should have been there.\"" },
+        { q: "What was accidentally left in the file?", options: ["Two names.", "Two rows.", "Two forms.", "Two dates."], answer: 0, why: "\"It also carried, accidentally, two names it should never have carried.\"" },
         { q: "Why did two participants stop?", options: ["They pulled out after the first interview.", "They were discharged.", "They moved site.", "They were not asked."], answer: 0, why: "\"After the first interview two of them pulled out, and nobody asked why.\"" },
     ],
     D246: [

@@ -10,7 +10,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The clinical trial started before this committee ever met, and that is the first thing wrong.",
-                "ar": "بدأت التجربة السريرية قبل أن يجتمع هذا المجلس قط، وهذا أول خطأ."
+                "ar": "بدأت التجربة السريرية قبل أن يجتمع هذا المجلس أصلًا، وهذا أول خطأ."
             },
             {
                 "who": "B",
@@ -80,12 +80,12 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Each participant is entitled by the letter to see the findings.",
-                "ar": "لكل مشارك، بحكم الخطاب، حق رؤية النتائج."
+                "ar": "لكل مشارك، بموجب النص، حق رؤية النتائج."
             },
             {
                 "who": "B",
-                "en": "Then send it to all of them, not only to those who ask.",
-                "ar": "إذن أرسله إلى كلهم، لا إلى من يطلب فقط."
+                "en": "Then send them to all of them, not only to those who ask.",
+                "ar": "إذن أرسليها إلى كلهم، لا إلى من يطلب فقط."
             },
             {
                 "who": "A",
@@ -95,7 +95,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then the next version binds both, or we do not sign it.",
-                "ar": "إذن تلزم النسخة القادمة الاثنين، أو لا نوقّعها."
+                "ar": "إذن تلزم النسخة القادمة كليهما، أو لا نوقّعها."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And bring it to the committee before the sponsor sees it.",
-                "ar": "وأحضره إلى المجلس قبل أن تراه الجهة الراعية."
+                "ar": "وأحضريه إلى المجلس قبل أن تراه الجهة الراعية."
             }
         ]
     },
@@ -139,7 +139,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The second team's competence was questioned, and nobody answered the question.",
-                "ar": "كُفاءة الفريق الثاني موضع تساؤل، ولم يجب أحد عن السؤال."
+                "ar": "شُكّك في كفاءة الفريق الثاني، ولم يجب أحد عن السؤال."
             },
             {
                 "who": "B",
@@ -178,13 +178,13 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Their samples are disposed of after the study, and nobody told them that either.",
-                "ar": "عيّناتهم تُتلف بعد الدراسة، ولم يخبرهم أحد بذلك أيضًا."
+                "en": "Their samples are kept for years after the study, and nobody told them that either.",
+                "ar": "تُحفظ عيّناتهم سنوات بعد الدراسة، ولم يخبرهم أحد بذلك أيضًا."
             },
             {
                 "who": "B",
-                "en": "Were they discharged before the second interview?",
-                "ar": "هل خرجوا من المستشفى قبل المقابلة الثانية؟"
+                "en": "And the discharge papers: did anyone leave before the second interview?",
+                "ar": "وماذا عن أوراق الخروج: هل خرج أحد قبل المقابلة الثانية؟"
             },
             {
                 "who": "A",
@@ -198,8 +198,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The abstract promised data the paper never gives, which is the second fault.",
-                "ar": "الملخص وعد ببيانات لا يقدمها البحث قط، وهذا هو الخطأ الثاني."
+                "en": "The abstract promised two rows of data the paper never prints, and that is the fault we can prove.",
+                "ar": "وعد الملخص بصفّين من البيانات لا ينشرها البحث، وهذا خطأ نستطيع إثباته."
             },
             {
                 "who": "B",
@@ -208,8 +208,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The analyst was told to take two rows out, by the sponsor's office.",
-                "ar": "طُلب من المحللة أن تحذف صفين، من مكتب الجهة الراعية."
+                "en": "The sponsor's office told the analyst to take two rows out.",
+                "ar": "مكتب الجهة الراعية طلب من المحللة أن تحذف صفّين."
             },
             {
                 "who": "B",
@@ -232,8 +232,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then it carried two names accidentally, and neither should have been there.",
-                "ar": "إذن حمل اسمين بالخطأ، ولم يكن ينبغي أن يكون أي منهما هناك."
+                "en": "It also carried, accidentally, two names it should never have carried.",
+                "ar": "وحمل أيضًا، بالخطأ، اسمين لم يكن ينبغي أن يحملهما."
             },
             {
                 "who": "A",
@@ -258,12 +258,12 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A comprehensive account was what they asked for, and they got a page.",
-                "ar": "تقرير شامل هو ما طلبوه، فحصلوا على صفحة."
+                "ar": "سرد شامل هو ما طلبوه، فحصلوا على صفحة."
             },
             {
                 "who": "B",
-                "en": "The two versions differ where it matters: who sees the data.",
-                "ar": "النسختان تختلفان حيث يهم الأمر: من يرى البيانات."
+                "en": "The form at the second site differs where it matters: who sees the data.",
+                "ar": "نموذج الموقع الثاني يختلف حيث يهم الأمر: من يرى البيانات."
             },
             {
                 "who": "A",
@@ -272,8 +272,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It was considerably bigger than the first.",
-                "ar": "كانت أكبر بكثير من الأولى."
+                "en": "The second site's form was considerably longer than ours.",
+                "ar": "كان نموذج الموقع الثاني أطول بكثير من نموذجنا."
             },
             {
                 "who": "A",
@@ -282,8 +282,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "What will happen to the samples is not spelled out anywhere.",
-                "ar": "ما سيحدث للعينات غير موضّح في أي مكان."
+                "en": "What will happen to the samples after the ten years is not spelled out anywhere: who may dispose of them, and when.",
+                "ar": "ما سيحدث للعينات بعد السنوات العشر غير موضّح في أي مكان: من يجوز له التخلص منها، ومتى."
             },
             {
                 "who": "A",
@@ -308,7 +308,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The last paragraph is where people stop reading.",
-                "ar": "الفقرة الأخيرة هي حيث يتوقف الناس عن القراءة."
+                "ar": "الفقرة الأخيرة هي التي يتوقف عندها الناس عن القراءة."
             },
             {
                 "who": "B",

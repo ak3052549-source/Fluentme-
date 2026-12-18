@@ -2,8 +2,8 @@
 export const C1U12_EXAM = [
     {
         "kind": "word",
-        "prompt": "The consent form promises the participants ___, which is the right to decide for themselves.",
-        "q": "The consent form promises the participants ___, which is the right to decide for themselves.",
+        "prompt": "The consent record is the only thing that protects the participants' ___.",
+        "q": "The consent record is the only thing that protects the participants' ___.",
         "options": [
             "autonomy",
             "equality",
@@ -15,8 +15,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The review names the ___ of the night shift, who worked and were not paid.",
-        "q": "The review names the ___ of the night shift, who worked and were not paid.",
+        "prompt": "The review names the ___ of the night shift in the second section.",
+        "q": "The review names the ___ of the night shift in the second section.",
         "options": [
             "exploitation",
             "documentation",
@@ -161,7 +161,7 @@ export const C1U12_EXAM = [
             "The chair."
         ],
         "answer": 0,
-        "why": "\"The analyst was told to take two rows out, by the sponsor's office.\"",
+        "why": "\"The sponsor's office told the analyst to take two rows out.\"",
         "listenIndex": 2
     },
     {
