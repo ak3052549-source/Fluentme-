@@ -131,6 +131,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D314: [
         { q: "In Listening 3, who finished the archive request?", options: ["Her mother.", "Her cousin.", "The keeper.", "The archive clerk."], answer: 0, why: '"My mother followed through for six years and got the last page in 2001."' },
     ],
+    D315: [
+        { q: "In Listening 1, who settled the championship?", options: ["A referee, in the last minute.", "The crowd, by a show of hands.", "The sponsor, in writing.", "Nobody at all; it was shared."], answer: 0, why: '"A championship that a referee decided in the last minute."' },
+    ],
+    D316: [
+        { q: "In Listening 2, what ended the season?", options: ["A stroke.", "A contract dispute.", "A transfer.", "A retirement speech."], answer: 0, why: '"A stroke took the season and the contract in one month."' },
+    ],
+    D317: [
+        { q: "In Listening 3, what arrived in March?", options: ["The bonus.", "The contract.", "The pension.", "The first payslip."], answer: 0, why: '"The bonus came in March, after the hours were worked in January."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2478,6 +2487,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D312: { a: 'صحافية', b: 'حفيدة' },
     D313: { a: 'صحافية', b: 'حفيدة' },
     D314: { a: 'صحافية', b: 'حفيدة' },
+    D315: { a: 'صحافية', b: 'مديرة متقاعدة' },
+    D316: { a: 'صحافية', b: 'مديرة متقاعدة' },
+    D317: { a: 'صحافية', b: 'مديرة متقاعدة' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

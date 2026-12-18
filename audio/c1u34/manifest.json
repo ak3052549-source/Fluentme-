@@ -1,0 +1,681 @@
+{
+    "unit": "C1U34",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U34-1-natural.mp3",
+            "text": "aspire",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐspˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-1-slow.mp3",
+            "text": "aspire",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐspˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-2-natural.mp3",
+            "text": "summit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌmɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U34-2-slow.mp3",
+            "text": "summit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌmɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U34-3-natural.mp3",
+            "text": "glory",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡlˈɔːɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U34-3-slow.mp3",
+            "text": "glory",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡlˈɔːɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U34-4-natural.mp3",
+            "text": "triumph",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈaɪʌmf"
+        },
+        {
+            "file": "public/wordaudio/C1U34-4-slow.mp3",
+            "text": "triumph",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈaɪʌmf"
+        },
+        {
+            "file": "public/wordaudio/C1U34-5-natural.mp3",
+            "text": "ego",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈiːɡoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-5-slow.mp3",
+            "text": "ego",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈiːɡoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-6-natural.mp3",
+            "text": "championship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈæmpiənʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U34-6-slow.mp3",
+            "text": "championship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈæmpiənʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U34-7-natural.mp3",
+            "text": "sporting",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɔːɹɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-7-slow.mp3",
+            "text": "sporting",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɔːɹɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-8-natural.mp3",
+            "text": "strive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U34-8-slow.mp3",
+            "text": "strive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U34-9-natural.mp3",
+            "text": "leap",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈiːp"
+        },
+        {
+            "file": "public/wordaudio/C1U34-9-slow.mp3",
+            "text": "leap",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈiːp"
+        },
+        {
+            "file": "public/wordaudio/C1U34-10-natural.mp3",
+            "text": "boost",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈuːst"
+        },
+        {
+            "file": "public/wordaudio/C1U34-10-slow.mp3",
+            "text": "boost",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈuːst"
+        },
+        {
+            "file": "public/wordaudio/C1U34-11-natural.mp3",
+            "text": "grind",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈaɪnd"
+        },
+        {
+            "file": "public/wordaudio/C1U34-11-slow.mp3",
+            "text": "grind",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈaɪnd"
+        },
+        {
+            "file": "public/wordaudio/C1U34-12-natural.mp3",
+            "text": "overcome",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌoʊvɚkˈʌm"
+        },
+        {
+            "file": "public/wordaudio/C1U34-12-slow.mp3",
+            "text": "overcome",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌoʊvɚkˈʌm"
+        },
+        {
+            "file": "public/wordaudio/C1U34-13-natural.mp3",
+            "text": "referee",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛfɚɹˈiː"
+        },
+        {
+            "file": "public/wordaudio/C1U34-13-slow.mp3",
+            "text": "referee",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛfɚɹˈiː"
+        },
+        {
+            "file": "public/wordaudio/C1U34-14-natural.mp3",
+            "text": "get ahead",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɛt ɐhˈɛd"
+        },
+        {
+            "file": "public/wordaudio/C1U34-14-slow.mp3",
+            "text": "get ahead",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɛt ɐhˈɛd"
+        },
+        {
+            "file": "public/wordaudio/C1U34-16-natural.mp3",
+            "text": "surrender",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɚɹˈɛndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-16-slow.mp3",
+            "text": "surrender",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɚɹˈɛndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-17-natural.mp3",
+            "text": "fade",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U34-17-slow.mp3",
+            "text": "fade",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U34-18-natural.mp3",
+            "text": "spoil",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɔɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U34-18-slow.mp3",
+            "text": "spoil",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɔɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U34-19-natural.mp3",
+            "text": "tragedy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈædʒədi"
+        },
+        {
+            "file": "public/wordaudio/C1U34-19-slow.mp3",
+            "text": "tragedy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈædʒədi"
+        },
+        {
+            "file": "public/wordaudio/C1U34-20-natural.mp3",
+            "text": "stroke",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/C1U34-20-slow.mp3",
+            "text": "stroke",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/C1U34-21-natural.mp3",
+            "text": "trap",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈæp"
+        },
+        {
+            "file": "public/wordaudio/C1U34-21-slow.mp3",
+            "text": "trap",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈæp"
+        },
+        {
+            "file": "public/wordaudio/C1U34-22-natural.mp3",
+            "text": "arena",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɚɹˈiːnə"
+        },
+        {
+            "file": "public/wordaudio/C1U34-22-slow.mp3",
+            "text": "arena",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɚɹˈiːnə"
+        },
+        {
+            "file": "public/wordaudio/C1U34-23-natural.mp3",
+            "text": "comeback",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌmbæk"
+        },
+        {
+            "file": "public/wordaudio/C1U34-23-slow.mp3",
+            "text": "comeback",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌmbæk"
+        },
+        {
+            "file": "public/wordaudio/C1U34-24-natural.mp3",
+            "text": "conquer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːŋkɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-24-slow.mp3",
+            "text": "conquer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːŋkɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-25-natural.mp3",
+            "text": "dominance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɑːmɪnəns"
+        },
+        {
+            "file": "public/wordaudio/C1U34-25-slow.mp3",
+            "text": "dominance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɑːmɪnəns"
+        },
+        {
+            "file": "public/wordaudio/C1U34-26-natural.mp3",
+            "text": "occupation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɑːkjʊpˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U34-26-slow.mp3",
+            "text": "occupation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɑːkjʊpˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U34-27-natural.mp3",
+            "text": "lifetime",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈaɪftaɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U34-27-slow.mp3",
+            "text": "lifetime",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈaɪftaɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U34-28-natural.mp3",
+            "text": "pity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɪɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U34-28-slow.mp3",
+            "text": "pity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɪɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U34-29-natural.mp3",
+            "text": "bonus",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈoʊnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U34-29-slow.mp3",
+            "text": "bonus",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈoʊnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U34-30-natural.mp3",
+            "text": "prominent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɑːmɪnənt"
+        },
+        {
+            "file": "public/wordaudio/C1U34-30-slow.mp3",
+            "text": "prominent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɑːmɪnənt"
+        },
+        {
+            "file": "public/wordaudio/C1U34-31-natural.mp3",
+            "text": "predecessor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɛdᵻsˌɛsɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-31-slow.mp3",
+            "text": "predecessor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɛdᵻsˌɛsɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-32-natural.mp3",
+            "text": "portfolio",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɔːɹtfˈoʊlɪˌoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-32-slow.mp3",
+            "text": "portfolio",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɔːɹtfˈoʊlɪˌoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-33-natural.mp3",
+            "text": "precious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɛʃəs"
+        },
+        {
+            "file": "public/wordaudio/C1U34-33-slow.mp3",
+            "text": "precious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɛʃəs"
+        },
+        {
+            "file": "public/wordaudio/C1U34-34-natural.mp3",
+            "text": "burn out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɜːn ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U34-34-slow.mp3",
+            "text": "burn out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɜːn ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U34-35-natural.mp3",
+            "text": "settle for",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛɾəl fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-35-slow.mp3",
+            "text": "settle for",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛɾəl fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U34-15-natural.mp3",
+            "text": "combat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmbˈæt"
+        },
+        {
+            "file": "public/wordaudio/C1U34-15-slow.mp3",
+            "text": "combat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmbˈæt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U34S-1-sentence.mp3",
+            "text": "She aspires to run the office she once cleaned.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-2-sentence.mp3",
+            "text": "He reached the summit of his trade at forty-one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-3-sentence.mp3",
+            "text": "The glory lasted a season and the debt lasted nine.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-4-sentence.mp3",
+            "text": "The triumph was real and it was also one afternoon.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-5-sentence.mp3",
+            "text": "His ego signed the contract before he read it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-6-sentence.mp3",
+            "text": "The championship paid less than the training did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-7-sentence.mp3",
+            "text": "A sporting career ends at an age when others begin.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-8-sentence.mp3",
+            "text": "They strive for a number nobody can define.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-9-sentence.mp3",
+            "text": "The leap from clerk to manager took one conversation.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-10-sentence.mp3",
+            "text": "The boost came from one client and left with him.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-11-sentence.mp3",
+            "text": "The grind is invisible in every account of success.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-12-sentence.mp3",
+            "text": "He had to overcome the language before the interview.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-13-sentence.mp3",
+            "text": "The referee decides and nobody appeals.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-14-sentence.mp3",
+            "text": "You get ahead by learning what nobody else will.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-16-sentence.mp3",
+            "text": "The surrender was quiet and it happened in a lift.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-17-sentence.mp3",
+            "text": "The name faded two years after the retirement.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-18-sentence.mp3",
+            "text": "One email spoiled eleven years of work.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-19-sentence.mp3",
+            "text": "The tragedy was that nobody had asked for the job.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-20-sentence.mp3",
+            "text": "A stroke ended the season and the contract.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-21-sentence.mp3",
+            "text": "The trap is a title with no authority.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-22-sentence.mp3",
+            "text": "The arena is a room with six chairs.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-23-sentence.mp3",
+            "text": "The comeback was financed by someone else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-24-sentence.mp3",
+            "text": "He conquered the market and then the market moved.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-25-sentence.mp3",
+            "text": "Their dominance lasted until the rules changed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-26-sentence.mp3",
+            "text": "The form asks for an occupation and not a salary.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-27-sentence.mp3",
+            "text": "A lifetime of shifts bought one flat and no pension.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-28-sentence.mp3",
+            "text": "Pity is not a promotion, whatever the tone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-29-sentence.mp3",
+            "text": "The bonus arrived in March and the hours in January.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-30-sentence.mp3",
+            "text": "The most prominent name in the file never worked there.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-31-sentence.mp3",
+            "text": "Her predecessor left the desk and the key.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-32-sentence.mp3",
+            "text": "His portfolio is four projects and one of them is real.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-33-sentence.mp3",
+            "text": "The only precious thing he kept was the first payslip.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-34-sentence.mp3",
+            "text": "She burned out in the third year and told nobody.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-35-sentence.mp3",
+            "text": "He settled for the title and gave up the budget.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U34S-15-sentence.mp3",
+            "text": "The firm combats turnover with a bigger car park.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
