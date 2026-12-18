@@ -805,11 +805,11 @@
   "text": "One email spoiled eleven years of work."
  },
  "C1U34S-19-sentence.mp3": {
-  "bytes": 44765,
-  "key": "0d78686d092cdb890a1939110623ae58",
-  "sha256": "eeda6fd9009fd77829aa0a59bdd6b2dbcaf2eb72e29d35d4499a34f4602ebe63",
+  "bytes": 66081,
+  "key": "ac5bfdc12896e96634fa9bf75a6c0098",
+  "sha256": "c8ce050ee4f00e3551e7b84a751ce415373b10f3ef08e9fdb1e1d32fd2d2dd7e",
   "slot": "sentence",
-  "text": "The tragedy was that nobody had asked for the job."
+  "text": "The collapse was a tragedy for four families and a scandal for the firm."
  },
  "C1U34S-2-sentence.mp3": {
   "bytes": 37660,
@@ -847,11 +847,11 @@
   "text": "The comeback was financed by someone else."
  },
  "C1U34S-24-sentence.mp3": {
-  "bytes": 41422,
-  "key": "a2826ef1f6827c3f614a5b100beaad0f",
-  "sha256": "fcf85b7df5091e72ead347ab9ef88cef2a055d57bed5a365c02ed99726605585",
+  "bytes": 49781,
+  "key": "f5db4e14ffc50723041ee8bce0e7c57f",
+  "sha256": "9eb3ab258a965d7873327742dd2ad53071771902ff5f39d1b5974b5fccd5a123",
   "slot": "sentence",
-  "text": "He conquered the market and then the market moved."
+  "text": "He conquered the market in two years and lost it in one."
  },
  "C1U34S-25-sentence.mp3": {
   "bytes": 46019,
@@ -924,11 +924,11 @@
   "text": "The only precious thing he kept was the first payslip."
  },
  "C1U34S-34-sentence.mp3": {
-  "bytes": 43929,
-  "key": "a709a0e2e1fdd22208a925ef78c28512",
-  "sha256": "5b0470d49ba0d8747fb82f3bc3a8a5aa9c6047096e9cce9987cd86d88f9752aa",
+  "bytes": 47691,
+  "key": "6fd8bc382b6ac246cd0733b3d93402eb",
+  "sha256": "7b1b36d37716fd43633e6b97735473f43726308884681b304ca6e9d09c89baf4",
   "slot": "sentence",
-  "text": "She burned out in the third year and told nobody."
+  "text": "She was burned out by the third year and told nobody."
  },
  "C1U34S-35-sentence.mp3": {
   "bytes": 43511,

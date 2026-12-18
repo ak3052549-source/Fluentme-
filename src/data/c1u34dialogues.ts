@@ -85,7 +85,7 @@ export const C1U34_DIALOGUES = [
             {
                 "who": "B",
                 "en": "In one that is sporting, yes: it ends when other people are beginning.",
-                "ar": "في المسيرة الخاصة بالرياضة نعم: تنتهي حين يبدأ الآخرون."
+                "ar": "في المسيرة الرياضية نعم: تنتهي حين يبدأ الآخرون."
             },
             {
                 "who": "A",
@@ -94,8 +94,8 @@ export const C1U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "As a grind she does not complain about, and as something they strive at for a figure nobody can define, which she says she had to overcome before she could stop.",
-                "ar": "كَكَدح لا تشكو منه، وكشيء يسعون جاهدين إليه من أجل رقم لا يستطيع أحد تعريفه، وتقول إنها كان عليها أن تتغلب عليه قبل أن تتوقف."
+                "en": "She calls it a grind she does not complain about, and says they strive for a figure nobody can define, which she had to overcome before she could stop.",
+                "ar": "تسميه كَدحًا لا تشكو منه، وتقول إنهم يسعون جاهدين إلى رقم لا يستطيع أحد تعريفه، وكان عليها أن تتغلب عليه قبل أن تتوقف."
             },
             {
                 "who": "A",
@@ -123,8 +123,8 @@ export const C1U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Her ego signed the contract before she had read it.",
-                "ar": "أناها وقّعت العقد قبل أن تقرأه."
+                "en": "Her ego signed it before she had read a line of it.",
+                "ar": "أناها وقّعته قبل أن تقرأ سطرًا منه."
             },
             {
                 "who": "A",
@@ -164,7 +164,7 @@ export const C1U34_DIALOGUES = [
             {
                 "who": "B",
                 "en": "A single message did, and it was not even hers.",
-                "ar": "رسالة واحدة، ولم تكن رسالتها."
+                "ar": "رسالة واحدة خرّبته، ولم تكن رسالتها هي."
             },
             {
                 "who": "A",
@@ -232,8 +232,8 @@ export const C1U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Four people in an arena that was a room with six chairs.",
-                "ar": "أربعة أشخاص في ساحة منافسة كانت غرفة بستة كراسي."
+                "en": "Four people, in an arena that turned out to be a room with six chairs.",
+                "ar": "أربعة أشخاص، في ساحة منافسة تبين أنها غرفة بستة كراسي."
             },
             {
                 "who": "A",
@@ -252,13 +252,13 @@ export const C1U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "She conquered it for two years, and then the market moved.",
-                "ar": "هيمنت عليه عامين، ثم انتقل السوق."
+                "en": "She conquered it in two years, and then the market moved.",
+                "ar": "استولت عليها في عامين، ثم انتقل السوق."
             },
             {
                 "who": "A",
-                "en": "How long did the lead hold?",
-                "ar": "وكم استمر التقدم؟"
+                "en": "And how long did that last?",
+                "ar": "وكم استمر ذلك؟"
             },
             {
                 "who": "B",
@@ -282,8 +282,8 @@ export const C1U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One flat, no pension, and a shoulder that hurts in winter.",
-                "ar": "شقة واحدة، وبلا معاش، وكتف يؤلم في الشتاء."
+                "en": "One flat, no pension, and a shoulder the cold gets into every winter.",
+                "ar": "شقة واحدة، وبلا معاش، وكتف يدخلها البرد كل شتاء."
             },
             {
                 "who": "A",
@@ -292,8 +292,8 @@ export const C1U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "No: pity is not a step up, whatever the tone it is said in.",
-                "ar": "لا: الشفقة ليست ترقية، أيًا كانت النبرة التي تقال بها."
+                "en": "No: pity is not a step up, whatever tone it is said in.",
+                "ar": "لا: الشفقة ليست ترقية، أيًا كانت النبرة التي يُقال بها."
             },
             {
                 "who": "A",
@@ -322,8 +322,8 @@ export const C1U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A portfolio of four projects, one of them real, a predecessor's key, the first payslip she calls the precious thing, a body that will not burn out again, and a promise to settle for nothing less.",
-                "ar": "حافظة أربعة مشاريع، أحدها حقيقي، ومفتاح سلفها، وأول قسيمة راتب تسميها الشيء العزيز جدًا، وجسد لن ينهك مرة أخرى، ووعد ألا تقبل بأقل."
+                "en": "A portfolio of four projects, one of them real. A predecessor's key that opens nothing. The first payslip, which she calls the precious thing. A body that will not burn out again. And a promise not to settle for less than that.",
+                "ar": "حافظة أربعة مشاريع، أحدها حقيقي. ومفتاح سلفها الذي لا يفتح شيئًا. وأول قسيمة راتب تسميها الشيء العزيز جدًا. وجسد لن يُنهك مرة أخرى. ووعد ألا تقبل بأقل من ذلك."
             }
         ]
     }

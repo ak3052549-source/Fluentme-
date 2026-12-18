@@ -36,7 +36,7 @@ export const C1U34_GRAMMAR = [
             "The deadline is about to pass."
         ],
         "example": "I am meeting the board on Monday. / I am going to ask for the budget. / I will take the smaller office. / The deadline is about to pass.",
-        "common_mistake_ar": "will للخطة المرتّبة|\\nI will meet the board on Monday, it is arranged.\\nصياغة صحيحة|\\nI am meeting the board on Monday, it is arranged.\\n",
+        "common_mistake_ar": "will للخطة المرتّبة|\\nThe room is booked, so I will meet the board on Monday.\\nصياغة صحيحة|\\nThe room is booked, so I am meeting the board on Monday.\\n",
         "words_used": [
             "C1U34-29"
         ],

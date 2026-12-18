@@ -15,8 +15,8 @@ export const C1U34_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Nobody sees the ___, only the result.",
-        "q": "Nobody sees the ___, only the result.",
+        "prompt": "Nobody sees the ___, only the finished report.",
+        "q": "Nobody sees the ___, only the finished report.",
         "options": [
             "grind",
             "bonus",
@@ -28,8 +28,8 @@ export const C1U34_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The promotion gave him a desk, no budget, and no way to leave. It was a ___.",
-        "q": "The promotion gave him a desk, no budget, and no way to leave. It was a ___.",
+        "prompt": "The promotion brought a desk, a title, and no budget. It was a ___.",
+        "q": "The promotion brought a desk, a title, and no budget. It was a ___.",
         "options": [
             "trap",
             "bonus",
@@ -41,21 +41,21 @@ export const C1U34_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The contest had an ___ and no audience.",
-        "q": "The contest had an ___ and no audience.",
+        "prompt": "Six chairs, one table, and two hundred people watching. That was the ___.",
+        "q": "Six chairs, one table, and two hundred people watching. That was the ___.",
         "options": [
             "arena",
             "occupation",
-            "portfolio",
-            "lifetime"
+            "lifetime",
+            "pity"
         ],
         "answer": 0,
         "why": "An arena is where a contest happens."
     },
     {
         "kind": "word",
-        "prompt": "She brought a ___ of four projects to the interview.",
-        "q": "She brought a ___ of four projects to the interview.",
+        "prompt": "She showed the panel four pieces of work and only one was finished. That set of work is her ___.",
+        "q": "She showed the panel four pieces of work and only one was finished. That set of work is her ___.",
         "options": [
             "portfolio",
             "bonus",
@@ -67,52 +67,52 @@ export const C1U34_EXAM = [
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "q": "The room is booked and the order is placed. Which sentence is correct?",
         "options": [
-            "we are meeting the supplier on Friday, and the order is placed.",
-            "we will meet the supplier on Friday, and the order is placed.",
-            "we meet the supplier on Friday, and the order is placed.",
-            "we are about to meet the supplier on Friday, and the order is placed."
+            "We are meeting the supplier on Friday.",
+            "We will meet the supplier on Friday.",
+            "We meet the supplier on Friday.",
+            "We are about to meet the supplier on Friday."
         ],
         "answer": 0,
         "why": "A plan already arranged takes the present continuous."
     },
     {
         "kind": "grammar",
-        "q": "The interview is in ten minutes and nothing is prepared. Which sentence is correct?",
+        "q": "The interview starts in five minutes and nothing is prepared. Which sentence is correct?",
         "options": [
             "I will answer the first question honestly.",
             "I am answering the first question honestly.",
             "I answer the first question honestly.",
-            "I am about to answering the first question honestly."
+            "I answering the first question honestly."
         ],
         "answer": 0,
         "why": "A decision made as you speak takes will."
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "q": "She has decided, and nothing is arranged yet. Which sentence is correct?",
         "options": [
-            "he is going to ask for a raise in June.",
-            "he will ask for a raise in June, he has decided.",
-            "he asks for a raise in June, he has decided.",
-            "he is asking for a raise in June, he has decided to."
+            "She is going to ask for a raise in June.",
+            "She will ask for a raise in June, she has decided.",
+            "She asks for a raise in June, she has decided.",
+            "She is asking for a raise in June, she has decided to."
         ],
         "answer": 0,
         "why": "An intention decided but not arranged takes going to."
     },
     {
         "kind": "pattern",
-        "q": "She worked until she could not continue. Which sentence says this?",
+        "q": "Two of the four stopped working entirely in the first year. Which sentence says this?",
         "options": [
-            "She burned out.",
-            "She burned out it.",
-            "She burned it out.",
-            "She was burned out by it."
+            "Two of them burned out.",
+            "Two of them burned out it.",
+            "Two of them burned it out.",
+            "Two of them were burning out it."
         ],
         "answer": 0,
         "target": "burn out",
-        "why": "Burn out is intransitive and takes no object."
+        "why": "Burn out takes no direct object."
     },
     {
         "kind": "pattern",
