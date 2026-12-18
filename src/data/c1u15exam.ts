@@ -129,7 +129,7 @@ export const C1U15_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the manager say he wants before the meeting?",
+        "prompt": "In Listening 1, what does the speaker say he wants before the meeting?",
         "options": [
             "The file.",
             "The room.",
@@ -142,7 +142,7 @@ export const C1U15_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what does the manager say started the whole dispute?",
+        "prompt": "In Listening 2, what does the speaker say set the whole dispute off?",
         "options": [
             "A casual remark.",
             "A missed deadline.",
@@ -151,11 +151,11 @@ export const C1U15_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"It started with a casual remark, made in the corridor.\""
+        "why": "\"The minutes have it: a casual word in the corridor set the whole thing off.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what does the manager say goes in the minutes?",
+        "prompt": "In Listening 3, what does the speaker say goes in the minutes?",
         "options": [
             "The date.",
             "The meaning.",

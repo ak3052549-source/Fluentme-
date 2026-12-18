@@ -14,8 +14,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Ours is time rather than money, and their plea is the same.",
-                "ar": "التماسنا وقت لا مال، والتماسهم هو نفسه."
+                "en": "Ours is time rather than money, and theirs is money.",
+                "ar": "التماسنا وقت لا مال، والتماسهم مال."
             },
             {
                 "who": "A",
@@ -30,12 +30,12 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then the recipient of that request was the wrong manager, and that is fixable today.",
-                "ar": "إذن مستقبل ذلك الطلب كان المدير الخطأ، وهذا يمكن إصلاحه اليوم."
+                "ar": "إذن متلقّي ذلك الطلب كان المدير الخطأ، وهذا يمكن إصلاحه اليوم."
             },
             {
                 "who": "B",
-                "en": "There is a single proposition and each team reads it its own way.",
-                "ar": "هناك اقتراح واحد، وكل فريق يقرأه بطريقته."
+                "en": "Then send it to the right one today; the proposition itself does not change.",
+                "ar": "إذن أرسله إلى المدير الصحيح اليوم؛ فالاقتراح نفسه لا يتغير."
             },
             {
                 "who": "A",
@@ -44,8 +44,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The delay hurt both teams, and notably the smaller one.",
-                "ar": "التأخير أضرّ بالفريقين، ولا سيما الأصغر."
+                "en": "I will. The delay hurt both teams, and notably the smaller one.",
+                "ar": "سأفعل. التأخير أضرّ بالفريقين، ولا سيما الأصغر."
             },
             {
                 "who": "A",
@@ -54,8 +54,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Both managers readily agreed the deadline was missed.",
-                "ar": "المديران وافقا بسهولة على أن الموعد فات."
+                "en": "The confusion is mine as well: I readily read the date as missed, and they read it as never set.",
+                "ar": "اللبس عندي أيضًا: قرأت الموعد فائتًا بسهولة، وقرأوه هم غير محدد أصلًا."
             },
             {
                 "who": "A",
@@ -64,8 +64,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is exactly what happened in the corridor.",
-                "ar": "هذا بالضبط ما حدث في الممر."
+                "en": "And that is exactly what happened in the corridor.",
+                "ar": "وذلك بالضبط ما حدث في الممر."
             },
             {
                 "who": "A",
@@ -80,12 +80,12 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Talk the whole hour through before anybody writes a word down.",
-                "ar": "تحدّثا الساعة كلها قبل أن يكتب أحد كلمة."
+                "ar": "تحدّث الساعة كلها قبل أن يكتب أحد كلمة."
             },
             {
                 "who": "B",
-                "en": "One email provoked an answer nobody had planned, and the tone followed.",
-                "ar": "رسالة واحدة أثارت ردًا لم يخطط له أحد، وتبعت النبرة."
+                "en": "Then let us do that now, because one email provoked an answer nobody had planned.",
+                "ar": "إذن لنفعل ذلك الآن، لأن رسالة واحدة أثارت ردًا لم يخطط له أحد."
             },
             {
                 "who": "A",
@@ -123,13 +123,13 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "What divides them is profound, and the schedule is not the cause.",
-                "ar": "ما يفرّق بينهما عميق، والجدول ليس السبب."
+                "en": "It divides the two teams more profoundly than the schedule ever did.",
+                "ar": "إنه يفرّق بين الفريقين بعمق أكثر مما فرّق الجدول يومًا."
             },
             {
                 "who": "A",
                 "en": "Nowhere is it more pronounced than in the second quarter.",
-                "ar": "ولا يظهر ذلك أشد من الربع الثاني."
+                "ar": "ولا يبدو ذلك أوضح منه في الربع الثاني."
             },
             {
                 "who": "B",
@@ -139,7 +139,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Every side notices the other's privilege and misses its own, mine included.",
-                "ar": "كل طرف يلاحظ امتياز الآخر ويغفل امتيازه، وأنا أيضًا."
+                "ar": "كل طرف يلاحظ امتياز الآخر ويغفل امتيازه، بما في ذلك امتيازي."
             },
             {
                 "who": "B",
@@ -163,8 +163,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It started with a casual remark, made in the corridor.",
-                "ar": "بدأ بملاحظة عابرة، قيلت في الممر."
+                "en": "The minutes have it: a casual word in the corridor set the whole thing off.",
+                "ar": "المحضر يذكره: كلمة عابرة في الممر أشعلت الأمر كله."
             },
             {
                 "who": "A",
@@ -178,8 +178,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The same minutes read differently by a diverse group is useful here.",
-                "ar": "قراءة المجموعة المتنوعة المحضر نفسه بشكل مختلف مفيدة هنا."
+                "en": "The same minutes, read by a diverse group, can be useful.",
+                "ar": "قراءة مجموعة متنوعة للمحضر نفسه قد تكون مفيدة."
             },
             {
                 "who": "B",
@@ -188,13 +188,13 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The first step was embraced by both teams; the second was argued over.",
-                "ar": "قُبلت الخطوة الأولى من الفريقين، وتُوجّه الجدل إلى الثانية."
+                "en": "The date was embraced by both teams; the wording was argued over.",
+                "ar": "قُبل التاريخ من الفريقين، وكان الجدل في الصياغة."
             },
             {
                 "who": "B",
-                "en": "If you exclude the second question the positions match.",
-                "ar": "إن استبعدت السؤال الثاني تتطابق المواقف."
+                "en": "If you exclude the wording, the positions match.",
+                "ar": "إن استبعدت الصياغة تتطابق المواقف."
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "You can watch the argument's evolution in the emails, and they are our record.",
-                "ar": "تستطيع أن ترى تطور الحجة في الرسائل، وهي سجلنا."
+                "en": "You can watch the argument's evolution in the emails, and they are the record.",
+                "ar": "تستطيعين أن تري تطور الحجة في الرسائل، وهي السجل."
             },
             {
                 "who": "A",
@@ -253,7 +253,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I have recounted it three times and the hour is always the same.",
-                "ar": "سردتها ثلاث مرات والساعة هي هي دائمًا."
+                "ar": "سردتها ثلاث مرات والساعة نفسها في كل مرة."
             },
             {
                 "who": "A",
@@ -263,7 +263,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The meaning is what we cannot write for them.",
-                "ar": "المعنى هو ما لا نستطيع كتابته عنهم."
+                "ar": "المعنى هو ما لا نستطيع كتابته لهم."
             },
             {
                 "who": "A",
@@ -278,17 +278,17 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "One step this week is enough, and two would undo it.",
-                "ar": "خطوة واحدة هذا الأسبوع تكفي، واثنتان ستفسدان الأمر."
+                "ar": "خطوة واحدة هذا الأسبوع تكفي، واثنتان ستفسدانها."
             },
             {
                 "who": "B",
-                "en": "Then one step, and I will say it to both teams myself.",
-                "ar": "إذن خطوة واحدة، وسأقولها للفريقين بنفسي."
+                "en": "Then one step, and I will put it in the minutes myself.",
+                "ar": "إذن خطوة واحدة، وسأضعها في المحضر بنفسي."
             },
             {
                 "who": "A",
                 "en": "Say it in their words and not in ours, or they will hear a decision.",
-                "ar": "قوليها بكلماتهم لا بكلماتنا، وإلا سمعوا قرارًا."
+                "ar": "قلها بكلماتهم لا بكلماتنا، وإلا سمعوا قرارًا."
             },
             {
                 "who": "B",
@@ -322,8 +322,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I will bring it back and we will read it out loud together.",
-                "ar": "سأعيدها ونقرأها معًا بصوت عالٍ."
+                "en": "I will send it, and we will read it out loud together.",
+                "ar": "سأرسلها، ونقرأها معًا بصوت عالٍ."
             }
         ]
     }

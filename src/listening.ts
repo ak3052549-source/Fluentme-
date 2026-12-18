@@ -177,13 +177,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, how many sentences does the page have?", options: ["Three.", "One.", "Two.", "Five."], answer: 0, why: '"One page, three sentences, and no adjective without an example beside it."' },
     ],
     D258: [
-        { q: "In Listening 1, what does the manager say he wants before the meeting?", options: ["The file.", "The room.", "The minutes.", "The date."], answer: 0, why: '"I want the file before the meeting, not after it."' },
+        { q: "In Listening 1, what does the speaker say he wants before the meeting?", options: ["The file.", "The room.", "The minutes.", "The date."], answer: 0, why: '"I want the file before the meeting, not after it."' },
     ],
     D259: [
-        { q: "In Listening 2, what does the manager say started the whole dispute?", options: ["A casual remark.", "A missed deadline.", "A written plan.", "A second meeting."], answer: 0, why: '"It started with a casual remark, made in the corridor."' },
+        { q: "In Listening 2, what does the speaker say set the whole dispute off?", options: ["A casual remark.", "A missed deadline.", "A written plan.", "A second meeting."], answer: 0, why: '"The minutes have it: a casual word in the corridor set the whole thing off."' },
     ],
     D260: [
-        { q: "In Listening 3, what does the manager say goes in the minutes?", options: ["The date.", "The meaning.", "The apology.", "The proposal."], answer: 0, why: '"The date goes in the minutes and the meaning stays in the room."' },
+        { q: "In Listening 3, what does the speaker say goes in the minutes?", options: ["The date.", "The meaning.", "The apology.", "The proposal."], answer: 0, why: '"The date goes in the minutes and the meaning stays in the room."' },
     ],
     D255: [
         { q: "In Listening 1, what does the editor say a ratio beside a total does?", options: ["It makes a small difference look large.", "It makes a large difference look small.", "It hides the sample size.", "It doubles the total."], answer: 0, why: '"A ratio beside a total makes a small difference look large."' },
