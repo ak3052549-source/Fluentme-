@@ -152,6 +152,7 @@ for t in \
     c1u17_pilot_test \
     c1u18_pilot_test \
     c1u19_pilot_test \
+    c1u20_pilot_test \
     dialogue_reuse_test \
     card_dialogue_echo_test \
     card_headword_unique_test \

@@ -1,0 +1,681 @@
+{
+    "unit": "C1U20",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U20-1-natural.mp3",
+            "text": "epidemic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɛpɪdˈɛmɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U20-1-slow.mp3",
+            "text": "epidemic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɛpɪdˈɛmɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U20-2-natural.mp3",
+            "text": "infect",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnfˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/C1U20-2-slow.mp3",
+            "text": "infect",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnfˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/C1U20-3-natural.mp3",
+            "text": "infectious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnfˈɛkʃəs"
+        },
+        {
+            "file": "public/wordaudio/C1U20-3-slow.mp3",
+            "text": "infectious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnfˈɛkʃəs"
+        },
+        {
+            "file": "public/wordaudio/C1U20-4-natural.mp3",
+            "text": "immunity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmjˈuːnᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U20-4-slow.mp3",
+            "text": "immunity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmjˈuːnᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U20-5-natural.mp3",
+            "text": "protective",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹətˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U20-5-slow.mp3",
+            "text": "protective",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹətˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U20-6-natural.mp3",
+            "text": "vaccination",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˌæksᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U20-6-slow.mp3",
+            "text": "vaccination",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˌæksᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U20-7-natural.mp3",
+            "text": "tobacco",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "təbˈækoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-7-slow.mp3",
+            "text": "tobacco",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "təbˈækoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-8-natural.mp3",
+            "text": "taxpayer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈækspeɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-8-slow.mp3",
+            "text": "taxpayer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈækspeɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-9-natural.mp3",
+            "text": "pharmaceutical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˌɑːɹmɐsˈuːɾɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U20-9-slow.mp3",
+            "text": "pharmaceutical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˌɑːɹmɐsˈuːɾɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U20-10-natural.mp3",
+            "text": "medication",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌɛdɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U20-10-slow.mp3",
+            "text": "medication",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌɛdɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U20-11-natural.mp3",
+            "text": "healthcare",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɛlθkɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-11-slow.mp3",
+            "text": "healthcare",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɛlθkɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-12-natural.mp3",
+            "text": "nursing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɜːsɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-12-slow.mp3",
+            "text": "nursing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɜːsɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-13-natural.mp3",
+            "text": "ward",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːɹd"
+        },
+        {
+            "file": "public/wordaudio/C1U20-13-slow.mp3",
+            "text": "ward",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːɹd"
+        },
+        {
+            "file": "public/wordaudio/C1U20-14-natural.mp3",
+            "text": "pill",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U20-14-slow.mp3",
+            "text": "pill",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U20-15-natural.mp3",
+            "text": "retreat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻtɹˈiːt"
+        },
+        {
+            "file": "public/wordaudio/C1U20-15-slow.mp3",
+            "text": "retreat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻtɹˈiːt"
+        },
+        {
+            "file": "public/wordaudio/C1U20-16-natural.mp3",
+            "text": "devastate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛvᵻstˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U20-16-slow.mp3",
+            "text": "devastate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛvᵻstˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U20-17-natural.mp3",
+            "text": "reside",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U20-17-slow.mp3",
+            "text": "reside",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U20-18-natural.mp3",
+            "text": "residential",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛzᵻdˈɛnʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U20-18-slow.mp3",
+            "text": "residential",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛzᵻdˈɛnʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U20-19-natural.mp3",
+            "text": "alongside",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐlˈɔŋsaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U20-19-slow.mp3",
+            "text": "alongside",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐlˈɔŋsaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U20-20-natural.mp3",
+            "text": "cooperate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "koʊˈɑːpɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U20-20-slow.mp3",
+            "text": "cooperate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "koʊˈɑːpɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U20-21-natural.mp3",
+            "text": "insider",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnsˈaɪdɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-21-slow.mp3",
+            "text": "insider",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnsˈaɪdɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-22-natural.mp3",
+            "text": "outsider",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "aʊtsˈaɪdɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-22-slow.mp3",
+            "text": "outsider",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "aʊtsˈaɪdɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-23-natural.mp3",
+            "text": "fundraising",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fʌndɹˈeɪzɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-23-slow.mp3",
+            "text": "fundraising",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fʌndɹˈeɪzɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-24-natural.mp3",
+            "text": "inequality",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪniːkwˈɔlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U20-24-slow.mp3",
+            "text": "inequality",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪniːkwˈɔlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U20-25-natural.mp3",
+            "text": "literacy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪɾɚɹəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U20-25-slow.mp3",
+            "text": "literacy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪɾɚɹəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U20-26-natural.mp3",
+            "text": "obesity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "oʊbˈiːsəɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U20-26-slow.mp3",
+            "text": "obesity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "oʊbˈiːsəɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U20-27-natural.mp3",
+            "text": "diabetes",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌaɪəbˈiːɾiːz"
+        },
+        {
+            "file": "public/wordaudio/C1U20-27-slow.mp3",
+            "text": "diabetes",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌaɪəbˈiːɾiːz"
+        },
+        {
+            "file": "public/wordaudio/C1U20-28-natural.mp3",
+            "text": "depression",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻpɹˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U20-28-slow.mp3",
+            "text": "depression",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻpɹˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U20-29-natural.mp3",
+            "text": "scale up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈeɪl ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U20-29-slow.mp3",
+            "text": "scale up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈeɪl ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U20-30-natural.mp3",
+            "text": "pass on",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈæs ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C1U20-30-slow.mp3",
+            "text": "pass on",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈæs ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C1U20-31-natural.mp3",
+            "text": "put down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˌʊt dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U20-31-slow.mp3",
+            "text": "put down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˌʊt dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U20-32-natural.mp3",
+            "text": "immune",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmjˈuːn"
+        },
+        {
+            "file": "public/wordaudio/C1U20-32-slow.mp3",
+            "text": "immune",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmjˈuːn"
+        },
+        {
+            "file": "public/wordaudio/C1U20-33-natural.mp3",
+            "text": "testing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛstɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-33-slow.mp3",
+            "text": "testing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛstɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-34-natural.mp3",
+            "text": "disorder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsˈɔːɹdɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-34-slow.mp3",
+            "text": "disorder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsˈɔːɹdɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U20-35-natural.mp3",
+            "text": "vaccinate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈæksᵻnˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U20-35-slow.mp3",
+            "text": "vaccinate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈæksᵻnˌeɪt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U20S-1-sentence.mp3",
+            "text": "The epidemic reached the second district in March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-2-sentence.mp3",
+            "text": "One case can infect a whole ward in a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-3-sentence.mp3",
+            "text": "The second variant is more infectious and less severe.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-4-sentence.mp3",
+            "text": "Immunity lasts longer than the first report suggested.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-5-sentence.mp3",
+            "text": "The protective effect was clearest in the oldest group.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-6-sentence.mp3",
+            "text": "Vaccination starts with the two northern districts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-7-sentence.mp3",
+            "text": "Tobacco costs the service more than the epidemic did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-8-sentence.mp3",
+            "text": "The taxpayer pays for the ward and the ward pays for nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-9-sentence.mp3",
+            "text": "The pharmaceutical budget doubled in two years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-10-sentence.mp3",
+            "text": "The medication costs more than the visits.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-11-sentence.mp3",
+            "text": "Healthcare in the second district is thinner than in the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-12-sentence.mp3",
+            "text": "Nursing cover fell by two posts in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-13-sentence.mp3",
+            "text": "The second ward closed for a fortnight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-14-sentence.mp3",
+            "text": "One pill a day is the whole cost.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-15-sentence.mp3",
+            "text": "The retreat from the first plan cost a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-16-sentence.mp3",
+            "text": "The second wave devastated the smaller clinics.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-17-sentence.mp3",
+            "text": "Two thirds of the patients reside outside the district.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-18-sentence.mp3",
+            "text": "The residential area has one clinic and no pharmacy.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-19-sentence.mp3",
+            "text": "Alongside the vaccine we needed a testing plan.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-20-sentence.mp3",
+            "text": "The two districts cooperate on the second clinic.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-21-sentence.mp3",
+            "text": "An insider told the paper before the report was published.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-22-sentence.mp3",
+            "text": "An outsider reads the plan and asks what is missing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-23-sentence.mp3",
+            "text": "Fundraising paid for the second clinic and nothing else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-24-sentence.mp3",
+            "text": "The inequality is in the wait, not in the treatment.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-25-sentence.mp3",
+            "text": "Health literacy decides who reads the leaflet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-26-sentence.mp3",
+            "text": "Obesity in the second district fell for the first time.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-27-sentence.mp3",
+            "text": "Diabetes costs the ward more than the epidemic did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-28-sentence.mp3",
+            "text": "Depression is treated in the same room as diabetes.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-29-sentence.mp3",
+            "text": "We scale up the second clinic in July.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-30-sentence.mp3",
+            "text": "The virus passes on fastest in closed rooms.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-31-sentence.mp3",
+            "text": "We put down the waiting time to four days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-32-sentence.mp3",
+            "text": "The second group is not immune and never was.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-33-sentence.mp3",
+            "text": "Testing finds the cases the clinic never sees.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-34-sentence.mp3",
+            "text": "The second disorder is rarer and better funded.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U20S-35-sentence.mp3",
+            "text": "We vaccinate the second group in April.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

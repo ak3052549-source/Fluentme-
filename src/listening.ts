@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D273: [
+        { q: "In Listening 1, what does the policy protect first?", options: ["The ward.", "The clinic.", "The district.", "The pharmacy."], answer: 0, why: '"It protects the ward first, and the ward is where the epidemic landed."' },
+    ],
+    D274: [
+        { q: "In Listening 2, what was possible in March?", options: ["Testing and nothing more.", "The second clinic.", "A second wave of funding.", "A new ward."], answer: 0, why: '"So what was possible in March was testing and nothing more, and we did neither."' },
+    ],
+    D275: [
+        { q: "In Listening 3, which number does nobody measure?", options: ["Health literacy.", "Obesity.", "Diabetes.", "Occupancy."], answer: 0, why: '"Health literacy is the third, and it is the one nobody measures."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2310,6 +2319,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D270: { a: 'المديرة', b: 'عضو المجلس' },
     D271: { a: 'المديرة', b: 'عضو المجلس' },
     D272: { a: 'المديرة', b: 'عضو المجلس' },
+    D273: { a: 'مديرة الصحة العامة', b: 'عضو المجلس المحلي' },
+    D274: { a: 'مديرة الصحة العامة', b: 'عضو المجلس المحلي' },
+    D275: { a: 'مديرة الصحة العامة', b: 'عضو المجلس المحلي' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

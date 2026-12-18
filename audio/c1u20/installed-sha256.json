@@ -1,0 +1,982 @@
+{
+ "C1U20-1-natural.mp3": {
+  "bytes": 15926,
+  "key": "95ea1e62a373cf79f8a7a78f817466a0",
+  "sha256": "b2175ce56fd981b9830970b04943a3a6908dbd1b923d86a6ca850b6be482235c",
+  "slot": "natural",
+  "text": "epidemic"
+ },
+ "C1U20-1-slow.mp3": {
+  "bytes": 21359,
+  "key": "7cb7c759c2e050ff4bee23d964b040dc",
+  "sha256": "4bcf186163aa3d4a39e0c82d094de1bed759912e5a6463eff90ff27b3a27caee",
+  "slot": "slow",
+  "text": "epidemic"
+ },
+ "C1U20-1.carrier.wav": {
+  "bytes": 0,
+  "key": "5648c97971d9a1fc9bfe64b8f1eba1b0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is epidemic"
+ },
+ "C1U20-10-natural.mp3": {
+  "bytes": 16344,
+  "key": "9614c654c38cd39d62748ab172eefadf",
+  "sha256": "89827f621432b70a3ebd1eb54310654bd97a28ab778b1d1850d935cc93daca78",
+  "slot": "natural",
+  "text": "medication"
+ },
+ "C1U20-10-slow.mp3": {
+  "bytes": 20106,
+  "key": "1bdbd63d2a657d6133f902234b97c27d",
+  "sha256": "d431b52c1bc88e84eb2c25c50d99a7c819d4e5c06067f6a131edb106df8368a8",
+  "slot": "slow",
+  "text": "medication"
+ },
+ "C1U20-10.carrier.wav": {
+  "bytes": 0,
+  "key": "abd58e79f3c5e09e0c71404fd5faca8c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is medication"
+ },
+ "C1U20-11-natural.mp3": {
+  "bytes": 14254,
+  "key": "6d29cc719b6aed98ec3d193aaa778ea9",
+  "sha256": "eb9104cc0a97cc86c336bde413524b45f477dd7163494f6db532bdfbad70e06f",
+  "slot": "natural",
+  "text": "healthcare"
+ },
+ "C1U20-11-slow.mp3": {
+  "bytes": 17180,
+  "key": "d181ac3ed0ed1c55855be72d8271086a",
+  "sha256": "0bdfe89f874cfc44e6d3f9f1085eae10318c89054107fff61981ad2dcf4daa1d",
+  "slot": "slow",
+  "text": "healthcare"
+ },
+ "C1U20-11.carrier.wav": {
+  "bytes": 0,
+  "key": "7baf4291bd5d0ea60c169f557b7318f3",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is healthcare"
+ },
+ "C1U20-12-natural.mp3": {
+  "bytes": 15090,
+  "key": "a495f6378076aed7cf466321ea79ddec",
+  "sha256": "5d219f111fe0f4a4bc10759b501f87f98722d199ffc826ae8cfa06aaf217f3d0",
+  "slot": "natural",
+  "text": "nursing"
+ },
+ "C1U20-12-slow.mp3": {
+  "bytes": 16344,
+  "key": "2fbe899b176d33b87cbe56496a49e050",
+  "sha256": "4d76e10a9b651d8651d3c29273c6d5ab306f8ca6fc980bbb0e0cff4f135333ca",
+  "slot": "slow",
+  "text": "nursing"
+ },
+ "C1U20-12.carrier.wav": {
+  "bytes": 0,
+  "key": "8161d4580f237a59ffe23e3cd5777572",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is nursing"
+ },
+ "C1U20-13-natural.mp3": {
+  "bytes": 13000,
+  "key": "b184fad83c4faf3b6506507a2ba18f77",
+  "sha256": "348a6f14154d4130b3b5a5e4b3d274c129efb59ad29d06e21d7ec14709a59d0c",
+  "slot": "natural",
+  "text": "ward"
+ },
+ "C1U20-13-slow.mp3": {
+  "bytes": 17180,
+  "key": "29a6306f1b2a4bc69465d42f2e2418a6",
+  "sha256": "8c5484ee8c0ed410479036779ebedd89de8929b977927a2ae9c5bc6fe4b8df17",
+  "slot": "slow",
+  "text": "ward"
+ },
+ "C1U20-13.carrier.wav": {
+  "bytes": 0,
+  "key": "bb560a62c2ac7fd6d006b47d5fe97540",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ward"
+ },
+ "C1U20-14-natural.mp3": {
+  "bytes": 12164,
+  "key": "79b443c7df3eece5f01ccc5b937d3e1f",
+  "sha256": "df2f0501d14b4046e5139388440f9451ba6eafd6aaecfe3f850f33983e4a6e34",
+  "slot": "natural",
+  "text": "pill"
+ },
+ "C1U20-14-slow.mp3": {
+  "bytes": 14672,
+  "key": "6be3f78a2b4c6026c57b44c12e7d25a1",
+  "sha256": "fb824e9c044faf93931be0e8cc03de3820b2490824009ae3921d718b0fb02a0b",
+  "slot": "slow",
+  "text": "pill"
+ },
+ "C1U20-14.carrier.wav": {
+  "bytes": 0,
+  "key": "5d3d905e1cc4801177a3cd0320712362",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is pill"
+ },
+ "C1U20-15-natural.mp3": {
+  "bytes": 14672,
+  "key": "02f3b466b70d8cd8108c73521c32d2ff",
+  "sha256": "94e78499793fea66c6edddb0241a68c8991f4439914fa11babfe0de754e28569",
+  "slot": "natural",
+  "text": "retreat"
+ },
+ "C1U20-15-slow.mp3": {
+  "bytes": 16762,
+  "key": "e22defc984c9ae02b61d656c88d83609",
+  "sha256": "05b4f069118a5372f4754cd6c068e8189116fd498d6473cdf2307a43b1785ff0",
+  "slot": "slow",
+  "text": "retreat"
+ },
+ "C1U20-15.carrier.wav": {
+  "bytes": 0,
+  "key": "7d0559723724397ba87100e79bee5478",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is retreat"
+ },
+ "C1U20-16-natural.mp3": {
+  "bytes": 15926,
+  "key": "2284ebfc89a4429a11d49e88df40c4b5",
+  "sha256": "4529d69d0d6e8e63fc68b9177c5e08a6a53e5c3dc5857d923dd866b6bcd607fd",
+  "slot": "natural",
+  "text": "devastate"
+ },
+ "C1U20-16-slow.mp3": {
+  "bytes": 21777,
+  "key": "50a8047eba431efa5f1851b72334a915",
+  "sha256": "dd2b6c5e60256ff93b4e479c6f416c0317674ce0ba573d152a17d64cbf9e11ff",
+  "slot": "slow",
+  "text": "devastate"
+ },
+ "C1U20-16.carrier.wav": {
+  "bytes": 0,
+  "key": "117aec6408522d3f12b58515e04f7b34",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is devastate"
+ },
+ "C1U20-17-natural.mp3": {
+  "bytes": 15926,
+  "key": "45b2cf5f1d8408122cac805c1c70205d",
+  "sha256": "bc6d9bfd804395b1aec025098d432c7459a2c19229d3902ccfb5e66eb3e4d9bf",
+  "slot": "natural",
+  "text": "reside"
+ },
+ "C1U20-17-slow.mp3": {
+  "bytes": 18434,
+  "key": "21e2e899c8c5e3011e3b9bab0a7952a9",
+  "sha256": "9e796635cb0b7342a60b1382cd46a192b8dca49f604764949274c1dc9e1a3c21",
+  "slot": "slow",
+  "text": "reside"
+ },
+ "C1U20-17.carrier.wav": {
+  "bytes": 0,
+  "key": "787da548ed097eb048bd935ed766c08f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is reside"
+ },
+ "C1U20-18-natural.mp3": {
+  "bytes": 16762,
+  "key": "db5f265984f17e52aa88a745fccd9148",
+  "sha256": "779a5b5210df41889f7ba3e92f062988750f70119f93fac3f5053b4675cce91b",
+  "slot": "natural",
+  "text": "residential"
+ },
+ "C1U20-18-slow.mp3": {
+  "bytes": 20942,
+  "key": "30efcdf5f34d44d9611c6f56eb4b96c2",
+  "sha256": "e9b12007c8dd94119677948f48ec1ef388551989ce4126b61215bb6daf6816da",
+  "slot": "slow",
+  "text": "residential"
+ },
+ "C1U20-18.carrier.wav": {
+  "bytes": 0,
+  "key": "d402e50f36809091b6889f6391dd8179",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is residential"
+ },
+ "C1U20-19-natural.mp3": {
+  "bytes": 16344,
+  "key": "052376b2b1cd749085877719568aaf52",
+  "sha256": "bf6b1e19a4a8a302afd7a2c93c3b6a424f857b30970297d75bd639272c4b3595",
+  "slot": "natural",
+  "text": "alongside"
+ },
+ "C1U20-19-slow.mp3": {
+  "bytes": 19270,
+  "key": "ef72b72b37e47ff72fcf4f3642671b50",
+  "sha256": "6290f4037bcd4f4fec34faf9f2b07e29ae345415c825d8bd3d96c19ac4d72710",
+  "slot": "slow",
+  "text": "alongside"
+ },
+ "C1U20-19.carrier.wav": {
+  "bytes": 0,
+  "key": "372ea7c33ba8010ba89747bbe9909383",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is alongside"
+ },
+ "C1U20-2-natural.mp3": {
+  "bytes": 13418,
+  "key": "d317a65f976750c17b1614517aaeea43",
+  "sha256": "593095d2e4b58292b5fabe8e63f6217d932e77a5dc148352d2adbcb86ff46a0b",
+  "slot": "natural",
+  "text": "infect"
+ },
+ "C1U20-2-slow.mp3": {
+  "bytes": 17598,
+  "key": "7fe4fd29b8f6252acf62ed3a026c4db9",
+  "sha256": "da5d69f5e6d100a6c835e0a73c49ab758b5e5f857ce336e920543fb9977405d1",
+  "slot": "slow",
+  "text": "infect"
+ },
+ "C1U20-2.carrier.wav": {
+  "bytes": 0,
+  "key": "dedd6f3760f02c53934d88360a1e47b3",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is infect"
+ },
+ "C1U20-20-natural.mp3": {
+  "bytes": 15926,
+  "key": "b63bdb38e11cbbe7e59c1a00e5d32ea6",
+  "sha256": "4f47f78d50b747ac30ad3a9e20c1b730a17701c7526cbdd76bbd5bf8587032a5",
+  "slot": "natural",
+  "text": "cooperate"
+ },
+ "C1U20-20-slow.mp3": {
+  "bytes": 19688,
+  "key": "1aed48fb317df88026ecfc6e159fd831",
+  "sha256": "81042b7200c9b007e88441218239218784d9d050263fcaba93715d67b3c623bd",
+  "slot": "slow",
+  "text": "cooperate"
+ },
+ "C1U20-20.carrier.wav": {
+  "bytes": 0,
+  "key": "96cc160856b7f2edde5df38ffd6eaae5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is cooperate"
+ },
+ "C1U20-21-natural.mp3": {
+  "bytes": 15090,
+  "key": "da63070b82374ae21113a0b404d6b518",
+  "sha256": "ec7827b6fbe610380c993c8f5241e555e6f818fc0eeed9ee426dfe0fa66b3844",
+  "slot": "natural",
+  "text": "insider"
+ },
+ "C1U20-21-slow.mp3": {
+  "bytes": 19270,
+  "key": "568e5306358d12d966424478613cb791",
+  "sha256": "01ed5fa6404173a47ace70aefff8323ec303ae1fed6d7fb110898f05b528e567",
+  "slot": "slow",
+  "text": "insider"
+ },
+ "C1U20-21.carrier.wav": {
+  "bytes": 0,
+  "key": "a7b46c83b4bac40459e1d0c8dd92382e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is insider"
+ },
+ "C1U20-22-natural.mp3": {
+  "bytes": 15926,
+  "key": "6456a7fc16c42aa053fab0cdaba743e7",
+  "sha256": "3db90d0f254a58fd7000ec72fb1f7448561b89def9f75f96fc3f5595bf6f0c53",
+  "slot": "natural",
+  "text": "outsider"
+ },
+ "C1U20-22-slow.mp3": {
+  "bytes": 19688,
+  "key": "5c2b7764051280e7a562330f441ada6f",
+  "sha256": "773fa89e9bdbe2a1777e46cccbc95a5a6bb4ae5b49322f02bc10f0e67a2e27be",
+  "slot": "slow",
+  "text": "outsider"
+ },
+ "C1U20-22.carrier.wav": {
+  "bytes": 0,
+  "key": "a2dbbe1d88ea29ae3e52eb96c610ca68",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is outsider"
+ },
+ "C1U20-23-natural.mp3": {
+  "bytes": 14672,
+  "key": "68e399391da0be1fca8cd4a8153d1450",
+  "sha256": "ed3af2637a1c02e3682dadd8138d7816b492ff55e9705a8a13321449eac1d143",
+  "slot": "natural",
+  "text": "fundraising"
+ },
+ "C1U20-23-slow.mp3": {
+  "bytes": 19270,
+  "key": "b9a54e676f60312d5e485cfffaa07874",
+  "sha256": "a989c7de4783d05c4353e1b1da21e3e9dc8272e35b292642c5e4758a9fc16458",
+  "slot": "slow",
+  "text": "fundraising"
+ },
+ "C1U20-23.carrier.wav": {
+  "bytes": 0,
+  "key": "76087fe3c5e53de4346414c6b6b0a59d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fundraising"
+ },
+ "C1U20-24-natural.mp3": {
+  "bytes": 15926,
+  "key": "8d8cc009418d45b547452fa63fe5e3bc",
+  "sha256": "9f8448ef8dee86aba85b97d2b6257d1c15dda9a4b98fca40ccbe71f168edab3f",
+  "slot": "natural",
+  "text": "inequality"
+ },
+ "C1U20-24-slow.mp3": {
+  "bytes": 20106,
+  "key": "a900722860b36cda65d846ad61bb140f",
+  "sha256": "e5c508c44f6ac4b718a325f5028d626760da38be91d649cb9b6e01f74037bfed",
+  "slot": "slow",
+  "text": "inequality"
+ },
+ "C1U20-24.carrier.wav": {
+  "bytes": 0,
+  "key": "d3305b028ee128d7aded47a6d3bb6a53",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is inequality"
+ },
+ "C1U20-25-natural.mp3": {
+  "bytes": 15926,
+  "key": "82e87a91136fe1c77181c9aea5a596da",
+  "sha256": "aa090de1b56da155f40ffee448958afa21e44fd54d2179722870846ebf9535ef",
+  "slot": "natural",
+  "text": "literacy"
+ },
+ "C1U20-25-slow.mp3": {
+  "bytes": 19270,
+  "key": "1dd1f50579143b8d58727136c32619ec",
+  "sha256": "4200837a2adeb6ccced281543638c457631919abe9d77d0d05925176e3a27592",
+  "slot": "slow",
+  "text": "literacy"
+ },
+ "C1U20-25.carrier.wav": {
+  "bytes": 0,
+  "key": "2e7b0d01ea231dc4fc69668145a5fc26",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is literacy"
+ },
+ "C1U20-26-natural.mp3": {
+  "bytes": 15090,
+  "key": "ba1f92a1ae15fd403926f03eb798d542",
+  "sha256": "101b825cad709a6fa9b2b74e010df19935c744c87d8a5692ea0d6a631fb59ba6",
+  "slot": "natural",
+  "text": "obesity"
+ },
+ "C1U20-26-slow.mp3": {
+  "bytes": 18434,
+  "key": "51d96ce5ce762630663389b3cda4f113",
+  "sha256": "59a3373e89fdb3fad925b9a4ebe50e9f5bc9fd2824e5932f7edbbe9fd547cb76",
+  "slot": "slow",
+  "text": "obesity"
+ },
+ "C1U20-26.carrier.wav": {
+  "bytes": 0,
+  "key": "b5b1e3873fa73daa1b9ec9510ebf0ab8",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is obesity"
+ },
+ "C1U20-27-natural.mp3": {
+  "bytes": 16344,
+  "key": "dd69f406955a231d6f27c3a12e7f7b50",
+  "sha256": "1e42614c74d6cf05946ca83f88f08465248da042b08ebb6133db8f2ab3438fa9",
+  "slot": "natural",
+  "text": "diabetes"
+ },
+ "C1U20-27-slow.mp3": {
+  "bytes": 20106,
+  "key": "01e24fb53d8b806c37ab77265eeb2923",
+  "sha256": "49879bd31c722edc74fc6ec3856e7e2a03e4c8536c18a6f303deb4870711d97d",
+  "slot": "slow",
+  "text": "diabetes"
+ },
+ "C1U20-27.carrier.wav": {
+  "bytes": 0,
+  "key": "fb45429b3ed2394a5755db8e2bb0014f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is diabetes"
+ },
+ "C1U20-28-natural.mp3": {
+  "bytes": 15508,
+  "key": "5176a499b1cc5aa7b4a74137abf1672c",
+  "sha256": "61443f16922814b46f7b28d04729cbd7a92788be5097a0f3b5a4da393b7cf865",
+  "slot": "natural",
+  "text": "depression"
+ },
+ "C1U20-28-slow.mp3": {
+  "bytes": 19688,
+  "key": "38869f789d87e757a25e8d54c9ef14bc",
+  "sha256": "48c7535964132e105aef3c8f4cd735e37fb9452cb98b159a95732c672942906f",
+  "slot": "slow",
+  "text": "depression"
+ },
+ "C1U20-28.carrier.wav": {
+  "bytes": 0,
+  "key": "4721b9f13ba3568392d937065c2399b3",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is depression"
+ },
+ "C1U20-29-natural.mp3": {
+  "bytes": 15926,
+  "key": "aa61f77de13c0b9bafdaea0ce4a4da17",
+  "sha256": "720eadbb9c7795d82489378eb545b6120ed5eeef8c3b70123a1d0a7ee10482bc",
+  "slot": "natural",
+  "text": "scale up"
+ },
+ "C1U20-29-slow.mp3": {
+  "bytes": 21777,
+  "key": "ffeb3e41bee06f120bc12324c58a0ac6",
+  "sha256": "a4bc31a413fcdca99043a04fe5039799d913884b6aba4c4468ce7020ad9dce0a",
+  "slot": "slow",
+  "text": "scale up"
+ },
+ "C1U20-29.carrier.wav": {
+  "bytes": 0,
+  "key": "ece4654ad808d58bac83906977569f03",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is scale up"
+ },
+ "C1U20-3-natural.mp3": {
+  "bytes": 14254,
+  "key": "f8bc9a0fbe16a8d6cebbc719f1ddb1be",
+  "sha256": "8e1e2563e38fcb9cb83082fda3f289489979a9f210682ebd42b29b499691bdb7",
+  "slot": "natural",
+  "text": "infectious"
+ },
+ "C1U20-3-slow.mp3": {
+  "bytes": 19270,
+  "key": "c436c91d60961b8a3803eb29fbe81dde",
+  "sha256": "029dbd6f2aa3c425da0b0818c0fb3be2c93118bfb9af50ee985f16a2793594e0",
+  "slot": "slow",
+  "text": "infectious"
+ },
+ "C1U20-3.carrier.wav": {
+  "bytes": 0,
+  "key": "652adf8aee745f8cec8734a2fc8b6e8c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is infectious"
+ },
+ "C1U20-30-natural.mp3": {
+  "bytes": 15508,
+  "key": "52a55e122ee2ff80c29faa9b4ce7845f",
+  "sha256": "fae0b38b3731c87b84812882c006a6aa12650f0856580aea9a1909bb305a1bb9",
+  "slot": "natural",
+  "text": "pass on"
+ },
+ "C1U20-30-slow.mp3": {
+  "bytes": 20942,
+  "key": "84e72fd77685fbf2c9197c94248448f4",
+  "sha256": "2c2c4f88f83bdf6ce4db6cd4c6861fd3018beeabdabfc65102803981f17efecc",
+  "slot": "slow",
+  "text": "pass on"
+ },
+ "C1U20-30.carrier.wav": {
+  "bytes": 0,
+  "key": "386129cf6c85185d6078f42b5b82d8b6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is pass on"
+ },
+ "C1U20-31-natural.mp3": {
+  "bytes": 15090,
+  "key": "4fedc9e9c84b2a131a87baf64935efd8",
+  "sha256": "68020da04c62fa4362765a7dbe6ee63eb66ae655c07973ca198850cc2c63f17b",
+  "slot": "natural",
+  "text": "put down"
+ },
+ "C1U20-31-slow.mp3": {
+  "bytes": 20106,
+  "key": "59f900ad506905acf0cccc0e1d20d5f2",
+  "sha256": "dfc232aac5c676729bbc2eb38ff686bd032baefecef873fbc80cad41ef40bfc1",
+  "slot": "slow",
+  "text": "put down"
+ },
+ "C1U20-31.carrier.wav": {
+  "bytes": 0,
+  "key": "15d0af46d38a0e80d65073001a82f23e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is put down"
+ },
+ "C1U20-32-natural.mp3": {
+  "bytes": 14672,
+  "key": "b98214c305fe164b9e9f1654fa377bc8",
+  "sha256": "bba6b862274c70cf9f1c4e625fa08993dce7a1f495ec074694147d84d714f211",
+  "slot": "natural",
+  "text": "immune"
+ },
+ "C1U20-32-slow.mp3": {
+  "bytes": 19688,
+  "key": "914f50cb2d1eff25a93d073fe660be8d",
+  "sha256": "0060034d5e16b60889cfacb44c242d54acdd86f9520f0f765e71968a45cb5708",
+  "slot": "slow",
+  "text": "immune"
+ },
+ "C1U20-32.carrier.wav": {
+  "bytes": 0,
+  "key": "87e6154e9b63c72fbe146be780a67a5f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is immune"
+ },
+ "C1U20-33-natural.mp3": {
+  "bytes": 15508,
+  "key": "ef032a6a68d742fcb5f415dfda73b88a",
+  "sha256": "047875cba4819028dbee54c139cf8813c5a5dc1801601dd1ac5d6d5449d34a49",
+  "slot": "natural",
+  "text": "testing"
+ },
+ "C1U20-33-slow.mp3": {
+  "bytes": 17180,
+  "key": "b7f519507d90289138788cd4514fae82",
+  "sha256": "3846e4e0930f79fe2cdb4e1484480a33b2546016663985bf3218d231e7b977d1",
+  "slot": "slow",
+  "text": "testing"
+ },
+ "C1U20-33.carrier.wav": {
+  "bytes": 0,
+  "key": "499507b22e85f946f86d6ffd33c70b5d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is testing"
+ },
+ "C1U20-34-natural.mp3": {
+  "bytes": 14672,
+  "key": "7a08c1df9717744a3f29a2905b49b5db",
+  "sha256": "c6a75e22fee8e4dc7c44bf53eab264f697abf06c9edee9ed738b83231f558104",
+  "slot": "natural",
+  "text": "disorder"
+ },
+ "C1U20-34-slow.mp3": {
+  "bytes": 18852,
+  "key": "ff5022f247b3cae8c2343fbddb3340b2",
+  "sha256": "24e5cef5f3b6ff84cd5722b9ce7eac3b23f0ce32bd865791182c6fd90f8a5aca",
+  "slot": "slow",
+  "text": "disorder"
+ },
+ "C1U20-34.carrier.wav": {
+  "bytes": 0,
+  "key": "9020f13e280181e59fe3377023581f15",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is disorder"
+ },
+ "C1U20-35-natural.mp3": {
+  "bytes": 15926,
+  "key": "df0de4ffe3d3898e681dc0d0c0e6508d",
+  "sha256": "0c0c627d7937842271802a9f78b342898fb110c91d0bd51fcb03970716ccc789",
+  "slot": "natural",
+  "text": "vaccinate"
+ },
+ "C1U20-35-slow.mp3": {
+  "bytes": 20524,
+  "key": "1626c0082632d14b807a2396151590ba",
+  "sha256": "209325069a8d417821d01eed431e62196da4844c440c2ca2c642327515862729",
+  "slot": "slow",
+  "text": "vaccinate"
+ },
+ "C1U20-35.carrier.wav": {
+  "bytes": 0,
+  "key": "74e1238047112477aecf8de0e3db9f96",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is vaccinate"
+ },
+ "C1U20-4-natural.mp3": {
+  "bytes": 15090,
+  "key": "21fbf0e465688f34dfc59519e547eca1",
+  "sha256": "360df564b680ea91fc034408d5c6c88795f4a8c15741b4559b31435636cd4187",
+  "slot": "natural",
+  "text": "immunity"
+ },
+ "C1U20-4-slow.mp3": {
+  "bytes": 18434,
+  "key": "eb8149a60196c272220e46fac90e4a63",
+  "sha256": "9cd0d87b8dd1097df1ee8ac1d1f4bc194ae6425e6db076a1dee50f8d2035c14d",
+  "slot": "slow",
+  "text": "immunity"
+ },
+ "C1U20-4.carrier.wav": {
+  "bytes": 0,
+  "key": "ff35203b6e4a7961ee16369a0837d0d5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is immunity"
+ },
+ "C1U20-5-natural.mp3": {
+  "bytes": 15926,
+  "key": "3783d6134f3d112d60308d42fd08726e",
+  "sha256": "c7b308a63072d18cad3d5626ee58cfc56bad357ddc96c98b784da8b8d0eb6ab5",
+  "slot": "natural",
+  "text": "protective"
+ },
+ "C1U20-5-slow.mp3": {
+  "bytes": 20106,
+  "key": "a1e39930a449af8924736d2d766269cf",
+  "sha256": "6eaf6ef75eb400baf01ea1c9a0e4ea29c29166e2ff5f35bb4857fe0a090d8c02",
+  "slot": "slow",
+  "text": "protective"
+ },
+ "C1U20-5.carrier.wav": {
+  "bytes": 0,
+  "key": "56785825b5cdd43e5d50217d2e2385ef",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is protective"
+ },
+ "C1U20-6-natural.mp3": {
+  "bytes": 16762,
+  "key": "a15e050238a76e2d058315441a61f4f2",
+  "sha256": "6bc774d5812776a609844a94c7324ad5d893d5b6c6b9307f26f1db6777f6ad33",
+  "slot": "natural",
+  "text": "vaccination"
+ },
+ "C1U20-6-slow.mp3": {
+  "bytes": 21359,
+  "key": "8cf13479f89839b614dea9c6dc357086",
+  "sha256": "ed00415fb294b528fd4131d78f7d62c61f021433d8cdb5623d269235318f6b8b",
+  "slot": "slow",
+  "text": "vaccination"
+ },
+ "C1U20-6.carrier.wav": {
+  "bytes": 0,
+  "key": "cf5fb17e70d59403a5961281a2271c35",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is vaccination"
+ },
+ "C1U20-7-natural.mp3": {
+  "bytes": 15508,
+  "key": "734fc7c7aaeef6282ad8361403c1ab7d",
+  "sha256": "6eb8568b992c1fbc98ff6a01b31ef915034a5496cbeadc60d3cffa95672aee32",
+  "slot": "natural",
+  "text": "tobacco"
+ },
+ "C1U20-7-slow.mp3": {
+  "bytes": 18434,
+  "key": "a0aedef7ff51b9c6f9fee2d6caf89c75",
+  "sha256": "1b3994270b55193b94a417ef45e99a9fdc1a37c0d9c90ea06eefcdeca8ce0e92",
+  "slot": "slow",
+  "text": "tobacco"
+ },
+ "C1U20-7.carrier.wav": {
+  "bytes": 0,
+  "key": "b33b8f2d644b3dbc1187efba294e96e0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tobacco"
+ },
+ "C1U20-8-natural.mp3": {
+  "bytes": 16344,
+  "key": "056cc15846107b33fec7fbcac9f35668",
+  "sha256": "704707e3bc95695aa60c1cccfa741fe778df5da3b4eda442d2767d6ae50e30b3",
+  "slot": "natural",
+  "text": "taxpayer"
+ },
+ "C1U20-8-slow.mp3": {
+  "bytes": 20106,
+  "key": "f849587ebe5ddb3f9b18a44462d4f0b0",
+  "sha256": "84e98abbb2b50e354ee8682419b716760dcdbf6e37d804b03cbed9866f34bf85",
+  "slot": "slow",
+  "text": "taxpayer"
+ },
+ "C1U20-8.carrier.wav": {
+  "bytes": 0,
+  "key": "7eef4e1903174ab87a1cebac1a29471c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is taxpayer"
+ },
+ "C1U20-9-natural.mp3": {
+  "bytes": 17598,
+  "key": "3b556e1a8c60e6fd984080f13e57d93e",
+  "sha256": "ac88b24623aadff4ed0ca47ba6bc442cb40b71c398dc1a81c579f384aa974602",
+  "slot": "natural",
+  "text": "pharmaceutical"
+ },
+ "C1U20-9-slow.mp3": {
+  "bytes": 21777,
+  "key": "2775fe795e97cd6fe9593706d441368a",
+  "sha256": "e4676b1eb0911b54109c1123036b661b8a76bfc07e56167b77052e4f99aac485",
+  "slot": "slow",
+  "text": "pharmaceutical"
+ },
+ "C1U20-9.carrier.wav": {
+  "bytes": 0,
+  "key": "8c1109eaedc636795c026a0c6eb139af",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is pharmaceutical"
+ },
+ "C1U20S-1-sentence.mp3": {
+  "bytes": 45601,
+  "key": "5dd0936f3401ec5d46833c8d52b6c7f0",
+  "sha256": "52632e451244a3df86790cbb565577a048df8bde2ce35a083906022e1d5fcbf3",
+  "slot": "sentence",
+  "text": "The epidemic reached the second district in March."
+ },
+ "C1U20S-10-sentence.mp3": {
+  "bytes": 36406,
+  "key": "45c11a021f5586114ff03cce4805dc8a",
+  "sha256": "d1c035e78d2cd350bea7f1b4dcd2d64c7d8fee691e8445590cd96ebff371c7db",
+  "slot": "sentence",
+  "text": "The medication costs more than the visits."
+ },
+ "C1U20S-11-sentence.mp3": {
+  "bytes": 52288,
+  "key": "a76f9e95df831410cfadcab6fd3dab67",
+  "sha256": "eb8b98f8e6941907d809aa3cbb9ca7df065059014d49dd4d71e734082e2c2196",
+  "slot": "sentence",
+  "text": "Healthcare in the second district is thinner than in the first."
+ },
+ "C1U20S-12-sentence.mp3": {
+  "bytes": 41004,
+  "key": "162f1bcf17a165deff3deb7eee2716eb",
+  "sha256": "742cbf59ed99ccbd478e183df7d7baf7ccf038824506ccafa7f852824761d43a",
+  "slot": "sentence",
+  "text": "Nursing cover fell by two posts in June."
+ },
+ "C1U20S-13-sentence.mp3": {
+  "bytes": 33480,
+  "key": "78d86fb26f670c5e4cd8570097825de7",
+  "sha256": "17c37ab6c623c0eea86e6f5a1fe1de39aa51419cf5587a10bc3be9731c0f1ed3",
+  "slot": "sentence",
+  "text": "The second ward closed for a fortnight."
+ },
+ "C1U20S-14-sentence.mp3": {
+  "bytes": 30973,
+  "key": "d575e5b85527c08a7baa9d281d87e745",
+  "sha256": "b9a1ec837256cd5171c0a915d17c2f79a607e2a01cacbba59aaef9ae580a8238",
+  "slot": "sentence",
+  "text": "One pill a day is the whole cost."
+ },
+ "C1U20S-15-sentence.mp3": {
+  "bytes": 35570,
+  "key": "4ac48fa8d7639b37668de0881f7ab728",
+  "sha256": "843b25c6978652068a957be0bbdb6da998395a191ed4b7b8981273042c75811d",
+  "slot": "sentence",
+  "text": "The retreat from the first plan cost a year."
+ },
+ "C1U20S-16-sentence.mp3": {
+  "bytes": 44347,
+  "key": "92d9c195e5334d662ebd5d4e37174bed",
+  "sha256": "c6265149dacf9e5c7fd16279ef54bb11ee3e757f6294a457420c155b8cbb56d1",
+  "slot": "sentence",
+  "text": "The second wave devastated the smaller clinics."
+ },
+ "C1U20S-17-sentence.mp3": {
+  "bytes": 49363,
+  "key": "71e665c61cceb14cd78b27d1a5c2d94e",
+  "sha256": "fb117dba4360f1318cd4b56aad1a800c9306668d5708a45b6e06c0cc24fe9285",
+  "slot": "sentence",
+  "text": "Two thirds of the patients reside outside the district."
+ },
+ "C1U20S-18-sentence.mp3": {
+  "bytes": 52288,
+  "key": "c6a018af0fd57e54c7acf89660d804ee",
+  "sha256": "f2d268ee9072530125353b80d5ff89cd3c3b9d1a5a58bda2bd2576fc9ef4cda9",
+  "slot": "sentence",
+  "text": "The residential area has one clinic and no pharmacy."
+ },
+ "C1U20S-19-sentence.mp3": {
+  "bytes": 47691,
+  "key": "e3027bcc4e9a1aa5bbde1ef26f3c3ead",
+  "sha256": "8bd66708f9380ffc6fcdff8f013f4b630d945445502b0a4bde9829ca73945a89",
+  "slot": "sentence",
+  "text": "Alongside the vaccine we needed a testing plan."
+ },
+ "C1U20S-2-sentence.mp3": {
+  "bytes": 38914,
+  "key": "c68a420d6fabe5142f2d54ebf475d8b7",
+  "sha256": "00c1ade4cbe30944d05af2f9a4d8428dffc36a07b4305455f47bae2628e84fda",
+  "slot": "sentence",
+  "text": "One case can infect a whole ward in a week."
+ },
+ "C1U20S-20-sentence.mp3": {
+  "bytes": 43511,
+  "key": "1e47813d342822c3853470fb244780f0",
+  "sha256": "0664e586d7db3c84930bf5e7e76489d1b37c49334cd730d2089101f28275541c",
+  "slot": "sentence",
+  "text": "The two districts cooperate on the second clinic."
+ },
+ "C1U20S-21-sentence.mp3": {
+  "bytes": 55632,
+  "key": "7b61e81f50afb4b0080d5a74217d77bc",
+  "sha256": "68751599e166d38ed4593d0dca4e4a0824d9640f8dfb2b59410631f8f0f2d6f5",
+  "slot": "sentence",
+  "text": "An insider told the paper before the report was published."
+ },
+ "C1U20S-22-sentence.mp3": {
+  "bytes": 48945,
+  "key": "2f2db418c7db725a128f8bb30c1b8b8d",
+  "sha256": "2b6b60753294c621d3b931d6e29c2d241b53b655c142139b38bbef7a063b0ffe",
+  "slot": "sentence",
+  "text": "An outsider reads the plan and asks what is missing."
+ },
+ "C1U20S-23-sentence.mp3": {
+  "bytes": 50199,
+  "key": "1d38a29587986056fa5d84df392fe360",
+  "sha256": "2d06fd9bcad1d5faa8b75c2cc1766b89d4decc521fa97f111a8da123932f4c89",
+  "slot": "sentence",
+  "text": "Fundraising paid for the second clinic and nothing else."
+ },
+ "C1U20S-24-sentence.mp3": {
+  "bytes": 47691,
+  "key": "0e7b24a15184b79082a44b2578db3cf7",
+  "sha256": "b8ff4d011e82ff13d8e850948e809ea40c406580acfb99da26ad17f9ba5087f2",
+  "slot": "sentence",
+  "text": "The inequality is in the wait, not in the treatment."
+ },
+ "C1U20S-25-sentence.mp3": {
+  "bytes": 43093,
+  "key": "ff68ffea37f2be43689e5151e4d44c86",
+  "sha256": "073215fc0178c5d21e2995ad4cca3a190a586c02613d804e24c747fb5ccd33ea",
+  "slot": "sentence",
+  "text": "Health literacy decides who reads the leaflet."
+ },
+ "C1U20S-26-sentence.mp3": {
+  "bytes": 51453,
+  "key": "c6582618b8b0b9564e2777594c97f9e5",
+  "sha256": "cc673f8cb5f00d3b2d78c9c04ac50b83d0ce4065b071538615aca4b1f961c858",
+  "slot": "sentence",
+  "text": "Obesity in the second district fell for the first time."
+ },
+ "C1U20S-27-sentence.mp3": {
+  "bytes": 50617,
+  "key": "81c70633a1e4d62f7faef51120729412",
+  "sha256": "3266d3cbde4acdac0ba6e3846c95f9fd524d6cffd884f1dc7e1bc1938afa8d4e",
+  "slot": "sentence",
+  "text": "Diabetes costs the ward more than the epidemic did."
+ },
+ "C1U20S-28-sentence.mp3": {
+  "bytes": 51453,
+  "key": "b353a74d8d1ac78674e860d66a27ee5a",
+  "sha256": "070c247037d93f8b0a22b18287291c67ca3cc59a6112b65ba974414a655b29c2",
+  "slot": "sentence",
+  "text": "Depression is treated in the same room as diabetes."
+ },
+ "C1U20S-29-sentence.mp3": {
+  "bytes": 34734,
+  "key": "e63405184cd8c7383a095ca5faa7b432",
+  "sha256": "7b976cf9052a57847e4572e5bbad8908ca63c724fc4f0cd91ef0fedcee658a22",
+  "slot": "sentence",
+  "text": "We scale up the second clinic in July."
+ },
+ "C1U20S-3-sentence.mp3": {
+  "bytes": 48527,
+  "key": "588884d87cc5f1f32d8c05af073050b7",
+  "sha256": "8105c7400bf0b675ff31c5d8905e86320ed9d98866b6deb3316cd5f7abcf4d41",
+  "slot": "sentence",
+  "text": "The second variant is more infectious and less severe."
+ },
+ "C1U20S-30-sentence.mp3": {
+  "bytes": 45601,
+  "key": "271346d83e83b985113de8b914820e5e",
+  "sha256": "7c393088a93a3d19db241b787fb5f64265c80f1df5beb6a389bf545af243ce4b",
+  "slot": "sentence",
+  "text": "The virus passes on fastest in closed rooms."
+ },
+ "C1U20S-31-sentence.mp3": {
+  "bytes": 35570,
+  "key": "c8a09fe3bd7b239bedf58e2b7e036793",
+  "sha256": "00268dd1c0e9589db044460a27ef1ad3e2c2b03192139771967dc04e0d32df61",
+  "slot": "sentence",
+  "text": "We put down the waiting time to four days."
+ },
+ "C1U20S-32-sentence.mp3": {
+  "bytes": 43511,
+  "key": "f36eb3758c7c512334f26c99bf5bb101",
+  "sha256": "a5dd2ccb44f18ab7eb071d6c796db8570a1caa0e3dc29de9ca174e967329f5e5",
+  "slot": "sentence",
+  "text": "The second group is not immune and never was."
+ },
+ "C1U20S-33-sentence.mp3": {
+  "bytes": 43929,
+  "key": "bcc9a72716c44508fe6d2e7f0ca5213c",
+  "sha256": "12790eaa28f53da00478c98f8173e8d7d0a03cbd50f5cedcaa495e4f34a49db1",
+  "slot": "sentence",
+  "text": "Testing finds the cases the clinic never sees."
+ },
+ "C1U20S-34-sentence.mp3": {
+  "bytes": 42675,
+  "key": "5ca1bff5d4b14224160b39acb53e54c5",
+  "sha256": "4252c4b1e9c8086e4be3ceb1e7e42c99eb190cc395112d7a6ef7cdf70e80ae51",
+  "slot": "sentence",
+  "text": "The second disorder is rarer and better funded."
+ },
+ "C1U20S-35-sentence.mp3": {
+  "bytes": 35570,
+  "key": "09f034c439aa6d644bf03d29464de3f1",
+  "sha256": "0089cefd5af3744f91a2b77b049949f42453c524127ce07b2474bbbe031ba02a",
+  "slot": "sentence",
+  "text": "We vaccinate the second group in April."
+ },
+ "C1U20S-4-sentence.mp3": {
+  "bytes": 52706,
+  "key": "3f9c6db87f92771c20a02cd25a1dda6c",
+  "sha256": "8630da172b71d64156ef055c8bdb8519e6d6cc7d5ea6f9de50ebfaa8855641b5",
+  "slot": "sentence",
+  "text": "Immunity lasts longer than the first report suggested."
+ },
+ "C1U20S-5-sentence.mp3": {
+  "bytes": 48527,
+  "key": "a54270bc10e83bf8a6c6c7a6b01e7c4e",
+  "sha256": "2d25caac945ab5725dbaba0053d0f17e8f45d99f7c677e16f295b43570c530cd",
+  "slot": "sentence",
+  "text": "The protective effect was clearest in the oldest group."
+ },
+ "C1U20S-6-sentence.mp3": {
+  "bytes": 46437,
+  "key": "517541172e08294d8b2920d26a285422",
+  "sha256": "e4bc90616bef17b680ca48510d070b421d110c2de267e56f9dc7b7748cea15cf",
+  "slot": "sentence",
+  "text": "Vaccination starts with the two northern districts."
+ },
+ "C1U20S-7-sentence.mp3": {
+  "bytes": 49781,
+  "key": "45474d56d4b3cc7cf13949d4122049d4",
+  "sha256": "ae54c25674ac0588808810aec1b5e1636a5fa122755d8515e127967e399e6eeb",
+  "slot": "sentence",
+  "text": "Tobacco costs the service more than the epidemic did."
+ },
+ "C1U20S-8-sentence.mp3": {
+  "bytes": 55214,
+  "key": "5144bb70e33d0ca80a89707dd263f91c",
+  "sha256": "b99f22d6141f5ce19f88b50bf25867ff9f62da6483847af0990e939bdf0f3c11",
+  "slot": "sentence",
+  "text": "The taxpayer pays for the ward and the ward pays for nothing."
+ },
+ "C1U20S-9-sentence.mp3": {
+  "bytes": 43093,
+  "key": "ea5d3872585ed3b3aa8ef39f0e8de16e",
+  "sha256": "bf9e84a47ca93b554ce234b49cd430f3c6cfa41bb6e32556c72a8758543ef55a",
+  "slot": "sentence",
+  "text": "The pharmaceutical budget doubled in two years."
+ }
+}
