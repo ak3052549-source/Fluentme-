@@ -14,13 +14,13 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Some of it is assertion and some of it is fact, and the two need different replies.",
-                "ar": "بعضه ادعاء وبعضه واقعة، والاثنان يحتاجان ردّين مختلفين."
+                "en": "Some of it is assertion and some of it is fact, and each needs its own reply.",
+                "ar": "بعضه ادعاء وبعضه واقعة، وكلٌّ منهما يحتاج ردًّا خاصًّا به."
             },
             {
                 "who": "A",
-                "en": "Start with the part that has evidence behind it. We can denounce the rest later.",
-                "ar": "ابدأ بالجزء الذي خلفه دليل. يمكننا أن نشجب الباقي لاحقًا."
+                "en": "Start with the part that has evidence behind it, and denounce the rest only if they repeat it.",
+                "ar": "ابدأ بالجزء الذي يقوم عليه دليل، ولا تشجب الباقي إلا إذا أعادوه."
             },
             {
                 "who": "B",
@@ -35,7 +35,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "We do, and the change was allegedly agreed by the office that is now complaining.",
-                "ar": "لدينا، والتغيير وُوفق عليه كما يُقال من المكتب الذي يشتكي الآن."
+                "ar": "لدينا، والتغيير وُوفِق عليه كما يُقال من المكتب الذي يشتكي الآن."
             },
             {
                 "who": "A",
@@ -49,18 +49,18 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then our reply has one checkable claim and one piece of rhetoric to answer.",
-                "ar": "إذن ردنا عليه مطالبة واحدة قابلة للتحقق وقطعة خطابة واحدة."
+                "en": "So the reply carries one checkable claim, and the rhetoric gets one paragraph.",
+                "ar": "إذن يحمل الرد ادعاءً واحدًا قابلًا للتحقق، وتأخذ الخطابة فقرة واحدة."
             },
             {
                 "who": "B",
-                "en": "There is a fourth part with no relevance to June: my tone in the meeting.",
-                "ar": "هناك جزء رابع لا صلة له بيونيو: نبرتي في الاجتماع."
+                "en": "There is a third thing in it, with no relevance to June: my tone in the meeting.",
+                "ar": "وهناك أمر ثالث فيه، لا صلة له بيونيو: نبرتي في الاجتماع."
             },
             {
                 "who": "A",
-                "en": "The rhetoric is what people will remember, whatever we answer.",
-                "ar": "الخطابة هي ما سيتذكره الناس، أيًّا كان ردنا."
+                "en": "The tone is what people will remember, whatever we answer.",
+                "ar": "النبرة هي ما سيتذكره الناس، أيًّا كان ردنا."
             },
             {
                 "who": "B",
@@ -79,23 +79,23 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then the letter to the clerks matters more than the discourse in the newspaper, which has moved on to the delay.",
-                "ar": "إذن خطاب الموظفين يهم أكثر من الحديث في الجريدة، وقد انتقل إلى التأخير."
+                "en": "Then the letter to the clerks matters more than the discourse in the paper, and the paper has moved on to the delay.",
+                "ar": "إذن خطاب الموظفين يهم أكثر من الجدل في الجريدة، وقد انتقلت الجريدة إلى التأخير."
             },
             {
                 "who": "B",
                 "en": "It always moves on. The record is what survives, not the column.",
-                "ar": "هو ينتقل دائمًا. السجل هو ما يبقى، لا المقال."
+                "ar": "هي تنتقل دائمًا. السجل هو ما يبقى، لا المقال."
             },
             {
                 "who": "A",
-                "en": "The record has a distinctive weakness: the report never says what should have happened instead.",
-                "ar": "في السجل ضعف مميّز: التقرير لا يقول قط ما كان ينبغي أن يحدث بدلًا من ذلك."
+                "en": "The record has one distinctive weakness: it never says what should have happened instead.",
+                "ar": "في السجل ضعف خاص: لا يقول قط ما كان ينبغي أن يحدث بدلًا من ذلك."
             },
             {
                 "who": "B",
-                "en": "And a distinctive strength: it names the date.",
-                "ar": "وميزة مميّزة: يذكر التاريخ."
+                "en": "And one distinctive strength: it names the date.",
+                "ar": "وفيه ميزة خاصة: يذكر التاريخ."
             },
             {
                 "who": "A",
@@ -113,18 +113,18 @@ export const C1U10_DIALOGUES = [
         "id": "D244",
         "title_ar": "ما هو صحيح فيه",
         "title_en": "What is right in it",
-        "scene_ar": "مسؤولان يقرآن النقد سطرًا سطرًا، ويقرّران ما يُقبل منه قبل أن يكتبا أي رد.",
+        "scene_ar": "مسؤولة ومسؤول يقرآن النقد سطرًا سطرًا، ويقرّران ما يُقبل منه قبل أن يكتبا أي رد.",
         "book_ref": "",
         "lines": [
             {
                 "who": "A",
-                "en": "The review is out, and half of it is wrong.",
-                "ar": "المراجعة صدرت، ونصفها خطأ."
+                "en": "The review is out, and parts of it are wrong.",
+                "ar": "المراجعة صدرت، وأجزاء منها خطأ."
             },
             {
                 "who": "B",
-                "en": "Which half?",
-                "ar": "أي نصف؟"
+                "en": "Which parts?",
+                "ar": "أي الأجزاء؟"
             },
             {
                 "who": "A",
@@ -133,18 +133,18 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "So one criticism is answered and the other is ours.",
-                "ar": "إذن انتقاد واحد أُجيب والآخر علينا."
+                "en": "So one criticism is answered and the other one is ours.",
+                "ar": "إذن انتقاد واحد أُجيب عنه، والآخر علينا."
             },
             {
                 "who": "A",
-                "en": "Then we concede the cost, which is right, and treat the second option as a serious contender.",
-                "ar": "إذن نسلّم بالكلفة، وهي صحيحة، ونتعامل مع الخيار الثاني كمنافس جدي."
+                "en": "Then we concede the cost, which is right, and treat the point about the forms as a serious contender.",
+                "ar": "إذن نسلّم بالكلفة، وهي صحيحة، ونتعامل مع النقطة المتعلقة بالنماذج كمنافس جدي."
             },
             {
                 "who": "B",
-                "en": "The office perceived it as an attack, and a concession will read as weakness to them.",
-                "ar": "اعتبر المكتب الأمر هجومًا، والتسليم سيُقرأ عندهم كضعف."
+                "en": "The office perceived the whole review as an attack, so a concession will read as weakness.",
+                "ar": "اعتبر المكتب المراجعة كلها هجومًا، لذا سيُقرأ التسليم عندهم كضعف."
             },
             {
                 "who": "A",
@@ -154,17 +154,17 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "An observer from outside would have spotted the gap back in April.",
-                "ar": "مراقب من الخارج كان سيلاحظ الفجوة في أبريل الماضي."
+                "ar": "مراقب من خارج كان سيلاحظ الفجوة في أبريل الماضي."
             },
             {
                 "who": "A",
                 "en": "Then the meeting is where we repair that: the chair talked openly about the delay, and it helped more than the memo.",
-                "ar": "إذن الاجتماع هو مكان إصلاح ذلك: تحدث الرئيس بصراحة عن التأخير، وهذا ساعد أكثر من المذكرة."
+                "ar": "إذن الاجتماع مكان إصلاح ذلك: تحدّث الرئيس بصراحة عن التأخير، وهذا ساعد أكثر من المذكرة."
             },
             {
                 "who": "B",
                 "en": "It helped, and it does not answer the figures. The reviewers read them critically: two errors, both in our table.",
-                "ar": "ساعد، لكنه لا يجيب عن الأرقام. قرأها المراجعون نقديًا: خطآن، وكلاهما في جدولنا."
+                "ar": "ساعد، لكنه لا يجيب عن الأرقام. تناولها المراجعون بالنقد: خطآن، وكلاهما في جدولنا."
             },
             {
                 "who": "A",
@@ -179,12 +179,12 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is the answer to the charge of laziness, and it is in the file.",
-                "ar": "هذا هو الرد على تهمة التقصير، وهو في الملف."
+                "ar": "هذا هو الرد على تهمة الكسل، وهو في الملف."
             },
             {
                 "who": "B",
                 "en": "It answers laziness, and not the two figures absent from the version the board read. That is on me.",
-                "ar": "هو يجيب عن التقصير، لا عن الرقمين الغائبين عن النسخة التي قرأها المجلس. وهذا خطئي."
+                "ar": "هو يجيب عن الكسل، لا عن الرقمين الغائبين عن النسخة التي قرأها المجلس. وهذا خطئي."
             },
             {
                 "who": "A",
@@ -213,8 +213,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then give it, and add a line of compassion for the clerk who took the calls.",
-                "ar": "إذن أعطهم ذلك، وأضف سطرًا من التعاطف للموظف الذي تلقى الاتصالات."
+                "en": "Then give them that, and add a line of compassion for the clerk who took the calls.",
+                "ar": "إذن أعطي ذلك، وأضيفي سطرًا من التعاطف للموظف الذي تلقى الاتصالات."
             }
         ]
     },
@@ -243,7 +243,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Good. I have two more figures that reinforce it.",
-                "ar": "جيد. لديّ رقمان آخران يعززان ذلك."
+                "ar": "جيد. لديّ رقمان آخران يعزّزان ذلك."
             },
             {
                 "who": "A",
@@ -257,8 +257,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I did, and having checked the two tables I found the error was ours in both.",
-                "ar": "فعلت، وبعد فحص الجدولين وجدت أن الخطأ خطؤنا في الاثنين."
+                "en": "I did, and having checked the two tables I found one error, and it is ours.",
+                "ar": "فعلت، وبعد فحص الجدولين وجدت خطأً واحدًا، وهو خطؤنا."
             },
             {
                 "who": "B",
@@ -267,8 +267,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The number derives from the second quarter, which is why the first table is right.",
-                "ar": "الرقم مستمد من الربع الثاني، ولهذا الجدول الأول صحيح."
+                "en": "The number derives from the second quarter, and the first table stands as it is.",
+                "ar": "الرقم مستمد من الربع الثاني، والجدول الأول يبقى كما هو."
             },
             {
                 "who": "B",
@@ -298,7 +298,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then it goes out on Monday, with the tables attached.",
-                "ar": "إذن يُرسل الاثنين، والجداول مرفقة."
+                "ar": "إذن يُرسل يوم الاثنين، والجداول مرفقة."
             },
             {
                 "who": "B",

@@ -2,8 +2,8 @@
 export const C1U10_EXAM = [
     {
         "kind": "word",
-        "prompt": "The article ___ that the fee rose in July, and gives no evidence.",
-        "q": "The article ___ that the fee rose in July, and gives no evidence.",
+        "prompt": "The article ___ that the fee rose in July, and prints no document.",
+        "q": "The article ___ that the fee rose in July, and prints no document.",
         "options": [
             "alleges",
             "testifies",
@@ -19,12 +19,12 @@ export const C1U10_EXAM = [
         "q": "The log proves the time, and one driver will ___ to the instruction that never arrived.",
         "options": [
             "testify",
-            "assert",
-            "perceive",
-            "reinforce"
+            "object",
+            "refer",
+            "consent"
         ],
         "answer": 0,
-        "why": "To testify is to give evidence."
+        "why": "To testify is to give evidence, and the driver is the witness."
     },
     {
         "kind": "word",
@@ -32,8 +32,8 @@ export const C1U10_EXAM = [
         "q": "One line of ___ is owed to the driver who worked through the night.",
         "options": [
             "compassion",
-            "recognition",
-            "appreciation",
+            "instruction",
+            "obligation",
             "relevance"
         ],
         "answer": 0,
@@ -145,7 +145,7 @@ export const C1U10_EXAM = [
             "None."
         ],
         "answer": 0,
-        "why": "\"Then our reply has one checkable claim and one piece of rhetoric to answer.\"",
+        "why": "\"So the reply carries one checkable claim, and the rhetoric gets one paragraph.\"",
         "listenIndex": 1
     },
     {
@@ -159,7 +159,7 @@ export const C1U10_EXAM = [
             "A record."
         ],
         "answer": 0,
-        "why": "\"The office perceived it as an attack, and a concession will read as weakness to them.\"",
+        "why": "\"The office perceived the whole review as an attack, so a concession will read as weakness.\"",
         "listenIndex": 2
     },
     {

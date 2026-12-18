@@ -234,12 +234,12 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What can the source not know?", options: ["The reason for the delay.", "The figure.", "The date.", "The headline."], answer: 0, why: "\"And it cannot know why the order came when it did, whatever our ally in the ministry says.\"" },
     ],
     D243: [
-        { q: "In Listening 1, how much of the reply can be checked?", options: ["One.", "Two.", "Three.", "None."], answer: 0, why: "\"Then our reply has one checkable claim and one piece of rhetoric to answer.\"" },
+        { q: "In Listening 1, how much of the reply can be checked?", options: ["One.", "Two.", "Three.", "None."], answer: 0, why: "\"So the reply carries one checkable claim, and the rhetoric gets one paragraph.\"" },
         { q: "Who will speak to the guidance that never came?", options: ["Two clerks.", "The chair.", "The reviewer.", "The office."], answer: 0, why: "\"The minutes prove the date, and one clerk will testify to the guidance that never came.\"" },
         { q: "What should the first paragraph be?", options: ["The cost.", "The delay.", "The error.", "The claim."], answer: 0, why: "\"Then be diplomatic in the first paragraph and blunt in the third.\"" },
     ],
     D244: [
-        { q: "In Listening 2, what did the office take the review to be?", options: ["An attack.", "A favour.", "A correction.", "A record."], answer: 0, why: "\"The office perceived it as an attack, and a concession will read as weakness to them.\"" },
+        { q: "In Listening 2, what did the office take the review to be?", options: ["An attack.", "A favour.", "A correction.", "A record."], answer: 0, why: "\"The office perceived the whole review as an attack, so a concession will read as weakness.\"" },
         { q: "What did the review find in the figures?", options: ["Two errors.", "No errors.", "One error.", "Three errors."], answer: 0, why: "\"It helped, and it does not answer the figures. The reviewers read them critically: two errors, both in our table.\"" },
         { q: "What preceded the review?", options: ["The complaint, by two months.", "The reply, by a week.", "The audit, by a year.", "The letter, by a day."], answer: 0, why: "\"The complaint preceded the review, and by two months.\"" },
     ],
