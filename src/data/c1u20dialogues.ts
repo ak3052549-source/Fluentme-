@@ -233,7 +233,7 @@ export const C1U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The money goes to one disorder and the queue to the other, and that is the unfairness in a line.",
-                "ar": "المال يذهب إلى أحد الاضطربين والطابور إلى الآخر، وهذا هو الظلم في سطر."
+                "ar": "المال يذهب إلى أحد الاضطرابين والطابور إلى الآخر، وهذا هو الظلم في سطر."
             },
             {
                 "who": "A",
