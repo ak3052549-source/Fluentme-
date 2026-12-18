@@ -30,7 +30,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We activate it on the first of June, straight after this briefing.",
-                "ar": "ننشّطه في أول يونيو، مباشرة بعد هذا الإيجاز."
+                "ar": "ننشّطه في أول يونيو، مباشرة بعد هذه الإحاطة."
             },
             {
                 "who": "B",
@@ -44,8 +44,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Finance will not move this year: the service segment keeps its budget.",
-                "ar": "المالية لن تتحرك هذا العام: قطاع الخدمة يحتفظ بميزانيته."
+                "en": "Then the structural change leaves finance where it is: the service segment keeps its budget.",
+                "ar": "إذن التغيير الهيكلي يترك المالية كما هي: قطاع الخدمة يحتفظ بميزانيته."
             },
             {
                 "who": "A",
@@ -55,7 +55,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The pipeline is untouched, so no client sees a gap in August.",
-                "ar": "خط الأعمال لم يُمس، فلا يرى أي عميل فجوة في أغسطس."
+                "ar": "خط الصفقات لم يُمس، فلا يرى أي عميل فجوة في أغسطس."
             },
             {
                 "who": "A",
@@ -65,7 +65,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "What makes this work is cooperation between the two desks, not the chart.",
-                "ar": "ما يجعل هذا ينجح هو التعاون بين المكتبين، لا الهيكل."
+                "ar": "ما يجعل هذا ينجح هو التعاون بين المكتبين، لا مخطط التنظيم."
             },
             {
                 "who": "A",
@@ -84,18 +84,18 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Adaptation will take longer than the plan allows, so the plan has slack in it.",
-                "ar": "التكيّف سيستغرق أطول مما تسمح الخطة، فللخطة هامش."
+                "en": "Adaptation will take longer than the plan allows, so we build the slack in now.",
+                "ar": "التكيّف سيستغرق أطول مما تسمح الخطة، فنبني الهامش الآن."
             },
             {
                 "who": "A",
-                "en": "Moving to one system will be progressive, and it ends in December.",
-                "ar": "الانتقال إلى نظام واحد سيكون تدريجيًا، وينتهي في ديسمبر."
+                "en": "Moving to one system will be gradual, and it ends in December.",
+                "ar": "الانتقال إلى نظام واحد سيكون متدرجًا، وينتهي في ديسمبر."
             },
             {
                 "who": "B",
                 "en": "In July the larger team takes in the smaller one, and nobody is displaced.",
-                "ar": "في يوليو يستوعب الفريق الأكبر الأصغر، ولا يُستغنى عن أحد."
+                "ar": "في يوليو يستوعب الفريق الأكبر الأصغر، ولا يغادر أحد."
             },
             {
                 "who": "A",
@@ -118,8 +118,8 @@ export const C1U18_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Most of the resistance sat in the middle, not at the top, and it is fair.",
-                "ar": "معظم المقاومة كانت في الوسط لا في القمة، وهي مبررة."
+                "en": "Most of the resistance sat in the middle, not at the top, and some of it is fair.",
+                "ar": "معظم المقاومة كانت في الوسط لا في القمة، وبعضها مبرر."
             },
             {
                 "who": "B",
@@ -133,8 +133,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A named owner stimulates progress faster than a speech in week one.",
-                "ar": "مالك مسمى يحفز التقدم أسرع من خطاب في الأسبوع الأول."
+                "en": "A named owner stimulates movement faster than a speech in week one.",
+                "ar": "مسؤول محدد بالاسم يحفز الحركة أسرع من خطاب في الأسبوع الأول."
             },
             {
                 "who": "A",
@@ -148,8 +148,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Whatever the memo says, this change will not be instant.",
-                "ar": "أيًا كان ما يقوله التعميم، هذا التغيير لن يكون فوريًا."
+                "en": "Whatever the memo says, this change is progressive and will not be instant.",
+                "ar": "أيًا كان ما يقوله التعميم، هذا التغيير متدرج ولن يكون فوريًا."
             },
             {
                 "who": "B",
@@ -159,7 +159,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Her successor arrives in September and shadows her for a month.",
-                "ar": "خليفتها تصل في سبتمبر وتظل معها شهرًا."
+                "ar": "خليفتها تصل في سبتمبر وتواكبها شهرًا."
             },
             {
                 "who": "B",
@@ -173,8 +173,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The move is slow because the system is sophisticated, not because people resist.",
-                "ar": "الانتقال بطيء لأن النظام معقد، لا لأن الناس يقاومون."
+                "en": "The move is slow because the system is sophisticated, not because people resist it.",
+                "ar": "الانتقال بطيء لأن النظام متطور، لا لأن الناس يقاومونه."
             },
             {
                 "who": "A",
@@ -189,7 +189,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we say that in the briefing, and not in a footnote.",
-                "ar": "إذن نقول ذلك في الإيجاز، لا في حاشية."
+                "ar": "إذن نقول ذلك في الإحاطة، لا في حاشية."
             },
             {
                 "who": "B",
@@ -204,7 +204,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the move will be complete by then, which is what people want to read.",
-                "ar": "ويكون الانتقال مكتملًا حينها، وهذا ما يريد الناس قراءته."
+                "ar": "ويكون الانتقال مكتملًا بحلول ذلك الحين، وهذا ما يريد الناس قراءته."
             },
             {
                 "who": "A",
@@ -214,7 +214,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then the briefing is one page, and the questions come after it.",
-                "ar": "إذن الإيجاز صفحة واحدة، والأسئلة تأتي بعده."
+                "ar": "إذن الإحاطة صفحة واحدة، والأسئلة تأتي بعده."
             }
         ]
     },
@@ -258,12 +258,12 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The service segment keeps its budget, and the pipeline keeps its dates.",
-                "ar": "قطاع الخدمة يحتفظ بميزانيته، وخط الأعمال يحتفظ بمواعيده."
+                "ar": "قطاع الخدمة يحتفظ بميزانيته، وخط الصفقات يحتفظ بمواعيده."
             },
             {
                 "who": "B",
                 "en": "The institutional memory is two people, and both are named on the page.",
-                "ar": "الذاكرة المؤسسية شخصان، وكلاهما مذكور في الصفحة."
+                "ar": "الذاكرة المؤسسية شخصان، وكلاهما مسمى بالاسم في الصفحة."
             },
             {
                 "who": "A",
@@ -273,7 +273,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The old rules are carried over for six months, and the date is named.",
-                "ar": "القواعد القديمة تُنقل ستة أشهر، والتاريخ مذكور."
+                "ar": "القواعد القديمة تبقى نافذة ستة أشهر، والتاريخ مذكور."
             },
             {
                 "who": "A",
@@ -287,8 +287,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The progressive move ends in December, and the expansion waits until January.",
-                "ar": "الانتقال التدريجي ينتهي في ديسمبر، والتوسع ينتظر حتى يناير."
+                "en": "The gradual move ends in December, and the expansion waits until January.",
+                "ar": "الانتقال المتدرج ينتهي في ديسمبر، والتوسع ينتظر حتى يناير."
             },
             {
                 "who": "B",
@@ -308,12 +308,12 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The chart changes once, and the reporting lines change once.",
-                "ar": "الهيكل يتغير مرة، وخطوط التقارير تتغير مرة."
+                "ar": "المخطط يتغير مرة، وخطوط التقارير تتغير مرة."
             },
             {
                 "who": "B",
                 "en": "Succession is settled, and the successor is named in September.",
-                "ar": "التعاقب محسوم، والخليفة مذكورة في سبتمبر."
+                "ar": "التعاقب محسوم، والخليفة مذكورة بالاسم في سبتمبر."
             },
             {
                 "who": "A",

@@ -41,8 +41,8 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Nothing about how decisions are made moves, because the ___ stays with the trustees.",
-        "q": "Nothing about how decisions are made moves, because the ___ stays with the trustees.",
+        "prompt": "The ___ of the merged office stays where it was, with the board.",
+        "q": "The ___ of the merged office stays where it was, with the board.",
         "options": [
             "governance",
             "deployment",
@@ -50,7 +50,7 @@ export const C1U18_EXAM = [
             "cooperation"
         ],
         "answer": 0,
-        "why": "Governance is the way decisions are made and controlled."
+        "why": "Governance is the system by which an organisation is directed and controlled."
     },
     {
         "kind": "word",
@@ -94,7 +94,7 @@ export const C1U18_EXAM = [
         "q": "Which sentence is correct?",
         "options": [
             "how long will the new branch have been trading by April?",
-            "how long will the new branch have traded by April?",
+            "how long will the new branch have been trade by April?",
             "how long the new branch will have been trading by April?",
             "how long will have the new branch been trading by April?"
         ],
@@ -118,14 +118,14 @@ export const C1U18_EXAM = [
         "kind": "pattern",
         "q": "The old terms moved into the new contract for a year. Which sentence says this?",
         "options": [
-            "They carried the old terms over for a year.",
-            "They carried over them for a year.",
-            "They carried over the old terms it for a year.",
-            "They were carried over the old terms for a year."
+            "They carried the old terms over for six months.",
+            "They carried over them for six months.",
+            "They carried the old terms over it for six months.",
+            "They were carried over the old terms for six months."
         ],
         "answer": 0,
         "target": "carry over",
-        "why": "Carry over is separable: the object follows the particle or sits between them."
+        "why": "Carry over is separable: the object follows the particle or sits between them, and a pronoun must sit between them: carried them over."
     },
     {
         "kind": "listen",
@@ -151,7 +151,7 @@ export const C1U18_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"Most of the resistance sat in the middle, not at the top, and it is fair.\""
+        "why": "\"Most of the resistance sat in the middle, not at the top, and some of it is fair.\""
     },
     {
         "kind": "listen",

@@ -153,7 +153,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the manager say the structural change removes?", options: ["One layer.", "One office.", "One budget.", "One manager."], answer: 0, why: '"The structural change removes one layer, not one office."' },
     ],
     D268: [
-        { q: "In Listening 2, where does the manager say the resistance came from?", options: ["The middle.", "The top.", "The board.", "The client."], answer: 0, why: '"Most of the resistance sat in the middle, not at the top, and it is fair."' },
+        { q: "In Listening 2, where does the manager say the resistance came from?", options: ["The middle.", "The top.", "The board.", "The client."], answer: 0, why: '"Most of the resistance sat in the middle, not at the top, and some of it is fair."' },
     ],
     D269: [
         { q: "In Listening 3, what does the first line say the page carries?", options: ["Three dates.", "One date.", "Two dates.", "Five dates."], answer: 0, why: '"One page, three dates, and no sentence that begins with we are excited."' },
