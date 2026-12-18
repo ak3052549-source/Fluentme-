@@ -34,8 +34,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Yes: no photographs in the chapters, only in the appendix.",
-                "ar": "نعم: لا صور في الفصول، بل في الملحق فقط."
+                "en": "Yes: no images at all inside, only photographs in the appendix.",
+                "ar": "نعم: لا صور داخل الكتاب أصلًا، بل في الملحق فقط."
             },
             {
                 "who": "A",
@@ -44,8 +44,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Because the painting is the one image the book allows itself, and the verse does the rest of the work.",
-                "ar": "لأن اللوحة هي الصورة الوحيدة التي يسمح بها الكتاب لنفسه، والبيت في بداية كل فصل يقول أكثر مما يقوله النثر."
+                "en": "Because the painting is the one image it allows itself on the cover, and the verse does the rest of the work.",
+                "ar": "لأن اللوحة هي الصورة الوحيدة التي يسمح بها لنفسه على الغلاف، والبيت يقوم بالباقي."
             },
             {
                 "who": "A",
@@ -85,7 +85,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Chapter two, and the chapter on the fire. Chapter two is superb, and I would give it to a student. It is a terrific piece of reporting and a thin piece of history.",
-                "ar": "الفصل الثاني، وفصل الحريق. الفصل الثاني رائع، وكنت سأعطيه لطالب. إنه عمل صحفي مذهل وتاريخ سطحي."
+                "ar": "الفصل الثاني، وفصل الحريق. الفصل الثاني رائع، وكنت لأعطيه لطالب. إنه عمل صحفي مذهل وتاريخ سطحي."
             },
             {
                 "who": "A",
@@ -95,7 +95,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Glorious. The weakest chapter is the one that needs them, and the market scenes are vibrant in a way the offices never are.",
-                "ar": "بديعة. أضعف فصل هو الذي يحتاجها، ومشاهد السوق نابضة بطريقة لا تكون فيها المكاتب أبدًا."
+                "ar": "بديعة. أضعف فصل هو الذي يحتاجها، ومشاهد السوق نابضة، والمكاتب ليست كذلك أبدًا."
             },
             {
                 "who": "A",
@@ -184,7 +184,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "For a student with a term to spare, and for nobody in a hurry.",
-                "ar": "لطالب لديه فصل دراسي يفرغه، ولا لمن هو في عجلة."
+                "ar": "لطالب لديه فصل دراسي كامل، ولا لمن هو في عجلة."
             },
             {
                 "who": "A",
@@ -232,8 +232,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The second half fails to live up to what the first promises.",
-                "ar": "النصف الثاني لا يبلغ ما يعد به الأول."
+                "en": "The second half fails to live up to what the first promises, the third chapter excepted.",
+                "ar": "النصف الثاني لا يبلغ ما يعد به الأول، باستثناء الفصل الثالث."
             },
             {
                 "who": "A",
@@ -287,8 +287,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then my review says: worth reading, not worth quoting.",
-                "ar": "فمراجعتي تقول: يستحق القراءة، ولا يستحق الاقتباس."
+                "en": "Then our review says: worth reading, not worth quoting.",
+                "ar": "فمراجعتنا تقول: يستحق القراءة، ولا يستحق الاقتباس."
             },
             {
                 "who": "B",
@@ -307,8 +307,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And the other side: the fire chapter, the photographs, the last ten pages.",
-                "ar": "والجانب الآخر: فصل الحريق، والصور، والصفحات العشر الأخيرة."
+                "en": "And the other side: the fire chapter, the photographs, the grave scene.",
+                "ar": "والجانب الآخر: فصل الحريق، والصور، ومشهد القبر."
             },
             {
                 "who": "B",

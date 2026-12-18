@@ -164,6 +164,6 @@ export const C1U25_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"Then my review says: worth reading, not worth quoting.\""
+        "why": "\"Then our review says: worth reading, not worth quoting.\""
     }
 ];
