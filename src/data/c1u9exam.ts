@@ -42,16 +42,16 @@ export const C1U9_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The third option is still the most ___, so it stays in.",
-        "q": "The third option is still the most ___, so it stays in.",
+        "prompt": "Between the two sites there is no ___: one gets the money and one gets the work.",
+        "q": "Between the two sites there is no ___: one gets the money and one gets the work.",
         "options": [
-            "promising",
-            "ultimate",
-            "principal",
-            "comparable"
+            "equity",
+            "excess",
+            "guidance",
+            "default"
         ],
         "answer": 0,
-        "why": "Promising means showing signs of success."
+        "why": "Equity is fairness between people or groups."
     },
     {
         "kind": "word",

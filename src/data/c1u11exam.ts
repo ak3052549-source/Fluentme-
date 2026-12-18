@@ -41,29 +41,29 @@ export const C1U11_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Our ___ ran wide and our checking ran thin.",
-        "q": "Our ___ ran wide and our checking ran thin.",
+        "prompt": "The ___ here is to label comment as comment, and this page does not.",
+        "q": "The ___ here is to label comment as comment, and this page does not.",
         "options": [
+            "convention",
+            "hierarchy",
             "coverage",
-            "ownership",
-            "circulation",
-            "commentary"
+            "sponsorship"
         ],
         "answer": 0,
-        "why": "Coverage is the reporting of an area or event."
+        "why": "A convention is what is usually done."
     },
     {
         "kind": "word",
-        "prompt": "For three weeks the plan was ___ up, and then its failure was a surprise.",
-        "q": "For three weeks the plan was ___ up, and then its failure was a surprise.",
+        "prompt": "Where a second source belonged, the page carried ___.",
+        "q": "Where a second source belonged, the page carried ___.",
         "options": [
-            "talked",
-            "watered",
-            "played",
-            "held"
+            "speculation",
+            "convention",
+            "unity",
+            "pursuit"
         ],
         "answer": 0,
-        "why": "To talk up is to promote enthusiastically."
+        "why": "Speculation is a guess presented as fact."
     },
     {
         "kind": "grammar",
