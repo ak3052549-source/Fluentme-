@@ -1,4 +1,4 @@
-// C1U20 dialogues.
+// C1U20 dialogues: D273-D275, twenty lines each, both languages.
 export const C1U20_DIALOGUES = [
     {
         "id": "D273",
@@ -49,63 +49,63 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Nobody says out loud that tobacco drains this service faster than the epidemic did.",
-                "ar": "لا أحد يقول صراحةً إن التبغ يستنزف هذا المرفق أسرع مما فعل الوباء."
+                "en": "Then who pays for the ward, and does anyone say out loud that tobacco drains this service?",
+                "ar": "إذن من يدفع ثمن العنبر، وهل يقول أحد بصوت عالٍ إن التبغ يستنزف هذه الخدمة؟"
             },
             {
                 "who": "B",
-                "en": "Nobody sends the bill to the taxpayer who pays for the ward.",
-                "ar": "لا أحد يرسل الفاتورة إلى دافع الضرائب الذي يدفع للجناح."
+                "en": "The taxpayer pays, and nobody sends them the bill in writing.",
+                "ar": "دافع الضرائب يدفع، ولا أحد يرسل له الفاتورة كتابة."
             },
             {
                 "who": "A",
-                "en": "The pharmaceutical budget doubled while the nursing posts fell.",
-                "ar": "تضاعفت الميزانية الدوائية بينما انخفضت وظائف التمريض."
+                "en": "And the pharmaceutical budget doubled while the nursing posts fell.",
+                "ar": "وميزانية الأدوية تضاعفت بينما انخفضت وظائف التمريض."
             },
             {
                 "who": "B",
-                "en": "Medication is cheaper than a night in the ward, and that is the whole argument.",
-                "ar": "الدواء أرخص من ليلة في الجناح، وهذه هي الحجّة كلها."
+                "en": "That is the trade: medication costs less than a bed for the night.",
+                "ar": "تلك هي المقايضة: الدواء يكلف أقل من سرير لليلة."
             },
             {
                 "who": "A",
-                "en": "The second district has thinner healthcare than the first, and the plan says so.",
-                "ar": "الحي الثاني رعايته الصحية أضعف من الأول، والخطة تقول ذلك."
+                "en": "Cheaper for whom? The second district has thinner healthcare than the first.",
+                "ar": "أرخص لمن؟ الإقليم الثاني لديه رعاية صحية أضعف من الأول."
             },
             {
                 "who": "B",
-                "en": "Two nursing posts went in June, and the ward felt it in July.",
-                "ar": "ذهبت وظيفتان في التمريض في يونيو، وشعر بهما الجناح في يوليو."
+                "en": "Two nursing posts went in June; by July the ward felt it.",
+                "ar": "أُلغيت وظيفتان تمريضيتان في يونيو؛ وفي يوليو شعر بها العنبر."
             },
             {
                 "who": "A",
                 "en": "The second ward shut for a fortnight and three hundred joined the list.",
-                "ar": "أُغلق الجناح الثاني خمسة عشر يومًا وانضمّ ثلاثمئة إلى القائمة."
+                "ar": "أُغلق العنبر الثاني أسبوعين وانضم ثلاث مئة إلى القائمة."
             },
             {
                 "who": "B",
-                "en": "One pill a day for the whole district is what the budget cannot carry.",
-                "ar": "حبة واحدة في اليوم لكل الحي هي ما لا تحمله الميزانية."
+                "en": "The budget cannot carry one pill a day for the whole district.",
+                "ar": "الميزانية لا تحمل حبة واحدة يوميًا للإقليم كله."
             },
             {
                 "who": "A",
-                "en": "The district should have been tested before the variant arrived, and I said so then.",
-                "ar": "كان ينبغي أن يُفحص الحي قبل وصول النسخة، وقد قلت ذلك حينها."
+                "en": "So the district should have been tested before the variant arrived.",
+                "ar": "إذن كان يجب فحص الإقليم قبل وصول المتحور."
             },
             {
                 "who": "B",
-                "en": "We were to have opened the clinic in the spring, and September is when it opened.",
-                "ar": "كان مقرّرًا أن نفتح العيادة في الربيع، وفي سبتمبر فُتحت."
+                "en": "September is when the clinic opened; spring was the promise.",
+                "ar": "في سبتمبر فُتحت العيادة؛ والربيع كان الوعد."
             },
             {
                 "who": "A",
-                "en": "The retreat cost us a year, and we are still paying it.",
-                "ar": "كلّفنا التراجع سنة، وما زلنا ندفع الثمن."
+                "en": "That retreat cost a year, and we are still paying for it.",
+                "ar": "ذلك التراجع كلف سنة، وما زلنا ندفع ثمنه."
             },
             {
                 "who": "B",
-                "en": "The second wave devastated two of the smaller clinics, and neither reopened.",
-                "ar": "دمّرت الموجة الثانية عيادتين من العيادات الأصغر، ولم تُفتح أيّ منهما."
+                "en": "And the second wave devastated two smaller clinics, and neither reopened.",
+                "ar": "والموجة الثانية دمّرت عيادتين أصغر، ولم تُفتح أي منهما."
             }
         ]
     },
