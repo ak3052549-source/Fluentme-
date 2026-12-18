@@ -1,0 +1,681 @@
+{
+    "unit": "C1U33",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U33-1-natural.mp3",
+            "text": "burial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɛɹɪəl"
+        },
+        {
+            "file": "public/wordaudio/C1U33-1-slow.mp3",
+            "text": "burial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɛɹɪəl"
+        },
+        {
+            "file": "public/wordaudio/C1U33-2-natural.mp3",
+            "text": "ancestral",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ænsˈɛstɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U33-2-slow.mp3",
+            "text": "ancestral",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ænsˈɛstɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U33-3-natural.mp3",
+            "text": "citizenship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪɾɪzənʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U33-3-slow.mp3",
+            "text": "citizenship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪɾɪzənʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U33-4-natural.mp3",
+            "text": "descendant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻsˈɛndənt"
+        },
+        {
+            "file": "public/wordaudio/C1U33-4-slow.mp3",
+            "text": "descendant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻsˈɛndənt"
+        },
+        {
+            "file": "public/wordaudio/C1U33-5-natural.mp3",
+            "text": "homeland",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈoʊmlənd"
+        },
+        {
+            "file": "public/wordaudio/C1U33-5-slow.mp3",
+            "text": "homeland",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈoʊmlənd"
+        },
+        {
+            "file": "public/wordaudio/C1U33-6-natural.mp3",
+            "text": "cabin",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæbɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-6-slow.mp3",
+            "text": "cabin",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæbɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-7-natural.mp3",
+            "text": "elementary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɛlɪmˈɛntɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U33-7-slow.mp3",
+            "text": "elementary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɛlɪmˈɛntɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U33-8-natural.mp3",
+            "text": "clan",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈæn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-8-slow.mp3",
+            "text": "clan",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈæn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-9-natural.mp3",
+            "text": "kin",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-9-slow.mp3",
+            "text": "kin",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-10-natural.mp3",
+            "text": "dialect",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈaɪəlɛkt"
+        },
+        {
+            "file": "public/wordaudio/C1U33-10-slow.mp3",
+            "text": "dialect",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈaɪəlɛkt"
+        },
+        {
+            "file": "public/wordaudio/C1U33-11-natural.mp3",
+            "text": "blessing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "blˈɛsɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-11-slow.mp3",
+            "text": "blessing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "blˈɛsɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-12-natural.mp3",
+            "text": "beloved",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bᵻlˈʌvd"
+        },
+        {
+            "file": "public/wordaudio/C1U33-12-slow.mp3",
+            "text": "beloved",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bᵻlˈʌvd"
+        },
+        {
+            "file": "public/wordaudio/C1U33-13-natural.mp3",
+            "text": "goodness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈʊdnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U33-13-slow.mp3",
+            "text": "goodness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈʊdnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U33-14-natural.mp3",
+            "text": "hip",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U33-14-slow.mp3",
+            "text": "hip",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U33-15-natural.mp3",
+            "text": "nomad",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈoʊmæd"
+        },
+        {
+            "file": "public/wordaudio/C1U33-15-slow.mp3",
+            "text": "nomad",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈoʊmæd"
+        },
+        {
+            "file": "public/wordaudio/C1U33-16-natural.mp3",
+            "text": "wander",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-16-slow.mp3",
+            "text": "wander",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-17-natural.mp3",
+            "text": "relocate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻloʊkˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U33-17-slow.mp3",
+            "text": "relocate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻloʊkˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U33-18-natural.mp3",
+            "text": "asylum",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈaɪləm"
+        },
+        {
+            "file": "public/wordaudio/C1U33-18-slow.mp3",
+            "text": "asylum",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈaɪləm"
+        },
+        {
+            "file": "public/wordaudio/C1U33-19-natural.mp3",
+            "text": "migrant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈaɪɡɹənt"
+        },
+        {
+            "file": "public/wordaudio/C1U33-19-slow.mp3",
+            "text": "migrant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈaɪɡɹənt"
+        },
+        {
+            "file": "public/wordaudio/C1U33-20-natural.mp3",
+            "text": "downtown",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈaʊntaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-20-slow.mp3",
+            "text": "downtown",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈaʊntaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-21-natural.mp3",
+            "text": "firework",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈaɪɚwɜːk"
+        },
+        {
+            "file": "public/wordaudio/C1U33-21-slow.mp3",
+            "text": "firework",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈaɪɚwɜːk"
+        },
+        {
+            "file": "public/wordaudio/C1U33-22-natural.mp3",
+            "text": "grave",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈeɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U33-22-slow.mp3",
+            "text": "grave",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈeɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U33-23-natural.mp3",
+            "text": "sanctuary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈæŋktjuːˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U33-23-slow.mp3",
+            "text": "sanctuary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈæŋktjuːˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U33-24-natural.mp3",
+            "text": "native",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈeɪɾɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U33-24-slow.mp3",
+            "text": "native",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈeɪɾɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U33-25-natural.mp3",
+            "text": "blend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "blˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/C1U33-25-slow.mp3",
+            "text": "blend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "blˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/C1U33-26-natural.mp3",
+            "text": "offspring",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɔfspɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-26-slow.mp3",
+            "text": "offspring",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɔfspɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-27-natural.mp3",
+            "text": "gaming",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈeɪmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-27-slow.mp3",
+            "text": "gaming",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈeɪmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-28-natural.mp3",
+            "text": "gay",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-28-slow.mp3",
+            "text": "gay",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-29-natural.mp3",
+            "text": "settle down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛɾəl dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-29-slow.mp3",
+            "text": "settle down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛɾəl dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U33-30-natural.mp3",
+            "text": "follow through",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɑːloʊ θɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U33-30-slow.mp3",
+            "text": "follow through",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɑːloʊ θɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U33-31-natural.mp3",
+            "text": "look back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈʊk bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U33-31-slow.mp3",
+            "text": "look back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈʊk bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U33-32-natural.mp3",
+            "text": "hug",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈʌɡ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-32-slow.mp3",
+            "text": "hug",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈʌɡ"
+        },
+        {
+            "file": "public/wordaudio/C1U33-33-natural.mp3",
+            "text": "immigration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪmɪɡɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U33-33-slow.mp3",
+            "text": "immigration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪmɪɡɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U33-34-natural.mp3",
+            "text": "independence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪndᵻpˈɛndəns"
+        },
+        {
+            "file": "public/wordaudio/C1U33-34-slow.mp3",
+            "text": "independence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪndᵻpˈɛndəns"
+        },
+        {
+            "file": "public/wordaudio/C1U33-35-natural.mp3",
+            "text": "invasion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnvˈeɪʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U33-35-slow.mp3",
+            "text": "invasion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnvˈeɪʒən"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U33S-1-sentence.mp3",
+            "text": "The burial was in the village the family had left.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-2-sentence.mp3",
+            "text": "The ancestral house is empty and nobody will sell it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-3-sentence.mp3",
+            "text": "Citizenship came after eleven years and four forms.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-4-sentence.mp3",
+            "text": "A descendant wrote to the archive in 1994.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-5-sentence.mp3",
+            "text": "The homeland was smaller than the map suggested.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-6-sentence.mp3",
+            "text": "The cabin has one room and a stove.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-7-sentence.mp3",
+            "text": "The elementary school taught in two languages.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-8-sentence.mp3",
+            "text": "The clan decided who could marry whom.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-9-sentence.mp3",
+            "text": "Her nearest kin live four hours away.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-10-sentence.mp3",
+            "text": "The dialect has three words for rain.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-11-sentence.mp3",
+            "text": "The blessing was said at the door, not inside.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-12-sentence.mp3",
+            "text": "The beloved teacher left and the school closed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-13-sentence.mp3",
+            "text": "Her goodness was practical and never mentioned.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-14-sentence.mp3",
+            "text": "He broke his hip and stopped climbing stairs.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-15-sentence.mp3",
+            "text": "The nomad knew every well between two towns.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-16-sentence.mp3",
+            "text": "They wandered for two years before settling.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-17-sentence.mp3",
+            "text": "The family relocated twice in one decade.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-18-sentence.mp3",
+            "text": "He asked for asylum at a desk in the airport.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-19-sentence.mp3",
+            "text": "The migrant worked three jobs and learned two languages.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-20-sentence.mp3",
+            "text": "They moved downtown and missed the quiet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-21-sentence.mp3",
+            "text": "One firework marked the end of the evening.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-22-sentence.mp3",
+            "text": "The grave has no name and the village remembers it anyway.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-23-sentence.mp3",
+            "text": "The sanctuary is a building with a locked door.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-24-sentence.mp3",
+            "text": "The native tree needs less water than the new ones.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-25-sentence.mp3",
+            "text": "They blend two dialects and call it one language.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-26-sentence.mp3",
+            "text": "Her offspring kept the accent and lost the language.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-27-sentence.mp3",
+            "text": "Gaming replaced the street as a place to meet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-28-sentence.mp3",
+            "text": "He left for a city where being gay was ordinary.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-29-sentence.mp3",
+            "text": "They settled down two streets from the old house.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-30-sentence.mp3",
+            "text": "She followed through on the archive request for six years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-31-sentence.mp3",
+            "text": "He looks back once a year and then stops.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-32-sentence.mp3",
+            "text": "The hug at the airport lasted longer than the goodbye.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-33-sentence.mp3",
+            "text": "Immigration changed the street more than the war did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-34-sentence.mp3",
+            "text": "Independence was signed in a room with one window.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U33S-35-sentence.mp3",
+            "text": "The invasion moved the family twice in a year.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
