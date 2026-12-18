@@ -72,7 +72,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what do new joiners enrol in?", options: ["Two short courses.", "One long course.", "A weekly call.", "A written exam."], answer: 0, why: '"New joiners enrol in two short courses in their first month."' },
     ],
     D295: [
-        { q: "In Listening 2, how many loops are open?", options: ["Nine.", "Four.", "Two.", "None."], answer: 0, why: '"Nine. And four of them need one person to be looped in."' },
+        { q: "In Listening 2, how many loops are open?", options: ["Nine.", "Four.", "Two.", "None."], answer: 0, why: '"Nine. And four of them need one person to be brought in."' },
     ],
     D296: [
         { q: "In Listening 3, what is the brake on the team?", options: ["A question nobody answers.", "A meeting nobody attends.", "A file nobody owns.", "A call nobody chairs."], answer: 0, why: '"The brake on this team is a question nobody answers."' },

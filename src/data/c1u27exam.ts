@@ -151,7 +151,7 @@ export const C1U27_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"Nine. And four of them need one person to be looped in.\""
+        "why": "\"Nine. And four of them need one person to be brought in.\""
     },
     {
         "kind": "listen",

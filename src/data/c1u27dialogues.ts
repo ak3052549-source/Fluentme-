@@ -39,18 +39,18 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "An inclusive team writes its agenda before it meets.",
-                "ar": "الفريق الذي يراعي الجميع يكتب جدول أعماله قبل أن يجتمع."
+                "en": "There is no form. An inclusive team writes its agenda before it meets, and you get it on Monday.",
+                "ar": "لا استمارة. الفريق الذي يراعي الجميع يكتب جدول أعماله قبل أن يجتمع، وستصلك الاثنين."
             },
             {
                 "who": "B",
                 "en": "I would rather opt for the written version than the call.",
-                "ar": "أفضّل أن أختار النسخة المكتوبة بدل المكالمة."
+                "ar": "أفضّل النسخة المكتوبة على المكالمة."
             },
             {
                 "who": "A",
-                "en": "Yes. New joiners enrol in two short courses in their first month.",
-                "ar": "نعم. يسجّل المنضمون الجدد في دورتين قصيرتين في شهرهم الأول."
+                "en": "Then opt for it. New joiners enrol in two short courses in their first month, and both are written.",
+                "ar": "إذن اخترها. يسجّل المنضمون الجدد في دورتين قصيرتين في شهرهم الأول، وكلتاهما مكتوبة."
             },
             {
                 "who": "B",
@@ -79,8 +79,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And a handy one-page summary starts the meeting well.",
-                "ar": "وملخص عملي من صفحة واحدة يبدأ الاجتماع جيدًا."
+                "en": "And that is why we keep one handy page at the top of the thread.",
+                "ar": "ولهذا نُبقي صفحة عملية واحدة في أعلى السلسلة."
             },
             {
                 "who": "B",
@@ -95,7 +95,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The monthly gathering is where I would ask, then.",
-                "ar": "إذن اللقاء الشهري هو حيث سأسأل."
+                "ar": "إذن اللقاء الشهري هو المكان الذي سأسأل فيه."
             },
             {
                 "who": "A",
@@ -118,8 +118,8 @@ export const C1U27_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "A loop is only closed when the asker hears the answer.",
-                "ar": "لا تُغلق الحلقة إلا حين يسمع السائل الجواب."
+                "en": "I have three loops open with you, and none of them is closed.",
+                "ar": "لديّ ثلاث حلقات مفتوحة معك، ولا واحدة منها مغلقة."
             },
             {
                 "who": "B",
@@ -128,8 +128,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Nine. And four of them need one person to be looped in.",
-                "ar": "تسع. وأربع منها تحتاج شخصًا واحدًا يُشرك."
+                "en": "Nine. And four of them need one person to be brought in.",
+                "ar": "تسع. وأربع منها تحتاج أن يُدرج فيها شخص واحد."
             },
             {
                 "who": "B",
@@ -138,8 +138,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The two offices that own the file. Loop them in today.",
-                "ar": "المكتبان اللذان يملكان الملف. أشركهما اليوم."
+                "en": "The two offices that own the file. Bring them in today.",
+                "ar": "المكتبان اللذان يملكان الملف. أدرجهما في الحلقة اليوم."
             },
             {
                 "who": "B",
@@ -149,7 +149,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I will chase up two of them before Friday.",
-                "ar": "سأتابع اثنين منها قبل الجمعة."
+                "ar": "سأتابع اثنتين منها قبل الجمعة."
             },
             {
                 "who": "B",
@@ -159,12 +159,12 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The newsletter names what changed and who decided, on one page.",
-                "ar": "النشرية تذكر ما تغير ومن قرر، في صفحة واحدة."
+                "ar": "النشرة تذكر ما تغير ومن قرر، في صفحة واحدة."
             },
             {
                 "who": "B",
-                "en": "Then the board stays interactive, so everyone can move the same card.",
-                "ar": "إذن تبقى اللوحة تفاعلية، ليستطيع الجميع تحريك البطاقة نفسها."
+                "en": "And the board beside it stays interactive, so anyone can move a card.",
+                "ar": "واللوحة إلى جانبها تبقى تفاعلية، ليستطيع أي أحد تحريك بطاقة."
             },
             {
                 "who": "A",
@@ -174,12 +174,12 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "We maximize the hours people choose and minimize the hours they wait.",
-                "ar": "نزيد الساعات التي يختارها الناس ونقلل الساعات التي ينتظرون فيها."
+                "ar": "نرفع إلى أقصاها الساعات التي يختارها الناس، ونخفض إلى أدناها الساعات التي ينتظرون فيها."
             },
             {
                 "who": "A",
                 "en": "Then the newsletter can carry that rule too. What is not working?",
-                "ar": "إذن تحمل النشرية هذه القاعدة أيضًا. وما الذي لا يعمل؟"
+                "ar": "إذن تحمل النشرة هذه القاعدة أيضًا. وما الذي لا يعمل؟"
             },
             {
                 "who": "B",
@@ -203,18 +203,18 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Both. The amusing part is that she slows down for me and speeds up for the client.",
-                "ar": "الاثنان. والطريف أنها تبطئ معي وتسرع مع العميل."
+                "en": "Both. The amusing part is that she slows down for me and speeds up for the client, and I cannot tell which is the courtesy.",
+                "ar": "الاثنان. والطريف أنها تبطئ معي وتسرع مع العميل، ولا أستطيع أن أقول أيهما المجاملة."
             },
             {
                 "who": "A",
-                "en": "Then we put the training into an animation and stop repeating it.",
-                "ar": "إذن نضع التدريب في رسوم متحركة ونتوقف عن تكراره."
+                "en": "Then we make one short animation for the training and stop repeating it.",
+                "ar": "إذن نصنع للتدريب رسمًا متحركًا واحدًا قصيرًا ونتوقف عن تكراره."
             },
             {
                 "who": "B",
-                "en": "The artwork came first and the script last. We sold the old equipment at auction, which is astonishing for a team that plans everything.",
-                "ar": "العمل الفني جاء أولًا والنص أخيرًا. وبعنا المعدات القديمة في مزاد، وهذا مذهل لفريق يخطط كل شيء."
+                "en": "The artwork came first and the script last, and we sold the old equipment at auction, which is astonishing for a team that plans everything.",
+                "ar": "العمل الفني جاء أولًا والنص أخيرًا، وبعنا المعدات القديمة في مزاد، وهذا مذهل لفريق يخطط لكل شيء."
             }
         ]
     },
@@ -257,13 +257,13 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Which brick?",
-                "ar": "أي قرميدة؟"
+                "en": "The room nobody books, the one with the loose brick by the window.",
+                "ar": "الغرفة التي لا يحجزها أحد، ذات القرميدة المخلخلة قرب النافذة."
             },
             {
                 "who": "B",
-                "en": "The one where nobody says what a good week looks like.",
-                "ar": "تلك التي لا يقول فيها أحد كيف يبدو الأسبوع الجيد."
+                "en": "That one. Nobody in it ever says what a good week looks like.",
+                "ar": "تلك. لا يقول فيها أحد قط كيف يبدو الأسبوع الجيد."
             },
             {
                 "who": "A",
@@ -272,18 +272,18 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Before she ran anything she trained in ballet, and you can see it in how she waits.",
-                "ar": "قبل أن تدير أي شيء تدربت على الباليه، وهذا يظهر في طريقة انتظارها."
+                "en": "Three lines is what she manages already; she came to this from ballet, and you can see it in how she waits.",
+                "ar": "ثلاثة أسطر هي ما تنجزه هي أصلًا؛ جاءت إلى هذا من الباليه، وهذا يظهر في طريقة انتظارها."
             },
             {
                 "who": "A",
-                "en": "He works from a flat over a bay, and the tide is his clock.",
-                "ar": "يعمل من شقة فوق خليج، والمد والجزر ساعته."
+                "en": "And the other one works from a flat over a bay, and the tide is his clock.",
+                "ar": "والآخر يعمل من شقة فوق خليج، والمد والجزر ساعته."
             },
             {
                 "who": "B",
-                "en": "Then the bat behind the door is the only thing in that room older than the team.",
-                "ar": "إذن المضرب خلف الباب هو الشيء الوحيد في تلك الغرفة الأقدم من الفريق."
+                "en": "Then the old cricket bat behind that door is the only thing in the room older than the team.",
+                "ar": "إذن مضرب الكريكيت القديم خلف ذلك الباب هو الشيء الوحيد في الغرفة الأقدم من الفريق."
             },
             {
                 "who": "A",
