@@ -25,7 +25,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The composition is simple: four chapters, four seasons, one voice.",
-                "ar": "التركيب بسيط: أربعة فصول، أربعة فصول من السنة، وصوت واحد."
+                "ar": "التركيب بسيط: أربعة فصول، أربعة مواسم، وصوت واحد."
             },
             {
                 "who": "A",
@@ -34,8 +34,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Yes: no photographs until the appendix.",
-                "ar": "نعم: لا صور حتى الملحق."
+                "en": "Yes: no photographs in the chapters, only in the appendix.",
+                "ar": "نعم: لا صور في الفصول، بل في الملحق فقط."
             },
             {
                 "who": "A",
@@ -44,8 +44,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Because the verse at the start of each chapter does more work than the prose.",
-                "ar": "لأن الأبيات في بداية كل فصل تعمل أكثر من النثر."
+                "en": "Because the painting is the one image the book allows itself, and the verse does the rest of the work.",
+                "ar": "لأن اللوحة هي الصورة الوحيدة التي يسمح بها الكتاب لنفسه، والبيت في بداية كل فصل يقول أكثر مما يقوله النثر."
             },
             {
                 "who": "A",
@@ -84,8 +84,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Chapter two is superb, and I would give it to a student. It is a terrific piece of reporting and a thin piece of history.",
-                "ar": "الفصل الثاني رائع، وكنت سأعطيه لطالب. إنه عمل صحفي مذهل وتاريخ رقيق."
+                "en": "Chapter two, and the chapter on the fire. Chapter two is superb, and I would give it to a student. It is a terrific piece of reporting and a thin piece of history.",
+                "ar": "الفصل الثاني، وفصل الحريق. الفصل الثاني رائع، وكنت سأعطيه لطالب. إنه عمل صحفي مذهل وتاريخ سطحي."
             },
             {
                 "who": "A",
@@ -94,8 +94,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Glorious. The weakest chapter survives on them, and the market scenes are vibrant in a way the offices never are.",
-                "ar": "بديعة. أضعف فصل يبقى بفضلها، ومشاهد السوق نابضة بطريقة لا تكون فيها المكاتب أبدًا."
+                "en": "Glorious. The weakest chapter is the one that needs them, and the market scenes are vibrant in a way the offices never are.",
+                "ar": "بديعة. أضعف فصل هو الذي يحتاجها، ومشاهد السوق نابضة بطريقة لا تكون فيها المكاتب أبدًا."
             },
             {
                 "who": "A",
@@ -104,8 +104,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Magnificent, if a little long. Gorgeous design and an unusable index.",
-                "ar": "بديع، وإن كان طويلًا قليلًا. تصميم فاخر وفهرس غير قابل للاستخدام."
+                "en": "That is the book's argument, and it makes it well. Magnificent in places, a little long, gorgeous design and an unusable index.",
+                "ar": "تلك هي حجة الكتاب، وهو يقولها جيدًا. بديع في مواضع، وطويل قليلًا، تصميم فاخر وفهرس غير قابل للاستخدام."
             }
         ]
     },
@@ -154,17 +154,17 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "They do; the serious ones are the problem.",
-                "ar": "تنجح؛ والمشكلة في الجدّية منها."
+                "ar": "تنجح؛ والمشكلة في المشاهد الجادة."
             },
             {
                 "who": "A",
-                "en": "Is the ending earned?",
-                "ar": "وهل النهاية مستحقة؟"
+                "en": "Is the ending justified?",
+                "ar": "وهل النهاية مبرَّرة؟"
             },
             {
                 "who": "B",
-                "en": "Its tragic close is earned, and that is rare.",
-                "ar": "خاتمتها التراجيدية مستحقة، وهذا نادر."
+                "en": "Its tragic close is justified, and that is rare.",
+                "ar": "خاتمتها التراجيدية مبرَّرة، وهذا نادر."
             },
             {
                 "who": "A",
@@ -183,8 +183,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Not historians, and not the general reader. It has charm, which carries a reader past the weak middle.",
-                "ar": "ليس للمؤرخين ولا للقارئ العام. فيه سحر يحمل القارئ عبر الوسط الضعيف."
+                "en": "For a student with a term to spare, and for nobody in a hurry.",
+                "ar": "لطالب لديه فصل دراسي يفرغه، ولا لمن هو في عجلة."
             },
             {
                 "who": "A",
@@ -194,7 +194,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It is charming and it believes it is serious, and it took tremendous work, which you can see.",
-                "ar": "إنه ساحر ويظن نفسه جادًا، وقد أخذ عملًا هائلًا، وهذا ظاهر."
+                "ar": "إنه ساحر ويظن نفسه جادًا، وقد تطلّب عملًا هائلًا، وهذا ظاهر."
             },
             {
                 "who": "A",
@@ -203,8 +203,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A romance, and it is the weakest thread in it. And the fantasy is his: a market that corrects itself with nobody watching.",
-                "ar": "قصة حب، وهي أضعف خيط فيه. والخيال خياله: سوق يصحح نفسه ولا أحد يراقب."
+                "en": "A romance, and it is the weakest thread in it. The book keeps its own fantasy: a market that corrects itself with nobody watching.",
+                "ar": "قصة حب، وهي أضعف خيط فيه. وللكتاب خياله الخاص: سوق يصحح نفسه ولا أحد يراقب."
             },
             {
                 "who": "A",
@@ -213,8 +213,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Go back for the lyric passages and skip the rest; there is wisdom in the last chapter, not in the conclusion.",
-                "ar": "ارجع إلى المقاطع الغنائية واترك الباقي؛ في الفصل الأخير حكمة، لا في الخاتمة."
+                "en": "Go back for the lyric passages and skip the rest; the third chapter is where the argument is, and there is wisdom in it.",
+                "ar": "ارجع إلى المقاطع الغنائية واترك الباقي؛ الحجة في الفصل الثالث، وفيه حكمة."
             }
         ]
     },
@@ -263,7 +263,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It makes fabulous claims, and the prose inside is careful, which is a strange kind of honesty.",
-                "ar": "يطلق ادعاءات خارقة، والنثر في الداخل حذر، وهذا نوع غريب من الصدق."
+                "ar": "يطلق ادعاءات مبالغًا فيها، والنثر في الداخل حذر، وهذا نوع غريب من الصدق."
             },
             {
                 "who": "A",
@@ -273,7 +273,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "In the last ten pages, which are spectacular and explain nothing. The jokes fall flat because the scenes have no air.",
-                "ar": "في الصفحات العشر الأخيرة، وهي مبهرة ولا تفسر شيئًا. والنكات تسقط لأن المشاهد بلا هواء."
+                "ar": "في الصفحات العشر الأخيرة، وهي مبهرة ولا تفسر شيئًا. والنكات تسقط لأن المشاهد بلا وقفة."
             },
             {
                 "who": "A",
@@ -293,7 +293,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is a judgement, and it is the kind a review is allowed to make.",
-                "ar": "هذا حكم، وهو النوع الذي يُسمح للمراجعة به."
+                "ar": "هذا حكم، وهو النوع الذي يُسمح للمراجعة أن تصدره."
             },
             {
                 "who": "A",

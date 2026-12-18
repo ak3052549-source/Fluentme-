@@ -54,7 +54,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the book show disappearing?", options: ["A trade.", "A village.", "A family.", "A language."], answer: 0, why: '"It shows a trade disappearing, and it refuses to mourn it."' },
     ],
     D289: [
-        { q: "In Listening 2, which part of the book is the weakest thread?", options: ["The romance.", "The fire chapter.", "The conclusion.", "The opening."], answer: 0, why: '"A romance, and it is the weakest thread in it. And the fantasy is his: a market that corrects itself with nobody watching."' },
+        { q: "In Listening 2, which part of the book is the weakest thread?", options: ["The romance.", "The fire chapter.", "The conclusion.", "The opening."], answer: 0, why: '"A romance, and it is the weakest thread in it. The book keeps its own fantasy: a market that corrects itself with nobody watching."' },
     ],
     D290: [
         { q: "In Listening 3, what is the review worth doing?", options: ["Reading, not quoting.", "Quoting, not reading.", "Neither reading nor quoting.", "Both, equally."], answer: 0, why: '"Then the review is: worth reading, not worth quoting."' },

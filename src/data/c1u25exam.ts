@@ -151,7 +151,7 @@ export const C1U25_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"A romance, and it is the weakest thread in it. And the fantasy is his: a market that corrects itself with nobody watching.\""
+        "why": "\"A romance, and it is the weakest thread in it. The book keeps its own fantasy: a market that corrects itself with nobody watching.\""
     },
     {
         "kind": "listen",
