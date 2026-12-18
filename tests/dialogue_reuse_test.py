@@ -53,10 +53,19 @@ def arr(path, name):
     return json.JSONDecoder().raw_decode(raw[i:][raw[i:].index('= ') + 2:])[0]
 
 
+PRONOUNS = {'i': 'p', 'you': 'p', 'we': 'p', 'they': 'p', 'me': 'p', 'us': 'p',
+            'them': 'p', 'my': 'p', 'your': 'p', 'our': 'p', 'their': 'p'}
+
+
 def canon(s):
     s = (s or '').lower().replace('\u2019', "'")
     s = re.sub(r'[^a-z0-9 ]+', ' ', s)
-    return re.sub(r'\s+', ' ', s).strip()
+    s = re.sub(r'\s+', ' ', s).strip()
+    # Unit 21's D278:10 was card C1U21-32's sentence with I swapped for you, and
+    # the run comparison missed it because the pronoun is one word in the middle.
+    # Every person word becomes one placeholder, so a copy that only changes who
+    # is speaking is still a copy.
+    return ' '.join(PRONOUNS.get(w, w) for w in s.split())
 
 
 def sources(n):

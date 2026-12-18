@@ -55,3 +55,6 @@ another is the fault this whole file exists to prevent.
 | water down | mitigate | يخفف against يخفّف | the shadda carries the difference the two cards teach: mitigate softens an effect, water down weakens a statement on purpose. water down keeps يخفف and the pair is declared. |
 | commerce | trade | تجارة | both are the buying and selling of goods, and the two read as one word. trade keeps تجارة and commerce declares the pair: the unit needs a word for the field itself, not for one shop. |
 | rating | evaluation | تقييم | the reader's unit 8 uses تقييم for evaluation, and rating is the same word in this sense. rating keeps تقييم and the pair is declared. |
+| versus | opposite | مقابل | the two read as one word and both are right: opposite is the word for a contrary thing, versus is the word that sets two figures against each other. versus keeps مقابل and the pair is declared. |
+| deliver on | fulfil | يفي بـ | both are doing what was promised. fulfil keeps يفي بـ and deliver on declares the pair, because the card teaches the particle rather than the verb. |
+| induce | pay | يدفع إلى against يدفع | the reader's ruling put the person back into induce's example, and the verb that carries it is دفع, so induce is يدفع إلى. pay keeps يدفع and the pair is declared, because the difference is the particle and not the verb. |

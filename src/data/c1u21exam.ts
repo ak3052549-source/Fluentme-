@@ -28,8 +28,8 @@ export const C1U21_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "___ decides whether the same line sells or fails.",
-        "q": "___ decides whether the same line sells or fails.",
+        "prompt": "___ is why one slot sells and the next one does not.",
+        "q": "___ is why one slot sells and the next one does not.",
         "options": [
             "placement",
             "footprint",
@@ -103,12 +103,12 @@ export const C1U21_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "Three sellers made money from the recall and doubled their prices. Which sentence says this?",
+        "q": "Two chains profited from the scare and raised every price by a third. Which sentence says this?",
         "options": [
-            "Three sellers cashed in on the recall and doubled their prices.",
-            "Three sellers cashed it in on and doubled their prices.",
-            "Three sellers cashed in it on and doubled their prices.",
-            "Three sellers were cashed in on the recall and doubled their prices."
+            "Two chains cashed in on the scare and raised every price by a third.",
+            "Two chains cashed it in on and raised every price by a third.",
+            "Two chains cashed in it on and raised every price by a third.",
+            "Two chains were cashed in on the scare and raised every price by a third."
         ],
         "answer": 0,
         "target": "cash in on",
@@ -116,12 +116,12 @@ export const C1U21_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "The advert uses a fear that nobody wants to name. Which sentence says this?",
+        "q": "Every poster used a fear the town would rather not discuss. Which sentence says this?",
         "options": [
-            "The advert plays on a fear that nobody wants to name.",
-            "The advert plays it on a fear that nobody wants to name.",
-            "The advert plays on it a fear that nobody wants to name.",
-            "The advert was played on a fear that nobody wants to name."
+            "Every poster played on a fear the town would rather not discuss.",
+            "Every poster played it on a fear the town would rather not discuss.",
+            "Every poster played on it a fear the town would rather not discuss.",
+            "Every poster was played on a fear the town would rather not discuss."
         ],
         "answer": 0,
         "target": "play on",

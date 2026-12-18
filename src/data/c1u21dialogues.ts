@@ -20,12 +20,12 @@ export const C1U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the packaging is stunning, so the eye lands there first.",
-                "ar": "والعلبة زاهية الألوان، فتقع العين هناك أولًا."
+                "ar": "والعلبة مذهلة، فتقع العين هناك أولًا."
             },
             {
                 "who": "B",
                 "en": "It boasts a figure, and the figure came from one small study.",
-                "ar": "تتباهى برقم، والرقم جاء من دراسة صغيرة واحدة."
+                "ar": "تتباهى الحملة برقم، والرقم جاء من دراسة صغيرة واحدة."
             },
             {
                 "who": "A",
@@ -44,8 +44,8 @@ export const C1U21_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "What it presses on is a real vulnerability, the fear of being ordinary.",
-                "ar": "ما تضغط عليه هشاشة حقيقية، وهي الخوف من أن تكون عاديًا."
+                "en": "What it plays on is a real vulnerability, the fear of being ordinary.",
+                "ar": "ما تستغله هشاشة حقيقية، وهو الخوف من أن تكوني عادية."
             },
             {
                 "who": "A",
@@ -85,7 +85,7 @@ export const C1U21_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the claim is purely about how you feel, never about what you get.",
-                "ar": "والادعاء محض شعور، لا عن شيء تحصل عليه."
+                "ar": "والادعاء محض شعور، ولا شيء فيه عن الذي تحصلين عليه."
             },
             {
                 "who": "A",
@@ -95,7 +95,7 @@ export const C1U21_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then we name who pays for it, because somebody always does.",
-                "ar": "ثم نسمّي من يدفع، لأن أحدًا يدفع دائمًا."
+                "ar": "ثم نسمّي من يدفع، لأن هناك من يدفع دائمًا."
             },
             {
                 "who": "A",
@@ -139,7 +139,7 @@ export const C1U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Look at the second half: it is dull on purpose.",
-                "ar": "انظر إلى النصف الثاني: إنه باهت عن قصد."
+                "ar": "انظري إلى النصف الثاني من الفيلم: إنه باهت عن قصد."
             },
             {
                 "who": "B",
@@ -189,7 +189,7 @@ export const C1U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Here is the part that should worry you: the testimonial is genuine.",
-                "ar": "وهنا الجزء الذي يجب أن يقلقك: الشهادة صادقة."
+                "ar": "وهنا الجزء الذي يجب أن يقلقكِ: الشهادة صادقة."
             },
             {
                 "who": "B",
@@ -228,7 +228,7 @@ export const C1U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "So how would you check a campaign before you believe it?",
-                "ar": "فكيف تفحص حملة قبل أن تصدقها؟"
+                "ar": "فكيف تفحصين حملة قبل أن تصدقيها؟"
             },
             {
                 "who": "B",
@@ -272,28 +272,28 @@ export const C1U21_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And I count the followers before I count the sales.",
-                "ar": "وأعدّ المتابعين قبل أن أعدّ المبيعات."
+                "en": "And the followers are counted long before any sale is.",
+                "ar": "ويُعدّ المتابعون قبل أي بيع بوقت طويل."
             },
             {
                 "who": "A",
-                "en": "Because once they have your money, the counter invents a policy.",
-                "ar": "لأنهم بعد أن يأخذوا مالك يخترعون سياسة عند المنصة."
+                "en": "Because once they have your money, the company writes a new policy.",
+                "ar": "لأنهم بعد أن يأخذوا مالك تخترع الشركة سياسة جديدة."
             },
             {
                 "who": "B",
                 "en": "And when a crisis comes, watch which brands cash in on it within the hour.",
-                "ar": "وحين تأتي أزمة، راقب أي العلامات تستثمر فيها خلال ساعة."
+                "ar": "وحين تأتي أزمة، راقبي أي العلامات تستفيد منها خلال ساعة."
             },
             {
                 "who": "A",
                 "en": "That is the moment a campaign shows what it plays on.",
-                "ar": "تلك هي اللحظة التي تُظهر فيها الحملة على أي شعور تستغل."
+                "ar": "تلك هي اللحظة التي تُظهر فيها الحملة ما تستغله."
             },
             {
                 "who": "B",
                 "en": "And ask to see the terms in preview before you pay.",
-                "ar": "واطلب أن ترى الشروط في عرض تمهيدي قبل أن تدفع."
+                "ar": "واطلبي أن تري الشروط في عرض تمهيدي قبل أن تدفعي."
             },
             {
                 "who": "A",
@@ -308,12 +308,12 @@ export const C1U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And write down what you find, because a memory of an advert is not evidence.",
-                "ar": "واكتب ما تجده، لأن ذكرى إعلان ليست دليلًا."
+                "ar": "واكتبي ما تجدينه، لأن ذكرى إعلان ليست دليلًا."
             },
             {
                 "who": "B",
                 "en": "Screenshots, the date, and the page you found it on.",
-                "ar": "لقطات الشاشة، والتاريخ، والصفحة التي وجدته فيها."
+                "ar": "لقطات الشاشة، والتاريخ، والصفحة التي وجدتِها فيها."
             },
             {
                 "who": "A",
