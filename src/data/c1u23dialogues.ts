@@ -55,7 +55,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "So what did people actually do differently?",
-                "ar": "فما الذي كان الناس يفعلونه مختلفًا فعلًا؟"
+                "ar": "فما الذي كان الناس يفعلونه على نحو مختلف؟"
             },
             {
                 "who": "A",
@@ -164,7 +164,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And who lost? The ones whose skill stopped being worth money.",
-                "ar": "ومن خسر؟ من توقفت مهارتهم عن أن تساوي مالًا."
+                "ar": "ومن خسر؟ من لم تعد مهارتهم تساوي مالًا."
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The newspaper portrayed her as a scandal, and the photograph did the rest.",
-                "ar": "صوّرتها الصحيفة كفضيحة، وفعلت الصورة الباقي."
+                "en": "The newspaper portrayed her as scandalous, and the photograph did the rest.",
+                "ar": "صوّرتها الصحيفة كأمر فاضح، وفعلت الصورة الباقي."
             },
             {
                 "who": "A",
@@ -258,7 +258,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The last inhabitant of the quarter left in 2004 and nobody wrote her name.",
-                "ar": "غادر آخر ساكن في الحي عام 2004 ولم يكتب أحد اسمها."
+                "ar": "غادرت آخر ساكنة في الحي عام 2004 ولم يكتب أحد اسمها."
             },
             {
                 "who": "B",
@@ -267,8 +267,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And two things did not survive at all.",
-                "ar": "وشيئان لم يبقيا إطلاقًا."
+                "en": "And the dialect and the craft did not survive at all.",
+                "ar": "واللهجة والحرفة لم تبقيا إطلاقًا."
             },
             {
                 "who": "B",
@@ -278,7 +278,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The recipe survived because it was passed down by voice, not by book.",
-                "ar": "بقي الوصفة لأنها نُقلت بالصوت لا بالكتاب."
+                "ar": "بقيت الوصفة لأنها نُقلت بالصوت لا بالكتاب."
             },
             {
                 "who": "B",
@@ -287,8 +287,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The mosque kept its courtyard and added a loudspeaker in the minaret.",
-                "ar": "أبقى المسجد فناءه وأضاف مكبّر صوت في المئذنة."
+                "en": "The mosque held on to its courtyard, and the loudspeaker went up into the minaret.",
+                "ar": "تمسّك المسجد بفنائه، وصعد مكبّر الصوت إلى المئذنة."
             },
             {
                 "who": "B",

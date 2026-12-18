@@ -274,6 +274,16 @@ def main():
         cwd=ROOT, capture_output=True, text=True)
     if tsc.returncode != 0:
         print(tsc.stdout + tsc.stderr)
+        # The compiler already names the file and the line, and the wrapper that
+        # runs this test shows only the tail of the log, so a batch that drops a
+        # comma three times costs three round trips to find. Every error is named
+        # here in one short line, first, so the tail is enough to act on.
+        named = re.findall(r'^(\S+\.ts)\((\d+),(\d+)\): error (TS\d+): (.*)$',
+                           (tsc.stdout or '') + (tsc.stderr or ''), re.M)
+        for path, line, col, code, msg in named[:20]:
+            print('FAIL: %s:%s:%s %s %s' % (path, line, col, code, msg))
+        if not named:
+            print('FAIL: the data modules do not compile, and the compiler named no file')
         print('FAIL: the data modules do not compile')
         return 1
     run = subprocess.run(['node', '-e', NODE, OUT], capture_output=True, text=True)

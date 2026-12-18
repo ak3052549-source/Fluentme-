@@ -2,8 +2,8 @@
 export const C1U23_EXAM = [
     {
         "kind": "word",
-        "prompt": "A ___ is a set of actions done the same way every time.",
-        "q": "A ___ is a set of actions done the same way every time.",
+        "prompt": "Every Friday the same ___ was performed in the same order.",
+        "q": "Every Friday the same ___ was performed in the same order.",
         "options": [
             "ritual",
             "harvest",
@@ -15,8 +15,8 @@ export const C1U23_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The idea was fringe in 1990 and ___ by 2010.",
-        "q": "The idea was fringe in 1990 and ___ by 2010.",
+        "prompt": "The idea moved from the margin to the ___ in ten years.",
+        "q": "The idea moved from the margin to the ___ in ten years.",
         "options": [
             "mainstream",
             "ethnic",
@@ -125,7 +125,7 @@ export const C1U23_EXAM = [
         ],
         "answer": 0,
         "target": "pass down",
-        "why": "Pass down puts the thing first and the generations after down."
+        "why": "Pass down is separable: the object follows down or sits between the verb and down, and a pronoun always goes between them."
     },
     {
         "kind": "listen",
@@ -159,11 +159,11 @@ export const C1U23_EXAM = [
         "options": [
             "Its courtyard.",
             "Its loudspeaker.",
-            "Its minaret.",
+            "Its roof.",
             "Its name."
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"The mosque kept its courtyard and added a loudspeaker in the minaret.\""
+        "why": "\"The mosque held on to its courtyard, and the loudspeaker went up into the minaret.\""
     }
 ];
