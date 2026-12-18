@@ -1,4 +1,4 @@
-// C1U29 dialogues.
+// C1U29 dialogues: D300-D302, twenty lines each, both languages.
 export const C1U29_DIALOGUES = [
     {
         "id": "D300",
@@ -312,18 +312,18 @@ export const C1U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Three. What is the other one you are working on?",
-                "ar": "ثلاث. وما القصة الأخرى التي تعملين عليها؟"
+                "en": "Three stories, then. What is the other one you are working on?",
+                "ar": "ثلاث قصص إذن. وما القصة الأخرى التي تعمل عليها؟"
             },
             {
                 "who": "A",
-                "en": "What is the other story you are working on?",
-                "ar": "وما القصة الأخرى التي تعملين عليها؟"
+                "en": "A fossil, a herb and one gene, all from the same slope.",
+                "ar": "أحفورة، وعشبة، وجين واحد، كلها من المنحدر نفسه."
             },
             {
                 "who": "B",
-                "en": "A fossil, a herb and one gene, all from the same slope, and one company owns all three.",
-                "ar": "أحفورة وعشبة وجين واحد، كلها من المنحدر نفسه، وشركة واحدة تملك الثلاثة."
+                "en": "And one company owns all three, which is the story nobody will publish.",
+                "ar": "وشركة واحدة تملك الثلاثة، وهذه هي القصة التي لن ينشرها أحد."
             }
         ]
     }
