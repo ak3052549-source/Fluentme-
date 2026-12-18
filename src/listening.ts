@@ -180,7 +180,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the manager say he wants before the meeting?", options: ["The file.", "The room.", "The minutes.", "The date."], answer: 0, why: '"I want the file before the meeting, not after it."' },
     ],
     D259: [
-        { q: "In Listening 2, what does the manager say started the whole dispute?", options: ["A casual remark.", "A missed deadline.", "A written plan.", "A second meeting."], answer: 0, why: '"A casual remark in the corridor started the whole dispute."' },
+        { q: "In Listening 2, what does the manager say started the whole dispute?", options: ["A casual remark.", "A missed deadline.", "A written plan.", "A second meeting."], answer: 0, why: '"It started with a casual remark, made in the corridor."' },
     ],
     D260: [
         { q: "In Listening 3, what does the manager say goes in the minutes?", options: ["The date.", "The meaning.", "The apology.", "The proposal."], answer: 0, why: '"The date goes in the minutes and the meaning stays in the room."' },

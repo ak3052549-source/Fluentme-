@@ -151,7 +151,7 @@ export const C1U15_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"A casual remark in the corridor started the whole dispute.\""
+        "why": "\"It started with a casual remark, made in the corridor.\""
     },
     {
         "kind": "listen",
