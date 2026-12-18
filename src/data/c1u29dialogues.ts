@@ -10,7 +10,7 @@ export const C1U29_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You were in court this morning. What happened?",
-                "ar": "كنت في المحكمة هذا الصباح. ماذا حدث؟"
+                "ar": "كنتِ في المحكمة هذا الصباح. ماذا حدث؟"
             },
             {
                 "who": "B",
@@ -59,48 +59,48 @@ export const C1U29_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The defence argued that the addiction started after the injury.",
-                "ar": "قال الدفاع إن الإدمان بدأ بعد الإصابة."
+                "en": "What else is in the file that we have not said?",
+                "ar": "وماذا في الملف لم نقله بعد؟"
             },
             {
                 "who": "B",
-                "en": "And the court accepted the date, which is unusual.",
-                "ar": "وقبلت المحكمة التاريخ، وهذا غير معتاد."
+                "en": "The addiction, which the defence says began after the injury.",
+                "ar": "الإدمان، ويقول الدفاع إنه بدأ بعد الإصابة."
             },
             {
                 "who": "A",
-                "en": "There was something about the acid from the lab.",
-                "ar": "كان هناك شيء عن الحمض من المختبر."
+                "en": "Did the court accept that?",
+                "ar": "وهل قبلت المحكمة ذلك؟"
             },
             {
                 "who": "B",
-                "en": "It was never tested, and the report says so in a footnote.",
-                "ar": "لم يُختبر قط، والتقرير يقول ذلك في حاشية."
+                "en": "It did, which is unusual, and it said nothing about the acid from the lab.",
+                "ar": "قبلت، وهذا غير معتاد، ولم تقل شيئًا عن الحمض من المختبر."
             },
             {
                 "who": "A",
-                "en": "The rule that a witness must be told his rights is alien to that court.",
-                "ar": "القاعدة التي تُلزم إبلاغ الشاهد بحقوقه دخيلة على تلك المحكمة."
+                "en": "Why does the acid matter?",
+                "ar": "ولماذا يهم الحمض؟"
             },
             {
                 "who": "B",
-                "en": "It came from the colony and stayed after 1961.",
-                "ar": "جاءت من المستعمرة وبقيت بعد 1961."
+                "en": "Because it was never tested, and the rule that requires it is alien to that court.",
+                "ar": "لأنه لم يُختبر قط، والقاعدة التي توجب اختباره دخيلة على تلك المحكمة."
+            },
+            {
+                "who": "A",
+                "en": "Where did that rule come from?",
+                "ar": "ومن أين جاءت تلك القاعدة؟"
+            },
+            {
+                "who": "B",
+                "en": "From the colony, and it stayed after 1961.",
+                "ar": "من المستعمرة، وبقيت بعد 1961."
             },
             {
                 "who": "A",
                 "en": "The report also names an inmate who wrote to the court.",
-                "ar": "يذكر التقرير أيضًا نزيلًا كتب إلى المحكمة."
-            },
-            {
-                "who": "B",
-                "en": "He wrote it in pencil, and it started the whole review.",
-                "ar": "كتبها بالقلم الرصاص، وهي التي بدأت المراجعة كلها."
-            },
-            {
-                "who": "A",
-                "en": "Does the report call that an injustice?",
-                "ar": "هل يسمّي التقرير ذلك ظلمًا؟"
+                "ar": "ويذكر التقرير أيضًا نزيلًا كتب إلى المحكمة."
             },
             {
                 "who": "B",
@@ -174,17 +174,17 @@ export const C1U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The empire wrote it, and the republic kept it and never composed another.",
-                "ar": "كتبته الإمبراطورية، وأبقتها الجمهورية ولم تؤلّف غيرها."
+                "ar": "كتبته الإمبراطورية، وأبقت الجمهورية عليه ولم تصغ غيرها."
             },
             {
                 "who": "A",
-                "en": "And the map of the electoral districts changed before anyone objected.",
-                "ar": "وتغيّرت خريطة الدوائر الانتخابية قبل أن يعترض أحد."
+                "en": "Was the map redrawn under the same rule?",
+                "ar": "وهل أُعيد رسم الخريطة بالقاعدة نفسها؟"
             },
             {
                 "who": "B",
-                "en": "Which is how a coup begins, slowly and legally.",
-                "ar": "وهكذا يبدأ الانقلاب، ببطء وبشكل قانوني."
+                "en": "The electoral map changed before anyone could object.",
+                "ar": "تغيّرت الخريطة الانتخابية قبل أن يستطيع أحد الاعتراض."
             },
             {
                 "who": "A",
@@ -193,18 +193,18 @@ export const C1U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The case is the system with a date on it.",
-                "ar": "القضية هي النظام وعليه تاريخ."
+                "en": "A coup is how a system changes without a case.",
+                "ar": "الانقلاب هو كيف يتغير نظام بلا قضية."
             },
             {
                 "who": "A",
-                "en": "The curriculum never mentions how courts work.",
-                "ar": "المنهج الدراسي لا يذكر قط كيف تعمل المحاكم."
+                "en": "So how would anyone learn this?",
+                "ar": "فكيف يتعلم أحد هذا؟"
             },
             {
                 "who": "B",
-                "en": "Four pages go to the delay, and the report devotes none to the cause.",
-                "ar": "أربع صفحات تذهب إلى التأخير، ولا يكرّس التقرير شيئًا للسبب."
+                "en": "They would not, since the curriculum leaves courts out and the report would rather devote four pages to the delay.",
+                "ar": "لن يتعلم، فالمنهج الدراسي يستبعد المحاكم، والتقرير يفضّل أن يكرّس أربع صفحات للتأخير."
             },
             {
                 "who": "A",
@@ -232,8 +232,8 @@ export const C1U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "He stood down, and the complaint was examined without him.",
-                "ar": "تنحّى، وفُحصت الشكوى من دونه."
+                "en": "The judge had to stand down while the complaint was examined.",
+                "ar": "كان على القاضي أن يتنحّى بينما كانت الشكوى قيد الفحص."
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C1U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Three of them asked, in public, for a full inquiry.",
-                "ar": "ثلاثة منهم طالبوا، علنًا، بتحقيق كامل."
+                "en": "Three of them called for a full inquiry.",
+                "ar": "ثلاثة منهم طالبوا بتحقيق كامل."
             },
             {
                 "who": "A",
@@ -252,8 +252,8 @@ export const C1U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Trafficking at the crossing has been cracked down on since last year.",
-                "ar": "الاتجار عند المعبر يُشدَّد في ملاحقته منذ العام الماضي."
+                "en": "Trafficking at the crossing has been cracked down on, so the ministry has the staff.",
+                "ar": "شُدّد الخناق على الاتجار عند المعبر، فللوزارة من يقوم بالعمل."
             },
             {
                 "who": "A",
@@ -267,8 +267,8 @@ export const C1U29_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "What happened to the judge who would not sit?",
-                "ar": "وماذا حدث للقاضي الذي رفض الانعقاد؟"
+                "en": "And the judge who refused to sit at all?",
+                "ar": "والقاضي الذي رفض الانعقاد إطلاقًا؟"
             },
             {
                 "who": "B",
@@ -293,7 +293,7 @@ export const C1U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "An extremist group claimed it and named nobody, which tells you how little it had.",
-                "ar": "تبنّاه تنظيم متطرّف ولم يسمِّ أحدًا، وهذا يخبرك كم كان قليلًا."
+                "ar": "تبنّاه تنظيم متطرّف ولم يسمِّ أحدًا، وهذا يخبرك أنه لم يكن يملك إلا القليل."
             },
             {
                 "who": "A",
@@ -303,7 +303,7 @@ export const C1U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The building, yes. The records belong to the court.",
-                "ar": "على المبنى نعم. أما السجلات فمِلك المحكمة."
+                "ar": "تستطيع الاستيلاء على المبنى نعم، أما السجلات فمِلك المحكمة."
             },
             {
                 "who": "A",
@@ -317,13 +317,13 @@ export const C1U29_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A fossil, a herb and one gene, all from the same slope.",
-                "ar": "أحفورة وعشبة وجين واحد، كلها من المنحدر نفسه."
+                "en": "What is the other story you are working on?",
+                "ar": "وما القصة الأخرى التي تعملين عليها؟"
             },
             {
                 "who": "B",
-                "en": "And all owned by the same company, I imagine.",
-                "ar": "وكلها مملوكة للشركة نفسها، كما أتصور."
+                "en": "A fossil, a herb and one gene, all from the same slope, and one company owns all three.",
+                "ar": "أحفورة وعشبة وجين واحد، كلها من المنحدر نفسه، وشركة واحدة تملك الثلاثة."
             }
         ]
     }

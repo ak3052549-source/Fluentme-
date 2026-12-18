@@ -80,7 +80,7 @@ export const C1U29 = [
         "pos": "صفة",
         "sense": "strange and unfamiliar",
         "ex_en": "The rule is alien to a system that never had juries.",
-        "ex_ar": "القاعدة دخيلة على نظام لم يعرف المحلّفين قط.",
+        "ex_ar": "القاعدة دخيلة على نظام لم يعرف هيئة المحلَّفين قط.",
         "section": "C1U29S1",
         "src": "c1-pool-selection"
     },
@@ -148,11 +148,11 @@ export const C1U29 = [
         "id": "C1U29-13",
         "unit": "C1U29",
         "en": "comedian",
-        "ar": "كوميديان",
+        "ar": "فكاهي",
         "pos": "اسم",
         "sense": "a person who makes people laugh",
         "ex_en": "The comedian opened with a joke about the queue outside.",
-        "ex_ar": "بدأ الكوميديان بنكتة عن الطابور في الخارج.",
+        "ex_ar": "بدأ الفكاهي بنكتة عن الطابور في الخارج.",
         "section": "C1U29S2",
         "src": "c1-pool-selection"
     },
@@ -160,11 +160,11 @@ export const C1U29 = [
         "id": "C1U29-14",
         "unit": "C1U29",
         "en": "compose",
-        "ar": "يؤلّف",
+        "ar": "صاغ",
         "pos": "فعل",
         "sense": "write music or a text",
         "ex_en": "He composed the letter in the corridor and read it once.",
-        "ex_ar": "ألّف الرسالة في الممر وقرأها مرة.",
+        "ex_ar": "صاغ الرسالة في الممر وقرأها مرة.",
         "section": "C1U29S2",
         "src": "c1-pool-selection"
     },
@@ -248,7 +248,7 @@ export const C1U29 = [
         "pos": "اسم",
         "sense": "a group of countries ruled by one power",
         "ex_en": "The empire wrote the code and left the courts behind.",
-        "ex_ar": "كتبت الإمبراطورية القانون وتركت المحاكم بعده.",
+        "ex_ar": "كتبت الإمبراطورية القانون وتركت المحاكم خلفها.",
         "section": "C1U29S3",
         "src": "c1-pool-selection"
     },
@@ -412,11 +412,11 @@ export const C1U29 = [
         "id": "C1U29-35",
         "unit": "C1U29",
         "en": "crack down",
-        "ar": "يشدّد في ملاحقة",
+        "ar": "يشدّد الخناق على",
         "pos": "فعل مركب",
         "sense": "act strictly against something",
         "ex_en": "The state cracked down on trafficking at the border crossing.",
-        "ex_ar": "شدّدت الدولة في ملاحقة الاتجار عند المعبر الحدودي.",
+        "ex_ar": "شدّدت الدولة الخناق على الاتجار عند المعبر الحدودي.",
         "section": "C1U29S5",
         "src": "c1-pool-selection"
     }
@@ -470,7 +470,7 @@ export const C1U29_PATTERNS = [
             { "en": "The petition calls for the order to be withdrawn.", "ok": true },
             { "en": "Nobody called for the judge to resign.", "ok": true },
             { "en": "Three lawyers called an inquiry for the delay.", "ok": false, "why_ar": "call for يأخذ for قبل الشيء المطلوب" },
-            { "en": "The committee was called for by the opposition.", "ok": true }
+            { "en": "The opposition called for a committee and got one.", "ok": true }
         ],
         "src": "added"
     }

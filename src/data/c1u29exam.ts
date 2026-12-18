@@ -15,8 +15,8 @@ export const C1U29_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Nine thousand names were on the ___ by Friday.",
-        "q": "Nine thousand names were on the ___ by Friday.",
+        "prompt": "By Friday the sheet of names had reached nine thousand.",
+        "q": "Which word names that sheet? ___",
         "options": [
             "petition",
             "inmate",
@@ -41,8 +41,8 @@ export const C1U29_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "For eleven days after the ___, no court sat.",
-        "q": "For eleven days after the ___, no court sat.",
+        "prompt": "For eleven days nobody could bring a case at all.",
+        "q": "Which word names what had happened? ___",
         "options": [
             "coup",
             "republic",
@@ -54,8 +54,8 @@ export const C1U29_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ held the road, so nobody reached the court.",
-        "q": "The ___ held the road, so nobody reached the court.",
+        "prompt": "Armed men who were not soldiers held the road for a week.",
+        "q": "Which word names them? ___",
         "options": [
             "militia",
             "senator",
@@ -69,10 +69,10 @@ export const C1U29_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the young are stopped more often on that street.",
-            "the youngs are stopped more often on that street.",
-            "a young are stopped more often on that street.",
-            "young are stopped more often on that street."
+            "the elderly wait longest for a hearing in that region.",
+            "the elderlies wait longest for a hearing in that region.",
+            "an elderly wait longest for a hearing in that region.",
+            "elderly wait longest for a hearing in that region."
         ],
         "answer": 0,
         "why": "The plus an adjective names a group, and the adjective never takes a plural."
@@ -81,10 +81,10 @@ export const C1U29_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "a clerk filed the papers and the clerk was never named.",
-            "the clerk filed the papers and a clerk was never named.",
-            "clerk filed the papers and clerk was never named.",
-            "a clerk filed the papers and a clerk was never named."
+            "an usher showed us in and the usher said nothing.",
+            "the usher showed us in and an usher said nothing.",
+            "usher showed us in and usher said nothing.",
+            "an usher showed us in and an usher said nothing."
         ],
         "answer": 0,
         "why": "A introduces the first mention and the the second, when the reader knows which one."
@@ -93,17 +93,17 @@ export const C1U29_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "prisoners in that province wait months for a hearing.",
-            "the prisoners in that province wait months for the hearing.",
-            "a prisoners in that province wait months for a hearing.",
-            "prisoner in that province wait months for a hearing."
+            "witnesses in that province are rarely told the date.",
+            "the witnesses in that province are rarely told the date.",
+            "a witnesses in that province are rarely told the date.",
+            "witness in that province are rarely told the date."
         ],
         "answer": 0,
         "why": "People in general take a plural with no article."
     },
     {
         "kind": "pattern",
-        "q": "The judge left his post while the complaint was examined. Which sentence says this?",
+        "q": "The judge stepped aside for the length of the inquiry. Which sentence says this?",
         "options": [
             "The judge stood down.",
             "The judge stood down it.",
@@ -116,12 +116,12 @@ export const C1U29_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "Three lawyers asked publicly for an inquiry. Which sentence says this?",
+        "q": "The request for an inquiry was made in public by three lawyers. Which sentence says this?",
         "options": [
             "They called for an inquiry.",
             "They called an inquiry for.",
             "They called for to an inquiry.",
-            "They were called for an inquiry."
+            "They were called in for an inquiry."
         ],
         "answer": 0,
         "target": "call for",
@@ -134,7 +134,7 @@ export const C1U29_EXAM = [
             "Before he answered the question.",
             "After the hearing had ended for the day.",
             "On the second day of the hearings.",
-            "When the witness finally arrived."
+            "When the hearing had already ended."
         ],
         "answer": 0,
         "listenIndex": 1,

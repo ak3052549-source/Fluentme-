@@ -8,7 +8,7 @@ export const C1U29_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "أدوات التعريف والعموم",
         "title_en": "Articles and generic reference",
-        "rule_ar": "نستعمل the + الصفة لنسمّي جماعة كاملة: the accused, the poor, the guilty. ولا نقول the + صفة للمفرد، ولا نضيف s إليها: the poors خطأ. ونستعمل a أو an للمفرد حين نتكلم عن فرد غير معيّن، وthe حين يكون معروفًا للسامع. وللعموم نستعمل الجمع بلا أداة، أو المفرد بلا أداة حين نتكلم عن الجنس.",
+        "rule_ar": "نستعمل the + الصفة لنسمّي جماعة كاملة: the accused, the poor, the guilty. ولا نضيف s إلى الصفة: the poors خطأ، ولا نستعملها لمفرد غير معيّن: a poor خطأ. ونستعمل a أو an للمفرد غير المعيّن، وthe حين يكون معروفًا للسامع. وللعموم نستعمل الجمع بلا أداة: Judges read files. ولا نستعمل المفرد بلا أداة للجنس في الأسماء المعدودة.",
         "pattern": "the + adjective for a group (the accused, the poor) / plural with no article for people in general (judges)",
         "pattern_ar": "the + صفة للجماعة، والجمع بلا أداة للعموم",
         "forms": [
@@ -31,7 +31,7 @@ export const C1U29_GRAMMAR = [
         ],
         "examples": [
             "The accused has the right to see the file.",
-            "Judges read files that nobody else reads.",
+            "Judges read more files than anyone else in the building.",
             "A magistrate signed the order at nine.",
             "The magistrate who signed it has retired."
         ],
@@ -47,7 +47,7 @@ export const C1U29_GRAMMAR = [
                 "options": [
                     "the poor wait longer for the same hearing.",
                     "the poors wait longer for the same hearing.",
-                    "a poor wait longer for the same hearing.",
+                    "the poor waits longer for the same hearing.",
                     "poor wait longer for the same hearing."
                 ],
                 "answer": 0,
@@ -57,10 +57,10 @@ export const C1U29_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "a prosecutor brought the case and the prosecutor lost it.",
-                    "the prosecutor brought the case and a prosecutor lost it.",
-                    "prosecutor brought the case and prosecutor lost it.",
-                    "the prosecutor brought a case and the prosecutor lost a it."
+                    "a prosecutor brought a case and the prosecutor lost it.",
+                    "the prosecutor brought a case and a prosecutor lost it.",
+                    "prosecutor brought a case and prosecutor lost it.",
+                    "a prosecutor brought a case and the prosecutor lost a it."
                 ],
                 "answer": 0,
                 "why": "A introduces the first mention and the the second, when the reader knows which one."
@@ -70,7 +70,7 @@ export const C1U29_GRAMMAR = [
                 "q": "Which sentence is correct?",
                 "options": [
                     "inmates wait months for a hearing in that province.",
-                    "the inmates wait months for the hearing in that province.",
+                    "the inmates wait months for a hearing in that province.",
                     "an inmates wait months for a hearing in that province.",
                     "inmate wait months for a hearing in that province."
                 ],
