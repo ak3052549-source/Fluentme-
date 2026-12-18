@@ -9,103 +9,103 @@ export const C1U12_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The form respects the participants’ autonomy, which is their right to decide for themselves, and I cannot see it in the text.",
-                "ar": "تحترم الاستمارة حق المشاركين في اتخاذ قرارهم بأنفسهم، ولا أرى ذلك في النص."
+                "en": "The clinical trial started before this committee ever met, and that is the first thing wrong.",
+                "ar": "بدأت التجربة السريرية قبل أن يجتمع هذا المجلس قط، وهذا أول خطأ."
             },
             {
                 "who": "B",
-                "en": "The clinical trial began before the committee met, and that is the first problem.",
-                "ar": "بدأت التجربة السريرية قبل أن يجتمع المجلس، وهذه أول مشكلة."
+                "en": "Then the order of the two events is the first line of the report.",
+                "ar": "إذن ترتيب الحدثين هو أول سطر في التقرير."
             },
             {
                 "who": "A",
-                "en": "The experimental group was told less than the control group.",
-                "ar": "أُخبرت المجموعة التجريبية بأقل مما أُخبرت به المجموعة الضابطة."
+                "en": "Those in the experimental arm heard less than the control arm did, and nobody wrote down why.",
+                "ar": "من كانوا في المجموعة التجريبية سمعوا أقل مما سمعت مجموعة الضبط، ولم يكتب أحد السبب."
             },
             {
                 "who": "B",
-                "en": "Nobody may be deprived of the usual treatment for a trial.",
-                "ar": "لا يجوز أن يُحرم أحد من العلاج المعتاد من أجل تجربة."
+                "en": "Then the consent record cannot tell us what they knew, and their autonomy rests on that record.",
+                "ar": "إذن سجل الموافقة لا يستطيع أن يخبرنا بما عرفوا، واستقلالهم يقوم على ذلك السجل."
             },
             {
                 "who": "A",
-                "en": "The harm was confined to one group and one month, they say.",
-                "ar": "يقولون إن الضرر انحصر في مجموعة واحدة وشهر واحد."
+                "en": "We cannot deprive a patient of the usual treatment to enter a trial.",
+                "ar": "لا يمكننا أن نحرم مريضًا من العلاج المعتاد ليدخل تجربة."
             },
             {
                 "who": "B",
-                "en": "And the documentation promised to participants was never written.",
-                "ar": "والتوثيق الموعود للمشاركين لم يُكتب قطّ."
+                "en": "Was anyone?",
+                "ar": "هل حُرم أحد؟"
             },
             {
                 "who": "A",
-                "en": "Effectiveness was measured and the harm was not.",
-                "ar": "قِيست الفعالية ولم يُقس الضرر."
+                "en": "Two were, and they claim the harm is confined to a single group.",
+                "ar": "اثنان، ويزعمون أن الضرر محصور في مجموعة واحدة."
             },
             {
                 "who": "B",
-                "en": "Both sites failed to adhere to the protocol.",
-                "ar": "لم يتقيّد الموقعان بالبروتوكول."
+                "en": "Who checked that claim?",
+                "ar": "من تحقق من ذلك الزعم؟"
             },
             {
                 "who": "A",
-                "en": "The letter entitles each participant to see the findings.",
-                "ar": "يخوّل الخطاب كل مشارك رؤية النتائج."
+                "en": "Nobody. The documentation we promised them was never written at all.",
+                "ar": "لا أحد. الوثائق التي وعدناهم بها لم تُكتب قط."
             },
             {
                 "who": "B",
-                "en": "The protocol binds the researcher and not the sponsor.",
-                "ar": "يُلزِم البروتوكول الباحث لا الممول."
+                "en": "Then what was measured?",
+                "ar": "إذن ما الذي قيس؟"
             },
             {
                 "who": "A",
-                "en": "Then the first condition is that the protocol binds the sponsor too.",
-                "ar": "إذن الشرط الأول أن يُقيّد البروتوكول الممول أيضًا."
+                "en": "They measured effectiveness and left the harm unmeasured.",
+                "ar": "قاسوا الفعالية وتركوا الضرر بلا قياس."
             },
             {
                 "who": "B",
-                "en": "Write that as a condition and not as a hope.",
-                "ar": "اكتبي ذلك كشرط لا كأمنية."
+                "en": "That is a choice, not an oversight.",
+                "ar": "هذا اختيار، لا سهو."
             },
             {
                 "who": "A",
-                "en": "The refusal to release the data delayed the review once already.",
-                "ar": "رفض الإفراج عن البيانات أخّر المراجعة مرة من قبل."
+                "en": "Neither site adhered to the protocol on consent, and both knew it.",
+                "ar": "لم يلتزم أي موقع بالبروتوكول في الموافقة، وكلاهما كان يعلم."
             },
             {
                 "who": "B",
-                "en": "That refusal is exactly what the form should describe.",
-                "ar": "ذلك الرفض هو ما ينبغي أن تصفه الاستمارة."
+                "en": "Then the protocol is the first document we ask for.",
+                "ar": "إذن البروتوكول هو أول وثيقة نطلبها."
             },
             {
                 "who": "A",
-                "en": "The failure of the second site to follow the protocol was recorded.",
-                "ar": "سُجّل إخفاق الموقع الثاني في اتباع البروتوكول."
+                "en": "Each participant is entitled by the letter to see the findings.",
+                "ar": "لكل مشارك، بحكم الخطاب، حق رؤية النتائج."
             },
             {
                 "who": "B",
-                "en": "Then it is not a suspicion but a fact in the file.",
-                "ar": "إذن الأمر ليس شكًّا، بل واقعة مثبتة في الملف."
+                "en": "Then send it to all of them, not only to those who ask.",
+                "ar": "إذن أرسله إلى كلهم، لا إلى من يطلب فقط."
             },
             {
                 "who": "A",
-                "en": "Their decision to stop the trial came after two complaints.",
-                "ar": "جاء قرارهم بإيقاف التجربة بعد شكويين."
+                "en": "The protocol binds us and leaves the sponsor free, which is the second problem.",
+                "ar": "البروتوكول يلزمنا ويترك الجهة الراعية حرة، وهذه هي المشكلة الثانية."
             },
             {
                 "who": "B",
-                "en": "And the committee meets again on Monday.",
-                "ar": "ويجتمع المجلس مرة أخرى يوم الاثنين."
+                "en": "Then the next version binds both, or we do not sign it.",
+                "ar": "إذن تلزم النسخة القادمة الاثنين، أو لا نوقّعها."
             },
             {
                 "who": "A",
-                "en": "I will bring the protocol and the missing documentation.",
-                "ar": "سأحضر البروتوكول والتوثيق الناقص."
+                "en": "I will redraft that clause tonight.",
+                "ar": "سأعيد صياغة ذلك البند الليلة."
             },
             {
                 "who": "B",
-                "en": "Bring the consent forms as well, and nothing else.",
-                "ar": "أحضري استمارات الموافقة أيضًا، ولا شيء آخر."
+                "en": "And bring it to the committee before the sponsor sees it.",
+                "ar": "وأحضره إلى المجلس قبل أن تراه الجهة الراعية."
             }
         ]
     },
@@ -118,103 +118,103 @@ export const C1U12_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Equality between the two groups was promised in the protocol.",
-                "ar": "تضمّن البروتوكول وعدًا بمعاملة المجموعتين على قدم المساواة."
+                "en": "The protocol promised equality between the two groups, and the protocol was not followed.",
+                "ar": "وعد البروتوكول بالمساواة بين المجموعتين، والبروتوكول لم يُتَّبع."
             },
             {
                 "who": "B",
-                "en": "One member of the committee voted against her conscience.",
-                "ar": "صوّتت عضوة في المجلس بما يخالف ما يمليه عليها ضميرها."
+                "en": "Which promise was broken first?",
+                "ar": "أي وعد خُرق أولًا؟"
             },
             {
                 "who": "A",
-                "en": "The committee questioned the competence of the second team.",
-                "ar": "شكّ المجلس في كفاءة الفريق الثاني."
+                "en": "One committee member voted against her conscience, and she has now written to us.",
+                "ar": "عضوة في المجلس صوّتت ضد ضميرها، وقد كتبت إلينا الآن."
             },
             {
                 "who": "B",
-                "en": "The two hospitals collaborate on the same trial.",
-                "ar": "يتعاون المستشفيان في التجربة نفسها."
+                "en": "Then her letter is the first document in the file.",
+                "ar": "إذن خطابها هو الوثيقة الأولى في الملف."
             },
             {
                 "who": "A",
-                "en": "Nobody coordinated the consent forms between the sites.",
-                "ar": "لم ينسّق أحد استمارات الموافقة بين المواقع."
+                "en": "The second team's competence was questioned, and nobody answered the question.",
+                "ar": "كُفاءة الفريق الثاني موضع تساؤل، ولم يجب أحد عن السؤال."
             },
             {
                 "who": "B",
-                "en": "The interview caused distress that nobody had expected.",
-                "ar": "سبّبت المقابلة ضيقًا نفسيًا شديدًا لم يتوقعه أحد."
+                "en": "Two hospitals that collaborate on one trial should share one standard.",
+                "ar": "مستشفيان يتعاونان في تجربة واحدة يجب أن يتشاركا معيارًا واحدًا."
             },
             {
                 "who": "A",
-                "en": "The report names the exploitation of the second group.",
-                "ar": "يسمّي التقرير استغلال المجموعة الثانية."
+                "en": "The consent forms were never coordinated across the two sites, so there were two of them.",
+                "ar": "نماذج الموافقة لم تُنسَّق قط بين الموقعين، فكان هناك نموذجان."
+            },
+            {
+                "who": "B",
+                "en": "Then which version did the participants sign?",
+                "ar": "إذن أي نسخة وقّعها المشاركون؟"
+            },
+            {
+                "who": "A",
+                "en": "The second one, and the interview left distress nobody had planned for.",
+                "ar": "الثانية، والمقابلة تركت ضيقًا لم يخطط له أحد."
+            },
+            {
+                "who": "B",
+                "en": "Who watched for it?",
+                "ar": "من راقب ذلك؟"
+            },
+            {
+                "who": "A",
+                "en": "Nobody did, and the report calls it exploitation of the second group.",
+                "ar": "لم يراقبه أحد، والتقرير يسميه استغلالًا للمجموعة الثانية."
             },
             {
                 "who": "B",
                 "en": "Then the people who were never asked are the ones who were harmed.",
-                "ar": "إذن الذين لم يُسألوا قطّ هم الذين وقع عليهم الضرر."
+                "ar": "إذن من لم يُسألوا هم من وقع عليهم الضرر."
             },
             {
                 "who": "A",
-                "en": "The samples must be disposed of after the study.",
-                "ar": "يجب التخلّص من العينات بعد الدراسة."
+                "en": "Their samples are disposed of after the study, and nobody told them that either.",
+                "ar": "عيّناتهم تُتلف بعد الدراسة، ولم يخبرهم أحد بذلك أيضًا."
             },
             {
                 "who": "B",
-                "en": "Patients were discharged before the second interview.",
-                "ar": "أُخرج المرضى من المستشفى قبل المقابلة الثانية."
+                "en": "Were they discharged before the second interview?",
+                "ar": "هل خرجوا من المستشفى قبل المقابلة الثانية؟"
             },
             {
                 "who": "A",
-                "en": "The consent form embodies the promise made in the meeting.",
-                "ar": "تجسّد استمارة الموافقة الوعد الذي قُطع في الاجتماع."
+                "en": "Some were, and the form they signed never mentioned a second interview.",
+                "ar": "بعضهم خرج، والنموذج الذي وقّعوه لم يذكر مقابلة ثانية."
             },
             {
                 "who": "B",
-                "en": "The abstract promised data that the paper never gives.",
-                "ar": "وعد ملخّص البحث ببيانات لا يعطيها البحث قطّ."
+                "en": "Then the form does not embody the promise that was made in the meeting.",
+                "ar": "إذن النموذج لا يجسّد الوعد الذي قُطع في الاجتماع."
             },
             {
                 "who": "A",
-                "en": "The analyst was told to remove two rows.",
-                "ar": "طُلب من المحلّل حذف صفين."
+                "en": "The abstract promised data the paper never gives, which is the second fault.",
+                "ar": "الملخص وعد ببيانات لا يقدمها البحث قط، وهذا هو الخطأ الثاني."
             },
             {
                 "who": "B",
-                "en": "By whom?",
-                "ar": "من؟"
+                "en": "Who removed the rows?",
+                "ar": "من حذف الصفوف؟"
             },
             {
                 "who": "A",
-                "en": "The message came from the sponsor's office.",
-                "ar": "جاءت الرسالة من مكتب الممول."
+                "en": "The analyst was told to take two rows out, by the sponsor's office.",
+                "ar": "طُلب من المحللة أن تحذف صفين، من مكتب الجهة الراعية."
             },
             {
                 "who": "B",
-                "en": "Then the sponsor gets the benefit and carries none of the harm.",
-                "ar": "إذن الممول يجني النفع ولا يقع عليه الضرر."
-            },
-            {
-                "who": "A",
-                "en": "The participants were told nothing about that arrangement.",
-                "ar": "لم يُخبر المشاركون شيئًا عن ذلك الترتيب."
-            },
-            {
-                "who": "B",
-                "en": "Then the form has to say who sees the data and who decides.",
-                "ar": "إذن على الاستمارة أن تقول من يرى البيانات ومن يقرّر."
-            },
-            {
-                "who": "A",
-                "en": "I will rewrite that paragraph today.",
-                "ar": "سأعيد كتابة تلك الفقرة اليوم."
-            },
-            {
-                "who": "B",
-                "en": "And bring it back before anyone signs anything.",
-                "ar": "وأعيديها قبل أن يوقّع أحد أي شيء."
+                "en": "Then the sponsor takes the benefit and carries none of the harm.",
+                "ar": "إذن تأخذ الجهة الراعية الفائدة ولا تحمل شيئًا من الضرر."
             }
         ]
     },
@@ -227,83 +227,83 @@ export const C1U12_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The consent form was an attachment nobody opened.",
-                "ar": "كانت استمارة الموافقة مرفقًا لم يفتحه أحد."
+                "en": "The consent form went out as an attachment, and nobody opened it.",
+                "ar": "نموذج الموافقة أُرسل كمرفق، ولم يفتحه أحد."
             },
             {
                 "who": "B",
-                "en": "Two names were accidentally left in the file.",
-                "ar": "بقي اسمان في الملف عن غير قصد."
+                "en": "Then it carried two names accidentally, and neither should have been there.",
+                "ar": "إذن حمل اسمين بالخطأ، ولم يكن ينبغي أن يكون أي منهما هناك."
             },
             {
                 "who": "A",
-                "en": "The second site could not accommodate the whole group.",
-                "ar": "لم يتّسع الموقع الثاني للمجموعة كلها."
+                "en": "The second site could accommodate only half the group, so the rest went north.",
+                "ar": "الموقع الثاني استطاع أن يستوعب نصف المجموعة فقط، فذهب الباقون شمالًا."
             },
             {
                 "who": "B",
-                "en": "The team accomplished what the protocol asked for and stopped.",
-                "ar": "أنجز الفريق ما طلبه البروتوكول وتوقف."
+                "en": "And what the team accomplished was exactly what the protocol asked, nothing more.",
+                "ar": "وما أنجزه الفريق هو بالضبط ما طلبه البروتوكول، لا أكثر."
             },
             {
                 "who": "A",
-                "en": "The biological samples were kept for ten years.",
-                "ar": "حُفظت العينات البيولوجية عشر سنوات."
+                "en": "The biological samples are kept for ten years, and the form does not say so.",
+                "ar": "العينات البيولوجية تُحفظ عشر سنوات، والنموذج لا يقول ذلك."
             },
             {
                 "who": "B",
-                "en": "The committee classified the trial as low risk.",
-                "ar": "صنّف المجلس التجربة على أنها منخفضة الخطر."
+                "en": "They classified it as low risk, and that is hard to believe now.",
+                "ar": "صنّفوه كمنخفض الخطر، ويصعب تصديق ذلك الآن."
             },
             {
                 "who": "A",
-                "en": "The committee asked for a comprehensive account of the harm.",
-                "ar": "طلب المجلس سردًا شاملًا للضرر."
+                "en": "A comprehensive account was what they asked for, and they got a page.",
+                "ar": "تقرير شامل هو ما طلبوه، فحصلوا على صفحة."
             },
             {
                 "who": "B",
-                "en": "The two forms differ on the point that matters.",
-                "ar": "تختلف الاستمارتان في النقطة المهمة."
+                "en": "The two versions differ where it matters: who sees the data.",
+                "ar": "النسختان تختلفان حيث يهم الأمر: من يرى البيانات."
             },
             {
                 "who": "A",
-                "en": "The second group was barely told what the trial was for.",
-                "ar": "بالكاد أُخبرت المجموعة الثانية بما كانت التجربة من أجله."
+                "en": "The second group was told barely anything about why the trial existed.",
+                "ar": "المجموعة الثانية لم تُخبر إلا بالقليل جدًا عن سبب وجود التجربة."
             },
             {
                 "who": "B",
-                "en": "The second group was considerably larger than the first.",
-                "ar": "كانت المجموعة الثانية أكبر بشكل كبير من الأولى."
+                "en": "It was considerably bigger than the first.",
+                "ar": "كانت أكبر بكثير من الأولى."
             },
             {
                 "who": "A",
-                "en": "Participants may opt out at any time.",
-                "ar": "يمكن للمشاركين اختيار عدم المشاركة في أي وقت."
+                "en": "Anyone may opt out at any point, and the form says so in the last paragraph.",
+                "ar": "لأي شخص أن ينسحب في أي وقت، والنموذج يقول ذلك في الفقرة الأخيرة."
             },
             {
                 "who": "B",
-                "en": "The form does not spell out what will be done with the samples.",
-                "ar": "لا توضّح الاستمارة بالتفصيل ما سيُفعل بالعينات."
+                "en": "What will happen to the samples is not spelled out anywhere.",
+                "ar": "ما سيحدث للعينات غير موضّح في أي مكان."
             },
             {
                 "who": "A",
-                "en": "Two participants pulled out after the first interview.",
-                "ar": "انسحب مشاركان بعد المقابلة الأولى."
+                "en": "After the first interview two of them pulled out, and nobody asked why.",
+                "ar": "بعد المقابلة الأولى انسحب اثنان منهم، ولم يسأل أحد لماذا."
             },
             {
                 "who": "B",
-                "en": "And nobody asked them why.",
-                "ar": "ولم يسألهما أحد عن السبب."
+                "en": "Then the form should say that leaving costs nothing.",
+                "ar": "إذن يجب أن يقول النموذج إن الانسحاب لا يكلف شيئًا."
             },
             {
                 "who": "A",
-                "en": "The form should say that leaving has no cost.",
-                "ar": "ينبغي أن تقول الاستمارة إن الانسحاب بلا كلفة."
+                "en": "It says so on the final page.",
+                "ar": "يقول ذلك في الصفحة الأخيرة."
             },
             {
                 "who": "B",
-                "en": "Then write the sentence in the second paragraph, not the last.",
-                "ar": "إذن اكتبي الجملة في الفقرة الثانية، لا الأخيرة."
+                "en": "Then the promise goes in the second paragraph, not the last.",
+                "ar": "إذن يذهب الوعد إلى الفقرة الثانية، لا الأخيرة."
             },
             {
                 "who": "A",
@@ -312,13 +312,13 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Exactly. That is why the promise goes early, where it is read before they stop.",
-                "ar": "بالضبط. ولهذا يذهب الوعد مبكرًا، حيث يُقرأ قبل أن يتوقفوا."
+                "en": "Exactly. Put it early, where it is read before they stop.",
+                "ar": "بالضبط. ضعيه مبكرًا، حيث يُقرأ قبل أن يتوقفوا."
             },
             {
                 "who": "A",
                 "en": "I will send the revised file on Monday.",
-                "ar": "سأرسل الملف المعدّل يوم الاثنين."
+                "ar": "سأرسل الملف المعدل الاثنين."
             },
             {
                 "who": "B",

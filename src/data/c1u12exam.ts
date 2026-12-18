@@ -2,73 +2,68 @@
 export const C1U12_EXAM = [
     {
         "kind": "word",
-        "en": true,
         "prompt": "The consent form promises the participants ___, which is the right to decide for themselves.",
+        "q": "The consent form promises the participants ___, which is the right to decide for themselves.",
         "options": [
             "autonomy",
-            "distress",
-            "documentation",
-            "equality"
+            "equality",
+            "competence",
+            "distress"
         ],
         "answer": 0,
-        "why": "Autonomy is the right to make your own decisions, and a consent form respects that right.",
-        "asked": true
+        "why": "Autonomy is the right to make your own decisions."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The ___ part of the study treats patients rather than volunteers.",
-        "options": [
-            "clinical",
-            "comprehensive",
-            "biological",
-            "accidental"
-        ],
-        "answer": 0,
-        "why": "Clinical means relating to the treatment of patients.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "No patient may be ___ of the usual treatment to join a trial.",
-        "options": [
-            "deprived",
-            "confined",
-            "disposed",
-            "classified"
-        ],
-        "answer": 0,
-        "why": "Deprive of means take something away from someone.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The second group did the work and got nothing, and the report names the ___.",
+        "prompt": "The report names the ___ of the second group, who did the work and got nothing.",
+        "q": "The report names the ___ of the second group, who did the work and got nothing.",
         "options": [
             "exploitation",
-            "effectiveness",
-            "competence",
-            "conscience"
+            "documentation",
+            "coordination",
+            "effectiveness"
         ],
         "answer": 0,
-        "why": "Exploitation is using someone unfairly.",
-        "asked": true
+        "why": "Exploitation is using someone unfairly."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The team ___ what the protocol asked for and stopped there.",
+        "prompt": "Neither site ___ to the protocol on consent, and both knew it.",
+        "q": "Neither site ___ to the protocol on consent, and both knew it.",
         "options": [
-            "accomplished",
-            "accommodated",
-            "classified",
-            "comprehended"
+            "adhered",
+            "entitled",
+            "confined",
+            "disposed"
         ],
         "answer": 0,
-        "why": "Accomplish takes a goal: accomplished what the protocol asked for.",
-        "asked": true
+        "why": "To adhere to a rule is to follow it."
+    },
+    {
+        "kind": "word",
+        "prompt": "The second site could ___ only half the group.",
+        "q": "The second site could ___ only half the group.",
+        "options": [
+            "accommodate",
+            "accomplish",
+            "classify",
+            "coordinate"
+        ],
+        "answer": 0,
+        "why": "To accommodate is to have room for."
+    },
+    {
+        "kind": "word",
+        "prompt": "The form does not ___ out what will happen to the samples.",
+        "q": "The form does not ___ out what will happen to the samples.",
+        "options": [
+            "spell",
+            "opt",
+            "pull",
+            "differ"
+        ],
+        "answer": 0,
+        "why": "To spell out is to explain in full."
     },
     {
         "kind": "grammar",
@@ -151,7 +146,7 @@ export const C1U12_EXAM = [
             "The sponsor wrote the abstract without the committee."
         ],
         "answer": 0,
-        "why": "\"The clinical trial began before the committee met, and that is the first problem.\"",
+        "why": "\"The clinical trial started before this committee ever met, and that is the first thing wrong.\"",
         "listenIndex": 1,
         "q": "In Listening 1, what did the committee see as the first problem?"
     },
@@ -166,7 +161,7 @@ export const C1U12_EXAM = [
             "The chair."
         ],
         "answer": 0,
-        "why": "\"The analyst was told to remove two rows.\"",
+        "why": "\"The analyst was told to take two rows out, by the sponsor's office.\"",
         "listenIndex": 2
     },
     {
@@ -180,7 +175,7 @@ export const C1U12_EXAM = [
             "In the abstract."
         ],
         "answer": 0,
-        "why": "\"Then write the sentence in the second paragraph, not the last.\"",
+        "why": "\"Then the promise goes in the second paragraph, not the last.\"",
         "listenIndex": 3
     }
 ];

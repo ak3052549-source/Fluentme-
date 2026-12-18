@@ -204,19 +204,19 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the panel say one occurrence of a word is not?", options: ["A theme.", "A summary.", "An index.", "A declaration."], answer: 0, why: '"One occurrence of the word is not a theme."' },
     ],
     D249: [
-        { q: "What did the committee see as the first problem?", options: ["The trial began before the committee met.", "The consent form was much too long to read.", "The samples were kept in a locked room.", "The sponsor wrote the abstract without the committee."], answer: 0, why: "\"The clinical trial began before the committee met, and that is the first problem.\"" },
-        { q: "What was measured and what was not?", options: ["Effectiveness was measured and the harm was not.", "The harm was measured and the cost was not.", "Nothing was measured.", "Both were measured twice."], answer: 0, why: "\"Effectiveness was measured and the harm was not.\"" },
-        { q: "Who does the protocol bind?", options: ["The researcher, not the sponsor.", "The sponsor, not the researcher.", "Both of them.", "Neither of them."], answer: 0, why: "\"The protocol binds the researcher and not the sponsor.\"" },
+        { q: "What did the committee see as the first problem?", options: ["The trial began before the committee met.", "The consent form was much too long to read.", "The samples were kept in a locked room.", "The sponsor wrote the abstract without the committee."], answer: 0, why: "\"The clinical trial started before this committee ever met, and that is the first thing wrong.\"" },
+        { q: "What was measured and what was not?", options: ["Effectiveness was measured and the harm was not.", "The harm was measured and the cost was not.", "Nothing was measured.", "Both were measured twice."], answer: 0, why: "\"They measured effectiveness and left the harm unmeasured.\"" },
+        { q: "Who does the protocol bind?", options: ["The researcher, not the sponsor.", "The sponsor, not the researcher.", "Both of them.", "Neither of them."], answer: 0, why: "\"The protocol binds us and leaves the sponsor free, which is the second problem.\"" },
     ],
     D250: [
-        { q: "In Listening 2, who was told to remove two rows?", options: ["The analyst.", "The sponsor.", "The participant.", "The chair."], answer: 0, why: "\"The analyst was told to remove two rows.\"" },
-        { q: "What caused distress nobody expected?", options: ["The interview.", "The samples.", "The abstract.", "The consent form."], answer: 0, why: "\"The interview caused distress that nobody had expected.\"" },
-        { q: "Who carries the benefit?", options: ["The sponsor.", "The second group.", "The committee.", "The analyst."], answer: 0, why: "\"Then the sponsor gets the benefit and carries none of the harm.\"" },
+        { q: "In Listening 2, who was told to remove two rows?", options: ["The analyst.", "The sponsor.", "The participant.", "The chair."], answer: 0, why: "\"The analyst was told to take two rows out, by the sponsor's office.\"" },
+        { q: "What caused distress nobody expected?", options: ["The interview.", "The samples.", "The abstract.", "The consent form."], answer: 0, why: "\"The second one, and the interview left distress nobody had planned for.\"" },
+        { q: "Who carries the benefit?", options: ["The sponsor.", "The second group.", "The committee.", "The analyst."], answer: 0, why: "\"Then the sponsor takes the benefit and carries none of the harm.\"" },
     ],
     D251: [
-        { q: "In Listening 3, where should the promise be written?", options: ["In the second paragraph.", "In the last paragraph.", "In the attachment.", "In the abstract."], answer: 0, why: "\"Then write the sentence in the second paragraph, not the last.\"" },
-        { q: "What was accidentally left in the file?", options: ["Two names.", "Two rows.", "Two forms.", "Two dates."], answer: 0, why: "\"Two names were accidentally left in the file.\"" },
-        { q: "Why did two participants stop?", options: ["They pulled out after the first interview.", "They were discharged.", "They moved site.", "They were not asked."], answer: 0, why: "\"Two participants pulled out after the first interview.\"" },
+        { q: "In Listening 3, where should the promise be written?", options: ["In the second paragraph.", "In the last paragraph.", "In the attachment.", "In the abstract."], answer: 0, why: "\"Then the promise goes in the second paragraph, not the last.\"" },
+        { q: "What was accidentally left in the file?", options: ["Two names.", "Two rows.", "Two forms.", "Two dates."], answer: 0, why: "\"Then it carried two names accidentally, and neither should have been there.\"" },
+        { q: "Why did two participants stop?", options: ["They pulled out after the first interview.", "They were discharged.", "They moved site.", "They were not asked."], answer: 0, why: "\"After the first interview two of them pulled out, and nobody asked why.\"" },
     ],
     D246: [
         { q: "In Listening 1, where does the reader say the spin was?", options: ["In the headline.", "In the paragraph.", "In the archive.", "In the filing."], answer: 0, why: "\"The spin sat in the headline while the paragraph was careful.\"" },
