@@ -1,0 +1,681 @@
+{
+    "unit": "C1U23",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U23-1-natural.mp3",
+            "text": "ritual",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɪtʃuːəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-1-slow.mp3",
+            "text": "ritual",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɪtʃuːəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-2-natural.mp3",
+            "text": "worship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɜːʃɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U23-2-slow.mp3",
+            "text": "worship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɜːʃɪp"
+        },
+        {
+            "file": "public/wordaudio/C1U23-3-natural.mp3",
+            "text": "sacred",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈeɪkɹɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U23-3-slow.mp3",
+            "text": "sacred",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈeɪkɹɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U23-4-natural.mp3",
+            "text": "harvest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːɹvɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U23-4-slow.mp3",
+            "text": "harvest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːɹvɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U23-5-natural.mp3",
+            "text": "seasonal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːzənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-5-slow.mp3",
+            "text": "seasonal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːzənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-6-natural.mp3",
+            "text": "funeral",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fjˈuːnɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-6-slow.mp3",
+            "text": "funeral",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fjˈuːnɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-7-natural.mp3",
+            "text": "opera",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːpɚɹə"
+        },
+        {
+            "file": "public/wordaudio/C1U23-7-slow.mp3",
+            "text": "opera",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːpɚɹə"
+        },
+        {
+            "file": "public/wordaudio/C1U23-8-natural.mp3",
+            "text": "preservation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˌɛzɚvˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U23-8-slow.mp3",
+            "text": "preservation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˌɛzɚvˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U23-9-natural.mp3",
+            "text": "revival",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻvˈaɪvəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-9-slow.mp3",
+            "text": "revival",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻvˈaɪvəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-10-natural.mp3",
+            "text": "mainstream",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈeɪnstɹiːm"
+        },
+        {
+            "file": "public/wordaudio/C1U23-10-slow.mp3",
+            "text": "mainstream",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈeɪnstɹiːm"
+        },
+        {
+            "file": "public/wordaudio/C1U23-11-natural.mp3",
+            "text": "outlook",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaʊtlʊk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-11-slow.mp3",
+            "text": "outlook",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaʊtlʊk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-12-natural.mp3",
+            "text": "sentiment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛntɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U23-12-slow.mp3",
+            "text": "sentiment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛntɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U23-13-natural.mp3",
+            "text": "ethnic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛθnɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-13-slow.mp3",
+            "text": "ethnic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛθnɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-14-natural.mp3",
+            "text": "tribe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈaɪb"
+        },
+        {
+            "file": "public/wordaudio/C1U23-14-slow.mp3",
+            "text": "tribe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈaɪb"
+        },
+        {
+            "file": "public/wordaudio/C1U23-15-natural.mp3",
+            "text": "rebellion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻbˈɛliən"
+        },
+        {
+            "file": "public/wordaudio/C1U23-15-slow.mp3",
+            "text": "rebellion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻbˈɛliən"
+        },
+        {
+            "file": "public/wordaudio/C1U23-16-natural.mp3",
+            "text": "pioneer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "paɪənˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U23-16-slow.mp3",
+            "text": "pioneer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "paɪənˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U23-17-natural.mp3",
+            "text": "portray",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɔːɹtɹˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U23-17-slow.mp3",
+            "text": "portray",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɔːɹtɹˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U23-18-natural.mp3",
+            "text": "symbolic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɪmbˈɑːlɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-18-slow.mp3",
+            "text": "symbolic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɪmbˈɑːlɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-19-natural.mp3",
+            "text": "civilization",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɪvɪlᵻzˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U23-19-slow.mp3",
+            "text": "civilization",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɪvɪlᵻzˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U23-20-natural.mp3",
+            "text": "inhabitant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnhˈæbɪtənt"
+        },
+        {
+            "file": "public/wordaudio/C1U23-20-slow.mp3",
+            "text": "inhabitant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnhˈæbɪtənt"
+        },
+        {
+            "file": "public/wordaudio/C1U23-21-natural.mp3",
+            "text": "nowadays",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈaʊədˌeɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U23-21-slow.mp3",
+            "text": "nowadays",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈaʊədˌeɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U23-22-natural.mp3",
+            "text": "liberal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪbɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-22-slow.mp3",
+            "text": "liberal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪbɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U23-23-natural.mp3",
+            "text": "secular",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛkjʊlɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U23-23-slow.mp3",
+            "text": "secular",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛkjʊlɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U23-24-natural.mp3",
+            "text": "indigenous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪndˈɪdʒənəs"
+        },
+        {
+            "file": "public/wordaudio/C1U23-24-slow.mp3",
+            "text": "indigenous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪndˈɪdʒənəs"
+        },
+        {
+            "file": "public/wordaudio/C1U23-25-natural.mp3",
+            "text": "unify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˈuːnɪfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U23-25-slow.mp3",
+            "text": "unify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˈuːnɪfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U23-26-natural.mp3",
+            "text": "spectrum",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɛktɹəm"
+        },
+        {
+            "file": "public/wordaudio/C1U23-26-slow.mp3",
+            "text": "spectrum",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɛktɹəm"
+        },
+        {
+            "file": "public/wordaudio/C1U23-27-natural.mp3",
+            "text": "inherit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnhˈɛɹɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U23-27-slow.mp3",
+            "text": "inherit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnhˈɛɹɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U23-28-natural.mp3",
+            "text": "historian",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hɪstˈɔːɹiən"
+        },
+        {
+            "file": "public/wordaudio/C1U23-28-slow.mp3",
+            "text": "historian",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hɪstˈɔːɹiən"
+        },
+        {
+            "file": "public/wordaudio/C1U23-29-natural.mp3",
+            "text": "die out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈaɪ ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U23-29-slow.mp3",
+            "text": "die out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈaɪ ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U23-30-natural.mp3",
+            "text": "pass down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈæs dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U23-30-slow.mp3",
+            "text": "pass down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈæs dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U23-31-natural.mp3",
+            "text": "hold on to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈoʊld ˈɔn tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U23-31-slow.mp3",
+            "text": "hold on to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈoʊld ˈɔn tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U23-32-natural.mp3",
+            "text": "exotic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛɡzˈɑːɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-32-slow.mp3",
+            "text": "exotic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛɡzˈɑːɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-33-natural.mp3",
+            "text": "mosque",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɑːsk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-33-slow.mp3",
+            "text": "mosque",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɑːsk"
+        },
+        {
+            "file": "public/wordaudio/C1U23-34-natural.mp3",
+            "text": "parade",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚɹˈeɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U23-34-slow.mp3",
+            "text": "parade",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚɹˈeɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U23-35-natural.mp3",
+            "text": "scholar",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈɑːlɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U23-35-slow.mp3",
+            "text": "scholar",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈɑːlɚ"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U23S-1-sentence.mp3",
+            "text": "The funeral ritual lasted three days when my grandmother was young.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-2-sentence.mp3",
+            "text": "Worship moved from the courtyard into a hall with a microphone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-3-sentence.mp3",
+            "text": "The well was sacred, and nobody washed clothes in it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-4-sentence.mp3",
+            "text": "The harvest brought the whole family back for a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-5-sentence.mp3",
+            "text": "Seasonal work took the young men away every summer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-6-sentence.mp3",
+            "text": "A funeral here used to be a street, not a room.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-7-sentence.mp3",
+            "text": "The opera house was built for a public that never came.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-8-sentence.mp3",
+            "text": "Preservation of the old quarter began with one landlord.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-9-sentence.mp3",
+            "text": "The revival of the craft took twenty years and four teachers.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-10-sentence.mp3",
+            "text": "What was fringe in 1990 is mainstream in the school now.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-11-sentence.mp3",
+            "text": "Her outlook changed slowly, one winter at a time.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-12-sentence.mp3",
+            "text": "Public sentiment turned against the custom before the law did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-13-sentence.mp3",
+            "text": "The neighbourhood kept its ethnic mix for two generations.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-14-sentence.mp3",
+            "text": "The tribe still decides who may marry whom.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-15-sentence.mp3",
+            "text": "The rebellion started over a wedding and ended over a law.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-16-sentence.mp3",
+            "text": "The first woman to drive here was a pioneer and a headline.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-17-sentence.mp3",
+            "text": "The film portrays the village as frozen in 1975.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-18-sentence.mp3",
+            "text": "Cutting the ribbon was symbolic; the road was already open.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-19-sentence.mp3",
+            "text": "The exhibition treats the civilization as a set of objects.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-20-sentence.mp3",
+            "text": "The last inhabitant of the old quarter left in 2004.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-21-sentence.mp3",
+            "text": "Nowadays the whole ceremony fits in an hour.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-22-sentence.mp3",
+            "text": "Her parents were liberal about dress and strict about school.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-23-sentence.mp3",
+            "text": "The school became secular in name and stayed religious in practice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-24-sentence.mp3",
+            "text": "The indigenous names survive on the map and nowhere else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-25-sentence.mp3",
+            "text": "The festival unified two neighbourhoods that had not spoken.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-26-sentence.mp3",
+            "text": "The spectrum runs from total refusal to complete adoption.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-27-sentence.mp3",
+            "text": "She inherited the house and the debt with it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-28-sentence.mp3",
+            "text": "A historian counted the shops that closed in ten years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-29-sentence.mp3",
+            "text": "The dialect will die out with the last two speakers.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-30-sentence.mp3",
+            "text": "The recipe was passed down without a single written line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-31-sentence.mp3",
+            "text": "She holds on to every letter her mother wrote.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-32-sentence.mp3",
+            "text": "The tourists found the market exotic; the sellers found it work.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-33-sentence.mp3",
+            "text": "The mosque added a loudspeaker and lost its courtyard.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-34-sentence.mp3",
+            "text": "The parade route changed when the old street was widened.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U23S-35-sentence.mp3",
+            "text": "A scholar of the dialect recorded forty hours before she died.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

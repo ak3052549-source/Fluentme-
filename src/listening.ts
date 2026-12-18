@@ -27,10 +27,19 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, how many targets did the presidency publish?", options: ["Nine.", "Two.", "Three.", "Five."], answer: 0, why: '"The presidency published nine targets in its first month."' },
     ],
     D280: [
-        { q: "In Listening 2, where was the poll taken?", options: ["In the two wealthiest streets.", "In every district.", "At the ministry.", "In the provincial hospital."], answer: 0, why: '"In the two wealthiest streets, which the annex does not say."' },
+        { q: "In Listening 2, where was the poll taken?", options: ["In the two wealthiest streets.", "In every district.", "At the ministry.", "In the provincial hospital."], answer: 0, why: '"In the two wealthiest streets, and the annex does not say which they were."' },
     ],
     D281: [
         { q: "In Listening 3, which figure can be trusted?", options: ["The outside audit.", "The ministry's own table.", "The governor's figure.", "The one in the title."], answer: 0, why: '"The one an outside body measured, and there is exactly one."' },
+    ],
+    D282: [
+        { q: "In Listening 1, where was worship held?", options: ["In the courtyard.", "In the mosque.", "In the school.", "In the hall."], answer: 0, why: '"Worship was in the courtyard, and the whole street could hear it."' },
+    ],
+    D283: [
+        { q: "In Listening 2, who decides a marriage now?", options: ["Neither the tribe nor the parents.", "The tribe.", "The parents.", "The grandmother."], answer: 0, why: '"Who decides a marriage here now? Not the tribe, not the parents."' },
+    ],
+    D284: [
+        { q: "In Listening 3, what did the mosque keep?", options: ["Its courtyard.", "Its loudspeaker.", "Its minaret.", "Its name."], answer: 0, why: '"The mosque kept its courtyard and added a loudspeaker in the minaret."' },
     ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
@@ -2346,6 +2355,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D279: { a: 'باحثة', b: 'باحثة ثانية' },
     D280: { a: 'باحثة', b: 'باحثة ثانية' },
     D281: { a: 'باحثة', b: 'باحثة ثانية' },
+    D282: { a: 'باحثة', b: 'باحثة ثانية' },
+    D283: { a: 'باحثة', b: 'باحثة ثانية' },
+    D284: { a: 'باحثة', b: 'باحثة ثانية' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
