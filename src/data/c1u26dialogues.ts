@@ -1,4 +1,4 @@
-// C1U26 dialogues.
+// C1U26 dialogues: D291-D293, twenty lines each, both languages.
 export const C1U26_DIALOGUES = [
     {
         "id": "D291",
@@ -148,13 +148,13 @@ export const C1U26_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Someone has drawn an arrow next to the sentence everyone skips.",
-                "ar": "رسم أحدهم سهمًا بجانب الجملة التي يتجاوزها الجميع."
+                "en": "Which third reading? The one with the arrow in the margin?",
+                "ar": "أي قراءة ثالثة؟ تلك التي بجانبها سهم في الهامش؟"
             },
             {
                 "who": "B",
-                "en": "A single comma corrupted the whole paragraph.",
-                "ar": "فاصلة واحدة أفسدت الفقرة كلها."
+                "en": "Yes, and one comma corrupted the whole paragraph that the arrow points to.",
+                "ar": "نعم، وفاصلة واحدة أفسدت الفقرة كلها التي يشير إليها السهم."
             },
             {
                 "who": "A",
@@ -188,8 +188,8 @@ export const C1U26_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And chaos for the two offices in between.",
-                "ar": "وفوضى عارمة للمكتبين بينهما."
+                "en": "Then what is left for the two offices between them? Two lawyers and a year of chaos.",
+                "ar": "فماذا يبقى للمكتبين بينهما؟ محاميان وسنة من الفوضى."
             },
             {
                 "who": "B",
@@ -247,13 +247,13 @@ export const C1U26_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It treats the report as a commodity and the advice as a favour.",
-                "ar": "يعامل التقرير السلعة كسلعة والنصيحة كمعروف."
+                "en": "Then how does it treat the report itself?",
+                "ar": "إذن كيف يعامل التقرير نفسه؟"
             },
             {
                 "who": "B",
-                "en": "And the conversion into dollars was left to whoever reads it last.",
-                "ar": "وتُرك التحويل إلى الدولار لمن يقرأه أخيرًا."
+                "en": "As a commodity, and the advice as a service; the conversion into dollars was left to whoever reads last.",
+                "ar": "كسلعة، والنصيحة كخدمة؛ وتحويل السعر إلى الدولار تُرك لمن يقرأ أخيرًا."
             },
             {
                 "who": "A",

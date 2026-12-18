@@ -63,7 +63,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what decides the reading of the two dates?", options: ["One dot.", "One signature.", "One arrow.", "One clerk."], answer: 0, why: "\"One dot decides it: 1.5 becomes 15, and the price changes with it.\"" },
     ],
     D292: [
-        { q: "In Listening 2, what did a single comma do?", options: ["It corrupted the whole paragraph.", "It added a second annex.", "It changed the delivery date.", "It removed a signature."], answer: 0, why: '"A single comma corrupted the whole paragraph."' },
+        { q: "In Listening 2, what did a single comma do?", options: ["It corrupted the whole paragraph.", "It added a second annex.", "It changed the delivery date.", "It removed a signature."], answer: 0, why: '"Yes, and one comma corrupted the whole paragraph that the arrow points to."' },
     ],
     D293: [
         { q: "In Listening 3, what was the second casualty?", options: ["Trust.", "The schedule.", "The deposit.", "The annex."], answer: 0, why: '"The first casualty was the schedule, and the second was trust."' },

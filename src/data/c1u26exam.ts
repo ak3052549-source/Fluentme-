@@ -151,7 +151,7 @@ export const C1U26_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"A single comma corrupted the whole paragraph.\""
+        "why": "\"Yes, and one comma corrupted the whole paragraph that the arrow points to.\""
     },
     {
         "kind": "listen",
