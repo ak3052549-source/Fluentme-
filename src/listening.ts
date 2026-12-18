@@ -189,10 +189,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the editor say a ratio beside a total does?", options: ["It makes a small difference look large.", "It makes a large difference look small.", "It hides the sample size.", "It doubles the total."], answer: 0, why: '"A ratio beside a total is how a small difference looks large."' },
     ],
     D256: [
-        { q: "In Listening 2, what does the researcher say the table begins in?", options: ["February.", "December.", "January.", "June."], answer: 0, why: '"Payments accelerate in December and stop in January, and the table begins in February."' },
+        { q: "In Listening 2, what does the researcher say the table begins in?", options: ["February.", "December.", "January.", "June."], answer: 0, why: '"Payments accelerate in December, stop in January, and the table starts in February."' },
     ],
     D257: [
-        { q: "In Listening 3, what does the manager want the reader left with?", options: ["One question.", "Five questions.", "A footnote.", "An appendix."], answer: 0, why: '"Then re-add it now and leave the reader one question, not five."' },
+        { q: "In Listening 3, what does the manager want the reader left with?", options: ["One question.", "Five questions.", "A footnote.", "An appendix."], answer: 0, why: '"Then re-add it now, elaborate the method in a paragraph, and leave the reader one question."' },
     ],
     D252: [
         { q: "In Listening 1, what does the editor say about the second table?", options: ["It is irrelevant and runs to a full page.", "It repeats the argument in two lines.", "It names the source of the second table.", "It is the only table with a figure."], answer: 0, why: '"The second table is irrelevant and it runs to a full page."' },

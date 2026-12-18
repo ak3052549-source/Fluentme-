@@ -1,4 +1,4 @@
-// C1U14 dialogues.
+// C1U14 dialogues: D255-D257, twenty lines each, both languages.
 export const C1U14_DIALOGUES = [
     {
         "id": "D255",
@@ -9,103 +9,103 @@ export const C1U14_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The first figure is a ratio, and the second is a total, and they are printed side by side.",
-                "ar": "الرقم الأول نسبة والثاني إجمالي، وهما مطبوعان جنبًا إلى جنب."
+                "en": "The first figure is a ratio and the second is a total, printed side by side.",
+                "ar": "الرقم الأول نسبة والثاني مجموع، مطبوعان جنبًا إلى جنب."
             },
             {
                 "who": "B",
                 "en": "A ratio beside a total is how a small difference looks large.",
-                "ar": "النسبة بجانب الإجمالي هي ما يجعل الفرق الصغير يبدو كبيرًا."
+                "ar": "النسبة إلى جانب المجموع هي كيف يبدو الفرق الصغير كبيرًا."
             },
             {
                 "who": "A",
                 "en": "The statistical difference is real, the political one is not, and the draft circulated with both.",
-                "ar": "الفرق الإحصائي حقيقي والسياسي ليس كذلك، والمسوّدة تُداولت بالاثنين."
+                "ar": "الفرق الإحصائي حقيقي، والسياسي ليس كذلك، والمسودة انتشرت بالاثنين."
             },
             {
                 "who": "B",
-                "en": "Then say it that way, and do not let the table say it for you.",
-                "ar": "إذن قولي ذلك بهذه الطريقة، ولا تدع الجدول يقوله عنك."
+                "en": "Then write that sentence into the draft and let the table follow it.",
+                "ar": "إذن اكتبي تلك الجملة في المسودة وليتبعها الجدول."
             },
             {
                 "who": "A",
-                "en": "The gain in the second year was marginal, and the slide shows it flat.",
-                "ar": "المكسب في السنة الثانية هامشي والرسم يظهره مستويًا."
+                "en": "The second year's gain was marginal, and the slide draws a climb.",
+                "ar": "مكسب السنة الثانية كان هامشيًا، والشريحة ترسم صعودًا."
             },
             {
                 "who": "B",
-                "en": "A moderate rise hides a collapse in one region.",
-                "ar": "الارتفاع المعتدل يخفي انهيارًا في منطقة واحدة."
+                "en": "One region collapsed, and a moderate average covers it.",
+                "ar": "إقليم واحد انهار، ومتوسط معتدل يغطي ذلك."
             },
             {
                 "who": "A",
-                "en": "One calculation decides the whole table and nobody checked it.",
-                "ar": "حساب واحد يحدّد الجدول كله ولم يتحقّق منه أحد."
+                "en": "The whole table rests on a single calculation nobody checked.",
+                "ar": "الجدول كله يقوم على حساب واحد لم يفحصه أحد."
             },
             {
                 "who": "B",
                 "en": "Then check it now, in front of me, and we publish after.",
-                "ar": "إذن تحقّقي منه الآن أمامي وننشر بعد ذلك."
+                "ar": "إذن افحصه الآن أمامي، وننشر بعد ذلك."
             },
             {
                 "who": "A",
-                "en": "The precision of this figure is false; it is an estimate.",
-                "ar": "دقّة هذا الرقم زائفة؛ فهو تقدير."
+                "en": "The precision of this figure is false. It is an estimate.",
+                "ar": "دقة هذا الرقم زائفة. إنه تقدير."
             },
             {
                 "who": "B",
                 "en": "An estimate printed to two decimals is a claim nobody can defend.",
-                "ar": "تقدير مطبوع بمنزلتين عشريتين دعوى لا يستطيع أحد الدفاع عنها."
+                "ar": "تقدير مطبوع بمنزلتين عشريتين ادعاء لا يستطيع أحد الدفاع عنه."
             },
             {
                 "who": "A",
                 "en": "The notable exception is the fourth region, and the summary drops it.",
-                "ar": "الاستثناء الجدير بالملاحظة هو المنطقة الرابعة، والملخّص يُسقطه."
+                "ar": "الاستثناء الملحوظ هو الإقليم الرابع، والملخص يسقطه."
             },
             {
                 "who": "B",
                 "en": "Put it back, and put the sample size beside it.",
-                "ar": "أعيديه، وضع حجم العيّنة بجانبه."
+                "ar": "أعيديه، وضعي حجم العينة إلى جانبه."
             },
             {
                 "who": "A",
-                "en": "The sample is two hundred people and the claim is national.",
-                "ar": "العيّنة مئتا شخص والادّعاء وطني."
+                "en": "Two hundred people were sampled, and the claim covers the country.",
+                "ar": "أُخذت عينة من مئتي شخص، والادعاء يغطي البلد."
             },
             {
                 "who": "B",
-                "en": "Then the claim is the thing to cut, not the caveat.",
-                "ar": "إذن الدعوى هي ما يجب حذفه، لا التحفّظ."
+                "en": "Then the claim is what to cut, not the caveat.",
+                "ar": "إذن الادعاء هو ما يُحذف، لا التحفظ."
             },
             {
                 "who": "A",
-                "en": "The median is lower than the average, which is the story.",
-                "ar": "الوسيط أدنى من المتوسط، وهذا هو الخبر."
+                "en": "The average sits above the median, and that gap is the story.",
+                "ar": "المتوسط أعلى من الوسيط، وتلك الفجوة هي القصة."
             },
             {
                 "who": "B",
                 "en": "Print both, and let the reader see which one moved.",
-                "ar": "اطبعي الاثنين، ودع القارئ يرى أيّهما تحرّك."
+                "ar": "اطبعي الاثنين، ودعي القارئ يرى أيهما تحرك."
             },
             {
                 "who": "A",
-                "en": "The substantive change is in the second column.",
-                "ar": "التغيير الجوهري في العمود الثاني."
+                "en": "The substantive point sits in column two.",
+                "ar": "النقطة الجوهرية في العمود الثاني."
             },
             {
                 "who": "B",
                 "en": "Then the second column leads and the first follows.",
-                "ar": "إذن يتصدّر العمود الثاني ويتبعه الأول."
+                "ar": "إذن يتقدم العمود الثاني ويتبعه الأول."
             },
             {
                 "who": "A",
-                "en": "The classification decides which region looks worst.",
-                "ar": "التصنيف يحدّد أي منطقة تبدو الأسوأ."
+                "en": "One cluster of cases is doing the work of the whole average.",
+                "ar": "تجمع واحد من الحالات يقوم بعمل المتوسط كله."
             },
             {
                 "who": "B",
-                "en": "And the classification is ours, so say who chose it.",
-                "ar": "والتصنيف تصنيفنا، فقل من اختاره."
+                "en": "Then say so, and stop calling it a trend.",
+                "ar": "إذن قولي ذلك، وتوقفي عن تسميته اتجاهًا."
             }
         ]
     },
@@ -118,18 +118,18 @@ export const C1U14_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Payments accelerate in December and stop in January, and the table begins in February.",
-                "ar": "تتسارع الدفعات في ديسمبر وتتوقف في يناير، والجدول يبدأ في فبراير."
+                "en": "Payments accelerate in December, stop in January, and the table starts in February.",
+                "ar": "المدفوعات تتسارع في ديسمبر، وتتوقف في يناير، والجدول يبدأ في فبراير."
             },
             {
                 "who": "B",
-                "en": "So the acceleration is outside the period we are judging.",
-                "ar": "إذن التسارع خارج الفترة التي نحكم عليها."
+                "en": "So the acceleration sits outside the period we are judging.",
+                "ar": "إذن التسارع يقع خارج الفترة التي نحكم عليها."
             },
             {
                 "who": "A",
-                "en": "The figure fluctuates by a fifth and the average hides it.",
-                "ar": "يتذبذب الرقم بمقدار الخُمس والمتوسط يخفيه."
+                "en": "It fluctuates by a fifth from one month to the next, and the average flattens the swing.",
+                "ar": "يتقلب بخُمس من شهر إلى التالي، والمتوسط يسطّح التأرجح."
             },
             {
                 "who": "B",
@@ -138,83 +138,83 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "One cluster of cases explains the whole average.",
-                "ar": "تجمّع واحد من الحالات يفسّر المتوسط كله."
+                "en": "We keep ten years of surveillance data and publish none of it.",
+                "ar": "نحفظ عشر سنوات من بيانات المراقبة ولا ننشر منها شيئًا."
             },
             {
                 "who": "B",
-                "en": "And a cluster is not a trend, whatever the line says.",
-                "ar": "والتجمّع ليس اتجاهًا، مهما قال الخط."
+                "en": "Then we can call it a record and not evidence.",
+                "ar": "إذن يمكننا أن نسميه سجلًا لا دليلًا."
             },
             {
                 "who": "A",
-                "en": "The surveillance data is kept for ten years and never published.",
-                "ar": "بيانات المراقبة تُحفظ لمدة عشر سنوات ولا تُنشر قطّ."
-            },
-            {
-                "who": "B",
-                "en": "Then we cannot call it evidence, only a record.",
-                "ar": "إذن لا نستطيع أن نسمّيه دليلًا، بل سجلًا."
-            },
-            {
-                "who": "A",
-                "en": "The separation of the two periods is what makes the trend visible.",
-                "ar": "فصل الفترتين هو ما يجعل الاتجاه مرئيًا."
+                "en": "Split the two periods and the trend appears; that separation is ours.",
+                "ar": "افصل الفترتين فيظهر الاتجاه؛ وذلك الفصل اختيارنا."
             },
             {
                 "who": "B",
                 "en": "And the separation is a choice we made, so it belongs in the note.",
-                "ar": "والفصل اختيار اتخذناه، فيجب أن يكون في الحاشية."
+                "ar": "والفصل اختيار قمنا به، فمكانه في الحاشية."
             },
             {
                 "who": "A",
-                "en": "A different configuration of the same numbers tells another story.",
-                "ar": "ترتيب مختلف للأرقام نفسها يحكي قصة أخرى."
+                "en": "The same numbers in another configuration tell a different story.",
+                "ar": "الأرقام نفسها في ترتيب آخر تحكي قصة أخرى."
             },
             {
                 "who": "B",
                 "en": "That is why the configuration has to be fixed before anyone sees it.",
-                "ar": "ولهذا يجب تثبيت التشكيل قبل أن يراه أحد."
+                "ar": "لهذا يجب تثبيت الترتيب قبل أن يراه أحد."
             },
             {
                 "who": "A",
-                "en": "The charter says what the office must publish and it does not.",
-                "ar": "الميثاق يقول ما يجب أن ينشره المكتب ولا يفعل."
+                "en": "Our charter lists what must be published, and this table is not on the list.",
+                "ar": "ميثاقنا يعدد ما يجب نشره، وهذا الجدول ليس في القائمة."
             },
             {
                 "who": "B",
                 "en": "Then the missing table is a breach, not a gap.",
-                "ar": "إذن الجدول الناقص إخلال، لا فجوة."
+                "ar": "إذن الجدول الغائب إخلال، لا ثغرة."
             },
             {
                 "who": "A",
-                "en": "Drop the word exclusive, elaborate the method, and check it before Monday.",
-                "ar": "احذف كلمة حصري، وفصّل المنهج، وتحقّق منه قبل الاثنين."
+                "en": "The word exclusive is doing work the data cannot do.",
+                "ar": "كلمة «حصري» تقوم بعمل لا تستطيعه البيانات."
             },
             {
                 "who": "B",
-                "en": "Drop the word exclusive and check it before Monday.",
-                "ar": "احذفي كلمة حصري وتحقّق منه قبل الاثنين."
+                "en": "Then take it out of the headline and put the method in.",
+                "ar": "إذن أخرجيها من العنوان وضعي المنهج."
             },
             {
                 "who": "A",
-                "en": "The collaboration between the two offices produced one table.",
-                "ar": "التعاون بين المكتبين أنتج جدولًا واحدًا."
+                "en": "Collaboration between the two offices gave us a single table.",
+                "ar": "التعاون بين المكتبين أعطانا جدولًا واحدًا."
             },
             {
                 "who": "B",
                 "en": "One table from two offices is a compromise, and it shows.",
-                "ar": "جدول واحد من مكتبين تسوية، وهذا ظاهر."
+                "ar": "جدول واحد من مكتبين حل وسط، وهذا ظاهر."
             },
             {
                 "who": "A",
-                "en": "The second table incorporates the correction and nobody noticed.",
-                "ar": "الجدول الثاني يضمّ التصحيح ولم يلاحظ أحد."
+                "en": "Nobody noticed that the correction was incorporated into the second table.",
+                "ar": "لم يلاحظ أحد أن التصحيح أُدمج في الجدول الثاني."
             },
             {
                 "who": "B",
                 "en": "Then mark the corrected cells so a reader can see what moved.",
-                "ar": "إذن علّم الخلايا المصحّحة ليرى القارئ ما تحرّك."
+                "ar": "إذن علّم الخلايا المصححة ليرى القارئ ما تحرك."
+            },
+            {
+                "who": "A",
+                "en": "Which region looks worst depends on the classification we chose.",
+                "ar": "أي إقليم يبدو الأسوأ يعتمد على التصنيف الذي اخترناه."
+            },
+            {
+                "who": "B",
+                "en": "And the classification is ours, so say who chose it.",
+                "ar": "والتصنيف تصنيفنا، فقل من اختاره."
             }
         ]
     },
@@ -227,103 +227,103 @@ export const C1U14_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The demonstration used one month and called it a year, and its inspiration was a paper nobody cites.",
-                "ar": "العرض التوضيحي استعمل شهرًا وسمّاه سنة، وإلهامه ورقة لا يستشهد بها أحد."
+                "en": "The demonstration covers a single month and is presented as a year.",
+                "ar": "العرض يغطي شهرًا واحدًا ويُقدَّم كأنه سنة."
             },
             {
                 "who": "B",
-                "en": "Then it is not a demonstration of the year, it is a demonstration of March.",
-                "ar": "إذن ليس عرضًا للسنة، بل عرضٌ لمارس."
+                "en": "Then it demonstrates March, not the year, and the slide should say which.",
+                "ar": "إذن هو يعرض مارس لا السنة، وعلى الشريحة أن تقول أيهما."
             },
             {
                 "who": "A",
-                "en": "The graphics carry the argument and the text repeats them.",
-                "ar": "الرسوم البيانية تحمل الحجّة والنص يكرّرها."
+                "en": "Its inspiration was a paper nobody cites, and the method comes from it.",
+                "ar": "مصدر إلهامه بحث لا يستشهد به أحد، والمنهج جاء منه."
+            },
+            {
+                "who": "B",
+                "en": "Then cite the paper or drop the method.",
+                "ar": "إذن استشهد بالبحث أو اترك المنهج."
+            },
+            {
+                "who": "A",
+                "en": "The argument lives in the graphics, and the text says it again.",
+                "ar": "الحجة تعيش في الرسوم، والنص يقولها مرة أخرى."
             },
             {
                 "who": "B",
                 "en": "Cut the text and let the graphics speak once.",
-                "ar": "احذفي النص ودع الرسوم تتكلّم مرة واحدة."
+                "ar": "احذفي النص ودعي الرسوم تتكلم مرة."
             },
             {
                 "who": "A",
-                "en": "Say that on the slide, and let the second table tally with it.",
-                "ar": "قل ذلك على الشريحة، وليطابق الجدول الثاني ذلك."
-            },
-            {
-                "who": "B",
-                "en": "Say that on the slide, in the same size as the numbers.",
-                "ar": "قولي ذلك على الشريحة بالحجم نفسه الذي فيه الأرقام."
-            },
-            {
-                "who": "A",
-                "en": "Survival rates rose and the cost of them did not appear.",
-                "ar": "معدّلات البقاء ارتفعت ولم تظهر تكلفتها."
+                "en": "Survival improved, and what it cost is missing.",
+                "ar": "تحسّن البقاء، وكلفته غائبة."
             },
             {
                 "who": "B",
                 "en": "Then the cost is the next slide, not a footnote.",
-                "ar": "إذن التكلفة هي الشريحة التالية، لا حاشية."
+                "ar": "إذن الكلفة هي الشريحة التالية، لا حاشية."
             },
             {
                 "who": "A",
-                "en": "The profitable quarter is the one the report starts with.",
-                "ar": "الربع المربح هو ما يبدأ به التقرير."
+                "en": "The report opens with the one profitable quarter.",
+                "ar": "التقرير يفتتح بالربع المربح الوحيد."
             },
             {
                 "who": "B",
                 "en": "Start with the worst quarter and say why it was worst.",
-                "ar": "ابدئي بالربع الأسوأ وقل لماذا كان أسوأ."
+                "ar": "ابدئي بأسوأ ربع وقولي لماذا كان الأسوأ."
             },
             {
                 "who": "A",
-                "en": "The operational cost is in a footnote and it is the largest line.",
-                "ar": "التكلفة التشغيلية في حاشية وهي أكبر بند."
+                "en": "The largest line is the operational cost, and it sits in a footnote.",
+                "ar": "أكبر بند هو الكلفة التشغيلية، وهي في حاشية."
             },
             {
                 "who": "B",
-                "en": "Then it moves to the table, and the footnote goes.",
-                "ar": "إذن تنتقل إلى الجدول وتذهب الحاشية."
+                "en": "Then it moves into the table, and the footnote goes.",
+                "ar": "إذن تنتقل إلى الجدول، وتذهب الحاشية."
             },
             {
                 "who": "A",
-                "en": "Presumably the missing month is in the appendix.",
-                "ar": "على ما يُفترض أن الشهر الناقص في الملحق."
+                "en": "The missing month is presumably in the appendix, and nobody has looked.",
+                "ar": "الشهر الغائب من المفترض أنه في الملحق، ولم ينظر أحد."
             },
             {
                 "who": "B",
                 "en": "Presumably is not good enough for a number we publish.",
-                "ar": "على ما يُفترض لا تكفي لرقم ننشره."
+                "ar": "«من المفترض» لا تكفي لرقم ننشره."
             },
             {
                 "who": "A",
-                "en": "The line levels off in June and the report calls it a trend.",
-                "ar": "يثبت الخط عند حدّ في يونيو ويسمّيه التقرير اتجاهًا."
+                "en": "From June the line levels off, and the report still says trend.",
+                "ar": "من يونيو يستوي الخط، والتقرير لا يزال يقول اتجاه."
             },
             {
                 "who": "B",
-                "en": "The line levels off in June and the corporation calls it a trend.",
-                "ar": "يثبت الخط عند حدّ في يونيو وتسمّيه الشركة الكبرى اتجاهًا."
+                "en": "The corporation calls it a trend, and the line still levels off.",
+                "ar": "الشركة تسميه اتجاهًا، والخط لا يزال يستوي."
             },
             {
                 "who": "A",
-                "en": "The figures add up only if the second month is counted twice.",
-                "ar": "لا تتفق الأرقام إلا إذا حُسب الشهر الثاني مرتين."
+                "en": "Count the second month twice and the figures add up, which is the problem.",
+                "ar": "احسب الشهر الثاني مرتين فتتجمع الأرقام، وهذه هي المشكلة."
             },
             {
                 "who": "B",
                 "en": "Then they do not add up, and we say so before anyone else does.",
-                "ar": "إذن لا تتّسق، ونقول ذلك قبل أن يقوله غيرنا."
+                "ar": "إذن هي لا تجمع، ونقول ذلك قبل أن يقوله غيرنا."
             },
             {
                 "who": "A",
-                "en": "Errors accumulate in the second column and nobody re-adds it.",
-                "ar": "تتراكم الأخطاء في العمود الثاني ولا أحد يعيد جمعه."
+                "en": "Errors accumulate in column two, and column two no longer tallies with column one.",
+                "ar": "تتراكم الأخطاء في العمود الثاني، ولم يعد يتطابق مع الأول."
             },
             {
                 "who": "B",
-                "en": "Then re-add it now and leave the reader one question, not five.",
-                "ar": "إذن أعيدي جمعه الآن واترك للقارئ سؤالًا واحدًا، لا خمسة."
+                "en": "Then re-add it now, elaborate the method in a paragraph, and leave the reader one question.",
+                "ar": "إذن أعد جمعه الآن، ووضّح المنهج في فقرة، واترك للقارئ سؤالًا واحدًا."
             }
         ]
     }

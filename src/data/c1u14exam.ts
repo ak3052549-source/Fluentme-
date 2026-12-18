@@ -151,7 +151,7 @@ export const C1U14_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"Payments accelerate in December and stop in January, and the table begins in February.\""
+        "why": "\"Payments accelerate in December, stop in January, and the table starts in February.\""
     },
     {
         "kind": "listen",
@@ -164,6 +164,6 @@ export const C1U14_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"Then re-add it now and leave the reader one question, not five.\""
+        "why": "\"Then re-add it now, elaborate the method in a paragraph, and leave the reader one question.\""
     }
 ];
