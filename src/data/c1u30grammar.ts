@@ -22,18 +22,18 @@ export const C1U30_GRAMMAR = [
             },
             {
                 "label": "غرض منفي",
-                "example": "The invoice is checked twice so as not to pay twice."
+                "example": "We check the invoice twice so as not to pay twice."
             },
             {
                 "label": "غرض في الماضي",
-                "example": "They opened a warehouse in order that delivery took a day."
+                "example": "They opened a warehouse in order that delivery could take a day."
             }
         ],
         "examples": [
             "They buy in bulk so that the unit price stays low.",
             "They buy in bulk to keep the unit price low.",
-            "The invoice is checked twice so as not to pay twice.",
-            "They opened a warehouse in order that delivery took a day."
+            "We check the invoice twice so as not to pay twice.",
+            "They opened a warehouse in order that delivery could take a day."
         ],
         "example": "They buy in bulk so that the unit price stays low. / They buy in bulk to keep the unit price low. / The invoice is checked twice so as not to pay twice. / They opened a warehouse in order that delivery took a day.",
         "common_mistake_ar": "for قبل المصدر|\\nThey buy in bulk for to keep the price low.\\nصياغة صحيحة|\\nThey buy in bulk to keep the price low.\\n",
@@ -69,10 +69,10 @@ export const C1U30_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the warehouse was moved so as not to lose the cargo.",
-                    "the warehouse was moved so as not lose the cargo.",
-                    "the warehouse was moved for not to lose the cargo.",
-                    "the warehouse was moved so that not lose the cargo."
+                    "we moved the warehouse so as not to lose the cargo.",
+                    "we moved the warehouse so as not lose the cargo.",
+                    "we moved the warehouse for not to lose the cargo.",
+                    "we moved the warehouse so that not lose the cargo."
                 ],
                 "answer": 0,
                 "why": "The negative purpose is so as not to with the infinitive."

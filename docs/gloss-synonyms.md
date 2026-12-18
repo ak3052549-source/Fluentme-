@@ -80,3 +80,4 @@ another is the fault this whole file exists to prevent.
 | opt | choose | يختار | the reader's item 3 asks for يختار on opt, which is choose's gloss on A2U2-38. choose keeps يختار and opt declares the pair. |
 | loop | episode | حلقة | حلقة is both a cycle and an episode of a series. episode keeps حلقة and loop declares the pair, since the unit uses the cycle sense. |
 | ecosystem | regime | نظام بيئي against نظام حكم | the reader's item 17 asks for نظام بيئي on ecosystem, and regime is نظام حكم. regime keeps its gloss and ecosystem declares the pair; the two share only the word نظام. |
+| subscribe | buy | يشترك against يشتري | the reader's item 16 asks for يشترك on subscribe, which shares its first letters with buy's gloss. buy keeps يشتري and subscribe declares the pair; the two mean different things. |

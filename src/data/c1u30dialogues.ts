@@ -94,8 +94,8 @@ export const C1U30_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A composer, of all people. He writes better than our accountants.",
-                "ar": "ملحّن، من بين كل الناس. يكتب أفضل من محاسبينا."
+                "en": "A composer, of all people, and he writes better than our accountants.",
+                "ar": "ملحّن، من بين كل أحد، ويكتب أفضل من محاسبينا."
             },
             {
                 "who": "A",
@@ -183,18 +183,18 @@ export const C1U30_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "We entered a market with one product, no monopoly, and electronics we did not understand.",
-                "ar": "دخلنا سوقًا بمنتج واحد، بلا احتكار، وبإلكترونيات لم نفهمها."
+                "en": "We entered a market with one product, no protection from competition, and electronics we did not understand.",
+                "ar": "دخلنا سوقًا بمنتج واحد، بلا حماية من المنافسة، وبإلكترونيات لم نفهمها."
             },
             {
                 "who": "A",
-                "en": "So the boom carried you?",
-                "ar": "فهل حملتكم الطفرة الاقتصادية؟"
+                "en": "Was there a monopoly to protect it?",
+                "ar": "وهل كان هناك احتكار يحميه؟"
             },
             {
                 "who": "B",
                 "en": "The boom gave us two good years, and the debt gave us ten.",
-                "ar": "أعطتنا الطفرة الاقتصادية عامين جيدين، وأعطانا الدين عشرة."
+                "ar": "أعطتنا الطفرة الاقتصادية عامين جيدين، وأعطانا الدين عشر سنوات."
             },
             {
                 "who": "A",
@@ -287,13 +287,13 @@ export const C1U30_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And shipping?",
-                "ar": "والشحن؟"
+                "en": "Can we bring down the shipping cost?",
+                "ar": "هل نستطيع أن نخفّض كلفة الشحن؟"
             },
             {
                 "who": "B",
-                "en": "Shipping costs doubled in a month, so we brought them down by buying in bulk.",
-                "ar": "تضاعفت كاليف الشحن في شهر، فخفّضناها بالشراء بكميات كبيرة."
+                "en": "We did, by buying in bulk from one supplier.",
+                "ar": "نعم، بالشراء بكميات كبيرة من مورّد واحد."
             },
             {
                 "who": "A",
@@ -303,7 +303,7 @@ export const C1U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "From a grocery chain's warehouse on the highway, and the cargo comes by sea.",
-                "ar": "من مخزن سلسلة بقالة على الطريق الرئيسي، والحمولة تأتي بالبحر."
+                "ar": "من مخزن سلسلة بقالة على الطريق الرئيسي، والحمولة تأتي بحرًا."
             },
             {
                 "who": "A",
@@ -323,7 +323,7 @@ export const C1U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I will sound out two buyers, quietly, and put nothing in writing.",
-                "ar": "سأستطلع رأي مشتريين، بهدوء، ولا أضع شيئًا في كتابة."
+                "ar": "سأستطلع رأي مشتريين، بهدوء، ولا أضع شيئًا كتابةً."
             }
         ]
     }

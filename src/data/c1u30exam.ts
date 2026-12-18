@@ -15,8 +15,8 @@ export const C1U30_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "A ___ with four people can still sell to a bank.",
-        "q": "A ___ with four people can still sell to a bank.",
+        "prompt": "Three people in a rented room sold their first order last week.",
+        "q": "Which word names what they had started? ___",
         "options": [
             "start-up",
             "monopoly",
@@ -28,8 +28,8 @@ export const C1U30_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The regulator can break up a ___ that sets its own prices.",
-        "q": "The regulator can break up a ___ that sets its own prices.",
+        "prompt": "One firm sells nine tenths of the market and decides what it costs.",
+        "q": "Which word names that position? ___",
         "options": [
             "monopoly",
             "franchise",
@@ -42,7 +42,7 @@ export const C1U30_EXAM = [
     {
         "kind": "word",
         "prompt": "Eleven days passed before the goods left the port.",
-        "q": "Which word names what was held? ___",
+        "q": "Which word names the goods that waited? ___",
         "options": [
             "cargo",
             "earnings",
@@ -54,8 +54,8 @@ export const C1U30_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ pays annually and often leaves after a quarter.",
-        "q": "The ___ pays annually and often leaves after a quarter.",
+        "prompt": "She paid for twelve months in January and stopped using it in April.",
+        "q": "Which word names her? ___",
         "options": [
             "subscriber",
             "billionaire",
@@ -93,10 +93,10 @@ export const C1U30_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the list was printed twice so as not to lose a name.",
-            "the list was printed twice so as not lose a name.",
-            "the list was printed twice for not to lose a name.",
-            "the list was printed twice so that not lose a name."
+            "we printed the list twice so as not to lose a name.",
+            "we printed the list twice so as not lose a name.",
+            "we printed the list twice for not to lose a name.",
+            "we printed the list twice so that not lose a name."
         ],
         "answer": 0,
         "why": "The negative purpose is so as not to with the infinitive."
@@ -119,9 +119,9 @@ export const C1U30_EXAM = [
         "q": "Ask two buyers quietly what they think. Which sentence says this?",
         "options": [
             "Sound out two buyers.",
-            "Sound out to two buyers.",
+            "Sound out for two buyers.",
             "Sound two buyers out to.",
-            "Sound out for two buyers."
+            "Sound out to two buyers."
         ],
         "answer": 0,
         "target": "sound out",
