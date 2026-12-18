@@ -1,0 +1,982 @@
+{
+ "C1U22-1-natural.mp3": {
+  "bytes": 17598,
+  "key": "447bf1a0c4057ef936bffbc22862dc80",
+  "sha256": "8f5c94493c92298a608d095bc5539b21418ee51c951f7cfb1cc01d6dab7d75d6",
+  "slot": "natural",
+  "text": "legislation"
+ },
+ "C1U22-1-slow.mp3": {
+  "bytes": 21777,
+  "key": "104b7100c8aa05b6a4c021e0d76a4697",
+  "sha256": "7a261bc684d319d6bbd6a0afd0a6aa2889d5e27c0eccff309dd2af6438955e9f",
+  "slot": "slow",
+  "text": "legislation"
+ },
+ "C1U22-1.carrier.wav": {
+  "bytes": 0,
+  "key": "293d7da2cbf728d9c777f5cf16b34698",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is legislation"
+ },
+ "C1U22-10-natural.mp3": {
+  "bytes": 18434,
+  "key": "9f59a69ecf97999681a81375c853373d",
+  "sha256": "07520f1bb100483034cb83762fd395b0e2fd16a2dcf1e2417ead5f7ac3d9fc03",
+  "slot": "natural",
+  "text": "systematic"
+ },
+ "C1U22-10-slow.mp3": {
+  "bytes": 23867,
+  "key": "d9a43a350e94ebc6259bf8231ed13e11",
+  "sha256": "6e04a96c5575596665675ac8f3fecffe680182620bb9bb97fd683db8b23001e7",
+  "slot": "slow",
+  "text": "systematic"
+ },
+ "C1U22-10.carrier.wav": {
+  "bytes": 0,
+  "key": "600626d7d764473b1875aa03570f7580",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is systematic"
+ },
+ "C1U22-11-natural.mp3": {
+  "bytes": 14254,
+  "key": "e051b7075cd7b9a7d043bd61ef13a656",
+  "sha256": "097b53dfac399fa44fbc5dde5688b935adf6831558bb4c62364c31dee11e9b98",
+  "slot": "natural",
+  "text": "versus"
+ },
+ "C1U22-11-slow.mp3": {
+  "bytes": 17180,
+  "key": "bff43b94539e03ed6077bcbf900db488",
+  "sha256": "99b97dded09df3a6bf848351f8552c96a3f91add3af971045bd0717d3b98a903",
+  "slot": "slow",
+  "text": "versus"
+ },
+ "C1U22-11.carrier.wav": {
+  "bytes": 0,
+  "key": "5ed9de6337da3fe743a7f9273d52f596",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is versus"
+ },
+ "C1U22-12-natural.mp3": {
+  "bytes": 15926,
+  "key": "8707ac7122e59dd938ab63fb6a407ff5",
+  "sha256": "d3979c4b1b2e37226c6474455f96d70fffe1be71b98520eb3c9f18569e59461e",
+  "slot": "natural",
+  "text": "economist"
+ },
+ "C1U22-12-slow.mp3": {
+  "bytes": 20942,
+  "key": "f588b28a972b4de3080bc7effffae807",
+  "sha256": "e3998d1c567e0468d0db22ce3e5a2104ad29bfa3fb37485070e42d3e9cc54d5a",
+  "slot": "slow",
+  "text": "economist"
+ },
+ "C1U22-12.carrier.wav": {
+  "bytes": 0,
+  "key": "499452249e7cbe51d83adeaa8707647a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is economist"
+ },
+ "C1U22-13-natural.mp3": {
+  "bytes": 14254,
+  "key": "2bc5e132f70ae267c469e95e39433f21",
+  "sha256": "2a56f72af9f7994cde0aad6cbfdbc30dfe96cd8a536e8116da7effed338af274",
+  "slot": "natural",
+  "text": "federal"
+ },
+ "C1U22-13-slow.mp3": {
+  "bytes": 19270,
+  "key": "871f16a05ddfa707e304326f17215177",
+  "sha256": "82b6207b1ae0e955578f8f525ca647ccf7e599a85a679866782da588049c9bd4",
+  "slot": "slow",
+  "text": "federal"
+ },
+ "C1U22-13.carrier.wav": {
+  "bytes": 0,
+  "key": "f12a9afa2e9ceb4b71533d9e05c65ba6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is federal"
+ },
+ "C1U22-14-natural.mp3": {
+  "bytes": 12582,
+  "key": "615603492d2a4d64d6a9321af56995db",
+  "sha256": "8a4e98c8022cba3bf9fb5fae660f01357d7cca553e1a43c293ff80e148336ba9",
+  "slot": "natural",
+  "text": "jury"
+ },
+ "C1U22-14-slow.mp3": {
+  "bytes": 18016,
+  "key": "fb433dac6485c63cd8926957fec28542",
+  "sha256": "4e1627f209bf5d92692c3bb7fe82aa13562dbdf85343919ee7aefc89b2544eda",
+  "slot": "slow",
+  "text": "jury"
+ },
+ "C1U22-14.carrier.wav": {
+  "bytes": 0,
+  "key": "4c6cdddad2fa8bdbabbd1718c098bec1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is jury"
+ },
+ "C1U22-15-natural.mp3": {
+  "bytes": 16344,
+  "key": "3716ef8170f68d804b81d5ae2be3a46e",
+  "sha256": "715486b5d0095e1a5b7c79158e71d07bf1feeb5fd21b44bdc71acdacdb7a322f",
+  "slot": "natural",
+  "text": "prosperity"
+ },
+ "C1U22-15-slow.mp3": {
+  "bytes": 20942,
+  "key": "ffa80384ba8d92c3f11e3db6ac5c1405",
+  "sha256": "773173dd69c8be5a643291c2d83ae49e1f01e2f4373e8430d2d95622b70590f4",
+  "slot": "slow",
+  "text": "prosperity"
+ },
+ "C1U22-15.carrier.wav": {
+  "bytes": 0,
+  "key": "3c38c794c6464b4e6b7af3746e723108",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is prosperity"
+ },
+ "C1U22-16-natural.mp3": {
+  "bytes": 14672,
+  "key": "748da6177668a28e5e1b75c2a142ff5f",
+  "sha256": "b4e3f61f7f24ab85e8fb1203b3ba0eb6ac4bc8f652f30d07e560e690d614143a",
+  "slot": "natural",
+  "text": "thrive"
+ },
+ "C1U22-16-slow.mp3": {
+  "bytes": 15508,
+  "key": "c5f5b1f19e2939e8d7f3314e474851e7",
+  "sha256": "9e9cc331cc7305b24fada45ad78f5d54bbd7da865c020c41d64b1d20ebedf2db",
+  "slot": "slow",
+  "text": "thrive"
+ },
+ "C1U22-16.carrier.wav": {
+  "bytes": 0,
+  "key": "4e6408f16996f83be85b35dc1963f03c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is thrive"
+ },
+ "C1U22-17-natural.mp3": {
+  "bytes": 14254,
+  "key": "bd29227083ced26fd1f33129acdc110a",
+  "sha256": "7dde5099756f52afcc573b28d2b9ac13361fc913ec16dd64e45ad172daaefbc7",
+  "slot": "natural",
+  "text": "worsen"
+ },
+ "C1U22-17-slow.mp3": {
+  "bytes": 19688,
+  "key": "cd729e2247dd77408ae478a312ded3a4",
+  "sha256": "a5b0e51d61c5ca0407ee91f6796353f6f3c7cfdd13275e519c15e5b96c269b70",
+  "slot": "slow",
+  "text": "worsen"
+ },
+ "C1U22-17.carrier.wav": {
+  "bytes": 0,
+  "key": "bda91e551aa9ee37bcc40405e7f1f48f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is worsen"
+ },
+ "C1U22-18-natural.mp3": {
+  "bytes": 15926,
+  "key": "8f4c2a02468c042de97c067f68c7f87b",
+  "sha256": "70fbbc47a53a0b3a2c3ecbbd578d3c854763b704d7b5b13e8fc83964a0ab1f9d",
+  "slot": "natural",
+  "text": "recession"
+ },
+ "C1U22-18-slow.mp3": {
+  "bytes": 17180,
+  "key": "a27c57776824b3d10190422b01ace15e",
+  "sha256": "5cf0bce6373ae2b81a6277975924fe6e758649ed0d1e6a940e5578dea919e3bb",
+  "slot": "slow",
+  "text": "recession"
+ },
+ "C1U22-18.carrier.wav": {
+  "bytes": 0,
+  "key": "f9e03dcee5351fb865468ce374308806",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is recession"
+ },
+ "C1U22-19-natural.mp3": {
+  "bytes": 15926,
+  "key": "a73d1068a1135691716b2300d69a6efa",
+  "sha256": "86969523afc3069df262f08e1ee5b2924ef92bb0673e5fb326f46a4428d54d98",
+  "slot": "natural",
+  "text": "municipal"
+ },
+ "C1U22-19-slow.mp3": {
+  "bytes": 19688,
+  "key": "ea7875a41130430c7047fbbac296eaa4",
+  "sha256": "597663e2bcc14829a1fe689835f7c5451fc96d8c2bd3f74988b4acf37e0f54d7",
+  "slot": "slow",
+  "text": "municipal"
+ },
+ "C1U22-19.carrier.wav": {
+  "bytes": 0,
+  "key": "1aaec6f6d375363cef7f97527f4aed40",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is municipal"
+ },
+ "C1U22-2-natural.mp3": {
+  "bytes": 13836,
+  "key": "794e795cf55654a02c285a0e53eb2290",
+  "sha256": "64e1343b3587ae9384b8e7c05d77661f2c306b11558008d5fa405d702ee8c17b",
+  "slot": "natural",
+  "text": "unveil"
+ },
+ "C1U22-2-slow.mp3": {
+  "bytes": 15926,
+  "key": "10cc0db0a208c315ba857f5d56bd0ea9",
+  "sha256": "bf4005368c6977e322c3a737f90633c10af4c4ffcbcc522859af3ac18913592f",
+  "slot": "slow",
+  "text": "unveil"
+ },
+ "C1U22-2.carrier.wav": {
+  "bytes": 0,
+  "key": "eec2c868c6827fe8349efa4c8f79ffb8",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unveil"
+ },
+ "C1U22-20-natural.mp3": {
+  "bytes": 14254,
+  "key": "ad501911c29e5e5acaa011ca75bedc38",
+  "sha256": "c309c9e4cffb9fa38c00a73ad429ca321443269b017c9b6ab00c1ee3b81f8a18",
+  "slot": "natural",
+  "text": "provincial"
+ },
+ "C1U22-20-slow.mp3": {
+  "bytes": 18016,
+  "key": "30c258c1faa20fa0fe107b8ac4008baa",
+  "sha256": "99e1142859ea994b777fec6e2600eb53384d0a4200fc1cb6b43ead1a2b741b71",
+  "slot": "slow",
+  "text": "provincial"
+ },
+ "C1U22-20.carrier.wav": {
+  "bytes": 0,
+  "key": "9443a6533677fbb4266c4c6ac79f1394",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is provincial"
+ },
+ "C1U22-21-natural.mp3": {
+  "bytes": 15090,
+  "key": "fd730b974989aa029aa31464aa370e85",
+  "sha256": "15d1086a396457904ad7f25764686d46215462337acea5e61da183c8e410db68",
+  "slot": "natural",
+  "text": "legacy"
+ },
+ "C1U22-21-slow.mp3": {
+  "bytes": 18016,
+  "key": "c7f0edb35106d0a57624ece2516c6be0",
+  "sha256": "102d451dad9c689a8ff5c4a3ff3b2bf8c856bad157dff93544749aa4efe169df",
+  "slot": "slow",
+  "text": "legacy"
+ },
+ "C1U22-21.carrier.wav": {
+  "bytes": 0,
+  "key": "69edbdb711c1f2465fa2dc75ba570fec",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is legacy"
+ },
+ "C1U22-22-natural.mp3": {
+  "bytes": 16762,
+  "key": "018332bb43e10cb6d3bd25799aed06ab",
+  "sha256": "6731e9bbdc5d1b033c002c750af99e233a27e45a8903b38e253d546838076556",
+  "slot": "natural",
+  "text": "prosecution"
+ },
+ "C1U22-22-slow.mp3": {
+  "bytes": 21777,
+  "key": "0eff8ed9f62ee61c890a7532bb8f03db",
+  "sha256": "7f6108df83ec0d089775f361eb423b819ef5c5bf4fb06371691689632d30a277",
+  "slot": "slow",
+  "text": "prosecution"
+ },
+ "C1U22-22.carrier.wav": {
+  "bytes": 0,
+  "key": "275d15a79825225753c07de7e0e32b67",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is prosecution"
+ },
+ "C1U22-23-natural.mp3": {
+  "bytes": 17598,
+  "key": "2fe74ae16c616bf4d306e3ca2a4f094b",
+  "sha256": "d4cfabc0a933e5486c86907d747fddd82d4ac7bf34756a07798c01d8b1d66827",
+  "slot": "natural",
+  "text": "sovereignty"
+ },
+ "C1U22-23-slow.mp3": {
+  "bytes": 22195,
+  "key": "b3b9a7f17a8003eb3fe982086e4bbe28",
+  "sha256": "cf9e4d01b512a7b9ee4a181c5c34e3bd309df1009a8e562ecd74f08a7958e4b3",
+  "slot": "slow",
+  "text": "sovereignty"
+ },
+ "C1U22-23.carrier.wav": {
+  "bytes": 0,
+  "key": "a7ad5afaa3eb2c0d5964e97643fc3a13",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is sovereignty"
+ },
+ "C1U22-24-natural.mp3": {
+  "bytes": 15926,
+  "key": "b5a9b9a6befd34e0c1b5d500073f71b4",
+  "sha256": "6cfb719c858b0f33c9e621ac101866c637ff09a2f45cd00a412bfeab18b49608",
+  "slot": "natural",
+  "text": "stimulus"
+ },
+ "C1U22-24-slow.mp3": {
+  "bytes": 20106,
+  "key": "38a063a4c77c564c81a6494ae08b103d",
+  "sha256": "9721f8e993d078eb9240ad86c93db8f6bd140314769d664586b412c60c96b5f3",
+  "slot": "slow",
+  "text": "stimulus"
+ },
+ "C1U22-24.carrier.wav": {
+  "bytes": 0,
+  "key": "e01d872b6aae83438c9cd01e12042bc6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is stimulus"
+ },
+ "C1U22-25-natural.mp3": {
+  "bytes": 18016,
+  "key": "0a2f4534ab2480858e5df85b5c390654",
+  "sha256": "9705af4fcd7ade50ad052bac0f777c5fcb8e848ea74127a177396ca0b3e6340b",
+  "slot": "natural",
+  "text": "sustainability"
+ },
+ "C1U22-25-slow.mp3": {
+  "bytes": 23867,
+  "key": "779ef82bac37bc24c6698da3a217dba2",
+  "sha256": "3aa08f83ba5732dc7b7f322fa83076d93fe0779af4570c1b2156fe7015bac249",
+  "slot": "slow",
+  "text": "sustainability"
+ },
+ "C1U22-25.carrier.wav": {
+  "bytes": 0,
+  "key": "b2fc1191abbf8281e36b341974760629",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is sustainability"
+ },
+ "C1U22-26-natural.mp3": {
+  "bytes": 13000,
+  "key": "e44b2eef9910fea619e4fd44e1e1928f",
+  "sha256": "18af9514813483cf84e67e1decdb52f98dddc0ac5d28987f1758c7f0e21be7e7",
+  "slot": "natural",
+  "text": "tenure"
+ },
+ "C1U22-26-slow.mp3": {
+  "bytes": 17180,
+  "key": "6e7462c4f48a0de6b90259601f66d757",
+  "sha256": "1bcf2460a2f9de35f0007fc9d2489bdb359756d0b28db703a2accdb92fae0717",
+  "slot": "slow",
+  "text": "tenure"
+ },
+ "C1U22-26.carrier.wav": {
+  "bytes": 0,
+  "key": "e5145758cd1eb3619934957e94e3986d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tenure"
+ },
+ "C1U22-27-natural.mp3": {
+  "bytes": 14254,
+  "key": "b1736c143e78d27e0a4e87b371c45f95",
+  "sha256": "1bd6085e43803a91651923bfd6559d4eba41f5692b37d14ad8a4a3711dbffa48",
+  "slot": "natural",
+  "text": "innovation"
+ },
+ "C1U22-27-slow.mp3": {
+  "bytes": 19688,
+  "key": "4f045ce92b814ac2ef5d98558437ebd7",
+  "sha256": "9c52bd6ef410342a2e9e5fad53701578e6fed6259360ff256dd7165bbaf29045",
+  "slot": "slow",
+  "text": "innovation"
+ },
+ "C1U22-27.carrier.wav": {
+  "bytes": 0,
+  "key": "0e53f81baac310d914ed05034124d183",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is innovation"
+ },
+ "C1U22-28-natural.mp3": {
+  "bytes": 18016,
+  "key": "3368223d9d6462eae6b0b23e9ffbf931",
+  "sha256": "efa004831fb24b3c8036ed24e4e20798d7aeee2b1836f19df379182197bbb192",
+  "slot": "natural",
+  "text": "infrastructure"
+ },
+ "C1U22-28-slow.mp3": {
+  "bytes": 23449,
+  "key": "b1199cb231826620709005ad91dd0b02",
+  "sha256": "0770727e71ea8760dd52e69b6f3687f90a875a273b90f7c14fb1dbac536831aa",
+  "slot": "slow",
+  "text": "infrastructure"
+ },
+ "C1U22-28.carrier.wav": {
+  "bytes": 0,
+  "key": "62cd5c68e0a5c00a263bea76e890404b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is infrastructure"
+ },
+ "C1U22-29-natural.mp3": {
+  "bytes": 16344,
+  "key": "65efcfc4681cceb2cd6421405f1d628d",
+  "sha256": "3867d58d1041171162e70d83864af6b5b6017a8abbde266c0e779e162c3d3211",
+  "slot": "natural",
+  "text": "deliver on"
+ },
+ "C1U22-29-slow.mp3": {
+  "bytes": 20942,
+  "key": "171dd9b701ba3c20b8cfbdfe440b8d73",
+  "sha256": "10454cc9f6c3540037f951efd45013e7ea2baf4fcc9538df6bc58978b444ff96",
+  "slot": "slow",
+  "text": "deliver on"
+ },
+ "C1U22-29.carrier.wav": {
+  "bytes": 0,
+  "key": "44ea09ed9602fcae6463d0f1fd4c2155",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is deliver on"
+ },
+ "C1U22-3-natural.mp3": {
+  "bytes": 17598,
+  "key": "c763c63bc68ab082e1686cc6f70d4e1c",
+  "sha256": "6ce5c3ca0d65096fae91ba176d4dd1cbf25906009c0c2f0f4f65f354b0653322",
+  "slot": "natural",
+  "text": "presidency"
+ },
+ "C1U22-3-slow.mp3": {
+  "bytes": 21359,
+  "key": "835351bd17589923eb12ba012dfa5396",
+  "sha256": "bd7277326b4406c03d7d25e0e57903d155613f2a87af7dcd8403a5e104f2c420",
+  "slot": "slow",
+  "text": "presidency"
+ },
+ "C1U22-3.carrier.wav": {
+  "bytes": 0,
+  "key": "551995588e2e626b2d7f50e9781da1c3",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is presidency"
+ },
+ "C1U22-30-natural.mp3": {
+  "bytes": 15926,
+  "key": "2543c268ebd2393b195f2ecfd0b0c8d1",
+  "sha256": "2369e5d731dba19c84886dd8253e6bcb1fa92a85e2b8682d5d1183d808359638",
+  "slot": "natural",
+  "text": "fall short"
+ },
+ "C1U22-30-slow.mp3": {
+  "bytes": 20942,
+  "key": "3ed14764a21a5b670a6b209dff768c90",
+  "sha256": "d05f39cc4d05feb1d51ca3fdf2da9e8a890468416bf3d6937e40e63347391286",
+  "slot": "slow",
+  "text": "fall short"
+ },
+ "C1U22-30.carrier.wav": {
+  "bytes": 0,
+  "key": "4784964721baa796985b6cabc34c3ce8",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fall short"
+ },
+ "C1U22-31-natural.mp3": {
+  "bytes": 14672,
+  "key": "083d9d49bcd7db38cc9aa61d4703035c",
+  "sha256": "f4081c1d902cd03f616c24238fc944f869544c94d247a2bc6da8b617e194f10d",
+  "slot": "natural",
+  "text": "claw back"
+ },
+ "C1U22-31-slow.mp3": {
+  "bytes": 19688,
+  "key": "3d80826f3018e090b1281b72697524b2",
+  "sha256": "9f223497351beef2c6ca16a751bf868db50e8f2e88ea657d755d7177af27f4f0",
+  "slot": "slow",
+  "text": "claw back"
+ },
+ "C1U22-31.carrier.wav": {
+  "bytes": 0,
+  "key": "150718ef71a646383310e062069a9ad1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is claw back"
+ },
+ "C1U22-32-natural.mp3": {
+  "bytes": 15090,
+  "key": "aa4a4c8c5c30de07166328aba7ea2f58",
+  "sha256": "b620ccf4abcea09769e7a46178b6e5ba41a2b74756d03badef8819ed8ae60d1c",
+  "slot": "natural",
+  "text": "regime"
+ },
+ "C1U22-32-slow.mp3": {
+  "bytes": 19688,
+  "key": "0c3e8ae4eca18aca6527b1496b77a74c",
+  "sha256": "a31e640774458f7baf661b3b6c90e50ea47a62a45e35dd1c964d7683c8de99b4",
+  "slot": "slow",
+  "text": "regime"
+ },
+ "C1U22-32.carrier.wav": {
+  "bytes": 0,
+  "key": "a5ea6d49457ee703e015e695d8716f4a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is regime"
+ },
+ "C1U22-33-natural.mp3": {
+  "bytes": 14254,
+  "key": "ae4a8eec9a28b59ab7c885cc07d99c56",
+  "sha256": "0b405d1fc1e24cdbf8fd973b7e5b18ecd16a150daa8a26eaf624b89ecf06ef7f",
+  "slot": "natural",
+  "text": "governor"
+ },
+ "C1U22-33-slow.mp3": {
+  "bytes": 18852,
+  "key": "cb58c8bf0a2f8012fc7076a8f1cb5aa3",
+  "sha256": "0b7e8e388bcabe177597641f87ebaad81cca8196e49976bdb57e93d8e6068fc3",
+  "slot": "slow",
+  "text": "governor"
+ },
+ "C1U22-33.carrier.wav": {
+  "bytes": 0,
+  "key": "b7a37ea2123bcb729f1472c9cc799633",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is governor"
+ },
+ "C1U22-34-natural.mp3": {
+  "bytes": 14254,
+  "key": "f542a425412a01dc2a306be1944cd450",
+  "sha256": "119baf3f915767b569171268addb5f96c156bc5dbdf60c8a1969d1a6677d3a5c",
+  "slot": "natural",
+  "text": "voting"
+ },
+ "C1U22-34-slow.mp3": {
+  "bytes": 19270,
+  "key": "e6809295815198ce7bb366d997b45589",
+  "sha256": "60d814bf8585316f2ed02129573ddc6034a65922e7225fce067a581139cd4055",
+  "slot": "slow",
+  "text": "voting"
+ },
+ "C1U22-34.carrier.wav": {
+  "bytes": 0,
+  "key": "d41725432074412255a92049b9090d0e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is voting"
+ },
+ "C1U22-35-natural.mp3": {
+  "bytes": 15926,
+  "key": "ebf7709f4c757950c287f2feb887d916",
+  "sha256": "de900eec73ee7ce7b816825ba9fffe9ed5b9a66d42d3d6de99ac572c49a4da77",
+  "slot": "natural",
+  "text": "universal"
+ },
+ "C1U22-35-slow.mp3": {
+  "bytes": 20106,
+  "key": "dbce93c0d0084afa9d2ccd7a97a65e6d",
+  "sha256": "efcf97d60159d45b338a3e094dbbe151403c16d67ba99ffc74277f880cc7eae4",
+  "slot": "slow",
+  "text": "universal"
+ },
+ "C1U22-35.carrier.wav": {
+  "bytes": 0,
+  "key": "51177b992d6e2d5309b90d89c45065c7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is universal"
+ },
+ "C1U22-4-natural.mp3": {
+  "bytes": 15508,
+  "key": "350efb6d5c2244388622cf818586d5e8",
+  "sha256": "e194bba0bfd3e07a9765e81bec3bd6862f00b95d4d31d49526ab6e5db163c54a",
+  "slot": "natural",
+  "text": "ministry"
+ },
+ "C1U22-4-slow.mp3": {
+  "bytes": 20524,
+  "key": "3bdb42314ebf0b16d463edc03ecb3bac",
+  "sha256": "3a630003ee4985f38f06e312e72822c3c96da3e07e182161447e52f36fce1ca2",
+  "slot": "slow",
+  "text": "ministry"
+ },
+ "C1U22-4.carrier.wav": {
+  "bytes": 0,
+  "key": "4ccf21fa117219a731b84c2e964d9062",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ministry"
+ },
+ "C1U22-5-natural.mp3": {
+  "bytes": 15926,
+  "key": "41b032b46b4bc301b089f1f9aad67223",
+  "sha256": "f6c906081b3d1065e67d3d3a0b86727ecc2c083fa1d1c7d0c47f054b532830d8",
+  "slot": "natural",
+  "text": "democracy"
+ },
+ "C1U22-5-slow.mp3": {
+  "bytes": 20524,
+  "key": "28a3d9ebf95cc3a2cf59714807fdc61d",
+  "sha256": "3abdef105442cbd822986f3547968c548562c8d7875a153749ad733ec847d73a",
+  "slot": "slow",
+  "text": "democracy"
+ },
+ "C1U22-5.carrier.wav": {
+  "bytes": 0,
+  "key": "ae3649e93642e28200320767cd66e306",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is democracy"
+ },
+ "C1U22-6-natural.mp3": {
+  "bytes": 15926,
+  "key": "eb80fb01b7ab26701e09a00e26904f90",
+  "sha256": "8d70e86a8cc8f0a0a5ca1fe50f92b22b67309464f11b11cc3ec2cc4f68a576f3",
+  "slot": "natural",
+  "text": "democratic"
+ },
+ "C1U22-6-slow.mp3": {
+  "bytes": 19688,
+  "key": "ec86425ab0865ed66fba3e052b48257f",
+  "sha256": "46d3c6fd0174674222bd0bda1b6eb476ab104b35059d02e06d4fa47be4413bd9",
+  "slot": "slow",
+  "text": "democratic"
+ },
+ "C1U22-6.carrier.wav": {
+  "bytes": 0,
+  "key": "3a59a929c170b66dc219e43233657ca7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is democratic"
+ },
+ "C1U22-7-natural.mp3": {
+  "bytes": 16344,
+  "key": "efb9f5f306b531a23fad1642644df365",
+  "sha256": "90a31411b456492e38bdd53a23492bbc0474f51cece29a66b2a8f0363902e1e0",
+  "slot": "natural",
+  "text": "headquarters"
+ },
+ "C1U22-7-slow.mp3": {
+  "bytes": 20524,
+  "key": "f39880ea98d330defe52389ba6a1625e",
+  "sha256": "b0fb60f5b55b330e5d75235266b50d6318164cf061bbdf0f906181b892707d7a",
+  "slot": "slow",
+  "text": "headquarters"
+ },
+ "C1U22-7.carrier.wav": {
+  "bytes": 0,
+  "key": "72e36f105c6b445183bf78c8c00318de",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is headquarters"
+ },
+ "C1U22-8-natural.mp3": {
+  "bytes": 9657,
+  "key": "313717dfdc2ad4253325a8d53b372380",
+  "sha256": "b9283fcc5d170bd76c3cdb38cd4f7ff30652df1d8c1faaa01f92589d27dfdaf1",
+  "slot": "natural",
+  "text": "poll"
+ },
+ "C1U22-8-slow.mp3": {
+  "bytes": 13000,
+  "key": "c53c6b09017ea474674a92162af3031c",
+  "sha256": "1030b9b207a13261b32cf1310f754e8d2d213a5b4979a0846ae567974464e1bc",
+  "slot": "slow",
+  "text": "poll"
+ },
+ "C1U22-8.carrier.wav": {
+  "bytes": 0,
+  "key": "ca87c362d28a0dd48214e877605cf68a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is poll"
+ },
+ "C1U22-9-natural.mp3": {
+  "bytes": 18016,
+  "key": "594e2d579ce17e148f4a95622b8736de",
+  "sha256": "f84f1590d7381564f39074108719d6e5f3dce0aff1b7c980f40e016162fda680",
+  "slot": "natural",
+  "text": "methodology"
+ },
+ "C1U22-9-slow.mp3": {
+  "bytes": 23449,
+  "key": "d3a4794588f11bda6953542a58c36b9d",
+  "sha256": "f6d108c3be00b24b98728ad0cc2417ed384aeafbb65643481abd3ff4c6ba864a",
+  "slot": "slow",
+  "text": "methodology"
+ },
+ "C1U22-9.carrier.wav": {
+  "bytes": 0,
+  "key": "400a644c8d44509582bf6ea61ee6ce1b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is methodology"
+ },
+ "C1U22S-1-sentence.mp3": {
+  "bytes": 47691,
+  "key": "0bdeb861084c09cc389b3b5a5102cfb3",
+  "sha256": "9c8f385dbd1fbef5f37299633891ad6678fc33927f8cc4b7526f753c5dad82dc",
+  "slot": "sentence",
+  "text": "The legislation arrived two years after the promise."
+ },
+ "C1U22S-10-sentence.mp3": {
+  "bytes": 55632,
+  "key": "160d48dd30f854c459813842d7959cc3",
+  "sha256": "d4a2a30be19ba6d28e44a4b8f25b37d9a5d940b6aadd890db87df3d179fbf8d4",
+  "slot": "sentence",
+  "text": "Nothing systematic was measured, so nothing can be compared."
+ },
+ "C1U22S-11-sentence.mp3": {
+  "bytes": 56886,
+  "key": "aba8cfb4f38dee524aec2b7f1023b72a",
+  "sha256": "d5bdba21d0e8dc96741ce66d49a8a4b42b20bf34d8360285626311ce28d50665",
+  "slot": "sentence",
+  "text": "The page puts the promise versus the result in one column."
+ },
+ "C1U22S-12-sentence.mp3": {
+  "bytes": 60648,
+  "key": "5f79d71eaf0459f3684f990cb7516c22",
+  "sha256": "c05156879a328b57a4a68a6fec9817d7fb3c4912acc5ab9402e0678d5af2ce3e",
+  "slot": "sentence",
+  "text": "The economist asked which prices the figure was adjusted for."
+ },
+ "C1U22S-13-sentence.mp3": {
+  "bytes": 60230,
+  "key": "d71aacba0db053f97961f7eb41bf6fbc",
+  "sha256": "aad6c4122bfde93b55c38df809397280aa1699765d10ee20c171e4d34452a471",
+  "slot": "sentence",
+  "text": "Federal money arrived and the provincial plan had already changed."
+ },
+ "C1U22S-14-sentence.mp3": {
+  "bytes": 66499,
+  "key": "2e4b10cfb75cb7854c5c0a597476eb1b",
+  "sha256": "4dec7a1ae1d2243e1fb500821c150979c538ad14bcaff7f3f6011361fb3c12f5",
+  "slot": "sentence",
+  "text": "A jury decided the case, and the ministry read the verdict as advice."
+ },
+ "C1U22S-15-sentence.mp3": {
+  "bytes": 58976,
+  "key": "83732e91c243c97db1c6a62e548f2c64",
+  "sha256": "471cee8524a0496bee12494acc2e7d3c56046f29ae9bfa8a25017970cd70636c",
+  "slot": "sentence",
+  "text": "Prosperity rose in the capital and fell in the two provinces."
+ },
+ "C1U22S-16-sentence.mp3": {
+  "bytes": 44347,
+  "key": "f1a165edb11f0cb4195c2fa6fb2a2926",
+  "sha256": "b82ef6e283cd4f3dc11a19a0fcacdcf19c116a43776485cee5c37ec0da64530e",
+  "slot": "sentence",
+  "text": "The clinics thrived where the staff were paid on time."
+ },
+ "C1U22S-17-sentence.mp3": {
+  "bytes": 53542,
+  "key": "abb9cb5efcdb94538c4b1a5a054399e6",
+  "sha256": "8f5622200148cb19ebc1ae0f77400b576f1f8a9c0011ccfedf0837b68cb5b638",
+  "slot": "sentence",
+  "text": "Waiting times worsened in the district that got the new money."
+ },
+ "C1U22S-18-sentence.mp3": {
+  "bytes": 44765,
+  "key": "41dd47dc4bb564c4f21633a2b1a4f7e5",
+  "sha256": "d451502ba4c0a0059f530b1eadfd800a441249e1fffc3e1f2a846fee3fc4b888",
+  "slot": "sentence",
+  "text": "The recession ended the year the promise was made."
+ },
+ "C1U22S-19-sentence.mp3": {
+  "bytes": 58976,
+  "key": "c249371379e13ebd490abdd123b09b09",
+  "sha256": "745b16041b79b26b7290d2524ec2a57a033e3aad36dfb4aca9ff9f49ae6d7978",
+  "slot": "sentence",
+  "text": "The municipal council kept the library open with its own money."
+ },
+ "C1U22S-2-sentence.mp3": {
+  "bytes": 61066,
+  "key": "b99e6a94d13c7331cb2747dedca913b0",
+  "sha256": "39f42341bdda13b16fb3b44809cb220ce536a59d5fbe1d7bba4dd255a8d6de30",
+  "slot": "sentence",
+  "text": "The ministry unveiled the plan in a hall with no questions allowed."
+ },
+ "C1U22S-20-sentence.mp3": {
+  "bytes": 56050,
+  "key": "aca33043adf1511211557b797afd11bd",
+  "sha256": "b8c8dc28b40adf56f7262a17cf2c2562b20413656bd9dc6fb2084a856dcc0896",
+  "slot": "sentence",
+  "text": "The provincial hospital lost two wards and gained one machine."
+ },
+ "C1U22S-21-sentence.mp3": {
+  "bytes": 52706,
+  "key": "b0814481d6e84f29edb90c04b2fd860f",
+  "sha256": "e2dacd4088df1667cc409636ed6cb188f85862627c6dd4ac2df87b60b01d85bf",
+  "slot": "sentence",
+  "text": "The legacy is a road half built and a debt fully paid."
+ },
+ "C1U22S-22-sentence.mp3": {
+  "bytes": 66499,
+  "key": "106730a9f51639a84c09fbdd9c7ede06",
+  "sha256": "59fdac69a9b51cb67a27af55d075f2d5d62c056a576edcec127298448fb247ce",
+  "slot": "sentence",
+  "text": "The prosecution of one official took four years and ended quietly."
+ },
+ "C1U22S-23-sentence.mp3": {
+  "bytes": 50617,
+  "key": "8ee5b49abf5b81d20cab4b841405aa05",
+  "sha256": "3e6d9e20f29b65fdbbecea9d1957b81ce474b84e3c50b8859ee73d079fe8eb92",
+  "slot": "sentence",
+  "text": "Sovereignty is not a figure, so it cannot be audited."
+ },
+ "C1U22S-24-sentence.mp3": {
+  "bytes": 36406,
+  "key": "dea075929d84acf0e70c4fe6d74355f0",
+  "sha256": "aafc41906e18d21230905a579b37276b831496e98cb3e80d2b0347ddd315560d",
+  "slot": "sentence",
+  "text": "The stimulus reached the banks and stopped there."
+ },
+ "C1U22S-25-sentence.mp3": {
+  "bytes": 60648,
+  "key": "c8730591ee450b09cc4017d5431c5a8a",
+  "sha256": "f55f1ee8f8be348c7db847118a1de925aefa4bfd34b8a6b07a68cef0de775548",
+  "slot": "sentence",
+  "text": "Sustainability was the word in the title and nowhere in the budget."
+ },
+ "C1U22S-26-sentence.mp3": {
+  "bytes": 53124,
+  "key": "c6ec9fb1572cc780dd19b8bb9505d3cc",
+  "sha256": "80c37d1b857cf06a9ab045917103b301c8224e859b6666b309d079471b946a11",
+  "slot": "sentence",
+  "text": "In four years of tenure the ministry published two reports."
+ },
+ "C1U22S-27-sentence.mp3": {
+  "bytes": 60648,
+  "key": "ba0bc735142bcfa98c8cab70b988bf01",
+  "sha256": "144909cb33e34c0716667e3f54e064cb5710edb62e491aff70514af1b0a6183b",
+  "slot": "sentence",
+  "text": "The innovation was a form, and it took three offices to process."
+ },
+ "C1U22S-28-sentence.mp3": {
+  "bytes": 57304,
+  "key": "c40aad523e50f225b2a037f6b83d491e",
+  "sha256": "585825944c3ee4cad7bec909abf86d0be6a1450f8a7bce18239b5661fd857650",
+  "slot": "sentence",
+  "text": "The infrastructure money went to the road that was already funded."
+ },
+ "C1U22S-29-sentence.mp3": {
+  "bytes": 54796,
+  "key": "bdfe535fd2dae1e232317eb5aefb54f5",
+  "sha256": "1bf6f0041ba4ea18429b4a608d569e1d73078cfb71c9a9d6fe88da813382cb93",
+  "slot": "sentence",
+  "text": "The ministry did not deliver on the first of its three targets."
+ },
+ "C1U22S-3-sentence.mp3": {
+  "bytes": 57304,
+  "key": "f16f45b20d75dfc58b083b8a47b21f02",
+  "sha256": "c26031c66a624f6b3ef73f05529ae144568d368e99046292ad8b3f988170e07c",
+  "slot": "sentence",
+  "text": "The presidency set three targets and published none of them again."
+ },
+ "C1U22S-30-sentence.mp3": {
+  "bytes": 44765,
+  "key": "8e72bf633c7bd4f266b4420b38e93d10",
+  "sha256": "13c1aab4d05ce8d79cc0dfa6b262965a83afc6c38716ca592bef5711825d62c5",
+  "slot": "sentence",
+  "text": "Every province falls short of the target it was given."
+ },
+ "C1U22S-31-sentence.mp3": {
+  "bytes": 47691,
+  "key": "c88d5760719ff364c40a754a677a320d",
+  "sha256": "d42429c75166cdd44688df0e62824cfad064b1e7ad79a9fa9eb2d9c8e224fb09",
+  "slot": "sentence",
+  "text": "The treasury clawed back the unspent grant in December."
+ },
+ "C1U22S-32-sentence.mp3": {
+  "bytes": 56468,
+  "key": "529a4e327961ede37425b5364f5f38e3",
+  "sha256": "e144812357b79b6b81690282e0c79028f7ea06e8e6e1771727fba182732c3e65",
+  "slot": "sentence",
+  "text": "The regime changed its language and kept the same timetable."
+ },
+ "C1U22S-33-sentence.mp3": {
+  "bytes": 47691,
+  "key": "e901aab88652f69b8b6a7daa1c687559",
+  "sha256": "a23c0a31e152b3049c2fe9df27d80681c64abde701ba96213660829891d6b608",
+  "slot": "sentence",
+  "text": "The governor answered with a number nobody could find."
+ },
+ "C1U22S-34-sentence.mp3": {
+  "bytes": 56050,
+  "key": "02f46c3c32cb79c1769afd9280744bb3",
+  "sha256": "108624f1dbd1d872d70baf6b440201815075a8588476bd5923bbfdb0519df19f",
+  "slot": "sentence",
+  "text": "Voting was orderly, and the result was known before midnight."
+ },
+ "C1U22S-35-sentence.mp3": {
+  "bytes": 63573,
+  "key": "7a3298379663435ffc2e1a2c9adebb21",
+  "sha256": "e883100356a94d53fab89071f986a91da3bd47d287e9c63330e80cd04660a728",
+  "slot": "sentence",
+  "text": "The benefit was called universal and reached one district in five."
+ },
+ "C1U22S-4-sentence.mp3": {
+  "bytes": 57304,
+  "key": "319748aef528af6ee89fabaf413e08d0",
+  "sha256": "4b6c5ed6068dded7c2dbe83bc69c69ba5ea7fc1c652754a7118def875aae5790",
+  "slot": "sentence",
+  "text": "The ministry that owns the promise is not the ministry that pays."
+ },
+ "C1U22S-5-sentence.mp3": {
+  "bytes": 59812,
+  "key": "940a24f297afdb2c2d7e69b578b77609",
+  "sha256": "689146ebe3451de78aa54f220425a385ac667ebfcab8c174301991c166c5839e",
+  "slot": "sentence",
+  "text": "A democracy is judged between elections, not only on the night."
+ },
+ "C1U22S-6-sentence.mp3": {
+  "bytes": 64409,
+  "key": "2742bdfdddcd47b0408836c490df78d7",
+  "sha256": "7480216a68445a8769dcddc79c1993cc73704b35137729ea57d03a81fa13158d",
+  "slot": "sentence",
+  "text": "The report calls the process democratic and gives no turnout figure."
+ },
+ "C1U22S-7-sentence.mp3": {
+  "bytes": 57304,
+  "key": "73bdbea4b2be6b96540d76e6af5f5ff4",
+  "sha256": "f8d88a2534e3daca1e7eeea2c2aefb364bf965ddafa8417b021b7c23aaa12574",
+  "slot": "sentence",
+  "text": "The headquarters moved to the capital and the region lost its staff."
+ },
+ "C1U22S-8-sentence.mp3": {
+  "bytes": 47273,
+  "key": "2b6f072d3f502176f6dde971d7ea3353",
+  "sha256": "72cc5c8d7d947085c246d8182e117d92ef59e24cbbd2ac1fafa6636c4fca7588",
+  "slot": "sentence",
+  "text": "The poll was taken in the two streets nearest the ministry."
+ },
+ "C1U22S-9-sentence.mp3": {
+  "bytes": 58140,
+  "key": "26e7cc844e57f3f679b6eb2be03085de",
+  "sha256": "7458fabfaaa7a6e997595a0c604e948ad97ab16a9b414cfa69bee90c2f3b1a14",
+  "slot": "sentence",
+  "text": "The methodology is in a footnote and the sample is not named."
+ }
+}

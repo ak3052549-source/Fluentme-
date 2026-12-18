@@ -155,6 +155,7 @@ for t in \
     c1u19_pilot_test \
     c1u20_pilot_test \
     c1u21_pilot_test \
+    c1u22_pilot_test \
     dialogue_reuse_test \
     card_dialogue_echo_test \
     card_headword_unique_test \
@@ -163,6 +164,7 @@ for t in \
     field_language_test \
     imperative_match_test \
     exam_section_test \
+    plagiarism_test \
     exam_reuse_test \
     packet_exam_test \
     tool_shape_test

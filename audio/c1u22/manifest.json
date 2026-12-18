@@ -1,0 +1,681 @@
+{
+    "unit": "C1U22",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U22-1-natural.mp3",
+            "text": "legislation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˌɛdʒɪslˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-1-slow.mp3",
+            "text": "legislation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˌɛdʒɪslˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-2-natural.mp3",
+            "text": "unveil",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnvˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-2-slow.mp3",
+            "text": "unveil",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnvˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-3-natural.mp3",
+            "text": "presidency",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɛzɪdənsi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-3-slow.mp3",
+            "text": "presidency",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɛzɪdənsi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-4-natural.mp3",
+            "text": "ministry",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɪnɪstɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-4-slow.mp3",
+            "text": "ministry",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɪnɪstɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-5-natural.mp3",
+            "text": "democracy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻmˈɑːkɹəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-5-slow.mp3",
+            "text": "democracy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻmˈɑːkɹəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-6-natural.mp3",
+            "text": "democratic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɛməkɹˈæɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U22-6-slow.mp3",
+            "text": "democratic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɛməkɹˈæɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U22-7-natural.mp3",
+            "text": "headquarters",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hɛdkwˈɔːɹɾɚz"
+        },
+        {
+            "file": "public/wordaudio/C1U22-7-slow.mp3",
+            "text": "headquarters",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hɛdkwˈɔːɹɾɚz"
+        },
+        {
+            "file": "public/wordaudio/C1U22-8-natural.mp3",
+            "text": "poll",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈoʊl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-8-slow.mp3",
+            "text": "poll",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈoʊl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-9-natural.mp3",
+            "text": "methodology",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌɛθədˈɑːlədʒi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-9-slow.mp3",
+            "text": "methodology",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌɛθədˈɑːlədʒi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-10-natural.mp3",
+            "text": "systematic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɪstəmˈæɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U22-10-slow.mp3",
+            "text": "systematic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɪstəmˈæɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U22-11-natural.mp3",
+            "text": "versus",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɜːsᵻz"
+        },
+        {
+            "file": "public/wordaudio/C1U22-11-slow.mp3",
+            "text": "versus",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɜːsᵻz"
+        },
+        {
+            "file": "public/wordaudio/C1U22-12-natural.mp3",
+            "text": "economist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪkˈɑːnəmˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U22-12-slow.mp3",
+            "text": "economist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪkˈɑːnəmˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U22-13-natural.mp3",
+            "text": "federal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɛdɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-13-slow.mp3",
+            "text": "federal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɛdɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-14-natural.mp3",
+            "text": "jury",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈʊɹɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-14-slow.mp3",
+            "text": "jury",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈʊɹɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-15-natural.mp3",
+            "text": "prosperity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəspˈɛɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-15-slow.mp3",
+            "text": "prosperity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəspˈɛɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-16-natural.mp3",
+            "text": "thrive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θɹˈaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U22-16-slow.mp3",
+            "text": "thrive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θɹˈaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U22-17-natural.mp3",
+            "text": "worsen",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɜːsən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-17-slow.mp3",
+            "text": "worsen",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɜːsən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-18-natural.mp3",
+            "text": "recession",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻsˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-18-slow.mp3",
+            "text": "recession",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻsˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-19-natural.mp3",
+            "text": "municipal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mjuːnˈɪsɪpəl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-19-slow.mp3",
+            "text": "municipal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mjuːnˈɪsɪpəl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-20-natural.mp3",
+            "text": "provincial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəvˈɪnʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-20-slow.mp3",
+            "text": "provincial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəvˈɪnʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-21-natural.mp3",
+            "text": "legacy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛɡəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-21-slow.mp3",
+            "text": "legacy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛɡəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-22-natural.mp3",
+            "text": "prosecution",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˌɑːsɪkjˈuːʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-22-slow.mp3",
+            "text": "prosecution",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˌɑːsɪkjˈuːʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-23-natural.mp3",
+            "text": "sovereignty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɑːvɚɹˌɪnti"
+        },
+        {
+            "file": "public/wordaudio/C1U22-23-slow.mp3",
+            "text": "sovereignty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɑːvɚɹˌɪnti"
+        },
+        {
+            "file": "public/wordaudio/C1U22-24-natural.mp3",
+            "text": "stimulus",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɪmjʊləs"
+        },
+        {
+            "file": "public/wordaudio/C1U22-24-slow.mp3",
+            "text": "stimulus",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɪmjʊləs"
+        },
+        {
+            "file": "public/wordaudio/C1U22-25-natural.mp3",
+            "text": "sustainability",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səstˌeɪnəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-25-slow.mp3",
+            "text": "sustainability",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səstˌeɪnəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U22-26-natural.mp3",
+            "text": "tenure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛnjɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U22-26-slow.mp3",
+            "text": "tenure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛnjɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U22-27-natural.mp3",
+            "text": "innovation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪnəvˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-27-slow.mp3",
+            "text": "innovation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪnəvˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U22-28-natural.mp3",
+            "text": "infrastructure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnfɹəstɹˌʌktʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U22-28-slow.mp3",
+            "text": "infrastructure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnfɹəstɹˌʌktʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U22-29-natural.mp3",
+            "text": "deliver on",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻlˈɪvɚɹ ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C1U22-29-slow.mp3",
+            "text": "deliver on",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻlˈɪvɚɹ ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C1U22-30-natural.mp3",
+            "text": "fall short",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːl ʃˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/C1U22-30-slow.mp3",
+            "text": "fall short",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːl ʃˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/C1U22-31-natural.mp3",
+            "text": "claw back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈɔː bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U22-31-slow.mp3",
+            "text": "claw back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈɔː bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U22-32-natural.mp3",
+            "text": "regime",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹeɪʒˈiːm"
+        },
+        {
+            "file": "public/wordaudio/C1U22-32-slow.mp3",
+            "text": "regime",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹeɪʒˈiːm"
+        },
+        {
+            "file": "public/wordaudio/C1U22-33-natural.mp3",
+            "text": "governor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈʌvɚnɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U22-33-slow.mp3",
+            "text": "governor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈʌvɚnɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U22-34-natural.mp3",
+            "text": "voting",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈoʊɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U22-34-slow.mp3",
+            "text": "voting",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈoʊɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U22-35-natural.mp3",
+            "text": "universal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˌuːnɪvˈɜːsəl"
+        },
+        {
+            "file": "public/wordaudio/C1U22-35-slow.mp3",
+            "text": "universal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˌuːnɪvˈɜːsəl"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U22S-1-sentence.mp3",
+            "text": "The legislation arrived two years after the promise.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-2-sentence.mp3",
+            "text": "The ministry unveiled the plan in a hall with no questions allowed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-3-sentence.mp3",
+            "text": "The presidency set three targets and published none of them again.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-4-sentence.mp3",
+            "text": "The ministry that owns the promise is not the ministry that pays.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-5-sentence.mp3",
+            "text": "A democracy is judged between elections, not only on the night.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-6-sentence.mp3",
+            "text": "The report calls the process democratic and gives no turnout figure.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-7-sentence.mp3",
+            "text": "The headquarters moved to the capital and the region lost its staff.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-8-sentence.mp3",
+            "text": "The poll was taken in the two streets nearest the ministry.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-9-sentence.mp3",
+            "text": "The methodology is in a footnote and the sample is not named.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-10-sentence.mp3",
+            "text": "Nothing systematic was measured, so nothing can be compared.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-11-sentence.mp3",
+            "text": "The page puts the promise versus the result in one column.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-12-sentence.mp3",
+            "text": "The economist asked which prices the figure was adjusted for.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-13-sentence.mp3",
+            "text": "Federal money arrived and the provincial plan had already changed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-14-sentence.mp3",
+            "text": "A jury decided the case, and the ministry read the verdict as advice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-15-sentence.mp3",
+            "text": "Prosperity rose in the capital and fell in the two provinces.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-16-sentence.mp3",
+            "text": "The clinics thrived where the staff were paid on time.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-17-sentence.mp3",
+            "text": "Waiting times worsened in the district that got the new money.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-18-sentence.mp3",
+            "text": "The recession ended the year the promise was made.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-19-sentence.mp3",
+            "text": "The municipal council kept the library open with its own money.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-20-sentence.mp3",
+            "text": "The provincial hospital lost two wards and gained one machine.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-21-sentence.mp3",
+            "text": "The legacy is a road half built and a debt fully paid.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-22-sentence.mp3",
+            "text": "The prosecution of one official took four years and ended quietly.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-23-sentence.mp3",
+            "text": "Sovereignty is not a figure, so it cannot be audited.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-24-sentence.mp3",
+            "text": "The stimulus reached the banks and stopped there.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-25-sentence.mp3",
+            "text": "Sustainability was the word in the title and nowhere in the budget.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-26-sentence.mp3",
+            "text": "In four years of tenure the ministry published two reports.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-27-sentence.mp3",
+            "text": "The innovation was a form, and it took three offices to process.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-28-sentence.mp3",
+            "text": "The infrastructure money went to the road that was already funded.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-29-sentence.mp3",
+            "text": "The ministry did not deliver on the first of its three targets.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-30-sentence.mp3",
+            "text": "Every province falls short of the target it was given.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-31-sentence.mp3",
+            "text": "The treasury clawed back the unspent grant in December.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-32-sentence.mp3",
+            "text": "The regime changed its language and kept the same timetable.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-33-sentence.mp3",
+            "text": "The governor answered with a number nobody could find.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-34-sentence.mp3",
+            "text": "Voting was orderly, and the result was known before midnight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U22S-35-sentence.mp3",
+            "text": "The benefit was called universal and reached one district in five.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

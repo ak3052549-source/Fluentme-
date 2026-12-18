@@ -23,6 +23,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D278: [
         { q: "In Listening 3, where does the speaker look for the wording?", options: ["The regulator's register.", "The shop's website.", "The newspaper's archive.", "The brand's own page."], answer: 0, why: '"Third, I go to the regulator\'s register and search the wording."' },
     ],
+    D279: [
+        { q: "In Listening 1, how many targets did the presidency publish?", options: ["Nine.", "Two.", "Three.", "Five."], answer: 0, why: '"The presidency published nine targets in its first month."' },
+    ],
+    D280: [
+        { q: "In Listening 2, where was the poll taken?", options: ["In the two wealthiest streets.", "In every district.", "At the ministry.", "In the provincial hospital."], answer: 0, why: '"In the two wealthiest streets, which the annex does not say."' },
+    ],
+    D281: [
+        { q: "In Listening 3, which figure can be trusted?", options: ["The outside audit.", "The ministry's own table.", "The governor's figure.", "The one in the title."], answer: 0, why: '"The one an outside body measured, and there is exactly one."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2334,6 +2343,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D276: { a: 'معلنة', b: 'معلنة ثانية' },
     D277: { a: 'معلنة', b: 'معلنة ثانية' },
     D278: { a: 'معلنة', b: 'معلنة ثانية' },
+    D279: { a: 'باحثة', b: 'باحثة ثانية' },
+    D280: { a: 'باحثة', b: 'باحثة ثانية' },
+    D281: { a: 'باحثة', b: 'باحثة ثانية' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
