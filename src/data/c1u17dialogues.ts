@@ -34,8 +34,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The desk that formerly handled this sat in the second office.",
-                "ar": "المكتب الذي كان يتولى هذا سابقًا كان في المكتب الثاني."
+                "en": "Then the policy is the second thing we put in writing; the desk that formerly handled it is gone.",
+                "ar": "إذن السياسة هي الأمر الثاني الذي نكتبه؛ والمكتب الذي كان يتولاه سابقًا لم يعد."
             },
             {
                 "who": "A",
@@ -50,12 +50,12 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The contractor who removed the line was hired in March.",
-                "ar": "المقاول الذي أزال السطر عُيّن في مارس."
+                "ar": "المقاول الذي أزال الخط عُيّن في مارس."
             },
             {
                 "who": "B",
-                "en": "Our solicitor read the letter before it went out, so the wording was careful.",
-                "ar": "محامينا قرأ الخطاب قبل أن يخرج، فكانت الصياغة حذرة."
+                "en": "Then he was inside the company when the line came out, and the log has the date.",
+                "ar": "إذن كان داخل الشركة حين أُزيل الخط، والسجل يحمل التاريخ."
             },
             {
                 "who": "A",
@@ -79,13 +79,13 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The fee's remainder went out in June, so money is not the issue.",
-                "ar": "باقي الرسم خرج في يونيو، فالمال ليس المسألة."
+                "en": "Then he has what we could not give him in April.",
+                "ar": "إذن لديه ما لم نستطع أن نعطيه إياه في أبريل."
             },
             {
                 "who": "B",
                 "en": "Taking the line out took four days, and nobody told the customer.",
-                "ar": "إخراج السطر استغرق أربعة أيام، ولم يخبر أحد العميل."
+                "ar": "إخراج الخط استغرق أربعة أيام، ولم يخبر أحد العميل."
             },
             {
                 "who": "A",
@@ -104,8 +104,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The system deletes the file automatically after a year, so we have eight months.",
-                "ar": "النظام يحذف الملف آليًا بعد سنة، فلديينا ثمانية أشهر."
+                "en": "Then the file is the only witness left, and it deletes itself after a year.",
+                "ar": "إذن الملف هو الشاهد الوحيد الباقي، وهو يحذف نفسه بعد سنة."
             }
         ]
     },
@@ -133,23 +133,23 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Two people interfered while the file was open, and the rule forbids it.",
-                "ar": "شخصان تدخلا والملف مفتوح، والقاعدة تمنع ذلك."
+                "en": "Then say who changed it and when, because two people interfered while the file was open.",
+                "ar": "إذن قولي من غيّره ومتى، لأن شخصين تدخلا والملف مفتوح."
             },
             {
                 "who": "A",
-                "en": "The second desk shut permanently in May, and the letter must not hide it.",
-                "ar": "أُغلق المكتب الثاني نهائيًا في مايو، والخطاب يجب ألا يخفي ذلك."
+                "en": "The second desk was permanently closed in May, and the letter must not hide it.",
+                "ar": "أُغلق المكتب الثاني نهائيًا في مايو ولم يُعد فتحه، والخطاب يجب ألا يخفي ذلك."
             },
             {
                 "who": "B",
                 "en": "The page said nothing for a day while the line was down, which hit the second office severely.",
-                "ar": "لم تقل الصفحة شيئًا ليوم والخط معطل، وهذا أصاب المكتب الثاني بشدة."
+                "ar": "لم تقل الصفحة شيئًا يومًا كاملًا والخط معطل، وهذا أصاب المكتب الثاني بشدة."
             },
             {
                 "who": "A",
-                "en": "The first reply was altogether unacceptable, and the outage was instantly visible to customers.",
-                "ar": "الرد الأول كان غير مقبول بالمرة، والانقطاع كان ظاهرًا للعملاء في الحال."
+                "en": "The first reply was altogether unacceptable, and the outage was never explained to customers at all.",
+                "ar": "الرد الأول كان غير مقبول على الإطلاق، والانقطاع لم يُشرح للعملاء أبدًا."
             },
             {
                 "who": "B",
@@ -174,7 +174,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Do not delete it; move it after the facts and it reads as an admission.",
-                "ar": "لا تحذفها؛ انقلها بعد الوقائع فتُقرأ كإقرار."
+                "ar": "لا تحذفيها؛ انقليها بعد الوقائع فتُقرأ كإقرار."
             },
             {
                 "who": "A",
@@ -189,17 +189,17 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The second problem we sort out now, and the first one is history.",
-                "ar": "المشكلة الثانية نحلها الآن، والأولى أصبحت ماضيًا."
+                "ar": "المشكلة الثانية نحلها الآن، والأولى أصبحت ماضية."
             },
             {
                 "who": "B",
                 "en": "Sort it out and put the date in writing, or it did not happen.",
-                "ar": "حلها وضع التاريخ كتابة، وإلا فكأنها لم تحدث."
+                "ar": "حليها وضعي التاريخ كتابة، وإلا فكأنها لم تحدث."
             },
             {
                 "who": "A",
-                "en": "Put right the second line, and say in writing that you have.",
-                "ar": "أصلح الخط الثاني، وقل كتابة إنك أصلحته."
+                "en": "Put right the fee, and say in writing that you have.",
+                "ar": "أصلح الرسم، وقل كتابة إنك أصلحته."
             },
             {
                 "who": "B",
@@ -237,8 +237,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The corresponding dates match, so the first paragraph cannot be argued with.",
-                "ar": "التواريخ المناظرة متطابقة، فلا يمكن الجدال في الفقرة الأولى."
+                "en": "The occurrence is agreed; the notification date is not, so the first paragraph stays on the occurrence.",
+                "ar": "الحادثة متفق عليها؛ وتاريخ الإخطار ليس كذلك، فتبقى الفقرة الأولى على الحادثة."
             },
             {
                 "who": "B",
@@ -248,7 +248,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The personnel file goes to the solicitor and not into the letter.",
-                "ar": "ملف شؤون الموظّفين يذهب إلى المستشار القانوني لا إلى الرسالة."
+                "ar": "ملف شؤون الموظّفين يذهب إلى المحامي لا إلى الرسالة."
             },
             {
                 "who": "B",
@@ -267,8 +267,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The messages we could not retrieve are named as missing, not as lost.",
-                "ar": "الرسائل التي لم نستطع استعادتها تُسمّى مفقودة لا ضائعة."
+                "en": "The messages we could not retrieve are named as missing, instantly and in the first paragraph.",
+                "ar": "الرسائل التي لم نستطع استعادتها تُسمّى مفقودة، فورًا وفي الفقرة الأولى."
             },
             {
                 "who": "B",
@@ -287,8 +287,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "From June the second desk's efficiency is measured, and the letter says so.",
-                "ar": "من يونيو تُقاس كفاءة المكتب الثاني، والخطاب يقول ذلك."
+                "en": "The letter says the desk's efficiency was never measured, and that is why it closed.",
+                "ar": "يقول الخطاب إن كفاءة المكتب لم تُقس قط، ولهذا أُغلق."
             },
             {
                 "who": "B",
@@ -307,8 +307,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then we look into nothing else this week, and the date holds.",
-                "ar": "إذن لا نبحث في شيء آخر هذا الأسبوع، والموعد يبقى."
+                "en": "Then one letter, one date, and nothing else this week.",
+                "ar": "إذن رسالة واحدة، وتاريخ واحد، ولا شيء آخر هذا الأسبوع."
             },
             {
                 "who": "B",

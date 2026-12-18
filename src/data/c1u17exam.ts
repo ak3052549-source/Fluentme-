@@ -2,8 +2,8 @@
 export const C1U17_EXAM = [
     {
         "kind": "word",
-        "prompt": "The log shows one ___ on 4 June and nothing else that week.",
-        "q": "The log shows one ___ on 4 June and nothing else that week.",
+        "prompt": "The system logged one ___ in May and nothing after it.",
+        "q": "The system logged one ___ in May and nothing after it.",
         "options": [
             "occurrence",
             "convenience",
@@ -11,7 +11,7 @@ export const C1U17_EXAM = [
             "endeavour"
         ],
         "answer": 0,
-        "why": "An occurrence is something that happens, and the dates are what happened."
+        "why": "An occurrence is something that happens, and the log records what happened."
     },
     {
         "kind": "word",
@@ -54,8 +54,8 @@ export const C1U17_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Every ___ was made to reply within a week, and two went unanswered.",
-        "q": "Every ___ was made to reply within a week, and two went unanswered.",
+        "prompt": "The ___ to answer within ten days failed twice.",
+        "q": "The ___ to answer within ten days failed twice.",
         "options": [
             "endeavour",
             "notification",
@@ -63,7 +63,7 @@ export const C1U17_EXAM = [
             "convenience"
         ],
         "answer": 0,
-        "why": "To endeavour is to try hard to do something."
+        "why": "An endeavour is an attempt, and two attempts failed."
     },
     {
         "kind": "grammar",
@@ -125,7 +125,7 @@ export const C1U17_EXAM = [
         ],
         "answer": 0,
         "target": "sort out",
-        "why": "Sort out is separable: the object follows the particle or sits between them."
+        "why": "Sort out is separable: the object follows the particle or sits between them, and a pronoun must sit between them: sorted it out, never sorted out it."
     },
     {
         "kind": "listen",
