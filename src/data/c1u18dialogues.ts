@@ -55,7 +55,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The pipeline is untouched, so no client sees a gap.",
-                "ar": "الأعمال قيد التنفيذ لم يمسّها شيء، فلا يرى عميل فجوة."
+                "ar": "الأعمال قيد التنفيذ لم يمسّها التغيير، فلا يرى عميل فجوة."
             },
             {
                 "who": "A",
@@ -70,7 +70,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We carry over the old rules for six months, so nobody relearns on Monday.",
-                "ar": "نستصحب القواعد القديمة ستة أشهر، فلا يعيد أحد التعلّم يوم الاثنين."
+                "ar": "ننقل القواعد القديمة ستة أشهر، فلا يعيد أحد التعلّم يوم الاثنين."
             },
             {
                 "who": "B",
@@ -129,7 +129,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The organizational chart changes in one place only.",
-                "ar": "المخطط الخاص بالتنظيم يتغيّر في موضع واحد فقط."
+                "ar": "الهيكل التنظيمي يتغيّر في موضع واحد فقط."
             },
             {
                 "who": "B",
@@ -273,7 +273,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The old rules are carried over for six months, and the date is named.",
-                "ar": "تُستصحب القواعد القديمة ستة أشهر، والموعد مذكور."
+                "ar": "تُنقل القواعد القديمة ستة أشهر، والموعد مذكور."
             },
             {
                 "who": "A",
@@ -308,7 +308,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The organizational chart changes once, and the reporting lines change once.",
-                "ar": "المخطط الخاص بالتنظيم يتغيّر مرة، وخطوط التقارير تتغيّر مرة."
+                "ar": "الهيكل التنظيمي يتغيّر مرة، وخطوط التقارير تتغيّر مرة."
             },
             {
                 "who": "B",

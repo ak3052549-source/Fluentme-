@@ -44,3 +44,5 @@ another is the fault this whole file exists to prevent.
 | efficiency | competence | نجاعة | the reader's two options were نجاعة for efficiency or moving competence to أهلية; نجاعة is taken, because كفاءة belongs to competence where it already sits, and moving it would rewrite a finished unit and re-record its audio for no gain in the word unit 17 teaches. |
 | absorb | grasp | يستوعب | the reader's ruling: absorb is يستوعب, not يبتلع, because the sense is taking something in and making it part of itself. grasp keeps يستوعب and the pair is declared. |
 | wind down | phase out | يُنهي تدريجيًّا | the reader's ruling: wind down is يُنهي تدريجيًّا, not يطوي. phase out keeps the same gloss and the pair is declared. |
+| organizational | regulatory | تنظيمي | the reader's ruling: خاص بالتنظيم is a calque, and organizational is تنظيمي. regulatory keeps تنظيمي and the pair is declared. |
+| carry over | convey | ينقل | the reader's ruling: يستصحب does not carry this sense for a learner, so carry over is ينقل. convey keeps ينقل and the pair is declared. |
