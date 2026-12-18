@@ -1,0 +1,681 @@
+{
+    "unit": "C1U21",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U21-1-natural.mp3",
+            "text": "boast",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈoʊst"
+        },
+        {
+            "file": "public/wordaudio/C1U21-1-slow.mp3",
+            "text": "boast",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈoʊst"
+        },
+        {
+            "file": "public/wordaudio/C1U21-2-natural.mp3",
+            "text": "proclaim",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəklˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U21-2-slow.mp3",
+            "text": "proclaim",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəklˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U21-3-natural.mp3",
+            "text": "premium",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈiːmiəm"
+        },
+        {
+            "file": "public/wordaudio/C1U21-3-slow.mp3",
+            "text": "premium",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈiːmiəm"
+        },
+        {
+            "file": "public/wordaudio/C1U21-4-natural.mp3",
+            "text": "stunning",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈʌnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-4-slow.mp3",
+            "text": "stunning",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈʌnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-5-natural.mp3",
+            "text": "buzz",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈʌz"
+        },
+        {
+            "file": "public/wordaudio/C1U21-5-slow.mp3",
+            "text": "buzz",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈʌz"
+        },
+        {
+            "file": "public/wordaudio/C1U21-6-natural.mp3",
+            "text": "imagery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪmɪdʒɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U21-6-slow.mp3",
+            "text": "imagery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪmɪdʒɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U21-7-natural.mp3",
+            "text": "purely",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pjˈʊɹli"
+        },
+        {
+            "file": "public/wordaudio/C1U21-7-slow.mp3",
+            "text": "purely",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pjˈʊɹli"
+        },
+        {
+            "file": "public/wordaudio/C1U21-8-natural.mp3",
+            "text": "banner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈænɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-8-slow.mp3",
+            "text": "banner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈænɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-9-natural.mp3",
+            "text": "vulnerability",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˌʌlnɚɹəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U21-9-slow.mp3",
+            "text": "vulnerability",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˌʌlnɚɹəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U21-10-natural.mp3",
+            "text": "exploit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛksplˈɔɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-10-slow.mp3",
+            "text": "exploit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛksplˈɔɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-11-natural.mp3",
+            "text": "vendor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɛndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-11-slow.mp3",
+            "text": "vendor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɛndɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-12-natural.mp3",
+            "text": "merchant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɜːtʃənt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-12-slow.mp3",
+            "text": "merchant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɜːtʃənt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-13-natural.mp3",
+            "text": "marketplace",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɑːɹkɪtplˌeɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U21-13-slow.mp3",
+            "text": "marketplace",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɑːɹkɪtplˌeɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U21-14-natural.mp3",
+            "text": "commerce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmɜːs"
+        },
+        {
+            "file": "public/wordaudio/C1U21-14-slow.mp3",
+            "text": "commerce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmɜːs"
+        },
+        {
+            "file": "public/wordaudio/C1U21-15-natural.mp3",
+            "text": "induce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪndˈuːs"
+        },
+        {
+            "file": "public/wordaudio/C1U21-15-slow.mp3",
+            "text": "induce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪndˈuːs"
+        },
+        {
+            "file": "public/wordaudio/C1U21-16-natural.mp3",
+            "text": "copyright",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːpɪɹˌaɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-16-slow.mp3",
+            "text": "copyright",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːpɪɹˌaɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-17-natural.mp3",
+            "text": "hype up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪp ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U21-17-slow.mp3",
+            "text": "hype up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪp ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U21-18-natural.mp3",
+            "text": "dull",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈʌl"
+        },
+        {
+            "file": "public/wordaudio/C1U21-18-slow.mp3",
+            "text": "dull",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈʌl"
+        },
+        {
+            "file": "public/wordaudio/C1U21-19-natural.mp3",
+            "text": "placement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈeɪsmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-19-slow.mp3",
+            "text": "placement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈeɪsmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-20-natural.mp3",
+            "text": "footprint",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈʊtpɹɪnt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-20-slow.mp3",
+            "text": "footprint",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈʊtpɹɪnt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-21-natural.mp3",
+            "text": "rating",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈeɪɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-21-slow.mp3",
+            "text": "rating",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈeɪɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-22-natural.mp3",
+            "text": "elite",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪlˈiːt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-22-slow.mp3",
+            "text": "elite",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪlˈiːt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-23-natural.mp3",
+            "text": "viral",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈaɪɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U21-23-slow.mp3",
+            "text": "viral",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈaɪɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U21-24-natural.mp3",
+            "text": "flourish",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈɜːɹɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-24-slow.mp3",
+            "text": "flourish",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈɜːɹɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-25-natural.mp3",
+            "text": "entertaining",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɛntɚtˈeɪnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-25-slow.mp3",
+            "text": "entertaining",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɛntɚtˈeɪnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-26-natural.mp3",
+            "text": "fame",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U21-26-slow.mp3",
+            "text": "fame",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U21-27-natural.mp3",
+            "text": "hilarious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hɪlˈɛɹiəs"
+        },
+        {
+            "file": "public/wordaudio/C1U21-27-slow.mp3",
+            "text": "hilarious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hɪlˈɛɹiəs"
+        },
+        {
+            "file": "public/wordaudio/C1U21-28-natural.mp3",
+            "text": "elegant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛlɪɡənt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-28-slow.mp3",
+            "text": "elegant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛlɪɡənt"
+        },
+        {
+            "file": "public/wordaudio/C1U21-29-natural.mp3",
+            "text": "regulator",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛɡjʊlˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-29-slow.mp3",
+            "text": "regulator",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛɡjʊlˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-30-natural.mp3",
+            "text": "trademark",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈeɪdmɑːɹk"
+        },
+        {
+            "file": "public/wordaudio/C1U21-30-slow.mp3",
+            "text": "trademark",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈeɪdmɑːɹk"
+        },
+        {
+            "file": "public/wordaudio/C1U21-31-natural.mp3",
+            "text": "subscription",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sʌbskɹˈɪpʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U21-31-slow.mp3",
+            "text": "subscription",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sʌbskɹˈɪpʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U21-32-natural.mp3",
+            "text": "follower",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɑːloʊɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-32-slow.mp3",
+            "text": "follower",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɑːloʊɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U21-33-natural.mp3",
+            "text": "cash in on",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæʃ ɪn ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C1U21-33-slow.mp3",
+            "text": "cash in on",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæʃ ɪn ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C1U21-34-natural.mp3",
+            "text": "play on",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈeɪ ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C1U21-34-slow.mp3",
+            "text": "play on",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈeɪ ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C1U21-35-natural.mp3",
+            "text": "preview",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈiːvjuː"
+        },
+        {
+            "file": "public/wordaudio/C1U21-35-slow.mp3",
+            "text": "preview",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈiːvjuː"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U21S-1-sentence.mp3",
+            "text": "The leaflet boasts a result that one small study produced.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-2-sentence.mp3",
+            "text": "The poster proclaims the drink to be the healthiest on the market.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-3-sentence.mp3",
+            "text": "The premium version costs twice as much and adds one feature.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-4-sentence.mp3",
+            "text": "The photograph is stunning, and it is the whole argument.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-5-sentence.mp3",
+            "text": "The buzz around the launch lasted three weeks and then stopped.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-6-sentence.mp3",
+            "text": "The imagery of sunlight and family carries more than the words do.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-7-sentence.mp3",
+            "text": "The claim is purely emotional and never touches the price.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-8-sentence.mp3",
+            "text": "The banner follows you from one site to the next.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-9-sentence.mp3",
+            "text": "The campaign works on a real vulnerability: fear of being left out.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-10-sentence.mp3",
+            "text": "The ad exploits the fact that nobody reads the second page.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-11-sentence.mp3",
+            "text": "The vendor pays for the space and the newspaper prints no warning.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-12-sentence.mp3",
+            "text": "The merchant answers to the regulator only when someone complains.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-13-sentence.mp3",
+            "text": "In this marketplace the cheaper product usually wins the shelf.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-14-sentence.mp3",
+            "text": "The report treats commerce as a sport with winners.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-15-sentence.mp3",
+            "text": "The design induces you to click before you read.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-16-sentence.mp3",
+            "text": "The copyright covers the picture and not the claim.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-17-sentence.mp3",
+            "text": "Every launch is hyped up for a week and forgotten in a month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-18-sentence.mp3",
+            "text": "The second half of the film is dull, and that is deliberate.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-19-sentence.mp3",
+            "text": "Placement matters more than the words: the same line sells in one slot and fails in another.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-20-sentence.mp3",
+            "text": "The ad mentions the footprint in type too small to read.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-21-sentence.mp3",
+            "text": "The rating comes from buyers who were given the product free.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-22-sentence.mp3",
+            "text": "The film sells an elite version of an ordinary drink.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-23-sentence.mp3",
+            "text": "The film went viral because it was funny, not because it was true.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-24-sentence.mp3",
+            "text": "The brand flourished for two years and then vanished.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-25-sentence.mp3",
+            "text": "The film is entertaining, which is why nobody questions it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-26-sentence.mp3",
+            "text": "Fame does the work that evidence should be doing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-27-sentence.mp3",
+            "text": "The clip is hilarious and the claim inside it is false.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-28-sentence.mp3",
+            "text": "The page is elegant, which makes the small print easy to miss.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-29-sentence.mp3",
+            "text": "The regulator can order the claim removed but cannot order an apology.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-30-sentence.mp3",
+            "text": "The trademark is protected; the promise beside it is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-31-sentence.mp3",
+            "text": "The subscription renews itself unless you cancel before the first of the month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-32-sentence.mp3",
+            "text": "Count the followers before you count the sales.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-33-sentence.mp3",
+            "text": "Small brands cashed in on the panic within a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-34-sentence.mp3",
+            "text": "The whole campaign plays on a parent's fear of being late.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U21S-35-sentence.mp3",
+            "text": "Ask for a preview of the terms before you subscribe.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

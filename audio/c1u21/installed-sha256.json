@@ -1,0 +1,982 @@
+{
+ "C1U21-1-natural.mp3": {
+  "bytes": 13418,
+  "key": "3317dceaff7b51e6a189fbefa85434a2",
+  "sha256": "92c36a3bd43519bbed1db08c22eeb36d93acd74f5263d39a8d373b0eb41150ca",
+  "slot": "natural",
+  "text": "boast"
+ },
+ "C1U21-1-slow.mp3": {
+  "bytes": 18016,
+  "key": "db04422ca3b2d3469926fd7af3b6b0a7",
+  "sha256": "db020bf8c187113f2bb2fdc5f9820e52c0be19202551141e8f9982dbe61a1dd3",
+  "slot": "slow",
+  "text": "boast"
+ },
+ "C1U21-1.carrier.wav": {
+  "bytes": 0,
+  "key": "219ab21b8af9174fb63d5a77d47ae57c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is boast"
+ },
+ "C1U21-10-natural.mp3": {
+  "bytes": 16344,
+  "key": "ad98625f8434dbf8a502facbffd8948f",
+  "sha256": "646f77d6be08147dd016c59c1054fc55bce7ab6c72468a49995f41f97edb679d",
+  "slot": "natural",
+  "text": "exploit"
+ },
+ "C1U21-10-slow.mp3": {
+  "bytes": 21777,
+  "key": "df8c85b17334dccd35ba3caedc62e796",
+  "sha256": "f43279cee03fb95d06efa5a782dd3050e826ca120d9c346ff9d728ab82fb7435",
+  "slot": "slow",
+  "text": "exploit"
+ },
+ "C1U21-10.carrier.wav": {
+  "bytes": 0,
+  "key": "d69e854d4a422245b3b9ec168278a2ae",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is exploit"
+ },
+ "C1U21-11-natural.mp3": {
+  "bytes": 14254,
+  "key": "2d5c2e9fcb81e5d80062826fcbee9713",
+  "sha256": "2f593d1f2a740362f75c9fd39a1b172c97768782b919444ddece15089908fc64",
+  "slot": "natural",
+  "text": "vendor"
+ },
+ "C1U21-11-slow.mp3": {
+  "bytes": 19688,
+  "key": "5b922f4ee5e37aea177d0920155b83be",
+  "sha256": "d715451e8ae9f5f0bf898d8a714086e3d9601baa33c40d6da089d8b0f2b7c08e",
+  "slot": "slow",
+  "text": "vendor"
+ },
+ "C1U21-11.carrier.wav": {
+  "bytes": 0,
+  "key": "805a4dc4d04b93666ff3c50446e9e512",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is vendor"
+ },
+ "C1U21-12-natural.mp3": {
+  "bytes": 14254,
+  "key": "f769ac0fc985d5ef68d845f52f377aa2",
+  "sha256": "689e356397afb409b78cdd5b94911456e83accca04f8f4abd03ad9eb2093d025",
+  "slot": "natural",
+  "text": "merchant"
+ },
+ "C1U21-12-slow.mp3": {
+  "bytes": 17180,
+  "key": "32aabc8ae2a0c885f7034aeca42a9db1",
+  "sha256": "12dd45be64e171a815f65558de7a08be0751d898ae077cf664b46cbce5c2779e",
+  "slot": "slow",
+  "text": "merchant"
+ },
+ "C1U21-12.carrier.wav": {
+  "bytes": 0,
+  "key": "1181ed4ace59f63871c474bc6248fdf9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is merchant"
+ },
+ "C1U21-13-natural.mp3": {
+  "bytes": 15926,
+  "key": "5a836232e6706f4e3262cd280eed3b1b",
+  "sha256": "69a271fd68340d36803c48e002c55cabc596eb709566745b38c64a272187167f",
+  "slot": "natural",
+  "text": "marketplace"
+ },
+ "C1U21-13-slow.mp3": {
+  "bytes": 21777,
+  "key": "eb367b353140c0088c42a1a64264607d",
+  "sha256": "90ff1132cbf1640148a9d1e6b3183614dc2fe5c2625fa837cce5c9d3e1ecaa36",
+  "slot": "slow",
+  "text": "marketplace"
+ },
+ "C1U21-13.carrier.wav": {
+  "bytes": 0,
+  "key": "cf1d160d3d6cb8c26491e0614750aa03",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is marketplace"
+ },
+ "C1U21-14-natural.mp3": {
+  "bytes": 14672,
+  "key": "3230e34dad5cc72db773b63370221bf8",
+  "sha256": "eed8b045f67888c938e10b803a1a0f50f1f2eb00623d9ba785ac6d411ad8a637",
+  "slot": "natural",
+  "text": "commerce"
+ },
+ "C1U21-14-slow.mp3": {
+  "bytes": 19688,
+  "key": "9a7ab0be6cb76301cbe619efac5a09cb",
+  "sha256": "ab350493e3da4f27515150bc136dad3f8908673ff2ea0bde9f17f1a57f98d277",
+  "slot": "slow",
+  "text": "commerce"
+ },
+ "C1U21-14.carrier.wav": {
+  "bytes": 0,
+  "key": "905b247275dfd24a9e1ecc563cf28fa7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is commerce"
+ },
+ "C1U21-15-natural.mp3": {
+  "bytes": 14672,
+  "key": "f3e00bd6e99713ce7f114a41974be1d1",
+  "sha256": "1b6db1cf347df932ffab1a984bbb1b9ace59a4f38f6a8e0b9d83ae230d79e3f5",
+  "slot": "natural",
+  "text": "induce"
+ },
+ "C1U21-15-slow.mp3": {
+  "bytes": 15926,
+  "key": "1708843f1d9c5a75780016a3fa18667b",
+  "sha256": "f27e73113047410d36c9ca5e03ef65a94fb66cad8a16ada7a2ec108927c3a650",
+  "slot": "slow",
+  "text": "induce"
+ },
+ "C1U21-15.carrier.wav": {
+  "bytes": 0,
+  "key": "d987632d630ba7c89e30b61496700145",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is induce"
+ },
+ "C1U21-16-natural.mp3": {
+  "bytes": 15508,
+  "key": "f34490ae861d814861b1398d610dd5d7",
+  "sha256": "d19039c93124eb48fd59e3b4406412958b91b75d3c6ed410ecda21f2f077111a",
+  "slot": "natural",
+  "text": "copyright"
+ },
+ "C1U21-16-slow.mp3": {
+  "bytes": 20106,
+  "key": "858d6aa356106d9b0514294e9327136f",
+  "sha256": "f9decc1a1a1145fbad8d0648af7fe0f5759df55798970d22114d4eeb1cfba017",
+  "slot": "slow",
+  "text": "copyright"
+ },
+ "C1U21-16.carrier.wav": {
+  "bytes": 0,
+  "key": "cf96be9a86a9512cb24053604b8617e5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is copyright"
+ },
+ "C1U21-17-natural.mp3": {
+  "bytes": 14672,
+  "key": "1ffd2b714958601f32152d9f5b7e48f8",
+  "sha256": "bc198efcb4ddcf1f452435067a644f1f9bdd91d136a1b08f5f87b455fc7b6b66",
+  "slot": "natural",
+  "text": "hype up"
+ },
+ "C1U21-17-slow.mp3": {
+  "bytes": 20106,
+  "key": "5b7294cb77ca239aa2f6dc2ebd882ff9",
+  "sha256": "83da4ee22caf39e8cfc1d10f2424fe4b00ea9c855116430745641a674c78005d",
+  "slot": "slow",
+  "text": "hype up"
+ },
+ "C1U21-17.carrier.wav": {
+  "bytes": 0,
+  "key": "1e95400a4e5ad98509e89dfed3bf4ed5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is hype up"
+ },
+ "C1U21-18-natural.mp3": {
+  "bytes": 11328,
+  "key": "15015079754b9e1257a86197270fec06",
+  "sha256": "3a645ac1b39ade9c8465a9f9fedfa2107f1d7b69af75a08efb21a0ae9f443713",
+  "slot": "natural",
+  "text": "dull"
+ },
+ "C1U21-18-slow.mp3": {
+  "bytes": 14672,
+  "key": "04ce22bcac44b6c94223b8f71bf49ba8",
+  "sha256": "1e339b875d968c3083b325f844d4add860d7ece03bcdb28d1ef5fa362258570d",
+  "slot": "slow",
+  "text": "dull"
+ },
+ "C1U21-18.carrier.wav": {
+  "bytes": 0,
+  "key": "c0b27c52a0345c03859a2b34ed5659a5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is dull"
+ },
+ "C1U21-19-natural.mp3": {
+  "bytes": 15090,
+  "key": "686c7b7b474f3555fc65b69ec5cf48d3",
+  "sha256": "f6b69cb990441dc9412976c2c9e085774bde62ac51f7536fb0970092c7e5e4f4",
+  "slot": "natural",
+  "text": "placement"
+ },
+ "C1U21-19-slow.mp3": {
+  "bytes": 18852,
+  "key": "44c654cecb0193dc9b2a144ca3ede4bc",
+  "sha256": "c0032970d4b367b42de6d9be6a0e2230b9e1704832552b65af08f7b726b58bac",
+  "slot": "slow",
+  "text": "placement"
+ },
+ "C1U21-19.carrier.wav": {
+  "bytes": 0,
+  "key": "1dc307c03f7338de4cbe12a4f51aa0db",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is placement"
+ },
+ "C1U21-2-natural.mp3": {
+  "bytes": 15926,
+  "key": "7930c7677b8d159332c33d9ca57a4893",
+  "sha256": "c277a561fdaecf2b4bdfe4b2eaacc39e277f54cb22dac7d9976d7027d7451b3e",
+  "slot": "natural",
+  "text": "proclaim"
+ },
+ "C1U21-2-slow.mp3": {
+  "bytes": 20524,
+  "key": "aa52dea1938ca8e93f8400713a31527c",
+  "sha256": "d8a4c49a29d8b93943ac3f6ea63a36a31feab61d5fd43434662ea0abcd5850fc",
+  "slot": "slow",
+  "text": "proclaim"
+ },
+ "C1U21-2.carrier.wav": {
+  "bytes": 0,
+  "key": "e0bbf6c0d3f346afc3a0729d3ab94fa4",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is proclaim"
+ },
+ "C1U21-20-natural.mp3": {
+  "bytes": 14254,
+  "key": "91fd046d8c725f51ab9f73f05ce1fe4e",
+  "sha256": "6f0c45639a9bb1741893d13a666020480461eced9568d83334b70ce997568bee",
+  "slot": "natural",
+  "text": "footprint"
+ },
+ "C1U21-20-slow.mp3": {
+  "bytes": 17180,
+  "key": "b93740c615aeea95dd2f0a9f447a9092",
+  "sha256": "37786048c56a8c3c460346a40781559cf4caecf6bfbf142c4bc8f9779dda9831",
+  "slot": "slow",
+  "text": "footprint"
+ },
+ "C1U21-20.carrier.wav": {
+  "bytes": 0,
+  "key": "5503dc583316fa3ff84711784a1ee568",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is footprint"
+ },
+ "C1U21-21-natural.mp3": {
+  "bytes": 14254,
+  "key": "2aa621abdd35a55c530e7f3dade23dab",
+  "sha256": "cadef1adda60aebf209b1c6d875922734d7655a4936827f26593911e5e6502d3",
+  "slot": "natural",
+  "text": "rating"
+ },
+ "C1U21-21-slow.mp3": {
+  "bytes": 18016,
+  "key": "511bd95ca7f210c496a12fd4cf7b5651",
+  "sha256": "210f7035e71e5a0b6dfa6a62a5dad85d7bd7b448f9523d803029c20d09c7f4b1",
+  "slot": "slow",
+  "text": "rating"
+ },
+ "C1U21-21.carrier.wav": {
+  "bytes": 0,
+  "key": "b449ac5d10ac847c3d3901222e6c400e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is rating"
+ },
+ "C1U21-22-natural.mp3": {
+  "bytes": 13418,
+  "key": "c7f49afa9add2838048e4d6feee416d5",
+  "sha256": "5cbae3b27f0b3f4dd31ff1eb5c2d9d79fb17e2654b71576fb1f06cb772441dde",
+  "slot": "natural",
+  "text": "elite"
+ },
+ "C1U21-22-slow.mp3": {
+  "bytes": 17598,
+  "key": "89b926b7d881c00d820643772263e1bc",
+  "sha256": "21ccb2c1a3e1aaf8adb82e8df37a15cf980e138baa2a165ca2a75d5535d5bf9b",
+  "slot": "slow",
+  "text": "elite"
+ },
+ "C1U21-22.carrier.wav": {
+  "bytes": 0,
+  "key": "93c848789a22565ac4c1cb10b7f3966c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is elite"
+ },
+ "C1U21-23-natural.mp3": {
+  "bytes": 14672,
+  "key": "63fd7b32b95dd5ac12fce9743073f251",
+  "sha256": "896109336050b0c036b959bcc140076e3cdacf2ca1e3417d1b237fa0b99e35d2",
+  "slot": "natural",
+  "text": "viral"
+ },
+ "C1U21-23-slow.mp3": {
+  "bytes": 17598,
+  "key": "ce6be7277c1ed0e8f9198c45ba6b51da",
+  "sha256": "062650da0f932a7c6e6985e734dd7a462ec6a5bc650b4b6b0012384b3149da9e",
+  "slot": "slow",
+  "text": "viral"
+ },
+ "C1U21-23.carrier.wav": {
+  "bytes": 0,
+  "key": "c79a010a36755c7b337db8e2c7c33533",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is viral"
+ },
+ "C1U21-24-natural.mp3": {
+  "bytes": 15508,
+  "key": "95647cc3fb6c21dca2b0d241da411946",
+  "sha256": "5100e10098f524bc9fe48394d0149cfa88a7c02c08b4c844de6f6659934b4311",
+  "slot": "natural",
+  "text": "flourish"
+ },
+ "C1U21-24-slow.mp3": {
+  "bytes": 19688,
+  "key": "bd663da416752638556b210d79ebdc79",
+  "sha256": "c33e040e2f5fc4378deae4095eb09f9bb2952d3ecb3121900b6bf3fae0dcd1d4",
+  "slot": "slow",
+  "text": "flourish"
+ },
+ "C1U21-24.carrier.wav": {
+  "bytes": 0,
+  "key": "9ceec442c8762fa0ae28056ff4c9125f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is flourish"
+ },
+ "C1U21-25-natural.mp3": {
+  "bytes": 15926,
+  "key": "7c847f68c6619459dd64c0e887ca9de9",
+  "sha256": "f50c8293437798d7bf0303d4fbe7b5f4517762a472b2e9e60e8e5ec330d59263",
+  "slot": "natural",
+  "text": "entertaining"
+ },
+ "C1U21-25-slow.mp3": {
+  "bytes": 19270,
+  "key": "7748c7170b83d4ef7bf4d41842e09945",
+  "sha256": "e7e12353ea9c94289a41a1ffc216c952029cd64a271cf75c4de3df1b1109a036",
+  "slot": "slow",
+  "text": "entertaining"
+ },
+ "C1U21-25.carrier.wav": {
+  "bytes": 0,
+  "key": "d8a79ea228793bbdd3479e7ad5907c31",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is entertaining"
+ },
+ "C1U21-26-natural.mp3": {
+  "bytes": 13000,
+  "key": "7e2975fd20ec2720b50bc59a951ccee8",
+  "sha256": "4644241b4b3ded01ab43796e281b7cc8b20c4dd1bd855d2fef75b01d7c82509c",
+  "slot": "natural",
+  "text": "fame"
+ },
+ "C1U21-26-slow.mp3": {
+  "bytes": 18016,
+  "key": "ebbb6540a08c3168c7f312e9041053d8",
+  "sha256": "cbec81bbd2980a4b6a0504cb732fb645a0ae7bb0152f6dbc77e87b39224b326d",
+  "slot": "slow",
+  "text": "fame"
+ },
+ "C1U21-26.carrier.wav": {
+  "bytes": 0,
+  "key": "6d90ba013287a7da7b9e2d381b3c7f13",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fame"
+ },
+ "C1U21-27-natural.mp3": {
+  "bytes": 15926,
+  "key": "05e2f73d2a77cfcb7c6f6f8a08e795f3",
+  "sha256": "016f4d1eafcc7d69da47b075f71c6393c0f2212f50d74934486d5f101aa16971",
+  "slot": "natural",
+  "text": "hilarious"
+ },
+ "C1U21-27-slow.mp3": {
+  "bytes": 17180,
+  "key": "22048ccfc441fae2b1cf50d894a5ec33",
+  "sha256": "e4ca9be23aa7ad41f075746b67a94c7f427766c027a8740fd63f8531a7cab0a2",
+  "slot": "slow",
+  "text": "hilarious"
+ },
+ "C1U21-27.carrier.wav": {
+  "bytes": 0,
+  "key": "0a492d6f125be03b479f4a75eeb9fcc9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is hilarious"
+ },
+ "C1U21-28-natural.mp3": {
+  "bytes": 14254,
+  "key": "81586bb14011ddfe2bc44386b9333f2d",
+  "sha256": "464bc60e37ebc785d22dcb41e77f0270b3c9ff95002d2b0a62eceb7ae3bb26fd",
+  "slot": "natural",
+  "text": "elegant"
+ },
+ "C1U21-28-slow.mp3": {
+  "bytes": 17598,
+  "key": "8a09f33840a641509438f0e1a82151c3",
+  "sha256": "f97626a2f2f89da4eaceba5a8238bc21d3540f4f7ca209935e35e1e9ac6d03b8",
+  "slot": "slow",
+  "text": "elegant"
+ },
+ "C1U21-28.carrier.wav": {
+  "bytes": 0,
+  "key": "96e5ad8937cfdda06e8b63e01a385d67",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is elegant"
+ },
+ "C1U21-29-natural.mp3": {
+  "bytes": 17180,
+  "key": "cbdf2b64b130b2de12061987f278c9c3",
+  "sha256": "8d1774b310e31f6f5158bf10dee81d98d1fc2706e7187e2f936404a8c3166696",
+  "slot": "natural",
+  "text": "regulator"
+ },
+ "C1U21-29-slow.mp3": {
+  "bytes": 20942,
+  "key": "e07b90ad07e34dd2563ef2cdd90c6988",
+  "sha256": "8f64ac12ee935db2b488d41e115140667247ce395f2285ecd2cf3b4426815603",
+  "slot": "slow",
+  "text": "regulator"
+ },
+ "C1U21-29.carrier.wav": {
+  "bytes": 0,
+  "key": "8e305439e2aa55301438ef23e277eeee",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is regulator"
+ },
+ "C1U21-3-natural.mp3": {
+  "bytes": 15508,
+  "key": "14a7f05ca9a165ddf0a06f5fc81fcafe",
+  "sha256": "3d6b22c29807347b758ab4aecc23701868a4058e9d1364abf4b8fa52309026d2",
+  "slot": "natural",
+  "text": "premium"
+ },
+ "C1U21-3-slow.mp3": {
+  "bytes": 19688,
+  "key": "102a477efaf0530ed6ab7552ad32409f",
+  "sha256": "c3b2a8d9aa2a68edff41e5ebdcea5e4f4fc922e2cdc27c95400b4e9a2b8105d8",
+  "slot": "slow",
+  "text": "premium"
+ },
+ "C1U21-3.carrier.wav": {
+  "bytes": 0,
+  "key": "785999bf7367060c9dc5e5e13ca126e7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is premium"
+ },
+ "C1U21-30-natural.mp3": {
+  "bytes": 15926,
+  "key": "aab38ba77115cdbc488a34d5f9458042",
+  "sha256": "3815110bfde48cba69b4b126a943b334ed5d703d49ee14e83bc612a480878f54",
+  "slot": "natural",
+  "text": "trademark"
+ },
+ "C1U21-30-slow.mp3": {
+  "bytes": 21777,
+  "key": "61e432f8858c5eb2f1ed859256bfc56d",
+  "sha256": "3477b330f038ef53507a4f0d1425b7500e575c8aac5fc087733247f84d6d52d7",
+  "slot": "slow",
+  "text": "trademark"
+ },
+ "C1U21-30.carrier.wav": {
+  "bytes": 0,
+  "key": "c9c6df12a4fc123cade28a1cff8546e7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is trademark"
+ },
+ "C1U21-31-natural.mp3": {
+  "bytes": 17180,
+  "key": "7cc21047a2c841742b13505d9286a1b4",
+  "sha256": "7d6c2e0927c895389cee844214b720e5d7fb95e153b99240868cae74a13f138a",
+  "slot": "natural",
+  "text": "subscription"
+ },
+ "C1U21-31-slow.mp3": {
+  "bytes": 20106,
+  "key": "175f2f888edc48bb60b2ecd81179ef00",
+  "sha256": "35d5f2f2f074d8cc9701086e80a4ae1814a20fb8551699693f64a8988398fbf8",
+  "slot": "slow",
+  "text": "subscription"
+ },
+ "C1U21-31.carrier.wav": {
+  "bytes": 0,
+  "key": "6a594487d8951f412621556f9fec74fa",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is subscription"
+ },
+ "C1U21-32-natural.mp3": {
+  "bytes": 15508,
+  "key": "263f3f9d66b736d8eaf2a21904be6f67",
+  "sha256": "5c7576b9a9d086a1cc1d6e1240f05b9824b10581addd95831189ef99e66c204c",
+  "slot": "natural",
+  "text": "follower"
+ },
+ "C1U21-32-slow.mp3": {
+  "bytes": 18434,
+  "key": "7dcf3d2b284dcec9abc4cb32d08c1c4f",
+  "sha256": "242009d5090dfb4ee7a882cf79df89295282d84eb22a6547566b748ad02441e0",
+  "slot": "slow",
+  "text": "follower"
+ },
+ "C1U21-32.carrier.wav": {
+  "bytes": 0,
+  "key": "caba9b1503754dd85ffff6cbeaec4177",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is follower"
+ },
+ "C1U21-33-natural.mp3": {
+  "bytes": 15926,
+  "key": "5c8d26f5543348ff862e8ada7c86a761",
+  "sha256": "781a0c0bc1452e262aa9c1c4c31f691c3d8561633c043101e9760421782a4362",
+  "slot": "natural",
+  "text": "cash in on"
+ },
+ "C1U21-33-slow.mp3": {
+  "bytes": 23449,
+  "key": "a4be3d9d6325738161ca27c32acef5e8",
+  "sha256": "429cdeacc4e088b6529bb8ea00705ded47f6be7d5b0d04f81ed2f592f4f1b20f",
+  "slot": "slow",
+  "text": "cash in on"
+ },
+ "C1U21-33.carrier.wav": {
+  "bytes": 0,
+  "key": "52639dea05e3f691c76f711b31e70591",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is cash in on"
+ },
+ "C1U21-34-natural.mp3": {
+  "bytes": 14254,
+  "key": "6ed5daf60a83192b1daa1e12dd49e069",
+  "sha256": "049cc53297781094c51d286509a50e8b428058931578fa5d67b09ee816c6e735",
+  "slot": "natural",
+  "text": "play on"
+ },
+ "C1U21-34-slow.mp3": {
+  "bytes": 19270,
+  "key": "9add932400f374d177edf752defd5d7c",
+  "sha256": "57dfcb2bbd52d5fbd7c7f26be6e0d68acac2b2e27cdb184bfd9049335258ce0c",
+  "slot": "slow",
+  "text": "play on"
+ },
+ "C1U21-34.carrier.wav": {
+  "bytes": 0,
+  "key": "64ae2b9976a63a1063ea09dba1171830",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is play on"
+ },
+ "C1U21-35-natural.mp3": {
+  "bytes": 13836,
+  "key": "c0764de308a5d09559fd3bb7c7399c4c",
+  "sha256": "d32200f6f5c4aa9bd569622a92d47d0d968de367f024b1684458b9a2f905b540",
+  "slot": "natural",
+  "text": "preview"
+ },
+ "C1U21-35-slow.mp3": {
+  "bytes": 18016,
+  "key": "e37f49b8bcf9e492cee6fffb35f2c088",
+  "sha256": "108043acee2b8506bd9c4b7e6c95c62114061a429cd3a9de940e17fbd4f4ea33",
+  "slot": "slow",
+  "text": "preview"
+ },
+ "C1U21-35.carrier.wav": {
+  "bytes": 0,
+  "key": "b9c073f7a4f575bbed543c53eba931ca",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is preview"
+ },
+ "C1U21-4-natural.mp3": {
+  "bytes": 14254,
+  "key": "2df02dee32420e750378208b0cc1e4e6",
+  "sha256": "155aed2109ca9d46307d30df74aa9b451299b73a213821077a95760b85740b21",
+  "slot": "natural",
+  "text": "stunning"
+ },
+ "C1U21-4-slow.mp3": {
+  "bytes": 19688,
+  "key": "f465679cfadbb797c4494cb7a987ca5c",
+  "sha256": "169da69e7e840acd4bcfe0aa863d78601cd149f74030f9c3b017f8f5b0a11735",
+  "slot": "slow",
+  "text": "stunning"
+ },
+ "C1U21-4.carrier.wav": {
+  "bytes": 0,
+  "key": "b6c0d94a5ef90bf01ab5238f0c85a85a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is stunning"
+ },
+ "C1U21-5-natural.mp3": {
+  "bytes": 13418,
+  "key": "3fec1de578dc326a12f73964008320d2",
+  "sha256": "faa6b3bcbe69348ef1e021812f6646de72d53c9310b046544aef061f467b8895",
+  "slot": "natural",
+  "text": "buzz"
+ },
+ "C1U21-5-slow.mp3": {
+  "bytes": 17598,
+  "key": "63124e262ff2235ee74a44eecd51d638",
+  "sha256": "0ab422f98afd9279d857aaafa3bfcfeffeba54a21df44125ac5ba97d3ad625de",
+  "slot": "slow",
+  "text": "buzz"
+ },
+ "C1U21-5.carrier.wav": {
+  "bytes": 0,
+  "key": "0dbbb4818e20c08a8a1a8b8fdb197447",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is buzz"
+ },
+ "C1U21-6-natural.mp3": {
+  "bytes": 14254,
+  "key": "fd6f0eae381a4cdd6be6b143f87790d6",
+  "sha256": "1426a3248f5108adae415a55c48612c5b7fad68edf26c6703a69937d82e0c00e",
+  "slot": "natural",
+  "text": "imagery"
+ },
+ "C1U21-6-slow.mp3": {
+  "bytes": 16762,
+  "key": "090e4c44ef5ecccc633c5dd95e38bd57",
+  "sha256": "3b9cf5704533f7aa0a395ff4deefae8feb5cda8741bde523b8e2783f22e5ea77",
+  "slot": "slow",
+  "text": "imagery"
+ },
+ "C1U21-6.carrier.wav": {
+  "bytes": 0,
+  "key": "cf9df2c4e216f9ee7b83166a78866c7d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is imagery"
+ },
+ "C1U21-7-natural.mp3": {
+  "bytes": 13418,
+  "key": "9c4645794eb40e480c03c8db766f6722",
+  "sha256": "05b1fa9903e476599e4eb77383c0e894272949e42594c277d51a8c86481ca31b",
+  "slot": "natural",
+  "text": "purely"
+ },
+ "C1U21-7-slow.mp3": {
+  "bytes": 15926,
+  "key": "5abc71e2fe8a286aaad7b2230064a7ef",
+  "sha256": "33e90128305446a36e4f1fc5182ff01ff330e4bcef02d0913fde7a08caca7b17",
+  "slot": "slow",
+  "text": "purely"
+ },
+ "C1U21-7.carrier.wav": {
+  "bytes": 0,
+  "key": "09bb77809e680c937be5ec78722d4a0b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is purely"
+ },
+ "C1U21-8-natural.mp3": {
+  "bytes": 12582,
+  "key": "833b6940032d59ac0eae2e8a8eb1fb9c",
+  "sha256": "85223a70dc9ad315e0169aced94cd907f204d3dcf1722d4d98b49ae8b435357a",
+  "slot": "natural",
+  "text": "banner"
+ },
+ "C1U21-8-slow.mp3": {
+  "bytes": 16762,
+  "key": "0d05f45eb1f928f2928ad902e0b19e28",
+  "sha256": "3ffaa739a07f979617e02f77308572a15462e0ae261028792ce4777163486331",
+  "slot": "slow",
+  "text": "banner"
+ },
+ "C1U21-8.carrier.wav": {
+  "bytes": 0,
+  "key": "0f80c883c293f25363c318a94696ef03",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is banner"
+ },
+ "C1U21-9-natural.mp3": {
+  "bytes": 17598,
+  "key": "a9294d080c38db636e48da2cb136f7fa",
+  "sha256": "b3abe6f7d7cfeca5a32d6dcca3d29f8f1bac88ca8c0ad79b8577fa362d5ad656",
+  "slot": "natural",
+  "text": "vulnerability"
+ },
+ "C1U21-9-slow.mp3": {
+  "bytes": 23031,
+  "key": "5a4a5d9e986bc256ac3b23336476ee02",
+  "sha256": "2ec1abbfeef7f993951609f9e594518a860a84c1f6486aec3f52a27cf88c450a",
+  "slot": "slow",
+  "text": "vulnerability"
+ },
+ "C1U21-9.carrier.wav": {
+  "bytes": 0,
+  "key": "09afa1e428c453b4d8106e8bc42739bd",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is vulnerability"
+ },
+ "C1U21S-1-sentence.mp3": {
+  "bytes": 53124,
+  "key": "5984f9619b5fad206ef780b19aae6574",
+  "sha256": "6dc91956bccf9bd85198727110f133fcbfd84bac53149321ee8f674948e76d36",
+  "slot": "sentence",
+  "text": "The leaflet boasts a result that one small study produced."
+ },
+ "C1U21S-10-sentence.mp3": {
+  "bytes": 53542,
+  "key": "ba667553312d6fc5b4c55a0d360cf6bb",
+  "sha256": "a21a6005e63d021f4bf92c169054f1ee76726c6d6d66cecd08d0d64302053732",
+  "slot": "sentence",
+  "text": "The ad exploits the fact that nobody reads the second page."
+ },
+ "C1U21S-11-sentence.mp3": {
+  "bytes": 56886,
+  "key": "6b4b053a208a5d1d05b09f8a05971caf",
+  "sha256": "c630dbb3f1643cfba6cc787e89cad6f78feae2e294ebcf518bf770c9f03ce760",
+  "slot": "sentence",
+  "text": "The vendor pays for the space and the newspaper prints no warning."
+ },
+ "C1U21S-12-sentence.mp3": {
+  "bytes": 58976,
+  "key": "2108a62f81574f3035bdf0d789902ef5",
+  "sha256": "bbb4237ebd2e0df3b88ecbaa9d2d56ec8ce287f88a231d0787d9327d2f98ce5c",
+  "slot": "sentence",
+  "text": "The merchant answers to the regulator only when someone complains."
+ },
+ "C1U21S-13-sentence.mp3": {
+  "bytes": 57304,
+  "key": "4b3e67a287e097d7a927a51f765c6433",
+  "sha256": "1d45228af57418bead4a5ed4e570afc903d656326c716ed0568c1514a2e9383a",
+  "slot": "sentence",
+  "text": "In this marketplace the cheaper product usually wins the shelf."
+ },
+ "C1U21S-14-sentence.mp3": {
+  "bytes": 43929,
+  "key": "4f2f2ebb1c5e0daa2de7247d9d416e12",
+  "sha256": "16e6c55057bd5c7894303862a4ddec0d1ddab73a324c879fd63ddd9ef59dca5a",
+  "slot": "sentence",
+  "text": "The report treats commerce as a sport with winners."
+ },
+ "C1U21S-15-sentence.mp3": {
+  "bytes": 42257,
+  "key": "3156d5f11d190925c97574eacee0fd31",
+  "sha256": "19f6624d57f9dfa3c136530c7b6e9b8070850451aaaa941ff52c4ea0304dedb8",
+  "slot": "sentence",
+  "text": "The design induces you to click before you read."
+ },
+ "C1U21S-16-sentence.mp3": {
+  "bytes": 45601,
+  "key": "84d559c538ebb6c574e3699f8b74f0c6",
+  "sha256": "71fc83f6091363ca310308e189a44695d64ab8c0fc6b458530e52b343c18bff0",
+  "slot": "sentence",
+  "text": "The copyright covers the picture and not the claim."
+ },
+ "C1U21S-17-sentence.mp3": {
+  "bytes": 53542,
+  "key": "b67b1d7deb5b9c034324012fccd1dee6",
+  "sha256": "42e9f1e740c2a4afc0677eab24b23b0d7e8338cd9a696380c616690e1d1bf8da",
+  "slot": "sentence",
+  "text": "Every launch is hyped up for a week and forgotten in a month."
+ },
+ "C1U21S-18-sentence.mp3": {
+  "bytes": 51453,
+  "key": "88ee6dfd1d07a006a07f8f132bb48830",
+  "sha256": "5d438459d4707b7f51dbd517fd18ff9682a320b6598d69654302f01aaf0572ee",
+  "slot": "sentence",
+  "text": "The second half of the film is dull, and that is deliberate."
+ },
+ "C1U21S-19-sentence.mp3": {
+  "bytes": 88651,
+  "key": "0efe0e851406d8498887cc18cc85d233",
+  "sha256": "00fa769deea21298933d16f8c7d4874501be7cd196562ead1c9e96cd4033317d",
+  "slot": "sentence",
+  "text": "Placement matters more than the words: the same line sells in one slot and fails in another."
+ },
+ "C1U21S-2-sentence.mp3": {
+  "bytes": 57722,
+  "key": "ace9c14e45139abae310df3bd9350367",
+  "sha256": "893045a9b03ccb8211786a6c069a3fc84fbe1d3ff4522da552d9e356b1ff9345",
+  "slot": "sentence",
+  "text": "The poster proclaims the drink to be the healthiest on the market."
+ },
+ "C1U21S-20-sentence.mp3": {
+  "bytes": 49363,
+  "key": "fe705232e031bb16625215a96497ef46",
+  "sha256": "8242510ba5f644dd64aac0d431636800206d53d577a01c8880b1e1c2b54911e0",
+  "slot": "sentence",
+  "text": "The ad mentions the footprint in type too small to read."
+ },
+ "C1U21S-21-sentence.mp3": {
+  "bytes": 51035,
+  "key": "be05f8193bd573861a918baa112c9247",
+  "sha256": "7df10a24fe06283a8e4c603c039343e0ecfbf602558713f970ef07524936f01a",
+  "slot": "sentence",
+  "text": "The rating comes from buyers who were given the product free."
+ },
+ "C1U21S-22-sentence.mp3": {
+  "bytes": 51453,
+  "key": "cd05482cf00e5c2da62652a0ae0cef23",
+  "sha256": "29aed0be59f3921fdc865b6ae8ef097b194c4d77a18491e0a6d8117fdbffd63c",
+  "slot": "sentence",
+  "text": "The film sells an elite version of an ordinary drink."
+ },
+ "C1U21S-23-sentence.mp3": {
+  "bytes": 58140,
+  "key": "d593797c77402c83165773b79ac2c8d2",
+  "sha256": "36831eacbe5ea3df89109ec66d1caf7368eadb79960ce2d7dd7426bcf0c6cc2d",
+  "slot": "sentence",
+  "text": "The film went viral because it was funny, not because it was true."
+ },
+ "C1U21S-24-sentence.mp3": {
+  "bytes": 43929,
+  "key": "bf9d419fb06b9b63db5bc1992ccb0995",
+  "sha256": "ddb307c23230dc67ae4789705d50c3ef187c380b318eb8ecfbd11a8cac1d365b",
+  "slot": "sentence",
+  "text": "The brand flourished for two years and then vanished."
+ },
+ "C1U21S-25-sentence.mp3": {
+  "bytes": 56468,
+  "key": "31c048d0cea4cb27a6503e71e9cf1a0c",
+  "sha256": "cca1c2f024cfe4d3607e5fa5201dfea777b3b01175a2dcf37085e650bcc33f23",
+  "slot": "sentence",
+  "text": "The film is entertaining, which is why nobody questions it."
+ },
+ "C1U21S-26-sentence.mp3": {
+  "bytes": 38496,
+  "key": "c596274c09ca83c3a6812a83403bacc3",
+  "sha256": "15c0a04f019167c7ef12355a74a388a5479c57ffd1a12ff07bac24f3afcbbdec",
+  "slot": "sentence",
+  "text": "Fame does the work that evidence should be doing."
+ },
+ "C1U21S-27-sentence.mp3": {
+  "bytes": 48527,
+  "key": "eae7c67d8e937fd0f8b42dc77ef133d3",
+  "sha256": "ae05b89a0827ae492ad2f66fcd66c3603c0e877eddc508f0e990f820b3a717f2",
+  "slot": "sentence",
+  "text": "The clip is hilarious and the claim inside it is false."
+ },
+ "C1U21S-28-sentence.mp3": {
+  "bytes": 56886,
+  "key": "f7621ef576ed011e04ae862b0a8c7ad5",
+  "sha256": "fc0985c6b0a97a251a61daf93a9960b362cde2e0532b646d17440c1cebb744c8",
+  "slot": "sentence",
+  "text": "The page is elegant, which makes the small print easy to miss."
+ },
+ "C1U21S-29-sentence.mp3": {
+  "bytes": 67335,
+  "key": "6a47b8f33dde02d563f9a625cb80a1ff",
+  "sha256": "15f8d604584e2adcdf1b382d3abe29193b4498e4aab8ed1505237eead35fccea",
+  "slot": "sentence",
+  "text": "The regulator can order the claim removed but cannot order an apology."
+ },
+ "C1U21S-3-sentence.mp3": {
+  "bytes": 58558,
+  "key": "dcadf7a4bae256cb61398f5147b99b68",
+  "sha256": "86f6d5478403f6c68fd7fccd5e0cf4e681acb65422b6859a640df293e4bff835",
+  "slot": "sentence",
+  "text": "The premium version costs twice as much and adds one feature."
+ },
+ "C1U21S-30-sentence.mp3": {
+  "bytes": 54796,
+  "key": "3cc802ae70a5a36a26d8d509a1174b5a",
+  "sha256": "d56b40f6c52f7b38cfd1470ebae1b52a761b09deb78fc89f347a72cc14300093",
+  "slot": "sentence",
+  "text": "The trademark is protected; the promise beside it is not."
+ },
+ "C1U21S-31-sentence.mp3": {
+  "bytes": 68589,
+  "key": "881bee1b0c446e4da038251bc15d345d",
+  "sha256": "64534e52e586fb238ddc89488273ed320e486257aecb8129443bf618c3a1847e",
+  "slot": "sentence",
+  "text": "The subscription renews itself unless you cancel before the first of the month."
+ },
+ "C1U21S-32-sentence.mp3": {
+  "bytes": 38496,
+  "key": "b51a36cc65cc11cf926380f120a4be99",
+  "sha256": "538986f998e948a47728a9f68c3183f8458901b651c8fd970109094715832559",
+  "slot": "sentence",
+  "text": "Count the followers before you count the sales."
+ },
+ "C1U21S-33-sentence.mp3": {
+  "bytes": 43511,
+  "key": "4674156ab1dad82c6b29ce3baeda8cc2",
+  "sha256": "8a7aa028afcffac51591d0cc1f1eb5c84e99b146d33c61bf2e76a8e60d19c688",
+  "slot": "sentence",
+  "text": "Small brands cashed in on the panic within a week."
+ },
+ "C1U21S-34-sentence.mp3": {
+  "bytes": 47691,
+  "key": "e2b1cdc2b49d3c96c3b663aef6ab57ad",
+  "sha256": "4452cd6df5a561c2ea8c0da898971811fa7884fde6485ed278d5e85374190e5d",
+  "slot": "sentence",
+  "text": "The whole campaign plays on a parent's fear of being late."
+ },
+ "C1U21S-35-sentence.mp3": {
+  "bytes": 45183,
+  "key": "83c6ca573c8149717f1a990835031042",
+  "sha256": "041054f7ba15b5369a5f937525d03a85b91ccd0a337c52cd3d26b6d57c34f62b",
+  "slot": "sentence",
+  "text": "Ask for a preview of the terms before you subscribe."
+ },
+ "C1U21S-4-sentence.mp3": {
+  "bytes": 51871,
+  "key": "a47ee43c7c66f28deb963d4b01de0879",
+  "sha256": "69d1324c4bcc724d2dcd047c53ad9c16ab5d515a51133fea6a672e97d845e30e",
+  "slot": "sentence",
+  "text": "The photograph is stunning, and it is the whole argument."
+ },
+ "C1U21S-5-sentence.mp3": {
+  "bytes": 53124,
+  "key": "aff4040675f48ee08fef5c7a7512ad4c",
+  "sha256": "fc7cb1cbff21f17cd10569d3a0fa370c7464dd0e043dcbf9c1548f2ee819ded2",
+  "slot": "sentence",
+  "text": "The buzz around the launch lasted three weeks and then stopped."
+ },
+ "C1U21S-6-sentence.mp3": {
+  "bytes": 58976,
+  "key": "cf1070a696abe1962ad67d6beed9aab6",
+  "sha256": "ab81b2fccd35a099496e7d6dd51c563c859d713558365665e47dea73b96c3dbe",
+  "slot": "sentence",
+  "text": "The imagery of sunlight and family carries more than the words do."
+ },
+ "C1U21S-7-sentence.mp3": {
+  "bytes": 54796,
+  "key": "acd462be07e3b8ca9108b8e5fbaa6014",
+  "sha256": "6e5f1f7d11d19df35718f1059091a4242199f20f4794c035ecced7c5d174c89e",
+  "slot": "sentence",
+  "text": "The claim is purely emotional and never touches the price."
+ },
+ "C1U21S-8-sentence.mp3": {
+  "bytes": 41839,
+  "key": "3d3240e2524e106f4db5e47f699100eb",
+  "sha256": "73c53e74de01341f60339103566126fdcc5c72d237eb7915cf1569fb61ce517b",
+  "slot": "sentence",
+  "text": "The banner follows you from one site to the next."
+ },
+ "C1U21S-9-sentence.mp3": {
+  "bytes": 62737,
+  "key": "23625fb854948051dbe8c176aa305ffa",
+  "sha256": "8016ee743ad1b13f5b22a0c5393bc19a64aac7e8b48f15b7b5e951251d07dfec",
+  "slot": "sentence",
+  "text": "The campaign works on a real vulnerability: fear of being left out."
+ }
+}

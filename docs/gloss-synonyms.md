@@ -53,3 +53,5 @@ another is the fault this whole file exists to prevent.
 | marketplace | market | سوق | the two read as one word once the diacritics are stripped and marketplace keeps it: the field goods are sold in has no other word a learner of this level meets. market keeps سُوق and the pair is declared. |
 | reside | assess | يقيم against يقيّم | the reader's ruling replaced يقيم إقامة with يقيم, and the two read as one word once the shadda is gone. reside keeps يقيم, because يسكن is weaker Arabic for living in a place. |
 | water down | mitigate | يخفف against يخفّف | the shadda carries the difference the two cards teach: mitigate softens an effect, water down weakens a statement on purpose. water down keeps يخفف and the pair is declared. |
+| commerce | trade | تجارة | both are the buying and selling of goods, and the two read as one word. trade keeps تجارة and commerce declares the pair: the unit needs a word for the field itself, not for one shop. |
+| rating | evaluation | تقييم | the reader's unit 8 uses تقييم for evaluation, and rating is the same word in this sense. rating keeps تقييم and the pair is declared. |

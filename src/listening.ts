@@ -14,6 +14,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D275: [
         { q: "In Listening 3, which number does nobody measure?", options: ["Health literacy.", "Obesity.", "Diabetes.", "Occupancy."], answer: 0, why: '"Health literacy is the third, and it is the one nobody measures."' },
     ],
+    D276: [
+        { q: "In Listening 1, what does the film sell first?", options: ["A feeling.", "A price.", "A warranty.", "A date."], answer: 0, why: '"It sells a feeling first: the imagery is all sunlight and a family at a table."' },
+    ],
+    D277: [
+        { q: "In Listening 2, what did the campaign do with what we count?", options: ["It manipulated it.", "It published it.", "It deleted it.", "It audited it."], answer: 0, why: '"It manipulates what we count, so a click becomes a customer in the deck."' },
+    ],
+    D278: [
+        { q: "In Listening 3, where does the speaker look for the wording?", options: ["The regulator's register.", "The shop's website.", "The newspaper's archive.", "The brand's own page."], answer: 0, why: '"Third, I go to the regulator\'s register and search the wording."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2322,6 +2331,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D273: { a: 'مديرة الصحة العامة', b: 'عضو المجلس المحلي' },
     D274: { a: 'مديرة الصحة العامة', b: 'عضو المجلس المحلي' },
     D275: { a: 'مديرة الصحة العامة', b: 'عضو المجلس المحلي' },
+    D276: { a: 'معلنة', b: 'معلنة ثانية' },
+    D277: { a: 'معلنة', b: 'معلنة ثانية' },
+    D278: { a: 'معلنة', b: 'معلنة ثانية' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

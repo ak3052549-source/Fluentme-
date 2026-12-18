@@ -14,3 +14,12 @@ Written before the unit's content, and updated as each part commits.
 ## What the checks will be asked before the commit
 
 `tests/exercise_reuse_test.py`, `exam_reuse_test` (cards, exercises, form lines and dialogue lines), `exam_section_test`, `card_dialogue_echo_test`, `imperative_match_test`, `field_language_test`, `dialogue_reuse_test` and `arabic_address_test`. Every old string a batch replaces is grepped across the unit before the commit, and the counts go in the commit message.
+
+## The word pool, and the mistake that produced it
+
+The pool for this unit is drawn from every unit file at every level, A2, B2 and C1, not
+from the C1 files alone. The first pass grepped only `c1u*.ts`, so seventeen headwords
+that B2 or A2 already teaches looked free, the bank dropped them and the unit stood at
+eighteen cards. `tests/card_headword_unique_test.py` names the clash, and it is now in
+`scripts/check_content.sh`, because a check that exists and is not run is the same as no
+check.

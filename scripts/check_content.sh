@@ -17,6 +17,7 @@ fail() { printf 'check_content: %s\n' "$1" >&2; exit 1; }
 
 for t in \
     id_test \
+    card_headword_unique_test \
     bank_test \
     gloss_unique_test \
     example_person_test \
@@ -153,6 +154,7 @@ for t in \
     c1u18_pilot_test \
     c1u19_pilot_test \
     c1u20_pilot_test \
+    c1u21_pilot_test \
     dialogue_reuse_test \
     card_dialogue_echo_test \
     card_headword_unique_test \
