@@ -8,9 +8,9 @@ export const C1U32_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "however + صفة + فاعل + فعل",
         "title_en": "However + adjective + subject + verb",
-        "rule_ar": "نستعمل however + صفة + فاعل + فعل للتنازل: However famous the presenter is, the report is still wrong. أي مهما كان المعلّق مشهورًا. والصفة تأتي بعد however مباشرة، ثم الفاعل، ثم الفعل، ولا نستعمل however + صفة وحدها. والفرق بينها وبين although أن although تفتح جملة كاملة بفاعل وفعل، ولا تأتي معها however في الجملة نفسها.",
-        "pattern": "However + adjective + subject + verb, main clause",
-        "pattern_ar": "However + صفة + فاعل + فعل، ثم الجملة الرئيسية",
+        "rule_ar": "نستعمل however + صفة + فاعل + فعل للتنازل: However famous the presenter is, the report is still wrong. أي مهما كان المذيع مشهورًا. والصفة تأتي بعد however مباشرة، ثم الفاعل، ثم الفعل، ولا نستعمل however + صفة وحدها. ومع الأسماء المعدودة نستعمل however many + جمع: However many people watched it, nobody checked the date. ومع الظروف نستعمل however + ظرف قبل الفاعل والفعل. والفرق بينها وبين although أن although تفتح جملة كاملة بفاعل وفعل، ولا تقترن بـ but: Although the clip is short, it is the only record we have. ولا نقول Although ... but ...",
+        "pattern": "However + adjective / many + plural noun / adverb + subject + verb, main clause",
+        "pattern_ar": "However + صفة أو many + جمع أو ظرف + فاعل + فعل، ثم الجملة الرئيسية",
         "forms": [
             {
                 "label": "تنازل بالشهرة",

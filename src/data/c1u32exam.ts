@@ -34,7 +34,7 @@ export const C1U32_EXAM = [
             "commentator",
             "nominee",
             "fool",
-            "practitioner"
+            "producer"
         ],
         "answer": 0,
         "why": "A commentator talks about events as they happen."
@@ -67,12 +67,12 @@ export const C1U32_EXAM = [
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "q": "The audience has fallen silent and the review is going badly. Which sentence is correct?",
         "options": [
-            "however loud the applause was, the room stayed cold.",
-            "however loud was the applause, the room stayed cold.",
-            "however the applause was loud, the room stayed cold.",
-            "however loud the applause, the room stayed cold."
+            "However famous the writer is, the room decides tonight.",
+            "However famous is the writer, the room decides tonight.",
+            "However the writer is famous, the room decides tonight.",
+            "However famous the writer, the room decides tonight."
         ],
         "answer": 0,
         "why": "However takes the adjective, then the subject, then the verb."
@@ -93,22 +93,22 @@ export const C1U32_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "although the piece was short, it named the source.",
-            "although the piece short, it named the source.",
-            "although short the piece, it named the source.",
-            "although the piece was short, but it named the source."
+            "Although nobody had read the file, the room agreed.",
+            "Although nobody had read the file, but the room agreed.",
+            "Although nobody read the file had, the room agreed.",
+            "Although nobody the file read, the room agreed."
         ],
         "answer": 0,
         "why": "Although takes a full clause and never pairs with but."
     },
     {
         "kind": "pattern",
-        "q": "The figures suggest a much smaller audience. Which sentence says this?",
+        "q": "The figures suggest nobody under thirty is watching. Which sentence says this?",
         "options": [
-            "The figures point to a smaller audience.",
-            "The figures point a smaller audience to.",
-            "The figures point for a smaller audience.",
-            "The figures point to at a smaller audience."
+            "The figures point to a much younger audience.",
+            "The figures point a much younger audience to.",
+            "The figures point for a much younger audience.",
+            "The figures point to at a much younger audience."
         ],
         "answer": 0,
         "target": "point to",
@@ -116,12 +116,12 @@ export const C1U32_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "She waited them out rather than take the first figure. Which sentence says this?",
+        "q": "She refused the first figure and waited for a better one. Which sentence says this?",
         "options": [
-            "She held out until they agreed.",
-            "She held a share out for it.",
-            "She held for out a share.",
-            "She held out to the share."
+            "She held out until the offer improved.",
+            "She held out a better offer for.",
+            "She held out to a better offer.",
+            "She was held out by a better offer."
         ],
         "answer": 0,
         "target": "hold out",
@@ -144,7 +144,7 @@ export const C1U32_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what repeated the wrong street name?",
         "options": [
-            "The trailer for the second part.",
+            "The trailer for the next part.",
             "The correction printed on Sunday.",
             "The interview given in March.",
             "The letter from the lawyer."
@@ -155,7 +155,7 @@ export const C1U32_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what did the paper finally agree to?",
+        "prompt": "In Listening 3, what did the paper finally give her?",
         "options": [
             "A share of the advertising.",
             "A printed apology.",
@@ -164,6 +164,6 @@ export const C1U32_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"It will give in after four letters and one lawyer.\""
+        "why": "\"She will point to the letters and hold out until they offer a share.\""
     }
 ];

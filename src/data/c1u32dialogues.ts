@@ -14,8 +14,8 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "In March, when the spotlight found her and nobody knew why.",
-                "ar": "في مارس، حين وجدتها الأضواء ولم يعرف أحد لماذا."
+                "en": "In March, when the spotlight found her and nobody could say what she had done.",
+                "ar": "في مارس، حين وجدتها الأضواء ولم يستطع أحد أن يقول ما فعلته."
             },
             {
                 "who": "A",
@@ -54,8 +54,8 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "He has the cheek to ask, which is not the same as the right.",
-                "ar": "لديه وقاحة أن يطلب، وهذا ليس كالحق."
+                "en": "Anyone may ask. The cheek is in asking for a fee.",
+                "ar": "لأي أحد أن يسأل. الوقاحة في طلب أجر."
             },
             {
                 "who": "A",
@@ -74,8 +74,8 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It is cute for eleven seconds and says nothing about her town.",
-                "ar": "إنه ظريف إحدى عشرة ثانية ولا يقول شيئًا عن بلدتها."
+                "en": "Cute, for eleven seconds, and silent about where she comes from.",
+                "ar": "ظريف، إحدى عشرة ثانية، وصامت عن المكان الذي جاءت منه."
             },
             {
                 "who": "A",
@@ -89,13 +89,13 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Is she enjoying it?",
-                "ar": "وهل تستمتع بذلك؟"
+                "en": "What about the man who signed the original piece?",
+                "ar": "وماذا عن الرجل الذي وقّع المقال الأول؟"
             },
             {
                 "who": "B",
-                "en": "His temper is legendary, and hers was invented by a paper that never met her.",
-                "ar": "غضبه صار مثار حكايات، وغضبها اختلقه مقال لم يقابلها قط."
+                "en": "His temper is legendary in that newsroom, and hers was invented by a paper that never met her.",
+                "ar": "غضبه مثير للحكايات في ذلك التحرير، وغضبها اختلقه مقال لم يقابلها قط."
             },
             {
                 "who": "A",
@@ -104,8 +104,8 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The interview about it is infamous, and she is desperately trying to keep her address out.",
-                "ar": "المقابلة عنها سيّئة الذكر، وهي تحاول بيأس أن تبقي عنوانها خارجها."
+                "en": "The interview about it is infamous, and she is desperately trying to keep her address out of it.",
+                "ar": "المقابلة عنها سيّئة الذكر، وهي تحاول بيأس ألا يظهر عنوانها فيها."
             }
         ]
     },
@@ -153,8 +153,8 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The serial went out in parts for nine weeks, and the last part explains nothing.",
-                "ar": "خرج المسلسل المتتابع على أجزاء تسعة أسابيع، والجزء الأخير لا يفسر شيئًا."
+                "en": "The serial went out in parts over nine weeks, and the last part explains nothing.",
+                "ar": "خرج المسلسل المتتابع على أجزاء على مدى تسعة أسابيع، والجزء الأخير لا يفسر شيئًا."
             },
             {
                 "who": "A",
@@ -174,7 +174,7 @@ export const C1U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I am fond of it myself, and I say so less often than she does.",
-                "ar": "أنا مولع به، وأقول ذلك أقل منها."
+                "ar": "أنا مولعة به، وأقول ذلك أقل منها."
             },
             {
                 "who": "A",
@@ -198,8 +198,8 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "How did the emails come out?",
-                "ar": "وكيف ظهرت الرسائل؟"
+                "en": "How did the private messages come out?",
+                "ar": "وكيف ظهرت الرسائل الخاصة؟"
             },
             {
                 "who": "B",
@@ -208,13 +208,13 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Why does the number matter so much?",
-                "ar": "ولماذا يهم الرقم إلى هذا الحد؟"
+                "en": "Will the second print run correct the name?",
+                "ar": "وهل تصحح الطبعة الثانية الاسم؟"
             },
             {
                 "who": "B",
-                "en": "Hopefully, and the cult of two hundred will keep the obsession alive.",
-                "ar": "على أمل، وجماعة المعجبين من مئتي شخص ستبقي الهوس حيًا."
+                "en": "Hopefully, and a cult of two hundred will keep the obsession alive.",
+                "ar": "آملين، وجماعة معجبين من مئتي شخص ستبقي الهوس حيًا."
             }
         ]
     },
@@ -252,8 +252,8 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It is a prestigious prize, and it pays for nothing.",
-                "ar": "إنها جائزة ذات مكانة، ولا تدفع شيئًا."
+                "en": "She did not go. The prize is prestigious and it pays for nothing.",
+                "ar": "لم تذهب. الجائزة ذات مكانة ولا تدفع شيئًا."
             },
             {
                 "who": "A",
@@ -267,8 +267,8 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "What do the numbers say now?",
-                "ar": "وماذا تقول الأرقام الآن؟"
+                "en": "When were its best years?",
+                "ar": "ومتى كانت أفضل سنواته؟"
             },
             {
                 "who": "B",
@@ -307,13 +307,13 @@ export const C1U32_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "What would she keep?",
-                "ar": "وما الذي كانت ستحتفظ به؟"
+                "en": "How long did the hearing run?",
+                "ar": "وكم استمرت الجلسة؟"
             },
             {
                 "who": "B",
-                "en": "The hearing was a marathon; the verdict fitted in one line.",
-                "ar": "كانت الجلسة ماراثونًا، والحكم اتسع لسطر واحد."
+                "en": "It ran like a marathon, and the verdict came to a single line.",
+                "ar": "جرت كالماراثون، وجاء الحكم في سطر واحد."
             },
             {
                 "who": "A",
