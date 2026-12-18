@@ -105,7 +105,7 @@ export const C1U20_EXAM = [
         "kind": "pattern",
         "q": "They enlarged the testing programme in June. Which sentence says this?",
         "options": [
-            "They scaled the testing programme up in June.",
+            "They scaled up the testing programme in June.",
             "They scaled up it in June.",
             "They scaled it up the testing programme in June.",
             "They were scaled up the testing programme in June."
@@ -118,7 +118,7 @@ export const C1U20_EXAM = [
         "kind": "pattern",
         "q": "One patient gave the infection to two nurses. Which sentence says this?",
         "options": [
-            "One patient passed the infection on to two nurses.",
+            "One patient passed on the infection to two nurses.",
             "One patient passed on it to two nurses.",
             "One patient passed it on the infection to two nurses.",
             "One patient was passed on the infection to two nurses."
