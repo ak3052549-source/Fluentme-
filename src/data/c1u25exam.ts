@@ -138,7 +138,7 @@ export const C1U25_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"It shows a trade disappearing and refuses to mourn it.\""
+        "why": "\"It shows a trade disappearing, and it refuses to mourn it.\""
     },
     {
         "kind": "listen",
@@ -151,7 +151,7 @@ export const C1U25_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"There is a romance in it, and it is the weakest thread.\""
+        "why": "\"A romance, and it is the weakest thread in it. And the fantasy is his: a market that corrects itself with nobody watching.\""
     },
     {
         "kind": "listen",

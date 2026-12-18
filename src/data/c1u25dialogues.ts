@@ -1,4 +1,4 @@
-// C1U25 dialogues.
+// C1U25 dialogues: D288-D290, twenty lines each, both languages.
 export const C1U25_DIALOGUES = [
     {
         "id": "D288",
@@ -9,103 +9,103 @@ export const C1U25_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Start with what the book actually does, not with what it means.",
-                "ar": "ابدئي بما يفعله الكتاب فعلًا، لا بما يعنيه."
+                "en": "Start with what the book does. What does it depict?",
+                "ar": "ابدئي بما يفعله الكتاب. ماذا يصوّر؟"
             },
             {
                 "who": "B",
-                "en": "It depicts one workshop over four years and never leaves it.",
-                "ar": "يصوّر ورشة واحدة على مدى أربع سنوات ولا يغادرها."
+                "en": "It depicts one workshop over four years, and it never leaves it.",
+                "ar": "يصوّر ورشة واحدة على مدى أربع سنوات، ولا يغادرها قط."
             },
             {
                 "who": "A",
+                "en": "And how is it built?",
+                "ar": "وكيف بُني؟"
+            },
+            {
+                "who": "B",
                 "en": "The composition is simple: four chapters, four seasons, one voice.",
-                "ar": "بناء العمل بسيط: أربعة فصول، أربعة فصول من السنة، صوت واحد."
-            },
-            {
-                "who": "B",
-                "en": "And the aesthetic choice is deliberate: no photographs until the appendix.",
-                "ar": "والخيار الجمالي مقصود: لا صور قبل الملحق."
+                "ar": "التركيب بسيط: أربعة فصول، أربعة فصول من السنة، وصوت واحد."
             },
             {
                 "who": "A",
-                "en": "Except the canvas on the cover, which is the best thing in it.",
-                "ar": "إلا اللوحة على الغلاف، وهي أفضل ما فيه."
+                "en": "Is the aesthetic choice deliberate?",
+                "ar": "هل الاختيار الجمالي مقصود؟"
             },
             {
                 "who": "B",
-                "en": "The verse at the start of each chapter is doing more work than the prose.",
-                "ar": "الشعر في أول كل فصل يعمل أكثر من النثر."
+                "en": "Yes: no photographs until the appendix.",
+                "ar": "نعم: لا صور حتى الملحق."
             },
             {
                 "who": "A",
-                "en": "There is a melody that returns, and it holds the four chapters together.",
-                "ar": "هناك لحن يعود، وهو يمسك الفصول الأربعة معًا."
+                "en": "Except the canvas on the cover. Why that one?",
+                "ar": "إلا اللوحة على الغلاف. لماذا تلك؟"
             },
             {
                 "who": "B",
-                "en": "We get one glimpse of the owner and then he disappears.",
-                "ar": "نحصل على لمحة واحدة عن المالك ثم يختفي."
+                "en": "Because the verse at the start of each chapter does more work than the prose.",
+                "ar": "لأن الأبيات في بداية كل فصل تعمل أكثر من النثر."
             },
             {
                 "who": "A",
-                "en": "Is it excellent? In places, and the places are specific.",
-                "ar": "هل هو متميز؟ في مواضع، والمواضع محددة."
+                "en": "Is there anything that holds the four chapters together?",
+                "ar": "وهل هناك ما يمسك الفصول الأربعة معًا؟"
             },
             {
                 "who": "B",
-                "en": "The excellence is uneven: two chapters, not four.",
-                "ar": "التميز متفاوت: فصلان لا أربعة."
+                "en": "A melody that returns, and it does hold them.",
+                "ar": "لحن يعود، وهو يمسكها فعلًا."
             },
             {
                 "who": "A",
-                "en": "Chapter two is superb, and I would give it to a student.",
-                "ar": "الفصل الثاني بديع، وكنت سأعطيه لطالب."
+                "en": "Do we ever see the owner?",
+                "ar": "وهل نرى المالك يومًا؟"
             },
             {
                 "who": "B",
-                "en": "It is a terrific piece of reporting and a thin piece of history.",
-                "ar": "إنه تقرير رائع وتاريخ هزيل."
+                "en": "One glimpse, and then he disappears.",
+                "ar": "لمحة واحدة، ثم يختفي."
             },
             {
                 "who": "A",
-                "en": "The photographs are glorious; the weakest chapter survives on them.",
-                "ar": "الصور بهيّة، وأضعف فصل يبقى بفضلها."
+                "en": "Is it excellent?",
+                "ar": "هل هو ممتاز؟"
             },
             {
                 "who": "B",
-                "en": "The market scenes are vibrant in a way the offices never are.",
-                "ar": "مشاهد السوق نابضة بالحياة على نحو لا تعرفه المكاتب أبدًا."
+                "en": "In places, and the places are specific: the excellence is uneven, two chapters and not four.",
+                "ar": "في مواضع، والمواضع محددة: التميز غير متساوٍ، فصلان لا أربعة."
             },
             {
                 "who": "A",
-                "en": "And the last chapter is magnificent, if a little long.",
-                "ar": "والفصل الأخير مهيب، وإن كان طويلًا قليلًا."
+                "en": "Which two?",
+                "ar": "أي فصلين؟"
             },
             {
                 "who": "B",
-                "en": "Gorgeous design, unusable index: that is the whole problem.",
-                "ar": "تصميم خلاب وفهرس غير قابل للاستخدام: هذه هي المشكلة كلها."
+                "en": "Chapter two is superb, and I would give it to a student. It is a terrific piece of reporting and a thin piece of history.",
+                "ar": "الفصل الثاني رائع، وكنت سأعطيه لطالب. إنه عمل صحفي مذهل وتاريخ رقيق."
             },
             {
                 "who": "A",
-                "en": "So what does it do? It shows a trade disappearing and refuses to mourn it.",
-                "ar": "فماذا يفعل؟ يعرض حرفة تختفي ويرفض أن ينعاها."
+                "en": "And the photographs?",
+                "ar": "والصور؟"
             },
             {
                 "who": "B",
-                "en": "That refusal is the book's real argument, and it is never stated.",
-                "ar": "ذلك الرفض هو حجة الكتاب الحقيقية، ولا يُقال قط."
+                "en": "Glorious. The weakest chapter survives on them, and the market scenes are vibrant in a way the offices never are.",
+                "ar": "بديعة. أضعف فصل يبقى بفضلها، ومشاهد السوق نابضة بطريقة لا تكون فيها المكاتب أبدًا."
             },
             {
                 "who": "A",
-                "en": "Which is why the review has to describe before it judges.",
-                "ar": "ولهذا يجب أن تصف المراجعة قبل أن تحكم."
+                "en": "It shows a trade disappearing, and it refuses to mourn it.",
+                "ar": "يعرض حرفة تختفي، ويرفض أن ينوح عليها."
             },
             {
                 "who": "B",
-                "en": "Describe, then place, then judge. In that order.",
-                "ar": "صِفي، ثم ضَعي، ثم احكمي. بهذا الترتيب."
+                "en": "Magnificent, if a little long. Gorgeous design and an unusable index.",
+                "ar": "بديع، وإن كان طويلًا قليلًا. تصميم فاخر وفهرس غير قابل للاستخدام."
             }
         ]
     },
@@ -118,103 +118,103 @@ export const C1U25_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Now the weaknesses, and they are not the ones the reviews mention.",
-                "ar": "والآن نقاط الضعف، وهي ليست التي تذكرها المراجعات."
+                "en": "Now the weaknesses. Which are they?",
+                "ar": "الآن نقاط الضعف. ما هي؟"
             },
             {
                 "who": "B",
-                "en": "The opening is crude: two pages of scene-setting written in a hurry.",
-                "ar": "الافتتاح خشن: صفحتان من الوصف كُتبتا على عجل."
+                "en": "Not the ones the reviews mention. The opening is crude: two pages of scene-setting written in a hurry.",
+                "ar": "ليست التي تذكرها المراجعات. البداية فجّة: صفحتان لرسم المشهد كُتبتا على عجل."
             },
             {
                 "who": "A",
-                "en": "The halves do not work in harmony, and the seam shows.",
-                "ar": "النصفان لا يعملان في تناغم، ويظهر موضع الوصل."
+                "en": "And the two halves?",
+                "ar": "والنصفان؟"
+            },
+            {
+                "who": "B",
+                "en": "They do not work in harmony, and the seam shows.",
+                "ar": "لا يعملان بتناغم، والدرز ظاهر."
+            },
+            {
+                "who": "A",
+                "en": "Any repetition?",
+                "ar": "هل من تكرار؟"
             },
             {
                 "who": "B",
                 "en": "Page three hundred is an echo of page one.",
-                "ar": "الصفحة الثلاثمئة صدى للصفحة الأولى."
+                "ar": "الصفحة ثلاث مئة صدى للصفحة الأولى."
             },
             {
                 "who": "A",
-                "en": "The comic scenes work; the serious ones are the problem.",
-                "ar": "المشاهد الهزلية تنجح، والجادة هي المشكلة."
+                "en": "And the tone: do the comic scenes work?",
+                "ar": "والنبرة: هل تنجح المشاهد الكوميدية؟"
+            },
+            {
+                "who": "B",
+                "en": "They do; the serious ones are the problem.",
+                "ar": "تنجح؛ والمشكلة في الجدّية منها."
+            },
+            {
+                "who": "A",
+                "en": "Is the ending earned?",
+                "ar": "وهل النهاية مستحقة؟"
             },
             {
                 "who": "B",
                 "en": "Its tragic close is earned, and that is rare.",
-                "ar": "خاتمته المأساوية مستحقة، وهذا نادر."
+                "ar": "خاتمتها التراجيدية مستحقة، وهذا نادر."
             },
             {
                 "who": "A",
-                "en": "The scene at the grave is moving, and it earns its silence.",
-                "ar": "مشهد القبر مؤثر، ويستحق صمته."
+                "en": "And the scene at the grave?",
+                "ar": "ومشهد القبر؟"
             },
             {
                 "who": "B",
-                "en": "The fire chapter terrifies and explains at the same time.",
-                "ar": "فصل الحريق يُرعب القارئ ويفسّر السبب."
+                "en": "Moving, and it earns its silence. The fire chapter terrifies and explains at once.",
+                "ar": "مؤثر، ويستحق صمته. وفصل الحريق يُرهب ويفسّر في الوقت نفسه."
             },
             {
                 "who": "A",
-                "en": "Who is it for? Not for historians, and not for the general reader.",
-                "ar": "لمن هذا الكتاب؟ ليس للمؤرخين، ولا للقارئ العام."
+                "en": "Who is it for?",
+                "ar": "لمن هذا الكتاب؟"
             },
             {
                 "who": "B",
-                "en": "It has charm, which carries a reader past the weak middle.",
-                "ar": "فيه سحر يحمل القارئ عبر الوسط الضعيف."
+                "en": "Not historians, and not the general reader. It has charm, which carries a reader past the weak middle.",
+                "ar": "ليس للمؤرخين ولا للقارئ العام. فيه سحر يحمل القارئ عبر الوسط الضعيف."
             },
             {
                 "who": "A",
-                "en": "It is charming, and it believes it is serious.",
-                "ar": "إنه ساحر، ويظن نفسه جادًا."
+                "en": "But charm is not seriousness.",
+                "ar": "لكن السحر ليس جدية."
             },
             {
                 "who": "B",
-                "en": "And it took tremendous work, which you can see on every page.",
-                "ar": "وتطلّب عملًا هائلًا، وهذا يظهر في كل صفحة."
+                "en": "It is charming and it believes it is serious, and it took tremendous work, which you can see.",
+                "ar": "إنه ساحر ويظن نفسه جادًا، وقد أخذ عملًا هائلًا، وهذا ظاهر."
             },
             {
                 "who": "A",
-                "en": "There is a romance in it, and it is the weakest thread.",
-                "ar": "فيه قصة حب، وهي أضعف خيط."
+                "en": "Is there anything worse than the middle?",
+                "ar": "هل هناك ما هو أسوأ من الوسط؟"
             },
             {
                 "who": "B",
-                "en": "The fantasy is his: a market that corrects itself with nobody watching.",
-                "ar": "الخيال خياله: سوق يصحح نفسه دون أن يراقبه أحد."
+                "en": "A romance, and it is the weakest thread in it. And the fantasy is his: a market that corrects itself with nobody watching.",
+                "ar": "قصة حب، وهي أضعف خيط فيه. والخيال خياله: سوق يصحح نفسه ولا أحد يراقب."
             },
             {
                 "who": "A",
-                "en": "I would go back for the lyric passages and skip the rest.",
-                "ar": "كنت سأعود إلى المقاطع الغنائية وأتجاوز الباقي."
+                "en": "Then what would you tell a reader?",
+                "ar": "إذن بماذا تنصحين القارئ؟"
             },
             {
                 "who": "B",
-                "en": "And there is wisdom in the last chapter, not in the conclusion.",
-                "ar": "وفي الفصل الأخير حكمة، لا في الخاتمة."
-            },
-            {
-                "who": "A",
-                "en": "So the review says: a strong book with a weak middle.",
-                "ar": "فالمراجعة تقول: كتاب قوي بوسط ضعيف."
-            },
-            {
-                "who": "B",
-                "en": "And it says who should read it, which most reviews never do.",
-                "ar": "وتقول من ينبغي أن يقرأه، وهذا ما لا تفعله معظم المراجعات."
-            },
-            {
-                "who": "A",
-                "en": "Students of the trade, and nobody who wants a history of it.",
-                "ar": "طلاب الحرفة، ولا أحد يريد تاريخًا لها."
-            },
-            {
-                "who": "B",
-                "en": "That sentence is the review. The rest is evidence for it.",
-                "ar": "تلك الجملة هي المراجعة. والباقي دليل عليها."
+                "en": "Go back for the lyric passages and skip the rest; there is wisdom in the last chapter, not in the conclusion.",
+                "ar": "ارجع إلى المقاطع الغنائية واترك الباقي؛ في الفصل الأخير حكمة، لا في الخاتمة."
             }
         ]
     },
@@ -257,23 +257,23 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Fabulous claims on the cover, careful prose inside.",
-                "ar": "ادعاءات أسطورية على الغلاف ونثر حذر في الداخل."
+                "en": "So the formula buys readability. What does the cover do?",
+                "ar": "إذن الصيغة تشتري سهولة القراءة. وماذا يفعل الغلاف؟"
             },
             {
                 "who": "B",
-                "en": "Which is a strange kind of honesty.",
-                "ar": "وهذا نوع غريب من الصدق."
+                "en": "It makes fabulous claims, and the prose inside is careful, which is a strange kind of honesty.",
+                "ar": "يطلق ادعاءات خارقة، والنثر في الداخل حذر، وهذا نوع غريب من الصدق."
             },
             {
                 "who": "A",
-                "en": "Its last ten pages are spectacular and explain nothing.",
-                "ar": "صفحاته العشر الأخيرة مبهرة ولا تفسر شيئًا."
+                "en": "Where does it stop working?",
+                "ar": "وأين يتوقف عن العمل؟"
             },
             {
                 "who": "B",
-                "en": "And the jokes fall flat because the scenes have no air in them.",
-                "ar": "وتفشل النكات في التأثير لأن المشاهد بلا هواء."
+                "en": "In the last ten pages, which are spectacular and explain nothing. The jokes fall flat because the scenes have no air.",
+                "ar": "في الصفحات العشر الأخيرة، وهي مبهرة ولا تفسر شيئًا. والنكات تسقط لأن المشاهد بلا هواء."
             },
             {
                 "who": "A",
