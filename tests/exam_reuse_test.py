@@ -74,11 +74,24 @@ def unit_sentences(n):
         for line in d.get('lines', []):
             if line.get('en'):
                 out.setdefault(canon(line['en']), '%s dialogue %s' % (d['id'], line.get('who', '')))
-    # Pattern boxes are left out on purpose. A pattern item is built to ask
-    # "which sentence says this?" and to key on the box's own good line, so
-    # reprinting that line is the item's design, not a reuse fault. What the box
-    # may not do is offer the bad line as a distractor, and pattern_target_test
-    # already checks that.
+    # Pattern boxes are sources too. They used to be left out on the argument
+    # that a pattern item keys on the box's own good line by design, and two
+    # readers in a row then found that the correct option was the box's model
+    # sentence word for word, which puts the answer on the page above the item.
+    # What the box may not do is offer its bad line as a distractor, and
+    # pattern_target_test checks that separately.
+    ppath = os.path.join(DATA, 'c1u%d.ts' % n)
+    if os.path.exists(ppath):
+        praw = io.open(ppath, encoding='utf-8').read()
+        name = 'export const C1U%d_PATTERNS = ' % n
+        if name in praw:
+            block = praw[praw.index(name):]
+            # Read the block as text: older units write their example objects with
+            # bare keys, so the block is not JSON. Every en string in it is a
+            # sentence the unit prints, good line and bad line alike, and an exam
+            # item may reprint neither.
+            for m in re.finditer(r'(?:^|[{,\s])(?:"en"|en)\s*:\s*["\']((?:[^"\'\\]|\\.)*)["\']', block):
+                out.setdefault(canon(m.group(1)), 'C1U%d pattern line' % n)
     return out
 
 
@@ -86,7 +99,10 @@ RUN = 6
 
 
 def main():
-    FIRST_ENFORCED = 20
+    # The allowance is per unit and written in docs/c1/c1-gate-backlog.md: a
+    # listed unit may not exceed its number, an unlisted unit has none, so unit
+    # 21 onward is enforced from its first commit.
+    ALLOWANCE = {'C1U20': 2}
     named = set(int(a) for a in sys.argv[1:] if a.isdigit())
     strict = named if named else None
     bad = []
@@ -111,7 +127,13 @@ def main():
                 hit = c in src or any(unit_files.longest_shared_run(c, s) >= RUN for s in src)
                 if hit:
                     what = src.get(c) or next(s for s in src if unit_files.longest_shared_run(c, s) >= RUN)
-                    enforced = (strict is None and n >= FIRST_ENFORCED) or bool(strict and n in strict)
+                    key = 'C1U%d' % n
+                    if strict:
+                        enforced = n in strict
+                    else:
+                        # Units 1 to 19 are the pass's work and are counted, not
+                        # enforced. From 20 the only allowance is the one listed.
+                        enforced = n >= 20 and ('C1U%d' % n) not in ALLOWANCE
                     (bad if enforced else known).append((n, i, src.get(what, what), stem[:70]))
                     break
     print('exam_reuse_test: %d unit(s) checked' % len(units))
@@ -120,7 +142,13 @@ def main():
         for n, i, what, stem in known:
             by_unit[n] = by_unit.get(n, 0) + 1
         for n in sorted(by_unit):
-            print('  known C1U%d: %d item(s) share a sentence with the practice' % (n, by_unit[n]))
+            allow = ALLOWANCE.get('C1U%d' % n)
+            if allow:
+                print('  known C1U%d: %d of %d allowed' % (n, by_unit[n], allow))
+        over = [n for n, c in by_unit.items() if n >= 20 and c > ALLOWANCE.get('C1U%d' % n, 0)]
+        if over:
+            print('FAIL: %d unit(s) with more exam reuse findings than the backlog allows' % len(over))
+            return 1
     for n, i, what, stem in bad:
         print('  C1U%d item %d reprints %s: %s' % (n, i, what, stem))
     if bad:

@@ -15,7 +15,7 @@ export const C1U22_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then start with the programme, because that is what they asked to be judged on.",
-                "ar": "فابدأ بالبرنامج، لأنهم طلبوا أن يُحكموا عليه."
+                "ar": "فابدئي بالبرنامج، لأنهم طلبوا أن يُحكموا عليه."
             },
             {
                 "who": "A",
@@ -133,8 +133,8 @@ export const C1U22_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "In the two wealthiest streets, which the annex does not say.",
-                "ar": "في أثرى شارعين، وهذا لا يقوله الملحق."
+                "en": "In the two wealthiest streets, and the annex does not say which they were.",
+                "ar": "في أثرى شارعين، والملحق لا يقول أيّهما."
             },
             {
                 "who": "A",
@@ -183,13 +183,13 @@ export const C1U22_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The court decided one contract, and the ministry called it guidance.",
-                "ar": "قررت المحكمة في عقد واحد، وسمّته الوزارة إرشادًا."
+                "en": "The jury never sat: the case was settled, and the ministry called that guidance.",
+                "ar": "لم تنعقد هيئة المحلفين: سُوّي الأمر، وسمّت الوزارة ذلك إرشادًا."
             },
             {
                 "who": "A",
                 "en": "Then look at prosperity, which rose in one city and fell in two provinces.",
-                "ar": "فانظر إلى الازدهار: ارتفع في مدينة واحدة وانخفض في مقاطعتين."
+                "ar": "فانظري إلى الازدهار: ارتفع في مدينة واحدة وانخفض في مقاطعتين."
             },
             {
                 "who": "B",
@@ -214,7 +214,7 @@ export const C1U22_DIALOGUES = [
             {
                 "who": "B",
                 "en": "One kept its doors open, the other lost a ward, and the legacy is a debt.",
-                "ar": "واحدة أبقته مفتوحًا، والآخر فقد جناحًا، والإرث دين."
+                "ar": "واحدة أبقتها مفتوحة، والآخر فقد جناحًا، والإرث دين."
             }
         ]
     },
@@ -252,8 +252,8 @@ export const C1U22_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "So the money meant for the workshops never left the city.",
-                "ar": "فالمال المخصص للورش لم يخرج من المدينة."
+                "en": "So the money meant for the repair workshops in the old quarter never left the city.",
+                "ar": "فالمال المخصص لورش التصليح في الحي القديم لم يخرج من المدينة."
             },
             {
                 "who": "A",
@@ -272,7 +272,7 @@ export const C1U22_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is not an innovation, it is a queue with a logo.",
+                "en": "That is not an innovation; it is a queue with a logo.",
                 "ar": "هذا ليس ابتكارًا، إنه طابور له شعار."
             },
             {
@@ -302,8 +302,8 @@ export const C1U22_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The word is in the title, and the budget has no line for it.",
-                "ar": "الكلمة في العنوان، وليس للميزانية بند لها."
+                "en": "It appears in the title of the plan, and no line of the budget carries it.",
+                "ar": "تظهر في عنوان الخطة، ولا يحملها أي بند في الميزانية."
             },
             {
                 "who": "A",

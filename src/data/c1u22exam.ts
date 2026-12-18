@@ -15,8 +15,8 @@ export const C1U22_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ sits in a footnote and names no sample.",
-        "q": "The ___ sits in a footnote and names no sample.",
+        "prompt": "Nobody can repeat the survey, because its ___ is a paragraph long.",
+        "q": "Nobody can repeat the survey, because its ___ is a paragraph long.",
         "options": [
             "methodology",
             "prosperity",
@@ -28,8 +28,8 @@ export const C1U22_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "In the district that received the money, waiting times ___.",
-        "q": "In the district that received the money, waiting times ___.",
+        "prompt": "Her health ___ in the winter after the clinic closed.",
+        "q": "Her health ___ in the winter after the clinic closed.",
         "options": [
             "worsened",
             "thrived",
@@ -58,7 +58,7 @@ export const C1U22_EXAM = [
         "q": "They had to ___ the grant back when the work stopped.",
         "options": [
             "claw",
-            "deliver",
+            "measure",
             "fall",
             "vote"
         ],
@@ -81,10 +81,10 @@ export const C1U22_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the plan had nine targets, of which two were measured.",
-            "the plan had nine targets, of which two of them were measured.",
-            "the plan had nine targets, which of two were measured.",
-            "the plan had nine targets, of that two were measured."
+            "the scheme had four offices, of which one was ever inspected.",
+            "the scheme had four offices, of which one of them was ever inspected.",
+            "the scheme had four offices, which of one was ever inspected.",
+            "the scheme had four offices, of that one was ever inspected."
         ],
         "answer": 0,
         "why": "Of which already means of them, so them cannot be added."
@@ -93,22 +93,22 @@ export const C1U22_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the reports, of which one was public, agreed.",
-            "the reports, of which one of them was public, agreed.",
-            "the reports, which of one was public, agreed.",
-            "the reports, of whose one was public, agreed."
+            "the accounts, of which two were never published, told the same story.",
+            "the accounts, of which two of them were never published, told the same story.",
+            "the accounts, which of two were never published, told the same story.",
+            "the accounts, of whose two were never published, told the same story."
         ],
         "answer": 0,
         "why": "Of which carries of them already, so them cannot follow it."
     },
     {
         "kind": "pattern",
-        "q": "The council did what it promised in June. Which sentence says this?",
+        "q": "The ministry did what it promised itself in March. Which sentence says this?",
         "options": [
-            "The council delivered on the promise it made in June.",
-            "The council delivered it on in June.",
-            "The council delivered on it the promise in June.",
-            "The council was delivered on the promise in June."
+            "The ministry delivered on the target it set itself in March.",
+            "The ministry delivered it on in March, as it had promised.",
+            "The ministry delivered on it the target in March.",
+            "The ministry was delivered on the target in March."
         ],
         "answer": 0,
         "target": "deliver on",
@@ -116,12 +116,12 @@ export const C1U22_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "Spending did not reach the figure in the plan. Which sentence says this?",
+        "q": "Spending did not reach what the plan had promised. Which sentence says this?",
         "options": [
-            "The spending fell short of the figure in the plan.",
-            "The spending fell short the figure in the plan.",
-            "The spending fell short of it the figure in the plan.",
-            "The spending was fallen short of the figure in the plan."
+            "The spending fell short of what the plan had promised.",
+            "The spending fell short what the plan had promised.",
+            "The spending fell short of it what the plan had promised.",
+            "The spending was fallen short of what the plan had promised."
         ],
         "answer": 0,
         "target": "fall short",
@@ -151,13 +151,13 @@ export const C1U22_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"In the two wealthiest streets, which the annex does not say.\""
+        "why": "\"In the two wealthiest streets, and the annex does not say which they were.\""
     },
     {
         "kind": "listen",
         "prompt": "In Listening 3, which figure can be trusted?",
         "options": [
-            "The outside audit.",
+            "A figure measured outside.",
             "The ministry's own table.",
             "The governor's figure.",
             "The one in the title."

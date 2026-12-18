@@ -156,3 +156,28 @@ fixed; they are here so they are counted instead of living in a message.
 `manifest_bank_test`, `export_parse_test`, `install_manifest_shape_test`,
 `merge_sig_test`, `seed_test`, `daycount_test`, `a2_level_test` and `b1_level_test` answer
 questions nothing has been bitten by yet, and the list stops growing here.
+
+### The address check now sees a word with a conjunction in front
+
+The check compared whole tokens, so فابدأ never equalled ابدأ and unit 22's two imperatives
+went unseen while unit 21's bare انظر was caught. It now offers each token without a leading
+و, ف, ثم or ل, and only when the letter after the prefix carries no damma, because وقد وُضع is
+a passive and not the imperative ضع. Re-measured with that in place, the allowances above are
+the true counts, not the ones the blind check reported: C1U6 8 (was 6), C1U11 2 (new),
+B2U5 1 (new), B1U7 3 (was 4), B2U19 0 (was 2). Proved red on unit 22's D279:2 before the line
+was fixed.
+
+### `exam_reuse_test` now counts the pattern boxes as sources
+
+The boxes were excluded on the argument that a pattern item keys on the box's own good line by
+design. Two readers then found the correct option was the box's model sentence word for word,
+so the exclusion was wrong: an answer printed on the page above the item is the fault, whatever
+the item's shape. Every `en` string in a unit's pattern block is now a source, good line and bad
+line alike, read as text because older units write those objects with bare keys.
+
+| unit | findings allowed |
+| --- | --- |
+| C1U20 | 2 |
+
+Those two are item 9 and item 10, which key on their boxes' model sentences. Units 1 to 19 are
+counted as known, as before. Unit 21 and unit 23 were rewritten and are at zero.

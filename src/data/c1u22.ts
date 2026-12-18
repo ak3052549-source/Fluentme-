@@ -20,7 +20,7 @@ export const C1U22 = [
     "pos": "فعل",
     "sense": "show something publicly for the first time",
     "ex_en": "The ministry unveiled the plan in a hall with no questions allowed.",
-    "ex_ar": "كشفت الوزارة النقاب عن الخطة في قاعة لا يُسمح فيها بالأسئلة.",
+    "ex_ar": "أزاحت الوزارة الستار عن الخطة في قاعة لا يُسمح فيها بالأسئلة.",
     "section": "C1U22S1",
     "src": "c1-pool-selection"
 },
@@ -28,11 +28,11 @@ export const C1U22 = [
     "id": "C1U22-3",
     "unit": "C1U22",
     "en": "presidency",
-    "ar": "رئاسة الجمهورية",
+    "ar": "رئاسة",
     "pos": "اسم",
     "sense": "the office of the president, or the period in it",
-    "ex_en": "The presidency set three targets and published none of them again.",
-    "ex_ar": "وضعت الرئاسة ثلاثة أهداف ولم تنشر أيًّا منها بعد ذلك.",
+    "ex_en": "The presidency set nine targets and published none of them again.",
+    "ex_ar": "وضعت الرئاسة تسعة أهداف ولم تنشر أيًّا منها بعد ذلك.",
     "section": "C1U22S1",
     "src": "c1-pool-selection"
 },
@@ -90,7 +90,7 @@ export const C1U22 = [
     "en": "poll",
     "ar": "استطلاع رأي",
     "pos": "اسم",
-    "sense": "a survey of people opinions",
+    "sense": "a survey of people's opinions",
     "ex_en": "The poll was taken in the two streets nearest the ministry.",
     "ex_ar": "أُجري استطلاع الرأي في الشارعين الأقرب إلى الوزارة.",
     "section": "C1U22S2",
@@ -115,8 +115,8 @@ export const C1U22 = [
     "ar": "منهجي",
     "pos": "صفة",
     "sense": "done in an organised way, following a method",
-    "ex_en": "Nothing systematic was measured, so nothing can be compared.",
-    "ex_ar": "لم يُقس شيء منهجي، فلا يمكن مقارنة شيء.",
+    "ex_en": "The measurement here is not systematic, so nothing can be compared.",
+    "ex_ar": "لم يُقَس أي شيء بشكل منهجي، فلا يمكن مقارنة شيء.",
     "section": "C1U22S2",
     "src": "c1-pool-selection"
 },
@@ -127,7 +127,7 @@ export const C1U22 = [
     "ar": "مقابل",
     "pos": "حرف جر",
     "sense": "used to compare two things against each other",
-    "ex_en": "The page puts the promise versus the result in one column.",
+    "ex_en": "The leaflet sets the promise versus the result, side by side.",
     "ex_ar": "تضع الصفحة الوعد مقابل النتيجة في عمود واحد.",
     "section": "C1U22S2",
     "src": "c1-pool-selection"
@@ -184,11 +184,11 @@ export const C1U22 = [
     "id": "C1U22-16",
     "unit": "C1U22",
     "en": "thrive",
-    "ar": "ينمو ويزدهر",
+    "ar": "ينمو بقوة",
     "pos": "فعل",
     "sense": "grow strong and do well",
     "ex_en": "The clinics thrived where the staff were paid on time.",
-    "ex_ar": "ازدهرت العيادات حيث دُفع للطاقم في موعده.",
+    "ex_ar": "الاقتصاد ينمو بقوة حيث تُدفع الأجور في موعدها.",
     "section": "C1U22S3",
     "src": "c1-pool-selection"
 },
@@ -196,11 +196,11 @@ export const C1U22 = [
     "id": "C1U22-17",
     "unit": "C1U22",
     "en": "worsen",
-    "ar": "يسوء",
+    "ar": "ساء",
     "pos": "فعل",
     "sense": "become worse",
     "ex_en": "Waiting times worsened in the district that got the new money.",
-    "ex_ar": "الانتظار يسوء في الحي الذي نال المال الجديد.",
+    "ex_ar": "ساء الانتظار في الحي الذي نال المال الجديد.",
     "section": "C1U22S3",
     "src": "c1-pool-selection"
 },
@@ -212,7 +212,7 @@ export const C1U22 = [
     "pos": "اسم",
     "sense": "a period when business and jobs shrink",
     "ex_en": "The recession ended the year the promise was made.",
-    "ex_ar": "انتهى الكساد في السنة التي قُطع فيها الوعد.",
+    "ex_ar": "انتهى الكساد في السنة نفسها التي وُعد فيها.",
     "section": "C1U22S3",
     "src": "c1-pool-selection"
 },
@@ -280,7 +280,7 @@ export const C1U22 = [
     "id": "C1U22-24",
     "unit": "C1U22",
     "en": "stimulus",
-    "ar": "حزمة تحفيز",
+    "ar": "تحفيز",
     "pos": "اسم",
     "sense": "money put into the economy to make it move",
     "ex_en": "The stimulus reached the banks and stopped there.",
@@ -295,7 +295,7 @@ export const C1U22 = [
     "ar": "استدامة",
     "pos": "اسم",
     "sense": "the quality of lasting without breaking down",
-    "ex_en": "Sustainability was the word in the title and nowhere in the budget.",
+    "ex_en": "Sustainability is the quality the budget cannot show.",
     "ex_ar": "الاستدامة كانت كلمة في العنوان ولا مكان لها في الميزانية.",
     "section": "C1U22S4",
     "src": "c1-pool-selection"
@@ -320,7 +320,7 @@ export const C1U22 = [
     "pos": "اسم",
     "sense": "a new idea or method put to use",
     "ex_en": "The innovation was a form, and it took three offices to process.",
-    "ex_ar": "كان الابتكار استمارة، واستغرق معالجتها ثلاثة مكاتب.",
+    "ex_ar": "كان الابتكار استمارة، واستغرقت معالجته ثلاثة مكاتب.",
     "section": "C1U22S4",
     "src": "c1-pool-selection"
 },
@@ -469,8 +469,7 @@ export const C1U22_PATTERNS = [
             { "en": "The spending fell short of the figure in the plan.", "ok": true },
             { "en": "Two districts fell short of the national average.", "ok": true },
             { "en": "The result fell short of what the ministry had promised.", "ok": true },
-            { "en": "The result fell short the figure the minister had given.", "ok": false, "why_ar": "fall short يأخذ of قبل المعيار: fall short of" },
-            { "en": "The target was fallen short of in every province.", "ok": true }
+            { "en": "The result fell short the figure the minister had given.", "ok": false, "why_ar": "fall short يأخذ of قبل المعيار: fall short of" }
         ],
         "src": "added"
     }

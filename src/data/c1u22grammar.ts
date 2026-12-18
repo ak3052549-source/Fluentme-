@@ -8,7 +8,7 @@ export const C1U22_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "الجملة الوصلية بـ whose و of which",
         "title_en": "Relative clauses with whose and of which",
-        "rule_ar": "نستعمل whose لنقول إن شيئًا يملكه شخص أو شيء سبق ذكره: the district whose clinic closed, أي الحي الذي أُغلق عيادته. وهي تحل محل صاحبه المضاف إليه، فلا نكتب the district whose its clinic. ونستعمل of which مع الأشياء لا الأشخاص حين نحدد جزءًا من كل: the figures, of which only two were audited. والفرق أن whose يربط المالك بما يملكه، وof which يربط الجزء بالكل، ولا يأتي of which بعد فاصلة إلا في الكلام الرسمي المكتوب.",
+        "rule_ar": "نستعمل whose لنقول إن شيئًا يملكه شخص أو شيء سبق ذكره: the district whose clinic closed, أي الحي الذي أُغلق عيادته. وهي تحل محل صاحبه المضاف إليه، فلا نكتب the district whose its clinic. ونستعمل of which مع الأشياء لا الأشخاص حين نحدد جزءًا من كل: the figures, of which only two were audited. وتأتي of which بعد الاسم مباشرة أو بعد فاصلة، والفاصلة هي الشكل الغالب في الكتابة الرسمية، كما في الأمثلة هنا.",
         "pattern": "noun + whose + noun ... / noun, of which + number ...",
         "pattern_ar": "اسم + whose + اسم، واسم + فاصلة + of which + عدد",
         "forms": [
@@ -31,7 +31,7 @@ export const C1U22_GRAMMAR = [
             "The reports, of which only one was public, told the same story."
         ],
         "example": "The province whose budget was cut is the one that gained clinics. / The ministry published nine targets, of which three were measured. / The reports, of which only one was public, told the same story.",
-        "common_mistake_ar": "تكرار المضاف إليه بعد whose|\nThe district whose its clinic closed lost the vote.\nصياغة صحيحة|\nThe district whose clinic closed lost the vote.\n",
+        "common_mistake_ar": "تكرار المضاف إليه بعد whose|\\nThe district whose its clinic closed lost the vote.\\nصياغة صحيحة|\\nThe district whose clinic closed lost the vote.\\n",
         "words_used": [
             "C1U22-19"
         ],

@@ -109,8 +109,33 @@ def scene_gender(scene):
     return None
 
 
+PREFIXES = ('\u0648', '\u0641', '\u062b\u0645', '\u0644')
+
+
 def tokens(ar):
-    return re.findall(r'[\u0621-\u064a]+', ar)
+    """The words of a line, each also offered without a conjunction in front.
+
+    The check compares whole tokens, so فابدأ never equals ابدأ and unit 22's two
+    imperatives went unseen while unit 21's bare انظر was caught. The same word
+    wearing a و, ف, ثم or ل in front is the same word, and it is offered both ways
+    so neither spelling hides the other.
+    """
+    out = []
+    for w in re.findall(r'[\u0621-\u064a\u064b-\u0652]+', ar):
+        plain = ''.join(c for c in w if not (0x064b <= ord(c) <= 0x0652))
+        out.append(plain)
+        for pre in PREFIXES:
+            if not plain.startswith(pre):
+                continue
+            rest = w[len(pre):]
+            # A damma on the first radical after the prefix marks a passive verb,
+            # and وقد وُضع is not the imperative ضع. The mark decides, so the
+            # stripped form is offered only when the mark is not there.
+            if rest[:1] == '\u064f':
+                continue
+            if len(plain) > len(pre) + 2:
+                out.append(plain[len(pre):])
+    return out
 
 
 def main():
@@ -156,9 +181,9 @@ def main():
     # A listed unit may not go over its number, and a unit that is not listed has
     # no allowance at all, so every unit written from 20 onward is enforced from
     # its first commit.
-    ALLOWANCE = {'C1U4': 2, 'C1U6': 6, 'C1U8': 4,
-                 'B1U4': 3, 'B1U5': 8, 'B1U6': 4, 'B1U7': 4, 'B1U8': 1, 'B1U9': 1,
-                 'B2U9': 1, 'B2U19': 2}
+    ALLOWANCE = {'C1U4': 2, 'C1U6': 8, 'C1U8': 4, 'C1U11': 2,
+                 'B1U4': 3, 'B1U5': 8, 'B1U6': 4, 'B1U7': 3, 'B1U8': 1, 'B1U9': 1,
+                 'B2U5': 1, 'B2U9': 1}
     counts = {}
     for unit, did, i, why, text in bad:
         counts[unit] = counts.get(unit, 0) + 1

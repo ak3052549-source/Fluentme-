@@ -742,18 +742,18 @@
   "text": "The legislation arrived two years after the promise."
  },
  "C1U22S-10-sentence.mp3": {
-  "bytes": 55632,
-  "key": "160d48dd30f854c459813842d7959cc3",
-  "sha256": "d4a2a30be19ba6d28e44a4b8f25b37d9a5d940b6aadd890db87df3d179fbf8d4",
+  "bytes": 60648,
+  "key": "963ac8569fc51426f0463e81b0b3133e",
+  "sha256": "a902a9b310fb56f628bd7fd26dd5690988cf0066772d2ab8c994dacc0f7436c8",
   "slot": "sentence",
-  "text": "Nothing systematic was measured, so nothing can be compared."
+  "text": "The measurement here is not systematic, so nothing can be compared."
  },
  "C1U22S-11-sentence.mp3": {
-  "bytes": 56886,
-  "key": "aba8cfb4f38dee524aec2b7f1023b72a",
-  "sha256": "d5bdba21d0e8dc96741ce66d49a8a4b42b20bf34d8360285626311ce28d50665",
+  "bytes": 59812,
+  "key": "71c458531fddd2b30041921c0ee3751a",
+  "sha256": "7ab61aaa279dd4719d24afc3ce5b371d09858e7f7f7d8b6118ece646f5927034",
   "slot": "sentence",
-  "text": "The page puts the promise versus the result in one column."
+  "text": "The leaflet sets the promise versus the result, side by side."
  },
  "C1U22S-12-sentence.mp3": {
   "bytes": 60648,
@@ -854,11 +854,11 @@
   "text": "The stimulus reached the banks and stopped there."
  },
  "C1U22S-25-sentence.mp3": {
-  "bytes": 60648,
-  "key": "c8730591ee450b09cc4017d5431c5a8a",
-  "sha256": "f55f1ee8f8be348c7db847118a1de925aefa4bfd34b8a6b07a68cef0de775548",
+  "bytes": 51453,
+  "key": "db37c87e072635aa5b008815f7d8b132",
+  "sha256": "4da20a34c7f1bdb942152edc31aa9af4a462420013e2af83bed27d81b7dd33d5",
   "slot": "sentence",
-  "text": "Sustainability was the word in the title and nowhere in the budget."
+  "text": "Sustainability is the quality the budget cannot show."
  },
  "C1U22S-26-sentence.mp3": {
   "bytes": 53124,
@@ -889,11 +889,11 @@
   "text": "The ministry did not deliver on the first of its three targets."
  },
  "C1U22S-3-sentence.mp3": {
-  "bytes": 57304,
-  "key": "f16f45b20d75dfc58b083b8a47b21f02",
-  "sha256": "c26031c66a624f6b3ef73f05529ae144568d368e99046292ad8b3f988170e07c",
+  "bytes": 58558,
+  "key": "f6c34b2cf7d173c54b072598096a526d",
+  "sha256": "d3d2b46a3a4f70d94e1b7f8294ba180095f9cc39a9d1c289c234aa1f77df87aa",
   "slot": "sentence",
-  "text": "The presidency set three targets and published none of them again."
+  "text": "The presidency set nine targets and published none of them again."
  },
  "C1U22S-30-sentence.mp3": {
   "bytes": 44765,

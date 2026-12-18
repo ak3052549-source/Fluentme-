@@ -62,7 +62,7 @@ def main():
         key_len = len(opts[key])
         longest_other = max(len(o) for i, o in enumerate(opts) if i != key)
         if key_len >= MIN_KEY and key_len - longest_other >= MARGIN:
-            flagged.append((key_len - longest_other, unit, n, item['prompt'], opts[key],
+            flagged.append((key_len - longest_other, unit, n, item.get('prompt') or item.get('q'), opts[key],
                             [o for i, o in enumerate(opts) if i != key]))
     flagged.sort(reverse=True)
     for gap, unit, n, prompt, key_text, others in flagged:
