@@ -170,6 +170,7 @@ for t in \
     unit_blocks_test \
     c1u34_pilot_test \
     word_stem_blank_test \
+    exam_order_test \
     dialogue_reuse_test \
     card_dialogue_echo_test \
     card_headword_unique_test \

@@ -98,6 +98,20 @@ export const C1U1_EXAM = [
         "target": "inversion"
     },
     {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence is correct?",
+        "options": [
+            "at no point did the report name the officer who signed.",
+            "at no point the report named the officer who signed.",
+            "at no point did the report named the officer who signed.",
+            "at no point the report did name the officer who signed."
+        ],
+        "answer": 0,
+        "why": "At no point takes an inverted auxiliary and then the bare verb: did the report name.",
+        "target": "inversion"
+    },
+    {
         "kind": "pattern",
         "en": true,
         "prompt": "You considered the good and bad points of both accounts before deciding. Which sentence says this?",
@@ -166,19 +180,5 @@ export const C1U1_EXAM = [
         "answer": 0,
         "why": "\"It holds for the two years it measured and no further.\"",
         "listenIndex": 3
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "at no point did the report name the officer who signed.",
-            "at no point the report named the officer who signed.",
-            "at no point did the report named the officer who signed.",
-            "at no point the report did name the officer who signed."
-        ],
-        "answer": 0,
-        "why": "At no point takes an inverted auxiliary and then the bare verb: did the report name.",
-        "target": "inversion"
     }
 ];
