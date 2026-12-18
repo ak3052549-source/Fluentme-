@@ -1,4 +1,4 @@
-// C1U31 dialogues.
+// C1U31 dialogues: D306-D308, twenty lines each, both languages.
 export const C1U31_DIALOGUES = [
     {
         "id": "D306",
@@ -237,8 +237,8 @@ export const C1U31_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And the syndrome?",
-                "ar": "والمتلازمة؟"
+                "en": "Did the syndrome show up anywhere in the data?",
+                "ar": "وهل ظهرت المتلازمة في أي مكان في البيانات؟"
             },
             {
                 "who": "B",
