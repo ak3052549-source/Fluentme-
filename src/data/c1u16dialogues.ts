@@ -1,4 +1,4 @@
-// C1U16 dialogues.
+// C1U16 dialogues: D261-D263, twenty lines each, both languages.
 export const C1U16_DIALOGUES = [
     {
         "id": "D261",
@@ -9,103 +9,103 @@ export const C1U16_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Before we write a word, name the trait and not the person.",
-                "ar": "قبل أن نكتب كلمة، سمِّ السمة لا الشخص."
+                "en": "Before we write a line, tell me what he did and not what he is like.",
+                "ar": "قبل أن نكتب سطرًا، أخبرني بما فعله لا بما هو عليه."
             },
             {
                 "who": "B",
-                "en": "The trait is silence in the meeting, and we have three dates for it.",
-                "ar": "السمة هي الصمت في الاجتماع، ولدينا ثلاثة تواريخ لها."
+                "en": "The trait I would name is silence in meetings, and I have three dates for it.",
+                "ar": "السمة التي أسميها هي الصمت في الاجتماعات، ولديّ ثلاثة تواريخ لها."
             },
             {
                 "who": "A",
-                "en": "The wording must not be harsh, because he will read it alone.",
-                "ar": "يجب ألّا تكون الصياغة جارحة، لأنه سيقرأها وحده."
+                "en": "That wording is harsh, and he will read it on his own at home.",
+                "ar": "تلك الصياغة قاسية، وسيقرأها وحده في بيته."
             },
             {
                 "who": "B",
-                "en": "Sensitivity to the client is part of the job, so it belongs in the review.",
-                "ar": "مراعاة العميل جزء من العمل، فمكانها التقييم."
+                "en": "Client sensitivity is part of this job and the review must say so.",
+                "ar": "الحساسية تجاه العميل جزء من هذا العمل، والتقييم يجب أن يقول ذلك."
             },
             {
                 "who": "A",
-                "en": "The change was subtle and only the numbers showed it.",
-                "ar": "التغيير طفيف ولم تظهره إلا الأرقام."
+                "en": "The change in his numbers was subtle, and only the table shows it.",
+                "ar": "التغير في أرقامه كان خفيًا، والجدول وحده يظهره."
             },
             {
                 "who": "B",
-                "en": "Then generic praise will not help, and we name the hour and the case.",
-                "ar": "إذن لن ينفع المديح العامّ، ونسمّي الساعة والحالة."
+                "en": "Generic praise tells him nothing; I want the hour and the case.",
+                "ar": "الثناء العام لا يقول له شيئًا؛ أريد الساعة والحالة."
             },
             {
                 "who": "A",
-                "en": "His handling of the complaint was calm and quick, and that should be said.",
-                "ar": "كانت معالجته للشكوى هادئة وسريعة، وهذا يجب أن يُقال."
+                "en": "His handling of a complaint: calm, same day, no escalation.",
+                "ar": "تعامله مع شكوى: هدوء، وفي اليوم نفسه، بلا تصعيد."
             },
             {
                 "who": "B",
-                "en": "The decision-making improved when one person was named.",
-                "ar": "تحسّن اتخاذ القرار حين سُمّي شخص واحد مسؤولًا."
+                "en": "Decision-making improved once one person was named as owner.",
+                "ar": "تحسّن اتخاذ القرار حين سُمّي شخص واحد مالكًا للملف."
             },
             {
                 "who": "A",
-                "en": "One late reply is not an indicator, and four in a month is.",
-                "ar": "ردّ متأخر واحد ليس قرينة، وأربعة في شهر قرينة."
+                "en": "Four late replies in one month is an indicator; a single one is noise.",
+                "ar": "أربعة ردود متأخرة في شهر واحد مؤشر؛ وردّ واحد ضجيج."
             },
             {
                 "who": "B",
-                "en": "A follow-up in writing is what makes the promise checkable.",
-                "ar": "المتابعة كتابةً هي ما يجعل الوعد قابلًا للتحقّق."
+                "en": "A written follow-up is what turns a promise into something you can check.",
+                "ar": "المتابعة المكتوبة هي ما يحول الوعد إلى شيء يمكن التحقق منه."
             },
             {
                 "who": "A",
-                "en": "Record the interaction, not your impression of it.",
-                "ar": "سجّل التفاعل لا انطباعك عنه."
+                "en": "Record the interaction itself, not your impression of it.",
+                "ar": "سجّل التفاعل نفسه، لا انطباعك عنه."
             },
             {
                 "who": "B",
-                "en": "The work was outstanding in two cases and ordinary in the rest.",
-                "ar": "العمل متميّز في حالتين وعادي في الباقي."
+                "en": "The work was outstanding twice and ordinary the rest of the time.",
+                "ar": "كان العمل متميزًا مرتين وعاديًا في بقية الوقت."
             },
             {
                 "who": "A",
-                "en": "Reliability is measured in weeks, not in one good day.",
-                "ar": "الموثوقية تُقاس بأسابيع لا بيوم جيد واحد."
+                "en": "Reliability is measured in weeks, and one good day is not a measurement.",
+                "ar": "الموثوقية تُقاس بالأسابيع، ويوم واحد جيد ليس قياسًا."
             },
             {
                 "who": "B",
-                "en": "He is a contributor on two of the four reports.",
-                "ar": "هو مساهم في اثنين من التقارير الأربعة."
+                "en": "Two of the four reports carry his name as a contributor.",
+                "ar": "اثنان من التقارير الأربعة يحملان اسمه كمساهم."
             },
             {
                 "who": "A",
-                "en": "The gain was modest and the effort behind it was not.",
-                "ar": "المكسب متواضع والجهد وراءه كبير."
+                "en": "What he gained was modest; what it cost him was not.",
+                "ar": "ما كسبه كان متواضعًا؛ وما كلفه لم يكن كذلك."
             },
             {
                 "who": "B",
-                "en": "Productivity rose after the second meeting was cut.",
-                "ar": "ارتفعت الإنتاجية بعد حذف الاجتماع الثاني."
+                "en": "Productivity rose after we cut the second meeting.",
+                "ar": "ارتفعت الإنتاجية بعد أن حذفنا الاجتماع الثاني."
             },
             {
                 "who": "A",
-                "en": "The most striking change came in the second week, not the first.",
-                "ar": "التغيير الواضح جدًّا جاء في الأسبوع الثاني لا الأول."
+                "en": "Week two is where the most striking movement is, not week one.",
+                "ar": "الأسبوع الثاني هو حيث الحركة الأبرز، لا الأول."
             },
             {
                 "who": "B",
-                "en": "The difference between the two months is stark, and we should say so.",
-                "ar": "الفرق بين الشهرين صارخ، ويجب أن نقول ذلك."
+                "en": "The two months are stark when you put them side by side.",
+                "ar": "الشهران صارخان حين تضعهما جنبًا إلى جنب."
             },
             {
                 "who": "A",
-                "en": "The number of late replies fell dramatically after June.",
-                "ar": "انخفض عدد الردود المتأخرة بشكل هائل بعد يونيو."
+                "en": "Late replies fell dramatically after June.",
+                "ar": "الردود المتأخرة انخفضت انخفاضًا هائلًا بعد يونيو."
             },
             {
                 "who": "B",
-                "en": "Write it as it is: he was genuinely pleased for the other team.",
-                "ar": "اكتبيها كما هي: فرح بصدق للفريق الآخر."
+                "en": "Write it plainly: he was genuinely glad for the other team.",
+                "ar": "اكتبها بوضوح: كان مسرورًا حقًا للفريق الآخر."
             }
         ]
     },
@@ -118,38 +118,38 @@ export const C1U16_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The second case was handled efficiently and the first was not, and both are in the file.",
-                "ar": "عولجت الحالة الثانية بكفاءة والأولى لا، والاثنتان في الملف."
+                "en": "The second case came out efficiently and the first did not, and the file shows both.",
+                "ar": "الحالة الثانية خرجت بكفاءة والأولى لم تخرج، والملف يظهر الاثنين."
             },
             {
                 "who": "B",
                 "en": "I would like to name one accomplishment before we go further.",
-                "ar": "أودّ أن أسمّي إنجازًا واحدًا قبل أن نمضي أبعد."
+                "ar": "أريد أن أسمّي إنجازًا واحدًا قبل أن نكمل."
             },
             {
                 "who": "A",
                 "en": "Name it, and then we will look at the month as a whole.",
-                "ar": "سمِّه، ثم ننظر إلى الشهر كله."
+                "ar": "سمّه، ثم ننظر إلى الشهر ككل."
             },
             {
                 "who": "B",
-                "en": "The willingness to take the harder case is what I ask to be seen.",
-                "ar": "الاستعداد لأخذ الحالة الأصعب هو ما أطلب أن يُرى."
+                "en": "Willingness matters more to me than results here, and he showed it.",
+                "ar": "الاستعداد يهمني هنا أكثر من النتائج، وقد أظهره."
             },
             {
                 "who": "A",
-                "en": "It is fair to ask for that, and I will say where I saw it.",
-                "ar": "من الإنصاف أن تطلب ذلك، وسأقول أين رأيته."
+                "en": "That is fair, and I will say where I saw it.",
+                "ar": "هذا منصف، وسأقول أين رأيته."
             },
             {
                 "who": "B",
-                "en": "The delegation failed because nobody knew who owned the file.",
-                "ar": "فشل الإسناد لأن أحدًا لم يعرف من يملك الملف."
+                "en": "Delegation broke down over one question: who owned the file.",
+                "ar": "التفويض انهار على سؤال واحد: من يملك الملف."
             },
             {
                 "who": "A",
-                "en": "That is true, and one manager will oversee both teams from June.",
-                "ar": "هذا صحيح، ومدير واحد سيشرف على الفريقين من يونيو."
+                "en": "From June, one manager oversees both teams.",
+                "ar": "من يونيو، مدير واحد يشرف على الفريقين."
             },
             {
                 "who": "B",
@@ -158,63 +158,63 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The coordinator writes the one page both teams read, so ask her.",
-                "ar": "المنسّقة تكتب الصفحة الواحدة التي يقرأها الفريقان، فاسألها."
+                "en": "Ask the coordinator: she writes the single page both teams read.",
+                "ar": "اسأل المنسقة: هي تكتب الصفحة الواحدة التي يقرأها الفريقان."
             },
             {
                 "who": "B",
                 "en": "I am passionate about the work and I have been quiet about the credit.",
-                "ar": "أنا شغوف بالعمل وقد صمتّ عن الفضل."
+                "ar": "أنا شغوف بالعمل وكنت صامتًا عن الفضل."
             },
             {
                 "who": "A",
-                "en": "The fix you built was innovative and too slow to repeat monthly.",
-                "ar": "كان الحل الذي بنيته مبتكرًا وبطيئًا جدًّا ليتكرّر شهريًا."
+                "en": "The fix you built was innovative and too slow to repeat every month.",
+                "ar": "الحل الذي بنيته كان مبتكرًا وأبطأ من أن يتكرر كل شهر."
             },
             {
                 "who": "B",
                 "en": "Then say what you expect next month, and I will say what I can do.",
-                "ar": "قولي ما تتوقّعينه الشهر القادم، وأقول ما أستطيع فعله."
+                "ar": "إذن قولي ما تتوقعينه الشهر القادم، وأقول ما أستطيع فعله."
             },
             {
                 "who": "A",
-                "en": "A meaningful note says what changed, not that all is well.",
-                "ar": "الملاحظة ذات معنى تقول ما تغيّر لا أن كل شيء بخير."
+                "en": "What a meaningful note does is say what changed; it does not say all is well.",
+                "ar": "ما تفعله الملاحظة ذات المعنى أنها تقول ما تغير؛ ولا تقول إن كل شيء بخير."
             },
             {
                 "who": "B",
                 "en": "Your expertise is in the second system and nobody else has it.",
-                "ar": "خبرتك المتخصّصة في النظام الثاني ولا يملكها غيرك."
+                "ar": "خبرتك في النظام الثاني ولا يملكها أحد غيرك."
             },
             {
                 "who": "A",
                 "en": "Then size up the second case with me before anything is written.",
-                "ar": "قِس حجم الحالة الثانية معي قبل أن يُكتب شيء."
+                "ar": "إذن قدّر الحالة الثانية معي قبل أن يُكتب شيء."
             },
             {
                 "who": "B",
-                "en": "Flag the missed deadline up today, while it can still be fixed.",
-                "ar": "نبّهي إلى الموعد الفائت اليوم، وهو ما يزال قابلًا للإصلاح."
+                "en": "Flag the missed deadline up today, before it becomes permanent.",
+                "ar": "ارفع الموعد الفائت اليوم، قبل أن يصبح دائمًا."
             },
             {
                 "who": "A",
-                "en": "I will think over the proposal tonight and answer on Monday.",
-                "ar": "سأفكّر في العرض الليلة وأجيب يوم الاثنين."
+                "en": "I will think it over and answer on Monday.",
+                "ar": "سأفكر في الأمر وأجيب الاثنين."
             },
             {
                 "who": "B",
                 "en": "Lately I have answered within a day, and that is new.",
-                "ar": "في الآونة الأخيرة صرت أجيب في يوم، وهذا جديد."
+                "ar": "مؤخرًا أجبت في غضون يوم، وهذا جديد."
             },
             {
                 "who": "A",
-                "en": "The review will follow shortly after the month closes, and I will read it.",
-                "ar": "سيأتي التقييم قريبًا بعد إغلاق الشهر، وسأقرأه."
+                "en": "The review follows shortly after the month closes, and I will read it.",
+                "ar": "التقييم يتبع إغلاق الشهر بقليل، وسأقرأه."
             },
             {
                 "who": "B",
                 "en": "Then we agree on one page, and you send it on Monday.",
-                "ar": "إذن نتفق على صفحة واحدة، وترسلينها يوم الاثنين."
+                "ar": "إذن نتفق على صفحة واحدة، وترسلها الاثنين."
             }
         ]
     },
@@ -228,62 +228,62 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "One page, three sentences, and no adjective without an example beside it.",
-                "ar": "صفحة واحدة، ثلاث جمل، ولا صفة بلا مثال بجانبها."
+                "ar": "صفحة واحدة، ثلاث جمل، ولا صفة بلا مثال إلى جانبها."
             },
             {
                 "who": "B",
                 "en": "Start with what improved, because that is the part he will believe.",
-                "ar": "ابدئي بما تحسّن، لأن ذلك هو ما سيصدّقه."
+                "ar": "ابدئي بما تحسّن، لأن ذلك هو الجزء الذي سيصدقه."
             },
             {
                 "who": "A",
-                "en": "It improved in June and it did not improve in July, and both are in the file.",
-                "ar": "تحسّن في يونيو ولم يتحسّن في يوليو، والاثنان في الملف."
+                "en": "It improved in June and not in July, and both months are in the file.",
+                "ar": "تحسّن في يونيو لا في يوليو، والشهران في الملف."
             },
             {
                 "who": "B",
-                "en": "Write the date beside each sentence, or it reads as an opinion.",
-                "ar": "اكتبي التاريخ بجانب كل جملة، وإلا قُرئت رأيًا."
+                "en": "Put the date beside each sentence or it reads as an opinion.",
+                "ar": "ضعي التاريخ إلى جانب كل جملة وإلا قُرئت كرأي."
             },
             {
                 "who": "A",
-                "en": "The first sentence names the behaviour, and the second names the hour.",
-                "ar": "الجملة الأولى تسمّي السلوك، والثانية تسمّي الساعة."
+                "en": "The first sentence names the behaviour and the second names the hour.",
+                "ar": "الجملة الأولى تسمي السلوك والثانية تسمي الساعة."
             },
             {
                 "who": "B",
-                "en": "And the third says what you expect, in one sentence he can repeat.",
-                "ar": "والثالثة تقول ما تتوقّعينه، في جملة يستطيع تكرارها."
+                "en": "The third says what you expect, in words he can repeat.",
+                "ar": "الثالثة تقول ما تتوقعه، بكلمات يستطيع تكرارها."
             },
             {
                 "who": "A",
-                "en": "I will flag up the deadline in the same sentence, so it cannot be missed.",
-                "ar": "سأنبّه إلى الموعد في الجملة نفسها، فلا يمكن أن يفوته."
+                "en": "I will flag the deadline up in the same sentence so it cannot be missed.",
+                "ar": "سأرفع الموعد في الجملة نفسها حتى لا يفوت."
             },
             {
                 "who": "B",
-                "en": "We size up the case together first, and then we write.",
-                "ar": "نقيس حجم الحالة معًا أولًا، ثم نكتب."
+                "en": "Size the case up with me first, then we write.",
+                "ar": "قدّر الحالة معي أولًا، ثم نكتب."
             },
             {
                 "who": "A",
-                "en": "Good. Then nothing in the page is a surprise on the day.",
-                "ar": "جيد. إذن لا شيء في الصفحة يكون مفاجأة في اليوم."
+                "en": "Good. Then nothing on the page is a surprise on the day.",
+                "ar": "جيد. إذن لا شيء في الصفحة مفاجأة في ذلك اليوم."
             },
             {
                 "who": "B",
-                "en": "He asked for a meeting, and he will get one before the page.",
-                "ar": "طلب اجتماعًا، وسيحصل عليه قبل الصفحة."
+                "en": "He asked for a meeting and he will have one before the page.",
+                "ar": "طلب اجتماعًا وسيحصل عليه قبل الصفحة."
             },
             {
                 "who": "A",
-                "en": "Say in the page that the meeting happened, and the date.",
-                "ar": "قل في الصفحة إن الاجتماع وقع، والتاريخ."
+                "en": "The page says the meeting happened, and gives the date.",
+                "ar": "الصفحة تقول إن الاجتماع حدث، وتذكر التاريخ."
             },
             {
                 "who": "B",
-                "en": "I will. And I will say what he answered, in his own words.",
-                "ar": "سأفعل. وسأقول ما أجاب به بكلماته."
+                "en": "I will, and I will give what he answered in his own words.",
+                "ar": "سأفعل، وسأذكر ما أجاب بكلماته."
             },
             {
                 "who": "A",
@@ -292,38 +292,38 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One more thing: the second team's coordinator asked to see it.",
-                "ar": "شيء آخر: منسّقة الفريق الثاني طلبت أن تراها."
+                "en": "One more thing: the second team's coordinator asked to see hers.",
+                "ar": "أمر آخر: منسقة الفريق الثاني طلبت أن ترى صفحتها."
             },
             {
                 "who": "A",
                 "en": "She can see her own page and not his, and that is the rule.",
-                "ar": "تستطيع أن ترى صفحتها لا صفحته، وهذه هي القاعدة."
+                "ar": "تستطيع رؤية صفحتها لا صفحته، وهذه هي القاعدة."
             },
             {
                 "who": "B",
-                "en": "Then I will send hers on Tuesday and his on Monday.",
-                "ar": "إذن سأرسل صفحتها الثلاثاء وصفحته الاثنين."
+                "en": "Then hers goes on Tuesday and his on Monday.",
+                "ar": "إذن صفحتها الثلاثاء وصفحته الاثنين."
             },
             {
                 "who": "A",
                 "en": "Do that, and keep the two files apart, because the names are close.",
-                "ar": "افعل ذلك، وأبقِ الملفين منفصلين، لأن الاسمين متقاربان."
+                "ar": "افعل ذلك، وافصل الملفين، لأن الاسمين متقاربان."
             },
             {
                 "who": "B",
                 "en": "The names are close and the cases are not, and that is worth saying.",
-                "ar": "الاسمان متقاربان والحالتان ليستا كذلك، وهذا يستحق أن يُقال."
+                "ar": "الاسمان متقاربان والحالتان لا، وهذا يستحق القول."
             },
             {
                 "who": "A",
                 "en": "Then the page is done, and I will read it before it goes out.",
-                "ar": "إذن الصفحة جاهزة، وسأقرأها قبل أن تُرسل."
+                "ar": "إذن الصفحة جاهزة، وسأقرأها قبل أن تخرج."
             },
             {
                 "who": "B",
-                "en": "I will send it tonight, and nothing goes out before you read it.",
-                "ar": "سأرسلها الليلة، ولا شيء يُرسل قبل أن تقرئيها."
+                "en": "I will send it tonight, and nothing leaves before you have read it.",
+                "ar": "سأرسلها الليلة، ولا شيء يخرج قبل أن تقرئيها."
             }
         ]
     }

@@ -138,7 +138,7 @@ export const C1U16_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"Sensitivity to the client is part of the job, so it belongs in the review.\""
+        "why": "\"Client sensitivity is part of this job and the review must say so.\""
     },
     {
         "kind": "listen",
@@ -151,7 +151,7 @@ export const C1U16_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"The delegation failed because nobody knew who owned the file.\""
+        "why": "\"Delegation broke down over one question: who owned the file.\""
     },
     {
         "kind": "listen",

@@ -168,10 +168,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, where does the personnel file go?", options: ["To the solicitor.", "Into the letter.", "To the contractor.", "To the customer."], answer: 0, why: '"The personnel file goes to the solicitor and not into the letter."' },
     ],
     D261: [
-        { q: "In Listening 1, what does the HR officer say is part of the job and not a bonus?", options: ["Sensitivity to the client.", "The second meeting.", "The wording of the review.", "The three dates."], answer: 0, why: '"Sensitivity to the client is part of the job, so it belongs in the review."' },
+        { q: "In Listening 1, what does the HR officer say is part of the job and not a bonus?", options: ["Sensitivity to the client.", "The second meeting.", "The wording of the review.", "The three dates."], answer: 0, why: '"Client sensitivity is part of this job and the review must say so."' },
     ],
     D262: [
-        { q: "In Listening 2, what failed because nobody knew who owned the file?", options: ["The delegation.", "The review.", "The meeting.", "The proposal."], answer: 0, why: '"The delegation failed because nobody knew who owned the file."' },
+        { q: "In Listening 2, what failed because nobody knew who owned the file?", options: ["The delegation.", "The review.", "The meeting.", "The proposal."], answer: 0, why: '"Delegation broke down over one question: who owned the file."' },
     ],
     D263: [
         { q: "In Listening 3, how many sentences does the page have?", options: ["Three.", "One.", "Two.", "Five."], answer: 0, why: '"One page, three sentences, and no adjective without an example beside it."' },
