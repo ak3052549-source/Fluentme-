@@ -164,6 +164,7 @@ for t in \
     c1u28_pilot_test \
     c1u29_pilot_test \
     c1u30_pilot_test \
+    c1u31_pilot_test \
     dialogue_reuse_test \
     card_dialogue_echo_test \
     card_headword_unique_test \

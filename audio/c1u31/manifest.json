@@ -1,0 +1,681 @@
+{
+    "unit": "C1U31",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U31-1-natural.mp3",
+            "text": "theoretical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θiəɹˈɛɾɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-1-slow.mp3",
+            "text": "theoretical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θiəɹˈɛɾɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-2-natural.mp3",
+            "text": "mathematical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌæθɪmˈæɾɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-2-slow.mp3",
+            "text": "mathematical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌæθɪmˈæɾɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-3-natural.mp3",
+            "text": "equation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ᵻkwˈeɪʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U31-3-slow.mp3",
+            "text": "equation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ᵻkwˈeɪʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U31-4-natural.mp3",
+            "text": "gravity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈævᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U31-4-slow.mp3",
+            "text": "gravity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈævᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U31-5-natural.mp3",
+            "text": "lens",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛnz"
+        },
+        {
+            "file": "public/wordaudio/C1U31-5-slow.mp3",
+            "text": "lens",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛnz"
+        },
+        {
+            "file": "public/wordaudio/C1U31-6-natural.mp3",
+            "text": "kit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U31-6-slow.mp3",
+            "text": "kit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U31-7-natural.mp3",
+            "text": "ink",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪŋk"
+        },
+        {
+            "file": "public/wordaudio/C1U31-7-slow.mp3",
+            "text": "ink",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪŋk"
+        },
+        {
+            "file": "public/wordaudio/C1U31-8-natural.mp3",
+            "text": "specimen",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɛsɪmən"
+        },
+        {
+            "file": "public/wordaudio/C1U31-8-slow.mp3",
+            "text": "specimen",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɛsɪmən"
+        },
+        {
+            "file": "public/wordaudio/C1U31-9-natural.mp3",
+            "text": "laser",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈeɪzɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-9-slow.mp3",
+            "text": "laser",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈeɪzɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-10-natural.mp3",
+            "text": "optical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːptɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-10-slow.mp3",
+            "text": "optical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːptɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-11-natural.mp3",
+            "text": "radar",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈeɪdɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-11-slow.mp3",
+            "text": "radar",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈeɪdɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-12-natural.mp3",
+            "text": "mode",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈoʊd"
+        },
+        {
+            "file": "public/wordaudio/C1U31-12-slow.mp3",
+            "text": "mode",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈoʊd"
+        },
+        {
+            "file": "public/wordaudio/C1U31-13-natural.mp3",
+            "text": "info",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnfoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-13-slow.mp3",
+            "text": "info",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnfoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-14-natural.mp3",
+            "text": "isolate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaɪsəlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U31-14-slow.mp3",
+            "text": "isolate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaɪsəlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U31-15-natural.mp3",
+            "text": "physician",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɪzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U31-15-slow.mp3",
+            "text": "physician",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɪzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U31-16-natural.mp3",
+            "text": "practitioner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹæktˈɪʃənɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-16-slow.mp3",
+            "text": "practitioner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹæktˈɪʃənɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-17-natural.mp3",
+            "text": "prescribe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɪskɹˈaɪb"
+        },
+        {
+            "file": "public/wordaudio/C1U31-17-slow.mp3",
+            "text": "prescribe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɪskɹˈaɪb"
+        },
+        {
+            "file": "public/wordaudio/C1U31-18-natural.mp3",
+            "text": "surgical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːdʒɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-18-slow.mp3",
+            "text": "surgical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːdʒɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-19-natural.mp3",
+            "text": "jet",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɛt"
+        },
+        {
+            "file": "public/wordaudio/C1U31-19-slow.mp3",
+            "text": "jet",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɛt"
+        },
+        {
+            "file": "public/wordaudio/C1U31-20-natural.mp3",
+            "text": "hook",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈʊk"
+        },
+        {
+            "file": "public/wordaudio/C1U31-20-slow.mp3",
+            "text": "hook",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈʊk"
+        },
+        {
+            "file": "public/wordaudio/C1U31-21-natural.mp3",
+            "text": "bug",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈʌɡ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-21-slow.mp3",
+            "text": "bug",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈʌɡ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-22-natural.mp3",
+            "text": "magnetic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mæɡnˈɛɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U31-22-slow.mp3",
+            "text": "magnetic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mæɡnˈɛɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U31-23-natural.mp3",
+            "text": "processor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɑːsɛsɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-23-slow.mp3",
+            "text": "processor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɑːsɛsɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-24-natural.mp3",
+            "text": "algorithm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈælɡɚɹˌɪθəm"
+        },
+        {
+            "file": "public/wordaudio/C1U31-24-slow.mp3",
+            "text": "algorithm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈælɡɚɹˌɪθəm"
+        },
+        {
+            "file": "public/wordaudio/C1U31-25-natural.mp3",
+            "text": "analytics",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌænɐlˈɪɾɪks"
+        },
+        {
+            "file": "public/wordaudio/C1U31-25-slow.mp3",
+            "text": "analytics",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌænɐlˈɪɾɪks"
+        },
+        {
+            "file": "public/wordaudio/C1U31-26-natural.mp3",
+            "text": "console",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːnsoʊl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-26-slow.mp3",
+            "text": "console",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːnsoʊl"
+        },
+        {
+            "file": "public/wordaudio/C1U31-27-natural.mp3",
+            "text": "manufacturing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌænjuːfˈæktʃɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-27-slow.mp3",
+            "text": "manufacturing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌænjuːfˈæktʃɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-28-natural.mp3",
+            "text": "overseas",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌoʊvɚsˈiːz"
+        },
+        {
+            "file": "public/wordaudio/C1U31-28-slow.mp3",
+            "text": "overseas",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌoʊvɚsˈiːz"
+        },
+        {
+            "file": "public/wordaudio/C1U31-29-natural.mp3",
+            "text": "syndrome",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪndɹoʊm"
+        },
+        {
+            "file": "public/wordaudio/C1U31-29-slow.mp3",
+            "text": "syndrome",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪndɹoʊm"
+        },
+        {
+            "file": "public/wordaudio/C1U31-30-natural.mp3",
+            "text": "pregnancy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɛɡnənsi"
+        },
+        {
+            "file": "public/wordaudio/C1U31-30-slow.mp3",
+            "text": "pregnancy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɛɡnənsi"
+        },
+        {
+            "file": "public/wordaudio/C1U31-31-natural.mp3",
+            "text": "kidney",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɪdni"
+        },
+        {
+            "file": "public/wordaudio/C1U31-31-slow.mp3",
+            "text": "kidney",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɪdni"
+        },
+        {
+            "file": "public/wordaudio/C1U31-32-natural.mp3",
+            "text": "limb",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U31-32-slow.mp3",
+            "text": "limb",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U31-33-natural.mp3",
+            "text": "come forward",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌm fˈɔːɹwɚd"
+        },
+        {
+            "file": "public/wordaudio/C1U31-33-slow.mp3",
+            "text": "come forward",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌm fˈɔːɹwɚd"
+        },
+        {
+            "file": "public/wordaudio/C1U31-34-natural.mp3",
+            "text": "press for",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɛs fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-34-slow.mp3",
+            "text": "press for",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɛs fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U31-35-natural.mp3",
+            "text": "stand up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈænd ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U31-35-slow.mp3",
+            "text": "stand up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈænd ˈʌp"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U31S-1-sentence.mp3",
+            "text": "The theoretical case was strong and the data were not there.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-2-sentence.mp3",
+            "text": "The mathematical error was one sign in the second line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-3-sentence.mp3",
+            "text": "The equation works only if the sample is random.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-4-sentence.mp3",
+            "text": "Gravity was measured twice and the two figures differ.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-5-sentence.mp3",
+            "text": "The lens was cleaned between every reading.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-6-sentence.mp3",
+            "text": "The kit costs less than one day in the lab.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-7-sentence.mp3",
+            "text": "The ink on the first printout had not dried.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-8-sentence.mp3",
+            "text": "The specimen was kept cold for eleven days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-9-sentence.mp3",
+            "text": "The laser reads the surface without touching it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-10-sentence.mp3",
+            "text": "The optical reading was sharper than the chemical one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-11-sentence.mp3",
+            "text": "The radar saw the cloud before the aircraft did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-12-sentence.mp3",
+            "text": "The second mode records for longer and reads less.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-13-sentence.mp3",
+            "text": "The info panel shows the last four readings.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-14-sentence.mp3",
+            "text": "They isolated the gene and then could not repeat it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-15-sentence.mp3",
+            "text": "A physician signed the form and never saw the patient.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-16-sentence.mp3",
+            "text": "The practitioner kept her own records for nine years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-17-sentence.mp3",
+            "text": "He prescribed the same dose to everyone in the trial.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-18-sentence.mp3",
+            "text": "The surgical team asked for the second scan before operating.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-19-sentence.mp3",
+            "text": "The jet carried the samples and lost two of them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-20-sentence.mp3",
+            "text": "The sensor is hooked to the wall above the bed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-21-sentence.mp3",
+            "text": "A bug in the export dropped every fourth row.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-22-sentence.mp3",
+            "text": "The magnetic field was strongest at the edge.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-23-sentence.mp3",
+            "text": "The processor was too slow to record both channels.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-24-sentence.mp3",
+            "text": "The algorithm found a pattern in nine of the ten files.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-25-sentence.mp3",
+            "text": "The analytics were done by a team that never saw the samples.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-26-sentence.mp3",
+            "text": "The console shows the temperature and nothing else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-27-sentence.mp3",
+            "text": "The manufacturing error was in the coating, not the design.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-28-sentence.mp3",
+            "text": "The samples were sent overseas and came back unusable.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-29-sentence.mp3",
+            "text": "The syndrome was named in 1962 and understood in 1998.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-30-sentence.mp3",
+            "text": "The trial excluded pregnancy from the start.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-31-sentence.mp3",
+            "text": "The kidney figures were the only ones that repeated.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-32-sentence.mp3",
+            "text": "The limb was measured before and after the treatment.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-33-sentence.mp3",
+            "text": "Two patients will come forward after publication.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-34-sentence.mp3",
+            "text": "Three journals pressed for the raw data.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U31S-35-sentence.mp3",
+            "text": "The finding did not stand up when the sample was doubled.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

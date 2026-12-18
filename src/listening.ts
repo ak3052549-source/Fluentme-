@@ -104,6 +104,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D305: [
         { q: "In Listening 3, what did streaming make worthless?", options: ["The discs sitting in the warehouse.", "The franchise fee paid in March.", "The cargo waiting at the port.", "The genetic patent from abroad."], answer: 0, why: '"Streaming emptied the disc warehouse in a season."' },
     ],
+    D306: [
+        { q: "In Listening 1, what was the measurement made with?", options: ["A kit you can buy.", "A machine built for the study.", "A borrowed instrument.", "A hospital scanner."], answer: 0, why: '"They measured gravity with a kit you can buy."' },
+    ],
+    D307: [
+        { q: "In Listening 2, how did the samples travel?", options: ["By jet.", "By road.", "By sea.", "They never travelled."], answer: 0, why: '"By jet, and two of them did not arrive."' },
+    ],
+    D308: [
+        { q: "In Listening 3, what would change the claim?", options: ["A second site, a second machine, and a number that repeats.", "A longer introduction, a second author, and a bigger journal.", "A different journal, a different title, and a shorter abstract.", "A second author, a longer appendix, and a corrected abstract."], answer: 0, why: '"A second site, a second machine, and a number that repeats."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2442,6 +2451,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D303: { a: 'محاسب', b: 'مؤسِّسة' },
     D304: { a: 'محاسب', b: 'مؤسِّسة' },
     D305: { a: 'محاسب', b: 'مؤسِّسة' },
+    D306: { a: 'صحافية', b: 'باحثة' },
+    D307: { a: 'صحافية', b: 'باحثة' },
+    D308: { a: 'صحافية', b: 'باحثة' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
