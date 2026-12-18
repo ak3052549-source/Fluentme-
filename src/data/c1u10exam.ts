@@ -2,75 +2,68 @@
 export const C1U10_EXAM = [
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The report ___ that the form was changed in June, and gives no figures.",
+        "prompt": "The report ___ that the form changed in June, and gives no figure.",
+        "q": "The report ___ that the form changed in June, and gives no figure.",
         "options": [
             "alleges",
-            "reinforces",
-            "derives",
-            "precedes"
+            "testifies",
+            "denounces",
+            "perceives"
         ],
         "answer": 0,
-        "why": "To allege is to say something is true without proof.",
-        "asked": true
+        "why": "To allege is to say something is true without proof."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The second paragraph was ___ cut before anyone outside saw it.",
+        "prompt": "The minutes prove the date, and one clerk will ___ to the guidance that never came.",
+        "q": "The minutes prove the date, and one clerk will ___ to the guidance that never came.",
         "options": [
-            "allegedly",
+            "testify",
+            "assert",
+            "perceive",
+            "reinforce"
+        ],
+        "answer": 0,
+        "why": "To testify is to give evidence."
+    },
+    {
+        "kind": "word",
+        "prompt": "Add a line of ___ for the clerk who took the calls.",
+        "q": "Add a line of ___ for the clerk who took the calls.",
+        "options": [
+            "compassion",
+            "recognition",
+            "appreciation",
+            "relevance"
+        ],
+        "answer": 0,
+        "why": "Compassion is sympathy for someone's difficulty."
+    },
+    {
+        "kind": "word",
+        "prompt": "The reviewers read the figures ___: two errors, both in our table.",
+        "q": "The reviewers read the figures ___: two errors, both in our table.",
+        "options": [
             "critically",
             "openly",
-            "broadly"
+            "broadly",
+            "reasonably"
         ],
         "answer": 0,
-        "why": "Allegedly marks a claim that is not yet proved.",
-        "asked": true,
-        "q": "The second paragraph was ___ cut before anyone outside saw it."
+        "why": "Critically means judging what is good or bad."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The report reads like ___ of the checks, not of the clerk.",
+        "prompt": "The rule ___ paying twice before June.",
+        "q": "The rule ___ paying twice before June.",
         "options": [
-            "an indictment",
-            "an appreciation",
-            "a recognition",
-            "a perception"
+            "prohibits",
+            "precedes",
+            "derives",
+            "reinforces"
         ],
         "answer": 0,
-        "why": "An indictment is a formal accusation.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "Two figures are ___ from the version the board read.",
-        "options": [
-            "absent",
-            "defensive",
-            "absurd",
-            "distinctive"
-        ],
-        "answer": 0,
-        "why": "Absent means not there.",
-        "asked": true,
-        "q": "Two figures are ___ from the version the board read."
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "We ___ on the first claim and it was withdrawn.",
-        "options": [
-            "pushed back",
-            "played down",
-            "stood up",
-            "pushed through"
-        ],
-        "answer": 0,
-        "why": "Push back means resist or argue against.",
-        "asked": true
+        "why": "To prohibit is to forbid."
     },
     {
         "kind": "grammar",
@@ -144,7 +137,7 @@ export const C1U10_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, how many checkable claims does the critique contain?",
+        "prompt": "In Listening 1, how much of the reply can be checked?",
         "options": [
             "One.",
             "Two.",
@@ -152,13 +145,13 @@ export const C1U10_EXAM = [
             "None."
         ],
         "answer": 0,
-        "why": "\"Then the critique has one checkable claim and one piece of rhetoric.\"",
+        "why": "\"Then our reply has one checkable claim and one piece of rhetoric to answer.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what did the office perceive the review as?",
+        "prompt": "In Listening 2, what did the office take the review to be?",
         "options": [
             "An attack.",
             "A favour.",
@@ -166,7 +159,7 @@ export const C1U10_EXAM = [
             "A record."
         ],
         "answer": 0,
-        "why": "\"The office perceived the review as an attack, and I understand why.\"",
+        "why": "\"The office perceived it as an attack, and a concession will read as weakness to them.\"",
         "listenIndex": 2
     },
     {

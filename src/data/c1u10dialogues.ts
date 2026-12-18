@@ -9,103 +9,103 @@ export const C1U10_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The report alleges that the form was changed in June, and it gives no figures.",
-                "ar": "يزعم التقرير أن الاستمارة غُيّرت في يونيو، ولا يعطي أرقامًا."
+                "en": "The critique landed this morning, and I want to know which parts of it we can answer.",
+                "ar": "وصل النقد هذا الصباح، وأريد أن أعرف أي أجزائه نستطيع الرد عليها."
             },
             {
                 "who": "B",
-                "en": "Is the assertion checkable?",
-                "ar": "هل الزعم الجازم قابل للتحقق؟"
+                "en": "Some of it is assertion and some of it is fact, and the two need different replies.",
+                "ar": "بعضه ادعاء وبعضه واقعة، والاثنان يحتاجان ردّين مختلفين."
             },
             {
                 "who": "A",
-                "en": "The line was allegedly removed before the review, and I can check that today.",
-                "ar": "السطر أُزيل بحسب الزعم قبل المراجعة، وأستطيع التحقق من ذلك اليوم."
+                "en": "Start with the part that has evidence behind it. We can denounce the rest later.",
+                "ar": "ابدأ بالجزء الذي خلفه دليل. يمكننا أن نشجب الباقي لاحقًا."
             },
             {
                 "who": "B",
-                "en": "Then the critique has one checkable claim and one piece of rhetoric.",
-                "ar": "إذن في المراجعة النقدية ادعاء واحد قابل للتحقق وبلاغة."
+                "en": "They allege that the form changed in June and give no figure for it.",
+                "ar": "يزعمون أن النموذج تغيّر في يونيو ولا يعطون رقمًا لذلك."
             },
             {
                 "who": "A",
-                "en": "They denounced the decision in the same week, before they asked us anything.",
-                "ar": "شجبوا القرار في الأسبوع نفسه، قبل أن يسألونا أي شيء."
+                "en": "Do we have the figure?",
+                "ar": "هل لدينا الرقم؟"
             },
             {
                 "who": "B",
-                "en": "The answer has to be diplomatic and still clear.",
-                "ar": "يجب أن يكون الجواب دبلوماسيًا ومع ذلك واضحًا."
+                "en": "We do, and the change was allegedly agreed by the office that is now complaining.",
+                "ar": "لدينا، والتغيير وُوفق عليه كما يُقال من المكتب الذي يشتكي الآن."
             },
             {
                 "who": "A",
-                "en": "My first reply was defensive and answered nothing. I am not sending it.",
-                "ar": "كان ردي الأول دفاعيًا ولم يجب عن شيء. لن أرسله."
+                "en": "That is worth saying, if we can prove it.",
+                "ar": "هذا يستحق أن يُقال، إن استطعنا إثباته."
             },
             {
                 "who": "B",
-                "en": "The report is an indictment of the checks, not of the clerk.",
-                "ar": "التقرير اتهام رسمي للفحص، لا للموظف."
+                "en": "The minutes prove the date, and one clerk will testify to the guidance that never came.",
+                "ar": "المحضر يثبت التاريخ، وموظف واحد سيشهد على الإرشادات التي لم تصل قط."
             },
             {
                 "who": "A",
-                "en": "Two clerks will testify that the guidance never arrived.",
-                "ar": "سيشهد موظفان بأن الإرشادات لم تصل قطّ."
+                "en": "Then our reply has one checkable claim and one piece of rhetoric to answer.",
+                "ar": "إذن ردنا عليه مطالبة واحدة قابلة للتحقق وقطعة خطابة واحدة."
             },
             {
                 "who": "B",
-                "en": "Is that relevant to the claim about June?",
-                "ar": "هل لذلك صلة بالادعاء عن يونيو؟"
+                "en": "There is a fourth part with no relevance to June: my tone in the meeting.",
+                "ar": "هناك جزء رابع لا صلة له بيونيو: نبرتي في الاجتماع."
             },
             {
                 "who": "A",
-                "en": "The relevance of the second figure is not explained at all.",
-                "ar": "مدى صلة الرقم الثاني غير مفسَّر على الإطلاق."
+                "en": "The rhetoric is what people will remember, whatever we answer.",
+                "ar": "الخطابة هي ما سيتذكره الناس، أيًّا كان ردنا."
             },
             {
                 "who": "B",
-                "en": "Then say that, in one sentence, without adjectives.",
-                "ar": "إذن قولي ذلك، في جملة واحدة، بلا صفات."
+                "en": "Then be diplomatic in the first paragraph and blunt in the third.",
+                "ar": "كوني دبلوماسية في الفقرة الأولى وصريحة في الثالثة."
             },
             {
                 "who": "A",
-                "en": "The public discourse moved on before the review ended.",
-                "ar": "انتقل الخطاب العام إلى موضوع آخر قبل أن تنتهي المراجعة."
+                "en": "My first draft was defensive and I am not sending it.",
+                "ar": "مسودتي الأولى كانت دفاعية ولن أرسلها."
             },
             {
                 "who": "B",
-                "en": "It always does. What survives is the record.",
-                "ar": "هذا ما يحدث دائمًا. الذي يبقى هو السجل."
+                "en": "It read as an indictment of the clerks, and they did nothing wrong.",
+                "ar": "قُرئت كتهمة للموظفين، وهم لم يخطئوا."
             },
             {
                 "who": "A",
-                "en": "The answer has a distinctive shape: it admits the cost first.",
-                "ar": "للجواب شكل مميّز: يعترف بالثمن أولًا."
+                "en": "Then the letter to the clerks matters more than the discourse in the newspaper, which has moved on to the delay.",
+                "ar": "إذن خطاب الموظفين يهم أكثر من الحديث في الجريدة، وقد انتقل إلى التأخير."
             },
             {
                 "who": "B",
-                "en": "Then write the letter of appreciation to the clerk before the reply.",
-                "ar": "إذن اكتبي رسالة التقدير إلى الموظف قبل الرد."
+                "en": "It always moves on. The record is what survives, not the column.",
+                "ar": "هو ينتقل دائمًا. السجل هو ما يبقى، لا المقال."
             },
             {
                 "who": "A",
-                "en": "The checks were done in accordance with the guidance, and that is in the file.",
-                "ar": "أُجريت الفحوص بمطابقة تامة للإرشادات، وذلك في الملف."
+                "en": "The record has a distinctive weakness: the report never says what should have happened instead.",
+                "ar": "في السجل ضعف مميّز: التقرير لا يقول قط ما كان ينبغي أن يحدث بدلًا من ذلك."
             },
             {
                 "who": "B",
-                "en": "Good. Then the claim that nobody noticed is absurd, and you can say so.",
-                "ar": "جيد. إذن الزعم بأن أحدًا لم يلاحظ منافٍ للعقل، ويمكنك قول ذلك."
+                "en": "And a distinctive strength: it names the date.",
+                "ar": "وميزة مميّزة: يذكر التاريخ."
             },
             {
                 "who": "A",
-                "en": "The figures were absent from the first draft, and that is my fault.",
-                "ar": "كانت الأرقام غائبة عن المسودة الأولى، وهذا خطئي."
+                "en": "I want to send the clerk a letter of appreciation before we publish anything.",
+                "ar": "أريد أن أرسل للموظف خطاب تقدير قبل أن ننشر أي شيء."
             },
             {
                 "who": "B",
-                "en": "Then the reply shows compassion without excusing the fault.",
-                "ar": "إذن يُظهر الرد تعاطفًا دون أن يعذر العيب."
+                "en": "Do that first. A reply that thanks the people it corrects is read differently.",
+                "ar": "افعلي ذلك أولًا. الرد الذي يشكر من يصحّحهم يُقرأ بشكل مختلف."
             }
         ]
     },
@@ -118,103 +118,103 @@ export const C1U10_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Contrary to the first report, the forms were checked in May.",
-                "ar": "خلافًا للتقرير الأول، فُحصت النماذج في مايو."
+                "en": "The review is out, and half of it is wrong.",
+                "ar": "المراجعة صدرت، ونصفها خطأ."
             },
             {
                 "who": "B",
-                "en": "So half of the criticism is wrong and half of it is ours.",
-                "ar": "إذن نصف النقد خاطئ ونصفه لنا."
+                "en": "Which half?",
+                "ar": "أي نصف؟"
             },
             {
                 "who": "A",
-                "en": "The second option is a serious contender, and the review is right about its cost.",
-                "ar": "الخيار الثاني منافس جدّي، والمراجعة محقة في كلفته."
+                "en": "The first report is wrong on one point: contrary to it, the forms were checked in May.",
+                "ar": "التقرير الأول مخطئ في نقطة واحدة: خلافًا له، فُحصت النماذج في مايو."
             },
             {
                 "who": "B",
-                "en": "The team asked for recognition, not for an apology.",
-                "ar": "طلب الفريق اعترافًا بالفضل، لا اعتذارًا."
+                "en": "So one criticism is answered and the other is ours.",
+                "ar": "إذن انتقاد واحد أُجيب والآخر علينا."
             },
             {
                 "who": "A",
-                "en": "The office perceived the review as an attack, and I understand why.",
-                "ar": "نظر المكتب إلى المراجعة على أنها هجوم، وأفهم لماذا."
+                "en": "Then we concede the cost, which is right, and treat the second option as a serious contender.",
+                "ar": "إذن نسلّم بالكلفة، وهي صحيحة، ونتعامل مع الخيار الثاني كمنافس جدي."
             },
             {
                 "who": "B",
-                "en": "The perception mattered as much as the facts, and we ignored it.",
-                "ar": "كان للانطباع وزن الوقائع نفسها، وقد تجاهلناه."
+                "en": "The office perceived it as an attack, and a concession will read as weakness to them.",
+                "ar": "اعتبر المكتب الأمر هجومًا، والتسليم سيُقرأ عندهم كضعف."
             },
             {
                 "who": "A",
-                "en": "An outside observer would have seen the gap in April.",
-                "ar": "لو كان هناك مراقب خارجي لرأى الفجوة في أبريل."
+                "en": "The perception matters, and we ignored it for a month.",
+                "ar": "التصور يهم، ونحن تجاهلناه شهرًا."
             },
             {
                 "who": "B",
-                "en": "Then say that we should have had one.",
-                "ar": "إذن قولي إنه كان يجب أن يكون لدينا مراقب خارجي."
+                "en": "An observer from outside would have spotted the gap back in April.",
+                "ar": "مراقب من الخارج كان سيلاحظ الفجوة في أبريل الماضي."
             },
             {
                 "who": "A",
-                "en": "The chair spoke openly about the delay, which helped.",
-                "ar": "تحدّث الرئيس علنًا عن التأخير، وهذا ساعد."
+                "en": "Then the meeting is where we repair that: the chair talked openly about the delay, and it helped more than the memo.",
+                "ar": "إذن الاجتماع هو مكان إصلاح ذلك: تحدث الرئيس بصراحة عن التأخير، وهذا ساعد أكثر من المذكرة."
             },
             {
                 "who": "B",
-                "en": "The review read the figures critically and found two errors.",
-                "ar": "فحصت المراجعة الأرقام فحصًا نقديًا فوجدت خطأين."
+                "en": "It helped, and it does not answer the figures. The reviewers read them critically: two errors, both in our table.",
+                "ar": "ساعد، لكنه لا يجيب عن الأرقام. قرأها المراجعون نقديًا: خطآن، وكلاهما في جدولنا."
             },
             {
                 "who": "A",
-                "en": "Broadly, the criticism was right about the timing.",
-                "ar": "على وجه العموم، كان النقد محقًا في التوقيت."
+                "en": "Two errors in a table we signed, and one of them is absurd.",
+                "ar": "خطآن في جدول وقّعناه، وأحدهما سخيف."
             },
             {
                 "who": "B",
-                "en": "And wrong about the clerk.",
-                "ar": "وخاطئًا في شأن الموظف."
+                "en": "In accordance with the guidance, we checked every fifth form and not every one.",
+                "ar": "وفقًا للإرشادات، فحصنا كل نموذج خامس لا كل نموذج."
             },
             {
                 "who": "A",
-                "en": "The office answered reasonably and quickly, and nobody recorded it.",
-                "ar": "أجاب المكتب بشكل معقول وسريع، ولم يسجّل أحد ذلك."
+                "en": "That is the answer to the charge of laziness, and it is in the file.",
+                "ar": "هذا هو الرد على تهمة التقصير، وهو في الملف."
             },
             {
                 "who": "B",
-                "en": "Two more figures reinforce the same point.",
-                "ar": "رقمان آخران يقوّيان النقطة نفسها."
+                "en": "It answers laziness, and not the two figures absent from the version the board read. That is on me.",
+                "ar": "هو يجيب عن التقصير، لا عن الرقمين الغائبين عن النسخة التي قرأها المجلس. وهذا خطئي."
             },
             {
                 "who": "A",
-                "en": "The rule prohibits a second payment before June, and that is the real constraint.",
-                "ar": "تحظر القاعدة دفعة ثانية قبل يونيو، وهذا هو القيد الحقيقي."
+                "en": "Then the reply says the figures were absent, and notes that the complaint preceded the review, and by two months.",
+                "ar": "إذن يقول الرد إن الرقمين كانا غائبين، وينبّه إلى أن الشكوى سبقت المراجعة، وبشهرين."
             },
             {
                 "who": "B",
-                "en": "The complaint preceded the review by two months.",
-                "ar": "سبقت الشكوى المراجعة بشهرين."
+                "en": "Then we answer the timing and the figures, and we accept the rest.",
+                "ar": "إذن نجيب عن التوقيت والأرقام، ونقبل الباقي."
             },
             {
                 "who": "A",
-                "en": "The figure derives from the second quarter, not from June.",
-                "ar": "الرقم مستمد من الربع الثاني، لا من يونيو."
+                "en": "Broadly, the criticism about the delay is right.",
+                "ar": "بشكل عام، الانتقاد بشأن التأخير صحيح."
             },
             {
                 "who": "B",
-                "en": "Then we answer the timing and the figure, and we accept the rest.",
-                "ar": "إذن نجيب عن التوقيت والرقم، ونقبل الباقي."
+                "en": "And we should say so reasonably, without the anger of the first draft.",
+                "ar": "ويجب أن نقول ذلك بعقلانية، بلا غضب المسودة الأولى."
             },
             {
                 "who": "A",
-                "en": "We had to push back on the first claim before it was withdrawn.",
-                "ar": "اضطررنا إلى مقاومة الادعاء الأول قبل أن يُسحب."
+                "en": "The team asked for recognition of the extra work, and they deserve it.",
+                "ar": "الفريق طلب تقديرًا للعمل الإضافي، وهم يستحقونه."
             },
             {
                 "who": "B",
-                "en": "And the chair stood up for the clerk in the meeting.",
-                "ar": "ودافع الرئيس عن الموظف في الاجتماع."
+                "en": "Then give it, and add a line of compassion for the clerk who took the calls.",
+                "ar": "إذن أعطهم ذلك، وأضف سطرًا من التعاطف للموظف الذي تلقى الاتصالات."
             }
         ]
     },
@@ -227,68 +227,68 @@ export const C1U10_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The first reply played down the delay, and it made the second week worse.",
-                "ar": "هوّن الرد الأول من شأن التأخير، وزاد الأمر سوءًا في الأسبوع الثاني."
+                "en": "Here is the second reply, and it does the opposite of the first.",
+                "ar": "هذا هو الرد الثاني، وهو يفعل عكس الأول."
             },
             {
                 "who": "B",
-                "en": "Then the second reply does the opposite and says the number.",
-                "ar": "إذن يفعل الرد الثاني العكس ويقول الرقم."
+                "en": "The first reply played down the delay, and it made the second week worse.",
+                "ar": "الرد الأول هوّن من التأخير، وجعل الأسبوع الثاني أسوأ."
             },
             {
                 "who": "A",
-                "en": "Having checked the two tables, I found the error was ours in both.",
-                "ar": "بعد فحص الجدولين، وجدت أن الخطأ خطؤنا في كليهما."
+                "en": "This one says the number in the first line and repeats it in the table.",
+                "ar": "هذا يقول الرقم في السطر الأول ويعيده في الجدول."
+            },
+            {
+                "who": "B",
+                "en": "Good. I have two more figures that reinforce it.",
+                "ar": "جيد. لديّ رقمان آخران يعززان ذلك."
+            },
+            {
+                "who": "A",
+                "en": "The rule prohibits paying twice before June, and that is the whole constraint.",
+                "ar": "القاعدة تحظر الدفع مرتين قبل يونيو، وهذا هو القيد كله."
+            },
+            {
+                "who": "B",
+                "en": "Then the number needs the rule beside it: say when the complaint arrived and what the rule allows.",
+                "ar": "إذن يحتاج الرقم إلى القاعدة إلى جانبه: قولي متى وصلت الشكوى وما تسمح به القاعدة."
+            },
+            {
+                "who": "A",
+                "en": "I did, and having checked the two tables I found the error was ours in both.",
+                "ar": "فعلت، وبعد فحص الجدولين وجدت أن الخطأ خطؤنا في الاثنين."
             },
             {
                 "who": "B",
                 "en": "Then say it before they say it again.",
-                "ar": "إذن قوليه قبل أن يقولوه مرة أخرى."
+                "ar": "قوليها قبل أن يقولوها مرة أخرى."
             },
             {
                 "who": "A",
-                "en": "Answering the letter, the office admitted the delay and named the clerk who found it.",
-                "ar": "ردًّا على الخطاب، اعترف المكتب بالتأخير وسمّى الموظف الذي اكتشفه."
+                "en": "The number derives from the second quarter, which is why the first table is right.",
+                "ar": "الرقم مستمد من الربع الثاني، ولهذا الجدول الأول صحيح."
             },
             {
                 "who": "B",
-                "en": "Good. The clerk should be named in the first paragraph.",
-                "ar": "جيد. ينبغي أن يُسمّى الموظف في الفقرة الأولى."
+                "en": "And the first claim we pushed back on cost us a week before they withdrew it.",
+                "ar": "والمطالبة الأولى التي اعترضنا عليها كلفتنا أسبوعًا قبل أن يسحبوها."
             },
             {
                 "who": "A",
-                "en": "The figures were checked in June, leaving two errors in the second table.",
-                "ar": "فُحصت الأرقام في يونيو، فبقي خطآن في الجدول الثاني."
+                "en": "The chair stood up for the clerk in front of everyone, and the clerk heard it.",
+                "ar": "دافع الرئيس عن الموظف أمام الجميع، والموظف سمع ذلك."
             },
             {
                 "who": "B",
-                "en": "Two errors, two sentences, no excuses.",
-                "ar": "خطآن، وجملتان، وبلا أعذار."
-            },
-            {
-                "who": "A",
-                "en": "Written in March, the rule reached the north in June.",
-                "ar": "كُتبت القاعدة في مارس، ووصلت الشمال في يونيو."
-            },
-            {
-                "who": "B",
-                "en": "That sentence explains the whole complaint, and nobody wrote it before today.",
-                "ar": "تلك الجملة تفسّر الشكوى كلها، ولم يكتبها أحد قبل اليوم."
-            },
-            {
-                "who": "A",
-                "en": "The review deserves credit for finding it.",
-                "ar": "المراجعة تستحق الفضل لأنها وجدته."
-            },
-            {
-                "who": "B",
-                "en": "Then give the credit in the same paragraph as the correction.",
-                "ar": "إذن أعطي التقدير في الفقرة نفسها مع التصحيح."
+                "en": "That matters more than the reply.",
+                "ar": "هذا يهم أكثر من الرد."
             },
             {
                 "who": "A",
                 "en": "A reply that corrects and credits is harder to dismiss.",
-                "ar": "الرد الذي يصحّح ويعطي التقدير يصعب تجاهله."
+                "ar": "الرد الذي يصحّح وينسب الفضل يصعب تجاهله."
             },
             {
                 "who": "B",
@@ -297,18 +297,18 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The letter goes out on Monday, with the tables attached.",
-                "ar": "يُرسل الخطاب يوم الاثنين، والجداول مرفقة."
+                "en": "Then it goes out on Monday, with the tables attached.",
+                "ar": "إذن يُرسل الاثنين، والجداول مرفقة."
             },
             {
                 "who": "B",
-                "en": "With the tables and the two sentences, nothing else.",
-                "ar": "مع الجداول والجملتين، ولا شيء آخر."
+                "en": "With the tables and the two sentences, and nothing else.",
+                "ar": "بالجداول والجملتين فقط، ولا شيء غير ذلك."
             },
             {
                 "who": "A",
                 "en": "The complaint will not be withdrawn, and that is not the aim.",
-                "ar": "لن تُسحب الشكوى، وليس ذلك الهدف."
+                "ar": "الشكوى لن تُسحب، وليس هذا هو الهدف."
             },
             {
                 "who": "B",
@@ -318,12 +318,12 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we have done what a reply can do.",
-                "ar": "إذن فعلنا ما يستطيعه الرد."
+                "ar": "إذن فعلنا ما يستطيعه رد."
             },
             {
                 "who": "B",
                 "en": "And we will do it again in June, in public.",
-                "ar": "وسنفعله مرة أخرى في يونيو، علنًا."
+                "ar": "وسنفعلها مرة أخرى في يونيو، علنًا."
             }
         ]
     }
