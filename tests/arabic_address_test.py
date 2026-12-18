@@ -16,6 +16,21 @@ check that gets switched off.
 The addressee is resolved the way speaker_gender_test resolves it: A and C are
 voiced as women and B as a man in every recording, so the letter the other
 speaker is recorded in is the addressee's gender.
+
+What it covers: an imperative whose masculine form cannot be read as anything
+else. What it does not cover, and now stays silent about rather than guessing:
+
+  * a masculine form that begins with hamza (أرسل, أعد), because the same letters
+    spell the first person perfect: unit 16's D263:16 said "I will send" and the
+    check named it as a masculine imperative given to a woman, which was wrong,
+    and a wrong instruction is worse than silence;
+  * the number of the address, so a dual imperative passes as long as its gender
+    is right;
+  * a pronoun attached to a verb, so تنقضانها passes;
+  * a masculine imperative written with the feminine suffix present in the line
+    for another reason.
+
+A reader found the dual and the pronoun faults; the check is silent about both.
 """
 import glob
 import io
@@ -101,6 +116,9 @@ def main():
                     to_woman = other in WOMEN
                 toks = set(tokens(line['ar']))
                 for masc, fem in prs:
+                    if masc.startswith('\u0623'):
+                        # hamza-initial: the same letters are the first person perfect
+                        continue
                     if to_woman and masc in toks and fem not in toks:
                         bad.append((unit, d['id'], i, 'to a woman: %s, not %s' % (masc, fem), line['ar'][:70]))
                     elif not to_woman and fem in toks and masc not in toks:
