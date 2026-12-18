@@ -1,328 +1,329 @@
+// C1U6 dialogues.
 export const C1U6_DIALOGUES = [
     {
         "id": "D231",
         "title_ar": "ما احتمال أن يتكرّر",
-        "title_en": "How likely it is to happen again",
+        "title_en": "What are the odds of it again",
         "scene_ar": "مديرة المخاطر ورئيسها يقرآن سجلّ التأخيرات، ويسألانه عن الاحتمال لا عن القصة.",
         "book_ref": "",
         "lines": [
             {
                 "who": "A",
-                "en": "The likelihood of a second delay is high, and nobody has priced it.",
-                "ar": "احتمال تأخير ثانٍ عالٍ، ولم يقدّره أحد."
+                "en": "What is the likelihood of a third delay?",
+                "ar": "وما احتمال تأخير ثالث؟"
             },
             {
                 "who": "B",
-                "en": "Then price it now, in front of me, and do not round it down.",
-                "ar": "إذن قدّريه الآن أمامي، ولا تقرّبيه نزولًا."
+                "en": "Higher than the last report said, and the odds were never the problem.",
+                "ar": "أعلى مما قاله التقرير الأخير، والاحتمالات لم تكن المشكلة قط."
             },
             {
                 "who": "A",
-                "en": "The odds changed the week the second supplier withdrew.",
-                "ar": "تغيّرت الاحتمالات في الأسبوع الذي انسحب فيه المورّد الثاني."
+                "en": "Then what was?",
+                "ar": "فما كانت إذن؟"
             },
             {
                 "who": "B",
-                "en": "The probability was low and the impact was not, so the risk stayed.",
-                "ar": "كانت الاحتمالية منخفضة والأثر لم يكن، فبقي الخطر."
+                "en": "The incidence of delays in that month, which nobody counted.",
+                "ar": "معدّل حدوث التأخيرات في ذلك الشهر، ولم يحصه أحد."
             },
             {
                 "who": "A",
-                "en": "The incidence of missed inspections fell after March.",
-                "ar": "انخفض معدّل حدوث التفتيشات الفائتة بعد مارس."
+                "en": "Is it common across the network?",
+                "ar": "وهل هو شائع في الشبكة كلها؟"
             },
             {
                 "who": "B",
-                "en": "And the prevalence of late payments did not fall at all.",
-                "ar": "وانتشار الدفعات المتأخرة لم ينخفض إطلاقًا."
+                "en": "Its prevalence is highest on the two lines we share with the other operator.",
+                "ar": "انتشاره أعلى على الخطين اللذين نتشاركهما مع المشغل الآخر."
             },
             {
                 "who": "A",
-                "en": "The delay was predictable, and it was predicted.",
-                "ar": "كان التأخير متوقّعًا، وقد تُوقّع فعلًا."
+                "en": "So what probability do we put in the plan?",
+                "ar": "فأي احتمالية نضعها في الخطة؟"
             },
             {
                 "who": "B",
-                "en": "Where was it predicted, and by whom?",
-                "ar": "أين تُوقّع، ومن توقّعه؟"
+                "en": "Point two, and it is potentially worse if the second payment slips.",
+                "ar": "نقطتان، وقد يكون أسوأ ربما إذا تأخرت الدفعة الثانية."
             },
             {
                 "who": "A",
-                "en": "In the minutes of June, by the finance officer, in one line.",
-                "ar": "في محضر يونيو، من الموظف المالي، في سطر واحد."
+                "en": "Is that predictable?",
+                "ar": "وهل ذلك متوقّع؟"
             },
             {
                 "who": "B",
-                "en": "Then that line is the first thing we read in the next meeting.",
-                "ar": "إذن ذلك السطر هو أول ما نقرأه في الاجتماع القادم."
+                "en": "Predictable, yes. We have three years of the same pattern.",
+                "ar": "متوقّع، نعم. لدينا ثلاث سنوات من النمط نفسه."
             },
             {
                 "who": "A",
-                "en": "The second payment is potentially the end of the project.",
-                "ar": "الدفعة الثانية ربما تكون نهاية المشروع."
+                "en": "What does an adverse month look like?",
+                "ar": "وكيف يبدو الشهر السلبي؟"
             },
             {
                 "who": "B",
-                "en": "Potentially is doing a lot of work there. Say what ends and when.",
-                "ar": "كلمة «ربما» تحمل كثيرًا هنا. قل ما ينتهي ومتى."
+                "en": "Two cancellations and a delivery that arrives late: that is the whole of it.",
+                "ar": "إلغاءان وتسليم متأخر: هذا كل الأمر."
             },
             {
                 "who": "A",
-                "en": "The second team ends in June if the payment does not arrive.",
-                "ar": "ينتهي الفريق الثاني في يونيو إن لم تصل الدفعة."
+                "en": "And the disruption to the timetable?",
+                "ar": "والتعطيل في الجدول؟"
             },
             {
                 "who": "B",
-                "en": "Write June, and write what we do in May to avoid it.",
-                "ar": "اكتب يونيو، واكتب ما نفعله في مايو لتجنّبه."
+                "en": "One week, unless the second line disrupts the first, which it has before.",
+                "ar": "أسبوع، إلا إذا عطّل الخط الثاني الأول، وقد فعلها من قبل."
             },
             {
                 "who": "A",
-                "en": "The risk was visible in the minutes a year ago.",
-                "ar": "كان الخطر ظاهرًا في المحضر قبل سنة."
+                "en": "Is the problem acute or chronic?",
+                "ar": "فهل المشكلة حادّة أم مزمنة؟"
             },
             {
                 "who": "B",
-                "en": "Then it is a failure of reading, not of forecasting.",
-                "ar": "إذن هو إخفاق في القراءة، لا في التوقّع."
+                "en": "Chronic, with acute weeks inside it, and the plan treats it as neither.",
+                "ar": "مزمنة، وفيها أسابيع حادّة، والخطة لا تعاملها كواحدة منهما."
             },
             {
                 "who": "A",
-                "en": "The acute problem is the unpaid team, not the budget.",
-                "ar": "المشكلة الحادّة هي الفريق غير المدفوع، لا الميزانية."
+                "en": "How fragile is the March date?",
+                "ar": "وما مدى هشاشة موعد مارس؟"
             },
             {
                 "who": "B",
-                "en": "And the chronic problem is that nobody owns the risk.",
-                "ar": "والمشكلة المزمنة أن لا أحد يملك الخطر."
+                "en": "Fragile enough that one sick driver makes it visible to everybody.",
+                "ar": "هشّ إلى حد أن سائقًا مريضًا واحدًا يجعله ظاهرًا للجميع."
             },
             {
                 "who": "A",
-                "en": "I will write both on one page and bring it to the panel.",
-                "ar": "سأكتب الاثنتين في صفحة واحدة وأجيء بها إلى اللجنة."
+                "en": "Who signs that sentence?",
+                "ar": "ومن يوقّع تلك الجملة؟"
             },
             {
                 "who": "B",
-                "en": "Bring the page and the name of the person who owns it.",
-                "ar": "أحضري الصفحة واسم من يملك الخطر."
+                "en": "I do, and I will date it.",
+                "ar": "أنا، وسأضع عليه تاريخًا."
             }
         ]
     },
     {
         "id": "D232",
         "title_ar": "ما يتحمّله الجدول",
-        "title_en": "What the schedule can carry",
+        "title_en": "What the timetable can carry",
         "scene_ar": "زميلان يختبران خطة الإطلاق: أين تكون هشّة، وأين تكون متينة، وما المتغيّر الذي لا يراقبه أحد.",
         "book_ref": "",
         "lines": [
             {
                 "who": "A",
-                "en": "The schedule is fragile for the first two months.",
-                "ar": "الجدول هشّ في الشهرين الأولين."
+                "en": "Where does the launch plan actually break?",
+                "ar": "وأين تنكسر خطة الإطلاق فعلًا؟"
             },
             {
                 "who": "B",
-                "en": "Then we do not launch in the first two months.",
-                "ar": "إذن لا نطلق في الشهرين الأولين."
+                "en": "At the third week, where nothing has been tested and everything is integral.",
+                "ar": "في الأسبوع الثالث، حيث لم يُختبر شيء وكل شيء أساسي."
             },
             {
                 "who": "A",
-                "en": "The resilience of the second team is what the plan lacks.",
-                "ar": "مرونة الفريق الثاني هي ما تنقص الخطة."
+                "en": "What does the specification say about that week?",
+                "ar": "وماذا تقول المواصفة عن ذلك الأسبوع؟"
             },
             {
                 "who": "B",
-                "en": "A robust plan names the risk and the person who owns it.",
-                "ar": "الخطة المتينة تسمّي الخطر ومن يملكه."
+                "en": "Nothing. It gives a duration for the whole thing and no week inside it.",
+                "ar": "لا شيء. تعطي مدة للكل ولا تعطي أسبوعًا داخله."
             },
             {
                 "who": "A",
-                "en": "The price of glass is the variable nobody watches.",
-                "ar": "سعر الزجاج هو المتغيّر الذي لا يراقبه أحد."
+                "en": "Then how robust is the rest?",
+                "ar": "فما مدى متانة الباقي؟"
             },
             {
                 "who": "B",
-                "en": "Then watch it weekly and write the number in the minutes.",
-                "ar": "إذن راقبه أسبوعيًا واكتب الرقم في المحضر."
+                "en": "Robust in the first fortnight, and untested after that.",
+                "ar": "متين في الأسبوعين الأولين، وغير مختبر بعد ذلك."
             },
             {
                 "who": "A",
-                "en": "The second review is integral, not an extra.",
-                "ar": "المراجعة الثانية أساسية، لا إضافة."
+                "en": "And the resilience of the team?",
+                "ar": "ومرونة الفريق؟"
             },
             {
                 "who": "B",
-                "en": "The specification says two signatures, and we have one.",
-                "ar": "المواصفة تقول توقيعين، ولدينا واحد."
+                "en": "Their resilience is a variable nobody has measured, which is the risk.",
+                "ar": "مرونتهم متغيّر لم يقسه أحد، وهذا هو الخطر."
             },
             {
                 "who": "A",
-                "en": "Two quarters at this pace is not sustainable.",
-                "ar": "ربعان بهذه الوتيرة ليسا مستدامين."
+                "en": "Is the pace sustainable for two quarters?",
+                "ar": "وهل الوتيرة مستدامة لربعين؟"
             },
             {
                 "who": "B",
-                "en": "Then change the pace, not the quarter.",
-                "ar": "إذن غيّر الوتيرة، لا الربع."
+                "en": "For one, yes. For two it depends on the second hire, and she is not confirmed.",
+                "ar": "لربع واحد، نعم. ولربعين يعتمد على التعيين الثاني، وهي لم تُثبت بعد."
             },
             {
                 "who": "A",
-                "en": "The duration of the review is the risk, not its result.",
-                "ar": "مدة المراجعة هي الخطر، لا نتيجتها."
+                "en": "What would you test first?",
+                "ar": "وما الذي تختبره أولًا؟"
             },
             {
                 "who": "B",
-                "en": "Set a date for the review and hold it.",
-                "ar": "ضع موعدًا للمراجعة والتزم به."
+                "en": "The third week, with half the volume, and no press anywhere near it.",
+                "ar": "الأسبوع الثالث، بنصف الحجم، وبلا صحافة قريبة منه."
             },
             {
                 "who": "A",
-                "en": "Two days of disruption cost more than the repair.",
-                "ar": "يومان من التعطيل يكلّفان أكثر من الإصلاح."
+                "en": "How long would that take?",
+                "ar": "وكم يستغرق ذلك؟"
             },
             {
                 "who": "B",
-                "en": "Then repair first and write the letter afterwards.",
-                "ar": "إذن أصلحوا أولًا واكتبوا الخطاب بعد ذلك."
+                "en": "Nine days, and the duration is the only thing I am confident about.",
+                "ar": "تسعة أيام، والمدة هي الشيء الوحيد الذي أثق به."
             },
             {
                 "who": "A",
-                "en": "A strike would disrupt the second delivery.",
-                "ar": "الإضراب سيعطّل التسليم الثاني."
+                "en": "Who signs off on the test?",
+                "ar": "ومن يعتمد الاختبار؟"
             },
             {
                 "who": "B",
-                "en": "Do we have a second route for the second delivery?",
-                "ar": "هل لدينا طريق ثانٍ للتسليم الثاني؟"
+                "en": "The same person who signs the launch, so we should ask her now.",
+                "ar": "الشخص نفسه الذي يعتمد الإطلاق، فعلينا سؤالها الآن."
             },
             {
                 "who": "A",
-                "en": "An adverse finding would stop the launch.",
-                "ar": "نتيجة سلبية ستوقف الإطلاق."
+                "en": "What if she says no?",
+                "ar": "وإن قالت لا؟"
             },
             {
                 "who": "B",
-                "en": "Then the launch waits for the finding, and we say so on Monday.",
-                "ar": "إذن ينتظر الإطلاق النتيجة، ونقول ذلك الاثنين."
+                "en": "Then we launch on a plan with one untested week, and we write that down.",
+                "ar": "فنطلق بخطة فيها أسبوع غير مختبر، ونكتب ذلك."
             },
             {
                 "who": "A",
-                "en": "I will run a simulation with two suppliers instead of one.",
-                "ar": "سأجري محاكاة بمورّدين بدلًا من واحد."
+                "en": "When do we tell the board?",
+                "ar": "ومتى نخبر المجلس؟"
             },
             {
                 "who": "B",
-                "en": "Run it with one supplier first, and tell me how bad that is.",
-                "ar": "أجريها بمورّد واحد أولًا، وقل لي كم يكون ذلك سيئًا."
+                "en": "After the nine days, with the numbers in front of us.",
+                "ar": "بعد الأيام التسعة، والأرقام أمامنا."
             }
         ]
     },
     {
         "id": "D233",
         "title_ar": "خطة كانت ستنجح",
-        "title_en": "A plan that was going to work",
+        "title_en": "A plan that would have worked",
         "scene_ar": "مديرة المخاطر ورئيسها يراجعان خطة كان مقرّرًا أن تنتهي في مارس، وينتهيان إلى ما سيُكتب بعدها.",
         "book_ref": "",
         "lines": [
             {
                 "who": "A",
-                "en": "The plan was to have finished in March, and it has not started.",
-                "ar": "كان مقرّرًا أن تنتهي الخطة في مارس، ولم تبدأ."
+                "en": "Why did the plan stop in March?",
+                "ar": "ولماذا توقفت الخطة في مارس؟"
             },
             {
                 "who": "B",
-                "en": "Had we written that down, we would have seen it in April.",
-                "ar": "لو كتبنا ذلك، لكنا رأيناه في أبريل."
+                "en": "The sanction came first, on the auditor's word, and the fix came after.",
+                "ar": "جاءت العقوبة أولًا، بكلمة المدقق، وجاء الإصلاح بعدها."
             },
             {
                 "who": "A",
-                "en": "The reconstruction of the service took two days, not two hours.",
-                "ar": "استغرقت إعادة بناء الخدمة يومين، لا ساعتين."
+                "en": "Was there a correlation with the second payment?",
+                "ar": "وهل كان هناك ارتباط بالدفعة الثانية؟"
             },
             {
                 "who": "B",
-                "en": "The short-term fix costs more than the proper one.",
-                "ar": "الحل قصير الأمد يكلّف أكثر من الصحيح."
+                "en": "Strong enough that the simulation fails whenever the payment is late.",
+                "ar": "قوي إلى حد أن المحاكاة تفشل كلما تأخرت الدفعة."
             },
             {
                 "who": "A",
-                "en": "Guard against a second delay before you give me a date.",
-                "ar": "تحرّز من تأخير ثانٍ قبل أن تعطيني موعدًا."
+                "en": "Run me the scenario you would present.",
+                "ar": "اعرضي عليّ السيناريو الذي ستقدمينه."
             },
             {
                 "who": "B",
-                "en": "The plan allows for one delay and not two.",
-                "ar": "الخطة تراعي تأخيرًا واحدًا، لا اثنين."
+                "en": "One late payment, the second line suspended for a week, and the March date gone.",
+                "ar": "دفعة متأخرة واحدة، والخط الثاني مجمّد أسبوعًا، وموعد مارس يذهب."
             },
             {
                 "who": "A",
-                "en": "A letter in March would have headed off the whole problem.",
-                "ar": "خطاب في مارس كان سيتفادى المشكلة كلها."
+                "en": "What is the short-term cost of that?",
+                "ar": "وما كلفة ذلك قصيرة الأمد؟"
             },
             {
                 "who": "B",
-                "en": "We suspended the second launch until the audit closes.",
-                "ar": "جمّدنا الإطلاق الثاني حتى يُغلق التدقيق."
+                "en": "Forty thousand and a week of silence from the regulator.",
+                "ar": "أربعون ألفًا وأسبوع من صمت الجهة التنظيمية."
             },
             {
                 "who": "A",
-                "en": "The audit found the gap and named the month.",
-                "ar": "وجد التدقيق الفجوة وسمّى الشهر."
+                "en": "Then what do we guard against first?",
+                "ar": "فممّ نتحرّز أولًا؟"
             },
             {
                 "who": "B",
-                "en": "And the sanction for a late payment is in the contract.",
-                "ar": "وعقوبة الدفعة المتأخرة في العقد."
+                "en": "Against the payment slipping again, and we allow for it in the plan this time.",
+                "ar": "من تأخر الدفعة مرة أخرى، ونراعي ذلك في الخطة هذه المرة."
             },
             {
                 "who": "A",
-                "en": "There is a correlation between the delay and the second team.",
-                "ar": "هناك ارتباط بين التأخير والفريق الثاني."
+                "en": "Can we head it off entirely?",
+                "ar": "وهل نستطيع تفاديه كليًا؟"
             },
             {
                 "who": "B",
-                "en": "A correlation is not a cause, and the panel will say so.",
-                "ar": "الارتباط ليس سببًا، واللجنة ستقول ذلك."
+                "en": "Not entirely. We can head off the suspension, not the delay.",
+                "ar": "ليس كليًا. نستطيع تفادي التجميد لا التأخير."
             },
             {
                 "who": "A",
-                "en": "The worst scenario is the one we have not written down.",
-                "ar": "أسوأ سيناريو هو الذي لم نكتبه."
+                "en": "What does the ongoing review cover?",
+                "ar": "وماذا يغطي المراجعة المستمرة؟"
             },
             {
                 "who": "B",
-                "en": "Then write it today and price it today.",
-                "ar": "إذن اكتبه اليوم وقدّره اليوم."
+                "en": "The two lines, primarily the second, and the drivers' hours.",
+                "ar": "الخطين، وأساسًا الثاني، وساعات السائقين."
             },
             {
                 "who": "A",
-                "en": "The ongoing review is why the date has not moved.",
-                "ar": "المراجعة المستمرة هي سبب عدم تغيّر الموعد."
+                "en": "And the reconstruction?",
+                "ar": "وإعادة البناء؟"
             },
             {
                 "who": "B",
-                "en": "It is also why nobody can promise a new one.",
-                "ar": "وهي أيضًا سبب أن لا أحد يستطيع أن يعد بموعد جديد."
+                "en": "That is remarkable for how little it changed: two dates and one signature.",
+                "ar": "هي لافتة لقلة ما غيّرته: تاريخان وتوقيع واحد."
             },
             {
                 "who": "A",
-                "en": "The risk is primarily about the second payment.",
-                "ar": "الخطر يتعلّق أساسًا بالدفعة الثانية."
+                "en": "So the plan survives?",
+                "ar": "فالخطة تبقى؟"
             },
             {
                 "who": "B",
-                "en": "Then the report starts there and not with the launch.",
-                "ar": "إذن يبدأ التقرير من هناك، لا من الإطلاق."
+                "en": "It survives in a smaller shape, and the smaller shape is the honest one.",
+                "ar": "تبقى بشكل أصغر، والشكل الأصغر هو الصادق."
             },
             {
                 "who": "A",
-                "en": "It is remarkable how little the second plan changed.",
-                "ar": "من اللافت مدى ضآلة ما تغيّر في الخطة الثانية."
+                "en": "Who writes that down?",
+                "ar": "ومن يكتب ذلك؟"
             },
             {
                 "who": "B",
-                "en": "It is not remarkable. It is what a plan looks like when nobody owns it.",
-                "ar": "ليس لافتًا. هكذا تبدو خطة لا يملكها أحد."
+                "en": "I will, and the review carries it into April.",
+                "ar": "أنا، والمراجعة تحمله إلى أبريل."
             }
         ]
     }

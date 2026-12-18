@@ -294,19 +294,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "When will it go to the board?", options: ["On Thursday.", "In June.", "In March.", "After the review."], answer: 0, why: "\"I will push it through the board on Thursday.\"" },
     ],
     D231: [
-        { q: "In Listening 1, what did the second supplier's withdrawal change?", options: ["The odds.", "The budget.", "The launch date.", "The audit."], answer: 0, why: "\"The odds changed the week the second supplier withdrew.\"" },
-        { q: "What is the acute problem?", options: ["The unpaid team.", "The budget.", "The audit.", "The launch date."], answer: 0, why: "\"The acute problem is the unpaid team, not the budget.\"" },
-        { q: "What is the chronic problem?", options: ["That nobody owns the risk.", "That the team is unpaid.", "That the launch is late.", "That the budget fell."], answer: 0, why: "\"And the chronic problem is that nobody owns the risk.\"" },
+        { q: "In Listening 1, what does the plan put the probability at?", options: ["Point two.", "Point four.", "Point five.", "Point eight."], answer: 0, why: "\"Point two, and it is potentially worse if the second payment slips.\"" },
     ],
     D232: [
-        { q: "In Listening 2, what does the plan lack?", options: ["Resilience.", "A second supplier.", "A shorter schedule.", "A larger budget."], answer: 0, why: "\"The resilience of the second team is what the plan lacks.\"" },
-        { q: "What is the variable nobody watches?", options: ["The price of glass.", "The exchange rate.", "The wage bill.", "The delivery date."], answer: 0, why: "\"The price of glass is the variable nobody watches.\"" },
-        { q: "How long is the schedule fragile for?", options: ["The first two months.", "The first week.", "Two quarters.", "Until June."], answer: 0, why: "\"The schedule is fragile for the first two months.\"" },
+        { q: "In Listening 2, what has nobody measured?", options: ["The team's resilience.", "The third week's volume.", "The price of glass.", "The duration of the test."], answer: 0, why: "\"Their resilience is a variable nobody has measured, which is the risk.\"" },
     ],
     D233: [
-        { q: "In Listening 3, what had the plan been due to do in March?", options: ["Finish.", "Start.", "Be reviewed.", "Be signed."], answer: 0, why: "\"The plan was to have finished in March, and it has not started.\"" },
-        { q: "What would a letter in March have done?", options: ["Headed off the whole problem.", "Delayed the audit.", "Changed the budget.", "Cancelled the launch."], answer: 0, why: "\"A letter in March would have headed off the whole problem.\"" },
-        { q: "What is remarkable about the second plan?", options: ["How little it changed.", "How much it cost.", "How fast it was written.", "How many people signed it."], answer: 0, why: "\"It is remarkable how little the second plan changed.\"" },
+        { q: "In Listening 3, what is the short-term cost?", options: ["Forty thousand and a week of silence.", "Twenty thousand and a suspension.", "One late payment and two dates.", "Two signatures and one date."], answer: 0, why: "\"Forty thousand and a week of silence from the regulator.\"" },
     ],
     D228: [
         { q: "In Listening 1, which cost does she call dominant?", options: ["The wage bill.", "The levy.", "The subsidy.", "The second van."], answer: 0, why: "\"The wage bill is what dominates, and the order we cut it in gives every department a stake.\"" },

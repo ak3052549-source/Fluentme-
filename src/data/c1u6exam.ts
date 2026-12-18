@@ -16,59 +16,55 @@ export const C1U6_EXAM = [
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "An ___ audit finding would stop the launch in June.",
-        "options": [
-            "adverse",
-            "integral",
-            "robust",
-            "fragile"
-        ],
-        "answer": 0,
-        "why": "Adverse means bad and likely to cause harm.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The schedule is ___ until the second team is paid.",
+        "prompt": "The third week has never been tested, and that is where the timetable is ___.",
+        "q": "The third week has never been tested, and that is where the timetable is ___.",
         "options": [
             "fragile",
             "robust",
             "integral",
+            "ongoing"
+        ],
+        "answer": 0,
+        "why": "Fragile means easily broken or damaged."
+    },
+    {
+        "kind": "word",
+        "prompt": "The review is ___ and will outlast the person who asked for it.",
+        "q": "The review is ___ and will outlast the person who asked for it.",
+        "options": [
+            "ongoing",
+            "fragile",
+            "acute",
             "visible"
         ],
         "answer": 0,
-        "why": "Fragile means easily broken or damaged.",
-        "asked": true
+        "why": "Ongoing means continuing and not yet finished."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "A strike would cause two days of ___ on the second delivery.",
+        "prompt": "The two lines share a timetable, and that ___ is the whole story.",
+        "q": "The two lines share a timetable, and that ___ is the whole story.",
         "options": [
-            "disruption",
             "correlation",
-            "prevalence",
-            "specification"
-        ],
-        "answer": 0,
-        "why": "Disruption is a break in the normal working of something.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The ___ took two days and cost more than the review.",
-        "options": [
             "reconstruction",
             "sanction",
-            "simulation",
             "duration"
         ],
         "answer": 0,
-        "why": "Reconstruction is the act of building something again after damage.",
-        "asked": true
+        "why": "A correlation is a connection between two things."
+    },
+    {
+        "kind": "word",
+        "prompt": "The ___ is nine weeks, and nobody has agreed to it.",
+        "q": "The ___ is nine weeks, and nobody has agreed to it.",
+        "options": [
+            "duration",
+            "prevalence",
+            "probability",
+            "resilience"
+        ],
+        "answer": 0,
+        "why": "Duration is the length of time something lasts."
     },
     {
         "kind": "grammar",
@@ -139,44 +135,41 @@ export const C1U6_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 1, what did the second supplier's withdrawal change?",
+        "prompt": "In Listening 1, what does the plan put the probability at?",
         "options": [
-            "The odds.",
-            "The budget.",
-            "The launch date.",
-            "The audit."
+            "Point two.",
+            "Point four.",
+            "Point five.",
+            "Point eight."
         ],
         "answer": 0,
-        "why": "\"The odds changed the week the second supplier withdrew.\"",
-        "listenIndex": 1
+        "listenIndex": 1,
+        "why": "\"Point two, and it is potentially worse if the second payment slips.\""
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 2, what does the plan lack?",
+        "prompt": "In Listening 2, what has nobody measured?",
         "options": [
-            "Resilience.",
-            "A second supplier.",
-            "A shorter schedule.",
-            "A larger budget."
+            "The team's resilience.",
+            "The third week's volume.",
+            "The price of glass.",
+            "The duration of the test."
         ],
         "answer": 0,
-        "why": "\"The resilience of the second team is what the plan lacks.\"",
-        "listenIndex": 2
+        "listenIndex": 2,
+        "why": "\"Their resilience is a variable nobody has measured, which is the risk.\""
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 3, what had the plan been due to do in March?",
+        "prompt": "In Listening 3, what is the short-term cost?",
         "options": [
-            "Finish.",
-            "Start.",
-            "Be reviewed.",
-            "Be signed."
+            "Forty thousand and a week of silence.",
+            "Twenty thousand and a suspension.",
+            "One late payment and two dates.",
+            "Two signatures and one date."
         ],
         "answer": 0,
-        "why": "\"The plan was to have finished in March, and it has not started.\"",
-        "listenIndex": 3
+        "listenIndex": 3,
+        "why": "\"Forty thousand and a week of silence from the regulator.\""
     }
 ];
