@@ -854,11 +854,11 @@
   "text": "The inequality is in the wait, not in the treatment."
  },
  "C1U20S-25-sentence.mp3": {
-  "bytes": 43093,
-  "key": "ff68ffea37f2be43689e5151e4d44c86",
-  "sha256": "073215fc0178c5d21e2995ad4cca3a190a586c02613d804e24c747fb5ccd33ea",
+  "bytes": 58976,
+  "key": "542035ce520474ab23c29de05bce5ca5",
+  "sha256": "5e9937a951285167211c806f69362e85e5d8834940806e931b113f7e625fd435",
   "slot": "sentence",
-  "text": "Health literacy decides who reads the leaflet."
+  "text": "Adult literacy in the district is measured every five years."
  },
  "C1U20S-26-sentence.mp3": {
   "bytes": 51453,
@@ -903,11 +903,11 @@
   "text": "The virus passes on fastest in closed rooms."
  },
  "C1U20S-31-sentence.mp3": {
-  "bytes": 35570,
-  "key": "c8a09fe3bd7b239bedf58e2b7e036793",
-  "sha256": "00268dd1c0e9589db044460a27ef1ad3e2c2b03192139771967dc04e0d32df61",
+  "bytes": 41004,
+  "key": "cadfed49da13c6e2461d8cf632aafd3e",
+  "sha256": "2736a1aed647c9e2e1f0d1f95b346ef256928338fd0b64a7715693071e39bdb6",
   "slot": "sentence",
-  "text": "We put down the waiting time to four days."
+  "text": "We put the fall in cases down to the new clinic."
  },
  "C1U20S-32-sentence.mp3": {
   "bytes": 43511,

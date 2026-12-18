@@ -132,3 +132,23 @@ The two glosses are one word once the diacritics are stripped, and they stay: th
 carrying the difference the unit teaches, an obligation laid on someone against a choice taken
 away. bind's own comment in the unit says it is not يُقيّد, which was the earlier gloss and
 collided with restrict.
+
+## reside against assess, 18 December 2026
+
+- `assess` (B2U1-16) is glossed **يقيّم**.
+- `reside` (C1U20-17) is glossed **يقيم**: the reader's ruling replaced يقيم إقامة, which was a
+  verb plus its own cognate object rather than a word.
+
+The two read as one word once the diacritics are stripped and they stay: the shadda is the whole
+difference between them, and the alternative gloss for reside (يسكن) is weaker Arabic for a card
+whose sense is living in a place.
+
+## marketplace against market, and water down against mitigate, 18 December 2026
+
+- `market` (B1U3-29) is glossed **سُوق**; `marketplace` (C1U21-13) is glossed **سوق**. The two
+  read as one word once the diacritics are stripped, and marketplace keeps it: the word for the
+  field goods are sold in is the same word, and no better alternative exists that a learner of
+  this level would meet.
+- `mitigate` (C1U2-22) is glossed **يخفّف**; `water down` (C1U21-17) is glossed **يخفف**. The
+  shadda carries the difference the two cards teach: mitigate is softening an effect, water down
+  is weakening a statement or a rule on purpose.

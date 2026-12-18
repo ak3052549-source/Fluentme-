@@ -2,21 +2,21 @@
 export const C1U20_EXAM = [
     {
         "kind": "word",
-        "prompt": "One patient can ___ a whole ward in a week.",
-        "q": "One patient can ___ a whole ward in a week.",
+        "prompt": "He came to work ill and ___ three of his colleagues.",
+        "q": "He came to work ill and ___ three of his colleagues.",
         "options": [
             "infect",
             "reside",
             "cooperate",
-            "devastate"
+            "retreat"
         ],
         "answer": 0,
         "why": "To infect is to pass a disease to someone."
     },
     {
         "kind": "word",
-        "prompt": "The ___ closed for a fortnight and the waiting list grew.",
-        "q": "The ___ closed for a fortnight and the waiting list grew.",
+        "prompt": "The ___ has forty beds and one nurse at night.",
+        "q": "The ___ has forty beds and one nurse at night.",
         "options": [
             "ward",
             "pill",
@@ -28,8 +28,8 @@ export const C1U20_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ cost a year and we are still paying it.",
-        "q": "The ___ cost a year and we are still paying it.",
+        "prompt": "After the ___ the clinic worked from two rooms instead of five.",
+        "q": "After the ___ the clinic worked from two rooms instead of five.",
         "options": [
             "retreat",
             "fundraising",
@@ -54,8 +54,8 @@ export const C1U20_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The cases the clinic never sees are found by ___.",
-        "q": "The cases the clinic never sees are found by ___.",
+        "prompt": "Without ___ the count is only the cases that reach a doctor.",
+        "q": "Without ___ the count is only the cases that reach a doctor.",
         "options": [
             "testing",
             "fundraising",
@@ -107,7 +107,7 @@ export const C1U20_EXAM = [
         "options": [
             "They scaled the testing programme up in June.",
             "They scaled up it in June.",
-            "They scaled up the testing programme it in June.",
+            "They scaled it up the testing programme in June.",
             "They were scaled up the testing programme in June."
         ],
         "answer": 0,
@@ -120,7 +120,7 @@ export const C1U20_EXAM = [
         "options": [
             "One patient passed the infection on to two nurses.",
             "One patient passed on it to two nurses.",
-            "One patient passed on the infection it to two nurses.",
+            "One patient passed it on the infection to two nurses.",
             "One patient was passed on the infection to two nurses."
         ],
         "answer": 0,
@@ -151,7 +151,7 @@ export const C1U20_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"So what was possible in March was testing and nothing more, and we did neither.\""
+        "why": "\"So what was possible in March was testing and nothing more, and we did not do it.\""
     },
     {
         "kind": "listen",

@@ -44,3 +44,46 @@ A sixth catcher sits outside the gate because it is a habit, not a check: at the
 end of every batch, grep the whole unit for each old string the batch replaced and
 treat any non-zero count as a line that was missed. It has beaten the checks five
 times.
+
+## The two reuse checks, tightened, and what they now find before unit 20
+
+Containment was too weak a question. Unit 20 shipped four dialogue lines and four
+exam stems that were a unit sentence with one word swapped or one clause added,
+and both checks were green on them: `x in y` fails the moment a word inside the
+sentence changes. Both checks now also ask whether the line shares a run of six or
+more consecutive words with a sentence the unit already prints, and
+`dialogue_reuse_test` now counts the grammar box's form lines and every grammar
+exercise option as sources, not only card examples.
+
+Enforced from unit 20. Units 1 to 19 are measured, not repaired here: the one-pass
+fix for units 1 to 18 is already owed, and the same fix now covers unit 19, because
+rewriting those lines twice would put a green unit at risk twice for one fault.
+
+| unit | dialogue lines built from a unit sentence | exam items sharing a sentence with the practice |
+| --- | --- | --- |
+| C1U1 | 2 | 4 |
+| C1U2 | 16 | 3 |
+| C1U3 | 18 | 5 |
+| C1U4 | 25 | 1 |
+| C1U5 | 28 | 2 |
+| C1U6 | 35 | 1 |
+| C1U7 | 7 | 0 |
+| C1U8 | 21 | 3 |
+| C1U9 | 17 | 2 |
+| C1U10 | 30 | 4 |
+| C1U11 | 34 | 5 |
+| C1U12 | 37 | 3 |
+| C1U13 | 25 | 4 |
+| C1U14 | 26 | 3 |
+| C1U15 | 31 | 0 |
+| C1U16 | 26 | 1 |
+| C1U17 | 19 | 2 |
+| C1U18 | 35 | 3 |
+| C1U19 | 13 | 4 |
+| **total** | **445** | **50** |
+
+Unit 20 itself is clean on both, after ten dialogue lines were rewritten to the
+tightened rule. The counts above are what the pass has to work through; the
+measurement is repeatable with `python3 tests/dialogue_reuse_test.py` and
+`python3 tests/exam_reuse_test.py`, which print a known count per unit below the
+threshold and fail above it.

@@ -24,13 +24,13 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The second variant is more infectious, and that is why the date moved.",
-                "ar": "النسخة الثانية أكثر عدوى، ولهذا تحرّك الموعد."
+                "en": "The newer variant is far more infectious, which is why we moved the date.",
+                "ar": "النسخة الأحدث أشدّ عدوى بكثير، ولهذا غيّرنا الموعد."
             },
             {
                 "who": "A",
-                "en": "Immunity from the first wave was thinner than the first report suggested.",
-                "ar": "كانت المناعة من الموجة الأولى أضعف مما اقترح التقرير الأول."
+                "en": "Immunity from the first wave was weaker than the first report suggested.",
+                "ar": "كانت المناعة من الموجة الأولى أضعف مما جاء في التقرير الأول."
             },
             {
                 "who": "B",
@@ -49,13 +49,13 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Tobacco costs this service more than the epidemic did, and nobody says it.",
-                "ar": "يكلّف التبغ هذا المرفق أكثر مما كلّف الوباء، ولا أحد يقول ذلك."
+                "en": "Nobody says out loud that tobacco drains this service faster than the epidemic did.",
+                "ar": "لا أحد يقول صراحةً إن التبغ يستنزف هذا المرفق أسرع مما فعل الوباء."
             },
             {
                 "who": "B",
-                "en": "The taxpayer pays for the ward and never sees the bill.",
-                "ar": "يدفع دافع الضرائب للجناح ولا يرى الفاتورة أبدًا."
+                "en": "Nobody sends the bill to the taxpayer who pays for the ward.",
+                "ar": "لا أحد يرسل الفاتورة إلى دافع الضرائب الذي يدفع للجناح."
             },
             {
                 "who": "A",
@@ -65,7 +65,7 @@ export const C1U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Medication is cheaper than a night in the ward, and that is the whole argument.",
-                "ar": "الدواء الموصوف أرخص من ليلة في الجناح، وهذا هو الحجّة كلها."
+                "ar": "الدواء أرخص من ليلة في الجناح، وهذه هي الحجّة كلها."
             },
             {
                 "who": "A",
@@ -75,7 +75,7 @@ export const C1U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Two nursing posts went in June, and the ward felt it in July.",
-                "ar": "ذهبت وظيفتان في التمريض في يونيو، وشعر بها الجناح في يوليو."
+                "ar": "ذهبت وظيفتان في التمريض في يونيو، وشعر بهما الجناح في يوليو."
             },
             {
                 "who": "A",
@@ -89,13 +89,13 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We should have tested the second district in March, and I said so then.",
-                "ar": "كان ينبغي أن نفحص الحي الثاني في مارس، وقد قلت ذلك حينها."
+                "en": "The district should have been tested before the variant arrived, and I said so then.",
+                "ar": "كان ينبغي أن يُفحص الحي قبل وصول النسخة، وقد قلت ذلك حينها."
             },
             {
                 "who": "B",
-                "en": "The second clinic was to have opened in May, and it opened in September.",
-                "ar": "كان مقرّرًا أن تُفتح العيادة الثانية في مايو، وقد فُتحت في سبتمبر."
+                "en": "We were to have opened the clinic in the spring, and September is when it opened.",
+                "ar": "كان مقرّرًا أن نفتح العيادة في الربيع، وفي سبتمبر فُتحت."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C1U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The second wave devastated two of the smaller clinics, and neither reopened.",
-                "ar": "دمّرت الموجة الثانية عيادتين من الأصغر، ولم تُفتح أيّ منهما."
+                "ar": "دمّرت الموجة الثانية عيادتين من العيادات الأصغر، ولم تُفتح أيّ منهما."
             }
         ]
     },
@@ -118,13 +118,13 @@ export const C1U20_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Two thirds of the patients reside elsewhere, and the clinic is here.",
-                "ar": "ثلثا المرضى يقيمون إقامة دائمة في مكان آخر، والعيادة هنا."
+                "en": "Most of the patients reside in another district, and the clinic stands here.",
+                "ar": "معظم المرضى يقيمون في حي آخر، والعيادة قائمة هنا."
             },
             {
                 "who": "B",
                 "en": "In the residential streets there is one clinic and no pharmacy, and the queue starts there.",
-                "ar": "في الشوارع السكنية عيادة واحدة ولا صيدلية، ومن هناك تبدأ القائمة."
+                "ar": "في الشوارع السكنية عيادة واحدة ولا صيدلية، ومن هناك يبدأ الطابور."
             },
             {
                 "who": "A",
@@ -134,17 +134,17 @@ export const C1U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The two districts cooperate on nothing, and the second clinic is the proof.",
-                "ar": "لا يتضافر الحيان على شيء، والعيادة الثانية هي الدليل."
+                "ar": "لا يتعاون الحيان في شيء، والعيادة الثانية هي الدليل."
             },
             {
                 "who": "A",
                 "en": "Before the report was published an insider told the paper, and the trust went with it.",
-                "ar": "قبل نشر التقرير أخبر أحد من الداخل الصحيفة، وذهبت الثقة معه."
+                "ar": "قبل نشر التقرير أخبر شخص من الداخل الصحيفة، وذهبت الثقة معه."
             },
             {
                 "who": "B",
-                "en": "An outsider reads the plan and asks the question the board did not ask.",
-                "ar": "يقرأ أحد من الخارج الخطة ويسأل السؤال الذي لم يسأله المجلس."
+                "en": "The board never asked what an outsider notices in the first minute.",
+                "ar": "لم يسأل المجلس قط عمّا يلاحظه شخص من الخارج في الدقيقة الأولى."
             },
             {
                 "who": "A",
@@ -153,13 +153,13 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The inequality is in the wait and not in the treatment, and the wait is the policy.",
-                "ar": "التفاوت في الانتظار لا في العلاج، والانتظار هو السياسة."
+                "en": "Inequality shows up in the queue, not in the medicine, and the queue is the policy.",
+                "ar": "التفاوت يظهر في الطابور لا في الدواء، والطابور هو السياسة."
             },
             {
                 "who": "A",
                 "en": "Who reads the leaflet is decided by health literacy, and the leaflet is the campaign.",
-                "ar": "من يقرأ المنشور يحدّده الإلمام بالقراءة، والمنشور هو الحملة."
+                "ar": "من يقرأ المنشور يحدّده الإلمام بالقراءة والكتابة، والمنشور هو الحملة."
             },
             {
                 "who": "B",
@@ -178,8 +178,8 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "So what was possible in March was testing and nothing more, and we did neither.",
-                "ar": "إذن ما كان ممكنًا في مارس هو الفحص ولا شيء أكثر، ولم نفعل أيًّا منهما."
+                "en": "So what was possible in March was testing and nothing more, and we did not do it.",
+                "ar": "إذن ما كان ممكنًا في مارس هو الفحص ولا شيء أكثر، ولم نفعله."
             },
             {
                 "who": "B",
@@ -188,8 +188,8 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The board should not have promised a date it did not have.",
-                "ar": "ما كان ينبغي للمجلس أن يعد بموعد لا يملكه."
+                "en": "No one should have written a date down before the trial closed.",
+                "ar": "ما كان ينبغي لأحد أن يكتب موعدًا قبل انتهاء التجربة."
             },
             {
                 "who": "B",
@@ -213,8 +213,8 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the second group is not immune, whatever the first report said.",
-                "ar": "والمجموعة الثانية ليست منيعة، مهما قال التقرير الأول."
+                "en": "Nobody in the second group is immune, whatever the first report said.",
+                "ar": "لا أحد في المجموعة الثانية منيع، مهما قال التقرير الأول."
             }
         ]
     },
@@ -227,18 +227,18 @@ export const C1U20_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The cases the clinic never sees are the ones testing finds, so the count comes first.",
-                "ar": "الحالات التي لا تراها العيادة هي التي يجدها الفحص، فالعدد يأتي أولًا."
+                "en": "Testing finds what the clinic never sees, so the count comes first.",
+                "ar": "الفحص يجد ما لا تراه العيادة، فالعدد يأتي أولًا."
             },
             {
                 "who": "B",
-                "en": "One disorder is rarer and better funded than the other, and that is the unfairness in a line.",
-                "ar": "أحد الاضطرابين أندر وأفضل تمويلًا من الآخر، وهذا هو الظلم في سطر."
+                "en": "One disorder takes the money and the other takes the queue, and that is the unfairness in a line.",
+                "ar": "أحد الاضطرابين يأخذ المال والآخر يأخذ الطابور، وهذا هو الظلم في سطر."
             },
             {
                 "who": "A",
-                "en": "We put down the wait to four days and publish the figure monthly.",
-                "ar": "نقلّل الانتظار إلى أربعة أيام وننشر الرقم شهريًّا."
+                "en": "We put the shorter wait down to the new booking desk, and we publish the figure monthly.",
+                "ar": "نعزو قصر الانتظار إلى مكتب الحجز الجديد، وننشر الرقم شهريًّا."
             },
             {
                 "who": "B",
@@ -252,8 +252,8 @@ export const C1U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Nobody should have promised a date before the trial ended, and we did.",
-                "ar": "ما كان ينبغي أن يعد أحد بموعد قبل انتهاء التجربة، وقد فعلنا."
+                "en": "A date should never have been promised before the trial closed, and we promised it.",
+                "ar": "ما كان ينبغي أن نُعلن موعدًا قبل انتهاء التجربة، وقد أعلنّاه."
             },
             {
                 "who": "A",
@@ -293,7 +293,7 @@ export const C1U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Health literacy is the third, and it is the one nobody measures.",
-                "ar": "الإلمام بالقراءة هو الثالث، وهو الذي لا يقيسه أحد."
+                "ar": "الإلمام بالقراءة والكتابة هو الثالث، وهو الذي لا يقيسه أحد."
             },
             {
                 "who": "A",

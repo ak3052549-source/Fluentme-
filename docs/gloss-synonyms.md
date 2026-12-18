@@ -48,3 +48,8 @@ another is the fault this whole file exists to prevent.
 | carry over | convey | ينقل | the reader's ruling: يستصحب does not carry this sense for a learner, so carry over is ينقل. convey keeps ينقل and the pair is declared. |
 | attain | achieve | يحقّق | the reader's ruling: a target takes يحقّق, while ينال takes prizes and rights. achieve keeps يحقّق and the pair is declared. |
 | terminal | ultimate | نهائي | the reader's ruling: terminal is نهائي, not ختامي, which means concluding. ultimate keeps نهائي and the pair is declared. |
+| medication | medicine | دواء | the reader's ruling: the sense is any medicine taken for an illness, so دواء موصوف narrowed it wrongly and medication is دواء. medicine keeps دواء and the pair is declared. |
+| cooperate | collaborate | يتعاون | the reader's ruling: يتضافر is a rare word and cooperate is يتعاون. collaborate keeps يتعاون and the pair is declared. |
+| marketplace | market | سوق | the two read as one word once the diacritics are stripped and marketplace keeps it: the field goods are sold in has no other word a learner of this level meets. market keeps سُوق and the pair is declared. |
+| reside | assess | يقيم against يقيّم | the reader's ruling replaced يقيم إقامة with يقيم, and the two read as one word once the shadda is gone. reside keeps يقيم, because يسكن is weaker Arabic for living in a place. |
+| water down | mitigate | يخفف against يخفّف | the shadda carries the difference the two cards teach: mitigate softens an effect, water down weakens a statement on purpose. water down keeps يخفف and the pair is declared. |

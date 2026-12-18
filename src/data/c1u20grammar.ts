@@ -8,7 +8,7 @@ export const C1U20_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "الالتزام والتحسّر في الماضي",
         "title_en": "Past obligation and regret",
-        "rule_ar": "نستعمل should have + التصريف الثالث حين نقول إن شيئًا كان ينبغي أن يحدث ولم يحدث: We should have tested the second district in March. ونستعمل were to have + التصريف الثالث حين كان مقرّرًا أن يحدث شيء ثم لم يحدث: The second clinic was to have opened in May. والفرق أن should have يحمل حكمًا أخلاقيًا، وwere to have يحمل خطة لم تُنفّذ. وللنفي: should not have + التصريف الثالث حين وقع ما لم يكن ينبغي.",
+        "rule_ar": "نستعمل should have + التصريف الثالث حين نقول إن شيئًا كان ينبغي أن يحدث ولم يحدث: We should have tested the second district in March. ونستعمل were to have + التصريف الثالث حين كان مقرّرًا أن يحدث شيء ثم لم يحدث: The second clinic was to have opened in May. والفرق أن should have يحمل حكمًا أخلاقيًا، وwere to have يحمل خطة لم تتم في وقتها. وللنفي: should not have + التصريف الثالث حين وقع ما لم يكن ينبغي.",
         "pattern": "should have + past participle (regret) against were to have + past participle (a plan that did not happen)",
         "pattern_ar": "should have + التصريف الثالث للتحسّر، وwere to have + التصريف الثالث لخطة لم تتم",
         "forms": [
@@ -17,7 +17,7 @@ export const C1U20_GRAMMAR = [
                 "example": "We should have tested the second district in March."
             },
             {
-                "label": "خطة لم تُنفّذ",
+                "label": "خطة لم تتم في وقتها",
                 "example": "The second clinic was to have opened in May."
             },
             {
@@ -70,7 +70,7 @@ export const C1U20_GRAMMAR = [
                     "nobody should of promise a date before the trial ended."
                 ],
                 "answer": 0,
-                "why": "The negative of regret keeps should not have + past participle."
+                "why": "A negative subject keeps should have + past participle."
             }
         ]
     }
