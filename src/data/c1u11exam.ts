@@ -48,7 +48,7 @@ export const C1U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The funder is a ___ to the party it covers.",
+        "prompt": "The foundation is the paper's largest ___ and it does not want to be named.",
         "options": [
             "donor",
             "columnist",
@@ -58,7 +58,7 @@ export const C1U11_EXAM = [
         "answer": 0,
         "why": "A donor is someone who gives money.",
         "asked": true,
-        "q": "The family gives the money, so it is a ___ to the party the paper covers."
+        "q": "The foundation is the paper's largest ___ and it does not want to be named."
     },
     {
         "kind": "word",

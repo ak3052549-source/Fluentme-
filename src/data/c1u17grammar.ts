@@ -8,7 +8,7 @@ export const C1U17_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "المبني للمجهول غير الشخصي في الكتابة الرسمية",
         "title_en": "The impersonal passive in formal writing",
-        "rule_ar": "في الرسالة الرسمية نُخفي الفاعل حين لا يهمّ أو حين لا نعرفه: The matter was referred to the second office. ونستعمل it + المبني للمجهول + that حين ننقل ما هو معلوم دون أن ننسبه إلى شخص: It is understood that the reply was sent on 6 May. وإذا ذكرنا من تلقّى الفعل لا من فعله جاء المبني للمجهول مع that: The customer was told that the date had changed. والفاعل يُذكر بـ by فقط حين يكون ذكره فائدة.",
+        "rule_ar": "في الرسالة الرسمية نُخفي الفاعل حين لا يهمّ أو حين لا نعرفه: The matter was referred to the second office. ونستعمل it + المبني للمجهول + that حين ننقل ما هو معلوم دون أن ننسبه إلى شخص: It is understood that the reply was sent on 6 May. وإذا ذكرنا من تلقّى الفعل لا من فعله جاء المبني للمجهول، وthat بعده جائزة لا لازمة: The customer was told that the date had changed. والفاعل يُذكر بـ by فقط حين يكون ذكره فائدة.",
         "pattern": "impersonal passive: it + be + past participle + that / passive with no agent",
         "pattern_ar": "it + be + التصريف الثالث + that، أو مبني للمجهول بلا فاعل",
         "forms": [
@@ -53,12 +53,12 @@ export const C1U17_GRAMMAR = [
                 "q": "Which sentence is correct?",
                 "options": [
                     "the second letter was sent before the file was closed.",
+                    "the second letter sent before the file was closed.",
                     "the second letter was send before the file was closed.",
-                    "the second letter were sent before the file was closed.",
-                    "the second letter sent was before the file was closed."
+                    "the second letter has sent before the file was closed."
                 ],
                 "answer": 0,
-                "why": "A passive in the past takes was with a singular subject."
+                "why": "The passive needs be and the past participle: was sent."
             },
             {
                 "kind": "choice",

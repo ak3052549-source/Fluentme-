@@ -55,6 +55,15 @@ def unit_sentences(n):
         for i, ex in enumerate(box.get('exercises', []), 1):
             for o in ex.get('options', []):
                 out.setdefault(canon(o), '%s exercise %d' % (box['id'], i))
+    # Dialogue lines are a source in their own right. A word item that quotes one
+    # asks the learner to remember the audio rather than the word, and unit 17's
+    # five word items did exactly that.
+    dpath = os.path.join(DATA, 'c1u%ddialogues.ts' % n)
+    dlg = arr(dpath, 'export const C1U%d_DIALOGUES = ' % n) if os.path.exists(dpath) else None
+    for d in dlg or []:
+        for line in d.get('lines', []):
+            if line.get('en'):
+                out.setdefault(canon(line['en']), '%s dialogue %s' % (d['id'], line.get('who', '')))
     # Pattern boxes are left out on purpose. A pattern item is built to ask
     # "which sentence says this?" and to key on the box's own good line, so
     # reprinting that line is the item's design, not a reuse fault. What the box

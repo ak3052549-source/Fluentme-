@@ -17,7 +17,7 @@ export const C1U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The line was ___ removed before the review, and I can check that today.",
+        "prompt": "The second paragraph was ___ cut before anyone outside saw it.",
         "options": [
             "allegedly",
             "critically",
@@ -26,7 +26,8 @@ export const C1U10_EXAM = [
         ],
         "answer": 0,
         "why": "Allegedly marks a claim that is not yet proved.",
-        "asked": true
+        "asked": true,
+        "q": "The second paragraph was ___ cut before anyone outside saw it."
     },
     {
         "kind": "word",
@@ -45,7 +46,7 @@ export const C1U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The figures were ___ from the first draft, and that is my fault.",
+        "prompt": "Two figures are ___ from the version the board read.",
         "options": [
             "absent",
             "defensive",
@@ -54,7 +55,8 @@ export const C1U10_EXAM = [
         ],
         "answer": 0,
         "why": "Absent means not there.",
-        "asked": true
+        "asked": true,
+        "q": "Two figures are ___ from the version the board read."
     },
     {
         "kind": "word",

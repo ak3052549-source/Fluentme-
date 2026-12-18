@@ -2,65 +2,65 @@
 export const C1U17_EXAM = [
     {
         "kind": "word",
-        "prompt": "One ___ on 4 May, and the record shows a second on 9 May.",
-        "q": "One ___ on 4 May, and the record shows a second on 9 May.",
+        "prompt": "The log shows one ___ on 4 May and nothing else that week.",
+        "q": "The log shows one ___ on 4 May and nothing else that week.",
         "options": [
             "occurrence",
+            "convenience",
             "remainder",
-            "memo",
-            "asset"
+            "endeavour"
         ],
         "answer": 0,
         "why": "An occurrence is something that happens, and the dates are what happened."
     },
     {
         "kind": "word",
-        "prompt": "Our ___ read the letter before it went out, so the wording is careful.",
-        "q": "Our ___ read the letter before it went out, so the wording is careful.",
+        "prompt": "Before the letter went out, a ___ checked every date in it.",
+        "q": "Before the letter went out, a ___ checked every date in it.",
         "options": [
             "solicitor",
             "contractor",
-            "investigator",
-            "administrator"
+            "administrator",
+            "investigator"
         ],
         "answer": 0,
         "why": "A solicitor is a lawyer who advises and prepares documents."
     },
     {
         "kind": "word",
-        "prompt": "The ___ of the fee was paid in June, so money is not the issue.",
-        "q": "The ___ of the fee was paid in June, so money is not the issue.",
+        "prompt": "Two thirds were refunded in June, and the ___ is still owed.",
+        "q": "Two thirds were refunded in June, and the ___ is still owed.",
         "options": [
             "remainder",
             "removal",
             "notification",
-            "convenience"
+            "asset"
         ],
         "answer": 0,
         "why": "The remainder is the part that is left."
     },
     {
         "kind": "word",
-        "prompt": "The second office was ___ affected, and the letter should say by how much.",
-        "q": "The second office was ___ affected, and the letter should say by how much.",
+        "prompt": "The second office lost three weeks and was ___ affected.",
+        "q": "The second office lost three weeks and was ___ affected.",
         "options": [
             "severely",
             "instantly",
-            "annually",
-            "formerly"
+            "formerly",
+            "annually"
         ],
         "answer": 0,
         "why": "Severely means very badly."
     },
     {
         "kind": "word",
-        "prompt": "We ___ to reply within ten days, and we took forty.",
-        "q": "We ___ to reply within ten days, and we took forty.",
+        "prompt": "Every ___ was made to answer in ten days, and two went unanswered.",
+        "q": "Every ___ was made to answer in ten days, and two went unanswered.",
         "options": [
             "endeavour",
-            "enquire",
-            "interfere",
-            "retrieve"
+            "notification",
+            "occurrence",
+            "convenience"
         ],
         "answer": 0,
         "why": "To endeavour is to try hard to do something."
@@ -69,10 +69,10 @@ export const C1U17_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it is understood that the fee was paid on 2 June.",
-            "it is understood the fee was paid on 2 June that.",
-            "it understood that the fee was paid on 2 June.",
-            "it is understand that the fee was paid on 2 June."
+            "it is reported that the second line was cut in May.",
+            "it is reported the second line was cut in May that.",
+            "it reported that the second line was cut in May.",
+            "it is report that the second line was cut in May."
         ],
         "answer": 0,
         "why": "it + be + past participle + that, with the participle in its past form."
@@ -81,22 +81,22 @@ export const C1U17_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the second message was kept for a year before it was deleted.",
-            "the second message was keep for a year before it was deleted.",
-            "the second message were kept for a year before it was deleted.",
-            "the second message kept was for a year before it was deleted."
+            "it was decided that the second letter would not be sent.",
+            "it was decided that the second letter would not send.",
+            "it decided that the second letter would not be sent.",
+            "it was deciding that the second letter would not be sent."
         ],
         "answer": 0,
-        "why": "A singular subject takes was in the passive."
+        "why": "it + be + past participle + that, and the second verb stays passive."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the office was told that the line had been removed.",
-            "the office was told that the line had removed.",
-            "the office told that the line had been removed.",
-            "the office was told the line had been removed that."
+            "the customer was told that the fee had been refunded.",
+            "the customer told that the fee had been refunded.",
+            "the customer was told that the fee had refunded.",
+            "the customer was told that the fee had been refunding."
         ],
         "answer": 0,
         "why": "The receiver is the subject and the clause follows that."
@@ -142,7 +142,7 @@ export const C1U17_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what did the first reply say for a whole day?",
+        "prompt": "In Listening 2, what did the page say while the line was down?",
         "options": [
             "Nothing.",
             "The date.",
@@ -151,7 +151,8 @@ export const C1U17_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"The line went down instantly and the page said nothing for a day.\""
+        "why": "\"The line went down instantly and the page said nothing for a day.\"",
+        "q": "In Listening 2, what did the page say while the line was down?"
     },
     {
         "kind": "listen",
