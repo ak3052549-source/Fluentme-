@@ -302,8 +302,8 @@ export const C1U22_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It appears in the title of the plan, and no line of the budget carries it.",
-                "ar": "تظهر في عنوان الخطة، ولا يحملها أي بند في الميزانية."
+                "en": "It is in the title and in no line of the budget.",
+                "ar": "إنها في العنوان وليست في أي بند من الميزانية."
             },
             {
                 "who": "A",

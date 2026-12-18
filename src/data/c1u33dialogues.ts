@@ -292,8 +292,8 @@ export const C1U33_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "My mother made one promise, to follow through, and kept it for six years.",
-                "ar": "قطعت أمي وعدًا واحدًا، أن تُتمّ ما بدأته، وأوفت به ست سنوات."
+                "en": "A clerk in the second office, and she kept the receipt for the fee.",
+                "ar": "موظفة في المكتب الثاني، وقد حفظت إيصال الرسم."
             },
             {
                 "who": "A",

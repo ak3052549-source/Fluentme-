@@ -99,8 +99,8 @@ export const C1U7_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I will not change my mind, and I will not call the cost small.",
-                "ar": "لن أغيّر رأيي، ولن أسمّي الثمن صغيرًا."
+                "en": "I will not, and I will not call the cost small either.",
+                "ar": "لن أفعل، ولن أسمّي الكلفة صغيرة أيضًا."
             },
             {
                 "who": "B",
