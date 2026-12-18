@@ -14,13 +14,13 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A ratio beside a total is how a small difference looks large.",
-                "ar": "النسبة إلى جانب المجموع هي كيف يبدو الفرق الصغير كبيرًا."
+                "en": "A ratio beside a total makes a small difference look large.",
+                "ar": "النسبة إلى جانب المجموع تجعل الفرق الصغير يبدو كبيرًا."
             },
             {
                 "who": "A",
                 "en": "The statistical difference is real, the political one is not, and the draft circulated with both.",
-                "ar": "الفرق الإحصائي حقيقي، والسياسي ليس كذلك، والمسودة انتشرت بالاثنين."
+                "ar": "الفرق الإحصائي حقيقي، والسياسي ليس كذلك، والمسودة حملت الاثنين معًا."
             },
             {
                 "who": "B",
@@ -45,7 +45,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then check it now, in front of me, and we publish after.",
-                "ar": "إذن افحصه الآن أمامي، وننشر بعد ذلك."
+                "ar": "إذن افحصيه الآن أمامي، وننشر بعد ذلك."
             },
             {
                 "who": "A",
@@ -100,7 +100,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "One cluster of cases is doing the work of the whole average.",
-                "ar": "تجمع واحد من الحالات يقوم بعمل المتوسط كله."
+                "ar": "تجمع واحد من الحالات يقوم بدور المتوسط كله."
             },
             {
                 "who": "B",
@@ -149,12 +149,12 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Split the two periods and the trend appears; that separation is ours.",
-                "ar": "افصل الفترتين فيظهر الاتجاه؛ وذلك الفصل اختيارنا."
+                "ar": "افصل الفترتين فيظهر الاتجاه؛ وذلك الفصل فعل منا."
             },
             {
                 "who": "B",
                 "en": "And the separation is a choice we made, so it belongs in the note.",
-                "ar": "والفصل اختيار قمنا به، فمكانه في الحاشية."
+                "ar": "والفصل اختيار قمنا به، فمكانه في الملاحظة."
             },
             {
                 "who": "A",
@@ -178,8 +178,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The word exclusive is doing work the data cannot do.",
-                "ar": "كلمة «حصري» تقوم بعمل لا تستطيعه البيانات."
+                "en": "The word exclusive is claiming what the data cannot support.",
+                "ar": "كلمة «حصري» تدّعي ما لا تستطيعه البيانات."
             },
             {
                 "who": "B",
@@ -204,7 +204,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then mark the corrected cells so a reader can see what moved.",
-                "ar": "إذن علّم الخلايا المصححة ليرى القارئ ما تحرك."
+                "ar": "إذن علّمي الخلايا المصححة ليرى القارئ ما تحرك."
             },
             {
                 "who": "A",
@@ -214,7 +214,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the classification is ours, so say who chose it.",
-                "ar": "والتصنيف تصنيفنا، فقل من اختاره."
+                "ar": "والتصنيف تصنيفنا، فقولي من اختاره."
             }
         ]
     },
@@ -243,12 +243,12 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then cite the paper or drop the method.",
-                "ar": "إذن استشهد بالبحث أو اترك المنهج."
+                "ar": "إذن استشهدي بالبحث أو اتركي المنهج."
             },
             {
                 "who": "A",
-                "en": "The argument lives in the graphics, and the text says it again.",
-                "ar": "الحجة تعيش في الرسوم، والنص يقولها مرة أخرى."
+                "en": "The argument is all in the graphics, and the text says it again.",
+                "ar": "الحجة كلها في الرسوم، والنص يعيدها مرة أخرى."
             },
             {
                 "who": "B",
@@ -283,7 +283,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then it moves into the table, and the footnote goes.",
-                "ar": "إذن تنتقل إلى الجدول، وتذهب الحاشية."
+                "ar": "إذن فلتنتقل إلى الجدول، وتذهب الحاشية."
             },
             {
                 "who": "A",
@@ -298,22 +298,22 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "From June the line levels off, and the report still says trend.",
-                "ar": "من يونيو يستوي الخط، والتقرير لا يزال يقول اتجاه."
+                "ar": "من يونيو يستوي الخط، والتقرير لا يزال يقول اتجاهًا."
             },
             {
                 "who": "B",
-                "en": "The corporation calls it a trend, and the line still levels off.",
-                "ar": "الشركة تسميه اتجاهًا، والخط لا يزال يستوي."
+                "en": "The corporation calls it a trend, and we stop in the paragraph that shows the line flattening.",
+                "ar": "الشركة تسميه اتجاهًا، ونتوقف في الفقرة التي يُظهر فيها الخط استواءه."
             },
             {
                 "who": "A",
                 "en": "Count the second month twice and the figures add up, which is the problem.",
-                "ar": "احسب الشهر الثاني مرتين فتتجمع الأرقام، وهذه هي المشكلة."
+                "ar": "احسب الشهر الثاني مرتين فتتفق الأرقام، وهذه هي المشكلة."
             },
             {
                 "who": "B",
-                "en": "Then they do not add up, and we say so before anyone else does.",
-                "ar": "إذن هي لا تجمع، ونقول ذلك قبل أن يقوله غيرنا."
+                "en": "Then they only add up because of the double count, and we say so before anyone else does.",
+                "ar": "إذن هي لا تتفق إلا بسبب العد المزدوج، ونقول ذلك قبل أن يقوله غيرنا."
             },
             {
                 "who": "A",
@@ -322,8 +322,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then re-add it now, elaborate the method in a paragraph, and leave the reader one question.",
-                "ar": "إذن أعد جمعه الآن، ووضّح المنهج في فقرة، واترك للقارئ سؤالًا واحدًا."
+                "en": "Then re-add the column now, and elaborate on the method in one paragraph.",
+                "ar": "إذن أعيدي جمع العمود الآن، وأسهبي في شرح المنهج في فقرة واحدة."
             }
         ]
     }

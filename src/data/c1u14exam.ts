@@ -15,8 +15,8 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The daily count ___ by a tenth, and the average hides it.",
-        "q": "The daily count ___ by a tenth, and the average hides it.",
+        "prompt": "The monthly figure ___ from month to month, and an average flattens the swing.",
+        "q": "The monthly figure ___ from month to month, and an average flattens the swing.",
         "options": [
             "fluctuates",
             "accelerates",
@@ -41,8 +41,8 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ supplied the figures it is then judged by.",
-        "q": "The ___ supplied the figures it is then judged by.",
+        "prompt": "The ___ filed its accounts and supplied the figures it is judged by.",
+        "q": "The ___ filed its accounts and supplied the figures it is judged by.",
         "options": [
             "corporation",
             "collaboration",
@@ -54,8 +54,8 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "___ the figures before you show the total, or the total is a guess.",
-        "q": "___ the figures before you show the total, or the total is a guess.",
+        "prompt": "Before you show the total, ___ the method in a sentence or two.",
+        "q": "Before you show the total, ___ the method in a sentence or two.",
         "options": [
             "Elaborate",
             "Accumulate",
@@ -108,7 +108,7 @@ export const C1U14_EXAM = [
             "The two sets of figures add up after the correction.",
             "The two sets of figures add up them after the correction.",
             "The two sets of figures add up of after the correction.",
-            "The two sets of figures added up by the correction."
+            "The two sets of figures are added up them by the correction."
         ],
         "answer": 0,
         "target": "add up",
@@ -131,14 +131,14 @@ export const C1U14_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the editor say a ratio beside a total does?",
         "options": [
-            "It makes a small difference look large.",
-            "It makes a large difference look small.",
+            "It makes a small gap look big.",
+            "It makes a big gap look small.",
             "It hides the sample size.",
             "It doubles the total."
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"A ratio beside a total is how a small difference looks large.\""
+        "why": "\"A ratio beside a total makes a small difference look large.\""
     },
     {
         "kind": "listen",
@@ -155,15 +155,15 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what does the manager want the reader left with?",
+        "prompt": "In Listening 3, what happens to the method?",
         "options": [
-            "One question.",
-            "Five questions.",
-            "A footnote.",
-            "An appendix."
+            "It goes into one paragraph.",
+            "It moves to a footnote.",
+            "It goes into the appendix.",
+            "It is left out of the reply."
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"Then re-add it now, elaborate the method in a paragraph, and leave the reader one question.\""
+        "why": "\"Then re-add the column now, and elaborate on the method in one paragraph.\""
     }
 ];
