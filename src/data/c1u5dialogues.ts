@@ -14,8 +14,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Two thirds of the budget, which is why we allocated it there in the first place.",
-                "ar": "ثلثا الميزانية، ولهذا خصّصناها هناك من البداية."
+                "en": "Two thirds of the budget, and that is the reason to look at it first.",
+                "ar": "ثلثا الميزانية، ولهذا السبب ننظر إليه أولًا."
             },
             {
                 "who": "A",
@@ -24,8 +24,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The board, in June, and nobody has revisited it since.",
-                "ar": "المجلس، في يونيو، ولم يعد أحد إليه منذ ذلك الحين."
+                "en": "The board allocated it in June, and nobody has revisited it since.",
+                "ar": "المجلس خصّصها في يونيو، ولم يعد أحد إليه منذ ذلك الحين."
             },
             {
                 "who": "A",
@@ -74,8 +74,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "None. A third delay and the review arrives before we have written the minutes.",
-                "ar": "لا شيء. تأخير ثالث والمراجعة تصل قبل أن نكتب المحضر."
+                "en": "One more late payment and the review arrives before we have written the minutes.",
+                "ar": "دفعة متأخرة أخرى والمراجعة تصل قبل أن نكتب المحضر."
             },
             {
                 "who": "A",
@@ -84,8 +84,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The levy is ring-fenced, and it is ring-fenced for a reason.",
-                "ar": "الرسم المفروض مخصص لغرضه، وهو مخصص لغرضه لسبب."
+                "en": "The levy is ring-fenced for the service, so it cannot cover the gap.",
+                "ar": "الرسم المفروض مخصص للخدمة، فلا يمكنه تغطية الفجوة."
             },
             {
                 "who": "A",
@@ -133,8 +133,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Minimal for two quarters, and then it is not small at all.",
-                "ar": "ضئيل لربعين، ثم لا يكون ضئيلًا إطلاقًا."
+                "en": "Minimal for two quarters, and then the service begins to deteriorate.",
+                "ar": "ضئيل لربعين، ثم تبدأ الخدمة تتدهور."
             },
             {
                 "who": "A",
@@ -143,8 +143,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Because every month of waiting diminishes the case for that team.",
-                "ar": "لأن كل شهر انتظار يُضيّق حجة ذلك الفريق."
+                "en": "Because the cover diminishes each month until the team cannot bridge the gap at all.",
+                "ar": "لأن التغطية تتضاءل شهرًا بعد شهر حتى لا يستطيع الفريق ردم الفجوة إطلاقًا."
             },
             {
                 "who": "A",
@@ -173,8 +173,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Each winter they surge, and the plan has never made room for it.",
-                "ar": "كل شتاء تقفز، والخطة لم تفسح لها مجالًا قط."
+                "en": "Each winter the cost surges, and the plan has never made room for it.",
+                "ar": "كل شتاء تقفز الكلفة، والخطة لم تفسح لها مجالًا قط."
             },
             {
                 "who": "A",
@@ -213,8 +213,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Welfare spending, so we defend it quietly and scale back the launch instead.",
-                "ar": "الإنفاق على الرفاه، فندافع عنه بهدوء ونقلّص الإطلاق بدلًا منه."
+                "en": "Welfare spending, and nobody will defend it; the launch was halted last week.",
+                "ar": "الإنفاق على الرفاه، ولن يدافع عنه أحد؛ وقد أُوقف الإطلاق الأسبوع الماضي."
             }
         ]
     },
@@ -292,8 +292,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The one that makes the service deteriorate slowest, and nobody wants to hear that.",
-                "ar": "الذي يجعل الخدمة تتدهور بأبطأ ما يمكن، ولا أحد يريد سماع ذلك."
+                "en": "The one that keeps the service whole for a year, and nobody wants to hear that.",
+                "ar": "الذي يبقي الخدمة سليمة سنة، ولا أحد يريد سماع ذلك."
             },
             {
                 "who": "A",
@@ -312,8 +312,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A third of them are on temporary contracts, so they knew before we did.",
-                "ar": "ثلثهم بعقود مؤقتة، فعرفوا قبلنا."
+                "en": "A third of them are on temporary contracts, and the notices went out before our meeting.",
+                "ar": "ثلثهم بعقود مؤقتة، وقد خرجت الإشعارات قبل اجتماعنا."
             },
             {
                 "who": "A",

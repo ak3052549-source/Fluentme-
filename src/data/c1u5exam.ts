@@ -42,13 +42,13 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Wages are the ___ cost in every department, whatever else we argue about.",
-        "q": "Wages are the ___ cost in every department, whatever else we argue about.",
+        "prompt": "Wages are the ___ cost: they take two thirds of the budget.",
+        "q": "Wages are the ___ cost: they take two thirds of the budget.",
         "options": [
             "dominant",
             "minimal",
-            "strategic",
-            "excessive"
+            "secondary",
+            "occasional"
         ],
         "answer": 0,
         "why": "Dominant means the largest or most important."
@@ -116,7 +116,7 @@ export const C1U5_EXAM = [
             "The department was cut back on printing."
         ],
         "answer": 0,
-        "why": "Cut back takes on before what was reduced, and it is not used in the passive.",
+        "why": "Cut back takes on before what was reduced, and the object does not follow back.",
         "target": "cut back"
     },
     {
