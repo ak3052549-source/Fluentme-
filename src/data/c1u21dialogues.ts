@@ -124,7 +124,7 @@ export const C1U21_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The layout induces a click before a single word is read.",
-                "ar": "التصميم يحمل على النقر قبل قراءة كلمة واحدة."
+                "ar": "التصميم يدفعك إلى النقر قبل أن تقرئي كلمة واحدة."
             },
             {
                 "who": "A",

@@ -158,6 +158,7 @@ for t in \
     dialogue_reuse_test \
     card_dialogue_echo_test \
     card_headword_unique_test \
+    arabic_address_test \
     exam_reuse_test \
     packet_exam_test \
     tool_shape_test
