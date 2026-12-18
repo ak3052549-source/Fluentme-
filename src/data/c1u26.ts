@@ -20,7 +20,7 @@ export const C1U26 = [
         "pos": "اسم",
         "sense": "a formal agreement between states",
         "ex_en": "The treaty says \"shall\", and neither side agrees what it binds.",
-        "ex_ar": "تقول المعاهدة \"يجب\"، ولا يتفق الجانبان على ما يلزم.",
+        "ex_ar": "تنص المعاهدة على \"يجب\"، ولا يتفق الجانبان على ما يلزم.",
         "section": "C1U26S1",
         "src": "c1-pool-selection"
     },
@@ -67,8 +67,8 @@ export const C1U26 = [
         "ar": "نقطة",
         "pos": "اسم",
         "sense": "a small round mark",
-        "ex_en": "One dot separates the two readings: \"and\" or \"or\".",
-        "ex_ar": "نقطة واحدة تفصل بين القراءتين: \"و\" أو \"أو\".",
+        "ex_en": "One dot turns 1.5 into 15, and the price with it.",
+        "ex_ar": "نقطة واحدة تحوّل 1.5 إلى 15، ومعها السعر.",
         "section": "C1U26S1",
         "src": "c1-pool-selection"
     },
@@ -104,7 +104,7 @@ export const C1U26 = [
         "pos": "اسم",
         "sense": "a state of complete disorder",
         "ex_en": "The ambiguity produced months of chaos and two lawyers.",
-        "ex_ar": "أنتج الغموض شهورًا من الفوضى ومحاميين.",
+        "ex_ar": "أنتج الغموض شهورًا من الفوضى ومحاميَيْن.",
         "section": "C1U26S2",
         "src": "c1-pool-selection"
     },
@@ -151,8 +151,8 @@ export const C1U26 = [
         "ar": "يمنع",
         "pos": "فعل",
         "sense": "order someone not to do something",
-        "ex_en": "The contract forbids a second reading but allows a third.",
-        "ex_ar": "يمنع العقد قراءة ثانية ويسمح بثالثة.",
+        "ex_en": "The annex forbids a second reading of the same clause.",
+        "ex_ar": "يمنع الملحق قراءة ثانية للبند نفسه.",
         "section": "C1U26S2",
         "src": "c1-pool-selection"
     },
@@ -160,7 +160,7 @@ export const C1U26 = [
         "id": "C1U26-14",
         "unit": "C1U26",
         "en": "complication",
-        "ar": "عقبة",
+        "ar": "تعقيد",
         "pos": "اسم",
         "sense": "something that makes a situation harder",
         "ex_en": "One complication: the annex is older than the contract.",
@@ -224,7 +224,7 @@ export const C1U26 = [
         "pos": "اسم",
         "sense": "groups working together for one purpose",
         "ex_en": "A coalition of tenants asked for the wording to be rewritten.",
-        "ex_ar": "طلب تحالف من المستأجرين إعادة صياغة النص.",
+        "ex_ar": "طلب ائتلاف من المستأجرين إعادة صياغة النص.",
         "section": "C1U26S3",
         "src": "c1-pool-selection"
     },
@@ -244,11 +244,11 @@ export const C1U26 = [
         "id": "C1U26-21",
         "unit": "C1U26",
         "en": "dealer",
-        "ar": "موزّع",
+        "ar": "تاجر",
         "pos": "اسم",
         "sense": "a person who buys and sells",
         "ex_en": "The dealer read \"delivery\" as the day the truck leaves.",
-        "ex_ar": "فهم الموزّع \"التسليم\" على أنه يوم مغادرة الشاحنة.",
+        "ex_ar": "فهم التاجر \"التسليم\" على أنه يوم مغادرة الشاحنة.",
         "section": "C1U26S3",
         "src": "c1-pool-selection"
     },
@@ -356,7 +356,7 @@ export const C1U26 = [
         "pos": "اسم",
         "sense": "the act of organising people or parts",
         "ex_en": "Coordination between the two offices is what the clause leaves out.",
-        "ex_ar": "التنسيق بين المكتبين هو ما يتركه البند.",
+        "ex_ar": "التنسيق بين المكتبين هو ما يغفله البند.",
         "section": "C1U26S5",
         "src": "c1-pool-selection"
     },
@@ -445,11 +445,11 @@ export const C1U26_PATTERNS = [
         "unit": "C1U26",
         "frame": "back out",
         "title_ar": "ينسحب",
-        "en": "A buyer can back out for fourteen days after signing.",
-        "ar": "يستطيع المشتري أن ينسحب أربعة عشر يومًا بعد التوقيع.",
+        "en": "A buyer can back out within fourteen days of signing.",
+        "ar": "يستطيع المشتري أن ينسحب خلال أربعة عشر يومًا من التوقيع.",
         "when_ar": "نستخدم back out حين ينسحب طرف من اتفاق أو وعد قبل أن ينفّذه. وهو فعل لازم، ويأتي بعده of قبل الشيء المتروك: back out of the deal.",
         "examples": [
-            { "en": "A buyer can back out for fourteen days after signing.", "ok": true },
+            { "en": "A buyer can back out within fourteen days of signing.", "ok": true },
             { "en": "They backed out of the deal the week the price fell.", "ok": true },
             { "en": "Nobody can back out once the deposit is paid.", "ok": true },
             { "en": "They backed out the deal before the annex arrived.", "ok": false, "why_ar": "back out يأخذ of قبل الشيء المتروك" },
@@ -464,13 +464,14 @@ export const C1U26_PATTERNS = [
         "title_ar": "يشطب",
         "en": "They wrote off the first draft and started again.",
         "ar": "شطبوا المسودة الأولى وبدأوا من جديد.",
-        "when_ar": "نستخدم write off حين نقرر أن شيئًا خُسر ولا فائدة فيه: مسودة، أو دين، أو عربة. وهو فعل متعدٍّ يأخذ مفعولًا.",
+        "when_ar": "نستخدم write off حين نقرر أن شيئًا خُسر ولا فائدة فيه: مسودة، أو دين، أو سيارة. وهو فعل متعدٍّ يأخذ مفعولًا.",
         "examples": [
             { "en": "They wrote off the first draft and started again.", "ok": true },
             { "en": "The company wrote off the debt after two years.", "ok": true },
             { "en": "Do not write off the annex until you have read it.", "ok": true },
-            { "en": "They wrote off the draft to the annex.", "ok": false, "why_ar": "write off يأخذ مفعولًا مباشرًا بلا حرف" },
-            { "en": "Half the clauses were written off as unworkable.", "ok": true }
+            { "en": "They wrote off to the earlier version.", "ok": false, "why_ar": "write off يأخذ مفعولًا مباشرًا بلا حرف" },
+            { "en": "Half the clauses were written off as unworkable.", "ok": true },
+            { "en": "They wrote the earlier version off and began again.", "ok": true }
         ],
         "src": "added"
     }

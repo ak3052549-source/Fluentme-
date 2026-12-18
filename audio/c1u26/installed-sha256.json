@@ -763,11 +763,11 @@
   "text": "An arrow in the margin points to the sentence in dispute."
  },
  "C1U26S-13-sentence.mp3": {
-  "bytes": 53124,
-  "key": "9474f5e5904c0f5ef899c798ce9c871e",
-  "sha256": "7686550854b07e05ec1fbe36bbce3f133dd23b0758a2c2fa3b2e4cd9d03214e3",
+  "bytes": 45601,
+  "key": "831b9a34ec8780055c1fa8c4f47daf89",
+  "sha256": "fc71c476d8b25698b225e9ec2afdf336bd41aea71bcf13138e0464a1d42d51de",
   "slot": "sentence",
-  "text": "The contract forbids a second reading but allows a third."
+  "text": "The annex forbids a second reading of the same clause."
  },
  "C1U26S-14-sentence.mp3": {
   "bytes": 55214,
@@ -952,11 +952,11 @@
   "text": "The clerk stamped the page that nobody had read."
  },
  "C1U26S-6-sentence.mp3": {
-  "bytes": 53542,
-  "key": "dae579a9c98434b8be219a60f8d3e9bb",
-  "sha256": "2006444f17570aa92b4e781396c6acecdbdf4ed23477b51048b4c76d42dc9fdc",
+  "bytes": 61902,
+  "key": "56e98e107f05ae7a8cb0467054f8fcd6",
+  "sha256": "67be09bb50e560e6080acc78091cd4722d6b68e6abfb32c5304ec4c7a32c8925",
   "slot": "sentence",
-  "text": "One dot separates the two readings: \"and\" or \"or\"."
+  "text": "One dot turns 1.5 into 15, and the price with it."
  },
  "C1U26S-7-sentence.mp3": {
   "bytes": 43511,

@@ -116,11 +116,11 @@ export const C1U26_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "They decided the earlier version was useless and started over. Which sentence says this?",
+        "q": "The earlier version was abandoned, and they started over. Which sentence says this?",
         "options": [
             "They wrote the first draft off and began again.",
             "They wrote off to the first draft and began again.",
-            "They wrote off to the earlier version and began again.",
+            "They were written off the earlier version.",
             "They were written off the first draft and began again."
         ],
         "answer": 0,
@@ -138,7 +138,7 @@ export const C1U26_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"One dot decides it: 'and' makes both dates binding, 'or' makes neither.\""
+        "why": "\"One dot decides it: 1.5 becomes 15, and the price changes with it.\""
     },
     {
         "kind": "listen",

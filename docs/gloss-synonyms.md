@@ -73,3 +73,5 @@ another is the fault this whole file exists to prevent.
 | attorney | lawyer | محامٍ | both name a lawyer, and the tree has no separate Arabic word for the formal American term. lawyer keeps محامٍ and attorney declares the pair. |
 | fortunate | lucky | محظوظ | the two are the same word in Arabic and both are adjectives. lucky keeps محظوظ and fortunate declares the pair. |
 | back out | pull out | ينسحب against ينسحب بعد البدء | the two share their first word and both mean leaving an agreement. pull out keeps its gloss and back out declares the pair, because back out is the one that fits a deal signed but not started. |
+| dealer | merchant | تاجر | the reader's item 11 asks for تاجر on dealer, which is merchant's gloss. merchant keeps تاجر and dealer declares the pair. |
+| complication | complexity | تعقيد | the reader's item 29 asks for تعقيد on complication, which is complexity's gloss. complexity keeps تعقيد and complication declares the pair. |

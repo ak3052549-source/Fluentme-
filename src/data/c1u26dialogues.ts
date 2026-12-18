@@ -34,13 +34,13 @@ export const C1U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One dot decides it: 'and' makes both dates binding, 'or' makes neither.",
-                "ar": "نقطة واحدة تحسم الأمر: \"و\" تجعل التاريخين ملزمين، و\"أو\" لا تلزم أيًا منهما."
+                "en": "One dot decides it: 1.5 becomes 15, and the price changes with it.",
+                "ar": "نقطة واحدة تحسم الأمر: 1.5 تصير 15، ويتغير السعر معها."
             },
             {
                 "who": "A",
-                "en": "And the treaty uses 'shall', which neither office can define.",
-                "ar": "وتستعمل المعاهدة \"يجب\"، ولا يستطيع أي من المكتبين تعريفها."
+                "en": "And the treaty uses 'shall', which the two states read differently.",
+                "ar": "وتستعمل المعاهدة \"يجب\"، وتقرأها الدولتان على نحوين مختلفين."
             },
             {
                 "who": "B",
@@ -94,8 +94,8 @@ export const C1U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the page has two readings, both grammatical.",
-                "ar": "وللصفحة قراءتان، وكلتاهما صحيحة نحويًا."
+                "en": "And the page has three readings, all grammatical.",
+                "ar": "وللصفحة ثلاث قراءات، وكلها صحيحة نحويًا."
             },
             {
                 "who": "A",
@@ -129,7 +129,7 @@ export const C1U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the landlord reads it as the last calendar day.",
-                "ar": "والمالك يقرأها على أنها آخر يوم في التقويم."
+                "ar": "والمالك يقرأه على أنه آخر يوم في التقويم."
             },
             {
                 "who": "B",
@@ -143,8 +143,8 @@ export const C1U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Third: the annex forbids a second reading and allows a third.",
-                "ar": "الثالثة: الملحق يحظر قراءة ثانية ويسمح بثالثة."
+                "en": "Third: the annex forbids reading the same clause twice.",
+                "ar": "الثالثة: يمنع الملحق قراءة البند نفسه مرتين."
             },
             {
                 "who": "A",
@@ -184,7 +184,7 @@ export const C1U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then it is a coalition of tenants against one landlord.",
-                "ar": "إذن هي ائتلاف من المستأجرين ضد مالك واحد."
+                "ar": "إذن هو ائتلاف من المستأجرين ضد مالك واحد."
             },
             {
                 "who": "A",
@@ -214,7 +214,7 @@ export const C1U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It never is.",
-                "ar": "لم يكن كذلك قط."
+                "ar": "ليس كذلك قط."
             }
         ]
     },
@@ -248,7 +248,7 @@ export const C1U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It treats the report as a commodity and the advice as a favour.",
-                "ar": "يعامل التقرير سلعة والنصيحة معروفًا."
+                "ar": "يعامل التقرير السلعة كسلعة والنصيحة كمعروف."
             },
             {
                 "who": "B",
@@ -293,17 +293,17 @@ export const C1U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "They named one, and the founder signed the version with it in.",
-                "ar": "سمّوا واحدة، ووقّع المؤسس النسخة التي فيها."
+                "ar": "سمّوا واحدة، ووقّع المؤسس النسخة التي ورد فيها."
             },
             {
                 "who": "A",
                 "en": "Then for ten days either side may walk away, and both know it.",
-                "ar": "فعشرة أيام يستطيع أي طرف أن يمشي، والجانبان يعرفان ذلك."
+                "ar": "فعشرة أيام يستطيع أي طرف أن ينسحب، والجانبان يعرفان ذلك."
             },
             {
                 "who": "B",
-                "en": "So the old draft was written off, and they began again at the annex.",
-                "ar": "فشُطبت المسودة القديمة وبدأوا من جديد عند الملحق."
+                "en": "So they agreed to write off the old draft and start at the annex.",
+                "ar": "فاتفقوا على شطب المسودة القديمة والبدء من الملحق."
             },
             {
                 "who": "A",

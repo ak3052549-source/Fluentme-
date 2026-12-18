@@ -8,7 +8,7 @@ export const C1U26_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "is to be + اسم مفعول",
         "title_en": "is to be + past participle",
-        "rule_ar": "نستعمل is to be + الاسم المفعول في القواعد والعقود لنقول ما يجب أن يحدث بفعل مجهول الفاعل: The notice is to be sent within ten days. أي يجب إرسال الإشعار، ولا يهم من يرسله. ويأتي was to be للماضي، وare to be للجمع، وis not to be للمنع. والفرق بينه وبين must أن must تسمّي من يجب عليه، أما هذه الصيغة فلا تسمّي أحدًا، ولهذا تُستعمل في العقود حين لا يريد أحد الطرفين أن يبدو هو المسؤول.",
+        "rule_ar": "نستعمل is to be + الاسم المفعول في القواعد والعقود لنقول ما يجب أن يحدث بفعل مجهول الفاعل: The notice is to be sent within ten days. أي يجب إرسال الإشعار، ولا يهم من يرسله. ويأتي was to be للماضي، وare to be للجمع، وis not to be للمنع. والفرق بينه وبين must أن must أقوى وأكثر مباشرة، وهذه الصيغة أهدأ وأشبه بقاعدة مكتوبة، ولهذا تُستعمل في العقود حين لا يريد أحد الطرفين أن يبدو هو المسؤول.",
         "pattern": "is / are / was / were to be + past participle",
         "pattern_ar": "is أو are أو was أو were + to be + الاسم المفعول",
         "forms": [
@@ -36,7 +36,7 @@ export const C1U26_GRAMMAR = [
             "Both copies are to be kept in the same office."
         ],
         "example": "The notice is to be sent within ten days. / The annex is not to be changed after signature. / The report was to be delivered before the audit. / Both copies are to be kept in the same office.",
-        "common_mistake_ar": "اسم مفعول ناقص|\\nThe notice is to send within ten days.\\nصياغة صحيحة|\\nThe notice is to be sent within ten days.\\n",
+        "common_mistake_ar": "be واسم المفعول ناقصان|\\nThe notice is to send within ten days.\\nصياغة صحيحة|\\nThe notice is to be sent within ten days.\\n",
         "words_used": [
             "C1U26-4"
         ],
