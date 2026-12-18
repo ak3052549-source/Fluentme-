@@ -15,10 +15,11 @@ inside the line, however much is added around it.
 A card's sentence counts only if it is long enough to be a sentence rather than a
 phrase, so a two-word example cannot fail every line that shares a verb.
 
-Units 1 to 18 are known to break this rule; the counts are printed per unit so
-the one-pass fix has its worklist, and only the units named on the command line
-fail. Unit 19 onward is written to the rule, so the check is run as
-  python3 tests/dialogue_reuse_test.py 19 20 21 ...
+Units 1 to 18 are known to break this rule and are fixed in one pass elsewhere;
+their counts are printed so that pass has its worklist. Unit 19 is the first unit
+written to the rule, so from there it is enforced, and the unit list is derived
+from the files on disk rather than typed. Naming units on the command line
+overrides the default.
 """
 import glob
 import io
@@ -47,7 +48,9 @@ def canon(s):
 
 
 def main():
-    strict = set(int(a) for a in sys.argv[1:] if a.isdigit())
+    FIRST_ENFORCED = 19
+    named = set(int(a) for a in sys.argv[1:] if a.isdigit())
+    strict = named if named else None
     total = 0
     strict_total = 0
     for path in sorted(glob.glob(os.path.join(DATA, 'c1u*dialogues.ts'))):
@@ -70,11 +73,12 @@ def main():
                         hits.append((d['id'], i, cid, line['en'][:70]))
         if hits:
             total += len(hits)
-            if n in strict:
+            if (strict is None and n >= FIRST_ENFORCED) or (strict and n in strict):
                 strict_total += len(hits)
-            mark = 'FAIL' if n in strict else 'known'
+            enforced = (strict is None and n >= FIRST_ENFORCED) or bool(strict and n in strict)
+            mark = 'FAIL' if enforced else 'known'
             print('%s c1u%d: %d line(s) contain a card example' % (mark, n, len(hits)))
-            if n in strict:
+            if enforced:
                 for did, i, cid, txt in hits:
                     print('  %s:%d contains %s: %s' % (did, i, cid, txt))
     if strict_total:
