@@ -1,4 +1,4 @@
-// C1U30 dialogues.
+// C1U30 dialogues: D303-D305, twenty lines each, both languages.
 export const C1U30_DIALOGUES = [
     {
         "id": "D303",
@@ -252,8 +252,8 @@ export const C1U30_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "In winter, fewer people subscribe at that price.",
-                "ar": "في الشتاء، عدد أقل يسدّد اشتراكًا بهذا السعر."
+                "en": "They cancelled, and in winter fewer people subscribe at that price anyway.",
+                "ar": "ألغوا الاشتراك، وفي الشتاء يشترك عدد أقل بهذا السعر أصلًا."
             },
             {
                 "who": "A",
