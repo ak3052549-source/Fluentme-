@@ -68,6 +68,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D293: [
         { q: "In Listening 3, what was the second casualty?", options: ["Trust.", "The schedule.", "The deposit.", "The annex."], answer: 0, why: '"The first casualty was the schedule, and the second was trust."' },
     ],
+    D294: [
+        { q: "In Listening 1, what do new joiners enrol in?", options: ["Two short courses.", "One long course.", "A weekly call.", "A written exam."], answer: 0, why: '"New joiners enrol in two short courses in their first month."' },
+    ],
+    D295: [
+        { q: "In Listening 2, how many loops are open?", options: ["Nine.", "Four.", "Two.", "None."], answer: 0, why: '"Nine. And four of them need one person to be looped in."' },
+    ],
+    D296: [
+        { q: "In Listening 3, what is the brake on the team?", options: ["A question nobody answers.", "A meeting nobody attends.", "A file nobody owns.", "A call nobody chairs."], answer: 0, why: '"The brake on this team is a question nobody answers."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2394,6 +2403,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D291: { a: 'محامية', b: 'محامية ثانية' },
     D292: { a: 'محامية', b: 'محامية ثانية' },
     D293: { a: 'محامية', b: 'محامية ثانية' },
+    D294: { a: 'قائدة فريق', b: 'زميل جديد' },
+    D295: { a: 'قائدة فريق', b: 'مسؤول جديد' },
+    D296: { a: 'قائدة فريق', b: 'زميل' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

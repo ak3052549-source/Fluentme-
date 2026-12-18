@@ -6,3 +6,4 @@ excess	ˈɛksɛs	CMUdict marks the noun with the stress on the second syllable (
 sceptical	ˈskɛptɪkəl	CMUdict has only the American spelling, skeptical, and the level writes British -ical everywhere. This is the phonemes of the word as written.
 cooperation	kˌoʊɒpəˈɹeɪʃən	CMUdict gives K OW0 AA2 P ER0 EY1 SH AH0 N: the secondary stress on the second syllable is what the generator read as primary. The noun is stressed on the fourth syllable, and this is that string.
 romance	rˈəʊmæns	CMUdict gives the noun as ˈroʊmæns, with the stress on the first syllable, and the model puts it on the second. This string is the noun as the card teaches it, and the recogniser confirms the clip.
+enrol	ɪnˈrəʊl	CMUdict has only the American enroll, and the level writes British -ise and -ol spellings. This is the word as written, and the recogniser confirms the clip.
