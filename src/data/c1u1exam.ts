@@ -16,17 +16,16 @@ export const C1U1_EXAM = [
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The instruction was ___ : no payment without two signatures.",
+        "prompt": "There is no ___ for refusing a claim without reading it.",
+        "q": "There is no ___ for refusing a claim without reading it.",
         "options": [
-            "explicit",
-            "authentic",
-            "inherent",
-            "viable"
+            "criterion",
+            "admission",
+            "testimony",
+            "stance"
         ],
         "answer": 0,
-        "why": "Explicit means said clearly and directly, leaving nothing to guess.",
-        "asked": true
+        "why": "A criterion is the standard something is judged by."
     },
     {
         "kind": "word",

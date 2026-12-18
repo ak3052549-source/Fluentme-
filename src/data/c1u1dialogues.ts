@@ -1,3 +1,4 @@
+// C1U1 dialogues.
 export const C1U1_DIALOGUES = [
     {
         "id": "D216",
@@ -23,8 +24,8 @@ export const C1U1_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Agenda item three. I wrote that the chair asked for the figures again.",
-                "ar": "البند الثالث. كتبت أن الرئيس طلب الأرقام مرة أخرى."
+                "en": "Item three on my sheet. I put down that he wanted the numbers a second time.",
+                "ar": "البند الثالث في ورقتى. دوّنت أنه أراد الأرقام مرة ثانية."
             },
             {
                 "who": "A",
@@ -48,8 +49,8 @@ export const C1U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We are not questioning anyone's conviction, only the record.",
-                "ar": "نحن لا نطعن في قناعة أحد، بل في السجل."
+                "en": "And neither of us is lying. I do not question your conviction, only the record.",
+                "ar": "ولا أحد منا يكذب. أنا لا أشك في قناعتك، بل في السجل."
             },
             {
                 "who": "B",
@@ -68,8 +69,8 @@ export const C1U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "He did not invoke the auditor, though he could have.",
-                "ar": "لم يستشهد بالمدقّق، وكان يستطيع."
+                "en": "Then that is our one fact. He did not invoke the auditor, though he could have.",
+                "ar": "إذن تلك حقيقتنا الوحيدة. لم يستدعِ المدقق، مع أنه كان يستطيع."
             },
             {
                 "who": "B",
@@ -306,8 +307,8 @@ export const C1U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The notion that silence means agreement is doing a lot of work here too.",
-                "ar": "فكرة أن الصمت موافقة تحمل هنا وزنًا أكبر مما تحتمل."
+                "en": "So let us name it: the notion that quiet means consent is carrying more weight than it can hold.",
+                "ar": "فلنسمّها: فكرة أن الصمت موافقة تحمل وزنًا أكبر مما تحتمل."
             },
             {
                 "who": "B",
