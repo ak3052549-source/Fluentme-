@@ -460,7 +460,7 @@ export const C1U20_PATTERNS = [
         "id": "C1U20-P2",
         "unit": "C1U20",
         "frame": "pass on",
-        "title_ar": "يعدي غيره",
+        "title_ar": "ينتقل إلى غيره",
         "en": "The virus passes on fastest in closed rooms.",
         "ar": "ينتقل الفيروس إلى غيره أسرع ما يكون في الغرف المغلقة.",
         "when_ar": "نستخدم pass on حين ينتقل شيء من شخص إلى آخر. المفعول بين الفعل والحرف أو بعده، والضمير بينهما: pass it on.",
