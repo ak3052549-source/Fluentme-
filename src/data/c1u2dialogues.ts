@@ -1,3 +1,4 @@
+// C1U2 dialogues.
 export const C1U2_DIALOGUES = [
     {
         "id": "D219",
@@ -8,8 +9,8 @@ export const C1U2_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "I want to put forward an objection before we agree the date.",
-                "ar": "أريد أن أطرح اعتراضًا قبل أن نتفق على الموعد."
+                "en": "Before we fix the date, I have something to put forward.",
+                "ar": "قبل أن نثبّت التاريخ، لديّ ما أطرحه."
             },
             {
                 "who": "B",
@@ -18,8 +19,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The objection is substantial: two of the four checks were never run.",
-                "ar": "الاعتراض كبير ومهم: فحصان من الأربعة لم يُشغّلا قط."
+                "en": "And it is substantial, since two of the four checks never ran.",
+                "ar": "وهو جوهري، لأن اثنين من الفحوص الأربعة لم يُجريا."
             },
             {
                 "who": "B",
@@ -28,8 +29,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The underlying problem is the deadline, not the wording.",
-                "ar": "المشكلة الكامنة هي الموعد النهائي، لا الصياغة."
+                "en": "What lies beneath the wording is the deadline itself.",
+                "ar": "ما يكمن تحت الصياغة هو الموعد النهائي نفسه."
             },
             {
                 "who": "B",
@@ -38,8 +39,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Not on its own, but two missed payments cross the threshold.",
-                "ar": "ليس بمفرده، لكن دفعتان فائتتان تتجاوزان العتبة."
+                "en": "Not by itself, but two missed payments are past the threshold.",
+                "ar": "ليس بحد ذاته، لكن دفعتين فائتتين تجاوزتا الحد."
             },
             {
                 "who": "B",
@@ -63,8 +64,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then keep the note neutral and put both readings in it.",
-                "ar": "إذن أبقي الملاحظة محايدة وضعي فيها القراءتين."
+                "en": "Then write it without taking a side, and give both readings.",
+                "ar": "اكتبه إذن بلا انحياز، واذكر القراءتين."
             },
             {
                 "who": "A",
@@ -73,13 +74,13 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "What would the remedy cost us?",
-                "ar": "كم يكلّفنا العلاج؟"
+                "en": "Firmly in the first line is right. What would the remedy cost us?",
+                "ar": "أن يكون حازمًا في السطر الأول صواب. وكم يكلفنا العلاج؟"
             },
             {
                 "who": "A",
-                "en": "Two extra days, and they would mitigate most of the risk.",
-                "ar": "يومان إضافيان، وهما يخفّفان معظم الخطر."
+                "en": "Two more days would mitigate most of it.",
+                "ar": "يومان إضافيان يخففان معظم المخاطرة."
             },
             {
                 "who": "B",
@@ -93,13 +94,13 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then I will undertake the review myself.",
-                "ar": "إذن سأتولّى المراجعة بنفسي."
+                "en": "Two weeks is what I can defend, so the review is mine to undertake.",
+                "ar": "أسبوعان هو ما أستطيع الدفاع عنه، فالمراجعة عليّ."
             },
             {
                 "who": "A",
-                "en": "We tackle the cause first and the tone afterwards.",
-                "ar": "نعالج السبب أولًا والنبرة بعد ذلك."
+                "en": "Tackle the cause, and leave the tone for later.",
+                "ar": "عالج السبب، واترك النبرة لوقت لاحق."
             },
             {
                 "who": "B",
@@ -127,8 +128,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The plan is workable, albeit slower than we promised.",
-                "ar": "الخطة قابلة للتنفيذ، وإن كانت أبطأ مما وعدنا."
+                "en": "It works, albeit more slowly than we said it would.",
+                "ar": "إنه يعمل، وإن كان أبطأ مما قلنا."
             },
             {
                 "who": "B",
@@ -137,8 +138,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "There is no justification for the second payment yet.",
-                "ar": "لا يوجد مسوّغ للدفعة الثانية بعد."
+                "en": "Nobody has given a justification for paying a second time.",
+                "ar": "لم يقدّم أحد مبررًا للدفع مرة ثانية."
             },
             {
                 "who": "B",
@@ -157,8 +158,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A prior objection was never answered, which is why this one is loud.",
-                "ar": "اعتراض سابق لم يُجب عنه، ولهذا هذا الاعتراض عالٍ."
+                "en": "The prior one was never answered, so this is loud.",
+                "ar": "الاعتراض السابق لم يُجب عنه، ولهذا هذا صاخب."
             },
             {
                 "who": "B",
@@ -167,8 +168,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Approving this sets a precedent we cannot undo.",
-                "ar": "الموافقة على هذا تضع سابقة لا يمكن التراجع عنها."
+                "en": "Say yes to this and you set a precedent nobody can undo.",
+                "ar": "إن وافقت على هذا فأنت تضع سابقة لا يمكن التراجع عنها."
             },
             {
                 "who": "B",
@@ -177,8 +178,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The supplier missed two dates and consequently lost the order.",
-                "ar": "لم يلتزم المورّد بموعدين، وبالتالي خسر الطلب."
+                "en": "That supplier lost the order, and consequently the account, over two dates.",
+                "ar": "خسر ذلك المورّد الطلب، وبالتالي الحساب، بسبب موعدين."
             },
             {
                 "who": "B",
@@ -192,13 +193,13 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The date moved, and the budget was adjusted accordingly.",
-                "ar": "تغيّر الموعد، وعُدّلت الميزانية وفقًا لذلك."
+                "en": "One page is right. When the date slipped, the money was adjusted accordingly.",
+                "ar": "صفحة واحدة صواب. وحين تأخر الموعد، عُدّل المال وفقًا لذلك."
             },
             {
                 "who": "A",
-                "en": "I cannot give them certainty, only a date I can hold.",
-                "ar": "لا أستطيع أن أعطيهم يقينًا، بل موعدًا أستطيع الالتزام به."
+                "en": "Certainty is not mine to give; a date I can hold is.",
+                "ar": "اليقين ليس في يدي؛ ما في يدي تاريخ أستطيع الالتزام به."
             },
             {
                 "who": "B",
@@ -241,8 +242,8 @@ export const C1U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "So he stepped back once the numbers were on the table.",
-                "ar": "إذن تراجع خطوة بمجرد أن وُضعت الأرقام على الطاولة."
+                "en": "So when the numbers reached the table, he stepped back.",
+                "ar": "فلما وصلت الأرقام إلى الطاولة، تراجع."
             },
             {
                 "who": "A",

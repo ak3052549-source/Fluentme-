@@ -16,31 +16,29 @@ export const C1U2_EXAM = [
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The ___ cause was a signature nobody had checked.",
+        "prompt": "He held off, ___ , until the second letter arrived.",
+        "q": "He held off, ___ , until the second letter arrived.",
         "options": [
-            "underlying",
-            "substantial",
-            "neutral",
-            "prior"
+            "albeit briefly",
+            "albeit brief",
+            "although briefly",
+            "albeit it briefly"
         ],
         "answer": 0,
-        "why": "Underlying means real but not immediately obvious.",
-        "asked": true
+        "why": "Albeit takes an adjective or an adverb, and briefly fits here."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The committee's ___ for a full review is two missed payments.",
+        "prompt": "The board left the new date to our ___.",
+        "q": "The board left the new date to our ___.",
         "options": [
+            "discretion",
+            "certainty",
             "threshold",
-            "remedy",
-            "merit",
-            "precedent"
+            "justification"
         ],
         "answer": 0,
-        "why": "A threshold is the level at which something starts to happen.",
-        "asked": true
+        "why": "Discretion is the right to decide something yourself."
     },
     {
         "kind": "word",
@@ -148,7 +146,7 @@ export const C1U2_EXAM = [
             "The launch date."
         ],
         "answer": 0,
-        "why": "\"The objection is substantial: two of the four checks were never run.\"",
+        "why": "\"And it is substantial, since two of the four checks never ran.\"",
         "listenIndex": 1
     },
     {

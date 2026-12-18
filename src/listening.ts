@@ -354,14 +354,14 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What will happen to the one date nobody has agreed to?", options: ["It is removed or marked provisional.", "It stays as the main measure.", "It moves to March.", "The panel will sign it."], answer: 0, why: "\"Remove it, or mark it as provisional.\"" },
     ],
     D219: [
-        { q: "In Listening 1, what does the objection say was never run?", options: ["Two of the four checks.", "Two of the four payments.", "The second review.", "The launch date."], answer: 0, why: "\"The objection is substantial: two of the four checks were never run.\"" },
+        { q: "In Listening 1, what does the objection say was never run?", options: ["Two of the four checks.", "Two of the four payments.", "The second review.", "The launch date."], answer: 0, why: "\"And it is substantial, since two of the four checks never ran.\"" },
         { q: "What does the director say the objection has?", options: ["Merit.", "No evidence behind it.", "A cost the team cannot pay.", "A date attached to it."], answer: 0, why: "\"That is a fair point, and it has merit.\"" },
-        { q: "What does the director offer to do himself?", options: ["Undertake the review.", "Move the date to June.", "Escalate it to the board.", "Write the note."], answer: 0, why: "\"Then I will undertake the review myself.\"" },
+        { q: "What does the director offer to do himself?", options: ["Undertake the review.", "Move the date to June.", "Escalate it to the board.", "Write the note."], answer: 0, why: "\"Two weeks is what I can defend, so the review is mine to undertake.\"" },
     ],
     D220: [
         { q: "In Listening 2, why does the reviewer say to hold off?", options: ["An escalation on Monday reads as a threat.", "The draft is not finished yet.", "The director is away until Thursday.", "The supplier has not answered."], answer: 0, why: "\"Hold off. An escalation on Monday reads as a threat.\"" },
         { q: "What does the reviewer say the reader will actually read?", options: ["The file.", "The covering note.", "The second paragraph.", "The budget sheet."], answer: 0, why: "\"That is evident from the file, and the file is what they will read.\"" },
-        { q: "What does the writer refuse to give the board?", options: ["Certainty.", "A date.", "A second review.", "The numbers."], answer: 0, why: "\"I cannot give them certainty, only a date I can hold.\"" },
+        { q: "What does the writer refuse to give the board?", options: ["Certainty.", "A date.", "A second review.", "The numbers."], answer: 0, why: "\"Certainty is not mine to give; a date I can hold is.\"" },
     ],
     D221: [
         { q: "In Listening 3, what did the panel do with the objection?", options: ["It upheld it.", "It rejected it.", "It postponed it to March.", "It sent it back unsigned."], answer: 0, why: "\"The panel read the objection and voted to uphold it this morning.\"" },
