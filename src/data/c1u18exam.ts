@@ -138,7 +138,7 @@ export const C1U18_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"The structural change is one layer fewer, not one office fewer.\""
+        "why": "\"The structural change removes one layer, not one office.\""
     },
     {
         "kind": "listen",
@@ -151,7 +151,7 @@ export const C1U18_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"The resistance came from the middle and not the top, and it is fair.\""
+        "why": "\"Most of the resistance sat in the middle, not at the top, and it is fair.\""
     },
     {
         "kind": "listen",
