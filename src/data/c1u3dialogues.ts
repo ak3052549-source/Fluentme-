@@ -134,7 +134,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then print it too, since transparency means showing the objection we turned down.",
-                "ar": "فاطبعه أيضًا، فالشفافية تعني إظهار الاعتراض الذي رفضناه."
+                "ar": "فاطبعيه أيضًا، فالشفافية تعني إظهار الاعتراض الذي رفضناه."
             },
             {
                 "who": "A",
