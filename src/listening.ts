@@ -329,13 +329,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "When will the second letter go out?", options: ["On Monday.", "Tonight.", "At six.", "In a week."], answer: 0, why: "\"The first letter can go tonight, and the second on Monday.\"" },
     ],
     D226: [
-        { q: "In Listening 2, what did the audit find?", options: ["Corruption in two contracts.", "Fraud in forty invoices.", "A delay of eleven days.", "A missing second survey."], answer: 0, why: "\"The audit found corruption in two contracts and nothing else.\"" },
-        { q: "What did the auditor's manner cost him?", options: ["The room.", "The evidence.", "The contract.", "The panel vote."], answer: 0, why: "\"The auditor answered the panel with contempt, and it cost him the room.\"" },
-        { q: "Which line is the most shocking one?", options: ["The one nobody has quoted.", "The one on page one.", "The one about the fraud.", "The one about the supplier."], answer: 0, why: "\"The most shocking line is the one nobody has quoted.\"" },
+        { q: "In Listening 2, what did the audit find?", options: ["Corruption in two contracts.", "Fraud in forty invoices.", "A delay of eleven days.", "A missing second survey."], answer: 0, why: "\"Two contracts in the audit carried corruption, and the rest of it is clean.\"" },
+        { q: "What did the auditor's manner cost him?", options: ["The room.", "The evidence.", "The contract.", "The panel vote."], answer: 0, why: "\"He met the panel's questions with contempt, and the room turned.\"" },
+        { q: "Which line is the most shocking one?", options: ["The one nobody has quoted.", "The one on page one.", "The one about the fraud.", "The one about the supplier."], answer: 0, why: "\"What is most shocking is a line no one has quoted yet.\"" },
     ],
     D227: [
         { q: "In Listening 3, what will happen before the finding is published?", options: ["He will resign.", "The panel will meet.", "The letter will go out.", "The team will be paid."], answer: 0, why: "\"And his dismissal will come before the finding is published.\"" },
-        { q: "What did the restoration of the service take?", options: ["Two days.", "Two hours.", "Eleven days.", "A week."], answer: 0, why: "\"The restoration of the service took two days, not two hours.\"" },
+        { q: "What did the restoration of the service take?", options: ["Two days.", "Two hours.", "Eleven days.", "A week."], answer: 0, why: "\"The restoration took two days, whatever the first note said.\"" },
         { q: "What does the chair say is not the measure?", options: ["Satisfaction.", "The inspection.", "The dates.", "The publicity."], answer: 0, why: "\"Satisfaction is not the measure. The next inspection is.\"" },
     ],
     D222: [

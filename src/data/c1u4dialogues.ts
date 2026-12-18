@@ -1,3 +1,4 @@
+// C1U4 dialogues.
 export const C1U4_DIALOGUES = [
     {
         "id": "D225",
@@ -18,8 +19,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The officer who signed is the one accountable, and he has agreed to say so.",
-                "ar": "الموظف الذي وقّع هو المسؤول أمام اللجنة، وقد وافق على قول ذلك."
+                "en": "Then the signing officer is accountable, and he will say so himself.",
+                "ar": "إذن الموظف الموقّع هو المسؤول، وسيقول ذلك بنفسه."
             },
             {
                 "who": "B",
@@ -117,8 +118,8 @@ export const C1U4_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The audit found corruption in two contracts and nothing else.",
-                "ar": "وجد التدقيق فسادًا في عقدين ولا شيء غيره."
+                "en": "Two contracts in the audit carried corruption, and the rest of it is clean.",
+                "ar": "عقدان في التدقيق فيهما فساد، وما سواهما نظيف."
             },
             {
                 "who": "B",
@@ -127,8 +128,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The auditor answered the panel with contempt, and it cost him the room.",
-                "ar": "أجاب المدقّق اللجنة بازدراء، فخسر القاعة."
+                "en": "He met the panel's questions with contempt, and the room turned.",
+                "ar": "قابل أسئلة اللجنة بازدراء، وانقلبت القاعة."
             },
             {
                 "who": "B",
@@ -142,13 +143,13 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Ignorance is not a defence when the file was on his desk.",
-                "ar": "الجهل ليس دفاعًا والملف على مكتبه."
+                "en": "Ignorance does not defend him, since the file sat on his desk.",
+                "ar": "الجهل لا يدافع عنه، فالملف كان على مكتبه."
             },
             {
                 "who": "A",
-                "en": "The report shows prejudice against the smaller supplier.",
-                "ar": "يُظهر التقرير حكمًا مسبقًا ضد المورّد الأصغر."
+                "en": "There is prejudice in the report, and it falls on the smaller supplier.",
+                "ar": "في التقرير تحيّز، ويقع على المورّد الأصغر."
             },
             {
                 "who": "B",
@@ -157,8 +158,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The council's statement was propaganda, and the numbers did not survive a week.",
-                "ar": "كان بيان المجلس دعاية، والأرقام لم تصمد أسبوعًا."
+                "en": "Their statement was propaganda, and the numbers lasted a week.",
+                "ar": "كان بيانهم دعاية انتخابية، وصمدت الأرقام أسبوعًا."
             },
             {
                 "who": "B",
@@ -167,38 +168,38 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The scandal was the second payment, not the first.",
-                "ar": "كانت الفضيحة الدفعة الثانية، لا الأولى."
+                "en": "What made it a scandal was the second payment.",
+                "ar": "ما جعله فضيحة هو الدفعة الثانية."
             },
             {
                 "who": "B",
-                "en": "And the fraud was in one invoice out of forty, which is still fraud.",
-                "ar": "وكان الاحتيال في فاتورة من أربعين، وهذا يبقى احتيالًا."
+                "en": "One invoice in forty carried the fraud, and one is enough.",
+                "ar": "فاتورة واحدة من أربعين حملت الاحتيال، وواحدة تكفي."
             },
             {
                 "who": "A",
-                "en": "The most shocking line is the one nobody has quoted.",
-                "ar": "أكثر سطر صادم هو الذي لم يقتبسه أحد."
+                "en": "What is most shocking is a line no one has quoted yet.",
+                "ar": "الأكثر إثارة للصدمة سطر لم يقتبسه أحد بعد."
             },
             {
                 "who": "B",
-                "en": "The report counts the cost and not the suffering behind it.",
-                "ar": "يحسب التقرير التكلفة لا المعاناة وراءها."
+                "en": "It counts cost, and behind the cost there is suffering it never mentions.",
+                "ar": "يعدّ الكلفة، وخلف الكلفة معاناة لا يذكرها قط."
             },
             {
                 "who": "A",
-                "en": "What should disturb us is how ordinary the mistake was.",
-                "ar": "ما يجب أن يُقلقنا هو كم كان الخطأ عاديًا."
+                "en": "What disturbs me is how ordinary it was.",
+                "ar": "ما يقلقني هو كم كان الأمر عاديًا."
             },
             {
                 "who": "B",
-                "en": "Nobody is claiming a conspiracy, only a decision taken quietly.",
-                "ar": "لا أحد يدّعي تآمرًا، بل قرارًا اتُّخذ بهدوء."
+                "en": "No one claims a conspiracy; it was a quiet decision.",
+                "ar": "لا أحد يدّعي وجود مؤامرة؛ كان قرارًا هادئًا."
             },
             {
                 "who": "A",
-                "en": "They covered up a delay that a letter would have explained.",
-                "ar": "تستّروا على تأخير كان خطاب واحد يفسّره."
+                "en": "A single letter would have explained the delay, and they covered it up instead.",
+                "ar": "رسالة واحدة كانت ستفسّر التأخير، فغطّوا عليه بدلًا من ذلك."
             },
             {
                 "who": "B",
@@ -207,8 +208,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two free months would make up for the missed inspections.",
-                "ar": "شهران مجانيان يعوّضان عن التفتيشات الفائتة."
+                "en": "Give them two months free, and that makes up for what we missed.",
+                "ar": "أعطهم شهرين مجانًا، وهذا يعوّض ما فوّتناه."
             },
             {
                 "who": "B",
@@ -226,8 +227,8 @@ export const C1U4_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The restoration of the service took two days, not two hours.",
-                "ar": "استعادة الخدمة استغرقت يومين، لا ساعتين."
+                "en": "The restoration took two days, whatever the first note said.",
+                "ar": "استعادة الخدمة استغرقت يومين، أيًا كان ما قاله التقرير الأول."
             },
             {
                 "who": "B",
@@ -236,13 +237,13 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You can reassure them with dates, not with adjectives.",
-                "ar": "تستطيع أن تبدّد قلقهم بالمواعيد، لا بالصفات."
+                "en": "Dates reassure them; adjectives do not.",
+                "ar": "التواريخ تطمئنهم، والصفات لا."
             },
             {
                 "who": "B",
-                "en": "The council is liable for the cost of the second survey.",
-                "ar": "المجلس مسؤول قانونًا عن تكلفة المسح الثاني."
+                "en": "For the second survey the council is liable, and that bill lands on them.",
+                "ar": "عن المسح الثاني المجلس مسؤول، وتلك الفاتورة تقع عليه."
             },
             {
                 "who": "A",
@@ -251,8 +252,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The service is vulnerable while the second team is unpaid.",
-                "ar": "الخدمة هشّة ما دام الفريق الثاني بلا أجر."
+                "en": "Until that team is paid, the service stays vulnerable.",
+                "ar": "إلى أن يُدفع لذلك الفريق، تبقى الخدمة معرّضة."
             },
             {
                 "who": "A",
@@ -261,13 +262,13 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A pledge without a date is a sentence, not a plan.",
-                "ar": "تعهّد بلا موعد جملة، لا خطة."
+                "en": "Without a date, a pledge is just a sentence.",
+                "ar": "بلا تاريخ، الوعد مجرد جملة."
             },
             {
                 "who": "A",
-                "en": "Someone has to own up before the panel asks again.",
-                "ar": "على أحدهم أن يعترف قبل أن تسأل اللجنة مرة أخرى."
+                "en": "Then someone must own up before they ask again.",
+                "ar": "إذن يجب أن يعترف أحدهم قبل أن يسألوا مرة أخرى."
             },
             {
                 "who": "B",
@@ -276,8 +277,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The letter was sympathetic and gave no date, which is the trick.",
-                "ar": "كان الخطاب متعاطفًا وبلا موعد، وهذه هي الحيلة."
+                "en": "Sympathetic, and undated: that is the trick of the letter.",
+                "ar": "متعاطف وبلا تاريخ: هذه حيلة الرسالة."
             },
             {
                 "who": "B",
@@ -286,8 +287,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The delay was widespread, and so was the silence about it.",
-                "ar": "كان التأخير واسع الانتشار، وكذلك الصمت عنه."
+                "en": "It was a widespread delay, and the silence around it was just as wide.",
+                "ar": "كان تأخيرًا واسعًا، وكان الصمت حوله واسعًا مثله."
             },
             {
                 "who": "B",
@@ -296,8 +297,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The disclosure was voluntary and arrived after the story.",
-                "ar": "كان الإفصاح طوعيًا ووصل بعد القصة."
+                "en": "We disclosed voluntarily, after the story broke.",
+                "ar": "أفصحنا طوعًا، بعد أن انتشر الخبر."
             },
             {
                 "who": "B",
@@ -306,8 +307,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The panel's satisfaction lasted until the second letter.",
-                "ar": "استمرّ رضا اللجنة حتى الخطاب الثاني."
+                "en": "Their satisfaction lasted until our second letter arrived.",
+                "ar": "استمر رضاهم إلى أن وصلت رسالتنا الثانية."
             },
             {
                 "who": "B",
@@ -316,8 +317,8 @@ export const C1U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Bad publicity costs more than the repair it delays.",
-                "ar": "الدعاية السيئة تكلّف أكثر من الإصلاح الذي تؤخّره."
+                "en": "The publicity will cost us more than repairing it, and the repair waits while the story runs.",
+                "ar": "ستكلفنا الدعاية أكثر من الإصلاح نفسه، والإصلاح ينتظر ما دام الخبر يُنشر."
             },
             {
                 "who": "B",

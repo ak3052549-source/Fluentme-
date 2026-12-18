@@ -16,59 +16,55 @@ export const C1U4_EXAM = [
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "Nobody could ___ a payment that the bank had already recorded.",
+        "prompt": "A promise made on camera and never written down is only a ___.",
+        "q": "A promise made on camera and never written down is only a ___.",
         "options": [
-            "conceal",
-            "disclose",
-            "condemn",
-            "disturb"
+            "pledge",
+            "fraud",
+            "scandal",
+            "disclosure"
         ],
         "answer": 0,
-        "why": "To conceal is to hide something so it is not found.",
-        "asked": true
+        "why": "A pledge is a serious promise."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "In this council, the person who signs is the one ___ .",
+        "prompt": "Three payments late in a row is what turned a delay into a ___.",
+        "q": "Three payments late in a row is what turned a delay into a ___.",
         "options": [
-            "accountable",
-            "voluntary",
-            "imminent",
-            "sympathetic"
-        ],
-        "answer": 0,
-        "why": "Accountable means having to explain and answer for your actions.",
-        "asked": true
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The ___ came only when a journalist asked, and by then nobody believed it.",
-        "options": [
+            "scandal",
             "disclosure",
-            "propaganda",
-            "prejudice",
+            "satisfaction",
             "publicity"
         ],
         "answer": 0,
-        "why": "A disclosure is the act of making hidden information known.",
-        "asked": true
+        "why": "A scandal is a shocking event that becomes public."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "They made a ___ in March and had forgotten it by June.",
+        "prompt": "They learned of it by choice, not under pressure: the ___ came from them.",
+        "q": "They learned of it by choice, not under pressure: the ___ came from them.",
         "options": [
-            "pledge",
-            "breach",
-            "scandal",
-            "conspiracy"
+            "disclosure",
+            "dismissal",
+            "fraud",
+            "suffering"
         ],
         "answer": 0,
-        "why": "A pledge is a serious promise.",
-        "asked": true
+        "why": "A disclosure is the act of making something known."
+    },
+    {
+        "kind": "word",
+        "prompt": "What the families went through never appears in the report. There is cost and no ___.",
+        "q": "What the families went through never appears in the report. There is cost and no ___.",
+        "options": [
+            "suffering",
+            "publicity",
+            "satisfaction",
+            "dismissal"
+        ],
+        "answer": 0,
+        "why": "Suffering is pain or hardship someone goes through."
     },
     {
         "kind": "grammar",
@@ -162,7 +158,7 @@ export const C1U4_EXAM = [
             "A missing second survey."
         ],
         "answer": 0,
-        "why": "\"The audit found corruption in two contracts and nothing else.\"",
+        "why": "\"Two contracts in the audit carried corruption, and the rest of it is clean.\"",
         "listenIndex": 2
     },
     {
