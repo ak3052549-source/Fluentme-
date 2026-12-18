@@ -1,4 +1,4 @@
-// C1U19 dialogues.
+// C1U19 dialogues: D270-D272, twenty lines each, both languages.
 export const C1U19_DIALOGUES = [
     {
         "id": "D270",
@@ -39,8 +39,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I signed on behalf of the board, so the responsibility is mine.",
-                "ar": "وقّعت نيابة عن المجلس، فالمسؤولية مسؤوليتي."
+                "en": "The signature is mine, made on behalf of the board, so the responsibility is mine.",
+                "ar": "التوقيع توقيعي، باسم المجلس، فالمسؤولية مسؤوليتي."
             },
             {
                 "who": "B",
@@ -64,8 +64,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It was luck that the review coincided with the audit, and I will say so.",
-                "ar": "كان من حسن الحظ أن تزامنت المراجعة مع التدقيق، وسأقول ذلك."
+                "en": "It was pure luck that the audit and the review coincided.",
+                "ar": "كان حظًا محضًا أن تزامن التدقيق والمراجعة."
             },
             {
                 "who": "A",
@@ -94,18 +94,18 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The suspension holds until the second audit is read, and then it lifts.",
-                "ar": "يبقى التعليق حتى تُقرأ المراجعة الثانية، ثم يُرفع."
+                "en": "The suspension holds until we have read the second audit, and then it lifts.",
+                "ar": "التعليق قائم حتى نقرأ التدقيق الثاني، ثم يُرفع."
             },
             {
                 "who": "A",
-                "en": "We terminated one contract and told the supplier why in writing.",
-                "ar": "أنهينا عقدًا واحدًا وأخبرنا المورّد بالسبب كتابةً."
+                "en": "One contract was terminated, and the supplier was told why in writing.",
+                "ar": "أُنهي عقد واحد، وأُخبر المورد بالسبب كتابة."
             },
             {
                 "who": "B",
-                "en": "We did not attain the second target, and we said that first.",
-                "ar": "لم نحقّق الهدف الثاني، وقلنا ذلك أولًا."
+                "en": "The second target was not attained, and we put that in the first line.",
+                "ar": "الهدف الثاني لم يُتحقق، ونضع ذلك في السطر الأول."
             }
         ]
     },
@@ -143,8 +143,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The second office was greatly helped, and I can show the numbers.",
-                "ar": "ساعد التغيير المكتب الثاني إلى حدّ كبير، وأستطيع أن أعرض الأرقام."
+                "en": "The change greatly helped the second office, and I can show the numbers.",
+                "ar": "التغيير ساعد المكتب الثاني مساعدة كبيرة، وأستطيع أن أُظهر الأرقام."
             },
             {
                 "who": "A",
@@ -178,13 +178,13 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "This step is unprecedented in this office, and we should say so.",
-                "ar": "هذه الخطوة غير مسبوقة في هذا المكتب، ويجب أن نقول ذلك."
+                "en": "This step is unprecedented here, and we should say so.",
+                "ar": "هذه الخطوة غير مسبوقة هنا، ويجب أن نقول ذلك."
             },
             {
                 "who": "B",
-                "en": "Until the board meets, we stick to the March rule.",
-                "ar": "حتى يجتمع المجلس، نلتزم بقاعدة مارس."
+                "en": "Until the board meets, the March rule stands and we stick to it.",
+                "ar": "حتى يجتمع المجلس، تبقى قاعدة مارس ونلتزم بها."
             },
             {
                 "who": "A",
@@ -193,8 +193,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It is fair to weigh the saving against the month it adds.",
-                "ar": "من الإنصاف أن نقارن التوفير بالشهر الذي يضيفه على كل حالة."
+                "en": "It is fair to weigh the month it adds against the saving.",
+                "ar": "من المنصف أن نوازن بين الشهر الإضافي والوفر."
             },
             {
                 "who": "A",
@@ -262,8 +262,8 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The second letter reached the file unread, and we admit it there.",
-                "ar": "وصلت الرسالة الثانية إلى الملف دون قراءة، ونعترف بذلك فيها."
+                "en": "Somehow the second letter sat in the file unread, and we admit it.",
+                "ar": "بطريقة ما بقي الخطاب الثاني في الملف بلا قراءة، ونعترف بذلك."
             },
             {
                 "who": "A",
@@ -302,18 +302,18 @@ export const C1U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The second office was greatly helped, and the numbers say by how much.",
-                "ar": "ساعد التغيير المكتب الثاني إلى حدّ كبير، والأرقام تقول إلى أي حدّ."
+                "en": "The change greatly helped the second office, and the numbers say by how much.",
+                "ar": "التغيير ساعد المكتب الثاني مساعدة كبيرة، والأرقام تقول بقدر أي شيء."
             },
             {
                 "who": "A",
-                "en": "We reckon the saving at two weeks, and the file has the working.",
-                "ar": "نحسب التوفير بأسبوعين، والملف فيه الحساب."
+                "en": "The saving is reckoned at two weeks, and the working is in the file.",
+                "ar": "الوفر مقدّر بأسبوعين، والحساب في الملف."
             },
             {
                 "who": "B",
-                "en": "Should the board need more time, the rule stands until it says otherwise.",
-                "ar": "إن احتاج المجلس وقتًا أكثر، تبقى القاعدة حتى يقول غير ذلك."
+                "en": "If the board needs longer, the March rule stands until it decides.",
+                "ar": "إن احتاج المجلس وقتًا أطول، تبقى قاعدة مارس حتى يقرر."
             },
             {
                 "who": "A",
