@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D264: [
+        { q: "In Listening 1, what does the record show happened on 9 May?", options: ["A second occurrence.", "A second memo.", "A second payment.", "A second letter."], answer: 0, why: '"So one occurrence on 4 May, and the record shows a second on 9 May."' },
+    ],
+    D265: [
+        { q: "In Listening 2, what did the first reply say for a whole day?", options: ["Nothing.", "The date.", "The fee.", "An apology."], answer: 0, why: '"The line went down instantly and the page said nothing for a day."' },
+    ],
+    D266: [
+        { q: "In Listening 3, where does the personnel file go?", options: ["To the solicitor.", "Into the letter.", "To the contractor.", "To the customer."], answer: 0, why: '"The personnel file goes to the solicitor and not into the letter."' },
+    ],
     D261: [
         { q: "In Listening 1, what does the HR officer say is part of the job and not a bonus?", options: ["Sensitivity to the client.", "The second meeting.", "The wording of the review.", "The three dates."], answer: 0, why: '"Sensitivity to the client is part of the job, so it belongs in the review."' },
     ],
@@ -2274,6 +2283,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D261: { a: 'المديرة', b: 'مسؤول الموارد البشرية' },
     D262: { a: 'المديرة', b: 'الزميل' },
     D263: { a: 'المديرة', b: 'الزميل' },
+    D264: { a: 'مسؤولة الشكاوى', b: 'المدير' },
+    D265: { a: 'مسؤولة الشكاوى', b: 'المدير' },
+    D266: { a: 'مسؤولة الشكاوى', b: 'المدير' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
