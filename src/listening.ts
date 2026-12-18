@@ -77,6 +77,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D296: [
         { q: "In Listening 3, what is the brake on the team?", options: ["A question nobody answers.", "A meeting nobody attends.", "A file nobody owns.", "A call nobody chairs."], answer: 0, why: '"The brake on this team is a question nobody answers."' },
     ],
+    D297: [
+        { q: "In Listening 1, what did the blast do?", options: ["It took the roof off.", "It broke the back door.", "It crushed a car.", "It shattered the glass."], answer: 0, why: '"The blast took the roof off and left the walls."' },
+    ],
+    D298: [
+        { q: "In Listening 2, where did the families shelter?", options: ["In a cave.", "In a school.", "In a tunnel.", "In a truck."], answer: 0, why: '"Into a cave, for two nights, with the animals."' },
+    ],
+    D299: [
+        { q: "In Listening 3, what was put off twice?", options: ["The rebuilding.", "The report.", "The aid.", "The meeting."], answer: 0, why: '"So why was the rebuilding put off twice?"' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2406,6 +2415,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D294: { a: 'قائدة فريق', b: 'زميل جديد' },
     D295: { a: 'قائدة فريق', b: 'مسؤول جديد' },
     D296: { a: 'قائدة فريق', b: 'زميل' },
+    D297: { a: 'صحافية', b: 'صحافية ثانية' },
+    D298: { a: 'صحافية', b: 'صحافية ثانية' },
+    D299: { a: 'صحافية', b: 'صحافية ثانية' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

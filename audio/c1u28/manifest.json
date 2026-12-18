@@ -1,0 +1,681 @@
+{
+    "unit": "C1U28",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U28-1-natural.mp3",
+            "text": "aftermath",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæftɚmˌæθ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-1-slow.mp3",
+            "text": "aftermath",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæftɚmˌæθ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-2-natural.mp3",
+            "text": "trauma",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈɔːmə"
+        },
+        {
+            "file": "public/wordaudio/C1U28-2-slow.mp3",
+            "text": "trauma",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈɔːmə"
+        },
+        {
+            "file": "public/wordaudio/C1U28-3-natural.mp3",
+            "text": "rehabilitation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻhˌæbɪlɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-3-slow.mp3",
+            "text": "rehabilitation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻhˌæbɪlɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-4-natural.mp3",
+            "text": "hostage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːstɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-4-slow.mp3",
+            "text": "hostage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːstɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-5-natural.mp3",
+            "text": "deadly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛdli"
+        },
+        {
+            "file": "public/wordaudio/C1U28-5-slow.mp3",
+            "text": "deadly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛdli"
+        },
+        {
+            "file": "public/wordaudio/C1U28-6-natural.mp3",
+            "text": "destruction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻstɹˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-6-slow.mp3",
+            "text": "destruction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻstɹˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-7-natural.mp3",
+            "text": "erupt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪɹˈʌpt"
+        },
+        {
+            "file": "public/wordaudio/C1U28-7-slow.mp3",
+            "text": "erupt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪɹˈʌpt"
+        },
+        {
+            "file": "public/wordaudio/C1U28-8-natural.mp3",
+            "text": "blast",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "blˈæst"
+        },
+        {
+            "file": "public/wordaudio/C1U28-8-slow.mp3",
+            "text": "blast",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "blˈæst"
+        },
+        {
+            "file": "public/wordaudio/C1U28-9-natural.mp3",
+            "text": "crush",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈʌʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-9-slow.mp3",
+            "text": "crush",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈʌʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-10-natural.mp3",
+            "text": "shatter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈæɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-10-slow.mp3",
+            "text": "shatter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈæɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-11-natural.mp3",
+            "text": "smash",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "smˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-11-slow.mp3",
+            "text": "smash",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "smˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-12-natural.mp3",
+            "text": "emission",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-12-slow.mp3",
+            "text": "emission",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-13-natural.mp3",
+            "text": "darkness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɑːɹknəs"
+        },
+        {
+            "file": "public/wordaudio/C1U28-13-slow.mp3",
+            "text": "darkness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɑːɹknəs"
+        },
+        {
+            "file": "public/wordaudio/C1U28-14-natural.mp3",
+            "text": "dive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U28-14-slow.mp3",
+            "text": "dive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈaɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U28-15-natural.mp3",
+            "text": "wildfire",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈaɪldfaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-15-slow.mp3",
+            "text": "wildfire",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈaɪldfaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-16-natural.mp3",
+            "text": "drown",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɹˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U28-16-slow.mp3",
+            "text": "drown",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɹˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U28-17-natural.mp3",
+            "text": "devastating",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛvᵻstˌeɪɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-17-slow.mp3",
+            "text": "devastating",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛvᵻstˌeɪɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-18-natural.mp3",
+            "text": "destructive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻstɹˈʌktɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U28-18-slow.mp3",
+            "text": "destructive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻstɹˈʌktɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U28-19-natural.mp3",
+            "text": "dump",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈʌmp"
+        },
+        {
+            "file": "public/wordaudio/C1U28-19-slow.mp3",
+            "text": "dump",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈʌmp"
+        },
+        {
+            "file": "public/wordaudio/C1U28-20-natural.mp3",
+            "text": "commander",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmˈændɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-20-slow.mp3",
+            "text": "commander",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmˈændɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-21-natural.mp3",
+            "text": "cave",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈeɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U28-21-slow.mp3",
+            "text": "cave",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈeɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U28-22-natural.mp3",
+            "text": "riot",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈaɪət"
+        },
+        {
+            "file": "public/wordaudio/C1U28-22-slow.mp3",
+            "text": "riot",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈaɪət"
+        },
+        {
+            "file": "public/wordaudio/C1U28-23-natural.mp3",
+            "text": "raid",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈeɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U28-23-slow.mp3",
+            "text": "raid",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈeɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U28-24-natural.mp3",
+            "text": "massacre",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈæsəkɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-24-slow.mp3",
+            "text": "massacre",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈæsəkɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U28-25-natural.mp3",
+            "text": "genocide",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɛnəsˌaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U28-25-slow.mp3",
+            "text": "genocide",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɛnəsˌaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U28-26-natural.mp3",
+            "text": "habitat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈæbɪtˌæt"
+        },
+        {
+            "file": "public/wordaudio/C1U28-26-slow.mp3",
+            "text": "habitat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈæbɪtˌæt"
+        },
+        {
+            "file": "public/wordaudio/C1U28-27-natural.mp3",
+            "text": "ecosystem",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈiːkoʊsˌɪstəm"
+        },
+        {
+            "file": "public/wordaudio/C1U28-27-slow.mp3",
+            "text": "ecosystem",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈiːkoʊsˌɪstəm"
+        },
+        {
+            "file": "public/wordaudio/C1U28-28-natural.mp3",
+            "text": "globe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡlˈoʊb"
+        },
+        {
+            "file": "public/wordaudio/C1U28-28-slow.mp3",
+            "text": "globe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡlˈoʊb"
+        },
+        {
+            "file": "public/wordaudio/C1U28-29-natural.mp3",
+            "text": "fatal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪɾəl"
+        },
+        {
+            "file": "public/wordaudio/C1U28-29-slow.mp3",
+            "text": "fatal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪɾəl"
+        },
+        {
+            "file": "public/wordaudio/C1U28-30-natural.mp3",
+            "text": "lethal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈiːθəl"
+        },
+        {
+            "file": "public/wordaudio/C1U28-30-slow.mp3",
+            "text": "lethal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈiːθəl"
+        },
+        {
+            "file": "public/wordaudio/C1U28-31-natural.mp3",
+            "text": "detention",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪtˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-31-slow.mp3",
+            "text": "detention",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪtˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-32-natural.mp3",
+            "text": "humanitarian",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hjˌuːmɐnɪtˈɛɹiən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-32-slow.mp3",
+            "text": "humanitarian",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hjˌuːmɐnɪtˈɛɹiən"
+        },
+        {
+            "file": "public/wordaudio/C1U28-33-natural.mp3",
+            "text": "put off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˌʊt ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C1U28-33-slow.mp3",
+            "text": "put off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˌʊt ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C1U28-34-natural.mp3",
+            "text": "hold back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈoʊld bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U28-34-slow.mp3",
+            "text": "hold back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈoʊld bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U28-35-natural.mp3",
+            "text": "weigh in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈeɪ ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U28-35-slow.mp3",
+            "text": "weigh in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈeɪ ˈɪn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U28S-1-sentence.mp3",
+            "text": "In the aftermath, three streets had no water for a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-2-sentence.mp3",
+            "text": "The trauma shows up months later, not on the day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-3-sentence.mp3",
+            "text": "Rehabilitation of the bridge took two years and four reports.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-4-sentence.mp3",
+            "text": "Two hostages were released on the second day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-5-sentence.mp3",
+            "text": "The smoke was more deadly than the fire.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-6-sentence.mp3",
+            "text": "The destruction was counted in buildings, not in people.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-7-sentence.mp3",
+            "text": "The argument erupted over who signed the report.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-8-sentence.mp3",
+            "text": "The blast broke windows two streets away.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-9-sentence.mp3",
+            "text": "The roof crushed two cars and nobody was in them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-10-sentence.mp3",
+            "text": "The shock shattered every window on the north side.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-11-sentence.mp3",
+            "text": "The water smashed the door and kept going.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-12-sentence.mp3",
+            "text": "The emission figures were published a year late.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-13-sentence.mp3",
+            "text": "The darkness lasted four nights and the generators lasted two.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-14-sentence.mp3",
+            "text": "He would not dive into water he could not see.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-15-sentence.mp3",
+            "text": "The wildfire reached the road in three hours.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-16-sentence.mp3",
+            "text": "Two people drowned in a street they had lived in for years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-17-sentence.mp3",
+            "text": "The report calls the loss devastating and gives no figure.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-18-sentence.mp3",
+            "text": "The most destructive part was the water, not the wind.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-19-sentence.mp3",
+            "text": "Rubble was dumped on land that floods every spring.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-20-sentence.mp3",
+            "text": "The commander gave the order at four in the morning.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-21-sentence.mp3",
+            "text": "Families sheltered in a cave for two nights.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-22-sentence.mp3",
+            "text": "The riot started at a water point and lasted one night.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-23-sentence.mp3",
+            "text": "The raid was over before the cameras arrived.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-24-sentence.mp3",
+            "text": "The massacre is remembered every year on the same date.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-25-sentence.mp3",
+            "text": "The genocide is documented in three separate archives.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-26-sentence.mp3",
+            "text": "The habitat came back faster than the village did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-27-sentence.mp3",
+            "text": "The ecosystem changed when the river changed course.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-28-sentence.mp3",
+            "text": "The same story ran across the globe in two days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-29-sentence.mp3",
+            "text": "One mistake in the design was fatal in the second storm.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-30-sentence.mp3",
+            "text": "The gas is lethal in a closed room.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-31-sentence.mp3",
+            "text": "Detention without a hearing is illegal under the treaty.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-32-sentence.mp3",
+            "text": "Humanitarian aid reached the valley on the fourth day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-33-sentence.mp3",
+            "text": "Rebuilding was put off twice for lack of a signature.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-34-sentence.mp3",
+            "text": "They will not hold back the aid any longer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U28S-35-sentence.mp3",
+            "text": "Two ministers weighed in before the report was finished.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

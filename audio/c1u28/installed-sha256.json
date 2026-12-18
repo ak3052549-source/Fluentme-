@@ -1,0 +1,982 @@
+{
+ "C1U28-1-natural.mp3": {
+  "bytes": 15090,
+  "key": "e342c8584d49aaacce23cd8ecaabbff5",
+  "sha256": "bb8facf4c5595f30098dedc38e5f3e928ad934f8199776ea7fea91ae91003ebd",
+  "slot": "natural",
+  "text": "aftermath"
+ },
+ "C1U28-1-slow.mp3": {
+  "bytes": 20942,
+  "key": "45e572f42a1118eca07a75c1a1a6a3ea",
+  "sha256": "d0a9d119fb0e0897bce826a085a66815cd8d97c8d2b762e4154e82287af9c16d",
+  "slot": "slow",
+  "text": "aftermath"
+ },
+ "C1U28-1.carrier.wav": {
+  "bytes": 0,
+  "key": "96e58972c384ce6a07ef63f827ae5acc",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is aftermath"
+ },
+ "C1U28-10-natural.mp3": {
+  "bytes": 13836,
+  "key": "781290af0246fe89002cf484e99eda0f",
+  "sha256": "2ce1b12028d96628f9af764179b3a31472d9166bacc55a2099411d774961114d",
+  "slot": "natural",
+  "text": "shatter"
+ },
+ "C1U28-10-slow.mp3": {
+  "bytes": 18016,
+  "key": "3f231404206c75ab550f8f5d749132b2",
+  "sha256": "9370b1a2d2cb6446288baf6846ebd983edc827d1876e361daa44901d3c08aac4",
+  "slot": "slow",
+  "text": "shatter"
+ },
+ "C1U28-10.carrier.wav": {
+  "bytes": 0,
+  "key": "38a76076e433306d74a1027c353073c5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is shatter"
+ },
+ "C1U28-11-natural.mp3": {
+  "bytes": 13836,
+  "key": "5df18d5125b383594bf0b01cdb35e015",
+  "sha256": "700b970bf6ba90cb902c0593b18584f9eb61c9302d92fdb4def7c11de967004a",
+  "slot": "natural",
+  "text": "smash"
+ },
+ "C1U28-11-slow.mp3": {
+  "bytes": 18852,
+  "key": "a2f992f0bb8625ac99cc1ccf76778cf8",
+  "sha256": "0f8713dccf4ecc2b3e913fc3f22ee72a21059ff988109e1a09738096a94f1342",
+  "slot": "slow",
+  "text": "smash"
+ },
+ "C1U28-11.carrier.wav": {
+  "bytes": 0,
+  "key": "b04c0e01afe8b9c6d43e39b5dd70f604",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is smash"
+ },
+ "C1U28-12-natural.mp3": {
+  "bytes": 15926,
+  "key": "c7190c18aec71b0478354fe51d57c33d",
+  "sha256": "de7736d5461e94e72788b43c5d5b32cf3acfa9fe6523e8e52826c0500d5aa97d",
+  "slot": "natural",
+  "text": "emission"
+ },
+ "C1U28-12-slow.mp3": {
+  "bytes": 18434,
+  "key": "c08006f9c7f26c5aad61ecf66b5ff3f6",
+  "sha256": "686577d7bed54b1c9cb99ce543e2e812b8703aee476dff3867169e8e893e3754",
+  "slot": "slow",
+  "text": "emission"
+ },
+ "C1U28-12.carrier.wav": {
+  "bytes": 0,
+  "key": "6ab5afb81556751d0577e2c3ef951562",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is emission"
+ },
+ "C1U28-13-natural.mp3": {
+  "bytes": 15508,
+  "key": "4ca5187cbff8e0f44f99f70c1877adf8",
+  "sha256": "6a404e18e9181b53b35667519bbbe5ca44b03921e00da2874650cbc641243b06",
+  "slot": "natural",
+  "text": "darkness"
+ },
+ "C1U28-13-slow.mp3": {
+  "bytes": 17598,
+  "key": "119f7c7b07b119769591577dbbedf03b",
+  "sha256": "8f826c5001811c012701d643abbd49c5fee418e8f27b4141ce16172f15c49e7b",
+  "slot": "slow",
+  "text": "darkness"
+ },
+ "C1U28-13.carrier.wav": {
+  "bytes": 0,
+  "key": "29102ac4b614a7efdf3058d032655cc4",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is darkness"
+ },
+ "C1U28-14-natural.mp3": {
+  "bytes": 12164,
+  "key": "4d76459d97609c1b33b26631beaba3fb",
+  "sha256": "7eb3d172df12fff9e36ff32b37a13318a3bcbd76321e6d9500747be722d1b3c3",
+  "slot": "natural",
+  "text": "dive"
+ },
+ "C1U28-14-slow.mp3": {
+  "bytes": 15090,
+  "key": "740833eaa48499d1431b933a0ea18180",
+  "sha256": "4beb2927ff5a7946772c9c607630980508f3ae6a1fa0f106385bb32487615036",
+  "slot": "slow",
+  "text": "dive"
+ },
+ "C1U28-14.carrier.wav": {
+  "bytes": 0,
+  "key": "7ce2d5265d8f10d85d6ea561a9a86002",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is dive"
+ },
+ "C1U28-15-natural.mp3": {
+  "bytes": 18016,
+  "key": "79fcdc1af8ed35f883a24370dfd7fccb",
+  "sha256": "6b1669caea2e2ef63299ba11c089dff45ca2e388f2bd389001882ff56a21e69c",
+  "slot": "natural",
+  "text": "wildfire"
+ },
+ "C1U28-15-slow.mp3": {
+  "bytes": 24285,
+  "key": "c88ad41b7582d6b855f8c1165295e7a3",
+  "sha256": "c108a068bea70f5694fa450670efe2f7274c0f3a7e3758656dcdbca547bc15b4",
+  "slot": "slow",
+  "text": "wildfire"
+ },
+ "C1U28-15.carrier.wav": {
+  "bytes": 0,
+  "key": "504547fea46b9b981a261710d1dd0171",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is wildfire"
+ },
+ "C1U28-16-natural.mp3": {
+  "bytes": 13000,
+  "key": "8332c925dedbec2faaac71866c957e10",
+  "sha256": "37125257ad4c1a2ccc5fca4007f3ca5ae60247b5dd605d77e0704ca76bb8f3e8",
+  "slot": "natural",
+  "text": "drown"
+ },
+ "C1U28-16-slow.mp3": {
+  "bytes": 18016,
+  "key": "9193be301f190e41c3079bfd79084996",
+  "sha256": "87bf077136327b4bdceb31250fa1f54a32af2bd21a1b71eddb774586a73d54ba",
+  "slot": "slow",
+  "text": "drown"
+ },
+ "C1U28-16.carrier.wav": {
+  "bytes": 0,
+  "key": "bb1edb28deddc41a991495d7d5b120c0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is drown"
+ },
+ "C1U28-17-natural.mp3": {
+  "bytes": 16762,
+  "key": "ba0472cc8087583dfb1787a9d3bcefd6",
+  "sha256": "feabb57c7d36417bc69fb0586814a9383b8261de73be81672f8893e3163377e8",
+  "slot": "natural",
+  "text": "devastating"
+ },
+ "C1U28-17-slow.mp3": {
+  "bytes": 20524,
+  "key": "9d5f1e1d123ede98fae55c7146b092cb",
+  "sha256": "e386092f4c565d4a34e1a43416eba85544ce5bee5de99166e67cbc5b4df0fbb3",
+  "slot": "slow",
+  "text": "devastating"
+ },
+ "C1U28-17.carrier.wav": {
+  "bytes": 0,
+  "key": "223ec426df8c9818f23b1511c1761edb",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is devastating"
+ },
+ "C1U28-18-natural.mp3": {
+  "bytes": 15926,
+  "key": "c0c30a10e5e6e716c59b7ba42f4be850",
+  "sha256": "2516b1778e2e921e96451d82b8b6560904e5620bb5ebd885a7cd47f6adbbf9f9",
+  "slot": "natural",
+  "text": "destructive"
+ },
+ "C1U28-18-slow.mp3": {
+  "bytes": 21359,
+  "key": "15de5c3b39cbf398735d28a5cf716a1e",
+  "sha256": "20faf25bc38b2934dbb189b4f291d1c21af929591e549fa338d9034c7fafaa05",
+  "slot": "slow",
+  "text": "destructive"
+ },
+ "C1U28-18.carrier.wav": {
+  "bytes": 0,
+  "key": "000883992a18875fbd283451ff7ab027",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is destructive"
+ },
+ "C1U28-19-natural.mp3": {
+  "bytes": 10493,
+  "key": "7363ff270bd694c4dd9b95b3dc5f6ca6",
+  "sha256": "31311fc8ac1be2f502e703b7bae2c5de33f09f7301ecee5f3b78709a25d4432b",
+  "slot": "natural",
+  "text": "dump"
+ },
+ "C1U28-19-slow.mp3": {
+  "bytes": 14254,
+  "key": "67b9c1c54ad1147857d606725e9edf3c",
+  "sha256": "45e61807f476b4a34128fc9a29f8aac177a8c6090f4ea2c6efac96cf827d6feb",
+  "slot": "slow",
+  "text": "dump"
+ },
+ "C1U28-19.carrier.wav": {
+  "bytes": 0,
+  "key": "5fe05e16f8ca433a652e3079b7c94beb",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is dump"
+ },
+ "C1U28-2-natural.mp3": {
+  "bytes": 13000,
+  "key": "761d13ef3c489905a902abbe6744153c",
+  "sha256": "995a54d8810e38d961888d487deaf32b2888ba1d39e383fa330d431fd7fc03ad",
+  "slot": "natural",
+  "text": "trauma"
+ },
+ "C1U28-2-slow.mp3": {
+  "bytes": 18016,
+  "key": "2110b8b0d7e6c4a6d802224352d9d50c",
+  "sha256": "ab13466d0a877e4a06aeadeef79ed8a714725a4149daa5896895e2429db54ce4",
+  "slot": "slow",
+  "text": "trauma"
+ },
+ "C1U28-2.carrier.wav": {
+  "bytes": 0,
+  "key": "b03fd493506ef7511205cb4d92e5e326",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is trauma"
+ },
+ "C1U28-20-natural.mp3": {
+  "bytes": 15090,
+  "key": "41ae3ee2965999288b5f490da1fffe96",
+  "sha256": "89ae6cfdd7ea4987f2b9b5dcf5aefcc6051c7ac521ac10e4390cab8aa827b678",
+  "slot": "natural",
+  "text": "commander"
+ },
+ "C1U28-20-slow.mp3": {
+  "bytes": 18016,
+  "key": "4e9d9943409a82cf6945521b0af99a14",
+  "sha256": "fbb55f4c6564eacfbdedb0a2b7cabd26c0263a65dd44d5d25f2df8cc1878e137",
+  "slot": "slow",
+  "text": "commander"
+ },
+ "C1U28-20.carrier.wav": {
+  "bytes": 0,
+  "key": "49da550a1c6cd5dac061bfd26158da4b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is commander"
+ },
+ "C1U28-21-natural.mp3": {
+  "bytes": 11746,
+  "key": "12f55ed168a39b6f3c8b32676dec6960",
+  "sha256": "02ab8112e51502fb8382d7f5097815ad8dc7d118dcb68c739cbfa467d8304405",
+  "slot": "natural",
+  "text": "cave"
+ },
+ "C1U28-21-slow.mp3": {
+  "bytes": 15926,
+  "key": "ed738d3e7bbf54830ad53b11af3d6efd",
+  "sha256": "e86a87f5fca77fc8989c393804704d9595fb95b33e18aef9c37ff1d3e4e75b86",
+  "slot": "slow",
+  "text": "cave"
+ },
+ "C1U28-21.carrier.wav": {
+  "bytes": 0,
+  "key": "bba51025875c652f818fac27f1cf1e01",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is cave"
+ },
+ "C1U28-22-natural.mp3": {
+  "bytes": 13418,
+  "key": "486e9e93ef7bcf97eacb9a8eb994cffd",
+  "sha256": "a7ea28ca29db03fa7fef239a953524e382924931f517c1fe9026d1032627e0f2",
+  "slot": "natural",
+  "text": "riot"
+ },
+ "C1U28-22-slow.mp3": {
+  "bytes": 18016,
+  "key": "865bbe62cd9d195b0e2cd9aa54cb7bb8",
+  "sha256": "cc9ff233ac643fd4037135ae2b72b7cc7777f535e96d56bc960631af0544789c",
+  "slot": "slow",
+  "text": "riot"
+ },
+ "C1U28-22.carrier.wav": {
+  "bytes": 0,
+  "key": "8e60225fd08c9101da7593fb81aed8aa",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is riot"
+ },
+ "C1U28-23-natural.mp3": {
+  "bytes": 8403,
+  "key": "a1223402d05f25aab3520f9a0369e2e3",
+  "sha256": "367fda1aa372d658bf13fa894740988cab63f9a33020304cfe974222ae7a0911",
+  "slot": "natural",
+  "text": "raid"
+ },
+ "C1U28-23-slow.mp3": {
+  "bytes": 11328,
+  "key": "04a94aa8ecd5679247ffc29ae3660033",
+  "sha256": "2a70b6f37dd0688e1d6499c573b9a518fc82ecbbf0aff262232f677b6045caad",
+  "slot": "slow",
+  "text": "raid"
+ },
+ "C1U28-23.carrier.wav": {
+  "bytes": 0,
+  "key": "47059408623b0e396df6de441f8d97a4",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is raid"
+ },
+ "C1U28-24-natural.mp3": {
+  "bytes": 14672,
+  "key": "e4cb55dae3283057b0abbac625a92176",
+  "sha256": "6d0d4e1e914f6d99d635d403f973ef434cf77f6d92a4e29948019860e42ab2e3",
+  "slot": "natural",
+  "text": "massacre"
+ },
+ "C1U28-24-slow.mp3": {
+  "bytes": 20524,
+  "key": "4dc27ac04f7af6f44afbf6233813f160",
+  "sha256": "6a19d2f5eb9f5682c601dd8c91106c595692c7fcce2c18cbe7eb1bd569e11732",
+  "slot": "slow",
+  "text": "massacre"
+ },
+ "C1U28-24.carrier.wav": {
+  "bytes": 0,
+  "key": "a5ea56fd47c674bde613947c78a0b3d7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is massacre"
+ },
+ "C1U28-25-natural.mp3": {
+  "bytes": 15926,
+  "key": "bad8996bf1665d71f7848e60a3e85b8b",
+  "sha256": "479b3667e11a665ef1a9ac595f8bfe42a506df0e9d469a3f466f5c160d2a5d29",
+  "slot": "natural",
+  "text": "genocide"
+ },
+ "C1U28-25-slow.mp3": {
+  "bytes": 20106,
+  "key": "73e7a8f8e696bea67bac8c3cc8fb28c2",
+  "sha256": "b1bab9bba73cdd82ffc291a8889b414a265e726614504531a6744651b76f8b69",
+  "slot": "slow",
+  "text": "genocide"
+ },
+ "C1U28-25.carrier.wav": {
+  "bytes": 0,
+  "key": "bee389e8bcacf0f66e3dd96ab59adb8a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is genocide"
+ },
+ "C1U28-26-natural.mp3": {
+  "bytes": 15508,
+  "key": "354362e869505c209eca5cb6abb75f22",
+  "sha256": "78ffe2c278b83549b159256863f65dbb0f0fcc8cb69b8255581ade7fd8dff70a",
+  "slot": "natural",
+  "text": "habitat"
+ },
+ "C1U28-26-slow.mp3": {
+  "bytes": 19688,
+  "key": "9a508b59da19163a920ea65633acf434",
+  "sha256": "c64c34847ef1616527e6fc56da02a6ff5687a93c9e40978705f17d9d2e5b47a0",
+  "slot": "slow",
+  "text": "habitat"
+ },
+ "C1U28-26.carrier.wav": {
+  "bytes": 0,
+  "key": "d2b918b6c881b38f8413adc69e82f326",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is habitat"
+ },
+ "C1U28-27-natural.mp3": {
+  "bytes": 17180,
+  "key": "2e60abae4d23b72395e22087f987770e",
+  "sha256": "87f9b1c49fd8ed33ebb5ddedd6903b4528f32ea730cd20cefe332646d9a5656c",
+  "slot": "natural",
+  "text": "ecosystem"
+ },
+ "C1U28-27-slow.mp3": {
+  "bytes": 22195,
+  "key": "996fa8be91245a3f7f71aa7db0ac2753",
+  "sha256": "bfe97d3607d439bb844c5357fa4a6e6bd798eaf77b30287d332a946c26947929",
+  "slot": "slow",
+  "text": "ecosystem"
+ },
+ "C1U28-27.carrier.wav": {
+  "bytes": 0,
+  "key": "164fc5d93042e52567e1528c8f80f7aa",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ecosystem"
+ },
+ "C1U28-28-natural.mp3": {
+  "bytes": 13418,
+  "key": "9bfbfd1957ee77f39b49107cd23ef85c",
+  "sha256": "097b02a697a0ab8f6acacd0fdf9f80a0af70bac1d7c8031cf3345c95548bcb80",
+  "slot": "natural",
+  "text": "globe"
+ },
+ "C1U28-28-slow.mp3": {
+  "bytes": 18434,
+  "key": "52588697d86af94f5678f502f32abeef",
+  "sha256": "5093164450420dea1731c9ba4bb2ce368159f9d05c7c7d2f2fd5b7a47ad444bc",
+  "slot": "slow",
+  "text": "globe"
+ },
+ "C1U28-28.carrier.wav": {
+  "bytes": 0,
+  "key": "d484d1f877e81315d0b5d774da518515",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is globe"
+ },
+ "C1U28-29-natural.mp3": {
+  "bytes": 14254,
+  "key": "03a6b4f23ae6e314b123235db6dc7d96",
+  "sha256": "caa49eede10e360e5473f2a38af987c2f0ce61c9752ad243cb94dd9159743d8b",
+  "slot": "natural",
+  "text": "fatal"
+ },
+ "C1U28-29-slow.mp3": {
+  "bytes": 19270,
+  "key": "73f18bb2b90ab1b52256c3ecf4b9fd83",
+  "sha256": "5547b3cae3359c1147222a9e9d54e34bc78292767cf002a27001c941c3b14f53",
+  "slot": "slow",
+  "text": "fatal"
+ },
+ "C1U28-29.carrier.wav": {
+  "bytes": 0,
+  "key": "d40626cb69db9d5fe97f771d72e9deda",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fatal"
+ },
+ "C1U28-3-natural.mp3": {
+  "bytes": 19270,
+  "key": "ed3fe7e6ce5b62f4f6252ae75fb975ff",
+  "sha256": "cea254ef8fed098221b0d634cb89ca4986c732dc0e816da3cc201ad4174a6f53",
+  "slot": "natural",
+  "text": "rehabilitation"
+ },
+ "C1U28-3-slow.mp3": {
+  "bytes": 26375,
+  "key": "4ce9ba79bd0ce085a1ad2a9806701741",
+  "sha256": "ccf3b9f141a236f420e6d0072c7abe78f896e11f95a0d35061b936e24e480f71",
+  "slot": "slow",
+  "text": "rehabilitation"
+ },
+ "C1U28-3.carrier.wav": {
+  "bytes": 0,
+  "key": "1ecaed7a76a794436e5c555d831497f9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is rehabilitation"
+ },
+ "C1U28-30-natural.mp3": {
+  "bytes": 15090,
+  "key": "eb6603a66200224f7550283357c368cc",
+  "sha256": "23a13fec2afb86db28bcd94b1e56560f938f6ed73bc1f89f22d098b31cb5b643",
+  "slot": "natural",
+  "text": "lethal"
+ },
+ "C1U28-30-slow.mp3": {
+  "bytes": 19688,
+  "key": "b0a7e8783fd5c8aeac7cc4eb597b1ac3",
+  "sha256": "13a034e3c060ba611d880411d3800c64afe508f1f958dc4317a558a12603c757",
+  "slot": "slow",
+  "text": "lethal"
+ },
+ "C1U28-30.carrier.wav": {
+  "bytes": 0,
+  "key": "8b2bd2911cafc41a35a3aa4699bb4934",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is lethal"
+ },
+ "C1U28-31-natural.mp3": {
+  "bytes": 15508,
+  "key": "01d566d329915f7152a9c14780f5b7e2",
+  "sha256": "99ea9d1b2adc9c73d0d5c5c9a22ade0646e1dd614c954ee3847488fc50e6ec28",
+  "slot": "natural",
+  "text": "detention"
+ },
+ "C1U28-31-slow.mp3": {
+  "bytes": 18852,
+  "key": "73b16aad91912a5449023a3ac1fc0eb0",
+  "sha256": "206b2328efa1c549389e7bce6538811b311d6061d8c18096ee8b38e98846ed96",
+  "slot": "slow",
+  "text": "detention"
+ },
+ "C1U28-31.carrier.wav": {
+  "bytes": 0,
+  "key": "514badc1de98abe4527c3f692aedfdc6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is detention"
+ },
+ "C1U28-32-natural.mp3": {
+  "bytes": 17180,
+  "key": "95a95f95e72474254fd7b1ef39d1d097",
+  "sha256": "4baf4c36493f972963b7adda0c1fd9f9bf9f5d72452560baa83f6bbcd4c15ecf",
+  "slot": "natural",
+  "text": "humanitarian"
+ },
+ "C1U28-32-slow.mp3": {
+  "bytes": 21777,
+  "key": "0da4214f35f4c2603deef89b62b88fde",
+  "sha256": "2a250f400b0ec428deb27c1b55a4992d16f769358561f83f88ab39d7606767a7",
+  "slot": "slow",
+  "text": "humanitarian"
+ },
+ "C1U28-32.carrier.wav": {
+  "bytes": 0,
+  "key": "9bc975ae1ffd182154ae2d9eea08c4b3",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is humanitarian"
+ },
+ "C1U28-33-natural.mp3": {
+  "bytes": 13836,
+  "key": "d7d2fa851bf6369e07d67fc20af1aad3",
+  "sha256": "b6d71c7e8b50d5e6dcad5fe32049012a86a358b1ba016af85f7810a8a2eac5a4",
+  "slot": "natural",
+  "text": "put off"
+ },
+ "C1U28-33-slow.mp3": {
+  "bytes": 15508,
+  "key": "438ba8e6bebdc35acec1ddd82b00e702",
+  "sha256": "43d52be64e92b16e21b6da0bca05817d40b1d0a2a507925a39c3fbec6151bf9f",
+  "slot": "slow",
+  "text": "put off"
+ },
+ "C1U28-33.carrier.wav": {
+  "bytes": 0,
+  "key": "c55f3af7c9d77f08379b1a046aa60a64",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is put off"
+ },
+ "C1U28-34-natural.mp3": {
+  "bytes": 15926,
+  "key": "79c605f23188167c89ab4247ab89adbe",
+  "sha256": "cb0cde2ee9e40b254b2f8e1fbece5f69418209973c17beaddb202023e1b31642",
+  "slot": "natural",
+  "text": "hold back"
+ },
+ "C1U28-34-slow.mp3": {
+  "bytes": 20942,
+  "key": "b092f515eda7165c710934762a5f653c",
+  "sha256": "1bc2933f6efc84e4b6dd3bb155f9a944e16186e119087c612675ed4c3e0e6ae5",
+  "slot": "slow",
+  "text": "hold back"
+ },
+ "C1U28-34.carrier.wav": {
+  "bytes": 0,
+  "key": "f19dfec270774696b97d48b527b74250",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is hold back"
+ },
+ "C1U28-35-natural.mp3": {
+  "bytes": 14254,
+  "key": "745b0f5ea2d4a6f1860640f99d722630",
+  "sha256": "c22377e280d60247c379ba25f083bb5d6c20debf339ed4994a264030582ff879",
+  "slot": "natural",
+  "text": "weigh in"
+ },
+ "C1U28-35-slow.mp3": {
+  "bytes": 19688,
+  "key": "6b52947658cadcdeed3a03e08a4a476c",
+  "sha256": "65b7b1468e837873a2a82e1bee4ab1a510885b69ace42c2abddab7543518e2bc",
+  "slot": "slow",
+  "text": "weigh in"
+ },
+ "C1U28-35.carrier.wav": {
+  "bytes": 0,
+  "key": "1c18b6b2ce0db8b094f015c114521f70",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is weigh in"
+ },
+ "C1U28-4-natural.mp3": {
+  "bytes": 15090,
+  "key": "207dcef4b8fa9e1e1bac4f38c5b65264",
+  "sha256": "9cc4ad1af147d8f729bea4adf2aa9786ff529eeb2f1bd781e6bf67707a93f484",
+  "slot": "natural",
+  "text": "hostage"
+ },
+ "C1U28-4-slow.mp3": {
+  "bytes": 20106,
+  "key": "20f145ec0794f90b1ac9c2388aca883d",
+  "sha256": "e9f61f55ac6467d65b26188665864ce4486c736ecfe961cdebb17984748d8396",
+  "slot": "slow",
+  "text": "hostage"
+ },
+ "C1U28-4.carrier.wav": {
+  "bytes": 0,
+  "key": "b744974e06bc08e74a119bd4f32ffd82",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is hostage"
+ },
+ "C1U28-5-natural.mp3": {
+  "bytes": 13000,
+  "key": "0a1cd402a935f00c59c0082c03e3cbf1",
+  "sha256": "cf65a2287b101151ce4742a3b4b9198585808f9787235cb8601d1cbc361b6ccb",
+  "slot": "natural",
+  "text": "deadly"
+ },
+ "C1U28-5-slow.mp3": {
+  "bytes": 15508,
+  "key": "c29e881fde6967c29b7a48e854b54e7d",
+  "sha256": "e24ed93af49b951436109335f6f8e3ca8a26013d940b2fdb79e7c007fe2863c5",
+  "slot": "slow",
+  "text": "deadly"
+ },
+ "C1U28-5.carrier.wav": {
+  "bytes": 0,
+  "key": "9bd6996eb91ede97fda67ebe011acf7f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is deadly"
+ },
+ "C1U28-6-natural.mp3": {
+  "bytes": 15508,
+  "key": "3b27610c9759e266ce1765f7286e2a6f",
+  "sha256": "d1f6e242d56cca48129a4e0e9f8c39fe01ae57e4767b2090390b307562584eb6",
+  "slot": "natural",
+  "text": "destruction"
+ },
+ "C1U28-6-slow.mp3": {
+  "bytes": 20942,
+  "key": "7deb79873a33fbcd9bda38fb548dfc3a",
+  "sha256": "ca5b5cc0af6b39ea2041e2a22f70bb39e960df9b0ee7a06f92d608cf7b4700e5",
+  "slot": "slow",
+  "text": "destruction"
+ },
+ "C1U28-6.carrier.wav": {
+  "bytes": 0,
+  "key": "d3984b83dfea8aaca30f66d0a6751149",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is destruction"
+ },
+ "C1U28-7-natural.mp3": {
+  "bytes": 12582,
+  "key": "0aea97cd2003e873c79f05ccc62e7aa8",
+  "sha256": "da58eec71dc9abe1d4ddbe6bcefcce41558996aebcc6333c5c0bc6af75060847",
+  "slot": "natural",
+  "text": "erupt"
+ },
+ "C1U28-7-slow.mp3": {
+  "bytes": 17598,
+  "key": "5af12261f7c4fc60fa5c9aac225419f7",
+  "sha256": "37a569737d2797ba4ed0fdeb623ff9f8c6cf983894713f15d058a5dab421d1c7",
+  "slot": "slow",
+  "text": "erupt"
+ },
+ "C1U28-7.carrier.wav": {
+  "bytes": 0,
+  "key": "7630cc8429b3d3abb08438afa8b3d317",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is erupt"
+ },
+ "C1U28-8-natural.mp3": {
+  "bytes": 13418,
+  "key": "e3cfbe0185ea597dacb156ab149c58d4",
+  "sha256": "d8d34b260665fbdf032f2314143e844a7efca332809031df1397bbec8149a1ef",
+  "slot": "natural",
+  "text": "blast"
+ },
+ "C1U28-8-slow.mp3": {
+  "bytes": 18434,
+  "key": "7bed244bf2c3f3f383755c272187e967",
+  "sha256": "2e682a2122ae7dfa7b6ed67c70156a8dfa85e9a3434ab4b1b5e897bd4c7fab00",
+  "slot": "slow",
+  "text": "blast"
+ },
+ "C1U28-8.carrier.wav": {
+  "bytes": 0,
+  "key": "47be8b3b155bd0b97595b37f3f8bb158",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is blast"
+ },
+ "C1U28-9-natural.mp3": {
+  "bytes": 13000,
+  "key": "e40a1855051dd69abd19f46cd1a1b8c2",
+  "sha256": "6930e9ccec5bc59d562b6766064e61fcc64a7b080f12ed3b10ebc5aaef2e8975",
+  "slot": "natural",
+  "text": "crush"
+ },
+ "C1U28-9-slow.mp3": {
+  "bytes": 17180,
+  "key": "b39d2c2d4150ec51be458c3ed44071ae",
+  "sha256": "1c8e0b7558d37926fa170757610f79a7604bc1703a3e363773f6eb5ad7036b87",
+  "slot": "slow",
+  "text": "crush"
+ },
+ "C1U28-9.carrier.wav": {
+  "bytes": 0,
+  "key": "eef442a34c6dc0a682a17578b551cbeb",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is crush"
+ },
+ "C1U28S-1-sentence.mp3": {
+  "bytes": 49363,
+  "key": "45cfe94808d89bcfacc3b93b0799e342",
+  "sha256": "08cf09f15aa01d5e4989f026894bf6d351867ab792f8c6034fb5faa4d2760ec0",
+  "slot": "sentence",
+  "text": "In the aftermath, three streets had no water for a week."
+ },
+ "C1U28S-10-sentence.mp3": {
+  "bytes": 40168,
+  "key": "70b3fb1f1ef8282203dda9d0e0fe9bba",
+  "sha256": "00058b032a21ecd34c3ecacf3cf37acc90bbeeaa8f4ea9f63ce8d61a040f2e99",
+  "slot": "sentence",
+  "text": "The shock shattered every window on the north side."
+ },
+ "C1U28S-11-sentence.mp3": {
+  "bytes": 35570,
+  "key": "6f3de1f1c9869134c5242f15609b50d2",
+  "sha256": "c632f366116e04fd669dbe18f3a02e6606b60722e5eca1178e5a0c1993f915ba",
+  "slot": "sentence",
+  "text": "The water smashed the door and kept going."
+ },
+ "C1U28S-12-sentence.mp3": {
+  "bytes": 40168,
+  "key": "69dc96a5f1688bcbcaea03c3f3e5f2d2",
+  "sha256": "2ed147d395b721329806bf6f4ebbed2570c63d84d07f1760942bf4764eb7a870",
+  "slot": "sentence",
+  "text": "The emission figures were published a year late."
+ },
+ "C1U28S-13-sentence.mp3": {
+  "bytes": 57304,
+  "key": "137deaf67091e704ce8df9e762f86a1f",
+  "sha256": "2d1ad4a2b8116b80f5dbca36ecfc24814325f1d4792c60928924058ad418edbc",
+  "slot": "sentence",
+  "text": "The darkness lasted four nights and the generators lasted two."
+ },
+ "C1U28S-14-sentence.mp3": {
+  "bytes": 40168,
+  "key": "1959dfc154f0978d28517995d6987b28",
+  "sha256": "e41522e6804ad3e1b27d6d16aa574d0ce0e9f28c78b45f1b2fdce8c0349b0321",
+  "slot": "sentence",
+  "text": "He would not dive into water he could not see."
+ },
+ "C1U28S-15-sentence.mp3": {
+  "bytes": 38496,
+  "key": "f59d0b2efcafc3847da588036c6ea57c",
+  "sha256": "8f7eaf70db7102c948dc44433981e39d9d0dff4e51c6d046e07bb49c5f085a5b",
+  "slot": "sentence",
+  "text": "The wildfire reached the road in three hours."
+ },
+ "C1U28S-16-sentence.mp3": {
+  "bytes": 51871,
+  "key": "1100d03fbe5597c787f989730de6d1f8",
+  "sha256": "431e4da5c6442e5ba03a2ae3d93fc50da0e17d33363a72b264878fc6b03e2856",
+  "slot": "sentence",
+  "text": "Two people drowned in a street they had lived in for years."
+ },
+ "C1U28S-17-sentence.mp3": {
+  "bytes": 56050,
+  "key": "fd0211df35ea30c8b899d19c285779c7",
+  "sha256": "28e897d105354a08f37113772edd96c6d20d3eda4dd17d711d9072eed23c1729",
+  "slot": "sentence",
+  "text": "The report calls the loss devastating and gives no figure."
+ },
+ "C1U28S-18-sentence.mp3": {
+  "bytes": 47691,
+  "key": "49195be4282ec5e140149effc74abea0",
+  "sha256": "cde4be5c6724a923988703e6a5ce2013c961ab0ee0e185d249a481376ee8f7bd",
+  "slot": "sentence",
+  "text": "The most destructive part was the water, not the wind."
+ },
+ "C1U28S-19-sentence.mp3": {
+  "bytes": 47691,
+  "key": "1635bb6321f456aeb659f075c2e9f60b",
+  "sha256": "09d5e325703179fdccbf4f93b86794605450d00600a5d7ff97f7db8639e28fbf",
+  "slot": "sentence",
+  "text": "Rubble was dumped on land that floods every spring."
+ },
+ "C1U28S-2-sentence.mp3": {
+  "bytes": 41839,
+  "key": "573f260a089fb445b1f1b94eb68f5f59",
+  "sha256": "4b7b59518075014ce57fdfa7caf04e3640bd44382c50c818fcb97e314f50f272",
+  "slot": "sentence",
+  "text": "The trauma shows up months later, not on the day."
+ },
+ "C1U28S-20-sentence.mp3": {
+  "bytes": 39332,
+  "key": "cc42d83f7141d64c4d886e8add8a16f0",
+  "sha256": "66443925e45ccd9beb8a79841798be5e3e1d200da583b88ba99a6befa1cd4daf",
+  "slot": "sentence",
+  "text": "The commander gave the order at four in the morning."
+ },
+ "C1U28S-21-sentence.mp3": {
+  "bytes": 38914,
+  "key": "6c54783b91c3683ffc7342b4806d13f5",
+  "sha256": "098f02b2741130cab430e815f3cb13d949d31da3478332501861a71286707454",
+  "slot": "sentence",
+  "text": "Families sheltered in a cave for two nights."
+ },
+ "C1U28S-22-sentence.mp3": {
+  "bytes": 48945,
+  "key": "4584485780ce900baf05572d6115829f",
+  "sha256": "68816982c6bce25e75b68d94cd97908dc8d9f37edc21fc98e392f0e90636f749",
+  "slot": "sentence",
+  "text": "The riot started at a water point and lasted one night."
+ },
+ "C1U28S-23-sentence.mp3": {
+  "bytes": 41839,
+  "key": "ab9b520bcc7ce4f8e35f07bce9743b42",
+  "sha256": "77265ab6d9616842f052623e0f8e0e41708f2e650c55c2a6da63c36267791388",
+  "slot": "sentence",
+  "text": "The raid was over before the cameras arrived."
+ },
+ "C1U28S-24-sentence.mp3": {
+  "bytes": 50617,
+  "key": "0373dbe580386ded53b1fc7a146ceb13",
+  "sha256": "a6f5306d28b1f63d07bd924239e29d87d11af0ee3bb2b50fb73e8d1393318e3e",
+  "slot": "sentence",
+  "text": "The massacre is remembered every year on the same date."
+ },
+ "C1U28S-25-sentence.mp3": {
+  "bytes": 53124,
+  "key": "a97c24b4b9c05a9e9a0e994d8be865f4",
+  "sha256": "e80afe3f71b6e5b5c9d347fe2aa3d9c2763db9c737a8d7dc744b7b420aad277f",
+  "slot": "sentence",
+  "text": "The genocide is documented in three separate archives."
+ },
+ "C1U28S-26-sentence.mp3": {
+  "bytes": 42257,
+  "key": "06192e51998551aef7bf224d836ec8b6",
+  "sha256": "928e2f0af9861da52fafa63c8979820416b7d75e59fc8c07cc3cc2be32ae8c77",
+  "slot": "sentence",
+  "text": "The habitat came back faster than the village did."
+ },
+ "C1U28S-27-sentence.mp3": {
+  "bytes": 51453,
+  "key": "7dc5ab15c104789daecae0d5760592c2",
+  "sha256": "566715283601a59e8023bd7b271dc4361a80437ec6e69866e9549141977fc9d1",
+  "slot": "sentence",
+  "text": "The ecosystem changed when the river changed course."
+ },
+ "C1U28S-28-sentence.mp3": {
+  "bytes": 43511,
+  "key": "67b3010c7040fa755f18d3d680d68ed7",
+  "sha256": "50ddc5ed298248904890aed29b25d472f3094c5e254143946a38c081c6e4af49",
+  "slot": "sentence",
+  "text": "The same story ran across the globe in two days."
+ },
+ "C1U28S-29-sentence.mp3": {
+  "bytes": 53960,
+  "key": "2ba86486a787375550a6e3bc3d908cd3",
+  "sha256": "5dffc2bcdd86b2cd7fe8e6e260cf78e51e654b181a14fdd455a24e52e3f1fba9",
+  "slot": "sentence",
+  "text": "One mistake in the design was fatal in the second storm."
+ },
+ "C1U28S-3-sentence.mp3": {
+  "bytes": 59394,
+  "key": "75d881b48ad530c68a128756f68d64aa",
+  "sha256": "39b7fbf372e89a84f27f946fe86fccec5b6f70c13254e623a51e10f22a9216d9",
+  "slot": "sentence",
+  "text": "Rehabilitation of the bridge took two years and four reports."
+ },
+ "C1U28S-30-sentence.mp3": {
+  "bytes": 34734,
+  "key": "9b7c09632b8c478d4603ec3691fe1a02",
+  "sha256": "29061426be0302b7b7c7563b20d4d7d49e11a8333e5a2eee8f7cf9c7a8bb97f9",
+  "slot": "sentence",
+  "text": "The gas is lethal in a closed room."
+ },
+ "C1U28S-31-sentence.mp3": {
+  "bytes": 51871,
+  "key": "34d7c229692e10141d8dd742f748c04e",
+  "sha256": "d39694b898093b82d685bbce451c14e699082f19bf297e6efcd0ae08a5bd6e14",
+  "slot": "sentence",
+  "text": "Detention without a hearing is illegal under the treaty."
+ },
+ "C1U28S-32-sentence.mp3": {
+  "bytes": 47273,
+  "key": "b77d58b9db8e09d0bd9801fcd248b80c",
+  "sha256": "9b983ac357727db7df62386b82696d091c51f842e30841bc07ea5f33fe15d863",
+  "slot": "sentence",
+  "text": "Humanitarian aid reached the valley on the fourth day."
+ },
+ "C1U28S-33-sentence.mp3": {
+  "bytes": 44347,
+  "key": "8d59fb777781fd223ac30b99356129bc",
+  "sha256": "fbd3e788aed6a073e8ba5bd5f80460e1c72ec9db6e66a8cf1e4a3f8364d01412",
+  "slot": "sentence",
+  "text": "Rebuilding was put off twice for lack of a signature."
+ },
+ "C1U28S-34-sentence.mp3": {
+  "bytes": 34316,
+  "key": "2fa5e1008a1863ceb052fcd9d558309d",
+  "sha256": "a1173e5c6a55badc497b571ce817a610fa433be3edbf57da315e05a21fc559f0",
+  "slot": "sentence",
+  "text": "They will not hold back the aid any longer."
+ },
+ "C1U28S-35-sentence.mp3": {
+  "bytes": 49363,
+  "key": "5936ac003a102f451d6ce98519b5342e",
+  "sha256": "600c3aee181fdfc22589940d639441078c812291f8b5040c32652e24b0fb957c",
+  "slot": "sentence",
+  "text": "Two ministers weighed in before the report was finished."
+ },
+ "C1U28S-4-sentence.mp3": {
+  "bytes": 42257,
+  "key": "9a55c5ac35e591e03f85bb7e677f7bc1",
+  "sha256": "e0352426e282422a3b760f023023db7221a3231cbed1f94d721c051c421b363b",
+  "slot": "sentence",
+  "text": "Two hostages were released on the second day."
+ },
+ "C1U28S-5-sentence.mp3": {
+  "bytes": 36406,
+  "key": "aa78116803d8e8151feda20e512bc44e",
+  "sha256": "144b2a59198363f82b175621aa32045ba3ac8867560d125755b225375a6a1235",
+  "slot": "sentence",
+  "text": "The smoke was more deadly than the fire."
+ },
+ "C1U28S-6-sentence.mp3": {
+  "bytes": 48109,
+  "key": "0fe8e751c80de16944112e12099e480a",
+  "sha256": "9b87c05a44ccc1def15154eb244afae34a0c4bf39e9b37e71d213672533be27c",
+  "slot": "sentence",
+  "text": "The destruction was counted in buildings, not in people."
+ },
+ "C1U28S-7-sentence.mp3": {
+  "bytes": 45601,
+  "key": "49379e9d8cdcaad50ee4375fb4f1ef78",
+  "sha256": "33e2ca86aff3e77860a8b10141ed0bbb4aa839a1fd2190b56517ce5164a8f919",
+  "slot": "sentence",
+  "text": "The argument erupted over who signed the report."
+ },
+ "C1U28S-8-sentence.mp3": {
+  "bytes": 35152,
+  "key": "5924e4c7b31fb62b3846a71340f2d78e",
+  "sha256": "d8d6c9af858415c6eac1266690d856abc58ba3a6dd98a1ac7548e255da2b1aa8",
+  "slot": "sentence",
+  "text": "The blast broke windows two streets away."
+ },
+ "C1U28S-9-sentence.mp3": {
+  "bytes": 44765,
+  "key": "8cb5b19e2f41491b13d271650d01e06a",
+  "sha256": "edc6246a000413c2a0dab9bf23198ef1d5a3f58c4e44f4dadfca1fa3afcd5fd8",
+  "slot": "sentence",
+  "text": "The roof crushed two cars and nobody was in them."
+ }
+}
