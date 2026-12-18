@@ -151,7 +151,7 @@ export const C1U23_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"Who decides a marriage here now? Not the tribe, not the parents.\""
+        "why": "\"Who decides a marriage here now? Nothing unifies the two halves of this street.\""
     },
     {
         "kind": "listen",

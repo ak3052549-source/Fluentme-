@@ -1,4 +1,4 @@
-// C1U23 dialogues.
+// C1U23 dialogues: D282-D284, twenty lines each, both languages.
 export const C1U23_DIALOGUES = [
     {
         "id": "D282",
@@ -9,103 +9,103 @@ export const C1U23_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "My grandmother could describe a wedding down to the last plate.",
-                "ar": "كانت جدتي تصف حفل زفاف حتى آخر طبق."
+                "en": "Your grandmother could describe a wedding down to the last plate. What did she describe first?",
+                "ar": "جدتك كانت تصف عرسًا حتى آخر طبق. بماذا بدأت الوصف؟"
             },
             {
                 "who": "B",
-                "en": "Mine too, and she never wrote any of it down.",
-                "ar": "وجدتي أيضًا، ولم تكتب منه شيئًا قط."
+                "en": "The order of it. The ritual had a fixed order, and everyone knew their place.",
+                "ar": "بترتيبه. كانت للطقس ترتيب ثابت، وكان كل واحد يعرف موقعه."
             },
             {
                 "who": "A",
-                "en": "The ritual had a fixed order, and everyone knew their place in it.",
-                "ar": "كان للطقس ترتيب ثابت، ويعرف كل واحد موضعه فيه."
+                "en": "Where did it happen?",
+                "ar": "وأين كان يحدث؟"
             },
             {
                 "who": "B",
                 "en": "Worship was in the courtyard, and the whole street could hear it.",
-                "ar": "كانت العبادة في الفناء، وكان الشارع كله يسمعها."
+                "ar": "كانت العبادة في الحوش، والشارع كله يسمعها."
             },
             {
                 "who": "A",
-                "en": "The well was sacred, so the washing happened somewhere else.",
-                "ar": "كانت البئر مقدّسة، فكان الغسل يجري في مكان آخر."
+                "en": "And the washing before the wedding?",
+                "ar": "وغسل ما قبل العرس؟"
             },
             {
                 "who": "B",
-                "en": "And the harvest decided when the year began, not the calendar.",
-                "ar": "وكان الحصاد يحدد بداية السنة، لا التقويم."
+                "en": "The well was sacred, so the washing happened somewhere else.",
+                "ar": "كانت البئر مقدسة، فكان الغسل في مكان آخر."
             },
             {
                 "who": "A",
+                "en": "When did the year begin, then?",
+                "ar": "ومتى كانت السنة تبدأ إذن؟"
+            },
+            {
+                "who": "B",
+                "en": "The harvest decided that, not the calendar.",
+                "ar": "الحصاد كان يقرر ذلك، لا التقويم."
+            },
+            {
+                "who": "A",
+                "en": "And the work? Did the street empty?",
+                "ar": "والعمل؟ هل كان الشارع يفرغ؟"
+            },
+            {
+                "who": "B",
                 "en": "Seasonal work took half the street away for three months.",
-                "ar": "كان العمل الموسمي يأخذ نصف الشارع ثلاثة أشهر."
+                "ar": "العمل الموسمي كان يأخذ نصف الشارع ثلاثة أشهر."
+            },
+            {
+                "who": "A",
+                "en": "And a funeral?",
+                "ar": "والجنازة؟"
             },
             {
                 "who": "B",
                 "en": "A funeral was a street, not a hall, and it lasted three days.",
-                "ar": "كانت الجنازة شارعًا لا قاعة، واستمرت ثلاثة أيام."
+                "ar": "الجنازة كانت شارعًا لا قاعة، وكانت تستمر ثلاثة أيام."
             },
             {
                 "who": "A",
-                "en": "The opera house was full in 1970 and empty by 1990.",
-                "ar": "كانت دار الأوبرا ممتلئة في 1970 وفارغة بحلول 1990."
+                "en": "Was there music in that street at all?",
+                "ar": "وهل كان في ذلك الشارع موسيقى أصلًا؟"
             },
             {
                 "who": "B",
-                "en": "So what did people actually do differently?",
-                "ar": "فما الذي كان الناس يفعلونه على نحو مختلف؟"
+                "en": "The opera house was full in 1970 and empty by 1990, and nobody here went.",
+                "ar": "دار الأوبرا كانت ممتلئة في 1970 وفارغة في 1990، ولم يدخلها أحد من هنا."
             },
             {
                 "who": "A",
+                "en": "So what did people actually do differently from us?",
+                "ar": "إذن ما الذي كان الناس يفعلونه مختلفًا عنا؟"
+            },
+            {
+                "who": "B",
                 "en": "They married inside the village, and they asked the grandmother first.",
                 "ar": "كانوا يتزوجون داخل القرية، ويسألون الجدة أولًا."
             },
             {
+                "who": "A",
+                "en": "And the cooking?",
+                "ar": "والطبخ؟"
+            },
+            {
                 "who": "B",
                 "en": "They cooked for three days before a wedding, and nobody counted the cost.",
-                "ar": "كانوا يطبخون ثلاثة أيام قبل الزفاف، ولا أحد يحسب الكلفة."
+                "ar": "كانوا يطبخون ثلاثة أيام قبل العرس، ولم يحسب أحد الكلفة."
             },
             {
                 "who": "A",
-                "en": "They buried the dead at home, in the ground behind the house.",
-                "ar": "كانوا يدفنون الموتى في البيت، في الأرض خلف الدار."
+                "en": "Then what changed first?",
+                "ar": "إذن ما الذي تغير أولًا؟"
             },
             {
                 "who": "B",
-                "en": "And they believed the water in that well could cure a fever.",
-                "ar": "وكانوا يعتقدون أن ماء تلك البئر يشفي الحمى."
-            },
-            {
-                "who": "A",
-                "en": "Was it better? That is not the question we are asking.",
-                "ar": "هل كان أفضل؟ ليس هذا هو السؤال الذي نسأله."
-            },
-            {
-                "who": "B",
-                "en": "The question is what changed, and how fast.",
-                "ar": "السؤال هو ما الذي تغيّر، وبأي سرعة."
-            },
-            {
-                "who": "A",
                 "en": "The ritual changed first, because it was the easiest to change.",
-                "ar": "تغيّر الطقس أولًا، لأنه كان الأسهل تغييرًا."
-            },
-            {
-                "who": "B",
-                "en": "Then the language, which nobody noticed until it was gone.",
-                "ar": "ثم اللغة، ولم يلاحظها أحد حتى اختفت."
-            },
-            {
-                "who": "A",
-                "en": "And the courtyard went last, when the loudspeaker arrived.",
-                "ar": "وذهب الفناء أخيرًا، حين وصل مكبّر الصوت."
-            },
-            {
-                "who": "B",
-                "en": "So we start with the order, then the speed, then who paid.",
-                "ar": "فنبدأ بالترتيب، ثم السرعة، ثم من دفع."
+                "ar": "الطقس تغير أولًا، لأنه كان الأسهل تغييرًا."
             }
         ]
     },
@@ -118,103 +118,103 @@ export const C1U23_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Nothing in this street changed in a year, and that is the point.",
-                "ar": "لم يتغيّر شيء في هذا الشارع في سنة، وهذا هو المقصود."
+                "en": "Nothing in this street changed in a year. How do you date anything here?",
+                "ar": "لا شيء في هذا الشارع تغير في سنة. كيف تؤرخين شيئًا هنا؟"
             },
             {
                 "who": "B",
-                "en": "Preservation here was one landlord painting a door every spring.",
-                "ar": "كان الحفظ هنا مالكًا واحدًا يطلي بابًا كل ربيع."
+                "en": "By objects. Preservation here was one landlord painting a door every spring.",
+                "ar": "بالأشياء. الحفاظ هنا كان مالكًا يطلي بابًا كل ربيع."
             },
             {
                 "who": "A",
-                "en": "The revival took longer: twenty years before anyone could sell the work.",
-                "ar": "استغرق الإحياء وقتًا أطول: عشرين سنة قبل أن يبيع أحد العمل."
+                "en": "And the work that came back?",
+                "ar": "والعمل الذي عاد؟"
             },
             {
                 "who": "B",
-                "en": "And what was fringe became mainstream without a decision.",
-                "ar": "وما كان هامشيًا صار التيار السائد دون قرار."
+                "en": "The revival took longer: twenty years before anyone could sell it.",
+                "ar": "الإحياء استغرق أطول: عشرين سنة قبل أن يستطيع أحد بيعه."
             },
             {
                 "who": "A",
-                "en": "The mother's outlook moved one winter at a time; the daughter's moved in a year.",
-                "ar": "تحركت نظرة الأم شتاءً بعد شتاء، وتحركت نظرة الابنة في سنة."
+                "en": "When did it stop being fringe?",
+                "ar": "ومتى توقف عن أن يكون هامشيًا؟"
+            },
+            {
+                "who": "B",
+                "en": "It became mainstream without a decision, which is why nobody can date it.",
+                "ar": "أصبح سائدًا بلا قرار، ولهذا لا يستطيع أحد تأريخه."
+            },
+            {
+                "who": "A",
+                "en": "What moved first, the law or the feeling?",
+                "ar": "ما الذي تحرك أولًا، القانون أم الشعور؟"
             },
             {
                 "who": "B",
                 "en": "Sentiment turned before the law did, and the law followed in 1998.",
-                "ar": "انقلب الشعور العام قبل القانون، وجاء القانون في 1998."
+                "ar": "الشعور تحول قبل القانون، وتبعه القانون في 1998."
             },
             {
                 "who": "A",
-                "en": "The street kept its ethnic mix and the indigenous names on the shopfronts.",
-                "ar": "حافظ الشارع على تنوعه العرقي وعلى الأسماء الأصلية على واجهات المتاجر."
+                "en": "And the mother's generation? Were they liberal about anything but dress?",
+                "ar": "وجيل الأم؟ هل كانوا ليبراليين في شيء غير اللباس؟"
             },
             {
                 "who": "B",
-                "en": "Who decides a marriage here now? Not the tribe, not the parents.",
-                "ar": "من يقرر الزواج هنا الآن؟ لا القبيلة ولا الوالدان."
+                "en": "The mother's outlook moved one winter at a time; the daughter's moved in a year.",
+                "ar": "نظرة الأم تحركت شتاءً شتاءً؛ ونظرة الابنة تحركت في سنة."
             },
             {
                 "who": "A",
-                "en": "So who gained? The ones who could move, and the ones who could borrow.",
-                "ar": "فمن كسب؟ من استطاعوا الرحيل، ومن استطاعوا الاقتراض."
+                "en": "Did the school stay secular while the street changed?",
+                "ar": "وهل بقي المدرسة علمانية والشارع يتغير؟"
             },
             {
                 "who": "B",
-                "en": "And who lost? The ones whose skill stopped being worth money.",
-                "ar": "ومن خسر؟ من لم تعد مهارتهم تساوي مالًا."
+                "en": "It kept its ethnic mix and the indigenous names on the shopfronts.",
+                "ar": "احتفظت بمزيجها العرقي وبالأسماء الأصلية على واجهات المحلات."
             },
             {
                 "who": "A",
-                "en": "Liberals in that generation were liberal about dress only.",
-                "ar": "كان الليبراليون في ذلك الجيل متسامحين في اللباس وحده."
+                "en": "Who decides a marriage here now? Nothing unifies the two halves of this street.",
+                "ar": "من يقرر الزواج هنا الآن؟ لا شيء يوحد نصفي هذا الشارع."
             },
             {
                 "who": "B",
-                "en": "The school called itself secular and kept the same morning prayer.",
-                "ar": "سمّت المدرسة نفسها علمانية وأبقت صلاة الصباح نفسها."
+                "en": "Not the tribe, not the parents. And the tourists find it exotic, which pays for the roof.",
+                "ar": "لا القبيلة ولا الأهل. والسياح يجدونه غريبًا جاذبًا، وهذا يدفع ثمن السطح."
             },
             {
                 "who": "A",
-                "en": "She inherited the house, the debt, and a fight with two cousins.",
-                "ar": "ورثت البيت والدين وخصومة مع ابني عم."
+                "en": "Then who inherited the houses?",
+                "ar": "إذن من ورث البيوت؟"
             },
             {
                 "who": "B",
-                "en": "A historian counted the shops, and the number is the argument.",
-                "ar": "أحصى مؤرخ المتاجر، والرقم هو الحجة."
+                "en": "The ones who could move, and the ones who could borrow.",
+                "ar": "من استطاعوا أن ينتقلوا، ومن استطاعوا أن يقترضوا."
             },
             {
                 "who": "A",
-                "en": "A scholar of the dialect came with a recorder and left with forty hours.",
-                "ar": "جاء باحث متخصص في اللهجة بمسجل وغادر بأربعين ساعة."
+                "en": "Who counted the shops? A historian, or the council?",
+                "ar": "من أحصى المحلات؟ مؤرخ، أم المجلس؟"
             },
             {
                 "who": "B",
-                "en": "Between refusal and adoption there is a spectrum, and most of us are in the middle.",
-                "ar": "بين الرفض والتبني طيف، ومعظمنا في الوسط."
+                "en": "The ones whose skill stopped being worth money were not counted at all.",
+                "ar": "ومن توقفت مهارتهم عن أن تساوي مالًا لم يُحصوا أصلًا."
             },
             {
                 "who": "A",
-                "en": "Nothing unified the two halves of the street except a water outage.",
-                "ar": "لم يوحّد نصفي الشارع شيء إلا انقطاع الماء."
+                "en": "And the scholar of the dialect, what did she bring back?",
+                "ar": "والدارسة التي جاءت للهجة، بماذا عادت؟"
             },
             {
                 "who": "B",
-                "en": "And the tourists found it exotic, which paid for the roof.",
-                "ar": "ووجد السائحون المكان غريبًا وجاذبًا، وهذا دفع ثمن السطح."
-            },
-            {
-                "who": "A",
-                "en": "Slow change is easy to miss and hard to reverse.",
-                "ar": "التغيّر البطيء يسهل تفويته ويصعب رده."
-            },
-            {
-                "who": "B",
-                "en": "Which is why we date it by objects, not by memory.",
-                "ar": "ولهذا نؤرّخه بالأشياء لا بالذاكرة."
+                "en": "Forty hours of recording. Between refusal and adoption there is a spectrum, and most of us are in the middle.",
+                "ar": "أربعون ساعة تسجيل. بين الرفض والتبني طيف، ومعظمنا في الوسط."
             }
         ]
     },
@@ -228,102 +228,102 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Now the sudden changes, because they are the ones people remember.",
-                "ar": "والآن التغيّرات المفاجئة، لأنها التي يتذكرها الناس."
+                "ar": "الآن التغيرات المفاجئة، لأنها ما يتذكره الناس."
             },
             {
                 "who": "B",
                 "en": "The rebellion began over a wedding, and by June it was about the law.",
-                "ar": "بدأ التمرد بسبب زفاف، وبحلول يونيو صار عن القانون."
+                "ar": "التمرد بدأ بسبب عرس، وفي يونيو كان عن القانون."
             },
             {
                 "who": "A",
+                "en": "Who started it?",
+                "ar": "من بدأه؟"
+            },
+            {
+                "who": "B",
                 "en": "One woman drove a car in 1979 and became a pioneer overnight.",
-                "ar": "قادت امرأة سيارة في 1979 وصارت رائدة في ليلة."
+                "ar": "امرأة واحدة قادت سيارة في 1979 وأصبحت رائدة في ليلة."
+            },
+            {
+                "who": "A",
+                "en": "How did the paper treat her?",
+                "ar": "وكيف عاملتها الصحيفة؟"
             },
             {
                 "who": "B",
                 "en": "The newspaper portrayed her as scandalous, and the photograph did the rest.",
-                "ar": "صوّرتها الصحيفة كأمر فاضح، وفعلت الصورة الباقي."
+                "ar": "الصحيفة صوّرتها فاضحة، والصورة فعلت الباقي."
             },
             {
                 "who": "A",
-                "en": "The ribbon was symbolic, since the road had been carrying traffic for a month.",
-                "ar": "كان الشريط رمزيًا، فالطريق يحمل الحركة منذ شهر."
+                "en": "And the ribbon-cutting, the same year?",
+                "ar": "وقص الشريط، في السنة نفسها؟"
             },
             {
                 "who": "B",
-                "en": "The exhibition shows the civilization as pots in a glass case.",
-                "ar": "يعرض المعرض الحضارة كأوانٍ في خزانة زجاجية."
+                "en": "The ribbon was symbolic, since the road had been carrying traffic for a month.",
+                "ar": "الشريط كان رمزيًا، فالطريق كان يحمل الحركة منذ شهر."
             },
             {
                 "who": "A",
-                "en": "The last inhabitant of the quarter left in 2004 and nobody wrote her name.",
-                "ar": "غادرت آخر ساكنة في الحي عام 2004 ولم يكتب أحد اسمها."
+                "en": "What does the exhibition say about all this?",
+                "ar": "وماذا يقول المعرض عن كل هذا؟"
+            },
+            {
+                "who": "B",
+                "en": "It shows the civilization as pots in a glass case.",
+                "ar": "يعرض الحضارة كأوانٍ في خزانة زجاجية."
+            },
+            {
+                "who": "A",
+                "en": "And the last people in the quarter?",
+                "ar": "وآخر من بقي في الحي؟"
+            },
+            {
+                "who": "B",
+                "en": "The last inhabitant left in 2004 and nobody wrote her name.",
+                "ar": "آخر ساكنة غادرت في 2004 ولم يكتب أحد اسمها."
+            },
+            {
+                "who": "A",
+                "en": "What about the ceremony now?",
+                "ar": "وماذا عن الاحتفال الآن؟"
             },
             {
                 "who": "B",
                 "en": "Nowadays the ceremony is one hour and a rented hall.",
-                "ar": "في أيامنا هذه الحفل ساعة وقاعة مستأجرة."
+                "ar": "اليوم الاحتفال ساعة واحدة وقاعة مستأجرة."
             },
             {
                 "who": "A",
-                "en": "And the dialect and the craft did not survive at all.",
-                "ar": "واللهجة والحرفة لم تبقيا إطلاقًا."
+                "en": "Did anything survive?",
+                "ar": "وهل بقي شيء؟"
             },
             {
                 "who": "B",
-                "en": "The dialect is dying out, and two speakers are left.",
-                "ar": "اللهجة تندثر، ولم يبقَ إلا متحدثان."
-            },
-            {
-                "who": "A",
                 "en": "The recipe survived because it was passed down by voice, not by book.",
-                "ar": "بقيت الوصفة لأنها نُقلت بالصوت لا بالكتاب."
-            },
-            {
-                "who": "B",
-                "en": "And the family held on to a key to a house it sold in 1995.",
-                "ar": "وتمسكت العائلة بمفتاح بيت باعته في 1995."
+                "ar": "الوصفة بقيت لأنها تُنقل بالصوت لا بالكتاب."
             },
             {
                 "who": "A",
+                "en": "And the mosque?",
+                "ar": "والمسجد؟"
+            },
+            {
+                "who": "B",
                 "en": "The mosque held on to its courtyard, and the loudspeaker went up into the minaret.",
-                "ar": "تمسّك المسجد بفنائه، وصعد مكبّر الصوت إلى المئذنة."
+                "ar": "المسجد احتفظ بحوشه، وصعد مكبر الصوت إلى المئذنة."
+            },
+            {
+                "who": "A",
+                "en": "And the parade?",
+                "ar": "والموكب؟"
             },
             {
                 "who": "B",
                 "en": "The parade still runs, but it turns before the old street.",
-                "ar": "لا يزال الموكب يجري، لكنه ينعطف قبل الشارع القديم."
-            },
-            {
-                "who": "A",
-                "en": "So the sudden ones are visible and the slow ones are not.",
-                "ar": "فالمفاجئ مرئي، والبطيء ليس كذلك."
-            },
-            {
-                "who": "B",
-                "en": "Which is why a photograph can lie about a decade.",
-                "ar": "ولهذا يمكن لصورة أن تكذب عن عقد كامل."
-            },
-            {
-                "who": "A",
-                "en": "It catches the ribbon and misses the queue that formed behind it.",
-                "ar": "تلتقط الشريط وتفوّت الطابور الذي تشكل خلفه."
-            },
-            {
-                "who": "B",
-                "en": "And the people who were there are rarely asked what they lost.",
-                "ar": "ونادرًا ما يُسأل من كانوا هناك عما خسروه."
-            },
-            {
-                "who": "A",
-                "en": "So we name the year, the object, and the person who paid.",
-                "ar": "فنسمّي السنة، والشيء، ومن دفع."
-            },
-            {
-                "who": "B",
-                "en": "Then the change is a record, not an impression.",
-                "ar": "حينها يصير التغيّر سجلًا لا انطباعًا."
+                "ar": "الموكب لا يزال يمشي، لكنه ينعطف قبل الشارع القديم."
             }
         ]
     }
