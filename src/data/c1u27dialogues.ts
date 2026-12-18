@@ -1,4 +1,4 @@
-// C1U27 dialogues.
+// C1U27 dialogues: D294-D296, twenty lines each, both languages.
 export const C1U27_DIALOGUES = [
     {
         "id": "D294",
@@ -119,17 +119,17 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A loop is only closed when the asker hears the answer.",
-                "ar": "الحلقة لا تُغلق إلا حين يسمع السائل الجواب."
+                "ar": "لا تُغلق الحلقة إلا حين يسمع السائل الجواب."
             },
             {
                 "who": "B",
                 "en": "Then let us count how many loops are open this week.",
-                "ar": "فلنعدّ كم حلقة مفتوحة هذا الأسبوع."
+                "ar": "إذن لنحصِ كم حلقة مفتوحة هذا الأسبوع."
             },
             {
                 "who": "A",
                 "en": "Nine. And four of them need one person to be looped in.",
-                "ar": "تسع. وأربع منها تحتاج أن يُضم شخص واحد إلى المحادثة."
+                "ar": "تسع. وأربع منها تحتاج شخصًا واحدًا يُشرك."
             },
             {
                 "who": "B",
@@ -139,12 +139,12 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The two offices that own the file. Loop them in today.",
-                "ar": "المكتبان اللذان يملكان الملف. ضمّهما إلى المحادثة اليوم."
+                "ar": "المكتبان اللذان يملكان الملف. أشركهما اليوم."
             },
             {
                 "who": "B",
                 "en": "And the answers nobody chased up?",
-                "ar": "والأجوبة التي لم يتابعها أحد بالطلب؟"
+                "ar": "والأجوبة التي لم يتابعها أحد؟"
             },
             {
                 "who": "A",
@@ -153,68 +153,68 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The board is interactive now, so everyone can move the cards.",
-                "ar": "اللوحة تفاعلية الآن، فيستطيع الجميع تحريك البطاقات."
+                "en": "Good. And what carries the change to everyone else?",
+                "ar": "جيد. وما الذي ينقل التغيير إلى الجميع؟"
             },
             {
                 "who": "A",
-                "en": "We maximize the hours people choose and minimize the hours they wait.",
-                "ar": "نعظّم الساعات التي يختارها الناس ونقلّل ساعات انتظارهم."
+                "en": "The newsletter names what changed and who decided, on one page.",
+                "ar": "النشرية تذكر ما تغير ومن قرر، في صفحة واحدة."
             },
             {
                 "who": "B",
-                "en": "And the newsletter says what changed, in one page.",
-                "ar": "والنشرة تقول ما تغيّر في صفحة واحدة."
+                "en": "Then the board stays interactive, so everyone can move the same card.",
+                "ar": "إذن تبقى اللوحة تفاعلية، ليستطيع الجميع تحريك البطاقة نفسها."
             },
             {
                 "who": "A",
-                "en": "It does. What is not working?",
-                "ar": "تفعل. وما الذي لا يعمل؟"
+                "en": "And the hours? What do we do with them?",
+                "ar": "والساعات؟ ماذا نفعل بها؟"
+            },
+            {
+                "who": "B",
+                "en": "We maximize the hours people choose and minimize the hours they wait.",
+                "ar": "نزيد الساعات التي يختارها الناس ونقلل الساعات التي ينتظرون فيها."
+            },
+            {
+                "who": "A",
+                "en": "Then the newsletter can carry that rule too. What is not working?",
+                "ar": "إذن تحمل النشرية هذه القاعدة أيضًا. وما الذي لا يعمل؟"
             },
             {
                 "who": "B",
                 "en": "Waiting three days for a yes is frustrating.",
-                "ar": "انتظار ثلاثة أيام لنعم أمر محبِط."
+                "ar": "انتظار ثلاثة أيام للحصول على موافقة أمر محبط."
             },
             {
                 "who": "A",
                 "en": "Then we answer in a day, even if the answer is 'not yet'.",
-                "ar": "فنجيب في يوم، حتى إن كان الجواب \"ليس بعد\"."
+                "ar": "إذن نجيب في يوم، حتى لو كان الجواب «ليس بعد»."
             },
             {
                 "who": "B",
                 "en": "On the call I could not follow the new colleague at all.",
-                "ar": "في المكالمة لم أستطع متابعة الزميلة الجديدة إطلاقًا."
+                "ar": "في المكالمة لم أستطع متابعة الزميلة الجديدة أصلًا."
             },
             {
                 "who": "A",
                 "en": "Her accent, or her speed?",
-                "ar": "لكنتها أم سرعتها؟"
+                "ar": "لهجتها، أم سرعتها؟"
             },
             {
                 "who": "B",
                 "en": "Both. The amusing part is that she slows down for me and speeds up for the client.",
-                "ar": "كلتاهما. والمضحك أنها تبطئ من أجلي وتسرع من أجل العميل."
+                "ar": "الاثنان. والطريف أنها تبطئ معي وتسرع مع العميل."
             },
             {
                 "who": "A",
-                "en": "We could put the training into an animation and stop repeating it.",
-                "ar": "يمكننا وضع التدريب في رسوم متحركة والتوقف عن تكراره."
+                "en": "Then we put the training into an animation and stop repeating it.",
+                "ar": "إذن نضع التدريب في رسوم متحركة ونتوقف عن تكراره."
             },
             {
                 "who": "B",
-                "en": "The artwork came first and the script came last.",
-                "ar": "وصل العمل الفني أولًا وجاء النص أخيرًا."
-            },
-            {
-                "who": "A",
-                "en": "That is astonishing for a team that plans everything.",
-                "ar": "هذا مذهل لفريق يخطط لكل شيء."
-            },
-            {
-                "who": "B",
-                "en": "We sold the old equipment at auction and bought nothing with the money.",
-                "ar": "بعنا المعدات القديمة في مزاد ولم نشترِ بها شيئًا."
+                "en": "The artwork came first and the script last. We sold the old equipment at auction, which is astonishing for a team that plans everything.",
+                "ar": "العمل الفني جاء أولًا والنص أخيرًا. وبعنا المعدات القديمة في مزاد، وهذا مذهل لفريق يخطط كل شيء."
             }
         ]
     },
@@ -242,18 +242,18 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the balloon in the office is the only clock we share.",
-                "ar": "والبالون في المكتب هو الساعة الوحيدة التي نشاركها."
+                "en": "And the office we left? What is still here from it?",
+                "ar": "والمكتب الذي تركناه؟ ماذا بقي منه هنا؟"
             },
             {
                 "who": "A",
-                "en": "We watched ballet together once, and it taught us about timing.",
-                "ar": "شاهدنا الباليه معًا مرة، وعلّمنا شيئًا عن التوقيت."
+                "en": "A balloon from a launch nobody remembers is still tied to the chair by the window.",
+                "ar": "بالون من إطلاق لا يتذكره أحد لا يزال مربوطًا بالكرسي قرب النافذة."
             },
             {
                 "who": "B",
-                "en": "One brick missing and the wall is a drawing.",
-                "ar": "قرميدة واحدة ناقصة ويصير الجدار رسمًا."
+                "en": "That is not a memory, it is a balloon. What about the meeting room?",
+                "ar": "هذه ليست ذكرى، هذا بالون. وماذا عن غرفة الاجتماعات؟"
             },
             {
                 "who": "A",
@@ -272,18 +272,18 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Her flat looks over a bay, and the tide sets her hours.",
-                "ar": "شقتها تطل على خليج، والمدّ يضبط ساعاتها."
+                "en": "Before she ran anything she trained in ballet, and you can see it in how she waits.",
+                "ar": "قبل أن تدير أي شيء تدربت على الباليه، وهذا يظهر في طريقة انتظارها."
             },
             {
                 "who": "A",
-                "en": "She is the most reliable person on the team.",
-                "ar": "هي أكثر من يُعتمد عليه في الفريق."
+                "en": "He works from a flat over a bay, and the tide is his clock.",
+                "ar": "يعمل من شقة فوق خليج، والمد والجزر ساعته."
             },
             {
                 "who": "B",
-                "en": "There is a bat behind his chair, from the office we left.",
-                "ar": "هناك مضرب خلف كرسيه، من المكتب الذي تركناه."
+                "en": "Then the bat behind the door is the only thing in that room older than the team.",
+                "ar": "إذن المضرب خلف الباب هو الشيء الوحيد في تلك الغرفة الأقدم من الفريق."
             },
             {
                 "who": "A",
