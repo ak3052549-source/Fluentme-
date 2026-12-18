@@ -1,4 +1,4 @@
-// C1U33 dialogues.
+// C1U33 dialogues: D312-D314, twenty lines each, both languages.
 export const C1U33_DIALOGUES = [
     {
         "id": "D312",
@@ -232,8 +232,8 @@ export const C1U33_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Her offspring carry the accent and have dropped the language.",
-                "ar": "يحمل نسلها اللكنة وقد تركوا اللغة."
+                "en": "Her offspring do, and they carry the accent though they have dropped the language.",
+                "ar": "أبناؤها يحملونه، ويحملون اللهجة وإن تركوا اللغة."
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C1U33_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One cousin went to a city where gay men were ordinary.",
-                "ar": "رحل ابن عم إلى مدينة كان فيها المثليون عاديين."
+                "en": "They blend the two and call the result one language.",
+                "ar": "يمزجون الاثنتين ويسمون النتيجة لغة واحدة."
             },
             {
                 "who": "A",
@@ -252,8 +252,8 @@ export const C1U33_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "They blend them and call the result one language.",
-                "ar": "يمزجونهما ويسمون الناتج لغة واحدة."
+                "en": "One cousin went to a city where gay men were ordinary.",
+                "ar": "ابن عم واحد ذهب إلى مدينة كان فيها الرجال المثليون أمرًا عاديًا."
             },
             {
                 "who": "A",
@@ -267,13 +267,13 @@ export const C1U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "He came for the funeral, and the hug he gave my mother lasted a full minute, and his hip still troubles him.",
-                "ar": "عاد للجنازة، واستمر العناق الذي أعطاه لأمي دقيقة كاملة، وما زال وركه يؤلمه."
+                "en": "Did anyone settle down for good?",
+                "ar": "وهل استقر أحد إلى الأبد؟"
             },
             {
                 "who": "B",
-                "en": "They decided to settle down in 1994 and have not moved since.",
-                "ar": "قرروا أن يقيموا في مكان عام 1994 ولم ينتقلوا بعدها."
+                "en": "They decided to settle down in 1994 and have not moved since; the cousin who came for the funeral hugged my mother for a full minute, and his hip still troubles him.",
+                "ar": "قرروا الاستقرار في 1994 ولم ينتقلوا منذ ذلك الحين؛ وابن العم الذي جاء للجنازة عانق أمي دقيقة كاملة، وركه لا يزال يؤلمه."
             },
             {
                 "who": "A",
