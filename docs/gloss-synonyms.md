@@ -79,5 +79,4 @@ another is the fault this whole file exists to prevent.
 | astonishing | stunning | مذهل | the reader's item 23 asks for مذهل on astonishing, which is stunning's gloss. stunning keeps مذهل and astonishing declares the pair. |
 | opt | choose | يختار | the reader's item 3 asks for يختار on opt, which is choose's gloss on A2U2-38. choose keeps يختار and opt declares the pair. |
 | loop | episode | حلقة | حلقة is both a cycle and an episode of a series. episode keeps حلقة and loop declares the pair, since the unit uses the cycle sense. |
-| destructive | devastating | مدمّر | both are the same Arabic adjective for causing great damage. devastating keeps مدمّر and destructive declares the pair, since the two English words separate what Arabic does not. |
 | ecosystem | regime | نظام بيئي against نظام حكم | the reader's item 17 asks for نظام بيئي on ecosystem, and regime is نظام حكم. regime keeps its gloss and ecosystem declares the pair; the two share only the word نظام. |
