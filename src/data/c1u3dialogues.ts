@@ -10,7 +10,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We have to draw up the decision report before Thursday.",
-                "ar": "علينا أن نصوغ تقرير القرار قبل الخميس."
+                "ar": "علينا أن نُعدّ تقرير القرار قبل الخميس."
             },
             {
                 "who": "B",
@@ -55,7 +55,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Yes: the board designated one director, and name him.",
-                "ar": "نعم: عيّن المجلس مديرًا واحدًا، فاذكر اسمه."
+                "ar": "نعم: عيّن المجلس مديرًا واحدًا، فاذكري اسمه."
             },
             {
                 "who": "A",
@@ -70,12 +70,12 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The council fixes the format, so the headings do not move.",
-                "ar": "المجلس يحدد الشكل، فالعناوين لا تتغير."
+                "ar": "المجلس يحدد الصيغة، فالعناوين لا تتغير."
             },
             {
                 "who": "B",
                 "en": "Keep it inside the framework we agreed in June.",
-                "ar": "أبقيها داخل الإطار الذي اتفقنا عليه في يونيو."
+                "ar": "أبقيه داخل الإطار الذي اتفقنا عليه في يونيو."
             },
             {
                 "who": "A",
@@ -84,8 +84,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Add it, and note that over ten thousand two signatures are mandatory.",
-                "ar": "أضفه، واذكر أن التوقيعين إلزاميان فوق عشرة آلاف."
+                "en": "Add it, and note that two signatures are mandatory above ten thousand dollars.",
+                "ar": "أضيفيه، واذكري أن التوقيعين إلزاميين فوق عشرة آلاف دولار."
             },
             {
                 "who": "A",
@@ -100,7 +100,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I will notify the panel in writing once you have read it.",
-                "ar": "سأبلغ اللجنة كتابةً بمجرد أن تقرأه."
+                "ar": "سأبلغ اللجنة كتابةً بمجرد أن تنتهي من قراءته."
             },
             {
                 "who": "B",
@@ -168,18 +168,18 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The objection was rejected as well, and subsequently printed in full.",
-                "ar": "رُفض الاعتراض أيضًا، وطُبع لاحقًا بالكامل."
+                "en": "They rejected the objection, and subsequently printed it in full.",
+                "ar": "رفضوا الاعتراض، ثم طبعوه بالكامل لاحقًا."
             },
             {
                 "who": "B",
                 "en": "Good. We beat last year's delivery time, which was the benchmark.",
-                "ar": "جيد. تجاوزنا زمن التسليم في العام الماضي، وهو المعيار."
+                "ar": "جيد. سبقنا زمن التسليم في العام الماضي، وهو المعيار."
             },
             {
                 "who": "A",
-                "en": "His endorsement is printed on page one of the plan.",
-                "ar": "تأييده مطبوع في الصفحة الأولى من الخطة."
+                "en": "The director's endorsement is printed on page one of the plan.",
+                "ar": "تأييد المدير مطبوع في الصفحة الأولى من الخطة."
             },
             {
                 "who": "B",
@@ -238,7 +238,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "One date in it has never been agreed.",
-                "ar": "فيها تاريخ واحد لم يُتفق عليه قط."
+                "ar": "فيه تاريخ واحد لم يُتفق عليه قط."
             },
             {
                 "who": "B",
@@ -257,8 +257,8 @@ export const C1U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Since March they have hit every date, consistently.",
-                "ar": "منذ مارس أصابوا كل موعد، بانتظام."
+                "en": "Since March the preparatory work has hit every date, consistently.",
+                "ar": "منذ مارس أصاب العمل التحضيري كل موعد، بانتظام."
             },
             {
                 "who": "B",
@@ -318,7 +318,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I will draw up the measures page tonight and send it to you.",
-                "ar": "سأصوغ صفحة المقاييس الليلة وأرسلها إليك."
+                "ar": "سأعدّ صفحة المقاييس الليلة وأرسلها إليك."
             },
             {
                 "who": "B",

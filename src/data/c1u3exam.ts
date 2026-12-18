@@ -35,7 +35,7 @@ export const C1U3_EXAM = [
             "constraint",
             "endorsement",
             "protocol",
-            "benchmark"
+            "milestone"
         ],
         "answer": 0,
         "why": "A constraint is something that limits what can be done."
@@ -47,7 +47,7 @@ export const C1U3_EXAM = [
         "options": [
             "indication",
             "assumption",
-            "suspicion",
+            "shortage",
             "expectation"
         ],
         "answer": 0,
@@ -126,7 +126,7 @@ export const C1U3_EXAM = [
         "prompt": "The note lists in order what was agreed and what was set aside. Which sentence says this?",
         "options": [
             "The note sets out the agreement and the exception in order.",
-            "The note sets it out in order, agreement first and exception second.",
+            "The note sets out it in order, agreement first and exception second.",
             "The note sets them out what was agreed and what was set aside.",
             "The note sets out to record the agreement and the exception."
         ],
