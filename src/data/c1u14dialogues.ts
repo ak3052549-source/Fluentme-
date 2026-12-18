@@ -34,8 +34,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One region collapsed, and a moderate average covers it.",
-                "ar": "إقليم واحد انهار، ومتوسط معتدل يغطي ذلك."
+                "en": "One region collapsed, and the moderate rise hides it.",
+                "ar": "إقليم واحد انهار، والارتفاع المعتدل يخفيه."
             },
             {
                 "who": "A",
@@ -168,8 +168,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Our charter lists what must be published, and this table is not on the list.",
-                "ar": "ميثاقنا يعدد ما يجب نشره، وهذا الجدول ليس في القائمة."
+                "en": "Our charter lists what must be published, and this table is on the list.",
+                "ar": "ميثاقنا يعدد ما يجب نشره، وهذا الجدول في القائمة."
             },
             {
                 "who": "B",
@@ -178,13 +178,13 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The word exclusive is claiming what the data cannot support.",
-                "ar": "كلمة «حصري» تدّعي ما لا تستطيعه البيانات."
+                "en": "The word 'exclusive' claims what the data cannot support.",
+                "ar": "كلمة «حصري» تدّعي ما لا تستطيع البيانات دعمه."
             },
             {
                 "who": "B",
                 "en": "Then take it out of the headline and put the method in.",
-                "ar": "إذن أخرجيها من العنوان وضعي المنهج."
+                "ar": "إذن أخرجيها من العنوان وضعي المنهج مكانها."
             },
             {
                 "who": "A",
@@ -198,8 +198,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Nobody noticed that the correction was incorporated into the second table.",
-                "ar": "لم يلاحظ أحد أن التصحيح أُدمج في الجدول الثاني."
+                "en": "Nobody noticed that the correction was incorporated into the single table.",
+                "ar": "لم يلاحظ أحد أن التصحيح أُدمج في الجدول الواحد."
             },
             {
                 "who": "B",
@@ -227,8 +227,8 @@ export const C1U14_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The demonstration covers a single month and is presented as a year.",
-                "ar": "العرض يغطي شهرًا واحدًا ويُقدَّم كأنه سنة."
+                "en": "The demonstration covers a single month, March, and is presented as a year.",
+                "ar": "العرض يغطي شهرًا واحدًا، مارس، ويُقدَّم كأنه سنة."
             },
             {
                 "who": "B",
@@ -253,7 +253,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Cut the text and let the graphics speak once.",
-                "ar": "احذفي النص ودعي الرسوم تتكلم مرة."
+                "ar": "احذفي النص ودعي الرسوم تتكلم مرة واحدة."
             },
             {
                 "who": "A",
@@ -267,8 +267,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The report opens with the one profitable quarter.",
-                "ar": "التقرير يفتتح بالربع المربح الوحيد."
+                "en": "The report opens with the one profitable quarter, and the worst one is a footnote.",
+                "ar": "التقرير يفتتح بالربع المربح الوحيد، وأسوأ ربع في حاشية."
             },
             {
                 "who": "B",
@@ -302,8 +302,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The corporation calls it a trend, and we stop in the paragraph that shows the line flattening.",
-                "ar": "الشركة تسميه اتجاهًا، ونتوقف في الفقرة التي يُظهر فيها الخط استواءه."
+                "en": "The corporation calls it a trend, and we stop at the paragraph that shows the line flattening.",
+                "ar": "الشركة تسميه اتجاهًا، ونتوقف عند الفقرة التي يظهر فيها الخط مستويًا."
             },
             {
                 "who": "A",
@@ -322,8 +322,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then re-add the column now, and elaborate on the method in one paragraph.",
-                "ar": "إذن أعيدي جمع العمود الآن، وأسهبي في شرح المنهج في فقرة واحدة."
+                "en": "Then re-add the column now, and elaborate on the method in one paragraph so anyone can repeat the sum.",
+                "ar": "إذن أعيدي جمع العمود الآن، وأسهبي شرح المنهج في فقرة واحدة ليستطيع أحد تكرار الجمع."
             }
         ]
     }

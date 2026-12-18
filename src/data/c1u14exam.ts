@@ -57,10 +57,10 @@ export const C1U14_EXAM = [
         "prompt": "Before you show the total, ___ the method in a sentence or two.",
         "q": "Before you show the total, ___ the method in a sentence or two.",
         "options": [
-            "Elaborate",
-            "Accumulate",
-            "Circulate",
-            "Incorporate"
+            "elaborate",
+            "accumulate",
+            "circulate",
+            "incorporate"
         ],
         "answer": 0,
         "why": "Elaborate means explain in more detail."
@@ -121,7 +121,7 @@ export const C1U14_EXAM = [
             "Rents levelled off after the first year.",
             "Rents levelled off it after the first year.",
             "Rents levelled off of after the first year.",
-            "Rents were levelled off after the first year."
+            "Rents levelled off them after the first year."
         ],
         "answer": 0,
         "target": "level off",
@@ -142,7 +142,7 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what does the researcher say the table begins in?",
+        "prompt": "In which month does the researcher say the table begins?",
         "options": [
             "February.",
             "December.",
