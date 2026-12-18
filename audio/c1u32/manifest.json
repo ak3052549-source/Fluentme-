@@ -1,0 +1,681 @@
+{
+    "unit": "C1U32",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U32-1-natural.mp3",
+            "text": "spotlight",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɑːtlaɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U32-1-slow.mp3",
+            "text": "spotlight",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɑːtlaɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U32-2-natural.mp3",
+            "text": "sensation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɛnsˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U32-2-slow.mp3",
+            "text": "sensation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɛnsˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U32-4-natural.mp3",
+            "text": "footage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈʊɾɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U32-4-slow.mp3",
+            "text": "footage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈʊɾɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U32-5-natural.mp3",
+            "text": "cheek",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈiːk"
+        },
+        {
+            "file": "public/wordaudio/C1U32-5-slow.mp3",
+            "text": "cheek",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈiːk"
+        },
+        {
+            "file": "public/wordaudio/C1U32-7-natural.mp3",
+            "text": "cute",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kjˈuːt"
+        },
+        {
+            "file": "public/wordaudio/C1U32-7-slow.mp3",
+            "text": "cute",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kjˈuːt"
+        },
+        {
+            "file": "public/wordaudio/C1U32-8-natural.mp3",
+            "text": "high-profile",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪpɹˈoʊfaɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-8-slow.mp3",
+            "text": "high-profile",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪpɹˈoʊfaɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-9-natural.mp3",
+            "text": "legendary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛdʒəndɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U32-9-slow.mp3",
+            "text": "legendary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛdʒəndɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U32-10-natural.mp3",
+            "text": "prestigious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɛstˈɪdʒəs"
+        },
+        {
+            "file": "public/wordaudio/C1U32-10-slow.mp3",
+            "text": "prestigious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɛstˈɪdʒəs"
+        },
+        {
+            "file": "public/wordaudio/C1U32-11-natural.mp3",
+            "text": "notorious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "noʊtˈɔːɹiəs"
+        },
+        {
+            "file": "public/wordaudio/C1U32-11-slow.mp3",
+            "text": "notorious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "noʊtˈɔːɹiəs"
+        },
+        {
+            "file": "public/wordaudio/C1U32-12-natural.mp3",
+            "text": "infamous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnfəməs"
+        },
+        {
+            "file": "public/wordaudio/C1U32-12-slow.mp3",
+            "text": "infamous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnfəməs"
+        },
+        {
+            "file": "public/wordaudio/C1U32-13-natural.mp3",
+            "text": "desperately",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛspɚɹətli"
+        },
+        {
+            "file": "public/wordaudio/C1U32-13-slow.mp3",
+            "text": "desperately",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛspɚɹətli"
+        },
+        {
+            "file": "public/wordaudio/C1U32-14-natural.mp3",
+            "text": "divorce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻvˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C1U32-14-slow.mp3",
+            "text": "divorce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻvˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C1U32-15-natural.mp3",
+            "text": "commentator",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːməntˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U32-15-slow.mp3",
+            "text": "commentator",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːməntˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U32-16-natural.mp3",
+            "text": "trailer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈeɪlɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U32-16-slow.mp3",
+            "text": "trailer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈeɪlɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U32-17-natural.mp3",
+            "text": "sequel",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːkwəl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-17-slow.mp3",
+            "text": "sequel",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːkwəl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-18-natural.mp3",
+            "text": "serial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪɹiəl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-18-slow.mp3",
+            "text": "serial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪɹiəl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-19-natural.mp3",
+            "text": "enjoyable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛndʒˈɔɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-19-slow.mp3",
+            "text": "enjoyable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛndʒˈɔɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-20-natural.mp3",
+            "text": "fond",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɑːnd"
+        },
+        {
+            "file": "public/wordaudio/C1U32-20-slow.mp3",
+            "text": "fond",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɑːnd"
+        },
+        {
+            "file": "public/wordaudio/C1U32-21-natural.mp3",
+            "text": "fool",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈuːl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-21-slow.mp3",
+            "text": "fool",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈuːl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-22-natural.mp3",
+            "text": "scam",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈæm"
+        },
+        {
+            "file": "public/wordaudio/C1U32-22-slow.mp3",
+            "text": "scam",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈæm"
+        },
+        {
+            "file": "public/wordaudio/C1U32-23-natural.mp3",
+            "text": "hack",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U32-23-slow.mp3",
+            "text": "hack",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U32-24-natural.mp3",
+            "text": "obsession",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əbsˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U32-24-slow.mp3",
+            "text": "obsession",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əbsˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U32-25-natural.mp3",
+            "text": "cult",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌlt"
+        },
+        {
+            "file": "public/wordaudio/C1U32-25-slow.mp3",
+            "text": "cult",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌlt"
+        },
+        {
+            "file": "public/wordaudio/C1U32-26-natural.mp3",
+            "text": "golden",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈoʊldən"
+        },
+        {
+            "file": "public/wordaudio/C1U32-26-slow.mp3",
+            "text": "golden",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈoʊldən"
+        },
+        {
+            "file": "public/wordaudio/C1U32-27-natural.mp3",
+            "text": "hopefully",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈoʊpfəli"
+        },
+        {
+            "file": "public/wordaudio/C1U32-27-slow.mp3",
+            "text": "hopefully",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈoʊpfəli"
+        },
+        {
+            "file": "public/wordaudio/C1U32-28-natural.mp3",
+            "text": "marathon",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈæɹəθˌɑːn"
+        },
+        {
+            "file": "public/wordaudio/C1U32-28-slow.mp3",
+            "text": "marathon",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈæɹəθˌɑːn"
+        },
+        {
+            "file": "public/wordaudio/C1U32-29-natural.mp3",
+            "text": "pop",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːp"
+        },
+        {
+            "file": "public/wordaudio/C1U32-29-slow.mp3",
+            "text": "pop",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːp"
+        },
+        {
+            "file": "public/wordaudio/C1U32-30-natural.mp3",
+            "text": "nomination",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˌɑːmᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U32-30-slow.mp3",
+            "text": "nomination",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˌɑːmᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U32-31-natural.mp3",
+            "text": "nominee",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɑːmɪnˌiː"
+        },
+        {
+            "file": "public/wordaudio/C1U32-31-slow.mp3",
+            "text": "nominee",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɑːmɪnˌiː"
+        },
+        {
+            "file": "public/wordaudio/C1U32-32-natural.mp3",
+            "text": "medal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɛdəl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-32-slow.mp3",
+            "text": "medal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɛdəl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-33-natural.mp3",
+            "text": "point to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɔɪnt tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U32-33-slow.mp3",
+            "text": "point to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɔɪnt tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U32-34-natural.mp3",
+            "text": "hold out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈoʊld ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U32-34-slow.mp3",
+            "text": "hold out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈoʊld ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U32-35-natural.mp3",
+            "text": "give in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈɪv ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U32-35-slow.mp3",
+            "text": "give in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈɪv ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C1U32-6-natural.mp3",
+            "text": "colourful",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌləfʊl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-6-slow.mp3",
+            "text": "colourful",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌləfʊl"
+        },
+        {
+            "file": "public/wordaudio/C1U32-3-natural.mp3",
+            "text": "debut",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈeɪbju"
+        },
+        {
+            "file": "public/wordaudio/C1U32-3-slow.mp3",
+            "text": "debut",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈeɪbju"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U32S-1-sentence.mp3",
+            "text": "The spotlight found her in March and left her in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-2-sentence.mp3",
+            "text": "The clip was a sensation for eleven days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-4-sentence.mp3",
+            "text": "The footage came from a phone in the third row.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-5-sentence.mp3",
+            "text": "He had the cheek to ask for a fee for the interview.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-7-sentence.mp3",
+            "text": "The clip is cute and it says nothing about the town.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-8-sentence.mp3",
+            "text": "A high-profile case moves faster than a quiet one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-9-sentence.mp3",
+            "text": "His temper is legendary and his punctuality is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-10-sentence.mp3",
+            "text": "The prize is prestigious and the money is small.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-11-sentence.mp3",
+            "text": "The street is notorious for its queues.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-12-sentence.mp3",
+            "text": "The interview is infamous and still on the site.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-13-sentence.mp3",
+            "text": "He was desperately trying to explain the delay.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-14-sentence.mp3",
+            "text": "The divorce was reported before it was filed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-15-sentence.mp3",
+            "text": "The commentator said the name of the wrong street twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-16-sentence.mp3",
+            "text": "The trailer was better than the film, which happens.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-17-sentence.mp3",
+            "text": "The sequel was announced before the first one opened.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-18-sentence.mp3",
+            "text": "The serial ran for nine weeks and lost its ending.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-19-sentence.mp3",
+            "text": "It is enjoyable for an hour and long for three.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-20-sentence.mp3",
+            "text": "She is fond of the second album and says so.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-21-sentence.mp3",
+            "text": "He played the fool for the cameras and it worked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-22-sentence.mp3",
+            "text": "The ticket was a scam and the queue was real.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-23-sentence.mp3",
+            "text": "The hack took four minutes and the apology took a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-24-sentence.mp3",
+            "text": "The obsession with the number began with one chart.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-25-sentence.mp3",
+            "text": "The film has a cult and no audience.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-26-sentence.mp3",
+            "text": "The golden years of the programme were its first two.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-27-sentence.mp3",
+            "text": "Hopefully the second print run corrects the name.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-28-sentence.mp3",
+            "text": "The hearing was a marathon and the verdict was one line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-29-sentence.mp3",
+            "text": "Pop made the money and the documentary made the point.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-30-sentence.mp3",
+            "text": "The nomination arrived in the year nobody watched.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-31-sentence.mp3",
+            "text": "The nominee thanked the crew and forgot the editor.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-32-sentence.mp3",
+            "text": "The medal is in a drawer and the interview is online.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-33-sentence.mp3",
+            "text": "The numbers point to a smaller audience than claimed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-34-sentence.mp3",
+            "text": "They will hold out until the offer improves.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-35-sentence.mp3",
+            "text": "Do not give in to the first offer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-6-sentence.mp3",
+            "text": "A colourful account is not the same as a true one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U32S-3-sentence.mp3",
+            "text": "Her debut was four minutes long and nobody filmed it.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

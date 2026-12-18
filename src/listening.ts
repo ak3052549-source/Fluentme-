@@ -113,6 +113,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D308: [
         { q: "In Listening 3, what would change the claim?", options: ["A second site, a second machine, and a number that repeats.", "A longer introduction, a second author, and a bigger journal.", "A different journal, a different title, and a shorter abstract.", "A second author, a longer appendix, and a corrected abstract."], answer: 0, why: '"A second site, a second machine, and a number that repeats."' },
     ],
+    D309: [
+        { q: "In Listening 1, who wants paying for the clip?", options: ["The person who filmed it.", "The theatre that hosted it.", "The paper that printed it.", "The man who introduced her."], answer: 0, why: '"The footage is from a phone in row three, and its owner wants paying."' },
+    ],
+    D310: [
+        { q: "In Listening 2, what repeated the wrong street name?", options: ["The trailer for the second part.", "The correction printed on Sunday.", "The interview given in March.", "The letter from the lawyer."], answer: 0, why: '"No, and the trailer repeats the same mistake."' },
+    ],
+    D311: [
+        { q: "In Listening 3, what did the paper finally agree to?", options: ["A share of the advertising.", "A printed apology.", "A second interview.", "The name of the source."], answer: 0, why: '"It will give in after four letters and one lawyer."' },
+    ],
     D270: [
         { q: "In Listening 1, what did the board do with the rule in March?", options: ["Enacted it.", "Dissolved it.", "Reviewed it.", "Suspended it."], answer: 0, why: '"The board enacted it in March and wrote it down the same week."' },
     ],
@@ -2454,6 +2463,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D306: { a: 'صحافية', b: 'باحثة' },
     D307: { a: 'صحافية', b: 'باحثة' },
     D308: { a: 'صحافية', b: 'باحثة' },
+    D309: { a: 'صحافية', b: 'مسؤولة إعلامية' },
+    D310: { a: 'صحافية', b: 'مسؤولة إعلامية' },
+    D311: { a: 'صحافية', b: 'مسؤولة إعلامية' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
