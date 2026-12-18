@@ -9,103 +9,103 @@ export const C1U11_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The story quoted an anonymous official for every claim.",
-                "ar": "اقتبست القصة مسؤولًا مجهول الهوية في كل ادعاء."
+                "en": "Before you quote that number, you should know what this paper is.",
+                "ar": "قبل أن تقتبس ذلك الرقم، يجب أن تعرف ما هذه الصحيفة."
             },
             {
                 "who": "B",
-                "en": "Then the story carries nothing I can check.",
-                "ar": "إذن لا تحمل القصة شيئًا أستطيع التحقق منه."
+                "en": "Then tell me what it is, in the order that matters.",
+                "ar": "إذن أخبريني ما هي، بالترتيب الذي يهم."
             },
             {
                 "who": "A",
-                "en": "The circulation fell after the correction, and they printed it twice.",
-                "ar": "تراجع توزيع الصحيفة بعد التصحيح، وقد طبعوه مرتين."
+                "en": "First: every claim in the story rests on an anonymous official.",
+                "ar": "أولًا: كل ادعاء في القصة يقوم على مسؤول مجهول الاسم."
             },
             {
                 "who": "B",
-                "en": "The columnist writes opinion, not reporting, and the page does not say so.",
-                "ar": "كاتب العمود يكتب رأيًا لا تقريرًا، والصفحة لا تقول ذلك."
+                "en": "Then the story gives me nothing I can check, and nothing I can cite.",
+                "ar": "إذن القصة لا تعطيني شيئًا أستطيع التحقق منه، ولا شيئًا أستطيع الاستشهاد به."
             },
             {
                 "who": "A",
-                "en": "The commentary was clear and was still opinion.",
-                "ar": "كان التعليق واضحًا وكان رأيًا مع ذلك."
+                "en": "Its circulation fell after the correction, and they printed the correction twice.",
+                "ar": "توزيعها انخفض بعد التصحيح، وقد نشروا التصحيح مرتين."
             },
             {
                 "who": "B",
-                "en": "Where was the spin?",
-                "ar": "أين كان التضليل الإعلامي؟"
+                "en": "Twice is not a habit of accuracy, it is a habit of damage control.",
+                "ar": "المرتان ليستا عادة دقة، بل عادة احتواء للأضرار."
             },
             {
                 "who": "A",
-                "en": "The spin was in the headline, not in the paragraph.",
-                "ar": "التضليل الإعلامي كان في العنوان، لا في الفقرة."
+                "en": "The page you are reading is a columnist's, and nothing on it says opinion.",
+                "ar": "الصفحة التي تقرأها لكاتب رأي، ولا شيء عليها يقول إنها رأي."
             },
             {
                 "who": "B",
-                "en": "Who funds the section?",
-                "ar": "من يموّل القسم؟"
+                "en": "So the commentary reads like reporting and is not.",
+                "ar": "إذن التعليق يُقرأ كتقرير وليس تقريرًا."
             },
             {
                 "who": "A",
-                "en": "The funder is a donor to the party it covers.",
-                "ar": "الممول مانح للحزب الذي يغطيه."
+                "en": "The spin sat in the headline while the paragraph was careful.",
+                "ar": "كان التضليل في العنوان بينما كانت الفقرة حذرة."
+            },
+            {
+                "who": "B",
+                "en": "Who pays for the page?",
+                "ar": "من يدفع ثمن الصفحة؟"
+            },
+            {
+                "who": "A",
+                "en": "The largest donor to this paper gives money to the party it covers.",
+                "ar": "أكبر ممول لهذه الصحيفة يعطي مالًا للحزب الذي تغطيه."
             },
             {
                 "who": "B",
                 "en": "And the second channel?",
-                "ar": "والقناة الثانية؟"
+                "ar": "وماذا عن القناة الثانية؟"
             },
             {
                 "who": "A",
-                "en": "The shareholder also owns the second channel.",
-                "ar": "المساهم يملك القناة الثانية أيضًا."
+                "en": "The same shareholder holds the second channel and the paper.",
+                "ar": "المساهم نفسه يملك القناة الثانية والصحيفة."
             },
             {
                 "who": "B",
-                "en": "So ownership is public and funding is not.",
-                "ar": "إذن الملكية معلنة والتمويل ليس كذلك."
+                "en": "So ownership is easy to find and the money behind the page is not.",
+                "ar": "إذن الملكية سهلة الاكتشاف، والمال الذي خلف الصفحة ليس كذلك."
             },
             {
                 "who": "A",
-                "en": "The revelation came from a filing, not from a leak.",
-                "ar": "جاء الكشف من إقرار رسمي، لا من تسريب."
+                "en": "Tuesday's revelation was in a filing, not in a leak.",
+                "ar": "ما كُشف الثلاثاء كان في مستند رسمي، لا في تسريب."
             },
             {
                 "who": "B",
-                "en": "Do not accept a number without a written source: be sceptical.",
-                "ar": "لا تقبلي رقمًا بلا مصدر مكتوب: كوني متشكّكة."
+                "en": "Then cite the filing. A filing cannot be talked out of what it says.",
+                "ar": "إذن استشهد بالمستند. المستند لا يمكن إقناعه بالتراجع عما يقوله."
             },
             {
                 "who": "A",
-                "en": "The anchor read the correction without comment.",
-                "ar": "قرأ مذيع الأخبار التصحيح دون تعليق."
+                "en": "Be sceptical of any figure that arrives without a document behind it.",
+                "ar": "كوني متشككة في أي رقم يصل بلا مستند خلفه."
             },
             {
                 "who": "B",
-                "en": "That is the right way to read it.",
-                "ar": "تلك هي الطريقة الصحيحة لقراءته."
+                "en": "What does the archive hold?",
+                "ar": "ماذا يحفظ الأرشيف؟"
             },
             {
                 "who": "A",
-                "en": "The archive holds the first version of the story.",
-                "ar": "يحفظ الأرشيف النسخة الأولى من القصة."
+                "en": "The archive still has the first version, and it says something else.",
+                "ar": "الأرشيف لا يزال يحتفظ بالنسخة الأولى، وهي تقول شيئًا آخر."
             },
             {
                 "who": "B",
-                "en": "Then we can compare the two versions.",
-                "ar": "إذن نستطيع مقارنة النسختين."
-            },
-            {
-                "who": "A",
-                "en": "The paper is an ally of the ministry it reports on.",
-                "ar": "الصحيفة حليف للوزارة التي تغطيها."
-            },
-            {
-                "who": "B",
-                "en": "Then we cite the filing and not the paper.",
-                "ar": "إذن نستشهد بالإقرار لا بالصحيفة."
+                "en": "Then the anchor will read the correction aloud, and the reader can compare the two.",
+                "ar": "إذن سيقرأ المذيع التصحيح بصوت عالٍ، ويستطيع القارئ أن يقارن الاثنين."
             }
         ]
     },
@@ -118,103 +118,103 @@ export const C1U11_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "One faction in the party briefs one paper only.",
-                "ar": "فصيل واحد في الحزب يزوّد صحيفة واحدة فقط بالمعلومات."
+                "en": "This page mixes two things, and the reader cannot tell which is which.",
+                "ar": "هذه الصفحة تخلط شيئين، ولا يستطيع القارئ التمييز بينهما."
             },
             {
                 "who": "B",
-                "en": "Then the brief is a fact about the faction, not about the party.",
-                "ar": "إذن الإحاطة واقعة عن الفصيل، لا عن الحزب."
+                "en": "Then show me where the reporting ends and the comment begins.",
+                "ar": "إذن أرِني أين ينتهي التقرير ويبدأ التعليق."
             },
             {
                 "who": "A",
-                "en": "The hierarchy decides what the reporter may say.",
-                "ar": "التسلسل الهرمي يقرّر ما يستطيع المراسل قوله."
+                "en": "One faction in the ruling party briefs this paper and no other.",
+                "ar": "فصيل واحد في الحزب الحاكم يزوّد هذه الصحيفة وحدها."
             },
             {
                 "who": "B",
-                "en": "And the paper has an ideology and does not hide it.",
-                "ar": "وللصحيفة أيديولوجيا ولا تخفيها."
+                "en": "So the brief tells me about that faction, and nothing about the party.",
+                "ar": "إذن الموجز يخبرني عن ذلك الفصيل، ولا شيء عن الحزب."
             },
             {
                 "who": "A",
-                "en": "That helps, as long as the news pages say it.",
-                "ar": "هذا يساعد، ما دامت صفحات الأخبار تقوله."
+                "en": "The hierarchy above me decides what I may print, and it refused the second source.",
+                "ar": "الهرم فوقي يقرر ما يجوز لي نشره، وقد رفض المصدر الثاني."
             },
             {
                 "who": "B",
-                "en": "The most influential page is not the most read.",
-                "ar": "أكثر صفحة مؤثّرة ليست أكثرها قراءة."
+                "en": "Then the piece is not yours, and it should not carry your name. The norm in this building is two sources, and you had one.",
+                "ar": "إذن النص ليس لك، ولا ينبغي أن يحمل اسمك. القاعدة في هذا المبنى مصدران، وكان لديك واحد."
             },
             {
                 "who": "A",
-                "en": "The manipulation was in the order of the facts.",
-                "ar": "كان التلاعب في ترتيب الوقائع."
+                "en": "Its ideology is open, and openness is not the problem.",
+                "ar": "إيديولوجيتها معلنة، والإعلان ليس المشكلة."
             },
             {
                 "who": "B",
-                "en": "Then reorder them and see if the story survives.",
-                "ar": "إذن أعد ترتيبها وانظر هل تبقى القصة."
+                "en": "The problem is that the ideology reaches the news pages.",
+                "ar": "المشكلة أن الإيديولوجيا تصل إلى صفحات الأخبار."
             },
             {
                 "who": "A",
-                "en": "The report repeated a stereotype it never checked.",
-                "ar": "كرّر التقرير صورة نمطية لم يتحقق منها قطّ."
+                "en": "The most influential page in this building is not the front page.",
+                "ar": "أكثر الصفحات تأثيرًا في هذا المبنى ليست الصفحة الأولى."
             },
             {
                 "who": "B",
-                "en": "A spokesman confirmed the figure and nothing else.",
-                "ar": "أكّد متحدث الرقم ولم يؤكد شيئًا آخر."
+                "en": "Which page is it?",
+                "ar": "أي صفحة هي؟"
             },
             {
                 "who": "A",
-                "en": "The spokesperson declined to name the source.",
-                "ar": "رفض المتحدث باسم الجهة تسمية المصدر."
+                "en": "The one where the manipulation happens: the order of the facts.",
+                "ar": "تلك التي يحدث فيها التلاعب: ترتيب الوقائع."
             },
             {
                 "who": "B",
-                "en": "Then the source is unnamed and the figure is unattributed.",
-                "ar": "إذن المصدر غير مسمّى والرقم بلا نسبة."
+                "en": "Then reorder them, and see whether the story still stands.",
+                "ar": "إذن أعيدي ترتيبها، وانظري هل تبقى القصة قائمة."
             },
             {
                 "who": "A",
-                "en": "The first ethic is to name what you cannot know.",
-                "ar": "أول مبدأ أخلاقي هو تسمية ما لا يمكنك معرفته."
+                "en": "The report repeated a stereotype about the ministry and never checked it.",
+                "ar": "التقرير كرر صورة نمطية عن الوزارة ولم يتحقق منها قط."
             },
             {
                 "who": "B",
-                "en": "The norm in this newsroom is two sources.",
-                "ar": "المعتاد في غرفة الأخبار مصدران."
+                "en": "Who confirmed it?",
+                "ar": "من أكّدها؟"
             },
             {
                 "who": "A",
-                "en": "The coverage was wide and the checking was thin.",
-                "ar": "كانت التغطية واسعة والتحقق ضعيفًا."
+                "en": "The ministry's spokesman confirmed one figure and stopped there.",
+                "ar": "المتحدث باسم الوزارة أكّد رقمًا واحدًا وتوقف عند ذلك."
             },
             {
                 "who": "B",
-                "en": "Then the coverage is the problem, not the reader.",
-                "ar": "إذن التغطية هي المشكلة، لا القارئ."
+                "en": "And the spokesperson for the party?",
+                "ar": "والمتحدث باسم الحزب؟"
             },
             {
                 "who": "A",
-                "en": "They accused the ministry of hiding the second report.",
-                "ar": "اتهموا الوزارة بإخفاء التقرير الثاني."
+                "en": "The spokesperson declined to give a name, and gave a title instead.",
+                "ar": "رفض المتحدث ذكر الاسم، وأعطى مسمى وظيفيًا بدلًا منه."
             },
             {
                 "who": "B",
-                "en": "And the editor denied knowing who paid for the section.",
-                "ar": "ونفى المحرّر معرفة من دفع ثمن القسم."
+                "en": "My quest for a second source ended after three weeks in a single phone call.",
+                "ar": "انتهى سعيي إلى مصدر ثانٍ بعد ثلاثة أسابيع بمكالمة واحدة."
             },
             {
                 "who": "A",
-                "en": "They admitted printing the figure without a source.",
-                "ar": "أقرّوا بطباعة الرقم دون مصدر."
+                "en": "Curiosity got me the first one. The second needed a document.",
+                "ar": "الفضول جلب لي الأول. والثاني احتاج مستندًا."
             },
             {
                 "who": "B",
-                "en": "Then the record has all three, and the reader can judge.",
-                "ar": "إذن السجل يحمل الثلاثة، ويستطيع القارئ الحكم."
+                "en": "Then write the ethic into the piece: name what you could not know.",
+                "ar": "إذن اكتبي المبدأ في النص: سمّي ما لم تستطيعي معرفته."
             }
         ]
     },
@@ -227,103 +227,103 @@ export const C1U11_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The quest for a second source took two days.",
-                "ar": "استغرق السعي إلى مصدر ثانٍ يومين."
+                "en": "Before we publish, tell me what this paper can and cannot know.",
+                "ar": "قبل أن ننشر، أخبريني بما تستطيع هذه الصحيفة معرفته وما لا تستطيع."
             },
             {
                 "who": "B",
-                "en": "Curiosity is the reporter's first tool, and it is not enough.",
-                "ar": "الفضول أول أدوات المراسل، وهو لا يكفي."
+                "en": "It can know the number, the date, and who signed the order.",
+                "ar": "تستطيع معرفة الرقم والتاريخ ومن وقّع الأمر."
             },
             {
                 "who": "A",
-                "en": "The speculation filled the space where a source should be.",
-                "ar": "ملأ التكهّن المكان الذي يجب أن يكون فيه مصدر."
+                "en": "And it cannot know why the order came when it did, whatever our ally in the ministry says.",
+                "ar": "ولا تستطيع معرفة لماذا صدر الأمر في ذلك الوقت، أيًّا كان ما يقوله حليفنا في الوزارة."
             },
             {
                 "who": "B",
-                "en": "Then cut the speculation and keep the space empty.",
-                "ar": "إذن احذفي التكهّن واتركي المكان فارغًا."
+                "en": "Then the piece says that, in one sentence, without guessing.",
+                "ar": "إذن يقول النص ذلك في جملة واحدة، بلا تخمين."
             },
             {
                 "who": "A",
-                "en": "The sponsorship pays for the section that covers the sponsor.",
-                "ar": "الرعاية تدفع ثمن القسم الذي يغطي الراعي."
+                "en": "Our coverage ran wide and our checking ran thin, and the ministry has noticed.",
+                "ar": "تغطيتنا كانت واسعة وفحصنا كان ضعيفًا، والوزارة لاحظت ذلك."
             },
             {
                 "who": "B",
-                "en": "That is a fact about the section, and it belongs in the section.",
-                "ar": "تلك واقعة عن القسم، ومكانها في القسم."
+                "en": "Then the next piece is narrow and checked twice.",
+                "ar": "إذن القطعة القادمة ضيقة ومفحوصة مرتين."
             },
             {
                 "who": "A",
-                "en": "The story was about unity and quoted only one faction.",
-                "ar": "كانت القصة عن الوحدة واقتبست فصيلًا واحدًا فقط."
+                "en": "This section runs on a sponsorship from the body it reports on, and it never says so.",
+                "ar": "هذا القسم يعمل برعاية من الجهة التي يغطيها، ولا يقول ذلك قط."
             },
             {
                 "who": "B",
-                "en": "Then the story contradicts itself in one paragraph.",
-                "ar": "إذن القصة تناقض نفسها في فقرة واحدة."
+                "en": "Then it says so, in the section, above the fold.",
+                "ar": "إذن فليقلها، في القسم، في أعلى الصفحة."
             },
             {
                 "who": "A",
-                "en": "The pursuit of the second source cost a week.",
-                "ar": "كلّفت مطاردة المصدر الثاني أسبوعًا."
+                "en": "Where a second source belonged, the page carried speculation.",
+                "ar": "حيث كان ينبغي أن يكون المصدر الثاني، حملت الصفحة تكهنات."
             },
             {
                 "who": "B",
-                "en": "And it changed the story twice.",
-                "ar": "وغيّرت القصة مرتين."
+                "en": "Cut it, and leave the space empty until the source answers.",
+                "ar": "احذفيها، واتركي المساحة فارغة حتى يجيب المصدر."
             },
             {
                 "who": "A",
-                "en": "The piece is essentially an opinion column.",
-                "ar": "المقال في جوهر الأمر عمود رأي."
+                "en": "It was a piece about unity that quoted a single faction.",
+                "ar": "كانت قطعة عن الوحدة تقتبس من فصيل واحد فقط."
             },
             {
                 "who": "B",
-                "en": "Then label it, and the reader will not feel tricked.",
-                "ar": "إذن وسّميه، ولن يشعر القارئ بالخداع."
+                "en": "Then it argues against itself in one paragraph.",
+                "ar": "إذن هي تحتج على نفسها في فقرة واحدة."
             },
             {
                 "who": "A",
-                "en": "The convention is to label the comment as comment.",
-                "ar": "العرف أن يُوسم التعليق بأنه تعليق."
+                "en": "The pursuit of the second source cost a week and changed the story twice.",
+                "ar": "السعي وراء المصدر الثاني كلف أسبوعًا وغيّر القصة مرتين."
             },
             {
                 "who": "B",
-                "en": "The convention was broken on the front page.",
-                "ar": "كُسر العرف في الصفحة الأولى."
+                "en": "Then what we have is essentially comment, laid out as news.",
+                "ar": "إذن ما لدينا هو تعليق في جوهره، مرتّب كأنه خبر."
             },
             {
                 "who": "A",
-                "en": "The editor watered down the finding and kept the headline.",
-                "ar": "ميّع المحرّر النتيجة وأبقى العنوان."
+                "en": "The convention here is to label comment as comment, and we did not.",
+                "ar": "العرف هنا أن يُوسم التعليق تعليقًا، ونحن لم نفعل."
             },
             {
                 "who": "B",
-                "en": "A headline is a claim, and it has to survive the paragraph.",
-                "ar": "العنوان ادعاء، وعليه أن يصمد أمام الفقرة."
+                "en": "Then label it, and the reader stops feeling tricked.",
+                "ar": "إذن وسّميه، ويتوقف القارئ عن الشعور بالخداع."
             },
             {
                 "who": "A",
-                "en": "The paper talked up the plan for three weeks.",
-                "ar": "روّجت الصحيفة للخطة ثلاثة أسابيع."
+                "en": "The finding was watered down by the editor, and the headline stayed.",
+                "ar": "خُفّف الاكتشاف على يد المحرر، وبقي العنوان كما هو."
             },
             {
                 "who": "B",
-                "en": "And then reported its failure as a surprise.",
-                "ar": "ثم غطّت فشلها كأنه مفاجأة."
+                "en": "A headline is a claim, and this one cannot survive the paragraph.",
+                "ar": "العنوان ادعاء، وهذا العنوان لا يصمد أمام الفقرة."
             },
             {
                 "who": "A",
-                "en": "The report played up the delay and dropped the reason.",
-                "ar": "بالغ التقرير في إبراز التأخير وأسقط السبب."
+                "en": "For three weeks the plan was talked up, and then its failure was a surprise.",
+                "ar": "ثلاثة أسابيع والخطة يُضخَّم الحديث عنها، ثم كان فشلها مفاجأة."
             },
             {
                 "who": "B",
-                "en": "Then say what the source cannot know: the reason.",
-                "ar": "إذن قولي ما لا يمكن للمصدر معرفته: السبب."
+                "en": "And the delay was played up while the reason went missing.",
+                "ar": "وتم تضخيم التأخير بينما غاب السبب."
             }
         ]
     }

@@ -219,19 +219,19 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why did two participants stop?", options: ["They pulled out after the first interview.", "They were discharged.", "They moved site.", "They were not asked."], answer: 0, why: "\"Two participants pulled out after the first interview.\"" },
     ],
     D246: [
-        { q: "In Listening 1, where does the reader say the spin was?", options: ["In the headline.", "In the paragraph.", "In the archive.", "In the filing."], answer: 0, why: "\"The spin was in the headline, not in the paragraph.\"" },
-        { q: "Who owns the second channel?", options: ["The shareholder.", "The donor.", "The anchor.", "The columnist."], answer: 0, why: "\"The shareholder also owns the second channel.\"" },
-        { q: "What does the archive hold?", options: ["The first version of the story.", "The filing.", "The correction.", "The headline."], answer: 0, why: "\"The archive holds the first version of the story.\"" },
+        { q: "In Listening 1, where does the reader say the spin was?", options: ["In the headline.", "In the paragraph.", "In the archive.", "In the filing."], answer: 0, why: "\"The spin sat in the headline while the paragraph was careful.\"" },
+        { q: "Who owns the second channel?", options: ["The shareholder.", "The donor.", "The anchor.", "The columnist."], answer: 0, why: "\"The same shareholder holds the second channel and the paper.\"" },
+        { q: "What does the archive hold?", options: ["The first version of the story.", "The filing.", "The correction.", "The headline."], answer: 0, why: "\"The archive still has the first version, and it says something else.\"" },
     ],
     D247: [
-        { q: "In Listening 2, what is the norm in that newsroom?", options: ["Two sources.", "One source.", "No sources.", "A filing."], answer: 0, why: "\"The norm in this newsroom is two sources.\"" },
-        { q: "Who decides what the reporter may say?", options: ["The hierarchy.", "The reader.", "The archive.", "The faction."], answer: 0, why: "\"The hierarchy decides what the reporter may say.\"" },
-        { q: "What did the spokesperson decline to do?", options: ["Name the source.", "Confirm the figure.", "Print the report.", "Answer the paper."], answer: 0, why: "\"The spokesperson declined to name the source.\"" },
+        { q: "In Listening 2, what is the norm in that newsroom?", options: ["Two sources.", "One source.", "No sources.", "A filing."], answer: 0, why: "\"The norm in this building is two sources, and you had one.\"" },
+        { q: "Who decides what the reporter may say?", options: ["The hierarchy.", "The reader.", "The archive.", "The faction."], answer: 0, why: "\"The hierarchy above me decides what I may print, and it refused the second source.\"" },
+        { q: "What did the spokesperson decline to do?", options: ["Name the source.", "Confirm the figure.", "Print the report.", "Answer the paper."], answer: 0, why: "\"The spokesperson declined to give a name, and gave a title instead.\"" },
     ],
     D248: [
-        { q: "In Listening 3, what did the editor do to the finding?", options: ["Watered it down and kept the headline.", "Cut the headline.", "Named the source.", "Printed the filing."], answer: 0, why: "\"The editor watered down the finding and kept the headline.\"" },
-        { q: "What did the sponsorship pay for?", options: ["The section that covers the sponsor.", "The archive.", "The correction.", "The second source."], answer: 0, why: "\"The sponsorship pays for the section that covers the sponsor.\"" },
-        { q: "What can the source not know?", options: ["The reason for the delay.", "The figure.", "The date.", "The headline."], answer: 0, why: "\"Then say what the source cannot know: the reason.\"" },
+        { q: "In Listening 3, what did the editor do to the finding?", options: ["Watered it down and kept the headline.", "Cut the headline.", "Named the source.", "Printed the filing."], answer: 0, why: "\"The finding was watered down by the editor, and the headline stayed.\"" },
+        { q: "What did the sponsorship pay for?", options: ["The section that covers the sponsor.", "The archive.", "The correction.", "The second source."], answer: 0, why: "\"This section runs on a sponsorship from the body it reports on, and it never says so.\"" },
+        { q: "What can the source not know?", options: ["The reason for the delay.", "The figure.", "The date.", "The headline."], answer: 0, why: "\"And it cannot know why the order came when it did, whatever our ally in the ministry says.\"" },
     ],
     D243: [
         { q: "In Listening 1, how much of the reply can be checked?", options: ["One.", "Two.", "Three.", "None."], answer: 0, why: "\"Then our reply has one checkable claim and one piece of rhetoric to answer.\"" },

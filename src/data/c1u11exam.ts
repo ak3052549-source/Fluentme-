@@ -2,78 +2,68 @@
 export const C1U11_EXAM = [
     {
         "kind": "word",
-        "en": true,
         "prompt": "Every claim in the story came from an ___ official.",
+        "q": "Every claim in the story came from an ___ official.",
         "options": [
             "anonymous",
             "influential",
-            "sceptical",
-            "speculative"
+            "essentially",
+            "sceptical"
         ],
         "answer": 0,
-        "why": "Anonymous means with no name given.",
-        "asked": true,
-        "q": "Every claim in the story came from an ___ official, and the paper never printed the name."
+        "why": "Anonymous means with no name given."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The paper's ___ fell after the correction, and they printed it twice.",
+        "prompt": "The ministry's own ___ confirmed one figure and stopped there.",
+        "q": "The ministry's own ___ confirmed one figure and stopped there.",
         "options": [
-            "circulation",
-            "coverage",
-            "sponsorship",
-            "ownership"
+            "spokesman",
+            "shareholder",
+            "columnist",
+            "anchor"
         ],
         "answer": 0,
-        "why": "Circulation is the number of copies sold.",
-        "asked": true,
-        "q": "The paper's ___ fell by a fifth after the correction: fewer copies were sold."
+        "why": "A spokesman speaks for an organisation."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The ___ sat in the headline while the paragraph said something else.",
+        "prompt": "The ___ above me decides what I may print.",
+        "q": "The ___ above me decides what I may print.",
         "options": [
-            "spin",
-            "norm",
-            "ethic",
+            "hierarchy",
+            "faction",
+            "donor",
             "archive"
         ],
         "answer": 0,
-        "why": "Spin is the way a story is presented to favour someone.",
-        "asked": true,
-        "q": "The ___ sat in the headline while the paragraph said something else."
+        "why": "A hierarchy is a system ranked by level."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The foundation is the paper's largest ___ and it does not want to be named.",
+        "prompt": "Our ___ ran wide and our checking ran thin.",
+        "q": "Our ___ ran wide and our checking ran thin.",
         "options": [
-            "donor",
-            "columnist",
-            "anchor",
-            "ally"
+            "coverage",
+            "ownership",
+            "circulation",
+            "commentary"
         ],
         "answer": 0,
-        "why": "A donor is someone who gives money.",
-        "asked": true,
-        "q": "The foundation is the paper's largest ___ and it does not want to be named."
+        "why": "Coverage is the reporting of an area or event."
     },
     {
         "kind": "word",
-        "en": true,
-        "prompt": "The editor ___ the finding until the number looked smaller.",
+        "prompt": "For three weeks the plan was ___ up, and then its failure was a surprise.",
+        "q": "For three weeks the plan was ___ up, and then its failure was a surprise.",
         "options": [
-            "watered down",
-            "talked up",
-            "played up",
-            "watered up"
+            "talked",
+            "watered",
+            "played",
+            "held"
         ],
         "answer": 0,
-        "why": "Water down means make something weaker: watered down the finding.",
-        "asked": true,
-        "q": "The editor ___ the finding until the number looked smaller."
+        "why": "To talk up is to promote enthusiastically."
     },
     {
         "kind": "grammar",
@@ -155,7 +145,7 @@ export const C1U11_EXAM = [
             "It was in the filing, not in the archive."
         ],
         "answer": 0,
-        "why": "\"The spin was in the headline, not in the paragraph.\"",
+        "why": "\"The spin sat in the headline while the paragraph was careful.\"",
         "listenIndex": 1,
         "q": "In Listening 1, what does the editor say about the spin?"
     },
@@ -170,7 +160,7 @@ export const C1U11_EXAM = [
             "A filing."
         ],
         "answer": 0,
-        "why": "\"The norm in this newsroom is two sources.\"",
+        "why": "\"The norm in this building is two sources, and you had one.\"",
         "listenIndex": 2
     },
     {
@@ -184,7 +174,7 @@ export const C1U11_EXAM = [
             "Printed the filing with the section."
         ],
         "answer": 0,
-        "why": "\"The editor watered down the finding and kept the headline.\"",
+        "why": "\"The finding was watered down by the editor, and the headline stayed.\"",
         "listenIndex": 3
     }
 ];
