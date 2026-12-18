@@ -46,7 +46,7 @@ export const C1U34_GRAMMAR = [
                 "q": "Which sentence is correct?",
                 "options": [
                     "we are presenting the portfolio to them on Thursday, and the room is booked.",
-                    "we will present the portfolio to them on Thursday, and the room is booked.",
+                    "we will presenting the portfolio to them on Thursday, and the room is booked.",
                     "we present the portfolio to them on Thursday, and the room is booked.",
                     "we are about to present the portfolio to them on Thursday, and the room is booked."
                 ],
@@ -60,7 +60,7 @@ export const C1U34_GRAMMAR = [
                     "I think I will ask for the transfer after all.",
                     "I think I am asking for the transfer after all.",
                     "I think I ask for the transfer after all.",
-                    "I think I am about to ask for the transfer after all."
+                    "I think I am about asking for the transfer after all."
                 ],
                 "answer": 0,
                 "why": "A decision made as you speak takes will."
@@ -70,7 +70,7 @@ export const C1U34_GRAMMAR = [
                 "q": "Which sentence is correct?",
                 "options": [
                     "she is going to hand in her notice in the spring.",
-                    "she will hand in her notice in the spring, she has decided.",
+                    "she will handing in her notice in the spring, she has decided.",
                     "she hands in her notice in the spring, she has decided.",
                     "she is handing in her notice in the spring, she has decided to."
                 ],
