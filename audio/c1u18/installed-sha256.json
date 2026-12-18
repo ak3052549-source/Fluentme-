@@ -854,11 +854,11 @@
   "text": "The organizational chart changes in one place only."
  },
  "C1U18S-25-sentence.mp3": {
-  "bytes": 36824,
-  "key": "8474c73f919124f20499e8ebd16f6e01",
-  "sha256": "b54cf80a59b1884792ac952db458a64bb9b42e89560d044ca06d9d6f9d5ad9f0",
+  "bytes": 45601,
+  "key": "c53b357f8b7d6d06d93df80bf2f6f37e",
+  "sha256": "fee7c0c1900688aff1803eac89b2d134ab0a0505d7c0ec565942b727a75380ee",
   "slot": "sentence",
-  "text": "A named owner stimulates the first week."
+  "text": "A named owner stimulates progress in week one."
  },
  "C1U18S-26-sentence.mp3": {
   "bytes": 38914,
@@ -931,11 +931,11 @@
   "text": "The board is inclined to keep the second office open."
  },
  "C1U18S-35-sentence.mp3": {
-  "bytes": 46019,
-  "key": "337adc8066c4b36b059c22b3252399a1",
-  "sha256": "df4d9d6151309cfed385d4136bf8f7bba2731f770f27ad42704e46701abccee3",
+  "bytes": 33062,
+  "key": "ae08a74214d59cafb9390d02f4088362",
+  "sha256": "028d852efa3693966ae740b6cb9c64d9832290d221ee8bb528e69f1accbe19dc",
   "slot": "sentence",
-  "text": "Two hours a week free up when the second meeting goes."
+  "text": "The change frees up two hours a week."
  },
  "C1U18S-4-sentence.mp3": {
   "bytes": 52706,

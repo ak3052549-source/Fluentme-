@@ -10,7 +10,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The merger takes effect on 1 June, and the two support desks merge into one.",
-                "ar": "ينفذ الاندماج في الأول من يونيو، وينصهر مكتبا الدعم في مكتب واحد."
+                "ar": "ينفذ الاندماج في الأول من يونيو، ويندمج مكتبا الدعم في مكتب واحد."
             },
             {
                 "who": "B",
@@ -55,7 +55,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The pipeline is untouched, so no client sees a gap.",
-                "ar": "سلسلة قيد التنفيذ لم يمسّها شيء، فلا يرى عميل فجوة."
+                "ar": "الأعمال قيد التنفيذ لم يمسّها شيء، فلا يرى عميل فجوة."
             },
             {
                 "who": "A",
@@ -95,7 +95,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The larger team absorbs the smaller one in July, and no one is displaced.",
-                "ar": "الفريق الأكبر يبتلع الأصغر في يوليو، ولا يُزاح أحد."
+                "ar": "الفريق الأكبر يستوعب الأصغر في يوليو، ولا يُزاح أحد."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "We wind down the old desk over two months, and the date is public.",
-                "ar": "نطوي المكتب القديم تدريجيًّا خلال شهرين، والموعد معلن."
+                "ar": "نُنهي عمل المكتب القديم تدريجيًّا خلال شهرين، والموعد معلن."
             }
         ]
     },
@@ -133,8 +133,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A named owner stimulates the first week more than a speech does.",
-                "ar": "مالك مسمّى يحفّز الأسبوع الأول أكثر من خطاب."
+                "en": "A named owner stimulates progress in week one more than a speech does.",
+                "ar": "مسؤول محدَّد يُنشّط التقدّم في الأسبوع الأول أكثر من خطاب."
             },
             {
                 "who": "A",
@@ -183,8 +183,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Two hours a week free up when the second meeting goes.",
-                "ar": "ساعتان أسبوعيًّا تُفرَّغ عندما يُلغى الاجتماع الثاني."
+                "en": "We free up two hours a week when the second meeting goes.",
+                "ar": "نفرّغ ساعتين أسبوعيًّا عندما يُلغى الاجتماع الثاني."
             },
             {
                 "who": "A",
@@ -248,7 +248,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The newly merged desk has one manager and one phone number.",
-                "ar": "المكتب المنصهر حديثًا له مدير واحد ورقم هاتف واحد."
+                "ar": "المكتب المندمج حديثًا له مدير واحد ورقم هاتف واحد."
             },
             {
                 "who": "B",
@@ -258,7 +258,7 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The service segment keeps its budget, and the pipeline keeps its dates.",
-                "ar": "يحتفظ قطاع الخدمات بميزانيته، وتحتفظ سلسلة قيد التنفيذ بمواعيدها."
+                "ar": "يحتفظ قطاع الخدمات بميزانيته، وتحتفظ الأعمال قيد التنفيذ بمواعيدها."
             },
             {
                 "who": "B",
@@ -293,12 +293,12 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The larger team absorbs the smaller one in July, and nobody leaves.",
-                "ar": "الفريق الأكبر يبتلع الأصغر في يوليو، ولا يغادر أحد."
+                "ar": "الفريق الأكبر يستوعب الأصغر في يوليو، ولا يغادر أحد."
             },
             {
                 "who": "A",
                 "en": "The old desk is wound down over two months, and the last day is written.",
-                "ar": "المكتب القديم يُطوى تدريجيًّا خلال شهرين، واليوم الأخير مكتوب."
+                "ar": "المكتب القديم يُنهى تدريجيًّا خلال شهرين، واليوم الأخير مكتوب."
             },
             {
                 "who": "B",

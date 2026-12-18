@@ -170,6 +170,20 @@
             "phonemes": "ˌɪnstɪtˈuːʃənəl"
         },
         {
+            "file": "public/wordaudio/C1U18-13-natural.mp3",
+            "text": "cooperation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌoʊɒpəˈɹeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U18-13-slow.mp3",
+            "text": "cooperation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌoʊɒpəˈɹeɪʃən"
+        },
+        {
             "file": "public/wordaudio/C1U18-14-natural.mp3",
             "text": "carry over",
             "voice": "af_heart",
@@ -476,20 +490,6 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "fɹˈiː ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/C1U18-13-natural.mp3",
-            "text": "cooperation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˌoʊɒpəˈɹeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/C1U18-13-slow.mp3",
-            "text": "cooperation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˌoʊɒpəˈɹeɪʃən"
         }
     ],
     "gloss_clips": [],
@@ -555,6 +555,11 @@
             "voice": "af_heart"
         },
         {
+            "file": "public/wordaudio/C1U18S-13-sentence.mp3",
+            "text": "Cooperation between the two desks is what makes the merger work.",
+            "voice": "af_heart"
+        },
+        {
             "file": "public/wordaudio/C1U18S-14-sentence.mp3",
             "text": "We carry over the old rules for six months.",
             "voice": "af_heart"
@@ -611,7 +616,7 @@
         },
         {
             "file": "public/wordaudio/C1U18S-25-sentence.mp3",
-            "text": "A named owner stimulates the first week.",
+            "text": "A named owner stimulates progress in week one.",
             "voice": "af_heart"
         },
         {
@@ -661,12 +666,7 @@
         },
         {
             "file": "public/wordaudio/C1U18S-35-sentence.mp3",
-            "text": "Two hours a week free up when the second meeting goes.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C1U18S-13-sentence.mp3",
-            "text": "Cooperation between the two desks is what makes the merger work.",
+            "text": "The change frees up two hours a week.",
             "voice": "af_heart"
         }
     ],

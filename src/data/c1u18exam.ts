@@ -2,8 +2,8 @@
 export const C1U18_EXAM = [
     {
         "kind": "word",
-        "prompt": "Two firms became one on 1 June, and the ___ took a year to agree.",
-        "q": "Two firms became one on 1 June, and the ___ took a year to agree.",
+        "prompt": "Two firms became one on 1 June, and the ___ took a year to negotiate.",
+        "q": "Two firms became one on 1 June, and the ___ took a year to negotiate.",
         "options": [
             "merger",
             "segment",
@@ -15,8 +15,8 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Work already under way is in the ___, and the change does not touch it.",
-        "q": "Work already under way is in the ___, and the change does not touch it.",
+        "prompt": "Three campaigns are in the ___, and the change does not touch any of them.",
+        "q": "Three campaigns are in the ___, and the change does not touch any of them.",
         "options": [
             "pipeline",
             "succession",
@@ -41,8 +41,8 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Who decides stays with the board, because the ___ does not move.",
-        "q": "Who decides stays with the board, because the ___ does not move.",
+        "prompt": "Nothing about decision-making moves, because the ___ stays with the board.",
+        "q": "Nothing about decision-making moves, because the ___ stays with the board.",
         "options": [
             "governance",
             "deployment",
@@ -54,8 +54,8 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "___ was planned in May, so nobody was surprised in September.",
-        "q": "___ was planned in May, so nobody was surprised in September.",
+        "prompt": "The ___ was planned in May, so the handover in September surprised nobody.",
+        "q": "The ___ was planned in May, so the handover in September surprised nobody.",
         "options": [
             "succession",
             "integration",
@@ -70,7 +70,7 @@ export const C1U18_EXAM = [
         "q": "Which sentence is correct?",
         "options": [
             "by June the team will have been working in one office for a year.",
-            "by June the team will have worked in one office for a year been.",
+            "by June the team will have worked in one office for a year.",
             "by June the team will have been work in one office for a year.",
             "by June the team will been working in one office for a year."
         ],
@@ -94,9 +94,9 @@ export const C1U18_EXAM = [
         "q": "Which sentence is correct?",
         "options": [
             "how long will the second desk have been running by December?",
-            "how long will the second desk have run by December been?",
+            "how long will the second desk have run by December?",
             "how long the second desk will have been running by December?",
-            "how long will the second desk have been run by December?"
+            "how long will have the second desk been running by December?"
         ],
         "answer": 0,
         "why": "The question keeps the subject after will and takes have been + -ing."
@@ -129,7 +129,7 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the director say the structural change removes?",
+        "prompt": "In Listening 1, what does the manager say the structural change removes?",
         "options": [
             "One layer.",
             "One office.",
@@ -142,7 +142,7 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, where does the director say the resistance came from?",
+        "prompt": "In Listening 2, where does the manager say the resistance came from?",
         "options": [
             "The middle.",
             "The top.",
@@ -155,12 +155,12 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, how many dates does the page carry?",
+        "prompt": "In Listening 3, what does the first line say the page carries?",
         "options": [
-            "Three.",
-            "One.",
-            "Two.",
-            "Five."
+            "Three dates.",
+            "One date.",
+            "Two dates.",
+            "Five dates."
         ],
         "answer": 0,
         "listenIndex": 3,

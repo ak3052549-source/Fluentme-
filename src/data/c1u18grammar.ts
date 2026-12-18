@@ -31,7 +31,7 @@ export const C1U18_GRAMMAR = [
             "How long will the second desk have been running by then?"
         ],
         "example": "By December we will have been running one system for six months. / By December the move will have been completed. / How long will the second desk have been running by then?",
-        "common_mistake_ar": "will have + التصريف الثالث مع for للمدة|\\nBy June we will have completed the move for four months.\\nصياغة صحيحة|\\nBy June we will have been completing the move for four months.\\n",
+        "common_mistake_ar": "will have + التصريف الثالث مع for للمدة|\\nBy June we will have completed the move for four months.\\nصياغة صحيحة|\\nBy June we will have been moving to one system for four months.\\n",
         "words_used": [
             "C1U18-2"
         ],
@@ -41,7 +41,7 @@ export const C1U18_GRAMMAR = [
                 "q": "Which sentence is correct?",
                 "options": [
                     "by March the two desks will have been sharing one file for a year.",
-                    "by March the two desks will have shared one file for a year been.",
+                    "by March the two desks will have shared one file for a year.",
                     "by March the two desks will have been share one file for a year.",
                     "by March the two desks will been sharing one file for a year."
                 ],
@@ -65,12 +65,12 @@ export const C1U18_GRAMMAR = [
                 "q": "Which sentence is correct?",
                 "options": [
                     "how long will the new team have been working by June?",
-                    "how long will the new team have worked by June been?",
+                    "how long will the new team have worked by June?",
                     "how long will the new team have been work by June?",
                     "how long the new team will have been working by June?"
                 ],
                 "answer": 0,
-                "why": "The question takes will have been + -ing and keeps the subject before will."
+                "why": "The question takes will have been + -ing, and the subject follows will."
             }
         ]
     }
