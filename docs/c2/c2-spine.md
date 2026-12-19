@@ -36,6 +36,14 @@ C2 is **twenty-four units**, with this card rule:
 
 Thirty-five cards in five sections of seven, as every level has done.
 
+The size was settled after the first draft, and the first draft was wrong twice: it counted
+only C1's own cards when the pool has to be measured against every level in the tree, and it
+then described the level as thirty-four units without the arithmetic to support it. The
+numbers above are the corrected ones, counted from the tree: 1,295 C1-band headwords, 915
+taught somewhere, 380 free, 3 of those excluded, 377 usable, and 24 units at 14 band cards
+each. The first commit of this file carries a message that still says thirty-four; the file
+it committed already said twenty-four, and this note is the record of which is right.
+
 ## The table
 
 | Unit and theme | Learner goal (en) | New grammar point | C2 syllabus area and exam task |
