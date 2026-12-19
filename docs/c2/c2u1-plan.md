@@ -52,7 +52,18 @@ Sources are read for topic, task shape and register only, under Ahmed's rule of 
 written in-house. The record of what was consulted is kept here as it is done, with the
 topic and the task type taken and nothing else.
 
-- Not yet consulted: this unit's record is empty until the content is written.
+- **Cambridge English, C2 Proficiency exam format** (cambridgeenglish.org/exams-and-tests/
+  qualifications/proficiency/format/): taken the component shapes and question counts only —
+  Reading and Use of English 7 parts and 53 questions, Writing 2 parts with essay, report and
+  review among the text types, Listening 4 parts and 30 questions. This is what the spine's
+  "exam task" column names, and nothing from the page is reproduced.
+- **The public C2 channel landscape** (searched 19 December 2026: advanced-vocabulary
+  channels and Cambridge-oriented idiom lessons): taken the observation that public C2
+  teaching concentrates on idioms, fixed collocations and register rather than new
+  headwords. That is what justifies four idiom and collocation cards a unit here, and no
+  wording from any channel is used.
+- Nothing else was consulted for this unit, and no text from any source enters the cards,
+  dialogues, items or glosses.
 
 ## Still to write
 
