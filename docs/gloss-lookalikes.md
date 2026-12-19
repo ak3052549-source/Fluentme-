@@ -152,3 +152,11 @@ whose sense is living in a place.
 - `mitigate` (C1U2-22) is glossed **يخفّف**; `water down` (C1U21-17) is glossed **يخفف**. The
   shadda carries the difference the two cards teach: mitigate is softening an effect, water down
   is weakening a statement or a rule on purpose.
+
+## haunt against remain, 19 December 2026
+
+`haunt` (C2U9-15) is glossed **يظلّ يطارد** and `remain` (B1U8-16) is glossed **يظل**. The
+stem pass reads the first word of each and sees one verb twice. They are different words in
+different levels: remain says that something is still there, and haunt says that a decision
+keeps returning to the person who made it. The C2 gloss needs the second verb, because يظلّ
+alone would teach remain again at C2. Both stay.

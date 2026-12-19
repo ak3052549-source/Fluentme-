@@ -13,25 +13,33 @@ against `docs/sources/oxford-5000-bands.tsv`, `docs/sources/oxford-bands.tsv` an
 file in `src/data`, legacy `u1` to `u9` included, and each of the thirty-five below is checked
 free by name against all 1,776 cards in the tree.
 
-This unit's query returns **497 free C1-band headwords** and 301 free B2 ones. The unit 7 plan
-carried 282 C1 headwords after seven units, so the two queries do not agree, and I did not
-reconcile them here: the picks are free by name against every card file, which is the property
-the bank check reads, and the pool figure is the one this unit's query returns.
+This unit's query returns **268 free C1-band headwords** and 81 free B2 ones, measured the way
+`bank_test` measures the tree: 4,101 cards from every file in `src/data`, the first array each
+file declares, rows carrying `en`, `id` and `pos`, and a file that declares cards and will not
+parse fails the query instead of being skipped.
+
+The first version of this plan carried 497, because the query I wrote JSON-parsed each file's
+first array and silently dropped every file that was not pure JSON. `scripts/pool_query.py`
+is that query rewritten to the rule above, with the denominator printed next to the answer.
+
+At fourteen C1-band cards a unit and sixteen units still to write, 268 headwords leave 224
+needed and **44 spare**. The pool is no longer a risk to the level's shape: a unit that has to
+reach outside the band from here is a choice, not a shortage.
 
 | section | Arabic title | cards | words |
 |---|---|---|---|
-| C2U9S1 | من يعارضك | 7 | objection, allegation, dispute, disagreement, tension, confront, take issue with |
-| C2U9S2 | ما تقوله حين تسلّم | 7 | concede, refusal, apology, frankly, honesty, dignity, give ground |
-| C2U9S3 | الحجة التي تُقام ضدّك | 7 | assumption, viewpoint, motive, preference, exception, uncertainty, awareness |
-| C2U9S4 | كيف تردّ | 7 | assert, compromise, correction, dilemma, reluctant, patience, pride |
-| C2U9S5 | ما يبقى بعد القرار | 7 | in hindsight, be that as it may, back down, come round, row back, determination, negotiation |
+| C2U9S1 | من يعارضك | 7 | take issue with, interference, spite, lawsuit, nonsense, ridiculous, villain |
+| C2U9S2 | ما تقوله حين تسلّم | 7 | give ground, come round, row back, fend off, swallow, miserable, mate |
+| C2U9S3 | الحجة التي تُقام ضدّك | 7 | haunt, creep, gut, countless, random, nearby, so-called |
+| C2U9S4 | كيف تردّ | 7 | steer, scrap, collide, cling, occupy, thumb, terribly |
+| C2U9S5 | ما يبقى بعد القرار | 7 | in hindsight, be that as it may, disturbing, disastrous, ironically, weird, scare |
 
-The three phrasal cards are **back down**, **come round** and **row back**. The ones I reached
-for first, stand by, push back, own up, weigh in, hold to and set out, are all cards already,
-and the pool query caught them before any card was written, for the ninth unit running. The
-four idiom cards are **take issue with**, **give ground**, **in hindsight** and **be that as it
-may**: three of them are the moves this unit teaches, and the fourth is the concession that
-starts the reply.
+The three phrasal cards are **come round**, **row back** and **fend off**. The ones I reached
+for first, stand by, push back, own up, weigh in, back down, give in, hold out, play down and
+head off, are all cards already, and the pool query caught them before any card was written,
+for the ninth unit running. The four idiom cards are **take issue with**, **give ground**, **in
+hindsight** and **be that as it may**: three of them are the moves this unit teaches, and the
+fourth is the concession that starts the reply.
 
 ## Pattern boxes (2)
 

@@ -433,6 +433,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D341: [
         { q: "In Listening 3, where were the strings on the promise?", options: ["In the room, unwritten.", "In the annex, in writing.", "In the minutes, recorded.", "In the board\'s approval."], answer: 0, why: '"The strings were in the room. Nobody wrote them and nobody recorded them."' },
     ],
+    D342: [
+        { q: "In Listening 1, what does the manager call the figure?", options: ["Random.", "Checked twice.", "Too low.", "Out of date."], answer: 0, why: '"The number was random. It was one month out of eighteen."' },
+    ],
+    D343: [
+        { q: "In Listening 2, why does the objection go into the file?", options: ["It leaves one side unrecorded.", "Because the objection was strong.", "Because the board asked for it.", "Because it changes the decision."], answer: 0, why: '"Strong or not, it goes in. A record without the objection is a record of one side."' },
+    ],
+    D344: [
+        { q: "In Listening 3, which clause does she agree to scrap?", options: ["The shorter one.", "The longer one.", "The one she wrote.", "The one the vote removed."], answer: 0, why: '"Then I scrap the shorter one and I take the blame for it."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2574,6 +2583,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D339: { a: 'محامية', b: 'مدير شركة' },
     D340: { a: 'مديرة مشتريات', b: 'مورّد' },
     D341: { a: 'محامية', b: 'شريك' },
+    D342: { a: 'موظّفة', b: 'مدير' },
+    D343: { a: 'مراجعة', b: 'كاتب القرار' },
+    D344: { a: 'موظّفة', b: 'مدير' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

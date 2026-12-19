@@ -51,6 +51,8 @@ IRREGULAR = {
     'hold': ['held'],
     'hurt': ['hurt'],
     'keep': ['kept'],
+    'creep': ['crept'],
+    'cling': ['clung'],
     'know': ['knew', 'known'],
     'lead': ['led'],
     'leave': ['left'],
