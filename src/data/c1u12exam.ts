@@ -15,8 +15,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The second group's treatment is called ___ in the report's second section.",
-        "q": "The second group's treatment is called ___ in the report's second section.",
+        "prompt": "The second group's treatment is called ___ in the report.",
+        "q": "The second group's treatment is called ___ in the report.",
         "options": [
             "exploitation",
             "documentation",
@@ -41,8 +41,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The hall could ___ no more than half of the group.",
-        "q": "The hall could ___ no more than half of the group.",
+        "prompt": "The second site could ___ no more than half of the group.",
+        "q": "The second site could ___ no more than half of the group.",
         "options": [
             "accommodate",
             "accomplish",
@@ -54,8 +54,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Nothing in the contract ___ out who may dispose of the equipment.",
-        "q": "Nothing in the contract ___ out who may dispose of the equipment.",
+        "prompt": "The contract does not ___ out who may dispose of the equipment.",
+        "q": "The contract does not ___ out who may dispose of the equipment.",
         "options": [
             "spell",
             "opt",

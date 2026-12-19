@@ -14,8 +14,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the report opens with the order of the two events.",
-                "ar": "إذن يفتتح التقرير بترتيب الحدثين."
+                "en": "Then the report opens with the order of the two events, because that order is what makes it wrong.",
+                "ar": "إذن يفتتح التقرير بترتيب الحدثين، لأن هذا الترتيب هو ما يجعله خطأ."
             },
             {
                 "who": "A",
@@ -40,7 +40,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Two were, and the investigators claim the harm is confined to a single group.",
-                "ar": "اثنان، ويؤكد المحققون أن الضرر محصور في مجموعة واحدة."
+                "ar": "اثنان، ويزعم المحققون أن الضرر محصور في مجموعة واحدة."
             },
             {
                 "who": "B",
@@ -54,8 +54,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then what was measured?",
-                "ar": "إذن ما الذي قيس، إن لم يُكتب شيء؟"
+                "en": "Then what was measured, if nothing was written down?",
+                "ar": "إذن ما الذي قيس، ما دام لم يُكتب شيء؟"
             },
             {
                 "who": "A",
@@ -173,8 +173,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the people who were never asked for consent are the ones who were harmed.",
-                "ar": "إذن من لم يُسأل عن الموافقة هم من وقع عليهم الضرر."
+                "en": "Then the ones who were never told what the second interview was for are the ones who were harmed.",
+                "ar": "إذن من لم يُخبروا بما كانت المقابلة الثانية من أجله هم من وقع عليهم الضرر."
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And what the team accomplished in the lab was exactly what the protocol asked, nothing more.",
-                "ar": "وما أنجزه الفريق في المختبر هو بالضبط ما طلبه البروتوكول، لا أكثر."
+                "en": "And the half that went north accomplished the same work under a different consent form.",
+                "ar": "والنصف الذي ذهب شمالًا أنجز العمل نفسه بموجب نموذج موافقة مختلف."
             },
             {
                 "who": "A",
