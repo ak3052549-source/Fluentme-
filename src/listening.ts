@@ -487,6 +487,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D359: [
         { q: "In Listening 3, what does the signer want added to the letter?", options: ["The date the fund closed.", "The name of the aide.", "The amount of the grant.", "The number of the office."], answer: 0, why: '"Add it. The date is the only thing nobody can argue with."' },
     ],
+    D360: [
+        { q: "In Listening 1, what does the editor say the tape shows?", options: ["That the minister read a sentence.", "That the minister wrote the sentence.", "That the tape was never played.", "That the draft was already printed."], answer: 0, why: '"The first draft says the minister made clear, and the tape says he read a sentence."' },
+    ],
+    D361: [
+        { q: "In Listening 2, what does the minister say he did when the office asked?", options: ["He acquiesced.", "He repudiated the contract.", "He prevaricated for a week.", "He walked it back over three days."], answer: 0, why: '"Because the office asked me to, and I acquiesced."' },
+    ],
+    D362: [
+        { q: "In Listening 3, what does the member say the correction must record?", options: ["That the tenacity was his.", "That the clerk was absent.", "That the vote was unanimous.", "That the next meeting is in march."], answer: 0, why: '"It must also say that the tenacity was mine, not the office\'s."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2646,6 +2655,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D357: { a: 'مدقق', b: 'رئيس الغرفة' },
     D358: { a: 'أمين الصندوق', b: 'عضو' },
     D359: { a: 'كاتبة الرسالة', b: 'من سيوقّعها' },
+    D360: { a: 'محرر', b: 'كاتب' },
+    D361: { a: 'وزير', b: 'مراسلة' },
+    D362: { a: 'رئيس الغرفة', b: 'عضو' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

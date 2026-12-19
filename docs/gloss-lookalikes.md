@@ -160,3 +160,34 @@ stem pass reads the first word of each and sees one verb twice. They are differe
 different levels: remain says that something is still there, and haunt says that a decision
 keeps returning to the person who made it. The C2 gloss needs the second verb, because يظلّ
 alone would teach remain again at C2. Both stay.
+
+## C2U15: the first word of the gloss, reviewed
+
+Six pairs in unit 15 build one gloss on another's first word. Each is a different word and the
+second is the one the C2 unit needs, so both stay.
+
+- `reconsider` = يعيد النظر against `repeat` = يعيد (A2U1-21). Reconsider is not repeating: the
+  نظر is the review, and يعيد alone would teach repeat again.
+- `acquiesce` = يقبل بلا اعتراض against `accept` = يقبل (A2U8-17). The unit is about agreeing
+  without agreeing, so the بلا اعتراض is the whole meaning.
+- `concur` = يوافق رسمًا against `agree` = يوافق (B1U3-4). Concur is agreeing on a record, and
+  the رسمًا is what makes it formal.
+- `inconsistency` = تناقض في الموقف against `contradiction` = تناقض (B2U1-12). A contradiction
+  is between two statements; an inconsistency is inside one person's position.
+- `recant` = يتراجع عن قوله against `accumulate` = يتراكم (C1U14-33). Different roots that share
+  a first word by accident of the Arabic form, and the عن قوله is what recant means.
+- `own up to` = يعترف بما هو له against `own up` = يعترف بذنبه (C1U4-21). The card is the
+  prepositional form, which takes the thing owned rather than the fault.
+
+| English | other English | why both stay |
+|---|---|---|
+| reconsider | repeat | reconsider is not repeating: the review is the meaning, and يعيد alone would teach repeat again |
+| acquiesce | accept | the unit is agreeing without agreeing, so بلا اعتراض is the whole meaning |
+| concur | agree | concur is agreeing on a record, and رسمًا is what makes it formal |
+| inconsistency | contradiction | a contradiction is between two statements, an inconsistency is inside one position |
+| recant | accumulate | different roots that share a first word by accident of the Arabic form |
+| backpedal | accumulate | same, and يتهرّب من موقفه is the movement away, not the piling up |
+| own up to | own up | the card is the prepositional form, which takes the thing owned rather than the fault |
+| walk it back | step back | walk it back withdraws a statement in steps; step back is a movement, not a withdrawal |
+| dissemble | conceal | dissemble hides what you think behind a manner; conceal hides a thing |
+| reconsider | reproduce | different roots that share a first word; reconsider is the review, not the making again |

@@ -115,6 +115,14 @@ def main():
                             % (unit, len(missing), len(cards), allowed,
                                ', '.join(missing) if a.list else '...'))
     if a.write_baseline:
+        # A filtered run has rows for one unit only, and writing those replaces the
+        # whole worklist with them: the other units lose their rows and every one of
+        # them reads as clean. That happened twice, so the tool refuses now.
+        if a.units or a.strict:
+            print('card_context_test: --write-baseline writes the whole worklist, and a'
+                  ' filtered run would replace every other unit\'s row with nothing.'
+                  ' Run it without a unit and without --strict.')
+            return 2
         write_baseline(rows)
         print('baseline written: %d units -> %s' % (len(rows), BASELINE))
     elif not a.strict and not a.units:

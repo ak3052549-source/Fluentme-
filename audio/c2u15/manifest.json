@@ -1,0 +1,681 @@
+{
+    "unit": "C2U15",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U15-1-natural.mp3",
+            "text": "recant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻkˈænt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-1-slow.mp3",
+            "text": "recant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻkˈænt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-2-natural.mp3",
+            "text": "retraction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻtɹˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U15-2-slow.mp3",
+            "text": "retraction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻtɹˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U15-3-natural.mp3",
+            "text": "repudiate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻpjˈuːdɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-3-slow.mp3",
+            "text": "repudiate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻpjˈuːdɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-4-natural.mp3",
+            "text": "renounce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻnˈaʊns"
+        },
+        {
+            "file": "public/wordaudio/C2U15-4-slow.mp3",
+            "text": "renounce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻnˈaʊns"
+        },
+        {
+            "file": "public/wordaudio/C2U15-5-natural.mp3",
+            "text": "disavow",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɪsɐvˈaʊ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-5-slow.mp3",
+            "text": "disavow",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɪsɐvˈaʊ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-6-natural.mp3",
+            "text": "backpedal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈækpɛdəl"
+        },
+        {
+            "file": "public/wordaudio/C2U15-6-slow.mp3",
+            "text": "backpedal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈækpɛdəl"
+        },
+        {
+            "file": "public/wordaudio/C2U15-7-natural.mp3",
+            "text": "on reflection",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɔn ɹᵻflˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U15-7-slow.mp3",
+            "text": "on reflection",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɔn ɹᵻflˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U15-8-natural.mp3",
+            "text": "equivocate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪkwˈɪvəkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-8-slow.mp3",
+            "text": "equivocate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪkwˈɪvəkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-9-natural.mp3",
+            "text": "prevaricate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɪvˈæɹᵻkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-9-slow.mp3",
+            "text": "prevaricate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɪvˈæɹᵻkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-10-natural.mp3",
+            "text": "dissemble",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsˈɛmbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U15-10-slow.mp3",
+            "text": "dissemble",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsˈɛmbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U15-11-natural.mp3",
+            "text": "vacillate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈæsɪlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-11-slow.mp3",
+            "text": "vacillate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈæsɪlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-12-natural.mp3",
+            "text": "waver",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈeɪvɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-12-slow.mp3",
+            "text": "waver",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈeɪvɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-13-natural.mp3",
+            "text": "climb down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈaɪm dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U15-13-slow.mp3",
+            "text": "climb down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈaɪm dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U15-14-natural.mp3",
+            "text": "second thoughts",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛkənd θˈɔːts"
+        },
+        {
+            "file": "public/wordaudio/C2U15-14-slow.mp3",
+            "text": "second thoughts",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛkənd θˈɔːts"
+        },
+        {
+            "file": "public/wordaudio/C2U15-15-natural.mp3",
+            "text": "capitulate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɐpˈɪtʃʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-15-slow.mp3",
+            "text": "capitulate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɐpˈɪtʃʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-16-natural.mp3",
+            "text": "renege",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻnˈɛdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-16-slow.mp3",
+            "text": "renege",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻnˈɛdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-17-natural.mp3",
+            "text": "relent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹɪlˈɛnt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-17-slow.mp3",
+            "text": "relent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹɪlˈɛnt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-18-natural.mp3",
+            "text": "acquiesce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌækwɪˈɛs"
+        },
+        {
+            "file": "public/wordaudio/C2U15-18-slow.mp3",
+            "text": "acquiesce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌækwɪˈɛs"
+        },
+        {
+            "file": "public/wordaudio/C2U15-19-natural.mp3",
+            "text": "concur",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəŋkˈɜːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-19-slow.mp3",
+            "text": "concur",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəŋkˈɜːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-20-natural.mp3",
+            "text": "reconsider",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌiːkənsˈɪdɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-20-slow.mp3",
+            "text": "reconsider",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌiːkənsˈɪdɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-21-natural.mp3",
+            "text": "a change of heart",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐ tʃˈeɪndʒ ʌv hˈɑːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-21-slow.mp3",
+            "text": "a change of heart",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐ tʃˈeɪndʒ ʌv hˈɑːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-22-natural.mp3",
+            "text": "hindsight",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪndsaɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-22-slow.mp3",
+            "text": "hindsight",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪndsaɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-23-natural.mp3",
+            "text": "retrospect",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛtɹəspˌɛkt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-23-slow.mp3",
+            "text": "retrospect",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛtɹəspˌɛkt"
+        },
+        {
+            "file": "public/wordaudio/C2U15-24-natural.mp3",
+            "text": "misgiving",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mɪsɡˈɪvɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-24-slow.mp3",
+            "text": "misgiving",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mɪsɡˈɪvɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U15-26-natural.mp3",
+            "text": "inconsistency",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪŋkənsˈɪstənsi"
+        },
+        {
+            "file": "public/wordaudio/C2U15-26-slow.mp3",
+            "text": "inconsistency",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪŋkənsˈɪstənsi"
+        },
+        {
+            "file": "public/wordaudio/C2U15-27-natural.mp3",
+            "text": "tenacity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɛnˈæsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U15-27-slow.mp3",
+            "text": "tenacity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɛnˈæsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U15-28-natural.mp3",
+            "text": "stick to your guns",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɪk tə jʊɹ ɡˈʌnz"
+        },
+        {
+            "file": "public/wordaudio/C2U15-28-slow.mp3",
+            "text": "stick to your guns",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɪk tə jʊɹ ɡˈʌnz"
+        },
+        {
+            "file": "public/wordaudio/C2U15-29-natural.mp3",
+            "text": "intransigence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntɹˈænsɪdʒəns"
+        },
+        {
+            "file": "public/wordaudio/C2U15-29-slow.mp3",
+            "text": "intransigence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntɹˈænsɪdʒəns"
+        },
+        {
+            "file": "public/wordaudio/C2U15-31-natural.mp3",
+            "text": "steadfast",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛdfæst"
+        },
+        {
+            "file": "public/wordaudio/C2U15-31-slow.mp3",
+            "text": "steadfast",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛdfæst"
+        },
+        {
+            "file": "public/wordaudio/C2U15-32-natural.mp3",
+            "text": "contrition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəntɹˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U15-32-slow.mp3",
+            "text": "contrition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəntɹˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U15-33-natural.mp3",
+            "text": "remorse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻmˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C2U15-33-slow.mp3",
+            "text": "remorse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻmˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C2U15-34-natural.mp3",
+            "text": "walk it back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːk ɪt bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U15-34-slow.mp3",
+            "text": "walk it back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːk ɪt bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U15-35-natural.mp3",
+            "text": "own up to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈoʊn ˈʌp tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U15-35-slow.mp3",
+            "text": "own up to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈoʊn ˈʌp tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U15-25-natural.mp3",
+            "text": "qualm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈɑːm"
+        },
+        {
+            "file": "public/wordaudio/C2U15-25-slow.mp3",
+            "text": "qualm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈɑːm"
+        },
+        {
+            "file": "public/wordaudio/C2U15-30-natural.mp3",
+            "text": "obduracy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɒbdjʊrəsi"
+        },
+        {
+            "file": "public/wordaudio/C2U15-30-slow.mp3",
+            "text": "obduracy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɒbdjʊrəsi"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U15S-1-sentence.mp3",
+            "text": "He recanted on the air the sentence he had read a week before.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-2-sentence.mp3",
+            "text": "The paper printed a retraction beside the first column.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-3-sentence.mp3",
+            "text": "The ministry repudiated the contract it had signed in March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-4-sentence.mp3",
+            "text": "He renounced the claim to the land in front of the chamber.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-5-sentence.mp3",
+            "text": "The office disavowed the letter the aide had signed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-6-sentence.mp3",
+            "text": "The chair backpedalled for ten minutes and admitted nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-7-sentence.mp3",
+            "text": "On reflection the editor cut the sentence he had defended.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-8-sentence.mp3",
+            "text": "He equivocated about the date until the reporter stopped writing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-9-sentence.mp3",
+            "text": "The spokesperson prevaricated and the hour passed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-10-sentence.mp3",
+            "text": "She dissembled at the table and said nothing she believed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-11-sentence.mp3",
+            "text": "The committee vacillated for a month and decided nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-12-sentence.mp3",
+            "text": "His voice wavered when the second question came.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-13-sentence.mp3",
+            "text": "The minister climbed down a week after the vote.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-14-sentence.mp3",
+            "text": "She had second thoughts at the door of the hall.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-15-sentence.mp3",
+            "text": "The board capitulated when the bank named its terms.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-16-sentence.mp3",
+            "text": "The buyer reneged on the price agreed in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-17-sentence.mp3",
+            "text": "The chair relented and gave the aide a second day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-18-sentence.mp3",
+            "text": "The chamber acquiesced and the levy passed without a vote.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-19-sentence.mp3",
+            "text": "Two members concurred and the minutes record it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-20-sentence.mp3",
+            "text": "The court will reconsider the order in October.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-21-sentence.mp3",
+            "text": "The letter says a change of heart, and the file says a mistake.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-22-sentence.mp3",
+            "text": "In hindsight the fund should have been written down.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-23-sentence.mp3",
+            "text": "In retrospect the vote was the easy part.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-24-sentence.mp3",
+            "text": "He signed with a misgiving he never put in writing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-26-sentence.mp3",
+            "text": "The auditor found one inconsistency between the two pages.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-27-sentence.mp3",
+            "text": "The member's tenacity kept the question open for a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-28-sentence.mp3",
+            "text": "You stick to your guns and the room turns against you.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-29-sentence.mp3",
+            "text": "The intransigence of the office cost the town the grant.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-31-sentence.mp3",
+            "text": "He was steadfast while the letters came every week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-32-sentence.mp3",
+            "text": "His contrition was in the room and not in the letter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-33-sentence.mp3",
+            "text": "She spoke of remorse ten years after the audit.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-34-sentence.mp3",
+            "text": "The office walked it back over three days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-35-sentence.mp3",
+            "text": "He owned up to the signature and nothing else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-25-sentence.mp3",
+            "text": "She had no qualm about the second letter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-30-sentence.mp3",
+            "text": "Her obduracy outlasted three appeals.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
