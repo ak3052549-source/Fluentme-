@@ -24,6 +24,7 @@ Run:
 import argparse
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -39,33 +40,32 @@ def card_files():
             continue
         path = os.path.join(DATA, name)
         s = open(path, encoding='utf-8').read()
-        i = s.find('= [')
-        if i < 0:
+        rows, found = [], 0
+        for m in re.finditer(r'= \[', s):
+            start = m.end() - 1
+            depth, end = 0, None
+            for k in range(start, len(s)):
+                if s[k] == '[':
+                    depth += 1
+                elif s[k] == ']':
+                    depth -= 1
+                    if depth == 0:
+                        end = k
+                        break
+            if end is None:
+                continue
+            try:
+                data = json.loads(s[start:end + 1])
+            except Exception:
+                if '"pos":' in s[start:end + 1]:
+                    unreadable.append((name, 'an array with cards will not parse'))
+                continue
+            found += 1
+            rows.extend(w for w in data
+                        if isinstance(w, dict) and w.get('en') and w.get('id') and w.get('pos'))
+        if not found:
             skipped.append(name)
             continue
-        i += 2
-        depth, end = 0, None
-        for k in range(i, len(s)):
-            if s[k] == '[':
-                depth += 1
-            elif s[k] == ']':
-                depth -= 1
-                if depth == 0:
-                    end = k
-                    break
-        if end is None:
-            unreadable.append((name, 'no closing bracket'))
-            continue
-        try:
-            data = json.loads(s[i:end + 1])
-        except Exception as e:
-            if '"pos":' in s[i:end + 1]:
-                unreadable.append((name, str(e)))
-            else:
-                skipped.append(name)
-            continue
-        rows = [w for w in data
-                if isinstance(w, dict) and w.get('en') and w.get('id') and w.get('pos')]
         if rows:
             files.append((name, rows))
     return files, unreadable, skipped

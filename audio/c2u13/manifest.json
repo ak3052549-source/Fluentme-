@@ -1,0 +1,681 @@
+{
+    "unit": "C2U13",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U13-1-natural.mp3",
+            "text": "activist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæktɪvˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C2U13-1-slow.mp3",
+            "text": "activist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæktɪvˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C2U13-2-natural.mp3",
+            "text": "capitalism",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæpɪɾəlˌɪzəm"
+        },
+        {
+            "file": "public/wordaudio/C2U13-2-slow.mp3",
+            "text": "capitalism",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæpɪɾəlˌɪzəm"
+        },
+        {
+            "file": "public/wordaudio/C2U13-3-natural.mp3",
+            "text": "congressional",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəŋɡɹˈɛʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C2U13-3-slow.mp3",
+            "text": "congressional",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəŋɡɹˈɛʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C2U13-4-natural.mp3",
+            "text": "rebel",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U13-4-slow.mp3",
+            "text": "rebel",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U13-5-natural.mp3",
+            "text": "by and large",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "baɪ ænd lˈɑːɹdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-5-slow.mp3",
+            "text": "by and large",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "baɪ ænd lˈɑːɹdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-6-natural.mp3",
+            "text": "in the long run",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnðə lˈɔŋ ɹˈʌn"
+        },
+        {
+            "file": "public/wordaudio/C2U13-6-slow.mp3",
+            "text": "in the long run",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnðə lˈɔŋ ɹˈʌn"
+        },
+        {
+            "file": "public/wordaudio/C2U13-7-natural.mp3",
+            "text": "out of touch",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌaʊɾəv tˈʌtʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-7-slow.mp3",
+            "text": "out of touch",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌaʊɾəv tˈʌtʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-8-natural.mp3",
+            "text": "back away",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈæk ɐwˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-8-slow.mp3",
+            "text": "back away",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈæk ɐwˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-9-natural.mp3",
+            "text": "roll back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈoʊl bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U13-9-slow.mp3",
+            "text": "roll back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈoʊl bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U13-26-natural.mp3",
+            "text": "naked",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈeɪkᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U13-26-slow.mp3",
+            "text": "naked",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈeɪkᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U13-27-natural.mp3",
+            "text": "rob",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɑːb"
+        },
+        {
+            "file": "public/wordaudio/C2U13-27-slow.mp3",
+            "text": "rob",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɑːb"
+        },
+        {
+            "file": "public/wordaudio/C2U13-28-natural.mp3",
+            "text": "rat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈæt"
+        },
+        {
+            "file": "public/wordaudio/C2U13-28-slow.mp3",
+            "text": "rat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈæt"
+        },
+        {
+            "file": "public/wordaudio/C2U13-30-natural.mp3",
+            "text": "lottery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɑːɾɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U13-30-slow.mp3",
+            "text": "lottery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɑːɾɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U13-31-natural.mp3",
+            "text": "protein",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈoʊtiːn"
+        },
+        {
+            "file": "public/wordaudio/C2U13-31-slow.mp3",
+            "text": "protein",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈoʊtiːn"
+        },
+        {
+            "file": "public/wordaudio/C2U13-32-natural.mp3",
+            "text": "punk",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌŋk"
+        },
+        {
+            "file": "public/wordaudio/C2U13-32-slow.mp3",
+            "text": "punk",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌŋk"
+        },
+        {
+            "file": "public/wordaudio/C2U13-33-natural.mp3",
+            "text": "rose",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C2U13-33-slow.mp3",
+            "text": "rose",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C2U13-34-natural.mp3",
+            "text": "seeker",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːkɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-34-slow.mp3",
+            "text": "seeker",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːkɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-35-natural.mp3",
+            "text": "worm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɜːm"
+        },
+        {
+            "file": "public/wordaudio/C2U13-35-slow.mp3",
+            "text": "worm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɜːm"
+        },
+        {
+            "file": "public/wordaudio/C2U13-29-natural.mp3",
+            "text": "litre",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈliːtə"
+        },
+        {
+            "file": "public/wordaudio/C2U13-29-slow.mp3",
+            "text": "litre",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈliːtə"
+        },
+        {
+            "file": "public/wordaudio/C2U13-10-natural.mp3",
+            "text": "walk back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːk bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U13-10-slow.mp3",
+            "text": "walk back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːk bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U13-11-natural.mp3",
+            "text": "on the ground",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɔnðə ɡɹˈaʊnd"
+        },
+        {
+            "file": "public/wordaudio/C2U13-11-slow.mp3",
+            "text": "on the ground",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɔnðə ɡɹˈaʊnd"
+        },
+        {
+            "file": "public/wordaudio/C2U13-12-natural.mp3",
+            "text": "veteran",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɛɾɚɹən"
+        },
+        {
+            "file": "public/wordaudio/C2U13-12-slow.mp3",
+            "text": "veteran",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɛɾɚɹən"
+        },
+        {
+            "file": "public/wordaudio/C2U13-13-natural.mp3",
+            "text": "warrior",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːɹɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-13-slow.mp3",
+            "text": "warrior",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːɹɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-14-natural.mp3",
+            "text": "battlefield",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈæɾəlfˌiːld"
+        },
+        {
+            "file": "public/wordaudio/C2U13-14-slow.mp3",
+            "text": "battlefield",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈæɾəlfˌiːld"
+        },
+        {
+            "file": "public/wordaudio/C2U13-15-natural.mp3",
+            "text": "ambassador",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐmbˈæsədɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-15-slow.mp3",
+            "text": "ambassador",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐmbˈæsədɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-16-natural.mp3",
+            "text": "revolutionary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛvəlˈuːʃənˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U13-16-slow.mp3",
+            "text": "revolutionary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛvəlˈuːʃənˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U13-17-natural.mp3",
+            "text": "militant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɪlɪtənt"
+        },
+        {
+            "file": "public/wordaudio/C2U13-17-slow.mp3",
+            "text": "militant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɪlɪtənt"
+        },
+        {
+            "file": "public/wordaudio/C2U13-18-natural.mp3",
+            "text": "warfare",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːɹfɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-18-slow.mp3",
+            "text": "warfare",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːɹfɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-19-natural.mp3",
+            "text": "troop",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈuːp"
+        },
+        {
+            "file": "public/wordaudio/C2U13-19-slow.mp3",
+            "text": "troop",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈuːp"
+        },
+        {
+            "file": "public/wordaudio/C2U13-20-natural.mp3",
+            "text": "bombing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɑːmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-20-slow.mp3",
+            "text": "bombing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɑːmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-21-natural.mp3",
+            "text": "tsunami",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tsuːnˈɑːmi"
+        },
+        {
+            "file": "public/wordaudio/C2U13-21-slow.mp3",
+            "text": "tsunami",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tsuːnˈɑːmi"
+        },
+        {
+            "file": "public/wordaudio/C2U13-22-natural.mp3",
+            "text": "assassination",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˌæsᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U13-22-slow.mp3",
+            "text": "assassination",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˌæsᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U13-23-natural.mp3",
+            "text": "imprisonment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmpɹˈɪzənmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U13-23-slow.mp3",
+            "text": "imprisonment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmpɹˈɪzənmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U13-24-natural.mp3",
+            "text": "trafficking",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈæfɪkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-24-slow.mp3",
+            "text": "trafficking",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈæfɪkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U13-25-natural.mp3",
+            "text": "slave",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "slˈeɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U13-25-slow.mp3",
+            "text": "slave",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "slˈeɪv"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U13S-1-sentence.mp3",
+            "text": "The activist kept the leaflet the promise was printed on.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-2-sentence.mp3",
+            "text": "The promise was about capitalism and the delivery was about a levy.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-3-sentence.mp3",
+            "text": "The congressional vote came after the promise had been printed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-4-sentence.mp3",
+            "text": "The rebel was named in the promise and never in the delivery.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-5-sentence.mp3",
+            "text": "By and large the promise was kept, and the exceptions are the story.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-6-sentence.mp3",
+            "text": "In the long run the levy cost the household more than the promise gave.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-7-sentence.mp3",
+            "text": "The promise was out of touch with the queue at the office.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-8-sentence.mp3",
+            "text": "The ministry backed away from the clinic and kept the leaflet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-9-sentence.mp3",
+            "text": "The ministry rolled back the levy in March and said nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-26-sentence.mp3",
+            "text": "The promise was naked in the second paragraph and dressed in the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-27-sentence.mp3",
+            "text": "The levy robbed the household of the gain the promise named.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-28-sentence.mp3",
+            "text": "The clinic closed and the rat moved into the store room.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-30-sentence.mp3",
+            "text": "The allocation was a lottery and the promise said it was a plan.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-31-sentence.mp3",
+            "text": "The promise named protein and the delivery named calories.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-32-sentence.mp3",
+            "text": "The promise was a venue for punk and the delivery was a car park.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-33-sentence.mp3",
+            "text": "The rose was on the poster and the levy was in the budget.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-34-sentence.mp3",
+            "text": "The seeker of the record was sent from one office to another.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-35-sentence.mp3",
+            "text": "The worm in the promise is the word phase, which has no date.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-29-sentence.mp3",
+            "text": "The promise was a litre a day and the delivery was a litre a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-10-sentence.mp3",
+            "text": "The minister walked back the date and kept the number.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-11-sentence.mp3",
+            "text": "On the ground the clinic opened with two nurses and no doctor.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-12-sentence.mp3",
+            "text": "The veteran was in the leaflet and not in the budget line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-13-sentence.mp3",
+            "text": "The speech had a warrior in it and the budget had a nurse.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-14-sentence.mp3",
+            "text": "The promise moved the battlefield from the chamber to the clinic.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-15-sentence.mp3",
+            "text": "The ambassador repeated the promise in a language nobody there used.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-16-sentence.mp3",
+            "text": "The revolutionary called the promise a receipt for the old order.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-17-sentence.mp3",
+            "text": "The promise was about the militant and the delivery was about the wall.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-18-sentence.mp3",
+            "text": "The promise was to end the warfare and the delivery was a ceasefire.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-19-sentence.mp3",
+            "text": "Every troop that came home was counted and every promise was not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-20-sentence.mp3",
+            "text": "The bombing stopped in April and the promise was dated in May.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-21-sentence.mp3",
+            "text": "The tsunami was the one thing in the report nobody promised to stop.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-22-sentence.mp3",
+            "text": "The assassination is in the file and the promise is on the poster.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-23-sentence.mp3",
+            "text": "The promise said release and the delivery said imprisonment.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-24-sentence.mp3",
+            "text": "The trafficking figures were in the annex and not in the speech.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U13S-25-sentence.mp3",
+            "text": "The slave in the third chapter is the only person with a date.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

@@ -17,15 +17,18 @@ cards in 113 card files.
 | section | Arabic title | cards | words |
 |---|---|---|---|
 | C2U13S1 | ما يُوعد به | 7 | activist, capitalism, congressional, rebel, by and large, in the long run, out of touch |
-| C2U13S2 | ما سُلّم فعلًا | 7 | fall short, roll back, shore up, on the ground, veteran, warrior, battlefield |
+| C2U13S2 | ما سُلّم فعلًا | 7 | back away, roll back, walk back, on the ground, veteran, warrior, battlefield |
 | C2U13S3 | من يقف على الأرض | 7 | ambassador, revolutionary, militant, warfare, troop, bombing, tsunami |
 | C2U13S4 | من دفع الثمن | 7 | assassination, imprisonment, trafficking, slave, naked, rob, rat |
 | C2U13S5 | ما بقي في السجل | 7 | litre, lottery, protein, punk, rose, seeker, worm |
 
-The three phrasal cards are **fall short**, **roll back** and **shore up**. The ones I reached
+The three phrasal cards are **back away**, **roll back** and **walk back**. The ones I reached
 for first, follow through, deliver on and live up to, are all cards already - which is the
 problem this unit has: the three verbs a promise is judged by are exactly the three the level
-has taught. The four idiom cards are **by and large**, **in the long run**, **on the ground**
+has taught. So were the next two I chose, fall short and shore up: `scripts/pool_query.py` read
+only the first array of each card file and missed them, and `bank_test` caught both. The query
+now scans every array in every file and fails on one it cannot read, and the two cards are
+replaced. The four idiom cards are **by and large**, **in the long run**, **on the ground**
 and **out of touch**.
 
 ## The B2 pool, and the ratio from unit 14

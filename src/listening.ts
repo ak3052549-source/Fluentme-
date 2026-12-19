@@ -469,6 +469,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D353: [
         { q: "In Listening 3, what does the reviewer want kept out of the report?", options: ["The robbery, the offender and the jail term.", "The miner and the two dates in his file.", "The embassy letter about the parish office.", "The sensor log from the door on the Tuesday."], answer: 0, why: '"Keep them out. A report with three stories has none."' },
     ],
+    D354: [
+        { q: "In Listening 1, what does the spokesperson say the levy bought?", options: ["Two nurses.", "A clinic and a road.", "A bridge and a road.", "A leaflet and a poster."], answer: 0, why: '"It bought two nurses, and two nurses are a clinic in a village."' },
+    ],
+    D355: [
+        { q: "In Listening 2, what did the tsunami take?", options: ["The bridge, in April.", "The road, in June.", "The clinic, in March.", "The queue, in October."], answer: 0, why: '"The tsunami took the bridge in April, before the bombing."' },
+    ],
+    D356: [
+        { q: "In Listening 3, what does the editor say the date is?", options: ["The subject, with the slave as the witness.", "The decoration on the poster.", "The second line of the piece.", "The witness, with the slave as the subject."], answer: 0, why: '"Then the date is the subject and the slave is the witness. Write it that way."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2622,6 +2631,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D351: { a: 'عضو مجلس بلدي', b: 'موظّف' },
     D352: { a: 'موظّفة', b: 'عامل' },
     D353: { a: 'مراجعة', b: 'كاتب تقرير' },
+    D354: { a: 'باحثة', b: 'المتحدث باسم الحزب' },
+    D355: { a: 'ناخبة', b: 'المرشّح' },
+    D356: { a: 'محرّرة', b: 'كاتب' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
