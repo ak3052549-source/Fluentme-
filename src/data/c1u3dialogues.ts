@@ -75,7 +75,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Keep it inside the framework we agreed in June.",
-                "ar": "أبقيه داخل الإطار الذي اتفقنا عليه في يونيو."
+                "ar": "أبقيها داخل الإطار الذي اتفقنا عليه في يونيو."
             },
             {
                 "who": "A",
@@ -169,7 +169,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "They rejected the objection, and subsequently printed it in full.",
-                "ar": "رفضوا الاعتراض، ثم طبعوه بالكامل لاحقًا."
+                "ar": "رفضوا الاعتراض، ثم طبعوه بالكامل."
             },
             {
                 "who": "B",

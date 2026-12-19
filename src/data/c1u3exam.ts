@@ -48,7 +48,7 @@ export const C1U3_EXAM = [
             "indication",
             "assumption",
             "shortage",
-            "expectation"
+            "circulation"
         ],
         "answer": 0,
         "why": "An indication is a sign that something is true."
