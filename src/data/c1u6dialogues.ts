@@ -30,7 +30,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Is it common on the other lines?",
-                "ar": "وهل هو شائع على الخطوط الأخرى؟"
+                "ar": "وهل هو شائع في الخطوط الأخرى؟"
             },
             {
                 "who": "B",
@@ -95,7 +95,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Fragile enough that one sick driver makes the date slip across the whole network.",
-                "ar": "هشّ إلى حد أن سائقًا مريضًا واحدًا يجعل الموعد يتأخر على الشبكة كلها."
+                "ar": "هشّ إلى حد أن سائقًا مريضًا واحدًا يجعل الموعد يتأخر في الشبكة كلها."
             },
             {
                 "who": "A",
@@ -232,8 +232,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The sanction came first, on the auditor's word, and the repair of the third week came after.",
-                "ar": "جاءت العقوبة أولًا، بكلمة المدقق، وجاء إصلاح الأسبوع الثالث بعدها."
+                "en": "The sanction came first, on the auditor's word, and the reconstruction of the third week came after.",
+                "ar": "جاءت العقوبة أولًا، بكلمة المدقق، وجاءت إعادة بناء الأسبوع الثالث بعدها."
             },
             {
                 "who": "A",

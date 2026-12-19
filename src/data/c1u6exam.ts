@@ -148,7 +148,7 @@ export const C1U6_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, which thing does the plan leave out?",
+        "prompt": "In Listening 2, which thing has nobody measured?",
         "options": [
             "The team's resilience.",
             "The third week's volume.",
