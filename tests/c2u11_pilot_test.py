@@ -186,6 +186,17 @@ for did in ('D348', 'D349', 'D350'):
     if ('%s: [' % did) not in listen:
         fail('%s has no listening questions' % did)
 
+# The rule has to agree with the box it sits over: every English sentence a rule
+# prints must be a sentence the box prints. rule_example_test holds that for the whole
+# tree and caught the same slip in two gates running, so it runs here first, where the
+# cost is a second rather than a launch.
+import subprocess
+
+_rule = subprocess.run([sys.executable, str(ROOT / 'tests' / 'rule_example_test.py')],
+                       capture_output=True, text=True)
+if _rule.returncode != 0:
+    fail('rule_example_test is red: %s' % (_rule.stdout.strip().splitlines() or [''])[-1])
+
 if problems:
     for p in problems:
         print('FAIL %s' % p)
