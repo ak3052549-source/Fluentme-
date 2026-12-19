@@ -1,0 +1,681 @@
+{
+    "unit": "C2U2",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U2-1-natural.mp3",
+            "text": "assault",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈɔlt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-1-slow.mp3",
+            "text": "assault",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈɔlt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-2-natural.mp3",
+            "text": "brutal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈuːɾəl"
+        },
+        {
+            "file": "public/wordaudio/C2U2-2-slow.mp3",
+            "text": "brutal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈuːɾəl"
+        },
+        {
+            "file": "public/wordaudio/C2U2-3-natural.mp3",
+            "text": "vicious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɪʃəs"
+        },
+        {
+            "file": "public/wordaudio/C2U2-3-slow.mp3",
+            "text": "vicious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɪʃəs"
+        },
+        {
+            "file": "public/wordaudio/C2U2-4-natural.mp3",
+            "text": "rage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U2-4-slow.mp3",
+            "text": "rage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U2-5-natural.mp3",
+            "text": "abuse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐbjˈuːs"
+        },
+        {
+            "file": "public/wordaudio/C2U2-5-slow.mp3",
+            "text": "abuse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐbjˈuːs"
+        },
+        {
+            "file": "public/wordaudio/C2U2-6-natural.mp3",
+            "text": "harassment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hɚɹˈæsmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-6-slow.mp3",
+            "text": "harassment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hɚɹˈæsmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-7-natural.mp3",
+            "text": "inflict",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnflˈɪkt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-7-slow.mp3",
+            "text": "inflict",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnflˈɪkt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-8-natural.mp3",
+            "text": "misery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɪzɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U2-8-slow.mp3",
+            "text": "misery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɪzɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U2-9-natural.mp3",
+            "text": "sin",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U2-9-slow.mp3",
+            "text": "sin",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U2-10-natural.mp3",
+            "text": "mercy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɜːsi"
+        },
+        {
+            "file": "public/wordaudio/C2U2-10-slow.mp3",
+            "text": "mercy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɜːsi"
+        },
+        {
+            "file": "public/wordaudio/C2U2-11-natural.mp3",
+            "text": "virtue",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɜːtʃuː"
+        },
+        {
+            "file": "public/wordaudio/C2U2-11-slow.mp3",
+            "text": "virtue",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɜːtʃuː"
+        },
+        {
+            "file": "public/wordaudio/C2U2-12-natural.mp3",
+            "text": "tempt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛmpt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-12-slow.mp3",
+            "text": "tempt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛmpt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-13-natural.mp3",
+            "text": "tribute",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈɪbjuːt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-13-slow.mp3",
+            "text": "tribute",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈɪbjuːt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-14-natural.mp3",
+            "text": "vow",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈaʊ"
+        },
+        {
+            "file": "public/wordaudio/C2U2-14-slow.mp3",
+            "text": "vow",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈaʊ"
+        },
+        {
+            "file": "public/wordaudio/C2U2-15-natural.mp3",
+            "text": "face the music",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪs ðə mjˈuːzɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U2-15-slow.mp3",
+            "text": "face the music",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪs ðə mjˈuːzɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U2-16-natural.mp3",
+            "text": "eat humble pie",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈiːt hˈʌmbəl pˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U2-16-slow.mp3",
+            "text": "eat humble pie",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈiːt hˈʌmbəl pˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U2-17-natural.mp3",
+            "text": "make amends",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌeɪk ɐmˈɛndz"
+        },
+        {
+            "file": "public/wordaudio/C2U2-17-slow.mp3",
+            "text": "make amends",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌeɪk ɐmˈɛndz"
+        },
+        {
+            "file": "public/wordaudio/C2U2-18-natural.mp3",
+            "text": "come clean",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌm klˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C2U2-18-slow.mp3",
+            "text": "come clean",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌm klˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C2U2-19-natural.mp3",
+            "text": "patch up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈætʃ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U2-19-slow.mp3",
+            "text": "patch up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈætʃ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U2-20-natural.mp3",
+            "text": "fess up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɛs ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U2-20-slow.mp3",
+            "text": "fess up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɛs ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U2-21-natural.mp3",
+            "text": "live down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪv dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U2-21-slow.mp3",
+            "text": "live down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪv dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U2-22-natural.mp3",
+            "text": "apologize",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐpˈɑːlədʒˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C2U2-22-slow.mp3",
+            "text": "apologize",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐpˈɑːlədʒˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C2U2-23-natural.mp3",
+            "text": "offence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əˈfɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U2-23-slow.mp3",
+            "text": "offence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əˈfɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U2-24-natural.mp3",
+            "text": "intention",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U2-24-slow.mp3",
+            "text": "intention",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U2-25-natural.mp3",
+            "text": "deliberately",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻlˈɪbɚɹətli"
+        },
+        {
+            "file": "public/wordaudio/C2U2-25-slow.mp3",
+            "text": "deliberately",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻlˈɪbɚɹətli"
+        },
+        {
+            "file": "public/wordaudio/C2U2-26-natural.mp3",
+            "text": "appreciate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐpɹˈiːʃɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-26-slow.mp3",
+            "text": "appreciate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐpɹˈiːʃɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-27-natural.mp3",
+            "text": "upset",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌpˈsɛt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-27-slow.mp3",
+            "text": "upset",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌpˈsɛt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-28-natural.mp3",
+            "text": "painful",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈeɪnfəl"
+        },
+        {
+            "file": "public/wordaudio/C2U2-28-slow.mp3",
+            "text": "painful",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈeɪnfəl"
+        },
+        {
+            "file": "public/wordaudio/C2U2-29-natural.mp3",
+            "text": "harm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːɹm"
+        },
+        {
+            "file": "public/wordaudio/C2U2-29-slow.mp3",
+            "text": "harm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːɹm"
+        },
+        {
+            "file": "public/wordaudio/C2U2-30-natural.mp3",
+            "text": "harmful",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːɹmfəl"
+        },
+        {
+            "file": "public/wordaudio/C2U2-30-slow.mp3",
+            "text": "harmful",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːɹmfəl"
+        },
+        {
+            "file": "public/wordaudio/C2U2-31-natural.mp3",
+            "text": "innocent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnəsənt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-31-slow.mp3",
+            "text": "innocent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnəsənt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-32-natural.mp3",
+            "text": "punishment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌnɪʃmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-32-slow.mp3",
+            "text": "punishment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌnɪʃmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U2-33-natural.mp3",
+            "text": "severe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sᵻvˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U2-33-slow.mp3",
+            "text": "severe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sᵻvˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U2-34-natural.mp3",
+            "text": "evil",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈiːvəl"
+        },
+        {
+            "file": "public/wordaudio/C2U2-34-slow.mp3",
+            "text": "evil",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈiːvəl"
+        },
+        {
+            "file": "public/wordaudio/C2U2-35-natural.mp3",
+            "text": "dishonest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsˈɑːnɪst"
+        },
+        {
+            "file": "public/wordaudio/C2U2-35-slow.mp3",
+            "text": "dishonest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsˈɑːnɪst"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U2S-1-sentence.mp3",
+            "text": "What began as an argument ended as an assault that nobody in the room reported.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-2-sentence.mp3",
+            "text": "The answer was brutal in its honesty and he never softened it afterwards.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-3-sentence.mp3",
+            "text": "The exchange turned vicious within a minute and neither side stepped back.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-4-sentence.mp3",
+            "text": "He said it in a rage and spent the week taking it back.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-5-sentence.mp3",
+            "text": "The report names the abuse of authority, not the mistake that followed it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-6-sentence.mp3",
+            "text": "The file records harassment in three complaints, each one dated.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-7-sentence.mp3",
+            "text": "A delay of one day can inflict more damage than the error itself.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-8-sentence.mp3",
+            "text": "What the letter left behind was not anger but misery.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-9-sentence.mp3",
+            "text": "He called it a sin and then asked who had been hurt by it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-10-sentence.mp3",
+            "text": "She asked for mercy and named what she would do instead of the fine.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-11-sentence.mp3",
+            "text": "Patience, he said, is a virtue only when it is not fear.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-12-sentence.mp3",
+            "text": "The offer would tempt anyone who had been passed over twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-13-sentence.mp3",
+            "text": "The tribute named the person who had warned them, and it was not the manager.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-14-sentence.mp3",
+            "text": "What he made that night was a vow, and it was the first thing he broke.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-15-sentence.mp3",
+            "text": "He could have left the meeting; instead he stayed to face the music.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-16-sentence.mp3",
+            "text": "He had to eat humble pie in front of the team he had corrected.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-17-sentence.mp3",
+            "text": "She wanted to make amends before anyone asked her to.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-18-sentence.mp3",
+            "text": "He would not come clean until the file was already open.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-19-sentence.mp3",
+            "text": "They patched up what the argument had broken, at least at work.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-20-sentence.mp3",
+            "text": "He did not fess up until it was proved against him.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-21-sentence.mp3",
+            "text": "He said he would never live down the week the figures were wrong.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-22-sentence.mp3",
+            "text": "He came to apologize to her, not to the room, and the difference showed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-23-sentence.mp3",
+            "text": "What he called a mistake the family called an offence.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-24-sentence.mp3",
+            "text": "The intention was to warn them and the effect was to frighten them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-25-sentence.mp3",
+            "text": "He left the line in deliberately, knowing who would read it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-26-sentence.mp3",
+            "text": "I appreciate what the week cost you, and I am not asking for another.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-27-sentence.mp3",
+            "text": "She was upset for a week and said so only once.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-28-sentence.mp3",
+            "text": "The apology was painful to make and he made it twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-29-sentence.mp3",
+            "text": "The harm was not in the figure but in who was told and who was not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-30-sentence.mp3",
+            "text": "A rule that is never reviewed becomes harmful in its third year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-31-sentence.mp3",
+            "text": "The man was innocent of the leak and had said so for a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-32-sentence.mp3",
+            "text": "The punishment fell on the person who had reported it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-33-sentence.mp3",
+            "text": "The judgement was severe and named no circumstance at all.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-34-sentence.mp3",
+            "text": "They called it evil because it was done twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U2S-35-sentence.mp3",
+            "text": "The note was dishonest in one line and careful everywhere else.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

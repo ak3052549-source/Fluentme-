@@ -12,3 +12,5 @@ colourful	kˈʌləfʊl	CMUdict has only the American colorful, and the level wri
 debut	dˈeɪbju	CMUdict gives the verb first, where the stress falls on the second syllable; the card is the noun, where it falls on the first.
 combat	kəmbˈæt	CMUdict gives the noun, where the stress falls on the first syllable; the card is the verb, where it falls on the second.
 detail	ˈdiːteɪl	CMUdict lists both DE-tail (noun) and de-TAIL (verb); the generator took the verb string and the stress gate caught it on C2U1-35, so this is the noun the card teaches.
+offence	əˈfɛns	CMUdict has only the US spelling, offense, and the level writes British -ise everywhere, so offence has no entry at all. This is the word as written, with the stress the noun takes.
+upset	ʌpˈsɛt	CMUdict gives the adjective ˈʌpsɛt with the stress on the first syllable, which is not how the adjective is said; the card teaches the adjective, and the stress the model produces is on the second syllable, which the gate then refused against the dictionary. This is the adjective as it is spoken.

@@ -370,6 +370,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D320: [
         { q: "In Listening 3, what is the detail that changes everything?", options: ["Where the numbers came from.", "Who wrote the summary.", "Which table is longer.", "When the report was printed."], answer: 0, why: '"That is the detail that changes everything, and it is in a footnote."' },
     ],
+    D321: [
+        { q: "In Listening 1, what had been called a mistake for a month?", options: ["An offence.", "A delay.", "A rumour.", "A warning."], answer: 0, why: '"What happened was an offence, and it was called a mistake for a month."' },
+    ],
+    D322: [
+        { q: "In Listening 2, what does she want written down?", options: ["The decision.", "The apology itself.", "The name of the team.", "The date of the meeting."], answer: 0, why: '"What I want is for it to be written down, not for you to be sorry."' },
+    ],
+    D323: [
+        { q: "In Listening 3, what is the one promise she will let him make?", options: ["To report it the same day.", "To keep quiet about it.", "To leave the team.", "To speak to the committee."], answer: 0, why: '"You can promise to report it the same day, which you did not do."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2490,6 +2499,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D318: { a: 'محرّرة', b: 'محرّر ثانٍ' },
     D319: { a: 'محرّرة', b: 'محرّر ثانٍ' },
     D320: { a: 'محرّرة', b: 'محرّر ثانٍ' },
+    D321: { a: 'محرّرة', b: 'محرّر أول' },
+    D322: { a: 'مدير', b: 'موظفة' },
+    D323: { a: 'مديرة', b: 'موظف' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
