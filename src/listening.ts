@@ -406,6 +406,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D332: [
         { q: "In Listening 3, what is wrong with the name they agreed?", options: ["It leaves out what it does.", "It is too long.", "It is in the wrong language.", "It costs too much."], answer: 0, why: '"The name describes the tip of the iceberg and leaves out what it does."' },
     ],
+    D333: [
+        { q: "In Listening 1, what is missing from the headline figure?", options: ["Its unit.", "Its source.", "Its date.", "Its author."], answer: 0, why: '"It measures the drop in one unit, and you have not named the unit."' },
+    ],
+    D334: [
+        { q: "In Listening 2, what did he leave out?", options: ["Two months.", "Two figures.", "Two interviews.", "Two pages."], answer: 0, why: '"I left out the two months that did not fit the trend."' },
+    ],
+    D335: [
+        { q: "In Listening 3, what does she want listed?", options: ["Every case.", "Every figure.", "Every interview.", "Every month."], answer: 0, why: '"A listing of every case, and the sheer number will not save it."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2538,6 +2547,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D330: { a: 'مصمّمة', b: 'مهندس' },
     D331: { a: 'باحثة', b: 'مدير منتج' },
     D332: { a: 'مديرة', b: 'مطوّر' },
+    D333: { a: 'محلّلة بيانات', b: 'محرّر' },
+    D334: { a: 'محرّرة', b: 'مدير تحرير' },
+    D335: { a: 'باحثة', b: 'مدير' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
