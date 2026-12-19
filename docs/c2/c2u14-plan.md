@@ -15,6 +15,11 @@ by name with `scripts/pool_query.py`, which now reads every card array in every 
 This unit's query returns **199 free C1-band headwords** and **11 free B2 ones**, against 4,270
 cards in 114 card files.
 
+The eighteen C1-band headwords are seventeen in Oxford's C1 band and one beyond the list, which
+is the first word this level has taken on its own judgement rather than a band (see
+`docs/c2/c2-word-basis.md`). Counted from the built tree: 17 cards banded C1, 10 banded B2, and
+8 beyond the list (4 idioms, 3 phrasal verbs, 1 verb), which is 35.
+
 | section | Arabic title | cards | words |
 |---|---|---|---|
 | C2U14S1 | المال الذي في اليد | 7 | buck, casino, crown, cryptocurrency, capitalist, copper, ton |

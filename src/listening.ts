@@ -478,6 +478,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D356: [
         { q: "In Listening 3, what does the editor say the date is?", options: ["The subject, with the slave as the witness.", "The decoration on the poster.", "The second line of the piece.", "The witness, with the slave as the subject."], answer: 0, why: '"Then the date is the subject and the slave is the witness. Write it that way."' },
     ],
+    D357: [
+        { q: "In Listening 1, what does the auditor say left the yard in March?", options: ["A ton of copper.", "A ledger and a seal.", "A carriage and a van.", "A buffer and a fund."], answer: 0, why: '"A ton of copper left the yard in March. The ledger has no line for it."' },
+    ],
+    D358: [
+        { q: "In Listening 2, who has the key to the drawer?", options: ["The chair.", "The auditor.", "The member.", "The aide."], answer: 0, why: '"I cannot open it. The chair has the key."' },
+    ],
+    D359: [
+        { q: "In Listening 3, what does the signer want added to the letter?", options: ["The date the fund closed.", "The name of the aide.", "The amount of the grant.", "The number of the office."], answer: 0, why: '"Add it. The date is the only thing nobody can argue with."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2634,6 +2643,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D354: { a: 'باحثة', b: 'المتحدث باسم الحزب' },
     D355: { a: 'ناخبة', b: 'المرشّح' },
     D356: { a: 'محرّرة', b: 'كاتب' },
+    D357: { a: 'مدقق', b: 'رئيس الغرفة' },
+    D358: { a: 'أمين الصندوق', b: 'عضو' },
+    D359: { a: 'كاتبة الرسالة', b: 'من سيوقّعها' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

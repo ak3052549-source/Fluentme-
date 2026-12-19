@@ -26,6 +26,7 @@ missing or wrong. A unit is not ready for the gate until every row is satisfied.
 | Build order | this file, as a rule for the writing | **cards first, then the scenes written to carry them.** A dialogue drafted before its cards gives fifteen to seventeen of them a line afterwards, which is what units 9, 10 and 11 each did. The scenes are written against the card list, so the first pass of `card_context_test` has nothing to say |
 | A role card must be spoken | the unit's dialogue files | a card whose headword names **what a person is** rather than what they do is met when someone says it to them or introduces them by it: "Councillor, the order came from your office." A scene that calls the same person "your office" leaves the card unspoken, which is how unit 12's first pass missed `councillor` and nothing else. Titles, jobs and relationships all have this shape |
 | The address pass is written with the line | the unit's dialogue files | agreement is written as the Arabic line is written, not checked after the scene exists. A scene written first and made to agree afterwards produces one imperative that does not match the addressee and one the check cannot read at all - unit 12's D351:20 and its neighbour. The build order is about vocabulary and this is about the Arabic layer: two habits that fail in different ways |
+| C2 word basis | `docs/c2/c2-word-basis.md`, and the unit plan's word table | every C2 headword is the level's own judgement, not a list's band, and carries the reason it is C2: (1) absent from Oxford 5000 at every band, checked by name; (2) it names something the unit's task needs and the everyday word loses part of it; (3) the everyday word is one the course has already taught, so the C2 word is precision rather than a synonym swap; (4) free in the tree by `scripts/pool_query.py`. No external list is distributed with the course and no band is attributed to one, so nothing under a C2 word has to be licensed if the app is sold | `pool_query.py --check` on every pick, and the unit plan's source note |
 | Pilot test | `tests/<unit>_pilot_test.py` | copied from the previous level's first unit and adapted: the unit's own ids, its dialogue ids, and its level for the "already taught" check | itself, and the gate |
 
 ## The two traps this contract exists for
@@ -36,3 +37,12 @@ missing or wrong. A unit is not ready for the gate until every row is satisfied.
 2. **A gloss change moves three things.** The Arabic layer, the Arabic example that has to
    show it, and the look-alike check against every other card in the tree. Change one gloss
    and run `gloss_unique_test` and `bank_test` in the same pass.
+
+## Why the C2 words carry no list
+
+EVP was the first candidate for a C2 band and it was dropped: its terms allow free
+consultation for teaching and research and forbid commercial use, so a band taken from it would
+put a licence question under every C2 word in a product that may be sold. The rule the level
+runs on instead is the four-point criterion in the table above: no list, a stated reason per
+word, and the reason recorded as the level's judgement. `docs/c2/c2-word-basis.md` holds the
+criterion and the worked ten-word example.
