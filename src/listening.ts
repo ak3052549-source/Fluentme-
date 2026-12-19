@@ -451,6 +451,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D347: [
         { q: "In Listening 3, what does the editor say the cover is?", options: ["An outfit.", "The book.", "The limit.", "The evidence."], answer: 0, why: '"The cover is an outfit. The book is the monster inside it."' },
     ],
+    D348: [
+        { q: "In Listening 1, what does the engineer ask the manager to write?", options: ["The pathway, step by step.", "The date of the delay.", "The name of the customer.", "The cost of the stoppage."], answer: 0, why: '"Then write the pathway, step by step, or the sentence will give rise to a second report."' },
+    ],
+    D349: [
+        { q: "In Listening 2, what does the technician say the mechanism was?", options: ["People not knowing whose job it was.", "The wrong relay, and nothing else besides.", "The pandemic, and nothing else at all.", "The railway, which ran late that week."], answer: 0, why: '"Seven of people not knowing whose job it was. That is the mechanism, and no injection of money would have changed it."' },
+    ],
+    D350: [
+        { q: "In Listening 3, where does the reviewer want the limit put?", options: ["Second, not last.", "Last, as a conclusion.", "In the title.", "In the first footnote."], answer: 0, why: '"That is the best sentence in the essay and the only ray in it. Put it second, not last."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2598,6 +2607,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D345: { a: 'كاتبة', b: 'قارئ' },
     D346: { a: 'زميل', b: 'زميل' },
     D347: { a: 'محرّرة', b: 'مراجع' },
+    D348: { a: 'مهندسة', b: 'مدير' },
+    D349: { a: 'مهندسة', b: 'فنّي' },
+    D350: { a: 'مراجعة', b: 'كاتب' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

@@ -23,6 +23,7 @@ missing or wrong. A unit is not ready for the gate until every row is satisfied.
 | Pathmap | `src/pathmap.ts`, `UNIT_DIALOGUE[unit]` and `UNIT_TEXTS[unit]` | the unit's first dialogue id, and the list of its dialogues in hearing order | the pilot test's "pathmap is not wired" |
 | Arabic layer | `src/data/lang/ar/<unit>.ts` | `export const <UNIT>_AR: Record<string, string>` keyed by card id, and the card's `ex_ar` must show that gloss | `bank_test` (an example that does not show its gloss) |
 | Index wiring | `src/data/index.ts` | the four imports, the card array entry, the `AR_FILES` entry, and the unit, grammar, dialogues and phrases arrays | the compile in `listen_quote_test` and `optpos_test` |
+| Build order | this file, as a rule for the writing | **cards first, then the scenes written to carry them.** A dialogue drafted before its cards gives fifteen to seventeen of them a line afterwards, which is what units 9, 10 and 11 each did. The scenes are written against the card list, so the first pass of `card_context_test` has nothing to say |
 | Pilot test | `tests/<unit>_pilot_test.py` | copied from the previous level's first unit and adapted: the unit's own ids, its dialogue ids, and its level for the "already taught" check | itself, and the gate |
 
 ## The two traps this contract exists for
