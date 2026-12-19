@@ -54,8 +54,8 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Before you show the total, ___ the method in a sentence or two.",
-        "q": "Before you show the total, ___ the method in a sentence or two.",
+        "prompt": "Before you show the total, ___ on the method in a sentence or two.",
+        "q": "Before you show the total, ___ on the method in a sentence or two.",
         "options": [
             "elaborate",
             "accumulate",
@@ -142,7 +142,7 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In which month does the researcher say the table begins?",
+        "prompt": "In which month does the speaker say the table begins?",
         "options": [
             "February.",
             "December.",

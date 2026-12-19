@@ -19,8 +19,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The statistical difference is real, the political one is not, and the draft circulated with both.",
-                "ar": "الفرق الإحصائي حقيقي، والسياسي ليس كذلك، والمسودة حملت الاثنين معًا."
+                "en": "The statistical difference is moderate but real, the political one is not, and the draft circulated with both.",
+                "ar": "الفرق الإحصائي معتدل لكنه حقيقي، والسياسي ليس كذلك، والمسودة حملت الاثنين معًا."
             },
             {
                 "who": "B",
@@ -34,8 +34,8 @@ export const C1U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One region collapsed, and the moderate rise hides it.",
-                "ar": "إقليم واحد انهار، والارتفاع المعتدل يخفيه."
+                "en": "One region collapsed, and the marginal rise hides it.",
+                "ar": "إقليم واحد انهار، والارتفاع الهامشي يخفي ذلك."
             },
             {
                 "who": "A",
