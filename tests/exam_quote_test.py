@@ -19,6 +19,7 @@ can be removed.
 
 Run: python3 tests/exam_quote_test.py [--list]
 """
+import difflib
 import glob
 import io
 import json
@@ -79,7 +80,18 @@ def scan():
                 continue
             checked += 1
             if not all(any(said(x, t) for t in texts) for x in quotes):
-                bad.append((unit, q.get('prompt', '')[:70], quotes[0][:70]))
+                # Name both strings. A quote in a reason is a copy of a line, and
+                # when the line is widened the copy lags behind it; saying only
+                # that the quote is missing leaves the writer to find which line
+                # it used to match. The nearest line is printed with its id.
+                miss = next(x for x in quotes if not any(said(x, t) for t in texts))
+                best, best_score = None, -1.0
+                for d in load(dp):
+                    for i, ln in enumerate(d.get('lines', []), 1):
+                        score = difflib.SequenceMatcher(None, norm(miss), norm(ln.get('en') or '')).ratio()
+                        if score > best_score:
+                            best, best_score = '%s:%d %r' % (d.get('id'), i, ln.get('en')), score
+                bad.append((unit, q.get('prompt', '')[:70], '%s | nearest line: %s' % (miss[:70], best)))
     return checked, bad
 
 
