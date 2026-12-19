@@ -45,9 +45,9 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 17. **assemble** (verb) | to put the parts together from the instructions | يجمّع | Assemble the frame on the floor and then lift it.
    - ar: جمّع الإطار على الأرض ثم ارفعه.
 18. **remove** (verb) | to take the damaged piece out before anything new goes in | يزيل | Remove the broken tile before the new one goes on.
-   - ar: أزل القرميدة المكسورة قبل أن تُركّب الجديدة.
-19. **tile** (noun) | one piece of the roof, and the unit the quote is written in | قرميدة | The quote is for forty tiles and the roof has sixty.
-   - ar: العرض لأربعين قرميدة والسقف فيه ستون.
+   - ar: أزل الآجرة المكسورة قبل أن تُركّب الجديدة.
+19. **tile** (noun) | one piece of the roof, and the unit the quote is written in | آجرة | The quote is for forty tiles and the roof has sixty.
+   - ar: العرض لأربعين آجرة والسقف فيه ستون.
 20. **nail** (noun) | the small metal thing that holds the tile and lets go in a gale | مسمار | One nail let go and the whole row followed it.
    - ar: انفلت مسمار واحد وتبعته الصف كله.
 
@@ -159,7 +159,7 @@ __Friday, a kitchen table, and a folder that has to answer for a night.__
 7. Nabil: Good. The chimney is the only part of this that is still standing. | جيد. المدخنة هي الجزء الوحيد الذي ما زال قائمًا.
 8. Yasmine: He will assemble the frame for the roof on the ground. | سيجمّع إطار السقف على الأرض.
 9. Nabil: And the tiles? | والقرميد؟
-10. Yasmine: Forty tiles, and he removes the broken ones first. | أربعون قرميدة، وهو يزيل المكسورة أولًا.
+10. Yasmine: Forty tiles, and he removes the broken ones first. | أربعون آجرة، وهو يزيل المكسورة أولًا.
 11. Nabil: One nail let go and the row followed it, so check the nails. | انفلت مسمار واحد وتبعه الصف، فافحص المسامير.
 12. Yasmine: That is what he said, word for word. | هذا ما قاله، كلمة بكلمة.
 13. Nabil: Now the theft. | الآن السرقة.
