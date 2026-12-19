@@ -460,6 +460,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D350: [
         { q: "In Listening 3, where does the reviewer want the limit put?", options: ["Second, not last.", "Last, as a conclusion.", "In the title.", "In the first footnote."], answer: 0, why: '"That is the best sentence in the essay and the only ray in it. Put it second, not last."' },
     ],
+    D351: [
+        { q: "In Listening 1, what does the officer say happens in practice?", options: ["The commissioner decides and the council is told.", "The council decides and the commissioner is told.", "The constituency decides.", "Nobody decides at all."], answer: 0, why: '"On paper it does. In practice the commissioner decides and the council is told."' },
+    ],
+    D352: [
+        { q: "In Listening 2, what did the caller give?", options: ["The wording and the date, and no name.", "A name, a date, and the wording as well.", "A name, and nothing but a name.", "Nothing at all, in the end."], answer: 0, why: '"A call from the civic building, and the caller gave no name."' },
+    ],
+    D353: [
+        { q: "In Listening 3, what does the reviewer want kept out of the report?", options: ["The robbery, the offender and the jail term.", "The miner and the two dates in his file.", "The embassy letter about the parish office.", "The sensor log from the door on the Tuesday."], answer: 0, why: '"Keep them out. A report with three stories has none."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2610,6 +2619,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D348: { a: 'مهندسة', b: 'مدير' },
     D349: { a: 'مهندسة', b: 'فنّي' },
     D350: { a: 'مراجعة', b: 'كاتب' },
+    D351: { a: 'عضو مجلس بلدي', b: 'موظّف' },
+    D352: { a: 'موظّفة', b: 'عامل' },
+    D353: { a: 'مراجعة', b: 'كاتب تقرير' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

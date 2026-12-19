@@ -1,0 +1,681 @@
+{
+    "unit": "C2U12",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U12-1-natural.mp3",
+            "text": "commissioner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmˈɪʃənɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-1-slow.mp3",
+            "text": "commissioner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmˈɪʃənɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-2-natural.mp3",
+            "text": "councillor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈaʊnsɪlɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-2-slow.mp3",
+            "text": "councillor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈaʊnsɪlɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-3-natural.mp3",
+            "text": "constituency",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənstˈɪtʃuːənsi"
+        },
+        {
+            "file": "public/wordaudio/C2U12-3-slow.mp3",
+            "text": "constituency",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənstˈɪtʃuːənsi"
+        },
+        {
+            "file": "public/wordaudio/C2U12-4-natural.mp3",
+            "text": "establishment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪstˈæblɪʃmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U12-4-slow.mp3",
+            "text": "establishment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪstˈæblɪʃmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U12-5-natural.mp3",
+            "text": "presidential",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˌɛzɪdˈɛnʃəl"
+        },
+        {
+            "file": "public/wordaudio/C2U12-5-slow.mp3",
+            "text": "presidential",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˌɛzɪdˈɛnʃəl"
+        },
+        {
+            "file": "public/wordaudio/C2U12-6-natural.mp3",
+            "text": "legislative",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛdʒɪslətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U12-6-slow.mp3",
+            "text": "legislative",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛdʒɪslətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U12-7-natural.mp3",
+            "text": "nominate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɑːmᵻnˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U12-7-slow.mp3",
+            "text": "nominate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɑːmᵻnˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U12-8-natural.mp3",
+            "text": "civic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪvɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U12-8-slow.mp3",
+            "text": "civic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪvɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U12-9-natural.mp3",
+            "text": "civilian",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɪvˈɪliən"
+        },
+        {
+            "file": "public/wordaudio/C2U12-9-slow.mp3",
+            "text": "civilian",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɪvˈɪliən"
+        },
+        {
+            "file": "public/wordaudio/C2U12-10-natural.mp3",
+            "text": "mobilize",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈoʊbɪlˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C2U12-10-slow.mp3",
+            "text": "mobilize",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈoʊbɪlˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C2U12-11-natural.mp3",
+            "text": "parish",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈæɹɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-11-slow.mp3",
+            "text": "parish",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈæɹɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-12-natural.mp3",
+            "text": "embassy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛmbəsi"
+        },
+        {
+            "file": "public/wordaudio/C2U12-12-slow.mp3",
+            "text": "embassy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛmbəsi"
+        },
+        {
+            "file": "public/wordaudio/C2U12-13-natural.mp3",
+            "text": "diplomat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪpləmˌæt"
+        },
+        {
+            "file": "public/wordaudio/C2U12-13-slow.mp3",
+            "text": "diplomat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪpləmˌæt"
+        },
+        {
+            "file": "public/wordaudio/C2U12-14-natural.mp3",
+            "text": "prioritize",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹaɪˈɔːɹɪtˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C2U12-14-slow.mp3",
+            "text": "prioritize",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹaɪˈɔːɹɪtˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C2U12-15-natural.mp3",
+            "text": "in practice",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪn pɹˈæktɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U12-15-slow.mp3",
+            "text": "in practice",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪn pɹˈæktɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U12-16-natural.mp3",
+            "text": "on paper",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɔn pˈeɪpɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-16-slow.mp3",
+            "text": "on paper",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɔn pˈeɪpɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-17-natural.mp3",
+            "text": "by the book",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "baɪ ðə bˈʊk"
+        },
+        {
+            "file": "public/wordaudio/C2U12-17-slow.mp3",
+            "text": "by the book",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "baɪ ðə bˈʊk"
+        },
+        {
+            "file": "public/wordaudio/C2U12-18-natural.mp3",
+            "text": "in the loop",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnðə lˈuːp"
+        },
+        {
+            "file": "public/wordaudio/C2U12-18-slow.mp3",
+            "text": "in the loop",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnðə lˈuːp"
+        },
+        {
+            "file": "public/wordaudio/C2U12-19-natural.mp3",
+            "text": "fall to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːl tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U12-19-slow.mp3",
+            "text": "fall to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːl tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U12-20-natural.mp3",
+            "text": "report to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻpˈɔːɹt tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U12-20-slow.mp3",
+            "text": "report to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻpˈɔːɹt tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U12-21-natural.mp3",
+            "text": "run by",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌn bˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-21-slow.mp3",
+            "text": "run by",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌn bˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-22-natural.mp3",
+            "text": "jail",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U12-22-slow.mp3",
+            "text": "jail",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U12-23-natural.mp3",
+            "text": "offender",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əfˈɛndɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-23-slow.mp3",
+            "text": "offender",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əfˈɛndɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-24-natural.mp3",
+            "text": "robbery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɑːbɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U12-24-slow.mp3",
+            "text": "robbery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɑːbɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U12-25-natural.mp3",
+            "text": "miner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈaɪnɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-25-slow.mp3",
+            "text": "miner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈaɪnɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-26-natural.mp3",
+            "text": "programming",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈoʊɡɹæmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-26-slow.mp3",
+            "text": "programming",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈoʊɡɹæmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-27-natural.mp3",
+            "text": "sensor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛnsɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-27-slow.mp3",
+            "text": "sensor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛnsɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-28-natural.mp3",
+            "text": "settler",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛtlɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-28-slow.mp3",
+            "text": "settler",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛtlɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-29-natural.mp3",
+            "text": "spokeswoman",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈoʊkswʊmən"
+        },
+        {
+            "file": "public/wordaudio/C2U12-29-slow.mp3",
+            "text": "spokeswoman",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈoʊkswʊmən"
+        },
+        {
+            "file": "public/wordaudio/C2U12-30-natural.mp3",
+            "text": "teens",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈiːnz"
+        },
+        {
+            "file": "public/wordaudio/C2U12-30-slow.mp3",
+            "text": "teens",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈiːnz"
+        },
+        {
+            "file": "public/wordaudio/C2U12-31-natural.mp3",
+            "text": "therapist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θˈɛɹəpˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C2U12-31-slow.mp3",
+            "text": "therapist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θˈɛɹəpˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C2U12-32-natural.mp3",
+            "text": "super",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈuːpɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-32-slow.mp3",
+            "text": "super",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈuːpɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U12-33-natural.mp3",
+            "text": "shaped",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈeɪpt"
+        },
+        {
+            "file": "public/wordaudio/C2U12-33-slow.mp3",
+            "text": "shaped",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈeɪpt"
+        },
+        {
+            "file": "public/wordaudio/C2U12-34-natural.mp3",
+            "text": "sometime",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌmtaɪm"
+        },
+        {
+            "file": "public/wordaudio/C2U12-34-slow.mp3",
+            "text": "sometime",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌmtaɪm"
+        },
+        {
+            "file": "public/wordaudio/C2U12-35-natural.mp3",
+            "text": "tonne",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈʌn"
+        },
+        {
+            "file": "public/wordaudio/C2U12-35-slow.mp3",
+            "text": "tonne",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈʌn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U12S-1-sentence.mp3",
+            "text": "The commissioner signed the order and the office carried it out.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-2-sentence.mp3",
+            "text": "The councillor asked who had decided, and nobody answered.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-3-sentence.mp3",
+            "text": "The constituency lost the service and kept the office.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-4-sentence.mp3",
+            "text": "The establishment decided in March and the decision reached us in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-5-sentence.mp3",
+            "text": "A presidential order does not need the council, and this one did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-6-sentence.mp3",
+            "text": "The legislative part of the report is one paragraph long.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-7-sentence.mp3",
+            "text": "They nominate the officer and the ministry appoints.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-8-sentence.mp3",
+            "text": "The civic building was closed by an order nobody had seen.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-9-sentence.mp3",
+            "text": "A civilian ran the office for two years and nobody noticed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-10-sentence.mp3",
+            "text": "The office will mobilize four departments and tell none of them why.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-11-sentence.mp3",
+            "text": "The parish kept the records that the council lost.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-12-sentence.mp3",
+            "text": "The embassy issued the paper and the ministry refused it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-13-sentence.mp3",
+            "text": "The diplomat wrote the sentence and his capital removed it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-14-sentence.mp3",
+            "text": "The office will prioritize the cases that carry a date.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-15-sentence.mp3",
+            "text": "In practice the officer decided and the council was told afterwards.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-16-sentence.mp3",
+            "text": "On paper the council decides. In practice it approves what it is given.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-17-sentence.mp3",
+            "text": "He did it by the book and the result was still wrong.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-18-sentence.mp3",
+            "text": "The parish was never in the loop and found out in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-19-sentence.mp3",
+            "text": "The delivery fell to the officer who had signed nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-20-sentence.mp3",
+            "text": "The office reports to the commissioner and works for the council.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-21-sentence.mp3",
+            "text": "Run the wording by the lawyer before it goes out.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-22-sentence.mp3",
+            "text": "The order put two people in jail and named neither of them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-23-sentence.mp3",
+            "text": "The offender was named in the file and never charged.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-24-sentence.mp3",
+            "text": "The robbery is in the report and the order is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-25-sentence.mp3",
+            "text": "The miner was told in March and stopped in May.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-26-sentence.mp3",
+            "text": "The programming changed the order of the queue and nobody was told.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-27-sentence.mp3",
+            "text": "The sensor logged the door and the log was read in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-28-sentence.mp3",
+            "text": "The first settler kept a diary that the archive now holds.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-29-sentence.mp3",
+            "text": "The spokeswoman said the decision had been taken elsewhere.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-30-sentence.mp3",
+            "text": "The service was for teens and the order closed it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-31-sentence.mp3",
+            "text": "The therapist asked for the order in writing and never got it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-32-sentence.mp3",
+            "text": "The new office is super and the queue is the same.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-33-sentence.mp3",
+            "text": "The order was shaped by a meeting nobody minuted.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-34-sentence.mp3",
+            "text": "The order was signed sometime in June, and the day is missing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U12S-35-sentence.mp3",
+            "text": "The order moved a tonne of paper and no decision.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
