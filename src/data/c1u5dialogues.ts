@@ -94,13 +94,13 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Cutting the subsidy takes away the half of the bus fare it covers, and turnover falls as the fare rises.",
-                "ar": "قطع الدعم يزيل النصف الذي يغطيه من أجرة الحافلة، ورقم الأعمال يهبط مع ارتفاع الأجرة."
+                "en": "Cutting the subsidy takes away half of the bus fare it covers, and turnover falls as the fare rises.",
+                "ar": "قطع الدعم يزيل نصف أجرة الحافلة التي يغطيها، ورقم الأعمال يهبط مع ارتفاع الأجرة."
             },
             {
                 "who": "A",
                 "en": "And the second van, which we have until March?",
-                "ar": "والعربة الثانية، التي نملكها إلى مارس؟"
+                "ar": "والعربة الثانية، التي لدينا حتى مارس؟"
             },
             {
                 "who": "B",
@@ -153,8 +153,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Halt it, and keep the first launch running, which is what we decided.",
-                "ar": "أوقفه، وأبقِ الإطلاق الأول قائمًا، وهذا ما قررناه."
+                "en": "Halt it, and keep what is already running, which is what we decided.",
+                "ar": "أوقفه، وأبقِ ما هو قائم بالفعل، وهذا ما قررناه."
             },
             {
                 "who": "A",
@@ -213,8 +213,8 @@ export const C1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Welfare spending, and nobody will defend it.",
-                "ar": "الإنفاق على الرفاه، ولن يدافع عنه أحد."
+                "en": "Welfare spending, and nobody will defend it, so it costs us nothing to name.",
+                "ar": "الإنفاق على الرفاه، ولن يدافع عنه أحد، فذكره لا يكلفنا شيئًا."
             }
         ]
     },
