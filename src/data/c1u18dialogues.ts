@@ -9,13 +9,13 @@ export const C1U18_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "From 1 June the merger is live, and one support desk serves both offices.",
-                "ar": "من 1 يونيو يصبح الاندماج ساريًا، ومكتب دعم واحد يخدم المكتبين."
+                "en": "From 1 June the merger is live, and the two desks will be run as one from that day.",
+                "ar": "من 1 يونيو يصبح الاندماج ساريًا، ويُدار مكتبا الدعم كمكتب واحد من ذلك اليوم."
             },
             {
                 "who": "B",
-                "en": "Then the announcement is easy and the integration is the work.",
-                "ar": "إذن الإعلان سهل والدمج هو العمل."
+                "en": "Which parts are already decided, and which are still open?",
+                "ar": "أي الأجزاء محسوم، وأيها ما زال مفتوحًا؟"
             },
             {
                 "who": "A",
@@ -24,88 +24,88 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Deployment starts in the second office, and the first office follows in July.",
-                "ar": "النشر يبدأ في المكتب الثاني، ويتبعه الأول في يوليو."
+                "en": "Where does deployment start, and when does the first office follow?",
+                "ar": "من أين يبدأ النشر، ومتى يتبع المكتب الأول؟"
             },
             {
                 "who": "A",
-                "en": "We activate it on the first of June, straight after this briefing.",
-                "ar": "ننشّطه في أول يونيو، مباشرة بعد هذه الإحاطة."
+                "en": "We activate it in the second office on the first of June, straight after this briefing, and the first office follows in July.",
+                "ar": "ننشّطه في مكتب الدعم الثاني في أول يونيو، مباشرة بعد هذه الإحاطة، ويتبع مكتب الدعم الأول في يوليو."
             },
             {
                 "who": "B",
-                "en": "The newly formed team has no manager yet, and that is what people are asking about.",
-                "ar": "الفريق المشكل حديثًا ليس له مدير بعد، وهذا ما يسأل عنه الناس."
+                "en": "Who runs the merged desk from June?",
+                "ar": "من يدير مكتب الدعم المندمج من يونيو؟"
             },
             {
                 "who": "A",
-                "en": "The structural change removes one layer, not one office.",
-                "ar": "التغيير الهيكلي يزيل طبقة واحدة، لا مكتبًا واحدًا."
+                "en": "The head of the second office, and she keeps her own deputy; the change removes one layer, not one office.",
+                "ar": "رئيسة مكتب الدعم الثاني، وتحتفظ بنائبتها؛ والتغيير يزيل طبقة واحدة، لا مكتبًا واحدًا."
             },
             {
                 "who": "B",
-                "en": "Then the structural change leaves finance where it is: the service segment keeps its budget.",
-                "ar": "إذن التغيير الهيكلي يترك المالية كما هي: قطاع الخدمة يحتفظ بميزانيته."
+                "en": "Does the functional split move?",
+                "ar": "هل يتحرك التقسيم الوظيفي؟"
             },
             {
                 "who": "A",
-                "en": "Nothing changes in the functional split for twelve months, and that is in writing.",
-                "ar": "لا شيء يتغير في التقسيم الوظيفي اثني عشر شهرًا، وهذا مكتوب."
+                "en": "Nothing changes in the functional split for twelve months, the service segment keeps its budget, and that is in writing.",
+                "ar": "لا شيء يتغير في التقسيم الوظيفي اثني عشر شهرًا، وقطاع الخدمة يحتفظ بميزانيته، وهذا مكتوب."
             },
             {
                 "who": "B",
-                "en": "The pipeline is untouched, so no client sees a gap in August.",
-                "ar": "خط الصفقات لم يُمس، فلا يرى أي عميل فجوة في أغسطس."
+                "en": "What about the clients while this runs?",
+                "ar": "وماذا عن العملاء في هذه الأثناء؟"
             },
             {
                 "who": "A",
-                "en": "Two people hold our institutional memory, and we name them today.",
-                "ar": "شخصان يحملان ذاكرتنا المؤسسية، ونسميهما اليوم."
+                "en": "The pipeline is untouched, so no client sees a gap in August, and two people hold our institutional memory, whom we name today.",
+                "ar": "خط الصفقات لم يُمس، فلا يرى أي عميل فجوة في أغسطس، وشخصان يحملان ذاكرتنا المؤسسية نسميهما اليوم."
             },
             {
                 "who": "B",
-                "en": "What makes this work is cooperation between the two desks, not the chart.",
-                "ar": "ما يجعل هذا ينجح هو التعاون بين المكتبين، لا مخطط التنظيم."
+                "en": "What makes it work, the chart or the people?",
+                "ar": "ما الذي ينجح به هذا، المخطط أم الناس؟"
             },
             {
                 "who": "A",
-                "en": "The old rules stay in force six months, so nobody has to relearn on Monday.",
-                "ar": "القواعد القديمة تبقى نافذة ستة أشهر، فلا يضطر أحد لإعادة التعلم يوم الاثنين."
+                "en": "Cooperation between the two desks, not the chart, and the old rules stay in force six months so nobody has to relearn on Monday.",
+                "ar": "التعاون بين مكتبَي الدعم، لا المخطط، والقواعد القديمة تبقى نافذة ستة أشهر فلا يضطر أحد لإعادة التعلم يوم الاثنين."
             },
             {
                 "who": "B",
-                "en": "The emergence of one more problem put the first step back a month.",
-                "ar": "ظهور مشكلة أخرى أرجأ الخطوة الأولى شهرًا."
+                "en": "And the timetable: has anything slipped?",
+                "ar": "وماذا عن الجدول: هل تأخر شيء؟"
             },
             {
                 "who": "A",
-                "en": "Orientation runs for two days before any new team starts.",
-                "ar": "التوجيه يستمر يومين قبل أن يبدأ أي فريق جديد."
+                "en": "One thing slipped: moving the second office's files lost a month when a second problem came up.",
+                "ar": "أمر واحد تأخر: نقل ملفات مكتب الدعم الثاني خسر شهرًا حين ظهرت مشكلة ثانية."
             },
             {
                 "who": "B",
-                "en": "Adaptation will take longer than the plan allows, so we build the slack in now.",
-                "ar": "التكيّف سيستغرق أطول مما تسمح الخطة، فنبني الهامش الآن."
+                "en": "And orientation, and adaptation?",
+                "ar": "وماذا عن التوجيه والتكيّف؟"
             },
             {
                 "who": "A",
-                "en": "Moving to one system will be gradual, and it ends in December.",
-                "ar": "الانتقال إلى نظام واحد سيكون متدرجًا، وينتهي في ديسمبر."
+                "en": "Orientation runs for two days before any new team starts, and adaptation assumes the emergence of surprises, which is why we build the slack in now.",
+                "ar": "التوجيه يستمر يومين قبل أن يبدأ أي فريق جديد، والتكيّف يفترض ظهور مفاجآت، ولهذا نبني الهامش الآن."
             },
             {
                 "who": "B",
-                "en": "In July the larger team takes in the smaller one, and nobody is displaced.",
-                "ar": "في يوليو يستوعب الفريق الأكبر الأصغر، ولا يغادر أحد."
+                "en": "And the system itself?",
+                "ar": "وماذا عن النظام نفسه؟"
             },
             {
                 "who": "A",
-                "en": "One desk is added by the expansion, and no layer of management.",
-                "ar": "التوسع يضيف مكتبًا واحدًا، ولا طبقة إدارية."
+                "en": "And when does the old desk close?",
+                "ar": "ومتى يُغلق مكتب الدعم القديم؟"
             },
             {
                 "who": "B",
-                "en": "The old desk closes down over two months, and the last day is public.",
-                "ar": "المكتب القديم يُغلق على مدى شهرين، ويومه الأخير معلن."
+                "en": "Over two months, and the last day is public. Moving to one system will be gradual and ends in December.",
+                "ar": "على مدى شهرين، ويومه الأخير معلن. والانتقال إلى نظام واحد سيكون متدرجًا وينتهي في ديسمبر."
             }
         ]
     },
@@ -123,98 +123,98 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Governance does not move: it stays with the board.",
-                "ar": "الحوكمة لا تنتقل: تبقى مع المجلس."
+                "en": "Does governance move?",
+                "ar": "هل تنتقل الحوكمة؟"
             },
             {
                 "who": "A",
-                "en": "Only one box moves on the organizational chart.",
-                "ar": "مربع واحد فقط يتحرك على الهيكل التنظيمي."
+                "en": "No. Only one box moves on the organizational chart.",
+                "ar": "لا. خانة واحدة فقط تتغير في الهيكل التنظيمي."
             },
             {
                 "who": "B",
-                "en": "A named owner stimulates movement faster than a speech in week one.",
-                "ar": "مسؤول محدد بالاسم يحفز الحركة أسرع من خطاب في الأسبوع الأول."
+                "en": "What moves people faster than a speech?",
+                "ar": "وما الذي يحرك الناس أسرع من خطاب؟"
             },
             {
                 "who": "A",
-                "en": "A single page of rules is what unites the two desks, and we write it this month.",
-                "ar": "صفحة واحدة من القواعد هي ما يوحد المكتبين، ونكتبها هذا الشهر."
+                "en": "A named owner gets things moving faster than a speech in week one, and a single page of rules is what unites the two desks; we write it this month.",
+                "ar": "مسؤول محدد بالاسم يحرك الأمور أسرع من خطاب في الأسبوع الأول، وصفحة واحدة من القواعد هي ما يوحّد مكتبَي الدعم، ونكتبها هذا الشهر."
             },
             {
                 "who": "B",
-                "en": "The reporting lines move once, and then they stay put.",
-                "ar": "خطوط التقارير تتحرك مرة، ثم تبقى كما هي."
+                "en": "Do the reporting lines move more than once?",
+                "ar": "هل تتحرك خطوط التقارير أكثر من مرة؟"
             },
             {
                 "who": "A",
-                "en": "Whatever the memo says, this change is progressive and will not be instant.",
-                "ar": "أيًا كان ما يقوله التعميم، هذا التغيير متدرج ولن يكون فوريًا."
+                "en": "They move once and then stay put. Whatever the memo says, this change is gradual and will not be instant.",
+                "ar": "تتحرك مرة ثم تبقى كما هي. وأيًا كان ما يقوله التعميم، هذا التغيير متدرج ولن يكون فوريًا."
             },
             {
                 "who": "B",
-                "en": "Succession is planned now so that June is boring.",
-                "ar": "التعاقب مخطّط له الآن حتى يكون يونيو مملًا."
+                "en": "And succession?",
+                "ar": "وماذا عن التعاقب؟"
             },
             {
                 "who": "A",
-                "en": "Her successor arrives in September and shadows her for a month.",
-                "ar": "خليفتها تصل في سبتمبر وتواكبها شهرًا."
+                "en": "Planned now, so that September is boring: the head of the second office runs the merged desk from June, and her successor arrives in September and shadows her for a month.",
+                "ar": "مخطّط له الآن، حتى يكون سبتمبر مملًا: رئيسة مكتب الدعم الثاني تدير المكتب المندمج من يونيو، وخليفتها تصل في سبتمبر وتواكبها شهرًا."
             },
             {
                 "who": "B",
-                "en": "This is a large-scale change, and it needs a year.",
-                "ar": "هذا تغيير واسع النطاق، ويحتاج سنة."
+                "en": "How long does a change this size take?",
+                "ar": "وكم يستغرق تغيير بهذا الحجم؟"
             },
             {
                 "who": "A",
-                "en": "The new line-up keeps the work and drops one layer.",
-                "ar": "التشكيل الجديد يحتفظ بالعمل ويحذف طبقة."
+                "en": "The rest of the year, not a year. The new set-up keeps the work and drops one layer.",
+                "ar": "بقية السنة، لا سنة كاملة. والتشكيل الجديد يحتفظ بالعمل ويحذف طبقة."
             },
             {
                 "who": "B",
-                "en": "The move is slow because the system is sophisticated, not because people resist it.",
-                "ar": "الانتقال بطيء لأن النظام متطور، لا لأن الناس يقاومونه."
+                "en": "Then why is the move slow?",
+                "ar": "فلماذا الانتقال بطيء؟"
             },
             {
                 "who": "A",
-                "en": "The board is inclined to leave the second office open.",
-                "ar": "المجلس يميل إلى ترك المكتب الثاني مفتوحًا."
+                "en": "Because the system is sophisticated, not because people resist it, and the board is inclined to leave the second office open.",
+                "ar": "لأن النظام متطور، لا لأن الناس يقاومون، والمجلس يميل إلى ترك مكتب الدعم الثاني مفتوحًا."
             },
             {
                 "who": "B",
-                "en": "The second meeting goes, and two hours a week are freed up.",
-                "ar": "الاجتماع الثاني يُلغى، وتتحرر ساعتان أسبوعيًا."
+                "en": "And the second meeting?",
+                "ar": "والاجتماع الثاني؟"
             },
             {
                 "who": "A",
-                "en": "Then we say that in the briefing, and not in a footnote.",
-                "ar": "إذن نقول ذلك في الإحاطة، لا في حاشية."
+                "en": "It goes, and two hours a week are freed up. We say that in the briefing, not in a footnote.",
+                "ar": "يُلغى، وتتحرر ساعتان أسبوعيًا. ونقول ذلك في الإحاطة، لا في حاشية."
             },
             {
                 "who": "B",
-                "en": "And we say what will have been completed by December, and what will not.",
-                "ar": "ونقول ما سيكون قد اكتمل بحلول ديسمبر، وما لن يكتمل."
+                "en": "What do we promise for December?",
+                "ar": "وماذا نعد بشأن ديسمبر؟"
             },
             {
                 "who": "A",
-                "en": "Six months of one system will be behind us by December.",
-                "ar": "ستة أشهر على نظام واحد ستكون خلفنا بحلول ديسمبر."
+                "en": "We say what will have been completed by December, and what will not: six months of one system behind us.",
+                "ar": "نقول ما سيكون قد اكتمل بحلول ديسمبر وما لن يكتمل: ستة أشهر على نظام واحد خلفنا."
             },
             {
                 "who": "B",
-                "en": "And the move will be complete by then, which is what people want to read.",
-                "ar": "ويكون الانتقال مكتملًا بحلول ذلك الحين، وهذا ما يريد الناس قراءته."
+                "en": "And the move itself?",
+                "ar": "والانتقال نفسه؟"
             },
             {
                 "who": "A",
-                "en": "The sentence goes first, before the chart and before the dates.",
-                "ar": "الجملة تأتي أولًا، قبل الهيكل وقبل التواريخ."
+                "en": "Complete by December. The sentence goes first, before the chart and before the dates.",
+                "ar": "مكتمل بحلول ديسمبر. والجملة تأتي أولًا، قبل الهيكل وقبل التواريخ."
             },
             {
                 "who": "B",
                 "en": "Then the briefing is one page, and the questions come after it.",
-                "ar": "إذن الإحاطة صفحة واحدة، والأسئلة تأتي بعده."
+                "ar": "إذن الإحاطة صفحة واحدة، والأسئلة تأتي بعدها."
             }
         ]
     },
@@ -243,12 +243,12 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Deployment is the second office first, and the first office in July.",
-                "ar": "النشر في المكتب الثاني أولًا، والأول في يوليو."
+                "ar": "النشر في مكتب الدعم الثاني أولًا، ثم المكتب الأول في يوليو."
             },
             {
                 "who": "A",
                 "en": "The newly merged desk has one manager and one phone number.",
-                "ar": "المكتب المندمج حديثًا له مدير واحد ورقم هاتف واحد."
+                "ar": "مكتب الدعم المندمج حديثًا له مدير واحد ورقم هاتف واحد."
             },
             {
                 "who": "B",
@@ -267,8 +267,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Cooperation is asked for in one sentence, and it is not assumed.",
-                "ar": "التعاون يُطلب في جملة واحدة، ولا يُفترض."
+                "en": "Cooperation is asked for in one sentence, and no chart stimulates it.",
+                "ar": "التعاون يُطلب في جملة واحدة، ولا مخطط يحفزه."
             },
             {
                 "who": "B",
@@ -277,18 +277,18 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The second problem that emerged is admitted, with its date.",
-                "ar": "المشكلة الثانية التي ظهرت معترف بها، مع تاريخها."
+                "en": "The second problem that emerged is admitted.",
+                "ar": "المشكلة الثانية التي ظهرت معترف بها."
             },
             {
                 "who": "B",
-                "en": "Orientation is two days, and adaptation is given a quarter.",
-                "ar": "التوجيه يومان، والتكيّف يُمنح ربع سنة."
+                "en": "Orientation is two days, and adaptation is given a quarter, because this is a large-scale change.",
+                "ar": "التوجيه يومان، والتكيّف يُمنح ربع سنة، لأن هذا تغيير واسع النطاق."
             },
             {
                 "who": "A",
-                "en": "The gradual move ends in December, and the expansion waits until January.",
-                "ar": "الانتقال المتدرج ينتهي في ديسمبر، والتوسع ينتظر حتى يناير."
+                "en": "The move is progressive and ends in December, and the expansion waits until January.",
+                "ar": "الانتقال متدرج وينتهي في ديسمبر، والتوسع ينتظر حتى يناير."
             },
             {
                 "who": "B",
@@ -298,17 +298,17 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The old desk is wound down over two months, and the last day is written.",
-                "ar": "المكتب القديم يُغلق تدريجيًا على مدى شهرين، ويومه الأخير مكتوب."
+                "ar": "مكتب الدعم القديم يُغلق تدريجيًا على مدى شهرين، ويومه الأخير مكتوب."
             },
             {
                 "who": "B",
-                "en": "The resistance is named as expected, and the governance is unchanged.",
-                "ar": "المقاومة مذكورة كما هو متوقع، والحوكمة لم تتغير."
+                "en": "The resistance is acknowledged, as expected, and the governance is unchanged.",
+                "ar": "المقاومة معترف بها كما هو متوقع، والحوكمة لم تتغير."
             },
             {
                 "who": "A",
-                "en": "The chart changes once, and the reporting lines change once.",
-                "ar": "المخطط يتغير مرة، وخطوط التقارير تتغير مرة."
+                "en": "The new line-up changes the chart once, and the reporting lines once.",
+                "ar": "التشكيل الجديد يغيّر المخطط مرة، وخطوط التقارير مرة."
             },
             {
                 "who": "B",

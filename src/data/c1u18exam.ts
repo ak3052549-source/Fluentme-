@@ -91,12 +91,12 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "q": "The page says the move will be complete by December. Which sentence asks how long one system will have been running by then?",
         "options": [
-            "how long will the new branch have been trading by April?",
-            "how long will the new branch have been trade by April?",
-            "how long the new branch will have been trading by April?",
-            "how long will have the new branch been trading by April?"
+            "how long will the system have been running by December?",
+            "how long will the system have been run by December?",
+            "how long the system will have been running by December?",
+            "how long will have the system been running by December?"
         ],
         "answer": 0,
         "why": "The question keeps the subject after will and takes have been + -ing."
@@ -129,7 +129,7 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the manager say the structural change removes?",
+        "prompt": "In Listening 1, what does the speaker say the structural change removes?",
         "options": [
             "One layer.",
             "One office.",
@@ -138,11 +138,11 @@ export const C1U18_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"The structural change removes one layer, not one office.\""
+        "why": "\"The head of the second office, and she keeps her own deputy; the change removes one layer, not one office.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, where does the manager say the resistance came from?",
+        "prompt": "In Listening 2, where does the speaker say most of the resistance was?",
         "options": [
             "The middle.",
             "The top.",
