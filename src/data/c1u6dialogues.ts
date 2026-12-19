@@ -29,8 +29,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Is it common across the network?",
-                "ar": "وهل هو شائع في الشبكة كلها؟"
+                "en": "Is it common on the other lines?",
+                "ar": "وهل هو شائع على الخطوط الأخرى؟"
             },
             {
                 "who": "B",
@@ -45,7 +45,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "One in five, and potentially worse if the second payment slips.",
-                "ar": "خمسٌ من كل مئة، وقد يكون أسوأ إن تأخّرت الدفعة الثانية."
+                "ar": "واحد من كل خمسة، وقد يكون أسوأ إن تأخّرت الدفعة الثانية."
             },
             {
                 "who": "A",
@@ -94,8 +94,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Fragile enough that one sick driver makes it visible to the whole network.",
-                "ar": "هشّ إلى حد أن سائقًا مريضًا واحدًا يجعله ظاهرًا للشبكة كلها."
+                "en": "Fragile enough that one sick driver makes the date slip across the whole network.",
+                "ar": "هشّ إلى حد أن سائقًا مريضًا واحدًا يجعل الموعد يتأخر على الشبكة كلها."
             },
             {
                 "who": "A",
@@ -104,8 +104,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I do, and I date it, so that the next review cannot read it as a rumour.",
-                "ar": "أنا، وأضع عليه تاريخًا، حتى لا تقرأه المراجعة القادمة كإشاعة."
+                "en": "I do, and I date it, so the claim is visible and the next review cannot read it as a rumour.",
+                "ar": "أنا، وأضع عليه تاريخًا، فيكون الادّعاء ظاهرًا ولا تقرأه المراجعة القادمة كإشاعة."
             }
         ]
     },
@@ -169,7 +169,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "What would you test first?",
-                "ar": "وما الذي تختبرينه أولًا؟"
+                "ar": "وما الذي تختبره أولًا؟"
             },
             {
                 "who": "B",
@@ -232,8 +232,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The sanction came first, on the auditor's word, and the fix came after.",
-                "ar": "جاءت العقوبة أولًا، بكلمة المدقق، وجاء الإصلاح بعدها."
+                "en": "The sanction came first, on the auditor's word, and the repair of the third week came after.",
+                "ar": "جاءت العقوبة أولًا، بكلمة المدقق، وجاء إصلاح الأسبوع الثالث بعدها."
             },
             {
                 "who": "A",
@@ -288,7 +288,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "What does the ongoing review cover?",
-                "ar": "وماذا يغطي المراجعة المستمرة؟"
+                "ar": "وماذا تغطي المراجعة المستمرة؟"
             },
             {
                 "who": "B",
@@ -297,8 +297,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And the reconstruction?",
-                "ar": "وإعادة البناء؟"
+                "en": "And the reconstruction of the third week?",
+                "ar": "وإعادة بناء الأسبوع الثالث؟"
             },
             {
                 "who": "B",

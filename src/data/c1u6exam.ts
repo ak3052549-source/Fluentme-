@@ -55,8 +55,8 @@ export const C1U6_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ is nine weeks, and nobody has agreed to it.",
-        "q": "The ___ is nine weeks, and nobody has agreed to it.",
+        "prompt": "The ___ of the closure is nine weeks, and nobody has agreed to it yet.",
+        "q": "The ___ of the closure is nine weeks, and nobody has agreed to it yet.",
         "options": [
             "duration",
             "prevalence",
@@ -148,7 +148,7 @@ export const C1U6_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, which figure does the plan leave out?",
+        "prompt": "In Listening 2, which thing does the plan leave out?",
         "options": [
             "The team's resilience.",
             "The third week's volume.",
