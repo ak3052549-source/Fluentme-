@@ -39,8 +39,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "There is no form. An inclusive team writes its agenda before it meets, and you get it on Monday.",
-                "ar": "لا استمارة. الفريق الذي يراعي الجميع يكتب جدول أعماله قبل أن يجتمع، وستصلك الاثنين."
+                "en": "There is no form. An inclusive team writes its agenda before the call, and you get it on Monday.",
+                "ar": "لا استمارة. الفريق الذي يراعي الجميع يكتب جدول أعماله قبل المكالمة، وستصلك الاثنين."
             },
             {
                 "who": "B",
@@ -128,8 +128,8 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Nine in all. And four of them need one person brought in.",
-                "ar": "تسع في المجموع. وأربع منها تحتاج إلى إشراك شخص واحد."
+                "en": "Nine in all. And four of them need people brought in from outside.",
+                "ar": "تسع في المجموع. وأربع منها تحتاج إلى إشراك أشخاص من الخارج."
             },
             {
                 "who": "B",
@@ -208,13 +208,13 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then we make one short animation for the training, so nobody has to follow her live. And we sold the old kit at auction, which is astonishing for a team that plans everything.",
-                "ar": "إذن نصنع للتدريب رسمًا متحركًا واحدًا قصيرًا، حتى لا يضطر أحد إلى متابعتها مباشرة. وبعنا المعدات القديمة في مزاد، وهذا مذهل لفريق يخطط لكل شيء."
+                "en": "Then we make one short animation for the training, so nobody has to follow her live.",
+                "ar": "إذن نصنع للتدريب رسمًا متحركًا واحدًا قصيرًا، حتى لا يضطر أحد إلى متابعتها مباشرة."
             },
             {
                 "who": "B",
-                "en": "It is. The artwork came first and the script last, and nobody planned either.",
-                "ar": "هو كذلك. العمل الفني جاء أولًا والنص أخيرًا، ولم يخطط أحد لأي منهما."
+                "en": "Good. And they sold the old equipment at auction, which is astonishing for a team that plans everything. The artwork came first and the script last, and nobody planned either.",
+                "ar": "جيد. وباعوا المعدات القديمة في مزاد، وهذا مذهل لفريق يخطط لكل شيء. العمل الفني جاء أولًا والنص أخيرًا، ولم يخطط أحد لأي منهما."
             }
         ]
     },
@@ -278,7 +278,7 @@ export const C1U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the other one, the man from the flat over the bay, works with the tide as his clock.",
-                "ar": "والآخر، الرجل الذي يعمل من شقة فوق خليج، ساعته المد والجزر."
+                "ar": "والآخر، الرجل الذي يعمل من شقة فوق الخليج، ساعته المد والجزر."
             },
             {
                 "who": "B",
