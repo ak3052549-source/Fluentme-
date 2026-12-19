@@ -34,8 +34,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Which is not the number the board will quote.",
-                "ar": "وهو ليس الرقم الذي سيقتبسه المجلس."
+                "en": "Neither number is the one the board will quote.",
+                "ar": "ولا رقم منهما هو الذي سيقتبسه المجلس."
             },
             {
                 "who": "A",
@@ -90,7 +90,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A fraction of the third table repeats the second, and nobody noticed.",
-                "ar": "جزء من الجدول الثالث يكرّر جزءًا من الجدول الثاني."
+                "ar": "جزء من الجدول الثالث يكرّر جزءًا من الجدول الثاني، ولم يلاحظ أحد ذلك."
             },
             {
                 "who": "B",
@@ -99,8 +99,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Where does the writer initiate the argument? The first sentence is its marker.",
-                "ar": "أين يبدأ الكاتب الحجة؟ الجملة الأولى هي علامتها."
+                "en": "Where does the writer begin the argument? The first sentence is its marker.",
+                "ar": "أين تبدأ الكاتبة الحجة؟ الجملة الأولى هي علامتها."
             },
             {
                 "who": "B",
@@ -123,8 +123,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then tell me where the argument stops holding together.",
-                "ar": "إذن أخبريني أين يتوقف الاستدلال عن التماسك."
+                "en": "Then tell me where the argument I initiated stops holding together.",
+                "ar": "إذن أخبريني أين يتوقف الاستدلال الذي بدأته عن التماسك."
             },
             {
                 "who": "A",
@@ -158,13 +158,13 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The second report repeats itself, so the fault is in the brief.",
-                "ar": "التقرير الثاني يكرّر ذلك، فالعيب في التكليف."
+                "en": "The second report repeats itself, but the brief is not what did it.",
+                "ar": "التقرير الثاني يكرّر ذلك، لكن العيب ليس في التكليف."
             },
             {
                 "who": "B",
-                "en": "The second report doubled in length, literally, and the third does likewise; I can show you both tables.",
-                "ar": "التقرير الثاني تضاعف طولًا، حرفيًا، والثالث يفعل الأمر نفسه؛ أستطيع أن أُظهر لك الجدولين."
+                "en": "The second report doubled in length, literally, and the third does likewise; I can show you the figures for both.",
+                "ar": "التقرير الثاني تضاعف طولًا، حرفيًا، والثالث يفعل الأمر نفسه؛ أستطيع أن أُظهر لك أرقام كليهما."
             },
             {
                 "who": "A",
@@ -174,7 +174,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "An occasional repetition is style. Mine was frequent.",
-                "ar": "التكرار من حين لآخر أسلوب. وتكراري كان متكررًا."
+                "ar": "التكرار من حين لآخر أسلوب. وتكراري لم يكن عارضًا."
             },
             {
                 "who": "A",
@@ -193,13 +193,13 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I answered it late because the answer is uncomfortable.",
-                "ar": "أجبت متأخرًا لأن الجواب غير مريح."
+                "en": "I answered it at the end because the answer is uncomfortable.",
+                "ar": "أجبت عنها في النهاية لأن الجواب غير مريح."
             },
             {
                 "who": "A",
-                "en": "A well-known name is on the cover.",
-                "ar": "اسم معروف على الغلاف."
+                "en": "A well-known name is on the cover, and he did not write the sections.",
+                "ar": "اسم معروف على الغلاف، وهو لم يكتب الأقسام."
             },
             {
                 "who": "B",
@@ -252,13 +252,13 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is why the claim persists to the end, and the summary cannot drop it.",
-                "ar": "ولهذا تلازم الدعوى النص إلى النهاية، ولا يستطيع الملخّص إسقاطها."
+                "en": "The claim persists to the end, which is why the summary cannot drop it.",
+                "ar": "تلازم الدعوى النص إلى النهاية، ولهذا لا يستطيع الملخّص إسقاطها."
             },
             {
                 "who": "A",
                 "en": "The first quotation bolsters the claim; the second undoes it.",
-                "ar": "ولهذا يعلن النص نتيجة تنفيها أرقامه."
+                "ar": "الاقتباس الأول يعزّز الدعوى، والثاني يبطلها."
             },
             {
                 "who": "B",
@@ -272,13 +272,13 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One example cannot carry that claim.",
-                "ar": "مثال واحد لا يحمل ذلك الادعاء."
+                "en": "One example cannot carry the conclusion.",
+                "ar": "مثال واحد لا يحمل النتيجة."
             },
             {
                 "who": "A",
-                "en": "The writer's intervention comes in the last paragraph.",
-                "ar": "تدخل الكاتبة يأتي في الفقرة الأخيرة."
+                "en": "The intervention comes only at the end, where she stops reporting.",
+                "ar": "التدخّل لا يأتي إلا في النهاية، حيث تتوقف عن التقرير."
             },
             {
                 "who": "B",
