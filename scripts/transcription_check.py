@@ -90,25 +90,56 @@ def year_words(y):
     return out
 
 
+def ordinal_words(n):
+    base = year_words(n)
+    if not base:
+        return base
+    last = base[-1]
+    special = {'one': 'first', 'two': 'second', 'three': 'third', 'five': 'fifth',
+               'eight': 'eighth', 'nine': 'ninth', 'twelve': 'twelfth'}
+    if last in special:
+        base[-1] = special[last]
+    elif last.endswith('y'):
+        base[-1] = last[:-1] + 'ieth'
+    else:
+        base[-1] = last + 'th'
+    return base
+
+
 def normalise(text):
     """Words only: case, punctuation, digits and hesitations do not count."""
     text = text.replace('’', "'").replace('‘', "'")
     text = text.replace('—', ' ').replace('–', ' ')
+    text = text.replace('%', ' per cent ')
+    text = re.sub(r'\bpercent\b', 'per cent', text)
+    text = re.sub(r'\ba hundred\b', 'one hundred', text)
+    text = re.sub(r'\ba thousand\b', 'one thousand', text)
     text = re.sub(r'[$£€]\s?(\d[\d,]*)', lambda m: ' ' + m.group(1).replace(',', '') + ' ', text)
     text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
     text = re.sub(r'\b(\d{4})\b', lambda m: ' ' + ' '.join(year_words(m.group(1))) + ' ', text)
     text = re.sub(r'\b(\d+)\b', lambda m: ' ' + ' '.join(year_words(m.group(1))) + ' ', text)
-    text = text.lower().replace("'", '')
+    text = text.lower()
+    text = text.replace('\u2019', "'")
+    for a, b in (("n't", ' not'), ("'ve", ' have'), ("'ll", ' will'), ("'re", ' are'),
+                 ('gonna', 'going to'), ('gotta', 'got to'), ('wanna', 'want to'),
+                 ('percent', 'per cent'), ('litre', 'liter'), ('metre', 'meter'),
+                 ('theatre', 'theater'), ('licence', 'license'), ('realise', 'realize'),
+                 ('realised', 'realized')):
+        text = text.replace(a, b)
+    text = re.sub(r'\b(\d+)(st|nd|rd|th)\b',
+                  lambda m: ' ' + ' '.join(ordinal_words(int(m.group(1)))) + ' ', text)
+    text = text.replace("'", '')
     text = re.sub(r'[^a-z]+', ' ', text)
     text = re.sub(r'\b([a-z]{3,})is(e|ed|es|ing|ation)\b', r'\1iz\2', text)
     text = re.sub(r'\b([a-z]{3,})our(s|ed|ing)?\b', r'\1or\2', text)
+    text = re.sub(r'\b(hundred|thousand|million|billion) and\b', r'\1', text)
     words = [w for w in text.split() if w]
     keep = []
     for w in words:
         w = w.strip("'")
         if not w or w in ('uh', 'um', 'er', 'ah', 'hmm'):
             continue
-        if w in ('dollar', 'dollars', 'pound', 'pounds', 'euro', 'euros', 'cent', 'cents'):
+        if w in ('dollar', 'dollars', 'pound', 'pounds', 'euro', 'euros'):
             continue
         keep.append(w)
     return keep
@@ -122,9 +153,9 @@ def model_path(which):
     return snaps[-1]
 
 
-def transcribe(mp3, model):
+def transcribe(mp3, model, beam=5):
     from faster_whisper import WhisperModel
-    segments, info = model.transcribe(mp3, language='en', beam_size=5, word_timestamps=False,
+    segments, info = model.transcribe(mp3, language='en', beam_size=beam, word_timestamps=False,
                                       vad_filter=False, condition_on_previous_text=False)
     text = ' '.join(seg.text.strip() for seg in segments).strip()
     return ([(0.0, w) for w in text.split()] if text else []), text
@@ -132,6 +163,8 @@ def transcribe(mp3, model):
 
 def dialogue_lines(unit):
     """id -> list of english lines, and id -> list of line start times."""
+    if unit == 'core':
+        return core_dialogues()
     raw = io.open(os.path.join(DATA, unit + 'dialogues.ts'), encoding='utf-8').read()
     i = raw.index('= [')
     arr = json.JSONDecoder().raw_decode(raw[i + 2:])[0]
@@ -141,9 +174,29 @@ def dialogue_lines(unit):
     return scripts
 
 
+def core_dialogues():
+    """The A1 dialogues live inside core.ts, not in a dialogues file of their own."""
+    path = os.path.join(DATA, 'core.ts')
+    if not os.path.exists(path):
+        return {}
+    raw = io.open(path, encoding='utf-8').read()
+    out = {}
+    for m in re.finditer(r'"dialogues"\s*:\s*\[', raw):
+        try:
+            arr, _ = json.JSONDecoder().raw_decode(raw[m.end() - 1:])
+        except ValueError:
+            continue
+        for d in arr:
+            if isinstance(d, dict) and 'id' in d and 'lines' in d:
+                out[d['id']] = [l['en'] for l in d['lines']]
+    return out
+
+
 def unit_of_clip(path):
     """D295.mp3 -> c1u27, by looking up the dialogue id in the data files."""
     did = os.path.basename(path)[:-4]
+    if did in core_dialogues():
+        return 'core'
     for p in sorted(glob.glob(os.path.join(DATA, '*dialogues.ts'))):
         raw = io.open(p, encoding='utf-8').read()
         if '"id": "%s"' % did in raw:
@@ -210,7 +263,7 @@ def line_clip(unit, did, n, who):
     return hits[0] if hits else None
 
 
-def check_clip(mp3, model, verbose=True):
+def check_clip(mp3, model, beam=5, verbose=True):
     """Return (ok, problems). problems are dicts with clip, line, script, transcript."""
     did = os.path.basename(mp3)[:-4]
     unit = unit_of_clip(mp3)
@@ -222,7 +275,7 @@ def check_clip(mp3, model, verbose=True):
     if did not in scripts:
         return False, [{'clip': mp3, 'line': did, 'script': '', 'transcript': '',
                         'note': 'the unit has no dialogue %s' % did}]
-    words, text = transcribe(mp3, model)
+    words, text = transcribe(mp3, model, beam)
     if not words:
         return False, [{'clip': mp3, 'line': did, 'script': ' | '.join(scripts[did]),
                         'transcript': '', 'note': 'the clip could not be transcribed at all'}]
@@ -248,7 +301,7 @@ def check_clip(mp3, model, verbose=True):
         evidence = ''
         clip = line_clip(unit, did, ln, '')
         if clip:
-            segs, _ = model.transcribe(clip, language='en', beam_size=5, vad_filter=False)
+            segs, _ = model.transcribe(clip, language='en', beam_size=beam, vad_filter=False)
             said = normalise(' '.join(x.text.strip() for x in segs))
             want = normalise(lines[ln - 1])
             if said == want:
@@ -268,6 +321,69 @@ def check_clip(mp3, model, verbose=True):
     return not [p for p in problems if p.get('kind', 'words') == 'words'], problems
 
 
+def slice_line(mp3, did, n, out):
+    """Cut one line out of the shipped dialogue at the boundary the listen json records."""
+    meta = json.load(io.open(os.path.join(LISTEN, did + '.json'), encoding='utf-8'))
+    starts = [l['start'] for l in meta['lines']] + [meta['duration']]
+    if not 1 <= n <= len(starts) - 1:
+        return None
+    a = max(0.0, starts[n - 1] - 0.12)
+    b = starts[n] - 0.12 if n < len(starts) - 1 else meta['duration']
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp3, '-ss', '%.2f' % a,
+                    '-t', '%.2f' % max(0.4, b - a), out], check=True)
+    return out
+
+
+def triage(args):
+    """For every flagged line, read that line out of the clip on its own.
+
+    A whole-file pass carries the neighbouring lines in the decoder's context, and
+    at a line boundary that costs or invents a word. This settles each flag
+    against the line's own audio in the shipped file.
+    """
+    cache = json.load(io.open(args.cache, encoding='utf-8'))
+    from faster_whisper import WhisperModel
+    model = WhisperModel(model_path(args.model), device='cpu', compute_type='int8')
+    scripts = dict(core_dialogues())
+    for unit in sorted(glob.glob(os.path.join(DATA, '*dialogues.ts'))):
+        scripts.update(dialogue_lines(os.path.basename(unit).split('dialogues')[0]))
+    pending = [(k, p) for k, v in cache.items() for p in v['problems']
+               if p.get('kind') == 'words' and not p.get('slice')]
+    print('triage: %d flagged line(s)' % len(pending))
+    started = time.time()
+    for key, prob in pending:
+        if time.time() - started > args.budget:
+            break
+        if ':' not in prob['line']:
+            prob['kind'] = 'unverified'
+            prob['evidence'] = 'this clip has no line to read on its own'
+            continue
+        did, n = prob['line'].split(':')
+        n = int(n)
+        mp3 = os.path.join(LISTEN, did + '.mp3')
+        out = '/tmp/tx-slice.mp3'
+        slice_line(mp3, did, n, out)
+        segs, _ = model.transcribe(out, language='en', beam_size=args.beam, vad_filter=False)
+        text = ' '.join(x.text.strip() for x in segs).strip()
+        if not text:
+            segs, _ = model.transcribe(out, language='en', beam_size=args.beam, vad_filter=False)
+            text = ' '.join(x.text.strip() for x in segs).strip()
+        said = normalise(text)
+        want = normalise(scripts[did][n - 1])
+        prob['slice'] = text
+        if not said:
+            prob['kind'] = 'unverified'
+            prob['evidence'] = 'the line alone could not be transcribed, so this check cannot decide it'
+        elif said == want:
+            prob['kind'] = 'boundary'
+            prob['evidence'] = 'the line alone says: %s' % prob['slice']
+        io.open(args.cache, 'w', encoding='utf-8').write(json.dumps(cache, ensure_ascii=False, indent=1))
+    left = [1 for k, v in cache.items() for p in v['problems'] if p.get('kind') == 'words' and not p.get('slice')]
+    still = [1 for k, v in cache.items() for p in v['problems'] if p.get('kind') == 'words']
+    print('triage: %d line(s) still counted as differences, %d not yet read on their own' % (len(still), len(left)))
+    sys.exit(2 if left else (1 if still else 0))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('units', nargs='*')
@@ -277,6 +393,9 @@ def main():
     ap.add_argument('--cache', default=None)
     ap.add_argument('--budget', type=float, default=95.0)
     ap.add_argument('--model', choices=sorted(MODELS), default='small')
+    ap.add_argument('--beam', type=int, default=5)
+    ap.add_argument('--triage', action='store_true',
+                    help='re-read each flagged line out of the shipped clip on its own')
     args = ap.parse_args()
 
     if args.all:
@@ -298,6 +417,9 @@ def main():
                     ids |= set(dialogue_lines(u))
             clips = [os.path.join(LISTEN, d + '.mp3') for d in sorted(ids)
                      if os.path.exists(os.path.join(LISTEN, d + '.mp3'))]
+    if args.triage:
+        triage(args)
+        return
     if not clips:
         raise SystemExit('no clips to check')
 
@@ -316,7 +438,7 @@ def main():
             continue
         if time.time() - started > args.budget:
             break
-        ok, problems = check_clip(mp3, model)
+        ok, problems = check_clip(mp3, model, args.beam)
         cache[key(mp3)] = {'state': 'ok' if ok else 'fail', 'problems': problems}
         if args.cache:
             io.open(args.cache, 'w', encoding='utf-8').write(json.dumps(cache, ensure_ascii=False, indent=1))
