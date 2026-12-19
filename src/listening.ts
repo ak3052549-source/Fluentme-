@@ -206,11 +206,11 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D249: [
         { q: "What did the committee see as the first problem?", options: ["The trial began before the committee met.", "The consent form was much too long to read.", "The samples were kept in a locked room.", "The sponsor wrote the abstract without the committee."], answer: 0, why: "\"The clinical trial started before this committee ever met, and that is the first thing wrong.\"" },
         { q: "What was measured and what was not?", options: ["Effectiveness was measured and the harm was not.", "The harm was measured and the cost was not.", "Nothing was measured.", "Both were measured twice."], answer: 0, why: "\"They measured effectiveness and left the harm unmeasured.\"" },
-        { q: "Who does the protocol bind?", options: ["The researcher, not the sponsor.", "The sponsor, not the researcher.", "Both of them.", "Neither of them."], answer: 0, why: "\"The protocol binds us and leaves the sponsor free, which is the second problem.\"" },
+        { q: "Who does the protocol bind?", options: ["The researcher, not the sponsor.", "The sponsor, not the researcher.", "Both of them.", "Neither of them."], answer: 0, why: "\"The protocol binds us and leaves the sponsor free, which is another problem.\"" },
     ],
     D250: [
         { q: "In Listening 2, who was told to remove two rows?", options: ["The analyst.", "The sponsor.", "The participant.", "The chair."], answer: 0, why: "\"The sponsor's office told the analyst to take two rows out.\"" },
-        { q: "What caused distress nobody expected?", options: ["The interview.", "The samples.", "The abstract.", "The consent form."], answer: 0, why: "\"The second one, and the interview left distress nobody had planned for.\"" },
+        { q: "What caused distress nobody expected?", options: ["The interview.", "The samples.", "The abstract.", "The consent form."], answer: 0, why: "\"The second one, and the first interview left distress nobody had planned for.\"" },
         { q: "Who carries the benefit?", options: ["The sponsor.", "The second group.", "The committee.", "The analyst."], answer: 0, why: "\"Then the sponsor takes the benefit and carries none of the harm.\"" },
     ],
     D251: [

@@ -2,8 +2,8 @@
 export const C1U12_EXAM = [
     {
         "kind": "word",
-        "prompt": "The consent record is the only thing that protects the participants' ___.",
-        "q": "The consent record is the only thing that protects the participants' ___.",
+        "prompt": "Without the consent record, the participants' ___ would rest on nothing.",
+        "q": "Without the consent record, the participants' ___ would rest on nothing.",
         "options": [
             "autonomy",
             "equality",
@@ -15,8 +15,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The review names the ___ of the night shift in the second section.",
-        "q": "The review names the ___ of the night shift in the second section.",
+        "prompt": "The second group's treatment is called ___ in the report's second section.",
+        "q": "The second group's treatment is called ___ in the report's second section.",
         "options": [
             "exploitation",
             "documentation",
@@ -28,8 +28,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "Neither depot ___ to the safety code, and both knew it.",
-        "q": "Neither depot ___ to the safety code, and both knew it.",
+        "prompt": "Both sites knew they had not ___ to the consent rules.",
+        "q": "Both sites knew they had not ___ to the consent rules.",
         "options": [
             "adhered",
             "entitled",
@@ -41,8 +41,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The second hall could ___ only half the guests.",
-        "q": "The second hall could ___ only half the guests.",
+        "prompt": "The hall could ___ no more than half of the group.",
+        "q": "The hall could ___ no more than half of the group.",
         "options": [
             "accommodate",
             "accomplish",
@@ -54,8 +54,8 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The contract does not ___ out who owns the equipment.",
-        "q": "The contract does not ___ out who owns the equipment.",
+        "prompt": "Nothing in the contract ___ out who may dispose of the equipment.",
+        "q": "Nothing in the contract ___ out who may dispose of the equipment.",
         "options": [
             "spell",
             "opt",
@@ -156,7 +156,7 @@ export const C1U12_EXAM = [
         "prompt": "In Listening 2, who was told to remove two rows?",
         "options": [
             "The analyst.",
-            "The sponsor.",
+            "The second site.",
             "The participant.",
             "The chair."
         ],
@@ -167,7 +167,7 @@ export const C1U12_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, where should the promise be written?",
+        "prompt": "In Listening 3, where should the statement that leaving costs nothing be written?",
         "options": [
             "In the second paragraph.",
             "In the last paragraph.",

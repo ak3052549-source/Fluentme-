@@ -14,13 +14,13 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the order of the two events is the first line of the report.",
-                "ar": "إذن ترتيب الحدثين هو أول سطر في التقرير."
+                "en": "Then the report opens with the order of the two events.",
+                "ar": "إذن يفتتح التقرير بترتيب الحدثين."
             },
             {
                 "who": "A",
-                "en": "Those in the experimental arm heard less than the control arm did, and nobody wrote down why.",
-                "ar": "من كانوا في المجموعة التجريبية سمعوا أقل مما سمعت مجموعة الضبط، ولم يكتب أحد السبب."
+                "en": "Those in the experimental arm were told less than the control arm was, and nobody wrote down why.",
+                "ar": "أُخبر من كانوا في المجموعة التجريبية بأقل مما أُخبرت به مجموعة الضبط، ولم يكتب أحد السبب."
             },
             {
                 "who": "B",
@@ -39,8 +39,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two were, and they claim the harm is confined to a single group.",
-                "ar": "اثنان، ويزعمون أن الضرر محصور في مجموعة واحدة."
+                "en": "Two were, and the investigators claim the harm is confined to a single group.",
+                "ar": "اثنان، ويؤكد المحققون أن الضرر محصور في مجموعة واحدة."
             },
             {
                 "who": "B",
@@ -55,7 +55,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then what was measured?",
-                "ar": "إذن ما الذي قيس؟"
+                "ar": "إذن ما الذي قيس، إن لم يُكتب شيء؟"
             },
             {
                 "who": "A",
@@ -79,18 +79,18 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Each participant is entitled by the letter to see the findings.",
-                "ar": "لكل مشارك، بموجب النص، حق رؤية النتائج."
+                "en": "Each participant is entitled by the letter of the protocol to see the findings.",
+                "ar": "لكل مشارك، بموجب نص البروتوكول، حق رؤية النتائج."
             },
             {
                 "who": "B",
-                "en": "Then send them to all of them, not only to those who ask.",
-                "ar": "إذن أرسليها إلى كلهم، لا إلى من يطلب فقط."
+                "en": "Then send the findings to every one of them, not only to those who ask.",
+                "ar": "إذن أرسلي النتائج إلى كلهم، لا إلى من يطلب فقط."
             },
             {
                 "who": "A",
-                "en": "The protocol binds us and leaves the sponsor free, which is the second problem.",
-                "ar": "البروتوكول يلزمنا ويترك الجهة الراعية حرة، وهذه هي المشكلة الثانية."
+                "en": "The protocol binds us and leaves the sponsor free, which is another problem.",
+                "ar": "البروتوكول يلزمنا ويترك الجهة الراعية حرة، وهذه مشكلة أخرى."
             },
             {
                 "who": "B",
@@ -104,8 +104,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And bring it to the committee before the sponsor sees it.",
-                "ar": "وأحضريه إلى المجلس قبل أن تراه الجهة الراعية."
+                "en": "And bring it to the full committee before the sponsor sees it.",
+                "ar": "وأحضريه إلى المجلس كله قبل أن تراه الجهة الراعية."
             }
         ]
     },
@@ -158,8 +158,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The second one, and the interview left distress nobody had planned for.",
-                "ar": "الثانية، والمقابلة تركت ضيقًا لم يخطط له أحد."
+                "en": "The second one, and the first interview left distress nobody had planned for.",
+                "ar": "الثانية، والمقابلة الأولى تركت ضيقًا لم يخطط له أحد."
             },
             {
                 "who": "B",
@@ -173,8 +173,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the people who were never asked are the ones who were harmed.",
-                "ar": "إذن من لم يُسألوا هم من وقع عليهم الضرر."
+                "en": "Then the people who were never asked for consent are the ones who were harmed.",
+                "ar": "إذن من لم يُسأل عن الموافقة هم من وقع عليهم الضرر."
             },
             {
                 "who": "A",
@@ -188,8 +188,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Some were, and the form they signed never mentioned a second interview.",
-                "ar": "بعضهم خرج، والنموذج الذي وقّعوه لم يذكر مقابلة ثانية."
+                "en": "Some did, and the form they signed never mentioned a second interview.",
+                "ar": "نعم، بعضهم خرج، والنموذج الذي وقّعوه لم يذكر مقابلة ثانية."
             },
             {
                 "who": "B",
@@ -203,8 +203,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Who removed the rows?",
-                "ar": "من حذف الصفوف؟"
+                "en": "Who had the rows removed?",
+                "ar": "من أمر بحذف الصفوف؟"
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And what the team accomplished was exactly what the protocol asked, nothing more.",
-                "ar": "وما أنجزه الفريق هو بالضبط ما طلبه البروتوكول، لا أكثر."
+                "en": "And what the team accomplished in the lab was exactly what the protocol asked, nothing more.",
+                "ar": "وما أنجزه الفريق في المختبر هو بالضبط ما طلبه البروتوكول، لا أكثر."
             },
             {
                 "who": "A",
@@ -252,13 +252,13 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "They classified it as low risk, and that is hard to believe now.",
-                "ar": "صنّفوه كمنخفض الخطر، ويصعب تصديق ذلك الآن."
+                "en": "Ten years of storage and no line about it; nobody would classify that as low risk now.",
+                "ar": "عشر سنوات من الحفظ ولا سطر عنه؛ ولا أحد يصنّف ذلك منخفض الخطر الآن."
             },
             {
                 "who": "A",
-                "en": "A comprehensive account was what they asked for, and they got a page.",
-                "ar": "سرد شامل هو ما طلبوه، فحصلوا على صفحة."
+                "en": "A comprehensive account was what the participants asked for, and they got a page.",
+                "ar": "سرد شامل هو ما طلبه المشاركون، فحصلوا على صفحة."
             },
             {
                 "who": "B",
