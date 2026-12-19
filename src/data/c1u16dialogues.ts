@@ -34,8 +34,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A table tells him nothing either; I want the hour and the case.",
-                "ar": "الجدول لا يقول له شيئًا أيضًا؛ أريد الساعة والحالة."
+                "en": "A table tells him nothing; I want the hour and the case.",
+                "ar": "الجدول لا يقول له شيئًا؛ أريد الساعة والحالة."
             },
             {
                 "who": "A",
@@ -64,8 +64,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the record will show the two outstanding weeks and the ordinary ones beside them.",
-                "ar": "إذن سيظهر السجل الأسبوعين المتميزين والعادية إلى جانبهما."
+                "en": "Then the record will show two outstanding weeks and the ordinary ones beside them.",
+                "ar": "إذن سيظهر السجل أسبوعين متميزين والعادية إلى جانبهما."
             },
             {
                 "who": "A",
@@ -119,7 +119,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The second case came out efficiently and the first did not, and the file shows both.",
-                "ar": "أُنجزت الحالة الثانية بكفاءة والأولى لم تُنجز، والملف يظهر الاثنين."
+                "ar": "أُنجزت الحالة الثانية بكفاءة والأولى لم تُنجز بكفاءة، والملف يظهر الاثنين."
             },
             {
                 "who": "B",
@@ -134,7 +134,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The audit closed a week early, and willingness is what did it.",
-                "ar": "أُغلق التدقيق قبل أسبوع، والاستعداد هو ما فعل ذلك."
+                "ar": "أُغلق التدقيق قبل أسبوع، وإنما فعله الاستعداد."
             },
             {
                 "who": "A",
@@ -164,7 +164,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I am passionate about the work and I have been quiet about the credit.",
-                "ar": "أنا شغوف بالعمل ولم أطالب بالفضل."
+                "ar": "أنا شغوف بالعمل وكنت صامتًا عن الفضل."
             },
             {
                 "who": "A",
@@ -262,8 +262,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then we size it up together and only then write.",
-                "ar": "إذن نقدّر الحالة معًا، وبعد ذلك فقط نكتب."
+                "en": "Then we size the case up together and only then write.",
+                "ar": "إذن نقدّر الحالة معًا، ولا نكتب إلا بعد ذلك."
             },
             {
                 "who": "A",
