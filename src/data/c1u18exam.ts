@@ -134,7 +134,7 @@ export const C1U18_EXAM = [
             "One layer.",
             "One office.",
             "One budget.",
-            "One manager."
+            "One deputy."
         ],
         "answer": 0,
         "listenIndex": 1,

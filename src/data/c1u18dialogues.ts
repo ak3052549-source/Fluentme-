@@ -9,8 +9,8 @@ export const C1U18_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "From 1 June the merger is live, and the two desks will be run as one from that day.",
-                "ar": "من 1 يونيو يصبح الاندماج ساريًا، ويُدار مكتبا الدعم كمكتب واحد من ذلك اليوم."
+                "en": "From 1 June the merger is live, and the two desks will be run by one head from that day.",
+                "ar": "من 1 يونيو يصبح الاندماج ساريًا، ويُدار مكتبا الدعم برئيسة واحدة من ذلك اليوم."
             },
             {
                 "who": "B",
@@ -65,12 +65,12 @@ export const C1U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "What makes it work, the chart or the people?",
-                "ar": "ما الذي ينجح به هذا، المخطط أم الناس؟"
+                "ar": "ما الذي يجعله ينجح، المخطط أم الناس؟"
             },
             {
                 "who": "A",
-                "en": "Cooperation between the two desks, not the chart, and the old rules stay in force six months so nobody has to relearn on Monday.",
-                "ar": "التعاون بين مكتبَي الدعم، لا المخطط، والقواعد القديمة تبقى نافذة ستة أشهر فلا يضطر أحد لإعادة التعلم يوم الاثنين."
+                "en": "No chart stimulates cooperation; the two desks do, and the old rules stay in force six months so nobody has to relearn on Monday.",
+                "ar": "لا مخطط يحفز التعاون؛ بل المكتبان، والقواعد القديمة تبقى نافذة ستة أشهر فلا يضطر أحد لإعادة التعلم يوم الاثنين."
             },
             {
                 "who": "B",
@@ -79,8 +79,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "One thing slipped: moving the second office's files lost a month when a second problem came up.",
-                "ar": "أمر واحد تأخر: نقل ملفات مكتب الدعم الثاني خسر شهرًا حين ظهرت مشكلة ثانية."
+                "en": "One thing slipped: moving the second office's files lost a month, so the single record lands in August, not July.",
+                "ar": "أمر واحد تأخر: نقل ملفات مكتب الدعم الثاني خسر شهرًا، فيحل السجل الموحد في أغسطس لا يوليو."
             },
             {
                 "who": "B",
@@ -99,13 +99,13 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And when does the old desk close?",
-                "ar": "ومتى يُغلق مكتب الدعم القديم؟"
+                "en": "One system from June, and the expansion waits until January.",
+                "ar": "نظام واحد من يونيو، والتوسع ينتظر حتى يناير."
             },
             {
                 "who": "B",
-                "en": "Over two months, and the last day is public. Moving to one system will be gradual and ends in December.",
-                "ar": "على مدى شهرين، ويومه الأخير معلن. والانتقال إلى نظام واحد سيكون متدرجًا وينتهي في ديسمبر."
+                "en": "Moving to one system will be gradual and will end in December.",
+                "ar": "الانتقال إلى نظام واحد سيكون متدرجًا وينتهي في ديسمبر."
             }
         ]
     },
@@ -148,8 +148,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "They move once and then stay put. Whatever the memo says, this change is gradual and will not be instant.",
-                "ar": "تتحرك مرة ثم تبقى كما هي. وأيًا كان ما يقوله التعميم، هذا التغيير متدرج ولن يكون فوريًا."
+                "en": "They move once and then stay put. Whatever the briefing says, this change is gradual and will not be instant.",
+                "ar": "تتحرك مرة ثم تبقى كما هي. وأيًا كان ما تقوله الإحاطة، هذا التغيير متدرج ولن يكون فوريًا."
             },
             {
                 "who": "B",
@@ -178,8 +178,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Because the system is sophisticated, not because people resist it, and the board is inclined to leave the second office open.",
-                "ar": "لأن النظام متطور، لا لأن الناس يقاومون، والمجلس يميل إلى ترك مكتب الدعم الثاني مفتوحًا."
+                "en": "Because the system is sophisticated, not because people resist it. The board is inclined to leave the second office open.",
+                "ar": "لأن النظام متطور، لا لأن الناس يقاومون. والمجلس يميل إلى ترك مكتب الدعم الثاني مفتوحًا."
             },
             {
                 "who": "B",
@@ -237,13 +237,13 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "So the page says the merger is 1 June and integration runs to December.",
-                "ar": "إذن تقول الصفحة إن الاندماج في 1 يونيو والدمج يستمر إلى ديسمبر."
+                "en": "So the page says the merger is 1 June and the integration is progressive, running to December.",
+                "ar": "إذن تقول الصفحة إن الاندماج في 1 يونيو والدمج متدرج ويستمر إلى ديسمبر."
             },
             {
                 "who": "B",
-                "en": "Deployment is the second office first, and the first office in July.",
-                "ar": "النشر في مكتب الدعم الثاني أولًا، ثم المكتب الأول في يوليو."
+                "en": "Deployment is the second office first, and then the first office in July.",
+                "ar": "النشر يبدأ بمكتب الدعم الثاني أولًا، ثم يتبعه المكتب الأول في يوليو."
             },
             {
                 "who": "A",
@@ -267,8 +267,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Cooperation is asked for in one sentence, and no chart stimulates it.",
-                "ar": "التعاون يُطلب في جملة واحدة، ولا مخطط يحفزه."
+                "en": "Cooperation is asked for in one sentence, and no chart is expected to produce it.",
+                "ar": "التعاون يُطلب في جملة واحدة، ولا يُنتظر من مخطط أن يحفزه."
             },
             {
                 "who": "B",
@@ -287,8 +287,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The move is progressive and ends in December, and the expansion waits until January.",
-                "ar": "الانتقال متدرج وينتهي في ديسمبر، والتوسع ينتظر حتى يناير."
+                "en": "The move is gradual and ends in December, and the expansion comes in January.",
+                "ar": "الانتقال متدرج وينتهي في ديسمبر، والتوسع يأتي في يناير."
             },
             {
                 "who": "B",
@@ -297,8 +297,8 @@ export const C1U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The old desk is wound down over two months, and the last day is written.",
-                "ar": "مكتب الدعم القديم يُغلق تدريجيًا على مدى شهرين، ويومه الأخير مكتوب."
+                "en": "The old desk is wound down over two months, and the last day is given.",
+                "ar": "مكتب الدعم القديم يُغلق تدريجيًا على مدى شهرين، ويومه الأخير محدد."
             },
             {
                 "who": "B",
