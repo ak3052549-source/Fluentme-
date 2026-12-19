@@ -34,8 +34,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Yes: no images at all inside, only photographs in the appendix.",
-                "ar": "نعم: لا صور داخل الكتاب أصلًا، بل في الملحق فقط."
+                "en": "Yes: no images in the chapters, only photographs in the appendix.",
+                "ar": "نعم: لا صور في الفصول، بل صور فوتوغرافية في الملحق فقط."
             },
             {
                 "who": "A",
@@ -44,8 +44,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Because the painting is the one image it allows itself on the cover, and the verse does the rest of the work.",
-                "ar": "لأن اللوحة هي الصورة الوحيدة التي يسمح بها لنفسه على الغلاف، والبيت يقوم بالباقي."
+                "en": "Because it allows itself one image, on the cover, and the verse there does the rest of the work.",
+                "ar": "لأنه يسمح لنفسه بصورة واحدة، على الغلاف، والبيت هناك يقوم بالباقي."
             },
             {
                 "who": "A",
@@ -85,7 +85,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Chapter two, and the chapter on the fire. Chapter two is superb, and I would give it to a student. It is a terrific piece of reporting and a thin piece of history.",
-                "ar": "الفصل الثاني، وفصل الحريق. الفصل الثاني رائع، وكنت لأعطيه لطالب. إنه عمل صحفي مذهل وتاريخ سطحي."
+                "ar": "الفصل الثاني، وفصل الحريق. الفصل الثاني رائع، وكنت سأعطيه لطالب. إنه عمل صحفي مذهل وتاريخ سطحي."
             },
             {
                 "who": "A",
@@ -184,7 +184,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "For a student with a term to spare, and for nobody in a hurry.",
-                "ar": "لطالب لديه فصل دراسي كامل، ولا لمن هو في عجلة."
+                "ar": "لطالب يمكنه أن يفرّغ فصلًا دراسيًا، ولا لمن هو في عجلة."
             },
             {
                 "who": "A",
@@ -232,8 +232,8 @@ export const C1U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The second half fails to live up to what the first promises, the third chapter excepted.",
-                "ar": "النصف الثاني لا يبلغ ما يعد به الأول، باستثناء الفصل الثالث."
+                "en": "The second half fails to live up to what the first promises, the third chapter, the one on the fire, excepted.",
+                "ar": "النصف الثاني لا يبلغ ما يعد به الأول، باستثناء الفصل الثالث، الذي هو فصل الحريق."
             },
             {
                 "who": "A",

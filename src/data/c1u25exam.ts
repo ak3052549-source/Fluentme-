@@ -155,7 +155,7 @@ export const C1U25_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what does she say is worth doing with the review?",
+        "prompt": "In Listening 3, what does she say the book is worth?",
         "options": [
             "Reading, not quoting.",
             "Quoting, not reading.",
