@@ -59,8 +59,9 @@ def taught_elsewhere():
             continue
         try:
             arr = json.JSONDecoder().raw_decode(raw[i:])[0]
-        except Exception:
-            continue
+        except Exception as e:
+            raise SystemExit('c1_coverage_test: %s will not parse: %s'
+                             % (os.path.basename(path), e))
         for card in arr:
             if isinstance(card, dict) and 'pos' in card and 'en' in card:
                 seen.add(card['en'].strip().lower())

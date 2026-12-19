@@ -29,6 +29,8 @@ def main():
     for unit in UNITS:
         path = os.path.join(ROOT, 'src/data/%s.ts' % unit.lower())
         if not os.path.exists(path):
+            bad.append('%s: listed unit has no card file at %s'
+                       % (unit, os.path.relpath(path, ROOT)))
             continue
         cards = M.arr(path)
         try:

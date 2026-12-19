@@ -35,6 +35,19 @@ DOC = os.path.join(ROOT, 'docs/gloss-synonyms.md')
 LOOK = os.path.join(ROOT, 'docs/gloss-lookalikes.md')
 
 
+
+
+def is_card_file(name):
+    """True for the 114 unit card files, decided by the name and not by a failure.
+
+    A skip decided by an exception is a lie about coverage: the check cannot tell a
+    grammar file from a card file that is broken, so it skipped both, and the green
+    line then covered words it never read. Unit card files are named a1u1.ts,
+    b1u3.ts, c2u14.ts and the legacy u1.ts; every other file is not a card file, and
+    a card file that will not parse stops the check.
+    """
+    return bool(re.match(r'^(?:[abc][0-9]+u[0-9]+|u[0-9]+)\.ts$', name))
+
 def arr(path):
     s = open(path, encoding='utf-8').read()
     i = s.index('= [') + 2
@@ -163,12 +176,14 @@ def main():
     words = []
     for p in sorted(glob.glob(os.path.join(ROOT, 'src/data/*.ts'))):
         name = os.path.basename(p)
-        if name in ('index.ts', 'core.ts', 'drill.ts', 'topics.ts', 'returning.ts'):
+        if not is_card_file(name):
             continue
         try:
             data = arr(p)
-        except Exception:
-            continue
+        except Exception as e:
+            # A file that will not parse used to be skipped, and the check went
+            # green over the words it never read. Not knowing is the failure.
+            raise SystemExit('gloss_unique_test: %s will not parse: %s' % (name, e))
         for w in data:
             if isinstance(w, dict) and w.get('en') and w.get('ar'):
                 words.append(w)

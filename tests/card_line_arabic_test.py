@@ -31,12 +31,13 @@ def load(path):
 
 
 def main():
-    pairs, bad = 0, []
+    pairs, bad, skipped = 0, [], []
     for n in range(1, 41):
         unit = 'b2u%d' % n
         cards_path = os.path.join(DATA, unit + '.ts')
         dial_path = os.path.join(DATA, unit + 'dialogues.ts')
         if not os.path.exists(cards_path) or not os.path.exists(dial_path):
+            skipped.append(unit)
             continue
         lines = {}
         for d in load(dial_path):
@@ -52,6 +53,9 @@ def main():
                                % (unit, i, card.get('en'), loc))
     for row in bad:
         print('FAIL ' + row)
+    if skipped:
+        print('card_line_arabic_test: %d unit(s) not read, no cards or no dialogue script: %s'
+              % (len(skipped), ', '.join(skipped)))
     print('card_line_arabic_test: %d shared sentence(s), %d disagree' % (pairs, len(bad)))
     return 1 if bad else 0
 

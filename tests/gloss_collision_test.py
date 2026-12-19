@@ -27,10 +27,11 @@ ROW = re.compile(r'"([^"]+)"\s*:\s*"([^"]*)"')
 
 
 def main():
-    bad = []
+    bad, missing = [], []
     for n in range(1, 41):
         path = os.path.join(LANG, 'b2u%d.ts' % n)
         if not os.path.exists(path):
+            missing.append('b2u%d' % n)
             continue
         seen = {}
         for cid, gloss in ROW.findall(io.open(path, encoding='utf-8').read()):
@@ -41,8 +42,10 @@ def main():
                 bad.append(('B2U%d' % n, seen[g], cid, g))
             else:
                 seen[g] = cid
+    if missing:
+        print('gloss_collision_test: %d unit(s) not read, no Arabic layer file: %s'
+              % (len(missing), ', '.join(missing)))
     if bad:
-        print('gloss_collision_test: %d pair(s) of cards sharing one gloss' % len(bad))
         for unit, a, b, g in bad[:40]:
             print('  %s: %s and %s are both %r' % (unit, a, b, g))
         return 1

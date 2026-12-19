@@ -201,8 +201,11 @@ def check_exam(n, ids, seen_prompts, seen_whys):
     boxes = 2
     try:
         boxes = len(load_export(DATA / ('b2u%d.ts' % n), 'B2U%d_PATTERNS' % n))
-    except Exception:
-        pass
+    except Exception as e:
+        # Assuming two boxes when the export will not load is how a unit with one
+        # box passed as a unit with two. Not knowing is the failure.
+        fail('B2U%d: the PATTERNS export will not load, so the box count is unknown: %s'
+             % (n, e))
     single = ['word'] * 7 + ['grammar'] * 2 + ['pattern'] * 1 + ['listen'] * 3
     if kinds != standard and not (boxes == 1 and kinds == single):
         fail('B2U%d: exam kinds are %r, expected %r (%d pattern box(es))'

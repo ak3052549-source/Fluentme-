@@ -26,14 +26,29 @@ HIT = re.compile(r'\b[A-Za-z]+iz(?:e|es|ed|ing|ation|ations)\b')
 NOT_AN_ISE_VERB = {'size', 'sizes', 'sized', 'sizing'}
 
 
+
+
+def is_card_file(name):
+    """True for the 114 unit card files, decided by the name and not by a failure.
+
+    A skip decided by an exception is a lie about coverage: the check cannot tell a
+    grammar file from a card file that is broken, so it skipped both, and the green
+    line then covered words it never read. Unit card files are named a1u1.ts,
+    b1u3.ts, c2u14.ts and the legacy u1.ts; every other file is not a card file, and
+    a card file that will not parse stops the check.
+    """
+    return bool(re.match(r'^(?:[abc][0-9]+u[0-9]+|u[0-9]+)\.ts$', name))
+
 def headwords():
     out = set()
     for path in glob.glob(os.path.join(DATA, '*.ts')):
         try:
             s = io.open(path, encoding='utf-8').read()
             arr = json.JSONDecoder().raw_decode(s[s.index('= ') + 2:])[0]
-        except Exception:
-            continue
+        except Exception as e:
+            if not is_card_file(os.path.basename(path)):
+                continue
+            raise SystemExit('spelling_ise_test: %s will not parse: %s' % (os.path.basename(path), e))
         if not isinstance(arr, list):
             continue
         for c in arr:

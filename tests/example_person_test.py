@@ -34,6 +34,19 @@ THIRD_AR = set("""له لها لهم لهن معه معها أمه أمها أب
 HARAKAT = re.compile(r'[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]')
 
 
+
+
+def is_card_file(name):
+    """True for the 114 unit card files, decided by the name and not by a failure.
+
+    A skip decided by an exception is a lie about coverage: the check cannot tell a
+    grammar file from a card file that is broken, so it skipped both, and the green
+    line then covered words it never read. Unit card files are named a1u1.ts,
+    b1u3.ts, c2u14.ts and the legacy u1.ts; every other file is not a card file, and
+    a card file that will not parse stops the check.
+    """
+    return bool(re.match(r'^(?:[abc][0-9]+u[0-9]+|u[0-9]+)\.ts$', name))
+
 def tokens_ar(text):
     return re.findall(r'[\u0621-\u064A]+', HARAKAT.sub('', text or ''))
 
@@ -95,12 +108,12 @@ def main():
         return 0 if ok else 1
     words = []
     for p in sorted(glob.glob(os.path.join(ROOT, 'src/data/*.ts'))):
-        if os.path.basename(p) in ('index.ts', 'core.ts', 'drill.ts', 'topics.ts', 'returning.ts'):
+        if not is_card_file(os.path.basename(p)):
             continue
         try:
             data = arr(p)
-        except Exception:
-            continue
+        except Exception as e:
+            raise SystemExit('example_person_test: %s will not parse: %s' % (os.path.basename(p), e))
         for w in data:
             if isinstance(w, dict) and w.get('ex_en') and w.get('ex_ar'):
                 words.append(w)

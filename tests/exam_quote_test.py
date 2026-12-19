@@ -63,6 +63,12 @@ def scan():
         unit = os.path.basename(p)[:-len('exam.ts')]
         dp = os.path.join(ROOT, 'src/data/%sdialogues.ts' % unit)
         if not os.path.exists(dp):
+            # A unit with no dialogue file has nothing to quote. A unit that asks a
+            # listening question and has no dialogue file is a hole this check used
+            # to skip in silence, and the green line then covered the quotes it
+            # never read.
+            if any(isinstance(q, dict) and q.get('kind') == 'listen' for q in load(p)):
+                bad.append('%s: listening items but no dialogues file' % unit)
             continue
         texts = [norm(' '.join(l['en'] for l in d['lines'])) for d in load(dp)]
         for q in load(p):

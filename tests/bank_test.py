@@ -44,6 +44,19 @@ console.log(JSON.stringify({
 FIELDS = ['id', 'en', 'ar', 'pos', 'ex_en', 'ex_ar']
 
 
+
+
+def is_card_file(name):
+    """True for the 114 unit card files, decided by the name and not by a failure.
+
+    A skip decided by an exception is a lie about coverage: the check cannot tell a
+    grammar file from a card file that is broken, so it skipped both, and the green
+    line then covered words it never read. Unit card files are named a1u1.ts,
+    b1u3.ts, c2u14.ts and the legacy u1.ts; every other file is not a card file, and
+    a card file that will not parse stops the check.
+    """
+    return bool(re.match(r'^(?:[abc][0-9]+u[0-9]+|u[0-9]+)\.ts$', name))
+
 def card_files():
     """Every file in src/data that declares word cards, parsed or not.
 
@@ -125,8 +138,15 @@ def unit_rows():
                     break
         try:
             data = json.loads(s[i:j + 1])
-        except Exception:
-            continue
+        except Exception as e:
+            # An array that will not parse used to be skipped here, and the bank
+            # then reported a word as free that the file already held. That is
+            # the fault that let two cards through in unit 13. Grammar, dialogue
+            # and exam files hold no cards and are named out; everything else
+            # that will not parse stops the check.
+            if not is_card_file(name):
+                continue
+            raise SystemExit('bank_test: %s has an array that will not parse: %s' % (name, e))
         for w in data:
             if isinstance(w, dict) and w.get('en') and w.get('id'):
                 rows.append((name, w))
