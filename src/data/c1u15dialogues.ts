@@ -124,7 +124,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It divides the two teams more profoundly than the schedule ever did.",
-                "ar": "إنه يفرّق بينهما تفريقًا أعمق مما فعله الجدول يومًا."
+                "ar": "إنه يفرّق بين الفريقين تفريقًا أعمق مما فعله الجدول يومًا."
             },
             {
                 "who": "A",
@@ -163,8 +163,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Here is the line: the minutes record no agreed date, only a casual word in the corridor.",
-                "ar": "ها هو السطر: المحضر لا يذكر موعدًا متفقًا عليه، بل كلمة عابرة في الممر أشعلت الأمر كله."
+                "en": "Here is the line: the minutes record no agreed date, only a casual word in the corridor that set the whole thing off.",
+                "ar": "ها هو السطر: المحضر لا يذكر موعدًا متفقًا عليه، بل كلمة عابرة في الممر هي التي أشعلت الأمر كله."
             },
             {
                 "who": "A",
@@ -322,8 +322,8 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It goes at eight, and we will read it out loud together.",
-                "ar": "تخرج في الثامنة، ونقرأها معًا بصوت عالٍ."
+                "en": "It still goes at eight, and we will read it out loud together.",
+                "ar": "تخرج في الثامنة كما هي، ونقرأها معًا بصوت عالٍ."
             }
         ]
     }
