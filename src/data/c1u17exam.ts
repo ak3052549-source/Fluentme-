@@ -2,8 +2,8 @@
 export const C1U17_EXAM = [
     {
         "kind": "word",
-        "prompt": "The system logged one ___ in May and nothing after it.",
-        "q": "The system logged one ___ in May and nothing after it.",
+        "prompt": "Nothing in the log comes before the ___ of 4 May.",
+        "q": "Nothing in the log comes before the ___ of 4 May.",
         "options": [
             "occurrence",
             "convenience",
@@ -54,8 +54,8 @@ export const C1U17_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ to answer within ten days failed twice.",
-        "q": "The ___ to answer within ten days failed twice.",
+        "prompt": "The ___ to answer within ten days failed, and the reply took forty.",
+        "q": "The ___ to answer within ten days failed, and the reply took forty.",
         "options": [
             "endeavour",
             "notification",
@@ -95,7 +95,7 @@ export const C1U17_EXAM = [
         "options": [
             "the caller was told that the parcel had been returned.",
             "the caller told that the parcel had been returned.",
-            "the caller was told that the parcel had returned.",
+            "the caller was told that the parcel has returned.",
             "the caller was told that the parcel had been returning."
         ],
         "answer": 0,
@@ -138,20 +138,20 @@ export const C1U17_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 1,
-        "why": "\"Then we have two dates: 4 May, and a second occurrence on 9 May.\""
+        "why": "\"Then we have three dates: she wrote on 2 May, notice went on the 6th, and a second occurrence on 9 May.\""
     },
     {
         "kind": "listen",
         "prompt": "In Listening 2, what did the page say while the line was down?",
         "options": [
-            "Nothing.",
+            "Nothing, for a day.",
             "The date.",
             "The fee.",
             "An apology."
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"The page said nothing for a day while the line was down, which hit the second office severely.\"",
+        "why": "\"The page said nothing for a day while the line was down, which hit the second desk severely before it closed.\"",
         "q": "In Listening 2, what did the page say while the line was down?"
     },
     {
@@ -165,6 +165,6 @@ export const C1U17_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"The personnel file goes to the solicitor and not into the letter.\""
+        "why": "\"The personnel file goes to the solicitor and not into the reply.\""
     }
 ];

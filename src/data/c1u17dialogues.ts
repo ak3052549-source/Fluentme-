@@ -10,22 +10,22 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "She wrote on 2 May; our notification only went out on the sixth, two days after the deadline.",
-                "ar": "كتبت في 2 مايو؛ ولم يخرج إشعارنا إلا في السادس، بعد الموعد بيومين."
+                "ar": "كتبت في 2 مايو؛ ولم يخرج إشعارنا إلا في السادس، بعد انقضاء المهلة بيومين."
             },
             {
                 "who": "B",
-                "en": "Then we have two dates: 4 May, and a second occurrence on 9 May.",
-                "ar": "إذن لدينا تاريخان: 4 مايو، وحدوث ثانٍ في 9 مايو."
+                "en": "Then we have three dates: she wrote on 2 May, notice went on the 6th, and a second occurrence on 9 May.",
+                "ar": "إذن لدينا ثلاثة تواريخ: كتبت في 2 مايو، وخرج الإشعار في السادس، وحدوث ثانٍ في 9 مايو."
             },
             {
                 "who": "A",
-                "en": "The corresponding date in our own file is 6 May, not 4 May.",
-                "ar": "التاريخ المقابل في ملفنا هو 6 مايو، لا 4 مايو."
+                "en": "The corresponding date in our own file is 4 May, not 6 May.",
+                "ar": "التاريخ المقابل في ملفنا هو 4 مايو، لا 6 مايو."
             },
             {
                 "who": "B",
-                "en": "There is a memo from 7 May that records the same hour, unread since.",
-                "ar": "هناك مذكرة من 7 مايو تسجل الساعة نفسها، لم تُقرأ منذ ذلك الحين."
+                "en": "There is a memo from 7 May that records the same sequence of events, unread since.",
+                "ar": "هناك مذكرة من 7 مايو تسجل تسلسل الوقائع نفسه، لم تُقرأ منذ ذلك الحين."
             },
             {
                 "who": "A",
@@ -34,33 +34,33 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the policy is the second thing we put in writing; the desk that formerly handled it is gone.",
-                "ar": "إذن السياسة هي الأمر الثاني الذي نكتبه؛ والمكتب الذي كان يتولاه سابقًا لم يعد."
+                "en": "Then the policy is the next thing we put in writing; the desk that formerly handled it is gone.",
+                "ar": "إذن السياسة هي الأمر التالي الذي نكتبه؛ والمكتب الذي تولاها سابقًا لم يعد."
             },
             {
                 "who": "A",
-                "en": "The administrator who signed the letter has left the company.",
-                "ar": "الموظف الإداري الذي وقّع الخطاب ترك الشركة."
+                "en": "The administrator who signed the complaint has left the company.",
+                "ar": "الموظف الإداري الذي وقّع الشكوى ترك الشركة."
             },
             {
                 "who": "B",
-                "en": "Then the personnel file is the only record we have.",
-                "ar": "إذن ملف الموظفين هو السجل الوحيد الذي لدينا."
+                "en": "Then the personnel file is the record that decides it.",
+                "ar": "إذن ملف الموظفين هو السجل الذي يحسم الأمر."
             },
             {
                 "who": "A",
-                "en": "The contractor who removed the line was hired in March.",
-                "ar": "المقاول الذي أزال الخط عُيّن في مارس."
+                "en": "The contractor who removed the line was hired in March, two months before the line came out.",
+                "ar": "المتعاقد الذي أزال الخط عُيّن في مارس، شهرين قبل إزالة الخط."
             },
             {
                 "who": "B",
-                "en": "Then he was inside the company when the line came out, and the log has the date.",
-                "ar": "إذن كان داخل الشركة حين أُزيل الخط، والسجل يحمل التاريخ."
+                "en": "Then he was inside the company when the line came out, and the log has it: 12 April.",
+                "ar": "إذن كان داخل الشركة حين أُزيل الخط، والسجل يحمل التاريخ: 12 أبريل."
             },
             {
                 "who": "A",
-                "en": "The letter says a manager could authorize it, and no manager could.",
-                "ar": "الخطاب يقول إن مديرًا كان يستطيع التصريح به، ولم يستطع أي مدير."
+                "en": "The original letter says a manager could authorize it, and no manager could.",
+                "ar": "الخطاب الأصلي يقول إن مديرًا كان يستطيع التصريح به، ولم يستطع أي مدير."
             },
             {
                 "who": "B",
@@ -79,8 +79,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then he has what we could not give him in April.",
-                "ar": "إذن لديه ما لم نستطع أن نعطيه إياه في أبريل."
+                "en": "Then he has what we could not give him in the first week.",
+                "ar": "إذن لديه ما لم نستطع أن نعطيه إياه في الأسبوع الأول."
             },
             {
                 "who": "B",
@@ -89,18 +89,18 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We could not retrieve the second message from the system.",
-                "ar": "لم نستطع استرجاع الرسالة الثانية من النظام."
+                "en": "We could not retrieve the messages from the system.",
+                "ar": "لم نستطع استرجاع الرسائل من النظام."
             },
             {
                 "who": "B",
-                "en": "Our largest asset is the second line, and it was down four days.",
-                "ar": "أكبر أصولنا هو الخط الثاني، وقد تعطل أربعة أيام."
+                "en": "Our largest asset is the second line, and the outage lasted four days.",
+                "ar": "أكبر أصولنا هو الخط الثاني، وقد انقطع الخط أربعة أيام."
             },
             {
                 "who": "A",
-                "en": "The reply that went out was automatic, and no one read it.",
-                "ar": "الرد الذي خرج كان آليًا، ولم يقرأه أحد."
+                "en": "The reply that went out was sent automatically, and no one read it.",
+                "ar": "الرد الذي خرج أُرسل تلقائيًّا، ولم يقرأه أحد."
             },
             {
                 "who": "B",
@@ -124,7 +124,7 @@ export const C1U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "On 3 May the customer enquired and was told to wait, and the log has it.",
-                "ar": "في 3 مايو استفسر العميل وقيل له أن ينتظر، والسجل يحمل ذلك."
+                "ar": "في 3 مايو استفسر العميل وقيل له بأن ينتظر، والسجل يحمل ذلك."
             },
             {
                 "who": "A",
@@ -133,8 +133,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then say who changed it and when, because two people interfered while the file was open.",
-                "ar": "إذن قولي من غيّره ومتى، لأن شخصين تدخلا والملف مفتوح."
+                "en": "Then say who changed it and when, because the file was interfered with while it was open.",
+                "ar": "إذن قولي من غيّره ومتى، لأن الملف تُدخّل فيه وهو مفتوح."
             },
             {
                 "who": "A",
@@ -143,8 +143,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The page said nothing for a day while the line was down, which hit the second office severely.",
-                "ar": "لم تقل الصفحة شيئًا يومًا كاملًا والخط معطل، وهذا أصاب المكتب الثاني بشدة."
+                "en": "The page said nothing for a day while the line was down, which hit the second desk severely before it closed.",
+                "ar": "لم تقل الصفحة شيئًا يومًا كاملًا والخط معطل، وهذا أصاب المكتب الثاني بشدة قبل إغلاقه."
             },
             {
                 "who": "A",
@@ -158,8 +158,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The letter may be read outside the company, because the regulatory body has the file.",
-                "ar": "قد يُقرأ الخطاب خارج الشركة، لأن الجهة التنظيمية لديها الملف."
+                "en": "The reply may be read outside the company, because the regulatory body has the file.",
+                "ar": "قد تُقرأ الرسالة خارج الشركة، لأن الجهة التنظيمية لديها الملف."
             },
             {
                 "who": "B",
@@ -188,23 +188,23 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The second problem we sort out now, and the first one is history.",
-                "ar": "المشكلة الثانية نحلها الآن، والأولى أصبحت ماضية."
+                "en": "The fee we sort out now, and the dates are history.",
+                "ar": "الرسم نحسمه الآن، والأولى انتهت."
             },
             {
                 "who": "B",
                 "en": "Sort it out and put the date in writing, or it did not happen.",
-                "ar": "حليها وضعي التاريخ كتابة، وإلا فكأنها لم تحدث."
+                "ar": "حُلّيها وضعي التاريخ كتابة، وإلا فكأنها لم تحدث."
             },
             {
                 "who": "A",
                 "en": "Put right the fee, and say in writing that you have.",
-                "ar": "أصلح الرسم، وقل كتابة إنك أصلحته."
+                "ar": "أصلح الرسم، وقل في كتابة إنك أصلحته."
             },
             {
                 "who": "B",
                 "en": "The fee we can put right today, and the four days we cannot.",
-                "ar": "الرسم يمكننا إصلاحه اليوم، والأيام الأربعة لا يمكننا."
+                "ar": "الرسم يمكننا إصلاحه اليوم، أما الأيام الأربعة فلا."
             },
             {
                 "who": "A",
@@ -213,8 +213,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And it gives one date for the answer, which is what a complaint wants.",
-                "ar": "ويعطي تاريخًا واحدًا للجواب، وهذا ما تريده الشكوى."
+                "en": "And it gives one date for the answer, which is what the customer is asking for.",
+                "ar": "ويعطي تاريخًا واحدًا للجواب، وهذا ما يطلبه العميل."
             }
         ]
     },
@@ -232,8 +232,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Start with the occurrence and the notification, because those are agreed.",
-                "ar": "ابدئي بالحادثة والإخطار، لأنهما متّفق عليهما."
+                "en": "Start with the occurrence, because that one is agreed.",
+                "ar": "ابدئي بالحادثة، فهي المتفق عليها."
             },
             {
                 "who": "A",
@@ -247,8 +247,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The personnel file goes to the solicitor and not into the letter.",
-                "ar": "ملف شؤون الموظّفين يذهب إلى المحامي لا إلى الرسالة."
+                "en": "The personnel file goes to the solicitor and not into the reply.",
+                "ar": "ملف شؤون الموظّفين يذهب إلى المحامي لا إلى الردّ."
             },
             {
                 "who": "B",
@@ -257,8 +257,8 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The remainder of the fee is refunded this week, and that closes one question.",
-                "ar": "يُردّ الباقي من الرسم هذا الأسبوع، وهذا يغلق سؤالًا واحدًا."
+                "en": "The fee is refunded this week, and that closes one question.",
+                "ar": "يُردّ الرسم هذا الأسبوع، وهذا يغلق سؤالًا واحدًا."
             },
             {
                 "who": "B",
@@ -267,13 +267,13 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The messages we could not retrieve are named as missing, instantly and in the first paragraph.",
-                "ar": "الرسائل التي لم نستطع استعادتها تُسمّى مفقودة، فورًا وفي الفقرة الأولى."
+                "en": "The messages we could not retrieve are named as missing, instantly and in the third paragraph.",
+                "ar": "الرسائل التي لم نستطع استعادتها تُسمّى مفقودة، فورًا وفي الفقرة الثالثة."
             },
             {
                 "who": "B",
                 "en": "The asset was down four days, and the number goes in the second paragraph.",
-                "ar": "انقطع الأصل أربعة أيام، والرقم يدخل في الفقرة الثانية."
+                "ar": "انقطع الخط أربعة أيام، والرقم يدخل في الفقرة الثانية."
             },
             {
                 "who": "A",
@@ -282,13 +282,13 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the file is kept for a year instead of deleted automatically.",
-                "ar": "ويُحفظ الملف سنة بدل أن يُحذف تلقائيًّا."
+                "en": "And the file is kept for six years instead of deleted after one.",
+                "ar": "ويُحفظ الملف ست سنوات بدل أن يُحذف بعد سنة."
             },
             {
                 "who": "A",
-                "en": "The letter says the desk's efficiency was never measured, and that is why it closed.",
-                "ar": "يقول الخطاب إن كفاءة المكتب لم تُقس قط، ولهذا أُغلق."
+                "en": "The letter says the desk's efficiency was never measured, and it closed before anyone could.",
+                "ar": "يقول الخطاب إن كفاءة المكتب لم تُقس قط، وأُغلق قبل أن يقيسها أحد."
             },
             {
                 "who": "B",
@@ -307,13 +307,13 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then one letter, one date, and nothing else this week.",
-                "ar": "إذن رسالة واحدة، وتاريخ واحد، ولا شيء آخر هذا الأسبوع."
+                "en": "Then one letter, one date, and nothing else after Friday.",
+                "ar": "إذن رسالة واحدة، وتاريخ واحد، ولا شيء آخر بعد الجمعة."
             },
             {
                 "who": "B",
-                "en": "We sort out the fee today and the rest on Friday, in that order.",
-                "ar": "نحسم الرسم اليوم والباقي الجمعة، بهذا الترتيب."
+                "en": "We sort out the fee today and the remainder on Friday, in that order.",
+                "ar": "نحسم الرسم اليوم والباقي يوم الجمعة، بهذا الترتيب."
             },
             {
                 "who": "A",
