@@ -19,8 +19,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Where was the worship?",
-                "ar": "وأين كانت العبادة؟"
+                "en": "And where did they worship?",
+                "ar": "وأين كانوا يتعبدون؟"
             },
             {
                 "who": "B",
@@ -133,8 +133,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The revival took twenty years: nobody could sell it before that.",
-                "ar": "الإحياء استغرق عشرين سنة: لم يستطع أحد بيعه قبل ذلك."
+                "en": "The revival took twenty years: nobody would buy the work before that.",
+                "ar": "الإحياء استغرق عشرين سنة: لم يكن أحد يشتري العمل قبل ذلك."
             },
             {
                 "who": "A",
@@ -184,7 +184,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The council decides now, not the tribe and not the parents. And the tourists find it exotic, which pays for the roof.",
-                "ar": "المجلس يقرر الآن، لا القبيلة ولا الأهل. والسياح يجدونه طريفًا، ومن هذا يُغطّى ثمن السطح."
+                "ar": "المجلس يقرر الآن، لا القبيلة ولا الأهل. والسياح يرونه غريبًا، وبذلك يُدفع ثمن السطح."
             },
             {
                 "who": "A",
@@ -213,8 +213,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Forty hours of recording, and most of us still on a spectrum nobody has drawn a line across.",
-                "ar": "أربعون ساعة تسجيل، ومعظمنا لا يزال على طيف لم يضع أحد حدًا فاصلًا عبره."
+                "en": "Forty hours of recording, and most of us are still on a spectrum between refusing the change and adopting it, with nobody having drawn the line.",
+                "ar": "أربعون ساعة تسجيل، ومعظمنا لا يزال على طيف بين رفض التغيير وتبنيه، ولم يضع أحد الحد الفاصل."
             }
         ]
     },
@@ -232,8 +232,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The rebellion began over a wedding, and by June it was about the law.",
-                "ar": "التمرد بدأ بسبب عرس، وبحلول يونيو صار يدور حول القانون."
+                "en": "The rebellion began over a wedding.",
+                "ar": "التمرد بدأ بسبب عرس."
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It began at a wedding: one woman drove a car in 1979 and became a pioneer overnight.",
-                "ar": "بدأ بعرس: امرأة واحدة قادت سيارة في 1979 وأصبحت رائدة بين ليلة وضحاها."
+                "en": "One woman drove a car at that wedding in 1979 and became a pioneer overnight.",
+                "ar": "امرأة واحدة قادت سيارة في ذلك العرس في 1979 وأصبحت رائدة بين ليلة وضحاها."
             },
             {
                 "who": "A",
@@ -272,8 +272,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It puts the civilization in a glass case like pots.",
-                "ar": "يضع الحضارة في خزانة زجاجية كالأواني."
+                "en": "It puts the civilization behind glass, like pots.",
+                "ar": "يضع الحضارة خلف الزجاج، كالأواني."
             },
             {
                 "who": "A",
@@ -283,7 +283,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The last of them left in 2004 and nobody wrote her name.",
-                "ar": "آخرهم غادر في 2004 ولم يكتب أحد اسمها."
+                "ar": "آخرتهم غادرت في 2004 ولم يكتب أحد اسمها."
             },
             {
                 "who": "A",
