@@ -14,8 +14,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The receipts were kept by the aide, and the aide has left.",
-                "ar": "حفظ المساعد الإيصالات، وقد رحل المساعد."
+                "en": "The receipts were kept by the aide, and the aide has left with the crown's copy.",
+                "ar": "حفظ المساعد الإيصالات، وقد رحل المساعد ومعه نسخة التاج."
             },
             {
                 "who": "A",
@@ -29,13 +29,13 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A ton of copper left the yard in March. The ledger has no line for it.",
-                "ar": "خرج طن من النحاس من الساحة في مارس. ولا سطر له في السجل."
+                "en": "A ton of copper left the yard in March, and a trillion in grants left the bank. The ledger has no line for either.",
+                "ar": "خرج طن من النحاس من الساحة في مارس، وخرج تريليون من المنح من المصرف. ولا سطر لأي منهما في السجل."
             },
             {
                 "who": "B",
-                "en": "The yard is agricultural land now, and the copper was sold as scrap.",
-                "ar": "الساحة أرض زراعية الآن، وقد بيع النحاس خردة."
+                "en": "The yard is agricultural land now, and the copper was sold as scrap to a man with a cryptocurrency wallet.",
+                "ar": "الساحة أرض زراعية الآن، وقد بيع النحاس خردة لرجل يحمل محفظة عملة رقمية."
             },
             {
                 "who": "A",
@@ -59,8 +59,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That the money is not accounted for, and who answers for it.",
-                "ar": "أنّ المال غير محسوب، ومن يجيب عنه."
+                "en": "That the money is not accounted for, and which bench answers for it.",
+                "ar": "أنّ المال غير محسوب، وأي مقعد يجيب عنه."
             },
             {
                 "who": "B",
@@ -69,8 +69,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "He signed beneath a seal he could not read.",
-                "ar": "وقّع تحت خاتم لم يستطع قراءته."
+                "en": "He signed beneath a seal he could not read, and the making of that seal took a week.",
+                "ar": "وقّع تحت خاتم لم يستطع قراءته، وصنع ذلك الخاتم استغرق أسبوعًا."
             },
             {
                 "who": "B",
@@ -79,13 +79,13 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then let him say so himself.",
-                "ar": "فليقله بنفسه إذن."
+                "en": "Then let him foot the bill himself, and say so.",
+                "ar": "فليتحمل الفاتورة بنفسه، وليقل ذلك."
             },
             {
                 "who": "B",
-                "en": "He will say the fund was a buffer, and buffers are lawful.",
-                "ar": "سيقول إنّ الصندوق كان حاجزًا، والحواجز مشروعة."
+                "en": "He will say the fund was a buffer, and that the skull on the poster sold the levy.",
+                "ar": "سيقول إنّ الصندوق كان حاجزًا، وإنّ الجمجمة على الملصق باعت الضريبة."
             },
             {
                 "who": "A",
@@ -99,8 +99,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I will write what the ledger says and what it does not.",
-                "ar": "سأكتب ما يقوله السجل وما لا يقوله."
+                "en": "I will write what the ledger says and what it does not, amid the strike and after it.",
+                "ar": "سأكتب ما يقوله السجل وما لا يقوله، في خضم الإضراب وبعده."
             },
             {
                 "who": "B",
@@ -128,8 +128,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The hall is closed and the fund has no books.",
-                "ar": "القاعة مغلقة والصندوق بلا سجلات."
+                "en": "The hall is closed, the fund has no books, and the file calls me a terrorist.",
+                "ar": "القاعة مغلقة، والصندوق بلا سجلات، والملف يسمّيني إرهابيًا."
             },
             {
                 "who": "B",
@@ -178,8 +178,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Of course he does.",
-                "ar": "بالطبع هو عنده."
+                "en": "Of course he does. He keeps it in the carriage outside.",
+                "ar": "بالطبع هو عنده. يحفظه في العربة في الخارج."
             },
             {
                 "who": "B",
@@ -203,8 +203,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There was no third.",
-                "ar": "لم يكن هناك ثالث."
+                "en": "There was no third. The rest went under the name of terrorism.",
+                "ar": "لم يكن هناك ثالث. والباقي نُقل باسم الإرهاب."
             },
             {
                 "who": "A",
@@ -227,13 +227,13 @@ export const C2U14_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The letter says the grant was spent and does not say on what.",
-                "ar": "الرسالة تقول إنّ المنحة صُرفت ولا تقول على ماذا."
+                "en": "The letter says the grant was spent and does not say whether it catered the meeting or paid for the hall.",
+                "ar": "الرسالة تقول إنّ المنحة صُرفت ولا تقول أقدّمت الطعام للاجتماع أم دفعت للقاعة."
             },
             {
                 "who": "B",
-                "en": "Then it says enough. The grant was spent.",
-                "ar": "إذن تقول ما يكفي. المنحة صُرفت."
+                "en": "Then it says enough. The grant was spent, and we will pay back what is left.",
+                "ar": "إذن تقول ما يكفي. المنحة صُرفت، وسنردّ ما بقي."
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Put that in. It is true and it is small.",
-                "ar": "اكتبي ذلك. صحيح وهو صغير."
+                "en": "Put that in. It is true, it is small, and it convicts nobody.",
+                "ar": "اكتبي ذلك. صحيح، وهو صغير، ولا يدين أحدًا."
             },
             {
                 "who": "A",
@@ -252,8 +252,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It means the money was used. Let the reader decide.",
-                "ar": "معناه أنّ المال استُعمل. ولْيقرر القارئ."
+                "en": "It means the money was used. Let the reader decide, and treat the two letters alike.",
+                "ar": "معناه أنّ المال استُعمل. ولْيقرر القارئ، وعامل الرسالتين على حد سواء."
             },
             {
                 "who": "A",
@@ -262,8 +262,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is no denying the hall exists. I am not hiding it.",
-                "ar": "لا يمكن إنكار أنّ القاعة موجودة. أنا لا أخفيها."
+                "en": "There is no denying the hall exists, and there is no denying the racial remark in the minutes.",
+                "ar": "لا يمكن إنكار أنّ القاعة موجودة، ولا إنكار الملاحظة العرقية في المحضر."
             },
             {
                 "who": "A",
@@ -272,8 +272,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The aide signed for it, on my instruction.",
-                "ar": "وقّع عليها المساعد، بأمري."
+                "en": "The aide signed for it, on my instruction, and the file calls that racism.",
+                "ar": "وقّع عليها المساعد بأمري، والملف يسمّي ذلك عنصرية."
             },
             {
                 "who": "A",
@@ -282,8 +282,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The letter names the office. That is how these letters are written.",
-                "ar": "الرسالة تسمّي المكتب. هكذا تُكتب هذه الرسائل."
+                "en": "The letter names the office. A racist letter with the office on it is still racist.",
+                "ar": "الرسالة تسمّي المكتب. والرسالة العنصرية التي عليها اسم المكتب تبقى عنصرية."
             },
             {
                 "who": "A",
@@ -292,8 +292,8 @@ export const C2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I sign for the office. That is what the office is for.",
-                "ar": "أوقّع عن المكتب. وهذا ما المكتب له."
+                "en": "I sign for the office, and I will not abolish the fund to please a reader.",
+                "ar": "أوقّع عن المكتب، ولن أُلغي الصندوق إرضاءً لقارئ."
             },
             {
                 "who": "A",

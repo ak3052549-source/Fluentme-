@@ -479,7 +479,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the editor say the date is?", options: ["The subject, with the slave as the witness.", "The decoration on the poster.", "The second line of the piece.", "The witness, with the slave as the subject."], answer: 0, why: '"Then the date is the subject and the slave is the witness. Write it that way."' },
     ],
     D357: [
-        { q: "In Listening 1, what does the auditor say left the yard in March?", options: ["A ton of copper.", "A ledger and a seal.", "A carriage and a van.", "A buffer and a fund."], answer: 0, why: '"A ton of copper left the yard in March. The ledger has no line for it."' },
+        { q: "In Listening 1, what does the auditor say left the yard in March?", options: ["A ton of copper.", "A ledger and a seal.", "A carriage and a van.", "A buffer and a fund."], answer: 0, why: '"A ton of copper left the yard in March, and a trillion in grants left the bank."' },
     ],
     D358: [
         { q: "In Listening 2, who has the key to the drawer?", options: ["The chair.", "The auditor.", "The member.", "The aide."], answer: 0, why: '"I cannot open it. The chair has the key."' },

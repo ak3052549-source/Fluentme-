@@ -1,6 +1,6 @@
 # Snapshot of the coverage tool, not an authority. Regenerate with
 # python3 tests/card_context_test.py --write-baseline; the gate fails
-# when this file and the tool disagree. Written at 2026-12-19 22:29 from 5540ba0c.
+# when this file and the tool disagree. Written at 2026-12-19 22:41 from c06c902d.
 unit	cards	unmet	unmet_cards
 a2u1	44	0	
 a2u2	44	0	
@@ -98,7 +98,7 @@ c2u10	35	0
 c2u11	35	0	
 c2u12	35	0	
 c2u13	35	0	
-c2u14	35	19	crown, cryptocurrency, bench, carriage, trillion, making, foot the bill, skull, terrorism, terrorist, amid, alike, convict, cater, abolish, racial, racism, racist, pay back
+c2u14	35	0	
 c2u15	35	0	
 c2u2	35	0	
 c2u3	35	0	

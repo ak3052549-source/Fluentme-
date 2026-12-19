@@ -138,7 +138,7 @@ export const C2U14_EXAM = [
             "A buffer and a fund."
         ],
         "answer": 0,
-        "why": "\"A ton of copper left the yard in March. The ledger has no line for it.\""
+        "why": "\"A ton of copper left the yard in March, and a trillion in grants left the bank.\""
     },
     {
         "kind": "listen",
