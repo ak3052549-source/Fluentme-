@@ -235,7 +235,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D243: [
         { q: "In Listening 1, how much of the reply can be checked?", options: ["One.", "Two.", "Three.", "None."], answer: 0, why: "\"So the reply carries one checkable claim, and the rhetoric gets one paragraph.\"" },
-        { q: "Who will speak to the guidance that never came?", options: ["Two clerks.", "The chair.", "The reviewer.", "The office."], answer: 0, why: "\"The minutes prove the date, and one clerk will testify to the guidance that never came.\"" },
+        { q: "Who will speak to the guidance that never came?", options: ["Two clerks.", "The chair.", "The reviewer.", "The office."], answer: 0, why: "\"The minutes prove the date, and one clerk will testify to the guidance that never reached the clerks.\"" },
         { q: "What should the first paragraph be?", options: ["The cost.", "The delay.", "The error.", "The claim."], answer: 0, why: "\"Then be diplomatic in the first paragraph and blunt in the third.\"" },
     ],
     D244: [
@@ -244,7 +244,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What preceded the review?", options: ["The complaint, by two months.", "The reply, by a week.", "The audit, by a year.", "The letter, by a day."], answer: 0, why: "\"The complaint preceded the review, and by two months.\"" },
     ],
     D245: [
-        { q: "In Listening 3, what did the first reply do to the delay?", options: ["It played it down.", "It admitted it.", "It doubled it.", "It ignored it."], answer: 0, why: "\"The first reply played down the delay, and it made the second week worse.\"" },
+        { q: "In Listening 3, what did the first reply do to the delay?", options: ["It played it down.", "It admitted it.", "It doubled it.", "It ignored it."], answer: 0, why: "\"The first reply played down the delay, and it made the second week of the delay worse.\"" },
         { q: "What goes out with the letter?", options: ["The tables.", "The minutes.", "The review.", "The guidance."], answer: 0, why: "\"Then it goes out on Monday, with the tables attached.\"" },
         { q: "What is the aim of the reply?", options: ["That the record is right.", "That the complaint is withdrawn.", "That the clerk is moved.", "That the review is answered in public."], answer: 0, why: "\"The aim is that the record is right.\"" },
     ],

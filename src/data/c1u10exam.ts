@@ -137,7 +137,7 @@ export const C1U10_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, how much of the reply can be checked?",
+        "prompt": "In Listening 1, how many claims in the reply can be checked?",
         "options": [
             "One.",
             "Two.",

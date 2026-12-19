@@ -19,8 +19,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Start with the part that has evidence behind it, and denounce the rest only if they repeat it.",
-                "ar": "ابدأ بالجزء الذي يقوم عليه دليل، ولا تشجب الباقي إلا إذا أعادوه."
+                "en": "We start with the part that has evidence behind it, and denounce the rest only if they repeat it.",
+                "ar": "نبدأ بالجزء الذي يقوم عليه دليل، ولا نشجب الباقي إلا إذا أعادوه."
             },
             {
                 "who": "B",
@@ -44,8 +44,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The minutes prove the date, and one clerk will testify to the guidance that never came.",
-                "ar": "المحضر يثبت التاريخ، وموظف واحد سيشهد على الإرشادات التي لم تصل قط."
+                "en": "The minutes prove the date, and one clerk will testify to the guidance that never reached the clerks.",
+                "ar": "المحضر يثبت التاريخ، وموظف واحد سيشهد على الإرشادات التي لم تصل إلى الموظفين قط."
             },
             {
                 "who": "A",
@@ -54,8 +54,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is a third thing in it, with no relevance to June: my tone in the meeting.",
-                "ar": "وهناك أمر ثالث فيه، لا صلة له بيونيو: نبرتي في الاجتماع."
+                "en": "There is a third thing in it, with no relevance to June: your tone in the meeting.",
+                "ar": "وهناك أمر ثالث فيه، لا صلة له بيونيو: نبرتك في الاجتماع."
             },
             {
                 "who": "A",
@@ -133,13 +133,13 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "So one criticism is answered and the other one is ours.",
-                "ar": "إذن انتقاد واحد أُجيب عنه، والآخر علينا."
+                "en": "So one criticism is answered, the other one is a serious contender, and it is ours.",
+                "ar": "إذن انتقاد واحد أُجيب عنه، والآخر منافس جدي، وهو علينا."
             },
             {
                 "who": "A",
-                "en": "Then we concede the cost, which is right, and treat the point about the forms as a serious contender.",
-                "ar": "إذن نسلّم بالكلفة، وهي صحيحة، ونتعامل مع النقطة المتعلقة بالنماذج كمنافس جدي."
+                "en": "Then we concede the cost, which is right, and treat the charge that we sampled one form in five as a serious one.",
+                "ar": "إذن نسلّم بالكلفة، وهي صحيحة، ونتعامل مع النقطة المتعلقة بالنماذج كنقطة جدية تستحق الرد."
             },
             {
                 "who": "B",
@@ -158,8 +158,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then the meeting is where we repair that: the chair talked openly about the delay, and it helped more than the memo.",
-                "ar": "إذن الاجتماع مكان إصلاح ذلك: تحدّث الرئيس بصراحة عن التأخير، وهذا ساعد أكثر من المذكرة."
+                "en": "Then the meeting was where we repaired that: the chair talked openly about the delay, and it helped more than the memo.",
+                "ar": "إذن الاجتماع كان مكان إصلاح ذلك: تحدّث الرئيس بصراحة عن التأخير، وهذا ساعد أكثر من المذكرة."
             },
             {
                 "who": "B",
@@ -168,8 +168,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two errors in a table we signed, and one of them is absurd.",
-                "ar": "خطآن في جدول وقّعناه، وأحدهما سخيف."
+                "en": "Two errors in a table we signed.",
+                "ar": "خطآن في جدول وقّعناه."
             },
             {
                 "who": "B",
@@ -232,8 +232,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The first reply played down the delay, and it made the second week worse.",
-                "ar": "الرد الأول هوّن من التأخير، وجعل الأسبوع الثاني أسوأ."
+                "en": "The first reply played down the delay, and it made the second week of the delay worse.",
+                "ar": "الرد الأول هوّن من التأخير، وجعل الأسبوع الثاني من التأخير أسوأ."
             },
             {
                 "who": "A",
@@ -257,8 +257,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I did, and having checked the two tables I found one error, and it is ours.",
-                "ar": "فعلت، وبعد فحص الجدولين وجدت خطأً واحدًا، وهو خطؤنا."
+                "en": "I did, and having checked the two tables I found one of the two errors, and it is ours.",
+                "ar": "فعلت، وبعد فحص الجدولين وجدت أحد الخطأين، وهو خطؤنا."
             },
             {
                 "who": "B",
@@ -272,8 +272,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the first claim we pushed back on cost us a week before they withdrew it.",
-                "ar": "والمطالبة الأولى التي اعترضنا عليها كلفتنا أسبوعًا قبل أن يسحبوها."
+                "en": "And the first claim we pushed back on, absurd as it was, cost us a week before they withdrew it.",
+                "ar": "والمطالبة الأولى التي اعترضنا عليها، وهي منافية للعقل، كلفتنا أسبوعًا قبل أن يسحبها."
             },
             {
                 "who": "A",
