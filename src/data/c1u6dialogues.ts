@@ -232,8 +232,8 @@ export const C1U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The sanction came first, on the auditor's word, and the reconstruction of the third week came after.",
-                "ar": "جاءت العقوبة أولًا، بكلمة المدقق، وجاءت إعادة بناء الأسبوع الثالث بعدها."
+                "en": "The sanction came first, on the auditor's word, and the reconstruction came after.",
+                "ar": "جاءت العقوبة أولًا، بكلمة المدقق، وجاءت إعادة البناء بعدها."
             },
             {
                 "who": "A",
