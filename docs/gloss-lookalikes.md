@@ -161,6 +161,29 @@ different levels: remain says that something is still there, and haunt says that
 keeps returning to the person who made it. The C2 gloss needs the second verb, because يظلّ
 alone would teach remain again at C2. Both stay.
 
+## The rule, before the list
+
+The pairs below are what the check caught. This is what to do before it catches anything, and it
+comes from three units running where the same fault had to be fixed by hand.
+
+1. **A C2 gloss is written against the whole tree, not against its own unit.** Before a gloss is
+   typed, its first word is checked against every card already taught: `python3
+   scripts/pool_query.py --check` answers for the headword, and the Arabic first word is what the
+   learner sees twice. Two glosses sharing a first word is the fault, not two glosses that are
+   equal.
+2. **When a new gloss collides with an older card, the new one moves.** The older card is what the
+   learner met first; changing it re-teaches a word the course has already settled. The C2 gloss
+   takes the qualifier: يعترف بذنبه stays with own up, and own up to takes يعترف بما هو له.
+3. **Diacritics are invisible at 14px.** Two glosses that differ only by a mark are one gloss to a
+   learner, so the check strips the marks before comparing and so should the writer. A gloss whose
+   only difference from another is a shadda or a tanween is not a different gloss.
+4. **A prepositional or phrasal form takes the object it selects.** يتراجع عن قوله for recant,
+   يتراجع خطوة خطوة for walk it back: the qualifier is the meaning, and a bare verb would teach
+   the older card again.
+5. **Record the decision, not only the fix.** Every pair that is allowed to stay gets a row below
+   with the reason both stay, because the next writer meets the same pair and needs the answer
+   rather than the puzzle.
+
 ## C2U15: the first word of the gloss, reviewed
 
 Six pairs in unit 15 build one gloss on another's first word. Each is a different word and the

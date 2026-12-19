@@ -187,7 +187,16 @@ def offenders(data):
         for o in opts:
             k = key_of(o)
             if k in seen:
-                out.append((st['level'], st['source'], st['id'], st['prompt'], opts, st['key'], 'same meaning after normalisation'))
+                # Say why, not only that. Two options that differ by a comma are
+                # one sentence to a learner, and that is the fault this line
+                # exists for; two that differ by a word are a different fault and
+                # the message should not read the same.
+                bare = lambda t: re.sub(r'[^a-z0-9\u0600-\u06FF]', '', t.lower())
+                why = ('the two options differ only by punctuation, spacing or case'
+                       if bare(seen[k]) == bare(o)
+                       else 'the two options are one sentence once normalised')
+                out.append((st['level'], st['source'], st['id'], st['prompt'], opts, st['key'],
+                            '%s: %r and %r' % (why, seen[k], o)))
                 break
             seen[k] = o
         else:
