@@ -144,7 +144,7 @@ export const C1U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then say it that way in the report.",
-                "ar": "إذن قوليها بهذه الطريقة في التقرير."
+                "ar": "إذن قلها بهذه الطريقة في التقرير."
             },
             {
                 "who": "A",

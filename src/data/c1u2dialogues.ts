@@ -65,7 +65,7 @@ export const C1U2_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then write it without taking a side, and give both readings.",
-                "ar": "اكتبه إذن بلا انحياز، واذكر القراءتين."
+                "ar": "اكتبيه إذن بلا انحياز، واذكري القراءتين."
             },
             {
                 "who": "A",
