@@ -115,7 +115,7 @@ export const C1U11_EXAM = [
             "The magazine was talked up the film for a month."
         ],
         "answer": 0,
-        "why": "Talk up takes its object between the verb and up, or after it: talked the film up.",
+        "why": "Talk up takes its object between the verb and up, or after it: talked the film up. A pronoun must go between: talked it up, never talked up it.",
         "asked": true,
         "target": "talk up"
     },
@@ -166,7 +166,7 @@ export const C1U11_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what did the editor do to the finding?",
+        "prompt": "In Listening 3, what was done to the finding?",
         "options": [
             "Watered it down and kept the headline.",
             "Cut the headline and kept the finding.",

@@ -9,8 +9,8 @@ export const C1U11_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Before you quote that number, you should know what this paper is.",
-                "ar": "قبل أن تقتبس ذلك الرقم، يجب أن تعرف ما هذه الصحيفة."
+                "en": "Before you quote the figure in that story, you should know what this paper is.",
+                "ar": "قبل أن تقتبس الرقم في تلك القصة، يجب أن تعرف ما هذه الصحيفة."
             },
             {
                 "who": "B",
@@ -69,13 +69,13 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The filing names both, and the filing is public.",
-                "ar": "المستند الرسمي يذكر الاثنين، والمستند علني."
+                "en": "The filing names both the donor and the ownership, and the filing is public.",
+                "ar": "المستند الرسمي يذكر الممول والملكية، والمستند علني."
             },
             {
                 "who": "B",
-                "en": "Then the ownership is public and the donor list is not.",
-                "ar": "إذن الملكية علنية، وقائمة الممولين ليست كذلك."
+                "en": "Then there is nothing on that page left to deny.",
+                "ar": "إذن لم يبقَ على تلك الصفحة ما يمكن إنكاره."
             },
             {
                 "who": "A",
@@ -85,12 +85,12 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then cite the filing. A filing cannot be talked out of what it says.",
-                "ar": "إذن استشهد بالمستند. المستند لا يمكن إقناعه بالتراجع عما يقوله."
+                "ar": "إذن استشهدي بالمستند. المستند لا يتراجع عما يقوله."
             },
             {
                 "who": "A",
                 "en": "Be sceptical of any figure that arrives without a document behind it.",
-                "ar": "كوني متشككة في أي رقم يصل بلا مستند خلفه."
+                "ar": "كن متشككًا في أي رقم يصل بلا مستند خلفه."
             },
             {
                 "who": "B",
@@ -104,8 +104,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the correction goes out on air, and the reader can compare it with the first version.",
-                "ar": "إذن يُقرأ التصحيح على الهواء، ويستطيع القارئ أن يقارنه بالنسخة الأولى."
+                "en": "Then the correction goes out on air, and the reader can compare it with the first version in print.",
+                "ar": "إذن يُقرأ التصحيح على الهواء، ويستطيع القارئ أن يقارنه بالنسخة الأولى في الطبعة."
             }
         ]
     },
@@ -124,7 +124,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then show me where the reporting ends and the comment begins.",
-                "ar": "إذن أرِني أين ينتهي التقرير ويبدأ التعليق."
+                "ar": "إذن أريني أين ينتهي التقرير ويبدأ التعليق."
             },
             {
                 "who": "A",
@@ -178,8 +178,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The report repeated a stereotype about the ministry and never checked it.",
-                "ar": "التقرير كرر صورة نمطية عن الوزارة ولم يتحقق منها قط."
+                "en": "The report repeated a figure about the ministry, and the stereotype behind it was never checked.",
+                "ar": "التقرير كرر رقمًا عن الوزارة، والصورة النمطية خلفه لم يتحقق منها أحد."
             },
             {
                 "who": "B",
@@ -203,8 +203,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "My quest for a second source ended in a single phone call, after three weeks.",
-                "ar": "انتهى سعيي إلى مصدر ثانٍ بمكالمة واحدة، بعد ثلاثة أسابيع."
+                "en": "Your quest for a second source ended in a single phone call, after three weeks.",
+                "ar": "انتهى سعيك إلى مصدر ثانٍ بمكالمة واحدة، بعد ثلاثة أسابيع."
             },
             {
                 "who": "A",
@@ -227,8 +227,8 @@ export const C1U11_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Before we publish, tell me what this paper can and cannot know.",
-                "ar": "قبل أن ننشر، أخبريني بما تستطيع هذه الصحيفة معرفته وما لا تستطيع."
+                "en": "Before we publish this piece on the ministry's order, tell me what the paper can and cannot know.",
+                "ar": "قبل أن ننشر هذه القطعة عن أمر الوزارة، أخبريني بما تستطيع هذه الصحيفة معرفته وما لا تستطيع."
             },
             {
                 "who": "B",
@@ -283,7 +283,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then it argues against itself in one paragraph.",
-                "ar": "إذن هي تحتج على نفسها في فقرة واحدة."
+                "ar": "إذن هي تناقض نفسها في فقرة واحدة."
             },
             {
                 "who": "A",
@@ -317,13 +317,13 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "For three weeks the plan was talked up, and then its failure was a surprise.",
-                "ar": "ثلاثة أسابيع والخطة يُضخَّم الحديث عنها، ثم كان فشلها مفاجأة."
+                "en": "For three weeks the piece talked up the ministry's plan, and then its failure was a surprise.",
+                "ar": "طوال ثلاثة أسابيع كان الحديث عن الخطة يُضخَّم، ثم كان فشلها مفاجأة."
             },
             {
                 "who": "B",
-                "en": "And the delay was played up while the reason went missing.",
-                "ar": "وتم تضخيم التأخير بينما غاب السبب."
+                "en": "And the delay the plan depended on was played up while the reason went missing.",
+                "ar": "وكان التأخير الذي قامت عليه الخطة يُبرَز بينما غاب السبب."
             }
         ]
     }
