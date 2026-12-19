@@ -44,6 +44,65 @@ console.log(JSON.stringify({
 FIELDS = ['id', 'en', 'ar', 'pos', 'ex_en', 'ex_ar']
 
 
+def card_files():
+    """Every file in src/data that declares word cards, parsed or not.
+
+    The near miss this closes: a C2 card was written for a headword the legacy
+    u6.ts already carried. bank_test read only what the app's bank imports, the
+    duplicate never reached the merged bank, and nothing failed. The generator
+    then made 34 clips for 35 ids and only the drill crash noticed.
+
+    So the scan is over every file that declares cards, whether or not the app
+    imports it, and a card file that will not parse is a failure rather than a
+    skip: a file this check cannot read is a file it cannot vouch for.
+    """
+    files, unreadable = [], []
+    for name in sorted(os.listdir(os.path.join(ROOT, 'src/data'))):
+        if not name.endswith('.ts'):
+            continue
+        path = os.path.join(ROOT, 'src/data', name)
+        s = open(path, encoding='utf-8').read()
+        i = s.find('= [')
+        if i < 0:
+            continue
+        i += 2
+        d = 0
+        j = None
+        for k in range(i, len(s)):
+            if s[k] == '[':
+                d += 1
+            elif s[k] == ']':
+                d -= 1
+                if d == 0:
+                    j = k
+                    break
+        if j is None:
+            continue
+        try:
+            data = json.loads(s[i:j + 1])
+        except Exception:
+            if '"pos":' in s[i:j + 1]:
+                unreadable.append(name)
+            continue
+        rows = [w for w in data if isinstance(w, dict) and w.get('en') and w.get('id') and w.get('pos')]
+        if rows:
+            files.append((name, rows))
+    return files, unreadable
+
+
+def cross_file_duplicates():
+    """A headword carded twice anywhere in src/data, the app's bank or not."""
+    seen, dups = {}, []
+    files, _ = card_files()
+    for name, rows in files:
+        for w in rows:
+            key = w['en'].strip().lower()
+            if key in seen and seen[key][0] != name:
+                dups.append((key, seen[key], (name, w['id'])))
+            seen.setdefault(key, (name, w['id']))
+    return dups
+
+
 def unit_rows():
     """Every word row in every unit file, with the file it came from."""
     rows = []
@@ -313,6 +372,18 @@ def main():
     for src, dst in alias.items():
         if dst not in ids:
             fails.append('ALIAS points %s at %s, which is not in the bank' % (src, dst))
+
+    # A file that declares cards and will not parse is a file this check cannot
+    # vouch for. It used to be skipped in silence.
+    _, unreadable = card_files()
+    for name in unreadable:
+        fails.append('%s declares cards and does not parse, so its rows were never checked' % name)
+
+    # The duplicate rule is over every card file, not over the app's bank: a
+    # legacy file the app does not import still owns its headwords.
+    for key, a, b in cross_file_duplicates():
+        fails.append('headword %r is carded twice in src/data: %s %s and %s %s'
+                     % (key, a[0], a[1], b[0], b[1]))
 
     rows = unit_rows()
     registered = set(data['units'])
