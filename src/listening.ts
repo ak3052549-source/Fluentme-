@@ -415,6 +415,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D335: [
         { q: "In Listening 3, what does she want listed?", options: ["Every case.", "Every figure.", "Every interview.", "Every month."], answer: 0, why: '"A listing of every case, and the sheer number will not save it."' },
     ],
+    D336: [
+        { q: "In Listening 1, what could he not make out?", options: ["A face.", "A coat.", "A door.", "A car."], answer: 0, why: '"The light was wrong and I could not make out a face."' },
+    ],
+    D337: [
+        { q: "In Listening 2, what is not visible at that distance?", options: ["The coat.", "The step.", "The sign.", "The wall."], answer: 0, why: '"None of that is visible to the naked eye at that distance."' },
+    ],
+    D338: [
+        { q: "In Listening 3, what did the memory turn out to be?", options: ["A photograph.", "A dream.", "A letter.", "A drawing."], answer: 0, why: '"A photograph. My brother\'s photograph, from the year before."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2550,6 +2559,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D333: { a: 'محلّلة بيانات', b: 'محرّر' },
     D334: { a: 'محرّرة', b: 'مدير تحرير' },
     D335: { a: 'باحثة', b: 'مدير' },
+    D336: { a: 'محقّقة', b: 'شاهد' },
+    D337: { a: 'محامية', b: 'شاهد ثانٍ' },
+    D338: { a: 'محرّرة', b: 'شاهد أول' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
