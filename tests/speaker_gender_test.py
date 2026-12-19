@@ -201,6 +201,23 @@ def main():
             print('  %s %s (speaker %s): %s' % (unit, loc, w, why))
         return 1
     print('speaker_gender_test: %d line(s) checked, Arabic agrees with the voice' % checked)
+    # Coverage, per unit, as a fact of the run rather than a count someone has to
+    # remember to redo. A line is testable when it carries a form that can only be
+    # read one way for gender; the rest are the reading job this check cannot do.
+    import glob as _glob
+    for path in sorted(_glob.glob(os.path.join(DATA, '*dialogues.ts'))):
+        unit = os.path.basename(path).split('dialogues')[0].upper()
+        lines = testable = 0
+        for d in payload(path):
+            for l in d['lines']:
+                ar = l.get('ar') or ''
+                if not ar or not l.get('who'):
+                    continue
+                lines += 1
+                if FEM_ADDRESS.search(ar) or MASC_ADDRESS.search(ar) or feminine_after_an(ar):
+                    testable += 1
+        print('  %s: %d line(s), %d carried a testable gender form, %d did not'
+              % (unit, lines, testable, lines - testable))
     if listed:
         print('speaker_gender_test: %d line(s) still to correct, on the list' % len(listed))
     return 0

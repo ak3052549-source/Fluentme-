@@ -198,6 +198,25 @@ def main():
                     elif not to_woman and fem in toks and masc not in toks:
                         bad.append((unit, d['id'], i, 'to a man: %s, not %s' % (fem, masc), line['ar'][:70]))
     print('arabic_address_test: %d pair(s), %d line(s) checked' % (len(prs), checked))
+    # Coverage, per unit, from this run: how many lines this check could actually
+    # test and how many it could not. A unit whose dialogues never address the
+    # other speaker in a gendered imperative is a unit this check cannot verify,
+    # and that has to be visible rather than read as a pass.
+    for path in sorted(glob.glob(os.path.join(DATA, '*dialogues.ts'))) + sorted(glob.glob(os.path.join(DATA, 'c1u*dialogues.ts'))):
+        raw = io.open(path, encoding='utf-8').read()
+        m = re.search(r'export const ([A-Z0-9]+)_DIALOGUES = \[', raw)
+        if not m:
+            continue
+        unit = m.group(1)
+        lines = addressed = 0
+        for d in json.JSONDecoder().raw_decode(raw[m.end() - 1:])[0]:
+            for line in d['lines']:
+                lines += 1
+                toks = set(tokens(line['ar']))
+                if any(masc in toks or fem in toks for masc, fem in prs):
+                    addressed += 1
+        print('  %s: %d line(s), %d carried an addressed form this check can read, %d did not'
+              % (unit, lines, addressed, lines - addressed))
     # Proven red on purpose: an unclassified dual word in a scene must stop the build.
     if UNKNOWN:
         print('FAIL: scene participant word(s) this check cannot classify: %s' % ', '.join(sorted(UNKNOWN)))
