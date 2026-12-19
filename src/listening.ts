@@ -505,6 +505,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D365: [
         { q: "In Listening 3, what does the maker say the difference is?", options: ["Four days.", "Four years.", "Ten thousand cuts.", "One invoice line."], answer: 0, why: '"Meticulous. There is a difference, and the difference is four days."' },
     ],
+    D366: [
+        { q: "In Listening 1, what does the inspector say the runoff did?", options: ["It carried the lime into the channel in one week.", "It dried the well in August and nobody noticed.", "It covered the second page and the survey.", "It dated the survey to June, not to March."], answer: 0, why: '"The runoff dates it, and the families were affected disproportionately."' },
+    ],
+    D367: [
+        { q: "In Listening 2, what does the owner say he paid for?", options: ["A yard, not a well below it.", "A well, not a yard.", "The survey, not the drilling.", "The lining, not the permit."], answer: 0, why: '"I paid for a yard, not for a well below it."' },
+    ],
+    D368: [
+        { q: "In Listening 3, what does the caseworker say the scheme pays?", options: ["Claims, not hardships.", "Hardships, not claims.", "Wells and crops alike.", "Water carried in by families."], answer: 0, why: '"The scheme pays claims, not hardships."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2670,6 +2679,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D363: { a: 'مشرفة', b: 'مدقق' },
     D364: { a: 'بواب ليلي', b: 'موظف جديد' },
     D365: { a: 'صانع', b: 'مشترٍ' },
+    D366: { a: 'مفتش', b: 'محامي الشركة' },
+    D367: { a: 'صاحبة البئر', b: 'مالك الساحة' },
+    D368: { a: 'مقدمة المطالبة', b: 'موظف الحالة' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

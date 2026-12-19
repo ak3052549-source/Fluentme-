@@ -1,0 +1,681 @@
+{
+    "unit": "C2U17",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U17-1-natural.mp3",
+            "text": "sufferer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌfɚɹɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-1-slow.mp3",
+            "text": "sufferer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌfɚɹɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-2-natural.mp3",
+            "text": "afflicted",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐflˈɪktᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U17-2-slow.mp3",
+            "text": "afflicted",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐflˈɪktᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U17-3-natural.mp3",
+            "text": "aggrieved",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐɡɹˈiːvd"
+        },
+        {
+            "file": "public/wordaudio/C2U17-3-slow.mp3",
+            "text": "aggrieved",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐɡɹˈiːvd"
+        },
+        {
+            "file": "public/wordaudio/C2U17-4-natural.mp3",
+            "text": "detriment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛtɹɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-4-slow.mp3",
+            "text": "detriment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛtɹɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-5-natural.mp3",
+            "text": "grievance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈiːvəns"
+        },
+        {
+            "file": "public/wordaudio/C2U17-5-slow.mp3",
+            "text": "grievance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈiːvəns"
+        },
+        {
+            "file": "public/wordaudio/C2U17-6-natural.mp3",
+            "text": "bear the brunt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɛɹ ðə bɹˈʌnt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-6-slow.mp3",
+            "text": "bear the brunt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɛɹ ðə bɹˈʌnt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-7-natural.mp3",
+            "text": "even out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈiːvən ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-7-slow.mp3",
+            "text": "even out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈiːvən ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-8-natural.mp3",
+            "text": "windfall",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɪndfɔːl"
+        },
+        {
+            "file": "public/wordaudio/C2U17-8-slow.mp3",
+            "text": "windfall",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɪndfɔːl"
+        },
+        {
+            "file": "public/wordaudio/C2U17-9-natural.mp3",
+            "text": "profiteer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˌɑːfɪtˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-9-slow.mp3",
+            "text": "profiteer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˌɑːfɪtˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-10-natural.mp3",
+            "text": "advantaged",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdvˈæntɪdʒd"
+        },
+        {
+            "file": "public/wordaudio/C2U17-10-slow.mp3",
+            "text": "advantaged",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdvˈæntɪdʒd"
+        },
+        {
+            "file": "public/wordaudio/C2U17-11-natural.mp3",
+            "text": "privileged",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɪvᵻlɪdʒd"
+        },
+        {
+            "file": "public/wordaudio/C2U17-11-slow.mp3",
+            "text": "privileged",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɪvᵻlɪdʒd"
+        },
+        {
+            "file": "public/wordaudio/C2U17-12-natural.mp3",
+            "text": "spillover",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɪloʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-12-slow.mp3",
+            "text": "spillover",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɪloʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-14-natural.mp3",
+            "text": "at whose expense",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "æt hˌuːz ɛkspˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U17-14-slow.mp3",
+            "text": "at whose expense",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "æt hˌuːz ɛkspˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U17-15-natural.mp3",
+            "text": "compensable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmpənsəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U17-15-slow.mp3",
+            "text": "compensable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmpənsəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U17-16-natural.mp3",
+            "text": "liability",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˌaɪəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U17-16-slow.mp3",
+            "text": "liability",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˌaɪəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U17-17-natural.mp3",
+            "text": "indemnity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪndˈɛmnᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U17-17-slow.mp3",
+            "text": "indemnity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪndˈɛmnᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U17-18-natural.mp3",
+            "text": "claimant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈeɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-18-slow.mp3",
+            "text": "claimant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈeɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-19-natural.mp3",
+            "text": "culpable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌlpəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U17-19-slow.mp3",
+            "text": "culpable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌlpəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U17-20-natural.mp3",
+            "text": "negligence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɛɡlɪdʒəns"
+        },
+        {
+            "file": "public/wordaudio/C2U17-20-slow.mp3",
+            "text": "negligence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɛɡlɪdʒəns"
+        },
+        {
+            "file": "public/wordaudio/C2U17-21-natural.mp3",
+            "text": "perpetrator",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɜːpɪtɹˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-21-slow.mp3",
+            "text": "perpetrator",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɜːpɪtɹˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-23-natural.mp3",
+            "text": "remediation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻmˌiːdɪˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U17-23-slow.mp3",
+            "text": "remediation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻmˌiːdɪˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U17-24-natural.mp3",
+            "text": "remediate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻmˈiːdɪət"
+        },
+        {
+            "file": "public/wordaudio/C2U17-24-slow.mp3",
+            "text": "remediate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻmˈiːdɪət"
+        },
+        {
+            "file": "public/wordaudio/C2U17-13-natural.mp3",
+            "text": "externality",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɛkstɜːnˈælɪti"
+        },
+        {
+            "file": "public/wordaudio/C2U17-13-slow.mp3",
+            "text": "externality",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɛkstɜːnˈælɪti"
+        },
+        {
+            "file": "public/wordaudio/C2U17-22-natural.mp3",
+            "text": "redress",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹɪˈdɹɛs"
+        },
+        {
+            "file": "public/wordaudio/C2U17-22-slow.mp3",
+            "text": "redress",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹɪˈdɹɛs"
+        },
+        {
+            "file": "public/wordaudio/C2U17-25-natural.mp3",
+            "text": "mitigation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌɪɾɪɡˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U17-25-slow.mp3",
+            "text": "mitigation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌɪɾɪɡˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U17-26-natural.mp3",
+            "text": "precaution",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɪkˈɔːʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U17-26-slow.mp3",
+            "text": "precaution",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɪkˈɔːʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U17-27-natural.mp3",
+            "text": "exonerate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛɡzˈɑːnɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-27-slow.mp3",
+            "text": "exonerate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛɡzˈɑːnɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U17-28-natural.mp3",
+            "text": "level with",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛvəl wɪð"
+        },
+        {
+            "file": "public/wordaudio/C2U17-28-slow.mp3",
+            "text": "level with",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛvəl wɪð"
+        },
+        {
+            "file": "public/wordaudio/C2U17-29-natural.mp3",
+            "text": "contamination",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəntˌæmᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U17-29-slow.mp3",
+            "text": "contamination",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəntˌæmᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U17-30-natural.mp3",
+            "text": "seepage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːpɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-30-slow.mp3",
+            "text": "seepage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːpɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-31-natural.mp3",
+            "text": "runoff",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌnɔf"
+        },
+        {
+            "file": "public/wordaudio/C2U17-31-slow.mp3",
+            "text": "runoff",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌnɔf"
+        },
+        {
+            "file": "public/wordaudio/C2U17-32-natural.mp3",
+            "text": "disproportionately",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɪspɹəpˈɔːɹʃənətli"
+        },
+        {
+            "file": "public/wordaudio/C2U17-32-slow.mp3",
+            "text": "disproportionately",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɪspɹəpˈɔːɹʃənətli"
+        },
+        {
+            "file": "public/wordaudio/C2U17-33-natural.mp3",
+            "text": "carry the can",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæɹi ðə kˈæn"
+        },
+        {
+            "file": "public/wordaudio/C2U17-33-slow.mp3",
+            "text": "carry the can",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæɹi ðə kˈæn"
+        },
+        {
+            "file": "public/wordaudio/C2U17-34-natural.mp3",
+            "text": "pass the buck",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈæs ðə bˈʌk"
+        },
+        {
+            "file": "public/wordaudio/C2U17-34-slow.mp3",
+            "text": "pass the buck",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈæs ðə bˈʌk"
+        },
+        {
+            "file": "public/wordaudio/C2U17-35-natural.mp3",
+            "text": "shift onto",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɪft ˈɑːntʊ"
+        },
+        {
+            "file": "public/wordaudio/C2U17-35-slow.mp3",
+            "text": "shift onto",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɪft ˈɑːntʊ"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U17S-1-sentence.mp3",
+            "text": "The sufferer still lives beside the yard.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-2-sentence.mp3",
+            "text": "The afflicted families kept the water bills as evidence.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-3-sentence.mp3",
+            "text": "The aggrieved owner wrote to the company four times.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-4-sentence.mp3",
+            "text": "The road was built to the detriment of the fields below it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-5-sentence.mp3",
+            "text": "The grievance was filed in March and answered in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-6-sentence.mp3",
+            "text": "The village must bear the brunt while the company keeps the profit.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-7-sentence.mp3",
+            "text": "The costs evened out over ten years and nobody was paid.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-8-sentence.mp3",
+            "text": "The land sale was a windfall and it was not declared.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-9-sentence.mp3",
+            "text": "The profiteer bought the wells in the second week of the drought.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-10-sentence.mp3",
+            "text": "The advantaged side of the town got the pipes first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-11-sentence.mp3",
+            "text": "The privileged few signed the lease before it was advertised.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-12-sentence.mp3",
+            "text": "The spillover reached the next district in one season.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-14-sentence.mp3",
+            "text": "The question is at whose expense the second well was dug.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-15-sentence.mp3",
+            "text": "The loss of the crop was held to be compensable.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-16-sentence.mp3",
+            "text": "The company accepted liability without accepting fault.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-17-sentence.mp3",
+            "text": "The indemnity covered the wells and not the fields.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-18-sentence.mp3",
+            "text": "The claimant brought the water bills and the survey.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-19-sentence.mp3",
+            "text": "The court found the contractor culpable and the owner not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-20-sentence.mp3",
+            "text": "The negligence was in the lining, not in the drilling.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-21-sentence.mp3",
+            "text": "The perpetrator was named in the file and never charged.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-23-sentence.mp3",
+            "text": "The remediation of the yard will take four years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-24-sentence.mp3",
+            "text": "The company must remediate the ground it contaminated.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-13-sentence.mp3",
+            "text": "The report calls the dry wells an externality of the works.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-22-sentence.mp3",
+            "text": "The order asks for redress, not for a payment.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-25-sentence.mp3",
+            "text": "The mitigation was a tanker of water a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-26-sentence.mp3",
+            "text": "The lining was a precaution and it was not fitted.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-27-sentence.mp3",
+            "text": "The survey exonerated the driller and named the supplier.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-28-sentence.mp3",
+            "text": "The chair levelled with the families in the hall.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-29-sentence.mp3",
+            "text": "The contamination was in the soil, not in the tank.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-30-sentence.mp3",
+            "text": "The seepage took nine years to reach the well.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-31-sentence.mp3",
+            "text": "The runoff carries the lime into the irrigation channel.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-32-sentence.mp3",
+            "text": "The smallest farms were disproportionately affected.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-33-sentence.mp3",
+            "text": "The site manager carried the can for the board.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-34-sentence.mp3",
+            "text": "The ministry passed the buck to the district office.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U17S-35-sentence.mp3",
+            "text": "The company shifted the cost onto the families downstream.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
