@@ -66,3 +66,71 @@ cannot be tied to its inputs. A run that is cut short is finished with
 in slice order rather than card order, which put the drill out of order and
 needed a manual sort. `tests/resume_test.py` holds the decision, and a resumed
 run reports how many clips it kept.
+
+## CEFR-J re-base: the cards that will sit above their unit
+
+Ruled on 19 December: every card stays. The re-base is a licence fix, not a pedagogy fix,
+and a card outside its unit band is stretch, the same call Ahmed made on 16 December when he
+kept 220 C1 cards in B2 units. What changes is that each affected unit reports its own count
+and names the cards, and nothing claims zero.
+
+Counted against the official CEFR-J Wordlist Ver 1.6: **141 card(s) in 24 unit(s)**.
+
+| unit | cards above the unit level | which |
+|---|---|---|
+| A2U4 | 16 | reservation (B1), passport (B1), available (B1), confirm (B1), lift (B1), luggage (B1), pillow (B1), sheet (B1), password (B1), laundry (B2), iron (B1), corridor (B2), heater (B1), curtain (B1), cancel (B1), charge (B1) |
+| A2U2 | 14 | medium (B1), label (B2), tag (B2), counter (B2), queue (B1), total (B1), discount (B1), trolley (B2), refund (B1), warranty (B1), service (B1), pick (B1), quality (B1), cotton (B1) |
+| A2U8 | 13 | arrange (B1), spare (B2), fortnight (B1), slot (B1), advance (B2), postpone (B2), refuse (B1), ceremony (B1), venue (B2), attend (B1), booking (B1), sharp (B1), gym (B1) |
+| A2U3 | 12 | patient (B1), insurance (B1), symptom (B1), hurt (B1), throat (B2), cough (B2), examine (B1), prescription (B1), tablet (B1), dose (B2), rest (B1), clinic (B1) |
+| A2U6 | 12 | crossing (B1), tunnel (B2), exit (B1), through (B1), pavement (B2), distance (B1), platform (B1), route (B2), port (B1), ferry (B1), hire (B1), guide (B1) |
+| A2U5 | 11 | main (B1), recommend (B1), portion (B2), taste (B1), sparkling (B2), rare (B1), spicy (B1), vegetarian (B1), allergic (B1), takeaway (B1), reserve (B1) |
+| A2U7 | 9 | suddenly (B1), leak (B2), switch (B1), electricity (B1), cut (B1), torch (B2), candle (B1), laugh (B1), fall (B1) |
+| A2U1 | 7 | colleague (B2), badge (B2), document (B1), signature (B1), loud (B1), photocopy (B1), reception (B1) |
+| B1U7 | 6 | update (B2), version (B2), explode (B2), hang (B2), pin (B2), mix (B2) |
+| U7 | 6 | stomach (A2), back (A2), pain (B1), pharmacy (B1), help (A2), feel (A2) |
+| B1U3 | 5 | quit (B2), employee (B2), employ (B2), project (B2), designer (B2) |
+| U8 | 5 | study (A2), near (B1), far (B2), go (B1), travel (A2) |
+| B1U4 | 4 | crew (B2), accommodation (B2), transfer (B2), contract (B2) |
+| B1U5 | 3 | qualification (B2), certificate (B2), lecturer (B2) |
+| U4 | 3 | menu (A2), bill (A2), hate (B1) |
+| B1U1 | 2 | relieved (B2), impressed (B2) |
+| B1U6 | 2 | sensible (B2), keen (B2) |
+| U1 | 2 | welcome (B1), live (B1) |
+| U5 | 2 | inside (B2), outside (B2) |
+| U6 | 2 | cheap (A2), cost (A2) |
+| U9 | 2 | nobody (A2), somebody (A2) |
+| B1U2 | 1 | salary (B2) |
+| B1U8 | 1 | regret (B2) |
+| B1U9 | 1 | plot (B2) |
+
+## The three image-only sources: two of them are one document
+
+OCR'd on 19 December 2026 at 150 dpi with tesseract, 70 pages, 17,463 words. The file named
+`English- Pri 5-6bf492a0-cf9bed64.pdf` is not a fifth-grade book: its first page reads "CIEL
+MOASSER / FINAL / REVISION" and its contents page reads "General Revision on Units" and "15
+Sample Tests collected from SB, AB & previous Exams". It is the El-Moasser workbook, so the
+three sources are really two: this one, and the commercial Gem scan, which is still missing.
+
+Compared field by field at seven-word shingles, the method `tests/plagiarism_test.py` uses:
+**0 shared runs**, 65,576 app shingles against 14,292 source shingles. A first pass that joined
+whole files before cutting shingles showed three shared runs and all three were an artifact of
+that join, which is why the method is named here.
+
+Still open: the commercial Gem scan. It is not in the workspace and Ahmed is being asked for it.
+
+## Audio
+
+There is no voice service. Every clip is generated locally by kokoro-onnx against the
+Kokoro-82M open-weight model (kokoro-v1.0.onnx with voices-v1.0.bin). Its model card at
+huggingface.co/hexgrad/Kokoro-82M states "This is an Apache-licensed model", and Apache 2.0
+permits commercial use of the weights and of what they generate, with the licence and notice
+kept. Nothing to buy and no third-party terms.
+
+## Words the CEFR-J list does not carry
+
+418 of 3,956 cards have neither a CEFR-J entry nor an Oxford band. Of those, 348 are multiword
+items the list does not carry as headwords: **266 phrasal verbs**, 60 fixed expressions, and a
+small tail of time adverbials and phrases. The other 70 are single words CEFR-J never included
+(cashier, stairs, doorbell, wifi, adaptor, boots, socks). Multiword items are recorded as
+multiword rather than treated as unknown, and the phrasal verbs already have their own basis in
+the course. The rest need a band from the level's judgement with a reason, as the C2 words do.
