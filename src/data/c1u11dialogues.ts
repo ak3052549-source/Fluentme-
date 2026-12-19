@@ -69,13 +69,13 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The filing names both the donor and the ownership, and the filing is public.",
-                "ar": "المستند الرسمي يذكر الممول والملكية، والمستند علني."
+                "en": "The filing names both the donor and the owner, and the filing is public.",
+                "ar": "المستند الرسمي يذكر الممول والمالك، والمستند علني."
             },
             {
                 "who": "B",
-                "en": "Then there is nothing on that page left to deny.",
-                "ar": "إذن لم يبقَ على تلك الصفحة ما يمكن إنكاره."
+                "en": "Then there is nothing in that filing about the ownership left to deny.",
+                "ar": "إذن لم يبقَ في ذلك المستند عن الملكية ما يمكن إنكاره."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then the correction goes out on air, and the reader can compare it with the first version in print.",
-                "ar": "إذن يُقرأ التصحيح على الهواء، ويستطيع القارئ أن يقارنه بالنسخة الأولى في الطبعة."
+                "ar": "إذن يُقرأ التصحيح على الهواء، ويستطيع القارئ أن يقارنه بالنسخة الأولى المطبوعة."
             }
         ]
     },
@@ -124,7 +124,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then show me where the reporting ends and the comment begins.",
-                "ar": "إذن أريني أين ينتهي التقرير ويبدأ التعليق."
+                "ar": "إذن أرِني أين ينتهي التقرير ويبدأ التعليق."
             },
             {
                 "who": "A",
@@ -178,8 +178,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The report repeated a figure about the ministry, and the stereotype behind it was never checked.",
-                "ar": "التقرير كرر رقمًا عن الوزارة، والصورة النمطية خلفه لم يتحقق منها أحد."
+                "en": "The report repeated a stereotype about the ministry, and the figure behind it was never checked.",
+                "ar": "التقرير كرر صورة نمطية عن الوزارة، والرقم خلفها لم يتحقق منه أحد."
             },
             {
                 "who": "B",
@@ -318,12 +318,12 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "For three weeks the piece talked up the ministry's plan, and then its failure was a surprise.",
-                "ar": "طوال ثلاثة أسابيع كان الحديث عن الخطة يُضخَّم، ثم كان فشلها مفاجأة."
+                "ar": "طوال ثلاثة أسابيع ضخّمت القطعة خطة الوزارة، ثم كان فشلها مفاجأة."
             },
             {
                 "who": "B",
-                "en": "And the delay the plan depended on was played up while the reason went missing.",
-                "ar": "وكان التأخير الذي قامت عليه الخطة يُبرَز بينما غاب السبب."
+                "en": "And the delay behind the plan was played up while the reason went missing.",
+                "ar": "وكان التأخير الذي وراء الخطة يُبرَز بينما غاب السبب."
             }
         ]
     }
