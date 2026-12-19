@@ -388,6 +388,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D326: [
         { q: "In Listening 3, where does the correction belong?", options: ["Paragraph two.", "In the footnote.", "In the headline.", "In the other paper."], answer: 0, why: '"Then the correction belongs in the second paragraph, not the footnote."' },
     ],
+    D327: [
+        { q: "In Listening 1, which option has no risk in it?", options: ["The third.", "The first.", "The second.", "None of them."], answer: 0, why: '"The third is immense in cost and it has no risk in it."' },
+    ],
+    D328: [
+        { q: "In Listening 2, what does she call the so-called concession?", options: ["No concession at all.", "A generous offer.", "A tactical retreat.", "The bottom line."], answer: 0, why: '"Then it is no concession, and the trade off is not one."' },
+    ],
+    D329: [
+        { q: "In Listening 3, what should he offer them with the week?", options: ["No strings attached.", "A shorter term.", "A higher figure.", "A written guarantee."], answer: 0, why: '"Do that, and offer them the week with no strings attached."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2514,6 +2523,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D324: { a: 'محرّرة', b: 'باحث' },
     D325: { a: 'محرّرة', b: 'مدير تحرير' },
     D326: { a: 'محرّرة أولى', b: 'كاتب' },
+    D327: { a: 'مديرة', b: 'مورّد' },
+    D328: { a: 'مشترية', b: 'بائع' },
+    D329: { a: 'محامية', b: 'مدير مالي' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

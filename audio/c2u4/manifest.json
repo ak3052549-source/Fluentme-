@@ -1,0 +1,681 @@
+{
+    "unit": "C2U4",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U4-1-natural.mp3",
+            "text": "acquisition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐkwɪsˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U4-1-slow.mp3",
+            "text": "acquisition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐkwɪsˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U4-2-natural.mp3",
+            "text": "gain",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U4-2-slow.mp3",
+            "text": "gain",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U4-3-natural.mp3",
+            "text": "sum",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌm"
+        },
+        {
+            "file": "public/wordaudio/C2U4-3-slow.mp3",
+            "text": "sum",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌm"
+        },
+        {
+            "file": "public/wordaudio/C2U4-4-natural.mp3",
+            "text": "partner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːɹtnɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-4-slow.mp3",
+            "text": "partner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːɹtnɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-5-natural.mp3",
+            "text": "divide",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻvˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C2U4-5-slow.mp3",
+            "text": "divide",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻvˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C2U4-6-natural.mp3",
+            "text": "chance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈæns"
+        },
+        {
+            "file": "public/wordaudio/C2U4-6-slow.mp3",
+            "text": "chance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈæns"
+        },
+        {
+            "file": "public/wordaudio/C2U4-7-natural.mp3",
+            "text": "condition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəndˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U4-7-slow.mp3",
+            "text": "condition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəndˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U4-8-natural.mp3",
+            "text": "immense",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U4-8-slow.mp3",
+            "text": "immense",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U4-9-natural.mp3",
+            "text": "lesser",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛsɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-9-slow.mp3",
+            "text": "lesser",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛsɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-10-natural.mp3",
+            "text": "liberty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪbɚɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U4-10-slow.mp3",
+            "text": "liberty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪbɚɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U4-11-natural.mp3",
+            "text": "wholly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈoʊli"
+        },
+        {
+            "file": "public/wordaudio/C2U4-11-slow.mp3",
+            "text": "wholly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈoʊli"
+        },
+        {
+            "file": "public/wordaudio/C2U4-12-natural.mp3",
+            "text": "worst",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɜːst"
+        },
+        {
+            "file": "public/wordaudio/C2U4-12-slow.mp3",
+            "text": "worst",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɜːst"
+        },
+        {
+            "file": "public/wordaudio/C2U4-13-natural.mp3",
+            "text": "less",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛs"
+        },
+        {
+            "file": "public/wordaudio/C2U4-13-slow.mp3",
+            "text": "less",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛs"
+        },
+        {
+            "file": "public/wordaudio/C2U4-14-natural.mp3",
+            "text": "pressure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɛʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-14-slow.mp3",
+            "text": "pressure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɛʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-15-natural.mp3",
+            "text": "cut a deal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌt ɐ dˈiːl"
+        },
+        {
+            "file": "public/wordaudio/C2U4-15-slow.mp3",
+            "text": "cut a deal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌt ɐ dˈiːl"
+        },
+        {
+            "file": "public/wordaudio/C2U4-16-natural.mp3",
+            "text": "the bottom line",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ðə bˈɑːɾəm lˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U4-16-slow.mp3",
+            "text": "the bottom line",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ðə bˈɑːɾəm lˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U4-17-natural.mp3",
+            "text": "give and take",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈɪv ænd tˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U4-17-slow.mp3",
+            "text": "give and take",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈɪv ænd tˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U4-18-natural.mp3",
+            "text": "no strings attached",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈoʊ stɹˈɪŋz ɐtˈætʃt"
+        },
+        {
+            "file": "public/wordaudio/C2U4-18-slow.mp3",
+            "text": "no strings attached",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈoʊ stɹˈɪŋz ɐtˈætʃt"
+        },
+        {
+            "file": "public/wordaudio/C2U4-19-natural.mp3",
+            "text": "stand firm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈænd fˈɜːm"
+        },
+        {
+            "file": "public/wordaudio/C2U4-19-slow.mp3",
+            "text": "stand firm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈænd fˈɜːm"
+        },
+        {
+            "file": "public/wordaudio/C2U4-20-natural.mp3",
+            "text": "hold out for",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈoʊld ˈaʊt fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-20-slow.mp3",
+            "text": "hold out for",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈoʊld ˈaʊt fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-21-natural.mp3",
+            "text": "trade off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈeɪd ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C2U4-21-slow.mp3",
+            "text": "trade off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈeɪd ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C2U4-22-natural.mp3",
+            "text": "dual",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈuːəl"
+        },
+        {
+            "file": "public/wordaudio/C2U4-22-slow.mp3",
+            "text": "dual",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈuːəl"
+        },
+        {
+            "file": "public/wordaudio/C2U4-23-natural.mp3",
+            "text": "prospective",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəspˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U4-23-slow.mp3",
+            "text": "prospective",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəspˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U4-24-natural.mp3",
+            "text": "tactic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈæktɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U4-24-slow.mp3",
+            "text": "tactic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈæktɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U4-25-natural.mp3",
+            "text": "tactical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈæktɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C2U4-25-slow.mp3",
+            "text": "tactical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈæktɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C2U4-26-natural.mp3",
+            "text": "terrain",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɚɹˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U4-26-slow.mp3",
+            "text": "terrain",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɚɹˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U4-27-natural.mp3",
+            "text": "swing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "swˈɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-27-slow.mp3",
+            "text": "swing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "swˈɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-28-natural.mp3",
+            "text": "halfway",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈæfweɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-28-slow.mp3",
+            "text": "halfway",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈæfweɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-29-natural.mp3",
+            "text": "midst",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɪdst"
+        },
+        {
+            "file": "public/wordaudio/C2U4-29-slow.mp3",
+            "text": "midst",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɪdst"
+        },
+        {
+            "file": "public/wordaudio/C2U4-30-natural.mp3",
+            "text": "vice",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈaɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U4-30-slow.mp3",
+            "text": "vice",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈaɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U4-31-natural.mp3",
+            "text": "strong",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈɔŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-31-slow.mp3",
+            "text": "strong",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈɔŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-32-natural.mp3",
+            "text": "weak",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈiːk"
+        },
+        {
+            "file": "public/wordaudio/C2U4-32-slow.mp3",
+            "text": "weak",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈiːk"
+        },
+        {
+            "file": "public/wordaudio/C2U4-33-natural.mp3",
+            "text": "fear",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-33-slow.mp3",
+            "text": "fear",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U4-34-natural.mp3",
+            "text": "check",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɛk"
+        },
+        {
+            "file": "public/wordaudio/C2U4-34-slow.mp3",
+            "text": "check",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɛk"
+        },
+        {
+            "file": "public/wordaudio/C2U4-35-natural.mp3",
+            "text": "solution",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səlˈuːʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U4-35-slow.mp3",
+            "text": "solution",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səlˈuːʃən"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U4S-1-sentence.mp3",
+            "text": "The acquisition cost more than the two options it replaced.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-2-sentence.mp3",
+            "text": "The gain is real and it is smaller than the risk.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-3-sentence.mp3",
+            "text": "The sum was agreed before anyone had costed the work.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-4-sentence.mp3",
+            "text": "The partner asked for a term nobody had read.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-5-sentence.mp3",
+            "text": "They agreed to divide the loss in two and the work in three.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-6-sentence.mp3",
+            "text": "The chance of a better offer was worth less than the delay.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-7-sentence.mp3",
+            "text": "The condition was accepted in the room and costed by nobody.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-8-sentence.mp3",
+            "text": "The cost was immense and it fell on the side with no choice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-9-sentence.mp3",
+            "text": "They chose the lesser loss and said so in the minutes.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-10-sentence.mp3",
+            "text": "The clause takes away the liberty to walk away.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-11-sentence.mp3",
+            "text": "The concession was wholly one-sided and both sides knew it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-12-sentence.mp3",
+            "text": "The worst outcome was the one they had not costed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-13-sentence.mp3",
+            "text": "They paid less and waited a year longer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-14-sentence.mp3",
+            "text": "The pressure came from the date, not from the other side.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-15-sentence.mp3",
+            "text": "They cut a deal at midnight and read it in the morning.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-16-sentence.mp3",
+            "text": "The bottom line is that the cheaper option costs more later.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-17-sentence.mp3",
+            "text": "There was give and take, and most of the giving was ours.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-18-sentence.mp3",
+            "text": "The offer came with no strings attached, which made us read it twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-19-sentence.mp3",
+            "text": "They will stand firm on the date and give up the figure.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-20-sentence.mp3",
+            "text": "They will hold out for a shorter term until the last day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-21-sentence.mp3",
+            "text": "They will trade off the date against the price and choose the date.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-22-sentence.mp3",
+            "text": "The clause has a dual purpose: it binds and it hides.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-23-sentence.mp3",
+            "text": "The prospective partner asked for the figures before the meeting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-24-sentence.mp3",
+            "text": "The deadline was a tactic and both sides knew it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-25-sentence.mp3",
+            "text": "The walk-out was tactical and it worked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-26-sentence.mp3",
+            "text": "The terrain was familiar to them and new to us.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-27-sentence.mp3",
+            "text": "One clause was the swing, and it was ours to give.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-28-sentence.mp3",
+            "text": "They met halfway on the date and not on the money.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-29-sentence.mp3",
+            "text": "In the midst of the argument the figure changed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-30-sentence.mp3",
+            "text": "The vice of the plan is the caution that makes it safe.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-31-sentence.mp3",
+            "text": "They were strong on the date and weak on the price.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-32-sentence.mp3",
+            "text": "The weak side asked for a week and got a day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-33-sentence.mp3",
+            "text": "The fear of the alternative signed the deal.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-34-sentence.mp3",
+            "text": "Nobody checked the term that cost the most.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U4S-35-sentence.mp3",
+            "text": "The solution was the one both had ruled out first.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

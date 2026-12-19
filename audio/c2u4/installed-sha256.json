@@ -1,0 +1,982 @@
+{
+ "C2U4-1-natural.mp3": {
+  "bytes": 17180,
+  "key": "a71833b3a60a4b6623410ee8fa96f6e8",
+  "sha256": "b52bf961a0e6683fac2664d053aa32b4f8a4df99d64a6eedaec8a210b4281f8f",
+  "slot": "natural",
+  "text": "acquisition"
+ },
+ "C2U4-1-slow.mp3": {
+  "bytes": 20524,
+  "key": "a2614bcf5d9e806848569390218a30f1",
+  "sha256": "a3235d0962501b7d6790fb5c56c225a927de542742a0ef759e0dd3cef3fee933",
+  "slot": "slow",
+  "text": "acquisition"
+ },
+ "C2U4-1.carrier.wav": {
+  "bytes": 0,
+  "key": "785aa714d861a9a243b7ea68688af01b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is acquisition"
+ },
+ "C2U4-10-natural.mp3": {
+  "bytes": 14254,
+  "key": "1a1e4366d885384f1bd12fc46f41d268",
+  "sha256": "695c24c37c6d5edf8f00b5ea759371914a3b1f1d2053cb218e45e4b5ee692c0e",
+  "slot": "natural",
+  "text": "liberty"
+ },
+ "C2U4-10-slow.mp3": {
+  "bytes": 17598,
+  "key": "8439b3ba878049c4033a42b34fd4fdfe",
+  "sha256": "04089e759bbad69c96fb6be7f2b36e6c75c61e1c0aa4efd7546cafff4b87fce2",
+  "slot": "slow",
+  "text": "liberty"
+ },
+ "C2U4-10.carrier.wav": {
+  "bytes": 0,
+  "key": "f1a2342a000dfe91653900d5e151c3af",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is liberty"
+ },
+ "C2U4-11-natural.mp3": {
+  "bytes": 13000,
+  "key": "c2af75624997c8d9e3dd548d4865f44b",
+  "sha256": "f85e806d760bcdff85592d87b7eff59a5a1dcdabb7d84f37c73326afe0581962",
+  "slot": "natural",
+  "text": "wholly"
+ },
+ "C2U4-11-slow.mp3": {
+  "bytes": 15926,
+  "key": "70948b35d07a9f491940086ffbac50af",
+  "sha256": "19ebb4f52321338d1acf5814816e303a5cec1fbf71c1b4f523ceb271fd5a5276",
+  "slot": "slow",
+  "text": "wholly"
+ },
+ "C2U4-11.carrier.wav": {
+  "bytes": 0,
+  "key": "650da42904e7199304dc921bef8d9ca9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is wholly"
+ },
+ "C2U4-12-natural.mp3": {
+  "bytes": 13000,
+  "key": "f9acb027a0bcdbc5f7bd00ddbacd9151",
+  "sha256": "c64f84d57f39688de38ff86238fa038a1f79f88628295acdcc40607ec0eb91a0",
+  "slot": "natural",
+  "text": "worst"
+ },
+ "C2U4-12-slow.mp3": {
+  "bytes": 17180,
+  "key": "37a5d8e6649d69c5f0c8911ddd46add6",
+  "sha256": "ed89c6dac85195c09a4a15404cf15ad4c386fe348a0e29dd1517ca413baeab67",
+  "slot": "slow",
+  "text": "worst"
+ },
+ "C2U4-12.carrier.wav": {
+  "bytes": 0,
+  "key": "4fb9e76694749cbfcef6c19203f5f4ca",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is worst"
+ },
+ "C2U4-13-natural.mp3": {
+  "bytes": 12164,
+  "key": "ac8ccfc92a4b7f0b1cd9efa771a4da78",
+  "sha256": "f189b8149f00374a4829a684d3145b395dddd8d84e97d7c9c7739ee2e1de1df6",
+  "slot": "natural",
+  "text": "less"
+ },
+ "C2U4-13-slow.mp3": {
+  "bytes": 16762,
+  "key": "4dc4597a5a2195e80d39d77d7c9d40a2",
+  "sha256": "06cad9080a4fde96831474aedc5ea07fb2f0aaa4616e31638758c899092b83f5",
+  "slot": "slow",
+  "text": "less"
+ },
+ "C2U4-13.carrier.wav": {
+  "bytes": 0,
+  "key": "0b102a0bbea3fb0103bc2c8d41c720fd",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is less"
+ },
+ "C2U4-14-natural.mp3": {
+  "bytes": 14254,
+  "key": "feae14b476eac24ab254f09620f5bff3",
+  "sha256": "0f32fb4bc99282eb42152f5fe9eb73076b59acd9ffc1a65112b8c769f8e9cba2",
+  "slot": "natural",
+  "text": "pressure"
+ },
+ "C2U4-14-slow.mp3": {
+  "bytes": 18434,
+  "key": "bbf7ba46305c0e1350fca3b14b88fedf",
+  "sha256": "8e6224e4996d5532c117f4543e493fd9f8224631765a84a63224701512ec77d5",
+  "slot": "slow",
+  "text": "pressure"
+ },
+ "C2U4-14.carrier.wav": {
+  "bytes": 0,
+  "key": "3c9e51cbb7b604ffead03660adeda714",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is pressure"
+ },
+ "C2U4-15-natural.mp3": {
+  "bytes": 15926,
+  "key": "e54f1dc8f5fb99a7f8a2ca293658c930",
+  "sha256": "93a0bf9d1e2f169f95778923a6a425f2cd5719c537cf5ad50e4b79c16f03d185",
+  "slot": "natural",
+  "text": "cut a deal"
+ },
+ "C2U4-15-slow.mp3": {
+  "bytes": 19688,
+  "key": "b080667d98e5ffe63921bf3eba1111a6",
+  "sha256": "6509bb2e7a48ecfc9f72cd22ff53fb7942b55d9e6b56001b5891c8695e8f8b38",
+  "slot": "slow",
+  "text": "cut a deal"
+ },
+ "C2U4-15.carrier.wav": {
+  "bytes": 0,
+  "key": "7e2d0b83cc121ad0f44598dc92f152a1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is cut a deal"
+ },
+ "C2U4-16-natural.mp3": {
+  "bytes": 18852,
+  "key": "92ae47a8842bda787ba93054c6176374",
+  "sha256": "e4fc4e15c364d6cad0c3c4386f88ffcd732bc6ac2744efd12122e1a40f88f33f",
+  "slot": "natural",
+  "text": "the bottom line"
+ },
+ "C2U4-16-slow.mp3": {
+  "bytes": 23031,
+  "key": "e799059b67bf6156d444eaa74e740a13",
+  "sha256": "651489b5ff4533caa128b52db61071e9ab707863e053526dc3e44c36f77f3cf2",
+  "slot": "slow",
+  "text": "the bottom line"
+ },
+ "C2U4-16.carrier.wav": {
+  "bytes": 0,
+  "key": "12e3d2654cc3fa46993f5a41641c0fe6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is the bottom line"
+ },
+ "C2U4-17-natural.mp3": {
+  "bytes": 17180,
+  "key": "2273e45890769d5a47b025c58fbf243d",
+  "sha256": "d7f1dfa2363ed9b2d98331009aaaac969e0b2818f4ef3d0f71d5507fb87b5aaa",
+  "slot": "natural",
+  "text": "give and take"
+ },
+ "C2U4-17-slow.mp3": {
+  "bytes": 21777,
+  "key": "32679384f7504f32c295684d3d8c357c",
+  "sha256": "4fe89455df016480899ba29b2c7da1df0afc3f5d7258d68c24302acaf3773a40",
+  "slot": "slow",
+  "text": "give and take"
+ },
+ "C2U4-17.carrier.wav": {
+  "bytes": 0,
+  "key": "2f5693b2cb305cb4f55c5ccf80bd86b1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is give and take"
+ },
+ "C2U4-18-natural.mp3": {
+  "bytes": 21777,
+  "key": "487fba2af088dc85f6934ae8b154e5c2",
+  "sha256": "2dbcb4a35d01881e318e86bad088544f875b7bdec618e7f5dde99c61408d283a",
+  "slot": "natural",
+  "text": "no strings attached"
+ },
+ "C2U4-18-slow.mp3": {
+  "bytes": 28465,
+  "key": "8deac0594f804895709eb8b175dd741a",
+  "sha256": "61813c2b048d53a426812f7e9cc1c098ac2845cf69a11e1c0e28303c876c2b9c",
+  "slot": "slow",
+  "text": "no strings attached"
+ },
+ "C2U4-18.carrier.wav": {
+  "bytes": 0,
+  "key": "0c4d65934aaf3f10b94e6e8e758180ad",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is no strings attached"
+ },
+ "C2U4-19-natural.mp3": {
+  "bytes": 16762,
+  "key": "05546aafff36944c1013b7c4a5f38da7",
+  "sha256": "27d657e44a2137a591818829dcc4d8e171c9c2d87686d42f7d642403778db29d",
+  "slot": "natural",
+  "text": "stand firm"
+ },
+ "C2U4-19-slow.mp3": {
+  "bytes": 21359,
+  "key": "b9b535c40e0cbcdcf93686a17e3e8e2f",
+  "sha256": "98288d40ce21fa36bb5e03a74fc1445bf5ff2a933ff4bc5ac72e10b8e4a26dab",
+  "slot": "slow",
+  "text": "stand firm"
+ },
+ "C2U4-19.carrier.wav": {
+  "bytes": 0,
+  "key": "2329bc67f9ed2e38d4a6b0e4d0306655",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is stand firm"
+ },
+ "C2U4-2-natural.mp3": {
+  "bytes": 13000,
+  "key": "5bd5c4e4c3f6be502203b049b64d71a5",
+  "sha256": "6cb9e4b143388453be49f0ae0ae572a7df5334ee096e3fdf2f2a7842aa0dfe09",
+  "slot": "natural",
+  "text": "gain"
+ },
+ "C2U4-2-slow.mp3": {
+  "bytes": 17180,
+  "key": "2b0a1379c9af049c55a699831e00f4e5",
+  "sha256": "26bedd43405f29865196c9b972dc4c125c69b17bd14c28a8f372588e31a3b5f4",
+  "slot": "slow",
+  "text": "gain"
+ },
+ "C2U4-2.carrier.wav": {
+  "bytes": 0,
+  "key": "4c2f33a0412dc2034b2ae098a3a891b1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is gain"
+ },
+ "C2U4-20-natural.mp3": {
+  "bytes": 17598,
+  "key": "8064b95e6a249526b4f7ff0dfaa28f04",
+  "sha256": "7dae4a66d4c4eede3fb772220fbe864773803d5d195b49b0b78cbf3dcbeb335c",
+  "slot": "natural",
+  "text": "hold out for"
+ },
+ "C2U4-20-slow.mp3": {
+  "bytes": 22613,
+  "key": "0502d59f281fbb679d06d71ad581144f",
+  "sha256": "76eb43bedd2d05e1ef9336d0c50ff998806ec454b36e84eaff561e8ba697dda1",
+  "slot": "slow",
+  "text": "hold out for"
+ },
+ "C2U4-20.carrier.wav": {
+  "bytes": 0,
+  "key": "256eba5775056e44261e0ebffe655e90",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is hold out for"
+ },
+ "C2U4-21-natural.mp3": {
+  "bytes": 15090,
+  "key": "d934d38a4a9849e4a24be37f5ebe16d1",
+  "sha256": "2d47202027ed9fd65afb4445f2c291edded3f19543f9a58e45dab0e3e593089d",
+  "slot": "natural",
+  "text": "trade off"
+ },
+ "C2U4-21-slow.mp3": {
+  "bytes": 19688,
+  "key": "6c5858a119580d469398dc72955c5e49",
+  "sha256": "aa13b1e750cc0dbcb6e6ed6d855fce3bcd7cf86266dc84a1456a8628f0fe0984",
+  "slot": "slow",
+  "text": "trade off"
+ },
+ "C2U4-21.carrier.wav": {
+  "bytes": 0,
+  "key": "89ef832b3ac4a44e7e952d1bf18a0e6c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is trade off"
+ },
+ "C2U4-22-natural.mp3": {
+  "bytes": 13000,
+  "key": "1bdfcb08aac8a6dfd4aa6c52f950295d",
+  "sha256": "003431c44013ab216ddd3c8307d37ab8a43c46fb2dcc2d519455b7ec6ea71eb8",
+  "slot": "natural",
+  "text": "dual"
+ },
+ "C2U4-22-slow.mp3": {
+  "bytes": 17180,
+  "key": "b09f8b7a062cf5d6338f9565f51ed7bb",
+  "sha256": "5ba24f2357a381a5f5cbf09a3956e5af6b559a29d19996a4f8e9a3ce7f9366f7",
+  "slot": "slow",
+  "text": "dual"
+ },
+ "C2U4-22.carrier.wav": {
+  "bytes": 0,
+  "key": "58bdb48e76681098ceb946c16380401d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is dual"
+ },
+ "C2U4-23-natural.mp3": {
+  "bytes": 17180,
+  "key": "8084f3279f2866277abc2c67259b16aa",
+  "sha256": "1688142cabe9bcba01f7eeb1cb293d5d51e8862543e48a53d22c872a2f1d273f",
+  "slot": "natural",
+  "text": "prospective"
+ },
+ "C2U4-23-slow.mp3": {
+  "bytes": 22195,
+  "key": "0b676db42d4f4a0c550096d81f32e7a6",
+  "sha256": "d927e34e236219fc0647b2490327fa648c8a1b73c679e263db6f3785a0193163",
+  "slot": "slow",
+  "text": "prospective"
+ },
+ "C2U4-23.carrier.wav": {
+  "bytes": 0,
+  "key": "2a457f54fbbc287a71d8200fb8aeab0a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is prospective"
+ },
+ "C2U4-24-natural.mp3": {
+  "bytes": 15090,
+  "key": "6056137687a5644be68184a9f01933aa",
+  "sha256": "cfc426efe89f2cf81f179a48115955551811d64c37adb22814ae7be8aed713d1",
+  "slot": "natural",
+  "text": "tactic"
+ },
+ "C2U4-24-slow.mp3": {
+  "bytes": 19688,
+  "key": "eb506ac7d8e5f38ad341255e8fa2544f",
+  "sha256": "21bab4707831a43d7ac51e213ff67e65e3df9dac2bf967f8ec07ca0769b4f3d6",
+  "slot": "slow",
+  "text": "tactic"
+ },
+ "C2U4-24.carrier.wav": {
+  "bytes": 0,
+  "key": "377221ab9ac026f2e655df8979f13817",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tactic"
+ },
+ "C2U4-25-natural.mp3": {
+  "bytes": 15926,
+  "key": "29748c910362e1aa8db2d093899ac114",
+  "sha256": "a7b0cf708500896cf6381e9e126e8710abedbf590484aef3adec54a3697a62b4",
+  "slot": "natural",
+  "text": "tactical"
+ },
+ "C2U4-25-slow.mp3": {
+  "bytes": 19688,
+  "key": "28601f667aeac61b59fa6a692691408a",
+  "sha256": "208c08bbb679775a4301badfa972005dfc699f03eba8faaae0b56171322fbc79",
+  "slot": "slow",
+  "text": "tactical"
+ },
+ "C2U4-25.carrier.wav": {
+  "bytes": 0,
+  "key": "1b78d75c83dc62f09075706f28f07934",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tactical"
+ },
+ "C2U4-26-natural.mp3": {
+  "bytes": 14254,
+  "key": "6d3ddacce196dc40047e460af632f4b2",
+  "sha256": "fdd83167e2f1c4de73586a9b6f7ca164010d13de05dde6a196320e258befef20",
+  "slot": "natural",
+  "text": "terrain"
+ },
+ "C2U4-26-slow.mp3": {
+  "bytes": 19688,
+  "key": "33a6ab452e6794d3f90ee8281b14430f",
+  "sha256": "d5ea41d5c2b0809caacdaee162f3693dbc0256873505af69b2c8c5f9103c1342",
+  "slot": "slow",
+  "text": "terrain"
+ },
+ "C2U4-26.carrier.wav": {
+  "bytes": 0,
+  "key": "6bcc08a929b9c711d70fa3b1e0d1143e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is terrain"
+ },
+ "C2U4-27-natural.mp3": {
+  "bytes": 13000,
+  "key": "71807723a3795799be7367e8e3f9ead0",
+  "sha256": "3726927a0b873824ab87aa7d528d270b611341524dcecf80ae916783a62be14b",
+  "slot": "natural",
+  "text": "swing"
+ },
+ "C2U4-27-slow.mp3": {
+  "bytes": 18016,
+  "key": "c725086a7e7dff3a81ceff1efa564c41",
+  "sha256": "0b40379ccd93c4985c82944eda5ee1514b4565c6b61cd00e3ed0c0440774a8cb",
+  "slot": "slow",
+  "text": "swing"
+ },
+ "C2U4-27.carrier.wav": {
+  "bytes": 0,
+  "key": "dacb912d498db0973553707804487591",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is swing"
+ },
+ "C2U4-28-natural.mp3": {
+  "bytes": 14254,
+  "key": "ac31230536b66d257d4981858d98b8da",
+  "sha256": "33a6608b35cae393c5792479adee1a7d1921b5e6930a6ca9a6a9ddd060443f14",
+  "slot": "natural",
+  "text": "halfway"
+ },
+ "C2U4-28-slow.mp3": {
+  "bytes": 19688,
+  "key": "6c2d831abf76082ba5574a6849e0f42e",
+  "sha256": "19f6666333bda9e57c3688da99871c2f06e1ffeebdb66b0f888b7dab28ab2d94",
+  "slot": "slow",
+  "text": "halfway"
+ },
+ "C2U4-28.carrier.wav": {
+  "bytes": 0,
+  "key": "81771f62ce5d772f0fcfc29f5b4b1eac",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is halfway"
+ },
+ "C2U4-29-natural.mp3": {
+  "bytes": 13000,
+  "key": "435d6ae84ba5a9c0e04d391f5694af17",
+  "sha256": "cbd7e8ce90979ba9c42c1765b76ddf0847b08fcf10446b95581192f82373510f",
+  "slot": "natural",
+  "text": "midst"
+ },
+ "C2U4-29-slow.mp3": {
+  "bytes": 17598,
+  "key": "8480a757716e572a501cbb7f5f9df861",
+  "sha256": "c543790c5a6bb5b0671f584a1da617ada221583a83e62eb0e2e2bd158e2c7bb2",
+  "slot": "slow",
+  "text": "midst"
+ },
+ "C2U4-29.carrier.wav": {
+  "bytes": 0,
+  "key": "ffe6f278480f1fe957b9941d80d974cd",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is midst"
+ },
+ "C2U4-3-natural.mp3": {
+  "bytes": 11746,
+  "key": "c90cfc22600a71c31cc4e516b139e577",
+  "sha256": "44eafae5d6de3d4322fb98aa3f8dd331ea22601c38f4824c306ceca06017593f",
+  "slot": "natural",
+  "text": "sum"
+ },
+ "C2U4-3-slow.mp3": {
+  "bytes": 15926,
+  "key": "27c01de2dcfccdc0f3021271d366b642",
+  "sha256": "e7486476f91e0ad42b68ff90d82fa960996f5b250f85da5dfadd5f73420c2c6f",
+  "slot": "slow",
+  "text": "sum"
+ },
+ "C2U4-3.carrier.wav": {
+  "bytes": 0,
+  "key": "3c37d62aa5cd289c6b3328dc866d41cc",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is sum"
+ },
+ "C2U4-30-natural.mp3": {
+  "bytes": 13418,
+  "key": "e139652afb55507db7c21021ba32e87f",
+  "sha256": "17c96c1aff1cc0ca3b03634ec01f7451320abbcc72265c893b2b2095145c48bb",
+  "slot": "natural",
+  "text": "vice"
+ },
+ "C2U4-30-slow.mp3": {
+  "bytes": 18016,
+  "key": "3c00f6b47c7d659499b039befded8b7e",
+  "sha256": "ccc94339fcb1bdb039637b4f33d1a19b35d630f234fb90096db7b6ba1335673a",
+  "slot": "slow",
+  "text": "vice"
+ },
+ "C2U4-30.carrier.wav": {
+  "bytes": 0,
+  "key": "35e72cb6608e17a685461cb1436ba84e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is vice"
+ },
+ "C2U4-31-natural.mp3": {
+  "bytes": 14254,
+  "key": "60a988c810a64449992f3a95fc485be0",
+  "sha256": "df6479c0dd2e34c33e7ee658bf46216d0d7c8a70bd42d3d3a9fb6e535324a4ae",
+  "slot": "natural",
+  "text": "strong"
+ },
+ "C2U4-31-slow.mp3": {
+  "bytes": 19688,
+  "key": "b555fa3d9c8fa6c7cffffe9f61ac58bf",
+  "sha256": "2c9e2cd9c16f6b6b63c4df38728a36f7ee232be8f6beccc8deccb0efa9ab968a",
+  "slot": "slow",
+  "text": "strong"
+ },
+ "C2U4-31.carrier.wav": {
+  "bytes": 0,
+  "key": "43361b013551c6c45f6de806daa5cc5f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is strong"
+ },
+ "C2U4-32-natural.mp3": {
+  "bytes": 11746,
+  "key": "8a83e8527442a209444e7c46aff7b57f",
+  "sha256": "956b39b90b889343f79c55ebb5e759782ec6b0cb43f91b519214b166a0c12240",
+  "slot": "natural",
+  "text": "weak"
+ },
+ "C2U4-32-slow.mp3": {
+  "bytes": 15926,
+  "key": "fce82b2b83fe68f071c10116fa3b60bc",
+  "sha256": "11e1dc9cb087ca929187d814d38fa8af5cbc7537a6b25f503a87872acc5adab7",
+  "slot": "slow",
+  "text": "weak"
+ },
+ "C2U4-32.carrier.wav": {
+  "bytes": 0,
+  "key": "d39957c92d66725cf8de35bb5cdf2368",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is weak"
+ },
+ "C2U4-33-natural.mp3": {
+  "bytes": 11746,
+  "key": "07fd4a19610b3102535beaab802486e8",
+  "sha256": "79f441cb3fa83f7ca7ae2d20f8b0b1598bc0772387184a0c1992bfd0720f2b69",
+  "slot": "natural",
+  "text": "fear"
+ },
+ "C2U4-33-slow.mp3": {
+  "bytes": 15508,
+  "key": "86b6e5c5ea0ad430ebbb5b6c77b33810",
+  "sha256": "53024e93b2319cca8b668ae47ff59cd713fdfed7617fbe303af430dc74f33fc0",
+  "slot": "slow",
+  "text": "fear"
+ },
+ "C2U4-33.carrier.wav": {
+  "bytes": 0,
+  "key": "2f5c9526c9afe6f1b728dadc91be2779",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fear"
+ },
+ "C2U4-34-natural.mp3": {
+  "bytes": 11328,
+  "key": "25326abf81d14cf33ff2cf07e5f99766",
+  "sha256": "9928a7d7731c9087cd5b1f81dc0fd9942fc274cb48be16b8b9c9e4f60cddbceb",
+  "slot": "natural",
+  "text": "check"
+ },
+ "C2U4-34-slow.mp3": {
+  "bytes": 14254,
+  "key": "c809cfd34d2f78c4d80c0f0355b86450",
+  "sha256": "f26dc5cb7eaf9cc7664a1adb30e84c6c1d47738e9b5d20736ff4e0c26cc18295",
+  "slot": "slow",
+  "text": "check"
+ },
+ "C2U4-34.carrier.wav": {
+  "bytes": 0,
+  "key": "4187ea26c213c43514b6a89d4b185da3",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is check"
+ },
+ "C2U4-35-natural.mp3": {
+  "bytes": 15508,
+  "key": "050938691a81de56968bbaf389caa83f",
+  "sha256": "acbf76ec6dcd72d414c989652ed11e5ae33575eb5d8643c066e474f4c074da29",
+  "slot": "natural",
+  "text": "solution"
+ },
+ "C2U4-35-slow.mp3": {
+  "bytes": 18434,
+  "key": "b86e1ff9a0a6fb63c6f447a718c8ddc2",
+  "sha256": "0f00f3a866bc9706cdd3afedfe2befe3242e024dd339972c868a8538df70ee05",
+  "slot": "slow",
+  "text": "solution"
+ },
+ "C2U4-35.carrier.wav": {
+  "bytes": 0,
+  "key": "b95880a6299eaf60aef63f36b3d4f65e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is solution"
+ },
+ "C2U4-4-natural.mp3": {
+  "bytes": 13836,
+  "key": "6ea154d4f01de385177034cd2f3302ae",
+  "sha256": "3650c47769778e96a8250d5fcb3cba4742dfbdd6f60fa6d960ae9aa91bd82bf1",
+  "slot": "natural",
+  "text": "partner"
+ },
+ "C2U4-4-slow.mp3": {
+  "bytes": 17598,
+  "key": "943cdfe15775d7fffad4b8770ce3be3f",
+  "sha256": "0f4964ab5d4fc34fee8399e7c1d53747b3ac6adea37cc2c71729302327536762",
+  "slot": "slow",
+  "text": "partner"
+ },
+ "C2U4-4.carrier.wav": {
+  "bytes": 0,
+  "key": "befda76c8e9d83f31cbe869149620650",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is partner"
+ },
+ "C2U4-5-natural.mp3": {
+  "bytes": 9657,
+  "key": "286530fc0e65b8385e4c6fd8f22130e9",
+  "sha256": "b33f8bbca56418ac60657d8db72bd533053fac3c5dd6bdc8e0a7a8995e3ee6e4",
+  "slot": "natural",
+  "text": "divide"
+ },
+ "C2U4-5-slow.mp3": {
+  "bytes": 12164,
+  "key": "e068bfa32ebd5d63de90eeabfc6cd527",
+  "sha256": "0b1242c29dad18d661c041a06729c2a7a8ade0a05f9ff6c2fd5bbc10d0a5a030",
+  "slot": "slow",
+  "text": "divide"
+ },
+ "C2U4-5.carrier.wav": {
+  "bytes": 0,
+  "key": "312d7c1a0458c1294925d160e144bfac",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is divide"
+ },
+ "C2U4-6-natural.mp3": {
+  "bytes": 13418,
+  "key": "f6bddaa4a15b84c2332333cef387e621",
+  "sha256": "28964321bbe5b5948032db0983bc63eeb0e36ae6b76f23a7e826ab0107f61b16",
+  "slot": "natural",
+  "text": "chance"
+ },
+ "C2U4-6-slow.mp3": {
+  "bytes": 18016,
+  "key": "764d656268428e98c0f44d6cd09e2478",
+  "sha256": "556fafa67cb0a57c0c9c5ff48253a97370757921bbf337fec93e73446846ddc9",
+  "slot": "slow",
+  "text": "chance"
+ },
+ "C2U4-6.carrier.wav": {
+  "bytes": 0,
+  "key": "7aba9f91525ddfe5bdbdfcff018f85c6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is chance"
+ },
+ "C2U4-7-natural.mp3": {
+  "bytes": 15508,
+  "key": "5d540e5a27cc5b1f07cf060247ba31bf",
+  "sha256": "b608fa886059a0e5e573f9b4eb33009ac00fc44e7fe218837287539709abe137",
+  "slot": "natural",
+  "text": "condition"
+ },
+ "C2U4-7-slow.mp3": {
+  "bytes": 18016,
+  "key": "ae2e0b2f8fbd3eef630a49afac3d4a40",
+  "sha256": "8e73ba626012d00f7ad57cbe75668c06e39342ff043b6ce7fdb11244c0ed8276",
+  "slot": "slow",
+  "text": "condition"
+ },
+ "C2U4-7.carrier.wav": {
+  "bytes": 0,
+  "key": "7f94014a54c769e285dd9b3071ac586e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is condition"
+ },
+ "C2U4-8-natural.mp3": {
+  "bytes": 14672,
+  "key": "24566beea9eb9d0d38731837ba9cbc7a",
+  "sha256": "a1f4a7be07100ea878908ee80e14a609b785a9d57dc0f44f516c224fa0be2886",
+  "slot": "natural",
+  "text": "immense"
+ },
+ "C2U4-8-slow.mp3": {
+  "bytes": 18434,
+  "key": "88908bff35289b2dfca72dcbcba19c8f",
+  "sha256": "ad11a577ab38c64e311c694b74c904318898e5abcfc7918f0ee122e9f57fa5a4",
+  "slot": "slow",
+  "text": "immense"
+ },
+ "C2U4-8.carrier.wav": {
+  "bytes": 0,
+  "key": "169abbd0147633f2551e6774f3bef8e8",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is immense"
+ },
+ "C2U4-9-natural.mp3": {
+  "bytes": 13418,
+  "key": "23cb6f42d21ac43a2ac7588901131dd9",
+  "sha256": "b18e46aaaf44b8631b6013ba0fce9312eb828d205f0633ee823604dec06e45aa",
+  "slot": "natural",
+  "text": "lesser"
+ },
+ "C2U4-9-slow.mp3": {
+  "bytes": 18852,
+  "key": "f94633eec270fbcc64feadacfd86f8f9",
+  "sha256": "ae1bbe815ef49eec2b80af015e7892cf683aa8873bb92516579ed4c2de574a98",
+  "slot": "slow",
+  "text": "lesser"
+ },
+ "C2U4-9.carrier.wav": {
+  "bytes": 0,
+  "key": "5fa675d242e6bcdd6dd63f52d118257e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is lesser"
+ },
+ "C2U4S-1-sentence.mp3": {
+  "bytes": 50617,
+  "key": "ed56503d3d83f3f0f49c60cf3c0e4bf2",
+  "sha256": "c877abee95ff5683a5c9134d1fa8055c6fad518d762601ba3c9c497f3630d22c",
+  "slot": "sentence",
+  "text": "The acquisition cost more than the two options it replaced."
+ },
+ "C2U4S-10-sentence.mp3": {
+  "bytes": 38078,
+  "key": "1e317d00a764bd97b9c146436794be09",
+  "sha256": "66bbc89a6976466f9e035ce2e543f5ad3ff413e4cb564baf283318438ce2aa4b",
+  "slot": "sentence",
+  "text": "The clause takes away the liberty to walk away."
+ },
+ "C2U4S-11-sentence.mp3": {
+  "bytes": 54796,
+  "key": "4105d43d19fd07be5363b95588564edf",
+  "sha256": "c0ed27c2c6723a2c61d166d2f6c3f6e7ccc809fd1bcc83c8771acf4eb024e7d9",
+  "slot": "sentence",
+  "text": "The concession was wholly one-sided and both sides knew it."
+ },
+ "C2U4S-12-sentence.mp3": {
+  "bytes": 44347,
+  "key": "cb155de2e553def91fdc4f539f38bdeb",
+  "sha256": "515eb4c3e349490f44194e54e4258ce945baefe9d7ab8c66c7d99112c4641a79",
+  "slot": "sentence",
+  "text": "The worst outcome was the one they had not costed."
+ },
+ "C2U4S-13-sentence.mp3": {
+  "bytes": 37242,
+  "key": "fabe213e3619e648917e49b828f0f68c",
+  "sha256": "e89e417395b73cb7cb85745192d2f5dd1e2a00256a03b0b3a1aacc77d620405e",
+  "slot": "sentence",
+  "text": "They paid less and waited a year longer."
+ },
+ "C2U4S-14-sentence.mp3": {
+  "bytes": 46019,
+  "key": "01d039fa8ec5499bb2a8b2458bd76ea7",
+  "sha256": "bef93b184b1dfe4a20cc44bcab888027af1af349c3cc9814c67f0f25333a2859",
+  "slot": "sentence",
+  "text": "The pressure came from the date, not from the other side."
+ },
+ "C2U4S-15-sentence.mp3": {
+  "bytes": 43511,
+  "key": "f60c4df1f4337aa80f141481c9fee8c3",
+  "sha256": "b4bf6cdc32463256a01e00ba6d7dac7d42f9075b35d8f15a9bb75fa5a8e36c95",
+  "slot": "sentence",
+  "text": "They cut a deal at midnight and read it in the morning."
+ },
+ "C2U4S-16-sentence.mp3": {
+  "bytes": 53124,
+  "key": "1a6928b59d9cb0a9b9f2f05dffc84748",
+  "sha256": "e6b8e113829d84525ec11668709cf01cd516ee75be93cf39b48ba178e69a7ba8",
+  "slot": "sentence",
+  "text": "The bottom line is that the cheaper option costs more later."
+ },
+ "C2U4S-17-sentence.mp3": {
+  "bytes": 51035,
+  "key": "25bb4d44bce763547486b9a99170a865",
+  "sha256": "8687ea65d774f90eb60072faf33b9dc40fa47b3a0449c9c24cdf6650390e69a5",
+  "slot": "sentence",
+  "text": "There was give and take, and most of the giving was ours."
+ },
+ "C2U4S-18-sentence.mp3": {
+  "bytes": 60648,
+  "key": "f018900485d1779f5961012a674a14cc",
+  "sha256": "b4dff3a1807429e9ba10b7606bcf74ee2844390b3ee7d8ccf32782dcb6a982ad",
+  "slot": "sentence",
+  "text": "The offer came with no strings attached, which made us read it twice."
+ },
+ "C2U4S-19-sentence.mp3": {
+  "bytes": 46855,
+  "key": "cf428bb67726afc62f05878843bf1699",
+  "sha256": "d8d5528287d7d7e3133f5657f97d81cddf247fc739e14a5b7b80f5cfde614f03",
+  "slot": "sentence",
+  "text": "They will stand firm on the date and give up the figure."
+ },
+ "C2U4S-2-sentence.mp3": {
+  "bytes": 43929,
+  "key": "0c0fbf701f83deec268f6e9f193998fc",
+  "sha256": "96fe85e0f8f1a04e76ccfa22eb05cecbf5cf2e678f5ac112dd9caff4d137dec6",
+  "slot": "sentence",
+  "text": "The gain is real and it is smaller than the risk."
+ },
+ "C2U4S-20-sentence.mp3": {
+  "bytes": 47691,
+  "key": "3ac206cce5d98c052a10742a6e7a6e4e",
+  "sha256": "bd5910c8ebc526e6ec1cc6cba1b731e4f577a9b8c7336faf0eb1212ac65ba1b5",
+  "slot": "sentence",
+  "text": "They will hold out for a shorter term until the last day."
+ },
+ "C2U4S-21-sentence.mp3": {
+  "bytes": 52706,
+  "key": "6f89bab8be6406ca0b3f0dc90d265fe6",
+  "sha256": "6b28273c03947ee7825367c230ad4a8a5b52867857476406cb5b03f4e1ab9321",
+  "slot": "sentence",
+  "text": "They will trade off the date against the price and choose the date."
+ },
+ "C2U4S-22-sentence.mp3": {
+  "bytes": 51453,
+  "key": "14c567d58afe3280994c5d4f94cb80ec",
+  "sha256": "7b08b5888d1016819bcc55f55d243e8c9a6b4d1cfcf44de18589909040ff538d",
+  "slot": "sentence",
+  "text": "The clause has a dual purpose: it binds and it hides."
+ },
+ "C2U4S-23-sentence.mp3": {
+  "bytes": 55214,
+  "key": "2fa92e5d8bbd94942deb4949ed9e19e3",
+  "sha256": "78f21f5685e4e3302bf872e49966a2b00fd51e7d19f01560117e6631b2021f80",
+  "slot": "sentence",
+  "text": "The prospective partner asked for the figures before the meeting."
+ },
+ "C2U4S-24-sentence.mp3": {
+  "bytes": 45601,
+  "key": "4cccd7013dea73ce104bf1e0a2f0533e",
+  "sha256": "7ab1ab91dd432985cdc80ef9be1731542877cf2613fc7bc3b59c1d88c3080c6c",
+  "slot": "sentence",
+  "text": "The deadline was a tactic and both sides knew it."
+ },
+ "C2U4S-25-sentence.mp3": {
+  "bytes": 34734,
+  "key": "2ba6e9045caecf3d767c9770a8e3a906",
+  "sha256": "568e33eedb421c0e449c1f024d14ffbd261090ba02b7b02790349e5dad19aee8",
+  "slot": "sentence",
+  "text": "The walk-out was tactical and it worked."
+ },
+ "C2U4S-26-sentence.mp3": {
+  "bytes": 41422,
+  "key": "f6e3786ebc226c76d5dc5280ac0e69af",
+  "sha256": "663475e829cc0caa9d22a98d893e6a253021b008453cabdf62f556c9ffc81b59",
+  "slot": "sentence",
+  "text": "The terrain was familiar to them and new to us."
+ },
+ "C2U4S-27-sentence.mp3": {
+  "bytes": 45601,
+  "key": "aa4b7ea31352bc3ae81136cee1e50481",
+  "sha256": "3e1bc9340e346918877b12dcb67d2db9e83b2b34191e3bb98b186bb330e7f6fb",
+  "slot": "sentence",
+  "text": "One clause was the swing, and it was ours to give."
+ },
+ "C2U4S-28-sentence.mp3": {
+  "bytes": 41004,
+  "key": "e89aeaee89de42e5051880d053254fa1",
+  "sha256": "8a5e4a8529ede1534fe64885412c8d11fe5b3a2292270acb3481d06ed8cd95cd",
+  "slot": "sentence",
+  "text": "They met halfway on the date and not on the money."
+ },
+ "C2U4S-29-sentence.mp3": {
+  "bytes": 40168,
+  "key": "3465da09633440311f93480a59f02dc3",
+  "sha256": "a4815795e45ff57b300ed95c03e26554c8b2084b5fe09fda3a248173b543119f",
+  "slot": "sentence",
+  "text": "In the midst of the argument the figure changed."
+ },
+ "C2U4S-3-sentence.mp3": {
+  "bytes": 49363,
+  "key": "3df103d71a5c946085c4cfc2fe048f66",
+  "sha256": "20ce68624fd2aa5b593d9a1bbaf55c41768d6c7c95643f69d88f0491d59c1256",
+  "slot": "sentence",
+  "text": "The sum was agreed before anyone had costed the work."
+ },
+ "C2U4S-30-sentence.mp3": {
+  "bytes": 48109,
+  "key": "276692643a592f2f74f8aec4fada4d90",
+  "sha256": "84ab5d7f28125cd12cdde1e94ff9e5098d2b07708dada8e5acea0f5d1f115678",
+  "slot": "sentence",
+  "text": "The vice of the plan is the caution that makes it safe."
+ },
+ "C2U4S-31-sentence.mp3": {
+  "bytes": 41839,
+  "key": "72f89f39a815d880ac907e890a1d7eb8",
+  "sha256": "dae5f265b02c9b1cc8cb723cfac481ffbc474c933d4b307811a49b88c0f15930",
+  "slot": "sentence",
+  "text": "They were strong on the date and weak on the price."
+ },
+ "C2U4S-32-sentence.mp3": {
+  "bytes": 41004,
+  "key": "6c96b222c828ce9e18fecb69d18316d6",
+  "sha256": "355d8845a2164b2843c7b20bd91770df571c4ad406e87a25b806b33278c44fe2",
+  "slot": "sentence",
+  "text": "The weak side asked for a week and got a day."
+ },
+ "C2U4S-33-sentence.mp3": {
+  "bytes": 36406,
+  "key": "bfb161610bacd05050a8628ef26857dc",
+  "sha256": "653840700be74a4d33b025f2d81f561d6b4200e26e8e7d013ce72bd20168e383",
+  "slot": "sentence",
+  "text": "The fear of the alternative signed the deal."
+ },
+ "C2U4S-34-sentence.mp3": {
+  "bytes": 36406,
+  "key": "612c22a341a9b47417bc7645dad1e490",
+  "sha256": "069afd1364a42c37490505167e9941f6777ae7fb48c34505c7e3cbe4e8a02998",
+  "slot": "sentence",
+  "text": "Nobody checked the term that cost the most."
+ },
+ "C2U4S-35-sentence.mp3": {
+  "bytes": 47273,
+  "key": "dcb189b46cb480e8244b8fa4eb74e7b9",
+  "sha256": "5ab257c3e9ccd8b8dbe891cf6edefa6d77f4d713660cdd43262cf0c8a347a09b",
+  "slot": "sentence",
+  "text": "The solution was the one both had ruled out first."
+ },
+ "C2U4S-4-sentence.mp3": {
+  "bytes": 38914,
+  "key": "b0d712f77ef1c604c35c09c89b529125",
+  "sha256": "69ebcd14095336feb51dd33c3d1d3ff62a672a16b46b01938b1d1a6683e46a9a",
+  "slot": "sentence",
+  "text": "The partner asked for a term nobody had read."
+ },
+ "C2U4S-5-sentence.mp3": {
+  "bytes": 53124,
+  "key": "83b897a4fd73ea801abefb6d373e33f3",
+  "sha256": "3509a4c2d1597e70017a34aa1bc6bbca51ee52f0db71a200cc138080b53b36b2",
+  "slot": "sentence",
+  "text": "They agreed to divide the loss in two and the work in three."
+ },
+ "C2U4S-6-sentence.mp3": {
+  "bytes": 53124,
+  "key": "71bdd1f17d69bfd0400ea757a2e78fc0",
+  "sha256": "69d663b92956d46e1a58fb0e94668dae9e845ba83a497617b73010fefc63cbc2",
+  "slot": "sentence",
+  "text": "The chance of a better offer was worth less than the delay."
+ },
+ "C2U4S-7-sentence.mp3": {
+  "bytes": 57722,
+  "key": "32caab77471145863cb694cdef206213",
+  "sha256": "c179f344ddebe619ef4bbec9dcb69bdc6b0bbbf8b37bf7d6b9d70919bb8ca3f8",
+  "slot": "sentence",
+  "text": "The condition was accepted in the room and costed by nobody."
+ },
+ "C2U4S-8-sentence.mp3": {
+  "bytes": 53960,
+  "key": "8743b65d0135f53c53a78f8e916a5528",
+  "sha256": "9c5608aeea508ef36e88ea0dc4c15ec98cfcce4ecf7b80c4168d7fc52ac9eeba",
+  "slot": "sentence",
+  "text": "The cost was immense and it fell on the side with no choice."
+ },
+ "C2U4S-9-sentence.mp3": {
+  "bytes": 43929,
+  "key": "3b4c2a9c168258d872ed39bff9b140c0",
+  "sha256": "230e5ae2f592e3f43b18f5a84e1299f4a69453a4ddc81a06654707500cff0c32",
+  "slot": "sentence",
+  "text": "They chose the lesser loss and said so in the minutes."
+ }
+}
