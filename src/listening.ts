@@ -397,6 +397,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D329: [
         { q: "In Listening 3, what should he offer them with the week?", options: ["No strings attached.", "A shorter term.", "A higher figure.", "A written guarantee."], answer: 0, why: '"Do that, and offer them the week with no strings attached."' },
     ],
+    D330: [
+        { q: "In Listening 1, what does the speaker say the thing does?", options: ["It waits.", "It moves.", "It opens.", "It counts."], answer: 0, why: '"I have looked. It waits, and that is all it does."' },
+    ],
+    D331: [
+        { q: "In Listening 2, what does the description come across as?", options: ["A service.", "A tool.", "A queue.", "A promise."], answer: 0, why: '"It comes across as a service, as it were, and it is not one."' },
+    ],
+    D332: [
+        { q: "In Listening 3, what is wrong with the name they agreed?", options: ["It leaves out what it does.", "It is too long.", "It is in the wrong language.", "It costs too much."], answer: 0, why: '"The name describes the tip of the iceberg and leaves out what it does."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2526,6 +2535,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D327: { a: 'مديرة', b: 'مورّد' },
     D328: { a: 'مشترية', b: 'بائع' },
     D329: { a: 'محامية', b: 'مدير مالي' },
+    D330: { a: 'مصمّمة', b: 'مهندس' },
+    D331: { a: 'باحثة', b: 'مدير منتج' },
+    D332: { a: 'مديرة', b: 'مطوّر' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

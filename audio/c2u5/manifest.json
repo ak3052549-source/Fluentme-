@@ -1,0 +1,681 @@
+{
+    "unit": "C2U5",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U5-1-natural.mp3",
+            "text": "entity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛntᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U5-1-slow.mp3",
+            "text": "entity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛntᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U5-2-natural.mp3",
+            "text": "texture",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛkstʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-2-slow.mp3",
+            "text": "texture",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛkstʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-3-natural.mp3",
+            "text": "shape",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈeɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U5-3-slow.mp3",
+            "text": "shape",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈeɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U5-4-natural.mp3",
+            "text": "surface",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːfɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U5-4-slow.mp3",
+            "text": "surface",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːfɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U5-5-natural.mp3",
+            "text": "layer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈeɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-5-slow.mp3",
+            "text": "layer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈeɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-6-natural.mp3",
+            "text": "sense",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U5-6-slow.mp3",
+            "text": "sense",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U5-7-natural.mp3",
+            "text": "impression",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmpɹˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U5-7-slow.mp3",
+            "text": "impression",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmpɹˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U5-8-natural.mp3",
+            "text": "hybrid",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪbɹɪd"
+        },
+        {
+            "file": "public/wordaudio/C2U5-8-slow.mp3",
+            "text": "hybrid",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪbɹɪd"
+        },
+        {
+            "file": "public/wordaudio/C2U5-9-natural.mp3",
+            "text": "fluid",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈuːɪd"
+        },
+        {
+            "file": "public/wordaudio/C2U5-9-slow.mp3",
+            "text": "fluid",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈuːɪd"
+        },
+        {
+            "file": "public/wordaudio/C2U5-10-natural.mp3",
+            "text": "stem",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛm"
+        },
+        {
+            "file": "public/wordaudio/C2U5-10-slow.mp3",
+            "text": "stem",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛm"
+        },
+        {
+            "file": "public/wordaudio/C2U5-11-natural.mp3",
+            "text": "weave",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈiːv"
+        },
+        {
+            "file": "public/wordaudio/C2U5-11-slow.mp3",
+            "text": "weave",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈiːv"
+        },
+        {
+            "file": "public/wordaudio/C2U5-12-natural.mp3",
+            "text": "structure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈʌktʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-12-slow.mp3",
+            "text": "structure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈʌktʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-13-natural.mp3",
+            "text": "pattern",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈætɚn"
+        },
+        {
+            "file": "public/wordaudio/C2U5-13-slow.mp3",
+            "text": "pattern",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈætɚn"
+        },
+        {
+            "file": "public/wordaudio/C2U5-14-natural.mp3",
+            "text": "category",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæɾɪɡɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U5-14-slow.mp3",
+            "text": "category",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæɾɪɡɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U5-15-natural.mp3",
+            "text": "as it were",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "æz ɪt wɜː"
+        },
+        {
+            "file": "public/wordaudio/C2U5-15-slow.mp3",
+            "text": "as it were",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "æz ɪt wɜː"
+        },
+        {
+            "file": "public/wordaudio/C2U5-16-natural.mp3",
+            "text": "so to speak",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌoʊ tə spˈiːk"
+        },
+        {
+            "file": "public/wordaudio/C2U5-16-slow.mp3",
+            "text": "so to speak",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌoʊ tə spˈiːk"
+        },
+        {
+            "file": "public/wordaudio/C2U5-17-natural.mp3",
+            "text": "a grey area",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐ ɡɹˈeɪ ˈɛɹiə"
+        },
+        {
+            "file": "public/wordaudio/C2U5-17-slow.mp3",
+            "text": "a grey area",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐ ɡɹˈeɪ ˈɛɹiə"
+        },
+        {
+            "file": "public/wordaudio/C2U5-18-natural.mp3",
+            "text": "the tip of the iceberg",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ðə tˈɪp ʌvðɪ ˈaɪsbɜːɡ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-18-slow.mp3",
+            "text": "the tip of the iceberg",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ðə tˈɪp ʌvðɪ ˈaɪsbɜːɡ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-19-natural.mp3",
+            "text": "come across as",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌm əkɹˈɑːs æz"
+        },
+        {
+            "file": "public/wordaudio/C2U5-19-slow.mp3",
+            "text": "come across as",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌm əkɹˈɑːs æz"
+        },
+        {
+            "file": "public/wordaudio/C2U5-20-natural.mp3",
+            "text": "amount to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐmˈaʊnt tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U5-20-slow.mp3",
+            "text": "amount to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐmˈaʊnt tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U5-21-natural.mp3",
+            "text": "add up to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæd ˈʌp tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U5-21-slow.mp3",
+            "text": "add up to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæd ˈʌp tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U5-22-natural.mp3",
+            "text": "invisible",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnvˈɪzᵻbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U5-22-slow.mp3",
+            "text": "invisible",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnvˈɪzᵻbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U5-23-natural.mp3",
+            "text": "sphere",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sfˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-23-slow.mp3",
+            "text": "sphere",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sfˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-24-natural.mp3",
+            "text": "realm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛlm"
+        },
+        {
+            "file": "public/wordaudio/C2U5-24-slow.mp3",
+            "text": "realm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛlm"
+        },
+        {
+            "file": "public/wordaudio/C2U5-25-natural.mp3",
+            "text": "sketch",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈɛtʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-25-slow.mp3",
+            "text": "sketch",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈɛtʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-26-natural.mp3",
+            "text": "backdrop",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈækdɹɑːp"
+        },
+        {
+            "file": "public/wordaudio/C2U5-26-slow.mp3",
+            "text": "backdrop",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈækdɹɑːp"
+        },
+        {
+            "file": "public/wordaudio/C2U5-27-natural.mp3",
+            "text": "layout",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈeɪaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U5-27-slow.mp3",
+            "text": "layout",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈeɪaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U5-28-natural.mp3",
+            "text": "situated",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪtʃuːˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U5-28-slow.mp3",
+            "text": "situated",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪtʃuːˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U5-29-natural.mp3",
+            "text": "vein",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U5-29-slow.mp3",
+            "text": "vein",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U5-30-natural.mp3",
+            "text": "manner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈænɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-30-slow.mp3",
+            "text": "manner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈænɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U5-31-natural.mp3",
+            "text": "style",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U5-31-slow.mp3",
+            "text": "style",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U5-32-natural.mp3",
+            "text": "tone",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈoʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U5-32-slow.mp3",
+            "text": "tone",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈoʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U5-33-natural.mp3",
+            "text": "voice",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɔɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U5-33-slow.mp3",
+            "text": "voice",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɔɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U5-34-natural.mp3",
+            "text": "substance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌbstəns"
+        },
+        {
+            "file": "public/wordaudio/C2U5-34-slow.mp3",
+            "text": "substance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌbstəns"
+        },
+        {
+            "file": "public/wordaudio/C2U5-35-natural.mp3",
+            "text": "characteristic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌæɹɪktɚɹˈɪstɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U5-35-slow.mp3",
+            "text": "characteristic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌæɹɪktɚɹˈɪstɪk"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U5S-1-sentence.mp3",
+            "text": "The thing in the corridor is an entity the form has no box for.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-2-sentence.mp3",
+            "text": "The texture tells you more about it than the colour does.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-3-sentence.mp3",
+            "text": "Its shape says nothing about what it is for.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-4-sentence.mp3",
+            "text": "The surface is smooth and the inside is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-5-sentence.mp3",
+            "text": "Each layer does a different job and none of them shows.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-6-sentence.mp3",
+            "text": "The sense you get is of something unfinished.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-7-sentence.mp3",
+            "text": "My impression was of a machine, and it was wrong.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-8-sentence.mp3",
+            "text": "It is a hybrid of a tool and a toy, and it works as neither.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-9-sentence.mp3",
+            "text": "The thing is fluid: it takes the shape of what holds it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-10-sentence.mp3",
+            "text": "The difficulty stems from the fact that it has no name.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-11-sentence.mp3",
+            "text": "They weave the description out of what it does, not what it looks like.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-12-sentence.mp3",
+            "text": "Its structure is what makes the description possible.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-13-sentence.mp3",
+            "text": "A pattern shows after the third time and not before.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-14-sentence.mp3",
+            "text": "There is no category for it, so every form refuses it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-15-sentence.mp3",
+            "text": "It is a bridge, as it were, between two rooms.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-16-sentence.mp3",
+            "text": "It has no engine, so to speak, and it still moves.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-17-sentence.mp3",
+            "text": "Whether it counts as a tool is a grey area.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-18-sentence.mp3",
+            "text": "What the form asks about is the tip of the iceberg.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-19-sentence.mp3",
+            "text": "It comes across as a toy until you use it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-20-sentence.mp3",
+            "text": "The description amounts to a list of what it does.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-21-sentence.mp3",
+            "text": "The parts add up to something nobody has named.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-22-sentence.mp3",
+            "text": "The part that matters is invisible from here.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-23-sentence.mp3",
+            "text": "It belongs to a sphere the form has never heard of.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-24-sentence.mp3",
+            "text": "This is the realm of the people who build it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-25-sentence.mp3",
+            "text": "A sketch is enough when the thing has no name.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-26-sentence.mp3",
+            "text": "Against that backdrop the description makes sense.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-27-sentence.mp3",
+            "text": "The layout tells you how it is meant to be used.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-28-sentence.mp3",
+            "text": "It is situated between the door and the desk.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-29-sentence.mp3",
+            "text": "The second description is in the same vein as the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-30-sentence.mp3",
+            "text": "The manner of its working is the only description we have.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-31-sentence.mp3",
+            "text": "Its style is older than the room it stands in.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-32-sentence.mp3",
+            "text": "The tone of the note is apologetic and the content is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-33-sentence.mp3",
+            "text": "The description has a voice, and it is not the writer's.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-34-sentence.mp3",
+            "text": "The substance is a queue that never moves.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U5S-35-sentence.mp3",
+            "text": "The one characteristic it has is that it waits.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
