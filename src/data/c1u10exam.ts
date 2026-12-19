@@ -137,12 +137,12 @@ export const C1U10_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, how many claims in the reply can be checked?",
+        "prompt": "In Listening 1, what does the speaker say the reply carries?",
         "options": [
-            "One.",
-            "Two.",
-            "Three.",
-            "None."
+            "One checkable claim.",
+            "Two checkable claims.",
+            "Three checkable claims.",
+            "No checkable claim."
         ],
         "answer": 0,
         "why": "\"So the reply carries one checkable claim, and the rhetoric gets one paragraph.\"",

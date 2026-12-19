@@ -9,8 +9,8 @@ export const C1U10_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The critique landed this morning, and I want to know which parts of it we can answer.",
-                "ar": "وصل النقد هذا الصباح، وأريد أن أعرف أي أجزائه نستطيع الرد عليها."
+                "en": "The critique landed this morning, and I want to know which parts of it are real contenders.",
+                "ar": "وصل النقد هذا الصباح، وأريد أن أعرف أي أجزائه منافس حقيقي."
             },
             {
                 "who": "B",
@@ -19,8 +19,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We start with the part that has evidence behind it, and denounce the rest only if they repeat it.",
-                "ar": "نبدأ بالجزء الذي يقوم عليه دليل، ولا نشجب الباقي إلا إذا أعادوه."
+                "en": "We start with the part that has evidence behind it, and denounce the rest only if they repeat their claims.",
+                "ar": "نبدأ بالجزء الذي يقوم عليه دليل، ولا نشجب الباقي إلا إذا أعادوا مزاعمهم."
             },
             {
                 "who": "B",
@@ -133,8 +133,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "So one criticism is answered, the other one is a serious contender, and it is ours.",
-                "ar": "إذن انتقاد واحد أُجيب عنه، والآخر منافس جدي، وهو علينا."
+                "en": "So one criticism is answered, and the other one is ours.",
+                "ar": "إذن انتقاد واحد أُجيب عنه، والآخر علينا."
             },
             {
                 "who": "A",
@@ -143,8 +143,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The office perceived the whole review as an attack, so a concession will read as weakness.",
-                "ar": "اعتبر المكتب المراجعة كلها هجومًا، لذا سيُقرأ التسليم عندهم كضعف."
+                "en": "The office perceived the whole review as an attack, so a concession will read as weakness, which is absurd.",
+                "ar": "اعتبر المكتب المراجعة كلها هجومًا، لذا سيُقرأ التسليم عندهم كضعف، وهذا منافٍ للعقل."
             },
             {
                 "who": "A",
@@ -257,8 +257,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I did, and having checked the two tables I found one of the two errors, and it is ours.",
-                "ar": "فعلت، وبعد فحص الجدولين وجدت أحد الخطأين، وهو خطؤنا."
+                "en": "I did, and having checked the two tables I found one of them, and it is ours.",
+                "ar": "فعلت، وبعد فحص الجدولين وجدت واحدًا منهما، وهو خطؤنا."
             },
             {
                 "who": "B",
@@ -272,8 +272,8 @@ export const C1U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And the first claim we pushed back on, absurd as it was, cost us a week before they withdrew it.",
-                "ar": "والمطالبة الأولى التي اعترضنا عليها، وهي منافية للعقل، كلفتنا أسبوعًا قبل أن يسحبها."
+                "en": "And the first claim we pushed back on cost us a week before they withdrew it.",
+                "ar": "والمطالبة الأولى التي اعترضنا عليها كلفتنا أسبوعًا قبل أن يسحبوها."
             },
             {
                 "who": "A",
