@@ -195,7 +195,7 @@ export const B2U37 = [
         "pos": "فعل",
         "sense": "to take the damaged piece out before anything new goes in",
         "ex_en": "Remove the broken tile before the new one goes on.",
-        "ex_ar": "أزل الآجرة المكسورة قبل أن تُركّب الجديدة.",
+        "ex_ar": "أزل القرميدة المكسورة قبل أن تُركّب الجديدة.",
         "section": "B2U37S3",
         "src": "open-profile-selection"
     },
@@ -206,7 +206,7 @@ export const B2U37 = [
         "pos": "اسم",
         "sense": "one piece of the roof, and the unit the quote is written in",
         "ex_en": "The quote is for forty tiles and the roof has sixty.",
-        "ex_ar": "العرض لأربعين آجرة والسقف فيه ستون.",
+        "ex_ar": "العرض لأربعين قرميدة والسقف فيه ستون.",
         "section": "B2U37S3",
         "src": "open-profile-selection"
     },

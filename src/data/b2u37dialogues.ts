@@ -280,7 +280,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Forty tiles, and he removes the broken ones first.",
-                "ar": "أربعون آجرة، وهو يزيل المكسورة أولًا."
+                "ar": "أربعون قرميدة، وهو يزيل المكسورة أولًا."
             },
             {
                 "who": "A",
