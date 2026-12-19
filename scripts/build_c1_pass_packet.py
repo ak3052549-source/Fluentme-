@@ -6,15 +6,18 @@ The full reader packet is a second read of the level. This one carries the three
 things the pass touched and nothing else, so a reader can check the new prose:
 
   1. the three dialogues as they now stand, every line with its id, English and Arabic
-  2. every exam item that was replaced or rewritten, with its options, key and why
+  2. every exam item that changed, with which part changed, then its options, key
+     and why
   3. every listening question whose quote was changed, with the line it now quotes
+  4. which dialogue recordings were actually re-cut, so a reader can see whether a
+     rewritten line reached the audio
 
 The base revision is the commit the pass started from, so a diff against it is a
 diff against what a reader had already seen.
 
     python3 scripts/build_c1_pass_packet.py 5 6 10 ... [--base 412e7469] [--out /downloads]
 """
-import argparse, io, json, os, subprocess, sys
+import argparse, io, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
@@ -99,7 +102,7 @@ def build(n, base, out_dir, exam_only=False):
     old_ex = exam_items(at(base, ex_path), 'export const C1U%d_EXAM = ' % n)
     new_ex = exam_items(now(ex_path), 'export const C1U%d_EXAM = ' % n)
     lines.append('=' * 78)
-    lines.append('2. EXAM ITEMS REPLACED OR REWRITTEN')
+    lines.append('2. EXAM ITEMS THAT CHANGED, AND WHICH PART CHANGED')
     lines.append('=' * 78)
     changed = 0
     for idx, new in enumerate(new_ex):
@@ -111,8 +114,21 @@ def build(n, base, out_dir, exam_only=False):
         if old is not None and sig(old) == sig(new):
             continue
         changed += 1
+        parts = []
+        if old:
+            for field, label in (('prompt', 'prompt'), ('options', 'options'),
+                                 ('answer', 'key'), ('why', 'why')):
+                was = old.get(field)
+                isnow = new.get(field)
+                if isinstance(was, list):
+                    was = tuple(was)
+                    isnow = tuple(isnow or [])
+                if was != isnow:
+                    parts.append(label)
         lines.append('')
-        lines.append('item %d (%s)%s' % (idx + 1, new.get('kind'), '' if old else ', new'))
+        lines.append('item %d (%s)%s' % (idx + 1, new.get('kind'),
+                                         ', new item' if not old else ''))
+        lines.append('  changed %s' % (', '.join(parts) if parts else 'nothing but its position'))
         lines.append('  prompt  %s' % new.get('prompt'))
         for oi, o in enumerate(new.get('options') or []):
             mark = '  <-- key' if oi == new.get('answer') else ''
@@ -147,6 +163,15 @@ def build(n, base, out_dir, exam_only=False):
             for oi, opt in enumerate(q.get('options') or []):
                 mark = '  <-- key' if oi == q.get('answer') else ''
                 lines.append('    %s%s' % (opt, mark))
+            parts = []
+            if o is not None:
+                if o.get('options') != q.get('options'):
+                    parts.append('options')
+                if o.get('why') != q.get('why'):
+                    parts.append('quote')
+            else:
+                parts.append('new question')
+            lines.append('  changed %s' % ', '.join(parts))
             lines.append('  now quotes  %s' % q.get('why'))
             if o is not None:
                 lines.append('  quoted      %s' % o.get('why'))
@@ -156,6 +181,36 @@ def build(n, base, out_dir, exam_only=False):
         lines.append('')
         lines.append('None. Every listening question in this unit quotes what it quoted before.')
     lines.append('')
+
+    # 4. audio actually re-cut
+    if not exam_only:
+        lines.append('=' * 78)
+        lines.append('4. RECORDINGS RE-CUT IN THIS RANGE')
+        lines.append('=' * 78)
+        lines.append('')
+        dids = [d['id'] for d in dlg]
+        touched = git('diff', '--name-only', '%s..HEAD' % base,
+                      '--', 'src/assets/listen').split()
+        old_dlg = arr_text(at(base, dlg_path), 'export const C1U%d_DIALOGUES = ' % n) or []
+        old_lines = {d['id']: [(l.get('en'), l.get('ar')) for l in d['lines']] for d in old_dlg}
+        moved_ids = {d['id'] for d in dlg
+                     if old_lines.get(d['id']) != [(l.get('en'), l.get('ar')) for l in d['lines']]}
+        for did in dids:
+            cut = any(p.endswith('%s.mp3' % did) for p in touched)
+            line_moved = did in moved_ids
+            if cut and line_moved:
+                verdict = 're-cut, and its lines changed in the same range'
+            elif cut:
+                verdict = 're-cut, with no line change in this range'
+            elif line_moved:
+                verdict = 'NOT RE-CUT, and its lines changed: the audio is stale'
+            else:
+                verdict = 'unchanged'
+            lines.append('%s  %s' % (did, verdict))
+        if any('NOT RE-CUT' in l for l in lines):
+            lines.append('')
+            lines.append('A dialogue marked NOT RE-CUT carries rewritten lines in the audio the '
+                         'learner still hears. That is a fault, not a note.')
 
     path = os.path.join(out_dir, 'c1-pass-u%d.txt' % n)
     io.open(path, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
