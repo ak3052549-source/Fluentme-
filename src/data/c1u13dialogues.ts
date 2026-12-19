@@ -14,8 +14,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then read it to me, and I will tell you whether the six sections earn it.",
-                "ar": "إذن اقرئيها لي، وسأخبرك هل تستحقها الأقسام الستة."
+                "en": "Then read it, and I will tell you whether the six sections earn it.",
+                "ar": "إذن اقرئيها، وسأخبرك هل تستحقها الأقسام الستة."
             },
             {
                 "who": "A",
@@ -34,8 +34,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Which is the number the board will quote.",
-                "ar": "وهو الرقم الذي سيقتبسه المجلس."
+                "en": "Which is not the number the board will quote.",
+                "ar": "وهو ليس الرقم الذي سيقتبسه المجلس."
             },
             {
                 "who": "A",
@@ -49,8 +49,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Section five has six examples, and the number of them overwhelms the point.",
-                "ar": "القسم الخامس فيه ستة أمثلة، وعددها يطغى على النقطة."
+                "en": "Section five has six examples, and their number overwhelms the point.",
+                "ar": "القسم الخامس فيه ستة أمثلة، وثقل عددها يطغى على النقطة."
             },
             {
                 "who": "B",
@@ -79,28 +79,28 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "One exceptional case is doing the work of a rule, which is the real fault.",
-                "ar": "حالة استثنائية واحدة تقوم بعمل القاعدة، وهذا هو الخطأ الحقيقي."
+                "en": "One exceptional case is doing the work of a rule, which defies belief.",
+                "ar": "حالة استثنائية واحدة تقوم بعمل القاعدة، وهذا مما ينافي التصديق."
             },
             {
                 "who": "B",
-                "en": "And the graphic on the same page says more than the paragraph does.",
-                "ar": "والرسم البياني في الصفحة نفسها يقول أكثر مما تقوله الفقرة."
+                "en": "And the page's graphic makes that clearer than the paragraph does.",
+                "ar": "والرسم البياني في الصفحة نفسها يوضّح ذلك أكثر من الفقرة."
             },
             {
                 "who": "A",
                 "en": "A fraction of the third table repeats the second, and nobody noticed.",
-                "ar": "جزء من الجدول الثالث يعيد الثاني، ولم يلاحظ أحد."
+                "ar": "جزء من الجدول الثالث يكرّر جزءًا من الجدول الثاني."
             },
             {
                 "who": "B",
-                "en": "Then the evidence forces the writer to name the table it came from.",
-                "ar": "إذن يفرض الدليل على الكاتب أن يسمي الجدول الذي جاء منه."
+                "en": "Then the writer must say which table each figure came from.",
+                "ar": "إذن على الكاتبة أن تسمي الجدول الذي جاء منه كل رقم."
             },
             {
                 "who": "A",
-                "en": "Where does the argument begin? The first sentence is its marker.",
-                "ar": "أين تبدأ الحجة؟ الجملة الأولى هي علامتها."
+                "en": "Where does the writer initiate the argument? The first sentence is its marker.",
+                "ar": "أين يبدأ الكاتب الحجة؟ الجملة الأولى هي علامتها."
             },
             {
                 "who": "B",
@@ -119,7 +119,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Your draft is long in three places and thin in the same three places.",
-                "ar": "مسودتك طويلة في ثلاثة مواضع ورقيقة في المواضع نفسها."
+                "ar": "مسودتك طويلة في ثلاثة مواضع، وفي المواضع الثلاثة نفسها رقيقة المادة."
             },
             {
                 "who": "B",
@@ -128,8 +128,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "In section three the reasoning holds twice and then gives out.",
-                "ar": "في القسم الثالث يصمد الاستدلال مرتين ثم ينقطع."
+                "en": "In section three the reasoning holds for two steps and then gives out.",
+                "ar": "في القسم الثالث يصمد الاستدلال خطوتين ثم ينقطع."
             },
             {
                 "who": "B",
@@ -143,8 +143,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The literary one is the example I could not make short.",
-                "ar": "المثال الأدبي هو ما لم أستطع اختصاره."
+                "en": "The literary anecdote is the example I could not make short.",
+                "ar": "الحكاية الأدبية هي المثال الذي لم أستطع اختصاره."
             },
             {
                 "who": "A",
@@ -153,18 +153,18 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then cut the repetition and name the source.",
-                "ar": "إذن احذفي التكرار وسمّي المصدر."
+                "en": "Then I will cut the repetition and name the source.",
+                "ar": "إذن سأحذف التكرار وأسمّي المصدر."
             },
             {
                 "who": "A",
-                "en": "The second report does likewise, so the fault is in the brief.",
-                "ar": "التقرير الثاني يفعل الأمر نفسه، فالعيب في التكليف."
+                "en": "The second report repeats itself, so the fault is in the brief.",
+                "ar": "التقرير الثاني يكرّر ذلك، فالعيب في التكليف."
             },
             {
                 "who": "B",
-                "en": "It doubled, literally, and I can show you the table.",
-                "ar": "تضاعف حرفيًا، وأستطيع أن أُظهر لك الجدول."
+                "en": "The second report doubled in length, literally, and the third does likewise; I can show you both tables.",
+                "ar": "التقرير الثاني تضاعف طولًا، حرفيًا، والثالث يفعل الأمر نفسه؛ أستطيع أن أُظهر لك الجدولين."
             },
             {
                 "who": "A",
@@ -173,23 +173,23 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "An occasional repetition is style. Mine was not occasional.",
-                "ar": "التكرار العارض أسلوب. وتكراري لم يكن عارضًا."
+                "en": "An occasional repetition is style. Mine was frequent.",
+                "ar": "التكرار من حين لآخر أسلوب. وتكراري كان متكررًا."
             },
             {
                 "who": "A",
-                "en": "It was frequent enough to look like padding.",
-                "ar": "كان متكررًا بما يكفي ليبدو حشوًا."
+                "en": "The repetition was persistent enough to look like padding.",
+                "ar": "كان التكرار ملحًّا بما يكفي ليبدو حشوًا."
             },
             {
                 "who": "B",
-                "en": "The review will applaud the method and question the conclusion, and they will be right.",
-                "ar": "ستُشيد المراجعة بالمنهج وتشكك في النتيجة، وستكون محقة."
+                "en": "The review will applaud the method and question the conclusion, and it will be right.",
+                "ar": "ستُشيد المراجعة بالمنهج وتشكك في النتيجة، وذلك حق."
             },
             {
                 "who": "A",
-                "en": "The persistent question is who pays, and you answer it on the last line.",
-                "ar": "السؤال الملح هو من يدفع، وأنت تجيب عنه في السطر الأخير."
+                "en": "The pressing question is who pays.",
+                "ar": "السؤال الملح هو من يدفع."
             },
             {
                 "who": "B",
@@ -198,18 +198,18 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A renowned name sits on the cover, and he did not write the sections.",
-                "ar": "اسم شهير يظهر على الغلاف، وهو لم يكتب الأقسام."
+                "en": "A well-known name is on the cover.",
+                "ar": "اسم معروف على الغلاف."
             },
             {
                 "who": "B",
-                "en": "Then the cover should say whose work it is.",
-                "ar": "إذن يجب أن يقول الغلاف لمن هذا العمل."
+                "en": "Then the cover should say whose work it is, whatever the renowned name suggests.",
+                "ar": "إذن يجب أن يقول الغلاف لمن هذا العمل، أيًّا كان ما يوحيه الاسم اللامع."
             },
             {
                 "who": "A",
-                "en": "What you never state is hidden in the second paragraph: the second site agreed.",
-                "ar": "ما لا تذكره قط مخفي في الفقرة الثانية: أن الموقع الثاني وافق."
+                "en": "What you never state outright stays hidden in the second paragraph: the second site agreed.",
+                "ar": "ما لا تذكره صراحة يبقى مخفيًا في الفقرة الثانية: أن الموقع الثاني وافق."
             },
             {
                 "who": "B",
@@ -232,38 +232,38 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It asserts a cause it never shows, and leaves the reader to contemplate it.",
-                "ar": "يجزم بسبب لا يُظهره قطّ، ويترك القارئ ليتأمله."
+                "en": "It asserts a cause it never shows, and leaves the reader to work it out.",
+                "ar": "يجزم بسبب لا يُظهره قطّ، ويترك القارئ ليستنتجه."
             },
             {
                 "who": "A",
-                "en": "The intent is clear, and the sensitivity of the subject is why no name appears.",
-                "ar": "القصد واضح، وحساسية الموضوع هي سبب عدم ظهور أي اسم."
+                "en": "The intent is clear, and the subject's sensitivity is why no name appears.",
+                "ar": "القصد واضح، وحساسية الموضوع هي السبب في عدم ظهور أي اسم."
             },
             {
                 "who": "B",
-                "en": "The orientation changes on the last page, and the reader feels it.",
-                "ar": "يتغيّر التوجيه في الصفحة الأخيرة، ويشعر القارئ بذلك."
+                "en": "That is why the orientation changes on the last page.",
+                "ar": "ولهذا يتغيّر التوجيه في الصفحة الأخيرة."
             },
             {
                 "who": "A",
-                "en": "Two figures defy what the report explains, and the partial account hides it.",
-                "ar": "رقمان يتحديان ما يفسره التقرير، والحساب الجزئي يخفي ذلك."
+                "en": "Two figures contradict what the report explains.",
+                "ar": "رقمان يناقضان ما يفسره التقرير."
             },
             {
                 "who": "B",
-                "en": "The claim persists to the end, which is why the summary cannot drop it.",
-                "ar": "الدعوى لا تنقطع إلى النهاية، ولهذا لا يستطيع الملخّص إسقاطها."
+                "en": "That is why the claim persists to the end, and the summary cannot drop it.",
+                "ar": "ولهذا تلازم الدعوى النص إلى النهاية، ولا يستطيع الملخّص إسقاطها."
             },
             {
                 "who": "A",
                 "en": "The first quotation bolsters the claim; the second undoes it.",
-                "ar": "الاقتباس الأول يعزز الادعاء؛ والثاني يبطله."
+                "ar": "ولهذا يعلن النص نتيجة تنفيها أرقامه."
             },
             {
                 "who": "B",
-                "en": "Yet the piece proclaims a conclusion its own figures deny.",
-                "ar": "ومع ذلك يعلن النص نتيجة تنفيها أرقامه."
+                "en": "So the piece proclaims a conclusion its own figures deny.",
+                "ar": "ولهذا يعلن النص نتيجة تنفيها أرقامه."
             },
             {
                 "who": "A",
@@ -272,18 +272,18 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One example cannot carry that rule, and the piece does not add another.",
-                "ar": "مثال واحد لا يحمل تلك القاعدة، والنص لا يضيف آخر."
+                "en": "One example cannot carry that claim.",
+                "ar": "مثال واحد لا يحمل ذلك الادعاء."
             },
             {
                 "who": "A",
-                "en": "Her intervention comes in the last paragraph, where the reporting stops.",
-                "ar": "تدخلها يأتي في الفقرة الأخيرة، حيث يتوقف التقرير."
+                "en": "The writer's intervention comes in the last paragraph.",
+                "ar": "تدخل الكاتبة يأتي في الفقرة الأخيرة."
             },
             {
                 "who": "B",
                 "en": "And only a fragment of the evidence that would settle it is in the piece.",
-                "ar": "ولا يبقى في النص إلا شذرة من الدليل الذي يحسم الأمر."
+                "ar": "ولا يبقى في النص إلا شذرة من الدليل الذي كان سيحسم الأمر."
             },
             {
                 "who": "A",
@@ -292,18 +292,18 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That gap is the clearest sign that the writer changed her mind.",
-                "ar": "تلك الفجوة أوضح دليل على أن الكاتبة غيّرت رأيها."
+                "en": "That gap is the clearest sign that the writer changed her argument.",
+                "ar": "تلك الفجوة أوضح دليل على أن الكاتبة غيّرت حجتها."
             },
             {
                 "who": "A",
-                "en": "So we initiate the summary with the second claim, which surpasses the first in weight.",
-                "ar": "إذن نستهلّ الملخّص بالدعوى الثانية، وهي تفوق الأولى وزنًا."
+                "en": "So we open the summary with the second claim, which surpasses the first in weight.",
+                "ar": "إذن نستهلّ الملخّص بالدعوى الثانية، وهي تتفوق على الأولى وزنًا."
             },
             {
                 "who": "B",
-                "en": "The intensity of the ending is what the summary cannot carry.",
-                "ar": "كثافة الخاتمة هي ما لا يستطيع الملخّص حمله."
+                "en": "The intensity of the ending is what the summary cannot carry; the reader is left to contemplate it.",
+                "ar": "كثافة الخاتمة هي ما لا يستطيع الملخّص حمله؛ ويُترك القارئ ليتأمله."
             },
             {
                 "who": "A",
@@ -312,13 +312,13 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One occurrence of the word is not a theme.",
-                "ar": "وقوع الكلمة مرة واحدة ليس فكرة رئيسية."
+                "en": "One occurrence of the word 'system' is not a theme.",
+                "ar": "وقوع كلمة «منظومة» مرة واحدة ليس فكرة رئيسية."
             },
             {
                 "who": "A",
-                "en": "Then the summary carries a declaration of its own.",
-                "ar": "إذن يحمل الملخّص إقرارًا من عنده."
+                "en": "Then the summary carries a statement of its own.",
+                "ar": "إذن يقدّم الملخّص بيانًا من عنده."
             },
             {
                 "who": "B",

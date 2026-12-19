@@ -2,7 +2,7 @@
 export const C1U13_EXAM = [
     {
         "kind": "word",
-        "prompt": "The opening line tells you where the case starts, and the last section proves it. That line is a ___.",
+        "prompt": "One line tells you where the case starts. That line is a ___.",
         "options": [
             "marker",
             "fraction",
@@ -11,7 +11,7 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "A marker is a sign that shows where something starts.",
-        "q": "The opening line tells you where the case starts, and the last section proves it. That line is a ___."
+        "q": "One line tells you where the case starts. That line is a ___."
     },
     {
         "kind": "word",
@@ -62,7 +62,7 @@ export const C1U13_EXAM = [
             "intent"
         ],
         "answer": 0,
-        "why": "An intervention is the act of getting involved to change something.",
+        "why": "Here an intervention is the writer stepping in: after that point the piece stops reporting and starts arguing.",
         "q": "Her ___ came in the closing section, where she stopped reporting."
     },
     {
@@ -134,7 +134,7 @@ export const C1U13_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the editor say about the second table?",
+        "prompt": "In Listening 1, what does the writer say about the second table?",
         "options": [
             "It is irrelevant and runs to a full page.",
             "It repeats the argument in two lines.",
@@ -144,7 +144,7 @@ export const C1U13_EXAM = [
         "answer": 0,
         "listenIndex": 1,
         "why": "\"The second table is irrelevant and it runs to a full page.\"",
-        "q": "In Listening 1, what does the editor say about the second table?"
+        "q": "In Listening 1, what does the writer say about the second table?"
     },
     {
         "kind": "listen",
@@ -171,7 +171,7 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"One occurrence of the word is not a theme.\"",
+        "why": "\"One occurrence of the word 'system' is not a theme.\"",
         "q": "In Listening 3, what does the panel say one occurrence of a word is not?"
     }
 ];
