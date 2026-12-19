@@ -2,8 +2,8 @@
 export const C1U17_EXAM = [
     {
         "kind": "word",
-        "prompt": "Nothing in the log comes before the ___ of 4 May.",
-        "q": "Nothing in the log comes before the ___ of 4 May.",
+        "prompt": "A second ___ is recorded in the file on 9 May.",
+        "q": "A second ___ is recorded in the file on 9 May.",
         "options": [
             "occurrence",
             "convenience",
@@ -11,7 +11,7 @@ export const C1U17_EXAM = [
             "endeavour"
         ],
         "answer": 0,
-        "why": "An occurrence is something that happens, and the log records what happened."
+        "why": "An occurrence is something that happens, and the file dates the second one to 9 May."
     },
     {
         "kind": "word",
@@ -63,7 +63,7 @@ export const C1U17_EXAM = [
             "convenience"
         ],
         "answer": 0,
-        "why": "An endeavour is an attempt, and two attempts failed."
+        "why": "An endeavour is an attempt, and this one failed: the reply took forty days."
     },
     {
         "kind": "grammar",
@@ -91,7 +91,7 @@ export const C1U17_EXAM = [
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "q": "Which sentence reports what the caller was told, with the tense shifted back?",
         "options": [
             "the caller was told that the parcel had been returned.",
             "the caller told that the parcel had been returned.",
@@ -99,7 +99,7 @@ export const C1U17_EXAM = [
             "the caller was told that the parcel had been returning."
         ],
         "answer": 0,
-        "why": "The receiver is the subject and the clause follows that."
+        "why": "The receiver is the subject, and the report shifts the tense back: 'had been returned'."
     },
     {
         "kind": "pattern",
@@ -165,6 +165,6 @@ export const C1U17_EXAM = [
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"The personnel file goes to the solicitor and not into the reply.\""
+        "why": "\"The personnel file goes to the solicitor and not into the letter.\""
     }
 ];
