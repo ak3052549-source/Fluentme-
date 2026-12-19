@@ -1,0 +1,681 @@
+{
+    "unit": "C2U16",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U16-1-natural.mp3",
+            "text": "unseen",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnsˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C2U16-1-slow.mp3",
+            "text": "unseen",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnsˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C2U16-2-natural.mp3",
+            "text": "thankless",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θˈæŋkləs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-2-slow.mp3",
+            "text": "thankless",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θˈæŋkləs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-3-natural.mp3",
+            "text": "unglamorous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌŋɡlˈæmɚɹəs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-3-slow.mp3",
+            "text": "unglamorous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌŋɡlˈæmɚɹəs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-4-natural.mp3",
+            "text": "shiftwork",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɪftwɜːk"
+        },
+        {
+            "file": "public/wordaudio/C2U16-4-slow.mp3",
+            "text": "shiftwork",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɪftwɜːk"
+        },
+        {
+            "file": "public/wordaudio/C2U16-5-natural.mp3",
+            "text": "piecework",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈiːswɜːk"
+        },
+        {
+            "file": "public/wordaudio/C2U16-5-slow.mp3",
+            "text": "piecework",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈiːswɜːk"
+        },
+        {
+            "file": "public/wordaudio/C2U16-6-natural.mp3",
+            "text": "toil",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɔɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U16-6-slow.mp3",
+            "text": "toil",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɔɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U16-7-natural.mp3",
+            "text": "put in the hours",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˌʊt ɪnðɪ ˈaʊɚz"
+        },
+        {
+            "file": "public/wordaudio/C2U16-7-slow.mp3",
+            "text": "put in the hours",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˌʊt ɪnðɪ ˈaʊɚz"
+        },
+        {
+            "file": "public/wordaudio/C2U16-8-natural.mp3",
+            "text": "rote",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈoʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U16-8-slow.mp3",
+            "text": "rote",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈoʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U16-9-natural.mp3",
+            "text": "repetitive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻpˈɛɾᵻtˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U16-9-slow.mp3",
+            "text": "repetitive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻpˈɛɾᵻtˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U16-10-natural.mp3",
+            "text": "repetitious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛpətˈɪʃəs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-10-slow.mp3",
+            "text": "repetitious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛpətˈɪʃəs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-11-natural.mp3",
+            "text": "monotony",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mənˈɑːtəni"
+        },
+        {
+            "file": "public/wordaudio/C2U16-11-slow.mp3",
+            "text": "monotony",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mənˈɑːtəni"
+        },
+        {
+            "file": "public/wordaudio/C2U16-12-natural.mp3",
+            "text": "tedium",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈiːdiəm"
+        },
+        {
+            "file": "public/wordaudio/C2U16-12-slow.mp3",
+            "text": "tedium",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈiːdiəm"
+        },
+        {
+            "file": "public/wordaudio/C2U16-13-natural.mp3",
+            "text": "drudgery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɹˈʌdʒɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U16-13-slow.mp3",
+            "text": "drudgery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɹˈʌdʒɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U16-14-natural.mp3",
+            "text": "chore",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-14-slow.mp3",
+            "text": "chore",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-15-natural.mp3",
+            "text": "apprenticeship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐpɹˈɛntɪsʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U16-15-slow.mp3",
+            "text": "apprenticeship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐpɹˈɛntɪsʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U16-16-natural.mp3",
+            "text": "knack",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U16-16-slow.mp3",
+            "text": "knack",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U16-17-natural.mp3",
+            "text": "dexterity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɛkstˈɛɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U16-17-slow.mp3",
+            "text": "dexterity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɛkstˈɛɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U16-18-natural.mp3",
+            "text": "craftsmanship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈæftsmənʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U16-18-slow.mp3",
+            "text": "craftsmanship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈæftsmənʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U16-19-natural.mp3",
+            "text": "errand",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛɹənd"
+        },
+        {
+            "file": "public/wordaudio/C2U16-19-slow.mp3",
+            "text": "errand",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛɹənd"
+        },
+        {
+            "file": "public/wordaudio/C2U16-20-natural.mp3",
+            "text": "learn the ropes",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɜːn ðə ɹˈoʊps"
+        },
+        {
+            "file": "public/wordaudio/C2U16-20-slow.mp3",
+            "text": "learn the ropes",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɜːn ðə ɹˈoʊps"
+        },
+        {
+            "file": "public/wordaudio/C2U16-21-natural.mp3",
+            "text": "knuckle down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈʌkəl dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U16-21-slow.mp3",
+            "text": "knuckle down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈʌkəl dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U16-22-natural.mp3",
+            "text": "slog",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "slˈɑːɡ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-22-slow.mp3",
+            "text": "slog",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "slˈɑːɡ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-23-natural.mp3",
+            "text": "stamina",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈæmɪnə"
+        },
+        {
+            "file": "public/wordaudio/C2U16-23-slow.mp3",
+            "text": "stamina",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈæmɪnə"
+        },
+        {
+            "file": "public/wordaudio/C2U16-24-natural.mp3",
+            "text": "diligence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪlɪdʒəns"
+        },
+        {
+            "file": "public/wordaudio/C2U16-24-slow.mp3",
+            "text": "diligence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪlɪdʒəns"
+        },
+        {
+            "file": "public/wordaudio/C2U16-25-natural.mp3",
+            "text": "industrious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪndˈʌstɹiəs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-25-slow.mp3",
+            "text": "industrious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪndˈʌstɹiəs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-26-natural.mp3",
+            "text": "menial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈiːnɪəl"
+        },
+        {
+            "file": "public/wordaudio/C2U16-26-slow.mp3",
+            "text": "menial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈiːnɪəl"
+        },
+        {
+            "file": "public/wordaudio/C2U16-27-natural.mp3",
+            "text": "slog away",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "slˈɑːɡ ɐwˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-27-slow.mp3",
+            "text": "slog away",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "slˈɑːɡ ɐwˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-28-natural.mp3",
+            "text": "plug away",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈʌɡ ɐwˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-28-slow.mp3",
+            "text": "plug away",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈʌɡ ɐwˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-29-natural.mp3",
+            "text": "conscientious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːnsɪˈɛnʃəs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-29-slow.mp3",
+            "text": "conscientious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːnsɪˈɛnʃəs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-30-natural.mp3",
+            "text": "painstaking",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈeɪnsteɪkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-30-slow.mp3",
+            "text": "painstaking",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈeɪnsteɪkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U16-31-natural.mp3",
+            "text": "meticulous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mɛtˈɪkjʊləs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-31-slow.mp3",
+            "text": "meticulous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mɛtˈɪkjʊləs"
+        },
+        {
+            "file": "public/wordaudio/C2U16-32-natural.mp3",
+            "text": "unskilled",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnskˈɪld"
+        },
+        {
+            "file": "public/wordaudio/C2U16-32-slow.mp3",
+            "text": "unskilled",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnskˈɪld"
+        },
+        {
+            "file": "public/wordaudio/C2U16-33-natural.mp3",
+            "text": "undervalued",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌʌndɚvˈæljuːd"
+        },
+        {
+            "file": "public/wordaudio/C2U16-33-slow.mp3",
+            "text": "undervalued",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌʌndɚvˈæljuːd"
+        },
+        {
+            "file": "public/wordaudio/C2U16-34-natural.mp3",
+            "text": "pay your dues",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈeɪ jʊɹ dˈuːz"
+        },
+        {
+            "file": "public/wordaudio/C2U16-34-slow.mp3",
+            "text": "pay your dues",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈeɪ jʊɹ dˈuːz"
+        },
+        {
+            "file": "public/wordaudio/C2U16-35-natural.mp3",
+            "text": "day in day out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈeɪ ɪn dˈeɪ ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U16-35-slow.mp3",
+            "text": "day in day out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈeɪ ɪn dˈeɪ ˈaʊt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U16S-1-sentence.mp3",
+            "text": "The work is unseen and the hours are on the sheet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-2-sentence.mp3",
+            "text": "Cleaning the hall is thankless and it is done every night.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-3-sentence.mp3",
+            "text": "The unglamorous part is the part that keeps the place open.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-4-sentence.mp3",
+            "text": "Shiftwork put him on nights for eleven years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-5-sentence.mp3",
+            "text": "Piecework pays the fast hand and punishes the careful one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-6-sentence.mp3",
+            "text": "The toil is in the last hour, when nobody is watching.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-7-sentence.mp3",
+            "text": "You put in the hours before anyone asks what they were for.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-8-sentence.mp3",
+            "text": "The names were learned by rote and forgotten by Monday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-9-sentence.mp3",
+            "text": "The repetitive motion is what the wrist remembers.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-10-sentence.mp3",
+            "text": "The report was repetitious and said the same thing four times.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-11-sentence.mp3",
+            "text": "The monotony of the night shift is the hard part.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-12-sentence.mp3",
+            "text": "The tedium ends when the last tray is counted.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-13-sentence.mp3",
+            "text": "The drudgery is the reason the place runs.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-14-sentence.mp3",
+            "text": "The same chore comes back every evening at six.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-15-sentence.mp3",
+            "text": "His apprenticeship lasted four years and taught him the tools.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-16-sentence.mp3",
+            "text": "She has a knack for the part nobody can write down.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-17-sentence.mp3",
+            "text": "The dexterity comes after ten thousand of the same cut.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-18-sentence.mp3",
+            "text": "The craftsmanship is in the join you cannot see.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-19-sentence.mp3",
+            "text": "The errand takes twenty minutes and nobody counts it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-20-sentence.mp3",
+            "text": "It takes a month to learn the ropes in a kitchen.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-21-sentence.mp3",
+            "text": "He knuckled down after the second warning.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-22-sentence.mp3",
+            "text": "The slog is the middle of the shift, not the end.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-23-sentence.mp3",
+            "text": "The stamina matters more than the speed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-24-sentence.mp3",
+            "text": "Her diligence kept the record straight for nine years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-25-sentence.mp3",
+            "text": "He is industrious in a way that needs no supervisor.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-26-sentence.mp3",
+            "text": "The menial tasks are the ones that cannot be skipped.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-27-sentence.mp3",
+            "text": "They slogged away at the floor until three.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-28-sentence.mp3",
+            "text": "She plugged away at the list until it was done.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-29-sentence.mp3",
+            "text": "A conscientious hand checks what nobody will check.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-30-sentence.mp3",
+            "text": "The painstaking work is the last ten per cent.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-31-sentence.mp3",
+            "text": "Her notes were meticulous and nobody read them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-32-sentence.mp3",
+            "text": "The work is called unskilled and it takes a year to learn.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-33-sentence.mp3",
+            "text": "The night work is undervalued in every wage table.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-34-sentence.mp3",
+            "text": "You pay your dues in the basement before the office.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U16S-35-sentence.mp3",
+            "text": "Day in day out the same trolley, the same corridor.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

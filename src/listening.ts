@@ -496,6 +496,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D362: [
         { q: "In Listening 3, what does the member say the correction must record?", options: ["That the tenacity was his.", "That the clerk was absent.", "That the vote was unanimous.", "That the next meeting is in march."], answer: 0, why: '"It must also say that the tenacity was mine, not the office\'s."' },
     ],
+    D363: [
+        { q: "In Listening 1, what does the supervisor say the other three hours are?", options: ["The part nobody sees.", "The part the rota pays for.", "The part the auditor removed.", "The part the hall closes for."], answer: 0, why: '"The other three are the part nobody sees. They are called shiftwork and they are not paid."' },
+    ],
+    D364: [
+        { q: "In Listening 2, what does the porter say the stamina is?", options: ["A habit, not a virtue.", "A virtue, not a habit.", "A skill he was taught.", "A wage he was promised."], answer: 0, why: '"The stamina is not a virtue, it is a habit."' },
+    ],
+    D365: [
+        { q: "In Listening 3, what does the maker say the difference is?", options: ["Four days.", "Four years.", "Ten thousand cuts.", "One invoice line."], answer: 0, why: '"Meticulous. There is a difference, and the difference is four days."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2658,6 +2667,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D360: { a: 'محرر', b: 'كاتب' },
     D361: { a: 'وزير', b: 'مراسلة' },
     D362: { a: 'رئيس الغرفة', b: 'عضو' },
+    D363: { a: 'مشرفة', b: 'مدقق' },
+    D364: { a: 'بواب ليلي', b: 'موظف جديد' },
+    D365: { a: 'صانع', b: 'مشترٍ' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

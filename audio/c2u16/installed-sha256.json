@@ -1,0 +1,982 @@
+{
+ "C2U16-1-natural.mp3": {
+  "bytes": 14254,
+  "key": "1c9de7d774cef9cb3218e04e2b743d84",
+  "sha256": "418682db2e701f0353b2122494a2fc5edaed975558565f213ca87b38d72cca0b",
+  "slot": "natural",
+  "text": "unseen"
+ },
+ "C2U16-1-slow.mp3": {
+  "bytes": 16762,
+  "key": "3284b81b99f1fbfcb8527ad58cb55cd9",
+  "sha256": "ee3bc91e867266ef11a2f571ec4e734c88774f88ce28a04d24c611d4b1a1d451",
+  "slot": "slow",
+  "text": "unseen"
+ },
+ "C2U16-1.carrier.wav": {
+  "bytes": 0,
+  "key": "63a399d8545304c117199a8f131ab72c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unseen"
+ },
+ "C2U16-10-natural.mp3": {
+  "bytes": 15926,
+  "key": "78de699ee372b287cf099bb424fd19a1",
+  "sha256": "4bb6a3770e90cd4a880faad64f1d2da913aaf6fa6660d56a22f2adec298268d5",
+  "slot": "natural",
+  "text": "repetitious"
+ },
+ "C2U16-10-slow.mp3": {
+  "bytes": 20524,
+  "key": "d41a987e8ae8273e05ad3aaa27ca7e95",
+  "sha256": "be6db5a6ad56709970f150bee5bf419f8b25cb998f2e0b828f4f0c3bc8b575a8",
+  "slot": "slow",
+  "text": "repetitious"
+ },
+ "C2U16-10.carrier.wav": {
+  "bytes": 0,
+  "key": "6e3f20426906e97787a7254a8a129ea0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is repetitious"
+ },
+ "C2U16-11-natural.mp3": {
+  "bytes": 15926,
+  "key": "427bdb306ced3a8a95d46c77195a3f29",
+  "sha256": "61ba9005d0461756f63967efbf00f6fe2922c13610e8f39b2b09f918776a4c50",
+  "slot": "natural",
+  "text": "monotony"
+ },
+ "C2U16-11-slow.mp3": {
+  "bytes": 18016,
+  "key": "899f43438afe794c007d90fc246286a4",
+  "sha256": "b9465ba96bcecd7f4292bd6c50d03f8904a80bbda87cf1cd12c9ef1b87ef72ba",
+  "slot": "slow",
+  "text": "monotony"
+ },
+ "C2U16-11.carrier.wav": {
+  "bytes": 0,
+  "key": "8dbd610d7f401bce1535592d94b78f27",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is monotony"
+ },
+ "C2U16-12-natural.mp3": {
+  "bytes": 15508,
+  "key": "7f919f33d216f94382b403e2e7adf820",
+  "sha256": "c831dfa26eddc4bbd3780023fd38dd77674b4d330c78082c40721080123b4cf7",
+  "slot": "natural",
+  "text": "tedium"
+ },
+ "C2U16-12-slow.mp3": {
+  "bytes": 19688,
+  "key": "c5fb9c812ba30b9468a01a72fa37e150",
+  "sha256": "8789dad2c42f588f7315f55474990ef1b06143aa2a9f3a871c31e585a3cfa595",
+  "slot": "slow",
+  "text": "tedium"
+ },
+ "C2U16-12.carrier.wav": {
+  "bytes": 0,
+  "key": "2a2ff5707396ea7ecd8ed3c7227cf839",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tedium"
+ },
+ "C2U16-13-natural.mp3": {
+  "bytes": 15508,
+  "key": "378484f3500101d7b187dc0404cf25c3",
+  "sha256": "ab6280d83d878bb9fcdf4b4a768d307d6acd4df2298e9ea2347d4c45757d439a",
+  "slot": "natural",
+  "text": "drudgery"
+ },
+ "C2U16-13-slow.mp3": {
+  "bytes": 17598,
+  "key": "6b15a2dcaca84b32c86a529a9ad2f155",
+  "sha256": "dc0998091d8b24fb899db257c5a4c364c42e362606a3169e4b0adf5e88e22bfc",
+  "slot": "slow",
+  "text": "drudgery"
+ },
+ "C2U16-13.carrier.wav": {
+  "bytes": 0,
+  "key": "474a45d9c90bf0f41577d7cc299ced86",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is drudgery"
+ },
+ "C2U16-14-natural.mp3": {
+  "bytes": 13000,
+  "key": "825d1067e406283b1917995fcb56d4f3",
+  "sha256": "89f641532e697dec550143419d97a45938529ace95337aeee5320260dd0799e0",
+  "slot": "natural",
+  "text": "chore"
+ },
+ "C2U16-14-slow.mp3": {
+  "bytes": 17180,
+  "key": "731d2d85dcfe54a399082e93d829c7b0",
+  "sha256": "c4a5392688ea13d08b948f0d86042f03abf1857e1f0be78ed6fc5612e6addbf5",
+  "slot": "slow",
+  "text": "chore"
+ },
+ "C2U16-14.carrier.wav": {
+  "bytes": 0,
+  "key": "c61cbc7d84ffc60c3b2193c954b2d91b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is chore"
+ },
+ "C2U16-15-natural.mp3": {
+  "bytes": 15926,
+  "key": "f43c09e16297d2a370baa2bbb2a5dc42",
+  "sha256": "866c09375903439d263ccfb69eb6ef333340905ca7fa77d045498554356c3ee0",
+  "slot": "natural",
+  "text": "apprenticeship"
+ },
+ "C2U16-15-slow.mp3": {
+  "bytes": 21359,
+  "key": "5f10112b059e2c8a5f96aa0bbaea3ce4",
+  "sha256": "04047b9545ec06b526c0c9b882fb7fef2d24bb2ce6385891202fdebd5934f45d",
+  "slot": "slow",
+  "text": "apprenticeship"
+ },
+ "C2U16-15.carrier.wav": {
+  "bytes": 0,
+  "key": "4c62879e9303a1f0392ae8fab2829aa8",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is apprenticeship"
+ },
+ "C2U16-16-natural.mp3": {
+  "bytes": 11746,
+  "key": "51ecec2a06e93d1b7db403c57204371a",
+  "sha256": "645c6b4895c9884f70889bf4e87d34fad852507d323d32cc13e8eec468eaac30",
+  "slot": "natural",
+  "text": "knack"
+ },
+ "C2U16-16-slow.mp3": {
+  "bytes": 15926,
+  "key": "120015d23d10107171f509d683eda1f1",
+  "sha256": "31d82726d2a31366d720084496d9af957c2230428a969239c71ca037f56d89b0",
+  "slot": "slow",
+  "text": "knack"
+ },
+ "C2U16-16.carrier.wav": {
+  "bytes": 0,
+  "key": "d9547a0e037621742f4a9b0b3c9de3f4",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is knack"
+ },
+ "C2U16-17-natural.mp3": {
+  "bytes": 17598,
+  "key": "7451f7b0796b30e4141b291d0a6aa019",
+  "sha256": "1c17f9d3560d7ace07633f7219698fad17d8fb222c2ae311c2901a16c708b456",
+  "slot": "natural",
+  "text": "dexterity"
+ },
+ "C2U16-17-slow.mp3": {
+  "bytes": 19688,
+  "key": "25fabfa2542f26336cece50d7d99cbd1",
+  "sha256": "cd3c3986d94663f5219ec0fb0fdb73d6009fdd569a82ea70202f2033ea13b376",
+  "slot": "slow",
+  "text": "dexterity"
+ },
+ "C2U16-17.carrier.wav": {
+  "bytes": 0,
+  "key": "038568dcfc26bccdbf9db03a499da996",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is dexterity"
+ },
+ "C2U16-18-natural.mp3": {
+  "bytes": 16344,
+  "key": "e5ea5cc4869f7d411c82ee57d24d9b8d",
+  "sha256": "ccb8211a7041826985390d6d0608cd625cc330dccac13a0de0b9ea56acdd0099",
+  "slot": "natural",
+  "text": "craftsmanship"
+ },
+ "C2U16-18-slow.mp3": {
+  "bytes": 21359,
+  "key": "87d253092e88f74ed195d0caeea8181a",
+  "sha256": "5d265c2afb1b250641a58740cbc50f9cfda8755832028b28c0d6847f5376d941",
+  "slot": "slow",
+  "text": "craftsmanship"
+ },
+ "C2U16-18.carrier.wav": {
+  "bytes": 0,
+  "key": "6a576ea6bf32f99351deb3fe4983ef29",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is craftsmanship"
+ },
+ "C2U16-19-natural.mp3": {
+  "bytes": 14254,
+  "key": "bc233dc0f7967513044000f6e147c127",
+  "sha256": "5845adbe6ab4c73d3a90f61b16f1a0c617740b72376f565fb71b41be9f326f38",
+  "slot": "natural",
+  "text": "errand"
+ },
+ "C2U16-19-slow.mp3": {
+  "bytes": 18434,
+  "key": "d0b80d47af387efed16afa749b72478b",
+  "sha256": "b3f45404c6d97681d252cc063e13dbf47446ff3fdbfab6577991bb95048077ea",
+  "slot": "slow",
+  "text": "errand"
+ },
+ "C2U16-19.carrier.wav": {
+  "bytes": 0,
+  "key": "8c623358e26c08f8e11062c76f605557",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is errand"
+ },
+ "C2U16-2-natural.mp3": {
+  "bytes": 15926,
+  "key": "5e34b418f27c5e86ce037f6d1f9b1fe3",
+  "sha256": "eb79d49dfc4cc868b5f4500c9469bf0b42bc84896fd5992e5db3c30d5afaf05f",
+  "slot": "natural",
+  "text": "thankless"
+ },
+ "C2U16-2-slow.mp3": {
+  "bytes": 15926,
+  "key": "16a0e49f4571fc68bf6928e0f7ddc24a",
+  "sha256": "aa90c1ace569ed67c41ccf57084e1c40a1882e610e365babb66ef77e8d467ac2",
+  "slot": "slow",
+  "text": "thankless"
+ },
+ "C2U16-2.carrier.wav": {
+  "bytes": 0,
+  "key": "d499f1a438e01a88d1b1fdf3d9b8c7ff",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is thankless"
+ },
+ "C2U16-20-natural.mp3": {
+  "bytes": 17598,
+  "key": "1d5d447b57139d0be538be6bf5433c97",
+  "sha256": "a3f419f549eccc5a599473429abc900bf2b745629a62de6cb47710cd2421e593",
+  "slot": "natural",
+  "text": "learn the ropes"
+ },
+ "C2U16-20-slow.mp3": {
+  "bytes": 22195,
+  "key": "5969657f3402998e0b141ae0ae14b7ba",
+  "sha256": "0060b03aaadcb392ea95e96631fb7317c650bb18d8e0f112d6285551b82c86e9",
+  "slot": "slow",
+  "text": "learn the ropes"
+ },
+ "C2U16-20.carrier.wav": {
+  "bytes": 0,
+  "key": "784e8e1fe56bec7d6a858c1d94920cab",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is learn the ropes"
+ },
+ "C2U16-21-natural.mp3": {
+  "bytes": 17180,
+  "key": "cf6736f5e1a88de8417b44d54122617d",
+  "sha256": "aa674f5337c6e172a31a6160a66cfbd04ee3c87a9786e8f5be962d6c913d7dcc",
+  "slot": "natural",
+  "text": "knuckle down"
+ },
+ "C2U16-21-slow.mp3": {
+  "bytes": 20524,
+  "key": "9557bcd5e9e37b8cc17c1fb7a53facf1",
+  "sha256": "01369dff6615ca9346f23867aa9e88632c217d342b1c0841977a8c3c8867ecb4",
+  "slot": "slow",
+  "text": "knuckle down"
+ },
+ "C2U16-21.carrier.wav": {
+  "bytes": 0,
+  "key": "0c2924e44176c6844896df36145edabe",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is knuckle down"
+ },
+ "C2U16-22-natural.mp3": {
+  "bytes": 14254,
+  "key": "9769fcae49c32827987f63e1646d0c47",
+  "sha256": "446f49f76fc6446823da752b76e7c6684f7f283404a5e5fa8d20a6c7e5a73e46",
+  "slot": "natural",
+  "text": "slog"
+ },
+ "C2U16-22-slow.mp3": {
+  "bytes": 19270,
+  "key": "d11cb1b1fdf1e27cafc76d56fcafedf4",
+  "sha256": "adfc1ce638c88790a4c9cf7914c1bdd542ca9095d71b0658d522d602cb27fce2",
+  "slot": "slow",
+  "text": "slog"
+ },
+ "C2U16-22.carrier.wav": {
+  "bytes": 0,
+  "key": "caad7135859dac31849ef58bdfc6ac5a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is slog"
+ },
+ "C2U16-23-natural.mp3": {
+  "bytes": 15090,
+  "key": "97ed381b67b8daf09e8e42b14cbcd355",
+  "sha256": "11756bedeccc7221189478d7aa5cb50ea4b6a0783996052a142e9176e07640c3",
+  "slot": "natural",
+  "text": "stamina"
+ },
+ "C2U16-23-slow.mp3": {
+  "bytes": 21359,
+  "key": "f3582ea577ffc148759c254ae7360c67",
+  "sha256": "e81cf77219b327a3a75fd93213d78aae949904dd2980ef389daba8988049fb7f",
+  "slot": "slow",
+  "text": "stamina"
+ },
+ "C2U16-23.carrier.wav": {
+  "bytes": 0,
+  "key": "8426724a80dcf21c129fca626639b10f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is stamina"
+ },
+ "C2U16-24-natural.mp3": {
+  "bytes": 15926,
+  "key": "0352137907ee392fd5bceca33e727633",
+  "sha256": "a20be4636f0e15aaa3db3d02b201605551743c2541f3be0b0774e41b2fb68c8f",
+  "slot": "natural",
+  "text": "diligence"
+ },
+ "C2U16-24-slow.mp3": {
+  "bytes": 17598,
+  "key": "8e51e45e0e9de1c194d53d8c3244094e",
+  "sha256": "0c1139237e7a731f9c81c0e36338be3b162441d50632b2971c5371c322aa5e29",
+  "slot": "slow",
+  "text": "diligence"
+ },
+ "C2U16-24.carrier.wav": {
+  "bytes": 0,
+  "key": "fd4f3f7d0f4190873ba7a9bec4acab09",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is diligence"
+ },
+ "C2U16-25-natural.mp3": {
+  "bytes": 15926,
+  "key": "484240d988162046720e7c5467ee145b",
+  "sha256": "77292bea17ccbf8a8a3870b80366b1dcedf63589b1240a5b5d68a52bd9085083",
+  "slot": "natural",
+  "text": "industrious"
+ },
+ "C2U16-25-slow.mp3": {
+  "bytes": 20524,
+  "key": "b5e35039b169ae1efbe6971d4a8b1a7e",
+  "sha256": "af43d60c65058a55abd4ecb4514ba9775698eb2f21c421f1144d6b0dbe692c68",
+  "slot": "slow",
+  "text": "industrious"
+ },
+ "C2U16-25.carrier.wav": {
+  "bytes": 0,
+  "key": "6340f95df930d55bc352dad571f82683",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is industrious"
+ },
+ "C2U16-26-natural.mp3": {
+  "bytes": 14254,
+  "key": "fab5b2e3576e702af332371cb4ad6cbd",
+  "sha256": "bb5fdfcaad57263f9b892741c09b069e14c91d76d34453b2153a21e5b34823f4",
+  "slot": "natural",
+  "text": "menial"
+ },
+ "C2U16-26-slow.mp3": {
+  "bytes": 18016,
+  "key": "b190e8bc5197ad7bc52785ffe25743e1",
+  "sha256": "4b687abccdb7833f2a3ee4eaaf9670ecfd7d4d0c5dd28f006f1fc490ff5d7e2e",
+  "slot": "slow",
+  "text": "menial"
+ },
+ "C2U16-26.carrier.wav": {
+  "bytes": 0,
+  "key": "928d6626a553cbc1eaebd03c8175da0d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is menial"
+ },
+ "C2U16-27-natural.mp3": {
+  "bytes": 17598,
+  "key": "7fa23908fa02d69f34b56aa90fc68c43",
+  "sha256": "5b8b929fec82330c00b642d3cb61df8f5e3539d29e3530a50bfdd811b0abe1a4",
+  "slot": "natural",
+  "text": "slog away"
+ },
+ "C2U16-27-slow.mp3": {
+  "bytes": 24703,
+  "key": "c44df4300cec4d627c096173347bd3d7",
+  "sha256": "62bbc427fbb297e5a524c975bd6b2711d1686110ca2a9a8e4d43383efd06a493",
+  "slot": "slow",
+  "text": "slog away"
+ },
+ "C2U16-27.carrier.wav": {
+  "bytes": 0,
+  "key": "765d7815a171aa6ba89d0a0d97e84d05",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is slog away"
+ },
+ "C2U16-28-natural.mp3": {
+  "bytes": 15926,
+  "key": "e7741d1f8388855535c3352679061c7e",
+  "sha256": "280ac7f9bea0eb23ddb37b1f15f300e7ee5c3566344f63b1a33a2ec45e69e2fd",
+  "slot": "natural",
+  "text": "plug away"
+ },
+ "C2U16-28-slow.mp3": {
+  "bytes": 21777,
+  "key": "0135e2ab04beef046b6f6f1e474254be",
+  "sha256": "9ce30f4f168a949412349654c61360ab47d19ab02ab46546c7b709c909670a76",
+  "slot": "slow",
+  "text": "plug away"
+ },
+ "C2U16-28.carrier.wav": {
+  "bytes": 0,
+  "key": "33c04659c3541371fcf1e647a10f576c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is plug away"
+ },
+ "C2U16-29-natural.mp3": {
+  "bytes": 16344,
+  "key": "2deb3d936a379cfb707f3291c2352a49",
+  "sha256": "148fceab4e10e25d6dfd555050064b503efd669bf7596ca9e6ff146d25e2f943",
+  "slot": "natural",
+  "text": "conscientious"
+ },
+ "C2U16-29-slow.mp3": {
+  "bytes": 21359,
+  "key": "18d9544a6303912b8583f97fd99ff4fd",
+  "sha256": "a76d6b15f2af21127ad31728eb26fc532ceea2a321c3c9849d8a95b2f8cc5aeb",
+  "slot": "slow",
+  "text": "conscientious"
+ },
+ "C2U16-29.carrier.wav": {
+  "bytes": 0,
+  "key": "dfba4619a3d403b13c3f34094c7ab1e7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is conscientious"
+ },
+ "C2U16-3-natural.mp3": {
+  "bytes": 17180,
+  "key": "de31dd6164da98c6908a119329fe6215",
+  "sha256": "84a4eaccdfc174f937595ff825f327cd463799a393a309e185b8059665120696",
+  "slot": "natural",
+  "text": "unglamorous"
+ },
+ "C2U16-3-slow.mp3": {
+  "bytes": 20106,
+  "key": "16cff328295b7a162106618f2b23bb16",
+  "sha256": "344b6a524eb31d85bf605789d726ce6914470ecfc502285f6f86c295c1292d0e",
+  "slot": "slow",
+  "text": "unglamorous"
+ },
+ "C2U16-3.carrier.wav": {
+  "bytes": 0,
+  "key": "54680e2ac355d9f8128069430e292529",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unglamorous"
+ },
+ "C2U16-30-natural.mp3": {
+  "bytes": 17598,
+  "key": "35b017294cf83968881a983c72a61e11",
+  "sha256": "deb19555746b2f6d22a0f1bd8477da1ef2c029ab91eec0672218c6f5dcc82c52",
+  "slot": "natural",
+  "text": "painstaking"
+ },
+ "C2U16-30-slow.mp3": {
+  "bytes": 21777,
+  "key": "8ac90da0ff7049e0aa36c81d5829de1a",
+  "sha256": "0edc1994bb08cbb22ef502f8d0516eb07132d280776a10323e3f90219c6a01f5",
+  "slot": "slow",
+  "text": "painstaking"
+ },
+ "C2U16-30.carrier.wav": {
+  "bytes": 0,
+  "key": "6bb1d4681f62bf12d2309e8b216c9c15",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is painstaking"
+ },
+ "C2U16-31-natural.mp3": {
+  "bytes": 15090,
+  "key": "4c3672892deeca7dfd7b72ec2ffd338a",
+  "sha256": "82cfba06b1051f6184334dbf747ed1f8b558b9e7159f703f9f5f0e217804b374",
+  "slot": "natural",
+  "text": "meticulous"
+ },
+ "C2U16-31-slow.mp3": {
+  "bytes": 19688,
+  "key": "3057c64236a2982ad7842a0594b3e1cf",
+  "sha256": "d20eae602c13ab652ebd84e5e3f4fcf9299c0adfa40d0ab6200d522485d3aa0e",
+  "slot": "slow",
+  "text": "meticulous"
+ },
+ "C2U16-31.carrier.wav": {
+  "bytes": 0,
+  "key": "0ba166778b7bfa4e7b506b73adc01bb6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is meticulous"
+ },
+ "C2U16-32-natural.mp3": {
+  "bytes": 14672,
+  "key": "786241de9b7cf00a5fa7d4ee717cefee",
+  "sha256": "56ad56dfa945dc584b3f5e239b1bcbf2dda86c9626ba9119d64031db51d2ddfa",
+  "slot": "natural",
+  "text": "unskilled"
+ },
+ "C2U16-32-slow.mp3": {
+  "bytes": 17598,
+  "key": "4e72dac0f3015deedff06538e8fcc1a8",
+  "sha256": "d9bdcf5e66fb6b16f7d0a3aa00f0c02dfae523f538eb6e0fa4b43db28fa4ebf5",
+  "slot": "slow",
+  "text": "unskilled"
+ },
+ "C2U16-32.carrier.wav": {
+  "bytes": 0,
+  "key": "0b2c7ecaff9957c18fc4928a1c9165c2",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unskilled"
+ },
+ "C2U16-33-natural.mp3": {
+  "bytes": 16344,
+  "key": "b7ecc8b41b2b8e463e4c487f01d54f20",
+  "sha256": "30b309a5b02fb8733a1065da3ee8a270ca83c1187977f2e0ac675320ba14ed03",
+  "slot": "natural",
+  "text": "undervalued"
+ },
+ "C2U16-33-slow.mp3": {
+  "bytes": 20942,
+  "key": "a0467bd65b3e3f798cd83fe325695444",
+  "sha256": "c8f60ec64db29b2a684d636e6fc130acbbdf10b83177ba547114653148ab2f8b",
+  "slot": "slow",
+  "text": "undervalued"
+ },
+ "C2U16-33.carrier.wav": {
+  "bytes": 0,
+  "key": "b25ebe10593ea580f0b07e854ae21465",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is undervalued"
+ },
+ "C2U16-34-natural.mp3": {
+  "bytes": 17598,
+  "key": "b2f20a8637bb2d2d1f9544d276d810dc",
+  "sha256": "f7db1425e68e74afdfb7c1506a072d814288ec3a4eabba126b04a3ff9c1517a5",
+  "slot": "natural",
+  "text": "pay your dues"
+ },
+ "C2U16-34-slow.mp3": {
+  "bytes": 20942,
+  "key": "a904688d9be9c677c1ed801b838c0f78",
+  "sha256": "17d65fd8a355a35c96c6baa0cba3f1a5f21152db1916bb084458f597beb99a2d",
+  "slot": "slow",
+  "text": "pay your dues"
+ },
+ "C2U16-34.carrier.wav": {
+  "bytes": 0,
+  "key": "3f40969ac6250648213b7b8168831dea",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is pay your dues"
+ },
+ "C2U16-35-natural.mp3": {
+  "bytes": 18016,
+  "key": "7ea3a943b4551c74755ad5c4095ec02e",
+  "sha256": "378ea11fd103b1dcbc604eeab43e316a996986be9a2a5b2be15d282bcd549492",
+  "slot": "natural",
+  "text": "day in day out"
+ },
+ "C2U16-35-slow.mp3": {
+  "bytes": 23867,
+  "key": "01db9dfbfbfb8460a34fb39407761778",
+  "sha256": "50f78b25d062be4b9d3ec5fed0b60d4aba6868f897ee6ff6dc6dcfe077d823df",
+  "slot": "slow",
+  "text": "day in day out"
+ },
+ "C2U16-35.carrier.wav": {
+  "bytes": 0,
+  "key": "cecb1056c2aaecb98f335368005343f9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is day in day out"
+ },
+ "C2U16-4-natural.mp3": {
+  "bytes": 15508,
+  "key": "23fb6333225dc3904337e3b06eaca430",
+  "sha256": "90d5ef4f1b2b8c583a20a4eead9444cc56704ad712438f3e409319d8292f0e6f",
+  "slot": "natural",
+  "text": "shiftwork"
+ },
+ "C2U16-4-slow.mp3": {
+  "bytes": 20942,
+  "key": "2d4c7694726e3d069573154b6428a652",
+  "sha256": "dcbc3d71a1f651fbc3e53dceddfd76abb4cb8b1a69402143b362104621262fc5",
+  "slot": "slow",
+  "text": "shiftwork"
+ },
+ "C2U16-4.carrier.wav": {
+  "bytes": 0,
+  "key": "e617ef5d9971edd62fb27432cfb1914c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is shiftwork"
+ },
+ "C2U16-5-natural.mp3": {
+  "bytes": 15090,
+  "key": "4903fbc788c13ecf592d8d7d1f4e6ee9",
+  "sha256": "30520637596c29acd1d374a00def4191b01d312d03ad11f9049c3e6a5b60e6ef",
+  "slot": "natural",
+  "text": "piecework"
+ },
+ "C2U16-5-slow.mp3": {
+  "bytes": 19688,
+  "key": "0089fa41ef1777cab54401c802957188",
+  "sha256": "b03b74afd56f2b9d6b4d99cd800ad3cc733d9e5dc8f8fed26445a2dea492c1c0",
+  "slot": "slow",
+  "text": "piecework"
+ },
+ "C2U16-5.carrier.wav": {
+  "bytes": 0,
+  "key": "7aba2c63965d415c5486c2c7193e396e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is piecework"
+ },
+ "C2U16-6-natural.mp3": {
+  "bytes": 12582,
+  "key": "f7b2fcbe65c52e9cf13bb3f66ecbbaa0",
+  "sha256": "c8daa80bb0e4089719b6929a37e1e106a2e9eb729b4e88097683e523eb1929ea",
+  "slot": "natural",
+  "text": "toil"
+ },
+ "C2U16-6-slow.mp3": {
+  "bytes": 17598,
+  "key": "d5d7c29630577570c0e12e06ae9fd789",
+  "sha256": "655c62040f23a0ce60082da5d5abac8a412a99ca2bea6287cc8f3195d733d373",
+  "slot": "slow",
+  "text": "toil"
+ },
+ "C2U16-6.carrier.wav": {
+  "bytes": 0,
+  "key": "ec9a55c8cfec529c7ab0db44d117a4e4",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is toil"
+ },
+ "C2U16-7-natural.mp3": {
+  "bytes": 17598,
+  "key": "6faed33f88cc620212d745bf7c26b2a7",
+  "sha256": "80c3a6204ddca96244f7e789fad76272315d50e01baf97245f421fccc26390e0",
+  "slot": "natural",
+  "text": "put in the hours"
+ },
+ "C2U16-7-slow.mp3": {
+  "bytes": 22195,
+  "key": "93c3c7692144617215ff3c8ae6fbf886",
+  "sha256": "237c7c6b6c5d575c5c7ae5f977f0bb6f9d6dcba9ae8f1c46f05d993fce0172dc",
+  "slot": "slow",
+  "text": "put in the hours"
+ },
+ "C2U16-7.carrier.wav": {
+  "bytes": 0,
+  "key": "5bc69cd90739c3ffda16ef19391e0c93",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is put in the hours"
+ },
+ "C2U16-8-natural.mp3": {
+  "bytes": 12164,
+  "key": "6e03db2b7b8aecba2305615219bcdf11",
+  "sha256": "8256856e64087ac9ef092fac0f8c7467d1c6853ba21b88e662336435bbc47d92",
+  "slot": "natural",
+  "text": "rote"
+ },
+ "C2U16-8-slow.mp3": {
+  "bytes": 15926,
+  "key": "b0d9db09e7934a74b36569a2cd99e048",
+  "sha256": "1070e9d23a01e2f1c1dba888b310b8ae0661fdbd06173088dc8362839ac76453",
+  "slot": "slow",
+  "text": "rote"
+ },
+ "C2U16-8.carrier.wav": {
+  "bytes": 0,
+  "key": "e3c0d2d50a2783f2cf89b9eaa8305d8b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is rote"
+ },
+ "C2U16-9-natural.mp3": {
+  "bytes": 17180,
+  "key": "5a5b4527e16f064e417eea114c9cb707",
+  "sha256": "559701f9bceb123a6beb3b1e198466c65a775bdcab88e28d1167c5aff8b0448f",
+  "slot": "natural",
+  "text": "repetitive"
+ },
+ "C2U16-9-slow.mp3": {
+  "bytes": 19688,
+  "key": "f8670c4ef07ceb9aac43ee51bdae7b1c",
+  "sha256": "e1ca561be8438e88e28a36f5ed5b089724f9853ece3de45db0bd14f8268fb2bd",
+  "slot": "slow",
+  "text": "repetitive"
+ },
+ "C2U16-9.carrier.wav": {
+  "bytes": 0,
+  "key": "33c1b5c4b9e5314014c2104d20901e5e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is repetitive"
+ },
+ "C2U16S-1-sentence.mp3": {
+  "bytes": 45601,
+  "key": "5362a179551024c4e1f08fb63e58d220",
+  "sha256": "57f0745d5b81eb31c01445c0fb26fa5ceeddeb56ca1a6dc0bd6275ab8dbbfdba",
+  "slot": "sentence",
+  "text": "The work is unseen and the hours are on the sheet."
+ },
+ "C2U16S-10-sentence.mp3": {
+  "bytes": 58558,
+  "key": "9510488628d046a6a77a311c5ee8326b",
+  "sha256": "84b1cd1ffe5613bd24fc7c398b9af943f32ba9d7a9cddbb472aa4e2488767bac",
+  "slot": "sentence",
+  "text": "The report was repetitious and said the same thing four times."
+ },
+ "C2U16S-11-sentence.mp3": {
+  "bytes": 43093,
+  "key": "49dcc41e9118a7bbe29c57d8c0a6997c",
+  "sha256": "a1bb510093f70e711374ab050aa47b8566188e2bae864b9687ae4bf710bdc8f9",
+  "slot": "sentence",
+  "text": "The monotony of the night shift is the hard part."
+ },
+ "C2U16S-12-sentence.mp3": {
+  "bytes": 40168,
+  "key": "f2a2fc2a17f07d61064c2669e014f0b2",
+  "sha256": "2cfc3b588382525c38a9b880fc1c02270b4b65904b31dae1051ec86245c71ade",
+  "slot": "sentence",
+  "text": "The tedium ends when the last tray is counted."
+ },
+ "C2U16S-13-sentence.mp3": {
+  "bytes": 40168,
+  "key": "5d27cdd2be899b3d72905ae502798a01",
+  "sha256": "8d4de639a23635c7b3551cf59aaf5e9cb53701267c099b225e08db5801a95683",
+  "slot": "sentence",
+  "text": "The drudgery is the reason the place runs."
+ },
+ "C2U16S-14-sentence.mp3": {
+  "bytes": 43929,
+  "key": "a830e0b7425e620daaa59cbb7d9010db",
+  "sha256": "0fc0e0f55f0482668602668444372fe841765cc778ae3efaf1d298ea00c236fd",
+  "slot": "sentence",
+  "text": "The same chore comes back every evening at six."
+ },
+ "C2U16S-15-sentence.mp3": {
+  "bytes": 53124,
+  "key": "dc32cb535b3da0ea79ea6331d44cf52c",
+  "sha256": "ea41cba5c79456d1ae092398a52c5f1a1deed54932fbe2f7f1ee3ea8894f625c",
+  "slot": "sentence",
+  "text": "His apprenticeship lasted four years and taught him the tools."
+ },
+ "C2U16S-16-sentence.mp3": {
+  "bytes": 43929,
+  "key": "36e5fbaf0c9869769e16306a17a996c6",
+  "sha256": "0d3d363ab2b88ad5e193a85b593b2d05a51f4147f997e22dc6ac468a3c6c5bde",
+  "slot": "sentence",
+  "text": "She has a knack for the part nobody can write down."
+ },
+ "C2U16S-17-sentence.mp3": {
+  "bytes": 51035,
+  "key": "2ef921bc7a514ff20a85b32720ff7b04",
+  "sha256": "fd5c07a537785c987346a17dc9956482dda7fa3c304b9449c82a4202c20c5e38",
+  "slot": "sentence",
+  "text": "The dexterity comes after ten thousand of the same cut."
+ },
+ "C2U16S-18-sentence.mp3": {
+  "bytes": 44765,
+  "key": "ffd583e6844fa42afd6756a53f576510",
+  "sha256": "142ccc49bbdfa99c8f9e4832d966b076de5d066ee4a2f915c5101d8e84f9e079",
+  "slot": "sentence",
+  "text": "The craftsmanship is in the join you cannot see."
+ },
+ "C2U16S-19-sentence.mp3": {
+  "bytes": 43929,
+  "key": "e4d3a4a8869331c4c05613bda8a83fab",
+  "sha256": "2c5de1881ec160ccccc880d4a614541054a2b0c5ae774f936a3a50b29e78a7f3",
+  "slot": "sentence",
+  "text": "The errand takes twenty minutes and nobody counts it."
+ },
+ "C2U16S-2-sentence.mp3": {
+  "bytes": 50199,
+  "key": "2342844b8da4286fa98fef9b7b201d10",
+  "sha256": "22a08fd71f9be903bf97ed53242e6129ecf16fe8993d4e817b65dda218614979",
+  "slot": "sentence",
+  "text": "Cleaning the hall is thankless and it is done every night."
+ },
+ "C2U16S-20-sentence.mp3": {
+  "bytes": 38496,
+  "key": "3d47d530266e824f044f860a500a0c41",
+  "sha256": "dea60cc026bcf617066980fe12baed658748725a1a5904de61f6731b5058eb2b",
+  "slot": "sentence",
+  "text": "It takes a month to learn the ropes in a kitchen."
+ },
+ "C2U16S-21-sentence.mp3": {
+  "bytes": 37242,
+  "key": "42b966115b2d61a7848d8ad4ba864f36",
+  "sha256": "61339358d07c9d7aba4315104e36b345c692a9ca3679861fac15bf651eb4aa50",
+  "slot": "sentence",
+  "text": "He knuckled down after the second warning."
+ },
+ "C2U16S-22-sentence.mp3": {
+  "bytes": 41839,
+  "key": "f67b7f168bc8aa242fbd50b870f4f95c",
+  "sha256": "7cb01a097114293ea8603a0c9326ccd10585cfacd10f3ab008bebe7b3c03cf48",
+  "slot": "sentence",
+  "text": "The slog is the middle of the shift, not the end."
+ },
+ "C2U16S-23-sentence.mp3": {
+  "bytes": 35988,
+  "key": "ed10b431c246e31f9eedb137df9ba55d",
+  "sha256": "6d4d55345bc436f4a053ea449466bc740b24894c29f4fa1fd7031308d227de5f",
+  "slot": "sentence",
+  "text": "The stamina matters more than the speed."
+ },
+ "C2U16S-24-sentence.mp3": {
+  "bytes": 46437,
+  "key": "ef2258e05d6202e9cac1bfa31d36bfff",
+  "sha256": "19b129d2becf4778fbd9b0787fab4f448297b2e6340aa04bc8007d42f42cd99d",
+  "slot": "sentence",
+  "text": "Her diligence kept the record straight for nine years."
+ },
+ "C2U16S-25-sentence.mp3": {
+  "bytes": 51035,
+  "key": "335daea5e4a095f40339544e6032c1e4",
+  "sha256": "a9327ae98a47518318667fc982cc1934644eacf09f85c6593e0beaa850abdb79",
+  "slot": "sentence",
+  "text": "He is industrious in a way that needs no supervisor."
+ },
+ "C2U16S-26-sentence.mp3": {
+  "bytes": 46437,
+  "key": "368b36052c13bf12c2de9036f004e860",
+  "sha256": "4e87752d8d6f79631cbfae67c54608b554e22b92be59e9369bc96da29ba2f89b",
+  "slot": "sentence",
+  "text": "The menial tasks are the ones that cannot be skipped."
+ },
+ "C2U16S-27-sentence.mp3": {
+  "bytes": 34734,
+  "key": "e7dd80f9ecc301b17b32ec38c9bee061",
+  "sha256": "cce84afe4e0298a203f6a3b16702e77b8acd283bcf0ee558264ca1d7dfe2bbe4",
+  "slot": "sentence",
+  "text": "They slogged away at the floor until three."
+ },
+ "C2U16S-28-sentence.mp3": {
+  "bytes": 39750,
+  "key": "efd5ac8df96af63ad3238b3de25ffe48",
+  "sha256": "e6635a5c84b543b621a428014595c2ac6a77cfa83f63c55aa0492164ad65a6ba",
+  "slot": "sentence",
+  "text": "She plugged away at the list until it was done."
+ },
+ "C2U16S-29-sentence.mp3": {
+  "bytes": 46855,
+  "key": "455b24a4658f8057899675fef9d1a4d3",
+  "sha256": "1d9b427fd722d276023ca8eef29f7e28843d04d53ca43ad6e756c4fc5ac06227",
+  "slot": "sentence",
+  "text": "A conscientious hand checks what nobody will check."
+ },
+ "C2U16S-3-sentence.mp3": {
+  "bytes": 53960,
+  "key": "bc37b66e2ed9ef8bb2c2eea98b0f6ffa",
+  "sha256": "cd60c0b4a46ba51c384632fd624a006371d33d8115b76ef86c144c9487edd7d9",
+  "slot": "sentence",
+  "text": "The unglamorous part is the part that keeps the place open."
+ },
+ "C2U16S-30-sentence.mp3": {
+  "bytes": 43093,
+  "key": "e706475cd7a90761dac268a1f0919c9e",
+  "sha256": "bf01361df01faa0871c3a1d258fb5eb244d4f192b1367616624d8a537648a898",
+  "slot": "sentence",
+  "text": "The painstaking work is the last ten per cent."
+ },
+ "C2U16S-31-sentence.mp3": {
+  "bytes": 43929,
+  "key": "652c5240a355c5020c5048c31da7abc4",
+  "sha256": "75149c9544204ea321d8b681f2c65ec4e9db73fd308b9be2bb8fc1c3cebcb04e",
+  "slot": "sentence",
+  "text": "Her notes were meticulous and nobody read them."
+ },
+ "C2U16S-32-sentence.mp3": {
+  "bytes": 49781,
+  "key": "6a22cfb7e382516610c3a38c0e0a9503",
+  "sha256": "e18d3353b60aff27878d1d4be8d3d4fe66a31f586ef04cee6697a869c18bb03c",
+  "slot": "sentence",
+  "text": "The work is called unskilled and it takes a year to learn."
+ },
+ "C2U16S-33-sentence.mp3": {
+  "bytes": 49781,
+  "key": "9e54acf6af8a224fa4639ca2cb1fda58",
+  "sha256": "326118400e46ecd56fc55502ba7a1f56ab0a03ba2defb3221302911468f07a13",
+  "slot": "sentence",
+  "text": "The night work is undervalued in every wage table."
+ },
+ "C2U16S-34-sentence.mp3": {
+  "bytes": 44765,
+  "key": "58294532af8bd045a8bf4a3d43f7442c",
+  "sha256": "0f9cb5f23792c9b7a37c34433294e181452decc7eacdcdd63391df7569718909",
+  "slot": "sentence",
+  "text": "You pay your dues in the basement before the office."
+ },
+ "C2U16S-35-sentence.mp3": {
+  "bytes": 46437,
+  "key": "dd6c775e8e9eae94e783c4a1df0e3286",
+  "sha256": "ecb51376d78e8761c56c5b1a2ebac0eb12a472c2086a4680cc0e2b2ca014058f",
+  "slot": "sentence",
+  "text": "Day in day out the same trolley, the same corridor."
+ },
+ "C2U16S-4-sentence.mp3": {
+  "bytes": 38496,
+  "key": "a8da0095beff0b817640f770b292d1a6",
+  "sha256": "570760abd3dc48093835f9a00b7f306d8ee2f34805cfcfbc31c6c641ced2bc13",
+  "slot": "sentence",
+  "text": "Shiftwork put him on nights for eleven years."
+ },
+ "C2U16S-5-sentence.mp3": {
+  "bytes": 55214,
+  "key": "d0d54d1cbf37dd3d6989f10404d5a554",
+  "sha256": "9cabe3942d6f7c39cb6c6e3cae1673904df29891f92b07c0d2a000f1888b6fd0",
+  "slot": "sentence",
+  "text": "Piecework pays the fast hand and punishes the careful one."
+ },
+ "C2U16S-6-sentence.mp3": {
+  "bytes": 49781,
+  "key": "a87be4c4e983cef0a07cebe7b63e37b8",
+  "sha256": "8d29940628118de15de5d7a3d8b6e64091474449224cf3938c709bccf0ff9c07",
+  "slot": "sentence",
+  "text": "The toil is in the last hour, when nobody is watching."
+ },
+ "C2U16S-7-sentence.mp3": {
+  "bytes": 48945,
+  "key": "e3249bad8f68eadf48ab4f54017e1b66",
+  "sha256": "dd21078d2f2cbcf4b2af568d6d53cfe52efa739b98577e2fd9fdd9ebd1fdfd1c",
+  "slot": "sentence",
+  "text": "You put in the hours before anyone asks what they were for."
+ },
+ "C2U16S-8-sentence.mp3": {
+  "bytes": 49363,
+  "key": "2a15adc7995359d154176010b2664443",
+  "sha256": "0a8b9520324763e855b8e9aea6ac820ea9c55ea0a86aa58c4f455c4cbd4894e0",
+  "slot": "sentence",
+  "text": "The names were learned by rote and forgotten by Monday."
+ },
+ "C2U16S-9-sentence.mp3": {
+  "bytes": 47691,
+  "key": "05dfcc2dd4f08dcc37e1eefb7a778207",
+  "sha256": "4ecbc82178ab2f38f68104c804601b016d600ecd8442ab4978dfb39a0010ed0d",
+  "slot": "sentence",
+  "text": "The repetitive motion is what the wrist remembers."
+ }
+}
