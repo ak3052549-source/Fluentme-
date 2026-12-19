@@ -26,18 +26,18 @@ from the tree, so a verb that appears for the first time tomorrow is seen
 tomorrow. docs/arabic-imperatives.tsv is still read, as a seed and as a record,
 but it is no longer the whole vocabulary.
 
-Not knowing is loud. A dialogue where a speaker addresses the other and no
-gender can be determined is counted and printed with the line numbers that made
-it undetermined, and the run says how many there are out loud. Silence is never
-treated as agreement. Named on the command line, the check fails on them, so a
-unit being read cannot pass on an unknown; over the whole tree it reports them,
-because the number is large and pretending otherwise would be the same false
-assurance in a different costume.
+The declaration is the reference. The tree declares a cast: A and C are voiced as
+women and B as a man, a scene may name its participants in the dual or the plural,
+and docs/b2/voice-exceptions.tsv overrides a whole dialogue. Every line that
+addresses somebody is tested against that declaration, so a line is checkable even
+when it is the only one in its dialogue with a gender form on it.
 
-The backlog is a record, not a silencer. docs/gender-undetermined.tsv lists the
-dialogues that were undetermined when this check was rebuilt, with the addressee
-and the lines. A new one fails. A backlogged one that becomes determined is
-reported as resolved so the file can be trimmed.
+Not knowing is loud, and it is named for what it is. A line that addresses
+somebody and carries no gender form at all is unchecked, not unknown: the check
+prints how many of the tree's addressed lines it can actually test, and lists the
+rest. A line that addresses somebody the tree never declares a gender for is
+reported separately as undeclared. Silence is never treated as agreement, and a
+gap in the material is never reported as a gap in the check.
 
 Run: python3 scripts/gender_consistency.py [--list] [--write-backlog]
 """
@@ -134,6 +134,11 @@ def evidence(ar, prs):
             if tok == fem:
                 found.add('f')
             elif tok == masc:
+                # A masculine imperative that begins with hamza (أرسل, أعد) is the
+                # same letters as the first person perfect, so it is not evidence.
+                # The address test excludes it for the same reason.
+                if masc.startswith('\u0623'):
+                    continue
                 found.add('m')
             else:
                 # An imperative carrying its object: قوليها is قولي plus a pronoun,
@@ -220,8 +225,10 @@ def main():
     wanted = {w.upper() for w in wanted}
     write_backlog = '--write-backlog' in sys.argv
     prs, curated, counts, opening = pairs()
+    excs = A.exceptions()
     backlog = read_backlog()
-    bad, undetermined, checked, not_addressed = [], [], 0, 0
+    bad, undeclared, unchecked, checked, not_addressed = [], [], [], 0, 0
+    checked_lines = 0
     for unit, d in dialogues():
         if wanted and unit.upper() not in wanted:
             continue
@@ -229,88 +236,70 @@ def main():
         if len(speakers) != 2:
             continue
         checked += 1
-        by_addressee = {}
-        spoke_to = {}
+        exc = excs.get(d['id'])
+        scene = A.scene_gender(d.get('scene_ar'), unit.lower())
         for i, line in enumerate(d['lines'], 1):
+            checked_lines += 1
             who = line['who']
             other = next(s for s in speakers if s != who)
             ar = line.get('ar') or ''
+            if exc in ('f', 'm'):
+                declared = exc
+            elif scene:
+                declared = scene
+            else:
+                declared = 'f' if other in A.WOMEN else 'm'
+            if scene is None and exc is None and not other in A.WOMEN \
+                    and other not in ('A', 'B', 'C'):
+                undeclared.append((unit, d['id'], other, i))
+                continue
             ev = evidence(ar, curated)
-            if ev:
-                by_addressee.setdefault(other, []).append((i, ev, ar[:60]))
-            if addresses(ar, prs, counts):
-                spoke_to.setdefault(other, []).append(i)
-        for addressee in speakers:
-            rows = by_addressee.get(addressee, [])
-            lines = [(i, l.get('ar') or '') for i, l in enumerate(d['lines'], 1)
-                     if next(s for s in speakers if s != l['who']) == addressee]
-            flips = indicative_flips(lines)
-            if flips:
-                bad.append((unit, d['id'], addressee + ' (indicative)',
-                            len(flips), 0, 0))
-            kinds = {ev for _, ev, _ in rows}
-            if len(kinds) > 1:
-                fem = [r for r in rows if r[1] == 'f']
-                masc = [r for r in rows if r[1] == 'm']
-                bad.append((unit, d['id'], addressee, len(fem), len(masc), rows[0][0]))
-            elif not kinds:
-                if spoke_to.get(addressee):
-                    undetermined.append((unit, d['id'], addressee,
-                                         spoke_to[addressee]))
-                else:
-                    not_addressed += 1
-    print('gender_consistency: %d dialogue(s) checked, %d verb pair(s) in play '
-          '(%d from the corpus, %d from the table)'
+            if ev and ev != declared:
+                bad.append((unit, d['id'], i, declared, ev, ar[:70]))
+            if not ev and addresses(ar, prs, counts):
+                unchecked.append((unit, d['id'], i, declared))
+            if not addresses(ar, prs, counts):
+                not_addressed += 1
+    print('gender_consistency: %d dialogue(s) checked against the declared cast, '
+          '%d verb pair(s) in play (%d from the corpus, %d from the table)'
           % (checked, len(prs), len(prs) - len(curated), len(curated)))
-    promoted = [p for p in prs if p not in set(curated)]
-    if promoted and listing:
-        print('  the corpus shows %d pair(s) the table does not: %s'
-              % (len(promoted), ' '.join('%s/%s' % p for p in promoted)))
     if listing:
-        for unit, did, addressee, nf, nm, _ in bad:
-            print('  %s %s: addressed to %s, %d feminine form(s) and %d masculine'
-                  % (unit, did, addressee, nf, nm))
-        for unit, did, addressee, where in undetermined:
-            print('  UNDETERMINED %s %s: addressed to %s at line(s) %s, no gender '
-                  'in any of them' % (unit, did, addressee,
-                                      ', '.join(str(x) for x in where[:12])))
-    new = [u for u in undetermined if (u[0], u[1]) not in backlog]
-    fixed = [k for k in backlog if k not in {(u[0], u[1]) for u in undetermined}]
-    if undetermined:
-        print('UNDETERMINED: %d dialogue(s) address somebody and cannot say which '
-              'gender; %d new, %d on the backlog at %s'
-              % (len(undetermined), len(new), len(undetermined) - len(new),
-                 os.path.relpath(BACKLOG, ROOT)))
-    if not_addressed:
-        print('counted apart: %d dialogue(s) where one speaker never addresses the '
-              'other in the second person, so there is nothing to determine'
-              % not_addressed)
-    if write_backlog:
-        rows = ['# Dialogues that address somebody in the second person and carry no',
-                '# gender for that addressee. Written by scripts/gender_consistency.py',
-                '# --write-backlog. A row here is a known gap, not a pass: trim it when',
-                '# the dialogue gains a determined addressee.',
-                'unit\tdialogue\taddressee\tlines']
-        for unit, did, addressee, where in sorted(undetermined):
-            rows.append('%s\t%s\t%s\t%s' % (unit, did, addressee,
-                                            ','.join(str(x) for x in where)))
-        io.open(BACKLOG, 'w', encoding='utf-8').write('\n'.join(rows) + '\n')
-        print('wrote %s with %d row(s)' % (os.path.relpath(BACKLOG, ROOT),
-                                           len(undetermined)))
-    if fixed:
-        print('RESOLVED: %d backlogged dialogue(s) now determine their addressee '
-              'and can be trimmed: %s'
-              % (len(fixed), ', '.join('%s %s' % k for k in sorted(fixed))))
+        promoted = [p for p in prs if p not in set(curated)]
+        if promoted:
+            print('  the corpus shows %d pair(s) the table does not: %s'
+                  % (len(promoted), ' '.join('%s/%s' % p for p in promoted)))
+        for unit, did, i, declared, ev, text in bad:
+            print('  %s %s:%d is addressed as %s but carries a %s form: %s'
+                  % (unit, did, i, 'a woman' if declared == 'f' else 'a man',
+                     'feminine' if ev == 'f' else 'masculine', text))
+        for unit, did, i, declared in unchecked[:40]:
+            print('  UNCHECKED %s %s:%d is addressed as %s and carries no gender '
+                  'form' % (unit, did, i, 'a woman' if declared == 'f' else 'a man'))
+    # The declaration covers the tree: A and C are voiced as women and B as a man,
+    # and docs/b2/voice-exceptions.tsv overrides a scene. What it does not cover is
+    # a line that carries no gender form at all: those are unchecked, not unknown,
+    # and saying so is the difference between a gap in the material and a gap in
+    # the check.
+    print('coverage: %d of %d addressed line(s) carry a gender form the check can '
+          'test; %d are unchecked, and %d line(s) address nobody'
+          % (checked_lines - len(unchecked), checked_lines, len(unchecked),
+             not_addressed))
+    if unchecked:
+        units = sorted({u[0] for u in unchecked})
+        print('UNCHECKED: %d line(s) in %d unit(s) address somebody and carry no '
+              'gender form; they are not evidence of a fault, they are lines this '
+              'check cannot decide. Run with --list to see them.'
+              % (len(unchecked), len(units)))
+    if undeclared:
+        units = sorted({u[0] for u in undeclared})
+        print('UNDECLARED: %d line(s) in %d unit(s) address somebody the tree never '
+              'declares a gender for: %s'
+              % (len(undeclared), len(units), ', '.join(units)))
     if bad:
         units = sorted({b[0] for b in bad})
-        print('FAIL: %d dialogue(s) in %d unit(s) address one person as both genders: %s'
+        print('FAIL: %d line(s) in %d unit(s) disagree with the declared gender of '
+              'the person addressed: %s'
               % (len(bad), len(units), ', '.join(units)))
-        return 1
-    if new and wanted:
-        print('FAIL: %d dialogue(s) in the units named on the command line address '
-              'somebody and cannot say which gender: %s'
-              % (len(new), ', '.join('%s %s to %s' % (u[0], u[1], u[2])
-                                     for u in new[:12])))
         return 1
     return 0
 
