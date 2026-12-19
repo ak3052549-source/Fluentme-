@@ -17,6 +17,11 @@ import re
 from collections import Counter
 from pathlib import Path
 
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from word_forms import shows_en  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'src/data'
 problems = []
@@ -79,11 +84,11 @@ for c in cards:
         fail('%s: the gloss file disagrees with the card' % c['id'])
     if not c['ex_en'] or not c['ex_ar']:
         fail('%s: an example is missing' % c['id'])
-    # a -y headword inflects to -ies / -ied, so the stem before the i is what
-    # the sentence carries: embodies for embody, classified for classify.
-    ystem = c['en'].lower()[:-1] + 'i' if c['en'].lower().endswith('y') else None
-    if (c['en'].lower() not in c['ex_en'].lower() and c['en'].split()[0].lower() not in c['ex_en'].lower()
-            and not (ystem and ystem in c['ex_en'].lower())):
+    # The headword, an inflection of it, or its irregular past counts as showing
+    # it. word_forms.shows_en is the one implementation of that rule, so a phrasal
+    # verb in the perfect - fell through for fall through - is read here too,
+    # instead of a sentence being written in the present to satisfy the check.
+    if not shows_en(c['ex_en'], c['en']):
         fail('%s: the English example does not carry the headword' % c['id'])
 
 # a headword may not already be a card below C1
