@@ -361,6 +361,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does the chair do that one note leaves out?", options: ["He sets a date for the next meeting.", "He cancels the vote entirely.", "He asks for the budget to be rewritten.", "He leaves the room before the vote."], answer: 0, why: "\"Not only did he refuse to vote, he set a date for the next meeting.\"" },
         { q: "What is the only sentence both notes contain?", options: ["The one about the budget.", "The one about the vote.", "The one about the agenda.", "The one about the chair."], answer: 0, why: "\"Under scrutiny, the only sentence we both wrote is the one about the budget.\"" },
     ],
+    D318: [
+        { q: "In Listening 1, what is the sole quotation taken from?", options: ["The third study.", "The first study.", "The summary.", "A footnote."], answer: 0, why: '"She cites three studies, and the sole quotation is from the third."' },
+    ],
+    D319: [
+        { q: "In Listening 2, which sentence carries the claim?", options: ["The fourth.", "The third.", "The first.", "The last."], answer: 0, why: '"No, and we should not ignore it either; the fourth sentence is where the claim actually sits."' },
+    ],
+    D320: [
+        { q: "In Listening 3, what is the detail that changes everything?", options: ["Where the numbers came from.", "Who wrote the summary.", "Which table is longer.", "When the report was printed."], answer: 0, why: '"That is the detail that changes everything, and it is in a footnote."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2478,6 +2487,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D315: { a: 'صحافية', b: 'مديرة متقاعدة' },
     D316: { a: 'صحافية', b: 'مديرة متقاعدة' },
     D317: { a: 'صحافية', b: 'مديرة متقاعدة' },
+    D318: { a: 'محرّرة', b: 'محرّر ثانٍ' },
+    D319: { a: 'محرّرة', b: 'محرّر ثانٍ' },
+    D320: { a: 'محرّرة', b: 'محرّر ثانٍ' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

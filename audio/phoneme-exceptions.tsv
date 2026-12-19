@@ -11,3 +11,4 @@ flavour	flˈeɪvə	CMUdict has only the American flavor, and the level writes Br
 colourful	kˈʌləfʊl	CMUdict has only the American colorful, and the level writes British spellings. This is the word as written, and the recogniser confirms the clip.
 debut	dˈeɪbju	CMUdict gives the verb first, where the stress falls on the second syllable; the card is the noun, where it falls on the first.
 combat	kəmbˈæt	CMUdict gives the noun, where the stress falls on the first syllable; the card is the verb, where it falls on the second.
+detail	ˈdiːteɪl	CMUdict lists both DE-tail (noun) and de-TAIL (verb); the generator took the verb string and the stress gate caught it on C2U1-35, so this is the noun the card teaches.

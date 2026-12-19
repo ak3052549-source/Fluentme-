@@ -22,11 +22,12 @@ sense C1 would have given it.
 | C2U1S1 | ما تقوم عليه الدعوى | 7 | mere, sole, accumulation, manifest, cite, apparent, maintain |
 | C2U1S2 | المقدّمة التي تحت المقدّمة | 7 | namely, complement, imply, concept, logical, consideration, extent |
 | C2U1S3 | ما تفعله الكلمات بالحجّة | 7 | overly, problematic, regardless, whatsoever, thereby, render, worthy |
-| C2U1S4 | التعبيرات التي تحمل الحكم | 7 | face value, beg the question, hold water, cut both ways, boil down to, hinge on, hold up |
+| C2U1S4 | التعبيرات التي تحمل الحكم | 7 | face value, beg the question, hold water, cut both ways, come down to, chip away at, shore up |
 | C2U1S5 | ما يبقى بعد الوزن | 7 | substitution, aspect, deliberate, emphasize, instance, insight, detail |
 
-The three phrasal cards are **boil down to**, **hinge on** and **hold up**, none of them a
-card in any other unit. The four idiom cards are **take something at face value**, **beg the
+The three phrasal cards are **come down to**, **chip away at** and **shore up**, none of
+them a card in any other unit: the first three I chose were all already cards in the tree,
+and the check found it before the gate did. The four idiom cards are **take something at face value**, **beg the
 question**, **hold water** and **cut both ways**.
 
 ## Pattern boxes (2)
