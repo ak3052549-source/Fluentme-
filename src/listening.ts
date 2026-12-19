@@ -36,10 +36,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, where was worship held?", options: ["In the courtyard.", "In the mosque.", "In the school.", "In the hall."], answer: 0, why: '"Worship was in the courtyard, and the whole street could hear it."' },
     ],
     D283: [
-        { q: "In Listening 2, who decides a marriage now?", options: ["Neither the tribe nor the parents.", "The tribe.", "The parents.", "The grandmother."], answer: 0, why: '"Not the tribe, not the parents. And the tourists find it exotic, which pays for the roof."' },
+        { q: "In Listening 2, who decides a marriage now?", options: ["The council.", "The tribe.", "The parents.", "The grandmother."], answer: 0, why: '"The council decides now, not the tribe and not the parents."' },
     ],
     D284: [
-        { q: "In Listening 3, what did the mosque keep?", options: ["Its courtyard.", "Its loudspeaker.", "Its minaret.", "Its name."], answer: 0, why: '"The mosque kept its courtyard and added a loudspeaker in the minaret."' },
+        { q: "In Listening 3, what did the mosque keep?", options: ["Its courtyard.", "Its loudspeaker.", "Its minaret.", "Its name."], answer: 0, why: '"The mosque held on to its courtyard, and the loudspeaker went up into the minaret."' },
     ],
     D285: [
         { q: "In Listening 1, what does he accept about the sample?", options: ["That the ministry's office chose it.", "That it was chosen at random by a computer.", "That it was far too large to check.", "That it was never actually taken."], answer: 0, why: '"He accepts that the sample was chosen by the ministry\'s own office."' },

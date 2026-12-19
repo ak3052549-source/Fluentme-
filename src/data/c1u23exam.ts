@@ -142,16 +142,16 @@ export const C1U23_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, who decides a marriage on that street now?",
+        "prompt": "In Listening 2, what pays for the roof on that street?",
         "options": [
-            "Neither the tribe nor the parents.",
-            "The tribe, as it always did.",
-            "The parents, and nobody else.",
-            "The grandmother, in the old way."
+            "The tourists.",
+            "The council.",
+            "The tribe.",
+            "The parents."
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"Not the tribe, not the parents. And the tourists find it exotic, which pays for the roof.\""
+        "why": "\"The council decides now, not the tribe and not the parents. And the tourists find it exotic, which pays for the roof.\""
     },
     {
         "kind": "listen",

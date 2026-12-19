@@ -9,18 +9,18 @@ export const C1U23_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Your grandmother could describe a wedding down to the last plate. What did she describe first?",
-                "ar": "جدتك كانت تصف عرسًا حتى آخر طبق. بماذا بدأت الوصف؟"
+                "en": "Your grandmother could describe a wedding down to the last plate served. What did she describe first?",
+                "ar": "جدتك كانت تصف عرسًا حتى آخر طبق يُقدَّم. بماذا بدأت الوصف؟"
             },
             {
                 "who": "B",
                 "en": "The order of it. The ritual had a fixed order, and everyone knew their place.",
-                "ar": "بترتيبه. كانت للطقس ترتيب ثابت، وكان كل فرد يعرف موقعه."
+                "ar": "بترتيبه. كان للطقس ترتيب ثابت، وكان كل فرد يعرف موقعه."
             },
             {
                 "who": "A",
-                "en": "Where did it happen?",
-                "ar": "وأين كان يحدث؟"
+                "en": "Where was the worship?",
+                "ar": "وأين كانت العبادة؟"
             },
             {
                 "who": "B",
@@ -39,8 +39,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "When did the year begin, then?",
-                "ar": "ومتى كانت السنة تبدأ إذن؟"
+                "en": "When did the year begin?",
+                "ar": "ومتى كانت السنة تبدأ؟"
             },
             {
                 "who": "B",
@@ -133,8 +133,8 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The revival took longer: twenty years before anyone could sell it.",
-                "ar": "الإحياء استغرق أطول: عشرين سنة قبل أن يستطيع أحد بيعه."
+                "en": "The revival took twenty years: nobody could sell it before that.",
+                "ar": "الإحياء استغرق عشرين سنة: لم يستطع أحد بيعه قبل ذلك."
             },
             {
                 "who": "A",
@@ -173,28 +173,28 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It stayed secular, and the street kept its ethnic mix and its indigenous names.",
-                "ar": "بقيت علمانية، واحتفظ الشارع بمزيجه العرقي وأسمائه الأصلية."
+                "en": "It stayed secular, and the street kept its ethnic mix, its two communities and their indigenous names.",
+                "ar": "بقيت علمانية، واحتفظ الشارع بمزيجه العرقي ومجتمعيه وأسمائه الأصلية."
             },
             {
                 "who": "A",
-                "en": "Who decides a marriage here now, with nothing to unify the two halves?",
-                "ar": "من يقرر الزواج هنا الآن، ولا شيء يوحد النصفين؟"
+                "en": "Who decides a marriage here now, with nothing to unify the two communities?",
+                "ar": "من يقرر الزواج هنا الآن، ولا شيء يوحد المجتمعين؟"
             },
             {
                 "who": "B",
-                "en": "Not the tribe, not the parents. And the tourists find it exotic, which pays for the roof.",
-                "ar": "لا القبيلة ولا الأهل. والسياح يجدونه غريبًا جاذبًا، وهذا يدفع ثمن السطح."
+                "en": "The council decides now, not the tribe and not the parents. And the tourists find it exotic, which pays for the roof.",
+                "ar": "المجلس يقرر الآن، لا القبيلة ولا الأهل. والسياح يجدونه طريفًا، ومن هذا يُغطّى ثمن السطح."
             },
             {
                 "who": "A",
-                "en": "Then who inherited the houses?",
-                "ar": "إذن من ورث البيوت؟"
+                "en": "Then who ended up with the houses?",
+                "ar": "إذن من آلت إليه البيوت؟"
             },
             {
                 "who": "B",
-                "en": "The ones who could move, and the ones who could borrow.",
-                "ar": "من استطاعوا أن ينتقلوا، ومن استطاعوا أن يقترضوا."
+                "en": "The ones who could inherit them, and the ones who could borrow.",
+                "ar": "من استطاعوا أن يرثوها، ومن استطاعوا أن يقترضوا."
             },
             {
                 "who": "A",
@@ -203,18 +203,18 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The ones whose skill stopped being worth money were not counted at all.",
-                "ar": "ومن توقفت مهارتهم عن أن تساوي مالًا لم يُحصَ أحد منهم أصلًا."
+                "en": "The council counted the shops, and the ones whose skill stopped being worth money were not counted at all.",
+                "ar": "المجلس أحصى المحلات، ومن توقفت مهارتهم عن أن تساوي مالًا لم يُحصَ أحد منهم أصلًا."
             },
             {
                 "who": "A",
                 "en": "And the scholar of the dialect, what did she bring back?",
-                "ar": "والدارسة التي جاءت للهجة، بماذا عادت؟"
+                "ar": "والدارسة المتخصصة في اللهجة، بماذا عادت؟"
             },
             {
                 "who": "B",
-                "en": "Forty hours of recording. Most of us sit on the spectrum between refusing the change and adopting it, and nobody has drawn the line.",
-                "ar": "أربعون ساعة تسجيل. معظمنا على طيف بين رفض التغيير وتبنيه، ولم يرسم أحد الخط."
+                "en": "Forty hours of recording, and most of us still on a spectrum nobody has drawn a line across.",
+                "ar": "أربعون ساعة تسجيل، ومعظمنا لا يزال على طيف لم يضع أحد حدًا فاصلًا عبره."
             }
         ]
     },
@@ -233,7 +233,7 @@ export const C1U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The rebellion began over a wedding, and by June it was about the law.",
-                "ar": "التمرد بدأ بسبب عرس، وبحلول يونيو كان عن القانون."
+                "ar": "التمرد بدأ بسبب عرس، وبحلول يونيو صار يدور حول القانون."
             },
             {
                 "who": "A",
@@ -242,18 +242,18 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One woman drove a car in 1979 and became a pioneer overnight.",
-                "ar": "امرأة واحدة قادت سيارة في 1979 وأصبحت رائدة في ليلة."
+                "en": "It began at a wedding: one woman drove a car in 1979 and became a pioneer overnight.",
+                "ar": "بدأ بعرس: امرأة واحدة قادت سيارة في 1979 وأصبحت رائدة بين ليلة وضحاها."
             },
             {
                 "who": "A",
-                "en": "How did the paper treat her?",
-                "ar": "وكيف عاملتها الصحيفة؟"
+                "en": "How did the newspaper treat her?",
+                "ar": "وكيف تناولتها الصحيفة؟"
             },
             {
                 "who": "B",
                 "en": "The newspaper portrayed her as scandalous, and the photograph did the rest.",
-                "ar": "الصحيفة صوّرتها على أنها فاضحة، والصورة فعلت الباقي."
+                "ar": "الصحيفة صوّرتها على أنها فاضحة، وأتمّت الصورة الباقي."
             },
             {
                 "who": "A",
@@ -262,33 +262,33 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The ribbon was symbolic, since the road had been carrying traffic for a month.",
-                "ar": "الشريط كان رمزيًا، فالطريق كان يحمل السيارات منذ شهر."
+                "en": "Yes, that same year: the ribbon was symbolic, since the road had been carrying traffic for a month.",
+                "ar": "نعم، في السنة نفسها: كان الشريط رمزيًا، فالطريق كان يحمل السيارات منذ شهر."
             },
             {
                 "who": "A",
-                "en": "What does the exhibition say about all this?",
-                "ar": "وماذا يقول المعرض عن كل هذا؟"
+                "en": "What does the exhibition about the old street say about all this?",
+                "ar": "وماذا يقول المعرض عن الشارع القديم في كل هذا؟"
             },
             {
                 "who": "B",
-                "en": "It shows the civilization as pots in a glass case.",
-                "ar": "يعرض الحضارة كأوانٍ في خزانة زجاجية."
+                "en": "It puts the civilization in a glass case like pots.",
+                "ar": "يضع الحضارة في خزانة زجاجية كالأواني."
             },
             {
                 "who": "A",
-                "en": "And the last people in the quarter?",
-                "ar": "وآخر من بقي في الحي؟"
+                "en": "And the last inhabitants of the old quarter?",
+                "ar": "وآخر سكان الحي القديم؟"
             },
             {
                 "who": "B",
-                "en": "The last inhabitant left in 2004 and nobody wrote her name.",
-                "ar": "آخر ساكنة غادرت في 2004 ولم يكتب أحد اسمها."
+                "en": "The last of them left in 2004 and nobody wrote her name.",
+                "ar": "آخرهم غادر في 2004 ولم يكتب أحد اسمها."
             },
             {
                 "who": "A",
-                "en": "What about the ceremony now?",
-                "ar": "وماذا عن الاحتفال الآن؟"
+                "en": "What about the wedding ceremony now?",
+                "ar": "وماذا عن احتفال العرس الآن؟"
             },
             {
                 "who": "B",
@@ -307,18 +307,18 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And the mosque?",
-                "ar": "والمسجد؟"
+                "en": "And the mosque in that street?",
+                "ar": "ومسجد ذلك الشارع؟"
             },
             {
                 "who": "B",
                 "en": "The mosque held on to its courtyard, and the loudspeaker went up into the minaret.",
-                "ar": "المسجد احتفظ بفنائه، وصعد مكبر الصوت إلى المئذنة."
+                "ar": "المسجد احتفظ بفنائه، ورُكّب مكبر الصوت في المئذنة."
             },
             {
                 "who": "A",
-                "en": "And the parade?",
-                "ar": "والموكب؟"
+                "en": "And the parade they still hold?",
+                "ar": "والموكب الذي لا يزالون يقيمونه؟"
             },
             {
                 "who": "B",
