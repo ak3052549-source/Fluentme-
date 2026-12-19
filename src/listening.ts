@@ -379,6 +379,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D323: [
         { q: "In Listening 3, what is the one promise she will let him make?", options: ["To report it the same day.", "To keep quiet about it.", "To leave the team.", "To speak to the committee."], answer: 0, why: '"You can promise to report it the same day, which you did not do."' },
     ],
+    D324: [
+        { q: "In Listening 1, what is wrong with the summary?", options: ["It is selective.", "It is too long.", "It quotes the wrong report.", "It has no figures."], answer: 0, why: '"That is a selective summary, and you know it."' },
+    ],
+    D325: [
+        { q: "In Listening 2, what does she want to write first?", options: ["The line that sums it up.", "The four sentences again.", "The footnote.", "The headline."], answer: 0, why: '"Write that down as your first line, and the rest will follow."' },
+    ],
+    D326: [
+        { q: "In Listening 3, where does the correction belong?", options: ["Paragraph two.", "In the footnote.", "In the headline.", "In the other paper."], answer: 0, why: '"Then the correction belongs in the second paragraph, not the footnote."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2502,6 +2511,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D321: { a: 'محرّرة', b: 'محرّر أول' },
     D322: { a: 'مدير', b: 'موظفة' },
     D323: { a: 'مديرة', b: 'موظف' },
+    D324: { a: 'محرّرة', b: 'باحث' },
+    D325: { a: 'محرّرة', b: 'مدير تحرير' },
+    D326: { a: 'محرّرة أولى', b: 'كاتب' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

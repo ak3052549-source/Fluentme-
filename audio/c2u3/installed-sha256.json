@@ -1,0 +1,982 @@
+{
+ "C2U3-1-natural.mp3": {
+  "bytes": 13836,
+  "key": "3830514f4370898428b11bf0d8d7a7a5",
+  "sha256": "5ee7a036ff508775b8d486cbb0d01dc9aeabfbabfe3643d7e131c30506b4b7a5",
+  "slot": "natural",
+  "text": "content"
+ },
+ "C2U3-1-slow.mp3": {
+  "bytes": 16762,
+  "key": "38dee332e3b9b142de6bbba8a4465575",
+  "sha256": "fcc5e794c4d25e6176c5f6fde9e8d6f4a7ca89fafa6eb495cf471e86aae37467",
+  "slot": "slow",
+  "text": "content"
+ },
+ "C2U3-1.carrier.wav": {
+  "bytes": 0,
+  "key": "d9c7c079b0600ed86cd807608cfb8f19",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is content"
+ },
+ "C2U3-10-natural.mp3": {
+  "bytes": 16344,
+  "key": "32d1a03f08c8848794f904a1cc87e9e5",
+  "sha256": "93367712e33a87cd3abc87bdfb56942aeeee3fcadc3a471a96167f9cc01468c6",
+  "slot": "natural",
+  "text": "reproduce"
+ },
+ "C2U3-10-slow.mp3": {
+  "bytes": 18852,
+  "key": "45a3198d2af7dc38b7e4f88bab56c443",
+  "sha256": "46a821a443c829d16d4a3062b6c012070c1b5a39984e68040843df8bbd6f73f4",
+  "slot": "slow",
+  "text": "reproduce"
+ },
+ "C2U3-10.carrier.wav": {
+  "bytes": 0,
+  "key": "d2f98d5dc84ed38f5715488209b5c479",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is reproduce"
+ },
+ "C2U3-11-natural.mp3": {
+  "bytes": 14672,
+  "key": "f9c8df9421e33a0b16bad0e477551155",
+  "sha256": "08831dab67e8be452d3fe86c2c3863fc338b08e36455403d352760ded4b13535",
+  "slot": "natural",
+  "text": "resemble"
+ },
+ "C2U3-11-slow.mp3": {
+  "bytes": 18016,
+  "key": "ad9e8c18112fd371767c11a17854a88a",
+  "sha256": "e51d3d73ba6577bef43547c031b4e8e707ec07413c9e5540ad92e87d0fd7751a",
+  "slot": "slow",
+  "text": "resemble"
+ },
+ "C2U3-11.carrier.wav": {
+  "bytes": 0,
+  "key": "a3ffcd76d7ac1c512a722b3887505b74",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is resemble"
+ },
+ "C2U3-12-natural.mp3": {
+  "bytes": 15090,
+  "key": "31407b61421bdc5068c187084f7dcc5b",
+  "sha256": "b78ae797da244b0458048bf012ebb6ea464467d06a7905f5524b8be15bfeb7cf",
+  "slot": "natural",
+  "text": "selection"
+ },
+ "C2U3-12-slow.mp3": {
+  "bytes": 19688,
+  "key": "abbec0c6562cf392085968d6083e9e71",
+  "sha256": "9a6196082953d075fecc365cff8d316d2e971a4c1289fa6e0dc2044c51fdb62c",
+  "slot": "slow",
+  "text": "selection"
+ },
+ "C2U3-12.carrier.wav": {
+  "bytes": 0,
+  "key": "ed5f7247b95812f752cd411371bb0955",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is selection"
+ },
+ "C2U3-13-natural.mp3": {
+  "bytes": 14672,
+  "key": "07749610a7c38354f1282781f2e2ce68",
+  "sha256": "b167e4ee12075677ccf0248937af0a0bb390018fda7b19172c370cbf0b308978",
+  "slot": "natural",
+  "text": "contrast"
+ },
+ "C2U3-13-slow.mp3": {
+  "bytes": 20106,
+  "key": "fd191d34a1b5bfdb3c8ad8bb8194b66f",
+  "sha256": "cf235eb8d72924dc41a4023e3177f3345ba2643e51e4636554421b4ec874a3d9",
+  "slot": "slow",
+  "text": "contrast"
+ },
+ "C2U3-13.carrier.wav": {
+  "bytes": 0,
+  "key": "9c622c93627aa937e8c3570951357365",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is contrast"
+ },
+ "C2U3-14-natural.mp3": {
+  "bytes": 15508,
+  "key": "08ab3b272399ebe79cea762aeb6d3719",
+  "sha256": "eb68340ebdf4fd03aaabca516323744e35e3e967da16030a7050131f1b8d6095",
+  "slot": "natural",
+  "text": "context"
+ },
+ "C2U3-14-slow.mp3": {
+  "bytes": 20106,
+  "key": "2eb1e25e141d4d48d304cef1c47e0aaa",
+  "sha256": "7394f7a7be90f9fa2b572cd93bb9939b52b8b91baf0ad137d8d28fcc67169c41",
+  "slot": "slow",
+  "text": "context"
+ },
+ "C2U3-14.carrier.wav": {
+  "bytes": 0,
+  "key": "608f189634fd0019a7c5a5ca7567c680",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is context"
+ },
+ "C2U3-15-natural.mp3": {
+  "bytes": 22195,
+  "key": "937e5b34cb9acdba9542900644239f80",
+  "sha256": "a5d3b48a389fa416a110361a703a6b2a4cfa2de35855b8fb9c02f2eb60be5081",
+  "slot": "natural",
+  "text": "read between the lines"
+ },
+ "C2U3-15-slow.mp3": {
+  "bytes": 28883,
+  "key": "01fcea4e9bdb51c064ba60b19d71a39e",
+  "sha256": "89985bfd0791b16875ac6567a9f53b527332161904b412032b682e62fc12703a",
+  "slot": "slow",
+  "text": "read between the lines"
+ },
+ "C2U3-15.carrier.wav": {
+  "bytes": 0,
+  "key": "b750b41ce0f74c85863b3c1e390a608f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is read between the lines"
+ },
+ "C2U3-16-natural.mp3": {
+  "bytes": 20942,
+  "key": "c97bcfa6360037749e1b1b987ad6c7f9",
+  "sha256": "351165eca9f95c367a02cfa30bf62ac6f8030f29baf17e76767d7da08500dbb8",
+  "slot": "natural",
+  "text": "take out of context"
+ },
+ "C2U3-16-slow.mp3": {
+  "bytes": 29301,
+  "key": "a27b25014edacc4e2502bc0c61cf4a3f",
+  "sha256": "70ebd8aa881c3a6e032d40360cb9237037d5e3d06bda79673780428a06613077",
+  "slot": "slow",
+  "text": "take out of context"
+ },
+ "C2U3-16.carrier.wav": {
+  "bytes": 0,
+  "key": "33b728dfc2b051c8c1441129067527f4",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is take out of context"
+ },
+ "C2U3-17-natural.mp3": {
+  "bytes": 18016,
+  "key": "72de11e4cf0ae43180dcf9221828c89c",
+  "sha256": "4ea693e54895c8de6304e5422963e0b4113445ab598b1b2803d86abf9d16a05d",
+  "slot": "natural",
+  "text": "the fine print"
+ },
+ "C2U3-17-slow.mp3": {
+  "bytes": 22613,
+  "key": "3996d0465f89dae4dcf42ff7c2dce947",
+  "sha256": "fb1355d9e08491dd569018968134bb0eecad55499672b50df3cc66d2ecb4f95d",
+  "slot": "slow",
+  "text": "the fine print"
+ },
+ "C2U3-17.carrier.wav": {
+  "bytes": 0,
+  "key": "f666da6c89939d2e9963f21e16b61473",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is the fine print"
+ },
+ "C2U3-18-natural.mp3": {
+  "bytes": 17598,
+  "key": "0ff22779bc961a3382f7c4d77a1807f4",
+  "sha256": "361beee5100a6dec5f12d794f42df12283ef440f7f1ebd3a9212e4fd55b32016",
+  "slot": "natural",
+  "text": "double standard"
+ },
+ "C2U3-18-slow.mp3": {
+  "bytes": 23031,
+  "key": "cf1af914784d2544151f0e384fb16bf0",
+  "sha256": "399b18ef01aa14855ee55033a6155656a8ee6561edd19932fa64ab37323bfbb2",
+  "slot": "slow",
+  "text": "double standard"
+ },
+ "C2U3-18.carrier.wav": {
+  "bytes": 0,
+  "key": "fbb86de821fdb56f17c1e240a884cf43",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is double standard"
+ },
+ "C2U3-19-natural.mp3": {
+  "bytes": 17180,
+  "key": "6d252310cdba2b7f432b6e66c8ebd143",
+  "sha256": "917a819a653fba1ec3c7266dd2b5c88cb39be9aa29e61f5a9cd61dbe5c8b1df6",
+  "slot": "natural",
+  "text": "gloss over"
+ },
+ "C2U3-19-slow.mp3": {
+  "bytes": 23449,
+  "key": "cb307414045754ab7affe738982b3dad",
+  "sha256": "278efa17a7183c3b2bfac575ffbb97bd5c37602bc568e912662ea9e520c55009",
+  "slot": "slow",
+  "text": "gloss over"
+ },
+ "C2U3-19.carrier.wav": {
+  "bytes": 0,
+  "key": "814aba1f73138acf3e3736515e9f3435",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is gloss over"
+ },
+ "C2U3-2-natural.mp3": {
+  "bytes": 15090,
+  "key": "568509b3fb60556f86496016da626d3a",
+  "sha256": "dd1e731399e1d57d42ca7c093855362fe3579461c06c34997308a8a43a6ec0d3",
+  "slot": "natural",
+  "text": "passage"
+ },
+ "C2U3-2-slow.mp3": {
+  "bytes": 19688,
+  "key": "9e164b939fbe8ad9ea90f81e93262c7d",
+  "sha256": "1eb43cbed07a88df55470fef7205c458ec6f12445c81e9a1cc769e3ea648bad3",
+  "slot": "slow",
+  "text": "passage"
+ },
+ "C2U3-2.carrier.wav": {
+  "bytes": 0,
+  "key": "f8c727671bcb6e97b9126c5daa87941f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is passage"
+ },
+ "C2U3-20-natural.mp3": {
+  "bytes": 16344,
+  "key": "f4a630fd762f77a9bb6b943a6d9f6f77",
+  "sha256": "46193aa2d9c4023924ebd499a8a58b14105cf42b0909244f7e450b16fde19e19",
+  "slot": "natural",
+  "text": "tone down"
+ },
+ "C2U3-20-slow.mp3": {
+  "bytes": 19270,
+  "key": "f2accbe945dfc3081bd52b1886900055",
+  "sha256": "50bba151fa724d5012339ef6dcbf714a30c16f0a76e976aa7442ba52f0a5e04c",
+  "slot": "slow",
+  "text": "tone down"
+ },
+ "C2U3-20.carrier.wav": {
+  "bytes": 0,
+  "key": "05b39f4a671474adbe30f84a1b9c3719",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tone down"
+ },
+ "C2U3-21-natural.mp3": {
+  "bytes": 16762,
+  "key": "c4f9f47105f81ed2cddda8274cb2d3c4",
+  "sha256": "0b97217dbdeca131473b5a844cb94ddef6f3a0f455032ceb9a8db133de9f2f3f",
+  "slot": "natural",
+  "text": "pick apart"
+ },
+ "C2U3-21-slow.mp3": {
+  "bytes": 20942,
+  "key": "75a56db77f46af8df98d9737c24621f6",
+  "sha256": "140e1169f922a3dc8435ac90b88840f5a973236647c50fb7dd5dabd253896438",
+  "slot": "slow",
+  "text": "pick apart"
+ },
+ "C2U3-21.carrier.wav": {
+  "bytes": 0,
+  "key": "b260c0fb12a1705f755b80868dfc4c89",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is pick apart"
+ },
+ "C2U3-22-natural.mp3": {
+  "bytes": 15926,
+  "key": "701a57495382a210d3b43ffd97d6b584",
+  "sha256": "942ea5fc7fc55ffe989977805977b627ef8f0ef1dd695c405ffdfc187909f744",
+  "slot": "natural",
+  "text": "supposedly"
+ },
+ "C2U3-22-slow.mp3": {
+  "bytes": 21359,
+  "key": "73eb256f2ea4203cfdf99707c213363f",
+  "sha256": "fb66ed2181f1d09f0cdf2b5f18dfe5126aec210e0f1f139dd920b3b11bddae18",
+  "slot": "slow",
+  "text": "supposedly"
+ },
+ "C2U3-22.carrier.wav": {
+  "bytes": 0,
+  "key": "04ae3a194e2806a4cf00cb1f5c3cea0b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is supposedly"
+ },
+ "C2U3-23-natural.mp3": {
+  "bytes": 15926,
+  "key": "1e409779d7b7b891087c7a7de4f947d6",
+  "sha256": "b44e567212cb5c79f47002ef5f76899b33179420f194f9b6a327883f796ef472",
+  "slot": "natural",
+  "text": "reportedly"
+ },
+ "C2U3-23-slow.mp3": {
+  "bytes": 19688,
+  "key": "9fd06ddb5bc7a869ab327e5c59e2caca",
+  "sha256": "ba6e992d917e11d136a4c2a1143fc610dce76267ffbba3498c6db1e10c5c977a",
+  "slot": "slow",
+  "text": "reportedly"
+ },
+ "C2U3-23.carrier.wav": {
+  "bytes": 0,
+  "key": "636c4fd7d87091a4b718b0c40bdd6ffa",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is reportedly"
+ },
+ "C2U3-24-natural.mp3": {
+  "bytes": 14254,
+  "key": "d380dabb7569f7169be1797d0a16dba6",
+  "sha256": "c939c8df0210542cface4177ef50e3a26038634afc5440e6079abaef3589d60e",
+  "slot": "natural",
+  "text": "partially"
+ },
+ "C2U3-24-slow.mp3": {
+  "bytes": 17180,
+  "key": "5ec39de87d243b26ec1c266bee2bf2f9",
+  "sha256": "b24f8fbce141828fcb03fd82013c046c34b4f6c80ab0ff96c0db2fa511992cee",
+  "slot": "slow",
+  "text": "partially"
+ },
+ "C2U3-24.carrier.wav": {
+  "bytes": 0,
+  "key": "b712d5d74af1de7d9799c3dd1e223612",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is partially"
+ },
+ "C2U3-25-natural.mp3": {
+  "bytes": 17598,
+  "key": "426ea53202558985401f8e12ebb31b37",
+  "sha256": "cd582ac3d82b5d91e3c887e757b0aa40d16a0448fab9f1bf40ff5c66fc9b6517",
+  "slot": "natural",
+  "text": "respectively"
+ },
+ "C2U3-25-slow.mp3": {
+  "bytes": 21777,
+  "key": "9ebda62bd1ef3d9757c4b469f2b237cb",
+  "sha256": "c75587fd86a0f79390e6fb022381c86467f602c2161a3a78bf9a72082791b692",
+  "slot": "slow",
+  "text": "respectively"
+ },
+ "C2U3-25.carrier.wav": {
+  "bytes": 0,
+  "key": "1f706b2d673341cb95d293ab0ef3ab34",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is respectively"
+ },
+ "C2U3-26-natural.mp3": {
+  "bytes": 18016,
+  "key": "41c3949aba13945c60acc61a7186f40d",
+  "sha256": "785fb8639f5ded5fbf8cb4a73e83f1aca7c6beca1f94be8aa3383074c6580399",
+  "slot": "natural",
+  "text": "respective"
+ },
+ "C2U3-26-slow.mp3": {
+  "bytes": 20106,
+  "key": "ccc0d2bd71a444ca5e1624f91a368779",
+  "sha256": "ba977e0155096ba7572914d148652f60a07b3b88f34de0e498793f7d9764b52b",
+  "slot": "slow",
+  "text": "respective"
+ },
+ "C2U3-26.carrier.wav": {
+  "bytes": 0,
+  "key": "46fec711ba90c5f71e7d9156533fac67",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is respective"
+ },
+ "C2U3-27-natural.mp3": {
+  "bytes": 13418,
+  "key": "fcc230a9ea991400e3e8f0e869cf1763",
+  "sha256": "0781642cf3915e86fd237d0db12f04b5bfc1bfb5fa5ee1eb2f126bef526a3556",
+  "slot": "natural",
+  "text": "span"
+ },
+ "C2U3-27-slow.mp3": {
+  "bytes": 18016,
+  "key": "92de07b96acdae01dab1b15e36edd6ab",
+  "sha256": "83035605016a633c49442bf9517e08d5cfa3f6d0657dfab1b8dda86dde2f0854",
+  "slot": "slow",
+  "text": "span"
+ },
+ "C2U3-27.carrier.wav": {
+  "bytes": 0,
+  "key": "46c996feed325de48afea84bac092eee",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is span"
+ },
+ "C2U3-28-natural.mp3": {
+  "bytes": 12582,
+  "key": "af9df9f2e6639fa7ae921329300d170d",
+  "sha256": "990136c749e8c746537b2fa68edd8283b646ea962cdb3db0401cfba6f8050053",
+  "slot": "natural",
+  "text": "thread"
+ },
+ "C2U3-28-slow.mp3": {
+  "bytes": 17180,
+  "key": "7df4a5e337289e1a3ad0b6ca5522e29e",
+  "sha256": "a2fee0ea4eb2cacdb0d043980ae0c17396f8b7ba1f8437271c3494fe91eaaa0e",
+  "slot": "slow",
+  "text": "thread"
+ },
+ "C2U3-28.carrier.wav": {
+  "bytes": 0,
+  "key": "df8c8c46398acf71eb7cc18b597e106d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is thread"
+ },
+ "C2U3-29-natural.mp3": {
+  "bytes": 14254,
+  "key": "9ce4d24633c2749a5bfffef75b02fb4d",
+  "sha256": "71a121163779a3a8f93806562473879c71c5aa1e79ef6dc6dcfa2d0874133d7a",
+  "slot": "natural",
+  "text": "reader"
+ },
+ "C2U3-29-slow.mp3": {
+  "bytes": 18852,
+  "key": "dd1517a04bc050e991b58aebf70c9738",
+  "sha256": "8d7c1236b181632a984d6328a3675f13bc4c601cdc24b335552854221395f15f",
+  "slot": "slow",
+  "text": "reader"
+ },
+ "C2U3-29.carrier.wav": {
+  "bytes": 0,
+  "key": "b6ea4497e783626435377d4b001fe566",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is reader"
+ },
+ "C2U3-3-natural.mp3": {
+  "bytes": 15508,
+  "key": "9c02297029bfc056a8663f537f089130",
+  "sha256": "bc22fbda3d888bb0bc44e97951b65fa95bb47f2e9c42c8c75f1959dba6bc79b2",
+  "slot": "natural",
+  "text": "paragraph"
+ },
+ "C2U3-3-slow.mp3": {
+  "bytes": 20106,
+  "key": "d4f065e82732abba26c08d8b1e289a28",
+  "sha256": "b83150eb0ec97a011e02c5dc54078b0d6a35358f2874d7977d908e8b2e3a085e",
+  "slot": "slow",
+  "text": "paragraph"
+ },
+ "C2U3-3.carrier.wav": {
+  "bytes": 0,
+  "key": "b4fae2b2e1e04e2ca007693261c25bb3",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is paragraph"
+ },
+ "C2U3-30-natural.mp3": {
+  "bytes": 12582,
+  "key": "1d54ceb5deaf9ef01be538f3f0509087",
+  "sha256": "12313748b9fd8c5f8960ccc644a2682cb5954d22178b99dcc282d78b607dcc48",
+  "slot": "natural",
+  "text": "author"
+ },
+ "C2U3-30-slow.mp3": {
+  "bytes": 17180,
+  "key": "35dd674a84ccf0f5670ff051252fcd41",
+  "sha256": "1ae425175b0a9046afe24cf1aa1ccf59512540131e1bd2e7c690af1f9375f3ca",
+  "slot": "slow",
+  "text": "author"
+ },
+ "C2U3-30.carrier.wav": {
+  "bytes": 0,
+  "key": "bf2e4eab29560cff698f669a72311290",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is author"
+ },
+ "C2U3-31-natural.mp3": {
+  "bytes": 15508,
+  "key": "2a9314b98c4d2c541fd6be7fe933ba87",
+  "sha256": "251d9ecc4bd4d521060a630091b30b6ecdb40450cb1af44a96509bdfd05b8574",
+  "slot": "natural",
+  "text": "example"
+ },
+ "C2U3-31-slow.mp3": {
+  "bytes": 19688,
+  "key": "d198a5a8f885b695d8af771fec0313d4",
+  "sha256": "40f49e43a21022eb0328f73a90864c18f1b0763c26acd14285573c4a71229791",
+  "slot": "slow",
+  "text": "example"
+ },
+ "C2U3-31.carrier.wav": {
+  "bytes": 0,
+  "key": "62cf6bc912626daded80e6ab2c391738",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is example"
+ },
+ "C2U3-32-natural.mp3": {
+  "bytes": 15090,
+  "key": "2a8cd53c9c306c49d146f30b920e41a9",
+  "sha256": "f8b378c0de5a67cc1ae4e10c9618f60acd646637407501f6e83a83aa4f84fc28",
+  "slot": "natural",
+  "text": "reason"
+ },
+ "C2U3-32-slow.mp3": {
+  "bytes": 19688,
+  "key": "d3ebe4bcffdf3798d13aad07c25c7ebf",
+  "sha256": "23adfe76df212fc6fe77dcf8791fd4df0ce7b5ef86118f43c2c16558d935b834",
+  "slot": "slow",
+  "text": "reason"
+ },
+ "C2U3-32.carrier.wav": {
+  "bytes": 0,
+  "key": "f4027e4a06c1536fcce5799a5d9a4074",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is reason"
+ },
+ "C2U3-33-natural.mp3": {
+  "bytes": 15926,
+  "key": "af9e0543970642f3492f3cf7276b6cea",
+  "sha256": "a3df24df9d5553f615838f31014cd0eb9186878c31bd9f43ecd32cbe0e580536",
+  "slot": "natural",
+  "text": "opinion"
+ },
+ "C2U3-33-slow.mp3": {
+  "bytes": 18016,
+  "key": "21e579c5d8c83238e8413d824d242eef",
+  "sha256": "3ac12c2fe4af092584da4579551e2588c7ede0995892124677231529dc74103c",
+  "slot": "slow",
+  "text": "opinion"
+ },
+ "C2U3-33.carrier.wav": {
+  "bytes": 0,
+  "key": "700e1cd76edbc1cd32b0b5ab1ffb2d4f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is opinion"
+ },
+ "C2U3-34-natural.mp3": {
+  "bytes": 15508,
+  "key": "5b4d734d0ad58e573e42d45751043a20",
+  "sha256": "c893c00e330f99405ae693e1caa31ec6d16b357ac76a610bc01c30c02fbfb09f",
+  "slot": "natural",
+  "text": "discard"
+ },
+ "C2U3-34-slow.mp3": {
+  "bytes": 19688,
+  "key": "18f7b03c0c8a466820e2822fb152eea3",
+  "sha256": "7d59cf803ee46a5a0f9095a520e64499df5a267ce8e05c8f0f62622c1d33d896",
+  "slot": "slow",
+  "text": "discard"
+ },
+ "C2U3-34.carrier.wav": {
+  "bytes": 0,
+  "key": "18e11ff24ed93e524e39293ec3ae9051",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is discard"
+ },
+ "C2U3-35-natural.mp3": {
+  "bytes": 13836,
+  "key": "849603aaac8c8e40c597563ff4bdac02",
+  "sha256": "b2c5fcc583e61a718666dbeb1fab86d95372cde708d5d2a8b996032c6b3c584f",
+  "slot": "natural",
+  "text": "latter"
+ },
+ "C2U3-35-slow.mp3": {
+  "bytes": 18434,
+  "key": "3670e386035062fbcaa69d1b238d474e",
+  "sha256": "254215bffd9cf6f7ec0b0e59f315db0f0c1b42ec6a12d5f4b3ced03b48ca6564",
+  "slot": "slow",
+  "text": "latter"
+ },
+ "C2U3-35.carrier.wav": {
+  "bytes": 0,
+  "key": "d9be352fcf224b717dfafbcc1573174f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is latter"
+ },
+ "C2U3-4-natural.mp3": {
+  "bytes": 14254,
+  "key": "5cb30e817ad043b2750bf7eb570e96c3",
+  "sha256": "b4249e985f87ae67c649b1c6802ddf7b390d8b79db782608b5da61c85e5c9462",
+  "slot": "natural",
+  "text": "summary"
+ },
+ "C2U3-4-slow.mp3": {
+  "bytes": 18852,
+  "key": "279c98d8483f0999883ee64872c45338",
+  "sha256": "4290f7e5ce5eab152f09c57bb09b623e7119c38537356bb13129af99ac8a4be7",
+  "slot": "slow",
+  "text": "summary"
+ },
+ "C2U3-4.carrier.wav": {
+  "bytes": 0,
+  "key": "5c1eca83341337c10617b4da3e3b6c65",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is summary"
+ },
+ "C2U3-5-natural.mp3": {
+  "bytes": 14672,
+  "key": "a4038c7bc161e318fa15cb89cdac1787",
+  "sha256": "ae9870a4aca680706413b897a972f9a2e5bc4f1db3bb2a1804abca32315ff304",
+  "slot": "natural",
+  "text": "mention"
+ },
+ "C2U3-5-slow.mp3": {
+  "bytes": 19688,
+  "key": "4942b3deaea5bd5b03e9959d75cf66b4",
+  "sha256": "ef3c234bb858de478cafae57c809fb760aa1fea7700cc3889676758886b2ac7e",
+  "slot": "slow",
+  "text": "mention"
+ },
+ "C2U3-5.carrier.wav": {
+  "bytes": 0,
+  "key": "893dd2b6c06c2b9597dcc929146d173c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is mention"
+ },
+ "C2U3-6-natural.mp3": {
+  "bytes": 15090,
+  "key": "543b2d7daa5eb5ff7e2d26eb702c98d8",
+  "sha256": "800b2f2c3a2cba87f5c6f10b9755fb58b9b2c4fedf5c90c852843f0744d638f3",
+  "slot": "natural",
+  "text": "phrase"
+ },
+ "C2U3-6-slow.mp3": {
+  "bytes": 15926,
+  "key": "9f77717d6ff4e369d1ce158327e97e04",
+  "sha256": "59cd7d5c020e2daf6c17d943360f7ea55bc391ed597f69fc5ae367a5f10f7f36",
+  "slot": "slow",
+  "text": "phrase"
+ },
+ "C2U3-6.carrier.wav": {
+  "bytes": 0,
+  "key": "88f5b85a275fe7c910feb7236de301e9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is phrase"
+ },
+ "C2U3-7-natural.mp3": {
+  "bytes": 13836,
+  "key": "414e7a9c5821e056e40b1e392e68ecc5",
+  "sha256": "48fb99ff9a6345bc406424ef2a61c88a0237b834ba630b19aaec62227c0d3696",
+  "slot": "natural",
+  "text": "meaning"
+ },
+ "C2U3-7-slow.mp3": {
+  "bytes": 18852,
+  "key": "a3026f979749da2d30dd759950a83c81",
+  "sha256": "4d48bc121e304603645d3b175da6177d1baa2dc17df1607088153180a732ff79",
+  "slot": "slow",
+  "text": "meaning"
+ },
+ "C2U3-7.carrier.wav": {
+  "bytes": 0,
+  "key": "de11e7a7253e555d71fc09b2d0fd4c67",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is meaning"
+ },
+ "C2U3-8-natural.mp3": {
+  "bytes": 16762,
+  "key": "b130582e2cf9a850a1e65b94619db7dc",
+  "sha256": "d84e50d1575dd7c7132743f1772ebd05afa70271f384af4cdcd02cfbb0344237",
+  "slot": "natural",
+  "text": "selective"
+ },
+ "C2U3-8-slow.mp3": {
+  "bytes": 20942,
+  "key": "49ddeab40b8469c50a8d9c3050236f72",
+  "sha256": "b8698163b1289ff21fcb4c7c05b328c005a4089cd9fdb628b9e825f6c0c65b2c",
+  "slot": "slow",
+  "text": "selective"
+ },
+ "C2U3-8.carrier.wav": {
+  "bytes": 0,
+  "key": "fca34fd69080b1ca14f94363d396e5c7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is selective"
+ },
+ "C2U3-9-natural.mp3": {
+  "bytes": 19688,
+  "key": "692de3b67221a357564e6138ce0a4b32",
+  "sha256": "427073e85d7d94a196bc7e0ee3c4828808ff61c79441e048da61791092d04d7f",
+  "slot": "natural",
+  "text": "representation"
+ },
+ "C2U3-9-slow.mp3": {
+  "bytes": 25539,
+  "key": "a99f35fbe91b9b6a2aa47cb31f306571",
+  "sha256": "87d49cf9aafbfe90866c2057531c739c2723371c53686c5ad3af9a8ea898ef0a",
+  "slot": "slow",
+  "text": "representation"
+ },
+ "C2U3-9.carrier.wav": {
+  "bytes": 0,
+  "key": "a7dd988f68882b3f8f5885451300e0e7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is representation"
+ },
+ "C2U3S-1-sentence.mp3": {
+  "bytes": 48945,
+  "key": "cbea32366ed03702b38063e559b69ad3",
+  "sha256": "39cb2e383cbc5d443cb198a369c2de36ae00e0f5530f29518dab23a22cd61b27",
+  "slot": "sentence",
+  "text": "The content is unchanged by the order it is put in."
+ },
+ "C2U3S-10-sentence.mp3": {
+  "bytes": 54378,
+  "key": "8e03adf5cf68798c5de140ea29301212",
+  "sha256": "eef6cbcf4fb31a303544a44ca13bc8e22e1d0d283e84f820983afe6292d3a637",
+  "slot": "sentence",
+  "text": "He reproduces the sentence without reproducing its place."
+ },
+ "C2U3S-11-sentence.mp3": {
+  "bytes": 48109,
+  "key": "25c9f0345639e15b25449b0d9b742cf2",
+  "sha256": "241c5a47a677687bf8a6733d323252104098cfc578424f4821c1eec4705ccf21",
+  "slot": "sentence",
+  "text": "The headline resembles the finding without stating it."
+ },
+ "C2U3S-12-sentence.mp3": {
+  "bytes": 39332,
+  "key": "1066930c5da18ac915f7a5a28cd5ec7d",
+  "sha256": "661d7e0539df296659ff4ed0e192ebf024781dd50705b3a6ff8261199230a22f",
+  "slot": "sentence",
+  "text": "The selection alone reverses the meaning."
+ },
+ "C2U3S-13-sentence.mp3": {
+  "bytes": 61484,
+  "key": "8172dbfc26ed2323745d581d663d59c9",
+  "sha256": "c9eb8575242c9acc7f1b2a6d7289b9a8ef86456db3685328ecbf2e26fbd36e0f",
+  "slot": "sentence",
+  "text": "The contrast between the two sentences is what exposes the error."
+ },
+ "C2U3S-14-sentence.mp3": {
+  "bytes": 49781,
+  "key": "35252555285189767e8fbd715e0f6ff3",
+  "sha256": "7ad75b8dd0908e36155b8102bd0ad9a6fd856325fd5137b5b2bcd80e3b7523fe",
+  "slot": "sentence",
+  "text": "The context makes a true sentence say something false."
+ },
+ "C2U3S-15-sentence.mp3": {
+  "bytes": 41004,
+  "key": "a40cf76f9e0294ff0b5dd03f19b38076",
+  "sha256": "c9e416a844300611f5bc21fe7481e5e19ef2ae61faf9ff470f7e8efd8b2f10d7",
+  "slot": "sentence",
+  "text": "Read between the lines and the warning is there."
+ },
+ "C2U3S-16-sentence.mp3": {
+  "bytes": 63155,
+  "key": "c3df617fae59dd52f33d9f20a7cc3a76",
+  "sha256": "2e45a0c14f94ec55a7a9ab861980b9d879285f21dbafd189712b9f2087695b43",
+  "slot": "sentence",
+  "text": "The line was taken out of context and became an argument against her."
+ },
+ "C2U3S-17-sentence.mp3": {
+  "bytes": 43929,
+  "key": "b4c0ba2ced4fdc2f564abd4ed6968112",
+  "sha256": "4834ddbf445e2514a56d3c350596d507fd06d5d0566b810d7d796c95cac84384",
+  "slot": "sentence",
+  "text": "The fine print in the footnote undoes the promise."
+ },
+ "C2U3S-18-sentence.mp3": {
+  "bytes": 79456,
+  "key": "0098e3869e99df0ef19bc79a741cfb64",
+  "sha256": "ba59f5573867b3a750cef41ecaf223d80a8bf04fe2fc6289f3d8ae0613932cb4",
+  "slot": "sentence",
+  "text": "There is a double standard here: one page is read closely and the other is forgiven."
+ },
+ "C2U3S-19-sentence.mp3": {
+  "bytes": 46019,
+  "key": "115eabf1014225a78a6eaccdeb9f777c",
+  "sha256": "ef872eed96ddd09875504b7acded99df1928e54af70d04739a348e178dc12340",
+  "slot": "sentence",
+  "text": "He glosses over the paragraph that undoes his case."
+ },
+ "C2U3S-2-sentence.mp3": {
+  "bytes": 54796,
+  "key": "bc47743fa591c7afa577cfcd8924a38f",
+  "sha256": "7436fff8cbf06fdb172b0f4cf4694c3f8c53e1f818d6a0fee7d5996708352c48",
+  "slot": "sentence",
+  "text": "This passage is the only one both readers return to."
+ },
+ "C2U3S-20-sentence.mp3": {
+  "bytes": 48527,
+  "key": "0d18294563edda6608fe0d920a58f269",
+  "sha256": "a89962903ff31024885b28712592d3a8bafebadbe178254461aa9e7a30a1362a",
+  "slot": "sentence",
+  "text": "She toned down the sentence without changing what it said."
+ },
+ "C2U3S-21-sentence.mp3": {
+  "bytes": 48527,
+  "key": "c4e7033192b6406da5e7827cc49a37cb",
+  "sha256": "aaee4a4d3bc5baaddf53cb05e243dd473bbc1b9f73b1055204f9287657000f8c",
+  "slot": "sentence",
+  "text": "Pick the argument apart and every part of it is true."
+ },
+ "C2U3S-22-sentence.mp3": {
+  "bytes": 54796,
+  "key": "b7a16e67b258a1e72deb49638214f2f0",
+  "sha256": "421fcb83948f65cee3ec83d57a5d8f865d149f2406b5de2c48da1e33151e046c",
+  "slot": "sentence",
+  "text": "The figure was supposedly checked, and no one has seen the check."
+ },
+ "C2U3S-23-sentence.mp3": {
+  "bytes": 44765,
+  "key": "7b1e9e1b9685fbf2a81f8526b3add304",
+  "sha256": "489abf8936590e2acb8b8e621a7d0d1f2d8d1dfb8e63ccf2e8b30b9191e4f1a7",
+  "slot": "sentence",
+  "text": "The figure is reportedly three times the original."
+ },
+ "C2U3S-24-sentence.mp3": {
+  "bytes": 53960,
+  "key": "c624774976407a412d6b755ee9859d0f",
+  "sha256": "4bc596e26b7bf182509d580f44a6c5c1c627ab8880f1f21094458641c594bec7",
+  "slot": "sentence",
+  "text": "The quotation is partially right and false as reported."
+ },
+ "C2U3S-25-sentence.mp3": {
+  "bytes": 61066,
+  "key": "0905cdb732cacff98ed814b0f2a36a9c",
+  "sha256": "b2339dbb14f2920c4aa3b799ab23807321c8104f357d442849a60a2270770b69",
+  "slot": "sentence",
+  "text": "The third and fourth chapters, respectively, are the ones that were cut."
+ },
+ "C2U3S-26-sentence.mp3": {
+  "bytes": 53124,
+  "key": "80565a1958b3d9897e961b2c09797002",
+  "sha256": "7e7939a95258c246dc5393bd89060bf57c5a2ea4f59355e18803e2090cfe7cf9",
+  "slot": "sentence",
+  "text": "Each writer keeps to the sources respective to his chapter."
+ },
+ "C2U3S-27-sentence.mp3": {
+  "bytes": 52706,
+  "key": "2be5b8611a78a454b83d0d4b82ce1076",
+  "sha256": "9f3fe1fa13f94f4006d9c019f38abe35fbdcaada097aebc8960853e34798209c",
+  "slot": "sentence",
+  "text": "The argument spans two chapters and never meets in one."
+ },
+ "C2U3S-28-sentence.mp3": {
+  "bytes": 54796,
+  "key": "4469c69700599707391c749f52e2af2f",
+  "sha256": "888b4a8fa1af4abeb39bee06cbb53e50582520a52836b36975249d3f2b77c8c0",
+  "slot": "sentence",
+  "text": "The thread of the argument is lost in the ninth paragraph."
+ },
+ "C2U3S-29-sentence.mp3": {
+  "bytes": 33480,
+  "key": "a4a2303eff8d3bb31e78b92a20e8b82f",
+  "sha256": "5101fb557dd4f70f721f03854deaf4361b59026c67622fa757cc951c7bcc326f",
+  "slot": "sentence",
+  "text": "The reader who goes back finds the line."
+ },
+ "C2U3S-3-sentence.mp3": {
+  "bytes": 46855,
+  "key": "3380aa1540f3ddc749a9a4c3a425ab39",
+  "sha256": "56a079737d1a9a10e7cfde1d4dbe19eca7f1747373bea254f2bad3eae670ea97",
+  "slot": "sentence",
+  "text": "The sixth paragraph says the opposite of the seventh."
+ },
+ "C2U3S-30-sentence.mp3": {
+  "bytes": 34734,
+  "key": "7345ee9f0ea1b8250f54fd8f0358afcc",
+  "sha256": "fc40efa3827b70b7b08a0896026fe6530a91c57f295ac92b87a565bb1418ee20",
+  "slot": "sentence",
+  "text": "The author knows what was cut from the book."
+ },
+ "C2U3S-31-sentence.mp3": {
+  "bytes": 47691,
+  "key": "8007c5acc248438d60e28e8076486780",
+  "sha256": "1899865ca705763fa340548a6d1525be56554fee666109900d03dcb53e0bc7bd",
+  "slot": "sentence",
+  "text": "The only example he gives contradicts what he says."
+ },
+ "C2U3S-32-sentence.mp3": {
+  "bytes": 40586,
+  "key": "3f9ef3cf1bd2e315279f0e30878f2a5f",
+  "sha256": "7f305f7fa2fe6954542094c5b22bb9f628bd3ca8a091153891ac4ccb560f71a8",
+  "slot": "sentence",
+  "text": "The reason given is not the reason at work."
+ },
+ "C2U3S-33-sentence.mp3": {
+  "bytes": 40168,
+  "key": "87b038efe948391514030c281816134a",
+  "sha256": "8174dbc66e44272d48cabf2d1e03973575afc2c44972fd0b34182f9c1243eab9",
+  "slot": "sentence",
+  "text": "The opinion is written in the form of a fact."
+ },
+ "C2U3S-34-sentence.mp3": {
+  "bytes": 48109,
+  "key": "b4473a90ec49f88a0cc05b55906a29b8",
+  "sha256": "c449baa8c0c5a40b9fcdfec2644a1cd8374ff8382aeec89ec2e2ec20477895c7",
+  "slot": "sentence",
+  "text": "He discards the witness who does not suit the chapter."
+ },
+ "C2U3S-35-sentence.mp3": {
+  "bytes": 42257,
+  "key": "e33ea078710a36d0e672c28f298dbee4",
+  "sha256": "7a6270b0f5ea6f30c4f4a2a9702202ad87d2e8c13c81adfb82d76186a07bc64b",
+  "slot": "sentence",
+  "text": "The former is quoted and the latter is dropped."
+ },
+ "C2U3S-4-sentence.mp3": {
+  "bytes": 60230,
+  "key": "d54419df171d5553e065393547fd4ea8",
+  "sha256": "c6c22e22bea6b338b668612bec13352e8f5043d857468056c4dd33aec3185c42",
+  "slot": "sentence",
+  "text": "The summary is accurate sentence by sentence and false as a whole."
+ },
+ "C2U3S-5-sentence.mp3": {
+  "bytes": 48109,
+  "key": "394d1163f17f1b3eb9a5354609651a2e",
+  "sha256": "b82bcc0a5559e3ea979f2e611cd8f262ceef594efbc6734a91293704ebe43df9",
+  "slot": "sentence",
+  "text": "He mentions the change in passing and then moves on."
+ },
+ "C2U3S-6-sentence.mp3": {
+  "bytes": 47273,
+  "key": "410b121cfa43e6c1be0c1e9216ce6884",
+  "sha256": "3c3fb60c0ce3d18f0c6e5072c28212433fbe4938a7a7b4cfa46f77f94041201f",
+  "slot": "sentence",
+  "text": "The same phrase appears twice with two different meanings."
+ },
+ "C2U3S-7-sentence.mp3": {
+  "bytes": 54796,
+  "key": "71e20764c258026572009ab9cc17f4d9",
+  "sha256": "4a9c0ab3d2a1c5a2df2b97e27328a1007afe718cb0cf32468e889d53fc42a326",
+  "slot": "sentence",
+  "text": "The meaning the sentence carries is not the one its place gives it."
+ },
+ "C2U3S-8-sentence.mp3": {
+  "bytes": 40168,
+  "key": "ac8f18456fd26b14342bcaa0a9d06f8a",
+  "sha256": "1b1ab4e97711865020a3336e10f5ec2efa456ff2b262be42ea80a87ad72b641b",
+  "slot": "sentence",
+  "text": "The account is selective in what it leaves out."
+ },
+ "C2U3S-9-sentence.mp3": {
+  "bytes": 46437,
+  "key": "c1b505ee14282415b9eb44f94b4a98b0",
+  "sha256": "ba70941420a75dd805ec5192ebf8a33effbbd31ef026e97a7fa417d77d9cc15e",
+  "slot": "sentence",
+  "text": "A fair representation has to say what was cut."
+ }
+}
