@@ -424,6 +424,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D338: [
         { q: "In Listening 3, what did the memory turn out to be?", options: ["A photograph.", "A dream.", "A letter.", "A drawing."], answer: 0, why: '"A photograph. My brother\'s photograph, from the year before."' },
     ],
+    D339: [
+        { q: "In Listening 1, what does the director say the commitment covers?", options: ["Two deliveries.", "One delivery.", "The annex only.", "The price of the goods."], answer: 0, why: '"Nobody wrote which delivery, and the commitment covers two of them."' },
+    ],
+    D340: [
+        { q: "In Listening 2, why does the renewal fall through?", options: ["Two dates are missing.", "The price is too high.", "The buyer has not paid.", "The supplier has withdrawn."], answer: 0, why: '"Two dates missing, and the whole renewal falls through in June."' },
+    ],
+    D341: [
+        { q: "In Listening 3, where were the strings on the promise?", options: ["In the room, unwritten.", "In the annex, in writing.", "In the minutes, recorded.", "In the board\'s approval."], answer: 0, why: '"The strings were in the room. Nobody wrote them and nobody recorded them."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2562,6 +2571,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D336: { a: 'محقّقة', b: 'شاهد' },
     D337: { a: 'محامية', b: 'شاهد ثانٍ' },
     D338: { a: 'محرّرة', b: 'شاهد أول' },
+    D339: { a: 'محامية', b: 'مدير شركة' },
+    D340: { a: 'مديرة مشتريات', b: 'مورّد' },
+    D341: { a: 'محامية', b: 'شريك' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
