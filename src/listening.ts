@@ -442,6 +442,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D344: [
         { q: "In Listening 3, which clause does she agree to scrap?", options: ["The shorter one.", "The longer one.", "The one she wrote.", "The one the vote removed."], answer: 0, why: '"Then I scrap the shorter one and I take the blame for it."' },
     ],
+    D345: [
+        { q: "In Listening 1, where does the reader want the claim to go?", options: ["In the first line.", "In the last chapter.", "In the appendix.", "In the citation."], answer: 0, why: '"Start with it. Put the claim in the first line and the order will look after itself."' },
+    ],
+    D346: [
+        { q: "In Listening 2, what does the reader say the link is?", options: ["The claim.", "The evidence.", "The label.", "The preface."], answer: 0, why: '"Then the link is the claim and the county is the evidence."' },
+    ],
+    D347: [
+        { q: "In Listening 3, what does the editor say the cover is?", options: ["An outfit.", "The book.", "The limit.", "The evidence."], answer: 0, why: '"The cover is an outfit. The book is the monster inside it."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2586,6 +2595,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D342: { a: 'موظّفة', b: 'مدير' },
     D343: { a: 'مراجعة', b: 'كاتب القرار' },
     D344: { a: 'موظّفة', b: 'مدير' },
+    D345: { a: 'كاتبة', b: 'قارئ' },
+    D346: { a: 'زميل', b: 'زميل' },
+    D347: { a: 'محرّرة', b: 'مراجع' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

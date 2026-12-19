@@ -1,0 +1,681 @@
+{
+    "unit": "C2U10",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U10-1-natural.mp3",
+            "text": "memoir",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɛmwɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-1-slow.mp3",
+            "text": "memoir",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɛmwɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-2-natural.mp3",
+            "text": "biography",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "baɪˈɑːɡɹəfi"
+        },
+        {
+            "file": "public/wordaudio/C2U10-2-slow.mp3",
+            "text": "biography",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "baɪˈɑːɡɹəfi"
+        },
+        {
+            "file": "public/wordaudio/C2U10-3-natural.mp3",
+            "text": "novel",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɑːvəl"
+        },
+        {
+            "file": "public/wordaudio/C2U10-3-slow.mp3",
+            "text": "novel",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɑːvəl"
+        },
+        {
+            "file": "public/wordaudio/C2U10-4-natural.mp3",
+            "text": "philosopher",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɪlˈɑːsəfɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-4-slow.mp3",
+            "text": "philosopher",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɪlˈɑːsəfɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-5-natural.mp3",
+            "text": "meditation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌɛdɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U10-5-slow.mp3",
+            "text": "meditation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌɛdɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U10-6-natural.mp3",
+            "text": "landmark",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈændmɑːɹk"
+        },
+        {
+            "file": "public/wordaudio/C2U10-6-slow.mp3",
+            "text": "landmark",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈændmɑːɹk"
+        },
+        {
+            "file": "public/wordaudio/C2U10-7-natural.mp3",
+            "text": "fierce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɪɹs"
+        },
+        {
+            "file": "public/wordaudio/C2U10-7-slow.mp3",
+            "text": "fierce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɪɹs"
+        },
+        {
+            "file": "public/wordaudio/C2U10-8-natural.mp3",
+            "text": "compile",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U10-8-slow.mp3",
+            "text": "compile",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U10-9-natural.mp3",
+            "text": "forge",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːɹdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-9-slow.mp3",
+            "text": "forge",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːɹdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-10-natural.mp3",
+            "text": "elevate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛlɪvˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-10-slow.mp3",
+            "text": "elevate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛlɪvˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-11-natural.mp3",
+            "text": "divert",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "daɪvˈɜːt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-11-slow.mp3",
+            "text": "divert",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "daɪvˈɜːt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-12-natural.mp3",
+            "text": "conserve",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈɜːv"
+        },
+        {
+            "file": "public/wordaudio/C2U10-12-slow.mp3",
+            "text": "conserve",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈɜːv"
+        },
+        {
+            "file": "public/wordaudio/C2U10-13-natural.mp3",
+            "text": "descend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻsˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/C2U10-13-slow.mp3",
+            "text": "descend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻsˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/C2U10-14-natural.mp3",
+            "text": "utterly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈʌɾɚli"
+        },
+        {
+            "file": "public/wordaudio/C2U10-14-slow.mp3",
+            "text": "utterly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈʌɾɚli"
+        },
+        {
+            "file": "public/wordaudio/C2U10-15-natural.mp3",
+            "text": "in a nutshell",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪn ɐ nˈʌtʃɛl"
+        },
+        {
+            "file": "public/wordaudio/C2U10-15-slow.mp3",
+            "text": "in a nutshell",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪn ɐ nˈʌtʃɛl"
+        },
+        {
+            "file": "public/wordaudio/C2U10-16-natural.mp3",
+            "text": "on the whole",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɔnðə hˈoʊl"
+        },
+        {
+            "file": "public/wordaudio/C2U10-16-slow.mp3",
+            "text": "on the whole",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɔnðə hˈoʊl"
+        },
+        {
+            "file": "public/wordaudio/C2U10-17-natural.mp3",
+            "text": "in essence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪn ˈɛsəns"
+        },
+        {
+            "file": "public/wordaudio/C2U10-17-slow.mp3",
+            "text": "in essence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪn ˈɛsəns"
+        },
+        {
+            "file": "public/wordaudio/C2U10-18-natural.mp3",
+            "text": "for the most part",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɚðə mˈoʊst pˈɑːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-18-slow.mp3",
+            "text": "for the most part",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɚðə mˈoʊst pˈɑːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-19-natural.mp3",
+            "text": "pick out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɪk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-19-slow.mp3",
+            "text": "pick out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɪk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-20-natural.mp3",
+            "text": "tease out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈiːz ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-20-slow.mp3",
+            "text": "tease out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈiːz ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-21-natural.mp3",
+            "text": "pare down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɛɹ dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U10-21-slow.mp3",
+            "text": "pare down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɛɹ dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U10-22-natural.mp3",
+            "text": "novelist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɑːvɪlˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C2U10-22-slow.mp3",
+            "text": "novelist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɑːvɪlˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C2U10-23-natural.mp3",
+            "text": "publishing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌblɪʃɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-23-slow.mp3",
+            "text": "publishing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌblɪʃɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-24-natural.mp3",
+            "text": "textbook",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛkstbʊk"
+        },
+        {
+            "file": "public/wordaudio/C2U10-24-slow.mp3",
+            "text": "textbook",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛkstbʊk"
+        },
+        {
+            "file": "public/wordaudio/C2U10-25-natural.mp3",
+            "text": "territory",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛɹɪtˌɔːɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U10-25-slow.mp3",
+            "text": "territory",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛɹɪtˌɔːɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U10-26-natural.mp3",
+            "text": "treasure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈɛʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-26-slow.mp3",
+            "text": "treasure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈɛʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-27-natural.mp3",
+            "text": "transmit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹænsmˈɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-27-slow.mp3",
+            "text": "transmit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹænsmˈɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-28-natural.mp3",
+            "text": "specialize",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɛʃəlˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C2U10-28-slow.mp3",
+            "text": "specialize",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɛʃəlˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/C2U10-29-natural.mp3",
+            "text": "sibling",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪblɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-29-slow.mp3",
+            "text": "sibling",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪblɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-30-natural.mp3",
+            "text": "shore",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-30-slow.mp3",
+            "text": "shore",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-31-natural.mp3",
+            "text": "screening",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skɹˈiːnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-31-slow.mp3",
+            "text": "screening",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skɹˈiːnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-32-natural.mp3",
+            "text": "outfit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaʊtfɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-32-slow.mp3",
+            "text": "outfit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaʊtfɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U10-33-natural.mp3",
+            "text": "palm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːm"
+        },
+        {
+            "file": "public/wordaudio/C2U10-33-slow.mp3",
+            "text": "palm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːm"
+        },
+        {
+            "file": "public/wordaudio/C2U10-34-natural.mp3",
+            "text": "steam",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈiːm"
+        },
+        {
+            "file": "public/wordaudio/C2U10-34-slow.mp3",
+            "text": "steam",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈiːm"
+        },
+        {
+            "file": "public/wordaudio/C2U10-35-natural.mp3",
+            "text": "monster",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɔnstɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U10-35-slow.mp3",
+            "text": "monster",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɔnstɚ"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U10S-1-sentence.mp3",
+            "text": "The memoir covers four years and admits it covers nothing else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-2-sentence.mp3",
+            "text": "The biography is longer than the memoir and knows less.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-3-sentence.mp3",
+            "text": "The novel argues nothing and shows everything.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-4-sentence.mp3",
+            "text": "The philosopher spends a chapter on what a limit means.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-5-sentence.mp3",
+            "text": "The meditation on silence is ninety pages and one idea.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-6-sentence.mp3",
+            "text": "It is a landmark book and a hard one to summarise.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-7-sentence.mp3",
+            "text": "The defence of the claim is fierce and it lasts three chapters.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-8-sentence.mp3",
+            "text": "She compiled the evidence in a week and read it in a month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-9-sentence.mp3",
+            "text": "He forged the link between the two chapters and never showed it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-10-sentence.mp3",
+            "text": "The summary elevates a footnote into the whole argument.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-11-sentence.mp3",
+            "text": "The review diverts the reader to the appendix and stays there.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-12-sentence.mp3",
+            "text": "A summary should conserve the limit even when it drops the order.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-13-sentence.mp3",
+            "text": "The second half descends into detail and never comes back up.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-14-sentence.mp3",
+            "text": "The summary is utterly faithful and completely useless.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-15-sentence.mp3",
+            "text": "In a nutshell, the book says that limits are arguments.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-16-sentence.mp3",
+            "text": "On the whole the book keeps its promise, and two chapters do not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-17-sentence.mp3",
+            "text": "In essence the argument is one sentence with a hundred pages behind it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-18-sentence.mp3",
+            "text": "For the most part the evidence is in the notes.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-19-sentence.mp3",
+            "text": "Pick out the sentence the book would keep and the summary is half done.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-20-sentence.mp3",
+            "text": "It takes a careful reader to tease out the limit from the claim.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-21-sentence.mp3",
+            "text": "Pare the paragraph down and the claim is still there.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-22-sentence.mp3",
+            "text": "The novelist spent the interview denying there was a claim at all.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-23-sentence.mp3",
+            "text": "Publishing moved the book twice and the argument not at all.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-24-sentence.mp3",
+            "text": "The textbook states the claim in the first line and defends it for six hundred pages.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-25-sentence.mp3",
+            "text": "The book's territory is a single county and it never leaves it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-26-sentence.mp3",
+            "text": "The appendix is the treasure and the chapters are the price.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-27-sentence.mp3",
+            "text": "A summary transmits the claim and not the manner of it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-28-sentence.mp3",
+            "text": "Editors specialize in one decade and say so twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-29-sentence.mp3",
+            "text": "Two siblings appear in the first chapter and one of them writes the rest.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-30-sentence.mp3",
+            "text": "The book stops at the shore and calls the stopping a method.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-31-sentence.mp3",
+            "text": "The first screening of the letters left out the ones that mattered.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-32-sentence.mp3",
+            "text": "The whole outfit is described in one paragraph and never again.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-33-sentence.mp3",
+            "text": "The letter is in his palm for a page and then it is gone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-34-sentence.mp3",
+            "text": "The last chapter lets off steam and argues nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U10S-35-sentence.mp3",
+            "text": "The monster in the third chapter is the book's own subject.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
