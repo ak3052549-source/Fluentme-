@@ -45,17 +45,17 @@
         },
         {
             "file": "public/wordaudio/C2U2-4-natural.mp3",
-            "text": "rage",
+            "text": "wrath",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɹˈeɪdʒ"
+            "phonemes": "ɹˈæθ"
         },
         {
             "file": "public/wordaudio/C2U2-4-slow.mp3",
-            "text": "rage",
+            "text": "wrath",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɹˈeɪdʒ"
+            "phonemes": "ɹˈæθ"
         },
         {
             "file": "public/wordaudio/C2U2-5-natural.mp3",
@@ -101,17 +101,17 @@
         },
         {
             "file": "public/wordaudio/C2U2-8-natural.mp3",
-            "text": "misery",
+            "text": "despondency",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "mˈɪzɚɹi"
+            "phonemes": "dᵻspˈɑːndənsi"
         },
         {
             "file": "public/wordaudio/C2U2-8-slow.mp3",
-            "text": "misery",
+            "text": "despondency",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "mˈɪzɚɹi"
+            "phonemes": "dᵻspˈɑːndənsi"
         },
         {
             "file": "public/wordaudio/C2U2-9-natural.mp3",
@@ -157,17 +157,17 @@
         },
         {
             "file": "public/wordaudio/C2U2-12-natural.mp3",
-            "text": "tempt",
+            "text": "cajole",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "tˈɛmpt"
+            "phonemes": "kɐdʒˈoʊl"
         },
         {
             "file": "public/wordaudio/C2U2-12-slow.mp3",
-            "text": "tempt",
+            "text": "cajole",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "tˈɛmpt"
+            "phonemes": "kɐdʒˈoʊl"
         },
         {
             "file": "public/wordaudio/C2U2-13-natural.mp3",
@@ -297,17 +297,17 @@
         },
         {
             "file": "public/wordaudio/C2U2-22-natural.mp3",
-            "text": "apologize",
+            "text": "contrite",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɐpˈɑːlədʒˌaɪz"
+            "phonemes": "kəntɹˈaɪt"
         },
         {
             "file": "public/wordaudio/C2U2-22-slow.mp3",
-            "text": "apologize",
+            "text": "contrite",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɐpˈɑːlədʒˌaɪz"
+            "phonemes": "kəntɹˈaɪt"
         },
         {
             "file": "public/wordaudio/C2U2-23-natural.mp3",
@@ -325,17 +325,17 @@
         },
         {
             "file": "public/wordaudio/C2U2-24-natural.mp3",
-            "text": "intention",
+            "text": "inadvertent",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɪntˈɛnʃən"
+            "phonemes": "ɪnɐdvˈɜːtənt"
         },
         {
             "file": "public/wordaudio/C2U2-24-slow.mp3",
-            "text": "intention",
+            "text": "inadvertent",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɪntˈɛnʃən"
+            "phonemes": "ɪnɐdvˈɜːtənt"
         },
         {
             "file": "public/wordaudio/C2U2-25-natural.mp3",
@@ -353,45 +353,45 @@
         },
         {
             "file": "public/wordaudio/C2U2-26-natural.mp3",
-            "text": "appreciate",
+            "text": "reparation",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɐpɹˈiːʃɪˌeɪt"
+            "phonemes": "ɹᵻpɐɹˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U2-26-slow.mp3",
-            "text": "appreciate",
+            "text": "reparation",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɐpɹˈiːʃɪˌeɪt"
+            "phonemes": "ɹᵻpɐɹˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U2-27-natural.mp3",
-            "text": "upset",
+            "text": "placate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ʌpˈsɛt"
+            "phonemes": "plˈeɪkeɪt"
         },
         {
             "file": "public/wordaudio/C2U2-27-slow.mp3",
-            "text": "upset",
+            "text": "placate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ʌpˈsɛt"
+            "phonemes": "plˈeɪkeɪt"
         },
         {
             "file": "public/wordaudio/C2U2-28-natural.mp3",
-            "text": "painful",
+            "text": "callous",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈeɪnfəl"
+            "phonemes": "kˈæləs"
         },
         {
             "file": "public/wordaudio/C2U2-28-slow.mp3",
-            "text": "painful",
+            "text": "callous",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈeɪnfəl"
+            "phonemes": "kˈæləs"
         },
         {
             "file": "public/wordaudio/C2U2-29-natural.mp3",
@@ -409,59 +409,59 @@
         },
         {
             "file": "public/wordaudio/C2U2-30-natural.mp3",
-            "text": "harmful",
+            "text": "deleterious",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "hˈɑːɹmfəl"
+            "phonemes": "dᵻlɪtˈɪɹiəs"
         },
         {
             "file": "public/wordaudio/C2U2-30-slow.mp3",
-            "text": "harmful",
+            "text": "deleterious",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "hˈɑːɹmfəl"
+            "phonemes": "dᵻlɪtˈɪɹiəs"
         },
         {
             "file": "public/wordaudio/C2U2-31-natural.mp3",
-            "text": "innocent",
+            "text": "absolve",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈɪnəsənt"
+            "phonemes": "ɐbsˈɑːlv"
         },
         {
             "file": "public/wordaudio/C2U2-31-slow.mp3",
-            "text": "innocent",
+            "text": "absolve",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈɪnəsənt"
+            "phonemes": "ɐbsˈɑːlv"
         },
         {
             "file": "public/wordaudio/C2U2-32-natural.mp3",
-            "text": "punishment",
+            "text": "retribution",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈʌnɪʃmənt"
+            "phonemes": "ɹˌɛtɹɪbjˈuːʃən"
         },
         {
             "file": "public/wordaudio/C2U2-32-slow.mp3",
-            "text": "punishment",
+            "text": "retribution",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈʌnɪʃmənt"
+            "phonemes": "ɹˌɛtɹɪbjˈuːʃən"
         },
         {
             "file": "public/wordaudio/C2U2-33-natural.mp3",
-            "text": "severe",
+            "text": "draconian",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sᵻvˈɪɹ"
+            "phonemes": "dɹɐkˈoʊniən"
         },
         {
             "file": "public/wordaudio/C2U2-33-slow.mp3",
-            "text": "severe",
+            "text": "draconian",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sᵻvˈɪɹ"
+            "phonemes": "dɹɐkˈoʊniən"
         },
         {
             "file": "public/wordaudio/C2U2-34-natural.mp3",
@@ -479,17 +479,17 @@
         },
         {
             "file": "public/wordaudio/C2U2-35-natural.mp3",
-            "text": "dishonest",
+            "text": "disingenuous",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "dɪsˈɑːnɪst"
+            "phonemes": "dˌɪsɪndʒˈɛnjuːəs"
         },
         {
             "file": "public/wordaudio/C2U2-35-slow.mp3",
-            "text": "dishonest",
+            "text": "disingenuous",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "dɪsˈɑːnɪst"
+            "phonemes": "dˌɪsɪndʒˈɛnjuːəs"
         }
     ],
     "gloss_clips": [],
@@ -511,7 +511,7 @@
         },
         {
             "file": "public/wordaudio/C2U2S-4-sentence.mp3",
-            "text": "He said it in a rage and spent the week taking it back.",
+            "text": "The letter is written in wrath, and it is answered a month later.",
             "voice": "af_heart"
         },
         {
@@ -531,7 +531,7 @@
         },
         {
             "file": "public/wordaudio/C2U2S-8-sentence.mp3",
-            "text": "What the letter left behind was not anger but misery.",
+            "text": "Her despondency showed in the letters she stopped answering.",
             "voice": "af_heart"
         },
         {
@@ -551,7 +551,7 @@
         },
         {
             "file": "public/wordaudio/C2U2S-12-sentence.mp3",
-            "text": "The offer would tempt anyone who had been passed over twice.",
+            "text": "He cajoled the porter into opening the file, and never said why.",
             "voice": "af_heart"
         },
         {
@@ -601,7 +601,7 @@
         },
         {
             "file": "public/wordaudio/C2U2S-22-sentence.mp3",
-            "text": "He came to apologize to her, not to the room, and the difference showed.",
+            "text": "His contrite note named the cost to her before it named his excuse.",
             "voice": "af_heart"
         },
         {
@@ -611,7 +611,7 @@
         },
         {
             "file": "public/wordaudio/C2U2S-24-sentence.mp3",
-            "text": "The intention was to warn them and the effect was to frighten them.",
+            "text": "The omission was inadvertent, and it still cost her the week.",
             "voice": "af_heart"
         },
         {
@@ -621,17 +621,17 @@
         },
         {
             "file": "public/wordaudio/C2U2S-26-sentence.mp3",
-            "text": "I appreciate what the week cost you, and I am not asking for another.",
+            "text": "The reparation was a month of his time, which was what she had lost.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U2S-27-sentence.mp3",
-            "text": "She was upset for a week and said so only once.",
+            "text": "He tried to placate her with the file, and she wanted the reason.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U2S-28-sentence.mp3",
-            "text": "The apology was painful to make and he made it twice.",
+            "text": "The reply was callous: it answered the complaint and not the person.",
             "voice": "af_heart"
         },
         {
@@ -641,22 +641,22 @@
         },
         {
             "file": "public/wordaudio/C2U2S-30-sentence.mp3",
-            "text": "A rule that is never reviewed becomes harmful in its third year.",
+            "text": "The arrangement was not cruel and proved deleterious over three years.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U2S-31-sentence.mp3",
-            "text": "The man was innocent of the leak and had said so for a year.",
+            "text": "The inquiry absolved him of the fault and left the cost where it was.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U2S-32-sentence.mp3",
-            "text": "The punishment fell on the person who had reported it.",
+            "text": "What they asked for was retribution, and no one asked what it would repair.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U2S-33-sentence.mp3",
-            "text": "The judgement was severe and named no circumstance at all.",
+            "text": "The rule was draconian: one late file and the whole account was closed.",
             "voice": "af_heart"
         },
         {
@@ -666,7 +666,7 @@
         },
         {
             "file": "public/wordaudio/C2U2S-35-sentence.mp3",
-            "text": "The note was dishonest in one line and careful everywhere else.",
+            "text": "The question was disingenuous: he had signed the letter himself.",
             "voice": "af_heart"
         }
     ],

@@ -1,0 +1,21 @@
+# Unit 2 rebuilt: the thirteen cards the band read failed, replaced one slot at a time.
+# Reasons name what the beaten word loses, never what the new word means.
+# band basis is one of profile-sense, prep-source, editorial: what the level claim rests on. These
+# thirteen rest on a C2 prep source listing the word at C2, and on nothing else; no CEFR sense label
+# was consulted for them, and they are not labelled as if one had been.
+# Arabic checked against every gloss in the tree, card files and Arabic layer together.
+#
+# slot	old word	section	new word	pos	sense the unit's task needs	beats	what the beaten word loses	arabic	arabic owner today	band basis
+C2U2-4	rage	C2U2S1	wrath	noun	anger held against a person and acted on later, not the heat of the moment	anger	anger loses that the heat is kept and spent later	سخط	none	prep-source
+C2U2-8	misery	C2U2S2	despondency	noun	the state that follows when the person stops expecting things to get better	misery	misery loses that the person has stopped expecting an end to it	انكسار	none	prep-source
+C2U2-12	tempt	C2U2S2	cajole	verb	to get someone to do something by pleasing them until they agree	tempt	tempt loses the pleasing and the time it takes	يستدرج	none	prep-source
+C2U2-22	apologize	C2U2S4	contrite	adjective	sorry in a way that accepts the cost and does not ask for it to be less	sorry	sorry can be said without accepting anything	نادم	none	prep-source
+C2U2-24	intention	C2U2S4	inadvertent	adjective	done without meaning to, where the intention and the result part company	accidental	accidental says nothing about intention; inadvertent names the gap between what was meant and what happened	سهوي	عَرَضي is C1U13-13's	prep-source
+C2U2-26	appreciate	C2U2S4	reparation	noun	what is given to make good a cost, measured against the cost rather than the fault	compensation	compensation is a payment; reparation is measured against what the other side lost	جبر	تعويض is B2U1-31's and C1U5-14's	prep-source
+C2U2-27	upset	C2U2S4	placate	verb	to calm the person you hurt by giving them something, before they are ready to forgive	appease	appease is about an adversary; placate is about someone you have hurt	يسترضي	none	prep-source
+C2U2-28	painful	C2U2S4	callous	adjective	showing no feeling for a hurt you can see you caused	cold	cold is a manner; callous is a failure to feel a hurt you caused and can see	بليد الإحساس	none	prep-source
+C2U2-30	harmful	C2U2S5	deleterious	adjective	damaging slowly, in a way that is clear only after time	harmful	harmful says nothing about time; deleterious is the damage that shows later	ضار على المدى الطويل	none	prep-source
+C2U2-31	innocent	C2U2S5	absolve	verb	to say formally that a person carries no blame, which does not repair what happened	clear	to clear someone is informal and complete; absolve is formal and leaves the cost standing	يعفي من الذنب	يبرئ من اللوم is C2U17-27's	prep-source
+C2U2-32	punishment	C2U2S5	retribution	noun	punishment understood as a payment back for the wrong, not as a repair	revenge	revenge is personal; retribution is framed as what the wrong is owed	قصاص	none	prep-source
+C2U2-33	severe	C2U2S5	draconian	adjective	harsher than the fault requires, and applied without looking at the circumstances	severe	severe can be deserved; draconian says the measure is out of proportion by design	متشدّد	none	prep-source
+C2U2-35	dishonest	C2U2S5	disingenuous	adjective	pretending not to know what you know, so that the other side has to say it	dishonest	dishonest is a verdict on character; disingenuous names the move in the conversation	مخادع	none	prep-source

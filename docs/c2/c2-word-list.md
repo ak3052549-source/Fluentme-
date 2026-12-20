@@ -71,6 +71,26 @@ whether the rebuild is a rebuild is not in this file: it is how many of those wo
 Arabic that is not already spent and that is not second-best, and that can only be answered one word at
 a time.
 
+## What the band claim rests on
+
+The 2,238 are a candidate pool, not 2,238 verified C2 senses. Absence from Oxford 5000 and from the
+CEFR-J Wordlist 1.6 screens out the words those lists know at a lower band; it does not prove that the
+rest are above B2, and treating absence as proof is the mistake that produced the 188. The English
+Profile grades meanings rather than headwords, which is the point: ostensible as ظاهري is not the same
+claim as the headword ostensible.
+
+So every pick records, per row, the source, the part of speech, the exact sense being taught, and which
+of three things its band claim rests on:
+
+| band basis | what it means |
+|---|---|
+| `profile-sense` | a CEFR sense label from the English Profile material, for this meaning |
+| `prep-source` | a recommendation from one of the C2 prep sources: that source lists the word at C2 |
+| `editorial` | our own judgement, with no source and no label behind it |
+
+The three are not equal and a row may not let them look equal. An editorial judgement is allowed, and on
+a list this size it will be most of them; it just has to say that it is one.
+
 ## Two rules the selection runs on
 
 **A reason names what the learner gains, not what the word means.** A reason that restates the sense is

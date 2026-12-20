@@ -178,7 +178,7 @@ def main():
         tag = 'FAIL' if (base, did, str(i)) not in known else 'backlog'
         print('%s %s %s:%d contains %s whole: %s' % (tag, base, did, i, what, txt))
     for row in stale:
-        print('FAIL stale backlog row %s %s:%d no longer copies; remove it' % row)
+        print('FAIL stale backlog row %s %s:%s no longer copies; remove it' % row)
     for base in sorted(partial):
         print('counted %s: %d line(s) share six words with a unit sentence without containing it'
               % (base, partial[base]))

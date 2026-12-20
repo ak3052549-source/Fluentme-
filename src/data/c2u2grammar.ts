@@ -71,10 +71,10 @@ export const C2U2_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "she came to apologize on behalf of the team, not for herself.",
-                "she came to apologize behalf of the team, not for herself.",
-                "she came to apologize on behalf of the team it, not for herself.",
-                "she came to apologize on behalf the team, not for herself."
+                "she came to apologise on behalf of the team, not for herself.",
+                "she came to apologise behalf of the team, not for herself.",
+                "she came to apologise on behalf of the team it, not for herself.",
+                "she came to apologise on behalf the team, not for herself."
             ],
             "answer": 0,
             "why": "On behalf of takes the person or group it stands for, with of and no article missing."

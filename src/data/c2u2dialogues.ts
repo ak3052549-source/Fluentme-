@@ -19,8 +19,8 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Whoever wrote that line knew it was dishonest when they wrote it.",
-                "ar": "من كتب ذلك السطر كان يعرف أنه غير صادق حين كتبه."
+                "en": "Whoever wrote that line was disingenuous: they knew it when they wrote it.",
+                "ar": "من كتب ذلك السطر كان مخادعًا: عرف ذلك حين كتبه."
             },
             {
                 "who": "B",
@@ -59,13 +59,13 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And if he does, what he did was severe enough for a formal warning.",
-                "ar": "وإن أقرّ، فما فعله شديد القسوة بما يكفي لإنذار رسمي."
+                "en": "And if he does, what he did was draconian enough for a formal warning.",
+                "ar": "وإن فعل، فما فعله متشدّد بما يكفي لإنذار رسمي."
             },
             {
                 "who": "B",
-                "en": "He wants us to believe he is innocent of the part that was seen.",
-                "ar": "يريد أن نصدّق أنه بريء من الذنب في الجزء الذي رُئي."
+                "en": "He wants us to absolve him of the part that was seen.",
+                "ar": "يريد أن نعفيه من الذنب في الجزء الذي رُئي."
             },
             {
                 "who": "A",
@@ -79,13 +79,13 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "His rage when it was raised is on the record too.",
-                "ar": "وسورة الغضب التي اعترته حين طُرح الأمر مسجّلة أيضًا."
+                "en": "His wrath when it was raised is on the record too.",
+                "ar": "وسخطه حين رُفع الأمر مثبت أيضًا."
             },
             {
                 "who": "B",
-                "en": "That rage is why two people in the corridor said nothing for a week.",
-                "ar": "تلك السورة هي سبب صمت شخصين في الممر أسبوعًا."
+                "en": "That anger is why two people in the corridor stayed quiet, and nothing was done to placate them.",
+                "ar": "وذلك الغضب هو سبب صمت شخصين في الممر، ولم يُفعل شيء لاسترضائهما."
             },
             {
                 "who": "A",
@@ -118,8 +118,8 @@ export const C2U2_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "I asked you here to apologize, and I would rather do it properly.",
-                "ar": "طلبتُ حضورك لأعتذر، وأفضّل أن يكون الاعتذار كما ينبغي."
+                "en": "I asked you here to apologise, and I would rather do it properly.",
+                "ar": "طلبتك للاعتذار، وأفضّل أن أفعله على وجهه."
             },
             {
                 "who": "B",
@@ -128,8 +128,8 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then let me start with the intention behind the decision.",
-                "ar": "فلأبدأ بالنيّة التي كانت خلف القرار."
+                "en": "Then let me start with what was inadvertent and what was chosen.",
+                "ar": "فدعني أبدأ بما كان سهويًّا وما كان اختيارًا."
             },
             {
                 "who": "B",
@@ -138,13 +138,13 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That was harmful in a way I did not see at the time.",
-                "ar": "كان ذلك مؤذيًا على نحو لم أره حينها."
+                "en": "That was deleterious in a way I did not see at the time.",
+                "ar": "كان ذلك ضارًّا على المدى الطويل على نحو لم أره حينها."
             },
             {
                 "who": "B",
-                "en": "It was painful for a month, and I told nobody because I was upset with myself.",
-                "ar": "كان موجعًا شهرًا، ولم أخبر أحدًا لأنني كنت منزعجة من نفسي."
+                "en": "It was painful for a month, and the note that came with it was callous.",
+                "ar": "كان موجعًا لشهر، وكانت الرسالة التي جاءت معه بليدة الإحساس."
             },
             {
                 "who": "A",
@@ -153,8 +153,8 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The worst of it was the misery of sitting in that room and saying nothing.",
-                "ar": "وأسوأ ما في الأمر بؤس الجلوس في تلك الغرفة والسكوت."
+                "en": "The worst of it was the despondency of sitting in that room and saying nothing.",
+                "ar": "وكان أسوأه الانكسار في الجلوس في تلك الغرفة دون أن أقول شيئًا."
             },
             {
                 "who": "A",
@@ -163,8 +163,8 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "What I want is for it to be written down, not for you to be sorry.",
-                "ar": "ما أريده أن يُكتب، لا أن تعتذر."
+                "en": "What I want is for it to be written down, not for you to be contrite.",
+                "ar": "ما أريده أن يُكتب، لا أن تكون نادمًا."
             },
             {
                 "who": "A",
@@ -262,8 +262,8 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is fair, and it is also the part that would tempt anyone to stay quiet.",
-                "ar": "هذا منصف، وهو أيضًا ما قد يُغري أي أحد بالسكوت."
+                "en": "That is fair, and it is also the part that would cajole anyone into staying quiet.",
+                "ar": "هذا منصف، وهو أيضًا الجزء الذي يستدرج أي أحد إلى الصمت."
             },
             {
                 "who": "A",
@@ -272,8 +272,8 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Two people have already paid for my silence, and the punishment fell on them.",
-                "ar": "شخصان دفعا ثمن صمتي، ووقع العقاب عليهما."
+                "en": "Two people have already paid for my silence, and the retribution fell on them.",
+                "ar": "شخصان دفعا ثمن صمتي، ووقع القصاص عليهما."
             },
             {
                 "who": "A",
@@ -322,8 +322,8 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then I will say it in my own words and take whatever follows.",
-                "ar": "فسأقولها بكلماتي وأتحمّل ما يتبع."
+                "en": "Then I will say it in my own words, and the reparation is whatever follows.",
+                "ar": "فسأقولها بكلماتي، والجبر هو ما يتبع."
             }
         ]
     }
