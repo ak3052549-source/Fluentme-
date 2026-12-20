@@ -349,18 +349,6 @@ export const C2U5 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U5-32",
-        "unit": "C2U5",
-        "en": "timbre",
-        "ar": "جرس الصوت",
-        "pos": "اسم",
-        "sense": "the quality of a body's voice, which tells you what kind of body it is before the words do",
-        "ex_en": "The timbre of the statement is ministerial and the content is commercial.",
-        "ex_ar": "جرس الصوت في البيان رسمي والمضمون تجاري.",
-        "section": "C2U5S5",
-        "src": "c2-editorial"
-    },
-    {
         "id": "C2U5-34",
         "unit": "C2U5",
         "en": "substance",
@@ -423,7 +411,6 @@ export const C2U5_UNIT = {
         "C2U5-28",
         "C2U5-29",
         "C2U5-30",
-        "C2U5-32",
         "C2U5-34",
         "C2U5-35"
     ],
@@ -485,7 +472,6 @@ export const C2U5_UNIT = {
             "vocab_ids": [
                 "C2U5-29",
                 "C2U5-30",
-                "C2U5-32",
                 "C2U5-34",
                 "C2U5-35"
             ]

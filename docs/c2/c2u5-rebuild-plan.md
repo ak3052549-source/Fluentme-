@@ -54,3 +54,12 @@ The five word items draw on unit 5's own cards and on two rebuilt ones: ostensib
 (C2U3-22). The first build of this exam used its own cards only, and that was reported as a cost; it is not
 one the level can pay eleven times, so the rule in the map document now requires two recycled items per
 rebuilt unit and this exam is the first built to it.
+
+## timbre comes out
+
+timbre (C2U5-32) is removed from the unit. Its two word clips transcribe as "tamper" - one phoneme apart,
+the /b/ heard as /p/ - and the whole unit's clips were regenerated once to rule out a stale render, with
+the same result. The sentence clip transcribed correctly, so the fault is in the bare word, and a learner
+who hears "tamper" while reading "timbre" is being taught the wrong sound. The two dialogue lines that
+carried it (D331 lines 11 and 12) now carry mannerism and substance, and the unit is thirty-one cards in
+sections of seven, six, seven, seven and four.

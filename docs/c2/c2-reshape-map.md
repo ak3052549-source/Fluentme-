@@ -156,3 +156,15 @@ Where the pool cannot carry one of these, the map says so here rather than the u
 nearest register. The statistical register is the one to watch: the pool's words for quantity and evidence
 (corroborate, discrepancy, presumption) lean forensic rather than numerical, and unit 8 may have to be
 built as evidence-weighing rather than statistics.
+
+**A valid sentence can still be a wrong sentence.** After the cards move, every sentence in the unit that
+is not a headword's own definition is read against the new subject: card examples, both pattern boxes and
+every dialogue line alike. A sentence that is valid English in the wrong context fails. This check exists
+because reading the file does not catch the fault - each sentence is grammatical, idiomatic and true of
+something - and unit 5 carried twelve card examples and both pattern boxes on the old subject through a
+rebuild that had moved its headwords and its dialogues. It was found by transcribing the clips, so the
+clips of a rebuilt unit are transcribed as part of the same pass.
+
+Allowances are not a way past that. A clip that will not transcribe as its text after a re-record is a
+clip and a text disagreeing about a sound, and the word comes out of the unit rather than being allowed
+through; the allowance row stays in the file as the record of what was tried.

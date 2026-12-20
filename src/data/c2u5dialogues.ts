@@ -168,13 +168,13 @@ export const C2U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The timbre of the page is neutral, and the content is not.",
-                "ar": "جرس الصوت في الصفحة محايد، والمضمون ليس كذلك."
+                "en": "The mannerism of the page is neutral, and the substance is not.",
+                "ar": "سجية الصفحة محايدة، والجوهر ليس كذلك."
             },
             {
                 "who": "B",
-                "en": "Keep the timbre and change the content, and the page will be read.",
-                "ar": "أبقي الجرس وغيّري المضمون، وستُقرأ الصفحة."
+                "en": "Keep the mannerism and change the substance, and the page will be read.",
+                "ar": "أبقي السجية وغيّري الجوهر، وستُقرأ الصفحة."
             },
             {
                 "who": "A",

@@ -524,27 +524,6 @@
   "slot": "carrier",
   "text": "the word is style"
  },
- "C2U5-32-natural.mp3": {
-  "bytes": 13418,
-  "key": "5d81fd3df76797266daaab73ddfc4c7e",
-  "sha256": "01b1de3037943dd400a8894a2de4ff0e9dded652e9ac911c54e3bff5b433a9f5",
-  "slot": "natural",
-  "text": "timbre"
- },
- "C2U5-32-slow.mp3": {
-  "bytes": 17598,
-  "key": "18d66bb0c060ff6f3a10044dccae0ee9",
-  "sha256": "5c1ba623eecc5174c0697842ab8f201a19054679a6b9ed6cae72c2063fa50713",
-  "slot": "slow",
-  "text": "timbre"
- },
- "C2U5-32.carrier.wav": {
-  "bytes": 0,
-  "key": "70fc452d8cb11225fc90573081542b9f",
-  "sha256": "carrier",
-  "slot": "carrier",
-  "text": "the word is timbre"
- },
  "C2U5-33-natural.mp3": {
   "bytes": 13418,
   "key": "3bf02d804310e2dc787f44ad8368998a",
@@ -908,13 +887,6 @@
   "sha256": "da9a64e9c59c3b51416df835fccd2cd70f2924572b05734abf3898835c0459aa",
   "slot": "sentence",
   "text": "Its style is older than the room it stands in."
- },
- "C2U5S-32-sentence.mp3": {
-  "bytes": 66499,
-  "key": "d880dca8e6695cb1c33345ff94a5476b",
-  "sha256": "a128e5da3b20bdc1e96a8a06708bd52504f5047bbc3910b2017a1525732a3e01",
-  "slot": "sentence",
-  "text": "The timbre of the statement is ministerial and the content is commercial."
  },
  "C2U5S-33-sentence.mp3": {
   "bytes": 46437,

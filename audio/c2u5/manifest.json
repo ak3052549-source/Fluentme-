@@ -408,20 +408,6 @@
             "phonemes": "pɹɪtˈɛns"
         },
         {
-            "file": "public/wordaudio/C2U5-32-natural.mp3",
-            "text": "timbre",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈæmbɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U5-32-slow.mp3",
-            "text": "timbre",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈæmbɚ"
-        },
-        {
             "file": "public/wordaudio/C2U5-34-natural.mp3",
             "text": "substance",
             "voice": "af_heart",
@@ -595,11 +581,6 @@
         {
             "file": "public/wordaudio/C2U5S-30-sentence.mp3",
             "text": "The consultation was a pretence of asking.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U5S-32-sentence.mp3",
-            "text": "The timbre of the statement is ministerial and the content is commercial.",
             "voice": "af_heart"
         },
         {
