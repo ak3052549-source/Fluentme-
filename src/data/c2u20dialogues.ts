@@ -105,7 +105,7 @@ export const C2U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Say it to the letter and the committee cannot answer it without publishing the decree.",
-                "ar": "قوله حرفيًا بلا تأويل، فلا يستطيع المجلس أن يجيب عنه دون أن ينشر المرسوم."
+                "ar": "قوليه حرفيًا بلا تأويل، فلا يستطيع المجلس أن يجيب عنه دون أن ينشر المرسوم."
             }
         ]
     },

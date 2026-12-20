@@ -155,3 +155,13 @@ c2u19	D372.12	arabic turns a statement into a question	you are not disinterested
 c2u19	D374.9	arabic colloquial ب	mموّلًا آخر بيدفع لي carries the Levantine ب prefix on a present verb in a written-register line; now يدفع	fixed
 c2u19	exam items 6-10	exam key repeats the box	three grammar keys are C2G19's own form lines and two pattern keys are C2U19-P1 and P2's examples, both classes already in their backlogs	recorded
 c2u19	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D372-D374 with Arabic, 13 exam items with keys and reasons	read
+c2u20	C2U20-7	gloss is a noun for a verb	nullify was glossed إسقاط النص من أصله and its example then made the act the subject: إسقاط المحكمة للشرط أغلق السجل. The gloss is now يُسقط من الأصل and the example uses the verb	fixed
+c2u20	C2U20-11	gloss is a noun for a verb	promulgate was glossed بيان القانون في الجريدة with the same shift in the example; now يبيّن القانون في الجريدة, and the example says what the public has without it	fixed
+c2u20	C2U20-22	gloss is a noun for a verb	contravene was glossed خروج على نص صريح and the example read الأعمال خروج على اللائحة; now يتعدّى نصًا صريحًا	fixed
+c2u20	C2U20-23	gloss is a noun for a verb	infringe was glossed مجاوزة الحد المرسوم and the example made the wall's crossing the subject; now يجاوز الحد المرسوم	fixed
+c2u20	C2U20-27	gloss is a noun for a verb	tighten up was glossed تشديد الفحص والقاعدة with the same shift; now يضبط الفحص	fixed
+c2u20	C2U20-11	gloss look-alike	يُعلن, ينشر and يُصدر were each tried for promulgate and each is owned by a C1 card (proclaim C1U21-2, publish C1U9, issue C1U19); the gloss that stands is يبيّن	reverted
+c2u20	C2U20-22	gloss look-alike	يخالف (C1U26), يخرج (discharge C1U12-19) and ينتهك (flagged against expire C2U8-8 by stem) were each tried for contravene; the gloss that stands is يتعدّى	fixed
+c2u20	D375.20	arabic gender	say it to the letter was written قوله, a masculine imperative, to a speaker the same character addresses as feminine three lines earlier; now قوليه	fixed
+c2u20	exam items 6-10	exam key repeats the box	three grammar keys are C2G20's own form lines and two pattern keys are C2U20-P1 and P2's examples, both classes already in their backlogs	recorded
+c2u20	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D375-D377 with Arabic, 13 exam items with keys and reasons	read
