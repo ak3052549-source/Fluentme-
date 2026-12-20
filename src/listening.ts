@@ -514,6 +514,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D368: [
         { q: "In Listening 3, what does the caseworker say the scheme pays?", options: ["Claims, not hardships.", "Hardships, not claims.", "Wells and crops alike.", "Water carried in by families."], answer: 0, why: '"The scheme pays claims, not hardships."' },
     ],
+    D369: [
+        { q: "In Listening 1, what does the paper say happened when the estate was sold?", options: ["The tenantry was counted as one holding.", "The tenantry was paid for the roof and the clock.", "The tenantry kept the school and the living in the hall.", "The tenantry was written down name by name in the ledger."], answer: 0, why: '"It says the tenantry was counted as one holding when the estate was sold."' },
+    ],
+    D370: [
+        { q: "In Listening 2, what does the worker say about the custom?", options: ["It faded away rather than being abolished.", "It was abolished by the council in 1961 and written down.", "It was sold with the furniture and the clock in the hall.", "It was done away with by the family before he was born."], answer: 0, why: '"Then write it, and write that the custom faded away rather than that it was abolished."' },
+    ],
+    D371: [
+        { q: "In Listening 3, what does the chair want said about the fair?", options: ["That it stopped in 1961 and nobody wrote why.", "That it is obsolete as a fair and valuable as a site for the council.", "That it was abolished by the society in 1958 and never reopened.", "That it is a thing of the past and the council should leave it out."], answer: 0, why: '"The fair is not obsolete. It stopped in 1961 and nobody wrote why."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2682,6 +2691,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D366: { a: 'مفتش', b: 'محامي الشركة' },
     D367: { a: 'صاحبة البئر', b: 'مالك الساحة' },
     D368: { a: 'مقدمة المطالبة', b: 'موظف الحالة' },
+    D369: { a: 'ابنة العم', b: 'ابن العم' },
+    D370: { a: 'أمينة الأرشيف', b: 'عامل الأرض' },
+    D371: { a: 'رئيسة جمعية التراث', b: 'موظف المجلس' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

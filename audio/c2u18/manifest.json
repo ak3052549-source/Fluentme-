@@ -1,0 +1,681 @@
+{
+    "unit": "C2U18",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U18-1-natural.mp3",
+            "text": "aristocracy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌæɹɪstˈɑːkɹəsi"
+        },
+        {
+            "file": "public/wordaudio/C2U18-1-slow.mp3",
+            "text": "aristocracy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌæɹɪstˈɑːkɹəsi"
+        },
+        {
+            "file": "public/wordaudio/C2U18-2-natural.mp3",
+            "text": "gentry",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɛntɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U18-2-slow.mp3",
+            "text": "gentry",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɛntɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U18-3-natural.mp3",
+            "text": "peasant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɛzənt"
+        },
+        {
+            "file": "public/wordaudio/C2U18-3-slow.mp3",
+            "text": "peasant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɛzənt"
+        },
+        {
+            "file": "public/wordaudio/C2U18-4-natural.mp3",
+            "text": "serf",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːf"
+        },
+        {
+            "file": "public/wordaudio/C2U18-4-slow.mp3",
+            "text": "serf",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːf"
+        },
+        {
+            "file": "public/wordaudio/C2U18-6-natural.mp3",
+            "text": "commoner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmənɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-6-slow.mp3",
+            "text": "commoner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmənɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-7-natural.mp3",
+            "text": "the old order",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ðɪ ˈoʊld ˈɔːɹdɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-7-slow.mp3",
+            "text": "the old order",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ðɪ ˈoʊld ˈɔːɹdɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-8-natural.mp3",
+            "text": "manor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈænɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-8-slow.mp3",
+            "text": "manor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈænɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-9-natural.mp3",
+            "text": "fief",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈiːf"
+        },
+        {
+            "file": "public/wordaudio/C2U18-9-slow.mp3",
+            "text": "fief",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈiːf"
+        },
+        {
+            "file": "public/wordaudio/C2U18-10-natural.mp3",
+            "text": "vassal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈæsəl"
+        },
+        {
+            "file": "public/wordaudio/C2U18-10-slow.mp3",
+            "text": "vassal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈæsəl"
+        },
+        {
+            "file": "public/wordaudio/C2U18-11-natural.mp3",
+            "text": "feudal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fjˈuːdəl"
+        },
+        {
+            "file": "public/wordaudio/C2U18-11-slow.mp3",
+            "text": "feudal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fjˈuːdəl"
+        },
+        {
+            "file": "public/wordaudio/C2U18-12-natural.mp3",
+            "text": "squire",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skwˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-12-slow.mp3",
+            "text": "squire",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skwˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-5-natural.mp3",
+            "text": "tenantry",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈtɛnəntri"
+        },
+        {
+            "file": "public/wordaudio/C2U18-5-slow.mp3",
+            "text": "tenantry",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈtɛnəntri"
+        },
+        {
+            "file": "public/wordaudio/C2U18-13-natural.mp3",
+            "text": "yeoman",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˈoʊmən"
+        },
+        {
+            "file": "public/wordaudio/C2U18-13-slow.mp3",
+            "text": "yeoman",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˈoʊmən"
+        },
+        {
+            "file": "public/wordaudio/C2U18-14-natural.mp3",
+            "text": "do away with",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈuː ɐwˈeɪ wɪð"
+        },
+        {
+            "file": "public/wordaudio/C2U18-14-slow.mp3",
+            "text": "do away with",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈuː ɐwˈeɪ wɪð"
+        },
+        {
+            "file": "public/wordaudio/C2U18-15-natural.mp3",
+            "text": "lineage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪnɪɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-15-slow.mp3",
+            "text": "lineage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪnɪɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-16-natural.mp3",
+            "text": "forebear",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːɹbɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-16-slow.mp3",
+            "text": "forebear",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːɹbɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-17-natural.mp3",
+            "text": "hereditary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hɚɹˈɛdətˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U18-17-slow.mp3",
+            "text": "hereditary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hɚɹˈɛdətˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U18-18-natural.mp3",
+            "text": "patrician",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pætɹˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U18-18-slow.mp3",
+            "text": "patrician",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pætɹˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U18-19-natural.mp3",
+            "text": "courtier",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɔːɹɾiɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-19-slow.mp3",
+            "text": "courtier",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɔːɹɾiɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-20-natural.mp3",
+            "text": "nobility",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "noʊbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U18-20-slow.mp3",
+            "text": "nobility",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "noʊbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U18-21-natural.mp3",
+            "text": "heirloom",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛɹluːm"
+        },
+        {
+            "file": "public/wordaudio/C2U18-21-slow.mp3",
+            "text": "heirloom",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛɹluːm"
+        },
+        {
+            "file": "public/wordaudio/C2U18-22-natural.mp3",
+            "text": "vestige",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɛstɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-22-slow.mp3",
+            "text": "vestige",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɛstɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-23-natural.mp3",
+            "text": "remnant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛmnənt"
+        },
+        {
+            "file": "public/wordaudio/C2U18-23-slow.mp3",
+            "text": "remnant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛmnənt"
+        },
+        {
+            "file": "public/wordaudio/C2U18-24-natural.mp3",
+            "text": "lore",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-24-slow.mp3",
+            "text": "lore",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-25-natural.mp3",
+            "text": "folklore",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈoʊklɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-25-slow.mp3",
+            "text": "folklore",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈoʊklɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-26-natural.mp3",
+            "text": "archivist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːɹkaɪvˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C2U18-26-slow.mp3",
+            "text": "archivist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːɹkaɪvˌɪst"
+        },
+        {
+            "file": "public/wordaudio/C2U18-27-natural.mp3",
+            "text": "long gone",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɔŋ ɡˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C2U18-27-slow.mp3",
+            "text": "long gone",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɔŋ ɡˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C2U18-28-natural.mp3",
+            "text": "fade away",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪd ɐwˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-28-slow.mp3",
+            "text": "fade away",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪd ɐwˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U18-29-natural.mp3",
+            "text": "obsolete",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːbsəlˌiːt"
+        },
+        {
+            "file": "public/wordaudio/C2U18-29-slow.mp3",
+            "text": "obsolete",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːbsəlˌiːt"
+        },
+        {
+            "file": "public/wordaudio/C2U18-30-natural.mp3",
+            "text": "defunct",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻfˈʌŋkt"
+        },
+        {
+            "file": "public/wordaudio/C2U18-30-slow.mp3",
+            "text": "defunct",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻfˈʌŋkt"
+        },
+        {
+            "file": "public/wordaudio/C2U18-31-natural.mp3",
+            "text": "bygone",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈaɪɡɑːn"
+        },
+        {
+            "file": "public/wordaudio/C2U18-31-slow.mp3",
+            "text": "bygone",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈaɪɡɑːn"
+        },
+        {
+            "file": "public/wordaudio/C2U18-32-natural.mp3",
+            "text": "archaic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɑːɹkˈeɪɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U18-32-slow.mp3",
+            "text": "archaic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɑːɹkˈeɪɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U18-33-natural.mp3",
+            "text": "a thing of the past",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐ θˈɪŋ ʌvðə pˈæst"
+        },
+        {
+            "file": "public/wordaudio/C2U18-33-slow.mp3",
+            "text": "a thing of the past",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐ θˈɪŋ ʌvðə pˈæst"
+        },
+        {
+            "file": "public/wordaudio/C2U18-34-natural.mp3",
+            "text": "gone for good",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɔn fɔːɹ ɡˈʊd"
+        },
+        {
+            "file": "public/wordaudio/C2U18-34-slow.mp3",
+            "text": "gone for good",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɔn fɔːɹ ɡˈʊd"
+        },
+        {
+            "file": "public/wordaudio/C2U18-35-natural.mp3",
+            "text": "fall into disuse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːl ˌɪntʊ dɪsjˈuːs"
+        },
+        {
+            "file": "public/wordaudio/C2U18-35-slow.mp3",
+            "text": "fall into disuse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːl ˌɪntʊ dɪsjˈuːs"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U18S-1-sentence.mp3",
+            "text": "The aristocracy held the land and the seats that came with it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-2-sentence.mp3",
+            "text": "The gentry paid for the school and chose who taught in it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-3-sentence.mp3",
+            "text": "A peasant kept a share of the crop and none of the land.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-4-sentence.mp3",
+            "text": "A serf could not leave the land he worked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-6-sentence.mp3",
+            "text": "A commoner could own the land and still not sit with them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-7-sentence.mp3",
+            "text": "The old order did not end on one day; it stopped being enforced.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-8-sentence.mp3",
+            "text": "The manor came with the land, the mill and the right to hold court.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-9-sentence.mp3",
+            "text": "The fief was granted on condition that he rode when called.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-10-sentence.mp3",
+            "text": "Each vassal owed his lord forty days a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-11-sentence.mp3",
+            "text": "The feudal arrangement outlived the family that began it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-12-sentence.mp3",
+            "text": "The squire settled the dispute before it reached a court.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-5-sentence.mp3",
+            "text": "The tenantry was counted as one holding when the estate was sold.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-13-sentence.mp3",
+            "text": "A yeoman voted where a tenant could not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-14-sentence.mp3",
+            "text": "The council did away with the office in a single vote.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-15-sentence.mp3",
+            "text": "She could trace her lineage to a family that kept no papers.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-16-sentence.mp3",
+            "text": "His forebears worked the same field for four generations.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-17-sentence.mp3",
+            "text": "The seat was hereditary and never put to a vote.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-18-sentence.mp3",
+            "text": "He had a patrician manner and no land left to pay for it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-19-sentence.mp3",
+            "text": "A courtier lived on access rather than on land.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-20-sentence.mp3",
+            "text": "The nobility lost the vote and kept the titles.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-21-sentence.mp3",
+            "text": "The clock is an heirloom and worth less than the room it stands in.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-22-sentence.mp3",
+            "text": "A vestige of the old right survives in the market charter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-23-sentence.mp3",
+            "text": "The remnant of the wood is fenced and let for grazing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-24-sentence.mp3",
+            "text": "The lore of the trade was never written down.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-25-sentence.mp3",
+            "text": "What she called folklore, he called what his father told him.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-26-sentence.mp3",
+            "text": "The archivist found the sale in a ledger nobody had opened since 1911.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-27-sentence.mp3",
+            "text": "The last fair was long gone before he was born.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-28-sentence.mp3",
+            "text": "The custom faded away as the last speakers died.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-29-sentence.mp3",
+            "text": "The office is obsolete; the county does the work from a desk.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-30-sentence.mp3",
+            "text": "The society is defunct but its minutes are intact.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-31-sentence.mp3",
+            "text": "He speaks of a bygone arrangement as if it were a rule.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-32-sentence.mp3",
+            "text": "The wording is archaic and still legally binding.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-33-sentence.mp3",
+            "text": "Hiring a man for a season is a thing of the past here.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-34-sentence.mp3",
+            "text": "The mill is gone for good; the wheel was sold for scrap.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U18S-35-sentence.mp3",
+            "text": "The chapel fell into disuse and then into the ground.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
