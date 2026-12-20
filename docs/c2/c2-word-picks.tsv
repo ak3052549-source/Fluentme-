@@ -1,0 +1,22 @@
+# The first ten picks for the C2 rebuild, written to be judged before a hundred and eighty-eight.
+# Each row is a complete reason, in the shape the parent asked for: the headword, the slot it fills,
+# the sense the unit's task turns on, the everyday word it beats and what that word loses, and the
+# Arabic gloss with the card that owns that Arabic today.
+#
+# The reason names what the learner gains, not what the word means. A reason that restates the sense
+# is the reason that drifts, and with no list behind the level the reason carries the whole claim.
+#
+# Arabic availability was checked against every gloss in the tree on 20 December 2026, card files and
+# Arabic layer together, 3,399 distinct strings.
+#
+# word	pos	unit	section	replaces	sense the task needs	beats	what the beaten word loses	arabic	arabic owner today	sources
+tenet	noun	C2U1	C2U1S1	C2U1-1 mere	a principle the position rests on and never argues for from inside itself	belief	belief loses that it belongs to a school of thought and is held without argument	مبدأ مُسلَّم به	مبدأ alone is C1U11-23's	esl-lounge
+ostensible	adjective	C2U1	C2U1S1	C2U1-6 apparent	the reason a person or a text gives for an act, which is not the one at work	apparent	apparent loses that someone puts the appearance forward and has an interest in it	ظاهري	C2U1-6 owns it today and frees it when that card goes	esl-lounge
+untenable	adjective	C2U1	C2U1S5	C2U1-30 aspect	a position that cannot be held once its premise is named	weak	weak loses that the position fails because it contradicts something its holder says elsewhere	متهافت	none	esl-lounge,mocktests
+acumen	noun	C2U1	C2U1S5	C2U1-34 insight	the trained sharpness that finds the weak premise, carried between arguments	insight	insight loses that it is a capacity rather than a moment of seeing	فطنة	none	esl-lounge
+gist	noun	C2U3	C2U3S1	C2U3-4 summary	the one thing a text says, which survives when the order is lost	summary	summary loses that it is the claim and not a shorter version; a summary can keep every sentence and miss the gist	فحوى	none	esl-lounge
+purport	verb	C2U3	C2U3S4	C2U3-22 supposedly	what a text claims to be doing, in a way that invites the claim to be tested against what it does	supposedly	supposedly loses that the claim is the text's own and made in its own voice	يدّعي	يزعم is C1U10-1's	esl-lounge
+proviso	noun	C2U4	C2U4S1	C2U4-7 condition	a term added to something already agreed, which limits it rather than forming it	condition	condition loses that the agreement stands without it, which is what makes a proviso negotiable at the end	تحفّظ	none	esl-lounge
+onus	noun	C2U4	C2U4S2	C2U4-10 liberty	the burden of showing something, which sits on one side and can be moved by a clause	burden	burden is generic weight; onus names who must show what, and it moves with the drafting	تبعة	عبء is B2U34-2's and عبء الإثبات is C2U23-21's	esl-lounge
+hearsay	noun	C2U7	C2U7S1	C2U7-5 observation	what a witness was told, offered as though seen	rumour	rumour loses that it is offered in evidence and that its fault is its source rather than its truth	دليل سماعي	none	esl-lounge
+corroborate	verb	C2U7	C2U7S1	C2U7-4 observe	to add a second, independent account that holds the first one up	confirm	confirm loses independence, and a second telling by the same person corroborates nothing	يعاضد	يثبّت is B2U34-11's and B2U37-33's	esl-lounge,mocktests

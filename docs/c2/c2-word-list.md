@@ -70,3 +70,19 @@ Against 2137 free words that is eleven words available for every one needed. The
 whether the rebuild is a rebuild is not in this file: it is how many of those words can be glossed in
 Arabic that is not already spent and that is not second-best, and that can only be answered one word at
 a time.
+
+## Two rules the selection runs on
+
+**A reason names what the learner gains, not what the word means.** A reason that restates the sense is
+the reason that drifts: two days of the C2 read found that class in most of the twenty-four units, and
+with no list behind this level the reason now carries the whole claim. So a pick is written as what the
+learner can do with the word that they cannot do with the everyday one, and the everyday word's loss is
+named in the same line.
+
+**A multiword item becomes a card only when the unit's task needs that exact expression.** Of the 165
+multiword entries on the list, an idiom or a phrasal verb earns a card when the task turns on it and a
+word item can examine it; everything else belongs in the unit's phrase list, which is where the course
+already keeps fixed expressions it does not examine. On that rule most of the 165 do not become cards,
+and the level stays a word level with phrases attached rather than a phrase book with words attached.
+
+`docs/c2/c2-word-picks.tsv` holds the first ten picks in full, written to be judged before the rest.
