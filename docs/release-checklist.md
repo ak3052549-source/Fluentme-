@@ -150,6 +150,7 @@ reconstructed from commits. All three can only go down.
 |---|---|---|
 | **81** | dialogue lines that contain a sentence their own unit already prints, which is the fault the reuse rule was written for: the learner meets the same sentence twice and the second time teaches nothing | `tests/dialogue_reuse_test.py`, against `docs/dialogue-reuse-backlog.tsv`, which may only shrink; a row whose line stops copying fails as stale. 68 of the 81 are B2 and 13 are C2. Fixing a line means re-recording its dialogue |
 | **175** | dialogue lines that share a six-word run with a unit sentence without containing it: the scene continuing the card's image rather than copying the sentence | counted and printed per unit by the same check, and not failed |
+| **4** | of the 45 level-scoped checks are closed after 20 December 2026: `unit_files.py`, `plagiarism_test.py`, `grammar_shape_test.py`, and the new `baseline_coverage_test.py`, which guards the baseline files themselves | `docs/check-scope-audit.md` |
 | **45** | checks that read a subset of the levels rather than all of them, as audited in `docs/check-scope-audit.md`; **2 are closed** (`unit_files.py`, `plagiarism_test.py`) and **43 remain** | the audit table names each check, the pattern it uses and what it therefore misses |
 
 The audit exists because `grammar_shape_test` read `b2u*grammar.ts` and therefore

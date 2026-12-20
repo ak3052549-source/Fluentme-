@@ -51,3 +51,18 @@ them, with the pattern it uses and what the pattern leaves out. Nothing here is 
 | `tests/a2_level_test.py / b1_level_test.py / a2_review.py` | A2 or B1 only | by design, a level test | nothing, if the intent is one per level; no C1 or C2 equivalent exists |
 | `tests/plagiarism_test.py` | glob 'src/data/b1*.ts' | B1 only for the app side of the comparison | the comparison's app side is B1 text only |
 | `tests/word_audio_test.py / scripts/manifest_words.py / scripts/walk_words.py` | explicit list: topics, u1-9, a2u*, b1u*, b2u*, c1u*, c2u* | explicit lists, not globs | a new level would be missed silently; the lists happen to be current |
+
+## The one line the next person needs
+
+**Every widening so far has found something.** Three of the four things widened on 20 December 2026
+found faults on their first run — `unit_files.py` (whose consumers each named C1), `grammar_shape_test`
+(55 repeated keys and 58 boxes over their baseline), and `dialogue_reuse_test` (81 whole copies) — not
+because the tree was bad, but because a check scoped to one level has never been asked the question.
+Before writing a loop over one level's files, write the loop over the tree.
+
+A baseline file has the same fault in a different shape: a coverage baseline whose keys do not cover the
+tree says "clean" about every key it never listed, which is what `docs/b2/grammar-form-shared.tsv` did for
+every C1 and C2 box until today. `tests/baseline_coverage_test.py` now derives the keys the tree implies
+for every coverage baseline and fails on a key the file does not carry. Six other files are listed in it
+as backlogs or term lists, with the reason, so the difference between "a row per unit" and "a row per
+finding" is visible rather than assumed.
