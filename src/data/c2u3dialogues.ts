@@ -85,7 +85,7 @@ export const C2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You are right, and I would not have seen it without the context.",
-                "ar": "أنتِ محقّة، ولن كنتُ رأيته دون السياق."
+                "ar": "أنتِ محقّة، ولولا السياق ما كنتُ رأيته."
             },
             {
                 "who": "A",
@@ -283,7 +283,7 @@ export const C2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Their respective paragraphs are three and eleven, respectively.",
-                "ar": "فقرتاهما المنسوب لكلٍّ منهما هما الثالثة والحادية عشرة، على الترتيب."
+                "ar": "فقرتاهما الثالثة والحادية عشرة، على الترتيب."
             },
             {
                 "who": "A",

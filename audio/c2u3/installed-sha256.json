@@ -854,18 +854,18 @@
   "text": "The quotation is partially right and false as reported."
  },
  "C2U3S-25-sentence.mp3": {
-  "bytes": 61066,
-  "key": "0905cdb732cacff98ed814b0f2a36a9c",
-  "sha256": "b2339dbb14f2920c4aa3b799ab23807321c8104f357d442849a60a2270770b69",
+  "bytes": 58976,
+  "key": "599063358169f42d3a316316a0b1a58c",
+  "sha256": "846c18b7432816640a44edf938070d13dd70f3d0d66ea57ad3f70848a4011208",
   "slot": "sentence",
-  "text": "The third and fourth chapters, respectively, are the ones that were cut."
+  "text": "The third and fourth chapters were cut and revised, respectively."
  },
  "C2U3S-26-sentence.mp3": {
-  "bytes": 53124,
-  "key": "80565a1958b3d9897e961b2c09797002",
-  "sha256": "7e7939a95258c246dc5393bd89060bf57c5a2ea4f59355e18803e2090cfe7cf9",
+  "bytes": 42257,
+  "key": "ebb6a75a7e6b2b0a6ef2c5bbbcae9c98",
+  "sha256": "356e25ba08c992ac6a5d40e1fb119203ed1d48af7b0e64b51dfedb3617d8c551",
   "slot": "sentence",
-  "text": "Each writer keeps to the sources respective to his chapter."
+  "text": "The two writers checked their respective chapters."
  },
  "C2U3S-27-sentence.mp3": {
   "bytes": 52706,

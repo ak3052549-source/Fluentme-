@@ -56,7 +56,7 @@ export const C2U3 = [
         "pos": "فعل",
         "sense": "to name something without stopping on it",
         "ex_en": "He mentions the change in passing and then moves on.",
-        "ex_ar": "يذكر مرورًا أن الرقم تغيّر ثم يمضي.",
+        "ex_ar": "يذكر مرورًا أن التغيير وقع ثم يمضي.",
         "section": "C2U3S1",
         "src": "c2-editorial"
     },
@@ -92,7 +92,7 @@ export const C2U3 = [
         "pos": "صفة",
         "sense": "choosing what to include in a way that changes the picture",
         "ex_en": "The account is selective in what it leaves out.",
-        "ex_ar": "السرد انتقائي في ما ينقله من الوقائع.",
+        "ex_ar": "السرد انتقائي في ما يحذفه.",
         "section": "C2U3S2",
         "src": "c2-editorial"
     },
@@ -236,7 +236,7 @@ export const C2U3 = [
         "pos": "فعل مركب",
         "sense": "to make a statement milder without changing what it claims",
         "ex_en": "She toned down the sentence without changing what it said.",
-        "ex_ar": "من يخفّف حدّة الجملة لا يغيّر ما تقوله.",
+        "ex_ar": "خفّفت حدّة الجملة دون أن تغيّر ما تقوله.",
         "section": "C2U3S3",
         "src": "c2-editorial"
     },
@@ -248,7 +248,7 @@ export const C2U3 = [
         "pos": "فعل مركب",
         "sense": "to examine a claim piece by piece until its parts are all you have",
         "ex_en": "Pick the argument apart and every part of it is true.",
-        "ex_ar": "من يفكّك بالتفصيل يجد كل جزء صحيحًا والكل خطأ.",
+        "ex_ar": "فكّك الحجة بالتفصيل تجد كل جزء منها صحيحًا.",
         "section": "C2U3S3",
         "src": "c2-editorial"
     },
@@ -295,8 +295,8 @@ export const C2U3 = [
         "ar": "على الترتيب",
         "pos": "ظرف",
         "sense": "in the order the two lists were given",
-        "ex_en": "The third and fourth chapters, respectively, are the ones that were cut.",
-        "ex_ar": "الفصلان الثالث والرابع، على الترتيب، هما اللذان حُذفا.",
+        "ex_en": "The third and fourth chapters were cut and revised, respectively.",
+        "ex_ar": "الفصلان الثالث والرابع حُذفا ونُقّحا على الترتيب.",
         "section": "C2U3S4",
         "src": "c2-editorial"
     },
@@ -307,8 +307,8 @@ export const C2U3 = [
         "ar": "المنسوب لكلٍّ منهما",
         "pos": "صفة",
         "sense": "belonging to each of the two, in the order given",
-        "ex_en": "Each writer keeps to the sources respective to his chapter.",
-        "ex_ar": "لكل كاتب شواهده المنسوب لكلٍّ منهما.",
+        "ex_en": "The two writers checked their respective chapters.",
+        "ex_ar": "راجع الكاتبان الفصلين المنسوب لكلٍّ منهما إليه.",
         "section": "C2U3S4",
         "src": "c2-editorial"
     },

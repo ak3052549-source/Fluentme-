@@ -17,7 +17,11 @@ with a named blocker.
    - the El-Moasser workbook scan, named in the 15 December originality audit as the
      source whose wording verdict was unverified. No copy of it is in /downloads now,
      so it cannot be compared until the file is back in the workspace.
-   - the commercial Gem scan, also named in that audit. No copy in the workspace.
+   - the commercial Gem scan, also named in that audit, could not be obtained. This is a
+     stated limit rather than an open item: the comparison covers the sources that carry a
+     text layer, and this image-only source was not compared. Ahmed decided on 20 December
+     2026 that it does not matter which of the two Egyptian commercial books it was, so no
+     further copy is being sought.
 
    Until these are OCR'd and compared, every originality statement about the app is
    "clean against the sources that carry a text layer". That limit travels with the
@@ -109,14 +113,16 @@ OCR'd on 19 December 2026 at 150 dpi with tesseract, 70 pages, 17,463 words. The
 `English- Pri 5-6bf492a0-cf9bed64.pdf` is not a fifth-grade book: its first page reads "CIEL
 MOASSER / FINAL / REVISION" and its contents page reads "General Revision on Units" and "15
 Sample Tests collected from SB, AB & previous Exams". It is the El-Moasser workbook, so the
-three sources are really two: this one, and the commercial Gem scan, which is still missing.
+three sources are really two: this one, and the commercial Gem scan, which could not be obtained.
 
 Compared field by field at seven-word shingles, the method `tests/plagiarism_test.py` uses:
 **0 shared runs**, 65,576 app shingles against 14,292 source shingles. A first pass that joined
 whole files before cutting shingles showed three shared runs and all three were an artifact of
 that join, which is why the method is named here.
 
-Still open: the commercial Gem scan. It is not in the workspace and Ahmed is being asked for it.
+The limit, stated rather than left open: the originality comparison covers every source that
+carries a text layer, and the one image-only source that could not be obtained was not compared.
+Ahmed decided on 20 December 2026 that the edition does not matter, and no copy is being sought.
 
 ## Audio
 

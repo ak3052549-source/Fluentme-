@@ -19,3 +19,12 @@ c2u2	C2U2-34	arabic example	example reads ما فُعل مرتين بلا سبب
 c2u2	C2U2-35	arabic example	example says التقرير for "The note"	open
 c2u2	C2U2-P2 / C2U23-P2	pattern duplicate	to the extent that is the second pattern box of unit 2 and the second of unit 23; unit 23's plan presents it as one of its own two boxes	open, for main
 c2u2	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D321-D323 with Arabic, 13 exam items with keys: the exam keys, reasons against the dialogue lines and the grammar box all stood; findings above only	read, no other finding
+c2u3	C2U3-5	arabic example	example read يذكر مرورًا أن الرقم تغيّر for "mentions the change", turning the change into a figure; now يذكر مرورًا أن التغيير وقع ثم يمضي	fixed
+c2u3	C2U3-8	arabic example	example read انتقائي في ما ينقله, which is selective in what it reports, while the English is selective in what it leaves out; the sense is inverted, now في ما يحذفه	fixed
+c2u3	C2U3-20	arabic example	example turned "She toned down the sentence" into a general statement about whoever tones a sentence down; now خفّفت حدّة الجملة دون أن تغيّر ما تقوله	fixed
+c2u3	C2U3-21	arabic example	example added "and the whole is false", which the English does not say; now فكّك الحجة بالتفصيل تجد كل جزء منها صحيحًا	fixed
+c2u3	C2U3-25	english example	respectively was used with one list, which it cannot pair; the sentence now pairs two lists: the third and fourth chapters were cut and revised, respectively	fixed
+c2u3	C2U3-26	english example	"sources respective to his chapter" is not English, and the Arabic that followed it was broken; the sentence is now the two writers checked their respective chapters, and the Arabic follows it	fixed
+c2u3	D324.16	arabic grammar	line read ولن كنتُ رأيته دون السياق, which is not Arabic; now ولولا السياق ما كنتُ رأيته	fixed
+c2u3	D326.12	arabic grammar	line read فقرتاهما المنسوب لكلٍّ منهما هما الثالثة والحادية عشرة, two constructions run into each other; now فقرتاهما الثالثة والحادية عشرة، على الترتيب	fixed
+c2u3	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D324-D326 with Arabic, 13 exam items with keys: the exam keys, the listening reasons and both pattern boxes stood; findings above only	read, no other finding
