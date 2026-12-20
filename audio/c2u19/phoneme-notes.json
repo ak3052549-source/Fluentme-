@@ -1,0 +1,13 @@
+[
+ "anonymity: single entry",
+ "precooked: single entry",
+ "skew: single entry",
+ "distort: single entry",
+ "whitewash: entries share one stress pattern, so not a heteronym",
+ "sanitise: exception list: hand-written phonemes, verified by the recogniser",
+ "hush up: phrasal: model phonemes, dictionary checks the parts",
+ "paper over: phrasal: model phonemes, dictionary checks the parts",
+ "brush aside: phrasal: model phonemes, dictionary checks the parts",
+ "caveat: single entry",
+ "stipulate: single entry"
+]

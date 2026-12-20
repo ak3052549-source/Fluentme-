@@ -1,0 +1,681 @@
+{
+    "unit": "C2U19",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U19-1-natural.mp3",
+            "text": "funder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈʌndɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-1-slow.mp3",
+            "text": "funder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈʌndɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-2-natural.mp3",
+            "text": "benefactor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɛnɪfˌæktɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-2-slow.mp3",
+            "text": "benefactor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɛnɪfˌæktɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-3-natural.mp3",
+            "text": "backer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈækɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-3-slow.mp3",
+            "text": "backer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈækɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-4-natural.mp3",
+            "text": "endowment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛndˈaʊmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-4-slow.mp3",
+            "text": "endowment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛndˈaʊmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-5-natural.mp3",
+            "text": "underwriter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌʌndɚɹˈaɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-5-slow.mp3",
+            "text": "underwriter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌʌndɚɹˈaɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-7-natural.mp3",
+            "text": "philanthropy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɪlˈænθɹəpi"
+        },
+        {
+            "file": "public/wordaudio/C2U19-7-slow.mp3",
+            "text": "philanthropy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɪlˈænθɹəpi"
+        },
+        {
+            "file": "public/wordaudio/C2U19-8-natural.mp3",
+            "text": "patronage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈætɹənɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-8-slow.mp3",
+            "text": "patronage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈætɹənɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-9-natural.mp3",
+            "text": "vested",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɛstᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-9-slow.mp3",
+            "text": "vested",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɛstᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-10-natural.mp3",
+            "text": "beholden",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bᵻhˈoʊldən"
+        },
+        {
+            "file": "public/wordaudio/C2U19-10-slow.mp3",
+            "text": "beholden",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bᵻhˈoʊldən"
+        },
+        {
+            "file": "public/wordaudio/C2U19-11-natural.mp3",
+            "text": "commissioned",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmˈɪʃənd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-11-slow.mp3",
+            "text": "commissioned",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmˈɪʃənd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-12-natural.mp3",
+            "text": "conflict of interest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənflˈɪkt ʌv ˈɪntɹɛst"
+        },
+        {
+            "file": "public/wordaudio/C2U19-12-slow.mp3",
+            "text": "conflict of interest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənflˈɪkt ʌv ˈɪntɹɛst"
+        },
+        {
+            "file": "public/wordaudio/C2U19-6-natural.mp3",
+            "text": "subvention",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səbvˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U19-6-slow.mp3",
+            "text": "subvention",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səbvˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U19-13-natural.mp3",
+            "text": "in whose interest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪn hˌuːz ˈɪntɹɛst"
+        },
+        {
+            "file": "public/wordaudio/C2U19-13-slow.mp3",
+            "text": "in whose interest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪn hˌuːz ˈɪntɹɛst"
+        },
+        {
+            "file": "public/wordaudio/C2U19-14-natural.mp3",
+            "text": "follow the money",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɑːloʊ ðə mˈʌni"
+        },
+        {
+            "file": "public/wordaudio/C2U19-14-slow.mp3",
+            "text": "follow the money",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɑːloʊ ðə mˈʌni"
+        },
+        {
+            "file": "public/wordaudio/C2U19-15-natural.mp3",
+            "text": "disinterested",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɪsˈɪntɹɛstᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-15-slow.mp3",
+            "text": "disinterested",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɪsˈɪntɹɛstᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-16-natural.mp3",
+            "text": "impartial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmpˈɑːɹʃəl"
+        },
+        {
+            "file": "public/wordaudio/C2U19-16-slow.mp3",
+            "text": "impartial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmpˈɑːɹʃəl"
+        },
+        {
+            "file": "public/wordaudio/C2U19-17-natural.mp3",
+            "text": "at arm's length",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "æɾ ˈɑːɹmz lˈɛŋθ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-17-slow.mp3",
+            "text": "at arm's length",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "æɾ ˈɑːɹmz lˈɛŋθ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-18-natural.mp3",
+            "text": "recuse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻkjˈuːs"
+        },
+        {
+            "file": "public/wordaudio/C2U19-18-slow.mp3",
+            "text": "recuse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻkjˈuːs"
+        },
+        {
+            "file": "public/wordaudio/C2U19-19-natural.mp3",
+            "text": "recusal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻkjˈuːzəl"
+        },
+        {
+            "file": "public/wordaudio/C2U19-19-slow.mp3",
+            "text": "recusal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻkjˈuːzəl"
+        },
+        {
+            "file": "public/wordaudio/C2U19-20-natural.mp3",
+            "text": "candour",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈændɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-20-slow.mp3",
+            "text": "candour",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈændɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-21-natural.mp3",
+            "text": "undisclosed",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌndɪsklˈoʊzd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-21-slow.mp3",
+            "text": "undisclosed",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌndɪsklˈoʊzd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-22-natural.mp3",
+            "text": "provenance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈuːvnəns"
+        },
+        {
+            "file": "public/wordaudio/C2U19-22-slow.mp3",
+            "text": "provenance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈuːvnəns"
+        },
+        {
+            "file": "public/wordaudio/C2U19-23-natural.mp3",
+            "text": "replication",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛplɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U19-23-slow.mp3",
+            "text": "replication",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛplɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U19-24-natural.mp3",
+            "text": "reviewer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻvjˈuːɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-24-slow.mp3",
+            "text": "reviewer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻvjˈuːɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-25-natural.mp3",
+            "text": "anonymity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌænənˈɪmᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U19-25-slow.mp3",
+            "text": "anonymity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌænənˈɪmᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U19-26-natural.mp3",
+            "text": "precooked",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˌiːkˈʊkt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-26-slow.mp3",
+            "text": "precooked",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˌiːkˈʊkt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-27-natural.mp3",
+            "text": "skew",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skjˈuː"
+        },
+        {
+            "file": "public/wordaudio/C2U19-27-slow.mp3",
+            "text": "skew",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skjˈuː"
+        },
+        {
+            "file": "public/wordaudio/C2U19-28-natural.mp3",
+            "text": "distort",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪstˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-28-slow.mp3",
+            "text": "distort",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪstˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-29-natural.mp3",
+            "text": "whitewash",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈaɪtwɑːʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-29-slow.mp3",
+            "text": "whitewash",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈaɪtwɑːʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-31-natural.mp3",
+            "text": "hush up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈʌʃ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U19-31-slow.mp3",
+            "text": "hush up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈʌʃ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U19-32-natural.mp3",
+            "text": "paper over",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈeɪpɚɹ ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-32-slow.mp3",
+            "text": "paper over",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈeɪpɚɹ ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U19-33-natural.mp3",
+            "text": "brush aside",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈʌʃ ɐsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-33-slow.mp3",
+            "text": "brush aside",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈʌʃ ɐsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C2U19-34-natural.mp3",
+            "text": "caveat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈævɪˌɑːt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-34-slow.mp3",
+            "text": "caveat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈævɪˌɑːt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-35-natural.mp3",
+            "text": "stipulate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɪpjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-35-slow.mp3",
+            "text": "stipulate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɪpjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U19-30-natural.mp3",
+            "text": "sanitise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈsænɪtaɪz"
+        },
+        {
+            "file": "public/wordaudio/C2U19-30-slow.mp3",
+            "text": "sanitise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈsænɪtaɪz"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U19S-1-sentence.mp3",
+            "text": "The funder asked to see the draft before it went to the journal.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-2-sentence.mp3",
+            "text": "The hall still carries the name of its benefactor over the door.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-3-sentence.mp3",
+            "text": "Her backer paid the salary and expected to be consulted.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-4-sentence.mp3",
+            "text": "The endowment pays the archivist's salary and nothing else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-5-sentence.mp3",
+            "text": "The underwriter carried the loss when the trial was stopped.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-7-sentence.mp3",
+            "text": "His philanthropy built three libraries and bought one election.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-8-sentence.mp3",
+            "text": "The chair was filled by patronage, not by competition.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-9-sentence.mp3",
+            "text": "The board has a vested interest in the finding standing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-10-sentence.mp3",
+            "text": "The author is beholden to the foundation for two years of salary.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-11-sentence.mp3",
+            "text": "The report was commissioned, and the question was written by the funder.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-12-sentence.mp3",
+            "text": "He declared a conflict of interest and left the room.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-6-sentence.mp3",
+            "text": "The service lives on a subvention that is renewed every year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-13-sentence.mp3",
+            "text": "The first question is in whose interest the number was produced.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-14-sentence.mp3",
+            "text": "Follow the money and the silence in the minutes explains itself.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-15-sentence.mp3",
+            "text": "A disinterested reader is harder to find than a bored one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-16-sentence.mp3",
+            "text": "The chair is required to be impartial, and the chair is paid by one side.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-17-sentence.mp3",
+            "text": "The funder sits at arm's length from the editors, on paper.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-18-sentence.mp3",
+            "text": "She recused herself before the vote and said why in the minute.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-19-sentence.mp3",
+            "text": "The recusal is in the minute; the meeting that followed is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-20-sentence.mp3",
+            "text": "The candour of the second paragraph is why the report was buried.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-21-sentence.mp3",
+            "text": "An undisclosed payment is the whole of the story.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-22-sentence.mp3",
+            "text": "The provenance of the data is one line in an appendix.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-23-sentence.mp3",
+            "text": "Two attempts at replication failed and neither was published.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-24-sentence.mp3",
+            "text": "The reviewer asked for the raw numbers and was refused.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-25-sentence.mp3",
+            "text": "The anonymity protects the reviewer and hides the interest.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-26-sentence.mp3",
+            "text": "The conclusion was precooked, and the interviews were chosen to fit it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-27-sentence.mp3",
+            "text": "Choosing the sample that way skews the average by a third.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-28-sentence.mp3",
+            "text": "The chart distorts the fall by starting the axis at ninety.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-29-sentence.mp3",
+            "text": "The inquiry was a whitewash with a timetable.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-31-sentence.mp3",
+            "text": "The department hushed up the second failure for a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-32-sentence.mp3",
+            "text": "A footnote papers over the missing year in the record.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-33-sentence.mp3",
+            "text": "The officer brushed aside the question about the contract.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-34-sentence.mp3",
+            "text": "The caveat is on page nine and the headline is on page one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-35-sentence.mp3",
+            "text": "The contract stipulates that the funder sees the draft.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U19S-30-sentence.mp3",
+            "text": "They sanitised the file before the committee saw it.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

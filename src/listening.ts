@@ -523,6 +523,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D371: [
         { q: "In Listening 3, what does the chair want said about the fair?", options: ["That it stopped in 1961 and nobody wrote why.", "That it is obsolete as a fair and valuable as a site for the council.", "That it was abolished by the society in 1958 and never reopened.", "That it is a thing of the past and the council should leave it out."], answer: 0, why: '"The fair is not obsolete. It stopped in 1961 and nobody wrote why."' },
     ],
+    D372: [
+        { q: "In Listening 1, what does the funder's letter ask for?", options: ["To see the draft before it is printed.", "To choose the sample and the survey that goes with it.", "To replace the editor and the lawyer on the story.", "To publish the numbers without the second paragraph."], answer: 0, why: '"The funder\'s letter arrived this morning, and it asks to see the draft before it goes to press."' },
+    ],
+    D373: [
+        { q: "In Listening 2, what does the officer offer if the sentence comes out?", options: ["The subvention is renewed in March.", "The report is published with the question and the sentence.", "The board is told who wrote the minute and when.", "The contract is rewritten by the foundation\'s lawyer."], answer: 0, why: '"Take the sentence out and the rest stands, and the subvention is renewed in March."' },
+    ],
+    D374: [
+        { q: "In Listening 3, what does the reviewer say the chart does?", options: ["It bends the fall by starting the axis late.", "It hides the missing year behind a footnote and a table.", "It shows the second failure as not material to the trial.", "It gives the author\'s second funder the last word."], answer: 0, why: '"The reason is that the chart distorts the fall, and the distortion is not an accident."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2694,6 +2703,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D369: { a: 'ابنة العم', b: 'ابن العم' },
     D370: { a: 'أمينة الأرشيف', b: 'عامل الأرض' },
     D371: { a: 'رئيسة جمعية التراث', b: 'موظف المجلس' },
+    D372: { a: 'صحفية', b: 'رئيس التحرير' },
+    D373: { a: 'باحثة', b: 'موظف المموّل' },
+    D374: { a: 'مراجعة', b: 'رئيس تحرير المجلة' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
