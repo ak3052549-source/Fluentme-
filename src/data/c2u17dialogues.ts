@@ -95,7 +95,7 @@ export const C2U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then let the survey be tested, at whose expense nobody asks.",
-                "ar": "فلْيُختبر المسح إذن، على حساب من لا يسأل أحد."
+                "ar": "فلْيُختبر المسح إذن، ولا أحد يسأل على حساب من."
             },
             {
                 "who": "A",
@@ -288,7 +288,7 @@ export const C2U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And some were not paid because they did not complain.",
-                "ar": "وبعضها لم يُدفع له لأنه لم يشتك."
+                "ar": "وبعضها لم يُدفع لها لأنها لم تشتك."
             },
             {
                 "who": "B",

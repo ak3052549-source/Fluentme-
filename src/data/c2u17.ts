@@ -176,7 +176,7 @@ export const C2U17 = [
         "pos": "صفة",
         "sense": "a harm the law will pay for",
         "ex_en": "The loss of the crop was held to be compensable.",
-        "ex_ar": "قُضي بأن خسارة المحصول قابل للتعويض.",
+        "ex_ar": "قُضي بأن خسارة المحصول قابلة للتعويض.",
         "section": "C2U17S3",
         "src": "c2-editorial"
     },
@@ -404,7 +404,7 @@ export const C2U17 = [
         "pos": "تعبير",
         "sense": "to move the answer to someone else",
         "ex_en": "The ministry passed the buck to the district office.",
-        "ex_ar": "ألقت الوزارة المسؤولية على غيرها إلى مكتب المحافظة.",
+        "ex_ar": "ألقت الوزارة المسؤولية على مكتب المحافظة.",
         "section": "C2U17S5",
         "src": "c2-editorial"
     },
@@ -416,7 +416,7 @@ export const C2U17 = [
         "pos": "فعل مركب",
         "sense": "to move a cost onto people who did not make it",
         "ex_en": "The company shifted the cost onto the families downstream.",
-        "ex_ar": "حمّلت الشركة الكلفة على غيرها على الأسر في المصب.",
+        "ex_ar": "حمّلت الشركة الكلفة على الأسر في المصب.",
         "section": "C2U17S5",
         "src": "c2-editorial"
     }

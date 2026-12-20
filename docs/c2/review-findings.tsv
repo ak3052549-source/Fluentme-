@@ -137,3 +137,10 @@ c2u16	D365.7	arabic agreement	the same slip a third time in this unit; now من 
 c2u16	D365.20	arabic mistranslation	then I pay now was written ثم أدفع الآن, sequencing where then concludes, the third instance of this slip after D358.11 and D362.12; now إذن أدفع	fixed
 c2u16	exam items 6-10	exam key repeats the box	three grammar keys are C2G16's own form lines and two pattern keys are C2U16-P1 and P2's examples, both classes already in their backlogs	recorded
 c2u16	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D363-D365 with Arabic, 13 exam items with keys and reasons	read
+c2u17	C2U17-15	arabic agreement	compensable's example said خسارة المحصول قابل للتعويض, with a masculine predicate for a feminine subject; now قابلة	fixed
+c2u17	C2U17-34	arabic syntax	pass the buck's example ran two prepositions together, على غيرها إلى مكتب المحافظة; now the responsibility is put on the district office	fixed
+c2u17	C2U17-35	arabic syntax	shift onto's example had the same doubled على, على غيرها على الأسر; now على الأسر in the downstream only	fixed
+c2u17	D366.18	arabic mistranslation	at whose expense nobody asks was written على حساب من لا يسأل أحد, which says at the expense of the one who asks nobody; now the question is left open at the end, where the English leaves it	fixed
+c2u17	D368.13	arabic agreement	وبعضها لم يُدفع له لأنه لم يشتك mixes a feminine pronoun with masculine agreement twice; now لم يُدفع لها لأنها لم تشتك	fixed
+c2u17	exam items 6-10	exam key repeats the box	three grammar keys are C2G17's own form lines and two pattern keys are C2U17-P1 and P2's examples, both classes already in their backlogs	recorded
+c2u17	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D366-D368 with Arabic, 13 exam items with keys and reasons	read
