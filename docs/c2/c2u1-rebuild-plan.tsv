@@ -1,0 +1,23 @@
+# Unit 1 rebuilt: the fourteen cards the band read failed, replaced one slot at a time.
+# Every reason names what the beaten word loses, never what the new word means.
+# Every word is on docs/c2/c2-word-list.tsv: carried by a C2 source, absent from Oxford 5000 and
+# from the CEFR-J Wordlist 1.6, and not already a card in the tree.
+# Every Arabic gloss was checked against all 3,399 glosses in the tree on 20 December 2026, card
+# files and Arabic layer together. Where the obvious Arabic was spent, the owner is named.
+# Three glosses come free with the card that leaves, which is the budget turning into a puzzle.
+#
+# slot	old word	section	new word	pos	sense the unit's task needs	beats	what the beaten word loses	arabic	arabic owner today
+C2U1-1	mere	C2U1S1	tenet	noun	the principle a position rests on and never argues for from inside itself	belief	belief loses that a tenet belongs to a school of thought and is held without argument	مبدأ مُسلَّم به	مبدأ alone is C1U11-23's
+C2U1-6	apparent	C2U1S1	ostensible	adjective	the reason a person or a text gives for an act, which is not the one at work	apparent	apparent loses that someone puts the appearance forward and has an interest in it	ظاهري	this card owns it today and frees it by leaving
+C2U1-7	maintain	C2U1S1	profess	verb	to declare a belief openly, in a way that invites the question whether you act on it	maintain	maintain loses the public declaration and the gap it opens between profession and practice	يقرّ بـ	none
+C2U1-9	complement	C2U1S2	entail	verb	to have as a consequence that cannot be separated from it	complement	complement loses that the second thing follows necessarily rather than merely completing	يستلزم	none
+C2U1-11	concept	C2U1S2	kernel	noun	the idea at the centre that the rest of the argument is built on	concept	concept loses that the rest of the argument hangs on it and falls with it	لبّ	الجوهر is C2U5-34's
+C2U1-12	logical	C2U1S2	specious	adjective	reasoning that looks valid and is not, and passes the check it should fail	logical	logical loses that the appearance of validity is the fault, not the absence of it	مُضلِّل	none
+C2U1-13	consideration	C2U1S2	exigency	noun	a fact that forces the judgement because it cannot be left out	consideration	consideration loses that the fact demands to be weighed now rather than may be	مقتضى	ضرورة is C1U7-6's
+C2U1-14	extent	C2U1S2	fallacy	noun	a step in reasoning that fails while looking as though it holds	mistake	mistake loses that the error is in the step, not in the fact the step is about	مغالطة	none
+C2U1-21	worthy	C2U1S3	salient	adjective	the part that stands out of the argument and has to be answered first	worthy	worthy loses that salience belongs to the argument's shape, not to the point's merit	جدير بالانتباه	جدير is this card's own and frees by leaving
+C2U1-32	emphasize	C2U1S3	accentuate	verb	to make a feature stand out by where you put it, which can tilt what follows	emphasize	emphasize loses that the accent is a choice of placement, and placement tilts	يُبرز	يشدّد على is this card's own and frees by leaving
+C2U1-30	aspect	C2U1S5	nuance	noun	a difference small enough to miss and large enough to decide the judgement	aspect	aspect loses that the difference is small and decisive rather than one part among many	فرق دقيق	none
+C2U1-33	instance	C2U1S5	upshot	noun	what the argument comes to once everything is weighed	instance	instance loses that the weighing is over and this is what remains	المحصّلة	none
+C2U1-34	insight	C2U1S5	acumen	noun	the trained sharpness that finds the weak premise and is carried between arguments	insight	insight loses that it is a capacity rather than a moment of seeing	فطنة	none
+C2U1-35	detail	C2U1S5	crux	noun	the single point the argument turns on	detail	detail loses that the point decides the argument rather than merely changing it	نقطة الحسم	none
