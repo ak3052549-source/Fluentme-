@@ -1,0 +1,91 @@
+# The read of the 195 cards the CEFR-J Wordlist places at A1, A2 and B1, one question per card:
+# does this card teach something a learner who has finished C1 does not already have.
+# A pass carries the line saying why the headword band is not the card; a fail goes to the
+# level removal backlog with its unit. The verdict is a judgement, so nothing mechanical keeps
+# this file honest: it is a read record like docs/c2/review-findings.tsv, and it is read, not run.
+# Opened 20 December 2026. A1 and A2 read; B1 follows.
+# band	unit	id	word	verdict	why
+A1	C2U3	C2U3-3	paragraph	fail	a C1 learner has paragraph in this sense exactly; the indentation is how a paragraph is defined, not something the card adds
+A1	C2U3	C2U3-29	reader	pass	the card is not the person who reads but the party the argument has to reach and who does the work of following it, and that role is what the unit's editorial task needs
+A1	C2U3	C2U3-31	example	fail	one case given to show a claim holds is the everyday sense; nothing here that C1 does not already have
+A1	C2U3	C2U3-32	reason	fail	what made something happen, offered as support, is the everyday sense
+A1	C2U4	C2U4-3	sum	fail	a quantity of money named as one figure is the everyday sense of sum of money
+A1	C2U4	C2U4-4	partner	fail	the other side in an arrangement is the everyday business sense, and C1 has it
+A1	C2U4	C2U4-31	strong	fail	having the better position is strong used plainly about a negotiation; the sense is an extension of the everyday adjective, not a new item
+A1	C2U6	C2U6-4	survey	fail	a set of answers treated as a measurement is the everyday sense; a C1 learner has survey and its limits
+A1	C2U6	C2U6-30	high	fail	large in amount said of a figure is the everyday adjective
+A1	C2U7	C2U7-7	side	fail	one of the positions a thing can be seen from is the everyday sense
+A1	C2U7	C2U7-30	spy	pass	to catch sight of something without meaning to is a different sense from the espionage one a C1 learner has, and it is the sense the unit's reading task turns on
+A1	C2U7	C2U7-33	true	fail	matching what happened is the everyday adjective; the editorial point about a whole account is made by the example, not by the word
+A1	C2U8	C2U8-6	must	fail	this teaches must, which is A1 and is taught in this course below C1; a rule applying without exception is a use, not a word
+A1	C2U8	C2U8-22	cap	fail	the highest amount a party can be made to pay is cap as a limit, which C1 has as a spending cap
+A1	C2U12	C2U12-32	super	fail	very good in speech is an A2 word, and the register note does not make it a C2 item
+A1	C2U13	C2U13-28	rat	fail	the card teaches the animal and then attaches a figure about an emptied place; the word is A1 and the figure belongs in the example
+A1	C2U13	C2U13-33	rose	fail	the same shape as rat: an A1 word with a use attached, and the use is the example's work
+A2	C2U1	C2U1-12	logical	fail	following from what came before is the everyday adjective; a C1 graduate has it
+A2	C2U1	C2U1-35	detail	fail	a single fact that matters is the everyday noun
+A2	C2U2	C2U2-22	apologize	fail	saying sorry to the person is the everyday verb, and the example carries the point about who
+A2	C2U2	C2U2-26	appreciate	fail	understanding what something cost someone is the everyday verb
+A2	C2U2	C2U2-27	upset	fail	made unhappy and not yet over it is the everyday adjective
+A2	C2U2	C2U2-30	harmful	fail	likely to do damage is the everyday adjective; over time is the example's work
+A2	C2U2	C2U2-35	dishonest	fail	saying what you know is not so is the everyday adjective
+A2	C2U3	C2U3-2	passage	fail	a stretch of text read as a unit is the everyday noun, and C1 reading work uses it
+A2	C2U3	C2U3-4	summary	fail	a shorter account that keeps the claim is the everyday noun
+A2	C2U3	C2U3-7	meaning	fail	what a sentence says is the everyday noun
+A2	C2U3	C2U3-13	contrast	fail	the difference seen when two things are held together is the everyday noun
+A2	C2U3	C2U3-14	context	fail	the words and situation around a line is the everyday noun, and C1 has it
+A2	C2U3	C2U3-30	author	fail	the person who wrote the text is the everyday noun
+A2	C2U3	C2U3-33	opinion	fail	what someone holds to be true is the everyday noun
+A2	C2U4	C2U4-5	divide	fail	to separate a cost into parts is the everyday verb
+A2	C2U4	C2U4-6	chance	fail	how likely something is is the everyday noun
+A2	C2U4	C2U4-7	condition	fail	a term that must hold is the everyday contract noun, and C1 has it
+A2	C2U4	C2U4-10	liberty	fail	the room to act without asking is liberty as latitude; a C1 graduate can produce it
+A2	C2U4	C2U4-12	worst	fail	the most damaging of the options is the everyday superlative
+A2	C2U4	C2U4-13	less	fail	smaller in amount is the everyday comparative
+A2	C2U4	C2U4-14	pressure	fail	the force a deadline puts on a decision is the everyday noun
+A2	C2U4	C2U4-32	weak	fail	having the worse position is weak used plainly, as strong was
+A2	C2U4	C2U4-33	fear	fail	what a side feels when the alternative is worse is the everyday noun
+A2	C2U4	C2U4-34	check	fail	to look at a figure before agreeing is the everyday verb
+A2	C2U4	C2U4-35	solution	fail	an arrangement that ends the problem is the everyday noun
+A2	C2U5	C2U5-3	shape	fail	the outline a thing has is the everyday noun
+A2	C2U5	C2U5-6	sense	fail	the impression you get before you can say why is the everyday noun
+A2	C2U5	C2U5-12	structure	fail	the way parts are arranged is the everyday noun
+A2	C2U5	C2U5-30	manner	fail	the way something is done is the everyday noun, and manner against substance is C1
+A2	C2U5	C2U5-31	style	fail	the way a thing is made is the everyday noun
+A2	C2U5	C2U5-32	tone	fail	the feeling a description carries is tone, which C1 has for writing
+A2	C2U5	C2U5-33	voice	fail	the side a description sounds like is voice, which C1 has for writing
+A2	C2U6	C2U6-1	figure	fail	a number as printed in a report is the everyday noun
+A2	C2U6	C2U6-2	average	fail	one number standing for a set is the everyday noun, and the caveat is the example's work
+A2	C2U6	C2U6-5	range	fail	the distance between lowest and highest is the everyday noun
+A2	C2U6	C2U6-6	scale	fail	the size a number is read against is the everyday noun
+A2	C2U6	C2U6-7	unit	fail	what one of the numbers counts is the everyday noun
+A2	C2U6	C2U6-29	drop	fail	a fall in a figure is the everyday noun
+A2	C2U6	C2U6-31	low	fail	small in amount said of a figure is the everyday adjective, as high was
+A2	C2U6	C2U6-32	weight	fail	how much a figure counts is the weight of the evidence, which C1 produces
+A2	C2U6	C2U6-35	raw	fail	not adjusted or cleaned, of data, is raw data, which C1 has
+A2	C2U7	C2U7-14	appear	fail	to be visible in a picture is the everyday verb
+A2	C2U7	C2U7-27	appearance	fail	what something looked like is the everyday noun
+A2	C2U7	C2U7-28	seem	fail	to give an impression is the everyday verb
+A2	C2U7	C2U7-32	exactly	fail	with nothing added is the everyday adverb
+A2	C2U7	C2U7-35	certain	fail	holding something true without being able to show it is the everyday adjective
+A2	C2U8	C2U8-1	commitment	fail	a thing you have said you will do is the everyday noun
+A2	C2U8	C2U8-4	control	fail	the power to decide what happens is control in its everyday sense, and this is the parent's own example of a band that may be the card's
+A2	C2U8	C2U8-5	shall	pass	the card is not shall as future but shall as the word that makes a term binding rather than advisable, which is a legal performative a C1 graduate reading contracts does not produce
+A2	C2U8	C2U8-23	escape	pass	an escape is a way out the wording allows without breaking it, a drafting sense rather than the everyday verb
+A2	C2U8	C2U8-24	fully	fail	in every part is the everyday adverb
+A2	C2U8	C2U8-26	partly	fail	in some part is the everyday adverb
+A2	C2U8	C2U8-27	mostly	fail	in most cases is the everyday adverb
+A2	C2U9	C2U9-12	swallow	fail	to accept an unwelcome point without arguing is the figurative swallow, which C1 produces
+A2	C2U10	C2U10-3	novel	fail	a long invented story is the everyday noun
+A2	C2U10	C2U10-24	textbook	fail	a book written to be taught from is the everyday noun
+A2	C2U10	C2U10-26	treasure	fail	something kept because it is worth more than it costs is treasure used figuratively, which C1 produces
+A2	C2U10	C2U10-30	shore	fail	the edge where water meets land is the everyday noun
+A2	C2U11	C2U11-19	ray	fail	a line of light is the everyday noun, and a ray of hope is C1
+A2	C2U11	C2U11-30	invade	fail	to enter by force, of an army or a feeling, is the everyday verb
+A2	C2U12	C2U12-24	robbery	fail	the taking of property by force is the everyday noun
+A2	C2U13	C2U13-25	slave	fail	the person held as property is the everyday noun
+A2	C2U13	C2U13-27	rob	fail	to take from a person by force is the everyday verb
+A2	C2U13	C2U13-29	litre	fail	a unit of liquid is a measure word a C1 graduate has
+A2	C2U14	C2U14-3	crown	fail	the headpiece and the state it stands for is the everyday noun with its metonymy
+A2	C2U14	C2U14-10	bench	pass	the bench is the court that sits on it, a legal metonymy a C1 graduate does not produce
+A2	C2U21	C2U21-33	orphan	fail	the child whose parents have died is the everyday noun
