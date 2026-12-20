@@ -1,0 +1,7 @@
+# Cards whose example is wrong in a way that cannot be fixed without re-recording its clip.
+# Hand-kept, and it may only shrink: a row that no longer fails must fail as stale.
+# Opened on 20 December 2026 from the C2 read, so that a deferral lives in a file rather than in a
+# commit message. Each row names what is wrong and what unblocks it.
+# id	what is wrong	what unblocks it
+C2U6-21	the example takes two cases out of a data set, which is a different verb from the gloss "to take a small amount away from a price or a total"; the example is voiced	a replacement sentence, and a re-recorded clip for it
+C2U23-2	postulate is a noun card and its English example uses the verb postulated; the example is voiced	a noun example, and a re-recorded clip for it

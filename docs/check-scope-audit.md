@@ -97,6 +97,12 @@ the gloss rule exists to stop. So this class stays with the read, with the sense
 side by side by something that can tell which of the two is wrong, and it is the reason the read is not
 shortened.
 
+The same decision covers the read's Arabic-syntax class: a calque, English word order carried across, a
+preposition the verb does not take, a comparison turned backwards. That class gets no check either, because it
+needs parsing rather than matching, and a check that guessed from surface shape would be wrong more often
+than right. A written decision not to automate something is worth as much as a check, because the next
+person will otherwise try.
+
 ## The three shapes the C2 read swept for, and what each found
 
 Written on 20 December 2026, at the end of the read, so that the next round knows which of these is a

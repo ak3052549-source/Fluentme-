@@ -85,3 +85,58 @@ reason.
 
 The CEFR-J re-base does not re-open any of this. The label follows the card, never the reverse: no
 card changes unit, and no gloss is reopened by a band decision.
+
+## The re-base against the CEFR-J Wordlist 1.6
+
+Done on 20 December 2026, after the read, from the official file and nothing else: *The CEFR-J
+Wordlist Version 1.6*, compiled by Yukio Tono, Tokyo University of Foreign Studies, downloaded from
+https://cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip on that date. The list is the Tono Laboratory's
+copyright and may be used in research and in commercial work with the citation, which is why it is
+used here where the English Vocabulary Profile was not.
+
+**What it can say, and what it cannot.** The list covers A1 to B2 and stops there. A headword that is
+absent from it is above the list's ceiling, not below its floor, so absence is evidence that a card is
+not a school-textbook word and is not proof of C2: the C2 claim still rests on the reason written for
+each word, as it did before. A headword that is present is a word CEFR-J places at B1 or B2, and that
+is the number worth looking at, because those are the cards whose level the list argues against.
+
+**The count, per unit**, recorded per card in `docs/c2/c2-bands.tsv` by `scripts/cefrj_bands.py`:
+
+| unit | cards | above B2 | listed at |
+|---|---|---|---|
+| C2U1 | 35 | 17 | A2 2 B1 12 B2 4 |
+| C2U2 | 35 | 13 | A2 5 B1 8 B2 9 |
+| C2U3 | 35 | 14 | A1 4 A2 7 B1 7 B2 3 |
+| C2U4 | 35 | 16 | A1 3 A2 11 B1 2 B2 3 |
+| C2U5 | 35 | 13 | A2 7 B1 9 B2 6 |
+| C2U6 | 35 | 15 | A1 2 A2 9 B1 3 B2 6 |
+| C2U7 | 35 | 9 | A1 3 A2 5 B1 14 B2 4 |
+| C2U8 | 35 | 15 | A1 2 A2 7 B1 8 B2 3 |
+| C2U9 | 35 | 16 | A2 1 B1 11 B2 7 |
+| C2U10 | 35 | 15 | A2 4 B1 8 B2 8 |
+| C2U11 | 35 | 16 | A2 2 B1 10 B2 7 |
+| C2U12 | 35 | 20 | A1 1 A2 1 B1 4 B2 9 |
+| C2U13 | 35 | 18 | A1 2 A2 3 B1 3 B2 9 |
+| C2U14 | 35 | 21 | A2 2 B1 7 B2 5 |
+| C2U15 | 35 | 33 | B1 1 B2 1 |
+| C2U16 | 35 | 33 | B1 1 B2 1 |
+| C2U17 | 35 | 35 | - |
+| C2U18 | 35 | 33 | B2 2 |
+| C2U19 | 35 | 34 | B2 1 |
+| C2U20 | 35 | 34 | B2 1 |
+| C2U21 | 35 | 30 | A2 1 B1 2 B2 2 |
+| C2U22 | 35 | 33 | B1 1 B2 1 |
+| C2U23 | 35 | 34 | B2 1 |
+| C2U24 | 35 | 34 | B2 1 |
+| all 24 units | 840 | 551 | 289 listed |
+
+**What the shape says.** Units 1 to 14 hold between 9 and 21 above-B2 cards out of 35; units 15 to 24
+hold between 30 and 35, and unit 17 is 35 of 35. The early units lean on words CEFR-J places at A2 and
+B1, and the late units do not. That is consistent with what the read found: the early units were built
+while the level's word policy was still being worked out, and the late ones after it settled.
+
+**The rule the re-base keeps.** The band is recorded, never applied. No card changes unit and no gloss
+is re-opened by a band decision, because the label follows the card and never the reverse. Every
+affected unit's report states its own above-B2 count and none of them claims zero. The re-base also
+introduces no new instance of the read's class 3, a noun gloss on a verb card: `tests/verb_gloss_test.py`
+runs over every level, so a relabelled card that carried one would fail the gate.
