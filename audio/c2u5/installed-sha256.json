@@ -735,11 +735,11 @@
   "text": "the word is fluid"
  },
  "C2U5S-1-sentence.mp3": {
-  "bytes": 62737,
-  "key": "d6427a571d9fde4a635adb728a33fc04",
-  "sha256": "151cad6c3151cf901c873f5a765dbab5c4d569298c7781f8bdc18e3f39d29291",
+  "bytes": 63573,
+  "key": "dfe4e1b850e2d35c3e3c93b5d61e6e49",
+  "sha256": "972fe695c5430f6bd44db70c53a1f2aa11ca542030c5e17e7667cbb8475f6d8b",
   "slot": "sentence",
-  "text": "The thing in the corridor is an entity the form has no box for."
+  "text": "The body is one entity on paper and three offices in practice."
  },
  "C2U5S-10-sentence.mp3": {
   "bytes": 46855,
@@ -777,25 +777,25 @@
   "text": "Charitable status is one facet, and it is the one the brochure prints."
  },
  "C2U5S-15-sentence.mp3": {
-  "bytes": 43511,
-  "key": "4423092e47897aa7acf1712639c8134b",
-  "sha256": "ca1e567f67e7369e8f644009be821d6aab8deafbb214c76c5d8a974d81c9387b",
+  "bytes": 64409,
+  "key": "c261bec71b9774e65819aa40ceba7511",
+  "sha256": "61858802b4ff1a3d77aa19334386fc94d43887ba96d31748cc331607bf7c1475",
   "slot": "sentence",
-  "text": "It is a bridge, as it were, between two rooms."
+  "text": "The board is a rubber stamp, as it were, for decisions taken above it."
  },
  "C2U5S-16-sentence.mp3": {
-  "bytes": 46019,
-  "key": "c8e8615d4518dce9dc592531bf058dc8",
-  "sha256": "4c1aaf752885da28e7e1229009c48b941bd4d779c75dcad85181abfd31953b71",
+  "bytes": 63991,
+  "key": "f08c0775782361360c838dd053832ed6",
+  "sha256": "012f11b896326928e9c94d412f0411956f821917106639f478bb6ff82a93ebe5",
   "slot": "sentence",
-  "text": "It has no engine, so to speak, and it still moves."
+  "text": "The office has no power to refuse, so to speak, and it refuses."
  },
  "C2U5S-17-sentence.mp3": {
-  "bytes": 40168,
-  "key": "04f65133274700ec3f5e1fb123b8e2ad",
-  "sha256": "c80335959aaf383f0e2955f911a451d4c2e0e423ba45e47c9f0d847dc1ca71a8",
+  "bytes": 55214,
+  "key": "4010562e163a6a77ceae0d67d6c01c1c",
+  "sha256": "a68ba7534352600425093f6bdeae9347bc9246d5ac799939bd340a3ad828fdb9",
   "slot": "sentence",
-  "text": "Whether it counts as a tool is a grey area."
+  "text": "Whether the office counts as a public body is a grey area."
  },
  "C2U5S-18-sentence.mp3": {
   "bytes": 44347,
@@ -805,18 +805,18 @@
   "text": "What the form asks about is the tip of the iceberg."
  },
  "C2U5S-19-sentence.mp3": {
-  "bytes": 42257,
-  "key": "17b8c269aa945738adb1fe6da5dfd2e4",
-  "sha256": "c7ba3abe51c8ca7ebb481119a1b3783d0ac4790c6d7138a71180d6f2c7049e9e",
+  "bytes": 62319,
+  "key": "dc016aa2ff6d9d0b800bda93766d91fa",
+  "sha256": "baad4418a704aa00d5313146079c43fa95d00744c93c62c017f6129306f0b51d",
   "slot": "sentence",
-  "text": "It comes across as a toy until you use it."
+  "text": "The foundation comes across as a charity until you read its filings."
  },
  "C2U5S-2-sentence.mp3": {
-  "bytes": 43093,
-  "key": "e2f73b4d5eb61e55d646c854b0c0fcee",
-  "sha256": "d6f6dc8fe5cc3514888501b4692c4fdb1ad998b12deaf7132cd61559a0404674",
+  "bytes": 58140,
+  "key": "1639b64c803018b5561c3eed3b12f532",
+  "sha256": "d7625a33726c289c3f5dd575c522a66e01f0a664d3e43b98ea7b4d63ab53d175",
   "slot": "sentence",
-  "text": "The texture tells you more about it than the colour does."
+  "text": "The texture of the minutes is formal and what they record is not."
  },
  "C2U5S-20-sentence.mp3": {
   "bytes": 40168,
@@ -826,11 +826,11 @@
   "text": "The description amounts to a list of what it does."
  },
  "C2U5S-21-sentence.mp3": {
-  "bytes": 41422,
-  "key": "68d0ce200e97549247312119be2a091e",
-  "sha256": "5c3e7c7cd2186edab96cdcce5171e49ebd4973eec7797dc590b01662c38ec9d5",
+  "bytes": 47691,
+  "key": "dfdde436be1dc83a434d1fc436815737",
+  "sha256": "47f8c67e2bab9549c4472d0b7483abcbe0c60cbab61e72b94ba457fbcd42bd44",
   "slot": "sentence",
-  "text": "The parts add up to something nobody has named."
+  "text": "The clauses add up to a body that answers to nobody."
  },
  "C2U5S-22-sentence.mp3": {
   "bytes": 41422,
@@ -854,11 +854,11 @@
   "text": "This is the realm of the people who build it."
  },
  "C2U5S-25-sentence.mp3": {
-  "bytes": 37660,
-  "key": "ef634ac14abd74cb7ba150e29a480a10",
-  "sha256": "95af8f9b69fe68b56dafa911f68c9740cfb34cb3040fe916c94437f0c664c1ac",
+  "bytes": 51035,
+  "key": "49336bd96cb8a2c5b096b1f9f3c515c4",
+  "sha256": "6aa7e8d7203d09a884321ef227dd094b98c99fb7c6cd62a87e43ab3febc96e0d",
   "slot": "sentence",
-  "text": "A sketch is enough when the thing has no name."
+  "text": "A sketch of the structure is enough when the function is plain."
  },
  "C2U5S-26-sentence.mp3": {
   "bytes": 42257,
@@ -868,18 +868,18 @@
   "text": "Against that backdrop the description makes sense."
  },
  "C2U5S-27-sentence.mp3": {
-  "bytes": 43093,
-  "key": "d5c5a5a9e9ff106aaa2421277afe33e7",
-  "sha256": "9737b1621583bcdbee155c1fa6f56a413407e8c8713566ae60754c015bb6e98b",
+  "bytes": 60648,
+  "key": "e17201fd6930455b566951f39543e263",
+  "sha256": "f4c4f77d0cdda4f97273bbd9696ea34901b6ba8a0544b9b68ff07a0026be7e88",
   "slot": "sentence",
-  "text": "The layout tells you how it is meant to be used."
+  "text": "The layout of the report tells you what the body wants read first."
  },
  "C2U5S-28-sentence.mp3": {
-  "bytes": 39750,
-  "key": "0b72a904d09b752d78faa3d6ed094460",
-  "sha256": "87788d9cd130d344ad70b06006d6b21447d41c6a030738699abf5a72201df269",
+  "bytes": 74858,
+  "key": "f49868ae3bd2c37ea32311f503043061",
+  "sha256": "3ec2faad37221783f7b4602dc7503f6ece5efb6d94ac17dd5ae974f5b73816fc",
   "slot": "sentence",
-  "text": "It is situated between the door and the desk."
+  "text": "The office is situated between the ministry that funds it and the board that names it."
  },
  "C2U5S-29-sentence.mp3": {
   "bytes": 58558,
@@ -966,17 +966,17 @@
   "text": "The review was a pretext: the decision had been taken in March."
  },
  "C2U5S-8-sentence.mp3": {
-  "bytes": 56050,
-  "key": "2926433e3184dc8bd560b1d0a53f4313",
-  "sha256": "2b45a5f3075f779a45579b2bc2455206900c79460d9b8fbe37a7e40165c3d306",
+  "bytes": 68171,
+  "key": "3f2548f3963cbfe1d41e13f68d998995",
+  "sha256": "eda62f7ebaf285697bcb32038b3560f3df0173a29f3a7baf7284b930cef247ca",
   "slot": "sentence",
-  "text": "It is a hybrid of a tool and a toy, and it works as neither."
+  "text": "The office is a hybrid of a regulator and a lobby, and it acts as neither."
  },
  "C2U5S-9-sentence.mp3": {
-  "bytes": 48527,
-  "key": "02e5adb4ee76701ad07b6b5d313fe3c9",
-  "sha256": "fae9c668a78ca540ad9048802a0225af20fea25c66cdc248839f6838175b8979",
+  "bytes": 63573,
+  "key": "dd544c61ef156568275e68ec72af5629",
+  "sha256": "5e350e7a941ab66e27438d8b70cd867f182fda97def9336501a798f1056843b4",
   "slot": "sentence",
-  "text": "The thing is fluid: it takes the shape of what holds it."
+  "text": "The remit is fluid: it grows with each request the office accepts."
  }
 }

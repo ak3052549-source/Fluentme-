@@ -7,8 +7,8 @@ export const C2U5 = [
         "ar": "الكائن القائم بذاته",
         "pos": "اسم",
         "sense": "something that exists as one thing, even when you cannot name it",
-        "ex_en": "The thing in the corridor is an entity the form has no box for.",
-        "ex_ar": "الشيء في الممر كائن قائم بذاته لا خانة له في النموذج.",
+        "ex_en": "The body is one entity on paper and three offices in practice.",
+        "ex_ar": "الهيئة كائن واحد على الورق وثلاثة مكاتب في العمل.",
         "section": "C2U5S1",
         "src": "c2-editorial"
     },
@@ -19,8 +19,8 @@ export const C2U5 = [
         "ar": "الملمس",
         "pos": "اسم",
         "sense": "how a surface feels, which tells you what it is made of",
-        "ex_en": "The texture tells you more about it than the colour does.",
-        "ex_ar": "الملمس يقول عنه أكثر مما يقول اللون.",
+        "ex_en": "The texture of the minutes is formal and what they record is not.",
+        "ex_ar": "ملمس المحضر رسمي، وما يسجّله ليس كذلك.",
         "section": "C2U5S1",
         "src": "c2-editorial"
     },
@@ -91,8 +91,8 @@ export const C2U5 = [
         "ar": "هجين",
         "pos": "صفة",
         "sense": "made of two things that are usually separate",
-        "ex_en": "It is a hybrid of a tool and a toy, and it works as neither.",
-        "ex_ar": "هو هجين من أداة ولعبة، ولا يعمل كواحد منهما.",
+        "ex_en": "The office is a hybrid of a regulator and a lobby, and it acts as neither.",
+        "ex_ar": "المكتب هجين من جهاز تنظيمي ولوبي، وهو لا يعمل كأيّ منهما.",
         "section": "C2U5S2",
         "src": "c2-editorial"
     },
@@ -103,8 +103,8 @@ export const C2U5 = [
         "ar": "سائل متغيّر",
         "pos": "صفة",
         "sense": "changing shape easily and not settling into one form",
-        "ex_en": "The thing is fluid: it takes the shape of what holds it.",
-        "ex_ar": "الشيء سائل متغيّر: يأخذ شكل ما يحتويه.",
+        "ex_en": "The remit is fluid: it grows with each request the office accepts.",
+        "ex_ar": "الاختصاص سائل متغيّر: يتّسع مع كل طلب يقبله المكتب.",
         "section": "C2U5S2",
         "src": "c2-editorial"
     },
@@ -163,8 +163,8 @@ export const C2U5 = [
         "ar": "إن جاز التعبير",
         "pos": "تعبير",
         "sense": "said to mark words you are using loosely and know it",
-        "ex_en": "It is a bridge, as it were, between two rooms.",
-        "ex_ar": "هو جسر، إن جاز التعبير، بين غرفتين.",
+        "ex_en": "The board is a rubber stamp, as it were, for decisions taken above it.",
+        "ex_ar": "المجلس خاتم مطاطي، إن جاز التعبير، لقرارات تُتخذ فوقه.",
         "section": "C2U5S3",
         "src": "c2-editorial"
     },
@@ -175,8 +175,8 @@ export const C2U5 = [
         "ar": "إن صحّ القول",
         "pos": "تعبير",
         "sense": "said to mark a comparison you do not mean literally",
-        "ex_en": "It has no engine, so to speak, and it still moves.",
-        "ex_ar": "لا محرّك له، إن صحّ القول، وهو يتحرّك.",
+        "ex_en": "The office has no power to refuse, so to speak, and it refuses.",
+        "ex_ar": "المكتب لا يملك سلطة الرفض، إن صحّ القول، وهو يرفض.",
         "section": "C2U5S3",
         "src": "c2-editorial"
     },
@@ -187,8 +187,8 @@ export const C2U5 = [
         "ar": "منطقة رمادية",
         "pos": "تعبير",
         "sense": "a case the rules do not clearly allow or forbid",
-        "ex_en": "Whether it counts as a tool is a grey area.",
-        "ex_ar": "هل يُعدّ أداة أمر يقع في منطقة رمادية.",
+        "ex_en": "Whether the office counts as a public body is a grey area.",
+        "ex_ar": "ما إذا كان المكتب يُعدّ هيئة عامة منطقة رمادية.",
         "section": "C2U5S3",
         "src": "c2-editorial"
     },
@@ -211,8 +211,8 @@ export const C2U5 = [
         "ar": "ينطبع عند الناس بأنه",
         "pos": "فعل مركب",
         "sense": "to give a certain impression to the people meeting it",
-        "ex_en": "It comes across as a toy until you use it.",
-        "ex_ar": "ينطبع عند الناس بأنه لعبة حتى تستخدمه.",
+        "ex_en": "The foundation comes across as a charity until you read its filings.",
+        "ex_ar": "المؤسسة تنطبع عند الناس بأنها خيرية حتى تقرأ إقراراتها.",
         "section": "C2U5S3",
         "src": "c2-editorial"
     },
@@ -235,8 +235,8 @@ export const C2U5 = [
         "ar": "يؤول في مجموعه إلى",
         "pos": "فعل مركب",
         "sense": "to reach a total, said of parts that only make sense together",
-        "ex_en": "The parts add up to something nobody has named.",
-        "ex_ar": "الأجزاء تؤول في مجموعها إلى شيء لم يسمّه أحد.",
+        "ex_en": "The clauses add up to a body that answers to nobody.",
+        "ex_ar": "البنود تنتهي في المحصلة إلى هيئة لا تجيب لأحد.",
         "section": "C2U5S3",
         "src": "c2-editorial"
     },
@@ -283,8 +283,8 @@ export const C2U5 = [
         "ar": "رسم أولي",
         "pos": "اسم",
         "sense": "a first drawing or account, rough on purpose",
-        "ex_en": "A sketch is enough when the thing has no name.",
-        "ex_ar": "الرسم الأولي يكفي حين لا اسم للشيء.",
+        "ex_en": "A sketch of the structure is enough when the function is plain.",
+        "ex_ar": "رسم سريع للبنية يكفي حين تكون الوظيفة بيّنة.",
         "section": "C2U5S4",
         "src": "c2-editorial"
     },
@@ -307,8 +307,8 @@ export const C2U5 = [
         "ar": "التوزيع المكاني",
         "pos": "اسم",
         "sense": "the way things are placed in a space",
-        "ex_en": "The layout tells you how it is meant to be used.",
-        "ex_ar": "التوزيع المكاني يقول كيف يُقصد استخدامه.",
+        "ex_en": "The layout of the report tells you what the body wants read first.",
+        "ex_ar": "التوزيع المكاني للتقرير يدلّك على ما تريد الهيئة أن يُقرأ أولًا.",
         "section": "C2U5S4",
         "src": "c2-editorial"
     },
@@ -319,8 +319,8 @@ export const C2U5 = [
         "ar": "واقع في",
         "pos": "صفة",
         "sense": "placed in a particular spot, and understood from it",
-        "ex_en": "It is situated between the door and the desk.",
-        "ex_ar": "هو واقع بين الباب والمكتب.",
+        "ex_en": "The office is situated between the ministry that funds it and the board that names it.",
+        "ex_ar": "المكتب يقع بين الوزارة التي تموّله والمجلس الذي يسمّيه.",
         "section": "C2U5S4",
         "src": "c2-editorial"
     },
@@ -494,66 +494,66 @@ export const C2U5_UNIT = {
 };
 
 export const C2U5_PATTERNS = [
-{
+    {
         "id": "C2U5-P1",
         "unit": "C2U5",
         "frame": "in the absence of + noun",
         "title_ar": "الوصف بما ليس فيه: in the absence of",
-        "en": "In the absence of a name, the description has to carry the whole thing.",
-        "ar": "في غياب اسم، على الوصف أن يحمل الشيء كله.",
+        "en": "In the absence of a name, the body is described by what it does.",
+        "ar": "في غياب اسم، تُوصف الهيئة بما تفعله.",
         "when_ar": "in the absence of + اسم تعني: في غياب ذلك الشيء، وبما أنه غير موجود. تأخذ اسمًا أو اسمًا فعليًّا، ولا تأخذ جملة، وتفيد الشرط الذي يفسّر ما حدث لا سببه المباشر.",
-        "examples":     [
-        {
-            "en": "In the absence of any category, every form refuses it.",
-            "ok": true
-        },
-        {
-            "en": "In the absence of a name, people describe what it does.",
-            "ok": true
-        },
-        {
-            "en": "In the absence of the manual, the layout is the only guide.",
-            "ok": true
-        },
-        {
-            "en": "In the absence of it has a name, people describe what it does.",
-            "ok": false
-        },
-        {
-            "en": "In the absence because there is no name, people describe it.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "In the absence of any register, the office answers to nobody.",
+                "ok": true
+            },
+            {
+                "en": "In the absence of a written remit, the practice becomes the remit.",
+                "ok": true
+            },
+            {
+                "en": "In the absence of minutes, the description rests on memory.",
+                "ok": true
+            },
+            {
+                "en": "In the absence of the body is named, people describe what it does.",
+                "ok": false
+            },
+            {
+                "en": "In the absence because there is no remit, the practice decides.",
+                "ok": false
+            }
+        ]
     },
-{
+    {
         "id": "C2U5-P2",
         "unit": "C2U5",
         "frame": "as distinct from + noun",
         "title_ar": "الفصل بين ما يشتبه: as distinct from",
-        "en": "It is a tool, as distinct from a toy that happens to be useful.",
-        "ar": "هو أداة، بوصفه مختلفًا عن لعبة تصادف أنها نافعة.",
+        "en": "It is a regulator, as distinct from a body that only reviews.",
+        "ar": "هو جهاز تنظيمي، بوصفه مختلفًا عن هيئة تراجع فقط.",
         "when_ar": "as distinct from + اسم تعني: متميّزًا عن ذلك الشيء الذي قد يُخلط به. تأخذ اسمًا أو اسمًا فعليًّا، ولا تأخذ جملة، وتفيد الفصل بين شيئين متشابهين لا النفي.",
-        "examples":     [
-        {
-            "en": "The description is of what it does, as distinct from what it looks like.",
-            "ok": true
-        },
-        {
-            "en": "It is a queue, as distinct from a delay that happens once.",
-            "ok": true
-        },
-        {
-            "en": "The question is about the entity, as distinct from the name it is given.",
-            "ok": true
-        },
-        {
-            "en": "It is a tool, as distinct from it is a toy.",
-            "ok": false
-        },
-        {
-            "en": "It is a tool, as distinct of a toy.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "The description is of what it does, as distinct from what it is called.",
+                "ok": true
+            },
+            {
+                "en": "The office is a board, as distinct from a committee that only advises.",
+                "ok": true
+            },
+            {
+                "en": "The question is about the function, as distinct from the name it is given.",
+                "ok": true
+            },
+            {
+                "en": "It is a regulator, as distinct from it is a review body.",
+                "ok": false
+            },
+            {
+                "en": "It is a regulator, as distinct of a review body.",
+                "ok": false
+            }
+        ]
     }
 ];

@@ -125,3 +125,34 @@ and every unit that loses cards is one that loses them for a stated reason. The 
 removals (4, 5, 6) are the ones whose unfillable slots are all of the fourth kind, which is the re-topicking
 still to come.
 
+## Register across the rebuilt units
+
+Agreed on 20 December 2026, after unit 7's shape was approved. The pool is argument, ethics and
+institutions, so eleven units rebuilt one at a time can drift into eleven versions of the same abstract
+argumentative register: every unit individually correct and the level monotonous. The register is
+therefore tracked here as a level property, one line per rebuilt unit, naming the kind of reasoning the
+unit asks the learner to do.
+
+| unit | kind of reasoning | register |
+|---|---|---|
+| 1 | analytic: what a claim rests on, what it entails, what it begs | philosophical, argumentative |
+| 2 | moral: what a person owes after harm, and what an excuse buys | ethical, personal |
+| 3 | textual: what a passage says, implies and leaves out | interpretive, close-reading |
+| 5 | institutional: what a body is called against what it does | formal, procedural |
+| 7 | evidential: what a record supports against what a reader supplies | formal, forensic |
+
+Units 5 and 7 are the closest pair in the level: both are formal inference over a body of evidence. They
+stay apart because unit 5 asks what a body is, and unit 7 asks how far a record reaches.
+
+Proposed for the units still to be re-topicked, to be confirmed by a pool probe before each is built:
+
+- unit 4, contractual: what was agreed against what was performed.
+- unit 8, statistical: what a sample supports and what it cannot.
+- unit 12, linguistic: definition, stipulation and the difference between them.
+- unit 13, historical: what a source can bear and what it is made to bear.
+- unit 14, procedural: what a process requires and what it merely permits.
+
+Where the pool cannot carry one of these, the map says so here rather than the unit being forced into the
+nearest register. The statistical register is the one to watch: the pool's words for quantity and evidence
+(corroborate, discrepancy, presumption) lean forensic rather than numerical, and unit 8 may have to be
+built as evidence-weighing rather than statistics.
