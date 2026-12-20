@@ -173,3 +173,9 @@ c2u21	D378.20	arabic gender	the mourner is المشيّع, masculine, and the ne
 c2u21	D380.13	arabic reverses the comparison	a man of fifty is not an orphan became الطفل الذي مات أبواه ليس رجلًا في الخمسين, which says a child is not a man of fifty; now the man of fifty is not the orphan	fixed
 c2u21	exam items 6-10	exam key repeats the box	three grammar keys are C2G21's own form lines and two pattern keys are C2U21-P1 and P2's examples, both classes already in their backlogs	recorded
 c2u21	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D378-D380 with Arabic, 13 exam items with keys and reasons	read
+c2u22	C2U22-6	gloss is a noun for a verb	ask back was glossed إرجاع السؤال إلى سائله and the example was nominal: كان إرجاع السؤال... The gloss is now يقلب السؤال على سائله, and يردّ was tried first and pay back (C2U14-34) owns it	fixed
+c2u22	C2U22-19	gloss is a noun for a verb	quibble was glossed مراوغة في لفظ and the example nominal; now يتذرّع بلفظ ليصرف المضمون. يراوغ was tried and equivocate (C2U15-8) owns it, يعلق and hook (C1U31-20) own the next	fixed
+c2u22	C2U22-21	gloss is a noun for a verb	come back with was glossed مبادرة بالجواب في الحال and the example nominal; now يبادر بالجواب في الحال	fixed
+c2u22	C2U22-25	gloss is a noun for a verb	expose was glossed إظهار ما كانت الحجة تفعله and the example nominal; now يُبرز ما كانت الحجة تفعله. يُظهر was tried and appear (C2U7-14) owns it, يكشف and disclose (C1U4-7) own the next	fixed
+c2u22	C2U22-29	gloss is a noun for a verb	reframe was glossed صياغة الوقائع نفسها في سؤال آخر and the example nominal; now يغيّر السؤال والوقائع نفسها. يصوغ was tried and formulate (C1U3-3) owns it	fixed
+c2u22	card pass	read	35 cards with glosses and both examples and both pattern boxes; the dialogue, grammar and exam pass follows in its own commit	read
