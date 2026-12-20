@@ -1,0 +1,21 @@
+unit	where	kind	finding	status
+c2u1	C2U1-10	gloss sense	imply glossed يستلزم, which is entail, against its own sense line "to suggest something without saying it"; gloss now يضمر, example and D318.16 moved with it	fixed in the unit-1 read commit
+c2u1	C2U1-26	gloss sense	come down to glossed يرجع إلى (is attributable to) against a sense of "to have as its real subject"; now مآله إلى, D319.18 moved with it; the first replacement يتلخص في was refused by gloss_unique_test because boil down to carries it	fixed in the unit-1 read commit
+c2u1	C2U1-1	arabic example	example read المجرد ادعاء ليس دليلًا, making مجرد a noun and saying "the abstract is a claim"; now مجرد ادعاء ليس دليلًا	fixed in the unit-1 read commit
+c2u1	C2U1-5	arabic example	example added a page the English does not have and turned studies into sources; now تورد ثلاث دراسات ولا تقتبس أيًّا منها	fixed in the unit-1 read commit
+c2u1	C2U1-14	arabic calque	example was إلى المدى الذي كانت فيه العينة عشوائية; now تصحّ الدعوى بقدر مدى عشوائية العينة	fixed in the unit-1 read commit
+c2u1	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D318-D320 with Arabic, 13 exam items with keys: no other finding	read, no other finding
+c2u2	C2U2-3	arabic grammar	example reads تحوّل النقاش إلى شرس, where إلى takes a noun and شرس is an adjective; needs a noun or a predicate form	open
+c2u2	C2U2-7	arabic grammar	example reads قد يُنزل الضرر تأخير يوم واحد, with the subject after the object; the natural order is قد يُنزل تأخيرُ يومٍ واحد ضررًا أكبر	open
+c2u2	C2U2-17	arabic grammar	example reads أرادت أن يجبر الضرر, which makes the repairing someone else's act; she is the one who makes amends	open
+c2u2	C2U2-27	arabic agreement	example reads بقي متأثّر بما جرى أسبوعًا for "She was upset", masculine verb and adjective for a woman	open
+c2u2	C2U2-31	arabic grammar	example reads كان بريء من الذنب, with بريء in the nominative after كان	open
+c2u2	C2U2-18	arabic example	example reads قرّر أن يعترف بكل شيء يوم الجمعة, وكان الملف مفتوحًا أصلًا: the English says he would not come clean until the file was already open, and the Arabic says he decided to on Friday	open
+c2u2	C2U2-19	arabic example	example adds بهذا اللقاء القصير and loses "at least at work"	open
+c2u2	C2U2-21	arabic example	example reads لن يمحو أثر زلّته في هذه المدينة, adding a city the English does not have and dropping the wrong figures	open
+c2u2	C2U2-22	arabic example	example turns "He came to apologize to her, not to the room" into a general statement about whoever apologizes, and loses "the difference showed"	open
+c2u2	C2U2-26	arabic example	example turns "I appreciate what the week cost you" into a general statement, losing the first person	open
+c2u2	C2U2-34	arabic example	example reads ما فُعل مرتين بلا سبب شرّ متعمّد, dropping "they called it" and adding a reason the English does not give	open
+c2u2	C2U2-35	arabic example	example says التقرير for "The note"	open
+c2u2	C2U2-P2 / C2U23-P2	pattern duplicate	to the extent that is the second pattern box of unit 2 and the second of unit 23; unit 23's plan presents it as one of its own two boxes	open, for main
+c2u2	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D321-D323 with Arabic, 13 exam items with keys: the exam keys, reasons against the dialogue lines and the grammar box all stood; findings above only	read, no other finding

@@ -32,7 +32,7 @@ export const C2U2 = [
         "pos": "صفة",
         "sense": "cruel and meant to hurt, done with heat rather than coldness",
         "ex_en": "The exchange turned vicious within a minute and neither side stepped back.",
-        "ex_ar": "تحوّل النقاش إلى شرس في دقيقة ولم يتراجع أي من الطرفين.",
+        "ex_ar": "تحوّل النقاش إلى تبادل شرس في دقيقة ولم يتراجع أي من الطرفين.",
         "section": "C2U2S1",
         "src": "c2-editorial"
     },
@@ -80,7 +80,7 @@ export const C2U2 = [
         "pos": "فعل",
         "sense": "to make someone suffer something as a result of what you did",
         "ex_en": "A delay of one day can inflict more damage than the error itself.",
-        "ex_ar": "قد يُنزل الضرر تأخير يوم واحد أكثر من الخطأ نفسه.",
+        "ex_ar": "قد يُنزل تأخيرُ يومٍ واحد ضررًا أكبر من الخطأ نفسه.",
         "section": "C2U2S1",
         "src": "c2-editorial"
     },
@@ -200,7 +200,7 @@ export const C2U2 = [
         "pos": "تعبير",
         "sense": "to do something that repairs what your fault cost the other person",
         "ex_en": "She wanted to make amends before anyone asked her to.",
-        "ex_ar": "أرادت أن يجبر الضرر قبل أن يُطلب منها.",
+        "ex_ar": "أرادت أن تجبر الضرر قبل أن يُطلب منها.",
         "section": "C2U2S3",
         "src": "c2-editorial"
     },
@@ -212,7 +212,7 @@ export const C2U2 = [
         "pos": "تعبير",
         "sense": "to tell the whole of it at last, without being asked",
         "ex_en": "He would not come clean until the file was already open.",
-        "ex_ar": "قرّر أن يعترف بكل شيء يوم الجمعة، وكان الملف مفتوحًا أصلًا.",
+        "ex_ar": "لم يكن ليعترف بكل شيء حتى كان الملف مفتوحًا أصلًا.",
         "section": "C2U2S3",
         "src": "c2-editorial"
     },
@@ -224,7 +224,7 @@ export const C2U2 = [
         "pos": "فعل مركب",
         "sense": "to end a quarrel well enough to work together again",
         "ex_en": "They patched up what the argument had broken, at least at work.",
-        "ex_ar": "نجحا في أن يُصلح ما بينهما بهذا اللقاء القصير.",
+        "ex_ar": "نجحا في أن يُصلح ما بينهما، في العمل على الأقل.",
         "section": "C2U2S3",
         "src": "c2-editorial"
     },
@@ -248,7 +248,7 @@ export const C2U2 = [
         "pos": "فعل مركب",
         "sense": "to be forgiven for a fault by time and conduct, not by argument",
         "ex_en": "He said he would never live down the week the figures were wrong.",
-        "ex_ar": "قال إنه لن يمحو أثر زلّته في هذه المدينة.",
+        "ex_ar": "قال إنه لن يمحو أثر زلّته في الأسبوع الذي كانت فيه الأرقام خاطئة.",
         "section": "C2U2S3",
         "src": "c2-editorial"
     },
@@ -260,7 +260,7 @@ export const C2U2 = [
         "pos": "فعل",
         "sense": "to say you are sorry to the person, not about the thing in general",
         "ex_en": "He came to apologize to her, not to the room, and the difference showed.",
-        "ex_ar": "من يعتذر لها لا للقاعة يعرف الفرق.",
+        "ex_ar": "جاء ليعتذر لها لا للقاعة، وظهر الفرق.",
         "section": "C2U2S4",
         "src": "c2-editorial"
     },
@@ -308,7 +308,7 @@ export const C2U2 = [
         "pos": "فعل",
         "sense": "to understand what something cost the person who gave it",
         "ex_en": "I appreciate what the week cost you, and I am not asking for another.",
-        "ex_ar": "من يُدرك قيمة ما كلّفك الأسبوع لا يطلب المزيد.",
+        "ex_ar": "أُدرك قيمة ما كلّفك الأسبوع، ولن أطلب أسبوعًا آخر.",
         "section": "C2U2S4",
         "src": "c2-editorial"
     },
@@ -320,7 +320,7 @@ export const C2U2 = [
         "pos": "صفة",
         "sense": "made unhappy by something done, and not yet over it",
         "ex_en": "She was upset for a week and said so only once.",
-        "ex_ar": "بقي متأثّر بما جرى أسبوعًا ولم يقلها إلا مرة.",
+        "ex_ar": "بقيت متأثّرة بما جرى أسبوعًا ولم تقلها إلا مرة.",
         "section": "C2U2S4",
         "src": "c2-editorial"
     },
@@ -368,7 +368,7 @@ export const C2U2 = [
         "pos": "صفة",
         "sense": "not having done the thing, said of a person and not of an act",
         "ex_en": "The man was innocent of the leak and had said so for a year.",
-        "ex_ar": "كان بريء من الذنب في التسريب وقالها سنة.",
+        "ex_ar": "كان بريئًا من الذنب في التسريب وقالها سنة.",
         "section": "C2U2S5",
         "src": "c2-editorial"
     },
@@ -404,7 +404,7 @@ export const C2U2 = [
         "pos": "اسم",
         "sense": "wrong done on purpose, named as wrong and not only as costly",
         "ex_en": "They called it evil because it was done twice.",
-        "ex_ar": "ما فُعل مرتين بلا سبب شرّ متعمّد.",
+        "ex_ar": "سمّوه شرًّا متعمّدًا لأنه فُعل مرتين.",
         "section": "C2U2S5",
         "src": "c2-editorial"
     },
@@ -416,7 +416,7 @@ export const C2U2 = [
         "pos": "صفة",
         "sense": "saying what you know is not so, in a way that misleads the person trusting you",
         "ex_en": "The note was dishonest in one line and careful everywhere else.",
-        "ex_ar": "كان التقرير غير صادق في سطر واحد ودقيقًا في ما سواه.",
+        "ex_ar": "كانت المذكرة غير صادقة في سطر واحد ودقيقة في ما سواه.",
         "section": "C2U2S5",
         "src": "c2-editorial"
     }
