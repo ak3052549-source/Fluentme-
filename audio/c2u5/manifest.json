@@ -31,73 +31,73 @@
         },
         {
             "file": "public/wordaudio/C2U5-3-natural.mp3",
-            "text": "shape",
+            "text": "silhouette",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ʃˈeɪp"
+            "phonemes": "sˌɪlʊwˈɛt"
         },
         {
             "file": "public/wordaudio/C2U5-3-slow.mp3",
-            "text": "shape",
+            "text": "silhouette",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ʃˈeɪp"
+            "phonemes": "sˌɪlʊwˈɛt"
         },
         {
             "file": "public/wordaudio/C2U5-4-natural.mp3",
-            "text": "surface",
+            "text": "veneer",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈɜːfɪs"
+            "phonemes": "vɛnˈɪɹ"
         },
         {
             "file": "public/wordaudio/C2U5-4-slow.mp3",
-            "text": "surface",
+            "text": "veneer",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈɜːfɪs"
+            "phonemes": "vɛnˈɪɹ"
         },
         {
             "file": "public/wordaudio/C2U5-5-natural.mp3",
-            "text": "layer",
+            "text": "stratum",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "lˈeɪɚ"
+            "phonemes": "stɹˈɑːɾəm"
         },
         {
             "file": "public/wordaudio/C2U5-5-slow.mp3",
-            "text": "layer",
+            "text": "stratum",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "lˈeɪɚ"
+            "phonemes": "stɹˈɑːɾəm"
         },
         {
             "file": "public/wordaudio/C2U5-6-natural.mp3",
-            "text": "sense",
+            "text": "semblance",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈɛns"
+            "phonemes": "sˈɛmbləns"
         },
         {
             "file": "public/wordaudio/C2U5-6-slow.mp3",
-            "text": "sense",
+            "text": "semblance",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈɛns"
+            "phonemes": "sˈɛmbləns"
         },
         {
             "file": "public/wordaudio/C2U5-7-natural.mp3",
-            "text": "impression",
+            "text": "pretext",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɪmpɹˈɛʃən"
+            "phonemes": "pɹˈiːtɛkst"
         },
         {
             "file": "public/wordaudio/C2U5-7-slow.mp3",
-            "text": "impression",
+            "text": "pretext",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɪmpɹˈɛʃən"
+            "phonemes": "pɹˈiːtɛkst"
         },
         {
             "file": "public/wordaudio/C2U5-8-natural.mp3",
@@ -128,20 +128,6 @@
             "phonemes": "flˈuːɪd"
         },
         {
-            "file": "public/wordaudio/C2U5-10-natural.mp3",
-            "text": "stem",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stˈɛm"
-        },
-        {
-            "file": "public/wordaudio/C2U5-10-slow.mp3",
-            "text": "stem",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stˈɛm"
-        },
-        {
             "file": "public/wordaudio/C2U5-11-natural.mp3",
             "text": "weave",
             "voice": "af_heart",
@@ -157,45 +143,45 @@
         },
         {
             "file": "public/wordaudio/C2U5-12-natural.mp3",
-            "text": "structure",
+            "text": "apparatus",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "stɹˈʌktʃɚ"
+            "phonemes": "ˌæpɚɹˈæɾəs"
         },
         {
             "file": "public/wordaudio/C2U5-12-slow.mp3",
-            "text": "structure",
+            "text": "apparatus",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "stɹˈʌktʃɚ"
+            "phonemes": "ˌæpɚɹˈæɾəs"
         },
         {
             "file": "public/wordaudio/C2U5-13-natural.mp3",
-            "text": "pattern",
+            "text": "hallmark",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈætɚn"
+            "phonemes": "hˈɔːlmɑːɹk"
         },
         {
             "file": "public/wordaudio/C2U5-13-slow.mp3",
-            "text": "pattern",
+            "text": "hallmark",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈætɚn"
+            "phonemes": "hˈɔːlmɑːɹk"
         },
         {
             "file": "public/wordaudio/C2U5-14-natural.mp3",
-            "text": "category",
+            "text": "facet",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈæɾɪɡɚɹi"
+            "phonemes": "fˈæsɪt"
         },
         {
             "file": "public/wordaudio/C2U5-14-slow.mp3",
-            "text": "category",
+            "text": "facet",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈæɾɪɡɚɹi"
+            "phonemes": "fˈæsɪt"
         },
         {
             "file": "public/wordaudio/C2U5-15-natural.mp3",
@@ -311,17 +297,17 @@
         },
         {
             "file": "public/wordaudio/C2U5-23-natural.mp3",
-            "text": "sphere",
+            "text": "remit",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sfˈɪɹ"
+            "phonemes": "ɹˈiːmɪt"
         },
         {
             "file": "public/wordaudio/C2U5-23-slow.mp3",
-            "text": "sphere",
+            "text": "remit",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sfˈɪɹ"
+            "phonemes": "ɹˈiːmɪt"
         },
         {
             "file": "public/wordaudio/C2U5-24-natural.mp3",
@@ -395,73 +381,45 @@
         },
         {
             "file": "public/wordaudio/C2U5-29-natural.mp3",
-            "text": "vein",
+            "text": "mannerism",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "vˈeɪn"
+            "phonemes": "mˈænɚɹˌɪzəm"
         },
         {
             "file": "public/wordaudio/C2U5-29-slow.mp3",
-            "text": "vein",
+            "text": "mannerism",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "vˈeɪn"
+            "phonemes": "mˈænɚɹˌɪzəm"
         },
         {
             "file": "public/wordaudio/C2U5-30-natural.mp3",
-            "text": "manner",
+            "text": "pretence",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "mˈænɚ"
+            "phonemes": "pɹɪtˈɛns"
         },
         {
             "file": "public/wordaudio/C2U5-30-slow.mp3",
-            "text": "manner",
+            "text": "pretence",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "mˈænɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U5-31-natural.mp3",
-            "text": "style",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stˈaɪl"
-        },
-        {
-            "file": "public/wordaudio/C2U5-31-slow.mp3",
-            "text": "style",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stˈaɪl"
+            "phonemes": "pɹɪtˈɛns"
         },
         {
             "file": "public/wordaudio/C2U5-32-natural.mp3",
-            "text": "tone",
+            "text": "timbre",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "tˈoʊn"
+            "phonemes": "tˈæmbɚ"
         },
         {
             "file": "public/wordaudio/C2U5-32-slow.mp3",
-            "text": "tone",
+            "text": "timbre",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "tˈoʊn"
-        },
-        {
-            "file": "public/wordaudio/C2U5-33-natural.mp3",
-            "text": "voice",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "vˈɔɪs"
-        },
-        {
-            "file": "public/wordaudio/C2U5-33-slow.mp3",
-            "text": "voice",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "vˈɔɪs"
+            "phonemes": "tˈæmbɚ"
         },
         {
             "file": "public/wordaudio/C2U5-34-natural.mp3",
@@ -479,17 +437,17 @@
         },
         {
             "file": "public/wordaudio/C2U5-35-natural.mp3",
-            "text": "characteristic",
+            "text": "idiosyncrasy",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˌæɹɪktɚɹˈɪstɪk"
+            "phonemes": "ˈɪdɪˌɑːsɪŋkɹəsi"
         },
         {
             "file": "public/wordaudio/C2U5-35-slow.mp3",
-            "text": "characteristic",
+            "text": "idiosyncrasy",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˌæɹɪktɚɹˈɪstɪk"
+            "phonemes": "ˈɪdɪˌɑːsɪŋkɹəsi"
         }
     ],
     "gloss_clips": [],
@@ -506,27 +464,27 @@
         },
         {
             "file": "public/wordaudio/C2U5S-3-sentence.mp3",
-            "text": "Its shape says nothing about what it is for.",
+            "text": "The silhouette of a regulator and the work of one are not the same thing.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U5S-4-sentence.mp3",
-            "text": "The surface is smooth and the inside is not.",
+            "text": "The veneer of independence is one clause in the founding document.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U5S-5-sentence.mp3",
-            "text": "Each layer does a different job and none of them shows.",
+            "text": "Under the public stratum there is a second one that decides.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U5S-6-sentence.mp3",
-            "text": "The sense you get is of something unfinished.",
+            "text": "The committee keeps up a semblance of oversight while the decisions are made in the corridor.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U5S-7-sentence.mp3",
-            "text": "My impression was of a machine, and it was wrong.",
+            "text": "The review was a pretext: the decision had been taken in March.",
             "voice": "af_heart"
         },
         {
@@ -540,28 +498,23 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U5S-10-sentence.mp3",
-            "text": "The difficulty stems from the fact that it has no name.",
-            "voice": "af_heart"
-        },
-        {
             "file": "public/wordaudio/C2U5S-11-sentence.mp3",
             "text": "They weave the description out of what it does, not what it looks like.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U5S-12-sentence.mp3",
-            "text": "Its structure is what makes the description possible.",
+            "text": "The apparatus does the deciding, and the board does the announcing.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U5S-13-sentence.mp3",
-            "text": "A pattern shows after the third time and not before.",
+            "text": "A board that never records a vote is the hallmark of a body that decides elsewhere.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U5S-14-sentence.mp3",
-            "text": "There is no category for it, so every form refuses it.",
+            "text": "Charitable status is one facet, and it is the one the brochure prints.",
             "voice": "af_heart"
         },
         {
@@ -606,7 +559,7 @@
         },
         {
             "file": "public/wordaudio/C2U5S-23-sentence.mp3",
-            "text": "It belongs to a sphere the form has never heard of.",
+            "text": "Lobbying is outside its remit and inside its practice.",
             "voice": "af_heart"
         },
         {
@@ -636,27 +589,17 @@
         },
         {
             "file": "public/wordaudio/C2U5S-29-sentence.mp3",
-            "text": "The second description is in the same vein as the first.",
+            "text": "Consulting the industry first is a mannerism, not a rule.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U5S-30-sentence.mp3",
-            "text": "The manner of its working is the only description we have.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U5S-31-sentence.mp3",
-            "text": "Its style is older than the room it stands in.",
+            "text": "The consultation was a pretence of asking.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U5S-32-sentence.mp3",
-            "text": "The tone of the note is apologetic and the content is not.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U5S-33-sentence.mp3",
-            "text": "The description has a voice, and it is not the writer's.",
+            "text": "The timbre of the statement is ministerial and the content is commercial.",
             "voice": "af_heart"
         },
         {
@@ -666,7 +609,7 @@
         },
         {
             "file": "public/wordaudio/C2U5S-35-sentence.mp3",
-            "text": "The one characteristic it has is that it waits.",
+            "text": "Refusing to publish the minutes is an idiosyncrasy of this one, not of the kind.",
             "voice": "af_heart"
         }
     ],

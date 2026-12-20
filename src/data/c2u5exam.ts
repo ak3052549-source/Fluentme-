@@ -3,67 +3,67 @@ export const C2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The thing in the corridor is an ___ the form has no box for.",
+        "prompt": "The report describes the body by its ___ and never by its work.",
         "options": [
-            "entity",
-            "layer",
-            "sketch",
-            "vein"
+            "silhouette",
+            "mannerism",
+            "remit",
+            "facet"
         ],
         "answer": 0,
-        "why": "An entity is something that exists as one thing, even when you cannot name it."
+        "why": "A silhouette is what you see of a body before its function is known."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "It is a ___ of a tool and a toy, and it works as neither.",
+        "prompt": "Independence here is a ___: one clause in the founding document.",
         "options": [
-            "hybrid",
-            "texture",
-            "realm",
-            "backdrop"
+            "veneer",
+            "stratum",
+            "timbre",
+            "sketch"
         ],
         "answer": 0,
-        "why": "A hybrid is made of two things that are usually separate."
+        "why": "A veneer is a finish put on to be taken for something."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The difficulty ___ from the fact that it has no name.",
+        "prompt": "The ___ that decides meets before the one that is named.",
         "options": [
-            "stems",
-            "amounts",
-            "adds",
-            "weaves"
+            "stratum",
+            "facet",
+            "backdrop",
+            "texture"
         ],
         "answer": 0,
-        "why": "To stem from is to come from a source, said of a problem or a word."
+        "why": "A stratum is a level of a body, with another beneath it doing the work."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "Whether it counts as a tool is a ___.",
+        "prompt": "The consultation was a ___ of asking: the decision had been taken in March.",
         "options": [
-            "a grey area",
-            "the tip of the iceberg",
-            "a sketch",
-            "a manner"
+            "pretence",
+            "pretext",
+            "mannerism",
+            "remit"
         ],
         "answer": 0,
-        "why": "A grey area is a case the rules do not clearly allow or forbid."
+        "why": "A pretence is the way a body presents what it is doing, kept up for the people watching."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The part that matters is ___ from here.",
+        "prompt": "Lobbying is outside its ___, and it is what the office does all day.",
         "options": [
-            "invisible",
-            "situated",
-            "fluid",
-            "characteristic"
+            "remit",
+            "idiosyncrasy",
+            "hallmark",
+            "semblance"
         ],
         "answer": 0,
-        "why": "Invisible means present and working and impossible to see."
+        "why": "A remit is the area a body is officially responsible for, which it may exceed without breaking a rule."
     },
     {
         "kind": "grammar",
@@ -130,7 +130,7 @@ export const C2U5_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the speaker say the thing does?",
+        "prompt": "In Listening 1, what does the speaker say the body does?",
         "options": [
             "It waits.",
             "It moves.",
@@ -138,7 +138,7 @@ export const C2U5_EXAM = [
             "It counts."
         ],
         "answer": 0,
-        "why": "\"I have looked. It waits, and that is all it does.\""
+        "why": "\"So the description amounts to this: a body that approves what it exists to check.\""
     },
     {
         "kind": "listen",
@@ -151,7 +151,7 @@ export const C2U5_EXAM = [
             "A promise."
         ],
         "answer": 0,
-        "why": "\"It comes across as a service, as it were, and it is not one.\""
+        "why": "\"The office, and it comes across as a secretariat.\""
     },
     {
         "kind": "listen",
@@ -164,6 +164,6 @@ export const C2U5_EXAM = [
             "It costs too much."
         ],
         "answer": 0,
-        "why": "\"The name describes the tip of the iceberg and leaves out what it does.\""
+        "why": "\"Then the description is the tip of the iceberg and the schedule is under it.\""
     }
 ];

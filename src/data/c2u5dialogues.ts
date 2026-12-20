@@ -2,219 +2,219 @@
 export const C2U5_DIALOGUES = [
     {
         "id": "D330",
-        "title_ar": "شيء بلا اسم",
-        "title_en": "A thing with no name",
-        "scene_ar": "مصمّمة ومهندس يحاولان وصف شيء لا فئة له.",
+        "title_ar": "ما تسمّى به الهيئة",
+        "title_en": "What the body is called",
+        "scene_ar": "موظفة إعلام وباحث أمام مسوّدة وصف جهاز تنظيمي.",
         "book_ref": "c2 p5 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "Look at it again and tell me what it does, not what it looks like.",
-                "ar": "انظر إليه مرة أخرى وقُل لي ما يفعله، لا كيف يبدو."
+                "en": "Before we publish it, say what this body does and not what it calls itself.",
+                "ar": "قبل أن ننشره، قُل ما تفعله هذه الهيئة لا ما تسمّي به نفسها."
             },
             {
                 "who": "B",
-                "en": "I have looked. It waits, and that is all it does.",
-                "ar": "نظرت. ينتظر، وهذا كل ما يفعله."
+                "en": "It calls itself a regulator, and the silhouette is convincing.",
+                "ar": "تسمّي نفسها جهازًا تنظيميًا، والظل الخارجي مقنع."
             },
             {
                 "who": "A",
-                "en": "Then say what it waits for, and do not guess.",
-                "ar": "فقُل ما ينتظره، ولا تخمّن."
+                "en": "The silhouette is not the question. The texture of the report is careful and the substance is thin.",
+                "ar": "الظل الخارجي ليس السؤال. ملمس التقرير متأنٍّ وجوهره رقيق."
             },
             {
                 "who": "B",
-                "en": "You are asking me to name something that has no name.",
-                "ar": "أنتِ تطلبين منّي أن أسمّي شيئًا لا اسم له."
+                "en": "It approves the fees it was set up to check.",
+                "ar": "إنها توافق على الرسوم التي أُنشئت لتفتيشها."
             },
             {
                 "who": "A",
-                "en": "I am asking you to describe it, and you keep giving me a category.",
-                "ar": "أطلب منك أن تصفه، وأنت تعطيني فئة في كل مرة."
+                "en": "Then that is the sentence, and the entity keeps its name after it.",
+                "ar": "إذن تلك هي الجملة، ويأتي اسم الكائن بعدها."
             },
             {
                 "who": "B",
-                "en": "A queue is a category that fits.",
-                "ar": "الطابور فئة تناسبه."
+                "en": "The name is a veneer: independence, printed once in the founding document.",
+                "ar": "الاسم قشرة: الاستقلال، مطبوع مرة واحدة في وثيقة التأسيس."
             },
             {
                 "who": "A",
-                "en": "A queue moves. Look at the layer under it and tell me if it moves.",
-                "ar": "الطابور يتحرّك. انظر إلى الطبقة تحته وقُل لي إن كانت تتحرّك."
+                "en": "We cannot print the semblance of independence without the apparatus underneath.",
+                "ar": "لا يمكننا طبع شبه الاستقلال دون المنظومة التي تحته."
             },
             {
                 "who": "B",
-                "en": "It does not move, and you knew that before you asked.",
-                "ar": "لا تتحرّك، وأنتِ كنتِ تعرفين ذلك قبل أن تسألي."
+                "en": "The apparatus is three committees and one office that signs.",
+                "ar": "المنظومة ثلاث لجان ومكتب واحد يوقّع."
             },
             {
                 "who": "A",
-                "en": "Yes, because I needed to hear you say it.",
-                "ar": "نعم، لأنني احتجت أن أسمعك تقولها."
+                "en": "Which of the three is the entity that decides?",
+                "ar": "أيُّ الثلاثة هو الكيان الذي يقرر؟"
             },
             {
                 "who": "B",
-                "en": "Then the thing is a hybrid, and its behaviour is fluid: a queue that holds and a tool that waits.",
-                "ar": "إذن الشيء هجين، وسلوكه سائل متغيّر: طابور يحفظ وأداة تنتظر."
+                "en": "The office, and it comes across as a secretariat.",
+                "ar": "المكتب، وهو ينطبع عند الناس بأنه سكرتارية."
             },
             {
                 "who": "A",
-                "en": "Now you are describing. Keep going and drop the words that flatter it.",
-                "ar": "الآن أنت تصف. تابع وأسقط الكلمات التي تجمّله."
+                "en": "So the description amounts to this: a body that approves what it exists to check.",
+                "ar": "إذن الوصف يعادل في المحصلة هذا: هيئة توافق على ما أُنشئت لتفتّشه."
             },
             {
                 "who": "B",
-                "en": "Its texture is smooth, its surface cold, and its shape means nothing.",
-                "ar": "ملمسه أملس، وسطحه بارد، وشكله لا يعني شيئًا."
+                "en": "Say it as a sentence and the reader will believe it.",
+                "ar": "قُلها جملةً وسيصدّقها القارئ."
             },
             {
                 "who": "A",
-                "en": "Good. Write that down before you lose it.",
-                "ar": "جيد. اكتب ذلك قبل أن تفقده."
+                "en": "The reader will believe it because the substance is in the sentence.",
+                "ar": "سيصدّقها القارئ لأن الجوهر في الجملة."
             },
             {
                 "who": "B",
-                "en": "You write it. You are the one who can say it without naming it.",
-                "ar": "اكتبيه أنتِ. أنتِ من تستطيع قوله دون أن تسمّيه."
+                "en": "There is a second stratum nobody outside has seen.",
+                "ar": "هناك طبقة ثانية لم يرها أحد من الخارج."
             },
             {
                 "who": "A",
-                "en": "I will write it, and you will cut what I get wrong.",
-                "ar": "سأكتبه، وأنت ستحذف ما أخطئ فيه."
+                "en": "Then name the stratum and leave the rest.",
+                "ar": "إذن سمِّ الطبقة واترك الباقي."
             },
             {
                 "who": "B",
-                "en": "The sense I get from your description is of a door.",
-                "ar": "الإحساس الذي يصلني من وصفك أنه باب."
+                "en": "The second stratum meets before the first and decides the agenda.",
+                "ar": "الطبقة الثانية تجتمع قبل الأولى وتقرر جدول الأعمال."
             },
             {
                 "who": "A",
-                "en": "Then say door and be wrong, but say something.",
-                "ar": "فقُل بابًا وكن مخطئًا، لكن قُل شيئًا."
+                "en": "That is invisible in the annual report, and it is the whole of the remit.",
+                "ar": "ذلك غير مرئي في التقرير السنوي، وهو الاختصاص كله."
             },
             {
                 "who": "B",
-                "en": "It stems from the fact that we have no category for it.",
-                "ar": "ينشأ الأمر من أن لا فئة لنا به."
+                "en": "The remit is written as advice, and it functions as approval.",
+                "ar": "الاختصاص مكتوب كمشورة، وهو يعمل كموافقة."
             },
             {
                 "who": "A",
-                "en": "Then we weave one out of what it does, tonight.",
-                "ar": "فننسج له فئة من فعله، الليلة."
+                "en": "Then the hallmark of this body is that gap, not the name.",
+                "ar": "إذن السمة المميزة لهذه الهيئة هي تلك الفجوة، لا الاسم."
             },
             {
                 "who": "B",
-                "en": "Give me until morning, and you will have my description.",
-                "ar": "أعطني حتى الصباح، وسيصلك وصفي."
+                "en": "Write the gap and the reader will supply the name themselves.",
+                "ar": "اكتبي الفجوة وسيأتي القارئ بالاسم نفسه."
             }
         ]
     },
     {
         "id": "D331",
-        "title_ar": "الوصف الذي ينجح في الفعل ويفشل في الهوية",
+        "title_ar": "الوصف الذي ينجح ويفشل",
         "title_en": "The description that works and fails",
-        "scene_ar": "باحثة ومدير منتج يتنازعان ما إذا كان الوصف يصف شيئًا.",
+        "scene_ar": "باحثة وأمين مجلس حول وصف مؤسسة بحثية.",
         "book_ref": "c2 p5 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "Your description works for what it does and fails for what it is.",
-                "ar": "وصفك يعمل على ما يفعله ويفشل في ما هو."
+                "en": "You asked me to describe the foundation in one page, and I have.",
+                "ar": "طلبتَ مني وصف المؤسسة في صفحة واحدة، وقد فعلت."
             },
             {
                 "who": "B",
-                "en": "What it is may be the wrong question, and you know it.",
-                "ar": "قد يكون ما هو سؤالًا خاطئًا، وأنتِ تعرفين ذلك."
+                "en": "Read the first sentence aloud, and I will tell you if it holds.",
+                "ar": "اقرئي الجملة الأولى بصوت عالٍ، وأنا أقول لكِ إن كانت تصمد."
             },
             {
                 "who": "A",
-                "en": "Do not tell me what I know. Answer the question.",
-                "ar": "لا تقل لي ما أعرفه. أجب عن السؤال."
+                "en": "It describes itself as a research body and it employs four researchers.",
+                "ar": "تصف نفسها هيئة بحث وتوظّف أربعة باحثين."
             },
             {
                 "who": "B",
-                "en": "Then answer it yourself and I will follow.",
-                "ar": "فأجيبي أنتِ وسأتبعك."
+                "en": "That is a facet, and the facet is the one the brochure prints.",
+                "ar": "هذا وجه من أوجهها، وهو الوجه الذي تطبعه النشرة."
             },
             {
                 "who": "A",
-                "en": "It is an entity that nobody has put in a category.",
-                "ar": "هو كائن قائم بذاته لم يضعه أحد في فئة."
+                "en": "The other facet is that it publishes what its funder approves.",
+                "ar": "الوجه الآخر أنها تنشر ما يوافق عليه ممولها."
             },
             {
                 "who": "B",
-                "en": "That is a way of saying you cannot describe it.",
-                "ar": "هذه طريقة للقول إنك لا تستطيعين وصفه."
+                "en": "Say it that way and you have a pretext in the second sentence.",
+                "ar": "قُوليها هكذا فيصير في الجملة الثانية ذريعة."
             },
             {
                 "who": "A",
-                "en": "It is a way of saying the description has to be built, not found.",
-                "ar": "هذه طريقة للقول إن الوصف يُبنى ولا يُوجد."
+                "en": "I am not looking for a pretext; I am looking for the description.",
+                "ar": "لا أبحث عن ذريعة؛ أبحث عن الوصف."
             },
             {
                 "who": "B",
-                "en": "Then build it. Start with the structure and leave the name.",
-                "ar": "فابنيه. ابدئي بالبنية واترك الاسم."
+                "en": "Then describe the mannerism: it consults the funder before it begins.",
+                "ar": "إذن صفي السجية: تستشير الممول قبل أن تبدأ."
             },
             {
                 "who": "A",
-                "en": "Its structure is three steps that repeat, and you have seen the pattern.",
-                "ar": "بنيته ثلاث خطوات تتكرر، وأنت رأيت النمط."
+                "en": "A mannerism is a habit, and habits are not in a description.",
+                "ar": "السجية عادة، والعادات ليست في الوصف."
             },
             {
                 "who": "B",
-                "en": "I have. It comes across as a service, as it were, and it is not one.",
-                "ar": "رأيته. ينطبع عند الناس بأنه خدمة، إن جاز التعبير، وليس كذلك."
+                "en": "A mannerism is how a body is recognised, so it belongs in one.",
+                "ar": "السجية هي كيف تُعرف الهيئة، فهي من الوصف."
             },
             {
                 "who": "A",
-                "en": "Say that again without the hedge and see if it holds.",
-                "ar": "قُلها مرة أخرى بلا تحفّظ وانظر إن كانت تصمد."
+                "en": "The timbre of the page is neutral, and the content is not.",
+                "ar": "جرس الصوت في الصفحة محايد، والمضمون ليس كذلك."
             },
             {
                 "who": "B",
-                "en": "It is not a service, so to speak, and it is paid for like one.",
-                "ar": "ليس خدمة، إن صحّ القول، ويُدفع ثمنه كخدمة."
+                "en": "Keep the timbre and change the content, and the page will be read.",
+                "ar": "أبقي الجرس وغيّري المضمون، وستُقرأ الصفحة."
             },
             {
                 "who": "A",
-                "en": "Now you have a contradiction, and that is worth more than a name.",
-                "ar": "الآن عندك تناقض، وهو أغلى من اسم."
+                "en": "What do I do with the pretence of independence in paragraph three?",
+                "ar": "ماذا أفعل بالتظاهر بالاستقلال في الفقرة الثالثة؟"
             },
             {
                 "who": "B",
-                "en": "My first impression is that the parts add up to nothing on their own, and the invisible part is the one that matters.",
-                "ar": "طابعي الأول أن الأجزاء تؤول في مجموعها إلى لا شيء وحدها، والجزء غير المرئي هو المهم."
+                "en": "Call it a pretence and the reader will know what to do with it.",
+                "ar": "سمّيه تظاهرًا وسيعرف القارئ ما يفعل به."
             },
             {
                 "who": "A",
-                "en": "Then say what they add up to together.",
-                "ar": "فقُل إلى ماذا تؤول معًا."
+                "en": "That is a grey area, so to speak, and I would rather be exact.",
+                "ar": "هذه منطقة رمادية، إن صحّ القول، وأنا أفضّل الدقة."
             },
             {
                 "who": "B",
-                "en": "They amount to a promise nobody has costed.",
-                "ar": "إنها تعادل في المحصلة وعدًا لم يقدّر أحد كلفته."
+                "en": "Then write the idiosyncrasy: no minutes, ever, and one signature.",
+                "ar": "إذن اكتبي الطبع الخاص: لا محاضر أبدًا، وتوقيع واحد."
             },
             {
                 "who": "A",
-                "en": "Write that as the first line, and the description has a spine.",
-                "ar": "اكتب ذلك سطرًا أول، وللوصف عمود فقري."
+                "en": "An idiosyncrasy explains the behaviour and excuses nothing.",
+                "ar": "الطبع الخاص يفسّر السلوك ولا يعذر شيئًا."
             },
             {
                 "who": "B",
-                "en": "You are better at this than I am, and it annoys me.",
-                "ar": "أنتِ أفضل مني في هذا، وهذا يضايقني."
+                "en": "That is the sentence, and the rest of the page is backdrop.",
+                "ar": "تلك هي الجملة، وبقية الصفحة خلفية."
             },
             {
                 "who": "A",
-                "en": "Good. Use it and finish the page.",
-                "ar": "جيد. استخدمه وأكمل الصفحة."
+                "en": "The weave of the page holds, and the sketch was worth writing.",
+                "ar": "نسيج الصفحة متماسك، وكانت المسوّدة تستحق الكتابة."
             },
             {
                 "who": "B",
-                "en": "Give me an hour and you will have the paragraph.",
-                "ar": "أعطني ساعة وسيصلك المقطع."
+                "en": "Then the description is situated where it belongs: in the reader's hands.",
+                "ar": "إذن الوصف واقع حيث ينبغي: في يدي القارئ."
             }
         ]
     },
@@ -222,108 +222,108 @@ export const C2U5_DIALOGUES = [
         "id": "D332",
         "title_ar": "الاسم الذي يُتفق عليه ويخطئ بعد ساعة",
         "title_en": "The name agreed and wrong by the end",
-        "scene_ar": "مديرة ومطوّر بعد اجتماع سمّى شيئًا باسم لم يصمد.",
+        "scene_ar": "مديرة ومسؤول امتثال بعد اجتماع سمّى مكتبًا لجنة.",
         "book_ref": "c2 p5 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "You have agreed a name, and the name is wrong.",
-                "ar": "اتفقتم على اسم، والاسم خطأ."
+                "en": "We agreed to call it a committee, and the committee decides nothing.",
+                "ar": "اتفقنا على تسميتها لجنة، واللجنة لا تقرر شيئًا."
             },
             {
                 "who": "B",
-                "en": "It was the best of the three, and you were in the room.",
-                "ar": "كان أفضل الثلاثة، وكنتِ في الغرفة."
+                "en": "It was the best of the three names in the room, as it were.",
+                "ar": "كان أفضل الأسماء الثلاثة في الغرفة، إن جاز التعبير."
             },
             {
                 "who": "A",
-                "en": "I was, and I said then that it was a grey area.",
-                "ar": "كنت، وقلت حينها إنها منطقة رمادية."
+                "en": "The best of three bad names is still a name that misleads.",
+                "ar": "أفضل ثلاثة أسماء سيئة يبقى اسمًا يضلّل."
             },
             {
                 "who": "B",
-                "en": "Say now what makes it wrong, and be specific.",
-                "ar": "قُولي الآن ما يجعله خطأً، وكوني محدّدة."
+                "en": "Then say what it is, and I will change the file.",
+                "ar": "إذن قُولي ما هي، وأنا أغيّر الملف."
             },
             {
                 "who": "A",
-                "en": "The name describes the tip of the iceberg and leaves out what it does.",
-                "ar": "الاسم يصف قمة جبل الجليد ويترك ما يفعله."
+                "en": "It is a hybrid office with a title and a realm it does not police.",
+                "ar": "إنه مكتب هجين له لقب ونطاق لا يراقبه."
             },
             {
                 "who": "B",
-                "en": "Then the description in the appendix is the one that matters.",
-                "ar": "إذن الوصف في الملحق هو المهم."
+                "en": "Its realm is written in the schedule, and the schedule is out of date.",
+                "ar": "نطاقه مكتوب في الجدول، والجدول قديم."
             },
             {
                 "who": "A",
-                "en": "Read it and tell me what sphere it puts the thing in.",
-                "ar": "اقرأه وقُل لي في أي مجال يضع الشيء."
+                "en": "The layout of the schedule is fluid, and that is what makes the name look true.",
+                "ar": "توزيع الجدول سائل متغيّر، وهذا ما يجعل الاسم يبدو صحيحًا."
             },
             {
                 "who": "B",
-                "en": "It puts it in the realm of the people who built it.",
-                "ar": "يضعه في نطاق الذين بنوه."
+                "en": "So the name adds up to a description nobody has checked.",
+                "ar": "إذن الاسم يؤول في مجموعه إلى وصف لم يتحقق منه أحد."
             },
             {
                 "who": "A",
-                "en": "That is the fault. Describe it as something the users own.",
-                "ar": "هذا هو الخطأ. صفه كشيء يملكه المستخدمون."
+                "en": "Say instead what the office does: it signs and it does not decide.",
+                "ar": "قُل بدلًا من ذلك ما يفعله المكتب: يوقّع ولا يقرر."
             },
             {
                 "who": "B",
-                "en": "The sketch we have is not enough for that.",
-                "ar": "الرسم الأولي الذي لدينا لا يكفي لذلك."
+                "en": "That sentence will cost us a month of correspondence.",
+                "ar": "ستكلّفنا تلك الجملة شهرًا من المراسلات."
             },
             {
                 "who": "A",
-                "en": "Then make the sketch again, against the same backdrop.",
-                "ar": "فأعد الرسم الأولي، على الخلفية نفسها."
+                "en": "It will cost a month and it will still be true in a year.",
+                "ar": "ستكلّف شهرًا وستبقى صحيحة بعد سنة."
             },
             {
                 "who": "B",
-                "en": "The backdrop is the queue, and the layout has not changed.",
-                "ar": "الخلفية هي الطابور، والتوزيع المكاني لم يتغيّر."
+                "en": "The meeting agreed the name, and the meeting was minuted.",
+                "ar": "الاجتماع أقرّ الاسم، والاجتماع له محضر."
             },
             {
                 "who": "A",
-                "en": "Then the substance has not changed and only the name has.",
-                "ar": "إذن الجوهر لم يتغيّر وتغيّر الاسم وحده."
+                "en": "Then minute the correction, in the same file, on the same page.",
+                "ar": "إذن ضع التصحيح في المحضر، في الملف نفسه، على الصفحة نفسها."
             },
             {
                 "who": "B",
-                "en": "You are saying the meeting wasted an hour.",
-                "ar": "أنتِ تقولين إن الاجتماع أهدر ساعة."
+                "en": "The correction will come across as an admission.",
+                "ar": "سيبدو التصحيح اعترافًا."
             },
             {
                 "who": "A",
-                "en": "I am saying the hour bought a name we will drop.",
-                "ar": "أقول إن الساعة اشترت اسمًا سنسقطه."
+                "en": "It will come across as an admission and be read as one.",
+                "ar": "سيبدو اعترافًا وسيُقرأ اعترافًا."
             },
             {
                 "who": "B",
-                "en": "What is situated between the two descriptions is the truth.",
-                "ar": "ما هو واقع بين الوصفين هو الحقيقة."
+                "en": "What about the part that is a grey area: the advice it gives?",
+                "ar": "وماذا عن الجزء الرمادي: المشورة التي يقدّمها؟"
             },
             {
                 "who": "A",
-                "en": "Then write the second one in the same vein as the first.",
-                "ar": "فاكتب الثاني في الروح نفسها التي جاء فيها الأول."
+                "en": "Advice that is followed is a decision with another name.",
+                "ar": "المشورة التي تُتَّبع قرار باسم آخر."
             },
             {
                 "who": "B",
-                "en": "The tone will be wrong if I write it in your manner.",
-                "ar": "ستكون النبرة خطأ إن كتبته بطريقتك."
+                "en": "Then the description is the tip of the iceberg and the schedule is under it.",
+                "ar": "إذن الوصف قمة جبل الجليد والجدول تحته."
             },
             {
                 "who": "A",
-                "en": "Write it in your own voice and keep the style plain.",
-                "ar": "اكتبه بصوتك وأبقِ الأسلوب بسيطًا."
+                "en": "Write both, and let the reader see the ice under the tip.",
+                "ar": "اكتب الاثنين، ودع القارئ يرى الجليد تحت القمة."
             },
             {
                 "who": "B",
-                "en": "The one characteristic it must keep is that it waits.",
-                "ar": "السمة الوحيدة التي يجب أن تبقى أنه ينتظر."
+                "en": "I will write both tonight, and the file will be honest by morning.",
+                "ar": "سأكتب الاثنين الليلة، وسيكون الملف صادقًا في الصباح."
             }
         ]
     }
