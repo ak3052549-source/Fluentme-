@@ -3,168 +3,132 @@ export const C2U7 = [
     {
         "id": "C2U7-1",
         "unit": "C2U7",
-        "en": "glance",
-        "ar": "لمحة سريعة",
-        "pos": "اسم",
-        "sense": "a look taken quickly and not held",
-        "ex_en": "One glance at the room told her who had been standing there.",
-        "ex_ar": "لمحة سريعة إلى الغرفة قالت لها من كان واقفًا هناك.",
-        "section": "C2U7S1",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U7-2",
-        "unit": "C2U7",
-        "en": "gaze",
-        "ar": "تحدّيق طويل",
-        "pos": "اسم",
-        "sense": "a look held long enough to be remembered",
-        "ex_en": "His gaze stayed on the door and not on the man.",
-        "ex_ar": "ظلّ تحدّيق طويل على الباب لا على الرجل.",
+        "en": "ascertain",
+        "ar": "يتثبّت من",
+        "pos": "فعل",
+        "sense": "to establish a fact by checking, so that it is no longer open",
+        "ex_en": "The inquiry could not ascertain when the file was moved, only that it was.",
+        "ex_ar": "لم يستطع التحقيق أن يتثبّت من وقت نقل الملف، بل من أنه نُقل فقط.",
         "section": "C2U7S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-3",
         "unit": "C2U7",
-        "en": "stare",
-        "ar": "يحدّق",
+        "en": "corroborate",
+        "ar": "يصدّق برواية ثانية",
         "pos": "فعل",
-        "sense": "to look at one thing so long that it is noticed",
-        "ex_en": "She stared at the corner where the light was wrong.",
-        "ex_ar": "حدّقت في الزاوية التي كان الضوء فيها خطأً.",
+        "sense": "to support a statement with a second account that agrees with it",
+        "ex_en": "Two clerks corroborate the date, and neither of them wrote it down.",
+        "ex_ar": "موظّفان يصدّقان التاريخ برواية ثانية، ولم يكتبه أيٌّ منهما.",
         "section": "C2U7S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-4",
         "unit": "C2U7",
-        "en": "observe",
-        "ar": "يرصد بالعين",
+        "en": "substantiate",
+        "ar": "يسند بالبينة",
         "pos": "فعل",
-        "sense": "to see something and register it, without acting on it",
-        "ex_en": "He observed the two of them leave and said nothing.",
-        "ex_ar": "رصد بالعين خروجهما معًا ولم يقل شيئًا.",
+        "sense": "to give a claim the body of evidence it needs before it counts",
+        "ex_en": "The charge is serious and nothing in the file substantiates it.",
+        "ex_ar": "التهمة خطيرة ولا شيء في الملف يسندها بالبينة.",
         "section": "C2U7S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-5",
         "unit": "C2U7",
-        "en": "observation",
-        "ar": "الملاحظة",
+        "en": "hearsay",
+        "ar": "كلام منقول",
         "pos": "اسم",
-        "sense": "what someone noticed, offered as evidence",
-        "ex_en": "The observation is his, and the conclusion is not.",
-        "ex_ar": "الملاحظة له، والاستنتاج ليس له.",
+        "sense": "what a witness knows only because someone told them",
+        "ex_en": "The most quoted line in the report is hearsay three times removed.",
+        "ex_ar": "أكثر سطر يُقتبس من التقرير كلام منقول نقلًا عن نقلين.",
         "section": "C2U7S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-6",
         "unit": "C2U7",
-        "en": "angle",
-        "ar": "الزاوية",
+        "en": "veracity",
+        "ar": "صدق الرواية",
         "pos": "اسم",
-        "sense": "the direction you look from, which decides what you can see",
-        "ex_en": "From that angle the doorway is hidden.",
-        "ex_ar": "من تلك الزاوية يكون المدخل محجوبًا.",
+        "sense": "the truthfulness of an account, as distinct from its accuracy",
+        "ex_en": "The veracity of the minute is not in question; its completeness is.",
+        "ex_ar": "صدق الرواية في المحضر ليس موضع سؤال، بل تمامه.",
         "section": "C2U7S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-7",
         "unit": "C2U7",
-        "en": "side",
-        "ar": "الجهة",
+        "en": "affidavit",
+        "ar": "إفادة محلّفة",
         "pos": "اسم",
-        "sense": "one of the positions a thing can be seen from",
-        "ex_en": "From her side of the street the sign cannot be read.",
-        "ex_ar": "من الجهة التي تقف فيها من الشارع لا يمكن قراءة اللافتة.",
+        "sense": "a written statement sworn to be true, which is evidence of what it says and no more",
+        "ex_en": "His affidavit says he was in the room and says nothing about the envelope.",
+        "ex_ar": "إفادته المحلّفة تقول إنه كان في الغرفة ولا تقول شيئًا عن الظرف.",
         "section": "C2U7S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-8",
         "unit": "C2U7",
-        "en": "stumble",
-        "ar": "يتعثّر",
+        "en": "surmise",
+        "ar": "يخمّن استنتاجًا",
         "pos": "فعل",
-        "sense": "to lose your footing, or to lose the thread while speaking",
-        "ex_en": "He stumbled on the step and on the question.",
-        "ex_ar": "تعثّر في الدرجة وفي السؤال.",
+        "sense": "to conclude from evidence that does not settle the question",
+        "ex_en": "The report surmises a decision and cannot show one.",
+        "ex_ar": "التقرير يخمّن استنتاجًا بوجود قرار ولا يستطيع إظهاره.",
         "section": "C2U7S2",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-9",
         "unit": "C2U7",
-        "en": "stun",
-        "ar": "يُذهل",
-        "pos": "فعل",
-        "sense": "to leave someone unable to answer for a moment",
-        "ex_en": "The bang stunned her for a second and she lost the minute.",
-        "ex_ar": "أذهلها الصوت لحظة فضاع منها الوقت.",
+        "en": "presumption",
+        "ar": "افتراض مسبق",
+        "pos": "اسم",
+        "sense": "what is taken as true before the record shows it, which shifts the burden of proof",
+        "ex_en": "The presumption is that the record is complete, and the record is what is in question.",
+        "ex_ar": "الافتراض المسبق أن السجل تام، والسجل نفسه هو موضع السؤال.",
         "section": "C2U7S2",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-10",
         "unit": "C2U7",
-        "en": "sigh",
-        "ar": "تنهيدة",
-        "pos": "اسم",
-        "sense": "a breath let out that says what the words do not",
-        "ex_en": "He let out a sigh before he answered.",
-        "ex_ar": "أطلق تنهيدة قبل أن يجيب.",
-        "section": "C2U7S2",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U7-11",
-        "unit": "C2U7",
-        "en": "wit",
-        "ar": "حضور البديهة",
-        "pos": "اسم",
-        "sense": "the speed to say the right thing while it still matters",
-        "ex_en": "Her wit came back before her memory did.",
-        "ex_ar": "عاد حضور البديهة إليها قبل أن تعود الذاكرة.",
-        "section": "C2U7S2",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U7-12",
-        "unit": "C2U7",
-        "en": "chill",
-        "ar": "القشعريرة",
-        "pos": "اسم",
-        "sense": "a cold feeling that carries what you felt at the time",
-        "ex_en": "The chill came back when she described the corridor.",
-        "ex_ar": "عادت القشعريرة حين وصفت الممر.",
+        "en": "construe",
+        "ar": "يؤوّل",
+        "pos": "فعل",
+        "sense": "to read a clause or an act as having a particular meaning",
+        "ex_en": "Read alone the clause is harmless; read with the schedule it can be construed as a refusal.",
+        "ex_ar": "الشرط وحده غير ضار؛ ومقروءًا مع الجدول يمكن أن يؤوّل رفضًا.",
         "section": "C2U7S2",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-13",
         "unit": "C2U7",
-        "en": "obviously",
-        "ar": "بوضوح",
-        "pos": "ظرف",
-        "sense": "in a way anyone would see, said when it is not obvious at all",
-        "ex_en": "He was obviously there, and nobody can place him.",
-        "ex_ar": "كان بوضوح هناك، ولا أحد يستطيع تحديد مكانه.",
+        "en": "artifice",
+        "ar": "افتعال",
+        "pos": "اسم",
+        "sense": "a constructed appearance that hides what was actually done",
+        "ex_en": "The table is artifice: three of its columns come from different years.",
+        "ex_ar": "الجدول افتعال: ثلاثة من أعمدته من سنوات مختلفة.",
         "section": "C2U7S2",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-14",
         "unit": "C2U7",
-        "en": "appear",
-        "ar": "يظهر في المشهد",
+        "en": "belie",
+        "ar": "يناقض الظاهر",
         "pos": "فعل",
-        "sense": "to be visible in a picture or an account, which is not the same as being there",
-        "ex_en": "The two men appear in the photograph and not in the account.",
-        "ex_ar": "يظهر الرجلان في الصورة لا في الرواية.",
+        "sense": "to give an impression opposite to what is actually the case",
+        "ex_en": "The tidy headings belie a file with two missing months.",
+        "ex_ar": "العناوين المرتبة تناقض الظاهر لملف ينقصه شهران.",
         "section": "C2U7S2",
         "src": "c2-editorial"
     },
@@ -253,99 +217,63 @@ export const C2U7 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U7-22",
-        "unit": "C2U7",
-        "en": "dawn",
-        "ar": "الفجر",
-        "pos": "اسم",
-        "sense": "the hour when the light comes and the memory is checked",
-        "ex_en": "By dawn the two of them had stopped agreeing about the coat.",
-        "ex_ar": "بحلول الفجر توقّف الاثنان عن الاتفاق على المعطف.",
-        "section": "C2U7S4",
-        "src": "c2-editorial"
-    },
-    {
         "id": "C2U7-23",
         "unit": "C2U7",
-        "en": "bang",
-        "ar": "دويّ",
-        "pos": "اسم",
-        "sense": "a short loud noise, remembered as the moment everything split",
-        "ex_en": "The bang is the only thing both of them date the same way.",
-        "ex_ar": "الدويّ هو الشيء الوحيد الذي يؤرّخانه بالطريقة نفسها.",
+        "en": "conflate",
+        "ar": "يعامل شيئين كأنهما واحد",
+        "pos": "فعل",
+        "sense": "to treat two things the record keeps apart as one",
+        "ex_en": "The summary conflates the decision and the announcement of it.",
+        "ex_ar": "الملخّص يعامل شيئين كأنهما واحد: القرار وإعلانه.",
         "section": "C2U7S4",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-24",
         "unit": "C2U7",
-        "en": "bare",
-        "ar": "عارٍ",
+        "en": "spurious",
+        "ar": "زائف البنية",
         "pos": "صفة",
-        "sense": "with nothing on it or over it, said of an arm, a wall or a fact",
-        "ex_en": "His bare arm is in the photograph and he says he wore a coat.",
-        "ex_ar": "ذراعه العارية في الصورة ويقول إنه كان يلبس معطفًا.",
+        "sense": "looking as though it follows from the record and not following",
+        "ex_en": "The link between the two figures is spurious: it holds in one year and in no other.",
+        "ex_ar": "الصلة بين الرقمين زائفة البنية: تصحّ في سنة واحدة ولا تصحّ في غيرها.",
         "section": "C2U7S4",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-25",
         "unit": "C2U7",
-        "en": "strip",
-        "ar": "شريط",
+        "en": "paucity",
+        "ar": "شحّ",
         "pos": "اسم",
-        "sense": "a long narrow piece of something",
-        "ex_en": "A strip of light under the door is what she remembers.",
-        "ex_ar": "شريط من الضوء تحت الباب هو ما تتذكّره.",
-        "section": "C2U7S4",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U7-26",
-        "unit": "C2U7",
-        "en": "rear",
-        "ar": "المؤخّرة",
-        "pos": "اسم",
-        "sense": "the back part of a building or a vehicle",
-        "ex_en": "He came in through the rear of the building.",
-        "ex_ar": "دخل من مؤخّرة المبنى.",
+        "sense": "the state of having too little of what the case needs",
+        "ex_en": "The paucity of minutes is itself a finding.",
+        "ex_ar": "شحّ المحاضر نفسه نتيجة.",
         "section": "C2U7S4",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-27",
         "unit": "C2U7",
-        "en": "appearance",
-        "ar": "المظهر",
+        "en": "verisimilitude",
+        "ar": "محاكاة الصدق",
         "pos": "اسم",
-        "sense": "what something looked like, as against what it was",
-        "ex_en": "His appearance in the account is a coat and a hat.",
-        "ex_ar": "مظهره في الرواية معطف وقبعة.",
+        "sense": "the appearance of being true, which is not the same as being true",
+        "ex_en": "The account has verisimilitude and no second source.",
+        "ex_ar": "الرواية فيها محاكاة الصدق ولا مصدر ثانٍ لها.",
         "section": "C2U7S4",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-28",
         "unit": "C2U7",
-        "en": "seem",
-        "ar": "يبدو كأنّ",
+        "en": "obfuscate",
+        "ar": "يعتّم",
         "pos": "فعل",
-        "sense": "to give an impression that may not hold",
-        "ex_en": "It seems to have rained and nobody can say when.",
-        "ex_ar": "يبدو كأنّ المطر نزل ولا أحد يستطيع أن يقول متى.",
+        "sense": "to make a record harder to read than the facts require",
+        "ex_en": "The appendix does not hide the payment; it obfuscates it across forty pages.",
+        "ex_ar": "الملحق لا يخفي الدفعة، بل يعتّمها على مدى أربعين صفحة.",
         "section": "C2U7S4",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U7-29",
-        "unit": "C2U7",
-        "en": "vocal",
-        "ar": "معلن",
-        "pos": "صفة",
-        "sense": "saying it out loud rather than leaving it unsaid",
-        "ex_en": "She was vocal about the detail that did not fit.",
-        "ex_ar": "كانت معلنة الرأي في التفصيل الذي لم يناسب.",
-        "section": "C2U7S5",
         "src": "c2-editorial"
     },
     {
@@ -363,60 +291,60 @@ export const C2U7 = [
     {
         "id": "C2U7-31",
         "unit": "C2U7",
-        "en": "exact",
-        "ar": "مضبوط",
+        "en": "incontrovertible",
+        "ar": "لا يقبل الجدل",
         "pos": "صفة",
-        "sense": "given to the smallest measure, with nothing rounded",
-        "ex_en": "Her account is exact about the time and silent about the coat.",
-        "ex_ar": "روايتها مضبوطة في الوقت وصامتة عن المعطف.",
+        "sense": "not open to being argued against on the evidence there is",
+        "ex_en": "One fact is incontrovertible: the letter was sent before the meeting.",
+        "ex_ar": "حقيقة واحدة لا تقبل الجدل: أن الخطاب أُرسل قبل الاجتماع.",
         "section": "C2U7S5",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-32",
         "unit": "C2U7",
-        "en": "exactly",
-        "ar": "لا يزيد ولا ينقص",
-        "pos": "ظرف",
-        "sense": "with nothing added and nothing left out",
-        "ex_en": "That is exactly what he said, and not what he saw.",
-        "ex_ar": "هذا لا يزيد ولا ينقص عمّا قاله، وليس ما رآه.",
+        "en": "impugn",
+        "ar": "يطعن في",
+        "pos": "فعل",
+        "sense": "to attack a statement as not to be trusted, rather than as untrue",
+        "ex_en": "The defence impugns the clerk's account without offering another.",
+        "ex_ar": "الدفاع يطعن في رواية الموظّف دون أن يقدّم رواية أخرى.",
         "section": "C2U7S5",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-33",
         "unit": "C2U7",
-        "en": "true",
-        "ar": "مطابق لما جرى",
-        "pos": "صفة",
-        "sense": "matching what happened, said of a whole account",
-        "ex_en": "Every sentence is true and the account is not.",
-        "ex_ar": "كل جملة مطابقة لما جرى والرواية ليست كذلك.",
+        "en": "discrepancy",
+        "ar": "تعارض",
+        "pos": "اسم",
+        "sense": "the gap between two accounts that cannot both be right",
+        "ex_en": "The discrepancy is four days wide and nobody has explained it.",
+        "ex_ar": "التعارض أربعة أيام كاملة ولم يفسّره أحد.",
         "section": "C2U7S5",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-34",
         "unit": "C2U7",
-        "en": "lie",
-        "ar": "كذبة",
+        "en": "subterfuge",
+        "ar": "تحايل",
         "pos": "اسم",
-        "sense": "a statement made to mislead, which is not the same as a mistake",
-        "ex_en": "The lie is in the sentence he did not have to say.",
-        "ex_ar": "الكذبة في الجملة التي لم يكن عليه أن يقولها.",
+        "sense": "a device for keeping the record from showing what happened",
+        "ex_en": "The renumbering was subterfuge, and the original numbers are still in the index.",
+        "ex_ar": "إعادة الترقيم كانت تحايلًا، والأرقام الأصلية لا تزال في الفهرس.",
         "section": "C2U7S5",
         "src": "c2-editorial"
     },
     {
         "id": "C2U7-35",
         "unit": "C2U7",
-        "en": "certain",
-        "ar": "متأكّد",
-        "pos": "صفة",
-        "sense": "holding something to be true without being able to show it",
-        "ex_en": "He is certain of the coat and cannot say what colour it was.",
-        "ex_ar": "هو متأكّد من المعطف ولا يستطيع أن يقول لونه.",
+        "en": "vindicate",
+        "ar": "ينفي التهمة عن",
+        "pos": "فعل",
+        "sense": "to clear of a charge by producing the evidence that answers it",
+        "ex_en": "The second file vindicates the officer and nobody has read it.",
+        "ex_ar": "الملف الثاني ينفي التهمة عن الضابط ولم يقرأه أحد.",
         "section": "C2U7S5",
         "src": "c2-editorial"
     }
@@ -425,13 +353,12 @@ export const C2U7 = [
 export const C2U7_UNIT = {
     "id": "C2U7",
     "level": "C2",
-    "title_ar": "الحكم على شهادة شاهد",
-    "title_en": "Judging a witness",
-    "goal_ar": "تفصل ما رآه الشاهد عمّا استنتجه، وتقول ما لم يكن ممكنًا أن يراه.",
-    "goal_en": "Separate what the witness saw from what they concluded, and say what they could not have seen.",
+    "title_ar": "قراءة سجل: ما يثبته وما يسمح به فقط",
+    "title_en": "Reading a record: what it establishes and what it only permits",
+    "goal_ar": "قل ما يثبته السجل، وما يسمح لك باستنتاجه فقط، وما لا يمكن أن يكون قد جرى.",
+    "goal_en": "Say what the record establishes, what it only permits you to infer, and what it cannot have been.",
     "vocab_ids": [
         "C2U7-1",
-        "C2U7-2",
         "C2U7-3",
         "C2U7-4",
         "C2U7-5",
@@ -440,8 +367,6 @@ export const C2U7_UNIT = {
         "C2U7-8",
         "C2U7-9",
         "C2U7-10",
-        "C2U7-11",
-        "C2U7-12",
         "C2U7-13",
         "C2U7-14",
         "C2U7-15",
@@ -451,14 +376,11 @@ export const C2U7_UNIT = {
         "C2U7-19",
         "C2U7-20",
         "C2U7-21",
-        "C2U7-22",
         "C2U7-23",
         "C2U7-24",
         "C2U7-25",
-        "C2U7-26",
         "C2U7-27",
         "C2U7-28",
-        "C2U7-29",
         "C2U7-30",
         "C2U7-31",
         "C2U7-32",
@@ -469,10 +391,9 @@ export const C2U7_UNIT = {
     "sections": [
         {
             "id": "C2U7S1",
-            "title_ar": "ما رآه وما استنتجه",
+            "title_ar": "ما يثبته السجل",
             "vocab_ids": [
                 "C2U7-1",
-                "C2U7-2",
                 "C2U7-3",
                 "C2U7-4",
                 "C2U7-5",
@@ -482,20 +403,18 @@ export const C2U7_UNIT = {
         },
         {
             "id": "C2U7S2",
-            "title_ar": "ما يحدث للذاكرة",
+            "title_ar": "ما يسمح به السجل دون أن يثبته",
             "vocab_ids": [
                 "C2U7-8",
                 "C2U7-9",
                 "C2U7-10",
-                "C2U7-11",
-                "C2U7-12",
                 "C2U7-13",
                 "C2U7-14"
             ]
         },
         {
             "id": "C2U7S3",
-            "title_ar": "التعبيرات التي تحمل الشهادة",
+            "title_ar": "ما يُقرأ من الأثر",
             "vocab_ids": [
                 "C2U7-15",
                 "C2U7-16",
@@ -508,22 +427,19 @@ export const C2U7_UNIT = {
         },
         {
             "id": "C2U7S4",
-            "title_ar": "ما يبقى من المشهد",
+            "title_ar": "ما يستنتجه القارئ",
             "vocab_ids": [
-                "C2U7-22",
                 "C2U7-23",
                 "C2U7-24",
                 "C2U7-25",
-                "C2U7-26",
                 "C2U7-27",
                 "C2U7-28"
             ]
         },
         {
             "id": "C2U7S5",
-            "title_ar": "ما لا يمكن الحكم به",
+            "title_ar": "ما لا يمكن أن يثبت",
             "vocab_ids": [
-                "C2U7-29",
                 "C2U7-30",
                 "C2U7-31",
                 "C2U7-32",
@@ -536,66 +452,66 @@ export const C2U7_UNIT = {
 };
 
 export const C2U7_PATTERNS = [
-{
+    {
         "id": "C2U7-P1",
         "unit": "C2U7",
         "frame": "by his own account / by her own account",
         "title_ar": "بحسب روايته هو: by his own account",
-        "en": "By his own account he arrived at ten.",
-        "ar": "بحسب روايته هو، وصل في العاشرة.",
+        "en": "By his own account the minute was written after the meeting.",
+        "ar": "بحسب روايته هو، كُتب المحضر بعد الاجتماع.",
         "when_ar": "by + ضمير الملكية + own account تعني: بحسب ما يقوله هو نفسه، لا بحسب دليل آخر. تأخذ ضميرًا يطابق صاحب الرواية، ولا تُستعمل للشهادة التي يشهد بها غيره، وتفيد أن المصدر هو المتكلّم نفسه.",
-        "examples":     [
-        {
-            "en": "By her own account she was at the rear of the building.",
-            "ok": true
-        },
-        {
-            "en": "By his own account the coat was never found.",
-            "ok": true
-        },
-        {
-            "en": "By their own account the two of them left together.",
-            "ok": true
-        },
-        {
-            "en": "By his own account of he arrived at ten.",
-            "ok": false
-        },
-        {
-            "en": "By his account own he arrived at ten.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "By her own account the file never left the index.",
+                "ok": true
+            },
+            {
+                "en": "By their own account the figures arrived with the schedule.",
+                "ok": true
+            },
+            {
+                "en": "By his own account the second file was never opened.",
+                "ok": true
+            },
+            {
+                "en": "By his own account of the minute was written after the meeting.",
+                "ok": false
+            },
+            {
+                "en": "By his account own the minute was written after the meeting.",
+                "ok": false
+            }
+        ]
     },
-{
+    {
         "id": "C2U7-P2",
         "unit": "C2U7",
         "frame": "from where + subject + be",
         "title_ar": "من حيث كان واقفًا: from where she was standing",
-        "en": "From where she was standing the sign was hidden.",
-        "ar": "من حيث كانت واقفة كانت اللافتة محجوبة.",
+        "en": "From where the clerk sat the second page was out of sight.",
+        "ar": "من حيث جلس الموظّف كانت الصفحة الثانية بعيدة عن النظر.",
         "when_ar": "from where + فاعل + فعل الكينونة تعني: من الموضع الذي كان فيه ذلك الشخص. تحتاج جملة صغيرة بعد where، وتفيد أن الحكم محدود بذلك الموضع، فلا تُستعمل للرأي العام.",
-        "examples":     [
-        {
-            "en": "From where he was standing the corridor was out of sight.",
-            "ok": true
-        },
-        {
-            "en": "From where they were waiting the door could not be seen.",
-            "ok": true
-        },
-        {
-            "en": "From where I sat the two accounts were both wrong.",
-            "ok": true
-        },
-        {
-            "en": "From where he was standing the corridor it was out of sight.",
-            "ok": false
-        },
-        {
-            "en": "From where of he was standing the corridor was out of sight.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "From where the committee stood the discrepancy was invisible.",
+                "ok": true
+            },
+            {
+                "en": "From where I read the file the two accounts were both wrong.",
+                "ok": true
+            },
+            {
+                "en": "From where the secretary sat the appendix was out of reach.",
+                "ok": true
+            },
+            {
+                "en": "From where the clerk sat the second page it was out of sight.",
+                "ok": false
+            },
+            {
+                "en": "From where of the clerk sat the second page was out of sight.",
+                "ok": false
+            }
+        ]
     }
 ];

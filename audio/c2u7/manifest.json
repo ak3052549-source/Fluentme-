@@ -3,199 +3,157 @@
     "word_clips": [
         {
             "file": "public/wordaudio/C2U7-1-natural.mp3",
-            "text": "glance",
+            "text": "ascertain",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɡlˈæns"
+            "phonemes": "ˌæsɚtˈeɪn"
         },
         {
             "file": "public/wordaudio/C2U7-1-slow.mp3",
-            "text": "glance",
+            "text": "ascertain",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɡlˈæns"
-        },
-        {
-            "file": "public/wordaudio/C2U7-2-natural.mp3",
-            "text": "gaze",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɡˈeɪz"
-        },
-        {
-            "file": "public/wordaudio/C2U7-2-slow.mp3",
-            "text": "gaze",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɡˈeɪz"
+            "phonemes": "ˌæsɚtˈeɪn"
         },
         {
             "file": "public/wordaudio/C2U7-3-natural.mp3",
-            "text": "stare",
+            "text": "corroborate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "stˈɛɹ"
+            "phonemes": "kɚɹˈɑːbɚɹˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U7-3-slow.mp3",
-            "text": "stare",
+            "text": "corroborate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "stˈɛɹ"
+            "phonemes": "kɚɹˈɑːbɚɹˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U7-4-natural.mp3",
-            "text": "observe",
+            "text": "substantiate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "əbzˈɜːv"
+            "phonemes": "səbstˈænʃɪˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U7-4-slow.mp3",
-            "text": "observe",
+            "text": "substantiate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "əbzˈɜːv"
+            "phonemes": "səbstˈænʃɪˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U7-5-natural.mp3",
-            "text": "observation",
+            "text": "hearsay",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɑːbzɚvˈeɪʃən"
+            "phonemes": "hˈɪɹseɪ"
         },
         {
             "file": "public/wordaudio/C2U7-5-slow.mp3",
-            "text": "observation",
+            "text": "hearsay",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɑːbzɚvˈeɪʃən"
+            "phonemes": "hˈɪɹseɪ"
         },
         {
             "file": "public/wordaudio/C2U7-6-natural.mp3",
-            "text": "angle",
+            "text": "veracity",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈæŋɡəl"
+            "phonemes": "vəɹˈæsᵻɾi"
         },
         {
             "file": "public/wordaudio/C2U7-6-slow.mp3",
-            "text": "angle",
+            "text": "veracity",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈæŋɡəl"
+            "phonemes": "vəɹˈæsᵻɾi"
         },
         {
             "file": "public/wordaudio/C2U7-7-natural.mp3",
-            "text": "side",
+            "text": "affidavit",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈaɪd"
+            "phonemes": "ˌæfɪdˈeɪvɪt"
         },
         {
             "file": "public/wordaudio/C2U7-7-slow.mp3",
-            "text": "side",
+            "text": "affidavit",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈaɪd"
+            "phonemes": "ˌæfɪdˈeɪvɪt"
         },
         {
             "file": "public/wordaudio/C2U7-8-natural.mp3",
-            "text": "stumble",
+            "text": "surmise",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "stˈʌmbəl"
+            "phonemes": "sɚmˈaɪz"
         },
         {
             "file": "public/wordaudio/C2U7-8-slow.mp3",
-            "text": "stumble",
+            "text": "surmise",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "stˈʌmbəl"
+            "phonemes": "sɚmˈaɪz"
         },
         {
             "file": "public/wordaudio/C2U7-9-natural.mp3",
-            "text": "stun",
+            "text": "presumption",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "stˈʌn"
+            "phonemes": "pɹɪsˈʌmpʃən"
         },
         {
             "file": "public/wordaudio/C2U7-9-slow.mp3",
-            "text": "stun",
+            "text": "presumption",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "stˈʌn"
+            "phonemes": "pɹɪsˈʌmpʃən"
         },
         {
             "file": "public/wordaudio/C2U7-10-natural.mp3",
-            "text": "sigh",
+            "text": "construe",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈaɪ"
+            "phonemes": "kənstɹˈuː"
         },
         {
             "file": "public/wordaudio/C2U7-10-slow.mp3",
-            "text": "sigh",
+            "text": "construe",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈaɪ"
-        },
-        {
-            "file": "public/wordaudio/C2U7-11-natural.mp3",
-            "text": "wit",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɪt"
-        },
-        {
-            "file": "public/wordaudio/C2U7-11-slow.mp3",
-            "text": "wit",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɪt"
-        },
-        {
-            "file": "public/wordaudio/C2U7-12-natural.mp3",
-            "text": "chill",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tʃˈɪl"
-        },
-        {
-            "file": "public/wordaudio/C2U7-12-slow.mp3",
-            "text": "chill",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tʃˈɪl"
+            "phonemes": "kənstɹˈuː"
         },
         {
             "file": "public/wordaudio/C2U7-13-natural.mp3",
-            "text": "obviously",
+            "text": "artifice",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈɑːbviəsli"
+            "phonemes": "ˈɑːɹɾɪfɪs"
         },
         {
             "file": "public/wordaudio/C2U7-13-slow.mp3",
-            "text": "obviously",
+            "text": "artifice",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈɑːbviəsli"
+            "phonemes": "ˈɑːɹɾɪfɪs"
         },
         {
             "file": "public/wordaudio/C2U7-14-natural.mp3",
-            "text": "appear",
+            "text": "belie",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɐpˈɪɹ"
+            "phonemes": "bᵻlˈaɪ"
         },
         {
             "file": "public/wordaudio/C2U7-14-slow.mp3",
-            "text": "appear",
+            "text": "belie",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɐpˈɪɹ"
+            "phonemes": "bᵻlˈaɪ"
         },
         {
             "file": "public/wordaudio/C2U7-15-natural.mp3",
@@ -296,116 +254,74 @@
             "phonemes": "kˈɔːl ˈʌp"
         },
         {
-            "file": "public/wordaudio/C2U7-22-natural.mp3",
-            "text": "dawn",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dˈɔːn"
-        },
-        {
-            "file": "public/wordaudio/C2U7-22-slow.mp3",
-            "text": "dawn",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dˈɔːn"
-        },
-        {
             "file": "public/wordaudio/C2U7-23-natural.mp3",
-            "text": "bang",
+            "text": "conflate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "bˈæŋ"
+            "phonemes": "kənflˈeɪt"
         },
         {
             "file": "public/wordaudio/C2U7-23-slow.mp3",
-            "text": "bang",
+            "text": "conflate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "bˈæŋ"
+            "phonemes": "kənflˈeɪt"
         },
         {
             "file": "public/wordaudio/C2U7-24-natural.mp3",
-            "text": "bare",
+            "text": "spurious",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "bˈɛɹ"
+            "phonemes": "spjˈʊɹɹiəs"
         },
         {
             "file": "public/wordaudio/C2U7-24-slow.mp3",
-            "text": "bare",
+            "text": "spurious",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "bˈɛɹ"
+            "phonemes": "spjˈʊɹɹiəs"
         },
         {
             "file": "public/wordaudio/C2U7-25-natural.mp3",
-            "text": "strip",
+            "text": "paucity",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "stɹˈɪp"
+            "phonemes": "pˈɔːsᵻɾi"
         },
         {
             "file": "public/wordaudio/C2U7-25-slow.mp3",
-            "text": "strip",
+            "text": "paucity",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "stɹˈɪp"
-        },
-        {
-            "file": "public/wordaudio/C2U7-26-natural.mp3",
-            "text": "rear",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɪɹ"
-        },
-        {
-            "file": "public/wordaudio/C2U7-26-slow.mp3",
-            "text": "rear",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɪɹ"
+            "phonemes": "pˈɔːsᵻɾi"
         },
         {
             "file": "public/wordaudio/C2U7-27-natural.mp3",
-            "text": "appearance",
+            "text": "verisimilitude",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɐpˈɪɹəns"
+            "phonemes": "vˈɛɹɪsˌɪmɪlˌɪɾuːd"
         },
         {
             "file": "public/wordaudio/C2U7-27-slow.mp3",
-            "text": "appearance",
+            "text": "verisimilitude",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɐpˈɪɹəns"
+            "phonemes": "vˈɛɹɪsˌɪmɪlˌɪɾuːd"
         },
         {
             "file": "public/wordaudio/C2U7-28-natural.mp3",
-            "text": "seem",
+            "text": "obfuscate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈiːm"
+            "phonemes": "ˈɑːbfəskˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U7-28-slow.mp3",
-            "text": "seem",
+            "text": "obfuscate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈiːm"
-        },
-        {
-            "file": "public/wordaudio/C2U7-29-natural.mp3",
-            "text": "vocal",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "vˈoʊkəl"
-        },
-        {
-            "file": "public/wordaudio/C2U7-29-slow.mp3",
-            "text": "vocal",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "vˈoʊkəl"
+            "phonemes": "ˈɑːbfəskˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U7-30-natural.mp3",
@@ -423,145 +339,130 @@
         },
         {
             "file": "public/wordaudio/C2U7-31-natural.mp3",
-            "text": "exact",
+            "text": "incontrovertible",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɛɡzˈækt"
+            "phonemes": "ɪŋkˌɑːntɹəvˈɜːɾᵻbəl"
         },
         {
             "file": "public/wordaudio/C2U7-31-slow.mp3",
-            "text": "exact",
+            "text": "incontrovertible",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɛɡzˈækt"
+            "phonemes": "ɪŋkˌɑːntɹəvˈɜːɾᵻbəl"
         },
         {
             "file": "public/wordaudio/C2U7-32-natural.mp3",
-            "text": "exactly",
+            "text": "impugn",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɛɡzˈæktli"
+            "phonemes": "ɪmpjˈuːn"
         },
         {
             "file": "public/wordaudio/C2U7-32-slow.mp3",
-            "text": "exactly",
+            "text": "impugn",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɛɡzˈæktli"
+            "phonemes": "ɪmpjˈuːn"
         },
         {
             "file": "public/wordaudio/C2U7-33-natural.mp3",
-            "text": "true",
+            "text": "discrepancy",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "tɹˈuː"
+            "phonemes": "dɪskɹˈɛpənsi"
         },
         {
             "file": "public/wordaudio/C2U7-33-slow.mp3",
-            "text": "true",
+            "text": "discrepancy",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "tɹˈuː"
+            "phonemes": "dɪskɹˈɛpənsi"
         },
         {
             "file": "public/wordaudio/C2U7-34-natural.mp3",
-            "text": "lie",
+            "text": "subterfuge",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "lˈaɪ"
+            "phonemes": "sˈʌbtɚfjˌuːdʒ"
         },
         {
             "file": "public/wordaudio/C2U7-34-slow.mp3",
-            "text": "lie",
+            "text": "subterfuge",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "lˈaɪ"
+            "phonemes": "sˈʌbtɚfjˌuːdʒ"
         },
         {
             "file": "public/wordaudio/C2U7-35-natural.mp3",
-            "text": "certain",
+            "text": "vindicate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈɜːʔn"
+            "phonemes": "vˈɪndᵻkˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U7-35-slow.mp3",
-            "text": "certain",
+            "text": "vindicate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈɜːʔn"
+            "phonemes": "vˈɪndᵻkˌeɪt"
         }
     ],
     "gloss_clips": [],
     "sentence_clips": [
         {
             "file": "public/wordaudio/C2U7S-1-sentence.mp3",
-            "text": "One glance at the room told her who had been standing there.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U7S-2-sentence.mp3",
-            "text": "His gaze stayed on the door and not on the man.",
+            "text": "The inquiry could not ascertain when the file was moved, only that it was.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-3-sentence.mp3",
-            "text": "She stared at the corner where the light was wrong.",
+            "text": "Two clerks corroborate the date, and neither of them wrote it down.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-4-sentence.mp3",
-            "text": "He observed the two of them leave and said nothing.",
+            "text": "The charge is serious and nothing in the file substantiates it.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-5-sentence.mp3",
-            "text": "The observation is his, and the conclusion is not.",
+            "text": "The most quoted line in the report is hearsay three times removed.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-6-sentence.mp3",
-            "text": "From that angle the doorway is hidden.",
+            "text": "The veracity of the minute is not in question; its completeness is.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-7-sentence.mp3",
-            "text": "From her side of the street the sign cannot be read.",
+            "text": "His affidavit says he was in the room and says nothing about the envelope.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-8-sentence.mp3",
-            "text": "He stumbled on the step and on the question.",
+            "text": "The report surmises a decision and cannot show one.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-9-sentence.mp3",
-            "text": "The bang stunned her for a second and she lost the minute.",
+            "text": "The presumption is that the record is complete, and the record is what is in question.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-10-sentence.mp3",
-            "text": "He let out a sigh before he answered.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U7S-11-sentence.mp3",
-            "text": "Her wit came back before her memory did.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U7S-12-sentence.mp3",
-            "text": "The chill came back when she described the corridor.",
+            "text": "Read alone the clause is harmless; read with the schedule it can be construed as a refusal.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-13-sentence.mp3",
-            "text": "He was obviously there, and nobody can place him.",
+            "text": "The table is artifice: three of its columns come from different years.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-14-sentence.mp3",
-            "text": "The two men appear in the photograph and not in the account.",
+            "text": "The tidy headings belie a file with two missing months.",
             "voice": "af_heart"
         },
         {
@@ -600,43 +501,28 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U7S-22-sentence.mp3",
-            "text": "By dawn the two of them had stopped agreeing about the coat.",
-            "voice": "af_heart"
-        },
-        {
             "file": "public/wordaudio/C2U7S-23-sentence.mp3",
-            "text": "The bang is the only thing both of them date the same way.",
+            "text": "The summary conflates the decision and the announcement of it.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-24-sentence.mp3",
-            "text": "His bare arm is in the photograph and he says he wore a coat.",
+            "text": "The link between the two figures is spurious: it holds in one year and in no other.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-25-sentence.mp3",
-            "text": "A strip of light under the door is what she remembers.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U7S-26-sentence.mp3",
-            "text": "He came in through the rear of the building.",
+            "text": "The paucity of minutes is itself a finding.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-27-sentence.mp3",
-            "text": "His appearance in the account is a coat and a hat.",
+            "text": "The account has verisimilitude and no second source.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-28-sentence.mp3",
-            "text": "It seems to have rained and nobody can say when.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U7S-29-sentence.mp3",
-            "text": "She was vocal about the detail that did not fit.",
+            "text": "The appendix does not hide the payment; it obfuscates it across forty pages.",
             "voice": "af_heart"
         },
         {
@@ -646,27 +532,27 @@
         },
         {
             "file": "public/wordaudio/C2U7S-31-sentence.mp3",
-            "text": "Her account is exact about the time and silent about the coat.",
+            "text": "One fact is incontrovertible: the letter was sent before the meeting.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-32-sentence.mp3",
-            "text": "That is exactly what he said, and not what he saw.",
+            "text": "The defence impugns the clerk's account without offering another.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-33-sentence.mp3",
-            "text": "Every sentence is true and the account is not.",
+            "text": "The discrepancy is four days wide and nobody has explained it.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-34-sentence.mp3",
-            "text": "The lie is in the sentence he did not have to say.",
+            "text": "The renumbering was subterfuge, and the original numbers are still in the index.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U7S-35-sentence.mp3",
-            "text": "He is certain of the coat and cannot say what colour it was.",
+            "text": "The second file vindicates the officer and nobody has read it.",
             "voice": "af_heart"
         }
     ],

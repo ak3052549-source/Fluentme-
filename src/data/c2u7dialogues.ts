@@ -2,328 +2,328 @@
 export const C2U7_DIALOGUES = [
     {
         "id": "D336",
-        "title_ar": "روايتان عن الدقيقة نفسها",
-        "title_en": "Two accounts of the same minute",
-        "scene_ar": "محقّقة وشاهد يعيدان بناء دقيقة واحدة.",
+        "title_ar": "ما يثبته الملف",
+        "title_en": "What the file establishes",
+        "scene_ar": "محقّق وأمين سجل يقرأان ملفًا واحدًا إلى آخره.",
         "book_ref": "c2 p7 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "Tell me what you saw and leave out what you concluded.",
-                "ar": "قُل لي ما رأيته واترك ما استنتجته."
+                "en": "Start with what the file establishes and stop where it stops.",
+                "ar": "ابدأ بما يثبته الملف وتوقّف حيث يتوقّف."
             },
             {
                 "who": "B",
-                "en": "I heard a bang and I went to the rear of the building.",
-                "ar": "سمعت دويًّا وذهبت إلى مؤخّرة المبنى."
+                "en": "It establishes that the letter arrived. It does not establish who read it.",
+                "ar": "يثبت أن الخطاب وصل. ولا يثبت من قرأه."
             },
             {
                 "who": "A",
-                "en": "At what time, and do not round it.",
-                "ar": "في أي وقت، ولا تقرّبه."
+                "en": "Can you ascertain the day from the stamp?",
+                "ar": "أتستطيع أن تتثبّت من اليوم من الختم؟"
             },
             {
                 "who": "B",
-                "en": "By my watch, at ten past. I did not look twice.",
-                "ar": "بحسب ساعتي، في العاشرة وعشر دقائق. لم أنظر مرتين."
+                "en": "The stamp says Tuesday, the log says Wednesday, and nobody has explained the discrepancy.",
+                "ar": "الختم يقول الثلاثاء والسجل يقول الأربعاء، ولم يفسّر أحد هذا التعارض."
             },
             {
                 "who": "A",
-                "en": "Look twice now. What did you see at the door?",
-                "ar": "انظر مرتين الآن. ماذا رأيت عند الباب؟"
+                "en": "Do two clerks corroborate the Tuesday?",
+                "ar": "هل يقوّي موظّفان رواية الثلاثاء برواية أخرى؟"
             },
             {
                 "who": "B",
-                "en": "A strip of light under it, and a bare arm.",
-                "ar": "شريطًا من الضوء تحته، وذراعًا عارية."
+                "en": "One wrote it and the second remembers it, which is corroborate and not much more.",
+                "ar": "أحدهما كتبه والثاني يتذكّره، وهذا تقوية برواية ولا يزيد."
             },
             {
                 "who": "A",
-                "en": "One glance gave you an arm. Did you observe a face?",
-                "ar": "لمحة سريعة أعطتك ذراعًا. هل رصدت بالعين وجهًا؟"
+                "en": "Then the second account is hearsay with a signature.",
+                "ar": "إذن الرواية الثانية كلام منقول عليه توقيع."
             },
             {
                 "who": "B",
-                "en": "No. The light was wrong and I could not make out a face.",
-                "ar": "لا. كان الضوء خطأً ولم أستطع أن أتبيّن وجهًا."
+                "en": "At a glance the page looks complete; read to the end and two months are missing.",
+                "ar": "بنظرة واحدة تبدو الصفحة تامة؛ اقرأها إلى آخرها فينقصها شهران."
             },
             {
                 "who": "A",
-                "en": "Then your observation stops at the arm.",
-                "ar": "إذن ملاحظتك تتوقّف عند الذراع."
+                "en": "What about the affidavit from the officer?",
+                "ar": "وماذا عن الإفادة المحلّفة من الضابط؟"
             },
             {
                 "who": "B",
-                "en": "It was a trick of the light, if you prefer.",
-                "ar": "كانت خدعة الضوء، إن كنتِ تفضّلين."
+                "en": "It says he was in the room and it says nothing about the envelope.",
+                "ar": "تقول إنه كان في الغرفة ولا تقول شيئًا عن الظرف."
             },
             {
                 "who": "A",
-                "en": "I do not prefer anything. Say what the angle allowed.",
-                "ar": "أنا لا أفضّل شيئًا. قُل ما سمحت به الزاوية."
+                "en": "The veracity of the minute is not the question. Its completeness is.",
+                "ar": "صدق الرواية في المحضر ليس السؤال، بل تمامه."
             },
             {
                 "who": "B",
-                "en": "From my side of the corridor the door is half hidden.",
-                "ar": "من جهتي من الممر يكون الباب نصف محجوب."
+                "en": "I can piece together the morning from the log and the stamp, and not from the minute.",
+                "ar": "أستطيع أن أجمع الصباح من السجل والختم، لا من المحضر."
             },
             {
                 "who": "A",
-                "en": "So you saw an arm and a shape that seemed like a man.",
-                "ar": "إذن رأيت ذراعًا وشكلًا يبدو كأنّه رجل."
+                "en": "Nothing here substantiates the charge.",
+                "ar": "لا شيء هنا يدعم التهمة بالأدلة."
             },
             {
                 "who": "B",
-                "en": "Yes. And by dawn I was no longer sure of the shape.",
-                "ar": "نعم. وبحلول الفجر لم أعد متأكّدًا من الشكل."
+                "en": "Nothing here impugns it either, and the difference matters.",
+                "ar": "ولا شيء هنا يطعن فيها كذلك، والفرق مهم."
             },
             {
                 "who": "A",
-                "en": "Say that in your account, in that order.",
-                "ar": "قُل ذلك في روايتك، بهذا الترتيب."
+                "en": "Put it in the cold light of day: what would a reader who was not there conclude?",
+                "ar": "ضعه في ضوء النهار البارد: بماذا سيخلص قارئ لم يكن هناك؟"
             },
             {
                 "who": "B",
-                "en": "You are asking me to write what I am not certain of.",
-                "ar": "أنتِ تطلبين منّي أن أكتب ما لست متأكّدًا منه."
+                "en": "That a letter arrived and that nobody can say who acted on it.",
+                "ar": "إلى أن خطابًا وصل وأن لا أحد يستطيع أن يقول من تصرّف بناءً عليه."
             },
             {
                 "who": "A",
-                "en": "I am asking you to write where the certainty stops.",
-                "ar": "أطلب منك أن تكتب حيث ينتهي التأكّد."
+                "en": "Then that is what the file establishes, and the rest is what we supply.",
+                "ar": "إذن هذا ما يثبته الملف، والباقي نحن نأتيه."
             },
             {
                 "who": "B",
-                "en": "Then the man appears in the account only as an appearance.",
-                "ar": "إذن يظهر الرجل في الرواية مظهرًا فقط."
+                "en": "There is one more page, and I could not make out the handwriting.",
+                "ar": "هناك صفحة أخرى ولم أستطع أن أتبيّن الخط."
             },
             {
                 "who": "A",
-                "en": "It is, and it is the only line that matters.",
-                "ar": "هو كذلك، وهو السطر الوحيد المهم."
+                "en": "Call up the original and read it with the naked eye before you scan it.",
+                "ar": "استدعِ الأصل واقرأه بالعين المجرّدة قبل أن تمسحه."
             },
             {
                 "who": "B",
-                "en": "Give me an hour and you will have it exactly.",
-                "ar": "أعطني ساعة وستصلك بالضبط."
+                "en": "It says the envelope was opened in the room, and now the morning has a shape.",
+                "ar": "تقول إن الظرف فُتح في الغرفة، وصار للصباح الآن شكل."
             }
         ]
     },
     {
         "id": "D337",
-        "title_ar": "ما لم يكن ممكنًا أن تراه",
-        "title_en": "What she could not have seen",
-        "scene_ar": "محامية وشاهد أمام رواية لا تصمد للمسافة.",
+        "title_ar": "ما يسمح به السجل فقط",
+        "title_en": "What the record only permits",
+        "scene_ar": "محقّق وسكرتير لجنة يفصلان ما يقوله المحضر عمّا يسمح به.",
         "book_ref": "c2 p7 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "You say you saw him leave. From where she was standing you could not have.",
-                "ar": "تقول إنك رأيته يخرج. من حيث كانت واقفة لم يكن ممكنًا أن تراه."
+                "en": "The minute permits an inference and it does not make one.",
+                "ar": "المحضر يسمح باستنتاج ولا يصنعه."
             },
             {
                 "who": "B",
-                "en": "I was not standing where she was.",
-                "ar": "لم أكن واقفًا حيث كانت."
+                "en": "Everyone in the building surmises that the decision was taken that morning.",
+                "ar": "كل من في المبنى يخمّن استنتاجًا بأن القرار اتُّخذ ذلك الصباح."
             },
             {
                 "who": "A",
-                "en": "Then say where you were, and be exact.",
-                "ar": "فقُل أين كنت، وكن مضبوطًا."
+                "en": "Surmise is what the record allows. It is not what the record says.",
+                "ar": "التخمين الاستنتاجي ما يسمح به السجل، وليس ما يقوله السجل."
             },
             {
                 "who": "B",
-                "en": "At the corner, by the sign, with the light behind me.",
-                "ar": "عند الزاوية، عند اللافتة، والضوء خلفي."
+                "en": "The presumption is that a complete file means a complete account.",
+                "ar": "الافتراض المسبق أن ملفًا تامًّا يعني رواية تامة."
             },
             {
                 "who": "A",
-                "en": "At that angle the exit is behind a wall.",
-                "ar": "من تلك الزاوية يكون المخرج خلف حائط."
+                "en": "And the presumption is doing the work, because the file is what we are questioning.",
+                "ar": "والافتراض المسبق هو الذي يعمل، لأن الملف نفسه هو موضع سؤالنا."
             },
             {
                 "who": "B",
-                "en": "I could only stare at a strip of the doorway and see nothing else.",
-                "ar": "لم أستطع إلا أن أحدّق في شريط من المدخل، ولم أرَ غيره."
+                "en": "On its own the clause is harmless; set beside the schedule it can be construed as a refusal.",
+                "ar": "الشرط وحده غير ضار؛ وإلى جانب الجدول يمكن أن يؤوّل رفضًا."
             },
             {
                 "who": "A",
-                "en": "Then you spied a shape and you called it a man.",
-                "ar": "إذن لمحت شكلًا وسمّيته رجلًا."
+                "en": "Whose reading is that?",
+                "ar": "قراءة من هذه؟"
             },
             {
                 "who": "B",
-                "en": "I called it a man because he stumbled on the step.",
-                "ar": "سمّيته رجلًا لأنه تعثّر في الدرجة."
+                "en": "Mine, and I can show you the schedule it rests on.",
+                "ar": "قراءتي، وأستطيع أن أريك الجدول الذي تقوم عليه."
             },
             {
                 "who": "A",
-                "en": "Anyone stumbles. What made it him?",
-                "ar": "أي أحد يتعثّر. ما الذي جعله هو؟"
+                "en": "Then it is a construction and not a finding, and we say so.",
+                "ar": "إذن هي بناء لا نتيجة، ونقول ذلك."
             },
             {
                 "who": "B",
-                "en": "The coat. The bare arm. The way he held the door.",
-                "ar": "المعطف. الذراع العارية. طريقة إمساكه بالباب."
+                "en": "The table's neatness is artifice. Three of its columns come from different years.",
+                "ar": "ترتيب الجدول افتعال: ثلاثة من أعمدته من سنوات مختلفة."
             },
             {
                 "who": "A",
-                "en": "None of that is visible to the naked eye at that distance.",
-                "ar": "لا شيء من ذلك يُرى بالعين المجرّدة من تلك المسافة."
+                "en": "The tidy headings belie the two missing months.",
+                "ar": "العناوين المرتبة تناقض الظاهر لشهرين ناقصين."
             },
             {
                 "who": "B",
-                "en": "I was closer than you think.",
-                "ar": "كنت أقرب مما تظنّين."
+                "en": "That link is spurious: it holds in one year and nowhere else.",
+                "ar": "تلك الصلة زائفة البنية: تصحّ في سنة ولا تصحّ في مكان آخر."
             },
             {
                 "who": "A",
-                "en": "Then your account is true about the coat and false about the distance.",
-                "ar": "إذن روايتك مطابقة لما جرى في المعطف وخاطئة في المسافة."
+                "en": "A trick of the light, in a file.",
+                "ar": "خدعة ضوء، لكن في ملف."
             },
             {
                 "who": "B",
-                "en": "That is a lie, and I will not sign it.",
-                "ar": "هذه كذبة، ولن أوقّعها."
+                "en": "There is a paucity of minutes, and the paucity is itself a finding.",
+                "ar": "هناك شحّ في المحاضر، والشحّ نفسه نتيجة."
             },
             {
                 "who": "A",
-                "en": "It is not a lie. It is what memory does when it is stunned.",
-                "ar": "ليست كذبة. هو ما تفعله الذاكرة حين تُذهل."
+                "en": "Say that sentence again slowly, because it is the strongest thing we have.",
+                "ar": "قل تلك الجملة مرة أخرى ببطء، فهي أقوى ما لدينا."
             },
             {
                 "who": "B",
-                "en": "I was not stunned. I heard a bang and I went out.",
-                "ar": "لم أُذهل. سمعت دويًّا وخرجت."
+                "en": "Too little was written down, and what was not written down cannot now be recovered.",
+                "ar": "كُتب القليل جدًّا، وما لم يُكتب لا يمكن استعادته الآن."
             },
             {
                 "who": "A",
-                "en": "You let out a sigh when you said that.",
-                "ar": "أطلقت تنهيدة حين قلت ذلك."
+                "en": "What can you show me that a reader could check without me?",
+                "ar": "ما الذي تستطيع أن تريني إياه ويستطيع قارئ أن يتحقّق منه دوني؟"
             },
             {
                 "who": "B",
-                "en": "Because I have said it forty times and it gets further away.",
-                "ar": "لأنني قلتها أربعين مرة وهي تبتعد أكثر."
+                "en": "The index, the stamp, and the two months that are not there.",
+                "ar": "الفهرس، والختم، والشهران الغائبان."
             },
             {
                 "who": "A",
-                "en": "Then say it once more, and keep your wit out of it.",
-                "ar": "فقُلها مرة أخرى، وأبقِ حضور البديهة خارجها."
+                "en": "Then those are the findings, and the rest stays where it belongs, in what we supply.",
+                "ar": "إذن تلك هي النتائج، والباقي يبقى حيث ينتمي، فيما نأتيه نحن."
             },
             {
                 "who": "B",
-                "en": "There was a chill in the corridor that I have not described.",
-                "ar": "كانت في الممر قشعريرة لم أصفها."
+                "en": "I will mark every place where the record stops and the reading begins.",
+                "ar": "سأعلّم كل موضع يتوقّف فيه السجل ويبدأ فيه القراءة."
             }
         ]
     },
     {
         "id": "D338",
-        "title_ar": "تفصيل مستعار",
-        "title_en": "A borrowed detail",
-        "scene_ar": "محرّرة وشاهد يكتشفان أن ذكرى واحدة من اثنتين.",
+        "title_ar": "ما لا يمكن أن يكون السجل قد جرى",
+        "title_en": "What the record cannot have been",
+        "scene_ar": "محقّقة وسكرتير مجلس أمام محضر بتاريخ مستحيل.",
         "book_ref": "c2 p7 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "You are certain about the gaze, and certain is doing a lot of work.",
-                "ar": "أنت متأكّد من التحدّيق الطويل، وكلمة متأكّد تحمل الكثير."
+                "en": "The file cannot have been written before the meeting, and the paper says it was.",
+                "ar": "لا يمكن أن يكون الملف قد كُتب قبل الاجتماع، والورقة تقول إنه كُتب."
             },
             {
                 "who": "B",
-                "en": "I can call up the face and the gaze together.",
-                "ar": "أستطيع أن أستدعي الوجه والتحدّيق الطويل معًا."
+                "en": "The secretary was in the room and he must have been taking notes.",
+                "ar": "كان السكرتير في الغرفة ولا بد أنه كان يدوّن ملاحظات."
             },
             {
                 "who": "A",
-                "en": "Can you call up the face without the gaze?",
-                "ar": "أتستطيع أن تستدعي الوجه دون التحدّيق؟"
+                "en": "Taking notes is not the same as writing the minute, and the minute is dated early.",
+                "ar": "تدوين الملاحظات ليس كتابة المحضر، والمحضر مؤرَّخ بتاريخ سابق."
             },
             {
                 "who": "B",
-                "en": "I have never tried.",
-                "ar": "لم أجرّب قط."
+                "en": "He might have been drafting while the meeting ran.",
+                "ar": "قد يكون كان يصوغه أثناء الاجتماع."
             },
             {
                 "who": "A",
-                "en": "Try now, and tell me what comes.",
-                "ar": "جرّب الآن، وقُل لي ما يأتي."
+                "en": "He could not have known the figures before the vote, and the figures are in the second paragraph.",
+                "ar": "لم يكن ممكنًا أن يعرف الأرقام قبل التصويت، والأرقام في الفقرة الثانية."
             },
             {
                 "who": "B",
-                "en": "A photograph. My brother's photograph, from the year before.",
-                "ar": "صورة. صورة أخي، من السنة التي قبلها."
+                "en": "Then the date is wrong, and a wrong date is not a lie.",
+                "ar": "إذن التاريخ خطأ، والتاريخ الخاطئ ليس كذبة."
             },
             {
                 "who": "A",
-                "en": "So the gaze is borrowed and the certainty is yours.",
-                "ar": "إذن التحدّيق الطويل مستعار والتأكّد لك."
+                "en": "It is subterfuge if it was done to make the file look timely.",
+                "ar": "إنه تحايل إن كان قد فعل ذلك ليبدو الملف في وقته."
             },
             {
                 "who": "B",
-                "en": "That cannot be what happened.",
-                "ar": "لا يمكن أن يكون هذا ما جرى."
+                "en": "Renumbering was subterfuge, and the old numbers are still in the index.",
+                "ar": "إعادة الترقيم كانت تحايلًا، والأرقام القديمة لا تزال في الفهرس."
             },
             {
                 "who": "A",
-                "en": "It can, and it is common. Memory pieces together what it has.",
-                "ar": "يمكن، وهو شائع. الذاكرة تجمع الأجزاء مما لديها."
+                "en": "Say what the second file does.",
+                "ar": "قل ما يفعله الملف الثاني."
             },
             {
                 "who": "B",
-                "en": "In the cold light of day I would have caught it.",
-                "ar": "في ضوء النهار البارد لكنت أدركتها."
+                "en": "It vindicates the officer and nobody has read it.",
+                "ar": "إنه يبرّئ الضابط ولم يقرأه أحد."
             },
             {
                 "who": "A",
-                "en": "You are in the cold light of day now, and you caught it.",
-                "ar": "أنت في ضوء النهار البارد الآن، وقد أمسكت بها."
+                "en": "Then somebody obfuscated a vindication, which takes work.",
+                "ar": "إذن أحدهم عتّم تبرئة، وهذا يحتاج عملًا."
             },
             {
                 "who": "B",
-                "en": "At a glance the two memories were obviously one.",
-                "ar": "بنظرة واحدة كانت الذاكرتان واحدة بوضوح."
+                "en": "The appendix does not hide the payment. It obfuscates it over forty pages.",
+                "ar": "الملحق لا يخفي الدفعة، بل يعتّمها على أربعين صفحة."
             },
             {
                 "who": "A",
-                "en": "And at a glance is how you have been telling it for a year.",
-                "ar": "وبنظرة واحدة هكذا كنت ترويها سنة."
+                "en": "One fact is incontrovertible: the letter went out before the meeting.",
+                "ar": "حقيقة واحدة لا تقبل الجدل: أن الخطاب خرج قبل الاجتماع."
             },
             {
                 "who": "B",
-                "en": "Was I vocal about the gaze, or did you have to ask?",
-                "ar": "هل كنت معلنًا رأيي في التحدّيق الطويل، أم كان عليك أن تسألي؟"
+                "en": "And the summary conflates the decision with the announcement of it.",
+                "ar": "والملخّص يخلط بين القرار وإعلانه."
             },
             {
                 "who": "A",
-                "en": "I had to ask, and that is the point.",
-                "ar": "كان عليّ أن أسأل، وهذا هو المقصود."
+                "en": "The account has verisimilitude and not a second source.",
+                "ar": "في الرواية محاكاة الصدق ولا مصدر ثانٍ لها."
             },
             {
                 "who": "B",
-                "en": "Then the exact detail was the one I was surest of.",
-                "ar": "إذن التفصيل المضبوط هو ما كنت أشدّ تأكّدًا منه."
+                "en": "Verisimilitude is what it was built to have.",
+                "ar": "محاكاة الصدق هي ما بُنيت لتكون فيه."
             },
             {
                 "who": "A",
-                "en": "Write the account with the borrowed part marked.",
-                "ar": "اكتب الرواية مع تعليم الجزء المستعار."
+                "en": "I can spy the original numbering in the footer, if I look.",
+                "ar": "أستطيع أن ألمح الترقيم الأصلي في التذييل إن نظرت."
             },
             {
                 "who": "B",
-                "en": "It will seem weaker and it will be true.",
-                "ar": "ستبدو أضعف وستكون مطابقة لما جرى."
+                "en": "You can, and it is the only place the two versions disagree.",
+                "ar": "تستطيع، وهو الموضع الوحيد الذي تختلف فيه النسختان."
             },
             {
                 "who": "A",
-                "en": "It will be the only account in the file that is.",
-                "ar": "ستكون الرواية الوحيدة في الملف التي كذلك."
+                "en": "Then we do not impugn the account. We show what it cannot have been.",
+                "ar": "إذن لا نطعن في الرواية، بل نُظهر ما لا يمكن أن يكون قد جرى."
             },
             {
                 "who": "B",
-                "en": "Then give me the afternoon and you will have it.",
-                "ar": "فأعطني بعد الظهر وسيصلك."
+                "en": "And we leave the rest to the reader, who will supply it anyway.",
+                "ar": "ونترك الباقي للقارئ، وهو سيأتيه على أي حال."
             }
         ]
     }

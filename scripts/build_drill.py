@@ -141,13 +141,25 @@ def rewrite_drill_ts(path, man):
             raise SystemExit('drill.ts: the rewrite would lose %r - not written' % marker)
     if out.count('{') - out.count('}') != ts.count('{') - ts.count('}'):
         raise SystemExit('drill.ts: the rewrite would leave the braces unbalanced - not written')
-    # A size floor as well as the symbols: the damage that nearly shipped deleted
-    # 693 lines and kept every marker the earlier guard looked for. Adding or
-    # replacing one unit's block cannot remove lines, so anything close to a
-    # shorter file is refused.
-    if out.count('\n') < ts.count('\n') - 5:
-        raise SystemExit('drill.ts: the rewrite would remove lines (%d -> %d) - not written'
-                         % (ts.count('\n'), out.count('\n')))
+    # The floor used to be a line count, and a line count is the wrong question: a
+    # re-topic that removes twelve cards writes a shorter block and was refused,
+    # while a bug that deleted fifty lines would have passed. The question is
+    # whether the file still agrees with the units it describes, so the check is
+    # structural: the set of unit blocks is unchanged, and the unit this run wrote
+    # has exactly one entry per card the unit holds, in card order.
+    units_before = re.findall(r'^    ([A-Z0-9]+): \{$', ts, re.M)
+    units_after = re.findall(r'^    ([A-Z0-9]+): \{$', out, re.M)
+    if units_before != units_after:
+        raise SystemExit('drill.ts: the rewrite would change the unit blocks (%d -> %d) - not written'
+                         % (len(units_before), len(units_after)))
+    block = re.search(r'^    %s: \{\s*duration: [0-9.]+,?\s*entries: \[(.*?)\],\s*\},' % unit, out, re.M | re.S)
+    if not block:
+        raise SystemExit('drill.ts: the rewrite would leave no block for %s - not written' % unit)
+    written = re.findall(r'id: "([A-Z0-9-]+)"', block.group(1))
+    expected = [w['id'] for w in words_of(unit)]
+    if written != expected:
+        raise SystemExit('drill.ts: %s block holds %d entries against %d cards - not written'
+                         % (unit, len(written), len(expected)))
     tmp = path + '.tmp'
     open(tmp, 'w', encoding='utf-8').write(out)
     os.replace(tmp, path)

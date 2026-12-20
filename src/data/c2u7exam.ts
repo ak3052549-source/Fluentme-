@@ -3,167 +3,165 @@ export const C2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "One ___ at the room told her who had been standing there.",
+        "prompt": "The inquiry could not ___ when the file was moved, only that it was.",
         "options": [
-            "glance",
-            "gaze",
-            "angle",
-            "strip"
+            "ascertain",
+            "surmise",
+            "construe",
+            "impugn"
         ],
         "answer": 0,
-        "why": "A glance is a look taken quickly and not held."
+        "why": "To ascertain is to establish a fact by checking, so that it is no longer open; the inquiry could not do that and could only show that the file moved."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "From that ___ the doorway is hidden.",
+        "prompt": "The gap is four days wide and nobody has explained the ___.",
         "options": [
-            "angle",
-            "side",
-            "rear",
-            "dawn"
+            "discrepancy",
+            "paucity",
+            "artifice",
+            "subterfuge"
         ],
         "answer": 0,
-        "why": "The angle is the direction you look from, and it decides what you can see."
+        "why": "A discrepancy is the gap between two accounts that cannot both be right, which is what four days between a stamp and a log is."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The mark is not visible to the ___.",
+        "prompt": "One fact is ___: the letter was sent before the meeting it announces.",
         "options": [
-            "the naked eye",
-            "a trick of the light",
-            "the rear",
-            "a strip"
+            "incontrovertible",
+            "spurious",
+            "tenuous",
+            "provisional"
         ],
         "answer": 0,
-        "why": "The naked eye is the limit of what a witness can claim without an instrument."
+        "why": "Incontrovertible is a property of the evidence: it is not open to being argued against on what there is."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "She could ___ a shape at the far end of the corridor.",
+        "prompt": "The ___ is the finding: what the report leaves out is the evidence.",
         "options": [
-            "make out",
-            "call up",
-            "piece together",
-            "spy"
+            "omission",
+            "discrepancy",
+            "presumption",
+            "artifice"
         ],
         "answer": 0,
-        "why": "To make out is to see something with difficulty and be unsure of it."
+        "why": "The card is C2U3-12, from a rebuilt unit: an omission is a leaving out that the record does not mark."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "He is ___ of the coat and cannot say what colour it was.",
+        "prompt": "The defence's reasoning is ___: both numbers are right and they measure different years.",
         "options": [
-            "certain",
-            "exact",
-            "vocal",
-            "bare"
+            "specious",
+            "incontrovertible",
+            "verisimilar",
+            "cogent"
         ],
         "answer": 0,
-        "why": "Certain here means holding something to be true without being able to show it."
+        "why": "The card is C2U1-12, from a rebuilt unit: specious reasoning looks valid and is not, which is what two right numbers from different years make."
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "prompt": null,
         "options": [
-            "she must have been standing where the light was out.",
-            "she must have stood where the light was already out.",
-            "she must been standing where the light was already out.",
-            "she must have standing where the light was already out."
+            "he must have been drafting the minute that the file now obfuscates.",
+            "he must have drafted the minute that the file now obfuscates.",
+            "he must been drafting the minute that the file now obfuscates entirely.",
+            "he must have drafting the minute that the file now obfuscates."
         ],
         "answer": 0,
-        "why": "A continuing state in the past takes must have been and the -ing form."
+        "why": "A continuing act in the past takes must have been and the -ing form."
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "prompt": null,
         "options": [
-            "he could not have seen the coat from the rear of the building.",
-            "he could not seen the coat from the rear of the building.",
-            "he could not have saw the coat from the rear of the building.",
-            "he could not have been seen the coat from the rear of the building."
+            "the clerk could not have known the figures before the vote.",
+            "the clerk could not have knew the figures before the vote.",
+            "the clerk could not known the figures before the vote.",
+            "the clerk could not have been known the figures before the vote."
         ],
         "answer": 0,
-        "why": "A completed act in the past takes could not have and the past participle."
+        "why": "could not have takes the past participle: could not have known."
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "prompt": null,
         "options": [
-            "they might have been waiting for a minute or for an hour.",
-            "they might have waited for a minute or for an hour were they.",
-            "they might been waiting for a minute or for an hour.",
-            "they might have wait for a minute or for an hour."
+            "the appendix cannot have been written after the index it revises.",
+            "the appendix cannot written after the index it revises.",
+            "the appendix cannot have wrote after the index it revises.",
+            "the appendix cannot have being written after the index it revises."
         ],
         "answer": 0,
-        "why": "An uncertain, continuing act takes might have been and the -ing form."
+        "why": "cannot have denies the inference and takes the past participle; the passive adds been."
     },
     {
         "kind": "pattern",
-        "q": "Which sentence uses by his own account correctly?",
+        "prompt": null,
         "options": [
-            "by his own account he arrived at ten.",
-            "by his own account of he arrived at ten.",
-            "by his account own he arrived at ten.",
-            "by his own account he did arrived at ten."
+            "by his own account the minute was written after the meeting.",
+            "by his own account of the minute was written after the meeting.",
+            "by his account own the minute was written after the meeting.",
+            "by his own account the minute did written after the meeting."
         ],
         "answer": 0,
-        "why": "By his own account names the speaker as the only source.",
-        "target": "by his own account"
+        "why": "By his own account takes a noun phrase and a full clause; the preposition is part of the frame."
     },
     {
         "kind": "pattern",
-        "q": "Which sentence uses from where she was standing correctly?",
+        "prompt": null,
         "options": [
-            "from where she was standing the sign was hidden.",
-            "from where she was standing the sign it was hidden.",
-            "from where of she was standing the sign was hidden.",
-            "from where she standing the sign was hidden."
+            "from where the clerk sat the second page was out of sight.",
+            "from where the clerk sat the second page it was out of sight.",
+            "from where of the clerk sat the second page was out of sight.",
+            "from where the clerk sitting the second page was out of sight."
         ],
         "answer": 0,
-        "why": "From where takes a small clause with the verb be, and limits the judgement to that spot.",
-        "target": "from where she was standing"
+        "why": "From where takes a subject and a verb, then the main clause; no resumptive pronoun."
     },
     {
         "kind": "listen",
-        "listenIndex": 1,
-        "prompt": "In Listening 1, what could he not make out?",
+        "prompt": "In Listening 1, what does the file establish?",
         "options": [
-            "A face.",
-            "A coat.",
-            "A door.",
-            "A car."
+            "That a letter arrived.",
+            "Who read the letter.",
+            "Who wrote the minute.",
+            "When the meeting ended."
         ],
         "answer": 0,
-        "why": "\"The light was wrong and I could not make out a face.\""
+        "why": "The clerk says the file establishes that the letter arrived and does not establish who read it.",
+        "listenIndex": 0
     },
     {
         "kind": "listen",
-        "listenIndex": 2,
-        "prompt": "In Listening 2, what is not visible at that distance?",
+        "prompt": "In Listening 2, what does the minute permit but not say?",
         "options": [
-            "The coat.",
-            "The step.",
-            "The sign.",
-            "The wall."
+            "That a decision was taken that morning.",
+            "That the file is complete in every part and every month.",
+            "That the clerk wrote the minute himself.",
+            "That the figures were wrong on the page."
         ],
         "answer": 0,
-        "why": "\"None of that is visible to the naked eye at that distance.\""
+        "why": "The investigator separates what the record permits from what it says, and the inference about the morning is the one it permits.",
+        "listenIndex": 1
     },
     {
         "kind": "listen",
-        "listenIndex": 3,
-        "prompt": "In Listening 3, what did the memory turn out to be?",
+        "prompt": "In Listening 3, what does the second file do?",
         "options": [
-            "A photograph.",
-            "A dream.",
-            "A letter.",
-            "A drawing."
+            "It vindicates the officer.",
+            "It hides the payment.",
+            "It renumbers the index.",
+            "It dates the minute."
         ],
         "answer": 0,
-        "why": "\"A photograph. My brother's photograph, from the year before.\""
+        "why": "The secretary says the second file vindicates the officer and that nobody has read it.",
+        "listenIndex": 2
     }
 ];

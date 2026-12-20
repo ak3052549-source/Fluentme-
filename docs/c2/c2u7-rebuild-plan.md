@@ -21,7 +21,7 @@ funded source). No card here could move to any of the three without being notice
 ## The cards
 
 Thirty-five became twenty-nine. Twenty-one slots were replaced and six cards were dropped rather than
-filled. Sections hold seven, six, seven, seven and five.
+filled. Sections hold six, five, seven, five and six.
 
 | slot | old word | section | new word | pos | the sense the unit's task needs | beats | what the beaten word loses | arabic |
 |---|---|---|---|---|---|---|---|---|
