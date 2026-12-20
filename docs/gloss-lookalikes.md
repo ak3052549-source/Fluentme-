@@ -215,3 +215,4 @@ second is the one the C2 unit needs, so both stay.
 | dissemble | conceal | dissemble hides what you think behind a manner; conceal hides a thing |
 | reconsider | reproduce | different roots that share a first word; reconsider is the review, not the making again |
 | remediate | fix | remediate is the work of bringing ground or a record back to a standard; fix is the everyday word and loses the standard |
+| terrorism | terrorist | الإرهاب | الإرهابي | the act and the person, both the standard word, and the ي is what makes one a person |

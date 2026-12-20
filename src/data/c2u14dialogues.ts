@@ -169,7 +169,7 @@ export const C2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then open it now. I have been standing here for an hour.",
-                "ar": "ثم افتحه الآن. أنا واقف هنا منذ ساعة."
+                "ar": "إذن افتحه الآن. أنا واقف هنا منذ ساعة."
             },
             {
                 "who": "B",
