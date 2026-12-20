@@ -75,7 +75,7 @@ export const C2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The aristocracy did not fall in a day; the offices fell into disuse one at a time.",
-                "ar": "لم تسقط الأرستقراطية في يوم؛ بل أُهملت المناصب واحدًا بعد واحد حتى تُركت."
+                "ar": "لم تسقط الأرستقراطية في يوم؛ بل أُهملت المناصب واحدًا بعد واحد."
             },
             {
                 "who": "A",
@@ -258,7 +258,7 @@ export const C2U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then write the feudal arrangement into it plainly, and let the roof stand as the remnant of it.",
-                "ar": "فاكتب الترتيبات الإقطاعية فيه بصراحة، ودع السقف يقوم بقيّةً لها."
+                "ar": "فاكتب الترتيبات الإقطاعية فيه بصراحة، ودع السقف يبقى بقيّةً لها."
             },
             {
                 "who": "B",

@@ -416,7 +416,7 @@ export const C2U18 = [
         "pos": "فعل مركب",
         "sense": "to stop being used by nobody deciding to stop",
         "ex_en": "The chapel fell into disuse and then into the ground.",
-        "ex_ar": "أُهملت الكنيسة الصغيرة حتى تُركت ثم غارت في الأرض.",
+        "ex_ar": "أُهملت الكنيسة الصغيرة ثم غارت في الأرض.",
         "section": "C2U18S5",
         "src": "c2-editorial"
     }
