@@ -539,26 +539,26 @@ export const C2U23_PATTERNS = [
     {
         "id": "C2U23-P1",
         "unit": "C2U23",
-        "frame": "such that + clause",
-        "title_ar": "such that: النتيجة التي رُتِّب لها الأمر",
-        "en": "The premises are stated such that every step can be checked.",
-        "ar": "المقدمات مذكورة على نحوٍ يمكن معه فحص كل خطوة.",
-        "when_ar": "such that يذكر النتيجة التي رُتِّب لها الأمر، لا نتيجة حدثت بعده. ولا يبدأ بما يليه بـ to، ولا تُستعمل such that بمعنى so that في الغرض.",
+        "frame": "so + adjective + that + clause",
+        "title_ar": "so + صفة + that: النتيجة التي بلغها الأمر",
+        "en": "The figures were so thin that the claim could not stand.",
+        "ar": "كانت الأرقام رقيقة إلى حدٍّ لم تصمد معه الدعوى.",
+        "when_ar": "so + صفة + that تذكر النتيجة التي بلغها الوصف: الشدة نفسها هي التي أنتجت النتيجة. وتحتاج جملة كاملة بعد that، ولا يأتي بعدها اسم مفرد، ولا تُستعمل such مكان so قبل الصفة.",
         "examples": [
             {
-                "en": "The premises are stated such that every step can be checked.",
+                "en": "The figures were so thin that the claim could not stand.",
                 "ok": true
             },
             {
-                "en": "The two lists are kept such that no name appears in both.",
+                "en": "The reading was so tenable that the objection had to be answered.",
                 "ok": true
             },
             {
-                "en": "The premises are stated such that to check every step.",
+                "en": "The figures were such thin that the claim could not stand.",
                 "ok": false
             },
             {
-                "en": "The premises are stated such to check every step.",
+                "en": "The figures were so thin the claim could not stand to.",
                 "ok": false
             }
         ]
@@ -566,26 +566,26 @@ export const C2U23_PATTERNS = [
     {
         "id": "C2U23-P2",
         "unit": "C2U23",
-        "frame": "to the extent that + clause",
-        "title_ar": "to the extent that: حدّ الدعوى",
-        "en": "The argument holds to the extent that the figures are right.",
-        "ar": "تصح الحجة بقدر ما تكون الأرقام صحيحة.",
-        "when_ar": "to the extent that يرسم حدّ الدعوى: ما تصحّ فيه وما لا تصحّ فيه. ولا يُستعمل للسبب، ولا يأتي بعده اسم مفرد بلا جملة.",
+        "frame": "to such an extent that + clause",
+        "title_ar": "to such an extent that: الحدّ الذي بلغه الأمر",
+        "en": "The rule was applied to such an extent that nobody could read it.",
+        "ar": "طُبّقت القاعدة إلى حدٍّ لم يستطع معه أحد قراءتها.",
+        "when_ar": "to such an extent that + جملة تعني: إلى حدٍّ بلغ الأمر معه كذا. وهي ليست to the extent that: تلك ترسم حدّ صحة الحكم، وهذه تبلغ بالشيء حدًّا ينتج عنه أثر. وتحتاج جملة كاملة بعد that، ولا تُحذف an قبل extent.",
         "examples": [
             {
-                "en": "The argument holds to the extent that the figures are right.",
+                "en": "The rule was applied to such an extent that nobody could read it.",
                 "ok": true
             },
             {
-                "en": "The two accounts agree to the extent that both name the same date.",
+                "en": "The counterexample was repeated to such an extent that the corollary could not be held.",
                 "ok": true
             },
             {
-                "en": "The argument holds to the extent the figures are right.",
+                "en": "The rule was applied to such extent that nobody could read it.",
                 "ok": false
             },
             {
-                "en": "The argument holds to the extent of the figures are right.",
+                "en": "The rule was applied to such an extent of nobody could read it.",
                 "ok": false
             }
         ]

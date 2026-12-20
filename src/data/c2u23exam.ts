@@ -103,29 +103,29 @@ export const C2U23_EXAM = [
     },
     {
         "kind": "pattern",
-        "prompt": "Which sentence puts the clause after such that with no to in it?",
+        "prompt": "Which sentence puts the result after so + adjective?",
         "options": [
-            "the steps are written out such that a reader can follow them.",
-            "the steps are written out such to follow them.",
-            "the steps are written out such that a reader can follow to them.",
-            "the steps are written out such a reader can follow them."
+            "the figures were so thin that the claim could not stand.",
+            "the figures were such thin that the claim could not stand.",
+            "the figures were so thin the claim could not stand to.",
+            "the figures were so thin that the claim could not standing."
         ],
         "answer": 0,
-        "why": "such that is followed by a clause whose subject is its own: a reader can follow them.",
-        "target": "such that a reader can follow"
+        "why": "so + adjective takes a full clause after that, and the clause carries the result.",
+        "target": "so thin that the claim"
     },
     {
         "kind": "pattern",
-        "prompt": "Which sentence uses to the extent that to set the limit?",
+        "prompt": "Which sentence states the extent an arrangement reached?",
         "options": [
-            "the claim is safe to the extent that the record is complete.",
-            "the claim is safe to the extent the record is complete.",
-            "the claim is safe to the extent of the record complete.",
-            "the claim is safe to the extent that because the record is complete."
+            "the rule was applied to such an extent that nobody could read it.",
+            "the rule was applied to such extent that nobody could read it.",
+            "the rule was applied to such an extent nobody could read it to.",
+            "the rule was applied to such an extent of nobody could read it."
         ],
         "answer": 0,
-        "why": "to the extent that takes a full clause, and the clause states how far the claim holds.",
-        "target": "to the extent that the record"
+        "why": "to such an extent that takes a full clause and no article is dropped before extent.",
+        "target": "to such an extent that nobody"
     },
     {
         "kind": "listen",
