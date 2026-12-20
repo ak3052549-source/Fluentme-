@@ -183,3 +183,10 @@ c2u22	D383.19	arabic word is not a word	the line read أن يناوغ في لف�
 c2u22	D382.14	one verb for two	cross-examine the minute and interrogate the time both became استجوب; the second is now يستقصي	fixed
 c2u22	D381.20	old gloss left in the line	ask back still read إرجاع السؤال إلى سائله after the card moved to يقلب; now قلب السؤال على سائله	fixed
 c2u22	whole unit	read	60 lines of D381-D383 with Arabic, the grammar box and the 13 exam items with keys and reasons, on top of the card pass in 6137e9f9	read
+c2u23	C2U23-10	gloss is a definition, not an equivalent	derivation was glossed اشتقاق: العمل من البداية إلى النتيجة بالترتيب, with the sense line carried into the gloss after a colon; now اشتقاق, and the example still shows it	fixed
+c2u23	C2U23-19	gloss is a definition, not an equivalent	soundness was glossed سلامة: الخطوات لازمة والمقدمات صادقة; now سلامة الاستدلال	fixed
+c2u23	C2U23-21	gloss is a definition, not an equivalent	burden of proof was glossed عبء الإثبات: على من يقع; now عبء الإثبات	fixed
+c2u23	C2U23-33	arabic month from another dialect	the example said آذار where the whole tree uses مارس for March; now مارس. One instance in the tree, so a slip rather than a convention	fixed
+c2u23	C2U23-2	example uses a different part of speech	postulate is a noun card and its English example is the verb postulated; not changed here because the example is voiced and a rewrite needs a re-recorded clip	noted, deferred for the audio
+c2u23	exam items 6-10	exam key repeats the box	three grammar keys are C2G23's own form lines and two pattern keys are C2U23-P1 and P2's examples, both classes already in their backlogs	recorded
+c2u23	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D384-D386 with Arabic, 13 exam items with keys and reasons	read
