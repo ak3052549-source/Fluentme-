@@ -1,0 +1,681 @@
+{
+    "unit": "C2U22",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U22-1-natural.mp3",
+            "text": "rhetorical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹɛtˈɔːɹɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C2U22-1-slow.mp3",
+            "text": "rhetorical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹɛtˈɔːɹɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C2U22-2-natural.mp3",
+            "text": "counter-question",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈaʊntɚkwˈɛstʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U22-2-slow.mp3",
+            "text": "counter-question",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈaʊntɚkwˈɛstʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U22-3-natural.mp3",
+            "text": "presupposition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˌiːsəpəzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U22-3-slow.mp3",
+            "text": "presupposition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˌiːsəpəzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U22-4-natural.mp3",
+            "text": "loaded",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈoʊdᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U22-4-slow.mp3",
+            "text": "loaded",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈoʊdᵻd"
+        },
+        {
+            "file": "public/wordaudio/C2U22-5-natural.mp3",
+            "text": "moot",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈuːt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-5-slow.mp3",
+            "text": "moot",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈuːt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-6-natural.mp3",
+            "text": "ask back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæsk bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U22-6-slow.mp3",
+            "text": "ask back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæsk bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U22-7-natural.mp3",
+            "text": "throw back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θɹˈoʊ bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U22-7-slow.mp3",
+            "text": "throw back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θɹˈoʊ bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C2U22-8-natural.mp3",
+            "text": "tacit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈæsɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-8-slow.mp3",
+            "text": "tacit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈæsɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-9-natural.mp3",
+            "text": "implicit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmplˈɪsɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-9-slow.mp3",
+            "text": "implicit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmplˈɪsɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-10-natural.mp3",
+            "text": "pertinent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɜːtɪnənt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-10-slow.mp3",
+            "text": "pertinent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɜːtɪnənt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-11-natural.mp3",
+            "text": "germane",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɜːmeɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U22-11-slow.mp3",
+            "text": "germane",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɜːmeɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U22-12-natural.mp3",
+            "text": "apposite",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæpəzɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-12-slow.mp3",
+            "text": "apposite",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæpəzɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-13-natural.mp3",
+            "text": "beside the point",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bᵻsˌaɪd ðə pˈɔɪnt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-13-slow.mp3",
+            "text": "beside the point",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bᵻsˌaɪd ðə pˈɔɪnt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-14-natural.mp3",
+            "text": "red herring",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛd hˈɛɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U22-14-slow.mp3",
+            "text": "red herring",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛd hˈɛɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U22-15-natural.mp3",
+            "text": "deflection",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻflˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U22-15-slow.mp3",
+            "text": "deflection",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻflˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U22-16-natural.mp3",
+            "text": "pivot",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɪvət"
+        },
+        {
+            "file": "public/wordaudio/C2U22-16-slow.mp3",
+            "text": "pivot",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɪvət"
+        },
+        {
+            "file": "public/wordaudio/C2U22-17-natural.mp3",
+            "text": "evasive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪvˈeɪsɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U22-17-slow.mp3",
+            "text": "evasive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪvˈeɪsɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U22-18-natural.mp3",
+            "text": "parry",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈæɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U22-18-slow.mp3",
+            "text": "parry",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈæɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U22-19-natural.mp3",
+            "text": "quibble",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈɪbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U22-19-slow.mp3",
+            "text": "quibble",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈɪbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U22-20-natural.mp3",
+            "text": "on the contrary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɔnðə kˈɑːntɹɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U22-20-slow.mp3",
+            "text": "on the contrary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɔnðə kˈɑːntɹɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U22-21-natural.mp3",
+            "text": "come back with",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌm bˈæk wɪð"
+        },
+        {
+            "file": "public/wordaudio/C2U22-21-slow.mp3",
+            "text": "come back with",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌm bˈæk wɪð"
+        },
+        {
+            "file": "public/wordaudio/C2U22-22-natural.mp3",
+            "text": "rebut",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻbˈʌt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-22-slow.mp3",
+            "text": "rebut",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻbˈʌt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-23-natural.mp3",
+            "text": "rebuttal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻbˈʌɾəl"
+        },
+        {
+            "file": "public/wordaudio/C2U22-23-slow.mp3",
+            "text": "rebuttal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻbˈʌɾəl"
+        },
+        {
+            "file": "public/wordaudio/C2U22-24-natural.mp3",
+            "text": "undercut",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌʌndɚkˈʌt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-24-slow.mp3",
+            "text": "undercut",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌʌndɚkˈʌt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-25-natural.mp3",
+            "text": "expose",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkspˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C2U22-25-slow.mp3",
+            "text": "expose",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkspˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C2U22-26-natural.mp3",
+            "text": "insinuate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnsˈɪnjuːˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-26-slow.mp3",
+            "text": "insinuate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnsˈɪnjuːˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-27-natural.mp3",
+            "text": "allude",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐlˈuːd"
+        },
+        {
+            "file": "public/wordaudio/C2U22-27-slow.mp3",
+            "text": "allude",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐlˈuːd"
+        },
+        {
+            "file": "public/wordaudio/C2U22-28-natural.mp3",
+            "text": "let alone",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛt ɐlˈoʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U22-28-slow.mp3",
+            "text": "let alone",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛt ɐlˈoʊn"
+        },
+        {
+            "file": "public/wordaudio/C2U22-30-natural.mp3",
+            "text": "interrogate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈɛɹəɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-30-slow.mp3",
+            "text": "interrogate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈɛɹəɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-31-natural.mp3",
+            "text": "cross-examine",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈɔsɛɡzˈæmɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U22-31-slow.mp3",
+            "text": "cross-examine",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈɔsɛɡzˈæmɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U22-32-natural.mp3",
+            "text": "riposte",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹɪpˈoʊst"
+        },
+        {
+            "file": "public/wordaudio/C2U22-32-slow.mp3",
+            "text": "riposte",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹɪpˈoʊst"
+        },
+        {
+            "file": "public/wordaudio/C2U22-33-natural.mp3",
+            "text": "retort",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻtˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-33-slow.mp3",
+            "text": "retort",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻtˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U22-34-natural.mp3",
+            "text": "pedantic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɛdˈæntɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U22-34-slow.mp3",
+            "text": "pedantic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɛdˈæntɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U22-35-natural.mp3",
+            "text": "sophistry",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɑːfɪstɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U22-35-slow.mp3",
+            "text": "sophistry",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɑːfɪstɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U22-29-natural.mp3",
+            "text": "reframe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹiːfɹˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/C2U22-29-slow.mp3",
+            "text": "reframe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹiːfɹˈeɪm"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U22S-1-sentence.mp3",
+            "text": "The rhetorical question ended the briefing and nobody wrote down an answer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-2-sentence.mp3",
+            "text": "Her counter-question was the one the minister had been briefed to avoid.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-3-sentence.mp3",
+            "text": "The presupposition in 'when did you stop' is that you did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-4-sentence.mp3",
+            "text": "A loaded question can only be answered by refusing it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-5-sentence.mp3",
+            "text": "Whether the note existed is moot; whether it was read is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-6-sentence.mp3",
+            "text": "He asked back before she had finished the sentence.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-7-sentence.mp3",
+            "text": "She threw back the question about the second briefing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-8-sentence.mp3",
+            "text": "The tacit agreement was that the note would not be quoted.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-9-sentence.mp3",
+            "text": "The implicit answer was in the third paragraph and nowhere in the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-10-sentence.mp3",
+            "text": "That is a pertinent question and it is not the one I asked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-11-sentence.mp3",
+            "text": "The cost is germane; the colour of the folder is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-12-sentence.mp3",
+            "text": "It was an apposite interruption, and the room went quiet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-13-sentence.mp3",
+            "text": "What she said was beside the point and it was also true.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-14-sentence.mp3",
+            "text": "The second briefing was a red herring and the note was in the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-15-sentence.mp3",
+            "text": "The deflection was polite and the question was never answered.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-16-sentence.mp3",
+            "text": "The pivot came at the fourth question and nobody marked it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-17-sentence.mp3",
+            "text": "An evasive answer is longer than the question and says less.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-18-sentence.mp3",
+            "text": "He parried with the figure he had used in the morning.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-19-sentence.mp3",
+            "text": "She quibbled about 'briefing' and let 'ordered' stand.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-20-sentence.mp3",
+            "text": "On the contrary, the note was written before the meeting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-21-sentence.mp3",
+            "text": "She came back with the date of the second briefing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-22-sentence.mp3",
+            "text": "The lawyer rebutted the claim in two sentences.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-23-sentence.mp3",
+            "text": "The rebuttal took nine minutes and quoted the note twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-24-sentence.mp3",
+            "text": "The second paragraph undercuts the first without contradicting it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-25-sentence.mp3",
+            "text": "He exposed the question as the answer it had been written to avoid.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-26-sentence.mp3",
+            "text": "He insinuated that the note had been rewritten and then asked for the next question.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-27-sentence.mp3",
+            "text": "She alluded to the second briefing and named nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-28-sentence.mp3",
+            "text": "They had not read the note, let alone written it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-30-sentence.mp3",
+            "text": "He interrogated the note line by line for an hour.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-31-sentence.mp3",
+            "text": "She cross-examined him on the two versions he had given.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-32-sentence.mp3",
+            "text": "Her riposte was one word and it ended the exchange.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-33-sentence.mp3",
+            "text": "His retort was about her sources and not about the note.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-34-sentence.mp3",
+            "text": "It is pedantic to argue about 'briefing' when we both know what was meant.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-35-sentence.mp3",
+            "text": "The answer was sophistry, and it took the room ten minutes to see it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U22S-29-sentence.mp3",
+            "text": "She reframed the question and the answer became obvious.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
