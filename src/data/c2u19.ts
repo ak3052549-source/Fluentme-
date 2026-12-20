@@ -32,7 +32,7 @@ export const C2U19 = [
         "pos": "اسم",
         "sense": "the one who put money behind a person rather than a project",
         "ex_en": "Her backer paid the salary and expected to be consulted.",
-        "ex_ar": "دافعها بماله دفع الراتب وكان يتوقع أن يُستشار.",
+        "ex_ar": "الداعم بماله دفع الراتب وكان يتوقع أن يُستشار.",
         "section": "C2U19S1",
         "src": "c2-editorial"
     },
@@ -56,7 +56,7 @@ export const C2U19 = [
         "pos": "اسم",
         "sense": "the one who carries the cost if the thing fails",
         "ex_en": "The underwriter carried the loss when the trial was stopped.",
-        "ex_ar": "حمل المموّل بالكلفة الخسارة حين أُوقف الاختبار.",
+        "ex_ar": "حمل المموّل الكلفة والخسارة حين أُوقف الاختبار.",
         "section": "C2U19S1",
         "src": "c2-editorial"
     },

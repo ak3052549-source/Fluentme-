@@ -65,7 +65,7 @@ export const C2U19_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You are not disinterested; you are impartial, and the difference is the sentence you have to write.",
-                "ar": "أنتِ لا شيء لك في النتيجة؟ لا؛ أنتِ محايدة بحكم موقعك، والفرق هو الجملة التي عليك كتابتها."
+                "ar": "أنتِ لست من لا شيء له في النتيجة، بل محايدة بحكم موقعك، والفرق هو الجملة التي عليك كتابتها."
             },
             {
                 "who": "A",
@@ -268,7 +268,7 @@ export const C2U19_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My anonymity protects me and hides that I am paid by a different funder with the same question.",
-                "ar": "حجب اسمي يحميني ويخفي أن مموّلًا آخر بيدفع لي، وله السؤال نفسه."
+                "ar": "حجب اسمي يحميني ويخفي أن مموّلًا آخر يدفع لي، وله السؤال نفسه."
             },
             {
                 "who": "B",
