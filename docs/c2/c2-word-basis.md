@@ -45,3 +45,43 @@ allow other organisations to promote commercial materials as 'English Profile in
 allow the use of the English Vocabulary Profile for commercial purposes". That is a licence
 question under every C2 word in an app that may be sold, so it is not used: no band is taken
 from it, nothing is reproduced from it, and no unit is built on it.
+
+## The gloss budget, and the rule for the next level
+
+Written on 20 December 2026, out of the C2 read. Every card's Arabic gloss must be distinct from
+every other card's in the tree: no two equal once the diacritics are stripped, and none built on
+another's first word. `tests/gloss_unique_test.py` enforces it, and the read hit the rule eleven
+times while glossing five verbs in unit 22.
+
+What was already spent, from the attempts recorded in `docs/c2/review-findings.tsv`:
+
+| Arabic | already the gloss for |
+|---|---|
+| يردّ | pay back (C2U14-34) |
+| يراوغ | equivocate (C2U15-8) |
+| يعلق | hook (C1U31-20) |
+| يُظهر | appear (C2U7-14) |
+| يكشف | disclose (C1U4-7) |
+| يصوغ | formulate (C1U3-3) |
+| ينشر | publish (C1U9) |
+| يُصدر | issue (C1U19) |
+| يخالف | contradict (C1U26) |
+| يُعلن | proclaim (C1U21-2) |
+| يبلغ | live up to (C1U25-33) |
+| ينقل | carry over (C1U18-14) and convey (C1U2-13) |
+| بالضبط | exactly (A2U8) |
+| صريح | outspoken (C1U1) |
+| مجرّد | mere (C2U1-1) |
+| المرتقب | prospective (C2U4-23) |
+| تراجع | retreat (C1U20-15) |
+| متكرّر | frequent (C1U13-28) |
+
+**The rule.** A new level's word list is planned against every level below it, not unit by unit.
+Each new card's gloss is chosen with the whole bank in view, and the obvious Arabic for a word is
+checked for availability before the card is written rather than after. A level planned unit by unit
+runs out of distinct Arabic somewhere in the middle, and the last units get second-best words doing
+a job: يقلب for ask back, يتذرّع for quibble and يُبرز for expose are all second-best for that
+reason.
+
+The CEFR-J re-base does not re-open any of this. The label follows the card, never the reverse: no
+card changes unit, and no gloss is reopened by a band decision.
