@@ -96,3 +96,25 @@ considered and refused: it would fail every good reason and teach the writer to 
 the gloss rule exists to stop. So this class stays with the read, with the sense line and the reason read
 side by side by something that can tell which of the two is wrong, and it is the reason the read is not
 shortened.
+
+## The three shapes the C2 read swept for, and what each found
+
+Written on 20 December 2026, at the end of the read, so that the next round knows which of these is a
+check and which is a judgement.
+
+**"Then" rendered as ثم where it concludes rather than sequences.** Eleven lines in the tree begin
+with ثم where the English begins with Then. Read one at a time, ten are genuine sequence and one was
+a consequence: c1u21's D276.18 now reads إذن. There is no rule here worth writing, because the same
+word is right in ten of the eleven.
+
+**إذن followed by a noun in the accusative with no verb.** Two instances in the whole tree, both found
+by the read (unit 11's D350.11 and unit 15's D362.5) and both fixed. Swept across every card example
+and every dialogue line: zero remain. A check would find nothing now, and it found nothing before the
+read either, because the shape needs parsing rather than matching.
+
+**The gloss carried whole into the sentence.** This was the read's dominant class, in one form or
+another in most of the twenty-four units. It is not one shape: sometimes the gloss is a phrase where
+a word belongs, sometimes a calque, sometimes a definition after a colon, sometimes a noun where the
+card teaches a verb. The last of those became tests/verb_gloss_test.py. The rest is the read's, and
+the read is why it is now small.
+

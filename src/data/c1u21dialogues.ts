@@ -95,7 +95,7 @@ export const C1U21_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then we name who pays for it, because somebody always does.",
-                "ar": "ثم نسمّي من يدفع، لأن هناك من يدفع دائمًا."
+                "ar": "إذن نسمّي من يدفع، لأن هناك من يدفع دائمًا."
             },
             {
                 "who": "A",

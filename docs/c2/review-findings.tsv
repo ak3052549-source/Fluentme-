@@ -198,3 +198,6 @@ c2u24	D388.11	arabic garbled	the line carried the old put plainly gloss and then
 c2u24	D388.13	arabic syntax	if you will's line carried the broken وهو تُستعمل that the card example had; now the aside stands alone between commas	fixed
 c2u24	D388.18	gloss carried into the line	for want of a better word was appended as a clause that said the writer knows the word is wrong; now the aside is إن جاز التعبير	fixed
 c2u24	whole unit	read	60 lines of D387-D389 with Arabic, the grammar box and the 13 exam items with keys and reasons, on top of the card pass in 3ec328f2	read
+all levels	then rendered as ثم	sweep	eleven lines in the tree begin with ثم where the English begins with Then; read one at a time, ten are genuine sequence and one was a consequence: c1u21's D276.18 now reads إذن	fixed
+all levels	إذن with an accusative noun	sweep	two instances in the tree, both found by the read and both already fixed (unit 11 D350.11, unit 15 D362.5); swept across every card example and every dialogue line and none remain	clean
+all levels	gloss carried whole into the sentence	sweep	the read's dominant class, in most of the twenty-four units; the verb half of it became tests/verb_gloss_test.py and the rest was fixed unit by unit as the read went	read
