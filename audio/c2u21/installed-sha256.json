@@ -1,0 +1,982 @@
+{
+ "C2U21-1-natural.mp3": {
+  "bytes": 14254,
+  "key": "9fab0c6172dcfac01bad7f64de6c0ccd",
+  "sha256": "429b345616476fef44bd8f985e373528c1938ebda3b51d32f54388652b7dbaa3",
+  "slot": "natural",
+  "text": "bereaved"
+ },
+ "C2U21-1-slow.mp3": {
+  "bytes": 19270,
+  "key": "ccda0dac031717fe4859020f359c6895",
+  "sha256": "9c1cf0ac88e3b8ff40ef1b519668f0c45746fc658f2a557b12c0fbd8834b868c",
+  "slot": "slow",
+  "text": "bereaved"
+ },
+ "C2U21-1.carrier.wav": {
+  "bytes": 0,
+  "key": "80c05800b7ec9d821fc23b344603c44d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is bereaved"
+ },
+ "C2U21-10-natural.mp3": {
+  "bytes": 14672,
+  "key": "40b826932e85f9720c39a4b968ca435a",
+  "sha256": "87153983ebc72c62d72870473e83777adf33c52ef0c3265323c4469e875447b9",
+  "slot": "natural",
+  "text": "palliative"
+ },
+ "C2U21-10-slow.mp3": {
+  "bytes": 20524,
+  "key": "fa203c07cb025097be1e544b462f42b0",
+  "sha256": "c9183b243f7cbb6a4df9cc3cb1ecf6d3b75bc20b65c486f396122949408270c4",
+  "slot": "slow",
+  "text": "palliative"
+ },
+ "C2U21-10.carrier.wav": {
+  "bytes": 0,
+  "key": "842f97fd7cf358000686d1774cb2970c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is palliative"
+ },
+ "C2U21-11-natural.mp3": {
+  "bytes": 17180,
+  "key": "693036075bbcefc953f753ddddd41518",
+  "sha256": "15d62175bb87448edbfa29bfaa359f3d5b82ece5608b7c70512c1d937463c3bd",
+  "slot": "natural",
+  "text": "postmortem"
+ },
+ "C2U21-11-slow.mp3": {
+  "bytes": 20106,
+  "key": "251dad90d8cd1a8c7c80368f4ab2618c",
+  "sha256": "b90a0395225fd95fff878e2f5971f563924c33d3782b4fcc6705139758b52dcb",
+  "slot": "slow",
+  "text": "postmortem"
+ },
+ "C2U21-11.carrier.wav": {
+  "bytes": 0,
+  "key": "c1935bcdaddd55c5aec40d5ebbf0ba2e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is postmortem"
+ },
+ "C2U21-12-natural.mp3": {
+  "bytes": 14672,
+  "key": "4d05abbc748dbad3b66488321247e967",
+  "sha256": "cc49bfa5d3cad5e0327911f120cd2c86d79acb35fc76417b562df02c34a9c215",
+  "slot": "natural",
+  "text": "inquest"
+ },
+ "C2U21-12-slow.mp3": {
+  "bytes": 19688,
+  "key": "d1ec507f7984849fe8252881e7952b84",
+  "sha256": "b9dea1a161747889e7e515940dda729fafc12e7de9f339e11153c9417c72ffe8",
+  "slot": "slow",
+  "text": "inquest"
+ },
+ "C2U21-12.carrier.wav": {
+  "bytes": 0,
+  "key": "b84d93ec74cae9f75ec868e3f9c58d51",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is inquest"
+ },
+ "C2U21-13-natural.mp3": {
+  "bytes": 14254,
+  "key": "07f2b4d0848f7cac006f1c411cf71645",
+  "sha256": "fd2a6dfd8a07c884d09dcf8e8bcaecf0d8ea0812f7df2bf8f32d21f3d04af9e7",
+  "slot": "natural",
+  "text": "coroner"
+ },
+ "C2U21-13-slow.mp3": {
+  "bytes": 16762,
+  "key": "94bb2a549d49fd0797a903a71d882f43",
+  "sha256": "f63fb3e800a82a1a1650553b262d99d9b69887a6ebe762ff1398e975f7c69243",
+  "slot": "slow",
+  "text": "coroner"
+ },
+ "C2U21-13.carrier.wav": {
+  "bytes": 0,
+  "key": "6231583a91df668611b980c914cdf275",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is coroner"
+ },
+ "C2U21-14-natural.mp3": {
+  "bytes": 15926,
+  "key": "239fbda30eb3723abd92cdf6f467ad4e",
+  "sha256": "0af5ec9caea2aacc8d66fa1aa93ec3fec3cc149792efbbf66c92f98f64ea2ef1",
+  "slot": "natural",
+  "text": "at peace"
+ },
+ "C2U21-14-slow.mp3": {
+  "bytes": 20942,
+  "key": "fc60a5646a79238089011ceb157285a7",
+  "sha256": "115b285253ede73eb7eacb73a060dff5d4a13df3b4becfd4211705ee7ddad744",
+  "slot": "slow",
+  "text": "at peace"
+ },
+ "C2U21-14.carrier.wav": {
+  "bytes": 0,
+  "key": "cd65cfaad7cf8b46cd0df96c8059a030",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is at peace"
+ },
+ "C2U21-15-natural.mp3": {
+  "bytes": 15090,
+  "key": "2ff26b27fb90f1221b4c3e2ac8130133",
+  "sha256": "68307ff41d600e82e72b9c9e27f1f47954f4561aef81275c2574e16aa251e184",
+  "slot": "natural",
+  "text": "deceased"
+ },
+ "C2U21-15-slow.mp3": {
+  "bytes": 19270,
+  "key": "dfc7903ff990274852ea8394ebfa7770",
+  "sha256": "7d58bd85840b6c317cd8716e03bae16baea661efa4112a66f62d411798382085",
+  "slot": "slow",
+  "text": "deceased"
+ },
+ "C2U21-15.carrier.wav": {
+  "bytes": 0,
+  "key": "182d1653c82135f327ec59bd4ab7c954",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is deceased"
+ },
+ "C2U21-16-natural.mp3": {
+  "bytes": 14254,
+  "key": "b03867e78701775b587394a4a590cf44",
+  "sha256": "e09d0b974a8e4d46d9d7ee3ac951bab263e26e42b8a9c02e0e701b6d8afd1c9d",
+  "slot": "natural",
+  "text": "casket"
+ },
+ "C2U21-16-slow.mp3": {
+  "bytes": 19270,
+  "key": "a008e8c96566eedd63514e9c42f98548",
+  "sha256": "5de0fb2b114037b00959a50790d0eee5da16c7f69414b5fb384e0f91b1b3eb89",
+  "slot": "slow",
+  "text": "casket"
+ },
+ "C2U21-16.carrier.wav": {
+  "bytes": 0,
+  "key": "b32c5f55eee9a7397d20ae2495d6adc5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is casket"
+ },
+ "C2U21-17-natural.mp3": {
+  "bytes": 14254,
+  "key": "22865ca23103d9e2c73099ec1d1103c1",
+  "sha256": "9af4d4f80acacb1dc82ec6ec4f96689bfddf2092f0ac1fea6294b5cdbc128bf1",
+  "slot": "natural",
+  "text": "coffin"
+ },
+ "C2U21-17-slow.mp3": {
+  "bytes": 15926,
+  "key": "fe34ba2df747ae39f6a799a528ded009",
+  "sha256": "b09a9e076b4f8afac71b60560f75bad66a2885136ccc1fcc17ecce4098a8b5ad",
+  "slot": "slow",
+  "text": "coffin"
+ },
+ "C2U21-17.carrier.wav": {
+  "bytes": 0,
+  "key": "0b5362b87fbe9e0e3f4089cea9d1a276",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is coffin"
+ },
+ "C2U21-18-natural.mp3": {
+  "bytes": 15090,
+  "key": "8c26ca317573964434d7222562519504",
+  "sha256": "eeb62484d99011ec3cc53c6f4a75390d014bbe30f4ee999bd4f965b7bcd6a96d",
+  "slot": "natural",
+  "text": "cremation"
+ },
+ "C2U21-18-slow.mp3": {
+  "bytes": 18016,
+  "key": "cae02eec2defb974bdc1e30c4890127d",
+  "sha256": "52943f84d527e23373f49f1261e8883440e174938f9e23471c145d5d43829d87",
+  "slot": "slow",
+  "text": "cremation"
+ },
+ "C2U21-18.carrier.wav": {
+  "bytes": 0,
+  "key": "b757f4932bb0d391815c2a7d6492105c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is cremation"
+ },
+ "C2U21-19-natural.mp3": {
+  "bytes": 14254,
+  "key": "c848d9bd6e20300abfcc5acd2c49f67a",
+  "sha256": "0cb1402926cd50c2425f2603d0903d8a8b4a69e498711d1cf9de615524417e85",
+  "slot": "natural",
+  "text": "interment"
+ },
+ "C2U21-19-slow.mp3": {
+  "bytes": 18016,
+  "key": "c75efcd56434b9d72b533b2f8a7484fc",
+  "sha256": "6d33e64a571841763769821f2511b0e1a140e8e816fac1f4affc069178d033fb",
+  "slot": "slow",
+  "text": "interment"
+ },
+ "C2U21-19.carrier.wav": {
+  "bytes": 0,
+  "key": "55010709949c18e29043fe58ac6698e5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is interment"
+ },
+ "C2U21-2-natural.mp3": {
+  "bytes": 16344,
+  "key": "0321e8b11ba754d2a093f3ed6f2f15b6",
+  "sha256": "547b3b0d9981a288361e797ace01ef37e2567f394c2d8a84584273559af5957c",
+  "slot": "natural",
+  "text": "bereavement"
+ },
+ "C2U21-2-slow.mp3": {
+  "bytes": 18852,
+  "key": "002063750428afbfe6f1ebd1f213be64",
+  "sha256": "3cebfead0e7fbb0b7230273ec598e6aeb4f6983d708c663be742f5ee2e7df131",
+  "slot": "slow",
+  "text": "bereavement"
+ },
+ "C2U21-2.carrier.wav": {
+  "bytes": 0,
+  "key": "e30cef37d05fe9dc2835346072ce4757",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is bereavement"
+ },
+ "C2U21-20-natural.mp3": {
+  "bytes": 18016,
+  "key": "6989c0555730d936b4e07d116d066cdb",
+  "sha256": "7d96a2a7538ce314f39d031e4f7dca14ae6a5063df5b8f221cbd149a18f22d00",
+  "slot": "natural",
+  "text": "laid to rest"
+ },
+ "C2U21-20-slow.mp3": {
+  "bytes": 25121,
+  "key": "c3d23e2fecb6736bedb08c0cd10eef44",
+  "sha256": "b26f3d57344e837154facb88d83523178402804d85905f9721a97c82d937476d",
+  "slot": "slow",
+  "text": "laid to rest"
+ },
+ "C2U21-20.carrier.wav": {
+  "bytes": 0,
+  "key": "2f87c4bfdf776f7ae2ab02bf3c228c4f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is laid to rest"
+ },
+ "C2U21-21-natural.mp3": {
+  "bytes": 18434,
+  "key": "7034c67f9da53d32c9812bffad92737a",
+  "sha256": "754cbb173a8fec13f39b93aa983ba63904dfa5b87883482ab0db42a7746b4a7a",
+  "slot": "natural",
+  "text": "pay respects"
+ },
+ "C2U21-21-slow.mp3": {
+  "bytes": 23031,
+  "key": "4d8dbbe443b2a5c87640eec3e405c29e",
+  "sha256": "52dba3c456b812cb59cdc25548b77d132a4d8e359461a85b59d662d9189aeef8",
+  "slot": "slow",
+  "text": "pay respects"
+ },
+ "C2U21-21.carrier.wav": {
+  "bytes": 0,
+  "key": "20afdb7ccdddcf74fe0089001db8c82e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is pay respects"
+ },
+ "C2U21-22-natural.mp3": {
+  "bytes": 14254,
+  "key": "b1bb2a589a533af3dedaeababcfb4bf6",
+  "sha256": "1979ca0b6c0dd6f750676da269d62c658574744d355f7585f94de5d4bcb6d66c",
+  "slot": "natural",
+  "text": "ashes"
+ },
+ "C2U21-22-slow.mp3": {
+  "bytes": 19270,
+  "key": "293d51da859f4e1ac2a23569b22dca56",
+  "sha256": "0046281c1445892bf56985b1c06ef0f40925f8de883896e4c6dc00e7bf5c43b1",
+  "slot": "slow",
+  "text": "ashes"
+ },
+ "C2U21-22.carrier.wav": {
+  "bytes": 0,
+  "key": "89f72039f3e6051725527d118b50d29f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ashes"
+ },
+ "C2U21-23-natural.mp3": {
+  "bytes": 15926,
+  "key": "f084cf9b986055d80669a828114cb32d",
+  "sha256": "8eb050462c86192850a95ab0a629f0df8c5a63488afd4b4865359d9de3798dd9",
+  "slot": "natural",
+  "text": "obituary"
+ },
+ "C2U21-23-slow.mp3": {
+  "bytes": 20942,
+  "key": "a7d895ae9a2a4a9cfaf04b2185aefe5e",
+  "sha256": "901682f478adf2652d252c089c7c282efc56ee33143149b0faee636f2ab048d2",
+  "slot": "slow",
+  "text": "obituary"
+ },
+ "C2U21-23.carrier.wav": {
+  "bytes": 0,
+  "key": "7c27d7df323f79ab5b050d314d3c9534",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is obituary"
+ },
+ "C2U21-24-natural.mp3": {
+  "bytes": 15090,
+  "key": "e091a37195e2e219941af1fc49118dd1",
+  "sha256": "ab4550415960dd0c4ae7490ff8e6edc7049cc27b223d209b111f0bd3c47b4c33",
+  "slot": "natural",
+  "text": "eulogy"
+ },
+ "C2U21-24-slow.mp3": {
+  "bytes": 19688,
+  "key": "5a6758fc62f1d97d8acabe9ba956fa1b",
+  "sha256": "fa7845f16a1520ba6f1f006c9e3caaab58cdebda2ef6f2a56eb4de9ea6183a56",
+  "slot": "slow",
+  "text": "eulogy"
+ },
+ "C2U21-24.carrier.wav": {
+  "bytes": 0,
+  "key": "0b5f50eb0b64154f07784fed1f3c8eb1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is eulogy"
+ },
+ "C2U21-25-natural.mp3": {
+  "bytes": 14254,
+  "key": "3bbc36d8fb5a8f727997f034c1ae1354",
+  "sha256": "499df22820dcab13a9ab797e979dda579758d005d7546d259f1b7bf478114b92",
+  "slot": "natural",
+  "text": "epitaph"
+ },
+ "C2U21-25-slow.mp3": {
+  "bytes": 18016,
+  "key": "0a53f923bc07bca6d7e26a1015e113fb",
+  "sha256": "2fba727f660a73e17d1c48edf607eec5bf2b28d3e33779cf6220f49e39173b3c",
+  "slot": "slow",
+  "text": "epitaph"
+ },
+ "C2U21-25.carrier.wav": {
+  "bytes": 0,
+  "key": "7d0fb3416b31175b994f6f6b11f4d97c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is epitaph"
+ },
+ "C2U21-26-natural.mp3": {
+  "bytes": 16762,
+  "key": "3eac74d84dc59e75bea6a43c6f5c6973",
+  "sha256": "3edd638985315a0c62be36abeffa721f2c4cc60a8d86e2332d3dd68511dc9dc4",
+  "slot": "natural",
+  "text": "remembrance"
+ },
+ "C2U21-26-slow.mp3": {
+  "bytes": 19688,
+  "key": "54edb4a5fa6785dcfa6d7a9045b521ea",
+  "sha256": "9903b441c43a5c77d6adbbf79f616a4af1421f9613182ffe39ecf8e11b1e738e",
+  "slot": "slow",
+  "text": "remembrance"
+ },
+ "C2U21-26.carrier.wav": {
+  "bytes": 0,
+  "key": "bf80978a671741f2b942f479ae7e6169",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is remembrance"
+ },
+ "C2U21-27-natural.mp3": {
+  "bytes": 15508,
+  "key": "aeeb3db6b1e58c16973604d4c1c41ac1",
+  "sha256": "7c9f92e28ef852ee4fcf99b1df856d405522575075f1e725f6d2e718e9cbc956",
+  "slot": "natural",
+  "text": "unmourned"
+ },
+ "C2U21-27-slow.mp3": {
+  "bytes": 20524,
+  "key": "c045cd088b78ccad36485d27a4af47ac",
+  "sha256": "44600df0de7c6f864333aa6a28ada7dd1297642025c7276d314cc46392fd8369",
+  "slot": "slow",
+  "text": "unmourned"
+ },
+ "C2U21-27.carrier.wav": {
+  "bytes": 0,
+  "key": "d8a638793aa607986eeb3226d9bdaea1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unmourned"
+ },
+ "C2U21-28-natural.mp3": {
+  "bytes": 15926,
+  "key": "d6a3dd3dc47e8d92be4069fab97b4a68",
+  "sha256": "0261e7f131622b9b24dd05d5e6ea6363000b16a1cc02378ad6260c75ef934b2d",
+  "slot": "natural",
+  "text": "in memoriam"
+ },
+ "C2U21-28-slow.mp3": {
+  "bytes": 21359,
+  "key": "3e7b392a5ccddef5c587d4463e309256",
+  "sha256": "0e86451f836efde18b6a6d0d03b059f066aaa7450cff321b1c2df66dfaa63da3",
+  "slot": "slow",
+  "text": "in memoriam"
+ },
+ "C2U21-28.carrier.wav": {
+  "bytes": 0,
+  "key": "207c2b10528181c24117936afefe2de7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is in memoriam"
+ },
+ "C2U21-29-natural.mp3": {
+  "bytes": 14254,
+  "key": "2b325c4630b81a65c80ee0cd5c254c9b",
+  "sha256": "4477b1584574827cd7c4f7e9ffbe44136640f46a0da061f8cdfd92f435fa8a2c",
+  "slot": "natural",
+  "text": "perish"
+ },
+ "C2U21-29-slow.mp3": {
+  "bytes": 18852,
+  "key": "3048b03e40b816b1a721053ce7ca711c",
+  "sha256": "c9fb0e170e92ecf3efa8430b765251c93447443ae427b7f032c57cbfba77d53b",
+  "slot": "slow",
+  "text": "perish"
+ },
+ "C2U21-29.carrier.wav": {
+  "bytes": 0,
+  "key": "161bf05adf65a6904ba33755cf7cf69c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is perish"
+ },
+ "C2U21-3-natural.mp3": {
+  "bytes": 16344,
+  "key": "596ae138121ed8c0d023264fc65aa8b0",
+  "sha256": "a99660cd65b6690bbe3ab0e8297418b10c82c11316cb3111834f112ad128b1df",
+  "slot": "natural",
+  "text": "condolences"
+ },
+ "C2U21-3-slow.mp3": {
+  "bytes": 21359,
+  "key": "3fb1ceeb57e5ef4f239ab873deab69ff",
+  "sha256": "aaf8ed26dd745f7ba1154f8790c11b41bb6fd9dd998c81c1f62f82492ff8324a",
+  "slot": "slow",
+  "text": "condolences"
+ },
+ "C2U21-3.carrier.wav": {
+  "bytes": 0,
+  "key": "453a4ee7058febe08bb2acff1ece06fa",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is condolences"
+ },
+ "C2U21-30-natural.mp3": {
+  "bytes": 14672,
+  "key": "1b846e7a18e3451cbc557c19c1a8fa64",
+  "sha256": "5dc4c413adc3c160207468ec05366fdf268048bf0029de83e3422aec79b4f5e4",
+  "slot": "natural",
+  "text": "succumb"
+ },
+ "C2U21-30-slow.mp3": {
+  "bytes": 19270,
+  "key": "b7262ef60fe6824b68f2b6e8b729c252",
+  "sha256": "f370dea14f164b06a38692e62fd5e18b55f8d921d303848dcd71b8e91cd23eb9",
+  "slot": "slow",
+  "text": "succumb"
+ },
+ "C2U21-30.carrier.wav": {
+  "bytes": 0,
+  "key": "aad8d09a23807d035dc9a67e065bd846",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is succumb"
+ },
+ "C2U21-31-natural.mp3": {
+  "bytes": 18016,
+  "key": "3dbfe02f8d1ea48eb3a73713d8cbecc4",
+  "sha256": "dbb04ab6b2aa01a28160e30ff3fda9af010216c08a257a9e782580d835ef19b5",
+  "slot": "natural",
+  "text": "euthanasia"
+ },
+ "C2U21-31-slow.mp3": {
+  "bytes": 23867,
+  "key": "71cd9242629e4b4b275e6b7ad1f45519",
+  "sha256": "258adf3dc06642283a60214fe1a1a2095edca46506c4c0642048b5115eedd03f",
+  "slot": "slow",
+  "text": "euthanasia"
+ },
+ "C2U21-31.carrier.wav": {
+  "bytes": 0,
+  "key": "c1e9e297b0b6d39920fc01121075161a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is euthanasia"
+ },
+ "C2U21-32-natural.mp3": {
+  "bytes": 15090,
+  "key": "25585cd13df3aaf0b0bb55a35402b36d",
+  "sha256": "856e59a6172b23752a369112841852cf54432ab13792057455c0da747a7751f8",
+  "slot": "natural",
+  "text": "widower"
+ },
+ "C2U21-32-slow.mp3": {
+  "bytes": 18434,
+  "key": "48ed9966b15bc485a910bad4ba915fd3",
+  "sha256": "2fea48960588c8381997bd617c65bf2f0e7e8aa26a6b5b2c85ba9c2f363560af",
+  "slot": "slow",
+  "text": "widower"
+ },
+ "C2U21-32.carrier.wav": {
+  "bytes": 0,
+  "key": "a72fbd1a54dddf5071e552357fa361c0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is widower"
+ },
+ "C2U21-33-natural.mp3": {
+  "bytes": 13000,
+  "key": "ab5ad7deeb218bef68d3d9a9eeff32b9",
+  "sha256": "7e4642b422e4be0f575a1b390c2fe0c28c490a0112e1084976a76ff9068b17bc",
+  "slot": "natural",
+  "text": "orphan"
+ },
+ "C2U21-33-slow.mp3": {
+  "bytes": 16344,
+  "key": "eacf1b4550fcef77b6105c51dd76f03e",
+  "sha256": "661e9d4fff240d1da15972d74d790ec8994944863b0dac370f88eea972f0500c",
+  "slot": "slow",
+  "text": "orphan"
+ },
+ "C2U21-33.carrier.wav": {
+  "bytes": 0,
+  "key": "9d43397adc3fc322bd91f11b5540707c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is orphan"
+ },
+ "C2U21-34-natural.mp3": {
+  "bytes": 14672,
+  "key": "9a7208fadb3bd7adc7e6773783abbfb4",
+  "sha256": "2b1941fc9d88b14698ee0fb67938adc66c4987a66b04b1d50fde751b8ff54a22",
+  "slot": "natural",
+  "text": "carry off"
+ },
+ "C2U21-34-slow.mp3": {
+  "bytes": 18016,
+  "key": "f9e8401bea96d0e7b2b0c1385d410a85",
+  "sha256": "935a494a753bcd642a266be6c327e407777cac77d0960e1f84ac5f420bb7d1c5",
+  "slot": "slow",
+  "text": "carry off"
+ },
+ "C2U21-34.carrier.wav": {
+  "bytes": 0,
+  "key": "2833f705f7c689ea17de5e83b3e6c2e0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is carry off"
+ },
+ "C2U21-35-natural.mp3": {
+  "bytes": 18434,
+  "key": "4abf4d6ebbb83c5b421959ae4f92a5a7",
+  "sha256": "4eb9a294bf0c41773262a36ec8b410696c09e6e436c9362aa58e28c110ede7a8",
+  "slot": "natural",
+  "text": "come to terms with"
+ },
+ "C2U21-35-slow.mp3": {
+  "bytes": 23449,
+  "key": "3c3cf9f38fbb9c295b4abd9122ee6bb4",
+  "sha256": "0a326d2fbab5231ba52ccc9e4ce7e375aeda03195b6903999fb65c3ced88d70b",
+  "slot": "slow",
+  "text": "come to terms with"
+ },
+ "C2U21-35.carrier.wav": {
+  "bytes": 0,
+  "key": "38da51536d59f12d9b30df60c4602a45",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is come to terms with"
+ },
+ "C2U21-4-natural.mp3": {
+  "bytes": 15508,
+  "key": "6235ac06ccaaf8ed67b21f223c876232",
+  "sha256": "6c357f821bb6816d29f5aa57ebd9208d94b5053df651fa25852f4455087c39d1",
+  "slot": "natural",
+  "text": "condolence"
+ },
+ "C2U21-4-slow.mp3": {
+  "bytes": 19270,
+  "key": "562079b977f11edaa88d3ce00229d6a4",
+  "sha256": "50e8abfbe751adbf4aa215cf93b3108848ae93da4b2343e5eee8277707133c53",
+  "slot": "slow",
+  "text": "condolence"
+ },
+ "C2U21-4.carrier.wav": {
+  "bytes": 0,
+  "key": "1cdc910a96c0225528a9ceec2695592a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is condolence"
+ },
+ "C2U21-5-natural.mp3": {
+  "bytes": 13000,
+  "key": "ba71c134ebb10a1b6b6a1a6e173cbeb9",
+  "sha256": "664c248efd8fa6e0c1f32f24164968c4fa1314e080c0fc6cd522c953bc9ceab0",
+  "slot": "natural",
+  "text": "mourner"
+ },
+ "C2U21-5-slow.mp3": {
+  "bytes": 16344,
+  "key": "02e397928dce3d40baca1252b80899c3",
+  "sha256": "db42aee25444ff40ed085242db1deae2312742294f7ec32177fdabf012aec5ec",
+  "slot": "slow",
+  "text": "mourner"
+ },
+ "C2U21-5.carrier.wav": {
+  "bytes": 0,
+  "key": "62baf2c8901af18a83f7f73beff67394",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is mourner"
+ },
+ "C2U21-6-natural.mp3": {
+  "bytes": 14254,
+  "key": "310abe5d81efc77ab45edb46fee7ca8e",
+  "sha256": "d651d0e1c2f0a9d530c547f28d242e1f44fc025615ff772f1de11f01f62bc682",
+  "slot": "natural",
+  "text": "mourning"
+ },
+ "C2U21-6-slow.mp3": {
+  "bytes": 18434,
+  "key": "2680c64703c261d2d25009ed9877ec4e",
+  "sha256": "1eae4a52a80db51baf8ec844aef84e1b893f6eea310e868ac17770ab21546302",
+  "slot": "slow",
+  "text": "mourning"
+ },
+ "C2U21-6.carrier.wav": {
+  "bytes": 0,
+  "key": "f8ea6c29616cf0b347942f672fc2e17c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is mourning"
+ },
+ "C2U21-7-natural.mp3": {
+  "bytes": 16762,
+  "key": "528fe9aed54b1b56633688ca037a4be8",
+  "sha256": "8bc3bd11ddbae21ac593bde20784016b981d698b321d76f77c80f7628fd9975e",
+  "slot": "natural",
+  "text": "break the news"
+ },
+ "C2U21-7-slow.mp3": {
+  "bytes": 22613,
+  "key": "ee2c4bb47656fb496fb67c71a98ddf7f",
+  "sha256": "0ccb735036e4e1bc4aedc00628c01352116c4ca4a785337635b2734b65679f4c",
+  "slot": "slow",
+  "text": "break the news"
+ },
+ "C2U21-7.carrier.wav": {
+  "bytes": 0,
+  "key": "68c4d103e92d48997aad3baad219789e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is break the news"
+ },
+ "C2U21-8-natural.mp3": {
+  "bytes": 13836,
+  "key": "b995e861ee8d71ebb7aac8be22b62eeb",
+  "sha256": "d371fbd6f3cc0055a5e25d777cc3aacf82045b034ca9ed4866f1ec0cabf473d5",
+  "slot": "natural",
+  "text": "deathbed"
+ },
+ "C2U21-8-slow.mp3": {
+  "bytes": 18016,
+  "key": "e1c1b67fdedb4e8df8d53b893a8f0aae",
+  "sha256": "971a5fbc855447ae446a482d06f6f2301f596c7c62709e09de90f291ccf771d5",
+  "slot": "slow",
+  "text": "deathbed"
+ },
+ "C2U21-8.carrier.wav": {
+  "bytes": 0,
+  "key": "5c4786efad794b85aa23b7db474279cc",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is deathbed"
+ },
+ "C2U21-9-natural.mp3": {
+  "bytes": 14672,
+  "key": "83f97b48fcdc6fa513d2a37a1df0e454",
+  "sha256": "f831555a78f3decc01138fb140f497b6536335e3fc2694538c36caec1d9844a8",
+  "slot": "natural",
+  "text": "hospice"
+ },
+ "C2U21-9-slow.mp3": {
+  "bytes": 21359,
+  "key": "69a5577df59273cee73647e65b74bb16",
+  "sha256": "7629a62469b9f1405e2a438427c6ff29f58302228e54086d08ab4675966094e3",
+  "slot": "slow",
+  "text": "hospice"
+ },
+ "C2U21-9.carrier.wav": {
+  "bytes": 0,
+  "key": "d7d50585a8da89f599ad134140525f65",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is hospice"
+ },
+ "C2U21S-1-sentence.mp3": {
+  "bytes": 55214,
+  "key": "f9914925265e01f56cf95cdde1251122",
+  "sha256": "297c63cc243527a4f822a7f4f2bbab006bec3b5076906c7ef9d049a9065317cf",
+  "slot": "sentence",
+  "text": "The bereaved family asked for no flowers and no speeches."
+ },
+ "C2U21S-10-sentence.mp3": {
+  "bytes": 50199,
+  "key": "6776658eb3e158df1b317c054a3a2a60",
+  "sha256": "7703273ba1ede9178242a5c00080f5a5813d5fdbb8e66969c15b9b9c9899aece",
+  "slot": "sentence",
+  "text": "Palliative care is not a smaller version of a cure."
+ },
+ "C2U21S-11-sentence.mp3": {
+  "bytes": 51453,
+  "key": "b677bd659f7c344993d808d98e3a6cff",
+  "sha256": "83af09a4da27c6c33c8553827efde239eeb9905436949067ebc3c78a9c1033b3",
+  "slot": "sentence",
+  "text": "The postmortem gave a cause the family had not been told."
+ },
+ "C2U21S-12-sentence.mp3": {
+  "bytes": 46019,
+  "key": "511ccfa141ba07a38b50c951500d364d",
+  "sha256": "38a168c8395f349344ce4eeb0d61cd6afb7775317725c34d72de1886b79f5b99",
+  "slot": "sentence",
+  "text": "The inquest took four days and named one officer."
+ },
+ "C2U21S-13-sentence.mp3": {
+  "bytes": 46855,
+  "key": "69f811b612a68f1a8ca60e539be09bb9",
+  "sha256": "10890ebc8fafa8b29adc5ea92b6f4948eeb11b169ee26e0f8e0219a7816345b7",
+  "slot": "sentence",
+  "text": "The coroner can call the driver and the company both."
+ },
+ "C2U21S-14-sentence.mp3": {
+  "bytes": 53542,
+  "key": "662f3a10740e4d5bdc6d3561c2a60b0e",
+  "sha256": "d273fc83c738074c04178c6f24e1c18d852159e0fb3da565b02903a2fd6f9f8c",
+  "slot": "sentence",
+  "text": "He was at peace by the Thursday, and the family had been ready."
+ },
+ "C2U21S-15-sentence.mp3": {
+  "bytes": 51453,
+  "key": "494a4845885fe3aea89d923300a40f70",
+  "sha256": "c866a42cccd57f19f4066cc0fc32cf1459d1b27a537fb347f56f180a85d87abf",
+  "slot": "sentence",
+  "text": "The form asks for the name of the deceased and nothing else."
+ },
+ "C2U21S-16-sentence.mp3": {
+  "bytes": 53124,
+  "key": "07b146d89472dcbd07d9bdf0e97ad2ed",
+  "sha256": "8e2b7ba46943a695406c2ad3e5526e7122158913fa34c9d39f365c01e0e7675c",
+  "slot": "sentence",
+  "text": "The casket was lined, and the lining cost more than the wood."
+ },
+ "C2U21S-17-sentence.mp3": {
+  "bytes": 49781,
+  "key": "2e0c8309a2611380158b777e2e7fe6ee",
+  "sha256": "decee93b302f471a359f7789efa1821739528ee3095aa72ef7c4379db86fc45b",
+  "slot": "sentence",
+  "text": "Six men carried the coffin and the seventh walked ahead."
+ },
+ "C2U21S-18-sentence.mp3": {
+  "bytes": 57304,
+  "key": "5b263ed403f01b5cc8462d8c9c57b58d",
+  "sha256": "d1ceb75384ba0675d9d4658c48faaf32b01d57684f6d5654d5e882173c58dff3",
+  "slot": "sentence",
+  "text": "She chose cremation and wrote it down so nobody could argue."
+ },
+ "C2U21S-19-sentence.mp3": {
+  "bytes": 53124,
+  "key": "5c0db29608027a24be30a73a6042ac03",
+  "sha256": "4aa2eccef71cb47b5bcd6c720a7a75bc4d0fdf57ebdd553ae7d2fb2559db5c0e",
+  "slot": "sentence",
+  "text": "The interment is at eleven and the gathering is at the house."
+ },
+ "C2U21S-2-sentence.mp3": {
+  "bytes": 53124,
+  "key": "6e0de6890e1132b0ea1b02af47fbd1b3",
+  "sha256": "5837b560b82f55e068e7111cfb232b136dd5e59d9942f0296020031d99a499f0",
+  "slot": "sentence",
+  "text": "She took a month of bereavement and came back to the same desk."
+ },
+ "C2U21S-20-sentence.mp3": {
+  "bytes": 47273,
+  "key": "03677b6cab4edbd9c27231af577367c7",
+  "sha256": "209af0677de6fbeef1d0ee322415af19a738eb6943c437469faf388b3cb2cf3f",
+  "slot": "sentence",
+  "text": "He was laid to rest beside his brother, as he asked."
+ },
+ "C2U21S-21-sentence.mp3": {
+  "bytes": 58140,
+  "key": "adfc7ba46b1ff08c482f5a28840b7838",
+  "sha256": "6a10a03d3ff4bd71a239cacb021bf7d1fb3203cb8d51b569260b1e4948737527",
+  "slot": "sentence",
+  "text": "The whole street came to pay respects and nobody stayed for lunch."
+ },
+ "C2U21S-22-sentence.mp3": {
+  "bytes": 52288,
+  "key": "4c1e7815f8584aebd8b9dc4355beb08e",
+  "sha256": "85f99e72699a2dd61825f0d7a52f8a7b62748eecfa65752f08f618830452282e",
+  "slot": "sentence",
+  "text": "The ashes went into the garden she had kept for forty years."
+ },
+ "C2U21S-23-sentence.mp3": {
+  "bytes": 53960,
+  "key": "96a80345c8be28e00ee67f3616d18341",
+  "sha256": "77df21a0aa3aa70bb9eea908d9b61ab6ad13c0183a3d0c3a0472c48a3da5bffb",
+  "slot": "sentence",
+  "text": "The obituary was three lines long and got the year wrong."
+ },
+ "C2U21S-24-sentence.mp3": {
+  "bytes": 48527,
+  "key": "12b1ff8e3c34a1ae0caf1169e3bcf1d2",
+  "sha256": "018e287dff0fd9f8ae4e61a76c8d2a7321f6b6fbb207cace6b5debccc1aea564",
+  "slot": "sentence",
+  "text": "The eulogy named the two things she was difficult about."
+ },
+ "C2U21S-25-sentence.mp3": {
+  "bytes": 48527,
+  "key": "6e8f1fddda68c23b29c1796c9cbc5a10",
+  "sha256": "67ebc3a646bb0ae206ae0246913646950811da1ffc56e4b9ee5dc8ae0bb69470",
+  "slot": "sentence",
+  "text": "The epitaph is four words and took a year to agree."
+ },
+ "C2U21S-26-sentence.mp3": {
+  "bytes": 45601,
+  "key": "ba5623056501d381b1d7144db4271fe6",
+  "sha256": "db8c8771338fc4fc5a6195e055d2698f00d01f6aac186b9d43d58c1101ba2d59",
+  "slot": "sentence",
+  "text": "The remembrance is in March, on the day of the flood."
+ },
+ "C2U21S-27-sentence.mp3": {
+  "bytes": 51453,
+  "key": "5510b91350ec1cbe6da2b4d1021a605f",
+  "sha256": "8aec361092fa42be3dd3ef4d74712280e264adb248a8b238632e11774f6aee33",
+  "slot": "sentence",
+  "text": "He died unmourned and the file says why in one line."
+ },
+ "C2U21S-28-sentence.mp3": {
+  "bytes": 46019,
+  "key": "12bf47f2c4b2a871f4863c7d042fd7a1",
+  "sha256": "f4ac2c0555a21b580a2aa4a6885579a4dd23ea445cb2d1fad0d87e35470e43bd",
+  "slot": "sentence",
+  "text": "The bench carries a plate in memoriam and no date."
+ },
+ "C2U21S-29-sentence.mp3": {
+  "bytes": 56050,
+  "key": "1d291cd0edccdac708d5a54fd9febba3",
+  "sha256": "273b6d968f032903fe81c4c72ab3d49c1e42bac5ffba335bed538ec760dd8684",
+  "slot": "sentence",
+  "text": "Eleven people perished in the water and the report counts them."
+ },
+ "C2U21S-3-sentence.mp3": {
+  "bytes": 57722,
+  "key": "61ab36a79e37e9bb9b11cea9b2bf9af6",
+  "sha256": "d4378df78df2168cc882b41aca4dc6a731b1926dc3c32229cf37311f879cf3f2",
+  "slot": "sentence",
+  "text": "He offered his condolences at the door and left before the tea."
+ },
+ "C2U21S-30-sentence.mp3": {
+  "bytes": 44347,
+  "key": "fd9aec361ff293126858db3c79b1be7c",
+  "sha256": "3de342ae9e7614e4e1aa58c74407eb650cdc6973795de12863ba9be66f8bbe65",
+  "slot": "sentence",
+  "text": "She succumbed in the fourth week, and the ward had known."
+ },
+ "C2U21S-31-sentence.mp3": {
+  "bytes": 51453,
+  "key": "b29991a785dcae9b9c5e1ff761176e9d",
+  "sha256": "15d12272caa198d567dce94eda7e6cf35c992bcc5cea7a686acc2977068d38b6",
+  "slot": "sentence",
+  "text": "Euthanasia is argued in courts and practised in rooms."
+ },
+ "C2U21S-32-sentence.mp3": {
+  "bytes": 41004,
+  "key": "70c91b795fd4fe3a781db5b2116a9c15",
+  "sha256": "493a05d44ff048efc37c6b8a8e781b384c6fae9de4dbed6ab886c6698b9aa593",
+  "slot": "sentence",
+  "text": "The widower kept her coat on the hook for two years."
+ },
+ "C2U21S-33-sentence.mp3": {
+  "bytes": 49363,
+  "key": "accc4a0ecb26a0c1870d1d039c730f9f",
+  "sha256": "779dc274a715931b59353779470a2d64267fcac55bda13c52a8cc0d18adc6195",
+  "slot": "sentence",
+  "text": "An orphan at nine, and the state became his family."
+ },
+ "C2U21S-34-sentence.mp3": {
+  "bytes": 41839,
+  "key": "271537b8944c8f5bea326e41c0f572b8",
+  "sha256": "642f7769a6bd530582f60b3a2db158c58bed33571f0a788960f1e321d9b0cfdf",
+  "slot": "sentence",
+  "text": "The fever carried off two of the children that winter."
+ },
+ "C2U21S-35-sentence.mp3": {
+  "bytes": 51035,
+  "key": "813a78cd2e857ef63f256c14a0636924",
+  "sha256": "936466e32cabce01062ae02a81b1000b1a6dfa6fe71b39d2e8a6e92e02a909b5",
+  "slot": "sentence",
+  "text": "He has not come to terms with it and does not intend to."
+ },
+ "C2U21S-4-sentence.mp3": {
+  "bytes": 58140,
+  "key": "c6d6b0df19a99a4c3886822c5fc0942f",
+  "sha256": "4a36b63a1fb80b7afdcd1fd527630af5b53f4bddbd80e9cd81a2727ef5c97706",
+  "slot": "sentence",
+  "text": "A condolence that names the person is worth ten that do not."
+ },
+ "C2U21S-5-sentence.mp3": {
+  "bytes": 45601,
+  "key": "86b101a4f722cea223b7dcea2f049574",
+  "sha256": "7461219f2aef454b813acdcf8d644b7bd381f227469863e53f9463f4b8af47e9",
+  "slot": "sentence",
+  "text": "The mourner who walked first was the one who had nursed her."
+ },
+ "C2U21S-6-sentence.mp3": {
+  "bytes": 59394,
+  "key": "3fbaa48ed1a8b4e571853eebfc6c8cc2",
+  "sha256": "beb5110bbdbb3417658723fb84ac6f9196685281edc938274a1716bae719a2b7",
+  "slot": "sentence",
+  "text": "The mourning was visible for a year: black on the door and on the arm."
+ },
+ "C2U21S-7-sentence.mp3": {
+  "bytes": 57304,
+  "key": "653999dd59622eeab078bc0742f1f983",
+  "sha256": "a1279ef29fbb2ae4e97bb7bb3971599980e0c7139d26dcb91d591cdeb9eac125",
+  "slot": "sentence",
+  "text": "Somebody has to break the news to her mother before the paper does."
+ },
+ "C2U21S-8-sentence.mp3": {
+  "bytes": 48527,
+  "key": "ea85024469f93ca1aeb7e1733616a7aa",
+  "sha256": "90e11e83c7db0c07e60ca9f1ddfff066144b1a6cfb259cfbdde19a878727dd7f",
+  "slot": "sentence",
+  "text": "He said it at the deathbed and repeated it at the funeral."
+ },
+ "C2U21S-9-sentence.mp3": {
+  "bytes": 45601,
+  "key": "4314c9f669e72bca4dfa27a983909300",
+  "sha256": "244054903da26e03e63c2ea7ef3c3dad9eba94c64b1d1150afcc6d9738bc8ba5",
+  "slot": "sentence",
+  "text": "The hospice stopped the treatment and started the visits."
+ }
+}

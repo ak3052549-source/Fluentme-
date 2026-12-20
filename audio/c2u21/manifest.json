@@ -1,0 +1,681 @@
+{
+    "unit": "C2U21",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U21-1-natural.mp3",
+            "text": "bereaved",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɛɹiːvd"
+        },
+        {
+            "file": "public/wordaudio/C2U21-1-slow.mp3",
+            "text": "bereaved",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɛɹiːvd"
+        },
+        {
+            "file": "public/wordaudio/C2U21-2-natural.mp3",
+            "text": "bereavement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɛɹiːvmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U21-2-slow.mp3",
+            "text": "bereavement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɛɹiːvmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U21-3-natural.mp3",
+            "text": "condolences",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəndˈoʊlənsᵻz"
+        },
+        {
+            "file": "public/wordaudio/C2U21-3-slow.mp3",
+            "text": "condolences",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəndˈoʊlənsᵻz"
+        },
+        {
+            "file": "public/wordaudio/C2U21-4-natural.mp3",
+            "text": "condolence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəndˈoʊləns"
+        },
+        {
+            "file": "public/wordaudio/C2U21-4-slow.mp3",
+            "text": "condolence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəndˈoʊləns"
+        },
+        {
+            "file": "public/wordaudio/C2U21-5-natural.mp3",
+            "text": "mourner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɔːɹnɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-5-slow.mp3",
+            "text": "mourner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɔːɹnɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-6-natural.mp3",
+            "text": "mourning",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɔːɹnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-6-slow.mp3",
+            "text": "mourning",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɔːɹnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-7-natural.mp3",
+            "text": "break the news",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈeɪk ðə nˈuːz"
+        },
+        {
+            "file": "public/wordaudio/C2U21-7-slow.mp3",
+            "text": "break the news",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈeɪk ðə nˈuːz"
+        },
+        {
+            "file": "public/wordaudio/C2U21-8-natural.mp3",
+            "text": "deathbed",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛθbɛd"
+        },
+        {
+            "file": "public/wordaudio/C2U21-8-slow.mp3",
+            "text": "deathbed",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛθbɛd"
+        },
+        {
+            "file": "public/wordaudio/C2U21-9-natural.mp3",
+            "text": "hospice",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːspɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U21-9-slow.mp3",
+            "text": "hospice",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːspɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U21-10-natural.mp3",
+            "text": "palliative",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈæliətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U21-10-slow.mp3",
+            "text": "palliative",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈæliətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U21-11-natural.mp3",
+            "text": "postmortem",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈoʊstmɔːɹɾəm"
+        },
+        {
+            "file": "public/wordaudio/C2U21-11-slow.mp3",
+            "text": "postmortem",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈoʊstmɔːɹɾəm"
+        },
+        {
+            "file": "public/wordaudio/C2U21-12-natural.mp3",
+            "text": "inquest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪŋkwɛst"
+        },
+        {
+            "file": "public/wordaudio/C2U21-12-slow.mp3",
+            "text": "inquest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪŋkwɛst"
+        },
+        {
+            "file": "public/wordaudio/C2U21-13-natural.mp3",
+            "text": "coroner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɔːɹənɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-13-slow.mp3",
+            "text": "coroner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɔːɹənɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-14-natural.mp3",
+            "text": "at peace",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "æt pˈiːs"
+        },
+        {
+            "file": "public/wordaudio/C2U21-14-slow.mp3",
+            "text": "at peace",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "æt pˈiːs"
+        },
+        {
+            "file": "public/wordaudio/C2U21-15-natural.mp3",
+            "text": "deceased",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻsˈiːst"
+        },
+        {
+            "file": "public/wordaudio/C2U21-15-slow.mp3",
+            "text": "deceased",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻsˈiːst"
+        },
+        {
+            "file": "public/wordaudio/C2U21-16-natural.mp3",
+            "text": "casket",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæskɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U21-16-slow.mp3",
+            "text": "casket",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæskɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U21-17-natural.mp3",
+            "text": "coffin",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɔfɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U21-17-slow.mp3",
+            "text": "coffin",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɔfɪn"
+        },
+        {
+            "file": "public/wordaudio/C2U21-18-natural.mp3",
+            "text": "cremation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹᵻmˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U21-18-slow.mp3",
+            "text": "cremation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹᵻmˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U21-20-natural.mp3",
+            "text": "laid to rest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈeɪd tə ɹˈɛst"
+        },
+        {
+            "file": "public/wordaudio/C2U21-20-slow.mp3",
+            "text": "laid to rest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈeɪd tə ɹˈɛst"
+        },
+        {
+            "file": "public/wordaudio/C2U21-21-natural.mp3",
+            "text": "pay respects",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈeɪ ɹᵻspˈɛkts"
+        },
+        {
+            "file": "public/wordaudio/C2U21-21-slow.mp3",
+            "text": "pay respects",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈeɪ ɹᵻspˈɛkts"
+        },
+        {
+            "file": "public/wordaudio/C2U21-22-natural.mp3",
+            "text": "ashes",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæʃᵻz"
+        },
+        {
+            "file": "public/wordaudio/C2U21-22-slow.mp3",
+            "text": "ashes",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæʃᵻz"
+        },
+        {
+            "file": "public/wordaudio/C2U21-23-natural.mp3",
+            "text": "obituary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "oʊbˈɪtʃuːˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U21-23-slow.mp3",
+            "text": "obituary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "oʊbˈɪtʃuːˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U21-24-natural.mp3",
+            "text": "eulogy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˈuːlədʒi"
+        },
+        {
+            "file": "public/wordaudio/C2U21-24-slow.mp3",
+            "text": "eulogy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˈuːlədʒi"
+        },
+        {
+            "file": "public/wordaudio/C2U21-19-natural.mp3",
+            "text": "interment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈɜːmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U21-19-slow.mp3",
+            "text": "interment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈɜːmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U21-25-natural.mp3",
+            "text": "epitaph",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛpɪtˌæf"
+        },
+        {
+            "file": "public/wordaudio/C2U21-25-slow.mp3",
+            "text": "epitaph",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛpɪtˌæf"
+        },
+        {
+            "file": "public/wordaudio/C2U21-26-natural.mp3",
+            "text": "remembrance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻmˈɛmbɹəns"
+        },
+        {
+            "file": "public/wordaudio/C2U21-26-slow.mp3",
+            "text": "remembrance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻmˈɛmbɹəns"
+        },
+        {
+            "file": "public/wordaudio/C2U21-29-natural.mp3",
+            "text": "perish",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɛɹɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-29-slow.mp3",
+            "text": "perish",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɛɹɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-30-natural.mp3",
+            "text": "succumb",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səkˈʌm"
+        },
+        {
+            "file": "public/wordaudio/C2U21-30-slow.mp3",
+            "text": "succumb",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səkˈʌm"
+        },
+        {
+            "file": "public/wordaudio/C2U21-31-natural.mp3",
+            "text": "euthanasia",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˌuːθɐnˈeɪʒə"
+        },
+        {
+            "file": "public/wordaudio/C2U21-31-slow.mp3",
+            "text": "euthanasia",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˌuːθɐnˈeɪʒə"
+        },
+        {
+            "file": "public/wordaudio/C2U21-32-natural.mp3",
+            "text": "widower",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɪdoʊɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-32-slow.mp3",
+            "text": "widower",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɪdoʊɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U21-33-natural.mp3",
+            "text": "orphan",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɔːɹfən"
+        },
+        {
+            "file": "public/wordaudio/C2U21-33-slow.mp3",
+            "text": "orphan",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɔːɹfən"
+        },
+        {
+            "file": "public/wordaudio/C2U21-34-natural.mp3",
+            "text": "carry off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæɹi ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C2U21-34-slow.mp3",
+            "text": "carry off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæɹi ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C2U21-35-natural.mp3",
+            "text": "come to terms with",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌm tə tˈɜːmz wɪð"
+        },
+        {
+            "file": "public/wordaudio/C2U21-35-slow.mp3",
+            "text": "come to terms with",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌm tə tˈɜːmz wɪð"
+        },
+        {
+            "file": "public/wordaudio/C2U21-27-natural.mp3",
+            "text": "unmourned",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnmˈɔːnd"
+        },
+        {
+            "file": "public/wordaudio/C2U21-27-slow.mp3",
+            "text": "unmourned",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnmˈɔːnd"
+        },
+        {
+            "file": "public/wordaudio/C2U21-28-natural.mp3",
+            "text": "in memoriam",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪn məmˈɔːɹiəm"
+        },
+        {
+            "file": "public/wordaudio/C2U21-28-slow.mp3",
+            "text": "in memoriam",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪn məmˈɔːɹiəm"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U21S-1-sentence.mp3",
+            "text": "The bereaved family asked for no flowers and no speeches.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-2-sentence.mp3",
+            "text": "She took a month of bereavement and came back to the same desk.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-3-sentence.mp3",
+            "text": "He offered his condolences at the door and left before the tea.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-4-sentence.mp3",
+            "text": "A condolence that names the person is worth ten that do not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-5-sentence.mp3",
+            "text": "The mourner who walked first was the one who had nursed her.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-6-sentence.mp3",
+            "text": "The mourning was visible for a year: black on the door and on the arm.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-7-sentence.mp3",
+            "text": "Somebody has to break the news to her mother before the paper does.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-8-sentence.mp3",
+            "text": "He said it at the deathbed and repeated it at the funeral.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-9-sentence.mp3",
+            "text": "The hospice stopped the treatment and started the visits.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-10-sentence.mp3",
+            "text": "Palliative care is not a smaller version of a cure.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-11-sentence.mp3",
+            "text": "The postmortem gave a cause the family had not been told.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-12-sentence.mp3",
+            "text": "The inquest took four days and named one officer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-13-sentence.mp3",
+            "text": "The coroner can call the driver and the company both.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-14-sentence.mp3",
+            "text": "He was at peace by the Thursday, and the family had been ready.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-15-sentence.mp3",
+            "text": "The form asks for the name of the deceased and nothing else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-16-sentence.mp3",
+            "text": "The casket was lined, and the lining cost more than the wood.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-17-sentence.mp3",
+            "text": "Six men carried the coffin and the seventh walked ahead.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-18-sentence.mp3",
+            "text": "She chose cremation and wrote it down so nobody could argue.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-20-sentence.mp3",
+            "text": "He was laid to rest beside his brother, as he asked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-21-sentence.mp3",
+            "text": "The whole street came to pay respects and nobody stayed for lunch.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-22-sentence.mp3",
+            "text": "The ashes went into the garden she had kept for forty years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-23-sentence.mp3",
+            "text": "The obituary was three lines long and got the year wrong.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-24-sentence.mp3",
+            "text": "The eulogy named the two things she was difficult about.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-19-sentence.mp3",
+            "text": "The interment is at eleven and the gathering is at the house.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-25-sentence.mp3",
+            "text": "The epitaph is four words and took a year to agree.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-26-sentence.mp3",
+            "text": "The remembrance is in March, on the day of the flood.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-29-sentence.mp3",
+            "text": "Eleven people perished in the water and the report counts them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-30-sentence.mp3",
+            "text": "She succumbed in the fourth week, and the ward had known.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-31-sentence.mp3",
+            "text": "Euthanasia is argued in courts and practised in rooms.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-32-sentence.mp3",
+            "text": "The widower kept her coat on the hook for two years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-33-sentence.mp3",
+            "text": "An orphan at nine, and the state became his family.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-34-sentence.mp3",
+            "text": "The fever carried off two of the children that winter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-35-sentence.mp3",
+            "text": "He has not come to terms with it and does not intend to.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-27-sentence.mp3",
+            "text": "He died unmourned and the file says why in one line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U21S-28-sentence.mp3",
+            "text": "The bench carries a plate in memoriam and no date.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

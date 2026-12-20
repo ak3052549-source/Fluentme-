@@ -541,6 +541,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D377: [
         { q: "In Listening 3, what does the campaigner ask the clerk to record?", options: ["That the bylaw is in force and unenforced.", "That the injunction stopped the works in the valley.", "That the committee took no decision on the report.", "That the decree of 1961 was never promulgated anywhere."], answer: 0, why: '"I am asking it to record that the bylaw is in force and unenforced, in those words, in the minutes."' },
     ],
+    D378: [
+        { q: "In Listening 1, what does the letter from the funeral director settle?", options: ["The interment is at eleven.", "The obituary has the right year in it.", "The epitaph is agreed and cut into the stone.", "The condolence from the ward has been answered."], answer: 0, why: '"The letter from the funeral director says the interment is at eleven and the cremation was already paid for."' },
+    ],
+    D379: [
+        { q: "In Listening 2, what does the widower ask of the street?", options: ["To come on Friday and make no speeches.", "To bring food and to stay for the whole of the interment.", "To read the obituary and correct the year in it.", "To leave him alone until the remembrance in March."], answer: 0, why: '"Friday, after eleven, and no speeches, and tell them the interment is family only."' },
+    ],
+    D380: [
+        { q: "In Listening 3, what does the nurse say the coroner\'s request means?", options: ["That the cause is not settled, not that anyone is accused.", "That the ward has withheld the notes from the family.", "That the death will be treated as one that could have been prevented.", "That the funeral cannot take place until the file is signed."], answer: 0, why: '"The coroner asks for the notes in every case where the cause is not settled, and not only where people perish in the water."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2718,6 +2727,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D375: { a: 'محامية المجلس', b: 'مفتش' },
     D376: { a: 'مستأجرة', b: 'وكيل المالك' },
     D377: { a: 'كاتبة اللجنة', b: 'ناشط' },
+    D378: { a: 'أخت', b: 'أخوها' },
+    D379: { a: 'جارته', b: 'رجل ماتت زوجته' },
+    D380: { a: 'ممرضة', b: 'ابن المريض' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

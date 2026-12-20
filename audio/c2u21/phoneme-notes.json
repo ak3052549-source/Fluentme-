@@ -1,0 +1,13 @@
+[
+ "epitaph: single entry",
+ "remembrance: single entry",
+ "unmourned: exception list: hand-written phonemes, verified by the recogniser",
+ "in memoriam: exception list: hand-written phonemes, verified by the recogniser",
+ "perish: single entry",
+ "succumb: single entry",
+ "euthanasia: entries share one stress pattern, so not a heteronym",
+ "widower: single entry",
+ "orphan: single entry",
+ "carry off: phrasal: model phonemes, dictionary checks the parts",
+ "come to terms with: phrasal: model phonemes, dictionary checks the parts"
+]
