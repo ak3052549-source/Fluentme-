@@ -200,7 +200,7 @@ export const C2U16 = [
         "pos": "اسم",
         "sense": "the hand skill that comes with practice",
         "ex_en": "The dexterity comes after ten thousand of the same cut.",
-        "ex_ar": "تأتي البراعة اليدوية بعد عشرة آلاف من القطع نفسه.",
+        "ex_ar": "تأتي البراعة اليدوية بعد عشرة آلاف من القطعة نفسها.",
         "section": "C2U16S3",
         "src": "c2-editorial"
     },

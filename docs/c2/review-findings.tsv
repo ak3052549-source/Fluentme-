@@ -130,3 +130,10 @@ c2u15	D362.5	arabic case	إذن في المحضر تناقضًا puts a noun in 
 c2u15	D362.12	arabic mistranslation	then we correct the record was written ثم نصحّح, which sequences rather than concludes, the same slip as D358.11 in unit 14; now إذن نصحّح	fixed
 c2u15	exam items 6-10	exam key repeats the box	three grammar keys are C2G15's own form lines and two pattern keys are C2U15-P1 and P2's examples, both classes already in their backlogs	recorded
 c2u15	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D360-D362 with Arabic, 13 exam items with keys and reasons	read
+c2u16	C2U16-17	arabic agreement	the example said عشرة آلاف من القطع نفسه, with the wrong gender and number on the pronoun; now من القطعة نفسها	fixed
+c2u16	C2U16-9	gloss considered	repetitive was glossed يتكرر كل مرة, a verb phrase where an adjective belongs; متكرر was tried and frequent (C1U13-28) owns متكرّر, so the gloss stands and the pair is recorded here as attempted	reverted
+c2u16	D363.12	arabic agreement	the same القطع نفسه slip as the card example; now من القطعة نفسها	fixed
+c2u16	D365.7	arabic agreement	the same slip a third time in this unit; now من القطعة نفسها	fixed
+c2u16	D365.20	arabic mistranslation	then I pay now was written ثم أدفع الآن, sequencing where then concludes, the third instance of this slip after D358.11 and D362.12; now إذن أدفع	fixed
+c2u16	exam items 6-10	exam key repeats the box	three grammar keys are C2G16's own form lines and two pattern keys are C2U16-P1 and P2's examples, both classes already in their backlogs	recorded
+c2u16	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D363-D365 with Arabic, 13 exam items with keys and reasons	read

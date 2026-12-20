@@ -65,7 +65,7 @@ export const C2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The stamina is the skill here. The dexterity comes after ten thousand of the same cut.",
-                "ar": "التحمّل هو المهارة هنا. البراعة اليدوية تأتي بعد عشرة آلاف من القطع نفسه."
+                "ar": "التحمّل هو المهارة هنا. البراعة اليدوية تأتي بعد عشرة آلاف من القطعة نفسها."
             },
             {
                 "who": "A",
@@ -258,7 +258,7 @@ export const C2U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "An apprenticeship of four years, and then ten thousand of the same cut.",
-                "ar": "تلمذة صناعية أربع سنوات، ثم عشرة آلاف من القطع نفسه."
+                "ar": "تلمذة صناعية أربع سنوات، ثم عشرة آلاف من القطعة نفسها."
             },
             {
                 "who": "B",
@@ -323,7 +323,7 @@ export const C2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then I pay now.",
-                "ar": "ثم أدفع الآن."
+                "ar": "إذن أدفع الآن."
             }
         ]
     }
