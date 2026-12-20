@@ -209,7 +209,7 @@ export const C2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Say it in the report, and the chance of a better offer survives.",
-                "ar": "قُلها في التقرير، ويبقى الاحتمال في عرض أفضل."
+                "ar": "قُلها في التقرير، ويبقى احتمال عرض أفضل."
             },
             {
                 "who": "B",
@@ -273,7 +273,7 @@ export const C2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "They will read that as weakness.",
-                "ar": "سيقرأون ذلك ضعفًا."
+                "ar": "سيقرؤون ذلك ضعفًا."
             },
             {
                 "who": "A",
@@ -288,7 +288,7 @@ export const C2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then you have lost a week and learned what the terrain is.",
-                "ar": "فقد خسرت أسبوعًا وعرفت ما أرض المساومة."
+                "ar": "فقد خسرت أسبوعًا وعرفت ما هي أرض المساومة."
             },
             {
                 "who": "B",

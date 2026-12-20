@@ -28,3 +28,13 @@ c2u3	C2U3-26	english example	"sources respective to his chapter" is not English,
 c2u3	D324.16	arabic grammar	line read ولن كنتُ رأيته دون السياق, which is not Arabic; now ولولا السياق ما كنتُ رأيته	fixed
 c2u3	D326.12	arabic grammar	line read فقرتاهما المنسوب لكلٍّ منهما هما الثالثة والحادية عشرة, two constructions run into each other; now فقرتاهما الثالثة والحادية عشرة، على الترتيب	fixed
 c2u3	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D324-D326 with Arabic, 13 exam items with keys: the exam keys, the listening reasons and both pattern boxes stood; findings above only	read, no other finding
+c2u4	C2U4-6	arabic example	example read الاحتمال في عرض أفضل, which is not Arabic for "the chance of a better offer"; now احتمال عرض أفضل	fixed
+c2u4	C2U4-19	arabic example	example said standing firm on the date cost them the sum, where the English says they will stand firm on the date and give up the figure; now سيثبتان على الموقف في التاريخ ويتنازلان عن المبلغ	fixed
+c2u4	C2U4-20	arabic example	example turned a future refusal into a past account of what changed the term; now سيصبران حتى ينالا مدة أقصر إلى اليوم الأخير	fixed
+c2u4	C2U4-21	arabic example	example said the balancing was all the two sides did in the session, where the English says they will weigh the date against the price; now سيوازنان بين التاريخ والسعر ويختاران التاريخ	fixed
+c2u4	C2U4-34	arabic example	example read الرقم في الشرط for "the term"; now لم يراجع أحد الشرط الذي كلّف أكثر	fixed
+c2u4	D328.19	arabic grammar	line carried the same broken construction as the card, الاحتمال في عرض أفضل; now يبقى احتمال عرض أفضل	fixed
+c2u4	D329.10	arabic spelling	line read سيقرأون for the plural of يقرأ; now سيقرؤون	fixed
+c2u4	D329.13	arabic grammar	line read وعرفت ما أرض المساومة, which is not a clause; now وعرفت ما هي أرض المساومة	fixed
+c2u4	exam grammar items 6, 7, 8	exam key repeats the box	all three keys are the grammar box's own three example sentences word for word, so the items test recall of the box rather than the structure. Tree-wide the same fault is in 33 of the 72 C2 grammar items: units 1, 2, 3, 4, 5, 6, 7, 10, 13, 15, 16, 17 and more	open, level-wide
+c2u4	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D327-D329 with Arabic, 13 exam items with keys: the word items, the listening reasons and both pattern boxes stood; findings above	read

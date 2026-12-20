@@ -68,7 +68,7 @@ export const C2U4 = [
         "pos": "اسم",
         "sense": "how likely something is, as one side of a bargain sees it",
         "ex_en": "The chance of a better offer was worth less than the delay.",
-        "ex_ar": "كان الاحتمال في عرض أفضل أقل قيمة من التأخير.",
+        "ex_ar": "كان احتمال عرض أفضل أقل قيمة من التأخير.",
         "section": "C2U4S1",
         "src": "c2-editorial"
     },
@@ -224,7 +224,7 @@ export const C2U4 = [
         "pos": "فعل مركب",
         "sense": "to keep your position when the other side pushes",
         "ex_en": "They will stand firm on the date and give up the figure.",
-        "ex_ar": "الثبات على الموقف في التاريخ كلّفهما المبلغ.",
+        "ex_ar": "سيثبتان على الموقف في التاريخ ويتنازلان عن المبلغ.",
         "section": "C2U4S3",
         "src": "c2-editorial"
     },
@@ -236,7 +236,7 @@ export const C2U4 = [
         "pos": "فعل مركب",
         "sense": "to refuse a worse offer and wait for a better one",
         "ex_en": "They will hold out for a shorter term until the last day.",
-        "ex_ar": "كان الصبر حتى نيل المطلوب هو ما غيّر المدة.",
+        "ex_ar": "سيصبران حتى ينالا مدة أقصر إلى اليوم الأخير.",
         "section": "C2U4S3",
         "src": "c2-editorial"
     },
@@ -248,7 +248,7 @@ export const C2U4 = [
         "pos": "فعل مركب",
         "sense": "to accept a worse thing in one place to get a better thing in another",
         "ex_en": "They will trade off the date against the price and choose the date.",
-        "ex_ar": "الموازنة بين أمرين هي كل ما فعله الطرفان في الجلسة.",
+        "ex_ar": "سيوازنان بين التاريخ والسعر ويختاران التاريخ.",
         "section": "C2U4S3",
         "src": "c2-editorial"
     },
@@ -404,7 +404,7 @@ export const C2U4 = [
         "pos": "فعل",
         "sense": "to look at a figure or a term before agreeing to it",
         "ex_en": "Nobody checked the term that cost the most.",
-        "ex_ar": "لم يراجع أحد الرقم في الشرط الذي كلّف أكثر.",
+        "ex_ar": "لم يراجع أحد الشرط الذي كلّف أكثر.",
         "section": "C2U4S5",
         "src": "c2-editorial"
     },
