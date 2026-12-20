@@ -85,7 +85,7 @@ export const C2U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The original is with the lawyer and it was run by him twice.",
-                "ar": "الأصل عند المحامي وقد أُخذ رأيه فيه مرتين."
+                "ar": "الأصل عند المحامي وقد استشاره فيه مرتين."
             },
             {
                 "who": "A",
@@ -134,7 +134,7 @@ export const C2U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "A call from the civic building, and the caller gave no name.",
-                "ar": "مكالمة من المبنى الخاص بالمدينة، والمتكلّم لم يعطِ اسمًا."
+                "ar": "مكالمة من المبنى الخاص بالمدينة، والمتّصل لم يعطِ اسمًا."
             },
             {
                 "who": "A",
@@ -253,7 +253,7 @@ export const C2U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "She is the only one who will speak on the record, and she is super at saying nothing.",
-                "ar": "هي الوحيدة التي تتكلّم على المحضر، وهي فائقة في ألا تقول شيئًا."
+                "ar": "هي الوحيدة التي تتكلّم للمحضر، وهي فائقة في ألا تقول شيئًا."
             },
             {
                 "who": "A",

@@ -244,11 +244,11 @@ export const C2U12 = [
         "id": "C2U12-21",
         "unit": "C2U12",
         "en": "run by",
-        "ar": "يأخذ رأي",
+        "ar": "يستشير",
         "pos": "فعل مركب",
         "sense": "to show a plan to someone before acting on it",
         "ex_en": "Run the wording by the lawyer before it goes out.",
-        "ex_ar": "خُذ رأي المحامي في الصياغة قبل أن تخرج.",
+        "ex_ar": "استشر المحامي في الصياغة قبل أن تخرج.",
         "section": "C2U12S3",
         "src": "c2-editorial"
     },
@@ -332,7 +332,7 @@ export const C2U12 = [
         "pos": "اسم",
         "sense": "the person who moves onto land and stays, named by the act of staying",
         "ex_en": "The first settler kept a diary that the archive now holds.",
-        "ex_ar": "حفظ أول مستوطن يوميّات صارت في الأرشيف الآن.",
+        "ex_ar": "حفظ أول مستوطن يوميّات يحتفظ بها الأرشيف الآن.",
         "section": "C2U12S4",
         "src": "c2-editorial"
     },
