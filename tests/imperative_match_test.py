@@ -41,7 +41,7 @@ def canon(s):
 def main():
     bad = []
     checked = 0
-    for path in sorted(glob.glob(os.path.join(DATA, 'c1u*patterns.ts')) + glob.glob(os.path.join(DATA, 'c1u[0-9]*.ts'))):
+    for path in sorted(glob.glob(os.path.join(DATA, 'c1u[0-9]*.ts'))):
         m = re.search(r'c1u(\d+)\.ts$', os.path.basename(path))
         if not m:
             continue

@@ -185,7 +185,8 @@ for t in \
     packet_exam_test \
     tool_shape_test \
     form_duplicate_test \
-    baseline_coverage_test
+    baseline_coverage_test \
+    glob_scope_test
 do
     # The exam count sweep is the one test here that compiles and builds: twenty
     # builds keep it inside the gate's budget, and the two-hundred-build sweep is

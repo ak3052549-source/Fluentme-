@@ -66,3 +66,24 @@ every C1 and C2 box until today. `tests/baseline_coverage_test.py` now derives t
 for every coverage baseline and fails on a key the file does not carry. Six other files are listed in it
 as backlogs or term lists, with the reason, so the difference between "a row per unit" and "a row per
 finding" is visible rather than assumed.
+
+## The second axis, and the rule it produced
+
+The first axis asked which levels a check reads. The second asks which file types it reads, and it
+found five gaps. Two of them are the same fault in different clothes: `grammar_shape_test` read every
+level and still never opened a pattern box, because pattern boxes are not grammar files. They live in
+the unit card file as `C2UN_PATTERNS`, and their exercises are the exam's pattern items.
+
+| check | file types it opens | file types the data lives in | the gap |
+|---|---|---|---|
+| `tests/grammar_shape_test.py` | `*grammar.ts` | grammar boxes in `*grammar.ts`; pattern boxes in `*uN.ts` with exercises in `*exam.ts` | 20 C2 pattern keys repeat their own box; recorded in `docs/pattern-key-backlog.tsv` |
+| `tests/exercise_reuse_test.py` | `c1u*grammar.ts` | grammar boxes in `*grammar.ts`; pattern exercises in `*exam.ts` | pattern exercise reuse is checked nowhere |
+| `tests/imperative_match_test.py` | `c1u*patterns.ts` (zero files) and `c1u[0-9]*.ts` | boxes in `*uN.ts` | the first glob named a file type that has never existed; half the check was dead and read as a pass |
+| `tests/gloss_collision_test.py` | the Arabic layer, `lang/ar/*uN.ts` | the layer where it exists (B2 39 of 40, C1 34, C2 24); inline in the card file for A2 and B1, and for b2u1 | A2 and B1 have never been collision-checked; b2u1 is skipped, and the check's own output says so |
+| every reason and quote check | `*exam.ts` reasons compared to `*dialogues.ts` | reasons also quote box examples from `*grammar.ts` and `*uN.ts` | a reason that copies a box example is compared to nothing |
+
+**The rule.** A glob that matches nothing has not run. `tests/glob_scope_test.py` resolves every literal
+glob in every check against the tree and fails on one that matches no file; globs built at run time or
+resolved against a changed directory are counted and printed, so the difference between "checked" and
+"not checkable" is visible rather than assumed. Before adding a glob to a check, run it and look at what
+it matched. Zero matches is a check that will pass for the rest of its life.
