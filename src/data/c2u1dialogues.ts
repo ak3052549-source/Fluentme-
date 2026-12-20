@@ -85,7 +85,7 @@ export const C2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Which does not make the study false, but it does imply a limit.",
-                "ar": "وهذا لا يجعل الدراسة كاذبة، لكنه يستلزم حدًّا."
+                "ar": "وهذا لا يجعل الدراسة كاذبة، لكنه يُضمر حدًّا."
             },
             {
                 "who": "A",
@@ -204,7 +204,7 @@ export const C2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The whole dispute comes down to one sentence, and it is the fourth.",
-                "ar": "الخلاف كله يرجع إلى جملة واحدة، وهي الرابعة."
+                "ar": "الخلاف كله مآله إلى جملة واحدة، وهي الرابعة."
             },
             {
                 "who": "A",
