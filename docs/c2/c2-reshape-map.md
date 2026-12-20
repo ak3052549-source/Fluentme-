@@ -168,3 +168,41 @@ clips of a rebuilt unit are transcribed as part of the same pass.
 Allowances are not a way past that. A clip that will not transcribe as its text after a re-record is a
 clip and a text disagreeing about a sound, and the word comes out of the unit rather than being allowed
 through; the allowance row stays in the file as the record of what was tried.
+
+## Pronunciation and voice
+
+**The level spells British and speaks General American, deliberately.** Decided on 20 December 2026 after
+an audit of the clips found the split: the orthography follows British conventions everywhere (pretence,
+offence, enrol, litre, -ise), and the audio has always been American. It is not a fault and it is not being
+re-recorded - two and a half thousand clips and every dialogue is weeks of work for a preference, and mixed
+spelling with American audio is what most learner products do. Every future word follows the orthography
+rule already in force. The learner sees one line in the app's settings saying so, so nobody has to wonder
+why the page and the voice disagree.
+
+**One voice set per level, identical across every unit in that level.** The B2 and C2 levels are Kokoro
+af_heart for words and sentences, with dialogues on af_heart, am_michael and af_bella. A unit on a
+different voice sounds like a different product from its neighbours, and that is a fault a learner hears
+immediately: c2u6 was recorded on Charon and is re-recorded to af_heart to match.
+
+**Stated limit: the A2 level is a different engine.** Its units are Charon and Orus, not Kokoro, and they
+are not being re-recorded. Re-recording two levels is its own piece of work with its own decision, not a
+side effect of this rebuild. Recorded here so that it is a known limit rather than a surprise.
+
+## Allowances, in three classes
+
+A clip that does not transcribe as its text is sorted before anything is done about it, because the three
+kinds need three different answers.
+
+- **Class one, a sound error.** The clip and the text disagree about a phoneme the learner has to hear.
+  Re-record with a different carrier, verify in the same run, and if it still fails the word comes out of
+  the unit, as timbre did from unit 5.
+- **Class two, spelling or segmentation normalisation.** The same sound written differently, or the
+  recogniser joining or splitting unstressed syllables ("kedjol" for cajole, "toned down" for tone down,
+  "take-off context" for take out of context, the carrier's "has" inside "come down to"). The word stays and
+  the row says class two with the reason. No re-record chases a recogniser's spelling.
+- **Class three, a property of the voice.** latter heard as "ladder" is the American flap T, which is how
+  this voice realises an intervocalic /t/ everywhere in the tree. It cannot be fixed clip by clip, so the
+  row says class three and names the flap.
+
+The allowance file holds only class two and class three rows, each naming its class, so a spelling case can
+never later be read as a vowel error.

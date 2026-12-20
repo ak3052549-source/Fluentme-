@@ -1,923 +1,681 @@
 {
- "unit": "C2U6",
- "word_clips": [
-  {
-   "file": "public/wordaudio/C2U6-1-slow.mp3",
-   "text": "figure",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-1-natural.mp3",
-   "text": "figure",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-2-slow.mp3",
-   "text": "average",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-2-natural.mp3",
-   "text": "average",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-3-slow.mp3",
-   "text": "statistic",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-3-natural.mp3",
-   "text": "statistic",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-4-slow.mp3",
-   "text": "survey",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-4-natural.mp3",
-   "text": "survey",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-5-slow.mp3",
-   "text": "range",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-5-natural.mp3",
-   "text": "range",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-6-slow.mp3",
-   "text": "scale",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-6-natural.mp3",
-   "text": "scale",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-7-slow.mp3",
-   "text": "unit",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-7-natural.mp3",
-   "text": "unit",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-8-slow.mp3",
-   "text": "sound",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-8-natural.mp3",
-   "text": "sound",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-9-slow.mp3",
-   "text": "substantially",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-9-natural.mp3",
-   "text": "substantially",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-10-slow.mp3",
-   "text": "varied",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-10-natural.mp3",
-   "text": "varied",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-11-slow.mp3",
-   "text": "sheer",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-11-natural.mp3",
-   "text": "sheer",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-12-slow.mp3",
-   "text": "dense",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-12-natural.mp3",
-   "text": "dense",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-13-slow.mp3",
-   "text": "density",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-13-natural.mp3",
-   "text": "density",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-14-slow.mp3",
-   "text": "linear",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-14-natural.mp3",
-   "text": "linear",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-15-slow.mp3",
-   "text": "a ballpark figure",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-15-natural.mp3",
-   "text": "a ballpark figure",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-16-slow.mp3",
-   "text": "give or take",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-16-natural.mp3",
-   "text": "give or take",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-17-slow.mp3",
-   "text": "the lion's share",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-17-natural.mp3",
-   "text": "the lion's share",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-18-slow.mp3",
-   "text": "a drop in the ocean",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-18-natural.mp3",
-   "text": "a drop in the ocean",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-19-slow.mp3",
-   "text": "come to",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-19-natural.mp3",
-   "text": "come to",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-20-slow.mp3",
-   "text": "round up",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-20-natural.mp3",
-   "text": "round up",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-21-slow.mp3",
-   "text": "knock off",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-21-natural.mp3",
-   "text": "knock off",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-22-slow.mp3",
-   "text": "array",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-22-natural.mp3",
-   "text": "array",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-23-slow.mp3",
-   "text": "ranking",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-23-natural.mp3",
-   "text": "ranking",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-24-slow.mp3",
-   "text": "listing",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-24-natural.mp3",
-   "text": "listing",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-25-slow.mp3",
-   "text": "substitute",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-25-natural.mp3",
-   "text": "substitute",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-26-slow.mp3",
-   "text": "supplement",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-26-natural.mp3",
-   "text": "supplement",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-27-slow.mp3",
-   "text": "overwhelming",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-27-natural.mp3",
-   "text": "overwhelming",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-28-slow.mp3",
-   "text": "scattered",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-28-natural.mp3",
-   "text": "scattered",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-29-slow.mp3",
-   "text": "drop",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-29-natural.mp3",
-   "text": "drop",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-30-slow.mp3",
-   "text": "high",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-30-natural.mp3",
-   "text": "high",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-31-slow.mp3",
-   "text": "low",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-31-natural.mp3",
-   "text": "low",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-32-slow.mp3",
-   "text": "weight",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-32-natural.mp3",
-   "text": "weight",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-33-slow.mp3",
-   "text": "phenomenon",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-33-natural.mp3",
-   "text": "phenomenon",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-34-slow.mp3",
-   "text": "odd",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-34-natural.mp3",
-   "text": "odd",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/C2U6-35-slow.mp3",
-   "text": "raw",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/C2U6-35-natural.mp3",
-   "text": "raw",
-   "voice": "Charon",
-   "speed": "natural"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/C2U6S-1-sentence.mp3",
-   "text": "The figure is right and nobody can say what it measures.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-2-sentence.mp3",
-   "text": "The average hides the two cases it was built from.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-3-sentence.mp3",
-   "text": "One statistic is doing the work of an argument here.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-4-sentence.mp3",
-   "text": "The survey asked four hundred people and reports one number.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-5-sentence.mp3",
-   "text": "The range is wider than the figure suggests.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-6-sentence.mp3",
-   "text": "Without the scale, the figure means nothing at all.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-7-sentence.mp3",
-   "text": "The unit is missing, so the figure could be days or hours.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-8-sentence.mp3",
-   "text": "The method is sound and the sentence built on it is not.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-9-sentence.mp3",
-   "text": "The figure rose substantially and nobody asked by how much.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-10-sentence.mp3",
-   "text": "The evidence is varied and the number is still one number.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-11-sentence.mp3",
-   "text": "The sheer size of the sample is offered instead of its design.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-12-sentence.mp3",
-   "text": "The table is dense and the summary of it is thin.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-13-sentence.mp3",
-   "text": "The density of the data is what makes the average useless.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-14-sentence.mp3",
-   "text": "The claim is linear and the evidence is not.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-15-sentence.mp3",
-   "text": "Give me a ballpark figure and I will tell you if it is possible.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-16-sentence.mp3",
-   "text": "It is forty per cent, give or take two points.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-17-sentence.mp3",
-   "text": "The lion's share of the drop is in one region.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-18-sentence.mp3",
-   "text": "The saving is a drop in the ocean against the total.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-19-sentence.mp3",
-   "text": "The parts come to more than the figure in the report.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-20-sentence.mp3",
-   "text": "Do not round up and then call the result exact.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-21-sentence.mp3",
-   "text": "They knocked off the two cases that did not fit.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-22-sentence.mp3",
-   "text": "The report offers an array of numbers and one conclusion.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-23-sentence.mp3",
-   "text": "The ranking changes when the unit changes.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-24-sentence.mp3",
-   "text": "The listing is longer than the report and says less.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-25-sentence.mp3",
-   "text": "Do not substitute the mean for the median and keep the word average.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-26-sentence.mp3",
-   "text": "They supplemented the survey with two interviews and changed nothing.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-27-sentence.mp3",
-   "text": "The evidence is overwhelming in quantity and thin in kind.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-28-sentence.mp3",
-   "text": "The cases are scattered across five years.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-29-sentence.mp3",
-   "text": "The drop is real and the sentence about it is not.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-30-sentence.mp3",
-   "text": "The figure is high for a month and low for a year.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-31-sentence.mp3",
-   "text": "A low figure can be the honest one.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-32-sentence.mp3",
-   "text": "The weight of the sample matters less than how it was chosen.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-33-sentence.mp3",
-   "text": "The phenomenon is real and the explanation is a guess.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-34-sentence.mp3",
-   "text": "The odd case is the one the average was built to hide.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/C2U6S-35-sentence.mp3",
-   "text": "The raw figures tell a different story from the published ones.",
-   "voice": "Charon"
-  }
- ],
- "dialogues": [
-  {
-   "id": "D333",
-   "file": "src/assets/listen/D333.mp3",
-   "lines": [
-    {
-     "i": 1,
-     "who": "A",
-     "text": "Tell me what the figure measures before you put it in the headline."
-    },
-    {
-     "i": 2,
-     "who": "B",
-     "text": "It measures the drop, and the drop is what people care about."
-    },
-    {
-     "i": 3,
-     "who": "A",
-     "text": "It measures the drop in one unit, and you have not named the unit."
-    },
-    {
-     "i": 4,
-     "who": "B",
-     "text": "Days. Are you satisfied?"
-    },
-    {
-     "i": 5,
-     "who": "A",
-     "text": "No. Name the scale it is drawn on and the range it covers."
-    },
-    {
-     "i": 6,
-     "who": "B",
-     "text": "The scale is per thousand and the range is one month."
-    },
-    {
-     "i": 7,
-     "who": "A",
-     "text": "Then say so, or the figure means nothing at all."
-    },
-    {
-     "i": 8,
-     "who": "B",
-     "text": "You are asking me to write a paragraph where a number would do."
-    },
-    {
-     "i": 9,
-     "who": "A",
-     "text": "A number without its method is a guess in a suit."
-    },
-    {
-     "i": 10,
-     "who": "B",
-     "text": "Give me a ballpark figure for how long that takes."
-    },
-    {
-     "i": 11,
-     "who": "A",
-     "text": "Ten minutes, give or take two, and it saves the correction."
-    },
-    {
-     "i": 12,
-     "who": "B",
-     "text": "The lion's share of my page is already written."
-    },
-    {
-     "i": 13,
-     "who": "A",
-     "text": "Then cut the sentence, not the method."
-    },
-    {
-     "i": 14,
-     "who": "B",
-     "text": "The statistic came from a survey of four hundred people."
-    },
-    {
-     "i": 15,
-     "who": "A",
-     "text": "Four hundred is a drop in the ocean for a national claim."
-    },
-    {
-     "i": 16,
-     "who": "B",
-     "text": "The average is what the survey was built to produce."
-    },
-    {
-     "i": 17,
-     "who": "A",
-     "text": "And the average hides the two cases it was built from."
-    },
-    {
-     "i": 18,
-     "who": "B",
-     "text": "Show me those two and I will write them in."
-    },
-    {
-     "i": 19,
-     "who": "A",
-     "text": "They are the odd cases, and they are the story."
-    },
-    {
-     "i": 20,
-     "who": "B",
-     "text": "Then give me until four and you will have both."
-    }
-   ]
-  },
-  {
-   "id": "D334",
-   "file": "src/assets/listen/D334.mp3",
-   "lines": [
-    {
-     "i": 1,
-     "who": "A",
-     "text": "The number is right and the sentence you put it in is wrong."
-    },
-    {
-     "i": 2,
-     "who": "B",
-     "text": "Read the sentence to me and say which word is doing it."
-    },
-    {
-     "i": 3,
-     "who": "A",
-     "text": "Substantially. It says the figure rose substantially, and it rose by two points."
-    },
-    {
-     "i": 4,
-     "who": "B",
-     "text": "Two points is substantially in a month."
-    },
-    {
-     "i": 5,
-     "who": "A",
-     "text": "Then say in a month, and stop letting the word carry it."
-    },
-    {
-     "i": 6,
-     "who": "B",
-     "text": "You want me to round up the sentence and keep the number exact."
-    },
-    {
-     "i": 7,
-     "who": "A",
-     "text": "I want you to knock off the adverb and keep the figure."
-    },
-    {
-     "i": 8,
-     "who": "B",
-     "text": "The parts come to more than the figure in the report."
-    },
-    {
-     "i": 9,
-     "who": "A",
-     "text": "Then the figure is not the total, and you are calling it one."
-    },
-    {
-     "i": 10,
-     "who": "B",
-     "text": "The data is dense and I summarized it in one line."
-    },
-    {
-     "i": 11,
-     "who": "A",
-     "text": "Density is not permission. Say what you left out."
-    },
-    {
-     "i": 12,
-     "who": "B",
-     "text": "I left out the two months that did not fit the trend."
-    },
-    {
-     "i": 13,
-     "who": "A",
-     "text": "And the trend you claim is linear, which the data is not."
-    },
-    {
-     "i": 14,
-     "who": "B",
-     "text": "The evidence is varied and it is also overwhelming."
-    },
-    {
-     "i": 15,
-     "who": "A",
-     "text": "It is neither until you say what kind of evidence it is."
-    },
-    {
-     "i": 16,
-     "who": "B",
-     "text": "The method is sound and the sentence is not. I accept that."
-    },
-    {
-     "i": 17,
-     "who": "A",
-     "text": "Then rewrite it and bring me the raw figures with it."
-    },
-    {
-     "i": 18,
-     "who": "B",
-     "text": "The raw figures are scattered across five spreadsheets."
-    },
-    {
-     "i": 19,
-     "who": "A",
-     "text": "Bring them anyway, and we will do the ranking together."
-    },
-    {
-     "i": 20,
-     "who": "B",
-     "text": "You will have them in an hour, with the listing attached."
-    }
-   ]
-  },
-  {
-   "id": "D335",
-   "file": "src/assets/listen/D335.mp3",
-   "lines": [
-    {
-     "i": 1,
-     "who": "A",
-     "text": "The average you published hides the two cases it was built from."
-    },
-    {
-     "i": 2,
-     "who": "B",
-     "text": "Show me the two cases and I will decide whether they matter."
-    },
-    {
-     "i": 3,
-     "who": "A",
-     "text": "They are high, they are low, and they are the whole range."
-    },
-    {
-     "i": 4,
-     "who": "B",
-     "text": "The phenomenon is real whether or not the average shows it."
-    },
-    {
-     "i": 5,
-     "who": "A",
-     "text": "Then do not substitute the mean for the median and keep the word average."
-    },
-    {
-     "i": 6,
-     "who": "B",
-     "text": "The weight of the sample is what the committee will ask about."
-    },
-    {
-     "i": 7,
-     "who": "A",
-     "text": "And you will answer with the design, not with the size."
-    },
-    {
-     "i": 8,
-     "who": "B",
-     "text": "There is an array of numbers in the appendix and one conclusion here."
-    },
-    {
-     "i": 9,
-     "who": "A",
-     "text": "Then the appendix contradicts the page, and you know it."
-    },
-    {
-     "i": 10,
-     "who": "B",
-     "text": "I supplemented the survey with two interviews. It changed nothing."
-    },
-    {
-     "i": 11,
-     "who": "A",
-     "text": "Two interviews are nothing against four hundred, and both are nothing against a claim this size."
-    },
-    {
-     "i": 12,
-     "who": "B",
-     "text": "Say what would be enough, and I will ask for it."
-    },
-    {
-     "i": 13,
-     "who": "A",
-     "text": "A listing of every case, and the sheer number will not save it."
-    },
-    {
-     "i": 14,
-     "who": "B",
-     "text": "The sheer size is the only thing the committee understands."
-    },
-    {
-     "i": 15,
-     "who": "A",
-     "text": "Then write for the committee and not for the data."
-    },
-    {
-     "i": 16,
-     "who": "B",
-     "text": "You are right, and it is not the first time today."
-    },
-    {
-     "i": 17,
-     "who": "A",
-     "text": "Then say it in the report, in the sentence after the figure."
-    },
-    {
-     "i": 18,
-     "who": "B",
-     "text": "The figure, then the sentence, then the cases."
-    },
-    {
-     "i": 19,
-     "who": "A",
-     "text": "That is the order, and it is the only defence you have."
-    },
-    {
-     "i": 20,
-     "who": "B",
-     "text": "Give me the afternoon and you will have the page."
-    }
-   ]
-  }
- ]
+    "unit": "C2U6",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U6-1-natural.mp3",
+            "text": "figure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɪɡjɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-1-slow.mp3",
+            "text": "figure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɪɡjɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-2-natural.mp3",
+            "text": "average",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈævɹɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-2-slow.mp3",
+            "text": "average",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈævɹɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-3-natural.mp3",
+            "text": "statistic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɐtˈɪstɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U6-3-slow.mp3",
+            "text": "statistic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɐtˈɪstɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U6-4-natural.mp3",
+            "text": "survey",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːveɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-4-slow.mp3",
+            "text": "survey",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːveɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-5-natural.mp3",
+            "text": "range",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈeɪndʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-5-slow.mp3",
+            "text": "range",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈeɪndʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-6-natural.mp3",
+            "text": "scale",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U6-6-slow.mp3",
+            "text": "scale",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U6-7-natural.mp3",
+            "text": "unit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˈuːnɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U6-7-slow.mp3",
+            "text": "unit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˈuːnɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U6-8-natural.mp3",
+            "text": "sound",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈaʊnd"
+        },
+        {
+            "file": "public/wordaudio/C2U6-8-slow.mp3",
+            "text": "sound",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈaʊnd"
+        },
+        {
+            "file": "public/wordaudio/C2U6-9-natural.mp3",
+            "text": "substantially",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səbstˈænʃəli"
+        },
+        {
+            "file": "public/wordaudio/C2U6-9-slow.mp3",
+            "text": "substantially",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səbstˈænʃəli"
+        },
+        {
+            "file": "public/wordaudio/C2U6-10-natural.mp3",
+            "text": "varied",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɛɹid"
+        },
+        {
+            "file": "public/wordaudio/C2U6-10-slow.mp3",
+            "text": "varied",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɛɹid"
+        },
+        {
+            "file": "public/wordaudio/C2U6-11-natural.mp3",
+            "text": "sheer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-11-slow.mp3",
+            "text": "sheer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-12-natural.mp3",
+            "text": "dense",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U6-12-slow.mp3",
+            "text": "dense",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C2U6-13-natural.mp3",
+            "text": "density",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛnsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U6-13-slow.mp3",
+            "text": "density",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛnsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U6-14-natural.mp3",
+            "text": "linear",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪnɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-14-slow.mp3",
+            "text": "linear",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪnɪɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-15-natural.mp3",
+            "text": "a ballpark figure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐ bˈɔːlpɑːɹk fˈɪɡjɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-15-slow.mp3",
+            "text": "a ballpark figure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐ bˈɔːlpɑːɹk fˈɪɡjɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-16-natural.mp3",
+            "text": "give or take",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈɪv ɔːɹ tˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U6-16-slow.mp3",
+            "text": "give or take",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈɪv ɔːɹ tˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U6-17-natural.mp3",
+            "text": "the lion's share",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ðə lˈaɪənz ʃˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-17-slow.mp3",
+            "text": "the lion's share",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ðə lˈaɪənz ʃˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-18-natural.mp3",
+            "text": "a drop in the ocean",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐ dɹˈɑːp ɪnðɪ ˈoʊʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U6-18-slow.mp3",
+            "text": "a drop in the ocean",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐ dɹˈɑːp ɪnðɪ ˈoʊʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U6-19-natural.mp3",
+            "text": "come to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌm tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U6-19-slow.mp3",
+            "text": "come to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌm tuː"
+        },
+        {
+            "file": "public/wordaudio/C2U6-20-natural.mp3",
+            "text": "round up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈaʊnd ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U6-20-slow.mp3",
+            "text": "round up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈaʊnd ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U6-21-natural.mp3",
+            "text": "knock off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɑːk ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C2U6-21-slow.mp3",
+            "text": "knock off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɑːk ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C2U6-22-natural.mp3",
+            "text": "array",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɚɹˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-22-slow.mp3",
+            "text": "array",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɚɹˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-23-natural.mp3",
+            "text": "ranking",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈæŋkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-23-slow.mp3",
+            "text": "ranking",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈæŋkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-24-natural.mp3",
+            "text": "listing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪstɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-24-slow.mp3",
+            "text": "listing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪstɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-25-natural.mp3",
+            "text": "substitute",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌbstɪtˌuːt"
+        },
+        {
+            "file": "public/wordaudio/C2U6-25-slow.mp3",
+            "text": "substitute",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌbstɪtˌuːt"
+        },
+        {
+            "file": "public/wordaudio/C2U6-26-natural.mp3",
+            "text": "supplement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌplɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U6-26-slow.mp3",
+            "text": "supplement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌplɪmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U6-27-natural.mp3",
+            "text": "overwhelming",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌoʊvɚwˈɛlmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-27-slow.mp3",
+            "text": "overwhelming",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌoʊvɚwˈɛlmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-28-natural.mp3",
+            "text": "scattered",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈæɾɚd"
+        },
+        {
+            "file": "public/wordaudio/C2U6-28-slow.mp3",
+            "text": "scattered",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈæɾɚd"
+        },
+        {
+            "file": "public/wordaudio/C2U6-29-natural.mp3",
+            "text": "drop",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɹˈɑːp"
+        },
+        {
+            "file": "public/wordaudio/C2U6-29-slow.mp3",
+            "text": "drop",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɹˈɑːp"
+        },
+        {
+            "file": "public/wordaudio/C2U6-30-natural.mp3",
+            "text": "high",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-30-slow.mp3",
+            "text": "high",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-31-natural.mp3",
+            "text": "low",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈoʊ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-31-slow.mp3",
+            "text": "low",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈoʊ"
+        },
+        {
+            "file": "public/wordaudio/C2U6-32-natural.mp3",
+            "text": "weight",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U6-32-slow.mp3",
+            "text": "weight",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U6-33-natural.mp3",
+            "text": "phenomenon",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɪnˈɑːmɪnən"
+        },
+        {
+            "file": "public/wordaudio/C2U6-33-slow.mp3",
+            "text": "phenomenon",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɪnˈɑːmɪnən"
+        },
+        {
+            "file": "public/wordaudio/C2U6-34-natural.mp3",
+            "text": "odd",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːd"
+        },
+        {
+            "file": "public/wordaudio/C2U6-34-slow.mp3",
+            "text": "odd",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːd"
+        },
+        {
+            "file": "public/wordaudio/C2U6-35-natural.mp3",
+            "text": "raw",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɔː"
+        },
+        {
+            "file": "public/wordaudio/C2U6-35-slow.mp3",
+            "text": "raw",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɔː"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U6S-1-sentence.mp3",
+            "text": "The figure is right and nobody can say what it measures.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-2-sentence.mp3",
+            "text": "The average hides the two cases it was built from.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-3-sentence.mp3",
+            "text": "One statistic is doing the work of an argument here.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-4-sentence.mp3",
+            "text": "The survey asked four hundred people and reports one number.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-5-sentence.mp3",
+            "text": "The range is wider than the figure suggests.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-6-sentence.mp3",
+            "text": "Without the scale, the figure means nothing at all.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-7-sentence.mp3",
+            "text": "The unit is missing, so the figure could be days or hours.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-8-sentence.mp3",
+            "text": "The method is sound and the sentence built on it is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-9-sentence.mp3",
+            "text": "The figure rose substantially and nobody asked by how much.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-10-sentence.mp3",
+            "text": "The evidence is varied and the number is still one number.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-11-sentence.mp3",
+            "text": "The sheer size of the sample is offered instead of its design.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-12-sentence.mp3",
+            "text": "The table is dense and the summary of it is thin.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-13-sentence.mp3",
+            "text": "The density of the data is what makes the average useless.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-14-sentence.mp3",
+            "text": "The claim is linear and the evidence is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-15-sentence.mp3",
+            "text": "Give me a ballpark figure and I will tell you if it is possible.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-16-sentence.mp3",
+            "text": "It is forty per cent, give or take two points.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-17-sentence.mp3",
+            "text": "The lion's share of the drop is in one region.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-18-sentence.mp3",
+            "text": "The saving is a drop in the ocean against the total.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-19-sentence.mp3",
+            "text": "The parts come to more than the figure in the report.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-20-sentence.mp3",
+            "text": "Do not round up and then call the result exact.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-21-sentence.mp3",
+            "text": "They knocked off the two cases that did not fit.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-22-sentence.mp3",
+            "text": "The report offers an array of numbers and one conclusion.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-23-sentence.mp3",
+            "text": "The ranking changes when the unit changes.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-24-sentence.mp3",
+            "text": "The listing is longer than the report and says less.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-25-sentence.mp3",
+            "text": "Do not substitute the mean for the median and keep the word average.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-26-sentence.mp3",
+            "text": "They supplemented the survey with two interviews and changed nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-27-sentence.mp3",
+            "text": "The evidence is overwhelming in quantity and thin in kind.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-28-sentence.mp3",
+            "text": "The cases are scattered across five years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-29-sentence.mp3",
+            "text": "The drop is real and the sentence about it is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-30-sentence.mp3",
+            "text": "The figure is high for a month and low for a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-31-sentence.mp3",
+            "text": "A low figure can be the honest one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-32-sentence.mp3",
+            "text": "The weight of the sample matters less than how it was chosen.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-33-sentence.mp3",
+            "text": "The phenomenon is real and the explanation is a guess.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-34-sentence.mp3",
+            "text": "The odd case is the one the average was built to hide.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U6S-35-sentence.mp3",
+            "text": "The raw figures tell a different story from the published ones.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }
