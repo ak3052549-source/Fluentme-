@@ -59,9 +59,21 @@ cards were changed and whose dialogues were not is a unit with two subjects, and
 teaches grammatically is what unit 4 taught before it was re-topicked, and unit 5 can still assume it.
 
 **Everything a learner can see stays what the other twenty-three units have.** The voice, the section shape,
-the card count (thirty-five in five sections of seven) and the dialogue length (three dialogues of twenty
-lines) are the same in a rebuilt unit as in one that was never touched, so a learner moving from unit 3 to
-unit 4 cannot tell which of them was rebuilt.
+the card count (thirty-five in five sections of seven, unless the dispositions below say the unit holds
+fewer) and the dialogue length (three dialogues of twenty lines) are the same in a rebuilt unit as in one
+that was never touched, so a learner moving from unit 3 to unit 4 cannot tell which of them was rebuilt.
+
+**Cumulative review is restored, not spent.** An exam item in unit N draws on unit N's cards and on cards
+from the rebuilt units before it, and where an old item recycled a card that no longer exists, the item is
+rewritten to recycle one that does. Two of the five word items in a rebuilt unit come from earlier rebuilt
+units. Without this, every rebuild would cost the level one unit's worth of review, and by unit 14 the
+cumulative review would be gone. Agreed on 20 December 2026 after unit 5's first exam was built entirely
+from its own cards.
+
+**A gloss that already carries another word is a collision, and the card takes its second choice.** The
+collision is checked against every gloss in the tree, card files and Arabic layer together, before the card
+is written; the owner of the taken gloss is named in the plan. This is a rule for every remaining unit, not
+a repair made once in unit 5.
 
 **Consistency and quality are the criterion the rebuild answers to.** The words and the unit's subject have
 to agree: a word that fits the section header but not the task is a word the learner will never use, and a

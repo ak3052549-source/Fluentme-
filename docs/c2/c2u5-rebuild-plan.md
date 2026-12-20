@@ -47,3 +47,10 @@ sense label was consulted, and the rows do not pretend one was.
 
 **Arabic:** checked against every gloss in the tree. Two first choices were rejected before this table:
 جهاز for apparatus is B2U15-5's and واجهة for veneer is C1U27-7's, so the unit uses منظومة and قشرة.
+
+## Exam recycling
+
+The five word items draw on unit 5's own cards and on two rebuilt ones: ostensible (C2U1-6) and purport
+(C2U3-22). The first build of this exam used its own cards only, and that was reported as a cost; it is not
+one the level can pay eleven times, so the rule in the map document now requires two recycled items per
+rebuilt unit and this exam is the first built to it.

@@ -16,15 +16,15 @@ export const C2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Independence here is a ___: one clause in the founding document.",
+        "prompt": "The ___ reason for the review is cost, and the file shows something else.",
         "options": [
-            "veneer",
-            "stratum",
-            "timbre",
-            "sketch"
+            "ostensible",
+            "evident",
+            "salient",
+            "tenable"
         ],
         "answer": 0,
-        "why": "A veneer is a finish put on to be taken for something."
+        "why": "Ostensible is the reason given, which the text puts forward and has an interest in; the file shows the reason at work. The card is C2U1-6, from a rebuilt unit."
     },
     {
         "kind": "word",
@@ -42,15 +42,15 @@ export const C2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The consultation was a ___ of asking: the decision had been taken in March.",
+        "prompt": "The report ___ to describe what the body does, and describes what it is called.",
         "options": [
-            "pretence",
-            "pretext",
-            "mannerism",
-            "remit"
+            "purports",
+            "proceeds",
+            "pertains",
+            "presumes"
         ],
         "answer": 0,
-        "why": "A pretence is the way a body presents what it is doing, kept up for the people watching."
+        "why": "To purport is to claim to be or do something, with the claim left open to testing. The card is C2U3-22, from a rebuilt unit."
     },
     {
         "kind": "word",
