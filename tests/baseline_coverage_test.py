@@ -94,6 +94,7 @@ NOT_A_BASELINE = [
     ('docs/b2/stale-audio.tsv', 'backlog', 'one row per unit whose clips predate a line change; owned by audio_inputs_test'),
     ('docs/dialogue-reuse-backlog.tsv', 'backlog', 'one row per whole copy; owned by dialogue_reuse_test'),
     ('docs/grammar-key-backlog.tsv', 'backlog', 'one row per repeated key; owned by grammar_shape_test'),
+    ('docs/grammar-rule-backlog.tsv', 'backlog', 'one row per box whose rule, examples and correction disagree; owned by grammar_rule_example_test'),
     ('docs/b2/headwords-in-dialogue.tsv', 'term list', 'editorial terms, not a partition of the tree'),
     ('docs/b2/exam-quote-backlog.tsv', 'backlog', 'one row per unquoted reason'),
 ]

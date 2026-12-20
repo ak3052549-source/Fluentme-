@@ -7,7 +7,7 @@ them, with the pattern it uses and what the pattern leaves out. Nothing here is 
 | check | scope pattern | what it covers | what it therefore misses |
 |---|---|---|---|
 | `tests/grammar_shape_test.py` | range(1, 41) + 'b2u%dgrammar.ts' | B2 only | C2's 33 grammar items whose key is the box's own example, and every C1 box; the key-repeats-the-box fault |
-| `tests/grammar_rule_example_test.py` | glob 'b2u*grammar.ts' | B2 only | every C1 and C2 grammar box; a rule that prints a sentence the box does not |
+| `tests/grammar_rule_example_test.py` | glob 'b2u*grammar.ts' | B2 only | every C1 and C2 grammar box; a rule that prints a sentence the box does not. **Widened 20 December 2026** to every grammar file through `unit_files`, 115 of them, and it found five boxes on its first run, all in C1 and C2: `docs/grammar-rule-backlog.tsv` |
 | `tests/example_shows_headword_test.py` | glob 'b2u*.ts' | B2 only | every C1 and C2 card's English example |
 | `tests/option_shape_test.py` | glob 'b2u*exam.ts' | B2 only | every C1 and C2 exam's option shapes |
 | `tests/pattern_target_test.py` | range(1, 41) + 'b2u%dexam.ts' | B2 only | every C1 and C2 pattern item's target |
@@ -58,6 +58,9 @@ them, with the pattern it uses and what the pattern leaves out. Nothing here is 
 found faults on their first run — `unit_files.py` (whose consumers each named C1), `grammar_shape_test`
 (55 repeated keys and 58 boxes over their baseline), and `dialogue_reuse_test` (81 whole copies) — not
 because the tree was bad, but because a check scoped to one level has never been asked the question.
+The fourth, `grammar_rule_example_test`, read B2's 40 boxes and now reads all 115 grammar files: it
+found five boxes whose three copies of their own examples disagree with each other, two of them in a
+box no check had ever opened. Four widenings, four findings.
 Before writing a loop over one level's files, write the loop over the tree.
 
 A baseline file has the same fault in a different shape: a coverage baseline whose keys do not cover the

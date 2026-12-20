@@ -15,6 +15,10 @@ Four comparisons, each one exact:
   pattern   where the pattern names a surface form (-ing, having, the more,
             would rather, as if, wish, needn't, so that), at least one example
             carries it; a box may carry the contrasting sentence on purpose
+
+It read B2's 40 boxes only until 20 December 2026; it now reads every grammar
+file in the tree, 115 of them, and fails rather than skips when the registry and
+the disk disagree.
 """
 import difflib
 import glob
@@ -41,25 +45,67 @@ SURFACE = [
 ]
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import unit_files  # noqa: E402  (the one place that decides which units exist)
+
+
+def grammar_paths():
+    """Every grammar box file on disk, for every level.
+
+    This globbed 'b2u*grammar.ts' until 20 December 2026, so the check read B2's
+    40 boxes and was silent about C1's 34 and C2's 24: a box could state a rule
+    its own examples never show and every count still passed. The units come from
+    unit_files now, and a unit the registry lists with no file on disk is a
+    failure rather than a skip, because a missing file must not read as a pass.
+    """
+    out, missing = [], []
+    for lvl, num in unit_files.units(kind='grammar'):
+        path = os.path.join(DATA, '%su%dgrammar.ts' % (lvl, num))
+        (out if os.path.exists(path) else missing).append(path)
+    on_disk = sorted(glob.glob(os.path.join(DATA, '*u*grammar.ts')))
+    if len(out) != len(on_disk):
+        raise SystemExit('grammar_rule_example_test: the registry lists %d grammar files and %d are '
+                         'on disk; missing: %s' % (len(out), len(on_disk),
+                                                   ', '.join(os.path.basename(m) for m in missing)))
+    return out
+
+
 def boxes():
     out = []
-    for path in sorted(glob.glob(os.path.join(DATA, 'b2u*grammar.ts'))):
+    for path in grammar_paths():
         raw = io.open(path, encoding='utf-8').read()
         for box in json.JSONDecoder().raw_decode(raw[raw.index('['):])[0]:
             out.append(box)
     return out
 
 
+BACKLOG = os.path.join(ROOT, 'docs', 'grammar-rule-backlog.tsv')
+
+
+def backlog():
+    known = set()
+    if not os.path.exists(BACKLOG):
+        return known
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if line.startswith('#') or not line.strip():
+            continue
+        known.add(line.split('\t')[0].strip())
+    return known
+
+
 def main():
+    listing = '--list' in sys.argv
     problems = []
     for box in boxes():
         bid = box.get('id')
         exs = box.get('examples') or []
         forms = [f.get('example') for f in (box.get('forms') or [])]
         if forms and forms != exs:
-            problems.append('%s: the forms and the examples are not the same list' % bid)
+            problems.append(('%s:forms-examples' % bid,
+                             '%s: the forms and the examples are not the same list' % bid))
         if exs and box.get('example') and box['example'] != ' / '.join(exs):
-            problems.append('%s: the joined example is not its examples joined' % bid)
+            problems.append(('%s:joined' % bid,
+                             '%s: the joined example is not its examples joined' % bid))
         cm = box.get('common_mistake_ar') or ''
         wrong = re.search(r'الخطأ\|\s*\n?(.+)', cm)
         m = re.search(r'الصواب\|\s*\n?(.+)', cm)
@@ -67,7 +113,8 @@ def main():
             right = m.group(1).strip()
             bad = wrong.group(1).strip()
             if right and right == bad:
-                problems.append('%s: the correction is the mistake again' % bid)
+                problems.append(('%s:correction-same' % bid,
+                                 '%s: the correction is the mistake again' % bid))
             else:
                 # The correction has to repair the sentence in front of the learner:
                 # it must be the mistake with a small repair, not a different
@@ -87,8 +134,9 @@ def main():
                 cost = sum(max(i2 - i1, j2 - j1)
                            for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != 'equal')
                 if cost > budget:
-                    problems.append('%s: the correction %r is not the mistake %r '
-                                    'repaired (%d edits)' % (bid, right[:60], bad[:60], cost))
+                    problems.append(('%s:correction-repair' % bid,
+                                     '%s: the correction %r is not the mistake %r '
+                                     'repaired (%d edits)' % (bid, right[:60], bad[:60], cost)))
         pattern = (box.get('pattern') or '').lower()
         for name, test in SURFACE:
             if name in pattern and exs:
@@ -98,16 +146,28 @@ def main():
                 # and a rule that demands every example show the pattern would
                 # fail the teaching, not the fault.
                 if not any(test(e) for e in exs):
-                    problems.append('%s: the pattern names %r and no example shows it'
-                                    % (bid, name))
+                    problems.append(('%s:pattern-surface' % bid,
+                                     '%s: the pattern names %r and no example shows it'
+                                     % (bid, name)))
                 break
-    for p in problems:
-        print('FAIL ' + p)
-    if problems:
-        print('grammar_rule_example_test: %d problem(s) in %d boxes' % (len(problems), len(boxes())))
+    known = backlog()
+    if listing:
+        for key, msg in problems:
+            print('%s\t%s' % (key, msg.split(': ', 1)[-1]))
+    fresh = [(k, m) for k, m in problems if k not in known]
+    seen = {k for k, _ in problems}
+    stale = sorted(known - seen)
+    for key, msg in fresh:
+        print('FAIL ' + msg)
+    for key in stale:
+        print('FAIL stale grammar-rule row %s no longer fails' % key)
+    if fresh or stale:
+        print('grammar_rule_example_test: %d new problem(s), %d stale backlog row(s), %d listed, '
+              '%d boxes' % (len(fresh), len(stale), len(problems) - len(fresh), len(boxes())))
         return 1
-    print('grammar_rule_example_test: %d boxes, every rule, example and correction about '
-          'each other' % len(boxes()))
+    print('grammar_rule_example_test: %d boxes over %d grammar files, every rule, example and '
+          'correction about each other, %d known and listed in docs/grammar-rule-backlog.tsv'
+          % (len(boxes()), len(grammar_paths()), len(problems)))
     return 0
 
 
