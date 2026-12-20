@@ -179,3 +179,7 @@ c2u22	C2U22-21	gloss is a noun for a verb	come back with was glossed مبادر�
 c2u22	C2U22-25	gloss is a noun for a verb	expose was glossed إظهار ما كانت الحجة تفعله and the example nominal; now يُبرز ما كانت الحجة تفعله. يُظهر was tried and appear (C2U7-14) owns it, يكشف and disclose (C1U4-7) own the next	fixed
 c2u22	C2U22-29	gloss is a noun for a verb	reframe was glossed صياغة الوقائع نفسها في سؤال آخر and the example nominal; now يغيّر السؤال والوقائع نفسها. يصوغ was tried and formulate (C1U3-3) owns it	fixed
 c2u22	card pass	read	35 cards with glosses and both examples and both pattern boxes; the dialogue, grammar and exam pass follows in its own commit	read
+c2u22	D383.19	arabic word is not a word	the line read أن يناوغ في لفظ, which is not an Arabic verb; now يتذرّع بلفظ ليصرف المضمون, the gloss the card now carries	fixed
+c2u22	D382.14	one verb for two	cross-examine the minute and interrogate the time both became استجوب; the second is now يستقصي	fixed
+c2u22	D381.20	old gloss left in the line	ask back still read إرجاع السؤال إلى سائله after the card moved to يقلب; now قلب السؤال على سائله	fixed
+c2u22	whole unit	read	60 lines of D381-D383 with Arabic, the grammar box and the 13 exam items with keys and reasons, on top of the card pass in 6137e9f9	read

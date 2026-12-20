@@ -105,7 +105,7 @@ export const C2U22_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then let us do it in nine minutes and neither of us will have to ask back.",
-                "ar": "فلنفعلها في تسع دقائق، ولن يضطر أحدنا إلى إرجاع السؤال إلى سائله."
+                "ar": "فلنفعلها في تسع دقائق، ولن يضطر أحدنا إلى قلب السؤال على سائله."
             }
         ]
     },
@@ -184,7 +184,7 @@ export const C2U22_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then let us cross-examine the minute and interrogate the time, and see which came first.",
-                "ar": "فلنستجوب المحضر على روايته ونستجوب الوقت، ونرَ أيّهما جاء أولًا."
+                "ar": "فلنستجوب المحضر على روايته ونستقصِ الوقت، ونرَ أيّهما جاء أولًا."
             },
             {
                 "who": "A",
@@ -318,7 +318,7 @@ export const C2U22_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then define it in the letter, and define it in the piece, and nobody can quibble about it afterwards.",
-                "ar": "فعرّفها في الخطاب، وعرّفها في المقال، ولا يستطيع أحد أن يناوغ في لفظ لصرف المضمون بعدها."
+                "ar": "فعرّفها في الخطاب، وعرّفها في المقال، ولا يستطيع أحد أن يتذرّع بلفظ ليصرف المضمون بعدها."
             },
             {
                 "who": "B",
