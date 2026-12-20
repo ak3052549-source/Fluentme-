@@ -13,6 +13,15 @@ So the count is asserted here, per unit, against the unit's own card list rather
 than against the manifest the generator wrote: a manifest that is short is the
 fault, not the measure of it.
 
+The sentence clip was expected at '%sS-%d-sentence.mp3', keyed to the card's
+position in the unit, while the generator names every clip after the card id -
+which is also how the app asks for it, src/wordAudio.ts building its url from the
+id. Position and id are the same number only while a unit's ids have no gaps, so
+the check passed for years because the data happened to fit: unit 7 drops six
+cards and from the second card onward the two rules diverge. It is keyed to the
+id now, and it is the generator's rule the app already uses rather than a second
+copy of it.
+
     python3 tests/unit_clip_count_test.py
 """
 import json
@@ -89,7 +98,7 @@ def main():
                 missing.append('%s (not in the bank at all)' % wid)
                 continue
             for name in ('%s-natural.mp3' % wid, '%s-slow.mp3' % wid,
-                         '%sS-%d-sentence.mp3' % (uid, k)):
+                         '%sS-%s-sentence.mp3' % (uid, wid.rsplit('-', 1)[-1])):
                 if not os.path.exists(os.path.join(AUDIO, name)):
                     missing.append(name)
         if missing:

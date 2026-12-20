@@ -6,10 +6,5 @@
 # debt to be paid, not a permission.
 #
 # unit	missing	detail
-U3	4	sentence clips missing for cards 1 to 4
 U8	1	U8-7 is not in the bank at all, and the manifest carries 56 word clips for 29 cards
-U9	2	sentence clips missing for cards 9 and 10
-A2U3	6	sentence clips missing for cards 2, 5, 6, 9, 14 and 15
-A2U4	1	sentence clip missing for card 30
 B2U3	1	the manifest carries 36 sentence clips for 35 cards
-C1U12	2	sentence clips missing for cards 34 and 35
