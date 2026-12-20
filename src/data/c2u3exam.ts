@@ -138,7 +138,7 @@ export const C2U3_EXAM = [
             "It has no figures."
         ],
         "answer": 0,
-        "why": "\"That is a selective summary, and you know it.\""
+        "why": "\"That is an omission presented as a summary, and you know it.\""
     },
     {
         "kind": "listen",
@@ -164,6 +164,6 @@ export const C2U3_EXAM = [
             "In the other paper."
         ],
         "answer": 0,
-        "why": "\"Then the correction belongs in the second paragraph, not the footnote.\""
+        "why": "\"Then the rationale for the correction belongs in the second paragraph, not the footnote.\""
     }
 ];

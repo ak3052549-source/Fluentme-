@@ -9,8 +9,8 @@ export const C2U3_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Before you close the file, look at the sixth paragraph again.",
-                "ar": "قبل أن تُغلق الملف، انظر إلى الفقرة السادسة مرة أخرى."
+                "en": "Before you close the file, compare the preamble with the sixth paragraph.",
+                "ar": "قبل أن تُغلق الملف، قارن التصدير بالفقرة السادسة."
             },
             {
                 "who": "B",
@@ -29,13 +29,13 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That is a selective summary, and you know it.",
-                "ar": "هذا ملخّص انتقائي، وأنت تعرف ذلك."
+                "en": "That is an omission presented as a summary, and you know it.",
+                "ar": "هذا إغفال مقدَّم في صورة ملخّص، وأنت تعرف ذلك."
             },
             {
                 "who": "B",
-                "en": "Careful, you are calling the author dishonest on two sentences.",
-                "ar": "تأنَّي؛ أنتِ تتّهمين المؤلّف بالكذب في جملتين."
+                "en": "Careful, you are calling an erudite writer dishonest on two sentences.",
+                "ar": "تأنَّ؛ أنتِ تتّهمين كاتبًا غزير المعرفة بالكذب في جملتين."
             },
             {
                 "who": "A",
@@ -44,8 +44,8 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Show me the contrast, then, and I will take it to her.",
-                "ar": "أرِني التقابل إذن، وأنا سآخذه إليها."
+                "en": "Show me the juxtaposition, then, and I will take it to her.",
+                "ar": "أرِني التجاور إذن، وأنا سآخذه إليها."
             },
             {
                 "who": "A",
@@ -54,8 +54,8 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Aloud they contradict each other, and in the summary they do so partially.",
-                "ar": "بصوت مسموع تتناقضان، وفي الملخّص تتناقضان جزئيًا."
+                "en": "Aloud they contradict each other, and in the gist they do so partially.",
+                "ar": "بصوت مسموع تتناقضان، وفي الفحوى تتناقضان جزئيًا."
             },
             {
                 "who": "A",
@@ -64,13 +64,13 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "So the meaning survives each sentence and dies in the paragraph.",
-                "ar": "إذن المعنى يصمد في كل جملة ويموت في الفقرة."
+                "en": "So the tenor survives each sentence and dies in the paragraph.",
+                "ar": "إذن الاتجاه العام يصمد في كل جملة ويموت في الفقرة."
             },
             {
                 "who": "A",
-                "en": "Exactly. Now say what the passage is about, in one line.",
-                "ar": "بالضبط. قُل الآن عمّ يتحدّث المقطع في سطر واحد."
+                "en": "Exactly. Now say what the connotation of the word is, in one line.",
+                "ar": "بالضبط. قُل الآن ما الدلالة الضمنية للكلمة في سطر واحد."
             },
             {
                 "who": "B",
@@ -84,8 +84,8 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "You are right, and I would not have seen it without the context.",
-                "ar": "أنتِ محقّة، ولولا السياق ما كنتُ رأيته."
+                "en": "You are right, and I would not have seen the undertone without you.",
+                "ar": "أنتِ محقّة، ولولا أنتِ ما كنتُ رأيتُ المعنى الخفي."
             },
             {
                 "who": "A",
@@ -118,8 +118,8 @@ export const C2U3_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Read me your summary of the report before I send it.",
-                "ar": "اقرأ لي ملخّصك للتقرير قبل أن أرسله."
+                "en": "Read me your summary, and say what the allusion on page two is doing.",
+                "ar": "اقرأ لي ملخّصك، وقُل ما تفعله الإشارة العابرة في الصفحة الثانية."
             },
             {
                 "who": "B",
@@ -153,8 +153,8 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "So the summary resembles the report and says the opposite.",
-                "ar": "إذن الملخّص يشبه التقرير ويقول عكسه."
+                "en": "So the summary purports to report and says the opposite.",
+                "ar": "إذن الملخّص يدّعي أنه ينقل ويقول العكس."
             },
             {
                 "who": "A",
@@ -183,8 +183,8 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Give me until four, and I will read the passage again first.",
-                "ar": "أعطيني حتى الرابعة، وسأقرأ المقطع مرة أخرى أولًا."
+                "en": "Give me until four; the draft is disjointed and I want the passage again first.",
+                "ar": "أعطني حتى الرابعة؛ المسوّدة مفكّكة وأريد المقطع مرة أخرى أولًا."
             },
             {
                 "who": "A",
@@ -198,8 +198,8 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It is, and a summary that hides them is a claim, not a service.",
-                "ar": "هي كذلك، وملخّص يخفيها دعوى لا خدمة."
+                "en": "It is, and a treatise that hides them is a claim, not a service.",
+                "ar": "هي كذلك، وبحث مطوّل يخفيها دعوى لا خدمة."
             },
             {
                 "who": "B",
@@ -267,13 +267,13 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The other paper's opinion is not the standard I am holding you to.",
-                "ar": "رأي الجريدة الأخرى ليس المعيار الذي أحاسبك به."
+                "en": "The other paper's polemic is not the standard I am holding you to.",
+                "ar": "مقالة الجريدة الأخرى الجدلية ليست المعيار الذي أحاسبك به."
             },
             {
                 "who": "B",
-                "en": "Fair. Then give me the two sentences and I will reproduce them.",
-                "ar": "منصف. فأعطني الجملتين وسأعيد إنتاجهما."
+                "en": "Fair. Then give me the two sentences and I will transcribe them.",
+                "ar": "منصف. فأعطني الجملتين وسأستنسخهما."
             },
             {
                 "who": "A",
@@ -292,8 +292,8 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The contrast is the story, and I have been writing around it.",
-                "ar": "التقابل هو القصة، وكنت أكتب من حوله."
+                "en": "That contrast exemplifies the story, and I have been writing around it.",
+                "ar": "ذلك التقابل يُعدّ مثالًا على القصة، وكنت أكتب من حولها."
             },
             {
                 "who": "A",
@@ -307,13 +307,13 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It runs from the first paragraph to the last, and it spans both.",
-                "ar": "يمتد من الفقرة الأولى إلى الأخيرة، ويمتد على الاثنتين."
+                "en": "It runs verbatim from the first paragraph to the last, and it spans both.",
+                "ar": "يمتد بالنص الحرفي من الفقرة الأولى إلى الأخيرة، ويشمل الاثنتين."
             },
             {
                 "who": "B",
-                "en": "Then the correction belongs in the second paragraph, not the footnote.",
-                "ar": "إذن التصحيح موضعه الفقرة الثانية لا الحاشية."
+                "en": "Then the rationale for the correction belongs in the second paragraph, not the footnote.",
+                "ar": "إذن سبب التصحيح المعلن موضعه الفقرة الثانية لا الحاشية."
             },
             {
                 "who": "A",

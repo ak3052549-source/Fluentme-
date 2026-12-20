@@ -1,129 +1,129 @@
 {
  "C2U3-1-natural.mp3": {
-  "bytes": 13836,
-  "key": "3830514f4370898428b11bf0d8d7a7a5",
-  "sha256": "5ee7a036ff508775b8d486cbb0d01dc9aeabfbabfe3643d7e131c30506b4b7a5",
+  "bytes": 12582,
+  "key": "093758942323b8b8c3b3c8f130bc35b5",
+  "sha256": "ea5b54c80c0c17d07dd5ca3b27bd8b806557616a7ebe4f4f781361717c7fd79a",
   "slot": "natural",
-  "text": "content"
+  "text": "tenor"
  },
  "C2U3-1-slow.mp3": {
   "bytes": 16762,
-  "key": "38dee332e3b9b142de6bbba8a4465575",
-  "sha256": "fcc5e794c4d25e6176c5f6fde9e8d6f4a7ca89fafa6eb495cf471e86aae37467",
+  "key": "fa326a430cdd8c7bccfb2750eaf00519",
+  "sha256": "12714a7455aea836f5d115f540a1921bb6c41a3908868dbdc4f7e9ae7822d428",
   "slot": "slow",
-  "text": "content"
+  "text": "tenor"
  },
  "C2U3-1.carrier.wav": {
   "bytes": 0,
-  "key": "d9c7c079b0600ed86cd807608cfb8f19",
+  "key": "0a0c3d79dcc3cd1ee7ed98f93a3971c2",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is content"
+  "text": "the word is tenor"
  },
  "C2U3-10-natural.mp3": {
-  "bytes": 16344,
-  "key": "32d1a03f08c8848794f904a1cc87e9e5",
-  "sha256": "93367712e33a87cd3abc87bdfb56942aeeee3fcadc3a471a96167f9cc01468c6",
+  "bytes": 17598,
+  "key": "ea29b306d8c3f70b69833437a0b3058f",
+  "sha256": "5c2c52f948db63b166191c5f84f62ca623fb51492fe73fa2a0c3ca9963c62594",
   "slot": "natural",
-  "text": "reproduce"
+  "text": "transcribe"
  },
  "C2U3-10-slow.mp3": {
-  "bytes": 18852,
-  "key": "45a3198d2af7dc38b7e4f88bab56c443",
-  "sha256": "46a821a443c829d16d4a3062b6c012070c1b5a39984e68040843df8bbd6f73f4",
+  "bytes": 20106,
+  "key": "c956c7d9ea467326542dadb88ea6c91f",
+  "sha256": "9baa52b77eabe8ba2cb14b60b05de1b742c83f42a6c19b313f9d4285a3d45208",
   "slot": "slow",
-  "text": "reproduce"
+  "text": "transcribe"
  },
  "C2U3-10.carrier.wav": {
   "bytes": 0,
-  "key": "d2f98d5dc84ed38f5715488209b5c479",
+  "key": "48c47c23f817382446ab37ff512a9eb4",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is reproduce"
+  "text": "the word is transcribe"
  },
  "C2U3-11-natural.mp3": {
-  "bytes": 14672,
-  "key": "f9c8df9421e33a0b16bad0e477551155",
-  "sha256": "08831dab67e8be452d3fe86c2c3863fc338b08e36455403d352760ded4b13535",
+  "bytes": 16762,
+  "key": "a5ff6fcf602f1a450241bdab775d5c6e",
+  "sha256": "17d4c8b8b36d8a99a3aa64574e712cff1c6516ed9ee5333adab5f2c5cd856a8d",
   "slot": "natural",
-  "text": "resemble"
+  "text": "disjointed"
  },
  "C2U3-11-slow.mp3": {
-  "bytes": 18016,
-  "key": "ad9e8c18112fd371767c11a17854a88a",
-  "sha256": "e51d3d73ba6577bef43547c031b4e8e707ec07413c9e5540ad92e87d0fd7751a",
+  "bytes": 21359,
+  "key": "23b311ec9cc8774b44944fd8aa4a4eab",
+  "sha256": "214c7b2420460c309f999728d98f8457c408014838d33d2d8f16b8b255b2c6db",
   "slot": "slow",
-  "text": "resemble"
+  "text": "disjointed"
  },
  "C2U3-11.carrier.wav": {
   "bytes": 0,
-  "key": "a3ffcd76d7ac1c512a722b3887505b74",
+  "key": "a3e99dec83358083b760c5840fda9f8e",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is resemble"
+  "text": "the word is disjointed"
  },
  "C2U3-12-natural.mp3": {
-  "bytes": 15090,
-  "key": "31407b61421bdc5068c187084f7dcc5b",
-  "sha256": "b78ae797da244b0458048bf012ebb6ea464467d06a7905f5524b8be15bfeb7cf",
+  "bytes": 14672,
+  "key": "49ceaa119f0cb3a554f0ac551a167b16",
+  "sha256": "2cc8cbfb3e250b94a944505068b49756adbff2f98b3c0732481dfdf352de0cec",
   "slot": "natural",
-  "text": "selection"
+  "text": "omission"
  },
  "C2U3-12-slow.mp3": {
-  "bytes": 19688,
-  "key": "abbec0c6562cf392085968d6083e9e71",
-  "sha256": "9a6196082953d075fecc365cff8d316d2e971a4c1289fa6e0dc2044c51fdb62c",
+  "bytes": 15926,
+  "key": "881c30530d96455485d028fe22e5899c",
+  "sha256": "a9a0846ec1b8f9f498bcd9aa2333b650d5846c5ab9cdb881204737432f4d6289",
   "slot": "slow",
-  "text": "selection"
+  "text": "omission"
  },
  "C2U3-12.carrier.wav": {
   "bytes": 0,
-  "key": "ed5f7247b95812f752cd411371bb0955",
+  "key": "5125223968748f245f3230c03e0ae503",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is selection"
+  "text": "the word is omission"
  },
  "C2U3-13-natural.mp3": {
-  "bytes": 14672,
-  "key": "07749610a7c38354f1282781f2e2ce68",
-  "sha256": "b167e4ee12075677ccf0248937af0a0bb390018fda7b19172c370cbf0b308978",
+  "bytes": 18434,
+  "key": "fa3d379b077b0f191f287751ff7d708d",
+  "sha256": "903cc174d9488b22223db1e3d78de112adc10bf79a19cb4558c5ec1f9f4c0440",
   "slot": "natural",
-  "text": "contrast"
+  "text": "juxtaposition"
  },
  "C2U3-13-slow.mp3": {
-  "bytes": 20106,
-  "key": "fd191d34a1b5bfdb3c8ad8bb8194b66f",
-  "sha256": "cf235eb8d72924dc41a4023e3177f3345ba2643e51e4636554421b4ec874a3d9",
+  "bytes": 23867,
+  "key": "32e7059e8da814c382cc3c2cd5a530ee",
+  "sha256": "c6a154035ef406cc63c66ae20aa25c217f6b1ea1a573eb738c78426c5868ea02",
   "slot": "slow",
-  "text": "contrast"
+  "text": "juxtaposition"
  },
  "C2U3-13.carrier.wav": {
   "bytes": 0,
-  "key": "9c622c93627aa937e8c3570951357365",
+  "key": "a850fbcc4f392d70e82d9f5c69b80ff7",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is contrast"
+  "text": "the word is juxtaposition"
  },
  "C2U3-14-natural.mp3": {
-  "bytes": 15508,
-  "key": "08ab3b272399ebe79cea762aeb6d3719",
-  "sha256": "eb68340ebdf4fd03aaabca516323744e35e3e967da16030a7050131f1b8d6095",
+  "bytes": 15926,
+  "key": "75948925a87f3d93ef8888cb9bfe741f",
+  "sha256": "5f2c2ac5f3319bbd9624255b868fae8fcdfe2c85a37e49f4ab88efb0aa8b861f",
   "slot": "natural",
-  "text": "context"
+  "text": "verbatim"
  },
  "C2U3-14-slow.mp3": {
-  "bytes": 20106,
-  "key": "2eb1e25e141d4d48d304cef1c47e0aaa",
-  "sha256": "7394f7a7be90f9fa2b572cd93bb9939b52b8b91baf0ad137d8d28fcc67169c41",
+  "bytes": 18852,
+  "key": "de1c2fe3bbdaa329c90667dde988494a",
+  "sha256": "18f870cf2449e5dcb121ef16a2c823df99c93c3014f1eca3349a8c74b9163d8b",
   "slot": "slow",
-  "text": "context"
+  "text": "verbatim"
  },
  "C2U3-14.carrier.wav": {
   "bytes": 0,
-  "key": "608f189634fd0019a7c5a5ca7567c680",
+  "key": "be9caedbd477f8f1fb83ca911f980511",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is context"
+  "text": "the word is verbatim"
  },
  "C2U3-15-natural.mp3": {
   "bytes": 22195,
@@ -231,25 +231,25 @@
   "text": "the word is gloss over"
  },
  "C2U3-2-natural.mp3": {
-  "bytes": 15090,
-  "key": "568509b3fb60556f86496016da626d3a",
-  "sha256": "dd1e731399e1d57d42ca7c093855362fe3579461c06c34997308a8a43a6ec0d3",
+  "bytes": 14672,
+  "key": "79358ec296c08ccd04055c3cdcfc5071",
+  "sha256": "b0e404093d4c08499f98477be5c34537f11a89781ab6b0a3e801f1af8b7b2ef0",
   "slot": "natural",
-  "text": "passage"
+  "text": "preamble"
  },
  "C2U3-2-slow.mp3": {
-  "bytes": 19688,
-  "key": "9e164b939fbe8ad9ea90f81e93262c7d",
-  "sha256": "1eb43cbed07a88df55470fef7205c458ec6f12445c81e9a1cc769e3ea648bad3",
+  "bytes": 18434,
+  "key": "161b1f9378e1db1eacc04d09fa5534c6",
+  "sha256": "25ae6b945df150ec591206d65a131a1924100d7e75c4fcfd7c518d03f9af6a57",
   "slot": "slow",
-  "text": "passage"
+  "text": "preamble"
  },
  "C2U3-2.carrier.wav": {
   "bytes": 0,
-  "key": "f8c727671bcb6e97b9126c5daa87941f",
+  "key": "0db75c5988c7acb77011bac3141625de",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is passage"
+  "text": "the word is preamble"
  },
  "C2U3-20-natural.mp3": {
   "bytes": 16344,
@@ -294,25 +294,25 @@
   "text": "the word is pick apart"
  },
  "C2U3-22-natural.mp3": {
-  "bytes": 15926,
-  "key": "701a57495382a210d3b43ffd97d6b584",
-  "sha256": "942ea5fc7fc55ffe989977805977b627ef8f0ef1dd695c405ffdfc187909f744",
+  "bytes": 14672,
+  "key": "b4d878e2b55900f5e60c89fa3d331a7a",
+  "sha256": "714e988918a6a3a14b6e49333b8e6106e312b741e3cbfe4d7afd9e29a8bb034b",
   "slot": "natural",
-  "text": "supposedly"
+  "text": "purport"
  },
  "C2U3-22-slow.mp3": {
-  "bytes": 21359,
-  "key": "73eb256f2ea4203cfdf99707c213363f",
-  "sha256": "fb66ed2181f1d09f0cdf2b5f18dfe5126aec210e0f1f139dd920b3b11bddae18",
+  "bytes": 16762,
+  "key": "db74877d3ace91422cc4e511f0edab31",
+  "sha256": "37d3d7fde64e4872332f795164a48909829411c921347a3a190be1e8db7bb486",
   "slot": "slow",
-  "text": "supposedly"
+  "text": "purport"
  },
  "C2U3-22.carrier.wav": {
   "bytes": 0,
-  "key": "04ae3a194e2806a4cf00cb1f5c3cea0b",
+  "key": "2f8b8fc32e5a501278f832aaa996a3e6",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is supposedly"
+  "text": "the word is purport"
  },
  "C2U3-23-natural.mp3": {
   "bytes": 15926,
@@ -463,108 +463,108 @@
  },
  "C2U3-3-natural.mp3": {
   "bytes": 15508,
-  "key": "9c02297029bfc056a8663f537f089130",
-  "sha256": "bc22fbda3d888bb0bc44e97951b65fa95bb47f2e9c42c8c75f1959dba6bc79b2",
+  "key": "7eff04d5ec22a7ee91e2c875c17b695f",
+  "sha256": "f83b7ad005b92041e97e5694bbef06c2ff0d9844e9a37cbb1507195298b6d302",
   "slot": "natural",
-  "text": "paragraph"
+  "text": "treatise"
  },
  "C2U3-3-slow.mp3": {
-  "bytes": 20106,
-  "key": "d4f065e82732abba26c08d8b1e289a28",
-  "sha256": "b83150eb0ec97a011e02c5dc54078b0d6a35358f2874d7977d908e8b2e3a085e",
+  "bytes": 19270,
+  "key": "30b5a2049423c953d3e708f8fbf5323d",
+  "sha256": "d5094df1cf04e10a99a8e7e2c92cc6e4dbdb85a3218fd00d457569dd868e119f",
   "slot": "slow",
-  "text": "paragraph"
+  "text": "treatise"
  },
  "C2U3-3.carrier.wav": {
   "bytes": 0,
-  "key": "b4fae2b2e1e04e2ca007693261c25bb3",
+  "key": "a7a4ef35df46bc99fa9cc60fef952990",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is paragraph"
+  "text": "the word is treatise"
  },
  "C2U3-30-natural.mp3": {
-  "bytes": 12582,
-  "key": "1d54ceb5deaf9ef01be538f3f0509087",
-  "sha256": "12313748b9fd8c5f8960ccc644a2682cb5954d22178b99dcc282d78b607dcc48",
+  "bytes": 15508,
+  "key": "bf971aba564579edd8ff1445a65ffa2c",
+  "sha256": "b802022ca39b01ae577d366edaa128ea72247222f791c2d9ad94cef926f04c34",
   "slot": "natural",
-  "text": "author"
+  "text": "erudite"
  },
  "C2U3-30-slow.mp3": {
-  "bytes": 17180,
-  "key": "35dd674a84ccf0f5670ff051252fcd41",
-  "sha256": "1ae425175b0a9046afe24cf1aa1ccf59512540131e1bd2e7c690af1f9375f3ca",
+  "bytes": 20524,
+  "key": "2efc86269327df6aa8059806878525a3",
+  "sha256": "e3e5c3233b4ec0fec73e98b3ab37b346aa8628fc6d169792c537a010c2e677f2",
   "slot": "slow",
-  "text": "author"
+  "text": "erudite"
  },
  "C2U3-30.carrier.wav": {
   "bytes": 0,
-  "key": "bf2e4eab29560cff698f669a72311290",
+  "key": "3f86184ba0b74dde87630d9bbfcccd01",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is author"
+  "text": "the word is erudite"
  },
  "C2U3-31-natural.mp3": {
-  "bytes": 15508,
-  "key": "2a9314b98c4d2c541fd6be7fe933ba87",
-  "sha256": "251d9ecc4bd4d521060a630091b30b6ecdb40450cb1af44a96509bdfd05b8574",
+  "bytes": 18016,
+  "key": "0df199c89e9de37e47aad461d65bcba6",
+  "sha256": "f49b92593217126f4e29900bf4d9dea29b1a5c28581b0a9a2dcc7e6c020b2dc6",
   "slot": "natural",
-  "text": "example"
+  "text": "exemplify"
  },
  "C2U3-31-slow.mp3": {
-  "bytes": 19688,
-  "key": "d198a5a8f885b695d8af771fec0313d4",
-  "sha256": "40f49e43a21022eb0328f73a90864c18f1b0763c26acd14285573c4a71229791",
+  "bytes": 23867,
+  "key": "35bf3551c9bd4c46be6da877457868ec",
+  "sha256": "154000a91df7c4cc264ccd403244697c94681cf7ccf48f33a210fd10859ed3a7",
   "slot": "slow",
-  "text": "example"
+  "text": "exemplify"
  },
  "C2U3-31.carrier.wav": {
   "bytes": 0,
-  "key": "62cf6bc912626daded80e6ab2c391738",
+  "key": "56db1a5780a8d820976fff3fa250504e",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is example"
+  "text": "the word is exemplify"
  },
  "C2U3-32-natural.mp3": {
-  "bytes": 15090,
-  "key": "2a8cd53c9c306c49d146f30b920e41a9",
-  "sha256": "f8b378c0de5a67cc1ae4e10c9618f60acd646637407501f6e83a83aa4f84fc28",
+  "bytes": 15926,
+  "key": "48d86332d32e3e922ce07cbb182985fe",
+  "sha256": "959820e8a3056e1d3dc32c92af2a6b868e263509a0f520f5fa5fd699f852df0f",
   "slot": "natural",
-  "text": "reason"
+  "text": "rationale"
  },
  "C2U3-32-slow.mp3": {
-  "bytes": 19688,
-  "key": "d3ebe4bcffdf3798d13aad07c25c7ebf",
-  "sha256": "23adfe76df212fc6fe77dcf8791fd4df0ce7b5ef86118f43c2c16558d935b834",
+  "bytes": 18016,
+  "key": "2e33966652e499d798f1b08b87ba852d",
+  "sha256": "458ecc881d27565886a32d5e0fe4f2cae2e86e183df9da4a42556a50e9644028",
   "slot": "slow",
-  "text": "reason"
+  "text": "rationale"
  },
  "C2U3-32.carrier.wav": {
   "bytes": 0,
-  "key": "f4027e4a06c1536fcce5799a5d9a4074",
+  "key": "b58ab517897b058220be70e029ca67f1",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is reason"
+  "text": "the word is rationale"
  },
  "C2U3-33-natural.mp3": {
-  "bytes": 15926,
-  "key": "af9e0543970642f3492f3cf7276b6cea",
-  "sha256": "a3df24df9d5553f615838f31014cd0eb9186878c31bd9f43ecd32cbe0e580536",
+  "bytes": 15090,
+  "key": "a1c41bf4a1fae621882a8badbd353c11",
+  "sha256": "11ceaeb9ed94040addcfb90cfe3eea54bebea8341adff83272475062dd08d359",
   "slot": "natural",
-  "text": "opinion"
+  "text": "polemic"
  },
  "C2U3-33-slow.mp3": {
-  "bytes": 18016,
-  "key": "21e579c5d8c83238e8413d824d242eef",
-  "sha256": "3ac12c2fe4af092584da4579551e2588c7ede0995892124677231529dc74103c",
+  "bytes": 19688,
+  "key": "fbb86ea8db1541b012d4b20e348630b6",
+  "sha256": "56f9107ea18b055996de3af9e13ef86bf1c7a32fe92ffb4a90ac6a23fcf64c0f",
   "slot": "slow",
-  "text": "opinion"
+  "text": "polemic"
  },
  "C2U3-33.carrier.wav": {
   "bytes": 0,
-  "key": "700e1cd76edbc1cd32b0b5ab1ffb2d4f",
+  "key": "cca7cfa2066ad72ad676581782304e09",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is opinion"
+  "text": "the word is polemic"
  },
  "C2U3-34-natural.mp3": {
   "bytes": 15508,
@@ -609,88 +609,88 @@
   "text": "the word is latter"
  },
  "C2U3-4-natural.mp3": {
-  "bytes": 14254,
-  "key": "5cb30e817ad043b2750bf7eb570e96c3",
-  "sha256": "b4249e985f87ae67c649b1c6802ddf7b390d8b79db782608b5da61c85e5c9462",
+  "bytes": 12582,
+  "key": "3f3bff29351911d31059385acdb8525d",
+  "sha256": "7cebcec1bb3ee287368114e7ecad7c59eec7bc335f1bd6e81439ab28be060c01",
   "slot": "natural",
-  "text": "summary"
+  "text": "gist"
  },
  "C2U3-4-slow.mp3": {
-  "bytes": 18852,
-  "key": "279c98d8483f0999883ee64872c45338",
-  "sha256": "4290f7e5ce5eab152f09c57bb09b623e7119c38537356bb13129af99ac8a4be7",
+  "bytes": 17180,
+  "key": "dab003e71a80320a54a5c34bad06ab59",
+  "sha256": "8563c8680b13592300be0f4eee8d72d4107b4305bf89969b8d33675124a997cf",
   "slot": "slow",
-  "text": "summary"
+  "text": "gist"
  },
  "C2U3-4.carrier.wav": {
   "bytes": 0,
-  "key": "5c1eca83341337c10617b4da3e3b6c65",
+  "key": "4f625cec6b1a837f0282e3280fce3e9a",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is summary"
+  "text": "the word is gist"
  },
  "C2U3-5-natural.mp3": {
   "bytes": 14672,
-  "key": "a4038c7bc161e318fa15cb89cdac1787",
-  "sha256": "ae9870a4aca680706413b897a972f9a2e5bc4f1db3bb2a1804abca32315ff304",
+  "key": "5baf45bdf17058bceee6103fcf4a035c",
+  "sha256": "f9624219d235f2b9c7e0a37ad79310f29199e9c136695e443d4cdfdf19bb482f",
   "slot": "natural",
-  "text": "mention"
+  "text": "allusion"
  },
  "C2U3-5-slow.mp3": {
-  "bytes": 19688,
-  "key": "4942b3deaea5bd5b03e9959d75cf66b4",
-  "sha256": "ef3c234bb858de478cafae57c809fb760aa1fea7700cc3889676758886b2ac7e",
+  "bytes": 18016,
+  "key": "e4af2911cea307e9ab4d64de20d9ffdc",
+  "sha256": "1fd2e69c83ae62552e53f26c6815f8c8be1f38e06043c35086689be00cc2f214",
   "slot": "slow",
-  "text": "mention"
+  "text": "allusion"
  },
  "C2U3-5.carrier.wav": {
   "bytes": 0,
-  "key": "893dd2b6c06c2b9597dcc929146d173c",
+  "key": "5308006d372484776742e25b43531808",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is mention"
+  "text": "the word is allusion"
  },
  "C2U3-6-natural.mp3": {
-  "bytes": 15090,
-  "key": "543b2d7daa5eb5ff7e2d26eb702c98d8",
-  "sha256": "800b2f2c3a2cba87f5c6f10b9755fb58b9b2c4fedf5c90c852843f0744d638f3",
+  "bytes": 15926,
+  "key": "d508bcec83538794428ec2dcecb19211",
+  "sha256": "751210f3d6bdfe2085873dc8c7fa2fa1e2925765c4ba48f3ea743ca52203118d",
   "slot": "natural",
-  "text": "phrase"
+  "text": "connotation"
  },
  "C2U3-6-slow.mp3": {
-  "bytes": 15926,
-  "key": "9f77717d6ff4e369d1ce158327e97e04",
-  "sha256": "59cd7d5c020e2daf6c17d943360f7ea55bc391ed597f69fc5ae367a5f10f7f36",
+  "bytes": 19270,
+  "key": "e7327c3e049a8d24539f587d2a5a2f2e",
+  "sha256": "184a6a8d0d7f8048204a7c0cb87465ef22d9e8fa7386e8f695e62b6753b8b75b",
   "slot": "slow",
-  "text": "phrase"
+  "text": "connotation"
  },
  "C2U3-6.carrier.wav": {
   "bytes": 0,
-  "key": "88f5b85a275fe7c910feb7236de301e9",
+  "key": "56fbe17c1cc2476a937b50b7569a8765",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is phrase"
+  "text": "the word is connotation"
  },
  "C2U3-7-natural.mp3": {
-  "bytes": 13836,
-  "key": "414e7a9c5821e056e40b1e392e68ecc5",
-  "sha256": "48fb99ff9a6345bc406424ef2a61c88a0237b834ba630b19aaec62227c0d3696",
+  "bytes": 14672,
+  "key": "f7ecd9bc497c84fe0a4099b6bcac30f6",
+  "sha256": "4c33bcf18cde3dcbafd0b9766aa75b323ff7b6606f39e3a6bca74261a477560c",
   "slot": "natural",
-  "text": "meaning"
+  "text": "undertone"
  },
  "C2U3-7-slow.mp3": {
-  "bytes": 18852,
-  "key": "a3026f979749da2d30dd759950a83c81",
-  "sha256": "4d48bc121e304603645d3b175da6177d1baa2dc17df1607088153180a732ff79",
+  "bytes": 18434,
+  "key": "6c6c8c147beb511dd4afe6fc1a6928f0",
+  "sha256": "cf349735e59d788f91a37bde7eb689025174e6517990de3a6c5484d255d3da7a",
   "slot": "slow",
-  "text": "meaning"
+  "text": "undertone"
  },
  "C2U3-7.carrier.wav": {
   "bytes": 0,
-  "key": "de11e7a7253e555d71fc09b2d0fd4c67",
+  "key": "50f87854ae4771e8c96c43244a4731cf",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is meaning"
+  "text": "the word is undertone"
  },
  "C2U3-8-natural.mp3": {
   "bytes": 16762,
@@ -735,46 +735,46 @@
   "text": "the word is representation"
  },
  "C2U3S-1-sentence.mp3": {
-  "bytes": 48945,
-  "key": "cbea32366ed03702b38063e559b69ad3",
-  "sha256": "39cb2e383cbc5d443cb198a369c2de36ae00e0f5530f29518dab23a22cd61b27",
+  "bytes": 58140,
+  "key": "bc0d70da0887765166afe68feea76763",
+  "sha256": "6be2361465e8a6f32a9b45c9f922d51219d75ecca3f57c0b70d57fb6410a1c5c",
   "slot": "sentence",
-  "text": "The content is unchanged by the order it is put in."
+  "text": "The tenor of the piece is hostile, and no single sentence says so."
  },
  "C2U3S-10-sentence.mp3": {
-  "bytes": 54378,
-  "key": "8e03adf5cf68798c5de140ea29301212",
-  "sha256": "eef6cbcf4fb31a303544a44ca13bc8e22e1d0d283e84f820983afe6292d3a637",
+  "bytes": 47273,
+  "key": "586497c60be43c51257895b29b531ab9",
+  "sha256": "f9e3460add5eb2acd3250c3b5ed96028e3bcd096860d45019a1cb29928a8e622",
   "slot": "sentence",
-  "text": "He reproduces the sentence without reproducing its place."
+  "text": "He transcribed the paragraph and then argued with it."
  },
  "C2U3S-11-sentence.mp3": {
-  "bytes": 48109,
-  "key": "25c9f0345639e15b25449b0d9b742cf2",
-  "sha256": "241c5a47a677687bf8a6733d323252104098cfc578424f4821c1eec4705ccf21",
+  "bytes": 72351,
+  "key": "75601bc255a360fa7d0553babd6bf37b",
+  "sha256": "e58564d7e3c4f13f30f01d461b4f883f2aed3f65b930e896be6808dd44895746",
   "slot": "sentence",
-  "text": "The headline resembles the finding without stating it."
+  "text": "The reply is disjointed: each paragraph answers a different objection."
  },
  "C2U3S-12-sentence.mp3": {
-  "bytes": 39332,
-  "key": "1066930c5da18ac915f7a5a28cd5ec7d",
-  "sha256": "661d7e0539df296659ff4ed0e192ebf024781dd50705b3a6ff8261199230a22f",
+  "bytes": 55632,
+  "key": "c3c03619721f51fe50a43dfb475d3f6b",
+  "sha256": "9a8688ef151f047f1605cbd08dabec631eca3f378aecc8a9e91379435068ad31",
   "slot": "sentence",
-  "text": "The selection alone reverses the meaning."
+  "text": "The omission of the second figure is the whole of the argument."
  },
  "C2U3S-13-sentence.mp3": {
-  "bytes": 61484,
-  "key": "8172dbfc26ed2323745d581d663d59c9",
-  "sha256": "c9eb8575242c9acc7f1b2a6d7289b9a8ef86456db3685328ecbf2e26fbd36e0f",
+  "bytes": 67753,
+  "key": "ae2ae54df03cd7d64a7de137e5386562",
+  "sha256": "6aaa007bb1c64c76742df30f7b9d0819050d2f7458c63e3f8668f370f6057808",
   "slot": "sentence",
-  "text": "The contrast between the two sentences is what exposes the error."
+  "text": "The juxtaposition of the two sentences is the only evidence offered."
  },
  "C2U3S-14-sentence.mp3": {
-  "bytes": 49781,
-  "key": "35252555285189767e8fbd715e0f6ff3",
-  "sha256": "7ad75b8dd0908e36155b8102bd0ad9a6fd856325fd5137b5b2bcd80e3b7523fe",
+  "bytes": 62737,
+  "key": "64ec279ced5456f5a064f6ea2d768d9d",
+  "sha256": "ff079ca83110982d4e2ec85f03cfffe2cbd98c47f77efe8c631a949d229787e3",
   "slot": "sentence",
-  "text": "The context makes a true sentence say something false."
+  "text": "The minute is quoted verbatim, and it says the opposite in context."
  },
  "C2U3S-15-sentence.mp3": {
   "bytes": 41004,
@@ -812,11 +812,11 @@
   "text": "He glosses over the paragraph that undoes his case."
  },
  "C2U3S-2-sentence.mp3": {
-  "bytes": 54796,
-  "key": "bc47743fa591c7afa577cfcd8924a38f",
-  "sha256": "7436fff8cbf06fdb172b0f4cf4694c3f8c53e1f818d6a0fee7d5996708352c48",
+  "bytes": 63573,
+  "key": "339e2cd5003ff9426ff43dd61847ffa1",
+  "sha256": "8fc94f57941145c9a89c112cdc6a2cc2bc1e2cda36d69ececc9048a04b15815d",
   "slot": "sentence",
-  "text": "This passage is the only one both readers return to."
+  "text": "The preamble promises a comparison, and the body never makes one."
  },
  "C2U3S-20-sentence.mp3": {
   "bytes": 48527,
@@ -833,11 +833,11 @@
   "text": "Pick the argument apart and every part of it is true."
  },
  "C2U3S-22-sentence.mp3": {
-  "bytes": 54796,
-  "key": "b7a16e67b258a1e72deb49638214f2f0",
-  "sha256": "421fcb83948f65cee3ec83d57a5d8f865d149f2406b5de2c48da1e33151e046c",
+  "bytes": 63155,
+  "key": "7584f2c5cd38d47506ba73ccf36cb210",
+  "sha256": "ed871ccb15e33816184ed1159712fe69b5ecff2b3aa3f4abaac5dcab6ad2452a",
   "slot": "sentence",
-  "text": "The figure was supposedly checked, and no one has seen the check."
+  "text": "The study purports to measure attention and measures time on the page."
  },
  "C2U3S-23-sentence.mp3": {
   "bytes": 44765,
@@ -889,39 +889,39 @@
   "text": "The reader who goes back finds the line."
  },
  "C2U3S-3-sentence.mp3": {
-  "bytes": 46855,
-  "key": "3380aa1540f3ddc749a9a4c3a425ab39",
-  "sha256": "56a079737d1a9a10e7cfde1d4dbe19eca7f1747373bea254f2bad3eae670ea97",
+  "bytes": 59394,
+  "key": "e131043c09f442b7a3e821b1e09b39e8",
+  "sha256": "b9fc998edea203a6e46c1499e7bbc5f643216001981c48e0af8afbc1f2bdc3df",
   "slot": "sentence",
-  "text": "The sixth paragraph says the opposite of the seventh."
+  "text": "The book is a treatise on evidence, and it never gives an example."
  },
  "C2U3S-30-sentence.mp3": {
-  "bytes": 34734,
-  "key": "7345ee9f0ea1b8250f54fd8f0358afcc",
-  "sha256": "fc40efa3827b70b7b08a0896026fe6530a91c57f295ac92b87a565bb1418ee20",
+  "bytes": 44347,
+  "key": "b0c813d47d075bda891c1d4f9e78af5d",
+  "sha256": "75d738273d1764fed8376b0465ba1f59d70e1cd94c89798b15df74086346c2fd",
   "slot": "sentence",
-  "text": "The author knows what was cut from the book."
+  "text": "The notes are erudite and the argument is thin."
  },
  "C2U3S-31-sentence.mp3": {
-  "bytes": 47691,
-  "key": "8007c5acc248438d60e28e8076486780",
-  "sha256": "1899865ca705763fa340548a6d1525be56554fee666109900d03dcb53e0bc7bd",
+  "bytes": 66917,
+  "key": "92cad78746c1ba5b533fa72b080305b1",
+  "sha256": "5a50f10e03830046b13a15624581a6681d053828546ff6a3cd98d10bc3c9ddca",
   "slot": "sentence",
-  "text": "The only example he gives contradicts what he says."
+  "text": "The second chapter exemplifies the fault the first chapter describes."
  },
  "C2U3S-32-sentence.mp3": {
-  "bytes": 40586,
-  "key": "3f9ef3cf1bd2e315279f0e30878f2a5f",
-  "sha256": "7f305f7fa2fe6954542094c5b22bb9f628bd3ca8a091153891ac4ccb560f71a8",
+  "bytes": 59812,
+  "key": "e6f2e848adf83d2aeb488225260bfbb7",
+  "sha256": "fea16d6a83f3cd937fe478e34b745512cfe9b4d4beda48ed8476865f3529206f",
   "slot": "sentence",
-  "text": "The reason given is not the reason at work."
+  "text": "The rationale for the cut is in the appendix, and it is one line."
  },
  "C2U3S-33-sentence.mp3": {
-  "bytes": 40168,
-  "key": "87b038efe948391514030c281816134a",
-  "sha256": "8174dbc66e44272d48cabf2d1e03973575afc2c44972fd0b34182f9c1243eab9",
+  "bytes": 61066,
+  "key": "6febe62a7b98449dfe478ea35da8c80e",
+  "sha256": "c8b558de3928ab3070815849ce90a3280ac592535a6a776c001fd4eabc425f74",
   "slot": "sentence",
-  "text": "The opinion is written in the form of a fact."
+  "text": "The review is a polemic, and it names nobody it disagrees with."
  },
  "C2U3S-34-sentence.mp3": {
   "bytes": 48109,
@@ -938,32 +938,32 @@
   "text": "The former is quoted and the latter is dropped."
  },
  "C2U3S-4-sentence.mp3": {
-  "bytes": 60230,
-  "key": "d54419df171d5553e065393547fd4ea8",
-  "sha256": "c6c22e22bea6b338b668612bec13352e8f5043d857468056c4dd33aec3185c42",
+  "bytes": 61902,
+  "key": "04e088305a721fed505d53494b4ec03d",
+  "sha256": "ed48a86ea51004eefdd5d4f1d9aa421daa28cee9c1c31e531d764a76a7a7ae51",
   "slot": "sentence",
-  "text": "The summary is accurate sentence by sentence and false as a whole."
+  "text": "The gist is in the last paragraph, and the argument is in the first."
  },
  "C2U3S-5-sentence.mp3": {
-  "bytes": 48109,
-  "key": "394d1163f17f1b3eb9a5354609651a2e",
-  "sha256": "b82bcc0a5559e3ea979f2e611cd8f262ceef594efbc6734a91293704ebe43df9",
+  "bytes": 49781,
+  "key": "b42315b4270a5267ffff766374606b19",
+  "sha256": "d447f4d9e210cdc0ca6bc3cf3604ebaff2aad5347ae93042b58bdd70b87a2b27",
   "slot": "sentence",
-  "text": "He mentions the change in passing and then moves on."
+  "text": "The allusion to the earlier report is one clause long."
  },
  "C2U3S-6-sentence.mp3": {
-  "bytes": 47273,
-  "key": "410b121cfa43e6c1be0c1e9216ce6884",
-  "sha256": "3c3fb60c0ce3d18f0c6e5072c28212433fbe4938a7a7b4cfa46f77f94041201f",
+  "bytes": 56886,
+  "key": "390e50d1b8f98b46998071277e8a8952",
+  "sha256": "207cb6b3a031e0ccb90086365fa8378861b239b682349a6946b1cf40832dc320",
   "slot": "sentence",
-  "text": "The same phrase appears twice with two different meanings."
+  "text": "The connotation of the word does the work that the sentence denies."
  },
  "C2U3S-7-sentence.mp3": {
-  "bytes": 54796,
-  "key": "71e20764c258026572009ab9cc17f4d9",
-  "sha256": "4a9c0ab3d2a1c5a2df2b97e27328a1007afe718cb0cf32468e889d53fc42a326",
+  "bytes": 65245,
+  "key": "c7b04a74199bb091f5e8a1999c64f2e3",
+  "sha256": "4058820fd4a41a164c82b90cbc42233eb0acd8e2cf51f759b8668b0439c36907",
   "slot": "sentence",
-  "text": "The meaning the sentence carries is not the one its place gives it."
+  "text": "There is an undertone of threat in a sentence that only asks a question."
  },
  "C2U3S-8-sentence.mp3": {
   "bytes": 40168,

@@ -3,101 +3,101 @@
     "word_clips": [
         {
             "file": "public/wordaudio/C2U3-1-natural.mp3",
-            "text": "content",
+            "text": "tenor",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈɑːntɛnt"
+            "phonemes": "tˈɛnɚ"
         },
         {
             "file": "public/wordaudio/C2U3-1-slow.mp3",
-            "text": "content",
+            "text": "tenor",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈɑːntɛnt"
+            "phonemes": "tˈɛnɚ"
         },
         {
             "file": "public/wordaudio/C2U3-2-natural.mp3",
-            "text": "passage",
+            "text": "preamble",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈæsɪdʒ"
+            "phonemes": "pɹˈiːæmbəl"
         },
         {
             "file": "public/wordaudio/C2U3-2-slow.mp3",
-            "text": "passage",
+            "text": "preamble",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈæsɪdʒ"
+            "phonemes": "pɹˈiːæmbəl"
         },
         {
             "file": "public/wordaudio/C2U3-3-natural.mp3",
-            "text": "paragraph",
+            "text": "treatise",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈæɹəɡɹˌæf"
+            "phonemes": "tɹˈiːɾɪz"
         },
         {
             "file": "public/wordaudio/C2U3-3-slow.mp3",
-            "text": "paragraph",
+            "text": "treatise",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈæɹəɡɹˌæf"
+            "phonemes": "tɹˈiːɾɪz"
         },
         {
             "file": "public/wordaudio/C2U3-4-natural.mp3",
-            "text": "summary",
+            "text": "gist",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈʌmɚɹi"
+            "phonemes": "dʒˈɪst"
         },
         {
             "file": "public/wordaudio/C2U3-4-slow.mp3",
-            "text": "summary",
+            "text": "gist",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈʌmɚɹi"
+            "phonemes": "dʒˈɪst"
         },
         {
             "file": "public/wordaudio/C2U3-5-natural.mp3",
-            "text": "mention",
+            "text": "allusion",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "mˈɛnʃən"
+            "phonemes": "ɐlˈuːʒən"
         },
         {
             "file": "public/wordaudio/C2U3-5-slow.mp3",
-            "text": "mention",
+            "text": "allusion",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "mˈɛnʃən"
+            "phonemes": "ɐlˈuːʒən"
         },
         {
             "file": "public/wordaudio/C2U3-6-natural.mp3",
-            "text": "phrase",
+            "text": "connotation",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "fɹˈeɪz"
+            "phonemes": "kɑːnətˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U3-6-slow.mp3",
-            "text": "phrase",
+            "text": "connotation",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "fɹˈeɪz"
+            "phonemes": "kɑːnətˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U3-7-natural.mp3",
-            "text": "meaning",
+            "text": "undertone",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "mˈiːnɪŋ"
+            "phonemes": "ˌʌndɚtˈoʊn"
         },
         {
             "file": "public/wordaudio/C2U3-7-slow.mp3",
-            "text": "meaning",
+            "text": "undertone",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "mˈiːnɪŋ"
+            "phonemes": "ˌʌndɚtˈoʊn"
         },
         {
             "file": "public/wordaudio/C2U3-8-natural.mp3",
@@ -129,73 +129,73 @@
         },
         {
             "file": "public/wordaudio/C2U3-10-natural.mp3",
-            "text": "reproduce",
+            "text": "transcribe",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɹᵻpɹədˈuːs"
+            "phonemes": "tɹænskɹˈaɪb"
         },
         {
             "file": "public/wordaudio/C2U3-10-slow.mp3",
-            "text": "reproduce",
+            "text": "transcribe",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɹᵻpɹədˈuːs"
+            "phonemes": "tɹænskɹˈaɪb"
         },
         {
             "file": "public/wordaudio/C2U3-11-natural.mp3",
-            "text": "resemble",
+            "text": "disjointed",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɹᵻzˈɛmbəl"
+            "phonemes": "dɪsdʒˈɔɪntᵻd"
         },
         {
             "file": "public/wordaudio/C2U3-11-slow.mp3",
-            "text": "resemble",
+            "text": "disjointed",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɹᵻzˈɛmbəl"
+            "phonemes": "dɪsdʒˈɔɪntᵻd"
         },
         {
             "file": "public/wordaudio/C2U3-12-natural.mp3",
-            "text": "selection",
+            "text": "omission",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sᵻlˈɛkʃən"
+            "phonemes": "oʊmˈɪʃən"
         },
         {
             "file": "public/wordaudio/C2U3-12-slow.mp3",
-            "text": "selection",
+            "text": "omission",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sᵻlˈɛkʃən"
+            "phonemes": "oʊmˈɪʃən"
         },
         {
             "file": "public/wordaudio/C2U3-13-natural.mp3",
-            "text": "contrast",
+            "text": "juxtaposition",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈɑːntɹæst"
+            "phonemes": "dʒˌʌkstɐpəzˈɪʃən"
         },
         {
             "file": "public/wordaudio/C2U3-13-slow.mp3",
-            "text": "contrast",
+            "text": "juxtaposition",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈɑːntɹæst"
+            "phonemes": "dʒˌʌkstɐpəzˈɪʃən"
         },
         {
             "file": "public/wordaudio/C2U3-14-natural.mp3",
-            "text": "context",
+            "text": "verbatim",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈɑːntɛkst"
+            "phonemes": "vɜːbˈeɪɾɪm"
         },
         {
             "file": "public/wordaudio/C2U3-14-slow.mp3",
-            "text": "context",
+            "text": "verbatim",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈɑːntɛkst"
+            "phonemes": "vɜːbˈeɪɾɪm"
         },
         {
             "file": "public/wordaudio/C2U3-15-natural.mp3",
@@ -297,17 +297,17 @@
         },
         {
             "file": "public/wordaudio/C2U3-22-natural.mp3",
-            "text": "supposedly",
+            "text": "purport",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "səpˈoʊzɪdli"
+            "phonemes": "pɚpˈɔːɹt"
         },
         {
             "file": "public/wordaudio/C2U3-22-slow.mp3",
-            "text": "supposedly",
+            "text": "purport",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "səpˈoʊzɪdli"
+            "phonemes": "pɚpˈɔːɹt"
         },
         {
             "file": "public/wordaudio/C2U3-23-natural.mp3",
@@ -409,59 +409,59 @@
         },
         {
             "file": "public/wordaudio/C2U3-30-natural.mp3",
-            "text": "author",
+            "text": "erudite",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈɔːθɚ"
+            "phonemes": "ˈɛɹuːdˌaɪt"
         },
         {
             "file": "public/wordaudio/C2U3-30-slow.mp3",
-            "text": "author",
+            "text": "erudite",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈɔːθɚ"
+            "phonemes": "ˈɛɹuːdˌaɪt"
         },
         {
             "file": "public/wordaudio/C2U3-31-natural.mp3",
-            "text": "example",
+            "text": "exemplify",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɛɡzˈæmpəl"
+            "phonemes": "ɛɡzˈɛmplᵻfˌaɪ"
         },
         {
             "file": "public/wordaudio/C2U3-31-slow.mp3",
-            "text": "example",
+            "text": "exemplify",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɛɡzˈæmpəl"
+            "phonemes": "ɛɡzˈɛmplᵻfˌaɪ"
         },
         {
             "file": "public/wordaudio/C2U3-32-natural.mp3",
-            "text": "reason",
+            "text": "rationale",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɹˈiːzən"
+            "phonemes": "ɹˌæʃənˈæl"
         },
         {
             "file": "public/wordaudio/C2U3-32-slow.mp3",
-            "text": "reason",
+            "text": "rationale",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɹˈiːzən"
+            "phonemes": "ɹˌæʃənˈæl"
         },
         {
             "file": "public/wordaudio/C2U3-33-natural.mp3",
-            "text": "opinion",
+            "text": "polemic",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "əpˈɪniən"
+            "phonemes": "pɑːlˈɛmɪk"
         },
         {
             "file": "public/wordaudio/C2U3-33-slow.mp3",
-            "text": "opinion",
+            "text": "polemic",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "əpˈɪniən"
+            "phonemes": "pɑːlˈɛmɪk"
         },
         {
             "file": "public/wordaudio/C2U3-34-natural.mp3",
@@ -496,37 +496,37 @@
     "sentence_clips": [
         {
             "file": "public/wordaudio/C2U3S-1-sentence.mp3",
-            "text": "The content is unchanged by the order it is put in.",
+            "text": "The tenor of the piece is hostile, and no single sentence says so.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-2-sentence.mp3",
-            "text": "This passage is the only one both readers return to.",
+            "text": "The preamble promises a comparison, and the body never makes one.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-3-sentence.mp3",
-            "text": "The sixth paragraph says the opposite of the seventh.",
+            "text": "The book is a treatise on evidence, and it never gives an example.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-4-sentence.mp3",
-            "text": "The summary is accurate sentence by sentence and false as a whole.",
+            "text": "The gist is in the last paragraph, and the argument is in the first.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-5-sentence.mp3",
-            "text": "He mentions the change in passing and then moves on.",
+            "text": "The allusion to the earlier report is one clause long.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-6-sentence.mp3",
-            "text": "The same phrase appears twice with two different meanings.",
+            "text": "The connotation of the word does the work that the sentence denies.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-7-sentence.mp3",
-            "text": "The meaning the sentence carries is not the one its place gives it.",
+            "text": "There is an undertone of threat in a sentence that only asks a question.",
             "voice": "af_heart"
         },
         {
@@ -541,27 +541,27 @@
         },
         {
             "file": "public/wordaudio/C2U3S-10-sentence.mp3",
-            "text": "He reproduces the sentence without reproducing its place.",
+            "text": "He transcribed the paragraph and then argued with it.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-11-sentence.mp3",
-            "text": "The headline resembles the finding without stating it.",
+            "text": "The reply is disjointed: each paragraph answers a different objection.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-12-sentence.mp3",
-            "text": "The selection alone reverses the meaning.",
+            "text": "The omission of the second figure is the whole of the argument.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-13-sentence.mp3",
-            "text": "The contrast between the two sentences is what exposes the error.",
+            "text": "The juxtaposition of the two sentences is the only evidence offered.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-14-sentence.mp3",
-            "text": "The context makes a true sentence say something false.",
+            "text": "The minute is quoted verbatim, and it says the opposite in context.",
             "voice": "af_heart"
         },
         {
@@ -601,7 +601,7 @@
         },
         {
             "file": "public/wordaudio/C2U3S-22-sentence.mp3",
-            "text": "The figure was supposedly checked, and no one has seen the check.",
+            "text": "The study purports to measure attention and measures time on the page.",
             "voice": "af_heart"
         },
         {
@@ -641,22 +641,22 @@
         },
         {
             "file": "public/wordaudio/C2U3S-30-sentence.mp3",
-            "text": "The author knows what was cut from the book.",
+            "text": "The notes are erudite and the argument is thin.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-31-sentence.mp3",
-            "text": "The only example he gives contradicts what he says.",
+            "text": "The second chapter exemplifies the fault the first chapter describes.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-32-sentence.mp3",
-            "text": "The reason given is not the reason at work.",
+            "text": "The rationale for the cut is in the appendix, and it is one line.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U3S-33-sentence.mp3",
-            "text": "The opinion is written in the form of a fact.",
+            "text": "The review is a polemic, and it names nobody it disagrees with.",
             "voice": "af_heart"
         },
         {

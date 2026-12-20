@@ -1,0 +1,25 @@
+# Unit 3 rebuilt: the seventeen cards the band read failed, replaced one slot at a time.
+# Reasons name what the beaten word loses, never what the new word means.
+# band basis: all seventeen rest on a C2 prep source listing the word at C2 and on nothing else.
+# No CEFR sense label was consulted for any of them, and none is labelled as if one had been.
+# Arabic checked against every gloss in the tree, card files and Arabic layer together; four picks
+# were rejected by gloss_unique_test and replaced (مبرّر, ينقل حرفيًا, يكتبه كلمة بكلمة, عرضي earlier).
+#
+# slot	old word	section	new word	pos	sense the unit's task needs	beats	what the beaten word loses	arabic	arabic owner today	band basis
+C2U3-1	content	C2U3S1	tenor	noun	the general direction of what a text says, as distinct from any sentence in it	content	content names what is in the text; tenor names the direction it takes and is what a reader reports when no sentence says it	الاتجاه العام	none	prep-source
+C2U3-2	passage	C2U3S1	preamble	noun	the opening of a text that says what it will do before it does it	introduction	introduction is a section; a preamble is a promise the rest can be held to	تصدير	none	prep-source
+C2U3-3	paragraph	C2U3S1	treatise	noun	a long written treatment of one subject, argued rather than told	book	book is a format; a treatise is a book that argues one thing and can be answered as one	بحث مطوّل	none	prep-source
+C2U3-4	summary	C2U3S1	gist	noun	the one thing a text says, which survives when the order is lost	summary	summary loses that it is the claim and not a shorter version; a summary can keep every sentence and miss the gist	فحوى	none	prep-source
+C2U3-5	mention	C2U3S1	allusion	noun	a reference made in passing, which the reader is expected to catch	mention	mention is flat; an allusion asks the reader to know what is being referred to	إشارة عابرة	تلميح is C1U24-6's	prep-source
+C2U3-6	phrase	C2U3S1	connotation	noun	what a word carries beyond its plain meaning, which a writer can use without saying it	meaning	meaning is what the word says; connotation is what it brings with it and the writer can deny	دلالة ضمنية	none	prep-source
+C2U3-7	meaning	C2U3S1	undertone	noun	a meaning felt under what the words say, which the reader cannot quote	tone	tone is about manner; an undertone is a meaning the reader receives and cannot point to	معنى خفي	none	prep-source
+C2U3-10	reproduce	C2U3S2	transcribe	verb	to write a text again word for word, keeping what it says and how	copy	copy can be loose; transcribe is word for word and answerable to the original	يستنسخ	ينقل is C1U2-13's and C1U18-14's	prep-source
+C2U3-11	resemble	C2U3S2	disjointed	adjective	said of a text whose parts do not hold together, so that it cannot be answered as one	confused	confused is about the reader; disjointed is about the text and says why it cannot be answered	مفكّك	none	prep-source
+C2U3-12	selection	C2U3S2	omission	noun	the thing left out of an account, which changes what the account says	selection	selection describes what was chosen; omission names what the choosing cost and who pays	إغفال	none	prep-source
+C2U3-13	contrast	C2U3S2	juxtaposition	noun	two things put side by side so that the difference between them argues	contrast	contrast is the difference itself; juxtaposition is the placing, which is the writer's act	تجاور	none	prep-source
+C2U3-14	context	C2U3S2	verbatim	adverb	in the exact words, with nothing changed, which is what a quotation claims	exactly	exactly covers quantity; verbatim says the words are untouched and makes a claim about the quotation	بالنص الحرفي	حرفيًا is C1U13-19's	prep-source
+C2U3-22	supposedly	C2U3S4	purport	verb	to claim to be or do something, in a way that invites the claim to be tested	supposedly	supposedly hides who claims; purport puts the claim in the text's own mouth where it can be tested	يدّعي	يزعم is C1U10-1's	prep-source
+C2U3-30	author	C2U3S5	erudite	adjective	showing the wide reading behind what is written, which the reader can check	learned	learned is a compliment; erudite is a judgement the reader makes from the notes and can test	غزير المعرفة	none	prep-source
+C2U3-31	example	C2U3S5	exemplify	verb	to be the case that shows what a general claim means	show	show is neutral; exemplify says this case is the one the claim needs and can be judged by	يُعدّ مثالًا على	يجسّد is C1U12-20's	prep-source
+C2U3-32	reason	C2U3S5	rationale	noun	the stated reason for a choice, offered as the account of it	reason	reason can be the real one; a rationale is the one given, and can be compared with the act	سبب معلن	مبرَّر is C1U1-30's	prep-source
+C2U3-33	opinion	C2U3S5	polemic	noun	a piece written to win against a position rather than to weigh it	opinion	opinion is held; a polemic is written to defeat something and can be answered as a piece	مقالة جدلية	none	prep-source
