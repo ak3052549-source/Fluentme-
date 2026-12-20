@@ -140,3 +140,19 @@ small tail of time adverbials and phrases. The other 70 are single words CEFR-J 
 (cashier, stairs, doorbell, wifi, adaptor, boots, socks). Multiword items are recorded as
 multiword rather than treated as unknown, and the phrasal verbs already have their own basis in
 the course. The rest need a band from the level's judgement with a reason, as the C2 words do.
+
+## The tree's honest state, 20 December 2026
+
+Three numbers, side by side, so the state is readable in one place rather than
+reconstructed from commits. All three can only go down.
+
+| number | what it counts | where it is checked |
+|---|---|---|
+| **81** | dialogue lines that contain a sentence their own unit already prints, which is the fault the reuse rule was written for: the learner meets the same sentence twice and the second time teaches nothing | `tests/dialogue_reuse_test.py`, against `docs/dialogue-reuse-backlog.tsv`, which may only shrink; a row whose line stops copying fails as stale. 68 of the 81 are B2 and 13 are C2. Fixing a line means re-recording its dialogue |
+| **175** | dialogue lines that share a six-word run with a unit sentence without containing it: the scene continuing the card's image rather than copying the sentence | counted and printed per unit by the same check, and not failed |
+| **45** | checks that read a subset of the levels rather than all of them, as audited in `docs/check-scope-audit.md`; **2 are closed** (`unit_files.py`, `plagiarism_test.py`) and **43 remain** | the audit table names each check, the pattern it uses and what it therefore misses |
+
+The audit exists because `grammar_shape_test` read `b2u*grammar.ts` and therefore
+never opened a C2 box, and 33 of the 72 C2 grammar items had a key that was their
+box's own example. A check scoped to a level is a green line that has been telling
+us the tree was fine.

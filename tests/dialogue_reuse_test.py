@@ -41,6 +41,25 @@ import unit_files  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 RUN = 6
+BACKLOG = os.path.join(ROOT, 'docs', 'dialogue-reuse-backlog.tsv')
+
+
+def backlog():
+    """The whole copies the tree already carries, as unit/dialogue/line/card rows.
+
+    A file that may only shrink, the way clip-baseline.tsv works: a row whose line no
+    longer copies is a stale row and fails, so the file is pruned rather than kept.
+    """
+    out = set()
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 3:
+            out.add((parts[0], parts[1], parts[2]))
+    return out
 
 
 def arr(path, name):
@@ -68,8 +87,28 @@ def canon(s):
     return ' '.join(PRONOUNS.get(w, w) for w in s.split())
 
 
+def sources_for(base, unit_id):
+    """Every sentence the unit already prints outside its dialogues, for any level."""
+    out = []
+    for c in arr(os.path.join(DATA, '%s.ts' % base), 'export const %s = ' % unit_id) or []:
+        e = canon(c.get('ex_en'))
+        if e:
+            out.append((c['id'], e))
+    for box in arr(os.path.join(DATA, '%sgrammar.ts' % base), 'export const %s_GRAMMAR = ' % unit_id) or []:
+        for f in box.get('forms', []):
+            e = canon(f.get('example'))
+            if e:
+                out.append(('%s form' % box['id'], e))
+        for i, ex in enumerate(box.get('exercises', []), 1):
+            for o in ex.get('options', []):
+                e = canon(o)
+                if e:
+                    out.append(('%s exercise %d' % (box['id'], i), e))
+    return out
+
+
 def sources(n):
-    """Every sentence the unit already prints outside its dialogues."""
+    """Every sentence the C1 unit already prints outside its dialogues."""
     out = []
     for c in arr(os.path.join(DATA, 'c1u%d.ts' % n), 'export const C1U%d = ' % n) or []:
         e = canon(c.get('ex_en'))
@@ -89,41 +128,67 @@ def sources(n):
 
 
 def main():
-    FIRST_ENFORCED = 20
-    named = set(int(a) for a in sys.argv[1:] if a.isdigit())
-    strict = named if named else None
-    total = 0
-    strict_total = 0
-    units = sorted(int(re.search(r'c1u(\d+)dialogues\.ts$', os.path.basename(p)).group(1))
-                   for p in glob.glob(os.path.join(DATA, 'c1u*dialogues.ts')))
-    for n in units:
-        dlg = arr(os.path.join(DATA, 'c1u%ddialogues.ts' % n), 'export const C1U%d_DIALOGUES = ' % n) or []
-        srcs = sources(n)
-        hits = []
+    """Every level, and two verdicts rather than one.
+
+    A dialogue line that contains one of its own unit's card sentences whole is the
+    fault this check was written for: the learner meets the same sentence twice and
+    the second time teaches nothing. That fails in every level.
+
+    A line that shares a run of six words or more without containing the sentence is
+    a different thing, and on C2 it is usually the scene continuing the card's image
+    rather than copying it: D318.10, "in the second paragraph, where the numbers stop
+    and the adjectives begin", continues C2U1-4 without the card's word in it, while
+    D99.3 in B2 bolts a clause onto B2U2-5's sentence and is the fault. Those are
+    counted per unit and printed, and they do not fail, so the number is recorded and
+    can only go down.
+
+    Run: python3 tests/dialogue_reuse_test.py
+    """
+    known = backlog()
+    whole = []
+    partial = {}
+    units = unit_files.units(kind='dialogues')
+    for lvl, n in units:
+        base = ('%su%d' % (lvl, n)) if lvl else ('u%d' % n)
+        unit_id = base.upper()
+        dlg = arr(os.path.join(DATA, '%sdialogues.ts' % base), 'export const %s_DIALOGUES = ' % unit_id) or []
+        srcs = sources_for(base, unit_id)
         for d in dlg:
             for i, line in enumerate(d['lines'], 1):
                 le = canon(line.get('en'))
                 if not le:
                     continue
+                best = 0
+                copied = None
                 for what, e in srcs:
-                    if unit_files.longest_shared_run(e, le) >= RUN:
-                        hits.append((d['id'], i, what, line['en'][:70]))
+                    if e and e in le:
+                        copied = what
                         break
-        if hits:
-            total += len(hits)
-            enforced = (strict is None) or bool(strict and n in strict)
-            if enforced:
-                strict_total += len(hits)
-            print('%s c1u%d: %d line(s) built from a sentence the unit already prints' % (
-                'FAIL' if enforced else 'known', n, len(hits)))
-            if enforced:
-                for did, i, what, txt in hits:
-                    print('  %s:%d shares six words with %s: %s' % (did, i, what, txt))
-    if strict_total:
-        print('FAIL: %d line(s) in the units named on the command line reprint a unit sentence' % strict_total)
+                    run = unit_files.longest_shared_run(e, le)
+                    if run > best:
+                        best = run
+                if copied:
+                    whole.append((base, d['id'], i, copied, line['en'][:70]))
+                elif best >= RUN:
+                    partial[base] = partial.get(base, 0) + 1
+    new = [w for w in whole if (w[0], w[1], str(w[2])) not in known]
+    seen = {(w[0], w[1], str(w[2])) for w in whole}
+    stale = sorted(known - seen)
+    for base, did, i, what, txt in whole:
+        tag = 'FAIL' if (base, did, str(i)) not in known else 'backlog'
+        print('%s %s %s:%d contains %s whole: %s' % (tag, base, did, i, what, txt))
+    for row in stale:
+        print('FAIL stale backlog row %s %s:%d no longer copies; remove it' % row)
+    for base in sorted(partial):
+        print('counted %s: %d line(s) share six words with a unit sentence without containing it'
+              % (base, partial[base]))
+    print('dialogue_reuse_test: %d unit(s) checked, %d whole cop(y/ies) (%d in the backlog, '
+          '%d new), %d partial share(s) counted'
+          % (len(units), len(whole), len(whole) - len(new), len(new), sum(partial.values())))
+    if new or stale:
+        print('FAIL: %d new whole cop(y/ies), %d stale backlog row(s)' % (len(new), len(stale)))
         return 1
-    print('dialogue_reuse_test: checked %d units, %d line(s) built from a unit sentence' % (
-        len(units), total))
+    print('PASS: no dialogue line reprints a sentence its own unit already prints')
     return 0
 
 

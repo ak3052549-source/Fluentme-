@@ -1,0 +1,53 @@
+# What each check reads
+
+Audit run on 20 December 2026 after the C2 read found `grammar_shape_test` reading `b2u*grammar.ts` and
+therefore never opening a C2 box. One row per check that reads a subset of the levels rather than all of
+them, with the pattern it uses and what the pattern leaves out. Nothing here is fixed yet.
+
+| check | scope pattern | what it covers | what it therefore misses |
+|---|---|---|---|
+| `tests/grammar_shape_test.py` | range(1, 41) + 'b2u%dgrammar.ts' | B2 only | C2's 33 grammar items whose key is the box's own example, and every C1 box; the key-repeats-the-box fault |
+| `tests/grammar_rule_example_test.py` | glob 'b2u*grammar.ts' | B2 only | every C1 and C2 grammar box; a rule that prints a sentence the box does not |
+| `tests/example_shows_headword_test.py` | glob 'b2u*.ts' | B2 only | every C1 and C2 card's English example |
+| `tests/option_shape_test.py` | glob 'b2u*exam.ts' | B2 only | every C1 and C2 exam's option shapes |
+| `tests/pattern_target_test.py` | range(1, 41) + 'b2u%dexam.ts' | B2 only | every C1 and C2 pattern item's target |
+| `tests/pattern_discrimination_test.py` | range(1, 41) + 'b2u%dexam.ts' | B2 only | C1 and C2 pattern distractors |
+| `tests/option_sets_test.py` | range(1, 41) + 'b2u%dgrammar.ts' / exam | B2 only | C1 and C2 exercise option sets |
+| `tests/reason_matches_item_test.py` | range(1, 41) | B2 only | C1 and C2 reasons |
+| `tests/reason_scope_test.py` | range(1, 41) + 'b2u%d.ts' / dialogues | B2 only | C1 and C2 reason scope |
+| `tests/schema_shape_test.py` | range(1, 41) + 'b2u%d.ts' / exam | B2 only | C1 and C2 card and item shape |
+| `tests/sense_selfcontained_test.py` | range(1, 41) + 'b2u%d.ts' | B2 only | C1 and C2 sense lines |
+| `tests/sense_comment_test.py` | re.match 'b2u\d\d\.ts$' | B2 only (and only two-digit units, so B2U1 to B2U9 are missed as well) | C1, C2, and the first nine B2 units |
+| `tests/colloquial_test.py` | range(1, 41) + 'b2u%d.ts' / dialogues | B2 only | C1 and C2 register lapses |
+| `tests/shadda_test.py` | range(1, 41) + 'b2u%d.ts' / dialogues | B2 only | C1 and C2 shadda cases |
+| `tests/term_consistency_test.py` | range(1, 41) + 'b2u%d.ts' / dialogues / exam | B2 only | C1 and C2 term consistency |
+| `tests/unit_levels_test.py` | range(1, 41) + 'b2u%d' | B2 only | C1 and C2 band labels, which is the re-base's own subject |
+| `tests/word_item_fresh_test.py` | range(1, 41) + 'b2u%d' | B2 only | C1 and C2 word items |
+| `tests/listening_names_test.py` | range(1, 41) + 'b2u%d' | B2 only | C1 and C2 listening names |
+| `tests/arabic_subject_test.py` | range(1, 41) + 'b2u%ddialogues.ts' | B2 only | C1 and C2 Arabic subject/voice |
+| `tests/arabic_numerals_test.py` | range(1, 41) + 'b2u%d*' | B2 only | C1 and C2 numerals |
+| `tests/arabic_time_expression_test.py` | range(1, 41) + 'b2u%d*' | B2 only | C1 and C2 time expressions |
+| `tests/card_line_arabic_test.py` | range(1, 41) + 'b2u%d' | B2 only | C1 and C2 card-line Arabic |
+| `tests/addressee_visible_test.py` | range(1, 41) + 'b2u%ddialogues.ts' | B2 only | C1 and C2 addressee visibility |
+| `tests/gloss_collision_test.py` | range(1, 41) + LANG 'b2u%d.ts' | B2 only (C2 units pass only because the same collision is checked by gloss_unique_test) | the Arabic layer of C1 and C2 |
+| `tests/headword_in_dialogue_test.py` | 'b2u%sdialogues.ts' | B2 only | C1 and C2 headwords in dialogue |
+| `tests/unit_identity_test.py` | 'b2u%d.ts' / dialogues / exam | B2 only | C1 and C2 unit identity |
+| `tests/speaker_gender_test.py` | range(1, 41) + 'b2u%ddialogues.ts' (plus an all-file glob in one function) | B2 only for the per-unit pass | C1 and C2 speaker gender |
+| `tests/arabic_carry_test.py` | glob 'c1u*.ts' + lang | C1 only | C2 and B2 |
+| `tests/dialogue_reuse_test.py` | glob 'c1u*dialogues.ts' + unit_files | C1 only | B2 and C2 dialogue reuse |
+| `tests/dialogue_selfrepeat_test.py` | glob 'c1u*dialogues.ts' | C1 only | B2 and C2 repeated pairs |
+| `tests/exam_order_test.py` | glob 'c1u*exam.ts' | C1 only | B2 and C2 exam order |
+| `tests/exam_reuse_test.py` | glob 'c1u*grammar.ts' / exam via unit_files | C1 only | B2 and C2 exam reuse |
+| `tests/exam_section_test.py` | unit_files (c1) | C1 only | B2 and C2 section coverage |
+| `tests/exercise_reuse_test.py` | glob 'c1u*grammar.ts' | C1 only | B2 and C2 exercise reuse |
+| `tests/imperative_match_test.py` | glob 'c1u*patterns.ts' | C1 only | B2 and C2 patterns |
+| `tests/month_case_test.py` | glob 'c1u*.ts' | C1 only | B2 and C2 |
+| `tests/packet_exam_test.py` | glob 'c1u*exam.ts' | C1 only | B2 and C2 exams |
+| `tests/unit_blocks_test.py` | glob 'c1u*.ts' | C1 only | B2 and C2 unit blocks |
+| `tests/word_stem_blank_test.py` | glob 'c1u*exam.ts' | C1 only | B2 and C2 stem blanks |
+| `tests/unit_files.py` | glob 'c1u*.ts' | C1 only, and it is the shared registry | every check that asks unit_files which units exist (exam_section, exam_reuse, dialogue_reuse, card_dialogue_echo) is therefore C1-only by inheritance |
+| `tests/card_dialogue_echo_test.py` | c1u range + unit_files | C1 only | B2 and C2 echo lines |
+| `tests/tool_shape_test.py` | U1-9, A2U1-8, B1U1-9, B2U1, B2U2 | the app-level tool shape stops at B2U2 | nothing beyond B2U2 is checked for the tool shape at all |
+| `tests/a2_level_test.py / b1_level_test.py / a2_review.py` | A2 or B1 only | by design, a level test | nothing, if the intent is one per level; no C1 or C2 equivalent exists |
+| `tests/plagiarism_test.py` | glob 'src/data/b1*.ts' | B1 only for the app side of the comparison | the comparison's app side is B1 text only |
+| `tests/word_audio_test.py / scripts/manifest_words.py / scripts/walk_words.py` | explicit list: topics, u1-9, a2u*, b1u*, b2u*, c1u*, c2u* | explicit lists, not globs | a new level would be missed silently; the lists happen to be current |
