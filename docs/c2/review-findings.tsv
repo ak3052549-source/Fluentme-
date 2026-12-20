@@ -190,3 +190,7 @@ c2u23	C2U23-33	arabic month from another dialect	the example said آذار where
 c2u23	C2U23-2	example uses a different part of speech	postulate is a noun card and its English example is the verb postulated; not changed here because the example is voiced and a rewrite needs a re-recorded clip	noted, deferred for the audio
 c2u23	exam items 6-10	exam key repeats the box	three grammar keys are C2G23's own form lines and two pattern keys are C2U23-P1 and P2's examples, both classes already in their backlogs	recorded
 c2u23	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D384-D386 with Arabic, 13 exam items with keys and reasons	read
+c2u24	C2U24-11	arabic syntax	tautology's example read الهدية المجانية الشيء نفسه مرتين بلفظين, a noun phrase with no copula; now تكرار الشيء نفسه بلفظين	fixed
+c2u24	C2U24-32	arabic syntax	if you will's example read وهو تُستعمل, a masculine pronoun with a feminine verb and no referent; now the aside stands alone between commas	fixed
+c2u24	C2U24-33	arabic garbled	in other words' example read المستوى علّم المستوى اللغوي لا الحجة, the level teaching the level; now علّم هذا المستوى اللغة لا الحجة	fixed
+c2u24	card pass	read	35 cards with glosses and both examples and both pattern boxes; the dialogue, grammar and exam pass follows in its own commit	read

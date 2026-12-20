@@ -128,7 +128,7 @@ export const C2U24 = [
         "pos": "اسم",
         "sense": "the same thing said twice in different words",
         "ex_en": "A free gift is a tautology the shop has stopped noticing.",
-        "ex_ar": "الهدية المجانية الشيء نفسه مرتين بلفظين، وقد توقف المتجر عن ملاحظتها.",
+        "ex_ar": "الهدية المجانية تكرار الشيء نفسه بلفظين، وقد توقّف المتجر عن ملاحظته.",
         "section": "C2U24S2",
         "src": "c2-editorial"
     },
@@ -380,7 +380,7 @@ export const C2U24 = [
         "pos": "تعبير",
         "sense": "asking leave for a word while using it",
         "ex_en": "The method is, if you will, a way of reading the file twice.",
-        "ex_ar": "المنهج، إن صحّ الاستئذان في اللفظة وهو تُستعمل، طريقة لقراءة الملف مرتين.",
+        "ex_ar": "المنهج، إن صحّ الاستئذان في اللفظة، طريقة لقراءة الملف مرتين.",
         "section": "C2U24S5",
         "src": "c2-editorial"
     },
@@ -392,7 +392,7 @@ export const C2U24 = [
         "pos": "تعبير",
         "sense": "the same thing said again so that it is plain",
         "ex_en": "In other words, the level taught the register and not the argument.",
-        "ex_ar": "إعادة القول نفسه ليَبيَن: المستوى علّم المستوى اللغوي لا الحجة.",
+        "ex_ar": "إعادة القول نفسه ليَبيَن: علّم هذا المستوى اللغة لا الحجة.",
         "section": "C2U24S5",
         "src": "c2-editorial"
     },
