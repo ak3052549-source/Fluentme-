@@ -65,7 +65,7 @@ def read_baseline():
     return base
 
 
-def write_baseline(rows):
+def write_baseline(rows, reasons):
     import subprocess
     try:
         head = subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=ROOT,
@@ -79,6 +79,11 @@ def write_baseline(rows):
                  % (__import__('datetime').datetime.now().strftime('%Y-%m-%d %H:%M'), head))
         fh.write('unit\tcards\tunmet\tunmet_cards\n')
         for unit, total, missing in rows:
+            # A row with a number above zero is an allowance, and an allowance without
+            # a reason is indistinguishable from a unit nobody looked at. The reason is
+            # written above the row, where it cannot be separated from the number.
+            if missing:
+                fh.write('# allowance: %s %d unmet -- %s\n' % (unit, len(missing), reasons[unit]))
             fh.write('%s\t%d\t%d\t%s\n' % (unit, total, len(missing), ', '.join(missing)))
 
 
@@ -100,6 +105,9 @@ def main():
     ap.add_argument('--list', action='store_true', help='name the unmet cards')
     ap.add_argument('--write-baseline', action='store_true',
                     help='record the current counts as the worklist')
+    ap.add_argument('--allow-unmet', metavar='REASON',
+                    help='permit a baseline that records unmet cards, and write this reason '
+                         'beside each such row; without it a write refuses')
     a = ap.parse_args()
     synthetic()
     units = a.units or C.units()
@@ -123,7 +131,20 @@ def main():
                   ' filtered run would replace every other unit\'s row with nothing.'
                   ' Run it without a unit and without --strict.')
             return 2
-        write_baseline(rows)
+        # A baseline is a promise that its units are clean. Writing a row with a
+        # number above zero turns a fault into a permanent allowance, and the next
+        # reader cannot tell that row from one that was never checked. So a write
+        # that would record an unmet card refuses unless the writer says why.
+        unmet_units = [(u, m) for u, _t, m in rows if m]
+        if unmet_units and not a.allow_unmet:
+            print('card_context_test: refusing to write a baseline that records %d unit(s)'
+                  ' with unmet cards: %s. Make the unit clean, or pass --allow-unmet'
+                  ' \"reason\" and the reason is written beside the number.'
+                  % (len(unmet_units),
+                     ', '.join('%s %d' % (u, len(m)) for u, m in unmet_units)))
+            return 2
+        reasons = {u: a.allow_unmet for u, _m in unmet_units}
+        write_baseline(rows, reasons)
         print('baseline written: %d units -> %s' % (len(rows), BASELINE))
     elif not a.strict and not a.units:
         # A baseline that drifts from the tool is a lie that sits there for hours,
