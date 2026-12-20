@@ -8,7 +8,7 @@ export const C2U21 = [
         "pos": "صفة",
         "sense": "the person whose death has just happened to them",
         "ex_en": "The bereaved family asked for no flowers and no speeches.",
-        "ex_ar": "طلبت الأسرة الثاكل ألا زهور ولا خطب.",
+        "ex_ar": "طلبت الأسرة الثاكل ألا تُرسل إليها زهور ولا تُلقى خطب.",
         "section": "C2U21S1",
         "src": "c2-editorial"
     },
@@ -200,7 +200,7 @@ export const C2U21 = [
         "pos": "اسم",
         "sense": "the box as the family sees it, carried and lowered",
         "ex_en": "Six men carried the coffin and the seventh walked ahead.",
-        "ex_ar": "حمل ستة الرجال النعش كما تراه الأسرة ومشى السابع أمامهم.",
+        "ex_ar": "حمل ستة رجال النعش كما تراه الأسرة ومشى السابع أمامهم.",
         "section": "C2U21S3",
         "src": "c2-editorial"
     },
@@ -260,7 +260,7 @@ export const C2U21 = [
         "pos": "اسم",
         "sense": "what remains after the burning, in the word the family uses",
         "ex_en": "The ashes went into the garden she had kept for forty years.",
-        "ex_ar": "ذهبت الرماد بعد الإحراق إلى الحديقة التي رعتها أربعين سنة.",
+        "ex_ar": "ذهب الرماد بعد الإحراق إلى الحديقة التي رعتها أربعين سنة.",
         "section": "C2U21S4",
         "src": "c2-editorial"
     },
@@ -320,7 +320,7 @@ export const C2U21 = [
         "pos": "صفة",
         "sense": "dead and not publicly grieved, which is a fact about the living",
         "ex_en": "He died unmourned and the file says why in one line.",
-        "ex_ar": "مات ميتًا لم يُحَدّ عليه علنًا، والملف يقول لماذا في سطر.",
+        "ex_ar": "مات ولم يُحَدّ عليه علنًا، والملف يقول لماذا في سطر.",
         "section": "C2U21S4",
         "src": "c2-editorial"
     },

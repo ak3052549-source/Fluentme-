@@ -105,7 +105,7 @@ export const C2U21_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Keep that one. And keep the mourner who walked first; she was the one who nursed him.",
-                "ar": "احتفظي بها. واحتفظي بالمشيّع في الجنازة الذي مشى أولًا؛ هي من كانت تمرّضه."
+                "ar": "احتفظي بها. واحتفظي بالمشيّعة التي مشت أولًا؛ هي من كانت تمرّضه."
             }
         ]
     },
@@ -288,7 +288,7 @@ export const C2U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "She does know. The mourning of a widow is a thing she has practised, and yours is not; and a man of fifty is not an orphan, whatever he feels tonight.",
-                "ar": "تعرف. حداد الأرملة شيء تدرّبت عليه، وحدادك ليس كذلك؛ والطفل الذي مات أبواه ليس رجلًا في الخمسين، أيًّا كان ما يحسّه الليلة."
+                "ar": "تعرف. حداد الأرملة شيء تدرّبت عليه، وحدادك ليس كذلك؛ والرجل في الخمسين ليس طفلًا مات أبواه، أيًّا كان ما يحسّه الليلة."
             },
             {
                 "who": "B",
