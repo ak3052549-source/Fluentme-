@@ -1,0 +1,681 @@
+{
+    "unit": "C2U20",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U20-1-natural.mp3",
+            "text": "statute",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈætʃuːt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-1-slow.mp3",
+            "text": "statute",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈætʃuːt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-2-natural.mp3",
+            "text": "ordinance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɔːɹdɪnəns"
+        },
+        {
+            "file": "public/wordaudio/C2U20-2-slow.mp3",
+            "text": "ordinance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɔːɹdɪnəns"
+        },
+        {
+            "file": "public/wordaudio/C2U20-3-natural.mp3",
+            "text": "enactment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛnˈæktmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-3-slow.mp3",
+            "text": "enactment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛnˈæktmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-4-natural.mp3",
+            "text": "bylaw",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈaɪlɔː"
+        },
+        {
+            "file": "public/wordaudio/C2U20-4-slow.mp3",
+            "text": "bylaw",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈaɪlɔː"
+        },
+        {
+            "file": "public/wordaudio/C2U20-5-natural.mp3",
+            "text": "decree",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻkɹˈiː"
+        },
+        {
+            "file": "public/wordaudio/C2U20-5-slow.mp3",
+            "text": "decree",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻkɹˈiː"
+        },
+        {
+            "file": "public/wordaudio/C2U20-6-natural.mp3",
+            "text": "obligatory",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əblˈɪɡətˌɔːɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U20-6-slow.mp3",
+            "text": "obligatory",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əblˈɪɡətˌɔːɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U20-7-natural.mp3",
+            "text": "nullify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈʌlᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-7-slow.mp3",
+            "text": "nullify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈʌlᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-8-natural.mp3",
+            "text": "binding",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈaɪndɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-8-slow.mp3",
+            "text": "binding",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈaɪndɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-9-natural.mp3",
+            "text": "writ",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-9-slow.mp3",
+            "text": "writ",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-10-natural.mp3",
+            "text": "injunction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪndʒˈʌŋkʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U20-10-slow.mp3",
+            "text": "injunction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪndʒˈʌŋkʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U20-11-natural.mp3",
+            "text": "promulgate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɑːməlɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-11-slow.mp3",
+            "text": "promulgate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɑːməlɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-12-natural.mp3",
+            "text": "assent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈɛnt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-12-slow.mp3",
+            "text": "assent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈɛnt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-13-natural.mp3",
+            "text": "in force",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪn fˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C2U20-13-slow.mp3",
+            "text": "in force",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪn fˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C2U20-14-natural.mp3",
+            "text": "to the letter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʊtə ðə lˈɛɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-14-slow.mp3",
+            "text": "to the letter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʊtə ðə lˈɛɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-15-natural.mp3",
+            "text": "unenforced",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌʌnɛnfˈɔːɹst"
+        },
+        {
+            "file": "public/wordaudio/C2U20-15-slow.mp3",
+            "text": "unenforced",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌʌnɛnfˈɔːɹst"
+        },
+        {
+            "file": "public/wordaudio/C2U20-16-natural.mp3",
+            "text": "dormant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɔːɹmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-16-slow.mp3",
+            "text": "dormant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɔːɹmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-17-natural.mp3",
+            "text": "toothless",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈuːθləs"
+        },
+        {
+            "file": "public/wordaudio/C2U20-17-slow.mp3",
+            "text": "toothless",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈuːθləs"
+        },
+        {
+            "file": "public/wordaudio/C2U20-18-natural.mp3",
+            "text": "loophole",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈuːphoʊl"
+        },
+        {
+            "file": "public/wordaudio/C2U20-18-slow.mp3",
+            "text": "loophole",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈuːphoʊl"
+        },
+        {
+            "file": "public/wordaudio/C2U20-19-natural.mp3",
+            "text": "dead letter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛd lˈɛɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-19-slow.mp3",
+            "text": "dead letter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛd lˈɛɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-20-natural.mp3",
+            "text": "exemption",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛɡzˈɛmpʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U20-20-slow.mp3",
+            "text": "exemption",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛɡzˈɛmpʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U20-21-natural.mp3",
+            "text": "waiver",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈeɪvɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-21-slow.mp3",
+            "text": "waiver",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈeɪvɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-22-natural.mp3",
+            "text": "contravene",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːntɹəvˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C2U20-22-slow.mp3",
+            "text": "contravene",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːntɹəvˈiːn"
+        },
+        {
+            "file": "public/wordaudio/C2U20-23-natural.mp3",
+            "text": "infringe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnfɹˈɪndʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-23-slow.mp3",
+            "text": "infringe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnfɹˈɪndʒ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-24-natural.mp3",
+            "text": "flout",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-24-slow.mp3",
+            "text": "flout",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-25-natural.mp3",
+            "text": "circumvent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːkəmvˌɛnt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-25-slow.mp3",
+            "text": "circumvent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːkəmvˌɛnt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-26-natural.mp3",
+            "text": "fall foul of",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːl fˈaʊl ʌv"
+        },
+        {
+            "file": "public/wordaudio/C2U20-26-slow.mp3",
+            "text": "fall foul of",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːl fˈaʊl ʌv"
+        },
+        {
+            "file": "public/wordaudio/C2U20-27-natural.mp3",
+            "text": "tighten up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈaɪʔn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U20-27-slow.mp3",
+            "text": "tighten up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈaɪʔn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U20-28-natural.mp3",
+            "text": "crack down on",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈæk dˌaʊn ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C2U20-28-slow.mp3",
+            "text": "crack down on",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈæk dˌaʊn ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C2U20-29-natural.mp3",
+            "text": "enforcer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛnfˈɔːɹsɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-29-slow.mp3",
+            "text": "enforcer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛnfˈɔːɹsɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U20-30-natural.mp3",
+            "text": "inspectorate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnspˈɛktɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-30-slow.mp3",
+            "text": "inspectorate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnspˈɛktɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-31-natural.mp3",
+            "text": "summons",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌmənz"
+        },
+        {
+            "file": "public/wordaudio/C2U20-31-slow.mp3",
+            "text": "summons",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌmənz"
+        },
+        {
+            "file": "public/wordaudio/C2U20-32-natural.mp3",
+            "text": "litigation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˌɪɾɪɡˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U20-32-slow.mp3",
+            "text": "litigation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˌɪɾɪɡˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U20-33-natural.mp3",
+            "text": "deterrent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪtˈɜːɹənt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-33-slow.mp3",
+            "text": "deterrent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪtˈɜːɹənt"
+        },
+        {
+            "file": "public/wordaudio/C2U20-34-natural.mp3",
+            "text": "unenforceable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌʌnɛnfˈɔːɹsəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U20-34-slow.mp3",
+            "text": "unenforceable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌʌnɛnfˈɔːɹsəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U20-35-natural.mp3",
+            "text": "letter of the law",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛɾɚɹ ʌvðə lˈɔː"
+        },
+        {
+            "file": "public/wordaudio/C2U20-35-slow.mp3",
+            "text": "letter of the law",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛɾɚɹ ʌvðə lˈɔː"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U20S-1-sentence.mp3",
+            "text": "The statute names the register and the officer who keeps it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-2-sentence.mp3",
+            "text": "The city passed an ordinance about the yards and never printed it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-3-sentence.mp3",
+            "text": "The enactment is dated 1911 and nobody has read it since.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-4-sentence.mp3",
+            "text": "The bylaw requires a yearly inspection of every register.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-5-sentence.mp3",
+            "text": "A decree closed the market and no vote was taken.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-6-sentence.mp3",
+            "text": "Attendance is obligatory for the named officers and for nobody else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-7-sentence.mp3",
+            "text": "The court nullified the clause and the register closed with it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-8-sentence.mp3",
+            "text": "The agreement is binding even though no officer has ever asked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-9-sentence.mp3",
+            "text": "A writ was served on the landlord in March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-10-sentence.mp3",
+            "text": "The injunction stopped the work before the case was heard.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-11-sentence.mp3",
+            "text": "A law that is not promulgated does not exist for the public.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-12-sentence.mp3",
+            "text": "Assent was given in June and the text was never printed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-13-sentence.mp3",
+            "text": "The rule has been in force since 1958.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-14-sentence.mp3",
+            "text": "He followed the notice to the letter and left the gate open.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-15-sentence.mp3",
+            "text": "The rule is unenforced and everybody knows it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-16-sentence.mp3",
+            "text": "The power is dormant, not dead, and the council can wake it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-17-sentence.mp3",
+            "text": "The inspectorate is toothless and says so in its own report.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-18-sentence.mp3",
+            "text": "The exemption is the loophole that emptied the rule.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-19-sentence.mp3",
+            "text": "The rule is a dead letter and has been since 1961.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-20-sentence.mp3",
+            "text": "The exemption names the yards above the road.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-21-sentence.mp3",
+            "text": "The waiver was signed by the tenant, not by the council.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-22-sentence.mp3",
+            "text": "The works contravene the bylaw and nobody has been asked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-23-sentence.mp3",
+            "text": "The wall infringes the limit by two metres.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-24-sentence.mp3",
+            "text": "He flouted the notice in front of the inspector.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-25-sentence.mp3",
+            "text": "They circumvented the rule by moving the yard one field over.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-26-sentence.mp3",
+            "text": "The second builder fell foul of the same rule in April.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-27-sentence.mp3",
+            "text": "The council tightened up the inspection and found forty yards.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-28-sentence.mp3",
+            "text": "The new officer cracked down on the yards above the road.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-29-sentence.mp3",
+            "text": "There was one enforcer for nine hundred yards.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-30-sentence.mp3",
+            "text": "The inspectorate reports to the council and can only report.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-31-sentence.mp3",
+            "text": "No summons was ever issued, and the file says so.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-32-sentence.mp3",
+            "text": "Litigation costs more than the roof that started it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-33-sentence.mp3",
+            "text": "A fine nobody pays is no deterrent.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-34-sentence.mp3",
+            "text": "The duty is unenforceable because it names no officer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U20S-35-sentence.mp3",
+            "text": "He kept to the letter of the law and let the yard flood.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

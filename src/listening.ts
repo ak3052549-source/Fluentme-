@@ -532,6 +532,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D374: [
         { q: "In Listening 3, what does the reviewer say the chart does?", options: ["It bends the fall by starting the axis late.", "It hides the missing year behind a footnote and a table.", "It shows the second failure as not material to the trial.", "It gives the author\'s second funder the last word."], answer: 0, why: '"The reason is that the chart distorts the fall, and the distortion is not an accident."' },
     ],
+    D375: [
+        { q: "In Listening 1, what does the inspector say the power is?", options: ["In force and held by nobody.", "Dead, because the committee stopped meeting in 1998.", "Void, because the decree was never printed anywhere.", "Unenforceable, because it names no officer at all."], answer: 0, why: '"So the power is in force and nobody holds it."' },
+    ],
+    D376: [
+        { q: "In Listening 2, what does the agent say the contract is?", options: ["Binding whether or not it is applied.", "Dormant until the council wakes it with an inspection.", "Void because the tenant signed a waiver of the survey.", "Unenforceable because it names no officer of the council."], answer: 0, why: '"The contract is binding whether or not it is applied."' },
+    ],
+    D377: [
+        { q: "In Listening 3, what does the campaigner ask the clerk to record?", options: ["That the bylaw is in force and unenforced.", "That the injunction stopped the works in the valley.", "That the committee took no decision on the report.", "That the decree of 1961 was never promulgated anywhere."], answer: 0, why: '"I am asking it to record that the bylaw is in force and unenforced, in those words, in the minutes."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2706,6 +2715,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D372: { a: 'صحفية', b: 'رئيس التحرير' },
     D373: { a: 'باحثة', b: 'موظف المموّل' },
     D374: { a: 'مراجعة', b: 'رئيس تحرير المجلة' },
+    D375: { a: 'محامية المجلس', b: 'مفتش' },
+    D376: { a: 'مستأجرة', b: 'وكيل المالك' },
+    D377: { a: 'كاتبة اللجنة', b: 'ناشط' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
