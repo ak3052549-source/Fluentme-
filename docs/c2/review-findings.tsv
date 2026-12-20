@@ -194,3 +194,7 @@ c2u24	C2U24-11	arabic syntax	tautology's example read الهدية المجان�
 c2u24	C2U24-32	arabic syntax	if you will's example read وهو تُستعمل, a masculine pronoun with a feminine verb and no referent; now the aside stands alone between commas	fixed
 c2u24	C2U24-33	arabic garbled	in other words' example read المستوى علّم المستوى اللغوي لا الحجة, the level teaching the level; now علّم هذا المستوى اللغة لا الحجة	fixed
 c2u24	card pass	read	35 cards with glosses and both examples and both pattern boxes; the dialogue, grammar and exam pass follows in its own commit	read
+c2u24	D388.11	arabic garbled	the line carried the old put plainly gloss and then read المستوى علّم المستوى اللغوي, the level teaching the level; now فقُلها بصراحة: علّم هذا المستوى اللغة لا القارئ	fixed
+c2u24	D388.13	arabic syntax	if you will's line carried the broken وهو تُستعمل that the card example had; now the aside stands alone between commas	fixed
+c2u24	D388.18	gloss carried into the line	for want of a better word was appended as a clause that said the writer knows the word is wrong; now the aside is إن جاز التعبير	fixed
+c2u24	whole unit	read	60 lines of D387-D389 with Arabic, the grammar box and the 13 exam items with keys and reasons, on top of the card pass in 3ec328f2	read

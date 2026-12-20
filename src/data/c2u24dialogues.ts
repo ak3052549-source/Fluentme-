@@ -169,7 +169,7 @@ export const C2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then say it plainly: the level taught the register and not the reader.",
-                "ar": "فقلها وتُطرح الزينة جانبًا عن قصد: المستوى علّم المستوى اللغوي لا القارئ."
+                "ar": "فقُلها بصراحة: علّم هذا المستوى اللغة لا القارئ."
             },
             {
                 "who": "B",
@@ -179,7 +179,7 @@ export const C2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The imitation is useful, if you will, as a way of hearing what the register costs.",
-                "ar": "التقليد مفيد، إن صحّ الاستئذان في اللفظة وهو تُستعمل، كطريق إلى سماع ثمن المستوى."
+                "ar": "التقليد مفيد، إن صحّ الاستئذان في اللفظة، كطريق إلى سماع ثمن المستوى."
             },
             {
                 "who": "B",
@@ -204,7 +204,7 @@ export const C2U24_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Propriety was taught as a list of words to avoid, for want of a better word.",
-                "ar": "عُلّمت مناسبة الكلمة لمكانها كقائمة كلمات تُتجنّب، والكاتب يعلم أن اللفظة خاطئة."
+                "ar": "عُلّمت مناسبة الكلمة لمكانها كقائمة كلمات تُتجنّب، إن جاز التعبير."
             },
             {
                 "who": "A",
