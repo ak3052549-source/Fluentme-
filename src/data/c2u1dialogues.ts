@@ -14,8 +14,8 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It rests on one sentence, and that sentence is a mere assertion.",
-                "ar": "تقوم على جملة واحدة، وتلك الجملة مجرد ادعاء."
+                "en": "It rests on one sentence, and that sentence is a tenet nobody has argued for.",
+                "ar": "تقوم على جملة واحدة، وتلك الجملة مبدأ مسلَّم به لم يجادل فيه أحد."
             },
             {
                 "who": "A",
@@ -29,8 +29,8 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Which means the accumulation of sources is apparent rather than real.",
-                "ar": "أي أن تراكم المصادر ظاهري لا حقيقي."
+                "en": "Which means the accumulation of sources is ostensible rather than real.",
+                "ar": "أي أن تراكم المصادر ظاهري فحسب، لا حقيقي."
             },
             {
                 "who": "B",
@@ -39,13 +39,13 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The concept of support is doing all the work, and the second study does not complement the first.",
-                "ar": "مفهوم السند هو الذي يقوم بالعمل كله، والدراسة الثانية لا تكمل الأولى."
+                "en": "The kernel of the case is doing all the work, and the second study does not entail the first.",
+                "ar": "لبّ القضية هو الذي يقوم بالعمل كله، والدراسة الثانية لا تستلزم الأولى."
             },
             {
                 "who": "B",
-                "en": "And the writer maintains it anyway, in the same words, twice.",
-                "ar": "ويصرّ الكاتب عليها مع ذلك، بالكلمات نفسها، مرتين."
+                "en": "And the writer professes it anyway, in the same words, twice.",
+                "ar": "ويقرّ الكاتب بها مع ذلك، بالكلمات نفسها، مرتين."
             },
             {
                 "who": "A",
@@ -64,8 +64,8 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It is logical only if you accept a premise nobody states.",
-                "ar": "إنها منطقية فقط إن قبلت مقدمة لم يذكرها أحد."
+                "en": "It is specious: it accepts a premise nobody states.",
+                "ar": "إنها مضلِّلة: تقبل مقدمة لم يذكرها أحد."
             },
             {
                 "who": "A",
@@ -74,8 +74,8 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is one consideration we should not skip: who paid for the third study.",
-                "ar": "هناك اعتبار لا ينبغي أن نتخطاه: من دفع ثمن الدراسة الثالثة."
+                "en": "There is one exigency we should not skip: who paid for the third study.",
+                "ar": "هناك مقتضى لا ينبغي أن نتخطاه: من دفع ثمن الدراسة الثالثة."
             },
             {
                 "who": "A",
@@ -89,8 +89,8 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Say the extent of that limit out loud, and the objection answers itself.",
-                "ar": "قل مدى ذلك الحد بصوت عالٍ، وسيجيب الاعتراض نفسه."
+                "en": "Name the fallacy behind that limit out loud, and the objection answers itself.",
+                "ar": "سمّ المغالطة وراء ذلك الحد بصوت عالٍ، وسيجيب الاعتراض نفسه."
             },
             {
                 "who": "B",
@@ -99,8 +99,8 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Until then the claim is worthy of a question and not of an answer.",
-                "ar": "إلى ذلك الحين، الدعوى جديرة بسؤال لا بجواب."
+                "en": "Until then the salient point is the question, not the answer.",
+                "ar": "إلى ذلك الحين، النقطة الجديرة بالانتباه هي السؤال لا الجواب."
             },
             {
                 "who": "B",
@@ -173,8 +173,8 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Which is why the objection landed there, regardless of how it was worded.",
-                "ar": "ولهذا وقع الاعتراض هناك، بصرف النظر عن صياغته."
+                "en": "Which is why the objection landed there, regardless of the wording, and the reviewer's acumen shows in it.",
+                "ar": "ولهذا وقع الاعتراض هناك، بصرف النظر عن صياغته، وفطنة المراجع تظهر فيه."
             },
             {
                 "who": "A",
@@ -282,8 +282,8 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the detail that changes everything, and it is in a footnote.",
-                "ar": "ذلك هو التفصيل الذي يغيّر كل شيء، وهو في حاشية."
+                "en": "That is the nuance that changes everything, and it is in a footnote.",
+                "ar": "ذلك هو الفرق الدقيق الذي يغيّر كل شيء، وهو في حاشية."
             },
             {
                 "who": "A",
@@ -307,8 +307,8 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "One aspect is still sound, and the writer will emphasize it: the method.",
-                "ar": "جانب واحد ما زال سليمًا، والكاتب يشدّد عليه: المنهج."
+                "en": "One point is still sound, and the writer will accentuate it: the method.",
+                "ar": "نقطة واحدة ما زالت سليمة، والكاتب سيسلّط الضوء عليها: المنهج."
             },
             {
                 "who": "B",
@@ -317,13 +317,13 @@ export const C2U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Each week a number goes unchecked, and each week it chips away at the one insight the report had.",
-                "ar": "كل أسبوع يبقى رقم بلا تحقق، وكل أسبوع يقوّض ذلك التبصّر الوحيد الذي كان للتقرير."
+                "en": "Each week a number goes unchecked, and each week it chips away at the crux of the report.",
+                "ar": "كل أسبوع يبقى رقم بلا تحقق، وكل أسبوع يقوّض مربط الفرس في التقرير."
             },
             {
                 "who": "B",
-                "en": "One instance would be enough to show it, and we have four.",
-                "ar": "حالة واحدة تكفي لبيان ذلك، ولدينا أربع."
+                "en": "The upshot is that one case would be enough to show it, and we have four.",
+                "ar": "المحصّلة أن حالة واحدة تكفي لبيان ذلك، ولدينا أربع."
             }
         ]
     }

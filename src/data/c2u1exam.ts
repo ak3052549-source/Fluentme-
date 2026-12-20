@@ -156,7 +156,7 @@ export const C2U1_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what is the detail that changes everything?",
+        "prompt": "In Listening 3, what is the nuance that changes everything?",
         "options": [
             "Where the numbers came from.",
             "Who wrote the summary.",
@@ -164,6 +164,6 @@ export const C2U1_EXAM = [
             "When the report was printed."
         ],
         "answer": 0,
-        "why": "\"That is the detail that changes everything, and it is in a footnote.\""
+        "why": "\"That is the nuance that changes everything, and it is in a footnote.\""
     }
 ];

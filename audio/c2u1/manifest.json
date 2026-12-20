@@ -3,17 +3,17 @@
     "word_clips": [
         {
             "file": "public/wordaudio/C2U1-1-natural.mp3",
-            "text": "mere",
+            "text": "tenet",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "mˈɪɹ"
+            "phonemes": "tˈɛnɪt"
         },
         {
             "file": "public/wordaudio/C2U1-1-slow.mp3",
-            "text": "mere",
+            "text": "tenet",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "mˈɪɹ"
+            "phonemes": "tˈɛnɪt"
         },
         {
             "file": "public/wordaudio/C2U1-2-natural.mp3",
@@ -73,31 +73,31 @@
         },
         {
             "file": "public/wordaudio/C2U1-6-natural.mp3",
-            "text": "apparent",
+            "text": "ostensible",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɐpˈæɹənt"
+            "phonemes": "ɑːstˈɛnsᵻbəl"
         },
         {
             "file": "public/wordaudio/C2U1-6-slow.mp3",
-            "text": "apparent",
+            "text": "ostensible",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɐpˈæɹənt"
+            "phonemes": "ɑːstˈɛnsᵻbəl"
         },
         {
             "file": "public/wordaudio/C2U1-7-natural.mp3",
-            "text": "maintain",
+            "text": "profess",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "meɪntˈeɪn"
+            "phonemes": "pɹəfˈɛs"
         },
         {
             "file": "public/wordaudio/C2U1-7-slow.mp3",
-            "text": "maintain",
+            "text": "profess",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "meɪntˈeɪn"
+            "phonemes": "pɹəfˈɛs"
         },
         {
             "file": "public/wordaudio/C2U1-8-natural.mp3",
@@ -115,17 +115,17 @@
         },
         {
             "file": "public/wordaudio/C2U1-9-natural.mp3",
-            "text": "complement",
+            "text": "entail",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈɑːmplɪmənt"
+            "phonemes": "ɛntˈeɪl"
         },
         {
             "file": "public/wordaudio/C2U1-9-slow.mp3",
-            "text": "complement",
+            "text": "entail",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈɑːmplɪmənt"
+            "phonemes": "ɛntˈeɪl"
         },
         {
             "file": "public/wordaudio/C2U1-10-natural.mp3",
@@ -143,59 +143,59 @@
         },
         {
             "file": "public/wordaudio/C2U1-11-natural.mp3",
-            "text": "concept",
+            "text": "kernel",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈɑːnsɛpt"
+            "phonemes": "kˈɜːnəl"
         },
         {
             "file": "public/wordaudio/C2U1-11-slow.mp3",
-            "text": "concept",
+            "text": "kernel",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈɑːnsɛpt"
+            "phonemes": "kˈɜːnəl"
         },
         {
             "file": "public/wordaudio/C2U1-12-natural.mp3",
-            "text": "logical",
+            "text": "specious",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "lˈɑːdʒɪkəl"
+            "phonemes": "spˈiːʃəs"
         },
         {
             "file": "public/wordaudio/C2U1-12-slow.mp3",
-            "text": "logical",
+            "text": "specious",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "lˈɑːdʒɪkəl"
+            "phonemes": "spˈiːʃəs"
         },
         {
             "file": "public/wordaudio/C2U1-13-natural.mp3",
-            "text": "consideration",
+            "text": "exigency",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kənsˌɪdɚɹˈeɪʃən"
+            "phonemes": "ˈɛksɪdʒənsi"
         },
         {
             "file": "public/wordaudio/C2U1-13-slow.mp3",
-            "text": "consideration",
+            "text": "exigency",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kənsˌɪdɚɹˈeɪʃən"
+            "phonemes": "ˈɛksɪdʒənsi"
         },
         {
             "file": "public/wordaudio/C2U1-14-natural.mp3",
-            "text": "extent",
+            "text": "fallacy",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɛkstˈɛnt"
+            "phonemes": "fˈæləsi"
         },
         {
             "file": "public/wordaudio/C2U1-14-slow.mp3",
-            "text": "extent",
+            "text": "fallacy",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɛkstˈɛnt"
+            "phonemes": "fˈæləsi"
         },
         {
             "file": "public/wordaudio/C2U1-15-natural.mp3",
@@ -283,17 +283,17 @@
         },
         {
             "file": "public/wordaudio/C2U1-21-natural.mp3",
-            "text": "worthy",
+            "text": "salient",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "wˈɜːði"
+            "phonemes": "sˈeɪliənt"
         },
         {
             "file": "public/wordaudio/C2U1-21-slow.mp3",
-            "text": "worthy",
+            "text": "salient",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "wˈɜːði"
+            "phonemes": "sˈeɪliənt"
         },
         {
             "file": "public/wordaudio/C2U1-22-natural.mp3",
@@ -409,17 +409,17 @@
         },
         {
             "file": "public/wordaudio/C2U1-30-natural.mp3",
-            "text": "aspect",
+            "text": "nuance",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈæspɛkt"
+            "phonemes": "nˈuːɑːns"
         },
         {
             "file": "public/wordaudio/C2U1-30-slow.mp3",
-            "text": "aspect",
+            "text": "nuance",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈæspɛkt"
+            "phonemes": "nˈuːɑːns"
         },
         {
             "file": "public/wordaudio/C2U1-31-natural.mp3",
@@ -437,66 +437,66 @@
         },
         {
             "file": "public/wordaudio/C2U1-32-natural.mp3",
-            "text": "emphasize",
+            "text": "accentuate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈɛmfɐsˌaɪz"
+            "phonemes": "æksˈɛntʃuːˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U1-32-slow.mp3",
-            "text": "emphasize",
+            "text": "accentuate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈɛmfɐsˌaɪz"
+            "phonemes": "æksˈɛntʃuːˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U1-33-natural.mp3",
-            "text": "instance",
+            "text": "upshot",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈɪnstəns"
+            "phonemes": "ˈʌpʃɑːt"
         },
         {
             "file": "public/wordaudio/C2U1-33-slow.mp3",
-            "text": "instance",
+            "text": "upshot",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈɪnstəns"
+            "phonemes": "ˈʌpʃɑːt"
         },
         {
             "file": "public/wordaudio/C2U1-34-natural.mp3",
-            "text": "insight",
+            "text": "acumen",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈɪnsaɪt"
+            "phonemes": "ˈækjuːmˌɛn"
         },
         {
             "file": "public/wordaudio/C2U1-34-slow.mp3",
-            "text": "insight",
+            "text": "acumen",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈɪnsaɪt"
+            "phonemes": "ˈækjuːmˌɛn"
         },
         {
             "file": "public/wordaudio/C2U1-35-natural.mp3",
-            "text": "detail",
+            "text": "crux",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈdiːteɪl"
+            "phonemes": "kɹˈʌks"
         },
         {
             "file": "public/wordaudio/C2U1-35-slow.mp3",
-            "text": "detail",
+            "text": "crux",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈdiːteɪl"
+            "phonemes": "kɹˈʌks"
         }
     ],
     "gloss_clips": [],
     "sentence_clips": [
         {
             "file": "public/wordaudio/C2U1S-1-sentence.mp3",
-            "text": "A mere assertion is not evidence, however often it is repeated.",
+            "text": "The report never states its tenet, and every conclusion after the first page rests on it.",
             "voice": "af_heart"
         },
         {
@@ -521,12 +521,12 @@
         },
         {
             "file": "public/wordaudio/C2U1S-6-sentence.mp3",
-            "text": "The apparent agreement disappears once the two definitions are compared.",
+            "text": "The ostensible purpose of the review was economy, and the file it asked for was about staffing.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U1S-7-sentence.mp3",
-            "text": "He maintains the figure is accurate, though he has not seen the file.",
+            "text": "Both sides profess to want the same thing, and neither has moved since.",
             "voice": "af_heart"
         },
         {
@@ -536,7 +536,7 @@
         },
         {
             "file": "public/wordaudio/C2U1S-9-sentence.mp3",
-            "text": "The second study complements the first rather than repeating it.",
+            "text": "Accepting the first figure entails accepting the second, and nobody has said so.",
             "voice": "af_heart"
         },
         {
@@ -546,22 +546,22 @@
         },
         {
             "file": "public/wordaudio/C2U1S-11-sentence.mp3",
-            "text": "The concept of harm is doing all the work in this paragraph.",
+            "text": "The kernel of the case is one sentence on page four, and everything else is support.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U1S-12-sentence.mp3",
-            "text": "The conclusion is logical only if you accept a premise nobody stated.",
+            "text": "The comparison is specious: both numbers are right and they measure different years.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U1S-13-sentence.mp3",
-            "text": "One consideration is missing from the report: who paid for the study.",
+            "text": "The exigency is the date: the order has to be signed before the funding lapses.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U1S-14-sentence.mp3",
-            "text": "The claim is true to the extent that the sample was random.",
+            "text": "The fallacy is in the second step, where two different senses of cost are used once each.",
             "voice": "af_heart"
         },
         {
@@ -596,7 +596,7 @@
         },
         {
             "file": "public/wordaudio/C2U1S-21-sentence.mp3",
-            "text": "The objection is worthy of an answer, which is why the silence is telling.",
+            "text": "The salient point is the one the report puts in a footnote.",
             "voice": "af_heart"
         },
         {
@@ -641,7 +641,7 @@
         },
         {
             "file": "public/wordaudio/C2U1S-30-sentence.mp3",
-            "text": "One aspect of the claim is checkable, and it fails.",
+            "text": "The nuance between the two terms is the difference between advice and an order.",
             "voice": "af_heart"
         },
         {
@@ -651,22 +651,22 @@
         },
         {
             "file": "public/wordaudio/C2U1S-32-sentence.mp3",
-            "text": "The writer will emphasize the method and says nothing about the result.",
+            "text": "Putting the loss first accentuates it, and the gain that paid for it comes three pages later.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U1S-33-sentence.mp3",
-            "text": "One instance cannot carry a rule that is meant to cover a country.",
+            "text": "The upshot is that the cheaper option costs more by the second year.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U1S-34-sentence.mp3",
-            "text": "The report's one insight is buried under four pages of method.",
+            "text": "Her acumen showed in the question she asked before the third slide.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U1S-35-sentence.mp3",
-            "text": "The detail that changes everything is in a footnote.",
+            "text": "The crux is whether the letter was sent, and neither side has produced it.",
             "voice": "af_heart"
         }
     ],
