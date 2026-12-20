@@ -30,12 +30,12 @@ export const C2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A retraction is printed. What he did was read a sentence, climb down from it, and walk it back.",
-                "ar": "التصحيح يُنشر. أما هو فقرأ جملة ثم نزل عن موقفه وتراجع عنها خطوة خطوة."
+                "ar": "السحب يُنشر. أما هو فقرأ جملة ثم نزل عن موقفه وتراجع عنها خطوة خطوة."
             },
             {
                 "who": "B",
                 "en": "He walked it back over three days, and the office disavowed the second version after second thoughts.",
-                "ar": "تراجع عنها على مدى ثلاثة أيام، وأنكر المكتب نسبتها إلى النسخة الثانية بعد تردد بعد القرار."
+                "ar": "تراجع عنها على مدى ثلاثة أيام، وأنكر المكتب النسخة الثانية، وقد راوده تردد بعد القرار."
             },
             {
                 "who": "A",
@@ -90,7 +90,7 @@ export const C2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then the tape answers, and he can equivocate about the date while the office vacillates.",
-                "ar": "فالشريط يجيب، وله أن يراوغ في التاريخ بينما تتذبذب اللجنة."
+                "ar": "فالشريط يجيب، وله أن يراوغ في التاريخ بينما يتذبذب المكتب."
             },
             {
                 "who": "B",
@@ -248,7 +248,7 @@ export const C2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then the minutes have an inconsistency, and it is on the page, and the intransigence is the office's.",
-                "ar": "إذن في المحضر تناقضًا، وهو على الصفحة، والتعنت المبدئي تعنت المكتب."
+                "ar": "إذن المحضر فيه تناقض، وهو على الصفحة، والتعنّت المبدئي تعنّت المكتب."
             },
             {
                 "who": "B",
@@ -283,7 +283,7 @@ export const C2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then we correct the record. Now.",
-                "ar": "ثم نصحّح السجل. الآن."
+                "ar": "إذن نصحّح السجل. الآن."
             },
             {
                 "who": "A",

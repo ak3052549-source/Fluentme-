@@ -16,11 +16,11 @@ export const C2U15 = [
         "id": "C2U15-2",
         "unit": "C2U15",
         "en": "retraction",
-        "ar": "تصحيح منشور",
+        "ar": "سحب تصريح",
         "pos": "اسم",
         "sense": "the published withdrawal of a statement",
         "ex_en": "The paper printed a retraction beside the first column.",
-        "ex_ar": "نشرت الصحيفة تصحيحًا منشورًا إلى جانب العمود الأول.",
+        "ex_ar": "نشرت الصحيفة سحب تصريح إلى جانب العمود الأول.",
         "section": "C2U15S1",
         "src": "c2-editorial"
     },
@@ -268,7 +268,7 @@ export const C2U15 = [
         "id": "C2U15-23",
         "unit": "C2U15",
         "en": "retrospect",
-        "ar": "الماضي في مراجعته",
+        "ar": "مراجعة الماضي",
         "pos": "اسم",
         "sense": "looking back over what happened, in review",
         "ex_en": "In retrospect the vote was the easy part.",
@@ -416,7 +416,7 @@ export const C2U15 = [
         "pos": "فعل مركب",
         "sense": "to admit a thing that is yours to admit",
         "ex_en": "He owned up to the signature and nothing else.",
-        "ex_ar": "اعترف بما هو له، بالتوقيع ولا شيء غيره.",
+        "ex_ar": "اعترف بما هو له: بالتوقيع ولا شيء غيره.",
         "section": "C2U15S5",
         "src": "c2-editorial"
     }
