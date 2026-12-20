@@ -112,19 +112,42 @@ for base, forms in IRREGULAR.items():
         PAST_TO_BASE.setdefault(form, base)
 
 
+# What a headword may look like in a sentence, written as data rather than as
+# branches, so a reader can see the matcher's whole coverage without reconstructing
+# it from the code. Each set is a rule about spelling, and each was earned by a card
+# that read as unmet:
+#
+#   PLAIN_SUFFIXES      added to the word as written        walk -> walked, walks
+#   DROP_FINAL_E        the final e goes first             hope -> hoping
+#   FINAL_Y             the y becomes i                    carry -> carried
+#   DOUBLED_CONSONANT   the last letter doubles            rebut -> rebutted, big -> biggest
+#
+# DOUBLED_CONSONANT was missing -est until 20 December 2026, so "the biggest of
+# the three" did not show the card big and the card read as taught nowhere.
+VOWELS = 'aeiou'
+PLAIN_SUFFIXES = ('s', 'es', 'ed', 'd', 'ing', 'er', 'est', 'ly')
+DROP_FINAL_E = ('ing', 'ed', 'er', 'est')
+FINAL_Y = ('ies', 'ied', 'ier', 'iest')
+DOUBLED_CONSONANT = ('ing', 'ed', 'er', 'est')
+
+
 def forms_of(word):
     """Every form of an English word that a sentence may use for it."""
     w = (word or '').strip().lower()
     out = {w}
     if not w or ' ' in w:
         return out
-    out |= {w + 's', w + 'es', w + 'ed', w + 'd', w + 'ing', w + 'er', w + 'est', w + 'ly'}
+    for suffix in PLAIN_SUFFIXES:
+        out.add(w + suffix)
     if w.endswith('e'):
-        out |= {w[:-1] + 'ing', w[:-1] + 'ed', w[:-1] + 'er', w[:-1] + 'est'}
+        for suffix in DROP_FINAL_E:
+            out.add(w[:-1] + suffix)
     if w.endswith('y'):
-        out |= {w[:-1] + 'ies', w[:-1] + 'ied', w[:-1] + 'ier', w[:-1] + 'iest'}
-    if len(w) > 2 and w[-1] not in 'aeiou' and w[-2] in 'aeiou' and w[-3] not in 'aeiou':
-        out |= {w + w[-1] + 'ing', w + w[-1] + 'ed', w + w[-1] + 'er'}
+        for suffix in FINAL_Y:
+            out.add(w[:-1] + suffix)
+    if len(w) > 2 and w[-1] not in VOWELS and w[-2] in VOWELS and w[-3] not in VOWELS:
+        for suffix in DOUBLED_CONSONANT:
+            out.add(w + w[-1] + suffix)
     out |= set(IRREGULAR.get(w, []))
     return out
 

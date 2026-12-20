@@ -94,6 +94,15 @@ def synthetic():
               if not any(shows_en(t, c['en']) for t in ['The harbour was empty that night.'])]
     assert caught == ['lantern'], caught
     assert not any(shows_en(t, 'harbour') for t in []) is True
+    # The spelling table is proved the same way, on the forms it claims to know and
+    # on a form it does not: a doubled final consonant before -ed, -ing, -er and -est
+    # is the base word, and -est was the one missing until 20 December 2026.
+    for sentence, word in (('He rebutted the claim in two sentences.', 'rebut'),
+                           ('They were rebutting it all evening.', 'rebut'),
+                           ('It was the biggest of the three.', 'big'),
+                           ('The hottest day of the year.', 'hot')):
+        assert shows_en(sentence, word), (sentence, word)
+    assert not shows_en('It was the biggest of the three.', 'bigger'), 'the control failed'
     print('synthetic: a card no script, box or grammar line says is caught (%s), '
           'and a card one of them says is not' % ', '.join(caught))
 
