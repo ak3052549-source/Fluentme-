@@ -568,6 +568,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D386: [
         { q: "In Listening 3, what does the editor say a cost must have?", options: ["A payer named beside it.", "A figure attached to it.", "A year spent on it.", "A reader who checks it."], answer: 0, why: '"And name who pays it, because a cost with no payer is a rhetorical gesture."' },
     ],
+    D387: [
+        { q: "In Listening 1, what does the editor say the last page has?", options: ["The best cadence and the least argument.", "The clearest claim and the longest sentence.", "The plainest diction and the most ornament.", "The shortest paragraph and the weakest cadence."], answer: 0, why: '"The last page has the best cadence in it, and the least argument."' },
+    ],
+    D388: [
+        { q: "In Listening 2, what does the speaker say the nominalisation does?", options: ["It names the rejection and nobody rejected anything.", "It keeps the reader outside the argument.", "It makes the register sound like a decision.", "It turns the colloquialism into jargon."], answer: 0, why: '"That is the nominalisation doing its work: the rejection, and nobody rejected anything."' },
+    ],
+    D389: [
+        { q: "In Listening 3, what does the teacher say about the ellipsis?", options: ["It is doing too much work, and one word fixes it.", "It is allowed whenever the reader is patient.", "It is a hole rather than a reference.", "It is the one fault a second reader always catches."], answer: 0, why: '"Then the ellipsis is doing too much work, and the fix is one word rather than a page."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2754,6 +2763,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D384: { a: 'رئيسة الجلسة', b: 'المتحدّثة' },
     D385: { a: 'باحثة', b: 'باحث' },
     D386: { a: 'كاتبة', b: 'محرّر' },
+    D387: { a: 'كاتبة', b: 'محرّر' },
+    D388: { a: 'باحثة', b: 'باحث' },
+    D389: { a: 'متعلمة', b: 'معلمة' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

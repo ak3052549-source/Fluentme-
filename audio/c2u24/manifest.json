@@ -1,0 +1,681 @@
+{
+    "unit": "C2U24",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U24-1-natural.mp3",
+            "text": "formality",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɔːɹmˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-1-slow.mp3",
+            "text": "formality",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɔːɹmˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-2-natural.mp3",
+            "text": "colloquialism",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəlˈoʊkwɪəlˌɪzəm"
+        },
+        {
+            "file": "public/wordaudio/C2U24-2-slow.mp3",
+            "text": "colloquialism",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəlˈoʊkwɪəlˌɪzəm"
+        },
+        {
+            "file": "public/wordaudio/C2U24-3-natural.mp3",
+            "text": "vernacular",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vɜːnˈækjʊlɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U24-3-slow.mp3",
+            "text": "vernacular",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vɜːnˈækjʊlɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U24-4-natural.mp3",
+            "text": "diction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪkʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-4-slow.mp3",
+            "text": "diction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪkʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-5-natural.mp3",
+            "text": "decorum",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻkˈɔːɹəm"
+        },
+        {
+            "file": "public/wordaudio/C2U24-5-slow.mp3",
+            "text": "decorum",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻkˈɔːɹəm"
+        },
+        {
+            "file": "public/wordaudio/C2U24-6-natural.mp3",
+            "text": "propriety",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəpɹˈaɪəɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-6-slow.mp3",
+            "text": "propriety",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəpɹˈaɪəɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-7-natural.mp3",
+            "text": "plainness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈeɪnnəs"
+        },
+        {
+            "file": "public/wordaudio/C2U24-7-slow.mp3",
+            "text": "plainness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈeɪnnəs"
+        },
+        {
+            "file": "public/wordaudio/C2U24-12-natural.mp3",
+            "text": "redundancy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻdˈʌndənsi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-12-slow.mp3",
+            "text": "redundancy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻdˈʌndənsi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-8-natural.mp3",
+            "text": "nominalisation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌnɒmɪnəlaɪzˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-8-slow.mp3",
+            "text": "nominalisation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌnɒmɪnəlaɪzˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-9-natural.mp3",
+            "text": "periphrasis",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚˈɪfrəsɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U24-9-slow.mp3",
+            "text": "periphrasis",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚˈɪfrəsɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U24-10-natural.mp3",
+            "text": "circumlocution",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌsɜːkəmləkjˈuːʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-10-slow.mp3",
+            "text": "circumlocution",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌsɜːkəmləkjˈuːʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-11-natural.mp3",
+            "text": "tautology",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɔːtˈɒlədʒi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-11-slow.mp3",
+            "text": "tautology",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɔːtˈɒlədʒi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-14-natural.mp3",
+            "text": "verbose",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vɜːbˈoʊs"
+        },
+        {
+            "file": "public/wordaudio/C2U24-14-slow.mp3",
+            "text": "verbose",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vɜːbˈoʊs"
+        },
+        {
+            "file": "public/wordaudio/C2U24-16-natural.mp3",
+            "text": "brevity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈɛvᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-16-slow.mp3",
+            "text": "brevity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈɛvᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-17-natural.mp3",
+            "text": "laconic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lækˈɑːnɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U24-17-slow.mp3",
+            "text": "laconic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lækˈɑːnɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U24-18-natural.mp3",
+            "text": "terse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːs"
+        },
+        {
+            "file": "public/wordaudio/C2U24-18-slow.mp3",
+            "text": "terse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːs"
+        },
+        {
+            "file": "public/wordaudio/C2U24-19-natural.mp3",
+            "text": "ornament",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɔːɹnəmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U24-19-slow.mp3",
+            "text": "ornament",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɔːɹnəmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U24-20-natural.mp3",
+            "text": "cadence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈeɪdəns"
+        },
+        {
+            "file": "public/wordaudio/C2U24-20-slow.mp3",
+            "text": "cadence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈeɪdəns"
+        },
+        {
+            "file": "public/wordaudio/C2U24-21-natural.mp3",
+            "text": "dress up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɹˈɛs ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U24-21-slow.mp3",
+            "text": "dress up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɹˈɛs ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U24-22-natural.mp3",
+            "text": "cohesion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "koʊhˈiːʒən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-22-slow.mp3",
+            "text": "cohesion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "koʊhˈiːʒən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-23-natural.mp3",
+            "text": "anaphora",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈænɐfˌɔːɹə"
+        },
+        {
+            "file": "public/wordaudio/C2U24-23-slow.mp3",
+            "text": "anaphora",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈænɐfˌɔːɹə"
+        },
+        {
+            "file": "public/wordaudio/C2U24-13-natural.mp3",
+            "text": "prolix",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈpɹəʊlɪks"
+        },
+        {
+            "file": "public/wordaudio/C2U24-13-slow.mp3",
+            "text": "prolix",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈpɹəʊlɪks"
+        },
+        {
+            "file": "public/wordaudio/C2U24-15-natural.mp3",
+            "text": "concision",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənˈsɪʒən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-15-slow.mp3",
+            "text": "concision",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənˈsɪʒən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-24-natural.mp3",
+            "text": "cataphora",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəˈtæfəɹə"
+        },
+        {
+            "file": "public/wordaudio/C2U24-24-slow.mp3",
+            "text": "cataphora",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəˈtæfəɹə"
+        },
+        {
+            "file": "public/wordaudio/C2U24-26-natural.mp3",
+            "text": "modality",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "moʊdˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-26-slow.mp3",
+            "text": "modality",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "moʊdˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U24-27-natural.mp3",
+            "text": "write up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈaɪt ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U24-27-slow.mp3",
+            "text": "write up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈaɪt ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U24-28-natural.mp3",
+            "text": "pull apart",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʊl ɐpˈɑːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U24-28-slow.mp3",
+            "text": "pull apart",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʊl ɐpˈɑːɹt"
+        },
+        {
+            "file": "public/wordaudio/C2U24-29-natural.mp3",
+            "text": "jargon",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɑːɹɡən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-29-slow.mp3",
+            "text": "jargon",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɑːɹɡən"
+        },
+        {
+            "file": "public/wordaudio/C2U24-30-natural.mp3",
+            "text": "argot",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːɹɡət"
+        },
+        {
+            "file": "public/wordaudio/C2U24-30-slow.mp3",
+            "text": "argot",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːɹɡət"
+        },
+        {
+            "file": "public/wordaudio/C2U24-31-natural.mp3",
+            "text": "readership",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈiːdɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U24-31-slow.mp3",
+            "text": "readership",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈiːdɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U24-32-natural.mp3",
+            "text": "if you will",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪf juː wˈɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U24-32-slow.mp3",
+            "text": "if you will",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪf juː wˈɪl"
+        },
+        {
+            "file": "public/wordaudio/C2U24-33-natural.mp3",
+            "text": "in other words",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪn ˈʌðɚ wˈɜːdz"
+        },
+        {
+            "file": "public/wordaudio/C2U24-33-slow.mp3",
+            "text": "in other words",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪn ˈʌðɚ wˈɜːdz"
+        },
+        {
+            "file": "public/wordaudio/C2U24-34-natural.mp3",
+            "text": "for want of a better word",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɔːɹ wˈɔnt əvə bˈɛɾɚ wˈɜːd"
+        },
+        {
+            "file": "public/wordaudio/C2U24-34-slow.mp3",
+            "text": "for want of a better word",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɔːɹ wˈɔnt əvə bˈɛɾɚ wˈɜːd"
+        },
+        {
+            "file": "public/wordaudio/C2U24-35-natural.mp3",
+            "text": "put plainly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˌʊt plˈeɪnli"
+        },
+        {
+            "file": "public/wordaudio/C2U24-35-slow.mp3",
+            "text": "put plainly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˌʊt plˈeɪnli"
+        },
+        {
+            "file": "public/wordaudio/C2U24-25-natural.mp3",
+            "text": "ellipsis",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪlˈɪpsɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U24-25-slow.mp3",
+            "text": "ellipsis",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪlˈɪpsɪs"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U24S-1-sentence.mp3",
+            "text": "The formality of the letter was the first thing the editor cut.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-2-sentence.mp3",
+            "text": "One colloquialism in the second paragraph tells the reader who is speaking.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-3-sentence.mp3",
+            "text": "The vernacular of the workshop is in the notes and gone from the report.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-4-sentence.mp3",
+            "text": "Her diction is plain and the plainness is doing work.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-5-sentence.mp3",
+            "text": "Decorum kept the word out of the minute and put it in the corridor.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-6-sentence.mp3",
+            "text": "The propriety of the phrase in a legal letter is not in doubt.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-7-sentence.mp3",
+            "text": "The plainness of the last page is the hardest thing in the book.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-12-sentence.mp3",
+            "text": "The redundancy is in the third clause and the meaning survives its removal.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-8-sentence.mp3",
+            "text": "Every nominalisation in the paragraph hides who did the deciding.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-9-sentence.mp3",
+            "text": "The periphrasis takes nine words and the word it avoids takes one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-10-sentence.mp3",
+            "text": "The minute calls the payment a transfer, which is circumlocution with a purpose.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-11-sentence.mp3",
+            "text": "A free gift is a tautology the shop has stopped noticing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-14-sentence.mp3",
+            "text": "The verbose version says the same thing and takes twice as long.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-16-sentence.mp3",
+            "text": "The brevity of the note is not rudeness; it is the register of a decision.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-17-sentence.mp3",
+            "text": "His laconic reply was two words and the room heard both of them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-18-sentence.mp3",
+            "text": "The email is terse enough that the reader will ask whether it was meant that way.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-19-sentence.mp3",
+            "text": "The ornament in the opening paragraph is the first thing a second reader removes.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-20-sentence.mp3",
+            "text": "The cadence of the last line is why it is quoted and the argument is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-21-sentence.mp3",
+            "text": "The abstract dresses up a single case as a finding about the field.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-22-sentence.mp3",
+            "text": "Cohesion is what makes the fourth paragraph belong to the third.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-23-sentence.mp3",
+            "text": "The anaphora in the second sentence points back to a name in the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-13-sentence.mp3",
+            "text": "The answer is prolix and the question took one line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-15-sentence.mp3",
+            "text": "Concision is a decision about what the reader can do without.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-24-sentence.mp3",
+            "text": "The cataphora keeps the reader in the sentence until the name arrives.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-26-sentence.mp3",
+            "text": "The modality of 'may have been' is doing the work that 'was' would not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-27-sentence.mp3",
+            "text": "She wrote the meeting up the same evening and the notes are gone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-28-sentence.mp3",
+            "text": "Pull the sentence apart and the claim is in the subordinate clause.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-29-sentence.mp3",
+            "text": "The jargon in the report is quick for the department and opaque outside it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-30-sentence.mp3",
+            "text": "The argot of the trade is not there to explain anything to a reader.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-31-sentence.mp3",
+            "text": "The readership the journal assumes has read the earlier paper.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-32-sentence.mp3",
+            "text": "The method is, if you will, a way of reading the file twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-33-sentence.mp3",
+            "text": "In other words, the level taught the register and not the argument.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-34-sentence.mp3",
+            "text": "The draft calls it a policy, for want of a better word.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-35-sentence.mp3",
+            "text": "Put plainly, the second half of the course did not do what the first did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U24S-25-sentence.mp3",
+            "text": "The ellipsis in the answer leaves out the verb and keeps the meaning.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
