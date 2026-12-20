@@ -106,3 +106,11 @@ c2u12	D352.4	arabic word names another person	the caller was written المتك�
 c2u12	D353.6	arabic mistranslation	speak on the record became تتكلّم على المحضر, which says speaking about the minutes; now تتكلّم للمحضر	fixed
 c2u12	exam items 6-10	exam key repeats the box	three grammar keys are C2G12's own form lines and two pattern keys are C2U12-P1 and P2's examples, both classes already in their backlogs	recorded
 c2u12	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D351-D353 with Arabic, 13 exam items with keys and reasons	read
+c2u13	C2U13-2	arabic preposition	the example said الوعد في الرأسمالية والتسليم في ضريبة, using في for what a promise is about; now عن الرأسمالية, with التسليم ضريبة	fixed
+c2u13	C2U13-7	arabic syntax	the example ran two عن phrases together, بعيدًا عن الواقع عن الطابور, with nothing joining them; now وعن الطابور	fixed
+c2u13	D354.2	arabic preposition	the line carried the same في for what the promise is about; now عن الرأسمالية	fixed
+c2u13	D354.10	arabic syntax	out of touch with the budget carried the same doubled عن; now وعن الميزانية	fixed
+c2u13	D354.20	arabic mistranslation	paragraph was rendered السطر, a line, which is a different thing on a page; now المقطع	fixed
+c2u13	D356.13	arabic agreement	قلها صريحة has a feminine adjective with nothing to agree with, the same slip as D349.7 in unit 11; now قلها بصراحة	fixed
+c2u13	exam items 6-10	exam key repeats the box	three grammar keys are C2G13's own form lines and two pattern keys are C2U13-P1 and P2's examples, both classes already in their backlogs	recorded
+c2u13	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D354-D356 with Arabic, 13 exam items with keys and reasons	read

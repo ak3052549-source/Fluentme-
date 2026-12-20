@@ -20,7 +20,7 @@ export const C2U13 = [
         "pos": "اسم",
         "sense": "the system in which the promise is made by whoever owns the means",
         "ex_en": "The promise was about capitalism and the delivery was about a levy.",
-        "ex_ar": "كان الوعد في الرأسمالية والتسليم في ضريبة.",
+        "ex_ar": "كان الوعد عن الرأسمالية وكان التسليم ضريبة.",
         "section": "C2U13S1",
         "src": "c2-editorial"
     },
@@ -80,7 +80,7 @@ export const C2U13 = [
         "pos": "تعبير",
         "sense": "said of a promise made by people who are not living with its result",
         "ex_en": "The promise was out of touch with the queue at the office.",
-        "ex_ar": "كان الوعد بعيدًا عن الواقع عن الطابور عند المكتب.",
+        "ex_ar": "كان الوعد بعيدًا عن الواقع وعن الطابور عند المكتب.",
         "section": "C2U13S1",
         "src": "c2-editorial"
     },

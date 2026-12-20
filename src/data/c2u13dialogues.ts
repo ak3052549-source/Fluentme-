@@ -15,7 +15,7 @@ export const C2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The promise was about capitalism, and a levy on the banks is what it meant.",
-                "ar": "كان الوعد في الرأسمالية، وضريبة على المصارف هي ما عناه."
+                "ar": "كان الوعد عن الرأسمالية، وضريبة على المصارف هي ما عناه."
             },
             {
                 "who": "A",
@@ -55,7 +55,7 @@ export const C2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The leaflet is out of touch with the budget, and I have said so inside.",
-                "ar": "المنشور بعيد عن الواقع عن الميزانية، وقد قلت ذلك في الداخل."
+                "ar": "المنشور بعيد عن الواقع وعن الميزانية، وقد قلت ذلك في الداخل."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You will have the paragraph by Friday, with the road in it.",
-                "ar": "سيكون عندك السطر بحلول الجمعة، وفيه الطريق."
+                "ar": "سيكون عندك المقطع بحلول الجمعة، وفيه الطريق."
             }
         ]
     },
@@ -288,7 +288,7 @@ export const C2U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You are mixing the figure and the argument. Say it plainly.",
-                "ar": "أنت تخلط الرقم بالحجة. قلها صريحة."
+                "ar": "أنت تخلط الرقم بالحجة. قلها بصراحة."
             },
             {
                 "who": "B",
