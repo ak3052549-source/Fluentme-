@@ -112,11 +112,11 @@ export const C2U11 = [
         "id": "C2U11-10",
         "unit": "C2U11",
         "en": "dictate",
-        "ar": "يتحكّم في",
+        "ar": "يملي",
         "pos": "فعل",
         "sense": "to decide the shape of something from above, without argument",
         "ex_en": "The calendar dictated the result more than the decision did.",
-        "ex_ar": "التقويم تحكّم في النتيجة أكثر من القرار نفسه.",
+        "ex_ar": "التقويم أملى النتيجة أكثر مما أملاها القرار.",
         "section": "C2U11S2",
         "src": "c2-editorial"
     },

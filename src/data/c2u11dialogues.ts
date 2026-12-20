@@ -10,7 +10,7 @@ export const C2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You have written that the delay caused the loss, and the template seems to dictate the sentence.",
-                "ar": "كتبت أن التأخير سبب الخسارة، والنموذج الجاهز يبدو أنه يتحكّم في الجملة."
+                "ar": "كتبت أن التأخير سبب الخسارة، والنموذج الجاهز يبدو أنه يملي الجملة."
             },
             {
                 "who": "B",
@@ -60,7 +60,7 @@ export const C2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The board can have a mechanism. It cannot have a mechanism nobody checked.",
-                "ar": "للمجلس أن يأخذ آلية. وليس له أن يأخذ آلية لم يدقّقها أحد."
+                "ar": "للمجلس أن يأخذ آلية. وليس له أن يأخذ آلية لم يتحقّق منها أحد."
             },
             {
                 "who": "B",
@@ -149,7 +149,7 @@ export const C2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "What brought about the eleven days, then? Say it plainly.",
-                "ar": "فما الذي أنتج الأحد عشر يومًا إذن؟ قلها صريحة."
+                "ar": "فما الذي أنتج الأحد عشر يومًا إذن؟ قلها بصراحة."
             },
             {
                 "who": "B",
@@ -278,7 +278,7 @@ export const C2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then the essay has a limit and it is hiding it. Say it out loud.",
-                "ar": "إذن في المقال حدًّا وهو يخفيه. قله بصوت مسموع."
+                "ar": "إذن للمقال حدّ وهو يخفيه. قله بصوت مسموع."
             },
             {
                 "who": "B",
