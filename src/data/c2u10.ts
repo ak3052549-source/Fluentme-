@@ -224,7 +224,7 @@ export const C2U10 = [
         "pos": "فعل مركب",
         "sense": "to choose the few lines that carry the whole, and leave the rest",
         "ex_en": "Pick out the sentence the book would keep and the summary is half done.",
-        "ex_ar": "يستلّ الملخّص جملة واحدة ويترك الباقي.",
+        "ex_ar": "استلّ الجملة التي يحتفظ بها الكتاب ويصبح الملخّص نصف منتهٍ.",
         "section": "C2U10S3",
         "src": "c2-editorial"
     },
@@ -248,7 +248,7 @@ export const C2U10 = [
         "pos": "فعل مركب",
         "sense": "to cut a thing back to its smallest useful form",
         "ex_en": "Pare the paragraph down and the claim is still there.",
-        "ex_ar": "يهذّب الفقرة ويبقى الادّعاء كما هو.",
+        "ex_ar": "هذّب الفقرة ويبقى الادّعاء قائمًا.",
         "section": "C2U10S3",
         "src": "c2-editorial"
     },

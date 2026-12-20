@@ -86,3 +86,11 @@ c2u9	D344.4	arabic calque	a note is a thumb on the next reader was carried over 
 c2u9	D344.19	arabic word is a different verb	neither of them scared anybody was written لم يُخفِ أحدًا, which says nobody hid anybody; now لم يُخِف أحدًا	fixed
 c2u9	exam items 6-10	exam key repeats the box	three grammar keys are C2G9's own form lines and two pattern keys are C2U9-P1 and P2's examples, both classes already in their backlogs	recorded
 c2u9	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D342-D344 with Arabic, 13 exam items with keys and reasons	read
+c2u10	C2U10-19	arabic example not a translation	pick out's example is an instruction to the reader and the Arabic turned it into a description of what the summary does; rewritten to the instruction	fixed
+c2u10	C2U10-21	arabic example not a translation	pare down had the same shift, an imperative in English and a third-person description in Arabic; rewritten to the imperative	fixed
+c2u10	C2U10-27	gloss considered	transmit was glossed يذيع, which is to broadcast rather than to pass on unchanged; ينقل was tried and both carry over (C1U18-14) and convey (C1U2-13) already own it, so the gloss stands	reverted
+c2u10	D345.15	arabic mistranslation	two sentences of one was rendered سطران من سطر, which says two lines out of a line; now سطران بدل سطر واحد	fixed
+c2u10	D346.11	arabic agreement	say it to me and say it once became قله لي وقلها مرة واحدة, with the second pronoun feminine and nothing for it to refer to; now قله لي مرة واحدة	fixed
+c2u10	D347.11	arabic calque	lets off steam was carried over as تنفّس عن البخار, which is the English figure word for word; now تُخرج البخار	fixed
+c2u10	exam items 6-10	exam key repeats the box	three grammar keys are C2G10's own form lines and two pattern keys are C2U10-P1 and P2's examples, both classes already in their backlogs	recorded
+c2u10	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D345-D347 with Arabic, 13 exam items with keys and reasons	read

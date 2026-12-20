@@ -80,7 +80,7 @@ export const C2U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is two sentences of one. Tease the limit out and it will not read as thought.",
-                "ar": "إنه سطران من سطر. استخلص الحدّ ولن يُقرأ تفكّرًا."
+                "ar": "إنه سطران بدل سطر واحد. استخلص الحدّ ولن يُقرأ تفكّرًا."
             },
             {
                 "who": "B",
@@ -169,7 +169,7 @@ export const C2U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Do not say that in the review. Say it to me and say it once.",
-                "ar": "لا تقل ذلك في العرض. قله لي وقلها مرة واحدة."
+                "ar": "لا تقل ذلك في العرض. قله لي مرة واحدة."
             },
             {
                 "who": "B",
@@ -278,7 +278,7 @@ export const C2U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is dull because it is utterly faithful to the order of the book, and the last page lets off steam.",
-                "ar": "إنه ممل لأنه وفي إلى آخر حدّ لترتيب الكتاب، والصفحة الأخيرة تنفّس عن البخار."
+                "ar": "إنه ممل لأنه وفي إلى آخر حدّ لترتيب الكتاب، والصفحة الأخيرة تُخرج البخار."
             },
             {
                 "who": "B",
