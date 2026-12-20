@@ -70,3 +70,46 @@ unit built around words that only nearly fit reads as a different course.
 The map exists for that reason as much as for the count. If eight of eleven units need re-topicking, the
 level will have been built twice, and the second build has to look like one build; knowing the shape before
 the first rebuilt unit exists is what makes that possible.
+
+## Three dispositions, and what each unit holds afterwards
+
+Settled on 20 December 2026, after the map: each kind of resisting slot gets its own disposition rather
+than one rule.
+
+**A fillable slot is replaced**, as units 1 to 3 were.
+
+**A figure card comes out and is not replaced.** rat, rose, palm, steam, monster, ray, tide, naked,
+lottery, crown and thumb are not C2 vocabulary and should not have been cards: the read already said the
+figure belongs in the example. A unit that loses six of them keeps twenty-nine cards rather than gaining
+six worse ones.
+
+**A function word or adverb comes out too**, for the same reason in another direction: must, fully, partly,
+mostly, absolutely, entirely, generally, exactly and obviously have no C2 equivalents, because C2 does not
+add formal synonyms for grammatical words. A card for one teaches nothing at this level.
+
+**An everyday noun or perception verb means the theme changes**, because there the concept is the theme:
+shape, sense, structure, glance, stare, sigh, seem, appear, high, low, drop.
+
+**The card count is not sacred.** A unit holding twenty-nine good cards is better than thirty-five with six
+that should not exist, and the units are allowed to differ in size rather than pretend they do not.
+
+| unit | theme | slots | replace | figures removed | function words removed | theme must change | cards after removals |
+|---|---|---|---|---|---|---|---|
+| 4 | Negotiating when no option is good | 16 | 9 | 0 | 0 | 7 | 35 |
+| 5 | Describing something that has no name yet | 16 | 9 | 0 | 0 | 7 | 35 |
+| 6 | Objecting to a number | 14 | 5 | 0 | 0 | 9 | 35 |
+| 7 | Judging a witness | 21 | 6 | 3 | 2 | 10 | 30 |
+| 8 | Writing a condition that cannot be walked around | 14 | 2 | 0 | 7 | 5 | 28 |
+| 9 | Defending a decision to the person who argued against it | 12 | 3 | 1 | 1 | 7 | 33 |
+| 10 | Summarising a book in a paragraph | 11 | 3 | 3 | 0 | 5 | 32 |
+| 11 | Arguing about a cause, not a result | 12 | 5 | 3 | 0 | 4 | 32 |
+| 12 | Who decides and who carries it out | 6 | 2 | 0 | 0 | 4 | 35 |
+| 13 | Judging a political promise | 8 | 0 | 5 | 0 | 3 | 30 |
+| 14 | Talking about money that is not yours | 8 | 2 | 1 | 0 | 5 | 34 |
+| **total** | | **138** | **46** | **16** | **10** | **66** | |
+
+Read down the last column: the level would end up with units between twenty-eight and thirty-five cards,
+and every unit that loses cards is one that loses them for a stated reason. The three units with no
+removals (4, 5, 6) are the ones whose unfillable slots are all of the fourth kind, which is the re-topicking
+still to come.
+
