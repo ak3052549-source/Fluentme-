@@ -56,3 +56,14 @@ c2u6	D335.13-14	arabic example not arabic	two calques of the sheer gloss, one wi
 c2u6	D335.20	arabic agreement	سيصلك الصفحة does not agree; now ستصلك الصفحة	fixed
 c2u6	exam items 6-10	exam key repeats the box	three grammar keys are C2G6's own form lines (already in docs/grammar-key-backlog.tsv) and two pattern keys are C2U6-P1 and P2's examples word for word; the pattern keys are the class the next commit widens a check to see	recorded
 c2u6	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D333-D335 with Arabic, 13 exam items with keys and reasons	read
+c2u7	C2U7-2	arabic example not arabic	gaze's example read بقي تحدّيق طويل على الباب لا على الرجل, the gloss dropped into a sentence with no verb for it; now ظلّ تحدّيق طويل على الباب لا على الرجل	fixed
+c2u7	C2U7-7	arabic example not a translation	the Arabic said the side she stood in, not her side of the street, and lost the street; now من الجهة التي تقف فيها من الشارع	fixed
+c2u7	C2U7-13	gloss that is a phrase, not a word	obviously was glossed من الواضح, which cannot stand where an adverb stands; D338.12 read بنظرة واحدة كانت الذاكرتان من الواضح واحدة, which is not a sentence; gloss is now بوضوح, and the card example and the line moved	fixed
+c2u7	C2U7-23	gloss names the wrong thing	bang was glossed الصوت الحادّ, a sharp sound, where the sense is a short loud one; gloss is now دويّ, and D336.2 and D337.16 moved with it	fixed
+c2u7	C2U7-29	gloss that is not arabic	vocal was glossed صريح الصوت, which is not a phrase Arabic uses; gloss is now معلن, and D338.14 moved. صريح itself was unavailable: C1U1 owns صريحة	fixed
+c2u7	D337.6	arabic syntax	the line ended ولا أرى غيره after an إلا construction with no second verb to carry it; now ولم أرَ غيره	fixed
+c2u7	D338.10	arabic mistranslation	caught it was rendered أمسكت بها, which is holding, not catching an inconsistency; now أدركتها	fixed
+c2u7	D338.17	arabic syntax	اكتب الرواية والجزء المستعار معلَّم read as two nouns with no link; now اكتب الرواية مع تعليم الجزء المستعار	fixed
+c2u7	C2U7-32	gloss considered	exactly would read better as بالضبط, but A2U8 owns بالضبط, so the gloss stands and D336.20 was reworded instead	reverted
+c2u7	exam items 6-10	exam key repeats the box	three grammar keys are C2G7's own form lines and two pattern keys are C2U7-P1 and P2's examples, both classes already in their backlogs	recorded
+c2u7	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D336-D338 with Arabic, 13 exam items with keys and reasons	read

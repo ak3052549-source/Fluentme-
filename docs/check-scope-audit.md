@@ -87,3 +87,12 @@ glob in every check against the tree and fails on one that matches no file; glob
 resolved against a changed directory are counted and printed, so the difference between "checked" and
 "not checkable" is visible rather than assumed. Before adding a glob to a check, run it and look at what
 it matched. Zero matches is a check that will pass for the rest of its life.
+
+**A class the read owns, decided 20 December 2026.** A reason that paraphrases its card's sense line is
+not a copy any string check can hold to account. There are 292 quoting reasons in the tree and every one
+is a listening item; the other reasons quote nothing, and 222 of them sit between 0.75 and 0.99 similar to
+some card's sense, which is exactly what a well-written reason looks like. A similarity-margin check was
+considered and refused: it would fail every good reason and teach the writer to pad, and padding is what
+the gloss rule exists to stop. So this class stays with the read, with the sense line and the reason read
+side by side by something that can tell which of the two is wrong, and it is the reason the read is not
+shortened.

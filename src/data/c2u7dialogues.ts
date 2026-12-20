@@ -15,7 +15,7 @@ export const C2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I heard a bang and I went to the rear of the building.",
-                "ar": "سمعت صوتًا حادًّا وذهبت إلى مؤخّرة المبنى."
+                "ar": "سمعت دويًّا وذهبت إلى مؤخّرة المبنى."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Give me an hour and you will have it exactly.",
-                "ar": "أعطني ساعة وسيصلك لا يزيد ولا ينقص."
+                "ar": "أعطني ساعة وستصلك بالضبط."
             }
         ]
     },
@@ -144,7 +144,7 @@ export const C2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I could only stare at a strip of the doorway and see nothing else.",
-                "ar": "لم أستطع إلا أن أحدّق في شريط من المدخل ولا أرى غيره."
+                "ar": "لم أستطع إلا أن أحدّق في شريط من المدخل، ولم أرَ غيره."
             },
             {
                 "who": "A",
@@ -194,7 +194,7 @@ export const C2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I was not stunned. I heard a bang and I went out.",
-                "ar": "لم أُذهل. سمعت صوتًا حادًّا وخرجت."
+                "ar": "لم أُذهل. سمعت دويًّا وخرجت."
             },
             {
                 "who": "A",
@@ -273,7 +273,7 @@ export const C2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "In the cold light of day I would have caught it.",
-                "ar": "في ضوء النهار البارد لكنت أمسكت بها."
+                "ar": "في ضوء النهار البارد لكنت أدركتها."
             },
             {
                 "who": "A",
@@ -283,7 +283,7 @@ export const C2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "At a glance the two memories were obviously one.",
-                "ar": "بنظرة واحدة كانت الذاكرتان من الواضح واحدة."
+                "ar": "بنظرة واحدة كانت الذاكرتان واحدة بوضوح."
             },
             {
                 "who": "A",
@@ -293,7 +293,7 @@ export const C2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Was I vocal about the gaze, or did you have to ask?",
-                "ar": "هل كنت صريح الصوت في التحدّيق الطويل، أم كان عليك أن تسألي؟"
+                "ar": "هل كنت معلنًا رأيي في التحدّيق الطويل، أم كان عليك أن تسألي؟"
             },
             {
                 "who": "A",
@@ -308,7 +308,7 @@ export const C2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Write the account with the borrowed part marked.",
-                "ar": "اكتب الرواية والجزء المستعار معلَّم."
+                "ar": "اكتب الرواية مع تعليم الجزء المستعار."
             },
             {
                 "who": "B",
