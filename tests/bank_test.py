@@ -433,7 +433,17 @@ def main():
         print('  not registered yet: %s, %d rows waiting for its clips' % (unit, len(wids)))
     for k, v in sorted(disagree.items()):
         print('  %-12s %s' % (k, ' | '.join('%s %s %r' % x for x in v)))
-    bad_spelling, bad_en, bad_ar, bad_lang = spelling_and_examples(vocab)
+    # Every row in a unit file, registered or not. A unit mid-build used to be
+    # skipped by this check and the line still said PASS, so the same two cards
+    # passed in a batch and failed in the gate once their clips were installed:
+    # a verdict that depends on how far the build has got is not a pre-flight.
+    checked = list(vocab)
+    have = {w['id'] for w in checked}
+    for _name, w in rows:
+        if w.get('id') not in have:
+            checked.append(w)
+            have.add(w.get('id'))
+    bad_spelling, bad_en, bad_ar, bad_lang = spelling_and_examples(checked)
     for title, group in (('spelling: a headword English capitalises', bad_spelling),
                          ('the word: an English example that is not about its word', bad_en),
                          ('the word: an Arabic example that is not about its gloss', bad_ar),
