@@ -79,3 +79,10 @@ c2u8	D341.3	arabic syntax	والشروط الملحقة معها hung off the se
 c2u8	D341.10	arabic example not a translation	loom was rendered يلوح أكبر, which is not how the verb works; the line now says the price is threatening to exceed the shares	fixed
 c2u8	exam items 6-10	exam key repeats the box	three grammar keys are C2G8's own form lines and two pattern keys are C2U8-P1 and P2's examples, both classes already in their backlogs	recorded
 c2u8	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D339-D341 with Arabic, 13 exam items with keys and reasons	read
+c2u9	C2U9-35	arabic example not a translation	scare's example said لم يدقّقه أحد for a number nobody checked, where دقّق needs its preposition or a different verb; now لم يتحقّق منه أحد	fixed
+c2u9	D343.11	arabic mistranslation	the gut of the matter was rendered حدس المسألة, which reads as an intuition about the matter rather than its core; now جوهر المسألة	fixed
+c2u9	D343.16	arabic example not arabic	تذكير مسمّى تذكيرًا says the same thing three times; now تذكير مسمّى ولا يحمل تاريخًا	fixed
+c2u9	D344.4	arabic calque	a note is a thumb on the next reader was carried over literally as إبهام على القارئ; the phrase Arabic uses is under the thumb, so the line now says تُبقي القارئ التالي تحت الإبهام	fixed
+c2u9	D344.19	arabic word is a different verb	neither of them scared anybody was written لم يُخفِ أحدًا, which says nobody hid anybody; now لم يُخِف أحدًا	fixed
+c2u9	exam items 6-10	exam key repeats the box	three grammar keys are C2G9's own form lines and two pattern keys are C2U9-P1 and P2's examples, both classes already in their backlogs	recorded
+c2u9	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D342-D344 with Arabic, 13 exam items with keys and reasons	read

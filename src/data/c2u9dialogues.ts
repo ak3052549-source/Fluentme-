@@ -169,7 +169,7 @@ export const C2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The review found the gut of the matter and could not prove it.",
-                "ar": "وجدت المراجعة حدس المسألة ولم تستطع إثباته."
+                "ar": "لمست المراجعة جوهر المسألة ولم تستطع إثباته."
             },
             {
                 "who": "B",
@@ -194,7 +194,7 @@ export const C2U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The second mention is a so-called reminder and it carries no date.",
-                "ar": "الذكر الثاني تذكير مسمّى تذكيرًا ولا يحمل تاريخًا."
+                "ar": "الذكر الثاني تذكير مسمّى ولا يحمل تاريخًا."
             },
             {
                 "who": "A",
@@ -243,7 +243,7 @@ export const C2U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "A note in the file is a thumb on the next reader.",
-                "ar": "ملاحظة في الملف إبهام على القارئ التالي."
+                "ar": "ملاحظة في الملف تُبقي القارئ التالي تحت الإبهام."
             },
             {
                 "who": "A",
@@ -318,7 +318,7 @@ export const C2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The weird part is that neither of them scared anybody.",
-                "ar": "العجيب أن أيًّا منهما لم يُخفِ أحدًا."
+                "ar": "العجيب أن أيًّا منهما لم يُخِف أحدًا."
             },
             {
                 "who": "B",

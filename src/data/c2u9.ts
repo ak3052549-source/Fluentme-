@@ -416,7 +416,7 @@ export const C2U9 = [
         "pos": "فعل",
         "sense": "to move someone by fear rather than by argument",
         "ex_en": "They scared the board with a number nobody checked.",
-        "ex_ar": "أخافوا المجلس برقم لم يدقّقه أحد.",
+        "ex_ar": "أخافوا المجلس برقم لم يتحقّق منه أحد.",
         "section": "C2U9S5",
         "src": "c2-editorial"
     }
