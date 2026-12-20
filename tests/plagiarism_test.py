@@ -38,11 +38,13 @@ def app_texts():
     Ahmed's own book and was built from it at his instruction, which is a licence
     rather than a leak. The check found exactly one such line when it was first
     run over the whole app - "I'm sorry, but I don't eat fish" from A1 U4, which is
-    the book's own sentence - and that is the proof it can fail. B1 onwards is
-    written from scratch and is what this holds.
+    the book's own sentence - and that is the proof it can fail. The comparison used
+    to glob src/data/b1*.ts, so the claim it supports covered B1 and nothing else;
+    it reads every level now, and 15,043 sentences from 447 files are compared
+    against every source in the workspace that carries a text layer.
     """
     out = []
-    for f in sorted(glob.glob(os.path.join(ROOT, 'src/data/b1*.ts'))):
+    for f in sorted(glob.glob(os.path.join(ROOT, 'src/data/*.ts'))):
         s = open(f, encoding='utf-8').read()
         for m in re.finditer(r'"(?:en|ex_en|q|prompt)":\s*"([^"]{20,})"', s):
             out.append((os.path.basename(f), m.group(1)))

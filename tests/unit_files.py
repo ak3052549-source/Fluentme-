@@ -10,6 +10,11 @@ fault by hand.
 
 A check must ask the tree which units exist, never a number someone typed. Import
 this and call it, so the fourth check does not get written with a range either.
+
+It also must not ask about one level: this module globbed c1u*.ts until 20 December
+2026, so every check built on it was C1-only by inheritance and read as green about
+the rest of the tree. units() now derives every level from the file names, and a
+level or a kind is an argument rather than the default.
 """
 import glob
 import os
@@ -19,24 +24,46 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 
 
+LEVELS = ('a1', 'a2', 'b1', 'b2', 'c1', 'c2')
+UNIT_FILE = re.compile(r'^(a1|a2|b1|b2|c1|c2)?u(\d+)(grammar|dialogues|exam)?\.ts$')
+
+
+def units(level=None, kind=None):
+    """Every unit on disk, as (level, number), ascending.
+
+    Derived from the file names rather than from a number someone typed, and from
+    every level rather than from one: this module used to glob c1u*.ts, and every
+    check that asked it was therefore C1-only by inheritance, green about every
+    other level it never listed. A level or a kind narrows the answer; neither is
+    the default, because the default is what a new check will get.
+    """
+    out = set()
+    for f in glob.glob(os.path.join(DATA, '*.ts')):
+        m = UNIT_FILE.match(os.path.basename(f))
+        if not m:
+            continue
+        lvl, num, k = m.group(1) or '', int(m.group(2)), m.group(3)
+        if level and lvl != level:
+            continue
+        if kind and k != kind:
+            continue
+        out.add((lvl, num))
+    return sorted(out)
+
+
+def numbers(level=None, kind=None):
+    """The unit numbers for one level, or for every level, ascending."""
+    return sorted({n for _, n in units(level, kind)})
+
+
 def c1_units():
     """Every C1 unit that has a card file on disk, as integers, ascending."""
-    out = set()
-    for f in glob.glob(os.path.join(DATA, 'c1u*.ts')):
-        m = re.match(r'c1u(\d+)(grammar|dialogues|exam)?\.ts$', os.path.basename(f))
-        if m:
-            out.add(int(m.group(1)))
-    return sorted(out)
+    return numbers('c1')
 
 
 def c1_with(kind):
     """The C1 units that have a <kind> file (grammar, dialogues, exam), ascending."""
-    out = set()
-    for f in glob.glob(os.path.join(DATA, 'c1u*%s.ts' % kind)):
-        m = re.match(r'c1u(\d+)%s\.ts$' % kind, os.path.basename(f))
-        if m:
-            out.add(int(m.group(1)))
-    return sorted(out)
+    return numbers('c1', kind)
 
 
 def longest_shared_run(a, b):
