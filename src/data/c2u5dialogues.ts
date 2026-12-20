@@ -80,7 +80,7 @@ export const C2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I will write it, and you will cut what I get wrong.",
-                "ar": "سأكتبه، وأنت ستقطع ما أخطئ فيه."
+                "ar": "سأكتبه، وأنت ستحذف ما أخطئ فيه."
             },
             {
                 "who": "B",
@@ -278,7 +278,7 @@ export const C2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then make the sketch again, against the same backdrop.",
-                "ar": "فأعد الرسم الأولي، في الخلفية نفسها."
+                "ar": "فأعد الرسم الأولي، على الخلفية نفسها."
             },
             {
                 "who": "B",
@@ -308,7 +308,7 @@ export const C2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then write the second one in the same vein as the first.",
-                "ar": "فاكتب الثاني في السياق الخاص نفسه الذي جاء فيه الأول."
+                "ar": "فاكتب الثاني في الروح نفسها التي جاء فيها الأول."
             },
             {
                 "who": "B",

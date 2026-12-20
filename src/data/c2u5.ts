@@ -308,7 +308,7 @@ export const C2U5 = [
         "pos": "اسم",
         "sense": "what is behind a thing and gives it its meaning",
         "ex_en": "Against that backdrop the description makes sense.",
-        "ex_ar": "في تلك الخلفية يصبح الوصف مفهومًا.",
+        "ex_ar": "على تلك الخلفية يصبح الوصف مفهومًا.",
         "section": "C2U5S4",
         "src": "c2-editorial"
     },
@@ -340,11 +340,11 @@ export const C2U5 = [
         "id": "C2U5-29",
         "unit": "C2U5",
         "en": "vein",
-        "ar": "السياق الخاص",
+        "ar": "الروح نفسها",
         "pos": "اسم",
         "sense": "a particular line or mood that something continues in",
         "ex_en": "The second description is in the same vein as the first.",
-        "ex_ar": "الوصف الثاني في السياق الخاص نفسه الذي جاء فيه الأول.",
+        "ex_ar": "الوصف الثاني في الروح نفسها التي جاء فيها الأول.",
         "section": "C2U5S5",
         "src": "c2-editorial"
     },
