@@ -139,8 +139,9 @@ while the level's word policy was still being worked out, and the late ones afte
 verdict on a card: the list bands a word and the card teaches a sense. So the 195 cards the list places
 at A1, A2 and B1 are read one at a time against one question, does this teach something a learner who
 finished C1 does not already have, and `docs/c2/c2-band-read.tsv` carries the verdict and the reason
-for each. A pass says why the headword's band is not the card's; a fail is a card the level should not
-be teaching, and it is recorded with its unit before anything is removed.
+for each. All 195 are read: 7 pass and 188 fail, and the class column says which kind of fail, because
+the repair differs. A pass says why the headword's band is not the card's; a fail is a card the level
+should not be teaching, and it is recorded with its unit before anything is replaced.
 
 **The rule the re-base keeps.** The band is recorded, never applied. No card changes unit and no gloss
 is re-opened by a band decision, because the label follows the card and never the reverse. Every
