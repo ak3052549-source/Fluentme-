@@ -1,0 +1,681 @@
+{
+    "unit": "C2U23",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C2U23-1-natural.mp3",
+            "text": "axiom",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæksɪəm"
+        },
+        {
+            "file": "public/wordaudio/C2U23-1-slow.mp3",
+            "text": "axiom",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæksɪəm"
+        },
+        {
+            "file": "public/wordaudio/C2U23-2-natural.mp3",
+            "text": "postulate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɔstʃʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-2-slow.mp3",
+            "text": "postulate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɔstʃʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-3-natural.mp3",
+            "text": "posit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːzɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-3-slow.mp3",
+            "text": "posit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːzɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-4-natural.mp3",
+            "text": "supposition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səpəzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U23-4-slow.mp3",
+            "text": "supposition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səpəzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U23-5-natural.mp3",
+            "text": "conjecture",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəndʒˈɛktʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U23-5-slow.mp3",
+            "text": "conjecture",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəndʒˈɛktʃɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U23-6-natural.mp3",
+            "text": "self-evident",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛlfˈɛvɪdənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-6-slow.mp3",
+            "text": "self-evident",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛlfˈɛvɪdənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-8-natural.mp3",
+            "text": "inference",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnfɚɹəns"
+        },
+        {
+            "file": "public/wordaudio/C2U23-8-slow.mp3",
+            "text": "inference",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnfɚɹəns"
+        },
+        {
+            "file": "public/wordaudio/C2U23-9-natural.mp3",
+            "text": "entailment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛntˈeɪlmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-9-slow.mp3",
+            "text": "entailment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛntˈeɪlmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-10-natural.mp3",
+            "text": "derivation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɛɹɪvˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U23-10-slow.mp3",
+            "text": "derivation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɛɹɪvˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U23-11-natural.mp3",
+            "text": "corollary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəɹˈɑːlɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U23-11-slow.mp3",
+            "text": "corollary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəɹˈɑːlɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U23-12-natural.mp3",
+            "text": "consequent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːnsɪkwənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-12-slow.mp3",
+            "text": "consequent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːnsɪkwənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-7-natural.mp3",
+            "text": "syllogism",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪlədʒɪzəm"
+        },
+        {
+            "file": "public/wordaudio/C2U23-7-slow.mp3",
+            "text": "syllogism",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪlədʒɪzəm"
+        },
+        {
+            "file": "public/wordaudio/C2U23-14-natural.mp3",
+            "text": "follow from",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɑːloʊ fɹʌm"
+        },
+        {
+            "file": "public/wordaudio/C2U23-14-slow.mp3",
+            "text": "follow from",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɑːloʊ fɹʌm"
+        },
+        {
+            "file": "public/wordaudio/C2U23-15-natural.mp3",
+            "text": "counterexample",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈaʊntɚɹɛɡzˌæmpəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-15-slow.mp3",
+            "text": "counterexample",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈaʊntɚɹɛɡzˌæmpəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-16-natural.mp3",
+            "text": "falsify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔlsᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U23-16-slow.mp3",
+            "text": "falsify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔlsᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/C2U23-18-natural.mp3",
+            "text": "tenuous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛnjuːəs"
+        },
+        {
+            "file": "public/wordaudio/C2U23-18-slow.mp3",
+            "text": "tenuous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛnjuːəs"
+        },
+        {
+            "file": "public/wordaudio/C2U23-19-natural.mp3",
+            "text": "soundness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈaʊndnəs"
+        },
+        {
+            "file": "public/wordaudio/C2U23-19-slow.mp3",
+            "text": "soundness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈaʊndnəs"
+        },
+        {
+            "file": "public/wordaudio/C2U23-20-natural.mp3",
+            "text": "straw man",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈɔː mˈæn"
+        },
+        {
+            "file": "public/wordaudio/C2U23-20-slow.mp3",
+            "text": "straw man",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈɔː mˈæn"
+        },
+        {
+            "file": "public/wordaudio/C2U23-21-natural.mp3",
+            "text": "burden of proof",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɜːdən ʌv pɹˈuːf"
+        },
+        {
+            "file": "public/wordaudio/C2U23-21-slow.mp3",
+            "text": "burden of proof",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɜːdən ʌv pɹˈuːf"
+        },
+        {
+            "file": "public/wordaudio/C2U23-22-natural.mp3",
+            "text": "cogent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈoʊdʒənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-22-slow.mp3",
+            "text": "cogent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈoʊdʒənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-23-natural.mp3",
+            "text": "tenable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛnəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-23-slow.mp3",
+            "text": "tenable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛnəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-24-natural.mp3",
+            "text": "rigorous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɪɡɚɹəs"
+        },
+        {
+            "file": "public/wordaudio/C2U23-24-slow.mp3",
+            "text": "rigorous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɪɡɚɹəs"
+        },
+        {
+            "file": "public/wordaudio/C2U23-13-natural.mp3",
+            "text": "antecedent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌæntɪsˈiːdənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-13-slow.mp3",
+            "text": "antecedent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌæntɪsˈiːdənt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-17-natural.mp3",
+            "text": "falsifiable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːlsɪfaɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-17-slow.mp3",
+            "text": "falsifiable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːlsɪfaɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-25-natural.mp3",
+            "text": "rigour",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɪɡɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U23-25-slow.mp3",
+            "text": "rigour",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɪɡɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U23-26-natural.mp3",
+            "text": "demonstrable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛmənstɹəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-26-slow.mp3",
+            "text": "demonstrable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛmənstɹəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-27-natural.mp3",
+            "text": "verifiable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɛɹɪfˌaɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-27-slow.mp3",
+            "text": "verifiable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɛɹɪfˌaɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-28-natural.mp3",
+            "text": "validity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vælˈɪdᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U23-28-slow.mp3",
+            "text": "validity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vælˈɪdᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U23-29-natural.mp3",
+            "text": "parsimony",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːɹsɪməni"
+        },
+        {
+            "file": "public/wordaudio/C2U23-29-slow.mp3",
+            "text": "parsimony",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːɹsɪməni"
+        },
+        {
+            "file": "public/wordaudio/C2U23-30-natural.mp3",
+            "text": "tractable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈæktəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-30-slow.mp3",
+            "text": "tractable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈæktəbəl"
+        },
+        {
+            "file": "public/wordaudio/C2U23-31-natural.mp3",
+            "text": "speculative",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɛkjʊlətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U23-31-slow.mp3",
+            "text": "speculative",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɛkjʊlətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/C2U23-32-natural.mp3",
+            "text": "working hypothesis",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɜːkɪŋ haɪpˈɑːθəsˌɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U23-32-slow.mp3",
+            "text": "working hypothesis",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɜːkɪŋ haɪpˈɑːθəsˌɪs"
+        },
+        {
+            "file": "public/wordaudio/C2U23-33-natural.mp3",
+            "text": "by your own logic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "baɪ jʊɹ ˈoʊn lˈɑːdʒɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U23-33-slow.mp3",
+            "text": "by your own logic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "baɪ jʊɹ ˈoʊn lˈɑːdʒɪk"
+        },
+        {
+            "file": "public/wordaudio/C2U23-34-natural.mp3",
+            "text": "bear out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɛɹ ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-34-slow.mp3",
+            "text": "bear out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɛɹ ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C2U23-35-natural.mp3",
+            "text": "rest on",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛst ˈɔn"
+        },
+        {
+            "file": "public/wordaudio/C2U23-35-slow.mp3",
+            "text": "rest on",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛst ˈɔn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C2U23S-1-sentence.mp3",
+            "text": "The axiom is not defended here; everything that comes after it is.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-2-sentence.mp3",
+            "text": "She postulated two kinds of reader and never came back to justify the division.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-3-sentence.mp3",
+            "text": "The report posits a reader who has read nothing before page one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-4-sentence.mp3",
+            "text": "On the supposition that the figures are right, the conclusion writes itself.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-5-sentence.mp3",
+            "text": "That the two notes were written by one hand is still a conjecture.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-6-sentence.mp3",
+            "text": "Nothing about the case is self-evident, though the report says so twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-8-sentence.mp3",
+            "text": "The inference is hers, not the report's; the report only prints the figures.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-9-sentence.mp3",
+            "text": "The entailment nobody mentioned is that the second list is now closed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-10-sentence.mp3",
+            "text": "The derivation runs to four pages and the answer takes one line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-11-sentence.mp3",
+            "text": "A corollary of the ruling is that the older file cannot be cited.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-12-sentence.mp3",
+            "text": "If the antecedent holds, the consequent holds with it; here it does not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-7-sentence.mp3",
+            "text": "The syllogism is sound and still says nothing about the case in hand.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-14-sentence.mp3",
+            "text": "Two of the three claims follow from the figures; the third is her own.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-15-sentence.mp3",
+            "text": "One counterexample ended a generalisation the chapter had carried for years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-16-sentence.mp3",
+            "text": "The second study falsified the first without anyone withdrawing it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-18-sentence.mp3",
+            "text": "The link between the two figures is tenuous and both authors know it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-19-sentence.mp3",
+            "text": "Soundness needs both; the paper has been checked for one of them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-20-sentence.mp3",
+            "text": "He spent the second page on a straw man and never touched her point.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-21-sentence.mp3",
+            "text": "The burden of proof sits with the one who says the file was altered.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-22-sentence.mp3",
+            "text": "Her case was cogent in four sentences and the room had nothing to add.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-23-sentence.mp3",
+            "text": "The reading is tenable only if the earlier chapter is set aside.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-24-sentence.mp3",
+            "text": "A rigorous account of the two lists would name every gap between them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-13-sentence.mp3",
+            "text": "The antecedent is a condition nobody in the room can meet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-17-sentence.mp3",
+            "text": "Whether the claim is falsifiable is the first question an editor asks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-25-sentence.mp3",
+            "text": "The rigour of the method is not in question; the choice of case is.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-26-sentence.mp3",
+            "text": "The gain is demonstrable and the report shows it in one table.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-27-sentence.mp3",
+            "text": "Only one of the five claims is verifiable from the record.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-28-sentence.mp3",
+            "text": "Validity is about the steps; whether the figures are right is a separate question.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-29-sentence.mp3",
+            "text": "Parsimony is why the second premise was dropped before the draft went out.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-30-sentence.mp3",
+            "text": "The question is tractable once the two smaller ones are settled.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-31-sentence.mp3",
+            "text": "The last paragraph is speculative and says as much in its first line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-32-sentence.mp3",
+            "text": "The working hypothesis was wrong by Friday and useful until then.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-33-sentence.mp3",
+            "text": "By your own logic, the second file should have been released in March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-34-sentence.mp3",
+            "text": "The prediction was borne out by the audit two years later.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U23S-35-sentence.mp3",
+            "text": "The whole chapter rests on a date that nobody has checked.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

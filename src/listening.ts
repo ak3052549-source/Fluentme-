@@ -559,6 +559,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D383: [
         { q: "In Listening 3, what does the editor say the piece exposes?", options: ["A note, not a woman.", "A minister, not a department.", "A briefing, not a document.", "A lawyer, not an office."], answer: 0, why: '"It is an exposure of a note, not of a woman, and the first line should say so."' },
     ],
+    D384: [
+        { q: "In Listening 1, what does the speaker say everything after his first claim rests on?", options: ["An axiom of the method.", "A figure from the file.", "A question from the room.", "A reading of the slides."], answer: 0, why: '"That claim is an axiom of the method, and everything I say afterwards rests on it."' },
+    ],
+    D385: [
+        { q: "In Listening 2, what did the third trial produce?", options: ["A counterexample.", "A second version.", "A longer abstract.", "A narrower objection."], answer: 0, why: '"Until a counterexample turns up, and one turned up in the third trial."' },
+    ],
+    D386: [
+        { q: "In Listening 3, what does the editor say a cost must have?", options: ["A payer named beside it.", "A figure attached to it.", "A year spent on it.", "A reader who checks it."], answer: 0, why: '"And name who pays it, because a cost with no payer is a rhetorical gesture."' },
+    ],
     D217: [
         { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
         { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
@@ -2742,6 +2751,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D381: { a: 'مذيعة', b: 'مستشار الوزيرة' },
     D382: { a: 'صحفية', b: 'صحفي' },
     D383: { a: 'رئيسة التحرير', b: 'صحفي' },
+    D384: { a: 'رئيسة الجلسة', b: 'المتحدّثة' },
+    D385: { a: 'باحثة', b: 'باحث' },
+    D386: { a: 'كاتبة', b: 'محرّر' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
