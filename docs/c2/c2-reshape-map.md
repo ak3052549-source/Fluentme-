@@ -45,3 +45,28 @@ situations are B1 and B2 vocabulary by nature.
 The working order that follows: rebuild the units whose fillable share is high enough to be worth the
 work on the current theme (unit 7 at 8 of 21, unit 5 at 9 of 16, unit 4 at 9 of 16), and re-topic the
 rest around a theme that carries C2 words while keeping each unit's grammar point and learner goal.
+
+## The rule a re-topicked unit is built by
+
+Agreed on 20 December 2026, when the re-topicking was approved, and it constrains how the work is done
+rather than what it contains.
+
+**A re-topicked unit is rebuilt as a whole unit, not as a unit with words swapped.** Its grammar point, its
+learner goal, its three dialogues, its exam and its audio all belong to the new theme together. A unit whose
+cards were changed and whose dialogues were not is a unit with two subjects, and the learner meets both.
+
+**It keeps the spine's grammar point and learner goal**, so the level's progression is unbroken: what unit 4
+teaches grammatically is what unit 4 taught before it was re-topicked, and unit 5 can still assume it.
+
+**Everything a learner can see stays what the other twenty-three units have.** The voice, the section shape,
+the card count (thirty-five in five sections of seven) and the dialogue length (three dialogues of twenty
+lines) are the same in a rebuilt unit as in one that was never touched, so a learner moving from unit 3 to
+unit 4 cannot tell which of them was rebuilt.
+
+**Consistency and quality are the criterion the rebuild answers to.** The words and the unit's subject have
+to agree: a word that fits the section header but not the task is a word the learner will never use, and a
+unit built around words that only nearly fit reads as a different course.
+
+The map exists for that reason as much as for the count. If eight of eleven units need re-topicking, the
+level will have been built twice, and the second build has to look like one build; knowing the shape before
+the first rebuilt unit exists is what makes that possible.
