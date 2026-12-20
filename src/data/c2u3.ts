@@ -331,8 +331,8 @@ export const C2U3 = [
         "ar": "خيط الحجّة",
         "pos": "اسم",
         "sense": "the line of reasoning that holds a long text together",
-        "ex_en": "The thread of the argument is lost in the ninth paragraph.",
-        "ex_ar": "خيط الحجّة يضيع في الفقرة التاسعة.",
+        "ex_en": "Each paragraph takes up the thread that the paragraph before it dropped.",
+        "ex_ar": "كل فقرة تأخذ الخيط الذي أسقطته الفقرة التي قبلها.",
         "section": "C2U3S4",
         "src": "c2-editorial"
     },
