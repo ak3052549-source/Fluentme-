@@ -24,7 +24,7 @@ export const C2U6_EXAM = [
             "listing"
         ],
         "answer": 0,
-        "why": "The average is the middle value, and it can hide every case behind it."
+        "why": "The average is one number standing for a set, and it can hide every case behind it."
     },
     {
         "kind": "word",

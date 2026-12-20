@@ -144,12 +144,12 @@ export const C2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You want me to round up the sentence and keep the number exact.",
-                "ar": "تريدين أن أجعل الجملة صحيحة صاعدة وأُبقي الرقم دقيقًا."
+                "ar": "تريدين أن أقرّب الجملة صعودًا وأُبقي الرقم دقيقًا."
             },
             {
                 "who": "A",
                 "en": "I want you to knock off the adverb and keep the figure.",
-                "ar": "أريد أن تنقص من الجملة الظرف وتُبقي الرقم."
+                "ar": "أريد أن أحذف من الجملة الظرف وأُبقي الرقم."
             },
             {
                 "who": "B",
@@ -248,17 +248,17 @@ export const C2U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then do not substitute the mean for the median and keep the word average.",
-                "ar": "فلا تضع بديلًا مكان المتوسط الحسابي وتُبقِ كلمة متوسط."
+                "ar": "فلا تستبدل المتوسط الحسابي بالوسيط وتُبقِ كلمة متوسط."
             },
             {
                 "who": "B",
                 "en": "The weight of the sample is what the committee will ask about.",
-                "ar": "الوزن في الحكم للعيّنة هو ما ستسأل عنه اللجنة."
+                "ar": "وزن العيّنة في الحكم هو ما ستسأل عنه اللجنة."
             },
             {
                 "who": "A",
                 "en": "And you will answer with the design, not with the size.",
-                "ar": "وستجيب بالتصميم لا بالوزن في الحكم."
+                "ar": "وستجيب بالتصميم لا بالحجم."
             },
             {
                 "who": "B",
@@ -288,12 +288,12 @@ export const C2U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A listing of every case, and the sheer number will not save it.",
-                "ar": "قائمة مفصّلة بكل حالة، ولا شيء غير العدد لن ينقذها."
+                "ar": "قائمة مفصّلة بكل حالة، والعدد المجرّد لن ينقذها."
             },
             {
                 "who": "B",
                 "en": "The sheer size is the only thing the committee understands.",
-                "ar": "لا شيء غير الحجم هو ما تفهمه اللجنة."
+                "ar": "الحجم المجرّد هو الشيء الوحيد الذي تفهمه اللجنة."
             },
             {
                 "who": "A",
@@ -323,7 +323,7 @@ export const C2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Give me the afternoon and you will have the page.",
-                "ar": "أعطني بعد الظهر وسيصلك الصفحة."
+                "ar": "أعطني بعد الظهر وستصلك الصفحة."
             }
         ]
     }

@@ -18,7 +18,7 @@ export const C2U6 = [
         "en": "average",
         "ar": "المتوسط",
         "pos": "اسم",
-        "sense": "the middle value, which can hide every case it was built from",
+        "sense": "one number standing for a set of values, which can hide every case it was built from",
         "ex_en": "The average hides the two cases it was built from.",
         "ex_ar": "المتوسط يخفي الحالتين اللتين بُني منهما.",
         "section": "C2U6S1",
@@ -128,7 +128,7 @@ export const C2U6 = [
         "pos": "صفة",
         "sense": "nothing but, used to say size is the only thing there",
         "ex_en": "The sheer size of the sample is offered instead of its design.",
-        "ex_ar": "لا شيء غير حجم العيّنة هو ما يُعرض بدل تصميمها.",
+        "ex_ar": "لا شيء غير حجم العيّنة يُعرض بدل تصميمها.",
         "section": "C2U6S2",
         "src": "c2-editorial"
     },
@@ -296,7 +296,7 @@ export const C2U6 = [
         "pos": "فعل",
         "sense": "to put one thing in place of another and call it the same",
         "ex_en": "Do not substitute the mean for the median and keep the word average.",
-        "ex_ar": "لا تضع بديلًا مكان المتوسط الحسابي وتُبقِ كلمة متوسط.",
+        "ex_ar": "لا تستبدل المتوسط الحسابي بالوسيط وتُبقِ كلمة متوسط.",
         "section": "C2U6S4",
         "src": "c2-editorial"
     },
