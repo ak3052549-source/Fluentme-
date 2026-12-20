@@ -67,3 +67,15 @@ c2u7	D338.17	arabic syntax	اكتب الرواية والجزء المستعار
 c2u7	C2U7-32	gloss considered	exactly would read better as بالضبط, but A2U8 owns بالضبط, so the gloss stands and D336.20 was reworded instead	reverted
 c2u7	exam items 6-10	exam key repeats the box	three grammar keys are C2G7's own form lines and two pattern keys are C2U7-P1 and P2's examples, both classes already in their backlogs	recorded
 c2u7	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D336-D338 with Arabic, 13 exam items with keys and reasons	read
+c2u8	C2U8-4	gloss names the wrong thing	control was glossed الضبط, which is setting or adjustment; the sense is the power to decide, which is السيطرة. The example and D339.9 moved with it	fixed
+c2u8	C2U8-6	gloss is the wrong part of speech	must was glossed وجوبًا, an adverb, and its example read يجب أن يُودع التقرير وجوبًا, saying it twice; the gloss is now يجب and the adverb is gone	fixed
+c2u8	C2U8-12	arabic syntax	البضائع في العبور يغطيها بند آخر puts a prepositional phrase where the subject belongs; now البضائع أثناء العبور يغطيها بند آخر	fixed
+c2u8	C2U8-13	arabic mistranslation	processing's example said في المطلب, a request, where the English says the claim; now في المطالبة	fixed
+c2u8	C2U8-30	arabic syntax	forth's example read من ذلك اليوم صاعدًا with the ف dropped, which is what makes the phrase work; now فصاعدًا	fixed
+c2u8	C2U8-10	gloss considered	upcoming would read better as المرتقب, but prospective (C2U4-23) already owns it, so the gloss stands and D340.5 was reworded instead	reverted
+c2u8	D339.12	arabic verb	ولا تستوجبي شيئًا uses استوجب, which means to necessitate, for require of; now ولا تطلبي شيئًا	fixed
+c2u8	D340.5	arabic example not arabic	the line carried the gloss القادم قريبًا whole into a sentence; now للموسم القادم	fixed
+c2u8	D341.3	arabic syntax	والشروط الملحقة معها hung off the sentence with nothing joining it; now ومعها الشروط الملحقة	fixed
+c2u8	D341.10	arabic example not a translation	loom was rendered يلوح أكبر, which is not how the verb works; the line now says the price is threatening to exceed the shares	fixed
+c2u8	exam items 6-10	exam key repeats the box	three grammar keys are C2G8's own form lines and two pattern keys are C2U8-P1 and P2's examples, both classes already in their backlogs	recorded
+c2u8	whole unit	read	35 cards with glosses and both examples, two pattern boxes, the grammar box, 60 lines of D339-D341 with Arabic, 13 exam items with keys and reasons	read

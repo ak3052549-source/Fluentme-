@@ -50,7 +50,7 @@ export const C2U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It costs you the escape you are counting on, and it buys you control of the date.",
-                "ar": "يكلّفك المخرج الذي تعوّل عليه، ويشتري لك الضبط على التاريخ."
+                "ar": "يكلّفك المخرج الذي تعوّل عليه، ويشتري لك السيطرة على التاريخ."
             },
             {
                 "who": "B",
@@ -65,7 +65,7 @@ export const C2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "So write the consequence in, and require nothing of the second delivery.",
-                "ar": "فاكتبي النتيجة في البند، ولا تستوجبي شيئًا من التسليم الثاني."
+                "ar": "فاكتبي النتيجة في البند، ولا تطلبي شيئًا من التسليم الثاني."
             },
             {
                 "who": "A",
@@ -139,7 +139,7 @@ export const C2U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Read the second page. It sets a date for the upcoming season.",
-                "ar": "اقرأ الصفحة الثانية. فيها تاريخ للموسم القادم قريبًا."
+                "ar": "اقرأ الصفحة الثانية. فيها تاريخ للموسم القادم."
             },
             {
                 "who": "B",
@@ -238,7 +238,7 @@ export const C2U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You said subject to nothing. Say it again with the strings attached.",
-                "ar": "لم تقل «مرهونًا» بشيء. قلها مرة أخرى والشروط الملحقة معها."
+                "ar": "لم تقل «مرهونًا» بشيء. قلها مرة أخرى ومعها الشروط الملحقة."
             },
             {
                 "who": "B",
@@ -273,7 +273,7 @@ export const C2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The price may loom larger than the shares by March, and I will not sign blind.",
-                "ar": "قد يلوح السعر أكبر من الأسهم بحلول مارس، ولن أوقّع على غير بصيرة."
+                "ar": "قد يكون السعر مهدِّدًا بأن يتجاوز الأسهم بحلول مارس، ولن أوقّع على غير بصيرة."
             },
             {
                 "who": "A",
