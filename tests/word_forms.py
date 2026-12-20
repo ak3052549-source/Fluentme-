@@ -9,99 +9,56 @@ live here, once, and the callers read them.
 regular forms, or a documented irregular. It is the only implementation of that
 rule in the repository.
 """
+import os
 import re
 
 # Irregular forms that a regular -s/-ed/-ing rule cannot produce. Keyed by the
 # base form, valued with every form a card's example may legitimately use.
-IRREGULAR = {
-    'be': ['am', 'is', 'are', 'was', 'were', 'been', 'being'],
-    'become': ['became'],
-    'begin': ['began', 'begun'],
-    'break': ['broke', 'broken'],
-    'bring': ['brought'],
-    'build': ['built'],
-    'rebuild': ['rebuilt'],
-    'burn': ['burnt', 'burned'],
-    'buy': ['bought'],
-    'catch': ['caught'],
-    'choose': ['chose', 'chosen'],
-    'come': ['came'],
-    'cost': ['cost'],
-    'cut': ['cut'],
-    'deal': ['dealt'],
-    'do': ['does', 'did', 'done', 'doing'],
-    'draw': ['drew', 'drawn'],
-    'dream': ['dreamt', 'dreamed'],
-    'drink': ['drank', 'drunk'],
-    'drive': ['drove', 'driven'],
-    'eat': ['ate', 'eaten'],
-    'fall': ['fell', 'fallen'],
-    'feel': ['felt'],
-    'fight': ['fought'],
-    'find': ['found'],
-    'fly': ['flew', 'flown'],
-    'forget': ['forgot', 'forgotten'],
-    'get': ['got'],
-    'give': ['gave', 'given'],
-    'go': ['went', 'gone'],
-    'grow': ['grew', 'grown'],
-    'have': ['has', 'had', 'having'],
-    'hear': ['heard'],
-    'hit': ['hit'],
-    'hold': ['held'],
-    'hurt': ['hurt'],
-    'keep': ['kept'],
-    'creep': ['crept'],
-    'bleed': ['bled'],
-    'cling': ['clung'],
-    'know': ['knew', 'known'],
-    'lead': ['led'],
-    'leave': ['left'],
-    'let': ['let'],
-    'lie': ['lay', 'lain'],
-    'light': ['lit'],
-    'lose': ['lost'],
-    'make': ['made'],
-    'mean': ['meant'],
-    'meet': ['met'],
-    'mislead': ['misled'],
-    'misunderstand': ['misunderstood'],
-    'owe': ['owed'],
-    'pay': ['paid'],
-    'put': ['put'],
-    'repay': ['repaid'],
-    'ride': ['rode', 'ridden'],
-    'ring': ['rang', 'rung'],
-    'rise': ['rose', 'risen'],
-    'run': ['ran'],
-    'say': ['said'],
-    'see': ['saw', 'seen'],
-    'seek': ['sought'],
-    'sell': ['sold'],
-    'send': ['sent'],
-    'set': ['set'],
-    'shut': ['shut'],
-    'sing': ['sang', 'sung'],
-    'sit': ['sat'],
-    'sleep': ['slept'],
-    'speak': ['spoke', 'spoken'],
-    'spend': ['spent'],
-    'spill': ['spilt', 'spilled'],
-    'spread': ['spread'], 'shoot': ['shot'], 'lay': ['laid'],
-    'stand': ['stood'],
-    'strike': ['struck'],
-    'swim': ['swam'],
-    'take': ['took', 'taken'],
-    'teach': ['taught'],
-    'tell': ['told'],
-    'think': ['thought'],
-    'throw': ['threw', 'thrown'],
-    'understand': ['understood'],
-    'wake': ['woke', 'woken'],
-    'wear': ['wore', 'worn'],
-    'win': ['won'],
-    'write': ['wrote', 'written'],
+# The irregular forms are a file, not a table grown here one word at a time. Three
+# times a unit found a hole: -est, the doubled consonant, and bear/born. A table
+# extended by the failure that finds it makes every later unit a test case for the
+# table, and the tree never asserts what the table covers. docs/sources/irregular-verbs.tsv
+# is the whole list now, with its source and licence in its own header, and
+# tests/verb_forms_test.py names every verb headword in the bank that the list and the
+# spelling rules together cannot account for.
+IRREGULAR_FILE = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+    'docs', 'sources', 'irregular-verbs.tsv')
+
+
+def _load_irregular(path=IRREGULAR_FILE):
+    """Read the form sets: base, past, past participle, one set per row."""
+    out = {}
+    with open(path, encoding='utf-8') as fh:
+        for line in fh:
+            line = line.strip()
+            if not line or line.startswith('#'):
+                continue
+            parts = [p for p in line.split('\t') if p]
+            if len(parts) < 2:
+                continue
+            base, forms = parts[0], parts[1:]
+            out.setdefault(base, [])
+            for form in forms:
+                if form not in out[base]:
+                    out[base].append(form)
+    return out
+
+
+IRREGULAR = _load_irregular()
+
+# What no past-tense list can carry: the present forms of be and the third person of
+# have. Everything else a card may need is either in the file or produced by the
+# spelling rules below.
+PRESENT_IRREGULAR = {
+    'be': ['am', 'is', 'are', 'being'],
+    'have': ['has'],
 }
+for _base, _extra in PRESENT_IRREGULAR.items():
+    IRREGULAR.setdefault(_base, [])
+    for _form in _extra:
+        if _form not in IRREGULAR[_base]:
+            IRREGULAR[_base].append(_form)
 
 
 

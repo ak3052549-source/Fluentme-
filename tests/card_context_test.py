@@ -103,6 +103,14 @@ def synthetic():
                            ('The hottest day of the year.', 'hot')):
         assert shows_en(sentence, word), (sentence, word)
     assert not shows_en('It was the biggest of the three.', 'bigger'), 'the control failed'
+    # The irregular forms are a file now, not a table grown here one word at a time,
+    # and bear/born is the third hole a unit found in the old table. The control is
+    # the pair of forms that made it: the participle that is right, and a word that
+    # only looks like it.
+    for sentence, word in (('The prediction was borne out by the audit two years later.', 'bear out'),
+                           ('The claim was borne out by what followed.', 'bear')):
+        assert shows_en(sentence, word), (sentence, word)
+    assert not shows_en('a born leader', 'bare'), 'the control failed: born is not bare'
     print('synthetic: a card no script, box or grammar line says is caught (%s), '
           'and a card one of them says is not' % ', '.join(caught))
 

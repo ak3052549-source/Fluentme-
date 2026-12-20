@@ -1,0 +1,326 @@
+# Irregular English verb forms, as data, so the matcher's coverage is a file a
+# reader can check rather than a table grown one word at a time by failing units.
+#
+# Source: english-verbs-irregular 3.4.0, resources/irregularVerbs.json
+#   (c) 2019 Ludan Stoeckle, CC-BY-4.0. Fetched 20 December 2026 from the npm
+#   registry tarball; nothing was added, removed or reordered except that rows
+#   whose forms the spelling rules in tests/word_forms.py already produce were
+#   dropped, since they carry no information for the matcher.
+# One form-set per row: base, then the past, then the past participle, tab
+# separated. A verb with two past forms has two rows.
+# No unit may add a row here to make a card pass. A card that reads as unmet is a
+# card whose sentence is wrong, or a spelling rule that is missing, or a verb this
+# list does not carry; tests/verb_forms_test.py names which.
+arise	arose	arisen
+awake	awakened
+awake	awoke	awoken
+backslide	backslid	backslidden
+backslide	backslid
+be	was	been
+be	were	been
+bear	bore	born
+bear	bore	borne
+beat	beaten
+become	became
+begin	began	begun
+bend	bent
+bid	bidden
+bid	bade	bidden
+bind	bound
+bite	bit	bitten
+bleed	bled
+blow	blew	blown
+break	broke	broken
+breed	bred
+bring	brought
+browbeat	browbeaten
+build	built
+burn	burnt
+buy	bought
+catch	caught
+choose	chose	chosen
+cling	clung
+clothe	clad
+come	came
+creep	crept
+crossbreed	crossbred
+daydream	daydreamt
+deal	dealt
+dig	dug
+disprove	disproved	disproven
+dive	dove	dived
+do	did	done
+draw	drew	drawn
+dream	dreamt
+drink	drank	drunk
+drive	drove	driven
+dwell	dwelt
+eat	ate	eaten
+fall	fell	fallen
+feed	fed
+feel	felt
+fight	fought
+find	found
+flee	fled
+fling	flung
+fly	flew	flown
+forbid	forbade	forbidden
+forego	forewent	foregone
+foresee	foresaw	foreseen
+foretell	foretold
+forget	forgot	forgotten
+forget	forgot
+forgive	forgave	forgiven
+forsake	forsook	forsaken
+freeze	froze	frozen
+frostbite	frostbit	frostbitten
+get	got	gotten
+get	got
+give	gave	given
+go	went	gone
+grind	ground
+grow	grew	grown
+hand-feed	hand-fed
+handwrite	handwrote	handwritten
+hang	hung
+have	had
+hew	hewed	hewn
+hide	hid	hidden
+hold	held
+inbreed	inbred
+inlay	inlaid
+interbreed	interbred
+interweave	interwove	interwoven
+interwind	interwound
+jerry-build	jerry-built
+keep	kept
+kneel	knelt
+know	knew	known
+lay	laid
+lead	led
+lean	leant
+leap	leapt
+learn	learnt
+leave	left
+lend	lent
+lie	lay	lain
+light	lit
+lose	lost
+make	made
+mean	meant
+meet	met
+misdeal	misdealt
+misdo	misdid	misdone
+mislay	mislaid
+mislead	misled
+mislearn	mislearnt
+misspeak	misspoke	misspoken
+misspell	misspelt
+misspend	misspent
+mistake	mistook	mistaken
+misteach	mistaught
+misunderstand	misunderstood
+miswrite	miswrote	miswritten
+mow	mowed	mown
+outbreed	outbred
+outdo	outdid	outdone
+outdraw	outdrew	outdrawn
+outdrink	outdrank	outdrunk
+outdrive	outdrove	outdriven
+outfight	outfought
+outfly	outflew	outflown
+outgrow	outgrew	outgrown
+outleap	outleapt
+outride	outrode	outridden
+outrun	outran
+outsell	outsold
+outshine	outshone
+outshoot	outshot
+outsing	outsang	outsung
+outsit	outsat
+outsleep	outslept
+outsmell	outsmelt
+outspeak	outspoke	outspoken
+outspeed	outsped
+outspend	outspent
+outswear	outswore	outsworn
+outswim	outswam	outswum
+outthink	outthought
+outthrow	outthrew	outthrown
+outwrite	outwrote	outwritten
+overbreed	overbred
+overbuild	overbuilt
+overbuy	overbought
+overcome	overcame
+overdo	overdid	overdone
+overdraw	overdrew	overdrawn
+overdrink	overdrank	overdrunk
+overeat	overate	overeaten
+overfeed	overfed
+overhang	overhung
+overlay	overlaid
+overpay	overpaid
+override	overrode	overridden
+overrun	overran
+oversee	oversaw	overseen
+oversell	oversold
+oversew	oversewed	oversewn
+overshoot	overshot
+oversleep	overslept
+overspeak	overspoke	overspoken
+overspend	overspent
+overspill	overspilt
+overtake	overtook	overtaken
+overthink	overthought
+overthrow	overthrew	overthrown
+overwind	overwound
+overwrite	overwrote	overwritten
+partake	partook	partaken
+pay	paid
+plead	pled
+prebuild	prebuilt
+predo	predid	predone
+premake	premade
+prepay	prepaid
+presell	presold
+preshrink	preshrank	preshrunk
+prove	proved	proven
+quick-freeze	quick-froze	quick-frozen
+quit	quitted
+reawake	reawoke	reawaken
+rebind	rebound
+rebuild	rebuilt
+redeal	redealt
+redo	redid	redone
+redraw	redrew	redrawn
+regrind	reground
+regrow	regrew	regrown
+rehang	rehung
+relay	relaid
+relearn	relearnt
+relight	relit
+remake	remade
+repay	repaid
+rerun	reran
+resell	resold
+resend	resent
+resew	resewed	resewn
+retake	retook	retaken
+reteach	retaught
+retear	retore	retorn
+retell	retold
+rethink	rethought
+rewake	rewoke	rewaken
+rewear	rewore	reworn
+reweave	rewove	rewoven
+rewin	rewon
+rewind	rewound
+rewrite	rewrote	rewritten
+ride	rode	ridden
+ring	rang	rung
+rise	rose	risen
+run	ran
+saw	sawed	sawn
+say	said
+see	saw	seen
+seek	sought
+sell	sold
+send	sent
+sew	sewed	sewn
+shake	shook	shaken
+shave	shaved	shaven
+shear	sheared	shorn
+shine	shone
+shit	shat
+shoot	shot
+show	showed	shown
+shrink	shrank	shrunk
+shrink	shrunk
+sing	sang	sung
+sink	sank	sunk
+sink	sunk
+sit	sat
+slay	slew	slain
+sleep	slept
+slide	slid
+sling	slung
+slink	slunk
+smell	smelt
+sneak	snuck
+sow	sowed	sown
+speak	spoke	spoken
+speed	sped
+spell	spelt
+spend	spent
+spill	spilt
+spin	spun
+spit	spat
+spoil	spoilt
+spoon-feed	spoon-fed
+spring	sprang	sprung
+spring	sprung
+stand	stood
+steal	stole	stolen
+stick	stuck
+sting	stung
+stink	stunk
+stink	stank	stunk
+strew	strewed	strewn
+stride	strode	stridden
+strike	struck	stricken
+strike	struck
+string	strung
+strive	strove	striven
+sunburn	sunburnt
+swear	swore	sworn
+sweep	swept
+swell	swelled	swollen
+swim	swam	swum
+swing	swung
+take	took	taken
+teach	taught
+tear	tore	torn
+tell	told
+test-drive	test-drove	test-driven
+test-fly	test-flew	test-flown
+think	thought
+throw	threw	thrown
+tread	trod	trodden
+tread	trod
+typewrite	typewrote	typewritten
+unbend	unbent
+unbind	unbound
+unclothe	unclad
+underfeed	underfed
+undergo	underwent	undergone
+underlie	underlay	underlain
+undersell	undersold
+underspend	underspent
+understand	understood
+undertake	undertook	undertaken
+underwrite	underwrote	underwritten
+undo	undid	undone
+unfreeze	unfroze	unfrozen
+unhang	unhung
+unhide	unhid	unhidden
+unlearn	unlearnt
+unsew	unsewed	unsewn
+unsling	unslung
+unspin	unspun
+unstick	unstuck
+unstring	unstrung
+unweave	unwove	unwoven
+unwind	unwound
+uphold	upheld
+wake	woke	woken
+waylay	waylaid
+wear	wore	worn
+weave	wove	woven
+weep	wept
+win	won
+wind	wound
+withdraw	withdrew	withdrawn
+withhold	withheld
+withstand	withstood
+wring	wrung
+write	wrote	written
