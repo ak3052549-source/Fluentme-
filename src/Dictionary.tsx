@@ -38,6 +38,24 @@ function useEntries() {
     return entries;
 }
 
+// The family index is generated from the source's own derived and related terms, so it is its own
+// chunk: a learner who never types a word with a family should not download one.
+type Families = { FAMILIES: Record<string, string[]>; MEMBER_OF: Record<string, string[]> };
+
+function useFamilies() {
+    const [fam, setFam] = useState<Families | null>(null);
+    useEffect(() => {
+        let live = true;
+        import('./dict/families').then((m) => {
+            if (live) setFam(m as Families);
+        });
+        return () => {
+            live = false;
+        };
+    }, []);
+    return fam;
+}
+
 function useIndex(entries: DictEntry[] | null) {
     return useMemo(() => {
         const en: Row[] = [];
@@ -79,6 +97,7 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
     const [q, setQ] = useState('');
     const [about, setAbout] = useState(false);
     const entries = useEntries();
+    const families = useFamilies();
     const idx = useIndex(entries);
     const query = strip(q);
     const arabic = AR.test(q);
@@ -122,6 +141,36 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
         };
         return { exact: merge(exact).slice(0, 30), near: merge(near).slice(0, 20) };
     }, [query, pool]);
+
+    // A word's family comes from the source's derived and related lists, never from a suffix rule,
+    // and only from members that exist here as entries: a name he can tap has to lead to a meaning.
+    // A member answers with its lemma's family, so distraction shows what distract shows.
+    const family = useMemo(() => {
+        if (arabic || !families || !query) return { lemma: '', rows: [] as Row[] };
+        const direct = families.FAMILIES[query] || [];
+        const parents = (families.MEMBER_OF[query] || []).filter((p) => (families.FAMILIES[p] || []).length > 0);
+        const lemma = direct.length > 0 ? query : parents[0] || '';
+        if (!lemma) return { lemma: '', rows: [] as Row[] };
+        const members = families.FAMILIES[lemma] || [];
+        const byHead = new Map<string, Row>();
+        for (const r of idx.en) {
+            if (!byHead.has(r.key)) byHead.set(r.key, r);
+        }
+        const rows: Row[] = [];
+        for (const m of members) {
+            if (m === query) continue;
+            const r = byHead.get(m);
+            if (r) rows.push(r);
+        }
+        return { lemma, rows };
+    }, [arabic, families, query, idx]);
+
+    // A member shown in the family group is not repeated under the prefix divider: the same headword
+    // with the same meaning twice on one screen reads as a duplicate, not as two facts.
+    const nearOnly = useMemo(() => {
+        const shown = new Set(family.rows.map((r) => strip(r.e.en)));
+        return hits.near.filter((r) => !shown.has(strip(r.e.en)));
+    }, [hits.near, family.rows]);
 
     function download() {
         // The manifest is generated from the entries themselves, so it cannot drift from what the
@@ -213,10 +262,23 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                                 </div>
                             );
                         })}
-                        {hits.near.length > 0 ? (
+                        {family.rows.length > 0 ? (
                             <>
-                                <p className="fm-dictdiv">كلمات تبدأ بـ «{q.trim()}»</p>
-                                {hits.near.map((r, i) => {
+                                <p className="fm-dictdiv fm-dictdiv-fam">عائلة الكلمة «<bdi>{family.lemma}</bdi>»</p>
+                                {family.rows.map((r, i) => (
+                                    <div className="fm-dictrow fm-dictrow-fam" key={'f' + r.e.en + '|' + r.e.ar + '|' + i}>
+                                        <div className="fm-dicthead" dir="ltr">{r.e.en}</div>
+                                        <div className="fm-dictmean" dir="rtl">{r.e.ar}</div>
+                                        {r.e.sense ? <div className="fm-dictsense" dir="ltr">{r.e.sense}</div> : null}
+                                        <div className="fm-dictpos">{POS_AR[r.e.pos] || r.e.pos}</div>
+                                    </div>
+                                ))}
+                            </>
+                        ) : null}
+                        {nearOnly.length > 0 ? (
+                            <>
+                                <p className="fm-dictdiv">كلمات تبدأ بـ «{arabic ? q.trim() : q.trim().toLowerCase()}»</p>
+                                {nearOnly.map((r, i) => {
                                     const head = arabic ? r.e.ar : r.e.en;
                                     const mean = arabic ? r.e.en : r.e.ar;
                                     return (
