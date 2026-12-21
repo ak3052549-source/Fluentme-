@@ -1,0 +1,3 @@
+# Units that already shipped orphan clips when this check was written; may only shrink.
+# unit	number of orphan clips	why
+B1U7	4	pre-existing: four clips the unit's manifest does not name, found when the check was written and not yet explained

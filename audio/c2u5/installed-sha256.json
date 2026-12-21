@@ -20,20 +20,6 @@
   "slot": "carrier",
   "text": "the word is entity"
  },
- "C2U5-10-natural.mp3": {
-  "bytes": 13000,
-  "key": "5ef7a802d0f972b0975b5957817a57f6",
-  "sha256": "a533eadb12b421727cb45dfe2666ae1f19a716ebecdfac758751b333e7d2ebd9",
-  "slot": "natural",
-  "text": "stem"
- },
- "C2U5-10-slow.mp3": {
-  "bytes": 17180,
-  "key": "18fe00de97d75c92f17586f308205d5b",
-  "sha256": "073ddc931c32a282c02c38b08c35e0957bf625f9996178c978fa21fbf3b077cb",
-  "slot": "slow",
-  "text": "stem"
- },
  "C2U5-10.carrier.wav": {
   "bytes": 0,
   "key": "6a65ae83fc748433b4abedf9d158d57c",
@@ -503,40 +489,12 @@
   "slot": "carrier",
   "text": "the word is pretence"
  },
- "C2U5-31-natural.mp3": {
-  "bytes": 14672,
-  "key": "bf8c5d1fca6ff4e58fdbad636e29b7dc",
-  "sha256": "eeb0749869a79331f068ada7739187f92861a3296b8946d268c12a44b47f57f3",
-  "slot": "natural",
-  "text": "style"
- },
- "C2U5-31-slow.mp3": {
-  "bytes": 19270,
-  "key": "22b6b91519d85a7f022a497399041b4d",
-  "sha256": "8bb876979570f2633ee8068f8d4685367bdc6e82b2cbb7617d5216b841453ac2",
-  "slot": "slow",
-  "text": "style"
- },
  "C2U5-31.carrier.wav": {
   "bytes": 0,
   "key": "cdbe96518c8ae42280fe61c0906369ae",
   "sha256": "carrier",
   "slot": "carrier",
   "text": "the word is style"
- },
- "C2U5-33-natural.mp3": {
-  "bytes": 13418,
-  "key": "3bf02d804310e2dc787f44ad8368998a",
-  "sha256": "5d9b06e9363f6627373a80ff68424789157aaaa5531e6838d747ccf079e94778",
-  "slot": "natural",
-  "text": "voice"
- },
- "C2U5-33-slow.mp3": {
-  "bytes": 18016,
-  "key": "a65340ecb2a489f0d1fea9cbc857ff6b",
-  "sha256": "a45f7f989404368f608c6079e39b5ddb549ec02e69853f5453fbb9ecc644590d",
-  "slot": "slow",
-  "text": "voice"
  },
  "C2U5-33.carrier.wav": {
   "bytes": 0,
@@ -720,13 +678,6 @@
   "slot": "sentence",
   "text": "The body is one entity on paper and three offices in practice."
  },
- "C2U5S-10-sentence.mp3": {
-  "bytes": 46855,
-  "key": "f37dbf62b89ca3843da26951614bef33",
-  "sha256": "de558bda9d627396e242612342e1ea8d0aa2a314a033c0bbbcf1718b447cdb1a",
-  "slot": "sentence",
-  "text": "The difficulty stems from the fact that it has no name."
- },
  "C2U5S-11-sentence.mp3": {
   "bytes": 55214,
   "key": "8b80a35801edc5190273d489a273949f",
@@ -880,20 +831,6 @@
   "sha256": "35fb494b8891511d64ca116d53e93ee4783510128d1478b7a1097cba343b80ce",
   "slot": "sentence",
   "text": "The consultation was a pretence of asking."
- },
- "C2U5S-31-sentence.mp3": {
-  "bytes": 41004,
-  "key": "f14d1941b875e5cc355e356b615e18c8",
-  "sha256": "da9a64e9c59c3b51416df835fccd2cd70f2924572b05734abf3898835c0459aa",
-  "slot": "sentence",
-  "text": "Its style is older than the room it stands in."
- },
- "C2U5S-33-sentence.mp3": {
-  "bytes": 46437,
-  "key": "cc2fcfca72ffe7d8d33ebf078095f8d5",
-  "sha256": "c6804675c3e67efa6f15d7d1b2d4752fd4edcedac3dd960fcd47bbd65cabd090",
-  "slot": "sentence",
-  "text": "The description has a voice, and it is not the writer's."
  },
  "C2U5S-34-sentence.mp3": {
   "bytes": 38078,

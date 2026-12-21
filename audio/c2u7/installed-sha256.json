@@ -41,40 +41,12 @@
   "slot": "carrier",
   "text": "the word is construe"
  },
- "C2U7-11-natural.mp3": {
-  "bytes": 11328,
-  "key": "278d5fbfef30f8a8e8e6d4afe6793221",
-  "sha256": "720338e48163b1f393102b073e992a085285944ea766aba5572628e113cff8a1",
-  "slot": "natural",
-  "text": "wit"
- },
- "C2U7-11-slow.mp3": {
-  "bytes": 15508,
-  "key": "b28373ada55cc851115968f78b38d2fd",
-  "sha256": "a40e982bdc5592856bdfb9611d5b8fb355871b3d9289919784acda04033603a9",
-  "slot": "slow",
-  "text": "wit"
- },
  "C2U7-11.carrier.wav": {
   "bytes": 0,
   "key": "788f1f83010337c567c74b7582429296",
   "sha256": "carrier",
   "slot": "carrier",
   "text": "the word is wit"
- },
- "C2U7-12-natural.mp3": {
-  "bytes": 12164,
-  "key": "d66e9f29c653addbf43e3f49d08b0380",
-  "sha256": "a94e6886ec8fcefad9a4c1a3b244dff78322786f14049aa839206a0c9651919c",
-  "slot": "natural",
-  "text": "chill"
- },
- "C2U7-12-slow.mp3": {
-  "bytes": 16344,
-  "key": "c95808f0db3f7ffdf447264b79beb7e1",
-  "sha256": "abbd3f9e27915edb8ae4f7be03a9eb2e546529290d896d51c97b7ec022ed9431",
-  "slot": "slow",
-  "text": "chill"
  },
  "C2U7-12.carrier.wav": {
   "bytes": 0,
@@ -230,20 +202,6 @@
   "slot": "carrier",
   "text": "the word is make out"
  },
- "C2U7-2-natural.mp3": {
-  "bytes": 14254,
-  "key": "874fd0fbe0f079d79a18a11749060873",
-  "sha256": "1bd7be79fc0fcbdea4033f237235c8ba6960af65adbb5a83d2300e1ceb07c265",
-  "slot": "natural",
-  "text": "gaze"
- },
- "C2U7-2-slow.mp3": {
-  "bytes": 18852,
-  "key": "384438aa1a9e2020d1946ae3c7dfb56f",
-  "sha256": "48bc833d134e09ed25e13f85d6889868a65951876471aa026617703e143f3ad6",
-  "slot": "slow",
-  "text": "gaze"
- },
  "C2U7-2.carrier.wav": {
   "bytes": 0,
   "key": "07c53bfe4182408d9beb456b7bec05a7",
@@ -292,20 +250,6 @@
   "sha256": "carrier",
   "slot": "carrier",
   "text": "the word is call up"
- },
- "C2U7-22-natural.mp3": {
-  "bytes": 12164,
-  "key": "1f16eaf66f2ff6023f67783b1671640b",
-  "sha256": "61164151a6809c0f4b259a9c41132cf3ffdfef95d869b83f24861a399d9b7eaf",
-  "slot": "natural",
-  "text": "dawn"
- },
- "C2U7-22-slow.mp3": {
-  "bytes": 15926,
-  "key": "64b1fcf4ae0da348c2b2808f1cbcd4b9",
-  "sha256": "26227b55811f9e1981cadf3bc1f2235634f9804c518225902ba4e0dccb9db59c",
-  "slot": "slow",
-  "text": "dawn"
  },
  "C2U7-22.carrier.wav": {
   "bytes": 0,
@@ -377,20 +321,6 @@
   "slot": "carrier",
   "text": "the word is paucity"
  },
- "C2U7-26-natural.mp3": {
-  "bytes": 11328,
-  "key": "6fc9b95faf49808ca046e378867c4954",
-  "sha256": "a25ceccb25973f341972b4967f330b4ccae38d4908c67d916d499a3349a3727a",
-  "slot": "natural",
-  "text": "rear"
- },
- "C2U7-26-slow.mp3": {
-  "bytes": 15926,
-  "key": "6a9d7dd7bfb68af5d7fdeed4f929b1cf",
-  "sha256": "c5fffad8a85543c3734f04de9d5e6ab84c773ae7434a48b44eec65220e105a19",
-  "slot": "slow",
-  "text": "rear"
- },
  "C2U7-26.carrier.wav": {
   "bytes": 0,
   "key": "416f37b490d280fa43cb0f0f55897c7a",
@@ -439,20 +369,6 @@
   "sha256": "carrier",
   "slot": "carrier",
   "text": "the word is obfuscate"
- },
- "C2U7-29-natural.mp3": {
-  "bytes": 14254,
-  "key": "1196bc52db126964bd3432e13e43285c",
-  "sha256": "28fad329eb0148a47a05f491265dadce54dc74b7c7978e03be61c442afbe639c",
-  "slot": "natural",
-  "text": "vocal"
- },
- "C2U7-29-slow.mp3": {
-  "bytes": 16344,
-  "key": "9bb111f8438d0c84bce230ad4a8b7cc8",
-  "sha256": "487c620b1411545658bea540864262b389a90457c557de81b7cd54d3966f92d7",
-  "slot": "slow",
-  "text": "vocal"
  },
  "C2U7-29.carrier.wav": {
   "bytes": 0,
@@ -748,20 +664,6 @@
   "slot": "sentence",
   "text": "Read alone the clause is harmless; read with the schedule it can be construed as a refusal."
  },
- "C2U7S-11-sentence.mp3": {
-  "bytes": 36406,
-  "key": "ba824fb66e2ca4b985e96ac6340f3b80",
-  "sha256": "aa9373f6a653da980c639b8ff3c193dcbc3e2bafb6dfe9fea85f43a060f4430d",
-  "slot": "sentence",
-  "text": "Her wit came back before her memory did."
- },
- "C2U7S-12-sentence.mp3": {
-  "bytes": 42257,
-  "key": "8de5622e61776d7998f9855e75275070",
-  "sha256": "4371a05a18b35be566028a2323e8074ad512277ff8fe7ee0fda69cfcce2a9af4",
-  "slot": "sentence",
-  "text": "The chill came back when she described the corridor."
- },
  "C2U7S-13-sentence.mp3": {
   "bytes": 63991,
   "key": "53afd45ab1cea3d267dbc73f79246595",
@@ -811,13 +713,6 @@
   "slot": "sentence",
   "text": "She could make out a shape at the far end of the corridor."
  },
- "C2U7S-2-sentence.mp3": {
-  "bytes": 42257,
-  "key": "e79fafab4a60dcc6a11f45057abf8382",
-  "sha256": "088bd66f7e55e3e7ee4c31646f691437d1fb932234cfd5656b1e4e14164a29d4",
-  "slot": "sentence",
-  "text": "His gaze stayed on the door and not on the man."
- },
  "C2U7S-20-sentence.mp3": {
   "bytes": 40586,
   "key": "81502a07582cdf4ea92106243153db3e",
@@ -831,13 +726,6 @@
   "sha256": "69bb3c3b57b5e199c6bcaec43bb8a193ec4fdbf7f3e39e5e8c56116f0cb7b4db",
   "slot": "sentence",
   "text": "He could not call up the face, only the coat."
- },
- "C2U7S-22-sentence.mp3": {
-  "bytes": 45601,
-  "key": "7e329a53427eeed220aa992d4519f39c",
-  "sha256": "61a4d999eb46332469f74a46f7201cca5b488055bb4a5c463976f9a7f3ce1c6a",
-  "slot": "sentence",
-  "text": "By dawn the two of them had stopped agreeing about the coat."
  },
  "C2U7S-23-sentence.mp3": {
   "bytes": 53124,
@@ -860,13 +748,6 @@
   "slot": "sentence",
   "text": "The paucity of minutes is itself a finding."
  },
- "C2U7S-26-sentence.mp3": {
-  "bytes": 34734,
-  "key": "591f8f6b625216ae5768a41cab16888a",
-  "sha256": "10b2451331bf8ae1b856f06aa2ee2299996e06a55e37c31dcb9fb59e7141fed0",
-  "slot": "sentence",
-  "text": "He came in through the rear of the building."
- },
  "C2U7S-27-sentence.mp3": {
   "bytes": 50199,
   "key": "42e6c55a27d8c506ad2396cdbba2de43",
@@ -880,13 +761,6 @@
   "sha256": "146678d2beb612a884a0f8e867a14e0e398da2d8c1c8b4309f512069f5ac7d8c",
   "slot": "sentence",
   "text": "The appendix does not hide the payment; it obfuscates it across forty pages."
- },
- "C2U7S-29-sentence.mp3": {
-  "bytes": 45183,
-  "key": "0a5336e459b3ca0ceebb38700714a95c",
-  "sha256": "1e3d08e9b62dd4a9f12dd3511fdc3d95c83c673fe819c6ee0fa6a7c19dfce852",
-  "slot": "sentence",
-  "text": "She was vocal about the detail that did not fit."
  },
  "C2U7S-3-sentence.mp3": {
   "bytes": 56050,
