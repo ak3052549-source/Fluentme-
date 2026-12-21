@@ -201,6 +201,17 @@ def main():
             kept.append(r)
         return kept, dropped
 
+    # A headword is a word or a term, not a definition. The source files whole glosses in the same
+    # field - "adjust, to put into a more proper state" - and a row like that is not a word he can
+    # look up, it is a sentence that happens to sit where a word should.
+    def a_headword(g):
+        return not re.search(r'[,;:()\[\]/]', g) and len(g.split()) <= 4
+
+    before = len(raw) + len(course)
+    raw = [r for r in raw if a_headword(r['en'])]
+    course = [r for r in course if a_headword(r['en'])]
+    print('dropped headwords that read as definitions: %d' % (before - len(raw) - len(course)))
+
     raw, drop_en = contradicting(raw, 'en')
     ar, drop_ar = contradicting(ar, 'ar')
     print('dropped contradicting bank rows: english-headword %d, arabic-headword %d' % (len(drop_en), len(drop_ar)))

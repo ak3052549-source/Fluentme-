@@ -78,6 +78,11 @@ function useIndex(entries: DictEntry[] | null) {
         const ar: Row[] = [];
         const heads = new Set<string>();
         for (const e of entries || []) {
+            // An English lookup reads rows whose "en" is an English headword. In the Arabic-entry
+            // layer "en" is a gloss - the English meaning of an Arabic word - so indexing it as a
+            // headword put sentences like "the state of being distracted" in front of him as words.
+            const englishRow = e.src === 'course' || e.src === 'FluentMe content' || e.src === 'en.wiktionary';
+            if (!englishRow) continue;
             heads.add(strip(e.en));
             en.push({ e, key: strip(e.en) });
             // An Arabic lookup answers from the course and from the Arabic entry's own gloss. A
