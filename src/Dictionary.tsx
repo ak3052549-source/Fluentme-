@@ -15,7 +15,9 @@ import { Icon } from './icons';
 const AR = /[\u0600-\u06FF]/;
 // Harakat and tatweel are stripped for matching only: a learner typing بلا حركات has to find the
 // voweled headword, and the headword itself is shown exactly as the source wrote it.
-const strip = (s: string) => s.replace(/[\u064B-\u0652\u0670\u0640]/g, '').toLowerCase().trim();
+// Harakat and tatweel are stripped for matching, the shadda is not: كتاب and كُتَّاب are different
+// words and must not collide, while كتاب typed without vowels must still find كِتَاب.
+const strip = (s: string) => s.replace(/[\u064B-\u0650\u0652\u0670\u0640]/g, '').toLowerCase().trim();
 
 type Row = { e: DictEntry; key: string };
 
@@ -42,13 +44,16 @@ function useIndex(entries: DictEntry[] | null) {
         const ar: Row[] = [];
         for (const e of entries || []) {
             en.push({ e, key: strip(e.en) });
-            ar.push({ e, key: strip(e.ar) });
+            // An Arabic lookup answers from the course and from the Arabic entry's own gloss. A
+            // translation row taken from the English side is a meaning of the English word, not of
+            // the Arabic one - it is how كتاب came to answer "application".
+            if (e.src === 'course' || e.src.indexOf('Arabic entry') >= 0) ar.push({ e, key: strip(e.ar) });
         }
         // An Arabic lookup answers from the layers in a different order from an English one: the
         // course first, then the Arabic entry's own gloss, and only then a translation row taken
         // from the English side, which is where "بيت" would otherwise answer "home" before the
         // Arabic entry's own "house, building" is reached.
-        const rank = (src: string) => (src === 'course' ? 0 : src.indexOf('Arabic entry') >= 0 ? 1 : src.indexOf('gloss-derived') >= 0 ? 3 : 2);
+        const rank = (src: string) => (src === 'course' ? 0 : 1);
         ar.sort((a, b) => rank(a.e.src) - rank(b.e.src));
         return { en, ar };
     }, [entries]);
@@ -80,32 +85,42 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
     const pool = arabic ? idx.ar : idx.en;
 
     const hits = useMemo(() => {
-        if (query.length < 1) return [];
-        // The word itself before the words that merely contain it: typing "run" has to answer run,
-        // not run past and runoff, and typing "school" has to answer school before schoolchild.
+        if (query.length < 1) return { exact: [] as Row[], near: [] as Row[] };
         const exact: Row[] = [];
-        const starts: Row[] = [];
-        const inside: Row[] = [];
-        for (const r of pool) {
-            if (r.key === query) exact.push(r);
-            else if (r.key.startsWith(query)) starts.push(r);
-            else if (query.length > 1 && r.key.indexOf(query) > 0) inside.push(r);
-            if (exact.length + starts.length >= 80) break;
-        }
-        // The same word arrives more than once: voweled and unvoweled from the same entry, and the
-        // same pair from two layers. A learner wants one row per meaning, not the source's spelling
-        // variants of it, so rows are collapsed on the stripped Arabic plus the stripped English and
-        // the first one keeps its place.
+        const near: Row[] = [];
         const seen = new Set<string>();
-        const out: Row[] = [];
-        for (const r of exact.concat(starts, inside)) {
+        const push = (list: Row[], r: Row) => {
             const k = strip(r.e.ar) + '|' + strip(r.e.en);
-            if (seen.has(k)) continue;
+            if (seen.has(k)) return;
             seen.add(k);
-            out.push(r);
-            if (out.length >= 30) break;
+            list.push(r);
+        };
+        for (const r of pool) {
+            if (r.key === query) {
+                push(exact, r);
+            } else if (r.key.startsWith(query)) {
+                push(near, r);
+            }
+            if (exact.length >= 30 && near.length >= 20) break;
         }
-        return out;
+        // One row per meaning: the same headword with the same English sense twice - تلميذ and
+        // تلميذة, or a voweled and an unvoweled spelling - is one row carrying both forms, because
+        // two rows that differ only in gender look to a learner like a duplicate, not a distinction.
+        const merge = (list: Row[]): Row[] => {
+            const order: string[] = [];
+            const byKey: Record<string, { e: DictEntry; forms: string[] }> = {};
+            for (const r of list) {
+                const k = strip(r.e.en) + '|' + strip(r.e.sense);
+                if (!byKey[k]) {
+                    byKey[k] = { e: r.e, forms: [r.e.ar] };
+                    order.push(k);
+                } else if (byKey[k].forms.indexOf(r.e.ar) < 0) {
+                    byKey[k].forms.push(r.e.ar);
+                }
+            }
+            return order.map((k) => ({ e: { ...byKey[k].e, ar: byKey[k].forms.join(' / ') }, key: k }));
+        };
+        return { exact: merge(exact).slice(0, 30), near: merge(near).slice(0, 20) };
     }, [query, pool]);
 
     function download() {
@@ -182,11 +197,11 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                     <p className="fm-dim fm-small fm-dicthint">جارٍ تحميل القاموس…</p>
                 ) : query.length === 0 ? (
                     <p className="fm-dim fm-small fm-dicthint">اكتب كلمة واحدة. الإنجليزية تجد العربية، والعربية تجد الإنجليزية.</p>
-                ) : hits.length === 0 ? (
+                ) : hits.exact.length === 0 && hits.near.length === 0 ? (
                     <p className="fm-dim fm-small fm-dicthint">لا توجد نتائج لهذه الكلمة في القاموس بعد.</p>
                 ) : (
                     <div className="fm-dictlist">
-                        {hits.map((r, i) => {
+                        {hits.exact.map((r, i) => {
                             const head = arabic ? r.e.ar : r.e.en;
                             const mean = arabic ? r.e.en : r.e.ar;
                             return (
@@ -198,6 +213,23 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                                 </div>
                             );
                         })}
+                        {hits.near.length > 0 ? (
+                            <>
+                                <p className="fm-dictdiv">كلمات تبدأ بـ «{q.trim()}»</p>
+                                {hits.near.map((r, i) => {
+                                    const head = arabic ? r.e.ar : r.e.en;
+                                    const mean = arabic ? r.e.en : r.e.ar;
+                                    return (
+                                        <div className="fm-dictrow fm-dictrow-near" key={'n' + r.e.en + '|' + r.e.ar + '|' + i}>
+                                            <div className="fm-dicthead" dir={arabic ? 'rtl' : 'ltr'}>{head}</div>
+                                            <div className="fm-dictmean" dir={arabic ? 'ltr' : 'rtl'}>{mean}</div>
+                                            {!arabic && r.e.sense ? <div className="fm-dictsense" dir="ltr">{r.e.sense}</div> : null}
+                                            <div className="fm-dictpos">{POS_AR[r.e.pos] || r.e.pos}</div>
+                                        </div>
+                                    );
+                                })}
+                            </>
+                        ) : null}
                     </div>
                 )}
                 <button type="button" className="fm-dictabout" onClick={() => setAbout(true)}>

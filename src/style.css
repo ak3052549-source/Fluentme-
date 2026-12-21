@@ -882,3 +882,6 @@ html[data-theme="dark"] .fm-dictabout { background: #141D33; color: #A9B6CE; }
 html[data-theme="dark"] .fm-credits { color: #A9B6CE; }
 .fm-dictsense { font-size: 12px; margin-top: 5px; color: var(--dim2, #64748B); }
 html[data-theme="dark"] .fm-dictsense { color: #8794AE; }
+.fm-dictdiv { margin: 16px 4px 6px; font-size: 12px; font-weight: 700; color: var(--dim2, #64748B); }
+.fm-dictrow-near { opacity: .92; }
+html[data-theme="dark"] .fm-dictdiv { color: #8794AE; }

@@ -22,6 +22,14 @@ LAT = re.compile(r'^[A-Za-z][A-Za-z\'\- ]*$')
 FORM_OF = re.compile(r'^(plural of|singular of|verbal noun of|feminine of|masculine of|alternative (form|spelling) of|obsolete (form|spelling) of|archaic (form|spelling) of|misspelling of|eye dialect of|nonstandard (form|spelling) of|diminutive of|augmentative of|active participle of|passive participle of|inflection of|form of|clipping of|abbreviation of|acronym of|initialism of|short for|ellipsis of|synonym of|compare |see )', re.I)
 WIKT_URL = 'https://en.wiktionary.org/wiki/'
 
+def strip_ar(x):
+    # Harakat and tatweel go, the shadda stays: كتاب and كُتَّاب are different words.
+    return re.sub(r'[\u064B-\u0650\u0652\u0670\u0640]', '', x).strip()
+
+def strip_en(x):
+    x = x.strip().lower()
+    return x[3:] if x.startswith('to ') else x
+
 def course_bank():
     rows = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'src/data/*.ts'))):
@@ -149,6 +157,43 @@ def main():
     raw = raw_wiktionary(os.path.join(SRC, 'en_ar_all.jsonl'))
     ar = arabic_extract(os.path.join(SRC, 'ar_en.jsonl'))
     inv = gloss_inversion(ar)
+    # A source row that contradicts the bank is not shown at all. If the course already gives a
+    # headword a meaning, he wrote that meaning and has read it; a row beside it saying school also
+    # means "office" is not a second sense, it is a fault, and demoting it would still show it.
+    bank_en = {}
+    bank_ar = {}
+    for r in course:
+        bank_en[r['en'].strip().lower()] = strip_ar(r['ar'])
+        bank_ar[strip_ar(r['ar'])] = r['en'].strip().lower()
+
+    def first_term(g):
+        return strip_en(g.split(',')[0].strip())
+
+    def contradicting(rows, kind):
+        kept = []
+        dropped = []
+        for r in rows:
+            if kind == 'en':
+                b = bank_en.get(r['en'].strip().lower())
+                if b is not None and strip_ar(r['ar']) != b:
+                    dropped.append(r)
+                    continue
+            else:
+                b = bank_ar.get(strip_ar(r['ar']))
+                if b is not None and first_term(r['en']) != b:
+                    dropped.append(r)
+                    continue
+            kept.append(r)
+        return kept, dropped
+
+    raw, drop_en = contradicting(raw, 'en')
+    ar, drop_ar = contradicting(ar, 'ar')
+    print('dropped contradicting bank rows: english-headword %d, arabic-headword %d' % (len(drop_en), len(drop_ar)))
+    for r in drop_en[:5]:
+        print('  en drop:', r['en'], '->', r['ar'], '(bank says', bank_en.get(r['en'].strip().lower()), ')')
+    for r in drop_ar[:5]:
+        print('  ar drop:', r['ar'], '->', r['en'][:40], '(bank says', bank_ar.get(strip_ar(r['ar'])), ')')
+
     layers = [('course', course), ('wiktionary', raw), ('arabic', ar), ('gloss', inv)]
     ordered = []
     for name, rows in layers:
