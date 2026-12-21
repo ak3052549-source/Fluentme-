@@ -44,6 +44,12 @@ function useIndex(entries: DictEntry[] | null) {
             en.push({ e, key: strip(e.en) });
             ar.push({ e, key: strip(e.ar) });
         }
+        // An Arabic lookup answers from the layers in a different order from an English one: the
+        // course first, then the Arabic entry's own gloss, and only then a translation row taken
+        // from the English side, which is where "بيت" would otherwise answer "home" before the
+        // Arabic entry's own "house, building" is reached.
+        const rank = (src: string) => (src === 'course' ? 0 : src.indexOf('Arabic entry') >= 0 ? 1 : src.indexOf('gloss-derived') >= 0 ? 3 : 2);
+        ar.sort((a, b) => rank(a.e.src) - rank(b.e.src));
         return { en, ar };
     }, [entries]);
 }
@@ -75,14 +81,31 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
 
     const hits = useMemo(() => {
         if (query.length < 1) return [];
+        // The word itself before the words that merely contain it: typing "run" has to answer run,
+        // not run past and runoff, and typing "school" has to answer school before schoolchild.
+        const exact: Row[] = [];
         const starts: Row[] = [];
         const inside: Row[] = [];
         for (const r of pool) {
-            if (r.key.startsWith(query)) starts.push(r);
+            if (r.key === query) exact.push(r);
+            else if (r.key.startsWith(query)) starts.push(r);
             else if (query.length > 1 && r.key.indexOf(query) > 0) inside.push(r);
-            if (starts.length >= 60) break;
+            if (exact.length + starts.length >= 80) break;
         }
-        return starts.concat(inside).slice(0, 40);
+        // The same word arrives more than once: voweled and unvoweled from the same entry, and the
+        // same pair from two layers. A learner wants one row per meaning, not the source's spelling
+        // variants of it, so rows are collapsed on the stripped Arabic plus the stripped English and
+        // the first one keeps its place.
+        const seen = new Set<string>();
+        const out: Row[] = [];
+        for (const r of exact.concat(starts, inside)) {
+            const k = strip(r.e.ar) + '|' + strip(r.e.en);
+            if (seen.has(k)) continue;
+            seen.add(k);
+            out.push(r);
+            if (out.length >= 30) break;
+        }
+        return out;
     }, [query, pool]);
 
     function download() {

@@ -77,7 +77,8 @@ def raw_wiktionary(path):
             }
     return list(best.values())
 
-POS_RANK = {'noun': 0, 'adj': 1, 'verb': 2, 'adv': 3, 'pron': 4, 'prep': 5, 'conj': 6, 'phrase': 7}
+BANK_EN = set()
+POS_RANK = {'noun': 0, 'verb': 1, 'adj': 2, 'adv': 3, 'pron': 4, 'prep': 5, 'conj': 6, 'phrase': 7}
 
 def arabic_extract(path):
     rows = []
@@ -88,8 +89,15 @@ def arabic_extract(path):
             continue
         if FORM_OF.match((r.get('en') or '').strip()):
             continue
+        gloss = r['en'].strip()
+        was_verb_gloss = gloss.lower().startswith('to ')
+        if r.get('pos') == 'verb' and gloss.lower().startswith('to '):
+            # Wiktionary writes verb glosses with the infinitive marker. A meaning list shows the
+            # meaning, so "to work, to perform" is stored as "work, to perform".
+            gloss = gloss[3:]
         rows.append({
-            'en': r['en'], 'ar': r['ar'], 'pos': r.get('pos', ''), 'sense': '',
+            'en': gloss, 'ar': r['ar'], 'pos': r.get('pos', ''), 'sense': '',
+            '_verb': was_verb_gloss,
             'src': 'en.wiktionary (Arabic entry)', 'url': r.get('src_url', ''),
             'lic': 'CC BY-SA 4.0', 'mod': 'gloss shortened to the first definition',
         })
@@ -106,8 +114,14 @@ def arabic_extract(path):
     out = []
     for a in order:
         def rank(r):
+            # Where the course bank already has a view, it wins: a gloss whose first term is a word
+            # the bank teaches leads. Then part-of-speech agreement - a verb headword answers a verb
+            # gloss, a noun headword a noun gloss - and only then the source's own order.
             first = r['en'].split(',')[0].strip()
-            return (POS_RANK.get(r.get('pos', ''), 9), len(first.split()), len(first))
+            head = 'verb' if r.get('pos') == 'verb' else 'noun'
+            gloss = 'verb' if (r.get('_verb') or first.lower().startswith('to ')) else 'noun'
+            in_bank = 0 if first.lower() in BANK_EN else 1
+            return (in_bank, 0 if head == gloss else 1, POS_RANK.get(r.get('pos', ''), 9), len(first.split()), len(first))
         out.extend(sorted(groups[a], key=rank))
     return out
 
@@ -131,13 +145,18 @@ def gloss_inversion(arabic_rows):
 
 def main():
     course = course_bank()
+    BANK_EN.update(r['en'].strip().lower() for r in course)
     raw = raw_wiktionary(os.path.join(SRC, 'en_ar_all.jsonl'))
     ar = arabic_extract(os.path.join(SRC, 'ar_en.jsonl'))
     inv = gloss_inversion(ar)
-    seen = set()
     layers = [('course', course), ('wiktionary', raw), ('arabic', ar), ('gloss', inv)]
     ordered = []
     for name, rows in layers:
+        # Deduplicated inside a layer, not across layers. The same pair can arrive from the English
+        # side and from the Arabic side, and each lookup wants its own copy: an Arabic lookup reads
+        # the layers in a different order and would otherwise lose the Arabic entry's own row to the
+        # English translation of the same pair.
+        seen = set()
         kept = 0
         for r in rows:
             k = (r['en'].lower(), r['ar'])
