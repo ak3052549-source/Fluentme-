@@ -3,71 +3,71 @@ export const C2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was agreed before anyone had costed the work.",
+        "prompt": "The landlord gave a written ___ to fix the boiler before winter.",
         "options": [
-            "sum",
-            "gain",
-            "chance",
-            "vice"
-        ],
-        "answer": 0,
-        "why": "The sum is a quantity of money named as one figure."
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The clause takes away the ___ to walk away.",
-        "options": [
-            "liberty",
-            "pressure",
+            "undertaking",
+            "tactic",
             "terrain",
             "swing"
         ],
         "answer": 0,
-        "why": "Liberty is the room to act without asking, which a term can take away."
+        "why": "An undertaking is a promise one side takes on, which binds it whatever the outcome; the landlord is held to it."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "They chose the ___ loss and said so in the minutes.",
+        "prompt": "Paying late means ___ of the discount, and the bill says so.",
         "options": [
-            "lesser",
+            "forfeiture",
+            "restitution",
+            "rectification",
+            "acquiescence"
+        ],
+        "answer": 0,
+        "why": "Forfeiture is the loss of a right because a condition attached to it was not met."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ is on them to show the work was done, and they have no photographs.",
+        "options": [
+            "onus",
+            "proviso",
+            "recourse",
+            "termination"
+        ],
+        "answer": 0,
+        "why": "The onus is the burden of showing something, and it falls on one side rather than the other."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The clause is ___: it binds and it hides.",
+        "options": [
+            "dual",
             "wholly",
-            "prospective",
-            "tactical"
+            "dilatory",
+            "prospective"
         ],
         "answer": 0,
-        "why": "The lesser of two bad things is named in order to be chosen."
+        "why": "The card is C2U4-22, from this unit: dual means having two purposes at once."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ of the plan is the caution that makes it safe.",
+        "prompt": "Their ___ of the agreement came in an email, three lines long.",
         "options": [
-            "vice",
-            "gain",
-            "midst",
-            "sum"
+            "repudiation",
+            "restitution",
+            "undertaking",
+            "proviso"
         ],
         "answer": 0,
-        "why": "A vice here is the fault that comes with a strength, named as its pair."
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "One clause was the ___, and it was ours to give.",
-        "options": [
-            "swing",
-            "tactic",
-            "terrain",
-            "partner"
-        ],
-        "answer": 0,
-        "why": "The swing is the term that moves the whole decision one way."
+        "why": "A repudiation is a refusal to be bound, which the other side may treat as ending the agreement."
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "prompt": null,
         "options": [
             "one side wanted the figure, the other the deadline.",
             "one side wanted the figure, the other wanted the deadline was.",
@@ -75,11 +75,11 @@ export const C2U4_EXAM = [
             "one side wanted the figure, the other the deadline did wanted."
         ],
         "answer": 0,
-        "why": "In a coordinated pair the second verb is left out when it is the same verb, and the object stands in its place."
+        "why": "A gapped clause leaves out the repeated verb and keeps its object."
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "prompt": null,
         "options": [
             "with the price fixed, the only question the date.",
             "with the price fixed, the only question was the date was.",
@@ -87,11 +87,11 @@ export const C2U4_EXAM = [
             "with the price fixed, the only question is being the date."
         ],
         "answer": 0,
-        "why": "A verbless clause completes the sentence, and adding a second verb makes it ungrammatical."
+        "why": "The verbless clause takes the subject and complement and no verb."
     },
     {
         "kind": "grammar",
-        "q": "Which sentence is correct?",
+        "prompt": null,
         "options": [
             "they took the cheaper option, and we the shorter term.",
             "they took the cheaper option, and we the shorter term took.",
@@ -99,11 +99,11 @@ export const C2U4_EXAM = [
             "they took the cheaper option, and the shorter term we."
         ],
         "answer": 0,
-        "why": "The omitted verb follows the subject that replaces it, and the object keeps its place after that subject."
+        "why": "The second clause gaps the verb and keeps the object."
     },
     {
         "kind": "pattern",
-        "q": "Which sentence uses at the expense of correctly?",
+        "prompt": null,
         "options": [
             "they kept the date at the expense of the price.",
             "they kept the date at the expense of they lost the price.",
@@ -111,12 +111,11 @@ export const C2U4_EXAM = [
             "they kept the date at expense of the price."
         ],
         "answer": 0,
-        "why": "At the expense of takes a noun and names what the gain cost.",
-        "target": "at the expense of"
+        "why": "At the expense of takes a noun phrase, never a clause."
     },
     {
         "kind": "pattern",
-        "q": "Which sentence uses in return for correctly?",
+        "prompt": null,
         "options": [
             "they accepted the condition in return for a week.",
             "they accepted the condition in return for they got a week.",
@@ -124,46 +123,45 @@ export const C2U4_EXAM = [
             "they accepted the condition in return to a week."
         ],
         "answer": 0,
-        "why": "In return for takes a noun and names what was given for what was taken.",
-        "target": "in return for"
+        "why": "In return for takes a noun phrase naming what was given."
     },
     {
         "kind": "listen",
-        "listenIndex": 1,
-        "prompt": "In Listening 1, which option has no risk in it?",
+        "prompt": "In Listening 1, what does the landlord want before the work starts?",
         "options": [
-            "The third.",
-            "The first.",
-            "The second.",
-            "None of them."
+            "The deposit.",
+            "The rent.",
+            "A signature.",
+            "A receipt."
         ],
         "answer": 0,
-        "why": "\"The third is immense in cost and it has no risk in it.\""
+        "why": "The landlord wants the deposit before the work starts, which is not what was agreed.",
+        "listenIndex": 0
     },
     {
         "kind": "listen",
-        "listenIndex": 2,
-        "prompt": "In Listening 2, what does she call the so-called concession?",
+        "prompt": "In Listening 2, what does the agreement say about ending it?",
         "options": [
-            "No concession at all.",
-            "A generous offer.",
-            "A tactical retreat.",
-            "The bottom line."
+            "Thirty days' notice.",
+            "No notice at all.",
+            "A year's notice.",
+            "Only the builder may end it."
         ],
         "answer": 0,
-        "why": "\"Then it is no concession, and the trade off is not one.\""
+        "why": "The termination clause gives either side thirty days and needs no reason.",
+        "listenIndex": 1
     },
     {
         "kind": "listen",
-        "listenIndex": 3,
-        "prompt": "In Listening 3, what should he offer them with the week?",
+        "prompt": "In Listening 3, what does the subscriber ask for in the letter?",
         "options": [
-            "No strings attached.",
-            "A shorter term.",
-            "A higher figure.",
-            "A written guarantee."
+            "The call record.",
+            "A new router.",
+            "A discount.",
+            "A written apology."
         ],
         "answer": 0,
-        "why": "\"Do that, and offer them the week with no strings attached.\""
+        "why": "The subscriber asks for the call record in the same letter, with no strings attached.",
+        "listenIndex": 2
     }
 ];

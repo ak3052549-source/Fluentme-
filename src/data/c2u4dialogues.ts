@@ -2,328 +2,328 @@
 export const C2U4_DIALOGUES = [
     {
         "id": "D327",
-        "title_ar": "ثلاثة خيارات كلها أسوأ من الذي قبله",
-        "title_en": "Three options, each worse than the last",
-        "scene_ar": "مديرة ومورّد يسعّران الخيارات نفسها أمام بعضهما.",
+        "title_ar": "الشقة والسخّان",
+        "title_en": "The flat and the boiler",
+        "scene_ar": "مستأجرة وصديق يقرأان عرض المالك بندًا بندًا.",
         "book_ref": "c2 p4 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "Sit down, and tell me what the three options really cost.",
-                "ar": "اجلس، وقُل لي كم تكلّف الخيارات الثلاثة فعلًا."
+                "en": "The flat is fine and the acquisition was a fair price. What I need is the landlord's undertaking about the boiler.",
+                "ar": "الشقة جيدة والاستحواذ كان بسعر عادل. ما أحتاجه هو عهد المالك الملزم بشأن السخّان."
             },
             {
                 "who": "B",
-                "en": "The first is cheapest and it takes a year longer.",
-                "ar": "الأول أرخص ويمتد سنة أطول."
+                "en": "He gave it in writing, and the proviso is that the work waits until October.",
+                "ar": "أعطاه كتابةً، والشرط التحفّظي أن العمل ينتظر إلى تشرين الأول."
             },
             {
                 "who": "A",
-                "en": "Then price the year, or the comparison is worthless.",
-                "ar": "فقوّم السنة إذن، وإلا فالمقارنة بلا قيمة."
+                "en": "October is when it gets cold. Ask for September and offer to pay half.",
+                "ar": "تشرين الأول هو حين يبرد الجو. اطلب أيلول واعرض دفع النصف."
             },
             {
                 "who": "B",
-                "en": "The second costs the sum we agreed and buys nothing new.",
-                "ar": "الثاني يكلّف المبلغ الإجمالي الذي اتفقنا عليه ولا يشتري شيئًا جديدًا."
+                "en": "He will say the change is bilateral, so we both sign it.",
+                "ar": "سيقول إن التغيير ثنائي الأطراف، فنوقّعه نحن الاثنين."
             },
             {
                 "who": "A",
-                "en": "Say what it buys, even if the answer is nothing.",
-                "ar": "قُل ما يشتريه، ولو كان الجواب لا شيء."
+                "en": "Then sign it, and put the date in the same sentence as the boiler.",
+                "ar": "إذن وقّعه، وضع التاريخ في الجملة نفسها مع السخّان."
             },
             {
                 "who": "B",
-                "en": "It buys the date. That is the whole gain and it is small.",
-                "ar": "يشتري التاريخ. هذا هو المكسب كله وهو صغير."
+                "en": "His reply was dilatory: he asked for a meeting instead of answering.",
+                "ar": "كان ردّه مماطلًا: طلب اجتماعًا بدل أن يجيب."
             },
             {
                 "who": "A",
-                "en": "And the third?",
-                "ar": "والثالث؟"
+                "en": "A meeting is an answer if it has a date in it.",
+                "ar": "الاجتماع جواب إن كان فيه تاريخ."
             },
             {
                 "who": "B",
-                "en": "The third is immense in cost and it has no risk in it.",
-                "ar": "الثالث بالغ الضخامة في الكلفة وليس فيه مخاطرة."
+                "en": "He also wants the deposit before the work starts, and that is the swing: without it the flat is not worth the rent.",
+                "ar": "يريد أيضًا العربون قبل بدء العمل، وهذا هو ترجيح الكفة: دونه لا تساوي الشقة أجرتها."
             },
             {
                 "who": "A",
-                "en": "You are pricing risk as if it were a gift.",
-                "ar": "أنت تسعّر المخاطرة كأنها هدية."
+                "en": "Then the terrain is familiar: the onus is on him to show why the term changed.",
+                "ar": "إذن الأرض نفسها: التبعة عليه في بيان سبب تغيّر البند."
             },
             {
                 "who": "B",
-                "en": "I am pricing what I can measure. Correct me.",
-                "ar": "أسعّر ما أستطيع قياسه. صحّح لي."
+                "en": "I will write that in one line and send it tonight.",
+                "ar": "سأكتب ذلك في سطر واحد وأرسله الليلة."
             },
             {
                 "who": "A",
-                "en": "The third takes the liberty to walk away, and that is a cost.",
-                "ar": "الثالث ينزع الحرية في التصرف بالانسحاب، وهذه كلفة."
+                "en": "Keep it short. A long letter reads as a tactic, and this is not one.",
+                "ar": "اجعله قصيرًا. الخطاب الطويل يُقرأ تكتيكًا، وهذا ليس تكتيكًا."
             },
             {
                 "who": "B",
-                "en": "Then the pressure of the date is what makes it look safe.",
-                "ar": "إذن الضغط من التاريخ هو ما يجعله يبدو آمنًا."
+                "en": "If he refuses the September date, what is my recourse?",
+                "ar": "إن رفض تاريخ أيلول، فما سبيل الرجوع؟"
             },
             {
                 "who": "A",
-                "en": "Write that down. Both sides sign the same page.",
-                "ar": "اكتب ذلك. الطرفان يوقّعان الصفحة نفسها."
+                "en": "The deposit comes back and you find another flat. That is the bottom line.",
+                "ar": "يعود العربون وتجد شقة أخرى. هذه خلاصة الحساب."
             },
             {
                 "who": "B",
-                "en": "Give me a week and I will bring the numbers costed.",
-                "ar": "أعطني أسبوعًا وسآتي بالأرقام مقدّرة."
+                "en": "And the letting agent's fee?",
+                "ar": "وأجرة الوسيط؟"
             },
             {
                 "who": "A",
-                "en": "Take the week, but do not come back with a tactic.",
-                "ar": "خذ الأسبوع، لكن لا تعد بتكتيك."
+                "en": "Restitution does not cover it, and nobody promised it in writing.",
+                "ar": "إرجاع المقبوض لا يغطيها، ولم يعد بها أحد كتابةً."
             },
             {
                 "who": "B",
-                "en": "The deadline was a tactic, and you saw it.",
-                "ar": "كان التاريخ تكتيكًا، وأنتِ رأيتِه."
+                "en": "So I lose the fee and keep the flat.",
+                "ar": "إذن أخسر الأجرة وأحتفظ بالشقة."
             },
             {
                 "who": "A",
-                "en": "I did. Now let us find the solution both of us ruled out.",
-                "ar": "رأيته. فلنبحث الآن عن الحل الذي استبعده كلانا."
+                "en": "The fee is wholly lost and you gain a boiler with a date on it.",
+                "ar": "الأجرة تضيع كليًا وتكسب سخّانًا عليه تاريخ."
             },
             {
                 "who": "B",
-                "en": "You mean the one where neither of us wins.",
-                "ar": "تعنين الذي لا يفوز فيه أحدنا."
+                "en": "That is a trade I will take.",
+                "ar": "هذه مقايضة أقبلها."
             },
             {
                 "who": "A",
-                "en": "I mean the one where the worst outcome is off the table.",
-                "ar": "أعني الذي يخرج فيه الأسوأ من الطاولة."
+                "en": "Write the letter and read it to me; there is no give and take left to add.",
+                "ar": "اكتب الخطاب واقرأه عليّ؛ لم يبقَ أخذ وعطاء يُضاف."
             },
             {
                 "who": "B",
-                "en": "Then meet me halfway on the year, and we have a deal.",
-                "ar": "فقابِليني في منتصف الطريق في السنة، ولدينا اتفاق."
+                "en": "Tonight, and I will not add a word to it.",
+                "ar": "الليلة، ولن أضيف إليه كلمة."
             }
         ]
     },
     {
         "id": "D328",
-        "title_ar": "التنازل الذي لا قيمة له",
-        "title_en": "The concession worth nothing",
-        "scene_ar": "مشترية وبائع يكتشفان أن التنازل كان في المسودة.",
+        "title_ar": "البنّاء الذي توقّف",
+        "title_en": "The builder who stopped",
+        "scene_ar": "صاحب شقة ومستشار يقيسان ما بقي من عقد البناء.",
         "book_ref": "c2 p4 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "You called it a concession, and it was in the draft already.",
-                "ar": "سمّيته تنازلًا، وكان في المسودة أصلًا."
+                "en": "The builder stopped in March, and the loss is immense because the deposit went with him.",
+                "ar": "توقّف البنّاء في آذار، والخسارة بالغة الضخامة لأن العربون ذهب معه."
             },
             {
                 "who": "B",
-                "en": "It was in the draft because we agreed it in the first meeting.",
-                "ar": "كان في المسودة لأننا اتفقنا عليه في الاجتماع الأول."
+                "en": "What does the agreement say about termination?",
+                "ar": "ماذا يقول الاتفاق عن انتهاء العقد؟"
             },
             {
                 "who": "A",
-                "en": "Then it is no concession, and the trade off is not one.",
-                "ar": "إذن ليس تنازلًا، والموازنة بين أمرين ليست كذلك."
+                "en": "Then give him notice in writing, and stand firm when he calls.",
+                "ar": "إذن أشعره كتابةً، واثبت على الموقف حين يتّصل."
             },
             {
                 "who": "B",
-                "en": "What would you have me give up?",
-                "ar": "ماذا تريدين أن أتنازل عنه؟"
+                "en": "Then give him notice in writing and stop the payments.",
+                "ar": "إذن أشعره كتابةً وأوقف الدفعات."
             },
             {
                 "who": "A",
-                "en": "The condition nobody costed, and the clause that hides it.",
-                "ar": "الشرط الذي لم يقدّر أحد كلفته، والبند الذي يخفيه."
+                "en": "I have paid twice since he stopped. Is that acquiescence?",
+                "ar": "دفعت مرتين منذ توقّف. هل هذا سكوت معتبر؟"
             },
             {
                 "who": "B",
-                "en": "That clause has a dual purpose and I will defend it.",
-                "ar": "لهذا البند غرض ذو وجهين وسأدافع عنه."
+                "en": "It can be read that way, so say in the letter that the payments were not agreement.",
+                "ar": "يمكن أن يُقرأ كذلك، فقل في الخطاب إن الدفعات لم تكن موافقة."
             },
             {
                 "who": "A",
-                "en": "Defend it in writing, and I will check the figures.",
-                "ar": "دافع عنه كتابةً، وأنا سأراجع الرقم."
+                "en": "His repudiation was an email saying the price had changed.",
+                "ar": "نكوله كان بريدًا يقول إن السعر تغيّر."
             },
             {
                 "who": "B",
-                "en": "The prospective partner will read whatever I write.",
-                "ar": "الشريك المرتقب سيقرأ ما أكتبه."
+                "en": "That is a repudiation of the whole agreement and not of one term.",
+                "ar": "هذا نكول عن الاتفاق كله لا عن بند واحد."
             },
             {
                 "who": "A",
-                "en": "Then write it for the partner and not for me.",
-                "ar": "فاكتبه للطرف الآخر في الاتفاق لا لي."
+                "en": "So I can hold out for the deposit and treat it as ended.",
+                "ar": "إذن أصبر حتى أنال العربون وأعدّه منتهيًا."
             },
             {
                 "who": "B",
-                "en": "I will stand firm on the figure and move on the date.",
-                "ar": "سأثبت على الموقف في المبلغ وأتحرّك في التاريخ."
+                "en": "You can, and then the forfeiture question comes: who keeps the deposit?",
+                "ar": "تستطيع، وحينها يأتي سؤال سقوط الحق: من يحتفظ بالعربون؟"
             },
             {
                 "who": "A",
-                "en": "That is give and take, and it is the first honest thing today.",
-                "ar": "هذا أخذ وعطاء، وهو أول شيء صادق اليوم."
+                "en": "He says the delay was mine because I changed the tiles.",
+                "ar": "يقول إن التأخير مني لأني غيّرت البلاط."
             },
             {
                 "who": "B",
-                "en": "There is a lesser loss in moving the date than in moving the money.",
-                "ar": "في تحريك التاريخ خسارة أقل من تحريك المال."
+                "en": "Then the onus is on him to show it, and the photographs are on your side.",
+                "ar": "إذن التبعة عليه في إثباته، والصور في جانبك."
             },
             {
                 "who": "A",
-                "en": "In the midst of all this, who is strong and who is weak?",
-                "ar": "في وسط كل هذا، من في موقف قوي ومن ضعيف؟"
+                "en": "What do I ask for, and what do I trade off?",
+                "ar": "ماذا أطالب به، وبماذا أوازن؟"
             },
             {
                 "who": "B",
-                "en": "You are strong on the date and I am strong on the sum.",
-                "ar": "أنتِ في موقف قوي في التاريخ وأنا في موقف قوي في المبلغ."
+                "en": "The deposit back, and the difference between his quote and the second builder's.",
+                "ar": "العربون، والفرق بين عرضه وعرض البنّاء الثاني."
             },
             {
                 "who": "A",
-                "en": "Then divide the two and stop pretending it is one question.",
-                "ar": "فقسّم الأمرين وتوقّف عن التظاهر بأنه سؤال واحد."
+                "en": "That second figure is restitution, not compensation, and it has a dual purpose.",
+                "ar": "ذلك الرقم الثاني إرجاع المقبوض لا تعويض، وله غرض ذو وجهين."
             },
             {
                 "who": "B",
-                "en": "I will not hold out for the whole figure, but I will not lose it either.",
-                "ar": "لن أصبر حتى أنال المبلغ كله، ولن أخسره أيضًا."
+                "en": "Will anyone ratify a settlement like that?",
+                "ar": "هل يصادق أحد على تسوية كهذه؟"
             },
             {
                 "who": "A",
-                "en": "What you fear is that the acquisition looks like a defeat.",
-                "ar": "ما تخافه أن يبدو الاستحواذ هزيمة."
+                "en": "A settlement does not need ratifying; it needs signing by both of you.",
+                "ar": "التسوية لا تحتاج مصادقة، بل توقيعًا منكما."
             },
             {
                 "who": "B",
-                "en": "It does, and the vice of this deal is that nobody will say so.",
-                "ar": "يبدو كذلك، والعيب المقابل في هذا الاتفاق أن لا أحد سيقول ذلك."
+                "en": "And if he signs nothing?",
+                "ar": "وإن لم يوقّع شيئًا؟"
             },
             {
                 "who": "A",
-                "en": "Say it in the report, and the chance of a better offer survives.",
-                "ar": "قُلها في التقرير، ويبقى احتمال عرض أفضل."
+                "en": "Then your recourse is the small-claims court, and the walk-out was tactical: he has no file at all.",
+                "ar": "فسبيل رجوعك محكمة المطالبات الصغيرة، والانسحاب كان تكتيكيًا: لا ملف لديه أصلًا."
             },
             {
                 "who": "B",
-                "en": "Then we cut a deal tonight, and the bottom line is the date.",
-                "ar": "فنقطع اتفاقًا الليلة، وخلاصة الحساب هي التاريخ."
+                "en": "I will send the notice tonight and keep every receipt.",
+                "ar": "سأرسل الإشعار الليلة وأحفظ كل إيصال."
             }
         ]
     },
     {
         "id": "D329",
-        "title_ar": "الشرط الذي لم يقدّره أحد",
-        "title_en": "The condition nobody costed",
-        "scene_ar": "محامية ومدير مالي قبل التوقيع على اتفاق.",
+        "title_ar": "العقد الذي لم يُلغَ",
+        "title_en": "The contract that would not cancel",
+        "scene_ar": "مشترك وموظّفة خدمة عملاء أمام عقد لم يُفسخ.",
         "book_ref": "c2 p4 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "Before you sign, read the terrain you are signing on.",
-                "ar": "قبل أن توقّع، اقرأ أرض المساومة التي توقّع عليها."
+                "en": "I cancelled the internet contract in June, in the midst of moving house, and they are still billing me.",
+                "ar": "ألغيت عقد الإنترنت في حزيران، في وسط انتقالي إلى بيت آخر، وما زالوا يفوترون عليّ."
             },
             {
                 "who": "B",
-                "en": "I have read it. The numbers are wholly in our favour.",
-                "ar": "قرأته. الأرقام كليًا في صالحنا."
+                "en": "Cancelled how? On the phone, or in the form the contract names?",
+                "ar": "ألغيت كيف؟ هاتفيًا أم بالنموذج الذي يسمّيه العقد؟"
             },
             {
                 "who": "A",
-                "en": "The numbers are, and the condition is not.",
-                "ar": "الأرقام كذلك، والشرط ليس كذلك."
+                "en": "On the phone, and they said it was done.",
+                "ar": "هاتفيًا، وقالوا إن الأمر تم."
             },
             {
                 "who": "B",
-                "en": "Name the condition and I will have it costed.",
-                "ar": "سمّي الشرط وسأطلب تقدير كلفته."
+                "en": "Then their position will be that the agreement was never rescinded.",
+                "ar": "إذن موقفهم أن العقد لم يُفسخ."
             },
             {
                 "who": "A",
-                "en": "It is the one that gives them the swing on any future change.",
-                "ar": "هو الذي يمنحهم ترجيح الكفة في أي تغيير مقبل."
+                "en": "What does rescinded mean here, exactly?",
+                "ar": "ما معنى فُسخ هنا بالضبط؟"
             },
             {
                 "who": "B",
-                "en": "That is tactical, and they will use it in the spring.",
-                "ar": "هذا تكتيكي، وسيستخدمونه في الربيع."
+                "en": "It means the contract is treated as if it had never been made, and the money goes back.",
+                "ar": "يعني أن يعامل العقد كأنه لم يُبرم، ويعود المال."
             },
             {
                 "who": "A",
-                "en": "It is tactical now and structural in a year.",
-                "ar": "هو تكتيكي الآن وبنيوي بعد سنة."
+                "en": "They also abrogated the clause that allowed a free cancellation.",
+                "ar": "أزالوا أيضًا الشرط الذي كان يسمح بالإلغاء دون رسم."
             },
             {
                 "who": "B",
-                "en": "Then hold the signature and let me take it back to them.",
-                "ar": "فأوقف التوقيع ودعني أعده إليهم."
+                "en": "When did they remove it, before or after you signed?",
+                "ar": "متى أزالوه، قبل توقيعك أم بعده؟"
             },
             {
                 "who": "A",
-                "en": "Do that, and offer them the week with no strings attached.",
-                "ar": "افعل ذلك، واعرض عليهم الأسبوع بلا شروط ملحقة."
+                "en": "After, and they sent an email about it that I did not read.",
+                "ar": "بعده، وأرسلوا بريدًا عنه لم أقرأه."
             },
             {
                 "who": "B",
-                "en": "They will read that as weakness.",
-                "ar": "سيقرؤون ذلك ضعفًا."
+                "en": "Silence is not acquiescence when the change is buried in a mail like that.",
+                "ar": "الصمت ليس سكوتًا معتبرًا حين يكون التغيير مدفونًا في بريد كهذا."
             },
             {
                 "who": "A",
-                "en": "They will read it as a choice you can defend.",
-                "ar": "سيقرأونه خيارًا تستطيع الدفاع عنه."
+                "en": "So the rectification is that the old clause stands.",
+                "ar": "إذن تصحيح العقد أن الشرط القديم يبقى."
             },
             {
                 "who": "B",
-                "en": "And if they refuse?",
-                "ar": "وإن رفضوا؟"
+                "en": "That is what you ask for, in one paragraph, with the dates.",
+                "ar": "هذا ما تطلبه، في فقرة واحدة، مع التواريخ."
             },
             {
                 "who": "A",
-                "en": "Then you have lost a week and learned what the terrain is.",
-                "ar": "فقد خسرت أسبوعًا وعرفت ما هي أرض المساومة."
+                "en": "And the bills since June? I would cut a deal on the lesser amount.",
+                "ar": "والفواتير منذ حزيران؟ سأقطع اتفاقًا على المبلغ الأقل."
             },
             {
                 "who": "B",
-                "en": "You are asking me to trade off speed for safety.",
-                "ar": "أنتِ تطلبين أن أوازن بين السرعة والأمان."
+                "en": "Restitution: they return what they took after the cancellation.",
+                "ar": "إرجاع المقبوض: يعيدون ما أخذوه بعد الإلغاء."
             },
             {
                 "who": "A",
-                "en": "I am asking you to price both before you choose.",
-                "ar": "أطلب أن تسعّر الاثنين قبل أن تختار."
+                "en": "They will say I used the line in July.",
+                "ar": "سيقولون إني استخدمت الخط في تموز."
             },
             {
                 "who": "B",
-                "en": "Then give me the worst case and the best, and I will decide.",
-                "ar": "فأعطني الأسوأ والأفضل، وسأقرّر."
+                "en": "Then pay July and claim the rest. It costs you less than arguing about it.",
+                "ar": "إذن ادفع تموز وطالب بالباقي. يكلّفك أقل من الجدال فيه."
             },
             {
                 "who": "A",
-                "en": "The worst case is the condition; the best is a year of quiet.",
-                "ar": "الأسوأ هو الشرط؛ والأفضل سنة هادئة."
+                "en": "Who has to prove what here, and does it cover the prospective charges?",
+                "ar": "من عليه أن يثبت ماذا هنا، وهل يشمل ذلك الرسوم المرتقبة؟"
             },
             {
                 "who": "B",
-                "en": "And in return for the week, what do they give?",
-                "ar": "ومقابل الأسبوع، ماذا يعطون؟"
+                "en": "The onus is on them for the bills after the cancellation, and on you for the call.",
+                "ar": "التبعة عليهم في فواتير ما بعد الإلغاء، وعليك في إثبات المكالمة."
             },
             {
                 "who": "A",
-                "en": "They give up the clause that hides the figures.",
-                "ar": "يتنازلون عن البند الذي يخفي الأرقام."
+                "en": "Then I will ask for the call record in the same letter, with no strings attached.",
+                "ar": "إذن سأطلب تسجيل المكالمة في الخطاب نفسه، بلا شروط ملحقة."
             },
             {
                 "who": "B",
-                "en": "Then I will sign that and nothing else.",
-                "ar": "فأوقّع ذلك ولا شيء غيره."
+                "en": "Do that, and ask them to indemnify you for the bank charges the bills caused.",
+                "ar": "افعلي، واطلبي منهم أن يضمنوا الخسارة عن رسوم البنك التي سبّبتها الفواتير."
             }
         ]
     }

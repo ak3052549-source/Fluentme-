@@ -17,87 +17,87 @@
         },
         {
             "file": "public/wordaudio/C2U4-2-natural.mp3",
-            "text": "gain",
+            "text": "undertaking",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɡˈeɪn"
+            "phonemes": "ˌʌndɚtˈeɪkɪŋ"
         },
         {
             "file": "public/wordaudio/C2U4-2-slow.mp3",
-            "text": "gain",
+            "text": "undertaking",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɡˈeɪn"
+            "phonemes": "ˌʌndɚtˈeɪkɪŋ"
         },
         {
             "file": "public/wordaudio/C2U4-3-natural.mp3",
-            "text": "sum",
+            "text": "proviso",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈʌm"
+            "phonemes": "pɹəvˈaɪzoʊ"
         },
         {
             "file": "public/wordaudio/C2U4-3-slow.mp3",
-            "text": "sum",
+            "text": "proviso",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈʌm"
+            "phonemes": "pɹəvˈaɪzoʊ"
         },
         {
             "file": "public/wordaudio/C2U4-4-natural.mp3",
-            "text": "partner",
+            "text": "bilateral",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈɑːɹtnɚ"
+            "phonemes": "baɪlˈæɾɚɹəl"
         },
         {
             "file": "public/wordaudio/C2U4-4-slow.mp3",
-            "text": "partner",
+            "text": "bilateral",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈɑːɹtnɚ"
+            "phonemes": "baɪlˈæɾɚɹəl"
         },
         {
             "file": "public/wordaudio/C2U4-5-natural.mp3",
-            "text": "divide",
+            "text": "abrogate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "dᵻvˈaɪd"
+            "phonemes": "ˈæbɹəɡˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U4-5-slow.mp3",
-            "text": "divide",
+            "text": "abrogate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "dᵻvˈaɪd"
+            "phonemes": "ˈæbɹəɡˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U4-6-natural.mp3",
-            "text": "chance",
+            "text": "rescind",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "tʃˈæns"
+            "phonemes": "ɹᵻsˈɪnd"
         },
         {
             "file": "public/wordaudio/C2U4-6-slow.mp3",
-            "text": "chance",
+            "text": "rescind",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "tʃˈæns"
+            "phonemes": "ɹᵻsˈɪnd"
         },
         {
             "file": "public/wordaudio/C2U4-7-natural.mp3",
-            "text": "condition",
+            "text": "rectification",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kəndˈɪʃən"
+            "phonemes": "ɹˌɛktɪfɪkˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U4-7-slow.mp3",
-            "text": "condition",
+            "text": "rectification",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kəndˈɪʃən"
+            "phonemes": "ɹˌɛktɪfɪkˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U4-8-natural.mp3",
@@ -129,17 +129,17 @@
         },
         {
             "file": "public/wordaudio/C2U4-10-natural.mp3",
-            "text": "liberty",
+            "text": "forfeiture",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "lˈɪbɚɾi"
+            "phonemes": "fˈɔːɹfɪtʃɚ"
         },
         {
             "file": "public/wordaudio/C2U4-10-slow.mp3",
-            "text": "liberty",
+            "text": "forfeiture",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "lˈɪbɚɾi"
+            "phonemes": "fˈɔːɹfɪtʃɚ"
         },
         {
             "file": "public/wordaudio/C2U4-11-natural.mp3",
@@ -157,45 +157,45 @@
         },
         {
             "file": "public/wordaudio/C2U4-12-natural.mp3",
-            "text": "worst",
+            "text": "repudiation",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "wˈɜːst"
+            "phonemes": "ɹᵻpjˈuːdɪˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U4-12-slow.mp3",
-            "text": "worst",
+            "text": "repudiation",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "wˈɜːst"
+            "phonemes": "ɹᵻpjˈuːdɪˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U4-13-natural.mp3",
-            "text": "less",
+            "text": "onus",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "lˈɛs"
+            "phonemes": "ˈoʊnəs"
         },
         {
             "file": "public/wordaudio/C2U4-13-slow.mp3",
-            "text": "less",
+            "text": "onus",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "lˈɛs"
+            "phonemes": "ˈoʊnəs"
         },
         {
             "file": "public/wordaudio/C2U4-14-natural.mp3",
-            "text": "pressure",
+            "text": "dilatory",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pɹˈɛʃɚ"
+            "phonemes": "dˈɪlætˌɔːɹi"
         },
         {
             "file": "public/wordaudio/C2U4-14-slow.mp3",
-            "text": "pressure",
+            "text": "dilatory",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pɹˈɛʃɚ"
+            "phonemes": "dˈɪlætˌɔːɹi"
         },
         {
             "file": "public/wordaudio/C2U4-15-natural.mp3",
@@ -409,124 +409,124 @@
         },
         {
             "file": "public/wordaudio/C2U4-30-natural.mp3",
-            "text": "vice",
+            "text": "acquiescence",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "vˈaɪs"
+            "phonemes": "ˌækwɪˈɛsəns"
         },
         {
             "file": "public/wordaudio/C2U4-30-slow.mp3",
-            "text": "vice",
+            "text": "acquiescence",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "vˈaɪs"
+            "phonemes": "ˌækwɪˈɛsəns"
         },
         {
             "file": "public/wordaudio/C2U4-31-natural.mp3",
-            "text": "strong",
+            "text": "ratify",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "stɹˈɔŋ"
+            "phonemes": "ɹˈæɾᵻfˌaɪ"
         },
         {
             "file": "public/wordaudio/C2U4-31-slow.mp3",
-            "text": "strong",
+            "text": "ratify",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "stɹˈɔŋ"
+            "phonemes": "ɹˈæɾᵻfˌaɪ"
         },
         {
             "file": "public/wordaudio/C2U4-32-natural.mp3",
-            "text": "weak",
+            "text": "recourse",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "wˈiːk"
+            "phonemes": "ɹᵻkˈɔːɹs"
         },
         {
             "file": "public/wordaudio/C2U4-32-slow.mp3",
-            "text": "weak",
+            "text": "recourse",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "wˈiːk"
+            "phonemes": "ɹᵻkˈɔːɹs"
         },
         {
             "file": "public/wordaudio/C2U4-33-natural.mp3",
-            "text": "fear",
+            "text": "termination",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "fˈɪɹ"
+            "phonemes": "tˌɜːmᵻnˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U4-33-slow.mp3",
-            "text": "fear",
+            "text": "termination",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "fˈɪɹ"
+            "phonemes": "tˌɜːmᵻnˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U4-34-natural.mp3",
-            "text": "check",
+            "text": "restitution",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "tʃˈɛk"
+            "phonemes": "ɹᵻstɪtˈuːʃən"
         },
         {
             "file": "public/wordaudio/C2U4-34-slow.mp3",
-            "text": "check",
+            "text": "restitution",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "tʃˈɛk"
+            "phonemes": "ɹᵻstɪtˈuːʃən"
         },
         {
             "file": "public/wordaudio/C2U4-35-natural.mp3",
-            "text": "solution",
+            "text": "indemnify",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "səlˈuːʃən"
+            "phonemes": "ˌɪndˈɛmnᵻfˌaɪ"
         },
         {
             "file": "public/wordaudio/C2U4-35-slow.mp3",
-            "text": "solution",
+            "text": "indemnify",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "səlˈuːʃən"
+            "phonemes": "ˌɪndˈɛmnᵻfˌaɪ"
         }
     ],
     "gloss_clips": [],
     "sentence_clips": [
         {
             "file": "public/wordaudio/C2U4S-1-sentence.mp3",
-            "text": "The acquisition cost more than the two options it replaced.",
+            "text": "The acquisition of the van cost more than a year of hiring one.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-2-sentence.mp3",
-            "text": "The gain is real and it is smaller than the risk.",
+            "text": "The landlord gave a written undertaking to fix the boiler before winter.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-3-sentence.mp3",
-            "text": "The sum was agreed before anyone had costed the work.",
+            "text": "The offer came with one proviso: the deposit is not refundable.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-4-sentence.mp3",
-            "text": "The partner asked for a term nobody had read.",
+            "text": "The change is bilateral: both of us have to sign it, not just you.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-5-sentence.mp3",
-            "text": "They agreed to divide the loss in two and the work in three.",
+            "text": "The company abrogated the clause that let us leave without a fee.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-6-sentence.mp3",
-            "text": "The chance of a better offer was worth less than the delay.",
+            "text": "They rescinded the contract and refunded the deposit in full.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-7-sentence.mp3",
-            "text": "The condition was accepted in the room and costed by nobody.",
+            "text": "The rectification changed one line: the delivery date, from March to May.",
             "voice": "af_heart"
         },
         {
@@ -541,7 +541,7 @@
         },
         {
             "file": "public/wordaudio/C2U4S-10-sentence.mp3",
-            "text": "The clause takes away the liberty to walk away.",
+            "text": "Paying late means forfeiture of the discount, and the bill says so.",
             "voice": "af_heart"
         },
         {
@@ -551,17 +551,17 @@
         },
         {
             "file": "public/wordaudio/C2U4S-12-sentence.mp3",
-            "text": "The worst outcome was the one they had not costed.",
+            "text": "Their repudiation of the agreement came in an email, three lines long.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-13-sentence.mp3",
-            "text": "They paid less and waited a year longer.",
+            "text": "The onus is on them to show the work was done, and they have no photographs.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-14-sentence.mp3",
-            "text": "The pressure came from the date, not from the other side.",
+            "text": "The reply was dilatory: it asked for a meeting instead of answering.",
             "voice": "af_heart"
         },
         {
@@ -621,12 +621,12 @@
         },
         {
             "file": "public/wordaudio/C2U4S-26-sentence.mp3",
-            "text": "The terrain was familiar to them and new to us.",
+            "text": "The terrain is familiar: the same three clauses and the same refusal to name a date.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-27-sentence.mp3",
-            "text": "One clause was the swing, and it was ours to give.",
+            "text": "One clause was the swing: without it the deal was worth nothing to us.",
             "voice": "af_heart"
         },
         {
@@ -641,32 +641,32 @@
         },
         {
             "file": "public/wordaudio/C2U4S-30-sentence.mp3",
-            "text": "The vice of the plan is the caution that makes it safe.",
+            "text": "Two months of silence was acquiescence, and they say so now.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-31-sentence.mp3",
-            "text": "They were strong on the date and weak on the price.",
+            "text": "The board has to ratify the deal before it binds anyone.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-32-sentence.mp3",
-            "text": "The weak side asked for a week and got a day.",
+            "text": "If the builder does not come back, my only recourse is the small-claims court.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-33-sentence.mp3",
-            "text": "The fear of the alternative signed the deal.",
+            "text": "The termination clause gives either side thirty days, and no reason is needed.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-34-sentence.mp3",
-            "text": "Nobody checked the term that cost the most.",
+            "text": "Restitution here means the deposit comes back and neither of us gains.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U4S-35-sentence.mp3",
-            "text": "The solution was the one both had ruled out first.",
+            "text": "The insurer will indemnify us for the water damage, not for the delay.",
             "voice": "af_heart"
         }
     ],

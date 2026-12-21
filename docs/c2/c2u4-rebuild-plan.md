@@ -62,3 +62,17 @@ termination carry عهد ملزم, التبعة, يضمن الخسارة and ا�
 
 Five word items: three on unit 4's own cards and two recycled from rebuilt units under the rule, chosen from
 units 1, 3, 5 and 7 rather than reusing omission or specious, which unit 7 already uses.
+
+## Two constraints the build runs on
+
+**termination keeps its slot on the contractual sense.** The card teaches the termination clause - the
+ending of the agreement under its own terms, thirty days from either side and no reason needed - and not
+the ordinary sense of ending something, which is what the band read failed the level for. If an example or
+a line drifts to the ordinary sense, the card comes out and ratification takes the slot, with the count
+falling rather than being padded.
+
+**Every example is a situation the learner stands in, not a contract they read.** Formal vocabulary, ordinary
+situation: the flat and the boiler, the builder who stopped, the deposit, the subscription that would not
+cancel, the refund, the job offer. A sentence that only works inside a courtroom is a wrong sentence for this
+app even when the English is right. The rule is applied to the cards, both pattern boxes, the grammar box and
+all three dialogues.
