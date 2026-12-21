@@ -1,117 +1,117 @@
-// C2U10 exam: thirteen items in the 5/3/2/3 shape, cohesion in the Reading Part 6 shape.
+// C2U10 exam: thirteen items in the 5/3/2/3 shape.
 export const C2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The paragraph keeps the claim and drops the ___, which is the only order the book had.",
+        "prompt": "The ___ keeps the argument and loses the order it was made in.",
         "options": [
-            "sequence of chapters",
-            "monster",
-            "palm",
-            "steam"
+            "synopsis",
+            "exposition",
+            "summation",
+            "prologue"
         ],
         "answer": 0,
-        "why": "A summary loses the order of the book and keeps the claim, the evidence and the limit."
+        "why": "A synopsis keeps a book's shape while the order it was made in goes."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "He ___ the letters for nine years before he wrote a line of the book.",
+        "prompt": "Her ___ answers one question and shows every step of the answer.",
         "options": [
-            "compiled",
-            "diverted",
-            "descended",
-            "elevated"
+            "dissertation",
+            "epitome",
+            "meditation",
+            "landmark"
         ],
         "answer": 0,
-        "why": "To compile is to put material together from many places into one order."
+        "why": "A dissertation answers one question and answers for its method."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The review is ___ faithful to the book and useless as a summary.",
+        "prompt": "The book wears its ___ lightly, and no summary can carry it.",
         "options": [
-            "utterly",
-            "fiercely",
-            "utterly so",
-            "on the whole"
-        ],
-        "answer": 0,
-        "why": "Utterly says the failure runs to the last degree."
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "It takes a patient reader to ___ the limit out of the claim.",
-        "options": [
-            "tease",
-            "pick",
-            "pare",
-            "conserve"
-        ],
-        "answer": 0,
-        "why": "To tease out is to separate one thread from a mass without breaking it."
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The book's ___ is one county, and it never leaves it.",
-        "options": [
+            "erudition",
+            "exposition",
             "territory",
-            "outfit",
-            "screening",
-            "sibling"
+            "screening"
         ],
         "answer": 0,
-        "why": "The territory is the ground a book claims as its own subject."
+        "why": "Erudition is the wide reading behind what is written, and it is what a summary loses first."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "It is a ___ book, and later work in the field cannot proceed without it.",
+        "options": [
+            "seminal",
+            "fierce",
+            "utter",
+            "outstanding"
+        ],
+        "answer": 0,
+        "why": "Seminal says later work has to build on it, which is more than being important."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ of the kind says nothing new within it and does everything right.",
+        "options": [
+            "epitome",
+            "synopsis",
+            "summation",
+            "prologue"
+        ],
+        "answer": 0,
+        "why": "An epitome is the work the kind is judged by, not merely one example of it."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the book keeps the limit and the summary does so too.",
-            "the book keeps the limit and the summary does so the evidence.",
-            "the book keeps the limit and the summary does so it too.",
-            "the book keeps the limit and the summary does so does."
+            "the book keeps the limit, and the summary does so too.",
+            "the book keeps the limit, and the summary does too so.",
+            "the book keeps the limit, and the summary does such too.",
+            "the book keeps the limit, and the summary does so it too."
         ],
         "answer": 0,
-        "why": "Do so stands for the verb and its object, with no second object added."
+        "why": "Do so replaces the verb phrase without repeating it, and the adverb follows the auxiliary."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the editor cut the date, and in so doing lost the reason for it.",
-            "the editor cut the date, and in so doing because it lost the reason.",
-            "the editor cut the date, and in doing so it the reason was lost.",
-            "the editor cut the date, and in so doing of lost the reason."
+            "the review states the claim, and in so doing loses the limit.",
+            "the review states the claim, and in so doing it loses the limit it.",
+            "the review states the claim, and in doing so it the limit loses.",
+            "the review states the claim, and in so does loses the limit."
         ],
         "answer": 0,
-        "why": "In so doing turns the preceding clause into one phrase and takes no because."
+        "why": "In so doing is a fixed participial phrase and needs no second subject."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "such a claim needs three chapters and a limit.",
-            "such claim needs three chapters and a limit.",
-            "a such claim needs three chapters and a limit.",
-            "such a claim needs three chapters and a limit it."
+            "such a claim cannot be summarised in one line.",
+            "such claim cannot be summarised in one line.",
+            "a such claim cannot be summarised in one line.",
+            "such a claim cannot summarised in one line."
         ],
         "answer": 0,
-        "why": "Such takes a before a singular countable noun and needs nothing after the noun."
+        "why": "Such takes a before a singular countable noun, and the modal keeps its bare infinitive."
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses if so correctly?",
         "options": [
-            "the book may be right about the limit. if so, the claim is smaller.",
-            "if so the limit, the claim is smaller than it looks at first.",
-            "if so that you agree with it, the claim is smaller than it looks.",
-            "if so, the limit of the book being right, the claim is smaller."
+            "the book may be right about the limit. if so, the claim is smaller than it looks.",
+            "if so the limit, the claim is smaller than it looks and the book may well be right about it.",
+            "if so that you agree, the claim is smaller than it looks and the book is right about it.",
+            "the book may be right about the limit. if so that, the claim is smaller than it looks."
         ],
         "answer": 0,
-        "why": "If so carries a whole clause forward and stands on its own after a full stop.",
+        "why": "If so stands on its own and points back to the condition just stated.",
         "target": "if so"
     },
     {
@@ -119,51 +119,51 @@ export const C2U10_EXAM = [
         "q": "Which sentence uses such that correctly?",
         "options": [
             "the limit is stated such that no reader can extend the claim.",
-            "the limit is stated such that no reader. extend the claim.",
             "the limit is stated such that of no reader can extend the claim.",
-            "the limit is stated such that for extending the claim."
+            "the limit is stated such no reader that can extend the claim.",
+            "the limit is stated such that no reader. extend the claim."
         ],
         "answer": 0,
-        "why": "Such that takes a full clause and fixes what follows from the limit.",
+        "why": "Such that introduces the result clause whole, with its own subject and verb.",
         "target": "such that"
     },
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, where does the reader want the claim to go?",
+        "prompt": "In Listening 1, what does the editor want stated in one sentence?",
         "options": [
-            "In the first line.",
-            "In the last chapter.",
-            "In the appendix.",
-            "In the citation."
+            "What the book claims.",
+            "What the book cost.",
+            "Who the book is for.",
+            "When the book was written."
         ],
         "answer": 0,
-        "why": "\"Start with it. Put the claim in the first line and the order will look after itself.\""
+        "why": "\"The review is four hundred words and it does not say what the book claims.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the reader say the link is?",
+        "prompt": "In Listening 2, what is the student afraid of doing?",
         "options": [
-            "The claim.",
-            "The evidence.",
-            "The label.",
-            "The preface."
+            "Elevating a small finding.",
+            "Compiling six years of notes.",
+            "Cutting the appendix.",
+            "Diverting into a second archive."
         ],
         "answer": 0,
-        "why": "\"Then the link is the claim and the county is the evidence.\""
+        "why": "\"I am afraid of elevating a small finding into the whole thesis.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the editor say the cover is?",
+        "prompt": "In Listening 3, what does the second speaker say the book is seminal in?",
         "options": [
-            "An outfit.",
-            "The book.",
-            "The limit.",
-            "The evidence."
+            "One field only.",
+            "Both fields.",
+            "Neither field.",
+            "The general reader's field."
         ],
         "answer": 0,
-        "why": "\"The cover is an outfit. The book is the monster inside it.\""
+        "why": "\"It is seminal in one field and derivative in the other.\""
     }
 ];

@@ -1,4 +1,4 @@
-// C2U10 cards: 35 cards in five sections of seven.
+// C2U10 cards, unit and pattern boxes: 32 cards in five sections of six, seven, seven, six and six.
 export const C2U10 = [
     {
         "id": "C2U10-1",
@@ -15,36 +15,36 @@ export const C2U10 = [
     {
         "id": "C2U10-2",
         "unit": "C2U10",
-        "en": "biography",
-        "ar": "سيرة",
+        "en": "dissertation",
+        "ar": "رسالة علمية",
         "pos": "اسم",
-        "sense": "a book about a life, written from outside it",
-        "ex_en": "The biography is longer than the memoir and knows less.",
-        "ex_ar": "السيرة أطول من المذكّرات وتعرف أقل.",
+        "sense": "a long written work that answers one question and shows its working",
+        "ex_en": "Her dissertation answers one question and shows every step of the answer.",
+        "ex_ar": "رسالتها العلمية تجيب عن سؤال واحد وتُظهر كل خطوة في الجواب.",
         "section": "C2U10S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U10-3",
         "unit": "C2U10",
-        "en": "novel",
-        "ar": "رواية",
+        "en": "synopsis",
+        "ar": "ملخّص موجز",
         "pos": "اسم",
-        "sense": "a long invented story, whose claim is carried by people rather than stated",
-        "ex_en": "The novel argues nothing and shows everything.",
-        "ex_ar": "الرواية لا تحتجّ بشيء وتُري كل شيء.",
+        "sense": "a book's whole argument or plot in the space of a page",
+        "ex_en": "The synopsis keeps the argument and loses the order it was made in.",
+        "ex_ar": "يحفظ الملخّص الموجز الحجة ويخسر الترتيب الذي بُنيت فيه.",
         "section": "C2U10S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U10-4",
         "unit": "C2U10",
-        "en": "philosopher",
-        "ar": "فيلسوف",
+        "en": "erudition",
+        "ar": "سعة الاطّلاع",
         "pos": "اسم",
-        "sense": "a writer whose subject is the shape of an argument, not its evidence",
-        "ex_en": "The philosopher spends a chapter on what a limit means.",
-        "ex_ar": "يقضي الفيلسوف فصلًا كاملًا في معنى الحدّ.",
+        "sense": "the wide reading behind what is written, which a summary cannot carry",
+        "ex_en": "The book wears its erudition lightly and the summary cannot carry it at all.",
+        "ex_ar": "يُخفي الكتاب سعة اطّلاعه، والملخّص لا يستطيع حملها أصلًا.",
         "section": "C2U10S1",
         "src": "c2-editorial"
     },
@@ -69,18 +69,6 @@ export const C2U10 = [
         "sense": "a work that later work has to move around",
         "ex_en": "It is a landmark book and a hard one to summarise.",
         "ex_ar": "إنه كتاب علامة فارقة وصعب التلخيص.",
-        "section": "C2U10S1",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U10-7",
-        "unit": "C2U10",
-        "en": "fierce",
-        "ar": "عنيف",
-        "pos": "صفة",
-        "sense": "said of an argument or a defence that gives no quarter",
-        "ex_en": "The defence of the claim is fierce and it lasts three chapters.",
-        "ex_ar": "الدفاع عن الحجة عنيف ويستمر ثلاثة فصول.",
         "section": "C2U10S1",
         "src": "c2-editorial"
     },
@@ -253,14 +241,50 @@ export const C2U10 = [
         "src": "c2-editorial"
     },
     {
+        "id": "C2U10-24",
+        "unit": "C2U10",
+        "en": "exposition",
+        "ar": "عرض مفصّل",
+        "pos": "اسم",
+        "sense": "the setting-out of a subject in order, which is the part a summary throws away",
+        "ex_en": "The exposition is two hundred pages and the claim is one sentence.",
+        "ex_ar": "العرض المفصّل مئتا صفحة والدعوى جملة واحدة.",
+        "section": "C2U10S4",
+        "src": "c2-editorial"
+    },
+    {
         "id": "C2U10-22",
         "unit": "C2U10",
-        "en": "novelist",
-        "ar": "روائي",
+        "en": "summation",
+        "ar": "حصيلة",
         "pos": "اسم",
-        "sense": "a writer of invented stories, named by the trade rather than the work",
-        "ex_en": "The novelist spent the interview denying there was a claim at all.",
-        "ex_ar": "قضى الروائي المقابلة ينكر أن يكون في الكتاب حجة أصلًا.",
+        "sense": "the adding-up at the end of an argument, which a paragraph has to earn",
+        "ex_en": "The summation comes to more than the parts the book actually argued.",
+        "ex_ar": "الحصيلة تأتي بأكثر مما حملته الأجزاء التي احتجّ بها الكتاب.",
+        "section": "C2U10S4",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U10-26",
+        "unit": "C2U10",
+        "en": "seminal",
+        "ar": "بالغ الأثر",
+        "pos": "صفة",
+        "sense": "said of a work that later work has to build on",
+        "ex_en": "It is a seminal book, and the summary has to say what later work took from it.",
+        "ex_ar": "إنه كتاب بالغ الأثر، وعلى الملخّص أن يقول ما أخذته الأعمال اللاحقة منه.",
+        "section": "C2U10S4",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U10-28",
+        "unit": "C2U10",
+        "en": "epitome",
+        "ar": "نموذج كامل",
+        "pos": "اسم",
+        "sense": "the work that is the perfect example of its kind",
+        "ex_en": "The book is the epitome of its kind and says nothing new within it.",
+        "ex_ar": "الكتاب نموذج كامل لنوعه ولا يقول شيئًا جديدًا فيه.",
         "section": "C2U10S4",
         "src": "c2-editorial"
     },
@@ -277,39 +301,27 @@ export const C2U10 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U10-24",
+        "id": "C2U10-7",
         "unit": "C2U10",
-        "en": "textbook",
-        "ar": "كتاب مدرسي",
-        "pos": "اسم",
-        "sense": "a book written to be taught from, which states its claim on the first page",
-        "ex_en": "The textbook states the claim in the first line and defends it for six hundred pages.",
-        "ex_ar": "يذكر الكتاب المدرسي الحجة في السطر الأول ويدافع عنها ست مئة صفحة.",
+        "en": "fierce",
+        "ar": "عنيف",
+        "pos": "صفة",
+        "sense": "said of an argument or a defence that gives no quarter",
+        "ex_en": "The defence of the claim is fierce and it lasts three chapters.",
+        "ex_ar": "الدفاع عن الحجة عنيف ويستمر ثلاثة فصول.",
         "section": "C2U10S4",
         "src": "c2-editorial"
     },
     {
-        "id": "C2U10-25",
+        "id": "C2U10-30",
         "unit": "C2U10",
-        "en": "territory",
-        "ar": "إقليم",
+        "en": "prologue",
+        "ar": "استهلال",
         "pos": "اسم",
-        "sense": "the ground a book claims as its own subject",
-        "ex_en": "The book's territory is a single county and it never leaves it.",
-        "ex_ar": "إقليم الكتاب مقاطعة واحدة ولا يخرج منها.",
-        "section": "C2U10S4",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U10-26",
-        "unit": "C2U10",
-        "en": "treasure",
-        "ar": "كنز",
-        "pos": "اسم",
-        "sense": "something kept because it is worth more than it costs",
-        "ex_en": "The appendix is the treasure and the chapters are the price.",
-        "ex_ar": "الملحق هو الكنز والفصول هي الثمن.",
-        "section": "C2U10S4",
+        "sense": "the opening that sets the ground the rest of the book claims",
+        "ex_en": "The prologue claims the ground the other chapters then work.",
+        "ex_ar": "الاستهلال يدّعي الأرض التي تعمل فيها الفصول الأخرى.",
+        "section": "C2U10S5",
         "src": "c2-editorial"
     },
     {
@@ -321,19 +333,7 @@ export const C2U10 = [
         "sense": "to pass something on unchanged, said of a claim or an idea",
         "ex_en": "A summary transmits the claim and not the manner of it.",
         "ex_ar": "الملخّص يذيع الحجة لا طريقة عرضها.",
-        "section": "C2U10S4",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U10-28",
-        "unit": "C2U10",
-        "en": "specialize",
-        "ar": "يتخصّص",
-        "pos": "فعل",
-        "sense": "to narrow a field on purpose and answer for the narrowness",
-        "ex_en": "Editors specialize in one decade and say so twice.",
-        "ex_ar": "يتخصّص المحرّرون في عقد واحد ويقولون ذلك مرتين.",
-        "section": "C2U10S4",
+        "section": "C2U10S5",
         "src": "c2-editorial"
     },
     {
@@ -345,18 +345,6 @@ export const C2U10 = [
         "sense": "a brother or sister, named as one of a set rather than by name",
         "ex_en": "Two siblings appear in the first chapter and one of them writes the rest.",
         "ex_ar": "يظهر شقيقان في الفصل الأول وأحدهما يكتب الباقي.",
-        "section": "C2U10S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U10-30",
-        "unit": "C2U10",
-        "en": "shore",
-        "ar": "الساحل",
-        "pos": "اسم",
-        "sense": "the edge where a body of water meets land, used as a limit in a figure",
-        "ex_en": "The book stops at the shore and calls the stopping a method.",
-        "ex_ar": "يتوقّف الكتاب عند الساحل ويسمّي التوقّف منهجًا.",
         "section": "C2U10S5",
         "src": "c2-editorial"
     },
@@ -385,38 +373,14 @@ export const C2U10 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U10-33",
+        "id": "C2U10-25",
         "unit": "C2U10",
-        "en": "palm",
-        "ar": "الكفّ",
+        "en": "territory",
+        "ar": "إقليم",
         "pos": "اسم",
-        "sense": "the inside of the hand, used in figures about holding or hiding",
-        "ex_en": "The letter is in his palm for a page and then it is gone.",
-        "ex_ar": "الرسالة في كفّه صفحة كاملة ثم تختفي.",
-        "section": "C2U10S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U10-34",
-        "unit": "C2U10",
-        "en": "steam",
-        "ar": "البخار",
-        "pos": "اسم",
-        "sense": "the vapour from boiling water, used in figures for spent force",
-        "ex_en": "The last chapter lets off steam and argues nothing.",
-        "ex_ar": "الفصل الأخير ينفّس عن البخار ولا يحتجّ بشيء.",
-        "section": "C2U10S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U10-35",
-        "unit": "C2U10",
-        "en": "monster",
-        "ar": "الوحش",
-        "pos": "اسم",
-        "sense": "a creature of the story, or a thing grown too large to manage",
-        "ex_en": "The monster in the third chapter is the book's own subject.",
-        "ex_ar": "الوحش في الفصل الثالث هو موضوع الكتاب نفسه.",
+        "sense": "the ground a book claims as its own subject",
+        "ex_en": "The book's territory is a single county and it never leaves it.",
+        "ex_ar": "إقليم الكتاب مقاطعة واحدة ولا يخرج منها.",
         "section": "C2U10S5",
         "src": "c2-editorial"
     }
@@ -427,46 +391,111 @@ export const C2U10_UNIT = {
     "level": "C2",
     "title_ar": "تلخيص كتاب في فقرة",
     "title_en": "Summarising a book in a paragraph",
-    "goal_ar": "تحفظ الحجة والدليل والحدّ، وتُسقط الترتيب، في فقرة واحدة.",
+    "goal_ar": "تحفظ الدعوى والدليل والحدّ، وتخسر الترتيب.",
     "goal_en": "Keep the claim, the evidence and the limit, and lose the order.",
     "vocab_ids": [
-        "C2U10-1", "C2U10-2", "C2U10-3", "C2U10-4", "C2U10-5", "C2U10-6", "C2U10-7",
-        "C2U10-8", "C2U10-9", "C2U10-10", "C2U10-11", "C2U10-12", "C2U10-13", "C2U10-14",
-        "C2U10-15", "C2U10-16", "C2U10-17", "C2U10-18", "C2U10-19", "C2U10-20", "C2U10-21",
-        "C2U10-22", "C2U10-23", "C2U10-24", "C2U10-25", "C2U10-26", "C2U10-27", "C2U10-28",
-        "C2U10-29", "C2U10-30", "C2U10-31", "C2U10-32", "C2U10-33", "C2U10-34", "C2U10-35"
+        "C2U10-1",
+        "C2U10-2",
+        "C2U10-3",
+        "C2U10-4",
+        "C2U10-5",
+        "C2U10-6",
+        "C2U10-8",
+        "C2U10-9",
+        "C2U10-10",
+        "C2U10-11",
+        "C2U10-12",
+        "C2U10-13",
+        "C2U10-14",
+        "C2U10-15",
+        "C2U10-16",
+        "C2U10-17",
+        "C2U10-18",
+        "C2U10-19",
+        "C2U10-20",
+        "C2U10-21",
+        "C2U10-24",
+        "C2U10-22",
+        "C2U10-26",
+        "C2U10-28",
+        "C2U10-23",
+        "C2U10-7",
+        "C2U10-30",
+        "C2U10-27",
+        "C2U10-29",
+        "C2U10-31",
+        "C2U10-32",
+        "C2U10-25"
     ],
     "sections": [
         {
             "id": "C2U10S1",
             "title_ar": "ما يقوله الكتاب",
-            "vocab_ids": ["C2U10-1", "C2U10-2", "C2U10-3", "C2U10-4", "C2U10-5", "C2U10-6", "C2U10-7"]
+            "vocab_ids": [
+                "C2U10-1",
+                "C2U10-2",
+                "C2U10-3",
+                "C2U10-4",
+                "C2U10-5",
+                "C2U10-6"
+            ]
         },
         {
             "id": "C2U10S2",
             "title_ar": "ما يجمعه الكاتب",
-            "vocab_ids": ["C2U10-8", "C2U10-9", "C2U10-10", "C2U10-11", "C2U10-12", "C2U10-13", "C2U10-14"]
+            "vocab_ids": [
+                "C2U10-8",
+                "C2U10-9",
+                "C2U10-10",
+                "C2U10-11",
+                "C2U10-12",
+                "C2U10-13",
+                "C2U10-14"
+            ]
         },
         {
             "id": "C2U10S3",
             "title_ar": "ما يُترك خارج الملخّص",
-            "vocab_ids": ["C2U10-15", "C2U10-16", "C2U10-17", "C2U10-18", "C2U10-19", "C2U10-20", "C2U10-21"]
+            "vocab_ids": [
+                "C2U10-15",
+                "C2U10-16",
+                "C2U10-17",
+                "C2U10-18",
+                "C2U10-19",
+                "C2U10-20",
+                "C2U10-21"
+            ]
         },
         {
             "id": "C2U10S4",
             "title_ar": "ما يحمله الكتاب معه",
-            "vocab_ids": ["C2U10-22", "C2U10-23", "C2U10-24", "C2U10-25", "C2U10-26", "C2U10-27", "C2U10-28"]
+            "vocab_ids": [
+                "C2U10-24",
+                "C2U10-22",
+                "C2U10-26",
+                "C2U10-28",
+                "C2U10-23",
+                "C2U10-7"
+            ]
         },
         {
             "id": "C2U10S5",
             "title_ar": "ما يبقى بعد القراءة",
-            "vocab_ids": ["C2U10-29", "C2U10-30", "C2U10-31", "C2U10-32", "C2U10-33", "C2U10-34", "C2U10-35"]
+            "vocab_ids": [
+                "C2U10-30",
+                "C2U10-27",
+                "C2U10-29",
+                "C2U10-31",
+                "C2U10-32",
+                "C2U10-25"
+            ]
         }
     ]
 };
 
+
 export const C2U10_PATTERNS = [
-{
+    {
         "id": "C2U10-P1",
         "unit": "C2U10",
         "frame": "if so, ...",
@@ -474,30 +503,30 @@ export const C2U10_PATTERNS = [
         "en": "The book may be right about the limit. If so, the claim is smaller than it looks.",
         "ar": "قد يكون الكتاب محقًّا في الحدّ. وإن كان كذلك، فالحجة أصغر مما تبدو.",
         "when_ar": "if so تعني: إن كان الأمر كذلك، وتحمل محلّ جملة كاملة سبقتها بلا تكرار. لا تُستعمل إلا بعد جملة تُقرّر شيئًا، ولا مع اسم مجرّد، ولا بمعنى if that is what you want. وهي بديل if that is so وif that is the case في الفقرة الواحدة.",
-        "examples":     [
-        {
-            "en": "The book may be right about the limit. If so, the claim is smaller than it looks.",
-            "ok": true
-        },
-        {
-            "en": "The appendix is the treasure of the book. If so, the summary has to name it.",
-            "ok": true
-        },
-        {
-            "en": "The memoir stops at the shore. If so, it is a book about one county.",
-            "ok": true
-        },
-        {
-            "en": "If so the limit, the claim is smaller than it looks.",
-            "ok": false
-        },
-        {
-            "en": "If so that you agree, the claim is smaller than it looks.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "The book may be right about the limit. If so, the claim is smaller than it looks.",
+                "ok": true
+            },
+            {
+                "en": "The appendix is the epitome of the book. If so, the summary has to name it.",
+                "ok": true
+            },
+            {
+                "en": "The memoir stops at the prologue of the county it describes. If so, it is a book about one county.",
+                "ok": true
+            },
+            {
+                "en": "If so the limit, the claim is smaller than it looks.",
+                "ok": false
+            },
+            {
+                "en": "If so that you agree, the claim is smaller than it looks.",
+                "ok": false
+            }
+        ]
     },
-{
+    {
         "id": "C2U10-P2",
         "unit": "C2U10",
         "frame": "such that + clause",
@@ -505,27 +534,27 @@ export const C2U10_PATTERNS = [
         "en": "The limit is stated such that no reader can extend the claim.",
         "ar": "الحدّ مذكور على نحو لا يستطيع قارئ أن يوسّع الحجة بعده.",
         "when_ar": "such that + جملة تعني: على نحو يترتّب عليه كذا، وهي الطريقة التي يُثبَّت بها الحدّ في الملخّص. تحتاج جملة كاملة بعدها، ولا تُستعمل بمعنى so that للغرض، ولا يليها اسم. وتأتي بعد صفة أو بعد اسم مجرّد سبق ذكره، ولا تُستعمل وحدها في أول الكلام.",
-        "examples":     [
-        {
-            "en": "The limit is stated such that no reader can extend the claim.",
-            "ok": true
-        },
-        {
-            "en": "The paragraph is pared down such that the claim survives and nothing else does.",
-            "ok": true
-        },
-        {
-            "en": "The chapters are ordered such that the evidence arrives before the claim.",
-            "ok": true
-        },
-        {
-            "en": "The limit is stated such that no reader. Extend the claim.",
-            "ok": false
-        },
-        {
-            "en": "The limit is stated such that of no reader can extend the claim.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "The limit is stated such that no reader can extend the claim.",
+                "ok": true
+            },
+            {
+                "en": "The paragraph is pared down such that the claim survives and nothing else does.",
+                "ok": true
+            },
+            {
+                "en": "The chapters are ordered such that the evidence arrives before the claim.",
+                "ok": true
+            },
+            {
+                "en": "The limit is stated such that no reader. Extend the claim.",
+                "ok": false
+            },
+            {
+                "en": "The limit is stated such that of no reader can extend the claim.",
+                "ok": false
+            }
+        ]
     }
 ];

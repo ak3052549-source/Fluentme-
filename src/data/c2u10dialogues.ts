@@ -2,328 +2,328 @@
 export const C2U10_DIALOGUES = [
     {
         "id": "D345",
-        "title_ar": "الملخّص ليس الكتاب",
-        "title_en": "The summary is not the book",
-        "scene_ar": "كاتبة وقارئ يتفقان على ما يبقى من كتاب في فقرة واحدة.",
-        "book_ref": "c2 p10 (editorial)",
+        "title_ar": "ما يقوله الكتاب",
+        "title_en": "What the book says",
+        "scene_ar": "كاتبة وقارئ يتنازعان مراجعة كتاب قبل النشر.",
+        "book_ref": "c2 p10 (book summary)",
         "lines": [
             {
                 "who": "A",
-                "en": "Your paragraph keeps the order of the book and loses the claim.",
-                "ar": "فقرتك تحفظ ترتيب الكتاب وتُسقط الحجة."
+                "en": "The review is four hundred words and it does not say what the book claims.",
+                "ar": "المراجعة أربعمئة كلمة ولا تقول ما يدّعيه الكتاب."
             },
             {
                 "who": "B",
-                "en": "The claim is in the last chapter, and a paragraph has to start somewhere.",
-                "ar": "الحجة في الفصل الأخير، وعلى الفقرة أن تبدأ من مكان ما."
+                "en": "It is a memoir, and the claim is carried by the life rather than stated.",
+                "ar": "إنها مذكّرات، والدعوى يحملها العمر لا تُقال صراحة."
             },
             {
                 "who": "A",
-                "en": "Start with it. Put the claim in the first line and the order will look after itself.",
-                "ar": "ابدأ بها. ضع الحجة في السطر الأول وسيرتّب الترتيب نفسه."
+                "en": "Then state it for me in one sentence, as if it were a synopsis.",
+                "ar": "فقُلها لي في جملة واحدة، كأنها ملخّص موجز."
             },
             {
                 "who": "B",
-                "en": "In a nutshell, you want the end at the beginning.",
-                "ar": "باختصار شديد، تريدين النهاية في البداية."
+                "en": "A woman learns what her father's silence cost, and the book is the cost.",
+                "ar": "امرأة تعلم كم كلّف صمت أبيها، والكتاب هو الكلفة."
             },
             {
                 "who": "A",
-                "en": "I want the claim at the beginning. The end can go anywhere.",
-                "ar": "أريد الحجة في البداية. أما النهاية فيمكن أن تذهب إلى أي موضع."
+                "en": "That is a claim. Now say what the book's erudition adds to it.",
+                "ar": "هذه دعوى. قُل الآن ماذا تضيف سعة اطّلاع الكتاب إليها."
             },
             {
                 "who": "B",
-                "en": "It is a landmark book and it resists a paragraph.",
-                "ar": "إنه كتاب علامة فارقة ويقاوم الفقرة الواحدة."
+                "en": "It adds the reading behind the silence, which a summary cannot carry.",
+                "ar": "تضيف القراءة التي وراء الصمت، وهي ما لا يحمله ملخّص."
             },
             {
                 "who": "A",
-                "en": "It resists a bad paragraph. Pare it down and see.",
-                "ar": "يقاوم الفقرة الرديئة. قلّصها وانظر."
+                "en": "Is it a dissertation on silence or a memoir?",
+                "ar": "أرسالة علمية عن الصمت هي أم مذكّرات؟"
             },
             {
                 "who": "B",
-                "en": "I pared it down to ninety words and the argument descended into a list.",
-                "ar": "قلّصتها إلى تسعين كلمة فنزلت الحجة إلى قائمة."
+                "en": "It is a memoir with a dissertation's footnotes.",
+                "ar": "إنها مذكّرات بحواشي رسالة علمية."
             },
             {
                 "who": "A",
-                "en": "Then the list was doing the work the claim should do, and a list elevates nothing.",
-                "ar": "إذن كانت القائمة تقوم بالعمل الذي على الحجة أن تقوم به، والقائمة لا تسمو بشيء."
+                "en": "And the meditation on grief in the middle - does it hold the claim or stop it?",
+                "ar": "والتفكّر في الحزن في الوسط: أيحمل الدعوى أم يوقفها؟"
             },
             {
                 "who": "B",
-                "en": "The evidence is fierce and it takes three chapters to state.",
-                "ar": "الدليل عنيف ويحتاج ثلاثة فصول ليُقال."
+                "en": "It stops it for forty pages and then the claim comes back stronger.",
+                "ar": "يوقفها أربعين صفحة ثم تعود الدعوى أقوى."
             },
             {
                 "who": "A",
-                "en": "State the limit instead and conserve it in one line, and the evidence can shrink.",
-                "ar": "اذكر الحدّ بدلًا من ذلك واحفظه في سطر، فيمكن للدليل أن يتقلّص."
+                "en": "Then say so. A landmark does not have to be even.",
+                "ar": "فقُل ذلك. العلامة الفارقة لا يلزم أن تكون مستوية."
             },
             {
                 "who": "B",
-                "en": "Which limit? The book has a limit in every chapter.",
-                "ar": "أي حدّ؟ في الكتاب حدّ في كل فصل."
+                "en": "I did not want to call it a landmark in four hundred words.",
+                "ar": "لم أرد أن أسمّيها علامة فارقة في أربعمئة كلمة."
             },
             {
                 "who": "A",
-                "en": "The one the philosopher would name, not the one the novelist would.",
-                "ar": "الحدّ الذي كان الفيلسوف سيسمّيه، لا الذي كان الروائي سيسمّيه."
+                "en": "Call it one if it is one. Which later books moved around it?",
+                "ar": "سمّيها كذلك إن كانت كذلك. أي كتب لاحقة تحرّكت حولها؟"
             },
             {
                 "who": "B",
-                "en": "That is a meditation and not a summary.",
-                "ar": "هذا تفكّر وليس ملخّصًا."
+                "en": "Two, both published after it and both answering it.",
+                "ar": "كتابان، نُشرا بعدها وكلاهما يجيبها."
             },
             {
                 "who": "A",
-                "en": "It is two sentences of one. Tease the limit out and it will not read as thought.",
-                "ar": "إنه سطران بدل سطر واحد. استخلص الحدّ ولن يُقرأ تفكّرًا."
+                "en": "In a nutshell, what does the review say?",
+                "ar": "باختصار شديد، ماذا تقول المراجعة؟"
             },
             {
                 "who": "B",
-                "en": "And the memoir in the middle? Does it go in?",
-                "ar": "والمذكّرات في الوسط؟ أتدخل هي أيضًا؟"
+                "en": "That the book is better than its own argument, and the argument is good.",
+                "ar": "إن الكتاب أفضل من حجّته، وحجّته جيدة."
             },
             {
                 "who": "A",
-                "en": "On the whole the memoir carries the evidence, so yes, but by name only.",
-                "ar": "في مجمل الأمر تحمل المذكّرات الدليل، فنعم، لكن بالاسم فقط."
+                "en": "On the whole, is that a yes?",
+                "ar": "في مجمل الأمر، أهذا نعم؟"
             },
             {
                 "who": "B",
-                "en": "By name only is a citation, and a citation is not a paragraph.",
-                "ar": "بالاسم فقط إحالة، والإحالة ليست فقرة."
+                "en": "It is a yes with a reservation about the middle.",
+                "ar": "إنها نعم بتحفّظ على الوسط."
             },
             {
                 "who": "A",
-                "en": "In essence a paragraph is three citations and one claim. Write that.",
-                "ar": "في جوهره الفقرة ثلاث إحالات وحجة واحدة. اكتب ذلك."
+                "en": "In essence, then, the reservation is the review.",
+                "ar": "في جوهره، إذن، التحفّظ هو المراجعة."
             },
             {
                 "who": "B",
-                "en": "Then give me the afternoon and you will have the paragraph.",
-                "ar": "فأعطني بعد الظهر وستكون الفقرة عندك."
+                "en": "For the most part, yes.",
+                "ar": "في أغلبه، نعم."
             }
         ]
     },
     {
         "id": "D346",
-        "title_ar": "في الممرّ: ما يقوله الكتاب فعلًا",
-        "title_en": "In the corridor: what the book is really about",
-        "scene_ar": "زميلان في الممرّ، أحدهما يخبر الآخر بما في الكتاب قبل أن يقرأه.",
-        "book_ref": "c2 p10 (editorial)",
+        "title_ar": "ما يجمعه الكاتب",
+        "title_en": "What the writer gathers",
+        "scene_ar": "طالبة ومشرف على أطروحة يناقشان فصلًا جديدًا.",
+        "book_ref": "c2 p10 (book summary)",
         "lines": [
             {
                 "who": "A",
-                "en": "Do not read it yet. Let me tell you what it is about.",
-                "ar": "لا تقرأه بعد. دعني أخبرك عمّا فيه."
+                "en": "I have to compile a chapter out of six years of notes.",
+                "ar": "عليّ أن أحشد فصلًا من ست سنوات من الملاحظات."
             },
             {
                 "who": "B",
-                "en": "You will spoil it and you will also be wrong.",
-                "ar": "ستُفسده وستكون مخطئًا أيضًا."
+                "en": "Then decide what the chapter is for before you compile anything.",
+                "ar": "فقرّري الغرض من الفصل قبل أن تحشدي شيئًا."
             },
             {
                 "who": "A",
-                "en": "I have read it twice. Take the summary and correct it later.",
-                "ar": "قرأته مرتين. خذ الملخّص وصحّحه بعد ذلك."
+                "en": "It is for the argument that the archive was read selectively.",
+                "ar": "إنه لحجّة أن الأرشيف قُرئ انتقائيًا."
             },
             {
                 "who": "B",
-                "en": "Then give me the claim first, and nothing about the writing.",
-                "ar": "فأعطني الحجة أولًا، ولا شيء عن الكتابة."
+                "en": "That is a claim you can forge a chapter around.",
+                "ar": "هذه دعوى تستطيعين أن تسبكي فصلًا حولها."
             },
             {
                 "who": "A",
-                "en": "The claim is that a limit is an argument, not an admission.",
-                "ar": "الحجة أن الحدّ حجة وليس اعترافًا."
+                "en": "I am afraid of elevating a small finding into the whole thesis.",
+                "ar": "أخاف أن أسمو بنتيجة صغيرة إلى الأطروحة كلها."
             },
             {
                 "who": "B",
-                "en": "That is a claim a textbook would make, and this is not a textbook.",
-                "ar": "هذه حجة يقدّمها كتاب مدرسي، وهذا ليس كتابًا مدرسيًا."
+                "en": "You should be. Say what the finding supports and stop there.",
+                "ar": "يحقّ لك الخوف. قولي ما تحمله النتيجة وتوقّفي عند ذلك."
             },
             {
                 "who": "A",
-                "en": "It is not, and it transmits the same claim in four hundred pages.",
-                "ar": "ليس كذلك، وهو يذيع الحجة نفسها في أربع مئة صفحة."
+                "en": "And I keep diverting into the second archive.",
+                "ar": "وأنا أحوّل الانتباه إلى الأرشيف الثاني."
             },
             {
                 "who": "B",
-                "en": "Four hundred pages for one sentence is a decision about the reader.",
-                "ar": "أربع مئة صفحة لجملة واحدة قرار يخصّ القارئ."
+                "en": "Divert once, in a paragraph, and then come back.",
+                "ar": "حوّلي مرة واحدة، في فقرة، ثم عودي."
             },
             {
                 "who": "A",
-                "en": "It is a decision about the evidence. He compiled it for nine years.",
-                "ar": "إنه قرار يخصّ الدليل. حشده تسع سنوات."
+                "en": "How much of the wording should I conserve?",
+                "ar": "كم من الصياغة يجب أن أحفظ؟"
             },
             {
                 "who": "B",
-                "en": "Then the evidence is the book, and the claim is the label on it.",
-                "ar": "إذن الدليل هو الكتاب، والحجة لافتته."
+                "en": "Conserve the terms the archive uses and paraphrase the rest.",
+                "ar": "احفظي المصطلحات التي يستخدمها الأرشيف وأعيدي صياغة الباقي."
             },
             {
                 "who": "A",
-                "en": "Do not say that in the review. Say it to me and say it once.",
-                "ar": "لا تقل ذلك في العرض. قله لي مرة واحدة."
+                "en": "The chapter descends into detail around page twenty.",
+                "ar": "ينحدر الفصل إلى التفصيل عند الصفحة العشرين."
             },
             {
                 "who": "B",
-                "en": "I will say it in the review, because it is the only true thing in it.",
-                "ar": "سأقوله في العرض، لأنه الشيء الصحيح الوحيد فيه."
+                "en": "Then cut the descent and keep the two cases that carry it.",
+                "ar": "فاقتطعي الانحدار وأبقي الحالتين اللتين تحملانه."
             },
             {
                 "who": "A",
-                "en": "Then say what the limit is, or the sentence is only a sneer.",
-                "ar": "فقل ما هو الحدّ، وإلا كانت الجملة سخرية فقط."
+                "en": "The first draft was utterly unreadable.",
+                "ar": "كانت المسوّدة الأولى غير مقروءة إلى آخر حدّ."
             },
             {
                 "who": "B",
-                "en": "The territory is one county and one decade, and he never leaves either.",
-                "ar": "الإقليم مقاطعة واحدة وعقد واحد، ولا يخرج من أي منهما."
+                "en": "It was. It is now a chapter.",
+                "ar": "كانت كذلك. وهي الآن فصل."
             },
             {
                 "who": "A",
-                "en": "He will specialize in nothing else, and he says so in the preface.",
-                "ar": "لن يتخصّص في غير ذلك، ويقول ذلك في التصدير."
+                "en": "Which lines should I pick out for the abstract?",
+                "ar": "أي أسطر أستلّ للملخّص؟"
             },
             {
                 "who": "B",
-                "en": "He says so, and then he diverts the reader for two hundred pages.",
-                "ar": "يقول ذلك، ثم يحوّل القارئ مئتي صفحة."
+                "en": "The two that state the claim, and the one that admits the limit.",
+                "ar": "السطران اللذان يقولا الدعوى، والسطر الذي يعترف بالحدّ."
             },
             {
                 "who": "A",
-                "en": "He forges a link between the county and the century. That is the book.",
-                "ar": "إنه يسبك صلة بين المقاطعة والقرن. هذا هو الكتاب."
+                "en": "I cannot tease out the limit from the method yet.",
+                "ar": "لا أستطيع أن أستخلص الحدّ من الطريقة بعد."
             },
             {
                 "who": "B",
-                "en": "Then the link is the claim and the county is the evidence.",
-                "ar": "إذن الصلة هي الحجة والمقاطعة هي الدليل."
+                "en": "Then write the method paragraph first and the limit will come out of it.",
+                "ar": "فاكتبي فقرة الطريقة أولًا وسيخرج الحدّ منها."
             },
             {
                 "who": "A",
-                "en": "Now you have it. Pick out three scenes and you have the review.",
-                "ar": "الآن صارت عندك. استلّ ثلاثة مشاهد وتكون عندك المراجعة."
+                "en": "Should I pare the appendix down?",
+                "ar": "هل أهذّب الملحق؟"
             },
             {
                 "who": "B",
-                "en": "Give me until Friday and you will have them.",
-                "ar": "أعطني حتى الجمعة وستكون عندك."
+                "en": "Pare it to the tables and put the rest in the archive.",
+                "ar": "هذّبيه إلى الجداول وضعي الباقي في الأرشيف."
             }
         ]
     },
     {
         "id": "D347",
-        "title_ar": "المحرّرة تريد الحجة أولًا",
-        "title_en": "The editor who wants the claim first",
-        "scene_ar": "محرّرة ومراجع يجرّدان مقالًا عن كتاب قبل النشر.",
-        "book_ref": "c2 p10 (editorial)",
+        "title_ar": "ما يبقى بعد القراءة",
+        "title_en": "What is left after reading",
+        "scene_ar": "عضوان في نادي كتاب يتنازعان كتابًا أنهياه.",
+        "book_ref": "c2 p10 (book summary)",
         "lines": [
             {
                 "who": "A",
-                "en": "Your review opens with the publishing date and the price.",
-                "ar": "عرضك يبدأ بتاريخ النشر والسعر."
+                "en": "The exposition in the first hundred pages is the best thing in it.",
+                "ar": "العرض المفصّل في المئة صفحة الأولى هو أفضل ما فيه."
             },
             {
                 "who": "B",
-                "en": "The date explains why the book arrived when it did.",
-                "ar": "التاريخ يفسّر لماذا وصل الكتاب في وقته."
+                "en": "It is, and the summation at the end does not follow from it.",
+                "ar": "هو كذلك، والحصيلة في النهاية لا تتبعه."
             },
             {
                 "who": "A",
-                "en": "It explains nothing to a reader who has not read the book. Open with the claim.",
-                "ar": "لا يفسّر شيئًا لقارئ لم يقرأ الكتاب. ابدأ بالحجة."
+                "en": "That is a fierce thing to say about a book this careful.",
+                "ar": "هذا كلام عنيف عن كتاب بهذا الحذر."
             },
             {
                 "who": "B",
-                "en": "The claim takes a paragraph and you have given me two lines.",
-                "ar": "الحجة تحتاج فقرة وقد أعطيتني سطرين."
+                "en": "It is fierce and it is fair. The last chapter adds a claim nobody argued.",
+                "ar": "هو عنيف وهو منصف. الفصل الأخير يضيف دعوى لم يحتجّ بها أحد."
             },
             {
                 "who": "A",
-                "en": "Then use the two lines and put the evidence after them.",
-                "ar": "فاستخدم السطرين وضع الدليل بعدهما."
+                "en": "Is the book seminal, or does it only look it?",
+                "ar": "أهو كتاب بالغ الأثر، أم يبدو كذلك فقط؟"
             },
             {
                 "who": "B",
-                "en": "The evidence is in the appendices and the appendices are the treasure.",
-                "ar": "الدليل في الملاحق والملاحق هي الكنز."
+                "en": "It is seminal in one field and derivative in the other.",
+                "ar": "هو بالغ الأثر في مجال ومشتقّ في المجال الآخر."
             },
             {
                 "who": "A",
-                "en": "Then name one appendix and the number he holds in his palm. One is enough.",
-                "ar": "فاذكر ملحقًا واحدًا والرقم الذي في كفّه. واحد يكفي."
+                "en": "So it is the epitome of its kind rather than the origin of it.",
+                "ar": "إذن هو نموذج كامل لنوعه لا أصله."
             },
             {
                 "who": "B",
-                "en": "And the novelist's style? Nobody has written about the style.",
-                "ar": "وأسلوب الروائي؟ لم يكتب أحد عن الأسلوب."
+                "en": "That is the sentence I wanted and could not write.",
+                "ar": "تلك هي الجملة التي أردتها ولم أقدر على كتابتها."
             },
             {
                 "who": "A",
-                "en": "Write about it in the second piece. This one is about the argument.",
-                "ar": "اكتب عنه في المقال الثاني. هذا المقال عن الحجة."
+                "en": "The prologue claims both fields, which is where the trouble starts.",
+                "ar": "الاستهلال يدّعي المجالين، ومن هناك يبدأ الإشكال."
             },
             {
                 "who": "B",
-                "en": "There will not be a second piece if this one is dull.",
-                "ar": "لن يكون هناك مقال ثانٍ إن كان هذا مملًّا."
+                "en": "It does, and the publishing of it as a general book made that worse.",
+                "ar": "هو كذلك، ونشره كتابًا عامًّا زاد ذلك سوءًا."
             },
             {
                 "who": "A",
-                "en": "It is dull because it is utterly faithful to the order of the book, and the last page lets off steam.",
-                "ar": "إنه ممل لأنه وفي إلى آخر حدّ لترتيب الكتاب، والصفحة الأخيرة تُخرج البخار."
+                "en": "Does the book transmit anything to a reader outside the field?",
+                "ar": "هل يذيع الكتاب شيئًا إلى قارئ من خارج المجال؟"
             },
             {
                 "who": "B",
-                "en": "The book's order is the only thing I understood on the first reading.",
-                "ar": "ترتيب الكتاب هو الشيء الوحيد الذي فهمته في القراءة الأولى."
+                "en": "One idea, and it travels well: that a silence is a decision.",
+                "ar": "فكرة واحدة، وهي تنتقل جيدًا: أن الصمت قرار."
             },
             {
                 "who": "A",
-                "en": "Then your first reading was of the order and not of the book.",
-                "ar": "إذن قراءتك الأولى كانت للترتيب لا للكتاب."
+                "en": "My sibling read it and said the same, and she is a chemist.",
+                "ar": "قرأه أحد أشقّائي وقال الشيء نفسه، وهو كيميائي."
             },
             {
                 "who": "B",
-                "en": "The book has a brother and a sister in it, and both are invented.",
-                "ar": "في الكتاب شقيق وشقيقة، وكلاهما مخترع."
+                "en": "Then the idea transmits further than the argument does.",
+                "ar": "إذن الفكرة تنتقل أبعد من الحجّة."
             },
             {
                 "who": "A",
-                "en": "A biography with invented siblings is a novel with a filing system.",
-                "ar": "سيرة فيها أشقّاء مخترعون هي رواية لها نظام أرشفة."
+                "en": "There is a screening of the documentary next month.",
+                "ar": "هناك عرض للفيلم الوثائقي الشهر القادم."
             },
             {
                 "who": "B",
-                "en": "The author calls it a biography and the cover says so too.",
-                "ar": "يسمّيه المؤلف سيرة والغلاف يقول ذلك أيضًا."
+                "en": "I will go if the whole outfit from the publisher goes.",
+                "ar": "سأذهب إن ذهب الطقم كله من الناشر."
             },
             {
                 "who": "A",
-                "en": "The cover is an outfit. The book is the monster inside it.",
-                "ar": "الغلاف طقم. أما الكتاب فهو الوحش الذي في داخله."
+                "en": "The second half is territory the book never quite takes.",
+                "ar": "النصف الثاني إقليم لا يحتله الكتاب تمامًا."
             },
             {
                 "who": "B",
-                "en": "Then I will write the claim, the evidence and the limit, and lose the rest.",
-                "ar": "إذن سأكتب الحجة والدليل والحدّ وأسقط الباقي."
+                "en": "It maps it and then leaves it, which is honest and disappointing.",
+                "ar": "يرسمه ثم يتركه، وهذا صادق ومخيّب."
             },
             {
                 "who": "A",
-                "en": "For the most part that is the whole method. Send it by six.",
-                "ar": "في أغلبه هذا هو المنهج كله. أرسله قبل السادسة."
+                "en": "Would you read the next one?",
+                "ar": "هل تقرأ الكتاب التالي؟"
             },
             {
                 "who": "B",
-                "en": "You will have it by five, and the screening is on Monday.",
-                "ar": "سيكون عندك قبل الخامسة، والعرض يوم الاثنين."
+                "en": "I would, and I would read the review of it first.",
+                "ar": "سأقرأه، وسأقرأ المراجعة عنه أولًا."
             }
         ]
     }
