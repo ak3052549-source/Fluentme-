@@ -25,6 +25,33 @@ def headwords():
     return out
 
 
+# A child belongs in a family only when it is the parent plus a productive English affix. adjust is
+# ad + just, a Latin prefix on a Latin root: the source says so, and a learner reading "just, justly,
+# justify" beside adjust learns something false. So the affixes are named here and nothing else passes.
+SUFFIXES = ('ly', 'ness', 'er', 'est', 'ing', 'ed', 's', 'es', 'tion', 'ion', 'sion', 'ation', 'ition', 'ment', 'able',
+            'ible', 'ful', 'less', 'ish', 'ity', 'ive', 'al', 'ial', 'y', 'ize', 'ise', 'ous', 'ic',
+            'ical', 'ally', 'ily', 'ings', 'ers')
+PREFIXES = ('un', 're')
+
+
+def affixed(parent, child):
+    for suf in SUFFIXES:
+        if child == parent + suf:
+            return True
+        if parent.endswith('y') and child == parent[:-1] + 'i' + suf:
+            return True
+        if parent.endswith('e') and child == parent[:-1] + suf:
+            return True
+        if child == parent + parent[-1] + suf:
+            return True
+    for pre in PREFIXES:
+        if child == pre + parent:
+            return True
+        if parent[0] in 'aeiou' and child == pre + 'n' + parent:
+            return True
+    return False
+
+
 def etymology_links():
     """The source's own etymology templates: {{suf|en|distract|ion}} on distraction names distract.
     This is how a word that is filed under related, not derived, still reaches its family."""
@@ -62,6 +89,8 @@ def main():
     print('headwords in the dictionary:', len(have))
     fam = {}
     all_derived = {}
+    dropped_derived = set()
+    dropped_ety = set()
     with open(os.path.join(SRC, 'en_ar_all.jsonl'), encoding='utf-8') as f:
         for line in f:
             o = json.loads(line)
@@ -76,6 +105,9 @@ def main():
                 x = (t.get('word') or '').strip().lower()
                 if not x or x == w or ' ' in x:
                     continue
+                if not affixed(w, x):
+                    dropped_derived.add((w, x))
+                    continue
                 all_derived.setdefault(w, [])
                 if x not in all_derived[w]:
                     all_derived[w].append(x)
@@ -86,6 +118,9 @@ def main():
         if lemma not in have:
             continue
         for k in kids:
+            if not affixed(lemma, k):
+                dropped_ety.add((lemma, k))
+                continue
             all_derived.setdefault(lemma, [])
             if k not in all_derived[lemma]:
                 all_derived[lemma].append(k)
@@ -103,6 +138,7 @@ def main():
             back = rev.setdefault(m, [])
             if k not in back:
                 back.append(k)
+    print('dropped as not a productive affix: derived %d, etymology %d' % (len(dropped_derived), len(dropped_ety)))
     print('lemmas with a family:', len(fam), 'members total:', sum(len(v) for v in fam.values()))
     print('members that point back to a lemma:', len(rev))
     for w in ('distract', 'distraction'):
