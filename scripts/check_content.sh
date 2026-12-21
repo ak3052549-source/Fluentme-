@@ -69,6 +69,7 @@ for t in \
     allowance_report_test \
     spine_accounting_test \
     dialogue_parity_test \
+    dialogue_id_unique_test \
     listen_quote_test \
     exam_quote_test \
     reason_matches_item_test \
