@@ -151,7 +151,7 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
     const family = useMemo(() => {
         if (arabic || !families || !query) return { lemma: '', rows: [] as Row[] };
         const direct = families.FAMILIES[query] || [];
-        const parents = (families.MEMBER_OF[query] || []).filter((p) => (families.FAMILIES[p] || []).length > 0);
+        const parents = families.MEMBER_OF[query] || [];
         const lemma = direct.length > 0 ? query : parents[0] || '';
         if (!lemma) return { lemma: '', rows: [] as Row[] };
         const members = families.FAMILIES[lemma] || [];
@@ -160,8 +160,14 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
             if (!byHead.has(r.key)) byHead.set(r.key, r);
         }
         const rows: Row[] = [];
+        // A member answers with its lemma: the lemma itself is the first row, because it is the word
+        // the family is built from and the one he needs to see.
+        if (lemma !== query) {
+            const l = byHead.get(lemma);
+            if (l) rows.push(l);
+        }
         for (const m of members) {
-            if (m === query) continue;
+            if (m === query || m === lemma) continue;
             const r = byHead.get(m);
             if (r) rows.push(r);
         }

@@ -25,6 +25,38 @@ def headwords():
     return out
 
 
+def etymology_links():
+    """The source's own etymology templates: {{suf|en|distract|ion}} on distraction names distract.
+    This is how a word that is filed under related, not derived, still reaches its family."""
+    out = {}
+    path = os.path.join(SRC, 'ety_links.tsv')
+    if not os.path.exists(path):
+        print('no etymology links at', path)
+        return out
+    raw = {}
+    for line in open(path, encoding='utf-8'):
+        child, parent = line.rstrip('\n').split('\t')
+        if parent == child or len(parent) < 3:
+            continue
+        # A suffix or a prefix is a morpheme, not a word: the template that produced
+        # {{suf|en|distract|ion}} names distract and ion alike. The base is the one the child is
+        # built from, so keep the longest part the child actually contains - distract, not ion.
+        if not (child.startswith(parent) or child.endswith(parent)):
+            continue
+        raw.setdefault(child, [])
+        if parent not in raw[child]:
+            raw[child].append(parent)
+    for child, parents in raw.items():
+        best = max(len(p) for p in parents)
+        keep = [p for p in parents if len(p) == best]
+        for p in keep:
+            out.setdefault(p, [])
+            if child not in out[p]:
+                out[p].append(child)
+    print('etymology parents:', len(out))
+    return out
+
+
 def main():
     have = headwords()
     print('headwords in the dictionary:', len(have))
@@ -49,12 +81,24 @@ def main():
                     all_derived[w].append(x)
                 if x in have and x not in members:
                     members.append(x)
+    ety = etymology_links()
+    for lemma, kids in ety.items():
+        if lemma not in have:
+            continue
+        for k in kids:
+            all_derived.setdefault(lemma, [])
+            if k not in all_derived[lemma]:
+                all_derived[lemma].append(k)
+            if k in have:
+                fam.setdefault(lemma, [])
+                if k not in fam[lemma]:
+                    fam[lemma].append(k)
     fam = {k: v for k, v in fam.items() if v}
     # The reverse map keeps every derived term of a lemma that has a family, entry or not: a word
     # he types that we have no entry for still belongs to a family we can show. Lemmas with no
     # family are skipped, so the index stays small enough to load with the screen.
     rev = {}
-    for k in fam:
+    for k in have:
         for m in all_derived.get(k, []):
             back = rev.setdefault(m, [])
             if k not in back:
