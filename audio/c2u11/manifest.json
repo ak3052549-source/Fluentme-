@@ -72,6 +72,20 @@
             "phonemes": "ˈɪnteɪk"
         },
         {
+            "file": "public/wordaudio/C2U11-7-natural.mp3",
+            "text": "instigate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnstᵻɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U11-7-slow.mp3",
+            "text": "instigate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnstᵻɡˌeɪt"
+        },
+        {
             "file": "public/wordaudio/C2U11-6-natural.mp3",
             "text": "injection",
             "voice": "af_heart",
@@ -84,20 +98,6 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "ɪndʒˈɛkʃən"
-        },
-        {
-            "file": "public/wordaudio/C2U11-7-natural.mp3",
-            "text": "inject",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪndʒˈɛkt"
-        },
-        {
-            "file": "public/wordaudio/C2U11-7-slow.mp3",
-            "text": "inject",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪndʒˈɛkt"
         },
         {
             "file": "public/wordaudio/C2U11-8-natural.mp3",
@@ -143,59 +143,45 @@
         },
         {
             "file": "public/wordaudio/C2U11-11-natural.mp3",
-            "text": "tide",
+            "text": "impetus",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "tˈaɪd"
+            "phonemes": "ˈɪmpəɾəs"
         },
         {
             "file": "public/wordaudio/C2U11-11-slow.mp3",
-            "text": "tide",
+            "text": "impetus",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "tˈaɪd"
-        },
-        {
-            "file": "public/wordaudio/C2U11-12-natural.mp3",
-            "text": "weaken",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈiːkən"
-        },
-        {
-            "file": "public/wordaudio/C2U11-12-slow.mp3",
-            "text": "weaken",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈiːkən"
+            "phonemes": "ˈɪmpəɾəs"
         },
         {
             "file": "public/wordaudio/C2U11-13-natural.mp3",
-            "text": "bleed",
+            "text": "exacerbate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "blˈiːd"
+            "phonemes": "ɛɡzˈæsɚbˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U11-13-slow.mp3",
-            "text": "bleed",
+            "text": "exacerbate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "blˈiːd"
+            "phonemes": "ɛɡzˈæsɚbˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U11-14-natural.mp3",
-            "text": "breed",
+            "text": "engender",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "bɹˈiːd"
+            "phonemes": "ɛndʒˈɛndɚ"
         },
         {
             "file": "public/wordaudio/C2U11-14-slow.mp3",
-            "text": "breed",
+            "text": "engender",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "bɹˈiːd"
+            "phonemes": "ɛndʒˈɛndɚ"
         },
         {
             "file": "public/wordaudio/C2U11-15-natural.mp3",
@@ -254,20 +240,6 @@
             "phonemes": "ɔnðə ɡɹˈaʊndz ðˈæt"
         },
         {
-            "file": "public/wordaudio/C2U11-19-natural.mp3",
-            "text": "ray",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈeɪ"
-        },
-        {
-            "file": "public/wordaudio/C2U11-19-slow.mp3",
-            "text": "ray",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈeɪ"
-        },
-        {
             "file": "public/wordaudio/C2U11-20-natural.mp3",
             "text": "carve",
             "voice": "af_heart",
@@ -296,6 +268,20 @@
             "phonemes": "tɹˈɪp ˈʌp"
         },
         {
+            "file": "public/wordaudio/C2U11-22-natural.mp3",
+            "text": "navigation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˌævɪɡˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U11-22-slow.mp3",
+            "text": "navigation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˌævɪɡˈeɪʃən"
+        },
+        {
             "file": "public/wordaudio/C2U11-23-natural.mp3",
             "text": "receiver",
             "voice": "af_heart",
@@ -308,20 +294,6 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "ɹᵻsˈiːvɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U11-24-natural.mp3",
-            "text": "rail",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈeɪl"
-        },
-        {
-            "file": "public/wordaudio/C2U11-24-slow.mp3",
-            "text": "rail",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈeɪl"
         },
         {
             "file": "public/wordaudio/C2U11-25-natural.mp3",
@@ -339,45 +311,31 @@
         },
         {
             "file": "public/wordaudio/C2U11-26-natural.mp3",
-            "text": "radiation",
+            "text": "emanate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɹˌeɪdɪˈeɪʃən"
+            "phonemes": "ˈɛmɐnˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U11-26-slow.mp3",
-            "text": "radiation",
+            "text": "emanate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɹˌeɪdɪˈeɪʃən"
+            "phonemes": "ˈɛmɐnˌeɪt"
         },
         {
-            "file": "public/wordaudio/C2U11-27-natural.mp3",
-            "text": "tissue",
+            "file": "public/wordaudio/C2U11-31-natural.mp3",
+            "text": "pandemic",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "tˈɪʃuː"
+            "phonemes": "pændˈɛmɪk"
         },
         {
-            "file": "public/wordaudio/C2U11-27-slow.mp3",
-            "text": "tissue",
+            "file": "public/wordaudio/C2U11-31-slow.mp3",
+            "text": "pandemic",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "tˈɪʃuː"
-        },
-        {
-            "file": "public/wordaudio/C2U11-28-natural.mp3",
-            "text": "transportation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tɹænspɔːɹtˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/C2U11-28-slow.mp3",
-            "text": "transportation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tɹænspɔːɹtˈeɪʃən"
+            "phonemes": "pændˈɛmɪk"
         },
         {
             "file": "public/wordaudio/C2U11-29-natural.mp3",
@@ -395,45 +353,45 @@
         },
         {
             "file": "public/wordaudio/C2U11-30-natural.mp3",
-            "text": "invade",
+            "text": "precipitate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɪnvˈeɪd"
+            "phonemes": "pɹɪsˈɪpᵻtˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U11-30-slow.mp3",
-            "text": "invade",
+            "text": "precipitate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɪnvˈeɪd"
+            "phonemes": "pɹɪsˈɪpᵻtˌeɪt"
         },
         {
-            "file": "public/wordaudio/C2U11-22-natural.mp3",
-            "text": "navigation",
+            "file": "public/wordaudio/C2U11-33-natural.mp3",
+            "text": "systemic",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "nˌævɪɡˈeɪʃən"
+            "phonemes": "sɪstˈɛmɪk"
         },
         {
-            "file": "public/wordaudio/C2U11-22-slow.mp3",
-            "text": "navigation",
+            "file": "public/wordaudio/C2U11-33-slow.mp3",
+            "text": "systemic",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "nˌævɪɡˈeɪʃən"
+            "phonemes": "sɪstˈɛmɪk"
         },
         {
-            "file": "public/wordaudio/C2U11-31-natural.mp3",
-            "text": "pandemic",
+            "file": "public/wordaudio/C2U11-35-natural.mp3",
+            "text": "spawn",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pændˈɛmɪk"
+            "phonemes": "spˈɔːn"
         },
         {
-            "file": "public/wordaudio/C2U11-31-slow.mp3",
-            "text": "pandemic",
+            "file": "public/wordaudio/C2U11-35-slow.mp3",
+            "text": "spawn",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pændˈɛmɪk"
+            "phonemes": "spˈɔːn"
         },
         {
             "file": "public/wordaudio/C2U11-32-natural.mp3",
@@ -450,20 +408,6 @@
             "phonemes": "ɹˈɑːkɪt"
         },
         {
-            "file": "public/wordaudio/C2U11-33-natural.mp3",
-            "text": "surgeon",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈɜːdʒən"
-        },
-        {
-            "file": "public/wordaudio/C2U11-33-slow.mp3",
-            "text": "surgeon",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈɜːdʒən"
-        },
-        {
             "file": "public/wordaudio/C2U11-34-natural.mp3",
             "text": "tattoo",
             "voice": "af_heart",
@@ -478,18 +422,18 @@
             "phonemes": "tætˈuː"
         },
         {
-            "file": "public/wordaudio/C2U11-35-natural.mp3",
-            "text": "technological",
+            "file": "public/wordaudio/C2U11-19-natural.mp3",
+            "text": "ray",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "tˌɛknəlˈɑːdʒɪkəl"
+            "phonemes": "ɹˈeɪ"
         },
         {
-            "file": "public/wordaudio/C2U11-35-slow.mp3",
-            "text": "technological",
+            "file": "public/wordaudio/C2U11-19-slow.mp3",
+            "text": "ray",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "tˌɛknəlˈɑːdʒɪkəl"
+            "phonemes": "ɹˈeɪ"
         }
     ],
     "gloss_clips": [],
@@ -520,13 +464,13 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-6-sentence.mp3",
-            "text": "One injection of cash in March hid the fall for two months.",
+            "file": "public/wordaudio/C2U11S-7-sentence.mp3",
+            "text": "The inspector instigated the review, and it ran for a year without him.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-7-sentence.mp3",
-            "text": "They inject the money in March and call it demand.",
+            "file": "public/wordaudio/C2U11S-6-sentence.mp3",
+            "text": "One injection of cash in March hid the fall for two months.",
             "voice": "af_heart"
         },
         {
@@ -546,22 +490,17 @@
         },
         {
             "file": "public/wordaudio/C2U11S-11-sentence.mp3",
-            "text": "The tide of orders turned in April and nobody saw it turn.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U11S-12-sentence.mp3",
-            "text": "One missing figure weakens the whole second section.",
+            "text": "The report gave the reform its impetus, and the reform outlived the report.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U11S-13-sentence.mp3",
-            "text": "The branch bled staff for two years before anyone counted.",
+            "text": "The second letter exacerbated the delay it was written to explain.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U11S-14-sentence.mp3",
-            "text": "Delay breeds delay, and the second one is the expensive one.",
+            "text": "A rule that nobody can check engenders the very evasion it forbids.",
             "voice": "af_heart"
         },
         {
@@ -585,11 +524,6 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-19-sentence.mp3",
-            "text": "The only ray in the report is the second table.",
-            "voice": "af_heart"
-        },
-        {
             "file": "public/wordaudio/C2U11S-20-sentence.mp3",
             "text": "He carved a role for himself out of the failure.",
             "voice": "af_heart"
@@ -600,13 +534,13 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-23-sentence.mp3",
-            "text": "The receiver logged nothing for the hour in question.",
+            "file": "public/wordaudio/C2U11S-22-sentence.mp3",
+            "text": "Navigation failed for eleven minutes and the delay followed.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-24-sentence.mp3",
-            "text": "The rail carried the order and the road carried the delay.",
+            "file": "public/wordaudio/C2U11S-23-sentence.mp3",
+            "text": "The receiver logged nothing for the hour in question.",
             "voice": "af_heart"
         },
         {
@@ -616,17 +550,12 @@
         },
         {
             "file": "public/wordaudio/C2U11S-26-sentence.mp3",
-            "text": "The radiation reading is the only number nobody disputes.",
+            "text": "The failures emanate from one clause, and every one of them can be traced to it.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-27-sentence.mp3",
-            "text": "The tissue sample was taken a week after the exposure.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U11S-28-sentence.mp3",
-            "text": "Transportation is where the cost appears first.",
+            "file": "public/wordaudio/C2U11S-31-sentence.mp3",
+            "text": "The pandemic is the cause the report leans on hardest.",
             "voice": "af_heart"
         },
         {
@@ -636,17 +565,17 @@
         },
         {
             "file": "public/wordaudio/C2U11S-30-sentence.mp3",
-            "text": "Doubt invaded the room before the second slide.",
+            "text": "The leak precipitated a decision that was already coming in the spring.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-22-sentence.mp3",
-            "text": "Navigation failed for eleven minutes and the delay followed.",
+            "file": "public/wordaudio/C2U11S-33-sentence.mp3",
+            "text": "The fault is systemic, so replacing the manager will not touch it.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-31-sentence.mp3",
-            "text": "The pandemic is the cause the report leans on hardest.",
+            "file": "public/wordaudio/C2U11S-35-sentence.mp3",
+            "text": "A rule that is never enforced spawns exceptions, and every exception spawns another.",
             "voice": "af_heart"
         },
         {
@@ -655,18 +584,13 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-33-sentence.mp3",
-            "text": "The surgeon's note is the only record from that night.",
-            "voice": "af_heart"
-        },
-        {
             "file": "public/wordaudio/C2U11S-34-sentence.mp3",
             "text": "The mistake is a tattoo and the report is a note.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U11S-35-sentence.mp3",
-            "text": "The technological explanation is the easiest and the least examined.",
+            "file": "public/wordaudio/C2U11S-19-sentence.mp3",
+            "text": "The only ray in the report is the second table.",
             "voice": "af_heart"
         }
     ],

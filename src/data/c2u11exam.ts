@@ -1,169 +1,169 @@
-// C2U11 exam: thirteen items in the 5/3/2/3 shape, essay parts in the Writing Part 2 order.
+// C2U11 exam: thirteen items in the 5/3/2/3 shape.
 export const C2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ from the missed date to the loss is four steps long, and each one can be checked.",
+        "prompt": "The failures ___ from one clause, and every one of them can be traced back to it.",
         "options": [
-            "pathway",
-            "tattoo",
-            "ray",
-            "spine"
+            "emanate",
+            "dictate",
+            "carve",
+            "breed"
         ],
         "answer": 0,
-        "why": "The pathway is the route a cause takes from one thing to another."
+        "why": "To emanate is to come out of a source as if given off, which is how a cause traced back to a clause behaves."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "One unchecked figure ___ the whole second section.",
+        "prompt": "The second letter ___ the delay it was written to explain.",
         "options": [
-            "weakens",
-            "breeds",
-            "invades",
+            "exacerbated",
+            "instigated",
+            "precipitated",
+            "engendered"
+        ],
+        "answer": 0,
+        "why": "To exacerbate is to make a bad condition worse by acting on it, which is what the letter did to the delay."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The fault is ___, so replacing the manager will not touch it.",
+        "options": [
+            "systemic",
+            "vertical",
+            "technological",
+            "seasonal"
+        ],
+        "answer": 0,
+        "why": "Systemic says the cause sits in the arrangement rather than in one part of it."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The report gave the reform its ___, and the reform outlived the report.",
+        "options": [
+            "impetus",
+            "pathway",
+            "intake",
+            "installation"
+        ],
+        "answer": 0,
+        "why": "Impetus is the force that keeps a movement going after it has started."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "A rule that is never enforced ___ exceptions, and every exception produces another.",
+        "options": [
+            "spawns",
+            "emanates",
+            "carves",
             "dictates"
         ],
         "answer": 0,
-        "why": "To weaken is to make a claim hold less than it did."
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The failure moved along the ___ in ninety seconds.",
-        "options": [
-            "grid",
-            "rail",
-            "intake",
-            "tissue"
-        ],
-        "answer": 0,
-        "why": "The grid is the network a failure spreads along."
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "They refused the second reading ___ the date had already passed.",
-        "options": [
-            "on the grounds that",
-            "in part",
-            "as evidenced by",
-            "the reason being"
-        ],
-        "answer": 0,
-        "why": "On the grounds that gives the reason a decision is defended by."
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The reading is the only number nobody disputes, and the sample was taken a week later.",
-        "options": [
-            "radiation",
-            "transportation",
-            "installation",
-            "navigation"
-        ],
-        "answer": 0,
-        "why": "Radiation is the cause that leaves no trace, and its reading is the number in question."
+        "why": "To spawn is to keep producing more of a thing by being its condition, said of a situation."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the two cases are alike in that both lose a working day.",
-            "the two cases are alike in that both a working day.",
-            "the two cases are alike in that because both lose a working day.",
-            "the two cases are alike in that of both losing a working day."
+            "the two failures are alike in that both began with a date.",
+            "the two failures are alike in that both begin with a date they did.",
+            "the two failures are alike that both began with a date.",
+            "the two failures are alike in both began with a date."
         ],
         "answer": 0,
-        "why": "In that takes a full clause and names the respect in which the comparison holds."
+        "why": "In that introduces the clause that limits how the two are alike."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the claim holds insofar as the sample was fresh.",
-            "the claim holds insofar as the sample was fresh because it did.",
-            "the claim holds insofar as was fresh.",
-            "the claim holds insofar as the sample."
+            "insofar as the delay was ours, we paid for it.",
+            "insofar as the delay was ours, we paid for it we did.",
+            "insofar that the delay was ours, we paid for it.",
+            "insofar as the delay ours, we paid for it."
         ],
         "answer": 0,
-        "why": "Insofar as takes a clause of its own and marks how far the claim reaches."
+        "why": "Insofar as takes a full clause and limits the claim to what it names."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the essay is weak in that it counts, and strong in that it stops.",
-            "the essay is weak in that it counts, and strong in that it stopping.",
-            "the essay is weak in that counts, and strong in that stops.",
-            "the essay is weak in that of counting, and strong in that of stopping."
+            "the report is not wrong in that it counts, but in that it stops.",
+            "the report is not wrong that it counts, but that it stops.",
+            "the report is not wrong in it counts, but in it stops.",
+            "the report is not wrong in that it counts, but in that it stops counting it."
         ],
         "answer": 0,
-        "why": "Each in that needs its own subject and finite verb, and the pair contrasts two respects."
+        "why": "Each in that introduces its own limiting clause, and both are needed for the contrast."
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses the reason being that correctly?",
         "options": [
-            "the date was never fixed, the reason being that two offices kept it.",
-            "the reason being that two offices kept it, the date was never fixed at all.",
-            "the date was never fixed, the reason being because two offices kept it.",
-            "the date was never fixed, the reason being that of two offices keeping it."
+            "the date was never fixed, the reason being that two departments kept it.",
+            "the reason being that two departments kept it, the date was never fixed by anyone at all.",
+            "the date was never fixed, the reason being because two departments kept it.",
+            "the date was never fixed, the reason being that two departments kept it and keep it still today."
         ],
         "answer": 0,
-        "why": "The reason being that follows the clause it explains and takes its own subject and verb.",
+        "why": "The reason being that follows the statement and gives the reason for it.",
         "target": "the reason being that"
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses as evidenced by correctly?",
         "options": [
-            "the mechanism is real, as evidenced by the fall in orders.",
-            "as evidenced by the fall in orders, the mechanism is real, as it is.",
-            "the mechanism is real, as evidenced by the orders fell in march.",
-            "the mechanism is real, as evidenced by because the orders fell."
+            "the mechanism is real, as evidenced by the fall in the intake.",
+            "as evidenced by the fall in the intake, the mechanism is real, as it is.",
+            "the mechanism is real, as evidenced by the intake fell in March.",
+            "the mechanism is real, as evidenced by the fall in the intake fell in March."
         ],
         "answer": 0,
-        "why": "As evidenced by follows the claim and takes a noun phrase, not a clause.",
+        "why": "As evidenced by takes a noun phrase, not a clause.",
         "target": "as evidenced by"
     },
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the engineer ask the manager to write?",
+        "prompt": "In Listening 1, where did the failure break the structure?",
         "options": [
-            "The pathway, step by step.",
-            "The date of the delay.",
-            "The name of the customer.",
-            "The cost of the stoppage."
+            "At the spine.",
+            "At the intake.",
+            "At the pump.",
+            "At the weld."
         ],
         "answer": 0,
-        "why": "\"Then write the pathway, step by step, or the sentence will give rise to a second report.\""
+        "why": "\"It broke at the spine of the structure, where the load turns.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the technician say the mechanism was?",
+        "prompt": "In Listening 2, what is the cause rather than the condition?",
         "options": [
-            "People not knowing whose job it was.",
-            "The wrong relay, and nothing else besides.",
-            "The pandemic, and nothing else at all.",
-            "The railway, which ran late that week."
+            "The pressure.",
+            "The hurry.",
+            "The weld.",
+            "The bench."
         ],
         "answer": 0,
-        "why": "\"Seven of people not knowing whose job it was. That is the mechanism, and no injection of money would have changed it.\""
+        "why": "\"A condition. The cause is the pressure that found it.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, where does the reviewer want the limit put?",
+        "prompt": "In Listening 3, what can the writer prove?",
         "options": [
-            "Second, not last.",
-            "Last, as a conclusion.",
-            "In the title.",
-            "In the first footnote."
+            "That the fault is seasonal.",
+            "That the fault is systemic.",
+            "That the date is disputed.",
+            "That the chart is wrong."
         ],
         "answer": 0,
-        "why": "\"That is the best sentence in the essay and the only ray in it. Put it second, not last.\""
+        "why": "\"I can prove seasonal. I cannot prove systemic.\""
     }
 ];

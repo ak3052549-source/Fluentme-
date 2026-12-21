@@ -2,328 +2,328 @@
 export const C2U11_DIALOGUES = [
     {
         "id": "D348",
-        "title_ar": "هل التأخير هو السبب؟",
-        "title_en": "Was the delay the cause?",
-        "scene_ar": "مهندسة ومدير يتجادلان في سبب الخسارة قبل أن يُكتب التقرير.",
-        "book_ref": "c2 p11 (editorial)",
+        "title_ar": "الآلية نفسها",
+        "title_en": "The mechanism itself",
+        "scene_ar": "مهندسة ومدير يتنازعان تقرير عطل قبل إرساله.",
+        "book_ref": "c2 p11 (cause and mechanism)",
         "lines": [
             {
                 "who": "A",
-                "en": "You have written that the delay caused the loss, and the template seems to dictate the sentence.",
-                "ar": "كتبت أن التأخير سبب الخسارة، والنموذج الجاهز يبدو أنه يملي الجملة."
+                "en": "The report names a cause and never shows the pathway.",
+                "ar": "يسمّي التقرير سببًا ولا يُظهر المسار أبدًا."
             },
             {
                 "who": "B",
-                "en": "The loss came after the delay. That is how these things are written.",
-                "ar": "جاءت الخسارة بعد التأخير. هكذا تُكتب هذه الأمور."
+                "en": "The pathway is obvious to anyone who has worked on the machinery.",
+                "ar": "المسار بيّن لكل من عمل على الآلات."
             },
             {
                 "who": "A",
-                "en": "Then write the pathway, step by step, or the sentence will give rise to a second report.",
-                "ar": "فاكتب المسار خطوة خطوة، وإلا أفضت الجملة إلى تقرير ثانٍ."
+                "en": "It is not obvious to me, and I have worked on it for six years.",
+                "ar": "ليس بيّنًا لي، وقد عملت عليها ست سنوات."
             },
             {
                 "who": "B",
-                "en": "The machinery of the order system is the step, and it took the grid down with it.",
-                "ar": "آلات نظام الطلبات هي الخطوة، وقد أنزلت الشبكة معها."
+                "en": "The failure started at the intake and moved along the grid.",
+                "ar": "بدأ العطل عند الكمّية الداخلة وسار على الشبكة."
             },
             {
                 "who": "A",
-                "en": "It stopped, and the intake did not fall until the second week.",
-                "ar": "توقّفت، والكمّية الداخلة لم تهبط إلا في الأسبوع الثاني."
+                "en": "Then draw it. A grid is not a cause until you show where it broke.",
+                "ar": "فارسمه. الشبكة ليست سببًا حتى تُظهر أين انكسرت."
             },
             {
                 "who": "B",
-                "en": "In part that is a lag, and in part it is the tide going out.",
-                "ar": "هذا جزءًا منه تأخّر في الأثر، وجزءًا منه مدّ ينحسر."
+                "en": "It broke at the spine of the structure, where the load turns.",
+                "ar": "انكسرت عند العمود الفقري للبنية، حيث ينعطف الحمل."
             },
             {
                 "who": "A",
-                "en": "Then say both, and say which one you can show.",
-                "ar": "فقل الاثنين، وقل أيّهما تستطيع إثباته."
+                "en": "What instigated the break? A load does not start itself.",
+                "ar": "ما الذي حرّض على الكسر؟ الحمل لا يبدأ نفسه."
             },
             {
                 "who": "B",
-                "en": "I can show the fall. I cannot show where the customers went.",
-                "ar": "أستطيع إثبات الهبوط. ولا أستطيع إثبات أين ذهب العملاء."
+                "en": "An injection of pressure from the second pump.",
+                "ar": "حقنة ضغط من المضخّة الثانية."
             },
             {
                 "who": "A",
-                "en": "Nobody can. Say what the loss stems from and stop calling it a cause.",
-                "ar": "لا أحد يستطيع. قل من أين تنبع الخسارة وكفّ عن تسميتها سببًا."
+                "en": "One injection, or a series of them?",
+                "ar": "حقنة واحدة أم سلسلة منها؟"
             },
             {
                 "who": "B",
-                "en": "The board wants a cause and it will not accept a limit.",
-                "ar": "المجلس يريد سببًا ولن يقبل حدًّا."
+                "en": "One, and the record of it is in the log.",
+                "ar": "واحدة، وسجلّها في الدفتر."
             },
             {
                 "who": "A",
-                "en": "The board can have a mechanism. It cannot have a mechanism nobody checked.",
-                "ar": "للمجلس أن يأخذ آلية. وليس له أن يأخذ آلية لم يتحقّق منها أحد."
+                "en": "Then the log sets off the argument and the report does not.",
+                "ar": "إذن الدفتر يُشعل الحجة لا التقرير."
             },
             {
                 "who": "B",
-                "en": "What would show it wrong, then? Tell me and I will write it in.",
-                "ar": "ما الذي سيُظهر خطأها إذن؟ قولي لي وأكتبه."
+                "en": "The report brings about the same conclusion in fewer words.",
+                "ar": "التقرير يُنتج الاستنتاج نفسه بكلمات أقل."
             },
             {
                 "who": "A",
-                "en": "Orders that arrived during the stoppage and were filled on time.",
-                "ar": "طلبات وصلت خلال التوقّف ونُفّذت في وقتها."
+                "en": "A conclusion is not a mechanism. What would show you wrong?",
+                "ar": "الاستنتاج ليس آلية. وما الذي يُظهر خطأك؟"
             },
             {
                 "who": "B",
-                "en": "There were some, forty out of nine hundred, and the price did not rocket.",
-                "ar": "كانت هناك بعضها، أربعون من تسع مئة، ولم يرتفع السعر كالصاروخ."
+                "en": "If the pressure had been normal, the spine would have held.",
+                "ar": "لو كان الضغط طبيعيًا لصمد العمود الفقري."
             },
             {
                 "who": "A",
-                "en": "Then forty orders weaken the claim and do not kill it. Write that.",
-                "ar": "إذن أربعون طلبًا تُضعف الدعوى ولا تقتلها. اكتب ذلك."
+                "en": "Good. Now say what dictated the design of that spine.",
+                "ar": "جيد. قُل الآن ما الذي أملأ تصميم ذلك العمود."
             },
             {
                 "who": "B",
-                "en": "And the second cause, the one the surgeon wrote about? Does it go in?",
-                "ar": "والسبب الثاني، الذي كتب عنه الجرّاح؟ أيدخل هو أيضًا؟"
+                "en": "The old standard, which assumed half the load.",
+                "ar": "المعيار القديم، الذي افترض نصف الحمل."
             },
             {
                 "who": "A",
-                "en": "It goes in on the grounds that a reader will find it anyway.",
-                "ar": "يدخل بحجّة أنّ القارئ سيجده على أي حال."
+                "en": "Then the cause is the standard, and the pump only found it.",
+                "ar": "إذن السبب هو المعيار، والمضخّة لم تفعل إلا أن كشفتْه."
             },
             {
                 "who": "B",
-                "en": "A reader will find it and a reader will believe it.",
-                "ar": "القارئ سيجده وسيصدّقه."
+                "en": "That is a harder thing to put in a report.",
+                "ar": "هذا أصعب في وضعه في تقرير."
             },
             {
                 "who": "A",
-                "en": "Then give it a limit too. A limit is a tattoo and a cause is a guess.",
-                "ar": "فأعطه حدًّا هو أيضًا. الحدّ وشم والسبب تخمين."
+                "en": "It is the only thing worth putting in one.",
+                "ar": "هو الشيء الوحيد الجدير بأن يوضع في تقرير."
             },
             {
                 "who": "B",
-                "en": "You will have the draft on Thursday, with both limits carved into it.",
-                "ar": "سيكون عندك المسوّدة الخميس، والحدّان منقوشان فيها."
+                "en": "I will rewrite the page tonight and bring you the drawing.",
+                "ar": "سأعيد كتابة الصفحة الليلة وأحضر لك الرسم."
             }
         ]
     },
     {
         "id": "D349",
-        "title_ar": "في موقف السيارات: ما حدث فعلًا",
-        "title_en": "In the car park: what actually happened",
-        "scene_ar": "مهندسة وفنّي في موقف السيارات ليلًا، تحدّثها عمّا جرى بلا ورقة بينهما.",
-        "book_ref": "c2 p11 (editorial)",
+        "title_ar": "ما يُشعلها",
+        "title_en": "What sets it off",
+        "scene_ar": "مهندسة وفنّي في أرض المصنع يبحثان في عطل ثانٍ.",
+        "book_ref": "c2 p11 (cause and mechanism)",
         "lines": [
             {
                 "who": "A",
-                "en": "Tell me now, with nothing in your hands. What set it off?",
-                "ar": "قل لي الآن ويداك فارغتان. ما الذي أشعله؟"
+                "en": "The second failure gave the whole argument its impetus.",
+                "ar": "أعطى العطل الثاني الحجة كلها دافعها."
             },
             {
                 "who": "B",
-                "en": "A relay, and I am the one who fitted it in March.",
-                "ar": "مُرحّل، وأنا من ركّبه في مارس."
+                "en": "It did, and the first one exacerbated a crack nobody had seen.",
+                "ar": "أعطاه، والأول زاد سوءًا شرخًا لم يره أحد."
             },
             {
                 "who": "A",
-                "en": "Look at me and say that again, slowly.",
-                "ar": "انظر إليّ وقل ذلك مرة أخرى، ببطء."
+                "en": "Does the crack engender the failure, or only allow it?",
+                "ar": "أيُنشئ الشرخ العطل، أم يسمح به فقط؟"
             },
             {
                 "who": "B",
-                "en": "A relay. It was in the installation and it was the wrong rating.",
-                "ar": "مُرحّل. كان في التركيب وكان بدرجة خطأ."
+                "en": "It allows it. The pressure is what gives rise to the break.",
+                "ar": "يسمح به. الضغط هو ما يُفضي إلى الكسر."
             },
             {
                 "who": "A",
-                "en": "Then the cause is in the installation, and the report says the order system.",
-                "ar": "إذن السبب في التركيب، والتقرير يقول نظام الطلبات."
+                "en": "And the pressure stems from the pump, which is what I said in March.",
+                "ar": "والضغط ينبع من المضخّة، وهذا ما قلته في مارس."
             },
             {
                 "who": "B",
-                "en": "The order system is where it showed. That is not where it started.",
-                "ar": "نظام الطلبات هو حيث ظهر. وليس هو حيث بدأ."
+                "en": "You did, in part. The other part is the standard.",
+                "ar": "قلتِه جزءًا منه. والجزء الآخر هو المعيار."
             },
             {
                 "who": "A",
-                "en": "What brought about the eleven days, then? Say it plainly.",
-                "ar": "فما الذي أنتج الأحد عشر يومًا إذن؟ قلها بصراحة."
+                "en": "The standard is defended on the grounds that it was tested.",
+                "ar": "المعيار يُدافَع عنه بحجّة أنه اختُبر."
             },
             {
                 "who": "B",
-                "en": "Nobody had a spare relay, and transportation took four days.",
-                "ar": "لم يكن عند أحد مُرحّل احتياطي، والنقل أخذ أربعة أيام."
+                "en": "It was tested, on a bench, at half the load.",
+                "ar": "اختُبر، على طاولة، بنصف الحمل."
             },
             {
                 "who": "A",
-                "en": "Four days of rail and seven of what?",
-                "ar": "أربعة أيام سكّة وسبعة ماذا؟"
+                "en": "Then the test carved a shape that the plant does not have.",
+                "ar": "إذن الاختبار نحت شكلًا لا يوجد في المصنع."
             },
             {
                 "who": "B",
-                "en": "Seven of people not knowing whose job it was. That is the mechanism, and no injection of money would have changed it.",
-                "ar": "سبعة أيام من أناس لا يعرفون لمن العمل. هذه هي الآلية، وما كان حقن مال ليغيّرها."
+                "en": "That is the sentence the report needs.",
+                "ar": "تلك هي الجملة التي يحتاجها التقرير."
             },
             {
                 "who": "A",
-                "en": "Do not tell me it was the pandemic. I will not write that.",
-                "ar": "لا تقل لي إنه كان الوباء. لن أكتب ذلك."
+                "en": "It is the sentence that will trip up the review.",
+                "ar": "هي الجملة التي ستوقع المراجعة في الخطأ."
             },
             {
                 "who": "B",
-                "en": "It was not the pandemic. Nobody could inject a relay into the shelf that night.",
-                "ar": "لم يكن الوباء. لم يكن أحد يستطيع أن يحقن مُرحّلًا في الرف تلك الليلة."
+                "en": "Better that than the plant.",
+                "ar": "ذلك أهون من المصنع."
             },
             {
                 "who": "A",
-                "en": "So the cause breeds a second cause, and doubt will invade the meeting when you say it.",
-                "ar": "إذن السبب يولّد سببًا ثانيًا، وسيغزو الشك الاجتماع حين تقولها."
+                "en": "Where did the second crack start?",
+                "ar": "من أين بدأ الشرخ الثاني؟"
             },
             {
                 "who": "B",
-                "en": "Say that in the essay and I will sign my name under it.",
-                "ar": "قولي ذلك في المقال وأضع اسمي تحته."
+                "en": "At the weld, and the weld was done in a hurry.",
+                "ar": "عند اللحام، واللحام أُجري على عجل."
             },
             {
                 "who": "A",
-                "en": "I will say it, and I will say what would have shown it wrong.",
-                "ar": "سأقولها، وسأقول ما كان سيُظهر خطأها."
+                "en": "Was the hurry a cause or a condition?",
+                "ar": "أكانت العجلة سببًا أم شرطًا؟"
             },
             {
                 "who": "B",
-                "en": "A spare relay on the shelf would have shown it wrong in a day, and the branch would not have bled for a month.",
-                "ar": "مُرحّل احتياطي على الرف كان سيُظهر خطأها في يوم، وما كان الفرع لينزف شهرًا."
+                "en": "A condition. The cause is the pressure that found it.",
+                "ar": "شرطًا. السبب هو الضغط الذي وجده."
             },
             {
                 "who": "A",
-                "en": "Then the failure is a decision about a shelf, and not about a machine.",
-                "ar": "إذن الفشل قرار يخصّ رفًّا لا آلة."
+                "en": "Then say condition in one column and cause in the other.",
+                "ar": "فقُل شرطًا في عمود وسببًا في الآخر."
             },
             {
                 "who": "B",
-                "en": "It is a decision, and the decision was mine.",
-                "ar": "إنه قرار، والقرار كان قراري."
+                "en": "The review will ask which column the standard goes in.",
+                "ar": "ستسأل المراجعة في أي عمود يقع المعيار."
             },
             {
                 "who": "A",
-                "en": "Write that sentence down before you drive home.",
-                "ar": "اكتب تلك الجملة قبل أن تعود إلى بيتك."
+                "en": "Both. A standard that assumes half the load is a cause.",
+                "ar": "في الاثنين. معيار يفترض نصف الحمل سببٌ."
             },
             {
                 "who": "B",
-                "en": "I will write it tonight and you will have it before the meeting.",
-                "ar": "سأكتبها الليلة وستكون عندك قبل الاجتماع."
+                "en": "Then the report has two causes and one mechanism.",
+                "ar": "إذن في التقرير سببين وآلية واحدة."
             }
         ]
     },
     {
         "id": "D350",
-        "title_ar": "ما كان سيُظهر خطأ الحجة",
-        "title_en": "What would have shown the claim wrong",
-        "scene_ar": "مراجعة وكاتب مقال يتفقان على موضع الآلية في الفقرة الأولى.",
-        "book_ref": "c2 p11 (editorial)",
+        "title_ar": "ما يبقى من الجدال",
+        "title_en": "What is left of the argument",
+        "scene_ar": "مراجعة وكاتب تقرير ينهيان خلافًا على استنتاج.",
+        "book_ref": "c2 p11 (cause and mechanism)",
         "lines": [
             {
                 "who": "A",
-                "en": "Your essay says the cause is technological and stops there.",
-                "ar": "مقالك يقول إن السبب تقني ويتوقّف عند ذلك."
+                "en": "Your navigation of the evidence is careful and your conclusion is not.",
+                "ar": "ملاحتك للأدلة متأنية واستنتاجك ليس كذلك."
             },
             {
                 "who": "B",
-                "en": "The receiver log is in the second paragraph. That is the evidence.",
-                "ar": "سجل المستقبِل في الفقرة الثانية. ذلك هو الدليل."
+                "en": "The conclusion is what the receiver of the report asked for.",
+                "ar": "الاستنتاج هو ما طلبه مستقبِل التقرير."
             },
             {
                 "who": "A",
-                "en": "A log is not a mechanism. Show me the step between the log and the loss.",
-                "ar": "السجل ليس آلية. أرِني الخطوة بين السجل والخسارة."
+                "en": "The receiver asked for a cause, not a conclusion.",
+                "ar": "المستقبِل طلب سببًا لا استنتاجًا."
             },
             {
                 "who": "B",
-                "en": "The log shows a gap of eleven minutes. Everything follows from it.",
-                "ar": "يُظهر السجل فجوة إحدى عشرة دقيقة. وكل شيء يتبعها."
+                "en": "The vertical axis on the chart shows the same thing.",
+                "ar": "المحور العمودي في الرسم يُظهر الشيء نفسه."
             },
             {
                 "who": "A",
-                "en": "Everything follows is a sentence, not a step. Write the step.",
-                "ar": "«كل شيء يتبعها» جملة لا خطوة. اكتب الخطوة."
+                "en": "A vertical axis shows a rise. It does not show where the rise emanates from.",
+                "ar": "المحور العمودي يُظهر ارتفاعًا، ولا يُظهر من أين ينبعث الارتفاع."
             },
             {
                 "who": "B",
-                "en": "The gap stopped the navigation, and the navigation stopped the rail.",
-                "ar": "الفجوة أوقفت الملاحة، والملاحة أوقفت السكّة."
+                "en": "The rise emanates from the year of the pandemic, which nobody disputes.",
+                "ar": "الارتفاع ينبعث من سنة الوباء، ولا ينازع أحد في ذلك."
             },
             {
                 "who": "A",
-                "en": "Now say what would have shown that wrong, in one sentence.",
-                "ar": "قل الآن ما كان سيُظهر خطأ ذلك، في جملة واحدة."
+                "en": "Nobody disputes the date. They dispute the cause.",
+                "ar": "لا ينازع أحد في التاريخ، بل ينازعون في السبب."
             },
             {
                 "who": "B",
-                "en": "A train that ran on time in the same eleven minutes.",
-                "ar": "قطار سار في وقته خلال الدقائق الإحدى عشرة نفسها."
+                "en": "The installation was done that year, and the failures began after it.",
+                "ar": "أُجري التركيب في تلك السنة، وبدأت الإخفاقات بعده."
             },
             {
                 "who": "A",
-                "en": "There was one. It is in your own table and you did not cite it.",
-                "ar": "كان هناك واحد. إنه في جدولك أنت ولم تُحل إليه."
+                "en": "That is a sequence. Say what would have precipitated the failures without it.",
+                "ar": "هذا تعاقب. قُل ما كان سيعجّل بالإخفاقات دونه."
             },
             {
                 "who": "B",
-                "en": "It was in part a different line, and the table does not say which.",
-                "ar": "كان جزئيًا خطًّا آخر، والجدول لا يقول أيّهما."
+                "en": "Nothing would have. The fault is systemic.",
+                "ar": "لا شيء كان سيعجّل بها. الخلل شامل في النظام."
             },
             {
                 "who": "A",
-                "en": "Then the essay has a limit and it is hiding it. Say it out loud.",
-                "ar": "إذن للمقال حدّ وهو يخفيه. قله بصوت مسموع."
+                "en": "Then say systemic, and say what would show it wrong.",
+                "ar": "فقُل شامل في النظام، وقُل ما يُظهر خطأ ذلك."
             },
             {
                 "who": "B",
-                "en": "The claim holds insofar as the line in the table is the same line.",
-                "ar": "تصحّ الدعوى بقدر ما يكون الخطّ في الجدول هو الخطّ نفسه."
+                "en": "A plant with the same installation and no failures.",
+                "ar": "مصنع فيه التركيب نفسه ولا إخفاقات فيه."
             },
             {
                 "who": "A",
-                "en": "That is the best sentence in the essay and the only ray in it. Put it second, not last.",
-                "ar": "هذه أفضل جملة في المقال وهي الشعاع الوحيد فيه. ضعها ثانية لا أخيرة."
+                "en": "A plant like that exists, and it spawns the same failures every winter.",
+                "ar": "مصنع كهذا موجود، وهو يُنتج الإخفاقات نفسها كل شتاء."
             },
             {
                 "who": "B",
-                "en": "And the vertical axis? The reader will notice it is mislabelled.",
-                "ar": "والمحور العمودي؟ سيلاحظ القارئ أنه مسمّى خطأً."
+                "en": "Then the fault is not systemic, it is seasonal.",
+                "ar": "إذن الخلل ليس شاملًا، بل موسمي."
             },
             {
                 "who": "A",
-                "en": "Then label it yourself and say why in a footnote, or the axis will trip up the reader.",
-                "ar": "فسمّه أنت وقل السبب في حاشية، وإلا أوقع المحور القارئ في الخطأ."
+                "en": "It could be both, and the report should say which it can prove.",
+                "ar": "قد يكون الاثنين، وعلى التقرير أن يقول أيّهما يستطيع إثباته."
             },
             {
                 "who": "B",
-                "en": "A footnote about tissue and radiation will look like a distraction.",
-                "ar": "حاشية عن نسيج وإشعاع ستبدو تشتيتًا."
+                "en": "I can prove seasonal. I cannot prove systemic.",
+                "ar": "أستطيع إثبات الموسمي، ولا أستطيع إثبات الشامل."
             },
             {
                 "who": "A",
-                "en": "A footnote is where a limit belongs. Nobody argues with one.",
-                "ar": "الحاشية هي موضع الحدّ. لا يجادل أحد في حاشية."
+                "en": "Then take the rocket out of the title.",
+                "ar": "فأخرج الصاروخ من العنوان."
             },
             {
                 "who": "B",
-                "en": "And if the marker disagrees with the whole mechanism?",
-                "ar": "وإن خالف المصحّح الآلية كلها؟"
+                "en": "It was a figure. The failures rose like one.",
+                "ar": "كان مجازًا. الإخفاقات ارتفعت كالصاروخ."
             },
             {
                 "who": "A",
-                "en": "Then the essay has still said what would show it wrong, which is what was asked.",
-                "ar": "فيكون المقال قد قال ما كان سيُظهر خطأها، وهذا هو المطلوب."
+                "en": "A figure that stays is a tattoo, and this one will stay.",
+                "ar": "المجاز الذي يبقى وشم، وهذا سيبقى."
             },
             {
                 "who": "B",
-                "en": "I will rewrite the second paragraph tonight and send it by nine.",
-                "ar": "سأعيد كتابة الفقرة الثانية الليلة وأرسلها قبل التاسعة."
+                "en": "I will take it out, and I will keep the one ray of certainty in the report.",
+                "ar": "سأخرجه، وأُبقي شعاع اليقين الوحيد في التقرير."
             }
         ]
     }

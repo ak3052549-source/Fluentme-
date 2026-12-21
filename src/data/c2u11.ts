@@ -1,4 +1,4 @@
-// C2U11 cards: 35 cards in five sections of seven.
+// C2U11 cards, unit and pattern boxes: 31 cards in five sections of seven, six, six, six and six.
 export const C2U11 = [
     {
         "id": "C2U11-1",
@@ -61,6 +61,18 @@ export const C2U11 = [
         "src": "c2-editorial"
     },
     {
+        "id": "C2U11-7",
+        "unit": "C2U11",
+        "en": "instigate",
+        "ar": "يحرّض على",
+        "pos": "فعل",
+        "sense": "to start something by an act from outside, which then runs on its own",
+        "ex_en": "The inspector instigated the review, and it ran for a year without him.",
+        "ex_ar": "حرّض المفتّش على المراجعة، فسارت سنة من غير أن يكون معها.",
+        "section": "C2U11S1",
+        "src": "c2-editorial"
+    },
+    {
         "id": "C2U11-6",
         "unit": "C2U11",
         "en": "injection",
@@ -69,18 +81,6 @@ export const C2U11 = [
         "sense": "a single act of putting something in from outside",
         "ex_en": "One injection of cash in March hid the fall for two months.",
         "ex_ar": "حقن واحد من المال في مارس أخفى الهبوط شهرين.",
-        "section": "C2U11S1",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U11-7",
-        "unit": "C2U11",
-        "en": "inject",
-        "ar": "يحقن",
-        "pos": "فعل",
-        "sense": "to put something in from outside, in one act",
-        "ex_en": "They inject the money in March and call it demand.",
-        "ex_ar": "يحقنون المال في مارس ويسمّونه طلبًا.",
         "section": "C2U11S1",
         "src": "c2-editorial"
     },
@@ -123,48 +123,36 @@ export const C2U11 = [
     {
         "id": "C2U11-11",
         "unit": "C2U11",
-        "en": "tide",
-        "ar": "المدّ",
+        "en": "impetus",
+        "ar": "الدافع",
         "pos": "اسم",
-        "sense": "a movement that carries things with it and turns on its own",
-        "ex_en": "The tide of orders turned in April and nobody saw it turn.",
-        "ex_ar": "المدّ في الطلبات انعطف في أبريل ولم يره أحد ينعطف.",
-        "section": "C2U11S2",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U11-12",
-        "unit": "C2U11",
-        "en": "weaken",
-        "ar": "يُضعف",
-        "pos": "فعل",
-        "sense": "to make a claim or a structure hold less than it did",
-        "ex_en": "One missing figure weakens the whole second section.",
-        "ex_ar": "رقم واحد ناقص يُضعف القسم الثاني كله.",
+        "sense": "the force that keeps a movement going after it has started",
+        "ex_en": "The report gave the reform its impetus, and the reform outlived the report.",
+        "ex_ar": "أعطى التقرير الإصلاح دافعه، وعاش الإصلاح أطول من التقرير.",
         "section": "C2U11S2",
         "src": "c2-editorial"
     },
     {
         "id": "C2U11-13",
         "unit": "C2U11",
-        "en": "bleed",
-        "ar": "ينزف",
+        "en": "exacerbate",
+        "ar": "يُسوّئ الحال",
         "pos": "فعل",
-        "sense": "to lose something steadily, said of money or support",
-        "ex_en": "The branch bled staff for two years before anyone counted.",
-        "ex_ar": "نزف الفرع الموظّفين سنتين قبل أن يعدّهم أحد.",
+        "sense": "to make a bad condition worse by acting on it",
+        "ex_en": "The second letter exacerbated the delay it was written to explain.",
+        "ex_ar": "الخطاب الثاني سوّأ الحال في التأخير الذي كُتب ليشرحه.",
         "section": "C2U11S2",
         "src": "c2-editorial"
     },
     {
         "id": "C2U11-14",
         "unit": "C2U11",
-        "en": "breed",
-        "ar": "يُولّد",
+        "en": "engender",
+        "ar": "يُنشئ",
         "pos": "فعل",
-        "sense": "to produce more of a thing by being the condition for it",
-        "ex_en": "Delay breeds delay, and the second one is the expensive one.",
-        "ex_ar": "التأخير يولّد تأخيرًا، والثاني هو المكلف.",
+        "sense": "to bring a condition into being by being present",
+        "ex_en": "A rule that nobody can check engenders the very evasion it forbids.",
+        "ex_ar": "القاعدة التي لا يستطيع أحد التحقّق منها تُنشئ التهرّب الذي تمنعه.",
         "section": "C2U11S2",
         "src": "c2-editorial"
     },
@@ -217,18 +205,6 @@ export const C2U11 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U11-19",
-        "unit": "C2U11",
-        "en": "ray",
-        "ar": "شعاع",
-        "pos": "اسم",
-        "sense": "a line of light or of a force, used in figures about hope or heat",
-        "ex_en": "The only ray in the report is the second table.",
-        "ex_ar": "الشعاع الوحيد في التقرير هو الجدول الثاني.",
-        "section": "C2U11S3",
-        "src": "c2-editorial"
-    },
-    {
         "id": "C2U11-20",
         "unit": "C2U11",
         "en": "carve",
@@ -277,18 +253,6 @@ export const C2U11 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U11-24",
-        "unit": "C2U11",
-        "en": "rail",
-        "ar": "السكّة",
-        "pos": "اسم",
-        "sense": "the line a thing runs along, or the railway itself",
-        "ex_en": "The rail carried the order and the road carried the delay.",
-        "ex_ar": "السكّة حملت الطلب والطريق حمل التأخير.",
-        "section": "C2U11S4",
-        "src": "c2-editorial"
-    },
-    {
         "id": "C2U11-25",
         "unit": "C2U11",
         "en": "vertical",
@@ -303,36 +267,24 @@ export const C2U11 = [
     {
         "id": "C2U11-26",
         "unit": "C2U11",
-        "en": "radiation",
-        "ar": "الإشعاع",
-        "pos": "اسم",
-        "sense": "energy that travels without a carrier, used as a cause that leaves no trace",
-        "ex_en": "The radiation reading is the only number nobody disputes.",
-        "ex_ar": "قراءة الإشعاع هي الرقم الوحيد الذي لا يجادل فيه أحد.",
+        "en": "emanate",
+        "ar": "ينبعث من",
+        "pos": "فعل",
+        "sense": "to come out of a source as if given off, said of a cause traced back to it",
+        "ex_en": "The failures emanate from one clause, and every one of them can be traced to it.",
+        "ex_ar": "الإخفاقات تنبعث من بند واحد، وكل واحد منها يمكن ردّه إليه.",
         "section": "C2U11S4",
         "src": "c2-editorial"
     },
     {
-        "id": "C2U11-27",
+        "id": "C2U11-31",
         "unit": "C2U11",
-        "en": "tissue",
-        "ar": "النسيج",
+        "en": "pandemic",
+        "ar": "الوباء",
         "pos": "اسم",
-        "sense": "the material a body or a plant is made of, cell by cell",
-        "ex_en": "The tissue sample was taken a week after the exposure.",
-        "ex_ar": "أُخذت عيّنة النسيج بعد أسبوع من التعرّض.",
-        "section": "C2U11S4",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U11-28",
-        "unit": "C2U11",
-        "en": "transportation",
-        "ar": "النقل",
-        "pos": "اسم",
-        "sense": "the system that moves goods or people, taken as a whole",
-        "ex_en": "Transportation is where the cost appears first.",
-        "ex_ar": "النقل هو حيث تظهر التكلفة أولًا.",
+        "sense": "a disease spreading across countries, used as a cause nobody chose",
+        "ex_en": "The pandemic is the cause the report leans on hardest.",
+        "ex_ar": "الوباء هو السبب الذي يتّكئ عليه التقرير أشدّ ما يتّكئ.",
         "section": "C2U11S4",
         "src": "c2-editorial"
     },
@@ -345,30 +297,42 @@ export const C2U11 = [
         "sense": "the act of fitting equipment in place, or the thing fitted",
         "ex_en": "The installation took two days and the testing took none.",
         "ex_ar": "استغرق التركيب يومين ولم يستغرق الاختبار شيئًا.",
-        "section": "C2U11S5",
+        "section": "C2U11S4",
         "src": "c2-editorial"
     },
     {
         "id": "C2U11-30",
         "unit": "C2U11",
-        "en": "invade",
-        "ar": "يغزو",
+        "en": "precipitate",
+        "ar": "يعجّل بـ",
         "pos": "فعل",
-        "sense": "to enter by force, said of an army or of a feeling",
-        "ex_en": "Doubt invaded the room before the second slide.",
-        "ex_ar": "غزا الشك الغرفة قبل الشريحة الثانية.",
+        "sense": "to bring an event on sooner than it would have come",
+        "ex_en": "The leak precipitated a decision that was already coming in the spring.",
+        "ex_ar": "عجّل التسريب بقرار كان آتيًا في الربيع على أي حال.",
         "section": "C2U11S5",
         "src": "c2-editorial"
     },
     {
-        "id": "C2U11-31",
+        "id": "C2U11-33",
         "unit": "C2U11",
-        "en": "pandemic",
-        "ar": "الوباء",
-        "pos": "اسم",
-        "sense": "a disease spreading across countries, used as a cause nobody chose",
-        "ex_en": "The pandemic is the cause the report leans on hardest.",
-        "ex_ar": "الوباء هو السبب الذي يتّكئ عليه التقرير أشدّ ما يتّكئ.",
+        "en": "systemic",
+        "ar": "شامل في النظام",
+        "pos": "صفة",
+        "sense": "said of a cause that sits in the whole system rather than in one part",
+        "ex_en": "The fault is systemic, so replacing the manager will not touch it.",
+        "ex_ar": "الخلل شامل في النظام، فاستبدال المدير لن يمسّه.",
+        "section": "C2U11S5",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U11-35",
+        "unit": "C2U11",
+        "en": "spawn",
+        "ar": "يُنتج بكثرة",
+        "pos": "فعل",
+        "sense": "to keep producing more of a thing by being its condition, said of a situation rather than a creature",
+        "ex_en": "A rule that is never enforced spawns exceptions, and every exception spawns another.",
+        "ex_ar": "القاعدة التي لا تُطبّق تُنتج استثناءات، وكل استثناء يُنتج آخر.",
         "section": "C2U11S5",
         "src": "c2-editorial"
     },
@@ -385,18 +349,6 @@ export const C2U11 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U11-33",
-        "unit": "C2U11",
-        "en": "surgeon",
-        "ar": "الجرّاح",
-        "pos": "اسم",
-        "sense": "the person who operates, named when the outcome is a person's body",
-        "ex_en": "The surgeon's note is the only record from that night.",
-        "ex_ar": "ملاحظة الجرّاح هي السجل الوحيد من تلك الليلة.",
-        "section": "C2U11S5",
-        "src": "c2-editorial"
-    },
-    {
         "id": "C2U11-34",
         "unit": "C2U11",
         "en": "tattoo",
@@ -409,14 +361,14 @@ export const C2U11 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U11-35",
+        "id": "C2U11-19",
         "unit": "C2U11",
-        "en": "technological",
-        "ar": "تقني",
-        "pos": "صفة",
-        "sense": "said of a cause that sits in the equipment rather than the people",
-        "ex_en": "The technological explanation is the easiest and the least examined.",
-        "ex_ar": "التفسير التقني هو الأسهل والأقل تمحيصًا.",
+        "en": "ray",
+        "ar": "شعاع",
+        "pos": "اسم",
+        "sense": "a line of light or of a force, used in figures about hope or heat",
+        "ex_en": "The only ray in the report is the second table.",
+        "ex_ar": "الشعاع الوحيد في التقرير هو الجدول الثاني.",
         "section": "C2U11S5",
         "src": "c2-editorial"
     }
@@ -427,46 +379,109 @@ export const C2U11_UNIT = {
     "level": "C2",
     "title_ar": "الجدال في سبب لا في نتيجة",
     "title_en": "Arguing about a cause, not a result",
-    "goal_ar": "تسمّي الآلية التي أنتجت النتيجة، وتقول ما كان سيُظهر خطأها.",
+    "goal_ar": "تسمّي الآلية وتقول ما يُظهر خطأها.",
     "goal_en": "Name the mechanism and say what would show it wrong.",
     "vocab_ids": [
-        "C2U11-1", "C2U11-2", "C2U11-3", "C2U11-4", "C2U11-5", "C2U11-6", "C2U11-7",
-        "C2U11-8", "C2U11-9", "C2U11-10", "C2U11-11", "C2U11-12", "C2U11-13", "C2U11-14",
-        "C2U11-15", "C2U11-16", "C2U11-17", "C2U11-18", "C2U11-19", "C2U11-20", "C2U11-21",
-        "C2U11-22", "C2U11-23", "C2U11-24", "C2U11-25", "C2U11-26", "C2U11-27", "C2U11-28",
-        "C2U11-29", "C2U11-30", "C2U11-31", "C2U11-32", "C2U11-33", "C2U11-34", "C2U11-35"
+        "C2U11-1",
+        "C2U11-2",
+        "C2U11-3",
+        "C2U11-4",
+        "C2U11-5",
+        "C2U11-7",
+        "C2U11-6",
+        "C2U11-8",
+        "C2U11-9",
+        "C2U11-10",
+        "C2U11-11",
+        "C2U11-13",
+        "C2U11-14",
+        "C2U11-15",
+        "C2U11-16",
+        "C2U11-17",
+        "C2U11-18",
+        "C2U11-20",
+        "C2U11-21",
+        "C2U11-22",
+        "C2U11-23",
+        "C2U11-25",
+        "C2U11-26",
+        "C2U11-31",
+        "C2U11-29",
+        "C2U11-30",
+        "C2U11-33",
+        "C2U11-35",
+        "C2U11-32",
+        "C2U11-34",
+        "C2U11-19"
     ],
     "sections": [
         {
             "id": "C2U11S1",
             "title_ar": "الآلية نفسها",
-            "vocab_ids": ["C2U11-1", "C2U11-2", "C2U11-3", "C2U11-4", "C2U11-5", "C2U11-6", "C2U11-7"]
+            "vocab_ids": [
+                "C2U11-1",
+                "C2U11-2",
+                "C2U11-3",
+                "C2U11-4",
+                "C2U11-5",
+                "C2U11-7",
+                "C2U11-6"
+            ]
         },
         {
             "id": "C2U11S2",
             "title_ar": "ما يُشعلها",
-            "vocab_ids": ["C2U11-8", "C2U11-9", "C2U11-10", "C2U11-11", "C2U11-12", "C2U11-13", "C2U11-14"]
+            "vocab_ids": [
+                "C2U11-8",
+                "C2U11-9",
+                "C2U11-10",
+                "C2U11-11",
+                "C2U11-13",
+                "C2U11-14"
+            ]
         },
         {
             "id": "C2U11S3",
             "title_ar": "ما يُقال عن السبب",
-            "vocab_ids": ["C2U11-15", "C2U11-16", "C2U11-17", "C2U11-18", "C2U11-19", "C2U11-20", "C2U11-21"]
+            "vocab_ids": [
+                "C2U11-15",
+                "C2U11-16",
+                "C2U11-17",
+                "C2U11-18",
+                "C2U11-20",
+                "C2U11-21"
+            ]
         },
         {
             "id": "C2U11S4",
             "title_ar": "ما يُثبته أو يُبطله",
-            "vocab_ids": ["C2U11-22", "C2U11-23", "C2U11-24", "C2U11-25", "C2U11-26", "C2U11-27", "C2U11-28"]
+            "vocab_ids": [
+                "C2U11-22",
+                "C2U11-23",
+                "C2U11-25",
+                "C2U11-26",
+                "C2U11-31",
+                "C2U11-29"
+            ]
         },
         {
             "id": "C2U11S5",
             "title_ar": "ما يبقى من الجدال",
-            "vocab_ids": ["C2U11-29", "C2U11-30", "C2U11-31", "C2U11-32", "C2U11-33", "C2U11-34", "C2U11-35"]
+            "vocab_ids": [
+                "C2U11-30",
+                "C2U11-33",
+                "C2U11-35",
+                "C2U11-32",
+                "C2U11-34",
+                "C2U11-19"
+            ]
         }
     ]
 };
 
+
 export const C2U11_PATTERNS = [
-{
+    {
         "id": "C2U11-P1",
         "unit": "C2U11",
         "frame": "the reason being that + clause",
@@ -474,30 +489,30 @@ export const C2U11_PATTERNS = [
         "en": "The date was never fixed, the reason being that two departments kept it.",
         "ar": "التاريخ لم يُثبَّت قط، والسبب أنّ قسمين كانا يحتفظان به.",
         "when_ar": "the reason being that تعني: والسبب أنّ، وتأتي بعد الجملة التي تفسّرها لا قبلها، وتضيف السبب في صيغة مستقلة بفاعل وفعل. ولا تُستعمل بدل because داخل الجملة الواحدة، ولا بلا that عند تفسير جملة كاملة، ولا تفيد النتيجة بل السبب وحده.",
-        "examples":     [
-        {
-            "en": "The date was never fixed, the reason being that two departments kept it.",
-            "ok": true
-        },
-        {
-            "en": "Nobody counted the intake, the reason being that the count belonged to another office.",
-            "ok": true
-        },
-        {
-            "en": "The claim fails, the reason being that the spine of it is one unchecked figure.",
-            "ok": true
-        },
-        {
-            "en": "The reason being that two departments kept it, the date was never fixed by anyone.",
-            "ok": false
-        },
-        {
-            "en": "The date was never fixed, the reason being because two departments kept it.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "The date was never fixed, the reason being that two departments kept it.",
+                "ok": true
+            },
+            {
+                "en": "Nobody counted the intake, the reason being that the count belonged to another office.",
+                "ok": true
+            },
+            {
+                "en": "The claim fails, the reason being that the spine of it is one unchecked figure.",
+                "ok": true
+            },
+            {
+                "en": "The reason being that two departments kept it, the date was never fixed by anyone.",
+                "ok": false
+            },
+            {
+                "en": "The date was never fixed, the reason being because two departments kept it.",
+                "ok": false
+            }
+        ]
     },
-{
+    {
         "id": "C2U11-P2",
         "unit": "C2U11",
         "frame": "as evidenced by + noun",
@@ -505,27 +520,27 @@ export const C2U11_PATTERNS = [
         "en": "The mechanism is real, as evidenced by the fall in the intake.",
         "ar": "الآلية حقيقية، بدليل هبوط الكمّية الداخلة.",
         "when_ar": "as evidenced by تعني: بدليل كذا، وتأتي بعد الدعوى التي تُثبتها، ويليها اسم أو عبارة اسمية لا جملة كاملة. وتفيد أن ما بعدها دليل حاضر لا سبب، ولا تُستعمل بمعنى because of، ولا في أول الجملة وحدها.",
-        "examples":     [
-        {
-            "en": "The mechanism is real, as evidenced by the fall in the intake.",
-            "ok": true
-        },
-        {
-            "en": "The loss is not seasonal, as evidenced by the same fall in June.",
-            "ok": true
-        },
-        {
-            "en": "The cause is technological, as evidenced by the receiver's own log.",
-            "ok": true
-        },
-        {
-            "en": "As evidenced by the fall in the intake, the mechanism is real, as it is.",
-            "ok": false
-        },
-        {
-            "en": "The mechanism is real, as evidenced by the intake fell in March.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "The mechanism is real, as evidenced by the fall in the intake.",
+                "ok": true
+            },
+            {
+                "en": "The loss is not seasonal, as evidenced by the same fall in June.",
+                "ok": true
+            },
+            {
+                "en": "The cause is technological, as evidenced by the receiver's own log.",
+                "ok": true
+            },
+            {
+                "en": "As evidenced by the fall in the intake, the mechanism is real, as it is.",
+                "ok": false
+            },
+            {
+                "en": "The mechanism is real, as evidenced by the intake fell in March.",
+                "ok": false
+            }
+        ]
     }
 ];
