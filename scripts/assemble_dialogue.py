@@ -18,6 +18,7 @@ repeats a clip shows up here as a mismatch.
 
 Run: python3 scripts/assemble_dialogue.py <clips-dir> <ID> [<ID>...]
 """
+import io
 import json
 import os
 import subprocess
@@ -57,6 +58,36 @@ def trim(x):
     return x[a:b]
 
 
+def script_lines(did):
+    """How many lines the dialogue's script has, read from the unit's data file.
+
+    The join used to take whatever clips it found: a recording run cut short left
+    D329 assembled from fifteen of its twenty lines, and the app played a dialogue
+    that stopped early with nothing anywhere calling it broken. The script is the
+    authority for how many lines there are, so the join refuses when the clips
+    disagree with it and names the lines that are missing.
+    """
+    import glob
+    for path in glob.glob(os.path.join(ROOT, 'src', 'data', '*dialogues.ts')):
+        text = io.open(path, encoding='utf-8').read()
+        start = 0
+        while True:
+            at = text.find('"%s"' % did, start)
+            if at < 0:
+                break
+            start = at + 1
+            brace = text.rfind('{', 0, at)
+            if brace < 0:
+                continue
+            try:
+                obj, _ = json.JSONDecoder().raw_decode(text[brace:])
+            except ValueError:
+                continue
+            if isinstance(obj, dict) and obj.get('id') == did and 'lines' in obj:
+                return len(obj['lines'])
+    return None
+
+
 def main():
     if len(sys.argv) < 3:
         print(__doc__)
@@ -71,6 +102,27 @@ def main():
             print('%s: no clips in %s' % (did, clips_dir))
             bad += 1
             continue
+        want = script_lines(did)
+        present = set()
+        for name in names:
+            tail = name[len(did) + 1:].split('-')[0]
+            if tail.isdigit():
+                present.add(int(tail))
+        if want is None:
+            print('%s: the script was not found, so the clip count cannot be checked' % did)
+        else:
+            missing = [i for i in range(1, want + 1) if i not in present]
+            if missing:
+                print('%s: refusing to join - the script has %d lines and the clips are missing '
+                      'line(s) %s' % (did, want, ', '.join(str(i) for i in missing)))
+                bad += 1
+                continue
+            extra = sorted(i for i in present if i > want)
+            if extra:
+                print('%s: refusing to join - clips for line(s) %s are not in the script'
+                      % (did, ', '.join(str(i) for i in extra)))
+                bad += 1
+                continue
         parts = []
         starts = []
         t = 0.0

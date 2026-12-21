@@ -314,20 +314,6 @@
   "slot": "carrier",
   "text": "the word is dual"
  },
- "C2U4-23-natural.mp3": {
-  "bytes": 17180,
-  "key": "8084f3279f2866277abc2c67259b16aa",
-  "sha256": "1688142cabe9bcba01f7eeb1cb293d5d51e8862543e48a53d22c872a2f1d273f",
-  "slot": "natural",
-  "text": "prospective"
- },
- "C2U4-23-slow.mp3": {
-  "bytes": 22195,
-  "key": "0b676db42d4f4a0c550096d81f32e7a6",
-  "sha256": "d927e34e236219fc0647b2490327fa648c8a1b73c679e263db6f3785a0193163",
-  "slot": "slow",
-  "text": "prospective"
- },
  "C2U4-23.carrier.wav": {
   "bytes": 0,
   "key": "2a457f54fbbc287a71d8200fb8aeab0a",
@@ -838,13 +824,6 @@
   "sha256": "7b08b5888d1016819bcc55f55d243e8c9a6b4d1cfcf44de18589909040ff538d",
   "slot": "sentence",
   "text": "The clause has a dual purpose: it binds and it hides."
- },
- "C2U4S-23-sentence.mp3": {
-  "bytes": 55214,
-  "key": "2fa92e5d8bbd94942deb4949ed9e19e3",
-  "sha256": "78f21f5685e4e3302bf872e49966a2b00fd51e7d19f01560117e6631b2021f80",
-  "slot": "sentence",
-  "text": "The prospective partner asked for the figures before the meeting."
  },
  "C2U4S-24-sentence.mp3": {
   "bytes": 45601,

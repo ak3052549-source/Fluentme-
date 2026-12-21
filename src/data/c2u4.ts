@@ -265,18 +265,6 @@ export const C2U4 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U4-23",
-        "unit": "C2U4",
-        "en": "prospective",
-        "ar": "المرتقب",
-        "pos": "صفة",
-        "sense": "not yet a party, but likely to become one",
-        "ex_en": "The prospective partner asked for the figures before the meeting.",
-        "ex_ar": "طلب الشريك المرتقب الأرقام قبل الاجتماع.",
-        "section": "C2U4S4",
-        "src": "c2-editorial"
-    },
-    {
         "id": "C2U4-24",
         "unit": "C2U4",
         "en": "tactic",
@@ -452,7 +440,6 @@ export const C2U4_UNIT = {
         "C2U4-20",
         "C2U4-21",
         "C2U4-22",
-        "C2U4-23",
         "C2U4-24",
         "C2U4-25",
         "C2U4-26",
@@ -511,7 +498,6 @@ export const C2U4_UNIT = {
             "title_ar": "ما يُطالب به عند الإخلال",
             "vocab_ids": [
                 "C2U4-22",
-                "C2U4-23",
                 "C2U4-24",
                 "C2U4-25",
                 "C2U4-26",

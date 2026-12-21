@@ -307,8 +307,8 @@ export const C2U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Who has to prove what here, and does it cover the prospective charges?",
-                "ar": "من عليه أن يثبت ماذا هنا، وهل يشمل ذلك الرسوم المرتقبة؟"
+                "en": "Who has to prove what here, and does it cover the charges after June?",
+                "ar": "من عليه أن يثبت ماذا هنا، وهل يشمل ذلك رسوم ما بعد حزيران؟"
             },
             {
                 "who": "B",

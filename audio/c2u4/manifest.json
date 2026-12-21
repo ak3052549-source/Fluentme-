@@ -310,20 +310,6 @@
             "phonemes": "dˈuːəl"
         },
         {
-            "file": "public/wordaudio/C2U4-23-natural.mp3",
-            "text": "prospective",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹəspˈɛktɪv"
-        },
-        {
-            "file": "public/wordaudio/C2U4-23-slow.mp3",
-            "text": "prospective",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹəspˈɛktɪv"
-        },
-        {
             "file": "public/wordaudio/C2U4-24-natural.mp3",
             "text": "tactic",
             "voice": "af_heart",
@@ -602,11 +588,6 @@
         {
             "file": "public/wordaudio/C2U4S-22-sentence.mp3",
             "text": "The clause has a dual purpose: it binds and it hides.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U4S-23-sentence.mp3",
-            "text": "The prospective partner asked for the figures before the meeting.",
             "voice": "af_heart"
         },
         {
