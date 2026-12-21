@@ -50,12 +50,12 @@ export const A2U3_GRAMMAR: any[] = [{
             "kind": "choice",
             "q": "You ___ work today. You are ill.",
             "options": [
-                "shouldn't",
                 "don't should",
                 "not should",
+                "shouldn't",
                 "shouldn't to"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "النفي بـ shouldn't ثم المصدر."
         },
         {
@@ -81,12 +81,12 @@ export const A2U3_GRAMMAR: any[] = [{
             "kind": "choice",
             "q": "___ I take this medicine after food?",
             "options": [
-                "Should",
                 "Do should",
+                "Should",
                 "Am",
                 "Have"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "السؤال يبدأ بـ Should."
         },
         {
@@ -137,24 +137,24 @@ export const A2U3_GRAMMAR: any[] = [{
             "kind": "choice",
             "q": "I came ___ see the doctor.",
             "options": [
-                "to",
                 "for",
                 "because",
                 "so"
-            ],
-            "answer": 0,
+            ,
+                "to"],
+            "answer": 3,
             "why": "to قبل الفعل للغرض."
         },
         {
             "kind": "choice",
             "q": "I am here ___ my back hurts.",
             "options": [
-                "because",
                 "to",
                 "so",
+                "because",
                 "for"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "because ثم جملة كاملة."
         },
         {

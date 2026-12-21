@@ -19,12 +19,12 @@ export const C1U8_EXAM = [
         "prompt": "Two readings of one sentence is an ___ problem, not a moral one.",
         "q": "Two readings of one sentence is an ___ problem, not a moral one.",
         "options": [
-            "interpretation",
             "amendment",
             "reform",
+            "interpretation",
             "evaluation"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Interpretation is the way something is understood."
     },
     {
@@ -32,12 +32,12 @@ export const C1U8_EXAM = [
         "prompt": "The two offices were not ___ at all: one checked and one did not.",
         "q": "The two offices were not ___ at all: one checked and one did not.",
         "options": [
-            "isolated",
             "distinct",
+            "isolated",
             "dependent",
             "considerable"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Isolated means single and separate."
     },
     {
@@ -45,12 +45,12 @@ export const C1U8_EXAM = [
         "prompt": "The licence was meant to ___ an industry nobody was watching.",
         "q": "The licence was meant to ___ an industry nobody was watching.",
         "options": [
-            "regulate",
             "distinguish",
             "iron out",
             "phase in"
-        ],
-        "answer": 0,
+        ,
+            "regulate"],
+        "answer": 3,
         "why": "To regulate is to control by rules."
     },
     {
@@ -58,12 +58,12 @@ export const C1U8_EXAM = [
         "prompt": "Every ___ was written down, and not one was answered.",
         "q": "Every ___ was written down, and not one was answered.",
         "options": [
-            "violation",
             "hypothesis",
             "amendment",
+            "violation",
             "evaluation"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A violation is an act that breaks a rule."
     },
     {
@@ -84,12 +84,12 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The clerk can't have read the second line.",
             "The clerk can't have readed the second line.",
             "The clerk can't has read the second line.",
             "The clerk can't read have the second line."
-        ],
-        "answer": 0,
+        ,
+            "The clerk can't have read the second line."],
+        "answer": 3,
         "why": "can't have takes the past participle: can't have read."
     },
     {
@@ -97,12 +97,12 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "We needn't have reprinted the whole form.",
             "We needn't have reprint the whole form.",
+            "We needn't have reprinted the whole form.",
             "We needn't reprinted the whole form.",
             "We didn't need have reprinted the whole form."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "needn't have takes the past participle, and the reprinting happened."
     },
     {
@@ -125,12 +125,12 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "Nobody dealt with the small differences between the two offices. Which sentence says this?",
         "options": [
-            "Nobody ironed out the differences.",
             "Nobody ironed the differences out them.",
             "Nobody ironed on the differences.",
+            "Nobody ironed out the differences.",
             "Nobody was ironed out the differences."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Iron out means remove the small problems: ironed out the differences.",
         "asked": true,
         "target": "iron out"
@@ -140,12 +140,12 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how long was the diagnosis wrong?",
         "options": [
-            "Four months.",
             "Four weeks.",
+            "Four months.",
             "A year.",
             "Two years."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"We did, and the diagnosis was wrong for four months.\"",
         "listenIndex": 1
     },
@@ -154,12 +154,12 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what could not have been known?",
         "options": [
-            "The closure of the other exchange in the same month.",
             "That the guidance had been out of date since spring.",
             "That the printed forms had gone out a week late.",
             "That the monthly checks had stopped back in April."
-        ],
-        "answer": 0,
+        ,
+            "The closure of the other exchange in the same month."],
+        "answer": 3,
         "why": "\"That the second market would close in the same month. Nobody could have known that.\"",
         "listenIndex": 2
     },
@@ -168,12 +168,12 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "In Listening 3, which of the three could have been prevented?",
         "options": [
-            "The two faults, not the fact.",
             "The fact, and not the faults.",
             "None of the three at all.",
+            "The two faults, not the fact.",
             "The market closing in June."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"Then the report separates them: a fault in design, a fault in delivery, and a fact.\"",
         "listenIndex": 3
     }

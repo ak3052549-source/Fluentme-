@@ -59,24 +59,24 @@ export const C2U14_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it falls to the aide to keep the receipts.",
                     "it falls the aide to keep the receipts.",
                     "it falls to the aide keeping the receipts.",
+                    "it falls to the aide to keep the receipts.",
                     "it falls to the aide to keeping the receipts."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "It falls to takes the person, then to and the bare verb."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "there is no point in cooking the books before an audit.",
                     "there is no point to cook the books before an audit.",
+                    "there is no point in cooking the books before an audit.",
                     "there is no point in cook the books before an audit.",
                     "there is not point in cooking the books before an audit."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "There is no point in takes the -ing form, and the negative is no point."
             }
         ],

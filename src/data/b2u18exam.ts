@@ -19,12 +19,12 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "The app ___ whenever the map tries to load, and only on the older phones.",
         "options": [
-            "freezes",
             "clogs",
             "mends",
+            "freezes",
             "responds"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An app that freezes stops answering and stops moving, and this one does it when the map loads."
     },
     {
@@ -32,12 +32,12 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "The drain ___ every autumn, when the leaves go down it.",
         "options": [
-            "clogs",
             "crashes",
+            "clogs",
             "appoints",
             "awaits"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Something that clogs fills with dirt so that nothing passes, and leaves going down a drain do that."
     },
     {
@@ -45,12 +45,12 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "The tyres are ___ but not broken, and should be replaced before winter.",
         "options": [
-            "worn",
             "useless",
             "scheduled",
             "waterproof"
-        ],
-        "answer": 0,
+        ,
+            "worn"],
+        "answer": 3,
         "why": "A worn part is thin or damaged from long use, which is not the same as broken."
     },
     {
@@ -58,12 +58,12 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "The board ___ her as head of the department in June.",
         "options": [
-            "appointed",
             "mended",
             "clogged",
+            "appointed",
             "shut down"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To appoint is to choose somebody for a post, and the board chose her as head of department."
     },
     {
@@ -84,12 +84,12 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "Which sentence says what was expected to happen and did not?",
         "options": [
-            "The engineer was supposed to come on Tuesday.",
             "The engineer supposed to come on Tuesday.",
             "The engineer was supposing to come on Tuesday.",
             "The engineer supposed come on Tuesday."
-        ],
-        "answer": 0,
+        ,
+            "The engineer was supposed to come on Tuesday."],
+        "answer": 3,
         "why": "Be supposed to takes the verb be in the past for something that was expected and did not happen."
     },
     {
@@ -97,12 +97,12 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "“You are not supposed to open up the back.” What does this mean?",
         "options": [
-            "Opening the back is not allowed.",
             "You do not know how to open the back.",
+            "Opening the back is not allowed.",
             "The back cannot be opened at all.",
             "You will open the back later."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Not supposed to means it is against the rule or the agreement."
     },
     {
@@ -124,12 +124,12 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "The boiler stops working every winter. Which sentence says this?",
         "options": [
-            "The boiler breaks down every winter.",
             "The lift breaks down the door twice a year.",
             "They break down the lift twice a year.",
+            "The boiler breaks down every winter.",
             "The lift breaks down to twice a year."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Break down takes no object when it means stop working: the machine is the subject.",
         "target": "break down"
     },
@@ -138,12 +138,12 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why does the man tell the woman not to open up the back?",
         "options": [
-            "The guarantee ends the moment she does.",
             "The repair costs more than a new machine.",
+            "The guarantee ends the moment she does.",
             "The part takes four days to arrive.",
             "The plug was loose and she mended it herself."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"Then do not open the back of this one, because the guarantee goes the moment you do.\"",
         "listenIndex": 1
     },
@@ -153,12 +153,12 @@ export const B2U18_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the engineer say about the screen that freezes?",
         "options": [
-            "It is the board, and the same visit covers it.",
             "It is the belt, and it stops the drum.",
             "It is the filter, and it is the cheapest fault to end.",
             "It is the bulb, and it is a two-minute job."
-        ],
-        "answer": 0,
+        ,
+            "It is the board, and the same visit covers it."],
+        "answer": 3,
         "why": "\"A screen that freezes is a board, not a belt\" and \"A second fault under the same guarantee, and the same visit covers it\"."
     },
     {
@@ -166,12 +166,12 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "In Listening 3, why is the visit not really scheduled?",
         "options": [
-            "No date was given and no confirmation came.",
             "The engineer is on holiday until the end of the week.",
             "The part has not arrived from the supplier yet.",
+            "No date was given and no confirmation came.",
             "The shop cancelled it and never called him back."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"She did not say, and no confirmation came.\"",
         "listenIndex": 3
     }

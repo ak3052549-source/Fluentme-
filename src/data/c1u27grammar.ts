@@ -57,24 +57,24 @@ export const C1U27_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "I suggest keeping the summary to one page.",
                     "I suggest to keep the summary to one page.",
                     "I suggest keep the summary to one page.",
+                    "I suggest keeping the summary to one page.",
                     "I suggest that keeping the summary to one page."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Suggest takes -ing; suggest that needs a full clause with a subject, so suggest that keeping is wrong."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "she avoided answering the question in the group.",
                     "she avoided to answer the question in the group.",
+                    "she avoided answering the question in the group.",
                     "she avoided answer the question in the group.",
                     "she avoided that answering the question in the group."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Avoid takes -ing and cannot take a to-infinitive."
             }
         ]

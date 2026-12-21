@@ -18,12 +18,12 @@ export const C1U22_EXAM = [
         "prompt": "Nobody can repeat the survey, because its ___ is a paragraph long.",
         "q": "Nobody can repeat the survey, because its ___ is a paragraph long.",
         "options": [
-            "methodology",
             "prosperity",
             "prosecution",
+            "methodology",
             "governor"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Methodology is the way a study was done."
     },
     {
@@ -31,12 +31,12 @@ export const C1U22_EXAM = [
         "prompt": "Her health ___ in the winter after the clinic closed.",
         "q": "Her health ___ in the winter after the clinic closed.",
         "options": [
-            "worsened",
             "thrived",
+            "worsened",
             "measured",
             "audited"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Worsen means to become worse."
     },
     {
@@ -44,12 +44,12 @@ export const C1U22_EXAM = [
         "prompt": "One ___ ended without a reason and nobody resigned.",
         "q": "One ___ ended without a reason and nobody resigned.",
         "options": [
-            "prosecution",
             "sovereignty",
             "tenure",
             "infrastructure"
-        ],
-        "answer": 0,
+        ,
+            "prosecution"],
+        "answer": 3,
         "why": "A prosecution is the process of charging someone with a crime."
     },
     {
@@ -57,12 +57,12 @@ export const C1U22_EXAM = [
         "prompt": "They had to ___ the grant back when the work stopped.",
         "q": "They had to ___ the grant back when the work stopped.",
         "options": [
-            "claw",
             "measure",
             "fall",
+            "claw",
             "vote"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Claw back means to take back money already given."
     },
     {
@@ -81,24 +81,24 @@ export const C1U22_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the scheme had four offices, of which one was ever inspected.",
             "the scheme had four offices, of which one of them was ever inspected.",
             "the scheme had four offices, which of one was ever inspected.",
             "the scheme had four offices, of that one was ever inspected."
-        ],
-        "answer": 0,
+        ,
+            "the scheme had four offices, of which one was ever inspected."],
+        "answer": 3,
         "why": "Of which already means of them, so them cannot be added."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the accounts, of which two were never published, told the same story.",
             "the accounts, of which two of them were never published, told the same story.",
+            "the accounts, of which two were never published, told the same story.",
             "the accounts, which of two were never published, told the same story.",
             "the accounts, of whose two were never published, told the same story."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Of which carries of them already, so them cannot follow it."
     },
     {
@@ -118,12 +118,12 @@ export const C1U22_EXAM = [
         "kind": "pattern",
         "q": "Spending did not reach what the plan had promised. Which sentence says this?",
         "options": [
-            "The spending fell short of what the plan had promised.",
             "The spending fell short what the plan had promised.",
             "The spending fell short of it what the plan had promised.",
+            "The spending fell short of what the plan had promised.",
             "The spending was fallen short of what the plan had promised."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "fall short",
         "why": "Fall short takes of before the standard it misses."
     },
@@ -131,12 +131,12 @@ export const C1U22_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how many targets did the presidency publish?",
         "options": [
-            "Nine.",
             "Two.",
+            "Nine.",
             "Three.",
             "Five."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"The presidency published nine targets in its first month.\""
     },
@@ -144,12 +144,12 @@ export const C1U22_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, where was the poll taken?",
         "options": [
-            "In the two wealthiest streets.",
             "In every district.",
             "At the ministry.",
             "In the provincial hospital."
-        ],
-        "answer": 0,
+        ,
+            "In the two wealthiest streets."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"In the two wealthiest streets, and the annex does not say which they were.\""
     },
@@ -157,12 +157,12 @@ export const C1U22_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, which figure can be trusted?",
         "options": [
-            "A figure measured outside.",
             "The ministry's own table.",
             "The governor's figure.",
+            "A figure measured outside.",
             "The one in the title."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"The one an outside body measured, and there is exactly one.\""
     }

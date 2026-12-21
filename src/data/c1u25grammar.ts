@@ -67,24 +67,24 @@ export const C1U25_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it is fair to blame the index on the printer.",
                     "it is fair blaming the index on the printer.",
                     "it is fair that to blame the index on the printer.",
+                    "it is fair to blame the index on the printer.",
                     "it is fair for blame the index on the printer."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "An evaluative it takes a to-infinitive after the adjective."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it is not clear whether the printer ever saw the proof.",
                     "it is not clear that whether the printer ever saw the proof.",
+                    "it is not clear whether the printer ever saw the proof.",
                     "it is not clear if that the printer ever saw the proof.",
                     "it is not clear whether did the printer ever see the proof."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Whether introduces the clause with normal word order, and no second conjunction."
             }
         ]

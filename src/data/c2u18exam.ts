@@ -18,12 +18,12 @@ export const C2U18_EXAM = [
         "en": true,
         "prompt": "A ___ could not leave the land he worked.",
         "options": [
-            "serf",
             "squire",
             "peasant",
+            "serf",
             "yeoman"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A serf was bound to the land itself, not only to the work on it."
     },
     {
@@ -31,12 +31,12 @@ export const C2U18_EXAM = [
         "en": true,
         "prompt": "The clock is the only ___ left, and the agent priced it with the furniture.",
         "options": [
-            "heirloom",
             "vestige",
+            "heirloom",
             "remnant",
             "lore"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "An heirloom is kept because it came down the line, not because it is old."
     },
     {
@@ -44,12 +44,12 @@ export const C2U18_EXAM = [
         "en": true,
         "prompt": "The ___ of the trade was never written down, and it died with the last man who had it.",
         "options": [
-            "lore",
             "folklore",
             "lineage",
             "remnant"
-        ],
-        "answer": 0,
+        ,
+            "lore"],
+        "answer": 3,
         "why": "Lore is what a trade knows and passes on by mouth."
     },
     {
@@ -57,12 +57,12 @@ export const C2U18_EXAM = [
         "en": true,
         "prompt": "The seat was ___ and never put to a vote.",
         "options": [
-            "hereditary",
             "archaic",
             "obsolete",
+            "hereditary",
             "bygone"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Hereditary means it passed down the line rather than being earned or chosen."
     },
     {
@@ -81,24 +81,24 @@ export const C2U18_EXAM = [
         "kind": "grammar",
         "q": "Which sentence drops the relative pronoun from a passive clause correctly?",
         "options": [
-            "the house built in 1870 has no roof.",
             "the house was built in 1870 has no roof.",
             "the house building in 1870 has no roof.",
             "the house which built in 1870 has no roof."
-        ],
-        "answer": 0,
+        ,
+            "the house built in 1870 has no roof."],
+        "answer": 3,
         "why": "A passive clause reduces to the past participle alone, with no was and no which."
     },
     {
         "kind": "grammar",
         "q": "Which sentence sets off the renaming phrase correctly?",
         "options": [
-            "the manor, a stone house of forty rooms, is empty.",
             "the manor, which a stone house of forty rooms, is empty.",
+            "the manor, a stone house of forty rooms, is empty.",
             "the manor, a stone house of forty rooms, are empty.",
             "the manor, a stone house of forty rooms, were empty by 1900."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "An appositive takes a comma on both sides and no relative pronoun."
     },
     {
@@ -118,12 +118,12 @@ export const C2U18_EXAM = [
         "kind": "pattern",
         "q": "Which sentence sets off the renaming phrase with commas on both sides?",
         "options": [
-            "the last worker, a man of ninety, keeps the key.",
             "the last worker, a man of ninety keeps the key.",
             "the last worker a man of ninety, keeps the key.",
+            "the last worker, a man of ninety, keeps the key.",
             "the last worker, who a man of ninety, keeps the key."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The renaming phrase takes a comma on both sides and no relative pronoun.",
         "target": "a man of ninety"
     },
@@ -132,12 +132,12 @@ export const C2U18_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the paper say happened when the estate was sold?",
         "options": [
-            "The tenantry was counted as one holding.",
             "The tenantry was paid for the roof and the clock.",
+            "The tenantry was counted as one holding.",
             "The tenantry kept the school and the living in the hall.",
             "The tenantry was written down name by name in the ledger."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"It says the tenantry was counted as one holding when the estate was sold.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U18_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the worker say about the custom?",
         "options": [
-            "It faded away rather than being abolished.",
             "It was abolished by the council in 1961 and written down.",
             "It was sold with the furniture and the clock in the hall.",
             "It was done away with by the family before he was born."
-        ],
-        "answer": 0,
+        ,
+            "It faded away rather than being abolished."],
+        "answer": 3,
         "why": "\"Then write it, and write that the custom faded away rather than that it was abolished.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U18_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the chair want said about the fair?",
         "options": [
-            "That it stopped in 1961 and nobody wrote why.",
             "That it is obsolete as a fair and valuable as a site for the council.",
             "That it was abolished by the society in 1958 and never reopened.",
+            "That it stopped in 1961 and nobody wrote why.",
             "That it is a thing of the past and the council should leave it out."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"The fair is not obsolete. It stopped in 1961 and nobody wrote why.\""
     }
 ];

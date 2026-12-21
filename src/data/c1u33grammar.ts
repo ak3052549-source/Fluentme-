@@ -57,24 +57,24 @@ export const C1U33_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the room looks as though nobody has cleaned it for months.",
                     "the room looks as though nobody cleaned it for months.",
                     "the room looks as though nobody will clean it for months.",
+                    "the room looks as though nobody has cleaned it for months.",
                     "the room looks as though nobody clean it for months."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "The evidence is present, so the present perfect stays."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "she keeps the letters as if they were still arriving.",
                     "she keeps the letters as if they are still arrived.",
+                    "she keeps the letters as if they were still arriving.",
                     "she keeps the letters as if they will still arrive.",
                     "she keeps the letters as if they still arrive to her."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "An unreal comparison about now takes were."
             }
         ]

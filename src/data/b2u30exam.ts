@@ -19,12 +19,12 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "___ gave the go-ahead for the flats but not for the shop below them.",
         "options": [
-            "Planning",
             "Construction",
             "Consensus",
+            "Planning",
             "The rate"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Planning is the office that decides what may be built where, and it approved one and not the other."
     },
     {
@@ -32,12 +32,12 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "Only half the members returned their ___.",
         "options": [
-            "ballot",
             "motion",
+            "ballot",
             "debate",
             "district"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The ballot is the paper with the question and the two boxes."
     },
     {
@@ -45,12 +45,12 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "A small ___ voted against the plan, and their names were recorded.",
         "options": [
-            "minority",
             "majority",
             "candidate",
             "speaker"
-        ],
-        "answer": 0,
+        ,
+            "minority"],
+        "answer": 3,
         "why": "The minority is the smaller number, less than half."
     },
     {
@@ -58,12 +58,12 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "The council noted every ___ in the minutes, including mine.",
         "options": [
-            "objection",
             "rate",
             "rally",
+            "objection",
             "facility"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An objection is the specific reason a person says no."
     },
     {
@@ -86,10 +86,10 @@ export const B2U30_EXAM = [
         "options": [
             "The council wants the car park, whereas wants the trees and the seats.",
             "The council wants the car park, whereas the residents wants the trees.",
-            "The council wants the car park, whereas the residents want the trees.",
             "The council wants the car park whereas it wants the trees as well."
-        ],
-        "answer": 2,
+        ,
+            "The council wants the car park, whereas the residents want the trees."],
+        "answer": 3,
         "why": "whereas joins two complete clauses, with a comma before it."
     },
     {
@@ -98,11 +98,11 @@ export const B2U30_EXAM = [
         "prompt": "Which sentence compares two costs correctly?",
         "options": [
             "The scheme costs forty thousand, whereas costs nine in total.",
-            "Whereas the scheme costs forty thousand, and the rest is nine.",
             "The scheme costs forty thousand, whereas the alternative costs nine.",
+            "Whereas the scheme costs forty thousand, and the rest is nine.",
             "The scheme costs forty thousand whereas the alternative costing nine."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "whereas compares two costs, and both halves are full clauses."
     },
     {
@@ -124,12 +124,12 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "Forty people said they would come and nine came. Which sentence says this?",
         "options": [
-            "Nine people turned up on the night.",
             "Nine people turned up it on the night.",
             "Nine people turned the evening up.",
+            "Nine people turned up on the night.",
             "Nine people turned up the evening."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Turn up takes no object when it means arrive: the people are the subject.",
         "target": "turn up"
     },
@@ -138,12 +138,12 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how many people came to the meeting?",
         "options": [
-            "Nine.",
             "Forty.",
+            "Nine.",
             "Four hundred.",
             "Two hundred."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"Four hundred households, and nine of them turned up.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what happens to a spoiled paper?",
         "options": [
-            "It is counted.",
             "It is thrown away.",
             "It goes into the second box.",
             "It is checked by the printer."
-        ],
-        "answer": 0,
+        ,
+            "It is counted."],
+        "answer": 3,
         "why": "\"It counts as a spoiled paper, and a spoiled paper is counted.\"",
         "listenIndex": 2
     },
@@ -167,11 +167,11 @@ export const B2U30_EXAM = [
         "prompt": "In Listening 3, what is the man's objection to the motion?",
         "options": [
             "The money is not enough.",
-            "It does not name what the facility is.",
             "The district does not need a facility.",
+            "It does not name what the facility is.",
             "The clerk costs too much."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "\"This one says the district gets a facility. It does not say which.\"",
         "listenIndex": 3
     }

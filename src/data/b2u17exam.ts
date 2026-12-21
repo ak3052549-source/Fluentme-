@@ -19,12 +19,12 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "The ___ in March was half of what the fields need.",
         "options": [
-            "rainfall",
             "canal",
             "soil",
+            "rainfall",
             "ration"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Rainfall is the amount of rain that falls, and March gave the fields half of what they need."
     },
     {
@@ -32,12 +32,12 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "Water ___ per person has doubled in twenty years.",
         "options": [
-            "consumption",
             "regulation",
+            "consumption",
             "conservation",
             "crisis"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Consumption is the amount each person uses."
     },
     {
@@ -45,12 +45,12 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "The council may ___ car washing to weekends.",
         "options": [
-            "restrict",
             "cultivate",
             "heat",
             "rule"
-        ],
-        "answer": 0,
+        ,
+            "restrict"],
+        "answer": 3,
         "why": "Restrict means limit what is allowed."
     },
     {
@@ -58,12 +58,12 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "Farmers planted ___ where the wheat had failed.",
         "options": [
-            "barley",
             "moisture",
             "cattle",
+            "barley",
             "greenhouse"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Barley needs less water than wheat, and it survived on half."
     },
     {
@@ -84,12 +84,12 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "Which sentence gives the reason with an -ing clause?",
         "options": [
-            "Facing a second dry winter, the council banned watering in the morning.",
             "Faced a second dry winter, the council banned watering in the morning.",
             "Facing a second dry winter, the council was banned watering.",
             "Because facing a second dry winter, the council banned watering."
-        ],
-        "answer": 0,
+        ,
+            "Facing a second dry winter, the council banned watering in the morning."],
+        "answer": 3,
         "why": "The -ing clause carries the reason and shares the subject with the main clause."
     },
     {
@@ -124,12 +124,12 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "The inspector performed the check in one morning. Which sentence says this?",
         "options": [
-            "The inspector carried out the check.",
             "The inspector carried out to the check.",
             "The inspector carried out on the check.",
+            "The inspector carried out the check.",
             "The inspector carried the check out to."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Carry out takes the plan or the order directly, with no preposition.",
         "target": "carry out"
     },
@@ -138,12 +138,12 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why does the ration change today rather than on Sunday?",
         "options": [
-            "The reservoir is lower than the model predicted.",
             "The council voted on it overnight and changed it.",
+            "The reservoir is lower than the model predicted.",
             "The tankers arrived early with the first load.",
             "The farmers asked for it at the meeting on Sunday."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The reservoir is at eighteen per cent, and the model said twenty-two.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the inspector write down first?",
         "options": [
-            "No access to the meter room.",
             "A tank that is not clean.",
             "A meter missing from the wall.",
             "A reading off the wrong dial."
-        ],
-        "answer": 0,
+        ,
+            "No access to the meter room."],
+        "answer": 3,
         "why": "\"The meter room has been locked since March.\" then \"I write it down as no access\".",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "In Listening 3, why does the woman put the lining in the same paper as the restriction?",
         "options": [
-            "One vote carries both, and the restriction carries the lining through.",
             "The lining is cheaper than the restriction and easier to pass alone.",
             "The council asked for one paper to save a second vote and a delay.",
+            "One vote carries both, and the restriction carries the lining through.",
             "The inspector requires it, and he signs the paper in the same week."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"One paper, one vote, and the restriction will carry the lining with it.\"",
         "listenIndex": 3
     }

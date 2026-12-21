@@ -59,24 +59,24 @@ export const C1U1_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "rarely does a correction change the first paragraph.",
                     "rarely a correction changes the first paragraph.",
                     "rarely does a correction changes the first paragraph.",
+                    "rarely does a correction change the first paragraph.",
                     "rarely does change a correction the first paragraph."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A fronted negative adverb inverts: rarely does a correction change."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "at no point did the editor name the source.",
                     "at no point the editor named the source.",
+                    "at no point did the editor name the source.",
                     "at no point did the editor named the source.",
                     "at no point did name the editor the source."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "At no point inverts like the others: did the editor name, with the verb bare."
             }
         ],

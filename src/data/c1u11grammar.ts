@@ -53,24 +53,24 @@ export const C1U11_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the board accused the editor of paying for the section.",
                     "the board accused the editor to pay for the section.",
                     "the board accused that the editor paid for the section.",
+                    "the board accused the editor of paying for the section.",
                     "the board accused of the editor paying for the section."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Accuse takes the person, then of + -ing: accused the editor of paying."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the anchor admitted reading the correction on air.",
                     "the anchor admitted to read the correction on air.",
+                    "the anchor admitted reading the correction on air.",
                     "the anchor admitted of reading the correction on air.",
                     "the anchor admitted read the correction on air."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Admit takes -ing, and to + -ing is also right; to with the bare verb is not: admitted reading."
             }
         ]

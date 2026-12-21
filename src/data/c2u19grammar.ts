@@ -59,24 +59,24 @@ export const C2U19_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the finding got buried in an appendix and nobody asked.",
                     "the finding was got buried in an appendix and nobody asked.",
                     "the finding got bury in an appendix and nobody asked.",
+                    "the finding got buried in an appendix and nobody asked.",
                     "the finding got buried by nobody in an appendix asked."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "get takes the past participle and no was; it carries that somebody let it happen."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence chains the two steps in the right order?",
                 "options": [
-                    "the draft got leaked, and the funder had the file checked.",
                     "the draft got leaked, and the funder had checked the file.",
+                    "the draft got leaked, and the funder had the file checked.",
                     "the draft was got leaked, and the funder had the file check.",
                     "the draft got leak, and the funder had the file checked."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The first step is what happened to the draft; the second is what was arranged for the file."
             }
         ],

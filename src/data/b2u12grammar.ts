@@ -55,12 +55,12 @@ export const B2U12_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the less we spend in March, the more we can spend in June.",
           "the less we spend in March, the most we can spend in June.",
           "the little we spend in March, the more we can spend in June.",
+          "the less we spend in March, the more we can spend in June.",
           "the less we spending in March, the more we can spend in June."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The more ... the less ... uses two comparatives, one in each half."
       }
     ],

@@ -19,12 +19,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "A ___ sent us through three villages and added an hour.",
         "options": [
-            "diversion",
             "connection",
             "fog",
+            "diversion",
             "panic"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A diversion is the other road, because the first one is closed."
     },
     {
@@ -32,12 +32,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "The sign ___ the gate number, not the platform.",
         "options": [
-            "indicates",
             "anticipates",
+            "indicates",
             "evacuates",
             "departs"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "To indicate is to show, and a sign showing the gate number is that."
     },
     {
@@ -45,12 +45,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "The ___ shut the pass for two days and the shops ran out of bread.",
         "options": [
-            "snowstorm",
             "annoyance",
             "anger",
             "alternative"
-        ],
-        "answer": 0,
+        ,
+            "snowstorm"],
+        "answer": 3,
         "why": "A snowstorm is the storm that closes the pass."
     },
     {
@@ -58,12 +58,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "He was ___ for work and took anything offered.",
         "options": [
-            "desperate",
             "anxious",
             "missing",
+            "desperate",
             "stormy"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Desperate means willing to take any way out."
     },
     {
@@ -84,12 +84,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "Which sentence is a mixed conditional?",
         "options": [
-            "If the line had been repaired, we would not be on this coach.",
             "If the line were repaired, we would not be on this coach.",
             "If the line is repaired, we will not be on this coach.",
             "If the line had been repaired, we would not have been on this coach."
-        ],
-        "answer": 0,
+        ,
+            "If the line had been repaired, we would not be on this coach."],
+        "answer": 3,
         "why": "Past cause, present consequence: had been repaired, would not be."
     },
     {
@@ -98,11 +98,11 @@ export const B2U25_EXAM = [
         "prompt": "“If the pass were open, we would have arrived last night.” What does this mean?",
         "options": [
             "The pass was open, and we arrived last night as planned.",
-            "The pass will open, and we will arrive later tonight.",
             "The pass is closed now, and we did not arrive last night.",
+            "The pass will open, and we will arrive later tonight.",
             "The pass is open now, and we arrived last night anyway."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Present cause, past consequence: were open, would have arrived."
     },
     {
@@ -124,12 +124,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "You arrived in a town with one hotel and no timetable, which was not the plan. Which sentence says this?",
         "options": [
-            "We ended up walking to the hotel.",
             "We ended up to walk to the hotel.",
             "We ended up walk to the hotel.",
+            "We ended up walking to the hotel.",
             "We ended up for walking to the hotel."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "End up takes the -ing form, or a place with a preposition: end up walking, end up in a town.",
         "target": "end up"
     },
@@ -138,12 +138,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why is the connection lost?",
         "options": [
-            "The nine o'clock leaves from a platform that is closed.",
             "The train is on time and the connection is running late.",
+            "The nine o'clock leaves from a platform that is closed.",
             "The conductor took the wrong ticket at the barrier.",
             "The coach leaves from the front of the station."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The nine o'clock departs from four, and four is closed.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why is the sign stale?",
         "options": [
-            "The works ran over by two hours and nobody changed it.",
             "The sign was stolen overnight and nobody put it back.",
             "The diversion was cancelled at the last minute by the council.",
             "The crossroads moved to the other side of the junction."
-        ],
-        "answer": 0,
+        ,
+            "The works ran over by two hours and nobody changed it."],
+        "answer": 3,
         "why": "\"The works ran over by two hours, which is why the sign is stale.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "In Listening 3, why did the vouchers run out?",
         "options": [
-            "The company did not anticipate a storm this size.",
             "The desk gave them to the wrong queue at the port.",
             "The boat took more passengers than usual that morning.",
+            "The company did not anticipate a storm this size.",
             "The vouchers expired at noon under the company's rule."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"The company did not anticipate the storm.\"",
         "listenIndex": 3
     }

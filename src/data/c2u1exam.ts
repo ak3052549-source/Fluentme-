@@ -18,12 +18,12 @@ export const C2U1_EXAM = [
         "en": true,
         "prompt": "The ___ basis for the claim is a sentence the writer never returns to.",
         "options": [
-            "sole",
             "mere",
             "overly",
+            "sole",
             "varied"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Sole means the only one."
     },
     {
@@ -31,12 +31,12 @@ export const C2U1_EXAM = [
         "en": true,
         "prompt": "The new figure ___ the earlier objection pointless.",
         "options": [
-            "renders",
             "manifests",
+            "renders",
             "maintains",
             "complements"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "To render something pointless is to make it so."
     },
     {
@@ -44,12 +44,12 @@ export const C2U1_EXAM = [
         "en": true,
         "prompt": "The disagreement ___ to one sentence nobody wants to read aloud.",
         "options": [
-            "comes down",
             "chips away",
             "shores up",
             "holds up"
-        ],
-        "answer": 0,
+        ,
+            "comes down"],
+        "answer": 3,
         "why": "Comes down to names the real subject once everything else is removed."
     },
     {
@@ -57,12 +57,12 @@ export const C2U1_EXAM = [
         "en": true,
         "prompt": "One ___ cannot carry a rule that is meant to cover a country.",
         "options": [
-            "instance",
             "insight",
             "extent",
+            "instance",
             "consideration"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An instance is a single case."
     },
     {
@@ -81,24 +81,24 @@ export const C2U1_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "such was the weight of the objection that the section was rewritten.",
             "such the weight of the objection was that the section was rewritten.",
             "such was the weight of the objection the section was rewritten.",
             "such was the weight of the objection that the section was rewrite."
-        ],
-        "answer": 0,
+        ,
+            "such was the weight of the objection that the section was rewritten."],
+        "answer": 3,
         "why": "Such, then be, then the noun phrase, then that with the result."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "so thin was the evidence that the claim could not stand.",
             "so thin the evidence was that the claim could not stand.",
+            "so thin was the evidence that the claim could not stand.",
             "so was thin the evidence that the claim could not stand.",
             "so thin was the evidence that the claim could not standing."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "So + adjective, then be, then the subject, then that and the result."
     },
     {
@@ -118,12 +118,12 @@ export const C2U1_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses for want of correctly?",
         "options": [
-            "the claim failed for want of a single document.",
             "the claim failed for want of it could be proved.",
             "the claim failed for wanting a document.",
+            "the claim failed for want of a single document.",
             "the claim failed for want of to prove it."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "For want of takes a noun and means because that thing was missing.",
         "target": "for want of"
     },
@@ -132,12 +132,12 @@ export const C2U1_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what is the sole quotation taken from?",
         "options": [
-            "The third study.",
             "The first study.",
+            "The third study.",
             "The summary.",
             "A footnote."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"She cites three studies, and the sole quotation is from the third.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U1_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, which sentence carries the claim?",
         "options": [
-            "The fourth.",
             "The third.",
             "The first.",
             "The last."
-        ],
-        "answer": 0,
+        ,
+            "The fourth."],
+        "answer": 3,
         "why": "\"No, and we should not ignore it either; the fourth sentence is where the claim actually sits.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U1_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what is the nuance that changes everything?",
         "options": [
-            "Where the numbers came from.",
             "Who wrote the summary.",
             "Which table is longer.",
+            "Where the numbers came from.",
             "When the report was printed."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"That is the nuance that changes everything, and it is in a footnote.\""
     }
 ];

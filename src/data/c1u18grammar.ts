@@ -52,24 +52,24 @@ export const C1U18_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "by July the second office will have closed.",
                     "by July the second office will have been closing.",
                     "by July the second office will has closed.",
+                    "by July the second office will have closed.",
                     "by July the second office will have close."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A completed result takes will have + past participle."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "how long will the new team have been working by June?",
                     "how long will the new team have worked by June?",
+                    "how long will the new team have been working by June?",
                     "how long will the new team have been work by June?",
                     "how long the new team will have been working by June?"
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The question takes will have been + -ing, and the subject follows will."
             }
         ]

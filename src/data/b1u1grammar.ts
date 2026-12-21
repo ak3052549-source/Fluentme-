@@ -44,8 +44,8 @@ export const B1U1_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "She ___ improved a lot.",
-                "options": ["has", "have", "is", "does"],
-                "answer": 0,
+                "options": [ "have", "is","has", "does"],
+                "answer": 2,
                 "why": "مع she نستخدم has."
             },
             {
@@ -63,8 +63,8 @@ export const B1U1_GRAMMAR: any[] = [
             {
                 "kind": "answer",
                 "q": "Have you achieved your goal?",
-                "options": ["Yes, I have.", "Yes, I do.", "Yes, I am.", "Yes, I did."],
-                "answer": 0,
+                "options": [ "Yes, I do.","Yes, I have.", "Yes, I am.", "Yes, I did."],
+                "answer": 1,
                 "why": "الجواب القصير يعيد have نفسها: Yes, I have."
             },
             {
@@ -106,15 +106,15 @@ export const B1U1_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "I have been nervous ___ two weeks.",
-                "options": ["for", "since", "from", "during"],
-                "answer": 0,
+                "options": [ "since", "from", "during","for"],
+                "answer": 3,
                 "why": "two weeks مدة، فتأخذ for."
             },
             {
                 "kind": "choice",
                 "q": "I have been nervous ___ the competition started.",
-                "options": ["since", "for", "in", "at"],
-                "answer": 0,
+                "options": [ "for", "in","since", "at"],
+                "answer": 2,
                 "why": "the competition started نقطة بداية، فتأخذ since."
             },
             {
@@ -133,8 +133,8 @@ export const B1U1_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "He has not made his decision ___.",
-                "options": ["yet", "already", "just", "since"],
-                "answer": 0,
+                "options": [ "already", "just", "since","yet"],
+                "answer": 3,
                 "why": "في النفي تأتي yet في آخر الجملة."
             },
             {
@@ -187,12 +187,12 @@ export const B1U1_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "She is at home now. She has ___ to the market.",
                 "options": [
-                    "been",
                     "gone",
+                    "been",
                     "go",
                     "went"
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "عادت فهي في البيت، فنستخدم been."
             },
             {
@@ -232,12 +232,12 @@ export const B1U1_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "___ you ever been to London?",
                 "options": [
-                    "Have",
                     "Has",
                     "Are",
+                    "Have",
                     "Did"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "مع you نستخدم Have."
             },
             {

@@ -38,8 +38,8 @@ export const A2U5_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "How ___ eggs are there in the kitchen?",
-                "options": ["many", "much", "long", "old"],
-                "answer": 0,
+                "options": [ "much", "long","many", "old"],
+                "answer": 2,
                 "why": "eggs جمع معدود، فنسأل عنه بـ How many."
             },
             {
@@ -57,8 +57,8 @@ export const A2U5_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "How ___ is the soup? Twelve pounds.",
-                "options": ["much", "many", "long", "far"],
-                "answer": 0,
+                "options": [ "many","much", "long", "far"],
+                "answer": 1,
                 "why": "السعر نسأل عنه بـ How much."
             },
             {
@@ -98,20 +98,20 @@ export const A2U5_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "Would you like ___ bread?",
-                "options": ["some", "any", "many", "much"],
-                "answer": 0,
+                "options": [ "any", "many", "much","some"],
+                "answer": 3,
                 "why": "هذا عرض نتوقع له نعم، فنستخدم some."
             },
             {
                 "kind": "choice",
                 "q": "Is there ___ ice in the water?",
                 "options": [
-                "any",
                 "many",
                 "an",
+                "any",
                 "a"
             ],
-                "answer": 0,
+                "answer": 2,
                 "why": "سؤال لا نعرف جوابه، فنستخدم any."
             },
             {

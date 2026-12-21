@@ -53,24 +53,24 @@ export const C1U12_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the failure of the second site to report was recorded twice.",
                     "the fail of the second site to report was recorded twice.",
                     "the failure of the second site to reporting was recorded twice.",
+                    "the failure of the second site to report was recorded twice.",
                     "the second site failed to report was recorded twice."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Failure is the noun, and the doer can follow in of: the failure of the second site to report."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "their decision to withdraw came after two complaints.",
                     "their decide to withdraw came after two complaints.",
+                    "their decision to withdraw came after two complaints.",
                     "their decision to withdrawing came after two complaints.",
                     "they decided to withdraw came after two complaints."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Decide becomes decision, and the clause it replaces cannot stay in the sentence: their decision to withdraw."
             }
         ]

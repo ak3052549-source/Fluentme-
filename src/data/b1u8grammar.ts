@@ -54,12 +54,12 @@ export const B1U8_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "If she lived nearer, she ___ walk to work.",
                 "options": [
-                    "would",
                     "will",
                     "did",
+                    "would",
                     "was"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "الشرط في الماضي، فالنتيجة would."
             },
             {
@@ -88,12 +88,12 @@ export const B1U8_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "We ___ go if the road were open.",
                 "options": [
-                    "would",
                     "will",
+                    "would",
                     "did",
                     "are"
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "were في الشرط، فالنتيجة would."
             },
             {
@@ -143,24 +143,24 @@ export const B1U8_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "The shop ___ before I arrived, so I went home.",
                 "options": [
-                    "had closed",
                     "has closed",
                     "closes",
                     "was closing"
-                ],
-                "answer": 0,
+                ,
+                    "had closed"],
+                "answer": 3,
                 "why": "الإغلاق وقع قبل الوصول، فهو الحدث الأول: had closed."
             },
             {
                 "kind": "choice",
                 "q": "She had already left when I ___.",
                 "options": [
-                    "called",
                     "had called",
                     "call",
+                    "called",
                     "was calling"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "الحدث الثاني في الماضي البسيط called، والأول في had left."
             },
             {

@@ -19,12 +19,12 @@ export const C1U3_EXAM = [
         "prompt": "The ___ for the year came to more than the whole grant.",
         "q": "The ___ for the year came to more than the whole grant.",
         "options": [
-            "expenditure",
             "completion",
             "timeline",
+            "expenditure",
             "subsequent"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Expenditure is money that has actually been spent."
     },
     {
@@ -32,12 +32,12 @@ export const C1U3_EXAM = [
         "prompt": "The ___ on the whole plan is one number: what the council will pay.",
         "q": "The ___ on the whole plan is one number: what the council will pay.",
         "options": [
-            "constraint",
             "endorsement",
+            "constraint",
             "protocol",
             "milestone"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A constraint is something that limits what can be done."
     },
     {
@@ -45,12 +45,12 @@ export const C1U3_EXAM = [
         "prompt": "There was no ___ that the stock had run low.",
         "q": "There was no ___ that the stock had run low.",
         "options": [
-            "indication",
             "assumption",
             "shortage",
             "circulation"
-        ],
-        "answer": 0,
+        ,
+            "indication"],
+        "answer": 3,
         "why": "An indication is a sign that something is true."
     },
     {
@@ -58,12 +58,12 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "The minutes ___ each objection in the order it was raised.",
         "options": [
-            "set out",
             "draw up",
             "sign off",
+            "set out",
             "notify"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To set out is to describe something in writing in an organised way.",
         "asked": true
     },
@@ -85,12 +85,12 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the minutes are now generally agreed to have been taken down incorrectly.",
             "the minutes are now generally agree to have been taken down incorrectly.",
             "the minutes are now generally agreed to have taken down incorrectly.",
             "the minutes now generally agreed to have been taken down incorrectly."
-        ],
-        "answer": 0,
+        ,
+            "the minutes are now generally agreed to have been taken down incorrectly."],
+        "answer": 3,
         "why": "Agreed is the participle, the passive needs have been, and the subject needs are before it."
     },
     {
@@ -98,12 +98,12 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the order is widely held to have been placed twice.",
             "the order is widely held to has been placed twice.",
+            "the order is widely held to have been placed twice.",
             "the order is widely hold to have been placed twice.",
             "the order is widely held to have being placed twice."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Held takes to + perfect infinitive: to have been placed."
     },
     {
@@ -125,12 +125,12 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "The note lists in order what was agreed and what was set aside. Which sentence says this?",
         "options": [
-            "The note sets out the agreement and the exception in order.",
             "The note sets out it in order, agreement first and exception second.",
             "The note sets them out what was agreed and what was set aside.",
+            "The note sets out the agreement and the exception in order.",
             "The note sets out to record the agreement and the exception."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Set out takes the object after it, and a pronoun goes between set and out: set them out, never set out them.",
         "target": "set out"
     },
@@ -139,12 +139,12 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how far did the first milestone slip?",
         "options": [
-            "By three weeks.",
             "By two quarters.",
+            "By three weeks.",
             "By one month.",
             "It did not slip."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The first milestone was the signed contract, and it slipped by three weeks.\"",
         "listenIndex": 1
     },
@@ -153,12 +153,12 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why was the objection rejected?",
         "options": [
-            "The cost is small enough to carry.",
             "The numbers changed after March.",
             "The panel never read the objection.",
             "The budget was never approved."
-        ],
-        "answer": 0,
+        ,
+            "The cost is small enough to carry."],
+        "answer": 3,
         "why": "\"It would, but the overspend is small enough to carry.\"",
         "listenIndex": 2
     },
@@ -167,12 +167,12 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "In Listening 3, who measures the numbers the report needs?",
         "options": [
-            "The panel.",
             "The director.",
             "The board.",
+            "The panel.",
             "The finance officer."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"The panel measures it, and the report comes in July.\"",
         "listenIndex": 3
     }

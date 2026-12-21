@@ -52,12 +52,12 @@ export const B2U11_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence keeps the condition?",
         "options": [
-          "the order stands provided that the delivery stays in June.",
           "the order stands provided that the delivery stay in June it does.",
           "the order stands provided the delivery staying in June.",
+          "the order stands provided that the delivery stays in June.",
           "the order stands provided that in June the delivery."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Provided that needs a subject and a verb after it, in that order."
       }
     ],

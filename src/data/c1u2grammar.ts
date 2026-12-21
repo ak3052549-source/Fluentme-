@@ -52,24 +52,24 @@ export const C1U2_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "a shorter report could arguably be clearer.",
                     "a shorter report could arguably is clearer.",
                     "a shorter report could arguably been clearer.",
+                    "a shorter report could arguably be clearer.",
                     "a shorter report arguably could to be clearer."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Could takes the bare verb, and arguably sits after it: could arguably be."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the panel might well accept the second option.",
                     "the panel might well accepts the second option.",
+                    "the panel might well accept the second option.",
                     "the panel might accepts well the second option.",
                     "the panel well might accepts the second option."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Might takes the bare verb and the adverb follows it: might well accept."
             }
         ]

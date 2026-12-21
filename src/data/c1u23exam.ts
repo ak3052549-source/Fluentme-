@@ -18,12 +18,12 @@ export const C1U23_EXAM = [
         "prompt": "The idea moved from the margin to the ___ in ten years.",
         "q": "The idea moved from the margin to the ___ in ten years.",
         "options": [
-            "mainstream",
             "ethnic",
             "seasonal",
+            "mainstream",
             "symbolic"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Mainstream is what most people accept."
     },
     {
@@ -31,12 +31,12 @@ export const C1U23_EXAM = [
         "prompt": "A ___ began in the market and reached the ministry in a week.",
         "q": "A ___ began in the market and reached the ministry in a week.",
         "options": [
-            "rebellion",
             "parade",
+            "rebellion",
             "harvest",
             "funeral"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A rebellion is an open refusal to obey."
     },
     {
@@ -44,12 +44,12 @@ export const C1U23_EXAM = [
         "prompt": "He ___ a trade, a shop, and a name he did not want.",
         "q": "He ___ a trade, a shop, and a name he did not want.",
         "options": [
-            "inherited",
             "unified",
             "portrayed",
             "worshipped"
-        ],
-        "answer": 0,
+        ,
+            "inherited"],
+        "answer": 3,
         "why": "To inherit is to receive something from someone who died."
     },
     {
@@ -57,12 +57,12 @@ export const C1U23_EXAM = [
         "prompt": "The visitors called the old street ___; the residents called it home.",
         "q": "The visitors called the old street ___; the residents called it home.",
         "options": [
-            "exotic",
             "sacred",
             "secular",
+            "exotic",
             "liberal"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Exotic means strange and interesting because it is foreign."
     },
     {
@@ -81,24 +81,24 @@ export const C1U23_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the children are used to sharing one room.",
             "the children are used to share one room.",
             "the children used to sharing one room.",
             "the children are used sharing one room."
-        ],
-        "answer": 0,
+        ,
+            "the children are used to sharing one room."],
+        "answer": 3,
         "why": "What is familiar now takes be used to + -ing."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "did she use to wear the headscarf?",
             "did she used to wear the headscarf?",
+            "did she use to wear the headscarf?",
             "was she use to wear the headscarf?",
             "did she use to wearing the headscarf?"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "After did, used loses its -d and the infinitive follows to."
     },
     {
@@ -118,12 +118,12 @@ export const C1U23_EXAM = [
         "kind": "pattern",
         "q": "The story reached the fourth generation by voice. Which sentence says this?",
         "options": [
-            "The story was passed down through four generations.",
             "The story was passing down through four generations.",
             "The story passed down through four generations by itself.",
+            "The story was passed down through four generations.",
             "The story has passing down through four generations."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "pass down",
         "why": "Pass down is separable: the object follows down or sits between the verb and down, and a pronoun always goes between them."
     },
@@ -131,12 +131,12 @@ export const C1U23_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, where was worship held?",
         "options": [
-            "In the courtyard.",
             "In the mosque.",
+            "In the courtyard.",
             "In the school.",
             "In the hall."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"Worship was in the courtyard, and the whole street could hear it.\""
     },
@@ -144,12 +144,12 @@ export const C1U23_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what pays for the roof on that street?",
         "options": [
-            "The tourists.",
             "The council.",
             "The tribe.",
             "The parents."
-        ],
-        "answer": 0,
+        ,
+            "The tourists."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"The council decides now, not the tribe and not the parents. And the tourists find it exotic, which pays for the roof.\""
     },
@@ -157,12 +157,12 @@ export const C1U23_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what did the mosque keep?",
         "options": [
-            "Its courtyard.",
             "Its loudspeaker.",
             "Its roof.",
+            "Its courtyard.",
             "Its name."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"The mosque held on to its courtyard, and the loudspeaker went up into the minaret.\""
     }

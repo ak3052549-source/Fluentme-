@@ -52,24 +52,24 @@ export const C1U22_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the region has four hospitals, of which two have no surgeon.",
                     "the region has four hospitals, of which two of them have no surgeon.",
                     "the region has four hospitals, which of two have no surgeon.",
+                    "the region has four hospitals, of which two have no surgeon.",
                     "the region has four hospitals, of that two have no surgeon."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Of which already means of them, so them cannot be added."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the ministry whose promise we are checking answered with a figure.",
                     "the ministry whose promise we are checking it answered with a figure.",
+                    "the ministry whose promise we are checking answered with a figure.",
                     "the ministry whose we are checking promise answered with a figure.",
                     "the ministry of whose promise we are checking answered with a figure."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Whose comes before the noun it possesses and the clause carries no second subject."
             }
         ]

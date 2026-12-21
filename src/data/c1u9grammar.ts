@@ -58,24 +58,24 @@ export const C1U9_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "she insisted that the second copy remain in the file.",
                     "she insisted that the second copy remains to be in the file.",
                     "she insisted that the second copy be remained in the file.",
+                    "she insisted that the second copy remain in the file.",
                     "she insisted that be the second copy in the file."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Insist takes the base form: that the second copy remain."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "i suggest that he not sign the second letter.",
                     "i suggest that he does not signs the second letter.",
+                    "i suggest that he not sign the second letter.",
                     "i suggest that he not to sign the second letter.",
                     "i suggest that not he sign the second letter."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The negative subjunctive is not + base verb, with no do: that he not sign."
             }
         ]

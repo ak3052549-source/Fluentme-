@@ -59,24 +59,24 @@ export const C2U9_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "even had he known the figure, he would have signed.",
                 "even had he knows the figure, he would have signed.",
                 "even had he known the figure, he would signed.",
+                "even had he known the figure, he would have signed.",
                 "even he had known the figure, would have signed."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Even had takes the past participle and the answer keeps would have."
         },
         {
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "had it not been for the delay, the clause would have stood.",
                 "had it not been for the delay, the clause would stand have.",
+                "had it not been for the delay, the clause would have stood.",
                 "if it had not been for the delay, had the clause stood.",
                 "had not it been for the delay, the clause would have stood."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Had it not been for names the cause that did not happen, and not moves after it."
         }
     ],

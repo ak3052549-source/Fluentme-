@@ -58,24 +58,24 @@ export const C1U10_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the rule was written in March, leaving two sites out.",
                     "the rule was written in March, left two sites out.",
                     "the rule was written in March, leaves two sites out.",
+                    "the rule was written in March, leaving two sites out.",
                     "the rule was written in March, leaving two sites out it."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "The result is -ing whatever the main clause tense: leaving two sites out."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "written in June, the guidance reached only one region.",
                     "writing in June, the guidance reached only one region.",
+                    "written in June, the guidance reached only one region.",
                     "written in June, the guidance reach only one region.",
                     "written in June, the guidance was reached only one region."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The guidance was written, so the clause is passive: written in June."
             }
         ]

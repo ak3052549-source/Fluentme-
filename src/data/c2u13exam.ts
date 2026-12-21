@@ -46,10 +46,10 @@ export const C2U13_EXAM = [
         "options": [
             "betrayal",
             "disillusion",
-            "complacency",
             "austerity"
-        ],
-        "answer": 2,
+        ,
+            "complacency"],
+        "answer": 3,
         "why": "Complacency is satisfaction with the record that stops anyone asking for more."
     },
     {
@@ -57,48 +57,48 @@ export const C2U13_EXAM = [
         "en": true,
         "prompt": "The ___ was already downward when the promise was made, and nobody said so.",
         "options": [
-            "trajectory",
             "deliverable",
             "imprisonment",
+            "trajectory",
             "manifesto"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A trajectory is the path a thing is on, read forward from where it has been."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "whoever counted the votes have kept the sheet, and the sheet has the date.",
             "whoever counted the votes has kept the sheet, and the sheet has the date on it.",
+            "whoever counted the votes have kept the sheet, and the sheet has the date.",
             "whomever counted the votes has kept the sheet, and the sheet has the date on it.",
             "whoever counted the votes has kept the sheet, and the sheet it has the date."
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Whoever is the subject of counted, the clause takes a singular verb, and the case is nominative."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "whatever the ministry says, the room has one nurse.",
             "whatever the ministry says it, the room has one nurse.",
             "whatever says the ministry, the room has one nurse.",
             "whatever the ministry saying, the room has one nurse."
-        ],
-        "answer": 0,
+        ,
+            "whatever the ministry says, the room has one nurse."],
+        "answer": 3,
         "why": "Whatever is the object of says inside a free relative clause, and the clause takes a comma after it."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "whichever way the vote goes, the levy is already collected.",
             "whichever way goes the vote, the levy is already collected.",
+            "whichever way the vote goes, the levy is already collected.",
             "whichever the vote goes way, the levy is already collected.",
             "whichever way the vote go, the levy is already collected."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Whichever way takes a finite clause with the verb in the third person singular here."
     },
     {
@@ -118,12 +118,12 @@ export const C2U13_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses whichever way correctly?",
         "options": [
-            "whichever way the ministry reads the clause, the date has passed.",
             "whichever way reads the ministry the clause, the date has passed.",
             "whichever the ministry reads way the clause, the date has passed.",
+            "whichever way the ministry reads the clause, the date has passed.",
             "whichever way the ministry read the clause it, the date has passed."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Whichever way takes a full clause, and the concession stands before the main clause.",
         "target": "whichever way"
     },
@@ -132,12 +132,12 @@ export const C2U13_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the spokesperson say happened to the clinic?",
         "options": [
-            "It was walked back in the first month.",
             "It was built and opened before the vote.",
+            "It was walked back in the first month.",
             "It was never written into the manifesto.",
             "It was paid for out of the levy money."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The clinic was walked back in the first month. We said so.\""
     },
     {
@@ -146,11 +146,11 @@ export const C2U13_EXAM = [
         "prompt": "In Listening 2, what does the candidate refuse to do?",
         "options": [
             "Give a firm date for the building and the staff.",
-            "Back away from the clinic now that the file is his.",
             "Roll back the levy in the next budget and say so.",
             "Name the activist on the corner who kept the leaflet."
-        ],
-        "answer": 1,
+        ,
+            "Back away from the clinic now that the file is his."],
+        "answer": 3,
         "why": "\"And I am not going to back away from it now that the file is mine.\""
     },
     {

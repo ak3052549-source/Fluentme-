@@ -55,12 +55,12 @@ export const B2U17_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence keeps one subject in both clauses?",
         "options": [
-          "knowing the road was closed, we took the longer way round.",
           "knowing the road was closed, the longer way round was taken by us.",
           "knowing the road was closed, it took us the longer way round.",
+          "knowing the road was closed, we took the longer way round.",
           "known the road was closed, we took the longer way round."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The -ing clause and the main clause must share the same subject: we."
       }
     ],

@@ -53,12 +53,12 @@ export const B2U5_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct in the negative?",
         "options": [
-          "the faculty requires that a student not submit late work.",
           "the faculty requires that a student doesn't submit late work.",
           "the faculty requires that a student not to submit late work.",
+          "the faculty requires that a student not submit late work.",
           "the faculty requires that a student not submitting late work."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The subjunctive negative is not + base verb, with no do-support."
       }
     ],

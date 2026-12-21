@@ -18,12 +18,12 @@ export const C2U15_EXAM = [
         "en": true,
         "prompt": "The paper printed a ___ beside the first column.",
         "options": [
-            "retraction",
             "misgiving",
             "qualm",
+            "retraction",
             "tenacity"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A retraction is the published withdrawal of a statement."
     },
     {
@@ -31,12 +31,12 @@ export const C2U15_EXAM = [
         "en": true,
         "prompt": "The buyer ___ on the price agreed in June.",
         "options": [
-            "reneged",
             "relented",
+            "reneged",
             "concurred",
             "capitulated"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "To renege is to break a promise or a deal you made."
     },
     {
@@ -44,12 +44,12 @@ export const C2U15_EXAM = [
         "en": true,
         "prompt": "In ___ the fund should have been written down.",
         "options": [
-            "hindsight",
             "retrospect",
             "misgiving",
             "remorse"
-        ],
-        "answer": 0,
+        ,
+            "hindsight"],
+        "answer": 3,
         "why": "In hindsight is seeing what should have been done, after it was done."
     },
     {
@@ -57,12 +57,12 @@ export const C2U15_EXAM = [
         "en": true,
         "prompt": "The chamber ___ and the levy passed without a vote.",
         "options": [
-            "acquiesced",
             "recanted",
             "dissembled",
+            "acquiesced",
             "prevaricated"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To acquiesce is to agree by not objecting."
     },
     {
@@ -81,24 +81,24 @@ export const C2U15_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "she said the levy was collected in march, and it was.",
             "she said the levy is collected in march, and it was.",
             "she said the levy was collected in march, and it is.",
             "she said the levy collected in march."
-        ],
-        "answer": 0,
+        ,
+            "she said the levy was collected in march, and it was."],
+        "answer": 3,
         "why": "A statement true only at the time keeps its past tense."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "he said he has not signed it, and he still has not.",
             "he said he had not signed it, and he still has not.",
+            "he said he has not signed it, and he still has not.",
             "he said he has not signed it, and he still had not.",
             "he said he not signed it, and he still has not."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A present perfect whose result still stands is not pushed back."
     },
     {
@@ -118,12 +118,12 @@ export const C2U15_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses I was wrong to correctly?",
         "options": [
-            "i was wrong to read the letter as a promise.",
             "i was wrong to reading the letter as a promise.",
             "i was wrong that i read the letter as a promise.",
+            "i was wrong to read the letter as a promise.",
             "i was wrong to read the letter as a promise, it."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "I was wrong to takes the bare verb, with no that and no -ing.",
         "target": "i was wrong to"
     },
@@ -132,12 +132,12 @@ export const C2U15_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the editor say the tape shows?",
         "options": [
-            "That the minister read a sentence.",
             "That the minister wrote the sentence.",
+            "That the minister read a sentence.",
             "That the tape was never played.",
             "That the draft was already printed."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The first draft says the minister made clear, and the tape says he read a sentence.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U15_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the minister say he did when the office asked?",
         "options": [
-            "He acquiesced.",
             "He repudiated the contract.",
             "He prevaricated for a week.",
             "He walked it back over three days."
-        ],
-        "answer": 0,
+        ,
+            "He acquiesced."],
+        "answer": 3,
         "why": "\"Because the office asked me to, and I acquiesced.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U15_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the member say the correction must record?",
         "options": [
-            "That the tenacity was his.",
             "That the clerk was absent.",
             "That the vote was unanimous.",
+            "That the tenacity was his.",
             "That the next meeting is in march."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"It must also say that the tenacity was mine, not the office's.\""
     }
 ];

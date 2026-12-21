@@ -57,24 +57,24 @@ export const C1U3_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it is widely held that the fault was in the design.",
                     "it is widely holding that the fault was in the design.",
                     "it is widely held that the fault were in the design.",
+                    "it is widely held that the fault was in the design.",
                     "it widely is held that the fault was in the design."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Held is the participle the pattern uses, and the clause keeps its own verb: was."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the second report is said to have been withdrawn.",
                     "the second report is said to have withdrawn.",
+                    "the second report is said to have been withdrawn.",
                     "the second report says to have been withdrawn.",
                     "the second report is said to being withdrawn."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The passive reporting pattern takes to have been + participle when the report is what was withdrawn."
             }
         ]

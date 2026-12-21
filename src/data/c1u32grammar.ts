@@ -57,24 +57,24 @@ export const C1U32_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "however many people complain, the clip stays online.",
                     "however people complain, the clip stays online.",
                     "however many people complain it, the clip stays online.",
+                    "however many people complain, the clip stays online.",
                     "however the people complain, the clip stays online."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "However many plus a plural noun and a verb is the concessive form."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "although the fee was small, the interview was worth taking.",
                     "although the fee small, the interview was worth taking.",
+                    "although the fee was small, the interview was worth taking.",
                     "although small the fee, the interview was worth taking.",
                     "although the fee was small, but the interview was worth taking."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Although takes a full clause and never pairs with but."
             }
         ]

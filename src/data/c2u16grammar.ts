@@ -59,24 +59,24 @@ export const C2U16_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the floor swept, he turned off the lights.",
                     "the floor sweeping, he turned off the lights.",
                     "the floor swept and he turned off the lights.",
+                    "the floor swept, he turned off the lights.",
                     "the floor swept, he turns off the light."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "The floor is swept by someone else, so the participle is passive and the comma stays."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the hours counted, the pay is still short.",
                     "the hours counting, the pay is still short.",
+                    "the hours counted, the pay is still short.",
                     "the hours counted and the pay is still short.",
                     "the hour counted, the pay is still short."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The absolute takes the participle alone, with no finite verb of its own."
             }
         ],

@@ -39,8 +39,8 @@ export const A2U8_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "She ___ going to postpone the interview.",
-                "options": ["is", "am", "are", "be"],
-                "answer": 0,
+                "options": [ "am", "are","is", "be"],
+                "answer": 2,
                 "why": "مع she نستخدم is."
             },
             {
@@ -58,8 +58,8 @@ export const A2U8_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "___ they going to accept the invitation?",
-                "options": ["Are", "Is", "Am", "Do"],
-                "answer": 0,
+                "options": [ "Is","Are", "Am", "Do"],
+                "answer": 1,
                 "why": "السؤال يبدأ بـ Are مع they."
             },
             {
@@ -99,15 +99,15 @@ export const A2U8_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "I ___ meeting the dentist at six.",
-                "options": ["am", "is", "are", "be"],
-                "answer": 0,
+                "options": [ "is", "are", "be","am"],
+                "answer": 3,
                 "why": "مع I نستخدم am ثم الفعل مع ing."
             },
             {
                 "kind": "choice",
                 "q": "We ___ having lunch with my aunt on Friday.",
-                "options": ["are", "am", "is", "be"],
-                "answer": 0,
+                "options": [ "am", "is","are", "be"],
+                "answer": 2,
                 "why": "مع we نستخدم are."
             },
             {

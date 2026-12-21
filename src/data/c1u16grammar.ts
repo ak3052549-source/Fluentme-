@@ -52,24 +52,24 @@ export const C1U16_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it is useful to write the example beside the expectation.",
                     "it is useful that write the example beside the expectation.",
                     "it is useful for write the example beside the expectation.",
+                    "it is useful to write the example beside the expectation.",
                     "it is useful to writing the example beside the expectation."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "it + adjective + to takes the bare infinitive."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it is odd that the same hour was recorded twice.",
                     "it is odd the same hour was recorded twice that.",
+                    "it is odd that the same hour was recorded twice.",
                     "it is odd to the same hour was recorded twice.",
                     "it is odd that the same hour be recording twice."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "it + adjective + that carries a clause about an event."
             }
         ]

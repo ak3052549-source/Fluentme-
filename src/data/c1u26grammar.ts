@@ -57,24 +57,24 @@ export const C1U26_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the keys are not to be handed over before the deposit.",
                     "the keys are not to hand over before the deposit.",
                     "the keys are not to be hand over before the deposit.",
+                    "the keys are not to be handed over before the deposit.",
                     "the keys not are to be handed over before the deposit."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Not goes after be, and the verb after be is a past participle."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the annex was to be signed by both sides that morning.",
                     "the annex was to signed by both sides that morning.",
+                    "the annex was to be signed by both sides that morning.",
                     "the annex was to be sign by both sides that morning.",
                     "the annex were to be signed by both sides that morning."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "A singular subject takes was, and the participle follows be."
             }
         ]

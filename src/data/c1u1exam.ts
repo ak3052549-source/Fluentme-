@@ -19,12 +19,12 @@ export const C1U1_EXAM = [
         "prompt": "There is no ___ for refusing a claim without reading it.",
         "q": "There is no ___ for refusing a claim without reading it.",
         "options": [
-            "criterion",
             "admission",
             "testimony",
+            "criterion",
             "stance"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A criterion is the standard something is judged by."
     },
     {
@@ -32,12 +32,12 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "The contract collapsed under ___ , and two clauses had never been read.",
         "options": [
-            "scrutiny",
             "tendency",
+            "scrutiny",
             "consensus",
             "testimony"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Scrutiny is careful examination.",
         "asked": true
     },
@@ -46,12 +46,12 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "She ___ the numbers until the pattern was impossible to miss.",
         "options": [
-            "probed",
             "invoked",
             "grasped",
             "undermined"
-        ],
-        "answer": 0,
+        ,
+            "probed"],
+        "answer": 3,
         "why": "To probe something is to investigate it closely.",
         "asked": true
     },
@@ -60,12 +60,12 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "One invented source cost the paper more ___ than ten corrections.",
         "options": [
-            "credibility",
             "conviction",
             "motive",
+            "credibility",
             "bias"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Credibility is the quality of being believed.",
         "asked": true
     },
@@ -88,12 +88,12 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "at no point were the figures checked against the ledger.",
             "at no point the figures were checked against the ledger.",
             "at no point were the figures check against the ledger.",
             "at no point did the figures were checked against the ledger."
-        ],
-        "answer": 0,
+        ,
+            "at no point were the figures checked against the ledger."],
+        "answer": 3,
         "why": "After at no point the verb be comes before the subject: were the figures checked.",
         "target": "inversion"
     },
@@ -102,12 +102,12 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "at no point did the report name the officer who signed.",
             "at no point the report named the officer who signed.",
+            "at no point did the report name the officer who signed.",
             "at no point did the report named the officer who signed.",
             "at no point the report did name the officer who signed."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "At no point takes an inverted auxiliary and then the bare verb: did the report name.",
         "target": "inversion"
     },
@@ -130,12 +130,12 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "The missing signature explains the gap in the file. Which sentence says this?",
         "options": [
-            "The missing signature accounts for the gap in the file.",
             "The missing signature accounts the gap in the file for.",
             "The missing signature accounts for to the gap in the file.",
+            "The missing signature accounts for the gap in the file.",
             "The missing signature accounts on the gap in the file."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Account for keeps for attached to the verb and takes the object after it.",
         "target": "account for"
     },
@@ -144,12 +144,12 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why do the two notes disagree about the decision?",
         "options": [
-            "One note recorded what was expected, not what was said.",
             "One note was written from memory a week after the meeting.",
+            "One note recorded what was expected, not what was said.",
             "The two notes were taken at two different meetings.",
             "The chair asked for the notes to be written up again."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"One of us wrote down what they expected rather than what was said.\"",
         "listenIndex": 1
     },
@@ -158,12 +158,12 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the editor want the headline changed?",
         "options": [
-            "The number takes in far more than the one project.",
             "The auditor would not confirm the figure in writing.",
             "The council asked for the figure to be taken out.",
             "The reporter could not say where the figure came from."
-        ],
-        "answer": 0,
+        ,
+            "The number takes in far more than the one project."],
+        "answer": 3,
         "why": "\"So the figure covers three years and four projects, not the one in the headline.\"",
         "listenIndex": 2
     },
@@ -172,12 +172,12 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the lecturer say the finding is worth?",
         "options": [
-            "Its reach stops at the period the study looked at.",
             "It proves the assumption the study started from.",
             "It should be withdrawn until the sample is larger.",
+            "Its reach stops at the period the study looked at.",
             "It settles the question the paper's title raises."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"It holds for the two years it measured and no further.\"",
         "listenIndex": 3
     }

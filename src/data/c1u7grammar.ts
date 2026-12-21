@@ -53,24 +53,24 @@ export const C1U7_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "however much the board argues, the date does not move.",
                     "however much the board argues, the date does not moves.",
                     "however the board argues much, the date does not move.",
+                    "however much the board argues, the date does not move.",
                     "however much does the board argue, the date does not move."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "However much + subject + verb, with no inversion and no change to the main clause."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "albeit reluctantly, the panel accepted the second option.",
                     "albeit reluctant the panel accepted, the second option.",
+                    "albeit reluctantly, the panel accepted the second option.",
                     "albeit reluctantly, the panel did accepted the second option.",
                     "albeit reluctantness, the panel accepted the second option."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The adverb is what albeit carries here: albeit reluctantly."
             }
         ]

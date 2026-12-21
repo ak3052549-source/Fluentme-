@@ -18,12 +18,12 @@ export const C1U11_EXAM = [
         "prompt": "The company's own ___ gave its line to the press; his job is to speak for it.",
         "q": "The company's own ___ gave its line to the press; his job is to speak for it.",
         "options": [
-            "spokesman",
             "shareholder",
             "columnist",
+            "spokesman",
             "anchor"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A spokesman is the person whose job is to speak for an organisation."
     },
     {
@@ -31,12 +31,12 @@ export const C1U11_EXAM = [
         "prompt": "The ___ above me decides which stories run.",
         "q": "The ___ above me decides which stories run.",
         "options": [
-            "hierarchy",
             "faction",
+            "hierarchy",
             "donor",
             "archive"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A hierarchy is a system ranked by level."
     },
     {
@@ -44,12 +44,12 @@ export const C1U11_EXAM = [
         "prompt": "The ___ here is to mark opinion as opinion, and this page does not.",
         "q": "The ___ here is to mark opinion as opinion, and this page does not.",
         "options": [
-            "convention",
             "hierarchy",
             "coverage",
             "sponsorship"
-        ],
-        "answer": 0,
+        ,
+            "convention"],
+        "answer": 3,
         "why": "A convention is what is usually done."
     },
     {
@@ -57,12 +57,12 @@ export const C1U11_EXAM = [
         "prompt": "Where a named source belonged, the piece carried ___.",
         "q": "Where a named source belonged, the piece carried ___.",
         "options": [
-            "speculation",
             "correction",
             "byline",
+            "speculation",
             "footnote"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Speculation is a guess presented as fact."
     },
     {
@@ -83,12 +83,12 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The chair denied signing the second letter.",
             "The chair denied of signing the second letter.",
             "The chair denied to sign the second letter.",
             "The chair denied sign the second letter."
-        ],
-        "answer": 0,
+        ,
+            "The chair denied signing the second letter."],
+        "answer": 3,
         "why": "Deny takes -ing with no preposition."
     },
     {
@@ -96,12 +96,12 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The clerk admitted losing the first file.",
             "The clerk admitted to lose the first file.",
+            "The clerk admitted losing the first file.",
             "The clerk admitted of losing the first file.",
             "The clerk admitted lose the first file."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Admit takes -ing: admitted losing."
     },
     {
@@ -124,12 +124,12 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "The summary gave the risk more weight than it deserved. Which sentence says this?",
         "options": [
-            "The summary played up the risk.",
             "The summary played up it.",
             "The summary played on the risk up.",
+            "The summary played up the risk.",
             "The summary was played up the risk."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Play up means emphasise: played up the risk.",
         "asked": true,
         "target": "play up"
@@ -139,12 +139,12 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the editor say about the spin?",
         "options": [
-            "It sat in the headline, and the paragraph was careful.",
             "It sat in the paragraph, and the headline was careful.",
+            "It sat in the headline, and the paragraph was careful.",
             "It sat in the archive, and the filing was careful.",
             "It sat in the filing, and the archive was careful."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The spin sat in the headline while the paragraph was careful.\"",
         "listenIndex": 1,
         "q": "In Listening 1, what does the editor say about the spin?"
@@ -154,12 +154,12 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what is the norm in that newsroom?",
         "options": [
-            "Two sources.",
             "One source.",
             "No sources.",
             "A filing."
-        ],
-        "answer": 0,
+        ,
+            "Two sources."],
+        "answer": 3,
         "why": "\"The norm in this building is two sources, and you had one.\"",
         "listenIndex": 2
     },
@@ -168,12 +168,12 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what was done to the finding?",
         "options": [
-            "Watered it down and kept the headline.",
             "Cut the headline and kept the finding.",
             "Named the source in the second line.",
+            "Watered it down and kept the headline.",
             "Printed the filing with the section."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"The finding was watered down by the editor, and the headline stayed.\"",
         "listenIndex": 3
     }

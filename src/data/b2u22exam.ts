@@ -19,12 +19,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "The ___ speaks for the whole floor at the meeting.",
         "options": [
-            "representative",
             "employer",
             "hearing",
+            "representative",
             "settlement"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The representative is the person who speaks for the others."
     },
     {
@@ -32,12 +32,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "Sacking him for joining the union is ___.",
         "options": [
-            "illegal",
             "legal",
+            "illegal",
             "noticeable",
             "redundant"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Illegal here means against the law: nobody may be dismissed for joining a union."
     },
     {
@@ -45,12 +45,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "Both sides will speak at the ___ in June.",
         "options": [
-            "hearing",
             "strike",
             "union",
             "membership"
-        ],
-        "answer": 0,
+        ,
+            "hearing"],
+        "answer": 3,
         "why": "A hearing is the meeting where both sides are heard."
     },
     {
@@ -58,12 +58,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "Four drivers were ___ when the contract moved north.",
         "options": [
-            "laid off",
             "walked out",
             "fought back",
+            "laid off",
             "threw out"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To lay off is to dismiss workers because the work has gone, and the contract moving north is that."
     },
     {
@@ -85,11 +85,11 @@ export const B2U22_EXAM = [
         "prompt": "Which sentence is a third conditional?",
         "options": [
             "If they told the members today, the dismissal would be legal tomorrow.",
-            "If they had told the members, the dismissal would have been legal.",
             "If they tell the members this week, the dismissal will be legal.",
             "If they had told the members, the dismissal would still be legal now."
-        ],
-        "answer": 1,
+        ,
+            "If they had told the members, the dismissal would have been legal."],
+        "answer": 3,
         "why": "Both halves are past: had + past participle, would have + past participle."
     },
     {
@@ -97,12 +97,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "“If she had seen the list, she would have walked out sooner.” Did she see it?",
         "options": [
-            "She did not see it.",
             "She saw it and walked out sooner.",
+            "She did not see it.",
             "The sentence does not say whether she saw it.",
             "She saw it but chose not to walk out."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The third conditional describes a past that did not happen."
     },
     {
@@ -124,12 +124,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "The representative left the meeting in protest when the list was refused. Which sentence says this?",
         "options": [
-            "He walked out of the meeting.",
             "He walked out from the meeting.",
             "He walked out the meeting.",
+            "He walked out of the meeting.",
             "He walked out to the meeting."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Walk out takes of before the place you leave: walk out of a meeting. Walk out on is for a person you abandon.",
         "target": "walk out"
     },
@@ -138,12 +138,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the worker say the letter gives him after nine years?",
         "options": [
-            "Four weeks of notice.",
             "Four months of pay.",
+            "Four weeks of notice.",
             "Nine weeks of notice.",
             "A written apology from the employer."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"Nine years in this workplace and the notice is four weeks.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why is the manager a problem?",
         "options": [
-            "He is a union member and he also decides who goes.",
             "He refused to attend the meeting on Friday.",
             "He wrote the list himself and signed it that night.",
             "He is not a member at all, and never was."
-        ],
-        "answer": 0,
+        ,
+            "He is a union member and he also decides who goes."],
+        "answer": 3,
         "why": "\"The manager, and the manager is a member, which is the problem.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the chair ask the company to produce?",
         "options": [
-            "The list and the order of the phone calls.",
             "An apology in writing to the representative.",
             "The lawyer's notes from the first hearing.",
+            "The list and the order of the phone calls.",
             "The settlement figure agreed in June last year."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"Fourteen days, the list with it, and the settlement in writing.\" The list is what the chair asks them to produce.",
         "listenIndex": 3
     }

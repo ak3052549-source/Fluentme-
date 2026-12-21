@@ -59,24 +59,24 @@ export const C2U15_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "she said the levy was collected in march, and it was.",
                     "she said the levy is collected in march, and it was.",
                     "she said the levy was collected in march, and it is.",
+                    "she said the levy was collected in march, and it was.",
                     "she said the levy collected in march."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A statement true only at the time keeps the past tense."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "he said he has not signed it, and he still has not.",
                     "he said he had not signed it, and he still has not.",
+                    "he said he has not signed it, and he still has not.",
                     "he said he has not signed it, and he still had not.",
                     "he said he not signed it, and he still has not."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "A present perfect whose result still stands is not pushed back."
             }
         ],

@@ -58,24 +58,24 @@ export const C2U1_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "such was the weight of the objection that the second half had to be rewritten.",
                     "such the weight of the objection was that the second half had to be rewritten.",
                     "such was the weight of the objection the second half had to be rewritten.",
+                    "such was the weight of the objection that the second half had to be rewritten.",
                     "such was the weight of the objection that the second half had to rewritten."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Such comes first, then be, then the noun phrase, and that introduces the result."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "so thin was the evidence that the claim could not stand.",
                     "so thin the evidence was that the claim could not stand.",
+                    "so thin was the evidence that the claim could not stand.",
                     "so was thin the evidence that the claim could not stand.",
                     "so thin was the evidence that the claim could not stood."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "So + adjective, then be, then the subject, then that and the result."
             }
         ],

@@ -18,12 +18,12 @@ export const C2U3_EXAM = [
         "en": true,
         "prompt": "The headline ___ the finding without stating it.",
         "options": [
-            "resembles",
             "reproduces",
             "discards",
+            "resembles",
             "spans"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To resemble is to look like something without being it or saying it."
     },
     {
@@ -31,12 +31,12 @@ export const C2U3_EXAM = [
         "en": true,
         "prompt": "The ___ is written in the form of a fact.",
         "options": [
-            "opinion",
             "reason",
+            "opinion",
             "meaning",
             "example"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "An opinion is what someone holds to be true, as distinct from what is shown."
     },
     {
@@ -44,12 +44,12 @@ export const C2U3_EXAM = [
         "en": true,
         "prompt": "The quotation is ___ right and false as reported.",
         "options": [
-            "partially",
             "respectively",
             "supposedly",
             "reportedly"
-        ],
-        "answer": 0,
+        ,
+            "partially"],
+        "answer": 3,
         "why": "Partially means true of a part and not of the whole."
     },
     {
@@ -57,12 +57,12 @@ export const C2U3_EXAM = [
         "en": true,
         "prompt": "The absence of any review is the ___ of the report, and the summary hides it.",
         "options": [
-            "content",
             "passage",
             "phrase",
+            "content",
             "reader"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The content is what a text actually says, as distinct from the order it puts it in."
     },
     {
@@ -81,24 +81,24 @@ export const C2U3_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the absence of any review explains why nobody could say who approved it.",
             "the absence of any reviewed explains why nobody could say who approved it.",
             "the absent of any review explains why nobody could say who approved it.",
             "the absence of any review explain why nobody could say who approved it."
-        ],
-        "answer": 0,
+        ,
+            "the absence of any review explains why nobody could say who approved it."],
+        "answer": 3,
         "why": "An abstract noun carries the clause's meaning, and the verb agrees with that noun."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "their refusal to publish the figure ended the argument.",
             "their refusal of publish the figure ended the argument.",
+            "their refusal to publish the figure ended the argument.",
             "their refusing to published the figure ended the argument.",
             "their refusal to publishing the figure ended the argument."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A noun made from refuse takes to and the bare infinitive."
     },
     {
@@ -118,12 +118,12 @@ export const C2U3_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses in so far as correctly?",
         "options": [
-            "the account is accurate in so far as it quotes the passage in full.",
             "the account is accurate in so far as quoting the passage in full.",
             "the account is accurate in so far as because it quotes the passage.",
+            "the account is accurate in so far as it quotes the passage in full.",
             "the account is accurate in so far as of the passage it quotes."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "In so far as takes a full clause and limits how far the judgement goes.",
         "target": "in so far as"
     },
@@ -132,12 +132,12 @@ export const C2U3_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what is wrong with the summary?",
         "options": [
-            "It is selective.",
             "It is too long.",
+            "It is selective.",
             "It quotes the wrong report.",
             "It has no figures."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"That is an omission presented as a summary, and you know it.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U3_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does she want to write first?",
         "options": [
-            "The line that sums it up.",
             "The four sentences again.",
             "The footnote.",
             "The headline."
-        ],
-        "answer": 0,
+        ,
+            "The line that sums it up."],
+        "answer": 3,
         "why": "\"Write that down as your first line, and the rest will follow.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U3_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, where does the correction belong?",
         "options": [
-            "Paragraph two.",
             "In the footnote.",
             "In the headline.",
+            "Paragraph two.",
             "In the other paper."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"Then the rationale for the correction belongs in the second paragraph, not the footnote.\""
     }
 ];

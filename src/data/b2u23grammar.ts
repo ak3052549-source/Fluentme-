@@ -52,12 +52,12 @@ export const B2U23_GRAMMAR = [
         "kind": "choice",
         "q": "“She is used to the night shift.” What does this mean?",
         "options": [
-          "the night shift has become normal for her.",
           "she worked the night shift once.",
           "she is learning the night shift now.",
+          "the night shift has become normal for her.",
           "she dislikes the night shift."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Be used to describes a state: it is familiar now."
       }
     ],

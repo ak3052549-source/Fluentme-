@@ -59,24 +59,24 @@ export const C2U21_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence marks the thing as untrue in the past?",
                 "options": [
-                    "she spoke as though he had died years before the funeral.",
                     "she spoke as though he died years before the funeral.",
                     "she spoke as though he has died years before the funeral.",
+                    "she spoke as though he had died years before the funeral.",
                     "she spoke as though he had die years before the funeral."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "as though with had and the past participle marks it as untrue at that past time."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence keeps the subjunctive form?",
                 "options": [
-                    "she speaks of the ward as though it were a hotel.",
                     "she speaks of the ward as though it was a hotel.",
+                    "she speaks of the ward as though it were a hotel.",
                     "she speaks of the ward as though it is a hotel.",
                     "she speaks of the ward as though it been a hotel."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "were is the subjunctive for every person when the thing is not true."
             }
         ],

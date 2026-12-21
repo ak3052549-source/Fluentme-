@@ -5,12 +5,12 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "A ___ of unopened post covers the whole desk.",
         "options": [
-            "margin",
             "stack",
+            "margin",
             "phase",
             "backup"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "A stack is a pile of papers."
     },
     {
@@ -18,12 +18,12 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "Our ___ says the work finishes in June, a month early.",
         "options": [
-            "projection",
             "feedback",
             "output",
+            "projection",
             "outline"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A projection is a calculation of what happens later."
     },
     {
@@ -31,12 +31,12 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "One person cannot ___ with forty calls a day.",
         "options": [
-            "cope",
             "sort",
+            "cope",
             "track",
             "load"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Cope is followed by with; sort, track and load take a direct object."
     },
     {
@@ -44,12 +44,12 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "I was off sick for a week, so I need tonight to ___ on the emails.",
         "options": [
-            "catch up",
             "get through",
             "keep up",
             "put off"
-        ],
-        "answer": 0,
+        ,
+            "catch up"],
+        "answer": 3,
         "why": "Catch up is reaching the point you should be at."
     },
     {
@@ -57,12 +57,12 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "She walks so fast that I cannot ___ with her.",
         "options": [
-            "keep up",
             "put off",
             "fall behind",
+            "keep up",
             "give up"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Keep up is staying at the same speed as the person in front."
     },
     {
@@ -84,11 +84,11 @@ export const B2U6_EXAM = [
         "prompt": "Which sentence says the work will be finished before a future date?",
         "options": [
             "By Friday I finish the three reports.",
-            "By Friday I will have finished the three reports.",
             "By Friday I have finished the three reports.",
             "By Friday I will be finish the three reports."
-        ],
-        "answer": 1,
+        ,
+            "By Friday I will have finished the three reports."],
+        "answer": 3,
         "why": "Will have + past participle puts the finishing before the deadline."
     },
     {
@@ -97,11 +97,11 @@ export const B2U6_EXAM = [
         "prompt": "“She will not have replied by Monday.” What does this mean?",
         "options": [
             "She replied on Monday, and the answer arrived the same day.",
-            "She will reply on Monday, and the answer will come later.",
             "By Monday, her reply will still not have arrived.",
+            "She will reply on Monday, and the answer will come later.",
             "She refused to reply, and Monday passed without an answer."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "The negative future perfect says the reply will still be missing at that date."
     },
     {
@@ -123,12 +123,12 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "Two people left and the rest cannot stay at the same speed as the work. Which sentence says this?",
         "options": [
-            "The rest of us cannot keep up with the work.",
             "The rest of us cannot keep up the work.",
             "The rest of us cannot keep up to the work.",
+            "The rest of us cannot keep up with the work.",
             "The rest of us cannot keep the work up with."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Keep up takes with before what you are keeping pace with.",
         "target": "keep up"
     },
@@ -152,11 +152,11 @@ export const B2U6_EXAM = [
         "prompt": "In Listening 2, why does the man refuse to promise Friday?",
         "options": [
             "He wants a longer holiday before the figures arrive.",
-            "The figures have not arrived and a margin is not a promise.",
             "The client changed the format of the report at short notice.",
             "He has no consultant free to check the margin this week."
-        ],
-        "answer": 1,
+        ,
+            "The figures have not arrived and a margin is not a promise."],
+        "answer": 3,
         "why": "\"Because a margin is not a promise.\"",
         "listenIndex": 2
     },

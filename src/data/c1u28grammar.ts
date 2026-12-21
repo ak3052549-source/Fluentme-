@@ -57,24 +57,24 @@ export const C1U28_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "two families got moved to the same street.",
                     "two families got move to the same street.",
                     "two families got moving to the same street.",
+                    "two families got moved to the same street.",
                     "two families got to moved to the same street."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "The get-passive is get plus the past participle."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the water got tested before anyone drank it.",
                     "the water got test before anyone drank it.",
+                    "the water got tested before anyone drank it.",
                     "the water got testing before anyone drank it.",
                     "the water got to test before anyone drank it."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Tested is the past participle the get-passive needs."
             }
         ]

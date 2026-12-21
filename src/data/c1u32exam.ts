@@ -18,12 +18,12 @@ export const C1U32_EXAM = [
         "prompt": "People tell stories about his temper as if it were a myth. His temper is ___.",
         "q": "Which word describes a fame of that kind? ___",
         "options": [
-            "legendary",
             "prestigious",
             "enjoyable",
+            "legendary",
             "colourful"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Legendary means famous in a way that has become a story."
     },
     {
@@ -31,12 +31,12 @@ export const C1U32_EXAM = [
         "prompt": "The man on the microphone got the street wrong twice. He is a ___.",
         "q": "Which word names his job? ___",
         "options": [
-            "commentator",
             "nominee",
+            "commentator",
             "fool",
             "producer"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A commentator talks about events as they happen."
     },
     {
@@ -44,12 +44,12 @@ export const C1U32_EXAM = [
         "prompt": "The ticket took the money and gave nothing back. It was a ___.",
         "q": "Which word names what it was? ___",
         "options": [
-            "scam",
             "cult",
             "debut",
             "serial"
-        ],
-        "answer": 0,
+        ,
+            "scam"],
+        "answer": 3,
         "why": "A scam is a dishonest plan to take money."
     },
     {
@@ -57,12 +57,12 @@ export const C1U32_EXAM = [
         "prompt": "Her name went forward for a prize in a year nobody watched. It was a ___.",
         "q": "Which word names that? ___",
         "options": [
-            "nomination",
             "obsession",
             "sensation",
+            "nomination",
             "footage"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A nomination is being named for a prize."
     },
     {
@@ -81,24 +81,24 @@ export const C1U32_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "however often they apologise, the date stays wrong.",
             "however they apologise often, the date stays wrong.",
             "however often do they apologise, the date stays wrong.",
             "however often they apologise it, the date stays wrong."
-        ],
-        "answer": 0,
+        ,
+            "however often they apologise, the date stays wrong."],
+        "answer": 3,
         "why": "However often plus subject and verb is the concessive form."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "Although nobody had read the file, the room agreed.",
             "Although nobody had read the file, but the room agreed.",
+            "Although nobody had read the file, the room agreed.",
             "Although nobody read the file had, the room agreed.",
             "Although nobody the file read, the room agreed."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Although takes a full clause and never pairs with but."
     },
     {
@@ -118,12 +118,12 @@ export const C1U32_EXAM = [
         "kind": "pattern",
         "q": "She refused the first figure and waited for a better one. Which sentence says this?",
         "options": [
-            "She held out until the offer improved.",
             "She held out a better offer for.",
             "She held out to a better offer.",
+            "She held out until the offer improved.",
             "She was held out by a better offer."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "hold out",
         "why": "Hold out is intransitive and takes for before what is wanted."
     },
@@ -131,12 +131,12 @@ export const C1U32_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, who wants paying for the clip?",
         "options": [
-            "The person who filmed it.",
             "The theatre that hosted it.",
+            "The person who filmed it.",
             "The paper that printed it.",
             "A security recording."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"The footage is from a phone in row three, and its owner wants paying.\""
     },
@@ -144,12 +144,12 @@ export const C1U32_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what repeated the wrong street name?",
         "options": [
-            "The trailer for the next part.",
             "The correction printed on Sunday.",
             "The interview given in March.",
             "The letter from the lawyer."
-        ],
-        "answer": 0,
+        ,
+            "The trailer for the next part."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"No, and the trailer repeats the same mistake.\""
     },
@@ -157,12 +157,12 @@ export const C1U32_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what did the paper finally give her?",
         "options": [
-            "A share of the advertising.",
             "A printed apology.",
             "A second interview.",
+            "A share of the advertising.",
             "The name of the source."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"She will point to the letters and hold out until they offer a share.\""
     }

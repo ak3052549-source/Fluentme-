@@ -59,24 +59,24 @@ export const C2U5_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "nobody regards the form as a description of anything.",
                 "nobody regards the form a description of anything.",
                 "nobody regards as the form a description of anything.",
+                "nobody regards the form as a description of anything.",
                 "nobody regards the form as it describes anything."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Regard takes its object before as, and as takes a noun rather than a clause."
         },
         {
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "they describe it as a queue that never moves.",
                 "they describe it as a queue that never moves it.",
+                "they describe it as a queue that never moves.",
                 "they describe as it a queue that never moves.",
                 "they describe it a queue that never moves."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Describe takes its object directly, then as and the noun that names the category."
         }
     ],

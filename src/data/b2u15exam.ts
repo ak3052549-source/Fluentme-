@@ -20,11 +20,11 @@ export const B2U15_EXAM = [
         "prompt": "Engineers found a ___ that appears in every unit, because it is in the drawing.",
         "options": [
             "bolt",
-            "flaw",
             "cable",
+            "flaw",
             "seal"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "A flaw is a fault in the design itself, which is why it is in every unit that comes off that drawing."
     },
     {
@@ -33,11 +33,11 @@ export const B2U15_EXAM = [
         "prompt": "There is a ___ in the frame that should be straight.",
         "options": [
             "pump",
-            "gear",
             "twist",
+            "gear",
             "seal"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "A twist is a turn that should not be there, and here it is in the frame."
     },
     {
@@ -45,12 +45,12 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "___ the screws until the bracket stops moving, then stop.",
         "options": [
-            "Tighten",
             "Modify",
             "Cast",
             "Upgrade"
-        ],
-        "answer": 0,
+        ,
+            "Tighten"],
+        "answer": 3,
         "why": "To tighten is to turn until firm, and the bracket stopping is the sign that it is."
     },
     {
@@ -58,12 +58,12 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "Replace the ___ if water gets past the lid.",
         "options": [
-            "seal",
             "engine",
             "motor",
+            "seal",
             "hammer"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The seal is the part that stops water getting past the lid."
     },
     {
@@ -84,12 +84,12 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "Which sentence means that somebody else replaced the seal for us?",
         "options": [
-            "We had the seal replaced before the trial.",
             "We had replaced the seal before the trial.",
             "We had the seal replace before the trial.",
             "We were had the seal replaced before the trial."
-        ],
-        "answer": 0,
+        ,
+            "We had the seal replaced before the trial."],
+        "answer": 3,
         "why": "Have + object + past participle puts the work on someone else."
     },
     {
@@ -98,11 +98,11 @@ export const B2U15_EXAM = [
         "prompt": "“I got the bracket tightened at the workshop.” What does this mean?",
         "options": [
             "I tightened the bracket myself at the workshop, without help.",
-            "The bracket was tightened by nobody, and the workshop closed.",
             "Somebody at the workshop tightened the bracket for me.",
+            "The bracket was tightened by nobody, and the workshop closed.",
             "The bracket was never tightened, and the workshop did not see it."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Get + object + past participle, with the doer left unstated."
     },
     {
@@ -124,12 +124,12 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "The shelf carries the load without breaking. Which sentence says this?",
         "options": [
-            "The shelf holds up well.",
             "The shelf holds up the files.",
             "The shelf holds the files up on.",
+            "The shelf holds up well.",
             "The shelf holds up to the files."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Hold up takes no object when it means stay strong; with an object it means delay.",
         "target": "hold up"
     },
@@ -152,12 +152,12 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the inspector require before the next unit goes out?",
         "options": [
-            "A corrected manual before the next unit.",
             "A new mould before the next unit ships.",
             "A second seal fitted on every unit.",
             "A week of tests on the motor first."
-        ],
-        "answer": 0,
+        ,
+            "A corrected manual before the next unit."],
+        "answer": 3,
         "why": "\"Then write it in the manual before the next unit goes out.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "In Listening 3, why does the man accept the steel gear?",
         "options": [
-            "A returned unit costs more than the gear does.",
             "The buyer asked for steel on the second order.",
             "Steel is lighter and the motor works less hard.",
+            "A returned unit costs more than the gear does.",
             "The plastic gear is out of stock until March."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"And a unit that comes back costs us eighty. Two of them and we lose.\"",
         "listenIndex": 3
     }

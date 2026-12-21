@@ -59,24 +59,24 @@ export const C2U3_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "the absence of any review explains why nobody could say who approved it.",
                 "the absence of any reviewed explains why nobody could say who approved it.",
                 "the absent of any review explains why nobody could say who approved it.",
+                "the absence of any review explains why nobody could say who approved it.",
                 "the absence of any review explain why nobody could say who approved it."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "An abstract noun carries the clause's meaning, and the verb after it agrees with that noun."
         },
         {
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "their refusal to publish the figure ended the argument.",
                 "their refusal of publish the figure ended the argument.",
+                "their refusal to publish the figure ended the argument.",
                 "their refusing to published the figure ended the argument.",
                 "their refusal to publishing the figure ended the argument."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "A noun made from refuse takes to and the bare infinitive."
         }
     ],

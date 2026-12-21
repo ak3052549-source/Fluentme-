@@ -52,12 +52,12 @@ export const B2U18_GRAMMAR = [
         "kind": "choice",
         "q": "“The engineer was supposed to come on Tuesday.” What does this tell us?",
         "options": [
-          "the visit was expected, and it probably did not happen.",
           "the visit certainly happened on Tuesday.",
           "the engineer comes every Tuesday.",
+          "the visit was expected, and it probably did not happen.",
           "the engineer will come next Tuesday."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Was supposed to in the past usually says the thing did not happen."
       }
     ],

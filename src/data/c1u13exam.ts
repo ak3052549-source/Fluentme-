@@ -17,12 +17,12 @@ export const C1U13_EXAM = [
         "kind": "word",
         "prompt": "Only one line of the report is ___ enough to survive the summary.",
         "options": [
-            "memorable",
             "partial",
             "intact",
+            "memorable",
             "hidden"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Memorable means easy to remember, which is why the summary keeps it.",
         "q": "Only one line of the report is ___ enough to survive the summary."
     },
@@ -30,12 +30,12 @@ export const C1U13_EXAM = [
         "kind": "word",
         "prompt": "Only a ___ of the tables is new, and the rest repeats what came before.",
         "options": [
-            "fraction",
             "logic",
+            "fraction",
             "intent",
             "inclusion"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A fraction is a small part of a whole, which is what repeats here.",
         "q": "Only a ___ of the tables is new, and the rest repeats what came before."
     },
@@ -43,12 +43,12 @@ export const C1U13_EXAM = [
         "kind": "word",
         "prompt": "The second quotation ___ the argument, while the third destroys it.",
         "options": [
-            "bolsters",
             "defies",
             "applauds",
             "surpasses"
-        ],
-        "answer": 0,
+        ,
+            "bolsters"],
+        "answer": 3,
         "why": "Bolster means make stronger, which is what the first quotation does.",
         "q": "The second quotation ___ the argument, while the third destroys it."
     },
@@ -56,12 +56,12 @@ export const C1U13_EXAM = [
         "kind": "word",
         "prompt": "Her ___ came in the closing section, where she stopped reporting.",
         "options": [
-            "intervention",
             "inclusion",
             "logic",
+            "intervention",
             "intent"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Here an intervention is the writer stepping in: after that point the piece stops reporting and starts arguing.",
         "q": "Her ___ came in the closing section, where she stopped reporting."
     },
@@ -82,12 +82,12 @@ export const C1U13_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the third section is dense and the fourth is not.",
             "the third section is dense and the fourth does not.",
             "the third section is dense and the fourth is not dense it.",
             "the third section is dense and the fourth not."
-        ],
-        "answer": 0,
+        ,
+            "the third section is dense and the fourth is not."],
+        "answer": 3,
         "why": "Not stands for the negated adjective after a positive one.",
         "prompt": "Which sentence is correct?"
     },
@@ -95,12 +95,12 @@ export const C1U13_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the table the panel will read is the one with the graphic.",
             "the table the panel will read is the one with the graphic it.",
+            "the table the panel will read is the one with the graphic.",
             "the table the panel will read is one that the graphic one.",
             "the table the panel will read is the one which graphic."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "One is the head of its own clause, and the clause takes no second pronoun.",
         "prompt": "Which sentence is correct?"
     },
@@ -122,12 +122,12 @@ export const C1U13_EXAM = [
         "kind": "pattern",
         "q": "The draft does not include the second reason anywhere. Which sentence says this?",
         "options": [
-            "The draft leaves out the second reason.",
             "The draft leaves the second reason out of.",
             "The draft leaves out of the second reason.",
+            "The draft leaves out the second reason.",
             "The draft is left out the second reason."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "leave out",
         "why": "Leave out takes its object directly, and of only comes after the object when a source is named.",
         "prompt": "The draft does not include the second reason anywhere. Which sentence says this?"
@@ -136,12 +136,12 @@ export const C1U13_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the writer say about the second table?",
         "options": [
-            "It is irrelevant and runs to a full page.",
             "It repeats the argument in two lines.",
+            "It is irrelevant and runs to a full page.",
             "It names the source of the second table.",
             "It is the only table with a figure."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"The second table is irrelevant and it runs to a full page.\"",
         "q": "In Listening 1, what does the writer say about the second table?"
@@ -150,12 +150,12 @@ export const C1U13_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the editor say the lengthy opening never does?",
         "options": [
-            "Name anybody.",
             "State the rule.",
             "Give a date.",
             "Quote the review."
-        ],
-        "answer": 0,
+        ,
+            "Name anybody."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"A lengthy opening says one thing three times and names nobody.\"",
         "q": "In Listening 2, what does the editor say the lengthy opening never does?"
@@ -164,12 +164,12 @@ export const C1U13_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the panel say one occurrence of a word is not?",
         "options": [
-            "A theme.",
             "A summary.",
             "An index.",
+            "A theme.",
             "A declaration."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"One occurrence of the word 'system' is not a theme.\"",
         "q": "In Listening 3, what does the panel say one occurrence of a word is not?"

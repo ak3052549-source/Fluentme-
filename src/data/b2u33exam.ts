@@ -20,11 +20,11 @@ export const B2U33_EXAM = [
         "prompt": "Without ___, the desk can only write a street and a name.",
         "options": [
             "Sanitation",
-            "Identity",
             "Protection",
+            "Identity",
             "Distribution"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Identity is the paper that says who someone is, and without it a street and a name are all the desk can record."
     },
     {
@@ -46,11 +46,11 @@ export const B2U33_EXAM = [
         "prompt": "The inspector failed the hall on ___ before he looked at the beds.",
         "options": [
             "Clothing",
-            "Sanitation",
             "Poverty",
             "Search"
-        ],
-        "answer": 1,
+        ,
+            "Sanitation"],
+        "answer": 3,
         "why": "Sanitation is the part of a shelter that fails first, and here it failed before the beds were looked at."
     },
     {
@@ -58,12 +58,12 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "No ___ can be housed without a signature from a parent.",
         "options": [
-            "minor",
             "widow",
             "stranger",
+            "minor",
             "volunteer"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A minor is anyone under eighteen, and the form cannot be finished without an adult named beside them."
     },
     {
@@ -71,12 +71,12 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "The ___ decides which of the two it is: the bed or the hospital.",
         "options": [
-            "carton",
             "paramedic",
+            "carton",
             "relative",
             "list"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "The paramedic decides whether it is the bed or the hospital."
     },
     {
@@ -86,10 +86,10 @@ export const B2U33_EXAM = [
         "options": [
             "If every volunteer comes, we can take forty tonight as planned.",
             "Even though the volunteers came, we took forty tonight without them.",
-            "Even if every volunteer comes, we cannot take forty tonight.",
             "Because every volunteer came, we took forty tonight and thanked them."
-        ],
-        "answer": 2,
+        ,
+            "Even if every volunteer comes, we cannot take forty tonight."],
+        "answer": 3,
         "why": "even if concedes a case that does not change the outcome."
     },
     {
@@ -124,12 +124,12 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "You collect the blankets from the warehouse at seven. Which sentence puts the pronoun in the right place?",
         "options": [
-            "We pick them up from the warehouse.",
             "We pick up them from the warehouse.",
             "We pick up to them from the warehouse.",
+            "We pick them up from the warehouse.",
             "We pick them from the warehouse up."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Pick up is separable: a pronoun goes between pick and up.",
         "target": "pick up"
     },
@@ -138,12 +138,12 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why does the woman write the man's street instead of his identity number?",
         "options": [
-            "Because the papers burned with the flat.",
             "Because he forgot the number in the rush.",
+            "Because the papers burned with the flat.",
             "Because the translator is late again today.",
             "Because he is not on the shelter list yet."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"I have no identity papers. They are in the flat.\" and the flat burned.",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the woman say about the pipes?",
         "options": [
-            "They are a Monday problem.",
             "They will freeze tonight.",
             "They are already frozen.",
             "They are the real emergency."
-        ],
-        "answer": 0,
+        ,
+            "They are a Monday problem."],
+        "answer": 3,
         "why": "\"The pipes can wait until Monday. Tonight cannot.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "In Listening 3, why does the woman refuse to break the cupboard open?",
         "options": [
-            "It takes an hour and it keeps the cupboard.",
             "The blankets are not in it any more, she says.",
             "The key is with her, in the pocket of her coat.",
+            "It takes an hour and it keeps the cupboard.",
             "The caretaker is coming at seven with the key."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"It takes an hour and it keeps the cupboard.\"",
         "listenIndex": 3
     }

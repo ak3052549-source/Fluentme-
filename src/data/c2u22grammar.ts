@@ -59,24 +59,24 @@ export const C2U22_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence inverts after nowhere?",
                 "options": [
-                    "nowhere is this clearer than in the second question.",
                     "nowhere this is clearer than in the second question.",
                     "nowhere clearer this is than in the second question.",
+                    "nowhere is this clearer than in the second question.",
                     "nowhere does this clearer than in the second question."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "nowhere at the front takes the verb before the subject, and be is the verb here."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence inverts after seldom?",
                 "options": [
-                    "seldom have I read a note so carefully written to say nothing.",
                     "seldom I have read a note so carefully written to say nothing.",
+                    "seldom have I read a note so carefully written to say nothing.",
                     "seldom I read a note so carefully written to say nothing.",
                     "seldom have I readed a note so carefully written to say nothing."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "seldom at the front takes have before I, and the participle stays a participle."
             }
         ],

@@ -62,23 +62,23 @@ export const C2U23_GRAMMAR = [
                 "q": "Which sentence sets the limit of the claim rather than its cause?",
                 "options": [
                     "the argument holds to the extent the figures are right.",
-                    "the argument holds to the extent that the figures are right.",
                     "the argument holds to the extent of the figures are right.",
+                    "the argument holds to the extent that the figures are right.",
                     "the argument holds to the extent that because the figures are right."
                 ],
-                "answer": 1,
+                "answer": 2,
                 "why": "to the extent that takes a full clause, and it draws the limit of the claim, so neither because nor a bare noun belongs after it."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence keeps such that for a result and so that out of it?",
                 "options": [
-                    "the list is kept such that no counterexample is dropped.",
                     "the list is kept such that to drop no counterexample.",
+                    "the list is kept such that no counterexample is dropped.",
                     "the list is kept so that no counterexample is dropped such.",
                     "the list is kept such no counterexample is dropped."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "such that plus a clause states the result of the arrangement; so that would state its purpose, and the clause cannot be cut."
             }
         ],

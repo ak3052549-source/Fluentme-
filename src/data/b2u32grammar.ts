@@ -50,12 +50,12 @@ export const B2U32_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is about something still possible?",
                 "options": [
-                    "I hope we will talk on Friday.",
                     "I wish we had talked on Friday.",
                     "I wish we were talking now.",
+                    "I hope we will talk on Friday.",
                     "I wish we had not waited."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "hope + will is for something that can still happen."
             }
         ],

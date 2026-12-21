@@ -59,24 +59,24 @@ export const C2U4_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "with the price fixed, the only question the date.",
                 "with the price fixed, the only question was the date was.",
                 "with the price fixed, the only question the date was it.",
+                "with the price fixed, the only question the date.",
                 "with the price fixed, the only question is being the date."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "A verbless clause completes the sentence, and adding a second verb makes the clause ungrammatical."
         },
         {
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "they took the cheaper option, and we the shorter term.",
                 "they took the cheaper option, and we the shorter term took.",
+                "they took the cheaper option, and we the shorter term.",
                 "they took the cheaper option, and we took the shorter term did.",
                 "they took the cheaper option, and the shorter term we."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "The omitted verb follows the subject that replaces it, and the object keeps its place after that subject."
         }
     ],

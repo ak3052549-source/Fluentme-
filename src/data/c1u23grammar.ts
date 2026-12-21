@@ -67,24 +67,24 @@ export const C1U23_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the neighbours are used to hearing the call to prayer at five.",
                     "the neighbours are used to hear the call to prayer at five.",
                     "the neighbours used to hearing the call to prayer at five.",
+                    "the neighbours are used to hearing the call to prayer at five.",
                     "the neighbours are used hearing the call to prayer at five."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "What is familiar now takes be used to + -ing."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "was the grandmother used to working with her hands?",
                     "did the grandmother used to working with her hands?",
+                    "was the grandmother used to working with her hands?",
                     "was the grandmother use to working with her hands?",
                     "the grandmother was used to worked with her hands?"
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The question moves be, and the -ing form stays after to."
             }
         ]

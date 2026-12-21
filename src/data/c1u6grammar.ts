@@ -52,24 +52,24 @@ export const C1U6_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the second payment was to have been made in June.",
                     "the second payment was to have made in June.",
                     "the second payment was to been made in June.",
+                    "the second payment was to have been made in June.",
                     "the second payment were to have been made in June."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A payment is what was made, so the pattern needs been: was to have been made."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the report was to have gone out on Monday, and it has not.",
                     "the report was to have went out on Monday, and it has not.",
+                    "the report was to have gone out on Monday, and it has not.",
                     "the report were to have gone out on Monday, and it has not.",
                     "the report was to have going out on Monday, and it has not."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Have takes the participle: to have gone out."
             }
         ]

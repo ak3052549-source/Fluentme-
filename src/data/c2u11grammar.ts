@@ -59,24 +59,24 @@ export const C2U11_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "insofar as the delay was ours, we paid for it.",
                 "insofar as the delay was ours because we paid for it.",
                 "insofar as was ours, we paid for it.",
+                "insofar as the delay was ours, we paid for it.",
                 "insofar as the delay, we paid for it."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Insofar as takes a clause with its own subject and verb, and marks how far the claim goes."
         },
         {
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "the report is not wrong in that it counts, but in that it stops.",
                 "the report is not wrong in that it counts, but in that it stopping.",
+                "the report is not wrong in that it counts, but in that it stops.",
                 "the report is not wrong in that counts, but in that stops.",
                 "the report is not wrong in that of counting, but in that of stopping."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Each in that needs its own subject and finite verb, and the pair contrasts two respects."
         }
     ],

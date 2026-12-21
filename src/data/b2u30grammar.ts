@@ -54,12 +54,12 @@ export const B2U30_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence uses whereas correctly?",
                 "options": [
-                    "The hall seats four hundred, whereas the annex seats ninety.",
                     "The scheme costs forty thousand whereas.",
                     "Whereas costs nine.",
+                    "The hall seats four hundred, whereas the annex seats ninety.",
                     "The scheme costs forty thousand, whereas costs nine."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "both halves are complete clauses, and the contrast is between two numbers."
             }
         ],

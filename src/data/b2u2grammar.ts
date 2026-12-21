@@ -54,12 +54,12 @@ export const B2U2_GRAMMAR = [
         "kind": "choice",
         "q": "“The keys handed over on Saturday work.” What does this mean?",
         "options": [
-          "the keys that were handed over on Saturday work.",
           "the keys will be handed over on Saturday.",
           "we handed the keys over and they stopped working.",
+          "the keys that were handed over on Saturday work.",
           "the keys were handed over before they worked."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Handed over is a reduced passive: the keys that were handed over."
       }
     ],

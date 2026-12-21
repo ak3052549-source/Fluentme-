@@ -51,12 +51,12 @@ export const B1U4_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "She ___ on the car since nine.",
                 "options": [
-                    "has been working",
                     "is working",
                     "works",
+                    "has been working",
                     "worked"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "مع she نستخدم has been + -ing."
             },
             {
@@ -84,12 +84,12 @@ export const B1U4_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "How long ___ here? I'm sorry I'm late.",
                 "options": [
-                    "have you been waiting",
                     "are you waiting",
+                    "have you been waiting",
                     "do you wait",
                     "did you wait"
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "سؤال عن مدة مستمرة إلى الآن."
             },
             {
@@ -141,24 +141,24 @@ export const B1U4_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "You can pay by card, ___?",
                 "options": [
-                    "can't you",
                     "can you",
                     "don't you",
                     "isn't it"
-                ],
-                "answer": 0,
+                ,
+                    "can't you"],
+                "answer": 3,
                 "why": "الجملة مثبتة وفيها can، فالسؤال منفي بـ can't."
             },
             {
                 "kind": "choice",
                 "q": "It arrived this morning, ___?",
                 "options": [
-                    "didn't it",
                     "did it",
                     "doesn't it",
+                    "didn't it",
                     "wasn't it"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "الماضي البسيط يأخذ didn't."
             },
             {
@@ -248,24 +248,24 @@ export const B1U4_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "The match is over. We ___ watched all of it.",
                 "options": [
-                    "have",
                     "are",
                     "is",
                     "were"
-                ],
-                "answer": 0,
+                ,
+                    "have"],
+                "answer": 3,
                 "why": "انتهى الفيلم، فنستخدم المضارع التام."
             },
             {
                 "kind": "choice",
                 "q": "I am ___ reading the book you lent me.",
                 "options": [
-                    "still",
                     "yet",
+                    "still",
                     "already",
                     "just"
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "still علامة على أن العمل ما زال يجري."
             },
             {

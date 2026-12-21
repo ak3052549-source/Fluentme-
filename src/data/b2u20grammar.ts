@@ -52,12 +52,12 @@ export const B2U20_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "it is believed that the repairs will take a week.",
           "it believes that the repairs will take a week.",
           "it is believing that the repairs will take a week.",
+          "it is believed that the repairs will take a week.",
           "it is believed the repairs taking a week."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "It is believed that + full clause; the verb stays passive and impersonal."
       }
     ],

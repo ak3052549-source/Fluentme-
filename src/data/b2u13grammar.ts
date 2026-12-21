@@ -52,12 +52,12 @@ export const B2U13_GRAMMAR = [
         "kind": "choice",
         "q": "“They were going to print it on Friday.” What does this tell us?",
         "options": [
-          "the plan probably did not happen or it changed.",
           "the printing certainly happened on Friday.",
           "they print it every Friday.",
+          "the plan probably did not happen or it changed.",
           "they are printing it now."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Was going to usually signals that the plan did not happen."
       }
     ],

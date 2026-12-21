@@ -57,24 +57,24 @@ export const C2U6_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the more the sample varies, the less the average tells you.",
                     "the more the sample varies, less the average tells you.",
                     "the more the sample varies, the less the average tell you.",
+                    "the more the sample varies, the less the average tells you.",
                     "the more the sample vary, the less the average tells you."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Each half is a full clause with its own verb, and both keep their the."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the sooner the number is checked, the cheaper the correction.",
                     "the sooner the number is checked, cheaper the correction.",
+                    "the sooner the number is checked, the cheaper the correction.",
                     "the sooner the number checked, the cheaper the correction.",
                     "the sooner is the number checked, the cheaper the correction."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The first half keeps its subject before the verb, and the second half keeps the."
             }
         ],

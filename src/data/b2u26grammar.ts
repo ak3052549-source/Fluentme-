@@ -55,12 +55,12 @@ export const B2U26_GRAMMAR = [
                 "kind": "choice",
                 "q": "\"I would rather you brought the bread.\" What does this mean?",
                 "options": [
-                    "I would prefer it if you brought the bread.",
                     "You brought the bread, and I did not.",
                     "I brought the bread instead of you.",
+                    "I would prefer it if you brought the bread.",
                     "You would rather bring the bread than I would."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "would rather + subject + past expresses a preference about someone else."
             }
         ],

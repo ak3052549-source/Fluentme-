@@ -50,12 +50,12 @@ export const B1U5_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "The library ___ I study is quiet.",
                 "options": [
-                    "where",
                     "who",
                     "which",
+                    "where",
                     "what"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "للمكان نستخدم where."
             },
             {
@@ -85,12 +85,12 @@ export const B1U5_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "She is the one ___ translated the poem.",
                 "options": [
-                    "who",
                     "which",
+                    "who",
                     "where",
                     "whose"
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "للشخص who."
             },
             {
@@ -142,24 +142,24 @@ export const B1U5_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "If you ___ every week, you will pass.",
                 "options": [
-                    "revise",
                     "will revise",
                     "revised",
                     "revising"
-                ],
-                "answer": 0,
+                ,
+                    "revise"],
+                "answer": 3,
                 "why": "بعد if نستخدم المضارع البسيط."
             },
             {
                 "kind": "choice",
                 "q": "If you take biology, you ___ study medicine.",
                 "options": [
-                    "can",
                     "will can",
                     "were",
+                    "can",
                     "are"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "بعد if لا نستخدم will، والفعل المساعد can هو الذي ينقل المعنى."
             },
             {

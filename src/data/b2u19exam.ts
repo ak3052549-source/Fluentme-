@@ -19,12 +19,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "The evidence is three photographs, a signed statement and a ___ of the phone call.",
         "options": [
-            "recording",
             "rumour",
             "edition",
+            "recording",
             "footnote"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A recording is the evidence kept of what was said out loud, which is what a phone call leaves."
     },
     {
@@ -32,12 +32,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "The second ___ adds a chapter and moves every page number.",
         "options": [
-            "edition",
             "publisher",
+            "edition",
             "librarian",
             "catalogue"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "An edition is one printing of a book, and page numbers move between printings, so the one you used is the one to cite."
     },
     {
@@ -45,12 +45,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "The blog is ___: half its figures cannot be found anywhere else.",
         "options": [
-            "unreliable",
             "accurate",
             "quotable",
             "primary"
-        ],
-        "answer": 0,
+        ,
+            "unreliable"],
+        "answer": 3,
         "why": "Unreliable means it cannot be trusted to be right."
     },
     {
@@ -58,12 +58,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "The book is ___ on this period: it is written by the man who kept the records.",
         "options": [
-            "authoritative",
             "inaccurate",
             "original",
+            "authoritative",
             "dated"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An authoritative source is worth trusting because of who wrote it."
     },
     {
@@ -84,12 +84,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "Which sentence fronts the preposition correctly?",
         "options": [
-            "The journal on which the study appeared is not indexed.",
             "The journal which the study appeared on it is not indexed.",
             "The journal on which the study appeared on is not indexed.",
             "The journal which on the study appeared is not indexed."
-        ],
-        "answer": 0,
+        ,
+            "The journal on which the study appeared is not indexed."],
+        "answer": 3,
         "why": "The preposition moves to the front and the pronoun is not repeated."
     },
     {
@@ -97,12 +97,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "“The colleague to whom I sent the draft has not replied.” Who has not replied?",
         "options": [
-            "The colleague.",
             "The draft.",
+            "The colleague.",
             "The sender.",
             "Nobody."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The relative clause describes the colleague, who is the subject."
     },
     {
@@ -124,12 +124,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "She discovered where the number came from, and it was a press release. Which sentence puts the pronoun in the right place?",
         "options": [
-            "She found it out from a press release.",
             "She found out it from a press release.",
             "She found out to it from a press release.",
+            "She found it out from a press release.",
             "She found it from a press release out."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Find out is separable: a pronoun goes between find and out.",
         "target": "find out"
     },
@@ -138,12 +138,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why are the page numbers in the woman's notes wrong?",
         "options": [
-            "The catalogue lists the second edition and the shelf has the first.",
             "The book was reprinted with new page numbers in the spring.",
+            "The catalogue lists the second edition and the shelf has the first.",
             "The librarian moved the book to another floor of the building.",
             "She copied them from a summary instead of from the book itself."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The second, and the shelf has the first.\" The catalogue lists one edition and the shelf holds another, so the page numbers move.",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the archivist say to start a year earlier?",
         "options": [
-            "Decisions are discussed before they are taken.",
             "The box is arranged by year and not by month.",
             "The letters from March are missing from the box.",
             "The catalogue only lists whole years, not months."
-        ],
-        "answer": 0,
+        ,
+            "Decisions are discussed before they are taken."],
+        "answer": 3,
         "why": "\"Because decisions are discussed before they are taken.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "In Listening 3, why can the editorial not be the source for the figure?",
         "options": [
-            "An editorial is an opinion, not a source for a figure.",
             "The editorial is too old to be used for anything.",
             "The editorial quotes no numbers at all in the piece.",
+            "An editorial is an opinion, not a source for a figure.",
             "The editor refused permission to quote the piece."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"An editorial is an opinion. It is not a source for a figure.\"",
         "listenIndex": 3
     }

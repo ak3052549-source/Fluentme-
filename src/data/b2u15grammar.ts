@@ -56,12 +56,12 @@ export const B2U15_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence means somebody else did the work?",
         "options": [
-          "she got the windows cleaned before the opening.",
           "she cleaned the windows before the opening.",
           "she was cleaning the windows before the opening.",
+          "she got the windows cleaned before the opening.",
           "she has cleaned the windows before the opening."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Got + object + past participle puts the work on somebody else."
       }
     ],

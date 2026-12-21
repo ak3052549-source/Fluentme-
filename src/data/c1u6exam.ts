@@ -19,12 +19,12 @@ export const C1U6_EXAM = [
         "prompt": "The third week has never been tested, and that is where the timetable is ___.",
         "q": "The third week has never been tested, and that is where the timetable is ___.",
         "options": [
-            "fragile",
             "robust",
             "integral",
+            "fragile",
             "ongoing"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Fragile means easily broken or damaged."
     },
     {
@@ -32,12 +32,12 @@ export const C1U6_EXAM = [
         "prompt": "The review is ___ and will outlast the person who asked for it.",
         "q": "The review is ___ and will outlast the person who asked for it.",
         "options": [
-            "ongoing",
             "fragile",
+            "ongoing",
             "acute",
             "visible"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Ongoing means continuing and not yet finished."
     },
     {
@@ -45,12 +45,12 @@ export const C1U6_EXAM = [
         "prompt": "Late payments and late deliveries move together, and that ___ is the whole story.",
         "q": "Late payments and late deliveries move together, and that ___ is the whole story.",
         "options": [
-            "correlation",
             "reconstruction",
             "sanction",
             "duration"
-        ],
-        "answer": 0,
+        ,
+            "correlation"],
+        "answer": 3,
         "why": "A correlation is a statistical connection between two things that move together."
     },
     {
@@ -58,12 +58,12 @@ export const C1U6_EXAM = [
         "prompt": "The ___ of the closure is nine weeks, and nobody has agreed to it yet.",
         "q": "The ___ of the closure is nine weeks, and nobody has agreed to it yet.",
         "options": [
-            "duration",
             "prevalence",
             "probability",
+            "duration",
             "resilience"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Duration is the length of time something lasts."
     },
     {
@@ -84,12 +84,12 @@ export const C1U6_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "had the payment arrived, the team would have stayed.",
             "had the payment arrive, the team would have stayed.",
             "had the payment arrived, the team would have stay.",
             "if had the payment arrived, the team would have stayed."
-        ],
-        "answer": 0,
+        ,
+            "had the payment arrived, the team would have stayed."],
+        "answer": 3,
         "why": "Had replaces if, and both clauses take the past participle."
     },
     {
@@ -97,12 +97,12 @@ export const C1U6_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the second team was to have been paid in June.",
             "the second team was to have been pay in June.",
+            "the second team was to have been paid in June.",
             "the second team were to have been paid in June.",
             "the second team was to been paid in June."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Was to have been takes the participle, and the passive needs been."
     },
     {
@@ -124,12 +124,12 @@ export const C1U6_EXAM = [
         "en": true,
         "prompt": "A letter in March would have prevented the problem. Which sentence says this?",
         "options": [
-            "A letter would have headed off the problem.",
             "A letter would have headed the problem off it.",
             "A letter would have headed off it the problem.",
+            "A letter would have headed off the problem.",
             "A letter would have been headed off the problem."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Head off takes the object after it, and a pronoun goes between head and off.",
         "target": "head off"
     },
@@ -137,12 +137,12 @@ export const C1U6_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the plan put the probability at?",
         "options": [
-            "One in five.",
             "One in three.",
+            "One in five.",
             "One in eight.",
             "One in twenty."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"One in five, and potentially worse if the second payment slips.\""
     },
@@ -150,12 +150,12 @@ export const C1U6_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, which thing has nobody measured?",
         "options": [
-            "The team's resilience.",
             "The third week's volume.",
             "The number of delays in March.",
             "The duration of the test."
-        ],
-        "answer": 0,
+        ,
+            "The team's resilience."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"Their resilience is the variable nobody has measured, and that is the risk.\""
     },
@@ -163,12 +163,12 @@ export const C1U6_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what is the short-term cost?",
         "options": [
-            "Forty thousand, and a week without an answer from them.",
             "Twenty thousand, and a week without an answer from them.",
             "Forty thousand, and a suspension of the second licence.",
+            "Forty thousand, and a week without an answer from them.",
             "Two signatures, and a week without an answer from them."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"Forty thousand and a week of silence from the regulator.\""
     }

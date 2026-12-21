@@ -57,24 +57,24 @@ export const C1U30_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "she checked the contract twice to avoid a second payment.",
                     "she checked the contract twice for to avoid a second payment.",
                     "she checked the contract twice so that avoid a second payment.",
+                    "she checked the contract twice to avoid a second payment.",
                     "she checked the contract twice so as avoid a second payment."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "One subject takes to and the infinitive; so as needs to before the verb."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "we moved the warehouse so as not to lose the cargo.",
                     "we moved the warehouse so as not lose the cargo.",
+                    "we moved the warehouse so as not to lose the cargo.",
                     "we moved the warehouse for not to lose the cargo.",
                     "we moved the warehouse so that not lose the cargo."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The negative purpose is so as not to with the infinitive."
             }
         ]

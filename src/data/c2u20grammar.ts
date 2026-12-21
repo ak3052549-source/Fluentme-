@@ -59,24 +59,24 @@ export const C2U20_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence puts the duty on a named person?",
                 "options": [
-                    "the landlord must repair the roof before the winter.",
                     "the landlord must to repair the roof before the winter.",
                     "the landlord is to repair the roof by someone before the winter.",
+                    "the landlord must repair the roof before the winter.",
                     "the landlord must repairing the roof before the winter."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "must takes the bare verb and names the person who carries the duty."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence says what the text expects to happen?",
                 "options": [
-                    "the tenant is to report the leak within two days.",
                     "the tenant is to reporting the leak within two days.",
+                    "the tenant is to report the leak within two days.",
                     "the tenant is to be report the leak within two days.",
                     "the tenant must to report the leak within two days."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "is to with the bare verb states the expectation; must would put the duty on the tenant directly."
             }
         ],

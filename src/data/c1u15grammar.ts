@@ -52,24 +52,24 @@ export const C1U15_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the two sides appear to be waiting for the same list.",
                     "the two sides appear waiting for the same list.",
                     "the two sides appear to waiting for the same list.",
+                    "the two sides appear to be waiting for the same list.",
                     "the two sides appear be waiting for the same list."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "An event still going on takes appear + to be + -ing."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the second manager appears to have heard a shorter version.",
                     "the second manager appears to heard a shorter version.",
+                    "the second manager appears to have heard a shorter version.",
                     "the second manager appears have heard a shorter version.",
                     "the second manager appears to hearing a shorter version."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The perfect infinitive carries the past event without asserting it."
             }
         ]

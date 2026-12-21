@@ -60,24 +60,24 @@ export const C2U18_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the house built in 1870 has no roof.",
                     "the house was built in 1870 has no roof.",
                     "the house building in 1870 has no roof.",
+                    "the house built in 1870 has no roof.",
                     "the house which built in 1870 has no roof."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A passive clause reduces to the past participle alone, with no was and no which."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence sets off the appositive correctly?",
                 "options": [
-                    "the manor, a stone house of forty rooms, is empty.",
                     "the manor, which a stone house of forty rooms, is empty.",
+                    "the manor, a stone house of forty rooms, is empty.",
                     "the manor, a stone house of forty rooms, are empty.",
                     "the manor, a stone house of forty rooms, were empty by 1900."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "An appositive takes a comma on both sides and no relative pronoun."
             }
         ],

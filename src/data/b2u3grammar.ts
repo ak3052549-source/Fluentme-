@@ -54,12 +54,12 @@ export const B2U3_GRAMMAR = [
         "kind": "choice",
         "q": "“They blamed themselves for the mess.” Who did they blame?",
         "options": [
-          "each person blamed himself or herself.",
           "each person blamed the other one.",
           "nobody was blamed at all.",
+          "each person blamed himself or herself.",
           "somebody outside the group."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Themselves is reflexive: the blame falls on each of them, not across them."
       }
     ],

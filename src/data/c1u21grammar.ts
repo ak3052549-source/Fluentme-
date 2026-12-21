@@ -57,24 +57,24 @@ export const C1U21_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "such was the demand that the shop ran out before noon.",
                     "such the demand was that the shop ran out before noon.",
                     "such was demand the that the shop ran out before noon.",
+                    "such was the demand that the shop ran out before noon.",
                     "such did the demand was that the shop ran out before noon."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Such + be + noun phrase, with the subject after the verb."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "so quickly did the price fall that nobody trusted the label.",
                     "so quickly the price fell that nobody trusted the label.",
+                    "so quickly did the price fall that nobody trusted the label.",
                     "so did quickly the price fall that nobody trusted the label.",
                     "so quickly did the price fell that nobody trusted the label."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "After so + adverb the auxiliary comes before the subject, and the main verb stays in its base form."
             }
         ]

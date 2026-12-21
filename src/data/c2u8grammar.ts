@@ -59,24 +59,24 @@ export const C2U8_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "the right does not expire unless the owner is told in writing.",
                 "the right does not expire unless the owner is not told in writing.",
                 "the right does not expire unless the owner will be told in writing.",
+                "the right does not expire unless the owner is told in writing.",
                 "the right does not expire unless the owner told in writing."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Unless already carries the negative, so the clause after it stays positive."
         },
         {
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "the clause stands unless and until a court sets it aside.",
                 "the clause stands unless and until a court will set it aside.",
+                "the clause stands unless and until a court sets it aside.",
                 "the clause stands unless and until a court setting it aside.",
                 "the clause stands unless and until of a court sets it aside."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Unless and until takes a full clause in the present and holds the state until it is met."
         }
     ],

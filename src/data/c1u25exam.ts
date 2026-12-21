@@ -18,12 +18,12 @@ export const C1U25_EXAM = [
         "prompt": "The street scenes are ___; the meeting rooms are grey.",
         "q": "The street scenes are ___; the meeting rooms are grey.",
         "options": [
-            "vibrant",
             "crude",
             "tragic",
+            "vibrant",
             "lyric"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Vibrant means full of life and energy."
     },
     {
@@ -31,12 +31,12 @@ export const C1U25_EXAM = [
         "prompt": "Two ___ pages were written in a night and never revised.",
         "q": "Two ___ pages were written in a night and never revised.",
         "options": [
-            "crude",
             "moving",
+            "crude",
             "comic",
             "tragic"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Crude means rough and not carefully made."
     },
     {
@@ -44,12 +44,12 @@ export const C1U25_EXAM = [
         "prompt": "It took ___ work, and the result is uneven.",
         "q": "It took ___ work, and the result is uneven.",
         "options": [
-            "tremendous",
             "charming",
             "lyric",
             "gorgeous"
-        ],
-        "answer": 0,
+        ,
+            "tremendous"],
+        "answer": 3,
         "why": "Tremendous means very great in amount."
     },
     {
@@ -57,12 +57,12 @@ export const C1U25_EXAM = [
         "prompt": "The third chapter can ___ its argument in four pages.",
         "q": "The third chapter can ___ its argument in four pages.",
         "options": [
-            "get across",
             "falls flat",
             "lives up to",
+            "get across",
             "get over"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To get something across is to make it understood."
     },
     {
@@ -81,24 +81,24 @@ export const C1U25_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it is fair to describe the second half as rushed.",
             "it is fair saying the second half is rushed.",
             "it is fair that to say the second half is rushed.",
             "it is fair for say the second half is rushed."
-        ],
-        "answer": 0,
+        ,
+            "it is fair to describe the second half as rushed."],
+        "answer": 3,
         "why": "An evaluative it takes a to-infinitive after the adjective."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it is not clear that the author read the second source.",
             "it is not clear that did the author read the second source.",
+            "it is not clear that the author read the second source.",
             "it is not clear that the author did he read the second source.",
             "it is not clear that why the author read the second source."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "One conjunction introduces the clause, and the clause keeps normal word order."
     },
     {
@@ -118,12 +118,12 @@ export const C1U25_EXAM = [
         "kind": "pattern",
         "q": "The joke has no effect because the scene is airless. Which sentence says this?",
         "options": [
-            "The joke falls flat in an airless scene.",
             "The joke falls flat the airless scene.",
             "The joke falls flat it in an airless scene.",
+            "The joke falls flat in an airless scene.",
             "The joke is fallen flat in an airless scene."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "fall flat",
         "why": "Fall flat is intransitive, so it takes no object."
     },
@@ -131,12 +131,12 @@ export const C1U25_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the book show disappearing?",
         "options": [
-            "A trade.",
             "A village.",
+            "A trade.",
             "A family.",
             "A language."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"It shows a trade disappearing, and it refuses to mourn it.\""
     },
@@ -144,12 +144,12 @@ export const C1U25_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, which part of the book is the weakest thread?",
         "options": [
-            "The romance.",
             "The fire chapter.",
             "The conclusion.",
             "The opening."
-        ],
-        "answer": 0,
+        ,
+            "The romance."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"A romance, and it is the weakest thread in it. The book keeps its own fantasy: a market that corrects itself with nobody watching.\""
     },
@@ -157,12 +157,12 @@ export const C1U25_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does she say the book is worth?",
         "options": [
-            "Reading, not quoting.",
             "Quoting, not reading.",
             "Neither reading nor quoting.",
+            "Reading, not quoting.",
             "Both, equally."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"Then our review says: worth reading, not worth quoting.\""
     }

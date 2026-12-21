@@ -52,12 +52,12 @@ export const B2U9_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses be to correctly?",
         "options": [
-          "the visitors are to wait in the hall until called.",
           "the visitors are to waiting in the hall until called.",
           "the visitors are waiting to in the hall until called.",
+          "the visitors are to wait in the hall until called.",
           "the visitors are to be waited in the hall until called."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Be to + infinitive states an instruction, and the infinitive stays active here."
       }
     ],

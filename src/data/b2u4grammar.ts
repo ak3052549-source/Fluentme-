@@ -53,12 +53,12 @@ export const B2U4_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses would correctly for the past?",
         "options": [
-          "every winter we would skate on the canal behind the mill.",
           "we would live in a small flat near the mill.",
           "we would have a small flat near the mill for six years.",
+          "every winter we would skate on the canal behind the mill.",
           "we would be born in a small flat near the mill."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Would describes repeated actions, not states: living somewhere is a state, so it takes the past simple."
       }
     ],

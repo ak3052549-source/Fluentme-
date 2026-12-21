@@ -19,12 +19,12 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "Before the meeting, ___ the report in three sentences so people can read it on the way in.",
         "options": [
-            "Summarise",
             "Illustrate",
             "Conclude",
+            "Summarise",
             "Engage"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To summarise is to state the main points briefly, and three sentences is that."
     },
     {
@@ -32,12 +32,12 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "Saying 'on the other hand' is a ___ that warns the room of a contrast.",
         "options": [
-            "signpost",
             "metaphor",
+            "signpost",
             "gesture",
             "highlight"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A signpost is a spoken phrase that tells the listener where the talk is going, such as a warning of a contrast."
     },
     {
@@ -45,12 +45,12 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "The ___ that surprised everyone was that older readers gave up first.",
         "options": [
-            "finding",
             "statistics",
             "timing",
             "pace"
-        ],
-        "answer": 0,
+        ,
+            "finding"],
+        "answer": 3,
         "why": "A finding is a result discovered by research."
     },
     {
@@ -58,12 +58,12 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "His ___ improved once he slowed down and looked up.",
         "options": [
-            "delivery",
             "anxiety",
             "timing",
+            "delivery",
             "humour"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Delivery is the way someone speaks in front of people."
     },
     {
@@ -84,12 +84,12 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "Which sentence puts the emphasis on one number?",
         "options": [
-            "What the room remembers is one number.",
             "The room remembers one number.",
             "What does the room remember is one number.",
             "What the room remember is one number."
-        ],
-        "answer": 0,
+        ,
+            "What the room remembers is one number."],
+        "answer": 3,
         "why": "The what-clause carries the rest of the sentence and be carries the point."
     },
     {
@@ -98,11 +98,11 @@ export const B2U10_EXAM = [
         "prompt": "“What changed the talk was the story at the start.” What does this mean?",
         "options": [
             "The talk changed the story at the start, and the ending stayed.",
-            "The start of the talk changed nothing, and the story came later.",
             "The story at the start was the thing that changed the talk.",
+            "The start of the talk changed nothing, and the story came later.",
             "Nothing changed the talk after the start, and the story was cut."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "The what-clause names the thing that did the changing."
     },
     {
@@ -124,12 +124,12 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "You join parts to make four slides and then stop. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Put them together before the meeting.",
             "Put together them before the meeting.",
             "Put together to them before the meeting.",
+            "Put them together before the meeting.",
             "Put them before the meeting together."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Put together is separable: a pronoun goes between put and together.",
         "target": "put together"
     },
@@ -152,12 +152,12 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the man say about the analogy?",
         "options": [
-            "Use it twice, not four times.",
             "Drop it completely.",
             "Use it on every slide.",
             "Replace it with a diagram."
-        ],
-        "answer": 0,
+        ,
+            "Use it twice, not four times."],
+        "answer": 3,
         "why": "\"Then use the analogy twice, not four times, and drop it before it wears out.\"",
         "listenIndex": 2
     },
@@ -167,11 +167,11 @@ export const B2U10_EXAM = [
         "prompt": "In Listening 3, what did the questionnaires say convinced people?",
         "options": [
             "The numbers.",
-            "The story.",
             "The diagram.",
+            "The story.",
             "The signposts."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "\"The numbers informed; the story convinced.\"",
         "listenIndex": 3
     }

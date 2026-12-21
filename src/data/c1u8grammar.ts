@@ -53,24 +53,24 @@ export const C1U8_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the note can't have reached the second office in time.",
                     "the note can't have reach the second office in time.",
                     "the note can't has reached the second office in time.",
+                    "the note can't have reached the second office in time.",
                     "the note can't have been reached the second office in time."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Can't have + participle says the thing did not happen: can't have reached."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "they needn't have booked two rooms.",
                     "they needn't have book two rooms.",
+                    "they needn't have booked two rooms.",
                     "they needn't booked two rooms.",
                     "they needn't have been booked two rooms."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Needn't have + participle says it was done and did not need to be: needn't have booked."
             }
         ]

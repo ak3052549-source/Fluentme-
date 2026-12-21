@@ -52,12 +52,12 @@ export const B2U8_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses due to correctly?",
         "options": [
-          "the results were due to be published on Monday.",
           "the results were due to publish on Monday by them.",
           "the results were due publishing on Monday.",
+          "the results were due to be published on Monday.",
           "the results were due to publishing on Monday."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The passive infinitive is due to be + past participle."
       }
     ],

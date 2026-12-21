@@ -40,12 +40,12 @@ export const A2U6_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "The bus goes ___ the bridge.",
                 "options": [
-                "over",
                 "at",
                 "of",
+                "over",
                 "into"
             ],
-                "answer": 0,
+                "answer": 2,
                 "why": "الأتوبيس يمر فوق الجسر، فنستخدم over."
             },
             {
@@ -63,8 +63,8 @@ export const A2U6_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "Come ___ of the station and turn left.",
-                "options": ["out", "over", "along", "past"],
-                "answer": 0,
+                "options": [ "over","out", "along", "past"],
+                "answer": 1,
                 "why": "الخروج من المحطة: out of."
             },
             {
@@ -105,24 +105,24 @@ export const A2U6_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "___ you arrive at the station, call me.",
                 "options": [
-                "When",
                 "Although",
                 "During",
                 "Despite"
-            ],
-                "answer": 0,
+            ,
+                "When"],
+                "answer": 3,
                 "why": "الوقت الذي تصل فيه: When."
             },
             {
                 "kind": "choice",
                 "q": "I will call you ___ I leave the office.",
                 "options": [
-                "before",
                 "although",
                 "despite",
+                "before",
                 "past"
             ],
-                "answer": 0,
+                "answer": 2,
                 "why": "المكالمة قبل الخروج، فنستخدم before."
             },
             {

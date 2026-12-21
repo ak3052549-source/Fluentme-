@@ -59,24 +59,24 @@ export const C2U10_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "the review states the claim, and in so doing loses the limit.",
                 "the review states the claim, and in so doing because it loses the limit.",
                 "the review states the claim, and in doing so it the limit is lost.",
+                "the review states the claim, and in so doing loses the limit.",
                 "the review states the claim, and in so doing of loses the limit."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "In so doing turns the whole preceding clause into one phrase, with no because and no extra object."
         },
         {
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "such a claim cannot be summarised in one line.",
                 "such claim cannot be summarised in one line.",
+                "such a claim cannot be summarised in one line.",
                 "a such claim cannot be summarised in one line.",
                 "such a claim cannot summarise in one line."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Such takes a before a singular countable noun, and the claim is summarised rather than summarising."
         }
     ],

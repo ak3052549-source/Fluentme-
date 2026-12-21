@@ -18,12 +18,12 @@ export const C1U29_EXAM = [
         "prompt": "By Friday the sheet of names had reached nine thousand. It was a ___.",
         "q": "Which word names that sheet? ___",
         "options": [
-            "petition",
             "inmate",
             "constitution",
+            "petition",
             "militia"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A petition is a written request that people sign."
     },
     {
@@ -31,12 +31,12 @@ export const C1U29_EXAM = [
         "prompt": "Only the ___ can change the rule, not the ministry.",
         "q": "Only the ___ can change the rule, not the ministry.",
         "options": [
-            "legislature",
             "magistrate",
+            "legislature",
             "senator",
             "prosecutor"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The legislature is the body that makes laws."
     },
     {
@@ -44,12 +44,12 @@ export const C1U29_EXAM = [
         "prompt": "For eleven days nobody could bring a case at all. It followed a ___.",
         "q": "Which word names what had happened? ___",
         "options": [
-            "coup",
             "republic",
             "injustice",
             "curriculum"
-        ],
-        "answer": 0,
+        ,
+            "coup"],
+        "answer": 3,
         "why": "A coup is a sudden seizure of power."
     },
     {
@@ -57,12 +57,12 @@ export const C1U29_EXAM = [
         "prompt": "Armed men who were not soldiers held the road for a week. They were a ___.",
         "q": "Which word names them? ___",
         "options": [
-            "militia",
             "senator",
             "bail",
+            "militia",
             "gene"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A militia is an armed group outside the army."
     },
     {
@@ -81,24 +81,24 @@ export const C1U29_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "an usher showed us in and the usher said nothing.",
             "the usher showed us in and an usher said nothing.",
             "usher showed us in and usher said nothing.",
             "an usher showed us in and an usher said nothing."
-        ],
-        "answer": 0,
+        ,
+            "an usher showed us in and the usher said nothing."],
+        "answer": 3,
         "why": "A introduces the first mention and the the second, when the reader knows which one."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "witnesses in that province are rarely told the date.",
             "the witnesses in that province are rarely told the date.",
+            "witnesses in that province are rarely told the date.",
             "a witnesses in that province are rarely told the date.",
             "witness in that province are rarely told the date."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "People in general take a plural with no article."
     },
     {
@@ -118,12 +118,12 @@ export const C1U29_EXAM = [
         "kind": "pattern",
         "q": "The request for an inquiry was made in public by three lawyers. Which sentence says this?",
         "options": [
-            "They called for an inquiry.",
             "They called an inquiry for.",
             "They called for to an inquiry.",
+            "They called for an inquiry.",
             "They were called in for an inquiry."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "call for",
         "why": "Call for takes for before the thing asked for."
     },
@@ -131,12 +131,12 @@ export const C1U29_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, when did the prosecutor withdraw the charge?",
         "options": [
-            "Before he answered the question.",
             "After the hearing had ended for the day.",
+            "Before he answered the question.",
             "On the second day of the hearings.",
             "When the hearing had already ended."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"The prosecutor withdrew the charge before he answered.\""
     },
@@ -144,12 +144,12 @@ export const C1U29_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, who has the rest of the files?",
         "options": [
-            "A senator.",
             "A magistrate.",
             "A committee clerk.",
             "The ministry."
-        ],
-        "answer": 0,
+        ,
+            "A senator."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"Some. The rest are with a senator who has not read them.\""
     },
@@ -157,12 +157,12 @@ export const C1U29_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what can the state seize?",
         "options": [
-            "The building.",
             "The records.",
             "The court.",
+            "The building.",
             "The files."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"The building, yes. The records belong to the court.\""
     }

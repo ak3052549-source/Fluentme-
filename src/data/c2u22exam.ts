@@ -18,12 +18,12 @@ export const C2U22_EXAM = [
         "en": true,
         "prompt": "The ___ in 'when did you stop' is that you did.",
         "options": [
-            "presupposition",
             "deflection",
             "rebuttal",
+            "presupposition",
             "riposte"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A presupposition is what the question has already decided before it is asked."
     },
     {
@@ -31,12 +31,12 @@ export const C2U22_EXAM = [
         "en": true,
         "prompt": "That is a ___ question and it is not the one I asked.",
         "options": [
-            "pertinent",
             "evasive",
+            "pertinent",
             "tacit",
             "pedantic"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Pertinent means bearing on the case being made, which is exactly what the sentence grants."
     },
     {
@@ -44,12 +44,12 @@ export const C2U22_EXAM = [
         "en": true,
         "prompt": "The second briefing was a ___, and the note was in the first.",
         "options": [
-            "red herring",
             "counter-question",
             "pivot",
             "quibble"
-        ],
-        "answer": 0,
+        ,
+            "red herring"],
+        "answer": 3,
         "why": "A red herring is dragged across the argument to pull it away from the point."
     },
     {
@@ -57,12 +57,12 @@ export const C2U22_EXAM = [
         "en": true,
         "prompt": "The answer was ___, and it took the room ten minutes to see it.",
         "options": [
-            "sophistry",
             "rebuttal",
             "retort",
+            "sophistry",
             "deference"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Sophistry is argument that is careful and wrong."
     },
     {
@@ -81,24 +81,24 @@ export const C2U22_EXAM = [
         "kind": "grammar",
         "q": "Which sentence inverts after nowhere?",
         "options": [
-            "nowhere is this clearer than in the second question.",
             "nowhere this is clearer than in the second question.",
             "nowhere clearer this is than in the second question.",
             "nowhere does this clearer than in the second question."
-        ],
-        "answer": 0,
+        ,
+            "nowhere is this clearer than in the second question."],
+        "answer": 3,
         "why": "nowhere at the front takes the verb before the subject, and be is the verb here."
     },
     {
         "kind": "grammar",
         "q": "Which sentence inverts after seldom?",
         "options": [
-            "seldom have I read a note so carefully written to say nothing.",
             "seldom I have read a note so carefully written to say nothing.",
+            "seldom have I read a note so carefully written to say nothing.",
             "seldom I read a note so carefully written to say nothing.",
             "seldom have I readed a note so carefully written to say nothing."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "seldom at the front takes have before I, and the participle stays a participle."
     },
     {
@@ -118,12 +118,12 @@ export const C2U22_EXAM = [
         "kind": "pattern",
         "q": "Which sentence keeps the inversion after little?",
         "options": [
-            "little did she suspect that the note was the answer.",
             "little she suspected that the note was the answer.",
             "little did she suspected that the note was the answer.",
+            "little did she suspect that the note was the answer.",
             "little she did suspect that the note was the answer."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "little at the front takes did before the subject, and the verb stays in its base form.",
         "target": "little did she suspect"
     },
@@ -132,12 +132,12 @@ export const C2U22_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the adviser say the written answer does?",
         "options": [
-            "It answers a question nobody asked.",
             "It names the civil servant who wrote the note in the morning.",
+            "It answers a question nobody asked.",
             "It gives the figure the minister used at the second briefing.",
             "It agrees that the first briefing should be discussed in public."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"Read the answer and you will see it answers a question nobody asked.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U22_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the reporter decide the sentence should say?",
         "options": [
-            "The note was not quoted, and the figure was.",
             "The minister answered the question and the tape has it.",
             "The second briefing is the story and the note is a red herring.",
             "Nobody in the room asked the minister about anything at all."
-        ],
-        "answer": 0,
+        ,
+            "The note was not quoted, and the figure was."],
+        "answer": 3,
         "why": "\"Then the sentence is: the note was not quoted, and the figure was.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U22_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the editor say the piece exposes?",
         "options": [
-            "A note, not a woman.",
             "A minister, not a department.",
             "A briefing, not a document.",
+            "A note, not a woman.",
             "A lawyer, not an office."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"It is meant to expose a note, not a woman, and the first line should say so.\""
     }
 ];

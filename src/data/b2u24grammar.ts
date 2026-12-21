@@ -53,12 +53,12 @@ export const B2U24_GRAMMAR = [
         "kind": "choice",
         "q": "“The letters, which arrived on Monday, are in the drawer.” What does the clause do?",
         "options": [
-          "it adds information about letters already identified.",
           "it tells us which of several letters is meant.",
           "it says the letters arrived in the drawer.",
+          "it adds information about letters already identified.",
           "it says somebody else brought the letters."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A non-defining clause adds information; it does not identify."
       }
     ],

@@ -18,12 +18,12 @@ export const C2U19_EXAM = [
         "en": true,
         "prompt": "The hall still carries the name of its ___ over the door.",
         "options": [
-            "benefactor",
             "backer",
             "underwriter",
+            "benefactor",
             "reviewer"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A benefactor gives a gift that carries a name; a backer puts money behind a person."
     },
     {
@@ -31,12 +31,12 @@ export const C2U19_EXAM = [
         "en": true,
         "prompt": "An ___ is money held once and for good, so that its income does the paying.",
         "options": [
-            "endowment",
             "subvention",
+            "endowment",
             "patronage",
             "philanthropy"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "An endowment is held and its income pays; a subvention keeps something running year by year."
     },
     {
@@ -44,12 +44,12 @@ export const C2U19_EXAM = [
         "en": true,
         "prompt": "The board has a ___ interest in the finding standing as it does.",
         "options": [
-            "vested",
             "beholden",
             "undisclosed",
             "impartial"
-        ],
-        "answer": 0,
+        ,
+            "vested"],
+        "answer": 3,
         "why": "A vested interest is one held by someone who gains from the outcome."
     },
     {
@@ -57,12 +57,12 @@ export const C2U19_EXAM = [
         "en": true,
         "prompt": "The chart ___ the fall by starting the axis at ninety.",
         "options": [
-            "distorts",
             "papers over",
             "brushes aside",
+            "distorts",
             "stipulates"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To distort is to bend a result so it no longer shows what was there."
     },
     {
@@ -81,24 +81,24 @@ export const C2U19_EXAM = [
         "kind": "grammar",
         "q": "Which sentence uses the get-passive correctly?",
         "options": [
-            "the finding got buried in an appendix and nobody asked.",
             "the finding was got buried in an appendix and nobody asked.",
             "the finding got bury in an appendix and nobody asked.",
             "the finding got buried by nobody in an appendix asked."
-        ],
-        "answer": 0,
+        ,
+            "the finding got buried in an appendix and nobody asked."],
+        "answer": 3,
         "why": "get takes the past participle and no was, and it carries that somebody let it happen."
     },
     {
         "kind": "grammar",
         "q": "Which sentence puts the two steps of the chain in the right order?",
         "options": [
-            "the draft got leaked, and the funder had the file rewritten.",
             "the draft got leaked, and the funder had rewritten the file.",
+            "the draft got leaked, and the funder had the file rewritten.",
             "the draft was got leaked, and the funder had the file rewrite.",
             "the draft got leak, and the funder had the file rewritten."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The first step is what happened to the draft; the second is what was arranged for the file."
     },
     {
@@ -118,12 +118,12 @@ export const C2U19_EXAM = [
         "kind": "pattern",
         "q": "Which sentence says what was arranged rather than what was done?",
         "options": [
-            "the editor had the summary rewritten by a colleague.",
             "the editor had the summary rewrite by a colleague.",
             "the editor had rewritten the summary by a colleague.",
+            "the editor had the summary rewritten by a colleague.",
             "the editor was had the summary rewritten by a colleague."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "have + object + past participle names the arranging, and by names who performed it.",
         "target": "had the summary rewritten"
     },
@@ -132,12 +132,12 @@ export const C2U19_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the funder's letter ask for?",
         "options": [
-            "To see the draft before it is printed.",
             "To choose the sample and the survey that goes with it.",
+            "To see the draft before it is printed.",
             "To replace the editor and the lawyer on the story.",
             "To publish the numbers without the second paragraph."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The funder's letter arrived this morning, and it asks to see the draft before it goes to press.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U19_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the officer offer if the sentence comes out?",
         "options": [
-            "The subvention is renewed in March.",
             "The report is published with the question and the sentence.",
             "The board is told who wrote the minute and when.",
             "The contract is rewritten by the foundation's lawyer."
-        ],
-        "answer": 0,
+        ,
+            "The subvention is renewed in March."],
+        "answer": 3,
         "why": "\"Take the sentence out and the rest stands, and the subvention is renewed in March.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U19_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the reviewer say the chart does?",
         "options": [
-            "It bends the fall by starting the axis late.",
             "It hides the missing year behind a footnote and a table.",
             "It shows the second failure as not material to the trial.",
+            "It bends the fall by starting the axis late.",
             "It gives the author's second funder the last word."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"The reason is that the chart distorts the fall, and the distortion is not an accident.\""
     }
 ];

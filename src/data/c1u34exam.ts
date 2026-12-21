@@ -18,12 +18,12 @@ export const C1U34_EXAM = [
         "prompt": "Nobody sees the ___, only the finished report.",
         "q": "Nobody sees the ___, only the finished report.",
         "options": [
-            "grind",
             "bonus",
             "summit",
+            "grind",
             "glory"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The grind is long hard unbroken work."
     },
     {
@@ -31,12 +31,12 @@ export const C1U34_EXAM = [
         "prompt": "The promotion brought a desk, a title, and no budget. It was a ___.",
         "q": "The promotion brought a desk, a title, and no budget. It was a ___.",
         "options": [
-            "trap",
             "bonus",
+            "trap",
             "summit",
             "portfolio"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A trap is a situation you cannot leave."
     },
     {
@@ -44,12 +44,12 @@ export const C1U34_EXAM = [
         "prompt": "Six chairs, one table, and two hundred people watching. That was the ___.",
         "q": "Six chairs, one table, and two hundred people watching. That was the ___.",
         "options": [
-            "arena",
             "occupation",
             "lifetime",
             "pity"
-        ],
-        "answer": 0,
+        ,
+            "arena"],
+        "answer": 3,
         "why": "An arena is where a contest happens."
     },
     {
@@ -57,12 +57,12 @@ export const C1U34_EXAM = [
         "prompt": "She showed the panel four pieces of work and only one was finished. That set of work is her ___.",
         "q": "She showed the panel four pieces of work and only one was finished. That set of work is her ___.",
         "options": [
-            "portfolio",
             "bonus",
             "predecessor",
+            "portfolio",
             "championship"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A portfolio is a set of work someone has done."
     },
     {
@@ -81,24 +81,24 @@ export const C1U34_EXAM = [
         "kind": "grammar",
         "q": "The interview starts in five minutes and nothing is prepared. Which sentence is correct?",
         "options": [
-            "I will answer the first question honestly.",
             "I am answering the first question honestly.",
             "I answer the first question honestly.",
             "I answering the first question honestly."
-        ],
-        "answer": 0,
+        ,
+            "I will answer the first question honestly."],
+        "answer": 3,
         "why": "A decision made as you speak takes will."
     },
     {
         "kind": "grammar",
         "q": "She has decided, and nothing is arranged yet. Which sentence is correct?",
         "options": [
-            "She is going to ask for a raise in June.",
             "She will ask for a raise in June, she has decided.",
+            "She is going to ask for a raise in June.",
             "She asks for a raise in June, she has decided.",
             "She is asking for a raise in June, she has decided to."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "An intention decided but not arranged takes going to."
     },
     {
@@ -118,12 +118,12 @@ export const C1U34_EXAM = [
         "kind": "pattern",
         "q": "He accepted less than he had wanted. Which sentence says this?",
         "options": [
-            "He settled for less.",
             "He settled less for.",
             "He settled for to less.",
+            "He settled for less.",
             "He was settled for less."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "settle for",
         "why": "Settle for takes for before the thing accepted."
     },
@@ -131,12 +131,12 @@ export const C1U34_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, who settled the championship?",
         "options": [
-            "A referee, in the last minute.",
             "The crowd, by a show of hands.",
+            "A referee, in the last minute.",
             "The sponsor, in writing.",
             "Nobody at all; it was shared."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"A championship that a referee decided in the last minute.\""
     },
@@ -144,12 +144,12 @@ export const C1U34_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what ended the season?",
         "options": [
-            "A stroke.",
             "A contract dispute.",
             "A transfer.",
             "A retirement speech."
-        ],
-        "answer": 0,
+        ,
+            "A stroke."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"A stroke took the season and the contract in one month.\""
     },
@@ -157,12 +157,12 @@ export const C1U34_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what arrived in March?",
         "options": [
-            "The bonus.",
             "The contract.",
             "The pension.",
+            "The bonus.",
             "The first payslip."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"The bonus came in March, after the hours were worked in January.\""
     }

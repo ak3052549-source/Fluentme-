@@ -53,12 +53,12 @@ export const B2U19_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence fronts the preposition correctly?",
         "options": [
-          "the drawer in which the keys are kept is locked.",
           "the drawer which the keys are kept is locked.",
           "the drawer in which the keys are kept in is locked.",
+          "the drawer in which the keys are kept is locked.",
           "the drawer in that the keys are kept is locked."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "In which is the formal fronted form, and that cannot follow a preposition."
       }
     ],

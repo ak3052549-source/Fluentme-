@@ -50,12 +50,12 @@ export const A2U4_GRAMMAR: any[] = [{
             "kind": "choice",
             "q": "He ___ waiting in the room.",
             "options": [
-                "is",
                 "am",
                 "are",
+                "is",
                 "be"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "مع he نستخدم is."
         },
         {
@@ -81,12 +81,12 @@ export const A2U4_GRAMMAR: any[] = [{
             "kind": "choice",
             "q": "___ you staying for two nights?",
             "options": [
-                "Are",
                 "Do",
+                "Are",
                 "Is",
                 "Am"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "السؤال يبدأ بـ Are مع you."
         },
         {
@@ -137,24 +137,24 @@ export const A2U4_GRAMMAR: any[] = [{
             "kind": "choice",
             "q": "___ a garage under the hotel.",
             "options": [
-                "There is",
                 "There are",
                 "It is",
                 "They are"
-            ],
-            "answer": 0,
+            ,
+                "There is"],
+            "answer": 3,
             "why": "المفرد: There is."
         },
         {
             "kind": "choice",
             "q": "___ two towels in the bathroom.",
             "options": [
-                "There are",
                 "There is",
                 "It is",
+                "There are",
                 "There be"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "الجمع: There are."
         },
         {

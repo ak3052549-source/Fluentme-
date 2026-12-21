@@ -18,12 +18,12 @@ export const C1U20_EXAM = [
         "prompt": "The ___ has forty beds and one nurse at night.",
         "q": "The ___ has forty beds and one nurse at night.",
         "options": [
-            "ward",
             "pill",
             "taxpayer",
+            "ward",
             "nursing"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A ward is a unit of a hospital."
     },
     {
@@ -31,12 +31,12 @@ export const C1U20_EXAM = [
         "prompt": "After the ___ the clinic worked from two rooms instead of five.",
         "q": "After the ___ the clinic worked from two rooms instead of five.",
         "options": [
-            "retreat",
             "fundraising",
+            "retreat",
             "literacy",
             "immunity"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A retreat is a move back from a position."
     },
     {
@@ -44,12 +44,12 @@ export const C1U20_EXAM = [
         "prompt": "The ___ shows in how long people wait, not in what they are given.",
         "q": "The ___ shows in how long people wait, not in what they are given.",
         "options": [
-            "inequality",
             "immunity",
             "protective",
             "residential"
-        ],
-        "answer": 0,
+        ,
+            "inequality"],
+        "answer": 3,
         "why": "Inequality is an unfair difference between groups."
     },
     {
@@ -57,12 +57,12 @@ export const C1U20_EXAM = [
         "prompt": "Without ___ the count is only the cases that reach a doctor.",
         "q": "Without ___ the count is only the cases that reach a doctor.",
         "options": [
-            "testing",
             "fundraising",
             "obesity",
+            "testing",
             "depression"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Testing examines people for a disease."
     },
     {
@@ -81,24 +81,24 @@ export const C1U20_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the two clinics were to have opened together in May.",
             "the two clinics was to have opened together in May.",
             "the two clinics were to have open together in May.",
             "the two clinics were to opened together in May."
-        ],
-        "answer": 0,
+        ,
+            "the two clinics were to have opened together in May."],
+        "answer": 3,
         "why": "A plan that did not happen takes were to have + past participle."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "we should not have published the date before the trial closed.",
             "we should not of published the date before the trial closed.",
+            "we should not have published the date before the trial closed.",
             "we should not have publish the date before the trial closed.",
             "we should not have been publish the date before the trial closed."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The negative of regret keeps not have + past participle."
     },
     {
@@ -118,12 +118,12 @@ export const C1U20_EXAM = [
         "kind": "pattern",
         "q": "One patient gave the infection to two nurses. Which sentence says this?",
         "options": [
-            "One patient passed on the infection to two nurses.",
             "One patient passed on it to two nurses.",
             "One patient passed it on the infection to two nurses.",
+            "One patient passed on the infection to two nurses.",
             "One patient was passed on the infection to two nurses."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "pass on",
         "why": "Pass on is separable: the object follows the particle or sits between them."
     },
@@ -131,12 +131,12 @@ export const C1U20_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the policy protect first?",
         "options": [
-            "The ward.",
             "The clinic.",
+            "The ward.",
             "The district.",
             "The pharmacy."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"It protects the ward first, and the ward is where the epidemic landed.\""
     },
@@ -144,12 +144,12 @@ export const C1U20_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what was possible in March?",
         "options": [
-            "Testing and nothing more.",
             "The second clinic.",
             "A second wave of funding.",
             "A new ward."
-        ],
-        "answer": 0,
+        ,
+            "Testing and nothing more."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"So what was possible in March was testing and nothing more, and we did not do it.\""
     },
@@ -157,12 +157,12 @@ export const C1U20_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, which number does nobody measure?",
         "options": [
-            "Health literacy.",
             "Obesity.",
             "Diabetes.",
+            "Health literacy.",
             "Occupancy."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"Health literacy is the third, and it is the one nobody measures.\""
     }

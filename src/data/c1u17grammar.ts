@@ -52,24 +52,24 @@ export const C1U17_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the second letter was sent before the file was closed.",
                     "the second letter sent before the file was closed.",
                     "the second letter was send before the file was closed.",
+                    "the second letter was sent before the file was closed.",
                     "the second letter has sent before the file was closed."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "The passive needs be and the past participle: was sent."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the customer was told that the second line had been removed.",
                     "the customer was told that the second line had removed.",
+                    "the customer was told that the second line had been removed.",
                     "the customer told that the second line had been removed.",
                     "the customer was told the second line had been removed that."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The person who receives the telling is the subject, and the clause stays after that."
             }
         ]

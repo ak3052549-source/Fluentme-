@@ -19,12 +19,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "She has the certificate and a year in the post, so she is fully ___ for it.",
         "options": [
-            "qualified",
             "part-time",
             "absent",
+            "qualified",
             "eager"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Qualified means having the paper that allows the job."
     },
     {
@@ -32,12 +32,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "The ___ stayed open for two months before anyone applied.",
         "options": [
-            "vacancy",
             "task",
+            "vacancy",
             "error",
             "praise"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A vacancy is the post that is open."
     },
     {
@@ -45,12 +45,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "She works ___ around her children's school hours.",
         "options": [
-            "flexibly",
             "patiently",
             "confidently",
             "thoroughly"
-        ],
-        "answer": 0,
+        ,
+            "flexibly"],
+        "answer": 3,
         "why": "Flexibly means in hours that move when the work moves."
     },
     {
@@ -58,12 +58,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "The report was ___: it covered every step and left nothing out.",
         "options": [
-            "thorough",
             "junior",
             "part-time",
+            "thorough",
             "irresponsible"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Thorough means every part of it done."
     },
     {
@@ -84,12 +84,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "She is getting used to working nights.",
             "She is getting used to work nights.",
             "She is getting used to worked nights.",
             "She is getting use to working nights."
-        ],
-        "answer": 0,
+        ,
+            "She is getting used to working nights."],
+        "answer": 3,
         "why": "Used to is followed by a noun or an -ing form."
     },
     {
@@ -97,12 +97,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "“I am used to the early shift now.” What does this mean?",
         "options": [
-            "The early shift has become normal for me.",
             "I used the early shift last week.",
+            "The early shift has become normal for me.",
             "I am starting to learn the early shift.",
             "I usually take the early shift but dislike it."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Be used to describes a state: it is familiar now."
     },
     {
@@ -124,12 +124,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "He was given a higher post, the day shift, in June. Which sentence says this?",
         "options": [
-            "He moved up to the day shift in June.",
             "He moved up the day shift.",
             "They moved up him to the day shift.",
+            "He moved up to the day shift in June.",
             "He moved up to in June."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Move up takes no object when it means go to a higher post.",
         "target": "move up"
     },
@@ -138,12 +138,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what is the error in the rota?",
         "options": [
-            "One name appears twice on Friday and one not at all on Monday.",
             "Two people are on the same shift on Friday night and Monday.",
+            "One name appears twice on Friday and one not at all on Monday.",
             "The senior person was left off the rota entirely for a week.",
             "Friday and Monday are swapped on the printed rota on the wall."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"One name is on Friday twice, and one is missing from Monday altogether.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the woman move the learner from Friday to Monday?",
         "options": [
-            "Monday is quiet, and quiet is where you learn.",
             "Friday is the learner's day off in the rota.",
             "The supervisor refused to sign the Friday shift.",
             "The rota changed overnight and nobody told her."
-        ],
-        "answer": 0,
+        ,
+            "Monday is quiet, and quiet is where you learn."],
+        "answer": 3,
         "why": "\"Monday is quiet and Friday is not, and quiet days are where the improvement shows.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the woman ask for before accepting the post?",
         "options": [
-            "The first month's responsibilities written down.",
             "A higher salary and a title to match the work.",
             "Fewer meetings in the first month of the post.",
+            "The first month's responsibilities written down.",
             "The rota changed before she starts in the post."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"I want it, and I want the first month written down.\"",
         "listenIndex": 3
     }

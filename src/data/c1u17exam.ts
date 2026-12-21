@@ -18,12 +18,12 @@ export const C1U17_EXAM = [
         "prompt": "Before the letter went out, a ___ checked every date in it.",
         "q": "Before the letter went out, a ___ checked every date in it.",
         "options": [
-            "solicitor",
             "contractor",
             "administrator",
+            "solicitor",
             "investigator"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A solicitor is a lawyer who advises and prepares documents."
     },
     {
@@ -31,12 +31,12 @@ export const C1U17_EXAM = [
         "prompt": "Two thirds were refunded in June, and the ___ is still owed.",
         "q": "Two thirds were refunded in June, and the ___ is still owed.",
         "options": [
-            "remainder",
             "removal",
+            "remainder",
             "notification",
             "asset"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The remainder is the part that is left."
     },
     {
@@ -44,12 +44,12 @@ export const C1U17_EXAM = [
         "prompt": "The second office lost three weeks and was ___ affected.",
         "q": "The second office lost three weeks and was ___ affected.",
         "options": [
-            "severely",
             "instantly",
             "formerly",
             "annually"
-        ],
-        "answer": 0,
+        ,
+            "severely"],
+        "answer": 3,
         "why": "Severely means very badly."
     },
     {
@@ -57,12 +57,12 @@ export const C1U17_EXAM = [
         "prompt": "The ___ to answer within ten days failed, and the reply took forty.",
         "q": "The ___ to answer within ten days failed, and the reply took forty.",
         "options": [
-            "endeavour",
             "notification",
             "occurrence",
+            "endeavour",
             "convenience"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An endeavour is an attempt, and this one failed: the reply took forty days."
     },
     {
@@ -81,24 +81,24 @@ export const C1U17_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it was decided that the second letter would not be sent.",
             "it was decided that the second letter would not send.",
             "it decided that the second letter would not be sent.",
             "it was deciding that the second letter would not be sent."
-        ],
-        "answer": 0,
+        ,
+            "it was decided that the second letter would not be sent."],
+        "answer": 3,
         "why": "it + be + past participle + that, and the second verb stays passive."
     },
     {
         "kind": "grammar",
         "q": "Which sentence reports what the caller was told, with the tense shifted back?",
         "options": [
-            "the caller was told that the parcel had been returned.",
             "the caller told that the parcel had been returned.",
+            "the caller was told that the parcel had been returned.",
             "the caller was told that the parcel has returned.",
             "the caller was told that the parcel had been returning."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The receiver is the subject, and the report shifts the tense back: 'had been returned'."
     },
     {
@@ -118,12 +118,12 @@ export const C1U17_EXAM = [
         "kind": "pattern",
         "q": "They dealt with the refund in a single call. Which sentence says this?",
         "options": [
-            "They sorted the refund out in a single call.",
             "They sorted out it in a single call.",
             "They sorted out the refund it in a single call.",
+            "They sorted the refund out in a single call.",
             "They were sorted out the refund in a single call."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "sort out",
         "why": "Sort out is separable: the object follows the particle or sits between them, and a pronoun must sit between them: sorted it out, never sorted out it."
     },
@@ -131,12 +131,12 @@ export const C1U17_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the record show happened on 9 May?",
         "options": [
-            "A second occurrence.",
             "A second memo.",
+            "A second occurrence.",
             "A second payment.",
             "A second letter."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"Then we have three dates: she wrote on 2 May, notice went on the 6th, and a second occurrence on 9 May.\""
     },
@@ -144,12 +144,12 @@ export const C1U17_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what did the page say while the line was down?",
         "options": [
-            "Nothing, for a day.",
             "The date.",
             "The fee.",
             "An apology."
-        ],
-        "answer": 0,
+        ,
+            "Nothing, for a day."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"The page said nothing for a day while the line was down, which hit the second desk severely before it closed.\"",
         "q": "In Listening 2, what did the page say while the line was down?"
@@ -158,12 +158,12 @@ export const C1U17_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, where does the personnel file go?",
         "options": [
-            "To the solicitor.",
             "Into the letter.",
             "To the contractor.",
+            "To the solicitor.",
             "To the customer."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"The personnel file goes to the solicitor and not into the letter.\""
     }

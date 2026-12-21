@@ -19,12 +19,12 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "The ___ came when the app tried to load a photo.",
         "options": [
-            "crash",
             "database",
             "privacy",
+            "crash",
             "adoption"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A crash is a sudden failure, and it comes when the app tries to load a photo."
     },
     {
@@ -32,12 +32,12 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "Two ___ bugs held the release back for a month.",
         "options": [
-            "critical",
             "compatible",
+            "critical",
             "permanent",
             "accessible"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A critical fault is serious enough to stop the release."
     },
     {
@@ -45,12 +45,12 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "Every customer record sits in one ___ that nobody backs up.",
         "options": [
-            "database",
             "browser",
             "network",
             "hardware"
-        ],
-        "answer": 0,
+        ,
+            "database"],
+        "answer": 3,
         "why": "The database is the store the data lives in."
     },
     {
@@ -58,12 +58,12 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "The old printer is not ___ with the new laptops.",
         "options": [
-            "compatible",
             "critical",
             "secure",
+            "compatible",
             "permanent"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Compatible means able to work with the systems already in use."
     },
     {
@@ -84,12 +84,12 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "Which sentence says what will be in progress at nine on Thursday?",
         "options": [
-            "At nine on Thursday we will be rolling out the patch.",
             "At nine on Thursday we will rolled out the patch.",
             "At nine on Thursday we will be rolled out the patch.",
             "At nine on Thursday we will rolling out the patch."
-        ],
-        "answer": 0,
+        ,
+            "At nine on Thursday we will be rolling out the patch."],
+        "answer": 3,
         "why": "Will be + -ing marks work in progress at a future time."
     },
     {
@@ -98,11 +98,11 @@ export const B2U16_EXAM = [
         "prompt": "“While you are at lunch, the server will be running the migration.” What does this mean?",
         "options": [
             "The migration is finished before lunch, and the server is free.",
-            "The migration will never run, and the server stays as it is.",
             "The migration will be in progress during lunch.",
+            "The migration will never run, and the server stays as it is.",
             "The server will be off at lunch, and the migration waits."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "The activity is in progress around that time, not completed."
     },
     {
@@ -124,12 +124,12 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "There is a step by the back door that you must watch for. Which sentence says this?",
         "options": [
-            "Look out for the step by the back door.",
             "Look out the step by the back door.",
             "Look out to the step by the back door.",
+            "Look out for the step by the back door.",
             "Look the step out by the back door."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Look out takes for before the thing you are warned about.",
         "target": "look out"
     },
@@ -153,11 +153,11 @@ export const B2U16_EXAM = [
         "prompt": "In Listening 2, what causes the slow response time?",
         "options": [
             "The migration running twice.",
-            "The office network dropping.",
             "The database being too small.",
             "Too many users at once."
-        ],
-        "answer": 1,
+        ,
+            "The office network dropping."],
+        "answer": 3,
         "why": "\"The network is the problem: the office connection dropped twice.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the woman ask for?",
         "options": [
-            "A second way to send the file, by message.",
             "A new browser that works on the old phones.",
             "The release to be withdrawn until Monday.",
+            "A second way to send the file, by message.",
             "More people on the support line at night."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"A second way to send the file, a download link sent by message, for the old phones.\"",
         "listenIndex": 3
     }

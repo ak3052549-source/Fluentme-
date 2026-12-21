@@ -57,24 +57,24 @@ export const C1U34_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "I think I will ask for the transfer after all.",
                     "I think I am asking for the transfer after all.",
                     "I think I ask for the transfer after all.",
+                    "I think I will ask for the transfer after all.",
                     "I think I am about asking for the transfer after all."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A decision made as you speak takes will."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "she is going to hand in her notice in the spring.",
                     "she will handing in her notice in the spring, she has decided.",
+                    "she is going to hand in her notice in the spring.",
                     "she hands in her notice in the spring, she has decided.",
                     "she is handing in her notice in the spring, she has decided to."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "An intention already decided but not arranged takes going to."
             }
         ]

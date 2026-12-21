@@ -52,12 +52,12 @@ export const B2U7_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "give the spare key to whoever is on duty.",
           "give the spare key to whomever is on duty.",
           "give the spare key to whoever they are on duty.",
+          "give the spare key to whoever is on duty.",
           "give the spare key to whoever on duty."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Even after a preposition, whoever stays the subject of the clause that follows."
       }
     ],

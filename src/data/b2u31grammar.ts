@@ -52,12 +52,12 @@ export const B2U31_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence gives a result rather than a purpose?",
                 "options": [
-                    "The music was so loud that the room could not hear me.",
                     "I turned the music down so that the room could hear me.",
                     "She counts in four so that the room moves together.",
+                    "The music was so loud that the room could not hear me.",
                     "He demonstrated twice so that the newcomers could copy it."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "so + adjective + that gives a result; so that + modal gives a purpose."
             }
         ],

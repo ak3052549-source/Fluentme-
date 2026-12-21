@@ -54,12 +54,12 @@ export const B2U22_GRAMMAR = [
         "kind": "choice",
         "q": "“If they had answered the letter, we would have stayed.” Did they answer?",
         "options": [
-          "no, and we left.",
           "yes, and we stayed.",
           "the sentence does not say.",
+          "no, and we left.",
           "they answered but we left anyway."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The third conditional describes a past that did not happen."
       }
     ],

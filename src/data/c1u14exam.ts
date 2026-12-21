@@ -18,12 +18,12 @@ export const C1U14_EXAM = [
         "prompt": "The monthly figure ___ from month to month, and an average flattens the swing.",
         "q": "The monthly figure ___ from month to month, and an average flattens the swing.",
         "options": [
-            "fluctuates",
             "accelerates",
             "accumulates",
+            "fluctuates",
             "tallies"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Fluctuate means rise and fall repeatedly."
     },
     {
@@ -31,12 +31,12 @@ export const C1U14_EXAM = [
         "prompt": "The ___ of arrivals from departures is what makes the second figure readable.",
         "q": "The ___ of arrivals from departures is what makes the second figure readable.",
         "options": [
-            "separation",
             "precision",
+            "separation",
             "classification",
             "collaboration"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Separation is the act of keeping two things apart, which is what makes the trend show."
     },
     {
@@ -44,12 +44,12 @@ export const C1U14_EXAM = [
         "prompt": "The ___ filed its accounts and supplied the figures it is judged by.",
         "q": "The ___ filed its accounts and supplied the figures it is judged by.",
         "options": [
-            "corporation",
             "collaboration",
             "configuration",
             "charter"
-        ],
-        "answer": 0,
+        ,
+            "corporation"],
+        "answer": 3,
         "why": "A corporation is a large company, and it supplied the figures."
     },
     {
@@ -57,12 +57,12 @@ export const C1U14_EXAM = [
         "prompt": "Before you show the total, ___ on the method in a sentence or two.",
         "q": "Before you show the total, ___ on the method in a sentence or two.",
         "options": [
-            "elaborate",
             "accumulate",
             "circulate",
+            "elaborate",
             "incorporate"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Elaborate means explain in more detail."
     },
     {
@@ -81,24 +81,24 @@ export const C1U14_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "roughly half of the second group answered.",
             "roughly of half the second group answered.",
             "roughly half of second group answered the.",
             "half roughly of the second group answered."
-        ],
-        "answer": 0,
+        ,
+            "roughly half of the second group answered."],
+        "answer": 3,
         "why": "Roughly stands before the quantity and takes no of of its own."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "some thirty delegates stayed for the second day.",
             "some of thirty delegates stayed for the second day.",
+            "some thirty delegates stayed for the second day.",
             "some thirty of delegates stayed for the second day.",
             "thirty some delegates stayed for the second day."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Some comes before the number and takes no of."
     },
     {
@@ -118,12 +118,12 @@ export const C1U14_EXAM = [
         "kind": "pattern",
         "q": "Rents stopped rising after the first year. Which sentence says this?",
         "options": [
-            "Rents levelled off after the first year.",
             "Rents levelled off it after the first year.",
             "Rents levelled off of after the first year.",
+            "Rents levelled off after the first year.",
             "Rents levelled off them after the first year."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "level off",
         "why": "Level off is intransitive here: the subject is the thing that stops moving."
     },
@@ -131,12 +131,12 @@ export const C1U14_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the editor say a ratio beside a total does?",
         "options": [
-            "It makes a small gap look big.",
             "It makes a big gap look small.",
+            "It makes a small gap look big.",
             "It hides the sample size.",
             "It doubles the total."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"A ratio beside a total makes a small difference look large.\""
     },
@@ -144,12 +144,12 @@ export const C1U14_EXAM = [
         "kind": "listen",
         "prompt": "In which month does the speaker say the table begins?",
         "options": [
-            "February.",
             "December.",
             "January.",
             "June."
-        ],
-        "answer": 0,
+        ,
+            "February."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"Payments accelerate in December, stop in January, and the table starts in February.\""
     },
@@ -157,12 +157,12 @@ export const C1U14_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what happens to the method?",
         "options": [
-            "It goes into one paragraph.",
             "It moves to a footnote.",
             "It goes into the appendix.",
+            "It goes into one paragraph.",
             "It is left out of the reply."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"Then re-add the column now, and elaborate on the method in one paragraph.\""
     }

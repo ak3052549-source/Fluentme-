@@ -50,12 +50,12 @@ export const B1U6_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "I was ___ when the alarm went off.",
                 "options": [
-                    "frightened",
                     "frightening",
                     "fright",
+                    "frightened",
                     "frighten"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "أنا من شعرت بالخوف، فنستخدم -ed."
             },
             {
@@ -81,12 +81,12 @@ export const B1U6_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "The result was ___ , and she did not speak.",
                 "options": [
-                    "disappointing",
                     "disappointed",
+                    "disappointing",
                     "disappoint",
                     "disappointment"
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "النتيجة هي ما سببت الخيبة، فنستخدم -ing."
             },
             {
@@ -137,24 +137,24 @@ export const B1U6_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "The timetable is ___ confusing.",
                 "options": [
-                    "so",
                     "such",
                     "such a",
                     "too much"
-                ],
-                "answer": 0,
+                ,
+                    "so"],
+                "answer": 3,
                 "why": "بعد الفراغ صفة وحدها، فنستخدم so."
             },
             {
                 "kind": "choice",
                 "q": "It was ___ confusing timetable.",
                 "options": [
-                    "such a",
                     "so",
                     "such",
+                    "such a",
                     "so a"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "بعد الفراغ اسم مفرد، فنستخدم such a."
             },
             {

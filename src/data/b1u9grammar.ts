@@ -58,24 +58,24 @@ export const B1U9_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "He ___ me that the shop had closed.",
                 "options": [
-                    "told",
                     "said",
                     "spoke",
+                    "told",
                     "talked"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "بعد told نذكر الشخص، وبعد said لا نذكره."
             },
             {
                 "kind": "choice",
                 "q": "They said they ___ come later, but they never came.",
                 "options": [
-                    "would",
                     "will",
+                    "would",
                     "are",
                     "have"
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "الكلام عن وعد في الماضي، فـ will تصير would."
             },
             {
@@ -149,24 +149,24 @@ export const B1U9_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "He asked me ___ I was ready.",
                 "options": [
-                    "if",
                     "that",
                     "what",
                     "do"
-                ],
-                "answer": 0,
+                ,
+                    "if"],
+                "answer": 3,
                 "why": "سؤال بلا أداة استفهام يأخذ if أو whether."
             },
             {
                 "kind": "choice",
                 "q": "She asked me where I ___ when I was a child.",
                 "options": [
-                    "lived",
                     "did live",
                     "do live",
+                    "lived",
                     "live"
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "لا did في السؤال المنقول، و when I was a child تثبت الماضي، فيرجع الزمن إلى lived."
             },
             {

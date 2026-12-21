@@ -18,12 +18,12 @@ export const C1U15_EXAM = [
         "prompt": "Ask each manager to ___ the hour in order, and the gap appears.",
         "q": "Ask each manager to ___ the hour in order, and the gap appears.",
         "options": [
-            "recount",
             "compound",
             "exclude",
+            "recount",
             "embrace"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Recount is to tell what happened in order."
     },
     {
@@ -31,12 +31,12 @@ export const C1U15_EXAM = [
         "prompt": "What separates them is a ___, not a date.",
         "q": "What separates them is a ___, not a date.",
         "options": [
-            "mindset",
             "momentum",
+            "mindset",
             "privilege",
             "formation"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A mindset is a way of thinking, which is what divides the two teams."
     },
     {
@@ -44,12 +44,12 @@ export const C1U15_EXAM = [
         "prompt": "The one step was ___ by both sides before the hour ended.",
         "q": "The one step was ___ by both sides before the hour ended.",
         "options": [
-            "embraced",
             "excluded",
             "provoked",
             "recounted"
-        ],
-        "answer": 0,
+        ,
+            "embraced"],
+        "answer": 3,
         "why": "Embrace is to accept something willingly."
     },
     {
@@ -57,12 +57,12 @@ export const C1U15_EXAM = [
         "prompt": "It takes a ___ move to propose the smallest step and stop there.",
         "q": "It takes a ___ move to propose the smallest step and stop there.",
         "options": [
-            "bold",
             "casual",
             "diverse",
+            "bold",
             "profound"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Bold is brave and confident, which is what the small proposal needs."
     },
     {
@@ -81,24 +81,24 @@ export const C1U15_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "one side appears to be waiting for an answer nobody will give.",
             "one side appears waiting for an answer nobody will give.",
             "one side appears to waiting for an answer nobody will give.",
             "one side appears be waiting for an answer nobody will give."
-        ],
-        "answer": 0,
+        ,
+            "one side appears to be waiting for an answer nobody will give."],
+        "answer": 3,
         "why": "An event still going on takes appear + to be + -ing."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "both managers appear to have read the same sentence differently.",
             "both managers appear to read the same sentence differently last month.",
+            "both managers appear to have read the same sentence differently.",
             "both managers appear have read the same sentence differently.",
             "both managers appear to reading the same sentence differently."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The perfect infinitive carries the past event without asserting it."
     },
     {
@@ -118,12 +118,12 @@ export const C1U15_EXAM = [
         "kind": "pattern",
         "q": "One call removed the confusion about the date. Which sentence says this?",
         "options": [
-            "One call cleared up the confusion about the date.",
             "One call cleared the confusion up it about the date.",
             "One call cleared up of the confusion about the date.",
+            "One call cleared up the confusion about the date.",
             "One call was cleared up the confusion about the date."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "clear up",
         "why": "Clear up is separable: the object follows the particle, or a pronoun sits between them."
     },
@@ -131,12 +131,12 @@ export const C1U15_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the speaker say he wants before the meeting?",
         "options": [
-            "The file.",
             "The room.",
+            "The file.",
             "The minutes.",
             "The date."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"I want the file before the meeting, not after it.\""
     },
@@ -144,12 +144,12 @@ export const C1U15_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the speaker say set the whole dispute off?",
         "options": [
-            "A casual remark.",
             "A missed deadline.",
             "A written plan.",
             "A second meeting."
-        ],
-        "answer": 0,
+        ,
+            "A casual remark."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"Here is the line: the minutes record no agreed date, only a casual word in the corridor.\""
     },
@@ -157,12 +157,12 @@ export const C1U15_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the speaker say goes in the minutes?",
         "options": [
-            "The date.",
             "The meaning.",
             "The apology.",
+            "The date.",
             "The proposal."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"The date goes in the minutes and the meaning stays in the room.\""
     }

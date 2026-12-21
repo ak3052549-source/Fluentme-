@@ -38,8 +38,8 @@ export const A2U7_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "They ___ waiting outside the door.",
-                "options": ["were", "was", "are", "did"],
-                "answer": 0,
+                "options": [ "was", "are","were", "did"],
+                "answer": 2,
                 "why": "مع they نستخدم were."
             },
             {
@@ -57,8 +57,8 @@ export const A2U7_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "___ you sleeping at midnight?",
-                "options": ["Were", "Was", "Did", "Are"],
-                "answer": 0,
+                "options": [ "Was","Were", "Did", "Are"],
+                "answer": 1,
                 "why": "السؤال يبدأ بـ Were مع you."
             },
             {
@@ -98,15 +98,15 @@ export const A2U7_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "While I ___ dinner, the phone rang.",
-                "options": ["was cooking", "cooked", "cook", "am cooking"],
-                "answer": 0,
+                "options": [ "cooked", "cook", "am cooking","was cooking"],
+                "answer": 3,
                 "why": "بعد while يأتي الحدث الطويل في الماضي المستمر."
             },
             {
                 "kind": "choice",
                 "q": "When she arrived, we ___ dinner.",
-                "options": ["were eating", "ate", "eat", "are eating"],
-                "answer": 0,
+                "options": [ "ate", "eat","were eating", "are eating"],
+                "answer": 2,
                 "why": "الحدث الجاري وقت وصولها: were eating."
             },
             {

@@ -18,12 +18,12 @@ export const C1U26_EXAM = [
         "prompt": "A ___ outcome: rent charged for four days nobody was there.",
         "q": "A ___ outcome: rent charged for four days nobody was there.",
         "options": [
-            "bizarre",
             "fortunate",
             "coastal",
+            "bizarre",
             "adjacent"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Bizarre means very strange."
     },
     {
@@ -31,12 +31,12 @@ export const C1U26_EXAM = [
         "prompt": "The ___ pays rent for the flat above the shop.",
         "q": "The ___ pays rent for the flat above the shop.",
         "options": [
-            "tenant",
             "attorney",
+            "tenant",
             "accountant",
             "clerk"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A tenant pays to use the property."
     },
     {
@@ -44,12 +44,12 @@ export const C1U26_EXAM = [
         "prompt": "The first ___ of the delay was the schedule, and it never recovered.",
         "q": "The first ___ of the delay was the schedule, and it never recovered.",
         "options": [
-            "casualty",
             "conversion",
             "insert",
             "arrow"
-        ],
-        "answer": 0,
+        ,
+            "casualty"],
+        "answer": 3,
         "why": "A casualty is something lost or hurt."
     },
     {
@@ -57,12 +57,12 @@ export const C1U26_EXAM = [
         "prompt": "An ___ of four small firms paid for the lawyer.",
         "q": "An ___ of four small firms paid for the lawyer.",
         "options": [
-            "alliance",
             "economics",
             "custody",
+            "alliance",
             "treaty"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An alliance is an agreement to work together."
     },
     {
@@ -81,24 +81,24 @@ export const C1U26_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the copies are not to be sent to the other office.",
             "the copies are not to send to the other office.",
             "the copies are not to be send to the other office.",
             "the copies not are to be sent to the other office."
-        ],
-        "answer": 0,
+        ,
+            "the copies are not to be sent to the other office."],
+        "answer": 3,
         "why": "Not goes after be, and a past participle follows it."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the annex was to be attached to every copy.",
             "the annex was to attached to every copy.",
+            "the annex was to be attached to every copy.",
             "the annex was to be attach to every copy.",
             "the annex were to be attached to every copy."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A singular subject takes was, and the participle follows be."
     },
     {
@@ -118,12 +118,12 @@ export const C1U26_EXAM = [
         "kind": "pattern",
         "q": "The earlier version was abandoned, and they started over. Which sentence says this?",
         "options": [
-            "They wrote the first draft off and began again.",
             "They wrote off to the first draft and began again.",
             "They were written off the earlier version.",
+            "They wrote the first draft off and began again.",
             "They were written off the first draft and began again."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "write off",
         "why": "Write off takes a direct object and needs no preposition."
     },
@@ -131,12 +131,12 @@ export const C1U26_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what decides the reading of the two dates?",
         "options": [
-            "One dot.",
             "One signature.",
+            "One dot.",
             "One arrow.",
             "One clerk."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"One dot decides it: 1.5 becomes 15, and the price changes with it.\""
     },
@@ -144,12 +144,12 @@ export const C1U26_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what did a single comma do?",
         "options": [
-            "It corrupted the whole paragraph.",
             "It added a second annex.",
             "It changed the delivery date.",
             "It removed a signature."
-        ],
-        "answer": 0,
+        ,
+            "It corrupted the whole paragraph."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"Yes, and one comma corrupted the whole paragraph that the arrow points to.\""
     },
@@ -157,12 +157,12 @@ export const C1U26_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what was the second casualty?",
         "options": [
-            "Trust.",
             "The schedule.",
             "The deposit.",
+            "Trust.",
             "The annex."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"The first casualty was the schedule, and the second was trust.\""
     }

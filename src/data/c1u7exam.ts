@@ -19,12 +19,12 @@ export const C1U7_EXAM = [
         "prompt": "The tribunal heard both sides for a week and gave its ___ in March.",
         "q": "The tribunal heard both sides for a week and gave its ___ in March.",
         "options": [
-            "verdict",
             "turnout",
             "outrage",
+            "verdict",
             "solidarity"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A verdict is a decision given by a court or a tribunal."
     },
     {
@@ -32,12 +32,12 @@ export const C1U7_EXAM = [
         "prompt": "The savings were real, and so was the ___ in the north.",
         "q": "The savings were real, and so was the ___ in the north.",
         "options": [
-            "outrage",
             "turnout",
+            "outrage",
             "verdict",
             "necessity"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Outrage is very strong anger."
     },
     {
@@ -45,12 +45,12 @@ export const C1U7_EXAM = [
         "prompt": "Only nine people came to the meetings, and that ___ is the argument.",
         "q": "Only nine people came to the meetings, and that ___ is the argument.",
         "options": [
-            "turnout",
             "solidarity",
             "verdict",
             "outrage"
-        ],
-        "answer": 0,
+        ,
+            "turnout"],
+        "answer": 3,
         "why": "Turnout is the number of people who come."
     },
     {
@@ -58,12 +58,12 @@ export const C1U7_EXAM = [
         "prompt": "Nobody objected, ___ from the timing, which nobody liked.",
         "q": "Nobody objected, ___ from the timing, which nobody liked.",
         "options": [
-            "aside",
             "decisive",
             "beneficial",
+            "aside",
             "collective"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Aside from means except for."
     },
     {
@@ -84,12 +84,12 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "However much the pressure grows, the date stands.",
             "However much the pressure grow, the date stands.",
             "However much does the pressure grow, the date stands.",
             "However the pressure grows much, the date stands."
-        ],
-        "answer": 0,
+        ,
+            "However much the pressure grows, the date stands."],
+        "answer": 3,
         "why": "however much comes before the subject and the verb keeps its normal form."
     },
     {
@@ -97,12 +97,12 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "Albeit reluctantly, the chair signed the report.",
             "Albeit it was reluctantly, the chair signed the report.",
+            "Albeit reluctantly, the chair signed the report.",
             "Albeit reluctantly was, the chair signed the report.",
             "Albeit reluctant was, the chair signed the report."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "albeit takes an adverb phrase, not a clause."
     },
     {
@@ -124,12 +124,12 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "The report accepted that the delay had cost money and did not avoid saying it. Which sentence says this?",
         "options": [
-            "The report faced up to the cost of the delay.",
             "The report faced the cost of the delay up.",
             "The report faced out the cost of the delay.",
+            "The report faced up to the cost of the delay.",
             "The report faced on the cost of the delay."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Face up to means accept and deal with something difficult: faced up to the cost.",
         "target": "face up to"
     },
@@ -138,12 +138,12 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the decision cost her?",
         "options": [
-            "The team's trust, for a while.",
             "The second shift at the northern branch.",
+            "The team's trust, for a while.",
             "Her own post, which she offered in June.",
             "The review date she promised the room."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"It costs the northern branch its second shift, and it costs me your trust for a while.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "In Listening 2, which quarter does the gain arrive in?",
         "options": [
-            "Probably the third.",
             "This one.",
             "The first.",
             "Never."
-        ],
-        "answer": 0,
+        ,
+            "Probably the third."],
+        "answer": 3,
         "why": "\"Not this one. Probably the third.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "In Listening 3, when will the review go to the board?",
         "options": [
-            "On Thursday.",
             "In June.",
             "In March.",
+            "On Thursday.",
             "After the referendum."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"I will push it through the board on Thursday.\"",
         "listenIndex": 3
     }

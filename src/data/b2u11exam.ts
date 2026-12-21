@@ -19,12 +19,12 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "The builder sent a ___ for the whole job, materials included.",
         "options": [
-            "quotation",
             "payment",
             "expense",
+            "quotation",
             "term"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A quotation is a written price for a stated job."
     },
     {
@@ -32,12 +32,12 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "A monthly charge for paying late is a ___, and the contract names the amount.",
         "options": [
-            "penalty",
             "incentive",
+            "penalty",
             "concession",
             "interest"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A penalty is a charge for breaking a term."
     },
     {
@@ -45,12 +45,12 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "The only ___ we won was a later start on Mondays.",
         "options": [
-            "concession",
             "agreement",
             "limitation",
             "withdrawal"
-        ],
-        "answer": 0,
+        ,
+            "concession"],
+        "answer": 3,
         "why": "A concession is something given up to reach agreement."
     },
     {
@@ -58,12 +58,12 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "Two suppliers are ___ in the smaller order.",
         "options": [
-            "interested",
             "mutual",
             "formal",
+            "interested",
             "worthwhile"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Interested means wanting to buy or take part."
     },
     {
@@ -84,12 +84,12 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "Which sentence states a condition you accept?",
         "options": [
-            "We accept the price, provided that delivery stays in June.",
             "We accept the price, provided delivery staying in June.",
             "We accept the price, provided that delivery stay in June.",
             "We accept the price, provided to delivery in June."
-        ],
-        "answer": 0,
+        ,
+            "We accept the price, provided that delivery stays in June."],
+        "answer": 3,
         "why": "Provided that is followed by a subject and a full verb."
     },
     {
@@ -98,11 +98,11 @@ export const B2U11_EXAM = [
         "prompt": "“Provided that the deposit is paid, the work starts on Monday.” What does this mean?",
         "options": [
             "The work starts on Monday whatever happens to the deposit.",
-            "The deposit is paid on Monday, and the work starts the same day.",
             "The work starts on Monday only if the deposit is paid.",
+            "The deposit is paid on Monday, and the work starts the same day.",
             "The deposit is paid after the work has started."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Provided that names the condition the other clause depends on."
     },
     {
@@ -124,12 +124,12 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "They stopped insisting on the delivery charge. Which sentence says this?",
         "options": [
-            "They backed down on the delivery charge.",
             "They always back down the delivery charge.",
             "They always back the delivery charge down on.",
+            "They backed down on the delivery charge.",
             "They always back down to the delivery charge."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Back down takes on before the demand you stop insisting on.",
         "target": "back down"
     },
@@ -138,12 +138,12 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what is the incentive the man describes?",
         "options": [
-            "Two per cent off if they pay within ten days.",
             "A lower price on the second pallet of the order.",
+            "Two per cent off if they pay within ten days.",
             "Free delivery in May if the order is large enough.",
             "A longer warranty on the whole order of parts."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The incentive is on payment: two per cent if you pay within ten days.\"",
         "listenIndex": 1
     },
@@ -153,11 +153,11 @@ export const B2U11_EXAM = [
         "prompt": "In Listening 2, what does the woman offer instead of moving the payment date?",
         "options": [
             "A larger deposit.",
-            "A lower deposit.",
             "A higher penalty.",
             "A shorter warranty."
-        ],
-        "answer": 1,
+        ,
+            "A lower deposit."],
+        "answer": 3,
         "why": "\"Then do not move the date. Move the deposit instead.\" then \"Lower the deposit from twenty to ten per cent?\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the manager say about the appendix?",
         "options": [
-            "An appendix is not a term and must go in the body.",
             "The appendix is the best part of the offer as it stands.",
             "The appendix should be removed and signed again.",
+            "An appendix is not a term and must go in the body.",
             "The appendix replaces the warranty for one year."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"An appendix is not a term. Put it in the body or it will be forgotten.\"",
         "listenIndex": 3
     }

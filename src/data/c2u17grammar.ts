@@ -59,24 +59,24 @@ export const C2U17_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "only then did the company answer the letter.",
                     "only then the company answered the letter.",
                     "only then the company did answer the letter.",
+                    "only then did the company answer the letter.",
                     "only then answered the letter the company."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Only then at the front takes the inverted verb and subject."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence uses merely correctly?",
                 "options": [
-                    "the letter merely repeats what the report says.",
                     "merely two families were paid.",
+                    "the letter merely repeats what the report says.",
                     "the letter repeats merely what the report says it.",
                     "merely the letter repeats what the report says."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Merely scales down the verb here; for a count the word is only."
             }
         ],

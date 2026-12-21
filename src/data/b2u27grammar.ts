@@ -53,12 +53,12 @@ export const B2U27_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence cannot be reduced to an -ing clause?",
                 "options": [
-                    "The hall which has been sold is still open.",
                     "The actor who is waiting in the wings is nervous.",
                     "The pages which are lying on the desk are mine.",
+                    "The hall which has been sold is still open.",
                     "The man who is walking to the mark is the director."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A passive relative (which was built) cannot take -ing; it would need being built, which is a different structure."
             }
         ],

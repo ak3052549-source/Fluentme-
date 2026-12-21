@@ -20,11 +20,11 @@ export const B2U28_EXAM = [
         "prompt": "The ___ is chipped at one corner, but the picture is perfect.",
         "options": [
             "exhibition",
-            "frame",
             "portrait",
+            "frame",
             "polish"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "The frame is what holds a picture and keeps it flat."
     },
     {
@@ -45,12 +45,12 @@ export const B2U28_EXAM = [
         "en": true,
         "prompt": "A stone ___ stands where the school used to be.",
         "options": [
-            "memorial",
             "wing",
             "frame",
             "myth"
-        ],
-        "answer": 0,
+        ,
+            "memorial"],
+        "answer": 3,
         "why": "The memorial is the place built so a name is not lost."
     },
     {
@@ -58,12 +58,12 @@ export const B2U28_EXAM = [
         "en": true,
         "prompt": "The railway ended an ___ and began another.",
         "options": [
-            "era",
             "inscription",
             "site",
+            "era",
             "antique"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An era is a stretch of time with one character."
     },
     {
@@ -85,11 +85,11 @@ export const B2U28_EXAM = [
         "prompt": "Which sentence uses the past simple after as if because the claim is not true now?",
         "options": [
             "He talks as if he owns the bridge.",
-            "He talks as if he owned the bridge.",
             "He talks as if he is owning the bridge.",
             "He talks as if he will own the bridge."
-        ],
-        "answer": 1,
+        ,
+            "He talks as if he owned the bridge."],
+        "answer": 3,
         "why": "as if + past simple marks an appearance that is not true now."
     },
     {
@@ -124,12 +124,12 @@ export const B2U28_EXAM = [
         "en": true,
         "prompt": "The museum will return the two panels it borrowed in 1970. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The museum will bring them back.",
             "The museum will bring back them.",
             "The museum will bring back to them.",
+            "The museum will bring them back.",
             "The museum will bring them back to."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Bring back is separable: a pronoun goes between bring and back.",
         "target": "bring back"
     },
@@ -138,12 +138,12 @@ export const B2U28_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why does the label call the piece “the bridge”?",
         "options": [
-            "Because the last curator wrote it and nobody defended a rewrite.",
             "Because the piece is the whole bridge in the display case.",
+            "Because the last curator wrote it and nobody defended a rewrite.",
             "Because the city ordered the label for the opening of the hall.",
             "Because the stone dates back to the bridge in the old plan."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The last curator wrote it and nobody has defended a rewrite.\"",
         "listenIndex": 1
     },
@@ -153,11 +153,11 @@ export const B2U28_EXAM = [
         "prompt": "In Listening 2, why does the woman refuse to polish the frame?",
         "options": [
             "The polish is too expensive for the museum's budget this year.",
-            "A broken frame is a document, and a rebuilt one is furniture.",
             "The board has forbidden any work until the audit is finished.",
             "The wood is too new to take the polish without damage."
-        ],
-        "answer": 1,
+        ,
+            "A broken frame is a document, and a rebuilt one is furniture."],
+        "answer": 3,
         "why": "\"A broken frame from 1780 is a document, and a rebuilt one is furniture.\"",
         "listenIndex": 2
     },
@@ -167,11 +167,11 @@ export const B2U28_EXAM = [
         "prompt": "In Listening 3, what does the woman want the museum to do?",
         "options": [
             "Open the archive on Wednesdays for the school.",
-            "Bring back the panel with the two names.",
             "Give her the photograph of the panel.",
+            "Bring back the panel with the two names.",
             "Rewrite the guide for the new wing."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "\"I want the two names back on the wall\" and she asks them to bring back the panel.",
         "listenIndex": 3
     }

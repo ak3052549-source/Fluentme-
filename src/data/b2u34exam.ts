@@ -58,12 +58,12 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "She ___ to taking the wrong bag before anyone asked.",
         "options": [
-            "confessed",
             "deceived",
             "suspected",
+            "confessed",
             "lingered"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To confess is to say it at last, against yourself, and she did it before anyone asked."
     },
     {
@@ -71,12 +71,12 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "Her passport ___ from the desk sometime after lunch, and nobody saw it go.",
         "options": [
+            "vanished",
             "lingered",
             "fled",
-            "vanished",
             "chased"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "To vanish is to go without a trace, and nobody seeing it go is that."
     },
     {
@@ -84,12 +84,12 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "Which sentence uses worth correctly?",
         "options": [
-            "It is worth asking the guard before the queue.",
             "It is worth to ask the guard before the queue.",
             "It is worth ask the guard before the queue.",
             "It is worth for asking the guard before the queue."
-        ],
-        "answer": 0,
+        ,
+            "It is worth asking the guard before the queue."],
+        "answer": 3,
         "why": "worth + -ing, with no to before the verb."
     },
     {
@@ -98,11 +98,11 @@ export const B2U34_EXAM = [
         "prompt": "“The scarf is worth nothing and the trip is worth it.” What does this sentence do?",
         "options": [
             "It gives the value of two things, and both of them are low.",
-            "It gives the value of two actions, and neither of them cost.",
             "It gives the value of a thing and then the value of an action.",
+            "It gives the value of two actions, and neither of them cost.",
             "It says the trip cost nothing and the scarf was worth it."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "worth + noun gives a thing's value, and worth it judges an action or an experience."
     },
     {
@@ -124,12 +124,12 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "The deposit was returned to you in May. Which sentence says this?",
         "options": [
-            "I got my deposit back in May.",
             "I got back it in April.",
             "I got back to it in April.",
+            "I got my deposit back in May.",
             "I got it in April back."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Get back is separable: a pronoun goes between get and back.",
         "target": "get back"
     },
@@ -138,12 +138,12 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the man call the form?",
         "options": [
-            "The burden, not the loss.",
             "The exception, not the rule.",
+            "The burden, not the loss.",
             "A waste of four pages.",
             "The only thing that decides anything."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The form is the burden, not the loss.\"",
         "listenIndex": 1
     },
@@ -153,11 +153,11 @@ export const B2U34_EXAM = [
         "prompt": "In Listening 2, how long does the kennel keep a dog?",
         "options": [
             "Four days.",
-            "Seven days.",
             "Ninety days.",
             "Until the owner calls."
-        ],
-        "answer": 1,
+        ,
+            "Seven days."],
+        "answer": 3,
         "why": "\"Seven days, and the seven days start at midnight on the day he arrives.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the man say the hole in the scarf is?",
         "options": [
-            "The detail that helps.",
             "The reason it cannot be claimed.",
             "A mistake in the description.",
+            "The detail that helps.",
             "The thing that makes it worthless."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"The hole is the detail that helps. Nobody describes the hole.\"",
         "listenIndex": 3
     }

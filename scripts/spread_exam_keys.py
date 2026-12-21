@@ -51,7 +51,11 @@ def spread(items):
         rest = opts[:cur] + opts[cur + 1:]
         target = PATTERN[i % len(PATTERN)] % len(opts)
         new = rest[:target] + [correct] + rest[target:]
-        assert sorted(new) == sorted(opts), 'option set changed'
+        # The verification main asked for, item by item: the set of option strings is
+        # identical before and after, and the string the key pointed at is still the key.
+        # Not "the index changed" - the answer's content is unchanged.
+        assert sorted(new) == sorted(opts), 'option set changed at item %d' % i
+        assert new[target] == opts[cur], 'the key no longer points at the same string at item %d' % i
         d = dict(it)
         d['options'] = new
         d['answer'] = target

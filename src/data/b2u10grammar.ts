@@ -52,12 +52,12 @@ export const B2U10_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "what we need is a second key for the back door.",
           "what we need are a second key for the back door.",
           "what we need it is a second key for the back door.",
+          "what we need is a second key for the back door.",
           "what do we need is a second key for the back door."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The what-clause takes a singular verb here, and the focus follows is."
       }
     ],

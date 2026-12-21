@@ -52,12 +52,12 @@ export const B2U21_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses emphatic do correctly?",
         "options": [
-          "they do check the meters every quarter.",
           "they do checking the meters every quarter.",
           "they do checked the meters every quarter.",
+          "they do check the meters every quarter.",
           "they do to check the meters every quarter."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Do in an affirmative clause adds emphasis and takes the bare infinitive."
       }
     ],

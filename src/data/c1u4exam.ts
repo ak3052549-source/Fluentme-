@@ -19,12 +19,12 @@ export const C1U4_EXAM = [
         "prompt": "A promise made on camera and never written down is only a ___.",
         "q": "A promise made on camera and never written down is only a ___.",
         "options": [
-            "pledge",
             "fraud",
             "scandal",
+            "pledge",
             "disclosure"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A pledge is a serious promise."
     },
     {
@@ -32,12 +32,12 @@ export const C1U4_EXAM = [
         "prompt": "Three payments late in a row is what turned a delay into a ___.",
         "q": "Three payments late in a row is what turned a delay into a ___.",
         "options": [
-            "scandal",
             "disclosure",
+            "scandal",
             "satisfaction",
             "publicity"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A scandal is a shocking event that becomes public."
     },
     {
@@ -45,12 +45,12 @@ export const C1U4_EXAM = [
         "prompt": "They learned of it by choice, not under pressure: the ___ came from them.",
         "q": "They learned of it by choice, not under pressure: the ___ came from them.",
         "options": [
-            "disclosure",
             "dismissal",
             "fraud",
             "suffering"
-        ],
-        "answer": 0,
+        ,
+            "disclosure"],
+        "answer": 3,
         "why": "A disclosure is the act of making something known."
     },
     {
@@ -58,12 +58,12 @@ export const C1U4_EXAM = [
         "prompt": "What the families went through never appears in the report. There is cost and no ___.",
         "q": "What the families went through never appears in the report. There is cost and no ___.",
         "options": [
-            "suffering",
             "publicity",
             "satisfaction",
+            "suffering",
             "dismissal"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Suffering is pain or hardship someone goes through."
     },
     {
@@ -84,12 +84,12 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it is the dates that the panel will remember.",
             "it is the dates the panel will remember.",
             "it is the dates that the panel will remembers.",
             "it are the dates that the panel will remember."
-        ],
-        "answer": 0,
+        ,
+            "it is the dates that the panel will remember."],
+        "answer": 3,
         "why": "The cleft needs that, and it takes is."
     },
     {
@@ -97,12 +97,12 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it was in June that the second team was paid.",
             "it was in June the second team was paid.",
+            "it was in June that the second team was paid.",
             "it was in June that the second team were paid.",
             "it was June that the second team was paid in."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The time phrase follows was directly, and that introduces the clause."
     },
     {
@@ -124,12 +124,12 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "The supplier admitted that the batch had been late. Which sentence says this?",
         "options": [
-            "The supplier owned up to the late batch.",
             "The supplier owned up the late batch.",
             "The supplier owned up to it the late batch.",
+            "The supplier owned up to the late batch.",
             "The supplier was owned up to the late batch."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Own up takes to before what was admitted, and it is not used in the passive.",
         "target": "own up"
     },
@@ -138,12 +138,12 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does accountability mean here?",
         "options": [
-            "The name, not the department.",
             "The department, not the name.",
+            "The name, not the department.",
             "A statement to the newspaper.",
             "A review with no date."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"And accountability means the name is on the page, not the department.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what did the audit find?",
         "options": [
-            "Corruption in two contracts.",
             "Fraud in forty invoices.",
             "A delay of eleven days.",
             "A missing second survey."
-        ],
-        "answer": 0,
+        ,
+            "Corruption in two contracts."],
+        "answer": 3,
         "why": "\"Two contracts in the audit carried corruption, and the rest of it is clean.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what will happen before the finding is published?",
         "options": [
-            "He will be dismissed.",
             "The panel will meet.",
             "The letter will go out.",
+            "He will be dismissed.",
             "The team will be paid."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"And his dismissal will come before the finding is published.\"",
         "listenIndex": 3
     }

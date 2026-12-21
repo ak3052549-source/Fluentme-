@@ -32,12 +32,12 @@ export const C1U9_EXAM = [
         "prompt": "The ___ saving is larger than the first forecast, so we can continue.",
         "q": "The ___ saving is larger than the first forecast, so we can continue.",
         "options": [
-            "probable",
             "equivalent",
+            "probable",
             "conventional",
             "promising"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Probable means likely."
     },
     {
@@ -45,12 +45,12 @@ export const C1U9_EXAM = [
         "prompt": "Between the two sites there is no ___: one gets the money and one gets the work.",
         "q": "Between the two sites there is no ___: one gets the money and one gets the work.",
         "options": [
-            "equity",
             "excess",
             "guidance",
             "default"
-        ],
-        "answer": 0,
+        ,
+            "equity"],
+        "answer": 3,
         "why": "Equity is fairness between people or groups."
     },
     {
@@ -58,12 +58,12 @@ export const C1U9_EXAM = [
         "prompt": "We should ___ the second site and give it the trial.",
         "q": "We should ___ the second site and give it the trial.",
         "options": [
-            "single out",
             "narrow down",
             "settle on",
+            "single out",
             "integrate"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To single out is to choose one from a group."
     },
     {
@@ -84,12 +84,12 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "I suggest that the second site be closed.",
             "I suggest that the second site is closed.",
             "I suggest that the second site to be closed.",
             "I suggest that the second site been closed."
-        ],
-        "answer": 0,
+        ,
+            "I suggest that the second site be closed."],
+        "answer": 3,
         "why": "The subjunctive of be is be."
     },
     {
@@ -97,12 +97,12 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "They insisted that the report remain unpublished.",
             "They insisted that the report remains unpublished.",
+            "They insisted that the report remain unpublished.",
             "They insisted the report to remain unpublished.",
             "They insisted that the report remaining unpublished."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "After insist that, the verb is the base form: remain."
     },
     {
@@ -125,12 +125,12 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "They reduced four choices to two before the meeting. Which sentence says this?",
         "options": [
-            "They narrowed the choices down to two.",
             "They narrowed down the choices to two it.",
             "They narrowed on the choices to two.",
+            "They narrowed the choices down to two.",
             "They were narrowed down the choices to two."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Narrow down takes its object between the verb and down, or after it: narrowed the choices down.",
         "asked": true,
         "target": "narrow down"
@@ -140,12 +140,12 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the analyst say compels them to decide before September?",
         "options": [
-            "The money.",
             "The board.",
+            "The money.",
             "The guidance.",
             "The trial."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"No, but the money compels us to decide before September.\"",
         "listenIndex": 1
     },
@@ -154,12 +154,12 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the recommendation still need?",
         "options": [
-            "A precise condition.",
             "A larger budget.",
             "A second site.",
             "A new system."
-        ],
-        "answer": 0,
+        ,
+            "A precise condition."],
+        "answer": 3,
         "why": "\"The recommendation still needs a precise condition.\"",
         "listenIndex": 2
     },
@@ -168,12 +168,12 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what would make the recommendation wrong?",
         "options": [
-            "The second payment arriving in July.",
             "The review date moving.",
             "The board refusing the condition.",
+            "The second payment arriving in July.",
             "The trial costing more."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"If the second payment arrives in July, the pilot starts too late.\"",
         "listenIndex": 3
     }

@@ -19,12 +19,12 @@ export const B2U9_EXAM = [
         "en": true,
         "prompt": "Only the manager has the ___ to change a rota.",
         "options": [
-            "authority",
             "record",
             "transition",
+            "authority",
             "coaching"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Authority is the right to decide."
     },
     {
@@ -32,12 +32,12 @@ export const B2U9_EXAM = [
         "en": true,
         "prompt": "There is no ___ of what was agreed on the phone.",
         "options": [
-            "record",
             "overlap",
+            "record",
             "delegate",
             "deadline"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A record is information kept so it can be checked later."
     },
     {
@@ -45,12 +45,12 @@ export const B2U9_EXAM = [
         "en": true,
         "prompt": "The ___ shadows another nurse for the first month.",
         "options": [
-            "trainee",
             "trainer",
             "deputy",
             "relief"
-        ],
-        "answer": 0,
+        ,
+            "trainee"],
+        "answer": 3,
         "why": "A trainee is being taught the job."
     },
     {
@@ -58,12 +58,12 @@ export const B2U9_EXAM = [
         "en": true,
         "prompt": "He handed in his ___ after eleven years in the same post.",
         "options": [
-            "resignation",
             "retirement",
             "transition",
+            "resignation",
             "absence"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Resignation is formally leaving a job."
     },
     {
@@ -84,12 +84,12 @@ export const B2U9_EXAM = [
         "en": true,
         "prompt": "Which sentence gives a formal instruction?",
         "options": [
-            "You are to hand over the keys before you leave.",
             "You are handing over the keys before you leave.",
             "You are to handing over the keys before you leave.",
             "You hand over to the keys before you leave."
-        ],
-        "answer": 0,
+        ,
+            "You are to hand over the keys before you leave."],
+        "answer": 3,
         "why": "Be to + the bare infinitive is the formal instruction form."
     },
     {
@@ -98,11 +98,11 @@ export const B2U9_EXAM = [
         "prompt": "“Staff are not to change the rota without approval.” What does this mean?",
         "options": [
             "Staff have already changed the rota, and nobody has approved it.",
-            "Staff may change the rota freely, and approval comes afterwards.",
             "Staff must not change the rota without approval.",
+            "Staff may change the rota freely, and approval comes afterwards.",
             "Staff do not want to change the rota, and nobody has asked them."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "The negative be to states a rule, not a past event."
     },
     {
@@ -124,12 +124,12 @@ export const B2U9_EXAM = [
         "en": true,
         "prompt": "The keys and the log both go to the next person on the same day. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Hand them over on the same day.",
             "Hand over them on the same day.",
             "Hand over to them on the same day.",
+            "Hand them over on the same day.",
             "Hand them on over the same day."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Hand over is separable: a pronoun goes between hand and over.",
         "target": "hand over"
     },
@@ -152,12 +152,12 @@ export const B2U9_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the woman tell the man to be careful with one sentence?",
         "options": [
-            "It sounds like a threat in that room.",
             "It is too long for the briefing.",
             "It repeats the first agenda item.",
             "It is written in the wrong language."
-        ],
-        "answer": 0,
+        ,
+            "It sounds like a threat in that room."],
+        "answer": 3,
         "why": "\"Be careful with that sentence. It sounds like a threat in this room.\"",
         "listenIndex": 2
     },
@@ -167,11 +167,11 @@ export const B2U9_EXAM = [
         "prompt": "In Listening 3, what was the reason the post failed before?",
         "options": [
             "The pay was too low for the work.",
-            "It carried responsibility without authority.",
             "The department had no budget for cover.",
+            "It carried responsibility without authority.",
             "The managers reached retirement together."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "\"The post had the responsibility without the authority.\"",
         "listenIndex": 3
     }

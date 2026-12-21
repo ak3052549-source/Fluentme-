@@ -6,12 +6,12 @@ export const B2U14_EXAM = [
         "en": true,
         "prompt": "A small ___ in price brought twice as many customers.",
         "options": [
-            "peak",
             "decrease",
+            "peak",
             "sticker",
             "season"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Decrease is a fall in an amount; the price fell and the quantity sold rose."
     },
     {
@@ -19,12 +19,12 @@ export const B2U14_EXAM = [
         "en": true,
         "prompt": "Tomato prices ___ in December and nobody buys salad.",
         "options": [
-            "soar",
             "recover",
             "deal",
+            "soar",
             "purchase"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Soar means rise very fast to a high level."
     },
     {
@@ -33,11 +33,11 @@ export const B2U14_EXAM = [
         "prompt": "To stay ___, we match any price on the street.",
         "options": [
             "rotten",
-            "canned",
             "competitive",
+            "canned",
             "ripe"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Competitive means as good as or better than the others on price."
     },
     {
@@ -47,10 +47,10 @@ export const B2U14_EXAM = [
         "options": [
             "crop",
             "pallet",
-            "sticker",
             "jar"
-        ],
-        "answer": 2,
+        ,
+            "sticker"],
+        "answer": 3,
         "why": "A sticker is the small label that carries the price."
     },
     {
@@ -58,12 +58,12 @@ export const B2U14_EXAM = [
         "en": true,
         "prompt": "Our ___ holds the stock, so we order from them, not from the factory.",
         "options": [
-            "distributor",
             "bakery",
             "butcher",
+            "distributor",
             "producer"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The distributor moves goods from maker to shops."
     },
     {
@@ -84,12 +84,12 @@ export const B2U14_EXAM = [
         "en": true,
         "prompt": "Which sentence uses as much as to mark a surprisingly high amount?",
         "options": [
-            "The price went up as much as forty pounds in one week.",
             "The price went up as many as forty pounds in one week.",
             "The price went up as much forty pounds in one week.",
             "The price went up so much as forty pounds in one week."
-        ],
-        "answer": 0,
+        ,
+            "The price went up as much as forty pounds in one week."],
+        "answer": 3,
         "why": "Money is uncountable, so the form is as much as."
     },
     {
@@ -124,12 +124,12 @@ export const B2U14_EXAM = [
         "en": true,
         "prompt": "There were no large bags left by ten. Which sentence says this?",
         "options": [
-            "We sold out of the large bags by ten.",
             "We sold out from the small jars by noon.",
             "We sold out to the small jars by noon.",
+            "We sold out of the large bags by ten.",
             "We sold the small jars out of by noon."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Sell out takes of before the thing that has all gone.",
         "target": "sell out"
     },
@@ -138,12 +138,12 @@ export const B2U14_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the man offer to keep the old price?",
         "options": [
-            "Two pallets, and only two.",
             "Two pallets, but at a higher price.",
+            "Two pallets, and only two.",
             "Three pallets at today's price.",
             "A discount on the small jar."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"I can hold the old price on two pallets, and only on two.\"",
         "listenIndex": 1
     },
@@ -154,10 +154,10 @@ export const B2U14_EXAM = [
         "options": [
             "The quantity on the shelf.",
             "The distributor's delivery day.",
-            "The writing down, not the quantity.",
             "The price of the canned goods."
-        ],
-        "answer": 2,
+        ,
+            "The writing down, not the quantity."],
+        "answer": 3,
         "why": "\"Then the quantity is not the problem. The writing is.\"",
         "listenIndex": 2
     },
@@ -167,11 +167,11 @@ export const B2U14_EXAM = [
         "prompt": "In Listening 3, where does the woman want the discount instead?",
         "options": [
             "On the second jar.",
-            "On the pallet.",
             "On the frozen section.",
+            "On the pallet.",
             "On the transport."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "\"I want the discount on the pallet, not on the jar.\"",
         "listenIndex": 3
     }

@@ -52,12 +52,12 @@ export const B2U14_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the queue stretched as much as two hundred metres at the gate.",
           "the fee rose as many as fifteen pounds in a week.",
           "the fee rose as much than fifteen pounds in a week.",
+          "the queue stretched as much as two hundred metres at the gate.",
           "the fee rose as much as fifteen pound in a week."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "As much as is for amounts and uncountable quantities."
       }
     ],

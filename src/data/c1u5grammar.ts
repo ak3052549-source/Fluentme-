@@ -52,24 +52,24 @@ export const C1U5_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "should the review reopen, the date moves again.",
                     "should the review reopens, the date moves again.",
                     "if should the review reopen, the date moves again.",
+                    "should the review reopen, the date moves again.",
                     "should the review reopen, the date move again."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Should + subject + bare verb replaces if the review reopens, and the main clause stays as it is."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "had we not printed the figure, the correction would not exist.",
                     "had not we printed the figure, the correction would not exist.",
+                    "had we not printed the figure, the correction would not exist.",
                     "had we not print the figure, the correction would not exist.",
                     "had we not printed the figure, the correction would not existed."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Not follows the subject, the verb stays a participle, and the result takes the bare verb after would not."
             }
         ]

@@ -18,12 +18,12 @@ export const C2U24_EXAM = [
         "en": true,
         "prompt": "Every ___ in the paragraph hides who did the deciding.",
         "options": [
-            "nominalisation",
             "periphrasis",
             "tautology",
+            "nominalisation",
             "ellipsis"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A nominalisation turns the verb into a noun and turns the actor out with it."
     },
     {
@@ -31,12 +31,12 @@ export const C2U24_EXAM = [
         "en": true,
         "prompt": "___ is a decision about what the reader can do without.",
         "options": [
-            "Concision",
             "Ornament",
+            "Concision",
             "Redundancy",
             "Periphrasis"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Concision is the fewest words that still carry the meaning."
     },
     {
@@ -44,12 +44,12 @@ export const C2U24_EXAM = [
         "en": true,
         "prompt": "The ___ of the trade is not there to explain anything to a reader.",
         "options": [
-            "argot",
             "diction",
             "cadence",
             "cohesion"
-        ],
-        "answer": 0,
+        ,
+            "argot"],
+        "answer": 3,
         "why": "Argot is the words a group uses to keep others out."
     },
     {
@@ -57,12 +57,12 @@ export const C2U24_EXAM = [
         "en": true,
         "prompt": "The ___ the journal assumes has read the earlier paper.",
         "options": [
-            "readership",
             "vernacular",
             "propriety",
+            "readership",
             "decorum"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A readership is the readers a text assumes and writes for."
     },
     {
@@ -81,24 +81,24 @@ export const C2U24_EXAM = [
         "kind": "grammar",
         "prompt": "Which sentence puts the action in a noun and names the actor after by?",
         "options": [
-            "the cutting of the last page by the editor shortened the piece.",
             "the cutting of the last page of the editor shortened the piece.",
             "the cut of the last page by the editor shortened the piece.",
             "the cutting the last page by the editor shortened the piece."
-        ],
-        "answer": 0,
+        ,
+            "the cutting of the last page by the editor shortened the piece."],
+        "answer": 3,
         "why": "The action becomes a noun, and the actor follows by rather than of."
     },
     {
         "kind": "grammar",
         "prompt": "Which sentence leaves the actor out of the nominal half?",
         "options": [
-            "the removal of the third clause made the minute shorter.",
             "the removing of the third clause made the minute shorter.",
+            "the removal of the third clause made the minute shorter.",
             "the removal from the third clause made the minute shorter.",
             "the removal of the third clause by made the minute shorter."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The nominal half names the action and leaves nothing where the actor would stand."
     },
     {
@@ -118,12 +118,12 @@ export const C2U24_EXAM = [
         "kind": "pattern",
         "prompt": "Which sentence uses the + noun + of without a second of?",
         "options": [
-            "the rejection of the proposal came after the second reading.",
             "the rejection the proposal came after the second reading.",
             "the rejecting of the proposal came after the second reading.",
+            "the rejection of the proposal came after the second reading.",
             "the rejection of the proposal by came after the second reading."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "the + noun + of carries the action as a noun, and of is not dropped.",
         "target": "the rejection of the proposal"
     },
@@ -132,12 +132,12 @@ export const C2U24_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the editor say the last page has?",
         "options": [
-            "The best cadence and the least argument.",
             "The clearest claim and the longest sentence.",
+            "The best cadence and the least argument.",
             "The plainest diction and the most ornament.",
             "The shortest paragraph and the weakest cadence."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The last page has the best cadence in it, and the least argument.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U24_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the speaker say the nominalisation does?",
         "options": [
-            "It names the rejection and nobody rejected anything.",
             "It keeps the reader outside the argument from the first line.",
             "It makes the register sound like a decision of the department.",
             "It turns the colloquialism into jargon the reader can follow."
-        ],
-        "answer": 0,
+        ,
+            "It names the rejection and nobody rejected anything."],
+        "answer": 3,
         "why": "\"That is the nominalisation doing its work: the rejection, and nobody rejected anything.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U24_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the teacher say about the ellipsis?",
         "options": [
-            "It is doing too much work, and one word fixes it.",
             "It is allowed whenever the reader is patient.",
             "It is a hole rather than a reference.",
+            "It is doing too much work, and one word fixes it.",
             "It is the one fault a second reader always catches."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"Then the ellipsis is doing too much work, and the fix is one word rather than a page.\""
     }
 ];

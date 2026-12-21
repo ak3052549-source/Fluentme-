@@ -20,11 +20,11 @@ export const B2U40_EXAM = [
         "prompt": "Nobody agreed the ___, so every meeting reopened it.",
         "options": [
             "standstill",
-            "scope",
             "measurement",
+            "scope",
             "cooperation"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Scope is how much the project promised to do, before anybody cut it down."
     },
     {
@@ -32,12 +32,12 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "The wording is ___: 'soon' could mean a week or a year.",
         "options": [
-            "ambiguous",
             "lean",
+            "ambiguous",
             "cautious",
             "stubborn"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Ambiguous means two teams can read it two ways, so both build, and neither builds what was wanted."
     },
     {
@@ -45,12 +45,12 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "A small ___ to the plan kept the launch on Friday.",
         "options": [
-            "adjustment",
             "obstacle",
             "endorsement",
             "uncertainty"
-        ],
-        "answer": 0,
+        ,
+            "adjustment"],
+        "answer": 3,
         "why": "An adjustment is the small change that saves a deadline without a new plan."
     },
     {
@@ -59,11 +59,11 @@ export const B2U40_EXAM = [
         "prompt": "The team is ___: six people and no managers.",
         "options": [
             "vague",
-            "lean",
             "unclear",
+            "lean",
             "concerned"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Lean means nothing on the team that is not the work, which is also why nobody is left to blame."
     },
     {
@@ -86,10 +86,10 @@ export const B2U40_EXAM = [
         "options": [
             "Despite the delay was serious, the team kept the date.",
             "Despite of the delay, the team kept the date.",
-            "Despite the delay, the team kept the date.",
             "Despite the team kept the date, the delay."
-        ],
-        "answer": 2,
+        ,
+            "Despite the delay, the team kept the date."],
+        "answer": 3,
         "why": "despite takes a noun, never a clause and never of."
     },
     {
@@ -97,12 +97,12 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "Which sentence uses in spite of correctly?",
         "options": [
-            "In spite of losing two weeks, they finished the review.",
             "In spite of they lost two weeks, they finished the review.",
+            "In spite of losing two weeks, they finished the review.",
             "In spite losing two weeks, they finished the review.",
             "In spite of lose two weeks, they finished the review."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "in spite of takes -ing, not a clause."
     },
     {
@@ -124,12 +124,12 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "You stopped trying to save the second venue. Which sentence says this?",
         "options": [
-            "We gave up the second venue.",
             "We up gave the second venue.",
             "We gave up to the second venue.",
+            "We gave up the second venue.",
             "We gave the second venue up on."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Give up takes the thing you abandon directly: give up the launch. Up goes straight after the verb, and give up to is not English.",
         "target": "give up"
     },
@@ -138,12 +138,12 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what is the obstacle the review names?",
         "options": [
-            "The second payment that is not coming.",
             "The third week of the quarter is late.",
+            "The second payment that is not coming.",
             "The invoice nobody signed in March.",
             "The second launch of the quarter."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The obstacle is the second payment and it is not coming.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the team give up?",
         "options": [
-            "The second launch.",
             "The first launch.",
             "The extension.",
             "The June date."
-        ],
-        "answer": 0,
+        ,
+            "The second launch."],
+        "answer": 3,
         "why": "\"We give up the second launch and keep the first.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the director ask after endorsing the plan?",
         "options": [
-            "Who executes it.",
             "Who wrote it.",
             "Who pays for it.",
+            "Who executes it.",
             "Who reviews it again."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"He endorses it and he asks who executes it.\"",
         "listenIndex": 3
     }

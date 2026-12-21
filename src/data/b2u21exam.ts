@@ -19,12 +19,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "The exam was ___: it asked for things the course never covered.",
         "options": [
-            "challenging",
             "awkward",
             "contradictory",
+            "challenging",
             "convinced"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Challenging means difficult in a way that tests you."
     },
     {
@@ -32,12 +32,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "She will ___ anyone who arrives late, before hearing why.",
         "options": [
-            "accuse",
             "deny",
+            "accuse",
             "concede",
             "assert"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "To accuse is to say someone did it."
     },
     {
@@ -45,12 +45,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "He ___ the delay before anyone had to raise it.",
         "options": [
-            "acknowledged",
             "refuted",
             "criticised",
             "confronted"
-        ],
-        "answer": 0,
+        ,
+            "acknowledged"],
+        "answer": 3,
         "why": "To acknowledge is to admit that a point is true, and he admitted the delay before anyone raised it."
     },
     {
@@ -58,12 +58,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "His two answers are ___: one says yes and the other says never.",
         "options": [
-            "contradictory",
             "intense",
             "demanding",
+            "contradictory",
             "convinced"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Contradictory means the two statements cannot both be true."
     },
     {
@@ -84,12 +84,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "Which sentence uses did to insist on something?",
         "options": [
-            "I did ask him about the date.",
             "I did not ask him about the date.",
             "Did I ask him about the date?",
             "I did asking him about the date."
-        ],
-        "answer": 0,
+        ,
+            "I did ask him about the date."],
+        "answer": 3,
         "why": "Emphatic did takes the bare infinitive in an affirmative clause."
     },
     {
@@ -124,12 +124,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "He raised the report for discussion and the minister changed the subject. Which sentence puts the pronoun in the right place?",
         "options": [
-            "He brought it up at the meeting.",
             "He brought up it at the meeting.",
             "He brought up to it at the meeting.",
+            "He brought it up at the meeting.",
             "He brought it at the meeting up."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Bring up is separable: a pronoun goes between bring and up.",
         "target": "bring up"
     },
@@ -138,12 +138,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the interviewer catch the minister doing?",
         "options": [
-            "Giving a second date after giving a first.",
             "Refusing to answer the question at all.",
+            "Giving a second date after giving a first.",
             "Reading the answer from the letter.",
             "Blaming the interviewer for the delay."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"That is the second date you have given.\" then \"We knew on Wednesday.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the minister concede?",
         "options": [
-            "That there was one letter, dated the ninth.",
             "That the letter decided the matter on its own.",
             "That he wrote and signed the letter himself.",
             "That no letter exists at all in the file."
-        ],
-        "answer": 0,
+        ,
+            "That there was one letter, dated the ninth."],
+        "answer": 3,
         "why": "\"I concede the ninth.\" and \"Then the answer is one.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what would end the story, according to the correspondent?",
         "options": [
-            "One date, on the record, from the minister.",
             "A written apology from the ministry, printed.",
             "A second correction printed in the same paper.",
+            "One date, on the record, from the minister.",
             "Nothing at all; the story is over already."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"One date, on the record, from the minister.\"",
         "listenIndex": 3
     }

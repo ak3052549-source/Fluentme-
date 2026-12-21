@@ -57,24 +57,24 @@ export const C1U31_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "they said they were sending the slides the next morning.",
                     "they said they are sending the slides the next morning.",
                     "they said they were sending the slides tomorrow morning.",
+                    "they said they were sending the slides the next morning.",
                     "they said they send the slides the next morning."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Were sending is one step back, and tomorrow becomes the next day."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "she said the freezer was still working, which it is.",
                     "she said the freezer is still working, which it was.",
+                    "she said the freezer was still working, which it is.",
                     "she said the freezer has been still working.",
                     "she said the freezer would still working."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "A report in the past takes was, and the comment on it stays in the present."
             }
         ]

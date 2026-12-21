@@ -18,12 +18,12 @@ export const C1U19_EXAM = [
         "prompt": "The same error ___ for three months before anyone noticed.",
         "q": "The same error ___ for three months before anyone noticed.",
         "options": [
-            "persisted",
             "coincided",
             "ensued",
+            "persisted",
             "relieved"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To persist is to continue beyond the expected time."
     },
     {
@@ -31,12 +31,12 @@ export const C1U19_EXAM = [
         "prompt": "Until the board changes it, every office is ___ by the rule.",
         "q": "Until the board changes it, every office is ___ by the rule.",
         "options": [
-            "bound",
             "terminal",
+            "bound",
             "appealing",
             "firm"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "To be bound by a rule is to be required to keep it."
     },
     {
@@ -44,12 +44,12 @@ export const C1U19_EXAM = [
         "prompt": "The northern region ___ three depots and a warehouse.",
         "q": "The northern region ___ three depots and a warehouse.",
         "options": [
-            "comprises",
             "reckons",
             "relieves",
             "dissolves"
-        ],
-        "answer": 0,
+        ,
+            "comprises"],
+        "answer": 3,
         "why": "To comprise is to be made up of."
     },
     {
@@ -57,12 +57,12 @@ export const C1U19_EXAM = [
         "prompt": "Whatever happens, we ___ the published date and change nothing.",
         "q": "Whatever happens, we ___ the published date and change nothing.",
         "options": [
-            "stick to",
             "weigh against",
             "comprise",
+            "stick to",
             "inhibit"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To stick to something is to keep to it and not change it."
     },
     {
@@ -81,24 +81,24 @@ export const C1U19_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "had the later audit been seen in April, the order would have been reversed.",
             "had the later audit been seen in April, the order would been reversed.",
             "if had the later audit been seen in April, the order would have been reversed.",
             "had been the later audit seen in April, the order would have been reversed."
-        ],
-        "answer": 0,
+        ,
+            "had the later audit been seen in April, the order would have been reversed."],
+        "answer": 3,
         "why": "Had + subject + past participle carries the unfulfilled past condition."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "if the office does not ask for a review, the rule stays in force.",
             "if the office does not ask for a review, does the rule stay in force.",
+            "if the office does not ask for a review, the rule stays in force.",
             "should the office does not ask for a review, the rule stays in force.",
             "if does not the office ask for a review, the rule stays in force."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A full negative keeps if rather than inversion."
     },
     {
@@ -118,12 +118,12 @@ export const C1U19_EXAM = [
         "kind": "pattern",
         "q": "The board kept its position on the decision for a year. Which sentence says this?",
         "options": [
-            "The board held to the decision for a year.",
             "The board held the decision to for a year.",
             "The board held to it the decision for a year.",
+            "The board held to the decision for a year.",
             "The board held to it for a year the decision."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "hold to",
         "why": "Hold to keeps to before its object."
     },
@@ -131,12 +131,12 @@ export const C1U19_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what did the board do with the rule in March?",
         "options": [
-            "Enacted it.",
             "Dissolved it.",
+            "Enacted it.",
             "Reviewed it.",
             "Suspended it."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"The board enacted it in March and wrote it down the same week.\""
     },
@@ -144,12 +144,12 @@ export const C1U19_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what is the only condition that reopens the decision?",
         "options": [
-            "Another audit turning up the same fault.",
             "A second supplier on the same terms.",
             "A new board and a new chair.",
             "A longer suspension of the rule."
-        ],
-        "answer": 0,
+        ,
+            "Another audit turning up the same fault."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"The condition is one line: a second audit finding the same fault.\""
     },
@@ -157,12 +157,12 @@ export const C1U19_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, who writes the date beside the signature?",
         "options": [
-            "Whoever signs.",
             "The board.",
             "The auditor.",
+            "Whoever signs.",
             "The supplier."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"Whoever signs the page writes the date beside the signature.\""
     }

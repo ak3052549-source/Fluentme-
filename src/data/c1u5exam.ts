@@ -19,12 +19,12 @@ export const C1U5_EXAM = [
         "prompt": "The extra shift is the ___ we accepted, and the gain comes next year.",
         "q": "The extra shift is the ___ we accepted, and the gain comes next year.",
         "options": [
-            "sacrifice",
             "surplus",
             "quota",
+            "sacrifice",
             "levy"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A sacrifice is something valuable given up for a purpose."
     },
     {
@@ -32,12 +32,12 @@ export const C1U5_EXAM = [
         "prompt": "The ___ on every ticket pays for the venue and nothing else.",
         "q": "The ___ on every ticket pays for the venue and nothing else.",
         "options": [
-            "levy",
             "quota",
+            "levy",
             "surplus",
             "subsidy"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A levy is a tax or fee that is charged for a purpose."
     },
     {
@@ -45,12 +45,12 @@ export const C1U5_EXAM = [
         "prompt": "Wages are the ___ cost: they take two thirds of the budget.",
         "q": "Wages are the ___ cost: they take two thirds of the budget.",
         "options": [
-            "dominant",
             "minimal",
             "secondary",
             "occasional"
-        ],
-        "answer": 0,
+        ,
+            "dominant"],
+        "answer": 3,
         "why": "Dominant means the largest or most important."
     },
     {
@@ -58,12 +58,12 @@ export const C1U5_EXAM = [
         "prompt": "The price has climbed ___ since spring, without a single jump.",
         "q": "The price has climbed ___ since spring, without a single jump.",
         "options": [
-            "steadily",
             "roughly",
             "hence",
+            "steadily",
             "strictly"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Steadily means in a regular way over time."
     },
     {
@@ -84,12 +84,12 @@ export const C1U5_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "had we not cut back on travel, the team would have met them.",
             "had we not cut back on travel, the team would met them.",
             "had not we cut back on travel, the team would have met them.",
             "if had we not cut back on travel, the team would have met them."
-        ],
-        "answer": 0,
+        ,
+            "had we not cut back on travel, the team would have met them."],
+        "answer": 3,
         "why": "Not follows had and the subject, and would have takes the participle."
     },
     {
@@ -97,12 +97,12 @@ export const C1U5_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "should the levy change, the service loses a third of its money.",
             "should the levy changes, the service loses a third of its money.",
+            "should the levy change, the service loses a third of its money.",
             "should the levy change, the service lose a third of its money.",
             "if should the levy change, the service loses a third of its money."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Should takes the bare verb and drops if."
     },
     {
@@ -124,12 +124,12 @@ export const C1U5_EXAM = [
         "en": true,
         "prompt": "The board forced the change through in one meeting. Which sentence says this?",
         "options": [
-            "The board pushed the change through in one meeting.",
             "The board pushed through it the change in one meeting.",
             "The board pushed on the change through in one meeting.",
+            "The board pushed the change through in one meeting.",
             "The board was pushed the change through in one meeting."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Scale back takes the object after it, and a pronoun goes between scale and back.",
         "target": "scale back",
         "q": "The board forced the change through in one meeting. Which sentence says this?"
@@ -138,12 +138,12 @@ export const C1U5_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, which cost does the speaker call dominant?",
         "options": [
-            "The wage bill.",
             "The levy.",
+            "The wage bill.",
             "The subsidy.",
             "The second van."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"The wage bill is what dominates, and the order we cut it in gives every department a stake.\""
     },
@@ -151,12 +151,12 @@ export const C1U5_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, in which year does the second hire pay for itself?",
         "options": [
-            "Year two.",
             "Year one.",
             "Both years.",
             "Neither year."
-        ],
-        "answer": 0,
+        ,
+            "Year two."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"Only in year two, which means the saving is imaginary when we need it.\""
     },
@@ -164,12 +164,12 @@ export const C1U5_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does he say about Tuesday?",
         "options": [
-            "That is when people stop reading.",
             "That is when the review starts.",
             "That is when the numbers arrive.",
+            "That is when people stop reading.",
             "That is when the board signs."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"Bring both figures on Monday. Tuesday is when people stop reading.\""
     }

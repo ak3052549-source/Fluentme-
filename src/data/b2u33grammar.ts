@@ -53,12 +53,12 @@ export const B2U33_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence states a fact rather than a possibility?",
                 "options": [
-                    "Even though the queue reached forty, nobody was turned away.",
                     "Even if the queue reaches forty, nobody will be turned away.",
                     "If the queue reaches forty, we will open the second hall.",
+                    "Even though the queue reached forty, nobody was turned away.",
                     "Unless the queue reaches forty, we will wait."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "even though marks a fact that is already true."
             }
         ],

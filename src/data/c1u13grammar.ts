@@ -52,24 +52,24 @@ export const C1U13_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the editor keeps one page and so does the analyst.",
                     "the editor keeps one page and so keeps the analyst.",
                     "the editor keeps one page and so the analyst does keeps.",
+                    "the editor keeps one page and so does the analyst.",
                     "the editor keeps one page and so does the analyst keeps."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "So takes the auxiliary before the subject, and the auxiliary carries the first verb's tense: keeps is present, so does the analyst."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the short version is the one the panel will read.",
                     "the short version is the one that the panel will read it.",
+                    "the short version is the one the panel will read.",
                     "the short version is one the panel will read the one.",
                     "the short version is the one which panel will read."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "One is not a substitute for a noun here; it is the head of its own relative clause, so the clause follows it without a second pronoun: the one the panel will read."
             }
         ]

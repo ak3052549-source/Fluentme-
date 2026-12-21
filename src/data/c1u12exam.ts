@@ -18,12 +18,12 @@ export const C1U12_EXAM = [
         "prompt": "The second group's treatment is called ___ in the report.",
         "q": "The second group's treatment is called ___ in the report.",
         "options": [
-            "exploitation",
             "documentation",
             "coordination",
+            "exploitation",
             "effectiveness"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Exploitation is using someone unfairly."
     },
     {
@@ -31,12 +31,12 @@ export const C1U12_EXAM = [
         "prompt": "Both sites knew they had not ___ to the consent rules.",
         "q": "Both sites knew they had not ___ to the consent rules.",
         "options": [
-            "adhered",
             "entitled",
+            "adhered",
             "confined",
             "disposed"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "To adhere to a rule is to follow it."
     },
     {
@@ -44,12 +44,12 @@ export const C1U12_EXAM = [
         "prompt": "The second site could ___ no more than half of the group.",
         "q": "The second site could ___ no more than half of the group.",
         "options": [
-            "accommodate",
             "accomplish",
             "classify",
             "coordinate"
-        ],
-        "answer": 0,
+        ,
+            "accommodate"],
+        "answer": 3,
         "why": "To accommodate is to have room for."
     },
     {
@@ -57,12 +57,12 @@ export const C1U12_EXAM = [
         "prompt": "The contract does not ___ out who may dispose of the equipment.",
         "q": "The contract does not ___ out who may dispose of the equipment.",
         "options": [
-            "spell",
             "opt",
             "pull",
+            "spell",
             "differ"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To spell out is to explain in full."
     },
     {
@@ -83,12 +83,12 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "The refusal of the office to answer was recorded twice.",
             "The refuse of the office to answer was recorded twice.",
             "The refusal of the office to answering was recorded twice.",
             "The office refused to answer was recorded twice."
-        ],
-        "answer": 0,
+        ,
+            "The refusal of the office to answer was recorded twice."],
+        "answer": 3,
         "why": "Refuse becomes refusal, and the doer follows with of."
     },
     {
@@ -96,12 +96,12 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "Their failure to send the file delayed the audit.",
             "Their fail to send the file delayed the audit.",
+            "Their failure to send the file delayed the audit.",
             "Their failure to sending the file delayed the audit.",
             "They failed to send the file delayed the audit."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Fail becomes failure, with to + base verb."
     },
     {
@@ -125,12 +125,12 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "The form explains in full what will happen to the samples. Which sentence says this?",
         "options": [
-            "The form spells out what happens to the samples.",
             "The form sums up what happens to the samples.",
             "The form leaves out what happens to the samples.",
+            "The form spells out what happens to the samples.",
             "The form plays down what happens to the samples."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Spell out means explain in full, and the other three mean the opposite or something else.",
         "asked": true,
         "target": "pull out"
@@ -140,12 +140,12 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what did the committee see as the first problem?",
         "options": [
-            "Work had already started when the committee first sat.",
             "The consent form was much too long to read.",
+            "Work had already started when the committee first sat.",
             "The samples were kept in a locked room.",
             "The sponsor wrote the abstract without the committee."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The clinical trial started before this committee ever met, and that is the first thing wrong.\"",
         "listenIndex": 1,
         "q": "In Listening 1, what did the committee see as the first problem?"
@@ -155,12 +155,12 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "In Listening 2, who was told to remove two rows?",
         "options": [
-            "The analyst.",
             "The second site.",
             "The participant.",
             "The chair."
-        ],
-        "answer": 0,
+        ,
+            "The analyst."],
+        "answer": 3,
         "why": "\"The sponsor's office told the analyst to take two rows out.\"",
         "listenIndex": 2
     },
@@ -169,12 +169,12 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "In Listening 3, where should the statement that leaving costs nothing be written?",
         "options": [
-            "In the second paragraph.",
             "In the last paragraph.",
             "In the attachment.",
+            "In the second paragraph.",
             "In the abstract."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"Then the promise goes in the second paragraph, not the last.\"",
         "listenIndex": 3
     }

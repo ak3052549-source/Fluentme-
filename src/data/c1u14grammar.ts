@@ -52,24 +52,24 @@ export const C1U14_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "roughly a third of the sample replied.",
                     "roughly of a third the sample replied.",
                     "roughly a third of sample replied the.",
+                    "roughly a third of the sample replied.",
                     "a third roughly of the sample replied."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "Roughly stands before the quantity and takes no of of its own."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "some forty people attended the second session.",
                     "some of forty people attended the second session.",
+                    "some forty people attended the second session.",
                     "some forty of people attended the second session.",
                     "forty some people attended the second session."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Some comes before the number and takes no of."
             }
         ]

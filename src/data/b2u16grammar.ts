@@ -55,12 +55,12 @@ export const B2U16_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses the future continuous correctly?",
         "options": [
-          "this time tomorrow she will be travelling to the depot.",
           "this time tomorrow she will be travelled to the depot.",
           "this time tomorrow she will travelling to the depot.",
+          "this time tomorrow she will be travelling to the depot.",
           "this time tomorrow she will be travel to the depot."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Will be + -ing describes an action in progress at a future time."
       }
     ],

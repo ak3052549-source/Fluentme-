@@ -62,24 +62,24 @@ export const C1U24_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "if I were the minister, I would publish the second table.",
                     "if I would be the minister, I would publish the second table.",
                     "if I were the minister, I will publish the second table.",
+                    "if I were the minister, I would publish the second table.",
                     "if I am the minister, I would publish the second table."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A polite or distant premise takes if + past and would in the main clause."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "if we accept the first table, the second one contradicts it.",
                     "if we will accept the first table, the second one contradicts it.",
+                    "if we accept the first table, the second one contradicts it.",
                     "if we accepted the first table, the second one contradicts it yesterday.",
                     "if we accept the first table, the second one would contradicted it."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "Two present forms carry a general result, and the main verb keeps its tense."
             }
         ]

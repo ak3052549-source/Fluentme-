@@ -19,12 +19,12 @@ export const C1U2_EXAM = [
         "prompt": "He held off, ___ , until the second letter arrived.",
         "q": "He held off, ___ , until the second letter arrived.",
         "options": [
-            "albeit briefly",
             "albeit brief",
             "although briefly",
+            "albeit briefly",
             "albeit it briefly"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Albeit takes an adjective or an adverb, and briefly fits here."
     },
     {
@@ -32,12 +32,12 @@ export const C1U2_EXAM = [
         "prompt": "Whether we publish early is left to our ___.",
         "q": "Whether we publish early is left to our ___.",
         "options": [
-            "discretion",
             "certainty",
+            "discretion",
             "threshold",
             "justification"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Discretion is the right to decide something yourself."
     },
     {
@@ -45,12 +45,12 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "Nobody wanted to ___ the objection while the director was in the room.",
         "options": [
-            "put forward",
             "hold off",
             "step back",
             "tackle"
-        ],
-        "answer": 0,
+        ,
+            "put forward"],
+        "answer": 3,
         "why": "Put forward means suggest an idea for others to consider.",
         "asked": true
     },
@@ -59,12 +59,12 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "No ___ was offered for the change of supplier.",
         "options": [
-            "justification",
             "assurance",
             "certainty",
+            "justification",
             "precedent"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A justification is a good reason for something.",
         "asked": true
     },
@@ -86,12 +86,12 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the second figure might well be the wrong one.",
             "the second figure might well is the wrong one.",
             "the second figure might be well the wrong one.",
             "the second figure well might be the wrong one."
-        ],
-        "answer": 0,
+        ,
+            "the second figure might well be the wrong one."],
+        "answer": 3,
         "why": "The adverb sits between the modal and the bare verb: might well be."
     },
     {
@@ -99,12 +99,12 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the board might well ask for a second review.",
             "the board might well asks for a second review.",
+            "the board might well ask for a second review.",
             "the board might asks for a second review well.",
             "the board might well to ask for a second review."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The adverb sits after the modal and the verb stays bare."
     },
     {
@@ -126,12 +126,12 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "The supplier stopped asking for the higher price after the review. Which sentence says this?",
         "options": [
-            "The supplier stepped back after the review.",
             "The supplier stepped the price back after the review.",
             "The supplier was stepped back after the review.",
+            "The supplier stepped back after the review.",
             "The supplier stepped back the price after the review."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Step back is intransitive: the person steps back, and nothing is stepped back.",
         "target": "step back"
     },
@@ -140,12 +140,12 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the objection say was never run?",
         "options": [
-            "Two of the four checks.",
             "Two of the four payments.",
+            "Two of the four checks.",
             "The second review.",
             "The launch date."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"And it is substantial, since two of the four checks never ran.\"",
         "listenIndex": 1
     },
@@ -154,12 +154,12 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the reviewer say to hold off?",
         "options": [
-            "Acting now would come across as a warning.",
             "The draft is not finished yet.",
             "The director is away until Thursday morning.",
             "The supplier has not answered."
-        ],
-        "answer": 0,
+        ,
+            "Acting now would come across as a warning."],
+        "answer": 3,
         "why": "\"Hold off. An escalation on Monday reads as a threat.\"",
         "listenIndex": 2
     },
@@ -168,12 +168,12 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the chair say the board should be given instead of certainty?",
         "options": [
-            "The precedent of two launches held on time.",
             "A written promise about the March launch date.",
             "A second review of the whole plan in March.",
+            "The precedent of two launches held on time.",
             "A new date agreed with the panel this week."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"Then give them the precedent instead: two launches held on time.\"",
         "listenIndex": 3
     }

@@ -57,24 +57,24 @@ export const C1U29_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "a prosecutor brought a case and the prosecutor lost it.",
                     "the prosecutor brought a case and a prosecutor lost it.",
                     "prosecutor brought a case and prosecutor lost it.",
+                    "a prosecutor brought a case and the prosecutor lost it.",
                     "a prosecutor brought a case and the prosecutor lost a it."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A introduces the first mention and the the second, when the reader knows which one."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "inmates wait months for a hearing in that province.",
                     "the inmates wait months for a hearing in that province.",
+                    "inmates wait months for a hearing in that province.",
                     "an inmates wait months for a hearing in that province.",
                     "inmate wait months for a hearing in that province."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "People in general take a plural with no article."
             }
         ]

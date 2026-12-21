@@ -19,12 +19,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "A wooden ___ leads to the side door, so a chair can get in.",
         "options": [
-            "ramp",
             "stair",
             "crowd",
+            "ramp",
             "width"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A ramp is the slope that replaces a step."
     },
     {
@@ -32,12 +32,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "Measure the ___ of the doorway before you order the chair.",
         "options": [
-            "width",
             "slope",
+            "width",
             "audience",
             "support"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The width is how wide it is, measured."
     },
     {
@@ -45,12 +45,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "The reply was ___: it listed a phone number that nobody answers.",
         "options": [
-            "unhelpful",
             "supportive",
             "helpful",
             "helpless"
-        ],
-        "answer": 0,
+        ,
+            "unhelpful"],
+        "answer": 3,
         "why": "Unhelpful means it gives no help, and the answer here gives none."
     },
     {
@@ -58,12 +58,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "Loud music ___ hearing slowly, and nobody notices in the first year.",
         "options": [
-            "impairs",
             "assists",
             "widens",
+            "impairs",
             "backs up"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To impair is to weaken a sense or a function, and loud music does it slowly."
     },
     {
@@ -84,12 +84,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "Which sentence uses a non-defining relative clause correctly?",
         "options": [
-            "The side door, which is locked after eight, is the only entrance for a chair.",
             "The side door, which is locked after eight, are the only entrance for a chair.",
             "The side door, that is locked after eight, is the only entrance for a chair.",
             "The side door, which is locked after eight, it is the only entrance for a chair."
-        ],
-        "answer": 0,
+        ,
+            "The side door, which is locked after eight, is the only entrance for a chair."],
+        "answer": 3,
         "why": "Two commas and no that: the clause is extra information."
     },
     {
@@ -124,12 +124,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "The photographs support every sentence in the letter. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The photographs back it up.",
             "The photographs back up it.",
             "The photographs back it up to.",
+            "The photographs back it up.",
             "The photographs back up to it."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Back up is separable: a pronoun goes between back and up.",
         "target": "back up"
     },
@@ -138,12 +138,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the woman ask for this week and this year?",
         "options": [
-            "The door opened this week and the builder this year.",
             "The ramp this week and the door at the end of the year.",
+            "The door opened this week and the builder this year.",
             "A new plan this week and a builder before the winter.",
             "A sign this week and a ramp built before the winter."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"Then the door this week and the builder this year.\"",
         "listenIndex": 1
     },
@@ -152,12 +152,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the aisle have to be cleared?",
         "options": [
-            "Two chairs for the sponsors are standing in it.",
             "The aisle is too narrow for the seats.",
             "The performers need it for the stage.",
             "The audience walks through it at the interval."
-        ],
-        "answer": 0,
+        ,
+            "Two chairs for the sponsors are standing in it."],
+        "answer": 3,
         "why": "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\"",
         "listenIndex": 2
     },
@@ -166,12 +166,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the woman ask to be written on the new sign?",
         "options": [
-            "The door that is open, the desk that is here, and the person who will step in.",
             "The opening hours, the ticket price for the season, and the name of the desk.",
             "The regulation on ramp slopes, the width of the door, and the aisle width.",
+            "The door that is open, the desk that is here, and the person who will step in.",
             "The name of the manager, the number of the office, and the opening hours."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"the door that is open, the desk that is here, and the person who will step in.\"",
         "listenIndex": 3
     }

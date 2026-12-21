@@ -52,24 +52,24 @@ export const C1U4_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it is the second signature that the file lacks.",
                     "it is the second signature that the file lacks it.",
                     "it is the second signature what the file lacks.",
+                    "it is the second signature that the file lacks.",
                     "it the second signature is that the file lacks."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "It is + the emphasised part + that + the rest, with no pronoun left behind: that the file lacks."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it was in April that the sponsor changed the protocol.",
                     "it was in April that the sponsor change the protocol.",
+                    "it was in April that the sponsor changed the protocol.",
                     "it were in April that the sponsor changed the protocol.",
                     "it was in April that did the sponsor change the protocol."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "The cleft does not add a second auxiliary: that the sponsor changed."
             }
         ]

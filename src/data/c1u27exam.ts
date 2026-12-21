@@ -18,12 +18,12 @@ export const C1U27_EXAM = [
         "prompt": "They ___ the training in the weekly call instead of a course.",
         "q": "They ___ the training in the weekly call instead of a course.",
         "options": [
-            "embed",
             "minimise",
             "chase up",
+            "embed",
             "opt"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To embed something is to fix it inside something else."
     },
     {
@@ -31,12 +31,12 @@ export const C1U27_EXAM = [
         "prompt": "Keep the ___ short: one question, one answer, one person told.",
         "q": "Keep the ___ short: one question, one answer, one person told.",
         "options": [
-            "loop",
             "hub",
+            "loop",
             "interface",
             "gathering"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A loop here is the cycle from question to answer."
     },
     {
@@ -44,12 +44,12 @@ export const C1U27_EXAM = [
         "prompt": "After the fourth unanswered message she called it ___ and stopped asking.",
         "q": "After the fourth unanswered message she called it ___ and stopped asking.",
         "options": [
-            "frustrating",
             "amusing",
             "astonishing",
             "handy"
-        ],
-        "answer": 0,
+        ,
+            "frustrating"],
+        "answer": 3,
         "why": "Frustrating means making you feel annoyed and stuck."
     },
     {
@@ -57,12 +57,12 @@ export const C1U27_EXAM = [
         "prompt": "Nobody will ___ me about the change until Thursday.",
         "q": "Nobody will ___ me about the change until Thursday.",
         "options": [
-            "get back to",
             "chase up",
             "loop in",
+            "get back to",
             "opt for"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To get back to someone is to reply to them later."
     },
     {
@@ -81,24 +81,24 @@ export const C1U27_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "I suggest booking the room before Thursday.",
             "I suggest to meet on Thursday instead of Friday.",
             "I suggest meet on Thursday instead of Friday.",
             "I suggest that meeting on Thursday instead of Friday."
-        ],
-        "answer": 0,
+        ,
+            "I suggest booking the room before Thursday."],
+        "answer": 3,
         "why": "Suggest takes -ing; suggest that needs a full clause with its own subject, so suggest that keeping is wrong."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "she avoided naming the person responsible.",
             "she avoided to say anything about the delay.",
+            "she avoided naming the person responsible.",
             "she avoided say anything about the delay.",
             "she avoided that saying anything about the delay."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Avoid takes -ing and cannot take a to-infinitive."
     },
     {
@@ -118,12 +118,12 @@ export const C1U27_EXAM = [
         "kind": "pattern",
         "q": "The invoice has not arrived and nobody has asked again. Which sentence says this?",
         "options": [
-            "Chase up the invoice.",
             "Chase up to the invoice.",
             "Chase the invoice up to.",
+            "Chase up the invoice.",
             "Chase up for the invoice."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "chase up",
         "why": "Chase up takes its object directly and may be split."
     },
@@ -131,12 +131,12 @@ export const C1U27_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what do new joiners enrol in?",
         "options": [
-            "Two short courses.",
             "One long course.",
+            "Two short courses.",
             "A weekly call.",
             "A written exam."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"New joiners enrol in two short courses in their first month.\""
     },
@@ -144,12 +144,12 @@ export const C1U27_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how many loops are open?",
         "options": [
-            "Nine.",
             "Four.",
             "Two.",
             "None."
-        ],
-        "answer": 0,
+        ,
+            "Nine."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"Nine in all. And four of them need people brought in from outside.\""
     },
@@ -157,12 +157,12 @@ export const C1U27_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what is the brake on the team?",
         "options": [
-            "A question nobody answers.",
             "A meeting nobody attends.",
             "A file nobody owns.",
+            "A question nobody answers.",
             "A call nobody chairs."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"The brake on this team is a question nobody answers.\""
     }

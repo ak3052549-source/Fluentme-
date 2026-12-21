@@ -59,36 +59,36 @@ export const C2U7_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the clerk could not have seen the schedule before it was signed.",
                     "the clerk could not have saw the schedule before it was signed.",
                     "the clerk could not seen the schedule before it was signed.",
+                    "the clerk could not have seen the schedule before it was signed.",
                     "the clerk could not have been seen the schedule before it was signed."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "could not have takes the past participle: could not have seen."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the minute might have been lying in the drawer for a month.",
                     "the minute might have lain in the drawer for a month were it.",
+                    "the minute might have been lying in the drawer for a month.",
                     "the minute might been lying in the drawer for a month.",
                     "the minute might have lie in the drawer for a month."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "might have been with the -ing form is the continuing possibility in the past."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the appendix cannot have been written before the index it revises.",
                     "the appendix cannot written before the index it revises.",
                     "the appendix cannot have wrote before the index it revises.",
                     "the appendix cannot have being written before the index it revises."
-                ],
-                "answer": 0,
+                ,
+                    "the appendix cannot have been written before the index it revises."],
+                "answer": 3,
                 "why": "cannot have denies the inference, and the passive adds been before the participle."
             }
         ],

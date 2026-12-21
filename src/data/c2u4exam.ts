@@ -18,12 +18,12 @@ export const C2U4_EXAM = [
         "en": true,
         "prompt": "Paying late means ___ of the discount, and the bill says so.",
         "options": [
-            "forfeiture",
             "restitution",
             "rectification",
+            "forfeiture",
             "acquiescence"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Forfeiture is the loss of a right because a condition attached to it was not met."
     },
     {
@@ -31,12 +31,12 @@ export const C2U4_EXAM = [
         "en": true,
         "prompt": "The ___ is on them to show the work was done, and they have no photographs.",
         "options": [
-            "onus",
             "proviso",
+            "onus",
             "recourse",
             "termination"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The onus is the burden of showing something, and it falls on one side rather than the other."
     },
     {
@@ -44,12 +44,12 @@ export const C2U4_EXAM = [
         "en": true,
         "prompt": "The clause is ___: it binds and it hides.",
         "options": [
-            "dual",
             "wholly",
             "dilatory",
             "prospective"
-        ],
-        "answer": 0,
+        ,
+            "dual"],
+        "answer": 3,
         "why": "The card is C2U4-22, from this unit: dual means having two purposes at once."
     },
     {
@@ -57,12 +57,12 @@ export const C2U4_EXAM = [
         "en": true,
         "prompt": "Their ___ of the agreement came in an email, three lines long.",
         "options": [
-            "repudiation",
             "restitution",
             "undertaking",
+            "repudiation",
             "proviso"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A repudiation is a refusal to be bound, which the other side may treat as ending the agreement."
     },
     {
@@ -81,24 +81,24 @@ export const C2U4_EXAM = [
         "kind": "grammar",
         "prompt": null,
         "options": [
-            "with the price fixed, the only question the date.",
             "with the price fixed, the only question was the date was.",
             "with the price fixed, the only question the date was it.",
             "with the price fixed, the only question is being the date."
-        ],
-        "answer": 0,
+        ,
+            "with the price fixed, the only question the date."],
+        "answer": 3,
         "why": "The verbless clause takes the subject and complement and no verb."
     },
     {
         "kind": "grammar",
         "prompt": null,
         "options": [
-            "they took the cheaper option, and we the shorter term.",
             "they took the cheaper option, and we the shorter term took.",
+            "they took the cheaper option, and we the shorter term.",
             "they took the cheaper option, and we took the shorter term did.",
             "they took the cheaper option, and the shorter term we."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The second clause gaps the verb and keeps the object."
     },
     {
@@ -118,12 +118,12 @@ export const C2U4_EXAM = [
         "kind": "pattern",
         "prompt": null,
         "options": [
-            "they accepted the condition in return for a week.",
             "they accepted the condition in return for they got a week.",
             "they accepted the condition in return of a week.",
+            "they accepted the condition in return for a week.",
             "they accepted the condition in return to a week."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "In return for takes a noun phrase naming what was given.",
         "target": "in return for"
     },
@@ -131,12 +131,12 @@ export const C2U4_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the landlord want before the work starts?",
         "options": [
-            "The deposit.",
             "The rent.",
+            "The deposit.",
             "A signature.",
             "A receipt."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The landlord wants the deposit before the work starts, which is not what was agreed.",
         "listenIndex": 1
     },
@@ -144,12 +144,12 @@ export const C2U4_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the agreement say about ending it?",
         "options": [
-            "Thirty days' notice.",
             "No notice at all.",
             "A year's notice.",
             "Only the builder may end it."
-        ],
-        "answer": 0,
+        ,
+            "Thirty days' notice."],
+        "answer": 3,
         "why": "The termination clause gives either side thirty days and needs no reason.",
         "listenIndex": 2
     },
@@ -157,12 +157,12 @@ export const C2U4_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the subscriber ask for in the letter?",
         "options": [
-            "The call record.",
             "A new router.",
             "A discount.",
+            "The call record.",
             "A written apology."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The subscriber asks for the call record in the same letter, with no strings attached.",
         "listenIndex": 3
     }

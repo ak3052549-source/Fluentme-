@@ -59,24 +59,24 @@ export const C2U13_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "whoever signed the order answers for the date in it.",
                 "whoever signed the order he answers for the date in it.",
                 "whoever he signed the order answers for the date in it.",
+                "whoever signed the order answers for the date in it.",
                 "whomever signed the order answers for the date in it."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Whoever is the subject of signed, so no pronoun repeats it and whomever is wrong here."
         },
         {
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "what the ministry delivered was a levy and a leaflet.",
                 "that the ministry delivered was a levy and a leaflet.",
+                "what the ministry delivered was a levy and a leaflet.",
                 "what the ministry delivered it was a levy and a leaflet.",
                 "what did the ministry deliver was a levy and a leaflet."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "What makes a free relative clause that is the subject, with no that and no inversion."
         }
     ],

@@ -59,24 +59,24 @@ export const C2U12_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "what it was, was a date nobody had written down.",
                 "what it was, was the date was never written down.",
                 "what it was, was a date nobody had wrote down.",
+                "what it was, was a date nobody had written down.",
                 "what was it, was a date nobody had written down."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "What it was, was takes a noun phrase, not a second clause."
         },
         {
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "it was the commissioner who signed, not the council.",
                 "it was the commissioner who he signed, not the council.",
+                "it was the commissioner who signed, not the council.",
                 "it was the commissioner signed who, not the council.",
                 "it was the commissioner who did signed, not the council."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Who is the subject of signed and takes no second subject and no did."
         }
     ],

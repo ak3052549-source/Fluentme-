@@ -19,12 +19,12 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "Leave a ___ on each chair: the programme and a map.",
         "options": [
-            "handout",
             "stall",
             "amplifier",
+            "handout",
             "supervisor"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A handout is the sheet given to people at an event."
     },
     {
@@ -32,12 +32,12 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "Volunteers ___ latecomers to whatever seats are left.",
         "options": [
-            "usher",
             "facilitate",
+            "usher",
             "slide",
             "display"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Usher means show people to their seats."
     },
     {
@@ -45,12 +45,12 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "Without the ___, the club could not pay the rent.",
         "options": [
-            "grant",
             "register",
             "session",
             "applause"
-        ],
-        "answer": 0,
+        ,
+            "grant"],
+        "answer": 3,
         "why": "A grant is money given for a purpose."
     },
     {
@@ -58,12 +58,12 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "The ___ for the evening was ordered from the restaurant on the corner.",
         "options": [
-            "catering",
             "register",
             "stall",
+            "catering",
             "workshop"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Catering is the food and drink provided for the event."
     },
     {
@@ -84,12 +84,12 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "Which sentence says that something is scheduled to happen?",
         "options": [
-            "The doors are due to open at six thirty.",
             "The doors are due open at six thirty.",
             "The doors are due to opening at six thirty.",
             "The doors due to open at six thirty."
-        ],
-        "answer": 0,
+        ,
+            "The doors are due to open at six thirty."],
+        "answer": 3,
         "why": "Due takes to + the bare infinitive, and the timetable fixes the event."
     },
     {
@@ -97,12 +97,12 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "“The catering was due to arrive at five, and it did.” What does this mean?",
         "options": [
-            "It arrived at five, as planned.",
             "It did not arrive at all.",
+            "It arrived at five, as planned.",
             "It arrived earlier than planned.",
             "It is arriving now."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Be due to states the expected time, and the second clause says it happened."
     },
     {
@@ -124,12 +124,12 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "The outdoor part will happen as planned only if the rain stops. Which sentence says this?",
         "options": [
-            "It goes ahead only if the rain stops.",
             "It goes ahead the plan only if the rain stops.",
             "It goes ahead to happen only if the rain stops.",
+            "It goes ahead only if the rain stops.",
             "It goes ahead for the plan only if the rain stops."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Go ahead takes no object: the thing that happens is the subject of the sentence.",
         "target": "go ahead"
     },
@@ -152,12 +152,12 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why is the aisle cleared?",
         "options": [
-            "A wheelchair is coming at seven.",
             "The boxes are too heavy to move later.",
             "The supervisor asked for it at six.",
             "The screen is in the way."
-        ],
-        "answer": 0,
+        ,
+            "A wheelchair is coming at seven."],
+        "answer": 3,
         "why": "\"A wheelchair is coming at seven, and the boxes are in the aisle.\"",
         "listenIndex": 2
     },
@@ -167,11 +167,11 @@ export const B2U8_EXAM = [
         "prompt": "In Listening 3, what does the woman decide about the questions and the thanks?",
         "options": [
             "She cuts both the thanks and the questions entirely.",
-            "She keeps the thanks and cuts the questions to two.",
             "She cuts the thanks and keeps the questions as they are.",
+            "She keeps the thanks and cuts the questions to two.",
             "She moves both to the interval and shortens them."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "\"The thanks stay, the questions go down to two.\"",
         "listenIndex": 3
     }

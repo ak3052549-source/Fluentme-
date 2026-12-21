@@ -52,24 +52,24 @@ export const C1U20_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the ward was to have opened in April.",
                     "the ward was to have open in April.",
                     "the ward was to opened in April.",
+                    "the ward was to have opened in April.",
                     "the ward was to have been opening in April."
                 ],
-                "answer": 0,
+                "answer": 2,
                 "why": "A plan that did not happen takes was to have + past participle."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "nobody should have promised a date before the trial ended.",
                     "nobody should promised a date before the trial ended.",
+                    "nobody should have promised a date before the trial ended.",
                     "nobody should have promise a date before the trial ended.",
                     "nobody should of promise a date before the trial ended."
                 ],
-                "answer": 0,
+                "answer": 1,
                 "why": "A negative subject keeps should have + past participle."
             }
         ]

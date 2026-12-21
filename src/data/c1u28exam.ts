@@ -18,12 +18,12 @@ export const C1U28_EXAM = [
         "prompt": "The factory readings reached the public twelve months after they were taken; the ___ report was never published.",
         "q": "Which word names what those readings measured? ___",
         "options": [
-            "emission",
             "hostage",
             "trauma",
+            "emission",
             "raid"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Emission is gas sent into the air, and its figures are measured."
     },
     {
@@ -31,12 +31,12 @@ export const C1U28_EXAM = [
         "prompt": "Wind took the roofs; water took the roads, the cellars and the walls. The storm was ___.",
         "q": "Which word describes what the water did? ___",
         "options": [
-            "destructive",
             "fatal",
+            "destructive",
             "humanitarian",
             "devastating"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Destructive means causing damage."
     },
     {
@@ -44,12 +44,12 @@ export const C1U28_EXAM = [
         "prompt": "Crowds fought at the water point from midnight until first light. It was a ___.",
         "q": "Which word names what happened there? ___",
         "options": [
-            "riot",
             "raid",
             "dive",
             "blast"
-        ],
-        "answer": 0,
+        ,
+            "riot"],
+        "answer": 3,
         "why": "A riot is violent public disorder."
     },
     {
@@ -57,12 +57,12 @@ export const C1U28_EXAM = [
         "prompt": "Under the treaty a person may not be held in ___ for months with no hearing.",
         "q": "Which word names that practice? ___",
         "options": [
-            "detention",
             "rehabilitation",
             "destruction",
+            "detention",
             "darkness"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Detention is being kept in a place without being free to leave."
     },
     {
@@ -81,24 +81,24 @@ export const C1U28_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the files got checked before anyone left.",
             "the files got check before anyone left.",
             "the files got checking before anyone left.",
             "the files got to checked before anyone left."
-        ],
-        "answer": 0,
+        ,
+            "the files got checked before anyone left."],
+        "answer": 3,
         "why": "Checked is the past participle the get-passive needs."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the roof got repaired twice that summer.",
             "the roof got repair twice that summer.",
+            "the roof got repaired twice that summer.",
             "the roof got repairing twice that summer.",
             "the roof got to repair twice that summer."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Repaired is the participle, and get carries the passive."
     },
     {
@@ -118,12 +118,12 @@ export const C1U28_EXAM = [
         "kind": "pattern",
         "q": "The second delivery was stopped by a rule. Which sentence says this?",
         "options": [
-            "A rule held back the second delivery.",
             "A rule held back to the second delivery.",
             "A rule held the second delivery back to.",
+            "A rule held back the second delivery.",
             "A rule was held back the second delivery."
         ],
-        "answer": 0,
+        "answer": 2,
         "target": "hold back",
         "why": "Hold back takes a direct object with no preposition."
     },
@@ -131,12 +131,12 @@ export const C1U28_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what did the blast do?",
         "options": [
-            "It took the roof off.",
             "It broke the back door.",
+            "It took the roof off.",
             "It crushed a car.",
             "It shattered the glass."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"The blast took the roof off and left the walls.\""
     },
@@ -144,12 +144,12 @@ export const C1U28_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, where did the families shelter?",
         "options": [
-            "In a cave.",
             "In a school.",
             "In a tunnel.",
             "In a truck."
-        ],
-        "answer": 0,
+        ,
+            "In a cave."],
+        "answer": 3,
         "listenIndex": 2,
         "why": "\"Into a cave, for two nights, with the animals.\""
     },
@@ -157,12 +157,12 @@ export const C1U28_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what was put off twice?",
         "options": [
-            "The rebuilding.",
             "The report.",
             "The aid.",
+            "The rebuilding.",
             "The meeting."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 3,
         "why": "\"So why was the rebuilding put off twice?\""
     }
