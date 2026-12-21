@@ -74,6 +74,30 @@ for t in \
     listen_quote_test \
     exam_quote_test \
     reason_matches_item_test \
+    c2u1_pilot_test \
+    c2u2_pilot_test \
+    c2u3_pilot_test \
+    c2u4_pilot_test \
+    c2u5_pilot_test \
+    c2u6_pilot_test \
+    c2u7_pilot_test \
+    c2u8_pilot_test \
+    c2u9_pilot_test \
+    c2u10_pilot_test \
+    c2u11_pilot_test \
+    c2u12_pilot_test \
+    c2u13_pilot_test \
+    c2u14_pilot_test \
+    c2u15_pilot_test \
+    c2u16_pilot_test \
+    c2u17_pilot_test \
+    c2u18_pilot_test \
+    c2u19_pilot_test \
+    c2u20_pilot_test \
+    c2u21_pilot_test \
+    c2u22_pilot_test \
+    c2u23_pilot_test \
+    c2u24_pilot_test \
     b2u1_pilot_test \
     placement_key_test \
     placement_test \

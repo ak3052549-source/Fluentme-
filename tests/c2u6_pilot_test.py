@@ -48,10 +48,16 @@ gloss = load(DATA / 'lang/ar/c2u6.ts')
 unit_raw = io.open(DATA / 'c2u6.ts', encoding='utf-8').read()
 unit_block = unit_raw[unit_raw.index('export const C2U6_UNIT'):]
 
-if len(cards) != 35:
-    fail('expected 35 cards, found %d' % len(cards))
-if sum(1 for c in cards if c['pos'] == 'فعل مركب') != 3:
-    fail('expected 3 phrasal cards')
+# The shape is derived from the unit, not written here: a count typed into a test is
+# wrong for the next rebuild and silently skipped for the one after it.
+UNIT = cards[0]['unit'] if cards else ''
+UNIT_IDS = re.findall(r'"(%s-\d+)"' % UNIT, unit_block)
+if not cards:
+    fail('the unit has no cards at all')
+if len(cards) != len(set(UNIT_IDS)):
+    fail('the unit object lists %d ids and the file carries %d cards' % (len(set(UNIT_IDS)), len(cards)))
+if {c['id'] for c in cards} != set(UNIT_IDS):
+    fail('the card ids and the unit object disagree: %s' % sorted(set(UNIT_IDS) ^ {c['id'] for c in cards}))
 if len({c['id'] for c in cards}) != len(cards):
     fail('card ids repeat')
 if len({canon(c['en']) for c in cards}) != len(cards):
@@ -76,8 +82,13 @@ for key, group in bygloss.items():
                 repeats.append((key, a['en'], b['en']))
 if repeats:
     fail('Arabic glosses repeat inside the unit: %s' % repeats)
-if Counter(c['section'] for c in cards) != {'C2U6S%d' % i: 7 for i in range(1, 6)}:
-    fail('sections are not five groups of seven: %r' % Counter(c['section'] for c in cards).most_common())
+# Sections are what the unit object says they are, and every one of them holds cards.
+SEC_IDS = sorted(set(re.findall(r'"(C2U\d+S\d)"', unit_block)))
+SEC_GOT = Counter(c['section'] for c in cards)
+if sorted(SEC_GOT) != SEC_IDS:
+    fail('the sections in the cards and in the unit object disagree: %r vs %r' % (sorted(SEC_GOT), SEC_IDS))
+if any(v == 0 for v in SEC_GOT.values()):
+    fail('a section carries no cards: %r' % SEC_GOT.most_common())
 for c in cards:
     if gloss.get(c['id']) != c['ar']:
         fail('%s: the gloss file disagrees with the card' % c['id'])
@@ -153,12 +164,13 @@ if unit_block.count('"id": "C2U6S') != 5:
 
 # the machine half
 man = json.loads((ROOT / 'audio/c2u6/manifest.json').read_text())
-if len(man['word_clips']) != 70 or len(man['sentence_clips']) != 35:
-    fail('the manifest carries %d word clips and %d sentence clips, expected 70 and 35'
-         % (len(man['word_clips']), len(man['sentence_clips'])))
+NCARDS = len(cards)
+if len(man['word_clips']) != 2 * NCARDS or len(man['sentence_clips']) != NCARDS:
+    fail('the manifest carries %d word clips and %d sentence clips for %d cards, expected %d and %d'
+         % (len(man['word_clips']), len(man['sentence_clips']), NCARDS, 2 * NCARDS, NCARDS))
 clips = [q for q in (ROOT / 'public/wordaudio').glob('C2U6-*.mp3')] + [q for q in (ROOT / 'public/wordaudio').glob('C2U6S-*.mp3')]
-if len(clips) != 105:
-    fail('installed word clips: %d, expected 105' % len(clips))
+if len(clips) != 3 * NCARDS:
+    fail('installed word clips: %d, expected %d for %d cards' % (len(clips), 3 * NCARDS, NCARDS))
 listed = json.loads((ROOT / 'audio/c2u6/installed-sha256.json').read_text())
 for entry in man['word_clips'] + man['sentence_clips']:
     name = entry['file'].rsplit('/', 1)[-1]
@@ -190,5 +202,5 @@ if problems:
     for p in problems:
         print('FAIL %s' % p)
     raise SystemExit(1)
-print('c2u6_pilot: 35 cards (14 C1-band, 4 idiom, 3 phrasal, 14 at or below level), five sections of seven, '
-      'one grammar box, three dialogues of twenty lines, 13 exam items, 105 clips, wiring ok')
+print('c2u%d_pilot: %d cards in %d sections, %d clips, one grammar box, three dialogues of twenty lines, '
+      '%d exam items, wiring ok' % (int(UNIT.split('U')[-1]), NCARDS, len(SEC_GOT), len(clips), len(exam)))

@@ -111,7 +111,8 @@ export const C2U4_EXAM = [
             "they kept the date at expense of the price."
         ],
         "answer": 0,
-        "why": "At the expense of takes a noun phrase, never a clause."
+        "why": "At the expense of takes a noun phrase, never a clause.",
+        "target": "they kept the date at the expense of the price"
     },
     {
         "kind": "pattern",
@@ -123,7 +124,8 @@ export const C2U4_EXAM = [
             "they accepted the condition in return to a week."
         ],
         "answer": 0,
-        "why": "In return for takes a noun phrase naming what was given."
+        "why": "In return for takes a noun phrase naming what was given.",
+        "target": "in return for"
     },
     {
         "kind": "listen",
@@ -136,7 +138,7 @@ export const C2U4_EXAM = [
         ],
         "answer": 0,
         "why": "The landlord wants the deposit before the work starts, which is not what was agreed.",
-        "listenIndex": 0
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -149,7 +151,7 @@ export const C2U4_EXAM = [
         ],
         "answer": 0,
         "why": "The termination clause gives either side thirty days and needs no reason.",
-        "listenIndex": 1
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -162,6 +164,6 @@ export const C2U4_EXAM = [
         ],
         "answer": 0,
         "why": "The subscriber asks for the call record in the same letter, with no strings attached.",
-        "listenIndex": 2
+        "listenIndex": 3
     }
 ];

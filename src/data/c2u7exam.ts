@@ -111,7 +111,8 @@ export const C2U7_EXAM = [
             "by his own account the minute did written after the meeting."
         ],
         "answer": 0,
-        "why": "By his own account takes a noun phrase and a full clause; the preposition is part of the frame."
+        "why": "By his own account takes a noun phrase and a full clause; the preposition is part of the frame.",
+        "target": "by his own account the minute was written after the meeting"
     },
     {
         "kind": "pattern",
@@ -123,7 +124,8 @@ export const C2U7_EXAM = [
             "from where the clerk sitting the second page was out of sight."
         ],
         "answer": 2,
-        "why": "From where takes a subject and a verb, then the main clause; no resumptive pronoun."
+        "why": "From where takes a subject and a verb, then the main clause; no resumptive pronoun.",
+        "target": "from where"
     },
     {
         "kind": "listen",
@@ -136,7 +138,7 @@ export const C2U7_EXAM = [
         ],
         "answer": 1,
         "why": "The clerk says the file establishes that the letter arrived and does not establish who read it.",
-        "listenIndex": 0
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -149,7 +151,7 @@ export const C2U7_EXAM = [
         ],
         "answer": 3,
         "why": "The investigator separates what the record permits from what it says, and the inference about the morning is the one it permits.",
-        "listenIndex": 1
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -162,6 +164,6 @@ export const C2U7_EXAM = [
         ],
         "answer": 2,
         "why": "The secretary says the second file vindicates the officer and that nobody has read it.",
-        "listenIndex": 2
+        "listenIndex": 3
     }
 ];
