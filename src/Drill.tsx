@@ -197,7 +197,13 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
     const [t, setT] = useState(0);
     // A1 plays its single file; A2 and B1 walk their parts. A missing part empties the queue
     // and the level falls back to its single file rather than going quiet.
-    const queue = useMemo(() => (lvl === 'A1' ? [] : marathonParts(lvl)), [lvl]);
+    // A part that fails to load is dropped and the queue steps over it: one missing file must not
+    // turn the level into a dead marathon. The level is unplayable only when the first part fails -
+    // the marathon has to start at the beginning - or when every part has failed. `playable` used to
+    // be computed from the manifest alone, so a part that 404'd left a play control that could not play.
+    const fullQueue = useMemo(() => (lvl === 'A1' ? [] : marathonParts(lvl)), [lvl]);
+    const [dropped, setDropped] = useState<string[]>([]);
+    const queue = useMemo(() => fullQueue.filter((p) => dropped.indexOf(p.url) < 0), [fullQueue, dropped]);
     const [pi, setPi] = useState(0);
     const cur = queue.length ? queue[Math.min(pi, queue.length - 1)] : null;
     const partStart = cur ? cur.start : 0;
@@ -209,7 +215,37 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
     // state they are in until their parts play.
     const singleAvailable = lvl === 'A1';
     const [failed, setFailed] = useState(false);
-    const playable = queue.length > 0 || (singleAvailable && !failed);
+    const [dead, setDead] = useState(false);
+    const playable = (queue.length > 0 && !dead) || (singleAvailable && !failed);
+    // Set when a part is dropped and the next one should take over without the learner pressing play.
+    const resume = useRef(false);
+    useEffect(() => {
+        if (!resume.current) return;
+        resume.current = false;
+        const a = audio.current;
+        if (a) {
+            a.load();
+            void a.play();
+        }
+    }, [cur ? cur.url : '']);
+
+    function partFailed() {
+        const bad = cur ? cur.url : null;
+        if (!bad) {
+            setFailed(true);
+            return;
+        }
+        const rest = queue.filter((p) => p.url !== bad);
+        const first = pi === 0;
+        setDropped((d) => (d.indexOf(bad) < 0 ? d.concat([bad]) : d));
+        setPlaying(false);
+        if (first || rest.length === 0) {
+            setDead(true);
+            return;
+        }
+        resume.current = true;
+        setPi(Math.min(pi, rest.length - 1));
+    }
 
     let ui = 0;
     for (let i = 0; i < MARATHON.units.length; i += 1) if (t >= MARATHON.units[i].start) ui = i;
@@ -303,6 +339,8 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
                             setT(0);
                             setPlaying(false);
                             setFailed(false);
+                            setDropped([]);
+                            setDead(false);
                         }}
                     >
                         {'مستوى ' + k}
@@ -356,7 +394,7 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
                 <audio
                     ref={audio}
                     src={cur ? cur.url : (singleAvailable ? marathonUrl(lvl) : undefined)}
-                    onError={() => setFailed(true)}
+                    onError={partFailed}
                     preload="metadata"
                     onPlay={() => setPlaying(true)}
                     onPause={() => setPlaying(false)}
