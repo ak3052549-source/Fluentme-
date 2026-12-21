@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Word families, taken from the source's own derived and related terms.
+"""Word families, taken from the source's own derived terms.
 
 Ahmed typed distract and asked where the noun distraction is. A family is the set of words the
 source itself lists as derived from or related to an entry - never a suffix rule, so distract is
@@ -29,27 +29,36 @@ def main():
     have = headwords()
     print('headwords in the dictionary:', len(have))
     fam = {}
+    all_derived = {}
     with open(os.path.join(SRC, 'en_ar_all.jsonl'), encoding='utf-8') as f:
         for line in f:
             o = json.loads(line)
             w = (o.get('word') or '').strip().lower()
             if not w or w not in have:
                 continue
+            # Derived terms only. The related field is associative, not morphological - it is how
+            # happy came to list lucky and pleasure - and a learner reading that learns something
+            # false, so it is not used at all.
             members = fam.setdefault(w, [])
-            for field in ('derived', 'related'):
-                for t in o.get(field) or []:
-                    x = (t.get('word') or '').strip().lower()
-                    if not x or x == w or ' ' in x or x not in have:
-                        continue
-                    if x not in members:
-                        members.append(x)
+            for t in o.get('derived') or []:
+                x = (t.get('word') or '').strip().lower()
+                if not x or x == w or ' ' in x:
+                    continue
+                all_derived.setdefault(w, [])
+                if x not in all_derived[w]:
+                    all_derived[w].append(x)
+                if x in have and x not in members:
+                    members.append(x)
     fam = {k: v for k, v in fam.items() if v}
+    # The reverse map keeps every derived term of a lemma that has a family, entry or not: a word
+    # he types that we have no entry for still belongs to a family we can show. Lemmas with no
+    # family are skipped, so the index stays small enough to load with the screen.
     rev = {}
-    for k, v in fam.items():
-        for m in v:
-            rev.setdefault(m, [])
-            if k not in rev[m]:
-                rev[m].append(k)
+    for k in fam:
+        for m in all_derived.get(k, []):
+            back = rev.setdefault(m, [])
+            if k not in back:
+                back.append(k)
     print('lemmas with a family:', len(fam), 'members total:', sum(len(v) for v in fam.values()))
     print('members that point back to a lemma:', len(rev))
     for w in ('distract', 'distraction'):

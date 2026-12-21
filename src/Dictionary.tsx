@@ -60,7 +60,9 @@ function useIndex(entries: DictEntry[] | null) {
     return useMemo(() => {
         const en: Row[] = [];
         const ar: Row[] = [];
+        const heads = new Set<string>();
         for (const e of entries || []) {
+            heads.add(strip(e.en));
             en.push({ e, key: strip(e.en) });
             // An Arabic lookup answers from the course and from the Arabic entry's own gloss. A
             // translation row taken from the English side is a meaning of the English word, not of
@@ -73,7 +75,7 @@ function useIndex(entries: DictEntry[] | null) {
         // Arabic entry's own "house, building" is reached.
         const rank = (src: string) => (src === 'course' ? 0 : 1);
         ar.sort((a, b) => rank(a.e.src) - rank(b.e.src));
-        return { en, ar };
+        return { en, ar, heads };
     }, [entries]);
 }
 
@@ -145,6 +147,7 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
     // A word's family comes from the source's derived and related lists, never from a suffix rule,
     // and only from members that exist here as entries: a name he can tap has to lead to a meaning.
     // A member answers with its lemma's family, so distraction shows what distract shows.
+    const inDict = idx.heads.has(query);
     const family = useMemo(() => {
         if (arabic || !families || !query) return { lemma: '', rows: [] as Row[] };
         const direct = families.FAMILIES[query] || [];
@@ -246,7 +249,7 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                     <p className="fm-dim fm-small fm-dicthint">جارٍ تحميل القاموس…</p>
                 ) : query.length === 0 ? (
                     <p className="fm-dim fm-small fm-dicthint">اكتب كلمة واحدة. الإنجليزية تجد العربية، والعربية تجد الإنجليزية.</p>
-                ) : hits.exact.length === 0 && hits.near.length === 0 ? (
+                ) : hits.exact.length === 0 && nearOnly.length === 0 && family.rows.length === 0 ? (
                     <p className="fm-dim fm-small fm-dicthint">لا توجد نتائج لهذه الكلمة في القاموس بعد.</p>
                 ) : (
                     <div className="fm-dictlist">
@@ -264,6 +267,9 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                         })}
                         {family.rows.length > 0 ? (
                             <>
+                                {!inDict ? (
+                                    <p className="fm-dictnone">لا يوجد مدخل لهذه الكلمة هنا، وهذه عائلتها.</p>
+                                ) : null}
                                 <p className="fm-dictdiv fm-dictdiv-fam">عائلة الكلمة «<bdi>{family.lemma}</bdi>»</p>
                                 {family.rows.map((r, i) => (
                                     <div className="fm-dictrow fm-dictrow-fam" key={'f' + r.e.en + '|' + r.e.ar + '|' + i}>
