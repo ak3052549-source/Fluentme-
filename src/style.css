@@ -730,3 +730,52 @@ body { background: var(--ds-page, #F3F4F8); }
 .fm-wcar, .fm-wcpos, .fm-wcnote, .fm-wcexar, .fm-wcsilent, .fm-wcsay { text-align: right; }
 .fm-wchead { text-align: left; }
 .fm-wcread, .fm-wcsilent, .fm-wcsay { direction: rtl; }
+
+/* ===== The level bar: six levels across the bottom of the path. ===== */
+.fm-levelbar {
+    position: fixed; inset-inline: 0; bottom: 0; z-index: 30;
+    display: flex; gap: 6px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    direction: ltr;
+    background: var(--card, #fff); border-top: 1px solid var(--line2, #E6E8EF);
+}
+.fm-lvbtn {
+    flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 3px; padding: 7px 0 6px; border: 0; border-radius: 12px;
+    font: inherit; font-size: 13px; font-weight: 700; line-height: 1.1;
+    background: #EEF1F8; color: #43506B;
+}
+.fm-lvbtn svg { width: 15px; height: 15px; stroke-width: 2.8; }
+.fm-lvname { display: block; }
+/* Quiet tints: enough to tell the levels apart, not enough to argue with the orange CTA above. */
+.fm-levelbar .fm-lvbtn:nth-child(1) { background: #EDF1F7; color: #46536E; }
+.fm-levelbar .fm-lvbtn:nth-child(2) { background: #EAF1EC; color: #3A6449; }
+.fm-levelbar .fm-lvbtn:nth-child(3) { background: #EFEDF6; color: #544A73; }
+.fm-levelbar .fm-lvbtn:nth-child(4) { background: #F6EFE7; color: #7A5A38; }
+.fm-levelbar .fm-lvbtn:nth-child(5) { background: #EBF0F6; color: #3D5B76; }
+.fm-levelbar .fm-lvbtn:nth-child(6) { background: #F4EDEF; color: #74464F; }
+/* The current level is the only filled thing in the strip. It has to out-specify the per-level
+   tints above it, which are nth-child rules, so it names the child index it is allowed to be. */
+.fm-levelbar .fm-lvbtn:nth-child(n).fm-lvbtn-cur { background: var(--clay, #E8590C); color: #fff; box-shadow: 0 4px 12px rgba(232, 89, 12, .28); }
+/* Locked: one muted surface for all of them - never the level's own tint, because a colour on a
+   locked thing reads as a status it has not earned - and a lock big enough to see at 390px. */
+.fm-levelbar .fm-lvbtn:nth-child(n).fm-lvbtn-lock { background: #C9D0DD; color: #6B7789; cursor: default; }
+.fm-levelbar .fm-lvbtn-lock svg { width: 17px; height: 17px; stroke-width: 3; }
+
+html[data-theme="dark"] .fm-levelbar { background: #171F38; border-top-color: #2C3757; }
+html[data-theme="dark"] .fm-levelbar .fm-lvbtn:nth-child(1) { background: #1B2B4A; color: #9CB6E0; }
+html[data-theme="dark"] .fm-levelbar .fm-lvbtn:nth-child(2) { background: #16302A; color: #7FC2A3; }
+html[data-theme="dark"] .fm-levelbar .fm-lvbtn:nth-child(3) { background: #221F33; color: #A79BC4; }
+html[data-theme="dark"] .fm-levelbar .fm-lvbtn:nth-child(4) { background: #2A2419; color: #C6A886; }
+html[data-theme="dark"] .fm-levelbar .fm-lvbtn:nth-child(5) { background: #1B2634; color: #8FA9C4; }
+html[data-theme="dark"] .fm-levelbar .fm-lvbtn:nth-child(6) { background: #2A2029; color: #C29AA4; }
+html[data-theme="dark"] .fm-levelbar .fm-lvbtn:nth-child(n).fm-lvbtn-cur { background: var(--clay, #FF8A2B); color: #181006; box-shadow: 0 4px 14px rgba(255, 138, 43, .32); }
+html[data-theme="dark"] .fm-levelbar .fm-lvbtn:nth-child(n).fm-lvbtn-lock { background: #0B1222; color: #7B88A6; }
+html[data-theme="dark"] .fm-levelbar .fm-lvbtn-lock svg { width: 17px; height: 17px; stroke-width: 3; }
+/* The path clears the bar instead of running under it. The padding goes on .fm-app because that
+   is the element that actually scrolls (it is the scroll container, not the body), so padding on
+   the body left the last tile sitting behind the strip. */
+.fm-app { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+/* The path is its own scroll container with a max height of the viewport. With the bar at the
+   bottom of the screen, that height has to give the bar's own height back, or the last row of the
+   path scrolls to a place the bar is standing on. */
+.fm-app:has(.fm-levelbar) { max-height: min(calc(100dvh - 62px), 790px); }
