@@ -26,7 +26,7 @@ const UnitTalk = React.lazy(() => import('./UnitTalk').then((m) => ({ default: m
 const Drill = React.lazy(() => import('./Drill').then((m) => ({ default: m.Drill })));
 const Marathon = React.lazy(() => import('./Drill').then((m) => ({ default: m.Marathon })));
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
-import { loadNewest as load, save, writePlace, askPersistent, touchDay, markWord, Progress, persists, today, dayKey } from './progress';
+import { loadNewest as load, save, writePlace, askPersistent, touchDay, markWord, Progress, persists, today, dayKey, pendingPlace, applyPendingPlace, dropPendingPlace } from './progress';
 import { DEMO, seeded } from './demo';
 import { seedFromUrl, seedScreen } from './devseed';
 import { playCue } from './sfx';
@@ -101,6 +101,9 @@ export function App() {
         DEMO === 'celebrate' ? { correct: 8, total: 8, xp: 100 } : null
     );
     const [skipped, setSkipped] = useState(false);
+    // A link that carries someone else's place waits here until he answers, so opening a shared link
+    // cannot erase the progress on this device without his say-so.
+    const [linkPlace, setLinkPlace] = useState(() => pendingPlace());
 
     // Cue when a lesson ends, and a second one when the streak hits a week.
     useEffect(() => {
@@ -418,6 +421,34 @@ export function App() {
                         <Bar pct={pct} />
                     </div>
                 </header>
+
+                {linkPlace ? (
+                    <section className="fm-linkcard" data-rev>
+                        <p className="fm-linktext">هذا الرابط يحمل تقدّمًا من جهاز آخر. هل تفتحه بدلًا من تقدّمك هنا؟</p>
+                        <div className="fm-linkrow">
+                            <button
+                                type="button"
+                                className="fm-linkkeep"
+                                onClick={() => {
+                                    dropPendingPlace();
+                                    setLinkPlace(null);
+                                }}
+                            >
+                                أبقِ تقدّمي
+                            </button>
+                            <button
+                                type="button"
+                                className="fm-linkopen"
+                                onClick={() => {
+                                    commit(applyPendingPlace(p));
+                                    setLinkPlace(null);
+                                }}
+                            >
+                                افتح تقدّم الرابط
+                            </button>
+                        </div>
+                    </section>
+                ) : null}
 
                 <h1 className="fm-hello" data-rev style={{ '--d': '280ms' } as any}>لنتعلّم الإنجليزية</h1>
                 <p className="fm-hellosub" data-rev style={{ '--d': '320ms' } as any}>

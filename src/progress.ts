@@ -195,19 +195,74 @@ export function writePlace(p: Progress) {
     }
 }
 
-// Newer wins: a stale link must not overwrite real progress, and an older
-// build's fragment must not be read as this build's.
+// A link carries a place, not the whole learner. Applying one must never replace what is on this
+// device without asking, and it must never drop the review schedule or the day history: the token
+// leaves them out on purpose (it would be tens of kilobytes), so they stay exactly as they are here
+// and only the learning place comes from the link.
+function mergePlace(stored: Progress, from: Progress): Progress {
+    return {
+        ...stored,
+        xp: from.xp,
+        streak: from.streak,
+        lastDay: from.lastDay,
+        placement: from.placement,
+        placed: from.placed,
+        lessons: from.lessons,
+        steps: from.steps,
+        units: from.units,
+        start: from.start || stored.start,
+        // Everything the token does not carry stays with the device that has it.
+        srs: stored.srs,
+        days: stored.days,
+        weak: stored.weak,
+        seen: stored.seen,
+        paid: stored.paid
+    };
+}
+
+function hasWork(p: Progress): boolean {
+    return (
+        p.xp > 0 ||
+        Object.keys(p.lessons || {}).length > 0 ||
+        Object.keys(p.steps || {}).length > 0 ||
+        Object.keys(p.units || {}).length > 0
+    );
+}
+
+let pending: { progress: Progress; at: number } | null = null;
+
+// The place a link carries, waiting for the learner to say yes or no. Null means nothing is waiting.
+export function pendingPlace(): { at: number } | null {
+    return pending ? { at: pending.at } : null;
+}
+
+// Only a learner who has nothing to lose gets a link applied without a question. Anyone with work
+// on this device is asked first: a shared link must not erase his own progress on the way in.
 export function loadNewest(): Progress {
     const stored = load();
     const token = hashToken();
     const frag = token ? unpackPlace(token) : null;
     if (!frag) return stored;
     const storedAt = Number(memoryStamp) || 0;
-    if (frag.at >= storedAt) {
-        memory = frag.progress;
-        return frag.progress;
+    if (!hasWork(stored)) {
+        memory = mergePlace(stored, frag.progress);
+        return memory;
+    }
+    if (frag.at > storedAt) {
+        pending = frag;
+        return stored;
     }
     return stored;
+}
+
+export function applyPendingPlace(p: Progress): Progress {
+    const next = pending ? mergePlace(p, pending.progress) : p;
+    pending = null;
+    return next;
+}
+
+export function dropPendingPlace() {
+    pending = null;
 }
 
 export function touchDay(p: Progress): Progress {
