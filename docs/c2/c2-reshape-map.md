@@ -125,6 +125,27 @@ and every unit that loses cards is one that loses them for a stated reason. The 
 removals (4, 5, 6) are the ones whose unfillable slots are all of the fourth kind, which is the re-topicking
 still to come.
 
+## The stated gaps: what the level does not teach
+
+Recorded on 21 December 2026, at unit 13, on main's rule that a recorded hole is better than an unrecorded one.
+
+**Conflict and its institutions.** Unit 13 dropped eight armed-conflict words - warrior, battlefield, ambassador,
+revolutionary, militant, warfare, troop, bombing - because a unit about a domestic promise, the record against it
+and who paid for it is not about a war. Dropping them was right for the unit and it leaves a hole in the level,
+so the hole is written here rather than left to be discovered.
+
+Checked across the whole tree on the day the drop was made: none of the eight is a card in any other unit, and
+none appears in any other unit's prose, dialogues or exams. What the level does carry in that domain is six
+near-equivalents - conflict (B2U39-12), coup (C1U29-25), militia (C1U29-30), casualty (C1U26-24), regime
+(C1U22-32), deploy (C1U9-11) - which is a thin account of the domain: enough to name a conflict and its
+participants, not enough to describe one.
+
+The register words that would fill it are free and unattested as cards: siege, insurgency, guerrilla, ceasefire,
+truce, junta, paramilitary, bombardment, artillery, battalion, regiment. They are not in this rebuild's scope,
+which closes at unit 14. **Open for Ahmed:** whether the level takes a conflict unit, or whether the six
+near-equivalents are judged enough. Until he decides, this paragraph is the record that the level does not teach
+the domain.
+
 ## Register across the rebuilt units
 
 Agreed on 20 December 2026, after unit 7's shape was approved. The pool is argument, ethics and

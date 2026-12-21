@@ -29,7 +29,9 @@ no strong-ground card at all. That is the pool, not the plan.
 
 ## The cards
 
-Thirty-five cards become thirty-two: three replaced, three dropped and not replaced.
+Thirty-five cards become thirty-one: three replaced and four dropped, not three - prioritize went as well,
+because its headword was already taught at C1 as prioritise and the two spellings were one card in the
+level's bank. The slot was not refilled: a word C1 already teaches is not C2 vocabulary.
 
 | slot | old word | section | new word | pos | the sense the unit's task needs | beats | what the beaten word loses | ground | arabic |
 |---|---|---|---|---|---|---|---|---|---|

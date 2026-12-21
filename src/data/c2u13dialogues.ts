@@ -2,328 +2,328 @@
 export const C2U13_DIALOGUES = [
     {
         "id": "D354",
-        "title_ar": "الوعد والخطّ الأساسي",
-        "title_en": "The promise and the baseline",
-        "scene_ar": "باحثة والمتحدث باسم الحزب يتجادلان في الخطّ الذي يُقاس عليه الوعد.",
-        "book_ref": "c2 p13 (editorial)",
+        "title_ar": "ما قيس عليه الوعد",
+        "title_en": "What the promise was measured against",
+        "scene_ar": "باحثة ومتحدث باسم الحزب يتنازعان خط الأساس الذي يُقاس عليه الوعد.",
+        "book_ref": "c2 p13 (the baseline)",
         "lines": [
             {
                 "who": "A",
-                "en": "Your leaflet promised a clinic and the file has a levy.",
-                "ar": "منشورك وعد بعيادة والملف فيه ضريبة."
+                "en": "You gave me the manifesto, and I have read it against the record.",
+                "ar": "أعطيتني البيان الانتخابي، وقد قرأته مقابل السجل."
             },
             {
                 "who": "B",
-                "en": "The promise was about capitalism, and a levy on the banks is what it meant.",
-                "ar": "كان الوعد عن الرأسمالية، وضريبة على المصارف هي ما عناه."
+                "en": "Then you have read a platitude about hard-working families and a promise about a clinic.",
+                "ar": "إذن قرأت عبارة مبتذلة عن الأسر الكادحة ووعدًا بعيادة."
             },
             {
                 "who": "A",
-                "en": "On the ground there is no clinic, only a rat in the store room.",
-                "ar": "على الأرض لا عيادة، بل جرذ في المخزن."
+                "en": "I have. A platitude is not a lie, and that is the difficulty.",
+                "ar": "نعم. العبارة المبتذلة ليست كذبًا، وهذا هو الإشكال."
             },
             {
                 "who": "B",
-                "en": "It bought two nurses, and two nurses are a clinic in a village.",
-                "ar": "اشترت ممرّضتين، والممرّضتان عيادة في قرية."
+                "en": "Populism is not a lie either. It is a claim about who the people are.",
+                "ar": "الشعبوية ليست كذبًا أيضًا. إنها ادّعاء حول من هم الشعب."
             },
             {
                 "who": "A",
-                "en": "By and large a promise is judged by the thing it named, not by what it bought.",
-                "ar": "على العموم يُحكم على الوعد بالشيء الذي سمّاه لا بما اشتراه."
+                "en": "By and large your delivery matches the list. Two lines of it do not.",
+                "ar": "في الجملة، تسليمكم يطابق القائمة. وسطران منها لا يطابقان."
             },
             {
                 "who": "B",
-                "en": "The congressional vote took a year. In the long run that is the story.",
-                "ar": "أخذ التصويت الخاص بالكونغرس سنة. على المدى الطويل تلك هي القصة."
+                "en": "Two lines out of ninety is a good record for an incumbent.",
+                "ar": "سطران من تسعين سجل جيد لشاغل منصب."
             },
             {
                 "who": "A",
-                "en": "In the long run the household pays the levy and the village waits.",
-                "ar": "على المدى الطويل تدفع الأسرة الضريبة وتنتظر القرية."
+                "en": "It is a good record until the two lines are the clinic and the levy.",
+                "ar": "إنه سجل جيد حتى يكون السطران هما العيادة والضريبة."
             },
             {
                 "who": "B",
-                "en": "The activist said the same thing in March and nobody printed it.",
-                "ar": "قال الناشط الشيء نفسه في مارس ولم يطبعه أحد."
+                "en": "The clinic was walked back in the first month. We said so.",
+                "ar": "تراجعنا عن العيادة في الشهر الأول. وقد قلنا ذلك."
             },
             {
                 "who": "A",
-                "en": "Then print it now. The activist kept the leaflet you are quoting.",
-                "ar": "فاطبعه الآن. الناشط حفظ المنشور الذي تقتبسه."
+                "en": "You walked back the promise and called it a clarification. The manifesto still has it.",
+                "ar": "تراجعتم عن الوعد وسمّيتموه توضيحًا. والبيان ما زال يذكره."
             },
             {
                 "who": "B",
-                "en": "The leaflet is out of touch with the budget, and I have said so inside.",
-                "ar": "المنشور بعيد عن الواقع وعن الميزانية، وقد قلت ذلك في الداخل."
+                "en": "In the long run the levy pays for the clinic. That is the argument.",
+                "ar": "على المدى الطويل تدفع الضريبة ثمن العيادة. هذه هي الحجة."
             },
             {
                 "who": "A",
-                "en": "Say it outside. A spokesperson who is out of touch inside is out of touch twice.",
-                "ar": "قله في الخارج. المتحدث البعيد عن الواقع في الداخل بعيد عنه مرتين."
+                "en": "In the long run is where a promise goes when nobody will date it.",
+                "ar": "على المدى الطويل هو المكان الذي يذهب إليه الوعد حين لا يؤرّخه أحد."
             },
             {
                 "who": "B",
-                "en": "I will not walk back the promise in public.",
-                "ar": "لن أتنصّل من الوعد علنًا."
+                "en": "Then measure the deliverable and stop measuring the sentence.",
+                "ar": "فقِس المُخرَج القابل للتسليم واكفف عن قياس الجملة."
             },
             {
                 "who": "A",
-                "en": "You already walked it back in the annex.",
-                "ar": "لقد تنصّلت منه في الملحق سلفًا."
+                "en": "I did. The deliverable is a room with one nurse, and the trajectory is flat.",
+                "ar": "فعلت. المُخرَج غرفة بممرضة واحدة، والمسار مستوٍ."
             },
             {
                 "who": "B",
-                "en": "The annex backs away from the date, not from the clinic.",
-                "ar": "ينكص الملحق عن التاريخ لا عن العيادة."
+                "en": "Flat is better than down. Ask anyone who was here before us.",
+                "ar": "المستوي أفضل من الهابط. اسأل أي شخص كان هنا قبلنا."
             },
             {
                 "who": "A",
-                "en": "Then the promise is a clinic without a date, which is a wish.",
-                "ar": "إذن الوعد عيادة بلا تاريخ، وهذا أمنية."
+                "en": "The ministry is out of touch with the district, and the district knows it.",
+                "ar": "الوزارة منفصلة عن الواقع في الحي، والحي يعرف ذلك."
             },
             {
                 "who": "B",
-                "en": "The ministry rolled back the levy in March, and that is a delivery.",
-                "ar": "ألغت الوزارة الضريبة بالتدريج في مارس، وهذا تسليم."
+                "en": "That is a fair sentence and an unfair one at the same time.",
+                "ar": "هذه جملة عادلة وظالمة في الوقت نفسه."
             },
             {
                 "who": "A",
-                "en": "It is a roll back of a tax nobody promised. The clinic is the promise.",
-                "ar": "إنه إلغاء تدريجي لضريبة لم يعد بها أحد. العيادة هي الوعد."
+                "en": "You backtracked on the closure date twice. I have both letters.",
+                "ar": "تراجعتم عن موعد الإغلاق مرتين. لديّ الرسالتان."
             },
             {
                 "who": "B",
-                "en": "The rebel group held the road for a year. That is why the date moved.",
-                "ar": "أمسكت جماعة المتمرّدين بالطريق سنة. لهذا تحرّك التاريخ."
+                "en": "We corrected a date. Backtracking is what you call it when you want a headline.",
+                "ar": "صحّحنا موعدًا. والتراجع عن موقف هو ما تسمّيه حين تريد عنوانًا."
             },
             {
                 "who": "A",
-                "en": "Then say that in the report, and say what the road cost the clinic.",
-                "ar": "فقل ذلك في التقرير، وقل ماذا كلّف الطريق العيادة."
+                "en": "Then give me the date you will not correct, and I will print it.",
+                "ar": "فأعطني الموعد الذي لن تصحّحه، وسأنشره."
             },
             {
                 "who": "B",
-                "en": "You will have the paragraph by Friday, with the road in it.",
-                "ar": "سيكون عندك المقطع بحلول الجمعة، وفيه الطريق."
+                "en": "Ask me after the vote, and bring the manifesto with you.",
+                "ar": "اسألني بعد التصويت، وأحضِر البيان الانتخابي معك."
             }
         ]
     },
     {
         "id": "D355",
-        "title_ar": "في المدخل: متى تفتح العيادة؟",
-        "title_en": "In the doorway: when does the clinic open?",
-        "scene_ar": "ناخبة والمرشّح في مدخل بيتها، لا ورقة بينهما.",
-        "book_ref": "c2 p13 (editorial)",
+        "title_ar": "على الباب",
+        "title_en": "At the doorway",
+        "scene_ar": "مرشّح وناخبة على درجة البيت، بلا ورقة بينهما، يقول كل منهما ما وعد به الآخر.",
+        "book_ref": "c2 p13 (the doorway)",
         "lines": [
             {
                 "who": "A",
-                "en": "You promised the clinic in the spring, and I voted for it.",
-                "ar": "وعدت بالعيادة في الربيع، وصوّتت لها."
+                "en": "You stood on my step in the spring and promised a clinic in this street.",
+                "ar": "وقفت على درجة بيتي في الربيع ووعدت بعيادة في هذا الشارع."
             },
             {
                 "who": "B",
-                "en": "You voted for a promise and I am still carrying it.",
-                "ar": "صوّتت لوعد وأنا ما زلت أحمله."
+                "en": "I remember the street, and I remember the promise.",
+                "ar": "أتذكر الشارع، وأتذكر الوعد."
             },
             {
                 "who": "A",
-                "en": "Look at me and tell me when the clinic opens.",
-                "ar": "انظر إليّ وقل لي متى تُفتح العيادة."
+                "en": "The congressional office says the money went to the levy instead.",
+                "ar": "مكتب الكونغرس يقول إن المال ذهب إلى الضريبة بدلًا من ذلك."
             },
             {
                 "who": "B",
-                "en": "Not this year. The bombing took the road out in June.",
-                "ar": "ليس هذا العام. القصف أخرج الطريق من الخدمة في يونيو."
+                "en": "The congressional office is not the ministry, and the levy was voted before me.",
+                "ar": "مكتب الكونغرس ليس الوزارة، والضريبة صُوّت عليها قبلي."
             },
             {
                 "who": "A",
-                "en": "The bombing was in June and the promise was in March.",
-                "ar": "كان القصف في يونيو وكان الوعد في مارس."
+                "en": "On the ground there is no clinic. There is a room, and a nurse who comes on Tuesdays.",
+                "ar": "على الأرض لا توجد عيادة. هناك غرفة، وممرضة تأتي أيام الثلاثاء."
             },
             {
                 "who": "B",
-                "en": "The tsunami took the bridge in April, before the bombing.",
-                "ar": "أخذ تسونامي الجسر في أبريل، قبل القصف."
+                "en": "That room is the clinic until the building is finished.",
+                "ar": "تلك الغرفة هي العيادة حتى يكتمل المبنى."
             },
             {
                 "who": "A",
-                "en": "Then say the bridge and the road, and do not say the promise.",
-                "ar": "فقل الجسر والطريق، ولا تقل الوعد."
+                "en": "My father is a veteran. He waited nine years for that building before you came.",
+                "ar": "أبي محارب قديم. انتظر ذلك المبنى تسع سنوات قبل أن تأتي."
             },
             {
                 "who": "B",
-                "en": "Every troop that came home needed the road too.",
-                "ar": "كل جندي عاد إلى بلده كان يحتاج الطريق أيضًا."
+                "en": "And I am not going to back away from it now that the file is mine.",
+                "ar": "وأنا لن أنسحب من التزامي الآن وقد صار الملف ملفي."
             },
             {
                 "who": "A",
-                "en": "And every veteran needed the clinic. Say both.",
-                "ar": "وكل محارب قديم كان يحتاج العيادة. قل الاثنين."
+                "en": "Everyone backs away after the vote. The electorate is not surprised any more.",
+                "ar": "الجميع ينسحب بعد التصويت. الهيئة الناخبة لم تعد تُفاجأ."
             },
             {
                 "who": "B",
-                "en": "The veteran is in the leaflet. He is not in the queue.",
-                "ar": "المحارب القديم في المنشور. وهو ليس في الطابور."
+                "en": "Then let the electorate hold me to a date. I will give you one.",
+                "ar": "فلتحاسبني الهيئة الناخبة على موعد. سأعطيك موعدًا."
             },
             {
                 "who": "A",
-                "en": "The warrior is in the leaflet and the nurse is not. That is the difference.",
-                "ar": "المحارب في المنشور والممرّضة ليست فيه. هذا هو الفرق."
+                "en": "Do not give me a date you will roll back in the budget.",
+                "ar": "لا تعطني موعدًا ستلغيه في الميزانية."
             },
             {
                 "who": "B",
-                "en": "The battlefield is not here, and you keep bringing it to my door.",
-                "ar": "ساحة المعركة ليست هنا، وأنتِ تجلبينها إلى بابي."
+                "en": "Austerity is not a decision I can make in a doorway.",
+                "ar": "التقشف ليس قرارًا أستطيع اتخاذه على باب."
             },
             {
                 "who": "A",
-                "en": "I bring the queue. The queue is on the ground and the battlefield is on the poster.",
-                "ar": "أنا أجلب الطابور. الطابور على الأرض وساحة المعركة على الملصق."
+                "en": "It never is. It is made in a room, and the doorway is where it is explained.",
+                "ar": "لم يكن يومًا كذلك. يُتخذ في غرفة، والباب هو مكان تفسيره."
             },
             {
                 "who": "B",
-                "en": "Then the difference is a bridge, and I cannot build a bridge by June.",
-                "ar": "إذن الفرق جسر، ولا أستطيع أن أبني جسرًا بحلول يونيو."
+                "en": "That is an expedient answer and I know it.",
+                "ar": "هذا جواب انتهازي وأنا أعرف ذلك."
             },
             {
                 "who": "A",
-                "en": "The difference is that you said June. Say October and I will believe October.",
-                "ar": "الفرق أنك قلت يونيو. قل أكتوبر وسأصدّق أكتوبر."
+                "en": "It is the honest one, at least.",
+                "ar": "على الأقل هو الجواب الصادق."
             },
             {
                 "who": "B",
-                "en": "October. And the warfare in the north has to stop first.",
-                "ar": "أكتوبر. وعليه أن تتوقّف الحرب في الشمال أولًا."
+                "en": "Two quiet years, and complacency set in at the ministry. I have said that inside the party.",
+                "ar": "عامان هادئان، وحلّ الرضا بالواقع في الوزارة. قلت ذلك داخل الحزب."
             },
             {
                 "who": "A",
-                "en": "The warfare is not yours to stop and the clinic is.",
-                "ar": "الحرب ليست لك أن توقفها، والعيادة لك."
+                "en": "Say it on the step, where the disillusion started.",
+                "ar": "قله على الدرجة، حيث بدأ زوال الوهم."
             },
             {
                 "who": "B",
-                "en": "The militant holds the north road and the ministry will not move him.",
-                "ar": "المسلّح يمسك طريق الشمال والوزارة لن تحرّكه."
+                "en": "You want me to call it a betrayal.",
+                "ar": "تريدني أن أسمّيه خيانة."
             },
             {
                 "who": "A",
-                "en": "Then the ministry is the promise and the militant is the excuse.",
-                "ar": "إذن الوزارة هي الوعد والمسلّح هو العذر."
+                "en": "I want you to name what it was, and then I will decide what to call it.",
+                "ar": "أريدك أن تسمّي ما كان، ثم أقرر أنا ماذا أسمّيه."
             },
             {
                 "who": "B",
-                "en": "Come in October and I will show you the queue, not the leaflet.",
-                "ar": "تعالي في أكتوبر وسأريك الطابور لا المنشور."
+                "en": "The activist on the corner has the leaflet. Bring it, and I will answer line by line.",
+                "ar": "الناشط على الناصية لديه المنشور. أحضِره، وسأجيب سطرًا سطرًا."
             }
         ]
     },
     {
         "id": "D356",
-        "title_ar": "الوعد والتسليم والفرق بينهما",
-        "title_en": "The promise, the delivery and the difference",
-        "scene_ar": "محرّرة وكاتب يجرّدان مقالًا عن وعد سياسي قبل النشر.",
-        "book_ref": "c2 p13 (editorial)",
+        "title_ar": "فقرة واحدة",
+        "title_en": "One paragraph",
+        "scene_ar": "محرر يريد الوعد والتسليم والفرق في فقرة، وصحفي يملك الأرقام.",
+        "book_ref": "c2 p13 (one paragraph)",
         "lines": [
             {
                 "who": "A",
-                "en": "Your piece has the promise, the delivery and no difference.",
-                "ar": "مقالك فيه الوعد والتسليم ولا فرق فيه."
+                "en": "Give me the promise, the delivery and the difference, in one paragraph.",
+                "ar": "أعطني الوعد والتسليم والفرق بينهما، في فقرة واحدة."
             },
             {
                 "who": "B",
-                "en": "The difference is the ambassador's letter in the annex.",
-                "ar": "الفرق هو رسالة السفير في الملحق."
+                "en": "The promise is a clinic. The delivery is a room. The difference is a building.",
+                "ar": "الوعد عيادة. والتسليم غرفة. والفرق مبنى."
             },
             {
                 "who": "A",
-                "en": "A letter is not a difference. Say what changed between March and June.",
-                "ar": "الرسالة ليست فرقًا. قل ما تغيّر بين مارس ويونيو."
+                "en": "That is too neat. What did the minister do with the money?",
+                "ar": "هذا أنيق أكثر من اللازم. ماذا فعل الوزير بالمال؟"
             },
             {
                 "who": "B",
-                "en": "The revolutionary took the ministry in May.",
-                "ar": "استولى الثوري على الوزارة في مايو."
+                "en": "He spent it on the levy, and the levy was popular.",
+                "ar": "أنفقه على الضريبة، وكانت الضريبة شائعة."
             },
             {
                 "who": "A",
-                "en": "Then the promise died with the ministry, and that is the paragraph.",
-                "ar": "إذن مات الوعد مع الوزارة، وهذه هي الفقرة."
+                "en": "So it was not theft. It was politics.",
+                "ar": "إذن لم تكن سرقة. كانت سياسة."
             },
             {
                 "who": "B",
-                "en": "There is also an assassination in the file, and an imprisonment.",
-                "ar": "في الملف أيضًا اغتيال، وحبس."
+                "en": "It was grandstanding, and the gallery was the party conference.",
+                "ar": "كان استعراضًا أمام الجمهور، والجمهور كان مؤتمر الحزب."
             },
             {
                 "who": "A",
-                "en": "Both go in one line, and neither is the subject.",
-                "ar": "يدخل الاثنان في سطر واحد، وليس أي منهما الموضوع."
+                "en": "And the speech?",
+                "ar": "والخطاب؟"
             },
             {
                 "who": "B",
-                "en": "The trafficking figures came with the same file.",
-                "ar": "جاءت أرقام الاتجار في الملف نفسه."
+                "en": "Demagogic. He named an enemy eleven times and the clinic once.",
+                "ar": "تحريضي. ذكر عدوًا إحدى عشرة مرة والعيادة مرة واحدة."
             },
             {
                 "who": "A",
-                "en": "Then they are the second line. Keep the slave out of it.",
-                "ar": "إذن هي السطر الثاني. أخرج العبد منها."
+                "en": "Who paid for it?",
+                "ar": "من دفع الثمن؟"
             },
             {
                 "who": "B",
-                "en": "The slave is the only person in the file with a date, and the date is the point.",
-                "ar": "العبد هو الشخص الوحيد في الملف الذي له تاريخ، والتاريخ هو المقصود."
+                "en": "The organisers were imprisoned, and the imprisonment is in the court record.",
+                "ar": "سُجن المنظمون، والسجن في محضر المحكمة."
             },
             {
                 "who": "A",
-                "en": "Then the date is the subject and the slave is the witness. Write it that way.",
-                "ar": "إذن التاريخ هو الموضوع والعبد هو الشاهد. اكتبها على هذا النحو."
+                "en": "And the man who objected loudest?",
+                "ar": "والرجل الذي اعترض بأعلى صوته؟"
             },
             {
                 "who": "B",
-                "en": "The promise was naked in the second paragraph and the levy was dressed.",
-                "ar": "كان الوعد عريانًا في الفقرة الثانية وكانت الضريبة مكسوّة."
+                "en": "An assassination, and no charge, and a file that closed in a week.",
+                "ar": "اغتيال، ولا تهمة، وملف أُغلق في أسبوع."
             },
             {
                 "who": "A",
-                "en": "You are mixing the figure and the argument. Say it plainly.",
-                "ar": "أنت تخلط الرقم بالحجة. قلها بصراحة."
+                "en": "That is the paragraph. What is the system doing underneath it?",
+                "ar": "تلك هي الفقرة. وما الذي يفعله النظام تحتها؟"
             },
             {
                 "who": "B",
-                "en": "The levy robbed the household of the gain, and that is the plain sentence.",
-                "ar": "سلب الضريبة الأسرة المكسب، وتلك هي الجملة الصريحة."
+                "en": "Capitalism is doing what it does: the district was sold before the clinic was built.",
+                "ar": "الرأسمالية تفعل ما تفعله: بيع الحي قبل أن تُبنى العيادة."
             },
             {
                 "who": "A",
-                "en": "It is. Now the numbers: a litre a day, a lottery for the rest.",
-                "ar": "هي كذلك. والآن الأرقام: لتر في اليوم، ويانصيب للباقي."
+                "en": "And the rebel who wrote to us?",
+                "ar": "والمتمرد الذي كتب إلينا؟"
             },
             {
                 "who": "B",
-                "en": "And the protein figures, which nobody printed.",
-                "ar": "وأرقام البروتين، ولم يطبعها أحد."
+                "en": "He read the manifesto line by line and found the clinic in it. He is the only source who did.",
+                "ar": "قرأ البيان سطرًا سطرًا ووجد العيادة فيه. وهو المصدر الوحيد الذي فعل."
             },
             {
                 "who": "A",
-                "en": "Print them in a table, not in a sentence.",
-                "ar": "اطبعها في جدول لا في جملة."
+                "en": "Is he reliable?",
+                "ar": "هل هو موثوق؟"
             },
             {
                 "who": "B",
-                "en": "There is a punk venue in the same promise, and a rose on the poster.",
-                "ar": "في الوعد نفسه قاعة بانك، وعلى الملصق وردة."
+                "en": "He is angry, which is not the same thing.",
+                "ar": "هو غاضب، وهذا شيء آخر."
             },
             {
                 "who": "A",
-                "en": "One of them is the promise and one is the decoration, and the worm in the wording is the word phase.",
-                "ar": "أحدهما الوعد والآخر الزينة، والدودة في الصياغة هي كلمة «مرحلة»."
+                "en": "Then write it with the trafficking in it. The trade went through that district for six years.",
+                "ar": "فاكتبها وفيها الاتجار بالبشر. استمرت التجارة في ذلك الحي ست سنوات."
             },
             {
                 "who": "B",
-                "en": "The rose is the promise. The seeker of a venue got a car park.",
-                "ar": "الوردة هي الوعد. والساعي إلى قاعة وجد موقف سيارات."
+                "en": "The slave in the file has no name. I will write that the record has no name for him.",
+                "ar": "العبد في الملف بلا اسم. سأكتب أن السجل لا يحمل اسمًا له."
             }
         ]
     }
