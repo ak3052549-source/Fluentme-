@@ -7,6 +7,7 @@ import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar } from './LevelBar';
 import { UnitList } from './UnitList';
+import { Dictionary } from './Dictionary';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
 // The screens a learner does not open on the first tap are loaded when they are
 // opened, so the home screen paints without waiting for the whole app.
@@ -34,7 +35,7 @@ import { Icon, IconName } from './icons';
 import { GrammarReturn } from './GrammarReturn';
 import { answersText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText } from './ar';
 
-type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics' | 'marathon';
+type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics' | 'marathon' | 'dictionary';
 
 const MISSION_GOAL = 3;
 const MISSION_XP = 50;
@@ -48,6 +49,7 @@ const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
     { go: 'listening', icon: 'headphones', label: 'استماع' },
     { go: 'marathon', icon: 'playing', label: 'ماراثون' },
     { go: 'placement', icon: 'compass', label: 'مستواي' },
+    { go: 'dictionary', icon: 'book', label: 'قاموس' },
     { go: 'progress', icon: 'progress', label: 'تقدّمي' },
 ];
 
@@ -322,6 +324,7 @@ export function App() {
                 {screen === 'exam' && <ExamScreen onExit={home} />}
                 {screen === 'sounds' && <Sounds onExit={home} />}
                 {screen === 'topics' && <Topics onExit={home} seen={p.seen} />}
+                {screen === 'dictionary' && <Dictionary onExit={home} />}
                 {screen === 'progress' && <ProgressScreen p={p} lessons={lessons} onExit={home} />}
                 {screen === 'placement' && (
                     <Placement

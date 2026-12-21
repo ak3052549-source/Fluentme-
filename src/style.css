@@ -853,3 +853,32 @@ html[data-theme="dark"] .fm-usheet-lv3 .fm-urow-done { background: #221F33; colo
 html[data-theme="dark"] .fm-usheet-lv4 .fm-urow-done { background: #2A2419; color: #C6A886; }
 html[data-theme="dark"] .fm-usheet-lv5 .fm-urow-done { background: #1B2634; color: #8FA9C4; }
 html[data-theme="dark"] .fm-usheet-lv6 .fm-urow-done { background: #2A2029; color: #C29AA4; }
+
+/* The dictionary: one field, two directions. The row is word and meaning only - the attribution
+   lives behind the About line at the bottom, so the lookup stays clean and the credits stay
+   reachable. */
+.fm-dictq { width: 100%; font-size: 17px; padding: 15px 16px; border-radius: 14px; }
+.fm-dicthint { margin: 14px 4px; }
+.fm-dictlist { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.fm-dictrow {
+    padding: 12px 14px; border-radius: 14px; background: var(--card, #fff);
+    border: 1px solid var(--line2, #E6E8EF);
+}
+.fm-dicthead { font-size: 18px; font-weight: 700; color: var(--ink2, #0F172A); }
+.fm-dictmean { font-size: 15px; margin-top: 3px; color: var(--dim2, #475569); }
+.fm-dictpos { font-size: 11.5px; margin-top: 6px; color: var(--clay, #3560E0); font-weight: 700; }
+.fm-dictabout {
+    width: 100%; margin-top: 16px; padding: 12px; border: 0; border-radius: 12px;
+    background: var(--sand, #F3F4F8); color: var(--dim2, #475569);
+    font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.fm-credits { margin: 10px 0 4px; padding-inline-start: 18px; font-size: 13px; color: var(--dim2, #475569); }
+.fm-credits li { margin: 4px 0; }
+html[data-theme="dark"] .fm-dictrow { background: #1B2540; border-color: #2C3757; }
+html[data-theme="dark"] .fm-dicthead { color: #E6EDFB; }
+html[data-theme="dark"] .fm-dictmean { color: #A9B6CE; }
+html[data-theme="dark"] .fm-dictpos { color: #FF8A2B; }
+html[data-theme="dark"] .fm-dictabout { background: #141D33; color: #A9B6CE; }
+html[data-theme="dark"] .fm-credits { color: #A9B6CE; }
+.fm-dictsense { font-size: 12px; margin-top: 5px; color: var(--dim2, #64748B); }
+html[data-theme="dark"] .fm-dictsense { color: #8794AE; }

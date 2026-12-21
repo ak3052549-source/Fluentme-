@@ -6,7 +6,7 @@ import React from 'react';
 export type IconName =
     | 'review' | 'library' | 'pictures' | 'target' | 'sounds' | 'headphones' | 'compass' | 'progress'
     | 'speaker' | 'mute' | 'playing' | 'play' | 'gem' | 'flame' | 'lock' | 'star'
-    | 'check' | 'cross' | 'confetti' | 'sun';
+    | 'check' | 'cross' | 'confetti' | 'sun' | 'book';
 
 const BODY: Record<IconName, React.ReactNode> = {
     review: <><path d="M20 12a8 8 0 1 1-2.6-5.9" /><path d="M20 4.6V9h-4.4" /></>,
@@ -28,6 +28,7 @@ const BODY: Record<IconName, React.ReactNode> = {
     check: <path d="M5.2 12.6l4.4 4.4 9.2-9.6" />,
     cross: <><path d="M7 7l10 10" /><path d="M17 7L7 17" /></>,
     confetti: <><path d="M3.8 20.2l5.6-11.4 5.8 5.8z" /><path d="M15 4.4v2.6" /><path d="M18.8 6.2l-1.8 1.8" /><path d="M20.4 10.4h-2.6" /><path d="M13.4 8.2l1.8-1.8" /></>,
+    book: <><path d="M4.4 5.2c2.6-.8 5.2-.8 7.6.6v13c-2.4-1.4-5-1.4-7.6-.6z" /><path d="M19.6 5.2c-2.6-.8-5.2-.8-7.6.6v13c2.4-1.4 5-1.4 7.6-.6z" /></>,
     sun: <><circle cx="12" cy="12" r="4.2" /><path d="M12 3.4v2.2" /><path d="M12 18.4v2.2" /><path d="M3.4 12h2.2" /><path d="M18.4 12h2.2" /><path d="M6.1 6.1l1.6 1.6" /><path d="M16.3 16.3l1.6 1.6" /><path d="M17.9 6.1l-1.6 1.6" /><path d="M7.7 16.3l-1.6 1.6" /></>,
 };
 
