@@ -2,62 +2,6 @@
     "unit": "C2U8",
     "word_clips": [
         {
-            "file": "public/wordaudio/C2U8-1-natural.mp3",
-            "text": "commitment",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kəmˈɪtmənt"
-        },
-        {
-            "file": "public/wordaudio/C2U8-1-slow.mp3",
-            "text": "commitment",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kəmˈɪtmənt"
-        },
-        {
-            "file": "public/wordaudio/C2U8-2-natural.mp3",
-            "text": "require",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻkwˈaɪɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U8-2-slow.mp3",
-            "text": "require",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻkwˈaɪɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U8-3-natural.mp3",
-            "text": "request",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻkwˈɛst"
-        },
-        {
-            "file": "public/wordaudio/C2U8-3-slow.mp3",
-            "text": "request",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻkwˈɛst"
-        },
-        {
-            "file": "public/wordaudio/C2U8-4-natural.mp3",
-            "text": "control",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kəntɹˈoʊl"
-        },
-        {
-            "file": "public/wordaudio/C2U8-4-slow.mp3",
-            "text": "control",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kəntɹˈoʊl"
-        },
-        {
             "file": "public/wordaudio/C2U8-5-natural.mp3",
             "text": "shall",
             "voice": "af_heart",
@@ -72,32 +16,88 @@
             "phonemes": "ʃˈæl"
         },
         {
-            "file": "public/wordaudio/C2U8-6-natural.mp3",
-            "text": "must",
+            "file": "public/wordaudio/C2U8-1-natural.mp3",
+            "text": "prerequisite",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "mˈʌst"
+            "phonemes": "pɹˌiːɹˈɛkwɪsˌɪt"
         },
         {
-            "file": "public/wordaudio/C2U8-6-slow.mp3",
-            "text": "must",
+            "file": "public/wordaudio/C2U8-1-slow.mp3",
+            "text": "prerequisite",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "mˈʌst"
+            "phonemes": "pɹˌiːɹˈɛkwɪsˌɪt"
         },
         {
-            "file": "public/wordaudio/C2U8-7-natural.mp3",
-            "text": "absolutely",
+            "file": "public/wordaudio/C2U8-2-natural.mp3",
+            "text": "quorum",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˌæbsəlˈuːtli"
+            "phonemes": "kwˈɔːɹəm"
         },
         {
-            "file": "public/wordaudio/C2U8-7-slow.mp3",
-            "text": "absolutely",
+            "file": "public/wordaudio/C2U8-2-slow.mp3",
+            "text": "quorum",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˌæbsəlˈuːtli"
+            "phonemes": "kwˈɔːɹəm"
+        },
+        {
+            "file": "public/wordaudio/C2U8-11-natural.mp3",
+            "text": "passing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈæsɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U8-11-slow.mp3",
+            "text": "passing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈæsɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U8-23-natural.mp3",
+            "text": "escape",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛskˈeɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U8-23-slow.mp3",
+            "text": "escape",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛskˈeɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U8-31-natural.mp3",
+            "text": "revoke",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻvˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/C2U8-31-slow.mp3",
+            "text": "revoke",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻvˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/C2U8-3-natural.mp3",
+            "text": "lapse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈæps"
+        },
+        {
+            "file": "public/wordaudio/C2U8-3-slow.mp3",
+            "text": "lapse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈæps"
         },
         {
             "file": "public/wordaudio/C2U8-8-natural.mp3",
@@ -128,74 +128,32 @@
             "phonemes": "ðɛɹˈæftɚ"
         },
         {
-            "file": "public/wordaudio/C2U8-10-natural.mp3",
-            "text": "upcoming",
+            "file": "public/wordaudio/C2U8-4-natural.mp3",
+            "text": "contingency",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ʌpkˈʌmɪŋ"
+            "phonemes": "kəntˈɪndʒənsi"
         },
         {
-            "file": "public/wordaudio/C2U8-10-slow.mp3",
-            "text": "upcoming",
+            "file": "public/wordaudio/C2U8-4-slow.mp3",
+            "text": "contingency",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ʌpkˈʌmɪŋ"
+            "phonemes": "kəntˈɪndʒənsi"
         },
         {
-            "file": "public/wordaudio/C2U8-11-natural.mp3",
-            "text": "passing",
+            "file": "public/wordaudio/C2U8-35-natural.mp3",
+            "text": "henceforth",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈæsɪŋ"
+            "phonemes": "hˈɛnsfɔːɹθ"
         },
         {
-            "file": "public/wordaudio/C2U8-11-slow.mp3",
-            "text": "passing",
+            "file": "public/wordaudio/C2U8-35-slow.mp3",
+            "text": "henceforth",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈæsɪŋ"
-        },
-        {
-            "file": "public/wordaudio/C2U8-12-natural.mp3",
-            "text": "transit",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tɹˈænsɪt"
-        },
-        {
-            "file": "public/wordaudio/C2U8-12-slow.mp3",
-            "text": "transit",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tɹˈænsɪt"
-        },
-        {
-            "file": "public/wordaudio/C2U8-13-natural.mp3",
-            "text": "processing",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹˈɑːsɛsɪŋ"
-        },
-        {
-            "file": "public/wordaudio/C2U8-13-slow.mp3",
-            "text": "processing",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹˈɑːsɛsɪŋ"
-        },
-        {
-            "file": "public/wordaudio/C2U8-14-natural.mp3",
-            "text": "ease",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈiːz"
-        },
-        {
-            "file": "public/wordaudio/C2U8-14-slow.mp3",
-            "text": "ease",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈiːz"
+            "phonemes": "hˈɛnsfɔːɹθ"
         },
         {
             "file": "public/wordaudio/C2U8-15-natural.mp3",
@@ -297,101 +255,73 @@
         },
         {
             "file": "public/wordaudio/C2U8-22-natural.mp3",
-            "text": "cap",
+            "text": "severity",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈæp"
+            "phonemes": "səvˈɛɹᵻɾi"
         },
         {
             "file": "public/wordaudio/C2U8-22-slow.mp3",
-            "text": "cap",
+            "text": "severity",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈæp"
+            "phonemes": "səvˈɛɹᵻɾi"
         },
         {
-            "file": "public/wordaudio/C2U8-23-natural.mp3",
-            "text": "escape",
+            "file": "public/wordaudio/C2U8-10-natural.mp3",
+            "text": "upcoming",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɛskˈeɪp"
+            "phonemes": "ʌpkˈʌmɪŋ"
         },
         {
-            "file": "public/wordaudio/C2U8-23-slow.mp3",
-            "text": "escape",
+            "file": "public/wordaudio/C2U8-10-slow.mp3",
+            "text": "upcoming",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɛskˈeɪp"
+            "phonemes": "ʌpkˈʌmɪŋ"
         },
         {
-            "file": "public/wordaudio/C2U8-24-natural.mp3",
-            "text": "fully",
+            "file": "public/wordaudio/C2U8-12-natural.mp3",
+            "text": "transit",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "fˈʊli"
+            "phonemes": "tɹˈænsɪt"
         },
         {
-            "file": "public/wordaudio/C2U8-24-slow.mp3",
-            "text": "fully",
+            "file": "public/wordaudio/C2U8-12-slow.mp3",
+            "text": "transit",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "fˈʊli"
+            "phonemes": "tɹˈænsɪt"
         },
         {
-            "file": "public/wordaudio/C2U8-25-natural.mp3",
-            "text": "entirely",
+            "file": "public/wordaudio/C2U8-13-natural.mp3",
+            "text": "processing",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɛntˈaɪɚli"
+            "phonemes": "pɹˈɑːsɛsɪŋ"
         },
         {
-            "file": "public/wordaudio/C2U8-25-slow.mp3",
-            "text": "entirely",
+            "file": "public/wordaudio/C2U8-13-slow.mp3",
+            "text": "processing",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɛntˈaɪɚli"
+            "phonemes": "pɹˈɑːsɛsɪŋ"
         },
         {
-            "file": "public/wordaudio/C2U8-26-natural.mp3",
-            "text": "partly",
+            "file": "public/wordaudio/C2U8-34-natural.mp3",
+            "text": "handful",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈɑːɹtli"
+            "phonemes": "hˈændfəl"
         },
         {
-            "file": "public/wordaudio/C2U8-26-slow.mp3",
-            "text": "partly",
+            "file": "public/wordaudio/C2U8-34-slow.mp3",
+            "text": "handful",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈɑːɹtli"
-        },
-        {
-            "file": "public/wordaudio/C2U8-27-natural.mp3",
-            "text": "mostly",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈoʊstli"
-        },
-        {
-            "file": "public/wordaudio/C2U8-27-slow.mp3",
-            "text": "mostly",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈoʊstli"
-        },
-        {
-            "file": "public/wordaudio/C2U8-28-natural.mp3",
-            "text": "generally",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dʒˈɛnɚɹəli"
-        },
-        {
-            "file": "public/wordaudio/C2U8-28-slow.mp3",
-            "text": "generally",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dʒˈɛnɚɹəli"
+            "phonemes": "hˈændfəl"
         },
         {
             "file": "public/wordaudio/C2U8-29-natural.mp3",
@@ -422,20 +352,6 @@
             "phonemes": "fˈɔːɹθ"
         },
         {
-            "file": "public/wordaudio/C2U8-31-natural.mp3",
-            "text": "regain",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻɡˈeɪn"
-        },
-        {
-            "file": "public/wordaudio/C2U8-31-slow.mp3",
-            "text": "regain",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻɡˈeɪn"
-        },
-        {
             "file": "public/wordaudio/C2U8-32-natural.mp3",
             "text": "revive",
             "voice": "af_heart",
@@ -464,69 +380,55 @@
             "phonemes": "ɹˈeɪn"
         },
         {
-            "file": "public/wordaudio/C2U8-34-natural.mp3",
-            "text": "handful",
+            "file": "public/wordaudio/C2U8-14-natural.mp3",
+            "text": "ease",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "hˈændfəl"
+            "phonemes": "ˈiːz"
         },
         {
-            "file": "public/wordaudio/C2U8-34-slow.mp3",
-            "text": "handful",
+            "file": "public/wordaudio/C2U8-14-slow.mp3",
+            "text": "ease",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "hˈændfəl"
-        },
-        {
-            "file": "public/wordaudio/C2U8-35-natural.mp3",
-            "text": "enrich",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɛnɹˈɪtʃ"
-        },
-        {
-            "file": "public/wordaudio/C2U8-35-slow.mp3",
-            "text": "enrich",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɛnɹˈɪtʃ"
+            "phonemes": "ˈiːz"
         }
     ],
     "gloss_clips": [],
     "sentence_clips": [
-        {
-            "file": "public/wordaudio/C2U8S-1-sentence.mp3",
-            "text": "The commitment is in the second paragraph and the condition in the fourth.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U8S-2-sentence.mp3",
-            "text": "The clause requires written notice before any change.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U8S-3-sentence.mp3",
-            "text": "I request a copy, and I am not entitled to one.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U8S-4-sentence.mp3",
-            "text": "The control of the date sits with the buyer.",
-            "voice": "af_heart"
-        },
         {
             "file": "public/wordaudio/C2U8S-5-sentence.mp3",
             "text": "The report shall be filed within ten days.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-6-sentence.mp3",
-            "text": "The report must be filed within ten days.",
+            "file": "public/wordaudio/C2U8S-1-sentence.mp3",
+            "text": "A signed form is a prerequisite, so nothing in the clause applies until it is signed.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-7-sentence.mp3",
-            "text": "The cap is absolutely fixed for the first year.",
+            "file": "public/wordaudio/C2U8S-2-sentence.mp3",
+            "text": "The meeting had no quorum, so the vote it took binds nobody.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U8S-11-sentence.mp3",
+            "text": "A passing reference in the minutes is not a term.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U8S-23-sentence.mp3",
+            "text": "The escape is in the word reasonable and everyone knows it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U8S-31-sentence.mp3",
+            "text": "They may revoke the licence at any time, and the clause says so.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U8S-3-sentence.mp3",
+            "text": "The lapse of the permit was nobody's decision; the renewal was never sent.",
             "voice": "af_heart"
         },
         {
@@ -540,28 +442,13 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-10-sentence.mp3",
-            "text": "The upcoming review is the last chance to change the wording.",
+            "file": "public/wordaudio/C2U8S-4-sentence.mp3",
+            "text": "The clause names one contingency and says nothing about the other.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-11-sentence.mp3",
-            "text": "A passing reference in the minutes is not a term.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U8S-12-sentence.mp3",
-            "text": "Goods in transit are covered by a different clause.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U8S-13-sentence.mp3",
-            "text": "The processing of the claim takes longer than the condition allows.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U8S-14-sentence.mp3",
-            "text": "The ease of the old wording is what the new one removes.",
+            "file": "public/wordaudio/C2U8S-35-sentence.mp3",
+            "text": "Henceforth the condition applies to every new contract, not to this one.",
             "voice": "af_heart"
         },
         {
@@ -601,37 +488,27 @@
         },
         {
             "file": "public/wordaudio/C2U8S-22-sentence.mp3",
-            "text": "The cap is fixed and it is the only number in the document.",
+            "text": "The clause grades the severity of a breach and leaves the penalty to the board.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-23-sentence.mp3",
-            "text": "The escape is in the word reasonable and everyone knows it.",
+            "file": "public/wordaudio/C2U8S-10-sentence.mp3",
+            "text": "The upcoming review is the last chance to change the wording.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-24-sentence.mp3",
-            "text": "The condition is fully met on the day of signature.",
+            "file": "public/wordaudio/C2U8S-12-sentence.mp3",
+            "text": "Goods in transit are covered by a different clause.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-25-sentence.mp3",
-            "text": "The obligation is entirely on our side.",
+            "file": "public/wordaudio/C2U8S-13-sentence.mp3",
+            "text": "The processing of the claim takes longer than the condition allows.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-26-sentence.mp3",
-            "text": "The term is partly met and the rest is arguable.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U8S-27-sentence.mp3",
-            "text": "The clause is mostly ignored in practice.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U8S-28-sentence.mp3",
-            "text": "Notice is generally given by email and never by post.",
+            "file": "public/wordaudio/C2U8S-34-sentence.mp3",
+            "text": "A handful of clauses decide the whole agreement.",
             "voice": "af_heart"
         },
         {
@@ -645,11 +522,6 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-31-sentence.mp3",
-            "text": "They regained the right to withdraw in the second draft.",
-            "voice": "af_heart"
-        },
-        {
             "file": "public/wordaudio/C2U8S-32-sentence.mp3",
             "text": "Nobody can revive a condition that expired in March.",
             "voice": "af_heart"
@@ -660,13 +532,8 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U8S-34-sentence.mp3",
-            "text": "A handful of clauses decide the whole agreement.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U8S-35-sentence.mp3",
-            "text": "The annex enriches the term and also widens it.",
+            "file": "public/wordaudio/C2U8S-14-sentence.mp3",
+            "text": "The ease of the old wording is what the new one removes.",
             "voice": "af_heart"
         }
     ],

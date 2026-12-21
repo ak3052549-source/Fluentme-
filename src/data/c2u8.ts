@@ -1,53 +1,5 @@
-// C2U8 cards, unit and pattern boxes: 35 cards in five sections of seven.
+// C2U8 cards, unit and pattern boxes: 28 cards in five sections of six, five, seven, five and five.
 export const C2U8 = [
-    {
-        "id": "C2U8-1",
-        "unit": "C2U8",
-        "en": "commitment",
-        "ar": "الالتزام",
-        "pos": "اسم",
-        "sense": "a thing you have said you will do, which others can hold you to",
-        "ex_en": "The commitment is in the second paragraph and the condition in the fourth.",
-        "ex_ar": "الالتزام في الفقرة الثانية والشرط في الرابعة.",
-        "section": "C2U8S1",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-2",
-        "unit": "C2U8",
-        "en": "require",
-        "ar": "يستوجب",
-        "pos": "فعل",
-        "sense": "to make something necessary by rule rather than by request",
-        "ex_en": "The clause requires written notice before any change.",
-        "ex_ar": "يستوجب البند إشعارًا كتابيًا قبل أي تغيير.",
-        "section": "C2U8S1",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-3",
-        "unit": "C2U8",
-        "en": "request",
-        "ar": "يلتمس",
-        "pos": "فعل",
-        "sense": "to ask for something the other side may refuse",
-        "ex_en": "I request a copy, and I am not entitled to one.",
-        "ex_ar": "ألتمس نسخة، ولست مستحقًا لها.",
-        "section": "C2U8S1",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-4",
-        "unit": "C2U8",
-        "en": "control",
-        "ar": "السيطرة",
-        "pos": "اسم",
-        "sense": "the power to decide what happens, held by one side",
-        "ex_en": "The control of the date sits with the buyer.",
-        "ex_ar": "السيطرة على التاريخ بيد المشتري.",
-        "section": "C2U8S1",
-        "src": "c2-editorial"
-    },
     {
         "id": "C2U8-5",
         "unit": "C2U8",
@@ -61,27 +13,75 @@ export const C2U8 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U8-6",
+        "id": "C2U8-1",
         "unit": "C2U8",
-        "en": "must",
-        "ar": "يجب",
-        "pos": "فعل مساعد",
-        "sense": "the word that makes a rule apply without exception",
-        "ex_en": "The report must be filed within ten days.",
-        "ex_ar": "يجب أن يُودع التقرير خلال عشرة أيام.",
+        "en": "prerequisite",
+        "ar": "شرط مسبق",
+        "pos": "اسم",
+        "sense": "what has to be in place before the condition can apply at all",
+        "ex_en": "A signed form is a prerequisite, so nothing in the clause applies until it is signed.",
+        "ex_ar": "النموذج الموقّع شرط مسبق، فلا ينطبق شيء في البند قبل توقيعه.",
         "section": "C2U8S1",
         "src": "c2-editorial"
     },
     {
-        "id": "C2U8-7",
+        "id": "C2U8-2",
         "unit": "C2U8",
-        "en": "absolutely",
-        "ar": "على نحو مطلق",
-        "pos": "ظرف",
-        "sense": "with no exception at all, said of a limit",
-        "ex_en": "The cap is absolutely fixed for the first year.",
-        "ex_ar": "الحد الأقصى ثابت على نحو مطلق في السنة الأولى.",
+        "en": "quorum",
+        "ar": "نصاب",
+        "pos": "اسم",
+        "sense": "the number that has to be present before a body can decide at all",
+        "ex_en": "The meeting had no quorum, so the vote it took binds nobody.",
+        "ex_ar": "لم يكتمل نصاب الاجتماع، فالتصويت الذي جرى لا يلزم أحدًا.",
         "section": "C2U8S1",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U8-11",
+        "unit": "C2U8",
+        "en": "passing",
+        "ar": "العابر",
+        "pos": "صفة",
+        "sense": "said of something mentioned in a way that does not bind",
+        "ex_en": "A passing reference in the minutes is not a term.",
+        "ex_ar": "الإشارة العابرة في المحضر ليست شرطًا.",
+        "section": "C2U8S1",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U8-23",
+        "unit": "C2U8",
+        "en": "escape",
+        "ar": "المخرج",
+        "pos": "اسم",
+        "sense": "a way out that the wording allows without breaking it",
+        "ex_en": "The escape is in the word reasonable and everyone knows it.",
+        "ex_ar": "المخرج في كلمة معقول ويعرفه الجميع.",
+        "section": "C2U8S1",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U8-31",
+        "unit": "C2U8",
+        "en": "revoke",
+        "ar": "يسحب الإذن",
+        "pos": "فعل",
+        "sense": "to withdraw a permission or a term so that it stops applying",
+        "ex_en": "They may revoke the licence at any time, and the clause says so.",
+        "ex_ar": "يجوز لهم أن يسحبوا الإذن في أي وقت، والبند يقول ذلك.",
+        "section": "C2U8S1",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U8-3",
+        "unit": "C2U8",
+        "en": "lapse",
+        "ar": "انقضاء",
+        "pos": "اسم",
+        "sense": "the ending of a right or a term because a condition was not met in time",
+        "ex_en": "The lapse of the permit was nobody's decision; the renewal was never sent.",
+        "ex_ar": "انقضاء التصريح لم يكن قرار أحد؛ لم يُرسل التجديد قطّ.",
+        "section": "C2U8S2",
         "src": "c2-editorial"
     },
     {
@@ -109,62 +109,26 @@ export const C2U8 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U8-10",
+        "id": "C2U8-4",
         "unit": "C2U8",
-        "en": "upcoming",
-        "ar": "القادم قريبًا",
-        "pos": "صفة",
-        "sense": "coming soon enough to be planned for",
-        "ex_en": "The upcoming review is the last chance to change the wording.",
-        "ex_ar": "المراجعة القادمة قريبًا هي الفرصة الأخيرة لتغيير الصيغة.",
-        "section": "C2U8S2",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-11",
-        "unit": "C2U8",
-        "en": "passing",
-        "ar": "العابر",
-        "pos": "صفة",
-        "sense": "said of something mentioned in a way that does not bind",
-        "ex_en": "A passing reference in the minutes is not a term.",
-        "ex_ar": "الإشارة العابرة في المحضر ليست شرطًا.",
-        "section": "C2U8S2",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-12",
-        "unit": "C2U8",
-        "en": "transit",
-        "ar": "العبور",
+        "en": "contingency",
+        "ar": "احتمال طارئ",
         "pos": "اسم",
-        "sense": "the state of being moved from one place to another",
-        "ex_en": "Goods in transit are covered by a different clause.",
-        "ex_ar": "البضائع أثناء العبور يغطيها بند آخر.",
+        "sense": "something that may or may not happen, which the wording has to provide for",
+        "ex_en": "The clause names one contingency and says nothing about the other.",
+        "ex_ar": "يسمّي البند احتمالًا طارئًا واحدًا ولا يقول شيئًا عن الآخر.",
         "section": "C2U8S2",
         "src": "c2-editorial"
     },
     {
-        "id": "C2U8-13",
+        "id": "C2U8-35",
         "unit": "C2U8",
-        "en": "processing",
-        "ar": "المعالجة",
-        "pos": "اسم",
-        "sense": "the work done on something before it is decided",
-        "ex_en": "The processing of the claim takes longer than the condition allows.",
-        "ex_ar": "المعالجة في المطالبة تستغرق أطول مما يسمح الشرط.",
-        "section": "C2U8S2",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-14",
-        "unit": "C2U8",
-        "en": "ease",
-        "ar": "السهولة",
-        "pos": "اسم",
-        "sense": "the absence of difficulty, which a condition can take away",
-        "ex_en": "The ease of the old wording is what the new one removes.",
-        "ex_ar": "السهولة في الصيغة القديمة هي ما تنزعه الجديدة.",
+        "en": "henceforth",
+        "ar": "من الآن فصاعدًا",
+        "pos": "ظرف",
+        "sense": "from this point on, said of a term that starts applying now",
+        "ex_en": "Henceforth the condition applies to every new contract, not to this one.",
+        "ex_ar": "من الآن فصاعدًا ينطبق الشرط على كل عقد جديد، لا على هذا العقد.",
         "section": "C2U8S2",
         "src": "c2-editorial"
     },
@@ -255,84 +219,60 @@ export const C2U8 = [
     {
         "id": "C2U8-22",
         "unit": "C2U8",
-        "en": "cap",
-        "ar": "الحد الأقصى",
+        "en": "severity",
+        "ar": "صرامة",
         "pos": "اسم",
-        "sense": "the highest amount the other side can be made to pay",
-        "ex_en": "The cap is fixed and it is the only number in the document.",
-        "ex_ar": "الحد الأقصى ثابت وهو الرقم الوحيد في المستند.",
+        "sense": "how harshly a rule applies to a breach, which the wording grades or leaves open",
+        "ex_en": "The clause grades the severity of a breach and leaves the penalty to the board.",
+        "ex_ar": "يُدرّج البند صرامة الإخلال ويترك العقوبة للمجلس.",
         "section": "C2U8S4",
         "src": "c2-editorial"
     },
     {
-        "id": "C2U8-23",
+        "id": "C2U8-10",
         "unit": "C2U8",
-        "en": "escape",
-        "ar": "المخرج",
+        "en": "upcoming",
+        "ar": "القادم قريبًا",
+        "pos": "صفة",
+        "sense": "coming soon enough to be planned for",
+        "ex_en": "The upcoming review is the last chance to change the wording.",
+        "ex_ar": "المراجعة القادمة قريبًا هي الفرصة الأخيرة لتغيير الصيغة.",
+        "section": "C2U8S4",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U8-12",
+        "unit": "C2U8",
+        "en": "transit",
+        "ar": "العبور",
         "pos": "اسم",
-        "sense": "a way out that the wording allows without breaking it",
-        "ex_en": "The escape is in the word reasonable and everyone knows it.",
-        "ex_ar": "المخرج في كلمة معقول ويعرفه الجميع.",
+        "sense": "the state of being moved from one place to another",
+        "ex_en": "Goods in transit are covered by a different clause.",
+        "ex_ar": "البضائع أثناء العبور يغطيها بند آخر.",
         "section": "C2U8S4",
         "src": "c2-editorial"
     },
     {
-        "id": "C2U8-24",
+        "id": "C2U8-13",
         "unit": "C2U8",
-        "en": "fully",
-        "ar": "بالكامل",
-        "pos": "ظرف",
-        "sense": "with nothing held back or left undone",
-        "ex_en": "The condition is fully met on the day of signature.",
-        "ex_ar": "يُستوفى الشرط بالكامل يوم التوقيع.",
+        "en": "processing",
+        "ar": "المعالجة",
+        "pos": "اسم",
+        "sense": "the work done on something before it is decided",
+        "ex_en": "The processing of the claim takes longer than the condition allows.",
+        "ex_ar": "المعالجة في المطالبة تستغرق أطول مما يسمح الشرط.",
         "section": "C2U8S4",
         "src": "c2-editorial"
     },
     {
-        "id": "C2U8-25",
+        "id": "C2U8-34",
         "unit": "C2U8",
-        "en": "entirely",
-        "ar": "بلا استثناء",
-        "pos": "ظرف",
-        "sense": "with no part excepted",
-        "ex_en": "The obligation is entirely on our side.",
-        "ex_ar": "الالتزام علينا بلا استثناء.",
-        "section": "C2U8S4",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-26",
-        "unit": "C2U8",
-        "en": "partly",
-        "ar": "في جزء منه",
-        "pos": "ظرف",
-        "sense": "in some part and not in others",
-        "ex_en": "The term is partly met and the rest is arguable.",
-        "ex_ar": "يُستوفى الشرط في جزء منه والباقي محلّ جدال.",
-        "section": "C2U8S4",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-27",
-        "unit": "C2U8",
-        "en": "mostly",
-        "ar": "في الأغلب",
-        "pos": "ظرف",
-        "sense": "in most cases, which is not a rule",
-        "ex_en": "The clause is mostly ignored in practice.",
-        "ex_ar": "يُتجاهل البند في الأغلب عمليًا.",
-        "section": "C2U8S4",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-28",
-        "unit": "C2U8",
-        "en": "generally",
-        "ar": "عمومًا",
-        "pos": "ظرف",
-        "sense": "as a rule, with exceptions the wording does not name",
-        "ex_en": "Notice is generally given by email and never by post.",
-        "ex_ar": "يُعطى الإشعار عمومًا بالبريد الإلكتروني ولا يُعطى بالبريد أبدًا.",
+        "en": "handful",
+        "ar": "حفنة",
+        "pos": "اسم",
+        "sense": "a small number, named to show how small",
+        "ex_en": "A handful of clauses decide the whole agreement.",
+        "ex_ar": "حفنة من البنود تحكم الاتفاق كله.",
         "section": "C2U8S4",
         "src": "c2-editorial"
     },
@@ -361,18 +301,6 @@ export const C2U8 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U8-31",
-        "unit": "C2U8",
-        "en": "regain",
-        "ar": "يستردّ ما فقده",
-        "pos": "فعل",
-        "sense": "to get back something that was lost",
-        "ex_en": "They regained the right to withdraw in the second draft.",
-        "ex_ar": "استردّا ما فقداه من حق الانسحاب في المسودة الثانية.",
-        "section": "C2U8S5",
-        "src": "c2-editorial"
-    },
-    {
         "id": "C2U8-32",
         "unit": "C2U8",
         "en": "revive",
@@ -397,26 +325,14 @@ export const C2U8 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U8-34",
+        "id": "C2U8-14",
         "unit": "C2U8",
-        "en": "handful",
-        "ar": "حفنة",
+        "en": "ease",
+        "ar": "السهولة",
         "pos": "اسم",
-        "sense": "a small number, named to show how small",
-        "ex_en": "A handful of clauses decide the whole agreement.",
-        "ex_ar": "حفنة من البنود تحكم الاتفاق كله.",
-        "section": "C2U8S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U8-35",
-        "unit": "C2U8",
-        "en": "enrich",
-        "ar": "يُثري",
-        "pos": "فعل",
-        "sense": "to add to something in a way that changes it",
-        "ex_en": "The annex enriches the term and also widens it.",
-        "ex_ar": "الملحق يُثري البند ويوسّعه أيضًا.",
+        "sense": "the absence of difficulty, which a condition can take away",
+        "ex_en": "The ease of the old wording is what the new one removes.",
+        "ex_ar": "السهولة في الصيغة القديمة هي ما تنزعه الجديدة.",
         "section": "C2U8S5",
         "src": "c2-editorial"
     }
@@ -427,23 +343,20 @@ export const C2U8_UNIT = {
     "level": "C2",
     "title_ar": "صياغة شرط لا يُلتفّ عليه",
     "title_en": "Writing a condition that cannot be walked around",
-    "goal_ar": "تسمّي من يلزمه الشرط، ومتى يسقط، وما يُعدّ خرقًا له.",
+    "goal_ar": "تسمّي مَن يلزمه الشرط، ومتى يسقط، وما يُعدّ إخلالًا به.",
     "goal_en": "Name who the condition binds, when it lapses, and what counts as breach.",
     "vocab_ids": [
+        "C2U8-5",
         "C2U8-1",
         "C2U8-2",
+        "C2U8-11",
+        "C2U8-23",
+        "C2U8-31",
         "C2U8-3",
-        "C2U8-4",
-        "C2U8-5",
-        "C2U8-6",
-        "C2U8-7",
         "C2U8-8",
         "C2U8-9",
-        "C2U8-10",
-        "C2U8-11",
-        "C2U8-12",
-        "C2U8-13",
-        "C2U8-14",
+        "C2U8-4",
+        "C2U8-35",
         "C2U8-15",
         "C2U8-16",
         "C2U8-17",
@@ -452,45 +365,38 @@ export const C2U8_UNIT = {
         "C2U8-20",
         "C2U8-21",
         "C2U8-22",
-        "C2U8-23",
-        "C2U8-24",
-        "C2U8-25",
-        "C2U8-26",
-        "C2U8-27",
-        "C2U8-28",
+        "C2U8-10",
+        "C2U8-12",
+        "C2U8-13",
+        "C2U8-34",
         "C2U8-29",
         "C2U8-30",
-        "C2U8-31",
         "C2U8-32",
         "C2U8-33",
-        "C2U8-34",
-        "C2U8-35"
+        "C2U8-14"
     ],
     "sections": [
         {
             "id": "C2U8S1",
             "title_ar": "من يلزمه الشرط",
             "vocab_ids": [
+                "C2U8-5",
                 "C2U8-1",
                 "C2U8-2",
-                "C2U8-3",
-                "C2U8-4",
-                "C2U8-5",
-                "C2U8-6",
-                "C2U8-7"
+                "C2U8-11",
+                "C2U8-23",
+                "C2U8-31"
             ]
         },
         {
             "id": "C2U8S2",
             "title_ar": "متى يسقط الشرط",
             "vocab_ids": [
+                "C2U8-3",
                 "C2U8-8",
                 "C2U8-9",
-                "C2U8-10",
-                "C2U8-11",
-                "C2U8-12",
-                "C2U8-13",
-                "C2U8-14"
+                "C2U8-4",
+                "C2U8-35"
             ]
         },
         {
@@ -511,12 +417,10 @@ export const C2U8_UNIT = {
             "title_ar": "ما يبقى خارج الشرط",
             "vocab_ids": [
                 "C2U8-22",
-                "C2U8-23",
-                "C2U8-24",
-                "C2U8-25",
-                "C2U8-26",
-                "C2U8-27",
-                "C2U8-28"
+                "C2U8-10",
+                "C2U8-12",
+                "C2U8-13",
+                "C2U8-34"
             ]
         },
         {
@@ -525,18 +429,17 @@ export const C2U8_UNIT = {
             "vocab_ids": [
                 "C2U8-29",
                 "C2U8-30",
-                "C2U8-31",
                 "C2U8-32",
                 "C2U8-33",
-                "C2U8-34",
-                "C2U8-35"
+                "C2U8-14"
             ]
         }
     ]
 };
 
+
 export const C2U8_PATTERNS = [
-{
+    {
         "id": "C2U8-P1",
         "unit": "C2U8",
         "frame": "or failing that, ...",
@@ -544,57 +447,57 @@ export const C2U8_PATTERNS = [
         "en": "Write to the owner first, or failing that, to the agent.",
         "ar": "اكتب إلى المالك أولًا، أو وإلا فإلى الوكيل.",
         "when_ar": "failing that تعني: وإن لم يتحقّق ما ذكرته للتوّ، فالبديل هو ما يأتي بعدها. لا تُذكر وحدها، بل بعد بديل أول صريح، وتُفصل بفاصلة قبله وبعده، وتفيد أن ما بعدها خطة احتياطية لا شرطًا. ولا تُستعمل للسبب: هي استثناء من ترتيب وقع في الكلام قبلها.",
-        "examples":     [
-        {
-            "en": "Write to the owner first, or failing that, to the agent.",
-            "ok": true
-        },
-        {
-            "en": "Pay the cap by transfer, or failing that, in two parts.",
-            "ok": true
-        },
-        {
-            "en": "Give notice in March, or failing that, on the first of April.",
-            "ok": true
-        },
-        {
-            "en": "Write to the owner first, or failing that of, to the agent.",
-            "ok": false
-        },
-        {
-            "en": "Write to the owner first, or failing that, to the agent write.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "Write to the owner first, or failing that, to the agent.",
+                "ok": true
+            },
+            {
+                "en": "Pay the penalty by transfer, or failing that, in two parts.",
+                "ok": true
+            },
+            {
+                "en": "Give notice in March, or failing that, on the first of April.",
+                "ok": true
+            },
+            {
+                "en": "Write to the owner first, or failing that of, to the agent.",
+                "ok": false
+            },
+            {
+                "en": "Write to the owner first, or failing that, to the agent write.",
+                "ok": false
+            }
+        ]
     },
-{
+    {
         "id": "C2U8-P2",
         "unit": "C2U8",
         "frame": "barring that, ...",
         "title_ar": "إلا إذا حدث ذلك: barring that",
         "en": "Barring that, the term lapses in March.",
         "ar": "barring that تعني: ما عدا ذلك، أو إن لم يحدث ذلك الذي ذكرته. تأتي في أول الجملة بعد ذكر الاحتمال الذي تستثنيه، وتفيد الاستثناء لا السبب، وتصلح للاحتمال وللحادث معًا. ولا يليها اسم مجرّد بغير that في هذا الموضع، ولا تُستعمل بمعنى during أو except for في وصف شيء حاضر أمامك.",
-        "examples":     [
-        {
-            "en": "Barring that, the term lapses in March and the cap falls away.",
-            "ok": true
-        },
-        {
-            "en": "The buyer pays in March, barring that, in June.",
-            "ok": true
-        },
-        {
-            "en": "Barring that, nobody can revive the clause.",
-            "ok": true
-        },
-        {
-            "en": "Barring that of, the term lapses in March.",
-            "ok": false
-        },
-        {
-            "en": "Barring that the term, lapses in March.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "Barring that, the term lapses in March and the penalty falls away.",
+                "ok": true
+            },
+            {
+                "en": "The buyer pays in March, barring that, in June.",
+                "ok": true
+            },
+            {
+                "en": "Barring that, nobody can revive the clause.",
+                "ok": true
+            },
+            {
+                "en": "Barring that of, the term lapses in March.",
+                "ok": false
+            },
+            {
+                "en": "Barring that the term, lapses in March.",
+                "ok": false
+            }
+        ]
     }
 ];

@@ -1,329 +1,329 @@
-// C2U8 dialogues: D339-D341, twenty lines each, both languages.
+// C2U8 dialogues: D336-D338, twenty lines each, both languages.
 export const C2U8_DIALOGUES = [
     {
-        "id": "D339",
-        "title_ar": "الشرط الذي يقرأه اثنان",
-        "title_en": "The condition two people read",
-        "scene_ar": "محامية ومدير شركة يقرآن البند نفسه قراءتين قبل التوقيع.",
-        "book_ref": "c2 p8 (editorial)",
+        "id": "D336",
+        "title_ar": "من يلزمه الشرط",
+        "title_en": "Who the condition binds",
+        "scene_ar": "عضو في لجنة سكان وحارس القاعة يتنازعان شرط حجز.",
+        "book_ref": "c2 p8 (drafting)",
         "lines": [
             {
                 "who": "A",
-                "en": "Read the third clause again and tell me who it binds.",
-                "ar": "اقرأ البند الثالث مرة أخرى وقل لي من يلزمه."
+                "en": "The booking form says the hall is ours on Saturdays, and that is all it says.",
+                "ar": "استمارة الحجز تقول إن القاعة لنا أيام السبت، ولا تقول غير ذلك."
             },
             {
                 "who": "B",
-                "en": "It binds us both, provided that the annex is signed the same day.",
-                "ar": "يلزمنا نحن الاثنين، بشرط أن يُوقَّع الملحق في اليوم نفسه."
+                "en": "It says the committee shall meet before the booking is confirmed.",
+                "ar": "تقول إن على اللجنة أن تجتمع قبل تثبيت الحجز."
             },
             {
                 "who": "A",
-                "en": "Then read the annex. It says the day of delivery, not of signature.",
-                "ar": "إذن اقرأ الملحق. فيه أن اليوم هو يوم التسليم لا يوم التوقيع."
+                "en": "And what happens if the committee does not meet?",
+                "ar": "وماذا يحدث إن لم تجتمع اللجنة؟"
             },
             {
                 "who": "B",
-                "en": "Nobody wrote which delivery, and the commitment covers two of them.",
-                "ar": "لم يكتب أحد أيّ تسليم، والالتزام يشمل اثنين منهما."
+                "en": "Then the booking is subject to a decision that never comes.",
+                "ar": "إذن الحجز مرهون بقرار لا يأتي أبدًا."
             },
             {
                 "who": "A",
-                "en": "That is the gap. Write the delivery into the clause and the gap closes.",
-                "ar": "هذه هي الثغرة. اكتب التسليم في البند تُغلق الثغرة."
+                "en": "There is a prerequisite missing here: a quorum of five before any decision.",
+                "ar": "هناك شرط مسبق غائب هنا: نصاب من خمسة قبل أي قرار."
             },
             {
                 "who": "B",
-                "en": "I will write the first delivery, on condition that we leave the second out.",
-                "ar": "سأكتب التسليم الأول، بشرط أن نُبقي الثاني خارجًا."
+                "en": "The rule was laid down two years ago and nobody has read it since.",
+                "ar": "نُصّ على القاعدة قبل سنتين ولم يقرأها أحد منذ ذلك الحين."
             },
             {
                 "who": "A",
-                "en": "You cannot leave it out and still call the condition absolute.",
-                "ar": "لا يمكنك أن تُبقيه خارجًا وتسمّي الشرط مطلقًا بعد ذلك."
+                "en": "A rule that is not read is a passing mention, not a condition.",
+                "ar": "قاعدة لا تُقرأ ذكرٌ عابر، لا شرط."
             },
             {
                 "who": "B",
-                "en": "Then tell me what it costs to keep it in.",
-                "ar": "فقولي لي ماذا يكلّفني إبقاؤه."
+                "en": "It is written, and it binds us whether we read it or not.",
+                "ar": "هي مكتوبة، وهي تلزمنا سواء قرأناها أم لم نقرأها."
             },
             {
                 "who": "A",
-                "en": "It costs you the escape you are counting on, and it buys you control of the date.",
-                "ar": "يكلّفك المخرج الذي تعوّل عليه، ويشتري لك السيطرة على التاريخ."
+                "en": "Then put the quorum into the form, not into a rule we cannot find.",
+                "ar": "فضع النصاب في الاستمارة، لا في قاعدة لا نجدها."
             },
             {
                 "who": "B",
-                "en": "I was counting on that escape. The clause must survive a delay.",
-                "ar": "كنت أعوّل على هذا المخرج. يجب أن يصمد البند أمام التأخير."
+                "en": "There is an escape in the wording. The committee may revoke a booking at any time.",
+                "ar": "في الصياغة مخرج. للجنة أن تسحب الإذن بالحجز في أي وقت."
             },
             {
                 "who": "A",
-                "en": "A clause survives a delay when it says what happens, not when it stays silent.",
-                "ar": "البند يصمد أمام التأخير حين يقول ما يحدث، لا حين يبقى صامتًا."
+                "en": "That is not an escape, that is the condition itself. Say when it applies.",
+                "ar": "هذا ليس مخرجًا، هذا هو الشرط نفسه. قُل متى ينطبق."
             },
             {
                 "who": "B",
-                "en": "So write the consequence in, and require nothing of the second delivery.",
-                "ar": "فاكتبي النتيجة في البند، ولا تطلبي شيئًا من التسليم الثاني."
+                "en": "It applies if the hall is needed for a meeting of the committee.",
+                "ar": "ينطبق إن احتاجت اللجنة القاعة لاجتماع لها."
             },
             {
                 "who": "A",
-                "en": "Look at the fourth paragraph before you agree to that.",
-                "ar": "انظر في الفقرة الرابعة قبل أن توافق على ذلك."
+                "en": "Then the condition binds us both, and neither side is surprised.",
+                "ar": "إذن الشرط يلزمنا نحن الاثنين، ولا يُفاجأ أحد الطرفين."
             },
             {
                 "who": "B",
-                "en": "I have looked. It grants the buyer a right I never gave.",
-                "ar": "نظرت. إنها تمنح المشتري حقًّا لم أعطه قط."
+                "en": "Shall I put the quorum in the form?",
+                "ar": "هل أضع النصاب في الاستمارة؟"
             },
             {
                 "who": "A",
-                "en": "You gave it in March, in an email, and the email is in the file.",
-                "ar": "أعطيته في مارس، في بريد، والبريد في الملف."
+                "en": "Put it in, and put the date it was laid down beside it.",
+                "ar": "ضعه، وضع بجانبه تاريخ النصّ عليه."
             },
             {
                 "who": "B",
-                "en": "Show me the annex, and read the fourth paragraph aloud.",
-                "ar": "اعرضي عليّ الملحق، واقرئي الفقرة الرابعة بصوت مسموع."
+                "en": "And the booking for the summer fair?",
+                "ar": "وحجز معرض الصيف؟"
             },
             {
                 "who": "A",
-                "en": "Here it is. The buyer's request in March is the sentence you lost.",
-                "ar": "ها هو. طلب المشتري في مارس هو الجملة التي فقدتها."
+                "en": "That one stands, on the understanding that the committee meets in June.",
+                "ar": "ذاك قائم، على أساس أن اللجنة تجتمع في يونيو."
             },
             {
                 "who": "B",
-                "en": "Then regain the sentence, and I will sign it fully.",
-                "ar": "فاستردّ الجملة، وسأوقّعها بالكامل."
+                "en": "If it does not meet, the booking falls through?",
+                "ar": "إن لم تجتمع، ينهار الحجز قبل الإتمام؟"
             },
             {
                 "who": "A",
-                "en": "Sign it and the agreement enriches you, absolutely and without the second delivery.",
-                "ar": "وقّعها يصبح الاتفاق مُثريًا لك، على نحو مطلق وبلا التسليم الثاني."
+                "en": "It falls through, and the deposit comes back. That is what a condition is for.",
+                "ar": "ينهار قبل الإتمام ويعود التأمين. هذا ما يُوضع الشرط له."
             },
             {
                 "who": "B",
-                "en": "Then we sign one line and read it the same way from today.",
-                "ar": "إذن نوقّع سطرًا واحدًا ونقرأه القراءة نفسها من اليوم."
+                "en": "Then the form will say so by tonight.",
+                "ar": "إذن ستقول الاستمارة ذلك بحلول الليل."
             }
         ]
     },
     {
-        "id": "D340",
-        "title_ar": "البند الذي يسقط في تاريخ لم يكتبه أحد",
-        "title_en": "The clause that lapses on a date nobody wrote",
-        "scene_ar": "مديرة مشتريات ومورّد يقرآن بند التجديد قبل أن يمرّ موعده.",
-        "book_ref": "c2 p8 (editorial)",
+        "id": "D337",
+        "title_ar": "متى يسقط الشرط",
+        "title_en": "When the condition lapses",
+        "scene_ar": "مستأجر ووكيل المالك يقرآن عقد إيجار على وشك الانتهاء.",
+        "book_ref": "c2 p8 (drafting)",
         "lines": [
             {
                 "who": "A",
-                "en": "The term rolls over in June unless one of us says otherwise.",
-                "ar": "يُمدّد العقد في يونيو إلا إذا قال أحدنا غير ذلك."
+                "en": "The lease expires on the thirtieth, and I have heard nothing from you.",
+                "ar": "ينتهي عقد الإيجار في الثلاثين، ولم أسمع منك شيئًا."
             },
             {
                 "who": "B",
-                "en": "Says otherwise by when? Nobody lays down a date in this clause.",
-                "ar": "يقول غير ذلك قبل متى؟ لا ينصّ أحد على تاريخ في هذا البند."
+                "en": "It expires, and thereafter it rolls over for a month at a time.",
+                "ar": "ينتهي، وبعد ذلك يُمدّد تلقائيًا شهرًا بشهر."
             },
             {
                 "who": "A",
-                "en": "Then it lapses on the day the price expires, which is also unwritten.",
-                "ar": "إذن يسقط في اليوم الذي تنتهي فيه مدّة السعر، وهو أيضًا غير مكتوب."
+                "en": "Rolls over by itself, or rolls over if I say nothing?",
+                "ar": "يُمدّد من تلقاء نفسه، أم يُمدّد إن لم أقل شيئًا؟"
             },
             {
                 "who": "B",
-                "en": "Two dates missing, and the whole renewal falls through in June.",
-                "ar": "تاريخان غائبان، والتجديد كله ينهار قبل الإتمام في يونيو."
+                "en": "If you say nothing. Silence is the condition, and it is in the lease.",
+                "ar": "إن لم تقل شيئًا. الصمت هو الشرط، وهو في العقد."
             },
             {
                 "who": "A",
-                "en": "Read the second page. It sets a date for the upcoming season.",
-                "ar": "اقرأ الصفحة الثانية. فيها تاريخ للموسم القادم."
+                "en": "Then silence is a condition I have to watch, which is a strange way to write one.",
+                "ar": "إذن الصمت شرط عليّ أن أرصده، وهذه طريقة غريبة في كتابة شرط."
             },
             {
                 "who": "B",
-                "en": "That date covers the season and not the renewal, and thereafter we are silent.",
-                "ar": "ذلك التاريخ يغطي الموسم لا التجديد، وبعد ذلك نصمت."
+                "en": "It is the usual way. The lease lapses only if you write to us.",
+                "ar": "هي الطريقة المعتادة. لا ينقضي العقد إلا إن كتبت إلينا."
             },
             {
                 "who": "A",
-                "en": "Silence is not a term. Write one date that governs both.",
-                "ar": "الصمت ليس بندًا. اكتب تاريخًا واحدًا يحكم الاثنين."
+                "en": "And if the boiler breaks in the meantime?",
+                "ar": "وإن تعطّل المرجل في الأثناء؟"
             },
             {
                 "who": "B",
-                "en": "Put the date of processing at the end of the season, and both fall inside it.",
-                "ar": "ضعي تاريخ المعالجة في آخر الموسم، فيقع الاثنان داخله."
+                "en": "In the event of a breakdown, the repair is ours, whatever the term.",
+                "ar": "في حال تعطّل، الإصلاح علينا، أيًّا كانت المدة."
             },
             {
                 "who": "A",
-                "en": "Processing takes eleven days. Count them before you put the date.",
-                "ar": "المعالجة تستغرق أحد عشر يومًا. عُدّها قبل أن تضع التاريخ."
+                "en": "Is that written, or is it a contingency you are telling me about now?",
+                "ar": "أذلك مكتوب، أم أنه احتمال طارئ تخبرينني به الآن؟"
             },
             {
                 "who": "B",
-                "en": "Eleven days in transit and eleven in processing, and the date moves twice.",
-                "ar": "أحد عشر يومًا في العبور وأحد عشر في المعالجة، والتاريخ يتحرّك مرتين."
+                "en": "It is written, in the clause after the rent.",
+                "ar": "هو مكتوب، في البند الذي بعد الإيجار."
             },
             {
                 "who": "A",
-                "en": "Then move the date twice and say so in the clause.",
-                "ar": "فحرّك التاريخ مرتين وقل ذلك في البند."
+                "en": "Then read me the clause, because I have been paying for a repair I did not ask for.",
+                "ar": "فاقرأ لي البند، فأنا أدفع مقابل إصلاح لم أطلبه."
             },
             {
                 "who": "B",
-                "en": "I will say it partly, because the buyer pays for the passing season only.",
-                "ar": "سأقولها في جزء منها، لأن المشتري يدفع عن الموسم العابر فقط."
+                "en": "I will send it, and henceforth every letter will quote the clause it relies on.",
+                "ar": "سأرسله، ومن الآن فصاعدًا سيقتبس كل خطاب البند الذي يستند إليه."
             },
             {
                 "who": "A",
-                "en": "Partly is how a clause gets read against you. Write it entirely.",
-                "ar": "«في جزء منه» هي الطريقة التي يُقرأ بها البند ضدّك. اكتبه بلا استثناء."
+                "en": "Henceforth is a good word. It means from now on, and it means you have not done it before.",
+                "ar": "من الآن فصاعدًا كلمة طيبة. تعني من الآن، وتعني أنك لم تفعله قبل الآن."
             },
             {
                 "who": "B",
-                "en": "Entirely costs me the ease I had last year, when nothing was written.",
-                "ar": "«بلا استثناء» يكلّفني السهولة التي كانت لي العام الماضي، حين لم يكن مكتوبًا شيء."
+                "en": "It means that, and I accept it.",
+                "ar": "تعني ذلك، وأقبله."
             },
             {
                 "who": "A",
-                "en": "Nothing written last year is why we are here. Sign the date and the term.",
-                "ar": "لا شيء مكتوب العام الماضي هو سبب وجودنا هنا. وقّع التاريخ والبند."
+                "en": "What if I want to leave in March?",
+                "ar": "وإن أردت الرحيل في مارس؟"
             },
             {
                 "who": "B",
-                "en": "Sign nothing yet. Read me the line about the passing season again.",
-                "ar": "لا توقّع شيئًا بعد. اقرئي لي السطر عن الموسم العابر مرة أخرى."
+                "en": "You may, on condition that you give a month's notice in writing.",
+                "ar": "يجوز لك، بشرط أن تُخطر قبل شهر كتابةً."
             },
             {
                 "who": "A",
-                "en": "The passing season ends on the thirty-first, and the renewal follows it.",
-                "ar": "الموسم العابر ينتهي في الحادي والثلاثين، والتجديد يليه."
+                "en": "And the deposit comes back after that?",
+                "ar": "ويعود التأمين بعد ذلك؟"
             },
             {
                 "who": "B",
-                "en": "Mostly clear. The word follows is the one I would not sign.",
-                "ar": "واضح في الأغلب. كلمة «يليه» هي ما لا أوقّعه."
+                "en": "It comes back within two weeks, subject to the flat being sound.",
+                "ar": "يعود في خلال أسبوعين، مرهونًا بأن تكون الشقة سليمة."
             },
             {
                 "who": "A",
-                "en": "Then replace it with the date, and thereafter means nothing at all.",
-                "ar": "فاستبدلها بالتاريخ، ويصبح «بعد ذلك» بلا معنى."
+                "en": "Then the only thing left is the boiler, and the clause about it.",
+                "ar": "إذن لم يبقَ إلا المرجل، والبند الذي عنه."
             },
             {
                 "who": "B",
-                "en": "Give me the date in writing and I will sign the clause on Monday.",
-                "ar": "أعطني التاريخ مكتوبًا وأوقّع البند الاثنين."
+                "en": "The clause stands, and the lease expires with it unchanged.",
+                "ar": "البند قائم، وينتهي العقد وهو على حاله."
             }
         ]
     },
     {
-        "id": "D341",
-        "title_ar": "الوعد الملزم في الغرفة",
-        "title_en": "The promise that binds in the room",
-        "scene_ar": "محامية وشريك يتفقان على وعد لا يساوي شيئًا خارج الغرفة.",
-        "book_ref": "c2 p8 (editorial)",
+        "id": "D338",
+        "title_ar": "ما يهدّد الشرط",
+        "title_en": "What threatens the condition",
+        "scene_ar": "مشترية ومورّد يتنازعان بندًا عن التأخير في التسليم.",
+        "book_ref": "c2 p8 (drafting)",
         "lines": [
             {
                 "who": "A",
-                "en": "You promised the shares to me in front of four people.",
-                "ar": "وعدتني بالأسهم أمام أربعة أشخاص."
+                "en": "The contract says a late delivery is a breach, and it stops there.",
+                "ar": "يقول العقد إن التأخير في التسليم إخلال، ويسكت عند ذلك."
             },
             {
                 "who": "B",
-                "en": "I promised them subject to the board's approval, and the board has not met.",
-                "ar": "وعدت بها مرهونًا بموافقة المجلس، والمجلس لم يجتمع."
+                "en": "It stops there because we have never been late.",
+                "ar": "يسكت عند ذلك لأننا لم نتأخر قطّ."
             },
             {
                 "who": "A",
-                "en": "You said subject to nothing. Say it again with the strings attached.",
-                "ar": "لم تقل «مرهونًا» بشيء. قلها مرة أخرى ومعها الشروط الملحقة."
+                "en": "A breach with no severity is a breach nobody answers for.",
+                "ar": "إخلال بلا صرامة إخلال لا يجيب عنه أحد."
             },
             {
                 "who": "B",
-                "en": "The strings were in the room. Nobody wrote them and nobody recorded them.",
-                "ar": "الشروط كانت في الغرفة. لم يكتبها أحد ولم يسجّلها أحد."
+                "en": "The clause grades it. Minor, material, and serious.",
+                "ar": "البند يُدرّجها: يسير، وجوهري، وخطر."
             },
             {
                 "who": "A",
-                "en": "Four people heard the promise without a condition in it.",
-                "ar": "أربعة أشخاص سمعوا الوعد بلا شرط فيه."
+                "en": "Then the grade is the condition, and it belongs in the order, not in your head.",
+                "ar": "إذن التدريج هو الشرط، وموضعه الطلب لا رأسك."
             },
             {
                 "who": "B",
-                "en": "Four people heard a promise, and a handful of them will remember it differently.",
-                "ar": "أربعة سمعوا وعدًا، وحفنة منهم ستتذكّره على نحو مختلف."
+                "en": "The upcoming order is the first one under the new wording.",
+                "ar": "الطلب القادم هو الأول تحت الصياغة الجديدة."
             },
             {
                 "who": "A",
-                "en": "Then write the condition now, in the event of a dispute.",
-                "ar": "فاكتب الشرط الآن، في حال نشوب خلاف."
+                "en": "And the goods in transit now, which were ordered under the old one?",
+                "ar": "والبضاعة العابرة الآن، وقد طُلبت تحت الصياغة القديمة؟"
             },
             {
                 "who": "B",
-                "en": "In the event of a dispute the room is worth nothing and the paper is worth everything.",
-                "ar": "في حال نشوب خلاف، لا تساوي الغرفة شيئًا ويساوي الورق كل شيء."
+                "en": "They are under the old wording, and it says nothing about grades.",
+                "ar": "هي تحت الصياغة القديمة، وهي لا تقول شيئًا عن التدريج."
             },
             {
                 "who": "A",
-                "en": "On the understanding that the shares move in March, sign the paper today.",
-                "ar": "على أساس أن تنتقل الأسهم في مارس، وقّع الورق اليوم."
+                "en": "So a handful of crates is a breach with no consequence, and a lorry is the same.",
+                "ar": "فإذا حفنة صناديق إخلال بلا نتيجة، والشاحنة كذلك."
             },
             {
                 "who": "B",
-                "en": "The price may loom larger than the shares by March, and I will not sign blind.",
-                "ar": "قد يكون السعر مهدِّدًا بأن يتجاوز الأسهم بحلول مارس، ولن أوقّع على غير بصيرة."
+                "en": "Until the new wording applies, yes.",
+                "ar": "إلى أن تنطبق الصياغة الجديدة، نعم."
             },
             {
                 "who": "A",
-                "en": "Look at the schedule before you decide. From that day forth the price is fixed.",
-                "ar": "انظر في الجدول قبل أن تقرّر. من ذلك اليوم فصاعدًا يكون السعر ثابتًا."
+                "en": "Then the old wording has to be revived for them, or they arrive under no condition at all.",
+                "ar": "إذن يجب إحياء الصياغة القديمة لها، وإلا وصلت بلا شرط أصلًا."
             },
             {
                 "who": "B",
-                "en": "Fixed for a year, and the board can revive the old figure in the second.",
-                "ar": "ثابتًا سنة، ويمكن للمجلس أن يُحيي الرقم القديم في السنة الثانية."
+                "en": "I can revive it for the orders already placed.",
+                "ar": "أستطيع إحياءها للطلبات الموضوعة أصلًا."
             },
             {
                 "who": "A",
-                "en": "The board cannot revive what it never granted. Look at the minutes.",
-                "ar": "لا يمكن للمجلس أن يُحيي ما لم يمنحه قط. انظر في المحضر."
+                "en": "Do that, and put the processing time in writing while you are at it.",
+                "ar": "افعل ذلك، واكتب وقت المعالجة وأنت في الأمر."
             },
             {
                 "who": "B",
-                "en": "The minutes record a promise and no condition, and confusion reigned after them.",
-                "ar": "المحضر يسجّل وعدًا بلا شرط، وساد الارتباك بعده."
+                "en": "The processing time is ten days, and the new order says so.",
+                "ar": "وقت المعالجة عشرة أيام، والطلب الجديد يقول ذلك."
             },
             {
                 "who": "A",
-                "en": "Confusion reigned because nobody wrote the condition down. Write it today.",
-                "ar": "ساد الارتباك لأن أحدًا لم يكتب الشرط. اكتبه اليوم."
+                "en": "Ten days with strings attached, or ten days outright?",
+                "ar": "عشرة أيام بشروط ملحقة، أم عشرة أيام صافية؟"
             },
             {
                 "who": "B",
-                "en": "Write it and I lose the room, which is where I am believed.",
-                "ar": "أكتبه فأخسر الغرفة، وهي المكان الذي يُصدَّق فيه كلامي."
+                "en": "With strings attached. In this trade delay reigns and the buyer waits.",
+                "ar": "بشروط ملحقة. في هذه التجارة التأخير يسود والمشتري ينتظر."
             },
             {
                 "who": "A",
-                "en": "You are believed in the room and bound nowhere else. Read the last line.",
-                "ar": "أنت مصدَّق في الغرفة وغير ملزم في أي مكان آخر. اقرأ السطر الأخير."
+                "en": "Then it is not ten days, it is ten days after something else.",
+                "ar": "إذن ليست عشرة أيام، بل عشرة أيام بعد شيء آخر."
             },
             {
                 "who": "B",
-                "en": "It says the agreement is subject to nothing, and that sentence is mine.",
-                "ar": "يقول إن الاتفاق غير مرهون بشيء، وتلك الجملة جملتي."
+                "en": "That is how the trade works, and from that day forth the wording says it plainly.",
+                "ar": "هكذا تسير التجارة، ومن ذلك اليوم صاعدًا تقول الصياغة ذلك بوضوح."
             },
             {
                 "who": "A",
-                "en": "It is mine. I wrote it, and I wrote it generally so that it would hold.",
-                "ar": "إنها جملتي. أنا كتبتها، وكتبتها عمومًا كي تصمد."
+                "en": "A deadline that looms is not a deadline, it is a hope, and it is written for your ease.",
+                "ar": "الموعد الذي يلوح مهدِّدًا ليس موعدًا، بل أمنية، وهو مكتوب لسهولتك."
             },
             {
                 "who": "B",
-                "en": "Then sign it, and let six words do what a room could not.",
-                "ar": "فوقّعيها، ودع ست كلمات تفعل ما لم تفعله غرفة."
+                "en": "Then I will write it as a date, and the date will rule where the wording used to.",
+                "ar": "إذن سأكتبه تاريخًا، ويحكم التاريخ حيث كانت تحكم الصياغة."
             }
         ]
     }
