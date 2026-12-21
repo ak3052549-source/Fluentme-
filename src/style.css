@@ -755,7 +755,7 @@ body { background: var(--ds-page, #F3F4F8); }
 .fm-levelbar .fm-lvbtn:nth-child(6) { background: #F4EDEF; color: #74464F; }
 /* The current level is the only filled thing in the strip. It has to out-specify the per-level
    tints above it, which are nth-child rules, so it names the child index it is allowed to be. */
-.fm-levelbar .fm-lvbtn:nth-child(n).fm-lvbtn-cur { background: var(--clay, #E8590C); color: #fff; box-shadow: 0 4px 12px rgba(232, 89, 12, .28); }
+.fm-levelbar .fm-lvbtn:nth-child(n).fm-lvbtn-cur { background: var(--clay, #3560E0); color: #fff; box-shadow: 0 4px 12px rgba(53, 96, 224, .28); }
 /* Locked: one muted surface for all of them - never the level's own tint, because a colour on a
    locked thing reads as a status it has not earned - and a lock big enough to see at 390px. */
 .fm-levelbar .fm-lvbtn:nth-child(n).fm-lvbtn-lock { background: #C9D0DD; color: #6B7789; cursor: default; }
@@ -779,3 +779,77 @@ html[data-theme="dark"] .fm-levelbar .fm-lvbtn-lock svg { width: 17px; height: 1
    bottom of the screen, that height has to give the bar's own height back, or the last row of the
    path scrolls to a place the bar is standing on. */
 .fm-app:has(.fm-levelbar) { max-height: min(calc(100dvh - 62px), 790px); }
+
+/* The path's own header row: the level in view and the way into its unit list. Inline, never fixed -
+   the level bar already owns the bottom of the screen, and a second fixed strip would eat it. */
+.fm-pathbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    margin: 20px 0 4px;
+}
+.fm-pathbar-t { font-size: 13px; font-weight: 700; color: var(--ink3, #6B7789); }
+.fm-unitsbtn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 13px; border: 1px solid var(--line2, #E6E8EF); border-radius: 999px;
+    background: var(--card, #fff); color: var(--ink, #17233B);
+    font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.fm-unitsbtn svg { width: 16px; height: 16px; stroke-width: 2.4; }
+.fm-uoverlay { position: fixed; inset: 0; z-index: 60; display: flex; align-items: flex-end; }
+.fm-uback { position: absolute; inset: 0; border: 0; padding: 0; background: rgba(10, 16, 30, .42); }
+.fm-usheet {
+    position: relative; width: 100%; max-height: 78dvh; display: flex; flex-direction: column;
+    background: var(--card, #fff); border-radius: 20px 20px 0 0;
+    padding: 14px 14px calc(14px + env(safe-area-inset-bottom));
+    box-shadow: 0 -10px 30px rgba(10, 16, 30, .18);
+}
+.fm-uhead { display: flex; align-items: center; gap: 8px; padding: 2px 2px 10px; }
+.fm-ulevel {
+    font-size: 12px; font-weight: 800; letter-spacing: .04em; padding: 3px 8px; border-radius: 8px;
+    background: #EEF1F8; color: #43506B;
+}
+.fm-uht { flex: 1 1 auto; font-size: 14px; font-weight: 700; }
+.fm-ulist { overflow-y: auto; display: flex; flex-direction: column; gap: 6px; padding-bottom: 2px; }
+.fm-urow {
+    display: flex; align-items: center; gap: 10px; width: 100%; text-align: right;
+    padding: 11px 12px; border: 0; border-radius: 12px; font: inherit;
+    background: #F4F6FB; color: #17233B; cursor: pointer;
+}
+.fm-unum {
+    min-width: 26px; height: 26px; display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 8px; background: #E4E9F3; font-size: 12px; font-weight: 800;
+}
+.fm-utitle { flex: 1 1 auto; font-size: 14px; font-weight: 600; }
+.fm-umark { display: inline-flex; }
+.fm-umark svg { width: 16px; height: 16px; stroke-width: 2.6; }
+/* Current: the only filled row, and the same solid accent the current level wears in the bar. */
+.fm-urow-cur { background: var(--clay, #3560E0); color: #fff; }
+.fm-urow-cur .fm-unum { background: rgba(255, 255, 255, .24); color: #fff; }
+/* Locked: one muted surface for every locked unit, with the lock, exactly as the bar does it. */
+.fm-urow-lock { background: #E7EBF2; color: #8A93A6; cursor: default; }
+.fm-urow-lock .fm-unum { background: #D7DDE8; color: #8A93A6; }
+/* Finished: the level's own quiet tint, the six the bar uses, so a tint means the same thing in
+   both places. */
+.fm-usheet-lv1 .fm-urow-done { background: #EDF1F7; color: #46536E; }
+.fm-usheet-lv2 .fm-urow-done { background: #EAF1EC; color: #3A6449; }
+.fm-usheet-lv3 .fm-urow-done { background: #EFEDF6; color: #544A73; }
+.fm-usheet-lv4 .fm-urow-done { background: #F6EFE7; color: #7A5A38; }
+.fm-usheet-lv5 .fm-urow-done { background: #EBF0F6; color: #3D5B76; }
+.fm-usheet-lv6 .fm-urow-done { background: #F4EDEF; color: #74464F; }
+.fm-urow-done .fm-unum { background: rgba(0, 0, 0, .07); }
+
+html[data-theme="dark"] .fm-pathbar-t { color: #93A2BF; }
+html[data-theme="dark"] .fm-unitsbtn { background: #171F38; border-color: #2C3757; color: #E6EDFB; }
+html[data-theme="dark"] .fm-usheet { background: #171F38; box-shadow: 0 -10px 30px rgba(0, 0, 0, .5); }
+html[data-theme="dark"] .fm-ulevel { background: #22304F; color: #A9C0E6; }
+html[data-theme="dark"] .fm-urow { background: #1B2540; color: #E6EDFB; }
+html[data-theme="dark"] .fm-unum { background: #26314F; }
+html[data-theme="dark"] .fm-urow-cur { background: var(--clay, #FF8A2B); color: #181006; }
+html[data-theme="dark"] .fm-urow-cur .fm-unum { background: rgba(0, 0, 0, .18); color: #181006; }
+html[data-theme="dark"] .fm-urow-lock { background: #0B1222; color: #7B88A6; }
+html[data-theme="dark"] .fm-urow-lock .fm-unum { background: #141D33; color: #7B88A6; }
+html[data-theme="dark"] .fm-usheet-lv1 .fm-urow-done { background: #1B2B4A; color: #9CB6E0; }
+html[data-theme="dark"] .fm-usheet-lv2 .fm-urow-done { background: #16302A; color: #7FC2A3; }
+html[data-theme="dark"] .fm-usheet-lv3 .fm-urow-done { background: #221F33; color: #A79BC4; }
+html[data-theme="dark"] .fm-usheet-lv4 .fm-urow-done { background: #2A2419; color: #C6A886; }
+html[data-theme="dark"] .fm-usheet-lv5 .fm-urow-done { background: #1B2634; color: #8FA9C4; }
+html[data-theme="dark"] .fm-usheet-lv6 .fm-urow-done { background: #2A2029; color: #C29AA4; }

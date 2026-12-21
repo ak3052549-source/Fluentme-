@@ -6,6 +6,7 @@ import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar } from './LevelBar';
+import { UnitList } from './UnitList';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
 // The screens a learner does not open on the first tap are loaded when they are
 // opened, so the home screen paints without waiting for the whole app.
@@ -441,6 +442,8 @@ export function App() {
                         ))}
                     </div>
                 </section>
+
+                <UnitList progress={p} />
 
                 <div className="fm-path">
                     {lessons.map((l, i) => {
