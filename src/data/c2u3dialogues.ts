@@ -307,8 +307,8 @@ export const C2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It runs verbatim from the first paragraph to the last, and it spans both.",
-                "ar": "يمتد بالنص الحرفي من الفقرة الأولى إلى الأخيرة، ويشمل الاثنتين."
+                "en": "Quote the two sentences verbatim and the thread spans both.",
+                "ar": "اقتبس الجملتين حرفيًا والخيط يمتدّ فيهما."
             },
             {
                 "who": "B",

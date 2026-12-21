@@ -59,8 +59,8 @@ export const C2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And if he does, what he did was draconian enough for a formal warning.",
-                "ar": "وإن فعل، فما فعله متشدّد بما يكفي لإنذار رسمي."
+                "en": "And if he does, the rule they apply is draconian enough for a formal warning.",
+                "ar": "وإن فعل، فالقاعدة التي يطبّقونها قاسية بما يكفي لتنبيه رسمي."
             },
             {
                 "who": "B",
