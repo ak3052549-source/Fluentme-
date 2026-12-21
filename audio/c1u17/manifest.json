@@ -143,14 +143,14 @@
         },
         {
             "file": "public/wordaudio/C1U17-11-natural.mp3",
-            "text": "authorize",
+            "text": "authorise",
             "voice": "af_heart",
             "speed": "natural",
             "phonemes": "ˈɔːθɚɹˌaɪz"
         },
         {
             "file": "public/wordaudio/C1U17-11-slow.mp3",
-            "text": "authorize",
+            "text": "authorise",
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "ˈɔːθɚɹˌaɪz"
@@ -546,7 +546,7 @@
         },
         {
             "file": "public/wordaudio/C1U17S-11-sentence.mp3",
-            "text": "Nobody could authorize a signature on that date.",
+            "text": "Nobody could authorise a signature on that date.",
             "voice": "af_heart"
         },
         {

@@ -268,6 +268,20 @@
             "phonemes": "fˈæbɹɪk"
         },
         {
+            "file": "public/wordaudio/C1U30-20-natural.mp3",
+            "text": "flavour",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈeɪvə"
+        },
+        {
+            "file": "public/wordaudio/C1U30-20-slow.mp3",
+            "text": "flavour",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈeɪvə"
+        },
+        {
             "file": "public/wordaudio/C1U30-21-natural.mp3",
             "text": "genetic",
             "voice": "af_heart",
@@ -339,17 +353,17 @@
         },
         {
             "file": "public/wordaudio/C1U30-26-natural.mp3",
-            "text": "globalization",
+            "text": "globalisation",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɡlˌoʊbəlᵻzˈeɪʃən"
+            "phonemes": "ˌɡloʊbəlɪˈzeɪʃən"
         },
         {
             "file": "public/wordaudio/C1U30-26-slow.mp3",
-            "text": "globalization",
+            "text": "globalisation",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɡlˌoʊbəlᵻzˈeɪʃən"
+            "phonemes": "ˌɡloʊbəlɪˈzeɪʃən"
         },
         {
             "file": "public/wordaudio/C1U30-27-natural.mp3",
@@ -476,20 +490,6 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "bɹˈɪŋ dˈaʊn"
-        },
-        {
-            "file": "public/wordaudio/C1U30-20-natural.mp3",
-            "text": "flavour",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "flˈeɪvə"
-        },
-        {
-            "file": "public/wordaudio/C1U30-20-slow.mp3",
-            "text": "flavour",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "flˈeɪvə"
         }
     ],
     "gloss_clips": [],
@@ -590,6 +590,11 @@
             "voice": "af_heart"
         },
         {
+            "file": "public/wordaudio/C1U30S-20-sentence.mp3",
+            "text": "The flavour was changed and nobody told the shops.",
+            "voice": "af_heart"
+        },
+        {
             "file": "public/wordaudio/C1U30S-21-sentence.mp3",
             "text": "The genetic work was done abroad and patented at home.",
             "voice": "af_heart"
@@ -616,7 +621,7 @@
         },
         {
             "file": "public/wordaudio/C1U30S-26-sentence.mp3",
-            "text": "Globalization moved the factory and left the town.",
+            "text": "Globalisation moved the factory and left the town.",
             "voice": "af_heart"
         },
         {
@@ -662,11 +667,6 @@
         {
             "file": "public/wordaudio/C1U30S-35-sentence.mp3",
             "text": "Can we bring down the cost of shipping?",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C1U30S-20-sentence.mp3",
-            "text": "The flavour was changed and nobody told the shops.",
             "voice": "af_heart"
         }
     ],

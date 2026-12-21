@@ -135,11 +135,11 @@ export const C1U15 = [
     {
         "id": "C1U15-12",
         "unit": "C1U15",
-        "en": "realization",
+        "en": "realisation",
         "ar": "إدراك",
         "pos": "اسم",
         "sense": "the moment something becomes clear",
-        "ex_en": "The realization came when both accounts were read side by side.",
+        "ex_en": "The realisation came when both accounts were read side by side.",
         "ex_ar": "جاء الإدراك حين قُرئ السردان جنبًا إلى جنب.",
         "section": "C1U15S2",
         "src": "c1-pool-selection"

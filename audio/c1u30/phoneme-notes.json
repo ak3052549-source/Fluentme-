@@ -24,7 +24,7 @@
  "warehouse: single entry",
  "bulk: single entry",
  "cargo: single entry",
- "globalization: single entry",
+ "globalisation: exception list: hand-written phonemes, verified by the recogniser",
  "grocery: entries share one stress pattern, so not a heteronym",
  "highway: single entry",
  "subscriber: single entry",

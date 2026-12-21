@@ -59,7 +59,7 @@ export const C1U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The original letter says a manager could authorize it, and no manager could.",
+                "en": "The original letter says a manager could authorise it, and no manager could.",
                 "ar": "الخطاب الأصلي يقول إن مديرًا كان يستطيع التصريح به، ولم يستطع أي مدير."
             },
             {

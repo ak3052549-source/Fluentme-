@@ -157,17 +157,17 @@
         },
         {
             "file": "public/wordaudio/C1U15-12-natural.mp3",
-            "text": "realization",
+            "text": "realisation",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɹˌiːəlᵻzˈeɪʃən"
+            "phonemes": "ɹˌiːələzˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C1U15-12-slow.mp3",
-            "text": "realization",
+            "text": "realisation",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɹˌiːəlᵻzˈeɪʃən"
+            "phonemes": "ɹˌiːələzˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C1U15-13-natural.mp3",
@@ -551,7 +551,7 @@
         },
         {
             "file": "public/wordaudio/C1U15S-12-sentence.mp3",
-            "text": "The realization came when both accounts were read side by side.",
+            "text": "The realisation came when both accounts were read side by side.",
             "voice": "af_heart"
         },
         {

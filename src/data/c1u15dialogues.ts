@@ -69,7 +69,7 @@ export const C1U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The realization came when we read both accounts side by side.",
+                "en": "The realisation came when we read both accounts side by side.",
                 "ar": "جاء الإدراك حين قرأنا الروايتين جنبًا إلى جنب."
             },
             {

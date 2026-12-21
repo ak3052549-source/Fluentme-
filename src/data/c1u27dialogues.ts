@@ -173,7 +173,7 @@ export const C1U27_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "We maximize the hours people choose and minimize the hours they wait.",
+                "en": "We maximise the hours people choose and minimise the hours they wait.",
                 "ar": "نرفع إلى أقصاها الساعات التي يختارها الناس، ونخفض إلى أدناها الساعات التي ينتظرون فيها."
             },
             {

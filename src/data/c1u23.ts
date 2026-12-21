@@ -219,11 +219,11 @@ export const C1U23 = [
     {
     "id": "C1U23-19",
     "unit": "C1U23",
-    "en": "civilization",
+    "en": "civilisation",
     "ar": "حضارة",
     "pos": "اسم",
     "sense": "a society with its own culture and history",
-    "ex_en": "The exhibition treats the civilization as a set of objects.",
+    "ex_en": "The exhibition treats the civilisation as a set of objects.",
     "ex_ar": "يعامل المعرض الحضارة كمجموعة أشياء.",
     "section": "C1U23S3",
     "src": "c1-pool-selection"

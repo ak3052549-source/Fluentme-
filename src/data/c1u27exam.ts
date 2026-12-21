@@ -19,7 +19,7 @@ export const C1U27_EXAM = [
         "q": "They ___ the training in the weekly call instead of a course.",
         "options": [
             "embed",
-            "minimize",
+            "minimise",
             "chase up",
             "opt"
         ],

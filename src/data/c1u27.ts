@@ -195,11 +195,11 @@ export const C1U27 = [
     {
         "id": "C1U27-17",
         "unit": "C1U27",
-        "en": "maximize",
+        "en": "maximise",
         "ar": "يعظّم",
         "pos": "فعل",
         "sense": "make as large as possible",
-        "ex_en": "Maximize the hours people can choose, not the hours they are watched.",
+        "ex_en": "Maximise the hours people can choose, not the hours they are watched.",
         "ex_ar": "عظّم الساعات التي يختارها الناس، لا الساعات التي يُراقبون فيها.",
         "section": "C1U27S3",
         "src": "c1-pool-selection"
@@ -207,11 +207,11 @@ export const C1U27 = [
     {
         "id": "C1U27-18",
         "unit": "C1U27",
-        "en": "minimize",
+        "en": "minimise",
         "ar": "يقلّل",
         "pos": "فعل",
         "sense": "make as small as possible",
-        "ex_en": "Minimize the number of places a decision has to be repeated.",
+        "ex_en": "Minimise the number of places a decision has to be repeated.",
         "ex_ar": "قلّل عدد الأماكن التي يجب أن يتكرر فيها القرار.",
         "section": "C1U27S3",
         "src": "c1-pool-selection"

@@ -34,7 +34,7 @@ export const C1U24_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "He can, if we characterize the second option honestly.",
+                "en": "He can, if we characterise the second option honestly.",
                 "ar": "يستطيع، إن وصفنا الخيار الثاني بصدق."
             },
             {

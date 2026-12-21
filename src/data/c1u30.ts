@@ -303,11 +303,11 @@ export const C1U30 = [
     {
         "id": "C1U30-26",
         "unit": "C1U30",
-        "en": "globalization",
+        "en": "globalisation",
         "ar": "عولمة",
         "pos": "اسم",
         "sense": "the growth of trade across the world",
-        "ex_en": "Globalization moved the factory and left the town.",
+        "ex_en": "Globalisation moved the factory and left the town.",
         "ex_ar": "نقلت العولمة المصنع وتركت البلدة.",
         "section": "C1U30S4",
         "src": "c1-pool-selection"

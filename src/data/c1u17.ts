@@ -123,11 +123,11 @@ export const C1U17 = [
     {
         "id": "C1U17-11",
         "unit": "C1U17",
-        "en": "authorize",
+        "en": "authorise",
         "ar": "يأذن",
         "pos": "فعل",
         "sense": "give official permission",
-        "ex_en": "Nobody could authorize a signature on that date.",
+        "ex_en": "Nobody could authorise a signature on that date.",
         "ex_ar": "لم يأذن أحد بالتوقيع في ذلك التاريخ.",
         "section": "C1U17S2",
         "src": "c1-pool-selection"

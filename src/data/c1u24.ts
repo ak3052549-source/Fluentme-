@@ -15,11 +15,11 @@ export const C1U24 = [
     {
     "id": "C1U24-2",
     "unit": "C1U24",
-    "en": "characterize",
+    "en": "characterise",
     "ar": "يصف الطابع",
     "pos": "فعل",
     "sense": "describe the main quality of something",
-    "ex_en": "Critics characterize the scheme as a tax, and they may be right.",
+    "ex_en": "Critics characterise the scheme as a tax, and they may be right.",
     "ex_ar": "يصف النقاد الخطة بأنها ضريبة، وربما كانوا على حق.",
     "section": "C1U24S1",
     "src": "c1-pool-selection"

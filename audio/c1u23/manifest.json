@@ -255,17 +255,17 @@
         },
         {
             "file": "public/wordaudio/C1U23-19-natural.mp3",
-            "text": "civilization",
+            "text": "civilisation",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˌɪvɪlᵻzˈeɪʃən"
+            "phonemes": "ˌsɪvəlɪˈzeɪʃən"
         },
         {
             "file": "public/wordaudio/C1U23-19-slow.mp3",
-            "text": "civilization",
+            "text": "civilisation",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˌɪvɪlᵻzˈeɪʃən"
+            "phonemes": "ˌsɪvəlɪˈzeɪʃən"
         },
         {
             "file": "public/wordaudio/C1U23-20-natural.mp3",
@@ -586,7 +586,7 @@
         },
         {
             "file": "public/wordaudio/C1U23S-19-sentence.mp3",
-            "text": "The exhibition treats the civilization as a set of objects.",
+            "text": "The exhibition treats the civilisation as a set of objects.",
             "voice": "af_heart"
         },
         {

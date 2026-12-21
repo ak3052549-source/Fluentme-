@@ -173,7 +173,7 @@ export const C1U30_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It paid for everything else until globalization moved the factory out.",
+                "en": "It paid for everything else until globalisation moved the factory out.",
                 "ar": "دفع ثمن كل شيء آخر إلى أن نقلت العولمة المصنع إلى الخارج."
             },
             {

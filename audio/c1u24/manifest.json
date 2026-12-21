@@ -17,17 +17,17 @@
         },
         {
             "file": "public/wordaudio/C1U24-2-natural.mp3",
-            "text": "characterize",
+            "text": "characterise",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈæɹɪktɚɹˌaɪz"
+            "phonemes": "ˈkɛɹəktɚˌaɪz"
         },
         {
             "file": "public/wordaudio/C1U24-2-slow.mp3",
-            "text": "characterize",
+            "text": "characterise",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈæɹɪktɚɹˌaɪz"
+            "phonemes": "ˈkɛɹəktɚˌaɪz"
         },
         {
             "file": "public/wordaudio/C1U24-3-natural.mp3",
@@ -501,7 +501,7 @@
         },
         {
             "file": "public/wordaudio/C1U24S-2-sentence.mp3",
-            "text": "Critics characterize the scheme as a tax, and they may be right.",
+            "text": "Critics characterise the scheme as a tax, and they may be right.",
             "voice": "af_heart"
         },
         {

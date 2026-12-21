@@ -272,7 +272,7 @@ export const C1U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It puts the civilization behind glass, like pots.",
+                "en": "It puts the civilisation behind glass, like pots.",
                 "ar": "يضع الحضارة خلف الزجاج، كالأواني."
             },
             {

@@ -58,6 +58,20 @@
             "phonemes": "ˈɑːpt"
         },
         {
+            "file": "public/wordaudio/C1U27-5-natural.mp3",
+            "text": "enrol",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnˈrəʊl"
+        },
+        {
+            "file": "public/wordaudio/C1U27-5-slow.mp3",
+            "text": "enrol",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnˈrəʊl"
+        },
+        {
             "file": "public/wordaudio/C1U27-6-natural.mp3",
             "text": "hub",
             "voice": "af_heart",
@@ -213,45 +227,31 @@
         },
         {
             "file": "public/wordaudio/C1U27-17-natural.mp3",
-            "text": "maximize",
+            "text": "maximise",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "mˈæksɪmˌaɪz"
+            "phonemes": "ˈmæksəˌmaɪz"
         },
         {
             "file": "public/wordaudio/C1U27-17-slow.mp3",
-            "text": "maximize",
+            "text": "maximise",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "mˈæksɪmˌaɪz"
+            "phonemes": "ˈmæksəˌmaɪz"
         },
         {
             "file": "public/wordaudio/C1U27-18-natural.mp3",
-            "text": "minimize",
+            "text": "minimise",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "mˈɪnɪmˌaɪz"
+            "phonemes": "ˈmɪnəˌmaɪz"
         },
         {
             "file": "public/wordaudio/C1U27-18-slow.mp3",
-            "text": "minimize",
+            "text": "minimise",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "mˈɪnɪmˌaɪz"
-        },
-        {
-            "file": "public/wordaudio/C1U27-5-natural.mp3",
-            "text": "enrol",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪnˈrəʊl"
-        },
-        {
-            "file": "public/wordaudio/C1U27-5-slow.mp3",
-            "text": "enrol",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪnˈrəʊl"
+            "phonemes": "ˈmɪnəˌmaɪz"
         },
         {
             "file": "public/wordaudio/C1U27-19-natural.mp3",
@@ -515,6 +515,11 @@
             "voice": "af_heart"
         },
         {
+            "file": "public/wordaudio/C1U27S-5-sentence.mp3",
+            "text": "New joiners enrol in the writing course in their first month.",
+            "voice": "af_heart"
+        },
+        {
             "file": "public/wordaudio/C1U27S-6-sentence.mp3",
             "text": "The hub for everything is one page, not four channels.",
             "voice": "af_heart"
@@ -571,17 +576,12 @@
         },
         {
             "file": "public/wordaudio/C1U27S-17-sentence.mp3",
-            "text": "Maximize the hours people can choose, not the hours they are watched.",
+            "text": "Maximise the hours people can choose, not the hours they are watched.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C1U27S-18-sentence.mp3",
-            "text": "Minimize the number of places a decision has to be repeated.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C1U27S-5-sentence.mp3",
-            "text": "New joiners enrol in the writing course in their first month.",
+            "text": "Minimise the number of places a decision has to be repeated.",
             "voice": "af_heart"
         },
         {
