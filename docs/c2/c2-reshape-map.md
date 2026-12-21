@@ -173,6 +173,15 @@ The statistical register was the one to watch, and the watch is over: the pool h
 eight are unit 6's, and unit 8 takes procedural instead. That is the first row of the table above, and the
 paragraph that used to stand here predicted the opposite.
 
+**Near-synonyms are a plan question, not a taste.** Agreed on 21 December 2026, after unit 9's plan refused six
+ways of saying blame. From unit 10 onward every rebuild plan carries a short near-synonym section: any cluster
+of two or more cards whose dictionary senses substantially overlap, and beside it either why the difference
+between them is the lesson or which one was dropped. A learner does not need six words for criticising, for
+being careful or for being stubborn; they need the one that carries the distinction the unit is teaching, and a
+pool that is rich in a cluster is exactly where a unit starts teaching one idea six times. The cluster list is
+short on purpose - two or three lines - and it is written before the cards, so a word chosen from a cluster is a
+decision with a reason rather than the nearest free row in the list.
+
 **A valid sentence can still be a wrong sentence.** After the cards move, every sentence in the unit that
 is not a headword's own definition is read against the new subject: card examples, both pattern boxes and
 every dialogue line alike. A sentence that is valid English in the wrong context fails. This check exists

@@ -6,16 +6,45 @@ judgement, and every one carries the reason it is C2.
 
 ## The criterion, applied to every C2 pick
 
-1. **Absent from Oxford 5000 at every band**, checked by name against
-   `docs/sources/oxford-5000-bands.tsv`.
-2. **It names something the unit's task needs**, and the everyday word for it loses part of the
-   meaning. The reason recorded for a word must say what the everyday word loses.
-3. **The everyday word is already taught** by the course, so the C2 word is precision rather
-   than a synonym swap.
-4. **Free in the tree**, checked by `scripts/pool_query.py --check`, like every other pick.
+Corrected on 21 December 2026, because the version that stood here was the test Ahmed rejected on 20 December
+and it had crept back in as one condition among four.
 
-The reason is written per word in the unit plan's word table and labelled as the level's
-judgement. A word whose band would only be defensible by pointing at a list does not go in.
+1. **A C2-specific source carries it.** The positive evidence is membership in a list that is specifically a C2
+   list: a Cambridge or Oxford C2/proficiency list, or a recognised C2 exam-prep list. Absence from a general
+   list is not evidence of a level, and a word can be missing from Oxford 5000 and still be B1.
+2. **It is absent from Oxford 5000 at every band**, checked by name against
+   `docs/sources/oxford-5000-bands.tsv`. This is the negative check only: it keeps an everyday word out. It is
+   not what puts a word in.
+3. **It names something the unit's task needs**, and the everyday word for it loses part of the meaning. The
+   reason recorded for a word must say what the everyday word loses.
+4. **The everyday word is already taught** by the course, so the C2 word is precision rather than a synonym swap.
+5. **Free in the tree**, checked by `scripts/pool_query.py --check`, like every other pick.
+
+The reason is written per word in the unit plan's word table and labelled as the level's judgement. A word whose
+band would only be defensible by pointing at a general ESL list does not go in.
+
+What the old wording got wrong is worth keeping written down, because it looked rigorous: four conditions, of
+which three - names what the task needs, the everyday word is taught, free in the tree - are satisfiable by any
+word once you have decided to use it. The conjunction read as a test and functioned as absence alone, which is
+how 188 cards came to sit in a C2 level at B1 and B2.
+
+## What the pool's sources actually are
+
+Checked on 21 December 2026, on main's question about two of unit 9's words. `docs/c2/c2-word-list.tsv` holds
+2,262 rows, and every row's source column names one of three sites:
+
+| source | rows | what it is |
+|---|---|---|
+| esl-lounge | 1,948 | a general ESL site with level-tagged vocabulary pages, not a C2 authority |
+| mocktests | 288 | unnamed in the list; no provenance recorded |
+| engxam | 137 | a Cambridge C2 Proficiency exam-prep site, which is the only one of the three that is specifically C2 |
+
+So 137 of 2,262 rows currently rest on a source that meets the corrected criterion, and 2,125 rest on a general
+ESL site or on a source with no recorded provenance. No Cambridge or Oxford C2 list is in the tree. This is not
+a unit's problem and it is not fixed by rebuilding a unit: it is a level-wide question, and it is recorded here
+so the next plan does not discover it again. Until it is decided, a rebuilt unit's rows must name the source
+they actually have, and a row whose only source is general is reported as such in the unit's report rather than
+counted as carried.
 
 ## Worked example: ten words and why each is C2
 
