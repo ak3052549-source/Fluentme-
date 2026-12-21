@@ -210,8 +210,8 @@ export const B2U32_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I know. I was put out and I said the first thing, and I swear it will not happen again.",
-                "ar": "أعرف. كنت منزعجة وقلت أول ما جاء، وأقسم أنها لن تتكرر."
+                "en": "I was put out and said the first thing that came; it will not happen again, I swear.",
+                "ar": "كنت منزعجًا وقلت أول ما جاء؛ لن يتكرر ذلك، أقسم."
             },
             {
                 "who": "B",

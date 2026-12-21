@@ -597,7 +597,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the manager say about the appendix?", options: ["An appendix is not a term and must go in the body.", "The appendix is the best part of the offer.", "The appendix should be removed.", "The appendix replaces the warranty."], answer: 0, why: "\"An appendix is not a term. Put it in the body or it will be forgotten.\"" },
     ],
     D123: [
-        { q: "In Listening 1, what does Youssef say the fourth slide should be?", options: ["The graph with three years on it.", "One number alone.", "The diagram of the process.", "The list of bullets."], answer: 1, why: "\"What the room remembers is one number, so the fourth is that number alone.\"" },
+        { q: "In Listening 1, what does Youssef say the fourth slide should be?", options: ["The graph with three years on it.", "One number alone.", "The diagram of the process.", "The list of bullets."], answer: 1, why: "\"The room will remember one number, so let the fourth slide be that number alone.\"" },
     ],
     D124: [
         { q: "In Listening 2, what does Youssef say about the analogy?", options: ["Use it twice, not four times.", "Drop it completely.", "Use it on every slide.", "Replace it with a diagram."], answer: 0, why: "\"Then use the analogy twice, not four times, and drop it before it wears out.\"" },
@@ -2180,7 +2180,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does Salma confess?", options: ["That she took the wrong bag home.", "That she lost the glove.", "That she lied about the hole.", "That she works in the shop."], answer: 0, why: "\"I confess I also took the wrong bag home.\"" },
     ],
     D207: [
-        { q: "In Listening 1, why do they take the road without the toll?", options: ["Because the toll queue is twenty minutes.", "Because the toll is closed.", "Because the coach cannot stop there.", "Because the brochure says so."], answer: 0, why: "\"The toll is four pounds and the queue for it is twenty minutes.\"" },
+        { q: "In Listening 1, why do they take the road without the toll?", options: ["Because the toll queue is twenty minutes.", "Because the toll is closed.", "Because the coach cannot stop there.", "Because the brochure says so."], answer: 0, why: "\"Four pounds for the toll, and twenty minutes queuing for it.\"" },
         { q: "In Listening 1, what does the forecast give at two?", options: ["Rain.", "Sun.", "Wind.", "Fog."], answer: 0, why: "\"The forecast gives rain at two and sun at four.\"" },
         { q: "In Listening 1, when do they go out?", options: ["At six.", "At nine.", "At four.", "At seven."], answer: 0, why: "\"Then we go out at six and we are at the lake by nine.\"" },
     ],
@@ -2190,9 +2190,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, how long is the stopover in the village?", options: ["Ten minutes.", "Twenty minutes.", "An hour.", "Two hours."], answer: 1, why: "\"Twenty minutes in the shade and the second half is a different day.\"" },
     ],
     D209: [
-        { q: "In Listening 3, where does the path stop?", options: ["At the pond.", "At the cliff.", "At the bridge.", "At the gate."], answer: 1, why: "\"The path stops at the cliff, and the fence stops before it.\"" },
+        { q: "In Listening 3, where does the path stop?", options: ["At the pond.", "At the cliff.", "At the bridge.", "At the gate."], answer: 1, why: "\"The fence stops short of the cliff, and the path goes right up to it.\"" },
         { q: "In Listening 3, where do they cross the stream?", options: ["At the stones.", "At the bridge.", "At the gate.", "They do not cross it."], answer: 1, why: "\"Then we cross at the bridge and not at the stones.\"" },
-        { q: "In Listening 3, what did the pond cost them?", options: ["An hour and the best photograph.", "Two hours and a flask.", "Nothing, they walked past it.", "A mile of the trail."], answer: 0, why: "\"The pond cost us an hour and gave us the best photograph.\"" },
+        { q: "In Listening 3, what did the pond cost them?", options: ["An hour and the best photograph.", "Two hours and a flask.", "Nothing, they walked past it.", "A mile of the trail."], answer: 0, why: "\"The pond took an hour of our day and gave us the best photograph of it.\"" },
     ],
     D210: [
         { q: "In Listening 1, why does Salma let the meeting on the ferry pass?", options: ["Because one coincidence is allowed in a novel.", "Because the ferry is in the first chapter.", "Because the narrator arranges it.", "Because the critic praises it."], answer: 0, why: "\"One coincidence is allowed, and the second costs the writer the reader.\"" },
@@ -2205,24 +2205,24 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, how long does his courage last?", options: ["One page.", "Three chapters.", "Until the fire.", "The whole book."], answer: 0, why: "\"His courage arrives in the third act and lasts one page.\"" },
     ],
     D212: [
-        { q: "In Listening 3, where did the popularity come from?", options: ["A school syllabus.", "The reviews.", "The film.", "The second edition."], answer: 0, why: "\"Its popularity came from a school syllabus, not from the reviews.\"" },
+        { q: "In Listening 3, where did the popularity come from?", options: ["A school syllabus.", "The reviews.", "The film.", "The second edition."], answer: 0, why: "\"The reviews did nothing for its popularity; a school syllabus did.\"" },
         { q: "In Listening 3, what was the motive in the end?", options: ["Fear, not revenge.", "Revenge, not fear.", "Money, and the borrowed chair.", "Destiny, as the first scene says."], answer: 0, why: "\"The motive was never revenge; it was fear.\"" },
         { q: "In Listening 3, what is the last line?", options: ["The first line with one word changed.", "A new sentence about the letter.", "The moral, stated by the aunt.", "The brother's name."], answer: 0, why: "\"The last line is the first line with one word changed.\"" },
     ],
     D213: [
         { q: "In Listening 1, what is the obstacle the review names?", options: ["The second payment that is not coming.", "The third week of the quarter.", "The invoice nobody signed.", "The second launch."], answer: 0, why: "\"The obstacle is the second payment and it is not coming.\"" },
-        { q: "In Listening 1, what was the scope in March?", options: ["Three cities.", "One city.", "Two cities.", "It was never written down."], answer: 0, why: "\"The scope was three cities in March and it is one city in June.\"" },
+        { q: "In Listening 1, what was the scope in March?", options: ["Three cities.", "One city.", "Two cities.", "It was never written down."], answer: 0, why: "\"By June the scope had shrunk from three cities to one, and nobody signed that off.\"" },
         { q: "In Listening 1, when did the project come to a standstill?", options: ["The week the payment did not arrive.", "In June.", "At the first review.", "When the brief was written."], answer: 0, why: "\"The project came to a standstill in the week the payment did not arrive.\"" },
     ],
     D214: [
-        { q: "In Listening 2, what does the team do before trimming the people?", options: ["Trim the reports.", "Ask for an extension.", "Give up the launch.", "Change the date."], answer: 0, why: "\"First we trim the reports before we trim the people.\"" },
-        { q: "In Listening 2, what does the team give up?", options: ["The second launch.", "The first launch.", "The extension.", "The June date."], answer: 0, why: "\"We give up the second launch and keep the first.\"" },
-        { q: "In Listening 2, what does one adjustment save?", options: ["Three weeks.", "Two days.", "The budget.", "The extension."], answer: 0, why: "\"One adjustment to the order of the work saves three weeks.\"" },
+        { q: "In Listening 2, what does the team do before trimming the people?", options: ["Trim the reports.", "Ask for an extension.", "Give up the launch.", "Change the date."], answer: 0, why: "\"We trim the reports first, and only then do we talk about trimming the people.\"" },
+        { q: "In Listening 2, what does the team give up?", options: ["The second launch.", "The first launch.", "The extension.", "The June date."], answer: 0, why: "\"The second launch is what we give up; the first one stays.\"" },
+        { q: "In Listening 2, what does one adjustment save?", options: ["Three weeks.", "Two days.", "The budget.", "The extension."], answer: 0, why: "\"One adjustment, moving the testing before the build, saved us three weeks.\"" },
     ],
     D215: [
         { q: "In Listening 3, what does the director ask after endorsing the plan?", options: ["Who executes it.", "Who wrote it.", "Who pays for it.", "Who reviews it again."], answer: 0, why: "\"He endorses it and he asks who executes it.\"" },
         { q: "In Listening 3, what has to be signed before the work restarts?", options: ["The invoice.", "The plan.", "The extension.", "The report."], answer: 0, why: "\"The invoice has to be signed before the work restarts.\"" },
-        { q: "In Listening 3, what is on page one of the report?", options: ["The bad week.", "The budget.", "The extension.", "The new plan."], answer: 0, why: "\"The report is transparent now, and the bad week is on page one.\"" },
+        { q: "In Listening 3, what is on page one of the report?", options: ["The bad week.", "The budget.", "The extension.", "The new plan."], answer: 0, why: "\"The report is transparent now, with the bad week on page one.\"" },
     ],
     D204: [
         { q: "In Listening 1, why is the second quote not cheaper?", options: ["Because it covers more work.", "Because it is a longer document.", "Because the first quote was wrong.", "Because the bank refused it."], answer: 0, why: "\"Then the second is not cheaper, it is only larger.\"" },

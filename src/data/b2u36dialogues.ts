@@ -81,8 +81,8 @@ export const B2U36_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A fire can break out in a flat nobody is using.",
-                "ar": "يمكن أن يندلع حريق في شقة لا يستخدمها أحد."
+                "en": "In a flat nobody is using, a fire can break out.",
+                "ar": "في شقة لا يستعملها أحد، قد ينشب حريق."
             },
             {
                 "who": "B",
@@ -145,8 +145,8 @@ export const B2U36_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The smoke chokes the stairwell in the first minute.",
-                "ar": "الدخان يخنق السلّم في الدقيقة الأولى."
+                "en": "In the first minute the stairwell is choked with smoke.",
+                "ar": "في الدقيقة الأولى يختنق بئر السلم بالدخان."
             },
             {
                 "who": "A",

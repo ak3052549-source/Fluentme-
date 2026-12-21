@@ -100,8 +100,8 @@ export const B2U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The manual is four pages and page three is wrong. Write the strip in.",
-                "ar": "الدليل أربع صفحات والصفحة الثالثة خطأ. اكتب الشريط فيه."
+                "en": "Page three of the manual is wrong, and the manual is four pages. Write the strip in.",
+                "ar": "الصفحة الثالثة من الدليل خطأ، والدليل أربع صفحات. اكتب الشريط فيها."
             },
             {
                 "who": "B",

@@ -102,8 +102,8 @@ export const B2U22_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You treat the night shift as if it were not the same job, and that treatment is what I am asking about.",
-                "ar": "تعاملون الوردية الليلية كأنها ليست الوظيفة نفسها، وهذه المعاملة هي ما أسأل عنه."
+                "en": "You treat the night shift as though it were a different job, and that treatment is what I am asking about.",
+                "ar": "تعامل الوردية الليلية كأنها وظيفة أخرى، وهذا التعامل هو ما أسأل عنه."
             },
             {
                 "who": "B",

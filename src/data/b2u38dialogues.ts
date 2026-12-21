@@ -11,8 +11,8 @@ export const B2U38_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The first option is the lake and the second is the hill.",
-                "ar": "الخيار الأول البحيرة والثاني التل."
+                "en": "We have two options: the lake, or the hill.",
+                "ar": "أمامنا خياران: البحيرة أو التل."
             },
             {
                 "who": "B",
@@ -21,8 +21,8 @@ export const B2U38_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The brochure says two hours and the trail says four.",
-                "ar": "يقول الكتيّب ساعتين ويقول الدرب أربعًا."
+                "en": "The brochure promises two hours; the trail took us four.",
+                "ar": "الكتيّب يعد بساعتين، والممر أخذ منا أربعًا."
             },
             {
                 "who": "B",
@@ -91,8 +91,8 @@ export const B2U38_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The toll is four pounds and the queue for it is twenty minutes.",
-                "ar": "رسم المرور أربعة جنيهات والطابور أمامه عشرون دقيقة."
+                "en": "Four pounds for the toll, and twenty minutes queuing for it.",
+                "ar": "أربعة جنيهات للرسم، وعشرون دقيقة في الطابور من أجله."
             },
             {
                 "who": "B",
@@ -120,8 +120,8 @@ export const B2U38_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The car park is on the outskirts, and the map starts there.",
-                "ar": "موقف السيارات في الضواحي، والخريطة تبدأ هناك."
+                "en": "The car park sits on the outskirts, and that is where the map begins.",
+                "ar": "موقف السيارات يقع على الأطراف، ومن هناك تبدأ الخريطة."
             },
             {
                 "who": "B",
@@ -234,13 +234,13 @@ export const B2U38_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The viewpoint is a hundred metres past the gate and worth all of them.",
-                "ar": "المطلّ مئة متر بعد البوابة ويستحق كل متر."
+                "en": "A hundred metres past the gate there is a viewpoint, and it is worth every one of them.",
+                "ar": "بعد مئة متر من البوابة هناك مطلّ، ويستحق كل متر منها."
             },
             {
                 "who": "B",
-                "en": "The path stops at the cliff, and the fence stops before it.",
-                "ar": "ينتهي الدرب عند الجرف وينتهي السياج قبله."
+                "en": "The fence stops short of the cliff, and the path goes right up to it.",
+                "ar": "السور يتوقّف قبل الجرف، والممر يصل إليه تمامًا."
             },
             {
                 "who": "A",
@@ -259,13 +259,13 @@ export const B2U38_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The pond cost us an hour and gave us the best photograph.",
-                "ar": "كلّفتنا البركة ساعة وأعطتنا أفضل صورة."
+                "en": "The pond took an hour of our day and gave us the best photograph of it.",
+                "ar": "أخذت البركة ساعة من يومنا وأعطتنا أفضل صورة فيه."
             },
             {
                 "who": "A",
-                "en": "The wildlife is the reason for the rules on the gate.",
-                "ar": "الكائنات البرية هي سبب القواعد على البوابة."
+                "en": "The rules at the gate are there because of the wildlife.",
+                "ar": "قواعد البوابة موجودة من أجل الحياة البرية."
             },
             {
                 "who": "B",
@@ -279,13 +279,13 @@ export const B2U38_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The last mile is the tiring one and it is also the quietest.",
-                "ar": "الميل الأخير هو المتعب وهو أيضًا الأهدأ."
+                "en": "The last mile is the tiring one, and the quietest as well.",
+                "ar": "الميل الأخير هو المتعب، وهو الأهدأ أيضًا."
             },
             {
                 "who": "A",
-                "en": "He slipped on the bridge and the flask went into the stream.",
-                "ar": "انزلق على الجسر وذهب الترمس إلى الجدول."
+                "en": "On the bridge he slipped, and the flask went into the stream.",
+                "ar": "على الجسر انزلق، وسقطت القارورة في الجدول."
             },
             {
                 "who": "B",
@@ -319,8 +319,8 @@ export const B2U38_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The farewell was four words and a hand on the shoulder.",
-                "ar": "كان الوداع أربع كلمات ويدًا على الكتف."
+                "en": "Four words and a hand on the shoulder: that was the farewell.",
+                "ar": "أربع كلمات ويد على الكتف: كان ذلك الوداع."
             },
             {
                 "who": "A",

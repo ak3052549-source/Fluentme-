@@ -109,7 +109,7 @@ export function GrammarRun({
     // The stored index is always 0, so the options are ordered from the item's own key.
     const od = isChoice ? orderOptions(pointId + '#' + i, ex.options || [], ex.answer) : { opts: [], ans: -1 };
 
-    const canCheck = checked ? true : isChoice ? picked !== null : ex.kind === 'fix' ? typed.trim().length > 0 : built.length > 0;
+    const canCheck = checked ? true : isChoice ? picked !== null : ex.kind === 'fix' ? typed.trim().length > 0 : ex.kind === 'order' ? built.length === ex.tokens.length : built.length > 0;
 
     function check() {
         let good = false;

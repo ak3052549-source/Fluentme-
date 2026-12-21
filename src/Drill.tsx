@@ -3,7 +3,7 @@
 // again. The learner presses play and can put the phone down: nothing here
 // needs the screen awake, and the screen follows the track by itself so a
 // glance shows which word is being said.
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
@@ -11,6 +11,7 @@ import { Mixed } from './bidi';
 import { wordById } from './types';
 import { DRILL, drillUrl, MARATHONS, marathonUrl } from './data/drill';
 import { LISTEN_ROLES } from './listening';
+import { DLG_AUDIO } from './listenAudio';
 import { TitleText } from './unitTitle';
 
 // Two digits, in the app's own numerals, so a clock never mixes Arabic-Indic
@@ -165,6 +166,28 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
 // which half of the unit is playing. In the drill it shows the word; in the
 // conversation there is no single word, so it shows the line and who is
 // speaking, which is the most it can honestly say about a scene.
+// The marathon used to ship as one file per level: every unit's dialogue then its drill,
+// concatenated with three seconds between. Two of those files (A2 at 25.1 MB, B1 at 35 MB)
+// were over the host's per-file limit, and re-encoding them to fit was refused on principle -
+// this is a pronunciation app and its audio is the product. The files were a pure concatenation
+// of audio the app already ships, so the player walks the parts instead: one element, its src
+// moving down the list, the same timeline the labels and the seek bar already use.
+// A1 keeps its single file, which is under the limit, so the old path stays exercised.
+type MarathonPartUrl = { start: number; duration: number; url: string };
+
+function marathonParts(lvl: 'A1' | 'A2' | 'B1'): MarathonPartUrl[] {
+    const m = MARATHONS[lvl];
+    const out: MarathonPartUrl[] = [];
+    for (const u of m.units as any[]) {
+        for (const p of u.parts as any[]) {
+            const url = p.kind === 'talk' ? DLG_AUDIO[p.dialogue] : drillUrl(u.unit);
+            if (!url) return [];
+            out.push({ start: p.start, duration: p.duration, url });
+        }
+    }
+    return out;
+}
+
 export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?: 'A1' | 'A2' | 'B1' }) {
     const [lvl, setLvl] = useState<'A1' | 'A2' | 'B1'>(level);
     const MARATHON = MARATHONS[lvl];
@@ -172,6 +195,21 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
     const [playing, setPlaying] = useState(false);
     const [started, setStarted] = useState(false);
     const [t, setT] = useState(0);
+    // A1 plays its single file; A2 and B1 walk their parts. A missing part empties the queue
+    // and the level falls back to its single file rather than going quiet.
+    const queue = useMemo(() => (lvl === 'A1' ? [] : marathonParts(lvl)), [lvl]);
+    const [pi, setPi] = useState(0);
+    const cur = queue.length ? queue[Math.min(pi, queue.length - 1)] : null;
+    const partStart = cur ? cur.start : 0;
+    // Three states, and the third one is the reason this exists: parts present, no parts but
+    // the level's single file present, or neither. The old code had two, and its fallback
+    // landed on a file that no longer ships - a play button that does nothing is worse than a
+    // sentence saying the marathon is not ready, because the learner cannot tell the difference
+    // between a broken app and a quiet room. A2 and B1 ship with no single file, so this is the
+    // state they are in until their parts play.
+    const singleAvailable = lvl === 'A1';
+    const [failed, setFailed] = useState(false);
+    const playable = queue.length > 0 || (singleAvailable && !failed);
 
     let ui = 0;
     for (let i = 0; i < MARATHON.units.length; i += 1) if (t >= MARATHON.units[i].start) ui = i;
@@ -209,12 +247,31 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
         } catch (e) { /* older browser keeps the default */ }
     }, [inTalk, word, unitTitle, dlgTitle]);
 
+    // The parts are separate files, so the join between two of them is a load, not a sample.
+    // Warming the next part into the HTTP cache while this one plays is the whole of what can
+    // be done from a web page about that gap; how much it costs is measured, not assumed.
+    useEffect(() => {
+        if (!queue.length || pi + 1 >= queue.length) return;
+        const next = new Audio();
+        next.preload = 'auto';
+        next.src = queue[pi + 1].url;
+        return () => { next.src = ''; };
+    }, [pi, queue]);
+
     function seekUnit(k: number) {
         const a = audio.current;
         if (!a) return;
         const j = Math.max(0, Math.min(MARATHON.units.length - 1, k));
-        a.currentTime = MARATHON.units[j].start;
-        setT(MARATHON.units[j].start);
+        const at = MARATHON.units[j].start;
+        setT(at);
+        if (!queue.length) { a.currentTime = at; return; }
+        let idx = 0;
+        for (let i = 0; i < queue.length; i += 1) if (at >= queue[i].start) idx = i;
+        setPi(idx);
+        const local = Math.max(0, at - queue[idx].start);
+        const go = () => { a.currentTime = Math.min(local, Math.max(0, queue[idx].duration - 0.05)); };
+        if (a.src.endsWith(queue[idx].url)) go();
+        else { a.src = queue[idx].url; a.addEventListener('loadedmetadata', go, { once: true }); }
     }
 
     function toggle() {
@@ -242,8 +299,10 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
                             const a = audio.current;
                             if (a) a.pause();
                             setLvl(k);
+                            setPi(0);
                             setT(0);
                             setPlaying(false);
+                            setFailed(false);
                         }}
                     >
                         {'مستوى ' + k}
@@ -282,20 +341,41 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
 
                 <div className="fm-grades">
                     <button type="button" className="fm-segbtn" onClick={() => seekUnit(ui - 1)} aria-label="الوحدة السابقة">الوحدة السابقة</button>
-                    <button type="button" className="fm-cta" onClick={toggle} aria-label={playing ? 'إيقاف' : 'تشغيل'}>
-                        {playing ? 'إيقاف مؤقت' : started ? 'أكمل' : 'ابدأ الماراثون'}
-                    </button>
+                    {playable ? (
+                        <button type="button" className="fm-cta" onClick={toggle} aria-label={playing ? 'إيقاف' : 'تشغيل'}>
+                            {playing ? 'إيقاف مؤقت' : started ? 'أكمل' : 'ابدأ الماراثون'}
+                        </button>
+                    ) : (
+                        <button type="button" className="fm-cta fm-cta-off" disabled aria-label="غير متوفر">
+                            الماراثون غير متوفر بعد
+                        </button>
+                    )}
                     <button type="button" className="fm-segbtn" onClick={() => seekUnit(ui + 1)} aria-label="الوحدة التالية">الوحدة التالية</button>
                 </div>
 
                 <audio
                     ref={audio}
-                    src={marathonUrl(level)}
+                    src={cur ? cur.url : (singleAvailable ? marathonUrl(lvl) : undefined)}
+                    onError={() => setFailed(true)}
                     preload="metadata"
                     onPlay={() => setPlaying(true)}
                     onPause={() => setPlaying(false)}
-                    onEnded={() => { setPlaying(false); setT(MARATHON.duration); }}
-                    onTimeUpdate={(e) => setT((e.target as HTMLAudioElement).currentTime)}
+                    onEnded={() => {
+                        // play() is called from inside this handler, so the next part stays in
+                        // the same user-initiated media session and iOS does not refuse it.
+                        const a = audio.current;
+                        if (!a || !queue.length || pi + 1 >= queue.length) {
+                            setPlaying(false);
+                            setT(MARATHON.duration);
+                            return;
+                        }
+                        const next = pi + 1;
+                        setPi(next);
+                        a.src = queue[next].url;
+                        setT(queue[next].start);
+                        void a.play();
+                    }}
+                    onTimeUpdate={(e) => setT(partStart + (e.target as HTMLAudioElement).currentTime)}
                 />
             </div>
         </div>

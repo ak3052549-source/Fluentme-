@@ -64,8 +64,8 @@ export const C2U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The stamina is the skill here. The dexterity comes after ten thousand of the same cut.",
-                "ar": "التحمّل هو المهارة هنا. البراعة اليدوية تأتي بعد عشرة آلاف من القطعة نفسها."
+                "en": "The stamina is the skill here; the dexterity comes later, after ten thousand of the same cut.",
+                "ar": "التحمّل هو المهارة هنا، والبراعة تأتي لاحقًا، بعد عشرة آلاف من القطع نفسه."
             },
             {
                 "who": "A",

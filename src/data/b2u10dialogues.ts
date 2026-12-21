@@ -11,8 +11,8 @@ export const B2U10_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The deck has twenty slides and the talk is ten minutes.",
-                "ar": "في مجموعة الشرائح عشرون شريحة والحديث عشر دقائق."
+                "en": "Twenty slides in the deck, and ten minutes to talk.",
+                "ar": "عشرون شريحة في العرض، وعشر دقائق للحديث."
             },
             {
                 "who": "B",
@@ -26,8 +26,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "What the room remembers is one number, so the fourth is that number alone.",
-                "ar": "ما يتذكّره الحاضرون رقم واحد، فالرابعة لذلك الرقم وحده."
+                "en": "The room will remember one number, so let the fourth slide be that number alone.",
+                "ar": "ستتذكر الغرفة رقمًا واحدًا، فلتكن الشريحة الرابعة ذلك الرقم وحده."
             },
             {
                 "who": "A",
@@ -91,8 +91,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The highlight of the report is the drop in March.",
-                "ar": "أبرز نقطة في التقرير هي الهبوط في مارس."
+                "en": "The drop in March is the highlight of the report.",
+                "ar": "انخفاض مارس هو أبرز ما في التقرير."
             },
             {
                 "who": "B",
@@ -150,8 +150,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A pause after the question is worth more than an answer. Try one next time.",
-                "ar": "الوقفة بعد السؤال أثمن من الجواب. جرّبي واحدة في المرة القادمة."
+                "en": "Leave a silence after the question; it buys more than an answer does. Try one next time.",
+                "ar": "اترك صمتًا بعد السؤال، فهو يشتري أكثر مما يشتريه جواب. جرّبه في المرة القادمة."
             },
             {
                 "who": "A",
@@ -170,8 +170,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is how it works. Confidence comes from having said it twice before.",
-                "ar": "هكذا تسير الأمور. الثقة تأتي من أن تكون قد قلته مرتين قبل ذلك."
+                "en": "That is how it works: you are confident because you have said it twice before.",
+                "ar": "هكذا تسير الأمور: أنتِ واثقة لأنك قلتها مرتين من قبل."
             },
             {
                 "who": "A",

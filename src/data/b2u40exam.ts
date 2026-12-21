@@ -158,7 +158,7 @@ export const B2U40_EXAM = [
         ,
             "The second launch."],
         "answer": 3,
-        "why": "\"We give up the second launch and keep the first.\"",
+        "why": "\"The second launch is what we give up; the first one stays.\"",
         "listenIndex": 2
     },
     {

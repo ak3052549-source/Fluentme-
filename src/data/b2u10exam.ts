@@ -144,7 +144,7 @@ export const B2U10_EXAM = [
             "The list of bullets."
         ],
         "answer": 1,
-        "why": "\"What the room remembers is one number, so the fourth is that number alone.\"",
+        "why": "\"The room will remember one number, so let the fourth slide be that number alone.\"",
         "listenIndex": 1
     },
     {

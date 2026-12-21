@@ -30,8 +30,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then say it plainly, because a note on the fridge felt like an insult.",
-                "ar": "قوليها بوضوح إذن، فقد شعرتُ أن ملاحظةً على الثلاجة كانت إهانة."
+                "en": "Say it plainly next time; a note on the fridge reads as an insult.",
+                "ar": "قلها بصراحة في المرة القادمة، فورقة على الثلاجة تُقرأ كإهانة."
             },
             {
                 "who": "A",
@@ -40,8 +40,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The division of the chores was never discussed, so nobody did them.",
-                "ar": "تقسيم الأعمال المنزلية لم يُناقش قط، فلم يفعلها أحد."
+                "en": "Nobody ever discussed the division of the chores, so nobody did them.",
+                "ar": "لم يناقش أحد تقسيم الأعمال المنزلية قط، فلم يفعلها أحد."
             },
             {
                 "who": "B",

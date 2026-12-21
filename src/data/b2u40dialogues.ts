@@ -26,8 +26,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The scope was three cities in March and it is one city in June.",
-                "ar": "كان النطاق ثلاث مدن في مارس وصار مدينة واحدة في يونيو."
+                "en": "By June the scope had shrunk from three cities to one, and nobody signed that off.",
+                "ar": "بحلول يونيو كان نطاق العمل قد تقلّص من ثلاث مدن إلى مدينة واحدة، ولم يوقّع أحد على ذلك."
             },
             {
                 "who": "A",
@@ -51,8 +51,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The brief was unclear about who signs the invoice.",
-                "ar": "كان الموجز غير واضح في من يوقّع الفاتورة."
+                "en": "The brief stayed unclear on one point, and that point was who signs the invoice.",
+                "ar": "بقي الموجز غير واضح في نقطة واحدة، وتلك النقطة هي من يوقّع الفاتورة."
             },
             {
                 "who": "B",
@@ -71,8 +71,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We take away three decisions and one unanswered question.",
-                "ar": "نستخلص ثلاثة قرارات وسؤالًا واحدًا بلا جواب."
+                "en": "What I take away from this morning is three decisions and one question nobody answered.",
+                "ar": "ما أخرج به من هذا الصباح ثلاثة قرارات وسؤال واحد لم يجب عنه أحد."
             },
             {
                 "who": "B",
@@ -120,8 +120,8 @@ export const B2U40_DIALOGUES = [
         "lines": [
             {
                 "who": "B",
-                "en": "First we trim the reports before we trim the people.",
-                "ar": "أولًا نقلّم التقارير قبل أن نقلّم عدد الناس."
+                "en": "We trim the reports first, and only then do we talk about trimming the people.",
+                "ar": "نقتطع من التقارير أولًا، وبعد ذلك فقط نتحدث عن الاقتطاع من الناس."
             },
             {
                 "who": "A",
@@ -130,8 +130,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "One adjustment to the order of the work saves three weeks.",
-                "ar": "تعديل واحد في ترتيب العمل يوفّر ثلاثة أسابيع."
+                "en": "One adjustment, moving the testing before the build, saved us three weeks.",
+                "ar": "تعديل واحد، وهو نقل الاختبار قبل البناء، وفّر علينا ثلاثة أسابيع."
             },
             {
                 "who": "A",
@@ -140,8 +140,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "We ask for an extension once, with a reason and a date.",
-                "ar": "نطلب تمديدًا مرة واحدة، مع سبب وتاريخ."
+                "en": "If we need more time we ask for an extension once, give a date, and accept the answer.",
+                "ar": "إن احتجنا وقتًا أكثر طلبنا تمديدًا مرة واحدة، وأعطينا موعدًا، وقبلنا الجواب."
             },
             {
                 "who": "A",
@@ -150,8 +150,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Nobody can sustain this pace past October.",
-                "ar": "لا أحد يستطيع الاستمرار بهذه الوتيرة بعد أكتوبر."
+                "en": "This pace cannot be sustained past October, and everybody in the room knows it.",
+                "ar": "هذه الوتيرة لا يمكن أن تستمر بعد أكتوبر، وكل من في الغرفة يعرف ذلك."
             },
             {
                 "who": "A",
@@ -160,13 +160,13 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The new plan is realistic because the person doing the work wrote it.",
-                "ar": "الخطة الجديدة واقعية لأن من يقوم بالعمل هو من كتبها."
+                "en": "It is a realistic plan for one reason: the person doing the work wrote it.",
+                "ar": "إنها خطة واقعية لسبب واحد: من يقوم بالعمل هو من كتبها."
             },
             {
                 "who": "A",
-                "en": "The team is lean, and there is nobody left to blame.",
-                "ar": "الفريق بلا زوائد، ولم يبق أحد ليلام."
+                "en": "Six people is lean, and when it goes wrong there is nobody else to point at.",
+                "ar": "ستة أشخاص عدد قليل، وحين يسوء الأمر لا يوجد أحد آخر يُلام."
             },
             {
                 "who": "B",
@@ -175,18 +175,18 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "An adaptable team changes the plan on Tuesday and says so on Wednesday.",
-                "ar": "الفريق القابل للتكيّف يغيّر الخطة الثلاثاء ويقول ذلك الأربعاء."
+                "en": "Being adaptable means changing the plan on Tuesday and saying so on Wednesday.",
+                "ar": "أن تكون قابلًا للتكيّف يعني أن تغيّر الخطة الثلاثاء وتقول ذلك الأربعاء."
             },
             {
                 "who": "B",
-                "en": "The cautious estimate is the one that survived June.",
-                "ar": "التقدير الحذر هو الذي نجا في يونيو."
+                "en": "The cautious estimate is the one that turned out right.",
+                "ar": "التقدير الحذر هو الذي تبيّن أنه الصحيح."
             },
             {
                 "who": "A",
-                "en": "He is stubborn about the date and flexible about everything else.",
-                "ar": "هو عنيد في الموعد ومرن في كل شيء آخر."
+                "en": "He is stubborn about the date and relaxed about everything else.",
+                "ar": "هو عنيد في مسألة الموعد ومتساهل في كل ما عداها."
             },
             {
                 "who": "B",
@@ -195,8 +195,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The other team was cooperative once the scope was written down.",
-                "ar": "كان الفريق الآخر متعاونًا بعد أن كُتب النطاق."
+                "en": "Once the scope was written down, the other team became cooperative.",
+                "ar": "حين كُتب نطاق العمل صار الفريق الآخر متعاونًا."
             },
             {
                 "who": "B",
@@ -210,8 +210,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The requirement is ambiguous, so both teams built something.",
-                "ar": "المتطلب ملتبس، فبنى الفريقان شيئًا."
+                "en": "Because the requirement was ambiguous, both teams built the same thing twice.",
+                "ar": "لأن المتطلب كان غامضًا، بنى الفريقان الشيء نفسه مرتين."
             },
             {
                 "who": "A",
@@ -220,8 +220,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "We give up the second launch and keep the first.",
-                "ar": "نتخلى عن الإطلاق الثاني ونحفظ الأول."
+                "en": "The second launch is what we give up; the first one stays.",
+                "ar": "الإطلاق الثاني هو ما نتخلى عنه، والأول يبقى."
             }
         ]
     },
@@ -234,8 +234,8 @@ export const B2U40_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The director endorses the new plan in the same meeting.",
-                "ar": "يزكّي المدير الخطة الجديدة في الاجتماع نفسه."
+                "en": "The director endorses the plan in the same meeting, which surprised nobody.",
+                "ar": "أيّد المدير الخطة في الاجتماع نفسه، ولم يفاجئ ذلك أحدًا."
             },
             {
                 "who": "B",
@@ -244,13 +244,13 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We implement the first change on Monday and nothing else.",
-                "ar": "ننفّذ التغيير الأول يوم الاثنين ولا شيء غيره."
+                "en": "On Monday we implement the first change and nothing else.",
+                "ar": "يوم الاثنين ننفّذ التغيير الأول ولا شيء غيره."
             },
             {
                 "who": "B",
-                "en": "The plan is good; whether we can execute it is the question.",
-                "ar": "الخطة جيدة، والسؤال هل نستطيع تنفيذها."
+                "en": "The plan is fine; the question is whether we can execute it.",
+                "ar": "الخطة جيدة، والسؤال هو هل نستطيع تنفيذها."
             },
             {
                 "who": "A",
@@ -274,8 +274,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The straightforward answer is that we took on too much.",
-                "ar": "الجواب الصريح المباشر أننا أخذنا على عاتقنا أكثر مما نستطيع."
+                "en": "There is a straightforward answer: we took on too much.",
+                "ar": "هناك جواب مباشر: لقد أخذنا على عاتقنا أكثر من طاقتنا."
             },
             {
                 "who": "B",
@@ -289,13 +289,13 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The report is transparent now, and the bad week is on page one.",
-                "ar": "التقرير شفّاف الآن، والأسبوع السيئ في الصفحة الأولى."
+                "en": "The report is transparent now, with the bad week on page one.",
+                "ar": "التقرير شفاف الآن، والأسبوع السيئ في الصفحة الأولى."
             },
             {
                 "who": "A",
-                "en": "The measurement was a percentage nobody could reproduce.",
-                "ar": "كان القياس نسبة مئوية لم يستطع أحد إعادة حسابها."
+                "en": "Nobody could reproduce the measurement, which was a percentage.",
+                "ar": "لم يستطع أحد إعادة إنتاج القياس، وكان نسبة مئوية."
             },
             {
                 "who": "B",
@@ -314,13 +314,13 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Despite the delay, the team kept the date.",
-                "ar": "على الرغم من التأخير، حافظ الفريق على الموعد."
+                "en": "The team kept the date, despite the delay.",
+                "ar": "أبقى الفريق على الموعد رغم التأجيل."
             },
             {
                 "who": "B",
-                "en": "In spite of losing two weeks, they finished the review.",
-                "ar": "على الرغم من خسارة أسبوعين، أنهوا المراجعة."
+                "en": "They finished the review in spite of losing two weeks.",
+                "ar": "أنهوا المراجعة رغم خسارة أسبوعين."
             },
             {
                 "who": "A",

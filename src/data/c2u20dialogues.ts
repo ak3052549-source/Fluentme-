@@ -9,8 +9,8 @@ export const C2U20_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The bylaw says the yards are to be inspected once a year, and the register is to be kept here.",
-                "ar": "تقول اللائحة الداخلية إن الساحات تُفتَّش مرة في السنة، وإن السجل يُحفظ هنا."
+                "en": "Once a year the yards are to be inspected, the bylaw says, and the register is to be kept here.",
+                "ar": "مرة في السنة تُفتّش الساحات، كما تقول اللائحة، ويُحفظ السجل هنا."
             },
             {
                 "who": "B",
@@ -84,8 +84,8 @@ export const C2U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And litigation needs a defendant with a duty, and the duty is unenforceable because it names no officer.",
-                "ar": "والتقاضي يحتاج مدَّعى عليه عليه واجب، والواجب غير قابل للتنفيذ لأنه لا يسمّي موظفًا."
+                "en": "Litigation needs a defendant with a duty, and this duty names no officer, so it is unenforceable.",
+                "ar": "التقاضي يحتاج مدّعى عليه عليه واجب، وهذا الواجب لا يسمّي موظفًا، فهو غير قابل للتنفيذ."
             },
             {
                 "who": "A",
@@ -94,8 +94,8 @@ export const C2U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It also has a fine nobody has ever paid, and a fine nobody pays is no deterrent.",
-                "ar": "وفيه أيضًا غرامة لم يدفعها أحد قط، وغرامة لا يدفعها أحد ليست رادعًا."
+                "en": "It also has a fine nobody has ever paid, and that is no deterrent.",
+                "ar": "فيه أيضًا غرامة لم يدفعها أحد قط، وتلك ليست رادعًا."
             },
             {
                 "who": "A",
@@ -133,8 +133,8 @@ export const C2U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The landlord must repair the roof. That is the sentence, and he says the roof is yours.",
-                "ar": "على المالك أن يصلح السقف. تلك هي الجملة، وهو يقول إن السقف سقفك."
+                "en": "The sentence puts the roof repair on the landlord, and he says the roof is yours.",
+                "ar": "تُلقي الجملة إصلاح السقف على المالك، وهو يقول إن السقف لك."
             },
             {
                 "who": "A",
@@ -143,8 +143,8 @@ export const C2U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The register is to be kept at the town hall, and it is kept. Nothing in the text says anybody reads it.",
-                "ar": "السجل يُحفظ في دار البلدية، وهو محفوظ. ولا شيء في النص يقول إن أحدًا يقرأه."
+                "en": "At the town hall the register is to be kept, and kept it is; nothing in the text says anybody reads it.",
+                "ar": "في دار البلدية يُحفظ السجل، وهو محفوظ فعلًا؛ ولا شيء في النص يقول إن أحدًا يقرأه."
             },
             {
                 "who": "A",
@@ -322,8 +322,8 @@ export const C2U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I will be in the room, and I will ask for the register, and the register is to be kept at the town hall.",
-                "ar": "سأكون في الغرفة، وسأطلب السجل، والسجل يُحفظ في دار البلدية."
+                "en": "I will be in the room and I will ask to see the register that is kept at the town hall.",
+                "ar": "سأكون في الغرفة وسأطلب أن أرى السجل المحفوظ في دار البلدية."
             }
         ]
     }

@@ -45,8 +45,8 @@ export const B2U35_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Every ingredient is on the list except the one that matters.",
-                "ar": "كل مكوّن على القائمة إلا المكوّن المهم."
+                "en": "Every ingredient on the list is here except the one that matters.",
+                "ar": "كل مكوّن في القائمة موجود إلا الذي يهم."
             },
             {
                 "who": "A",
@@ -179,8 +179,8 @@ export const B2U35_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then mash the potatoes while they are still hot.",
-                "ar": "إذن اهرس البطاطس وهي ما زالت ساخنة."
+                "en": "While they are still hot, mash the potatoes.",
+                "ar": "وهي ما زالت ساخنة، اهْرِس البطاطس."
             },
             {
                 "who": "B",

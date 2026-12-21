@@ -31,8 +31,8 @@ export const B2U6_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Agreed. Two of these need answering urgently today, before anything else.",
-                "ar": "موافقة. اثنان منها يحتاجان ردًّا عاجلًا اليوم، قبل أي شيء."
+                "en": "Two of these need an answer urgently today, before anything else.",
+                "ar": "اثنان من هذه يحتاجان جوابًا عاجلًا اليوم، قبل أي شيء آخر."
             },
             {
                 "who": "B",
@@ -289,8 +289,8 @@ export const B2U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The second phase starts when the data is clean. That is the barrier now, not the writing.",
-                "ar": "تبدأ المرحلة الثانية حين تصبح البيانات نظيفة. هذا هو العائق الآن، لا الكتابة."
+                "en": "The second phase begins when the data is clean, and the data is not clean.",
+                "ar": "المرحلة الثانية تبدأ حين تكون البيانات نظيفة، والبيانات ليست نظيفة."
             },
             {
                 "who": "A",

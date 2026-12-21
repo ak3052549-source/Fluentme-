@@ -11,8 +11,8 @@ export const B2U39_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "I had been reading for an hour before I noticed the narrator never names himself.",
-                "ar": "كنت أقرأ منذ ساعة حين انتبهت إلى أن الراوي لا يذكر اسمه أبدًا."
+                "en": "By the time I noticed the narrator never names himself, I had been reading for an hour.",
+                "ar": "حين لاحظت أن الراوي لا يذكر اسمه قط، كنت قد قرأت ساعة."
             },
             {
                 "who": "B",
@@ -56,8 +56,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I had been waiting for the motive since chapter three.",
-                "ar": "كنت أنتظر الدافع منذ الفصل الثالث."
+                "en": "I had been waiting for a motive since chapter three, and it never came.",
+                "ar": "كنت أنتظر دافعًا منذ الفصل الثالث، ولم يأتِ."
             },
             {
                 "who": "A",
@@ -76,8 +76,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Fate is the excuse the plot uses when it has no better reason.",
-                "ar": "المصير عذر تستخدمه الحبكة حين لا يكون لديها سبب أفضل."
+                "en": "The plot uses fate whenever it has no better reason.",
+                "ar": "يستعمل الحبك القدر كلما لم يجد سببًا أفضل."
             },
             {
                 "who": "A",
@@ -86,8 +86,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The subject of the money comes up at dinner and the room goes quiet.",
-                "ar": "يُطرح موضوع المال على العشاء فتصمت الغرفة."
+                "en": "Money is the subject that comes up at dinner, and the room goes quiet.",
+                "ar": "المال هو الموضوع الذي يطرأ على العشاء، فيسكت الجميع."
             },
             {
                 "who": "A",
@@ -101,8 +101,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "She had been carrying the letter for two days before she opened it.",
-                "ar": "كانت تحمل الرسالة يومين قبل أن تفتحها."
+                "en": "She had been carrying the letter for two days, and then she opened it.",
+                "ar": "كانت تحمل الرسالة يومين، ثم فتحتها."
             },
             {
                 "who": "B",
@@ -175,8 +175,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "She had been running for two pages before the dog moved.",
-                "ar": "كانت تجري صفحتين قبل أن يتحرك الكلب."
+                "en": "She had been running for two pages when the dog moved.",
+                "ar": "كانت تركض صفحتين حين تحرك الكلب."
             },
             {
                 "who": "A",
@@ -185,8 +185,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "His passion for the house explains every decision the family calls a mistake.",
-                "ar": "شغفه بالبيت يفسّر كل قرار تسمّيه العائلة خطأً."
+                "en": "Every decision the family calls a mistake is explained by his passion for the house.",
+                "ar": "كل قرار يسمّيه أهل البيت خطأً يفسّره شغفه بالبيت."
             },
             {
                 "who": "A",
@@ -234,8 +234,8 @@ export const B2U39_DIALOGUES = [
         "lines": [
             {
                 "who": "B",
-                "en": "The theme is that a promise outlives the person who made it.",
-                "ar": "الفكرة أن الوعد يبقى بعد من قطعه."
+                "en": "The theme, put plainly, is that a promise outlives the person who made it.",
+                "ar": "الفكرة، ببساطة، أن الوعد يبقى بعد من قطعه."
             },
             {
                 "who": "A",
@@ -254,8 +254,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Its popularity came from a school syllabus, not from the reviews.",
-                "ar": "جاءت شعبيته من منهج مدرسي لا من المراجعات."
+                "en": "The reviews did nothing for its popularity; a school syllabus did.",
+                "ar": "المراجعات لم تفعل شيئًا لشعبيتها، أما منهج مدرسي فقد فعل."
             },
             {
                 "who": "A",
@@ -264,8 +264,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The last scene plays out in the same kitchen, thirty years later.",
-                "ar": "يدور المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة."
+                "en": "Thirty years later the last scene plays out in the same kitchen.",
+                "ar": "بعد ثلاثين سنة يجري المشهد الأخير في المطبخ نفسه."
             },
             {
                 "who": "A",

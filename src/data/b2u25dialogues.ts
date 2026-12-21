@@ -155,8 +155,8 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "If they had printed the diversion, I would know where I am.",
-                "ar": "لو أنهم طبعوا التحويلة لعرفت أين أنا."
+                "en": "If the diversion had been printed, I would know where I am now.",
+                "ar": "لو طُبعت التحويلة، لعرفت أين أنا الآن."
             },
             {
                 "who": "B",

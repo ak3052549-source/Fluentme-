@@ -16,6 +16,11 @@ Writes public/drill/marathon-<level>.mp3 and marathon-<level>.json, and prints
 the MARATHONS block for src/data/drill.ts.
 
 Run: python3 scripts/build_marathon.py A2 A2U1 A2U2 A2U3 A2U4 A2U5
+
+A2 and B1 no longer ship a single file: they were over the host's per-file limit and the
+player now walks the parts instead (see marathonParts in src/Drill.tsx). A1 still ships one,
+because it fits and it keeps the single-file path exercised. Building A2 or B1 here still
+works and still writes the file; it is the app that no longer asks for it.
 """
 import glob
 import json

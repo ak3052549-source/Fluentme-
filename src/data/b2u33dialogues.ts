@@ -264,8 +264,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The cupboard is locked and the key is with somebody who has gone home.",
-                "ar": "الخزانة مقفلة والمفتاح مع من ذهب إلى بيته."
+                "en": "The key to the cupboard is with somebody who has gone home.",
+                "ar": "مفتاح الخزانة مع شخص ذهب إلى بيته."
             },
             {
                 "who": "B",
@@ -314,8 +314,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Clothing is the first donation and the last thing anybody sorts. Two hours tomorrow.",
-                "ar": "الملابس أول تبرّع وآخر ما يفرزه أحد. ساعتان غدًا."
+                "en": "Clothing is the first donation anybody brings and the last thing anybody sorts. Two hours tomorrow.",
+                "ar": "الملابس أول ما يجلبه المتبرعون وآخر ما يُفرز. ساعتان غدًا."
             },
             {
                 "who": "B",

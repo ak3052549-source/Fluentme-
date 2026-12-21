@@ -19,8 +19,8 @@ export const C2U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You have read the second page, then. It says the tenantry was counted as one holding when the estate was sold.",
-                "ar": "إذًا قرأت الصفحة الثانية. تقول إن المزارعين المستأجرين حُسبوا حيازةً واحدة عند بيع الضيعة."
+                "en": "You have read the second page, then. It says they counted the tenantry as one holding when the estate was sold.",
+                "ar": "إذن قرأت الصفحة الثانية. تقول إنهم عدّوا المزارعين المستأجرين حيازة واحدة حين بِيعت الضيعة."
             },
             {
                 "who": "B",

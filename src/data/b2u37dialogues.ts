@@ -299,8 +299,8 @@ export const B2U37_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The intruder came through the window the storm had broken.",
-                "ar": "جاء المتسلل من النافذة التي كسرتها العاصفة."
+                "en": "Through the window the storm had broken came the intruder.",
+                "ar": "عبر النافذة التي كسرتها العاصفة دخل المتسلل."
             },
             {
                 "who": "A",

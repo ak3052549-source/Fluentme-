@@ -15,7 +15,7 @@ import { buildLessons, type Lesson } from './chunk';
 type Ex =
     | { kind: 'mcq'; word: any; options: string[]; answer: number; askEn: boolean }
     | { kind: 'listen'; word: any; options: string[]; answer: number }
-    | { kind: 'arrange'; word: any; tokens: string[]; answer: string }
+    | { kind: 'arrange'; word: any; tokens: string[]; answer: string; sentenceAr: string }
     | { kind: 'type'; word: any };
 
 function shuffle<T>(a: T[], seed: number): T[] {
@@ -32,7 +32,10 @@ function shuffle<T>(a: T[], seed: number): T[] {
 }
 
 function tokens(s: string): string[] {
-    return s.replace(/([.,!?])/g, ' $1 ').split(/\s+/).filter(Boolean);
+    // Words only. Punctuation used to arrive as its own chip, which made a word-order exercise
+    // ask the learner to place a comma as though it were a word - one more thing to get wrong
+    // for no learning gain - and the comparison already ignores punctuation (norm strips it).
+    return s.replace(/([.,!?])/g, ' ').split(/\s+/).filter(Boolean);
 }
 
 export function buildExercises(lesson: Lesson): Ex[] {
@@ -65,7 +68,7 @@ export function buildExercises(lesson: Lesson): Ex[] {
         const right = askEn ? glossPlain(w.ar) : w.en;
         return { kind, word: w, options: o, answer: o.indexOf(right), askEn } as Ex;
     };
-    const arr = (w: any): Ex => ({ kind: 'arrange', word: w, tokens: shuffle(tokens(w.ex_en), seed + w.en.length), answer: w.ex_en });
+    const arr = (w: any): Ex => ({ kind: 'arrange', word: w, tokens: shuffle(tokens(w.ex_en), seed + w.en.length), answer: w.ex_en, sentenceAr: w.ex_ar });
 
     return [
         mk(pick(0), true, 'mcq'),
@@ -126,7 +129,7 @@ export function LessonRun({
     };
 
     const canCheck =
-        (ex.kind === 'mcq' || ex.kind === 'listen') ? pick !== null : ex.kind === 'arrange' ? built.length > 0 : typed.trim().length > 0;
+        (ex.kind === 'mcq' || ex.kind === 'listen') ? pick !== null : ex.kind === 'arrange' ? built.length === ex.tokens.length : typed.trim().length > 0;
 
     function check() {
         if (!canCheck) return;
@@ -227,26 +230,50 @@ export function LessonRun({
                 {ex.kind === 'arrange' && (
                     <>
                         <p className="fm-ask">رتّب الكلمات</p>
-                        <p className="fm-hint">{ex.word.ar}</p>
-                        <div className="fm-built">
+                        {/* The prompt is the sentence the learner is asked to build, not the
+                            headword's gloss. It used to read ex.word.ar - "يسكن" over
+                            "I live near the market with my brother" - so the screen named one
+                            verb and asked for a sentence, and the sentence's meaning was
+                            nowhere on it. Every ordering item takes the card's ex_ar, which is
+                            the full sentence in the app's register. */}
+                        <p className="fm-hint">{ex.sentenceAr}</p>
+                        {/* English reads left to right, and the page does not. Without dir="ltr"
+                            here the chips lay out from the right, so the first chip a learner taps
+                            appears at the far right and the row he builds is the mirror of the
+                            sentence he is building - the answer was compared in tap order, so a
+                            learner who tapped the sentence correctly still failed. The direction
+                            belongs on these two rows, not on the Arabic instruction above them. */}
+                        <div className="fm-built" dir="ltr">
                             {built.map((t, n) => (
                                 <button type="button" key={n} className="fm-chip2" disabled={checked} onClick={() => setBuilt(built.filter((_, k) => k !== n))}>
                                     {t}
                                 </button>
                             ))}
                         </div>
-                        <div className="fm-bank">
-                            {ex.tokens.map((t, n) => (
-                                <button
-                                    type="button"
-                                    key={n}
-                                    className="fm-chip2 fm-chip-bank"
-                                    disabled={checked || built.filter((x) => x === t).length >= ex.tokens.filter((x) => x === t).length}
-                                    onClick={() => setBuilt([...built, t])}
-                                >
-                                    {t}
-                                </button>
-                            ))}
+                        <div className="fm-bank" dir="ltr">
+                            {(() => {
+                                // A chip that has been placed leaves the pool, so what is left is
+                                // visible. Counting copies, because a sentence can repeat a word.
+                                const left: Record<string, number> = {};
+                                for (const t of ex.tokens) left[t] = (left[t] || 0) + 1;
+                                for (const t of built) left[t] = (left[t] || 0) - 1;
+                                const shown: Record<string, number> = {};
+                                return ex.tokens.map((t, n) => {
+                                    shown[t] = (shown[t] || 0) + 1;
+                                    if (shown[t] > (left[t] || 0)) return null;
+                                    return (
+                                        <button
+                                            type="button"
+                                            key={n}
+                                            className="fm-chip2 fm-chip-bank"
+                                            disabled={checked}
+                                            onClick={() => setBuilt([...built, t])}
+                                        >
+                                            {t}
+                                        </button>
+                                    );
+                                });
+                            })()}
                         </div>
                     </>
                 )}
