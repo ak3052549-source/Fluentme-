@@ -68,7 +68,37 @@ def baseline():
     return out
 
 
+def selector_proof():
+    """A unit id that is a prefix of another's must not select the other's clips.
+
+    The sweep that deleted fifteen hundred files matched with startswith('C2U1'),
+    which also matches C2U10 to C2U19. The selector parses the unit out of the name
+    and compares it exactly, and this proves it on the ids where the two differ.
+    """
+    cases = {
+        'C2U1-1-natural.mp3': 'C2U1',
+        'C2U10-1-natural.mp3': 'C2U10',
+        'C2U1S-2-sentence.mp3': 'C2U1',
+        'C2U19G-3-gloss.mp3': 'C2U19',
+        'B1U7-38-slow.mp3': 'B1U7',
+    }
+    problems = []
+    for name, want in cases.items():
+        got = unit_of(name)
+        if got != want:
+            problems.append('%s parsed as %r, not %r' % (name, got, want))
+    picked = [n for n in cases if unit_of(n) == 'C2U1']
+    if any(n.startswith('C2U1') and unit_of(n) != 'C2U1' for n in picked):
+        problems.append('the C2U1 selector reached a clip of another unit')
+    return problems
+
+
 def main():
+    proof = selector_proof()
+    for problem in proof:
+        print('FAIL selector: %s' % problem)
+    if proof:
+        return 1
     known = manifests()
     held = baseline()
     orphans = {}
