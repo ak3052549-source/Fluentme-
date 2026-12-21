@@ -56,6 +56,22 @@ function useFamilies() {
     return fam;
 }
 
+// Inflected forms come from the source's own tables on the entry, so the map is a plain lookup and
+// loads with the screen rather than with the app.
+function useForms() {
+    const [forms, setForms] = useState<Record<string, string> | null>(null);
+    useEffect(() => {
+        let live = true;
+        import('./dict/forms').then((m) => {
+            if (live) setForms(m.FORMS);
+        });
+        return () => {
+            live = false;
+        };
+    }, []);
+    return forms;
+}
+
 function useIndex(entries: DictEntry[] | null) {
     return useMemo(() => {
         const en: Row[] = [];
@@ -100,6 +116,7 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
     const [about, setAbout] = useState(false);
     const entries = useEntries();
     const families = useFamilies();
+    const forms = useForms();
     const idx = useIndex(entries);
     const query = strip(q);
     const arabic = AR.test(q);
@@ -173,6 +190,32 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
         }
         return { lemma, rows };
     }, [arabic, families, query, idx]);
+
+    // A learner types the form he met, not the dictionary form. When the word he typed is not an
+    // entry but the source lists it as a form of one, the entry it belongs to answers, with a line
+    // saying which form he typed.
+    const formOf = useMemo(() => {
+        if (arabic || !forms || !query || idx.heads.has(query)) return { lemma: '', rows: [] as Row[] };
+        const lemma = forms[query];
+        if (!lemma || !idx.heads.has(lemma)) return { lemma: '', rows: [] as Row[] };
+        // One row per Arabic meaning: be arrives from the course and from Wiktionary, and the two
+        // rows saying كان are one fact, not two.
+        const rows: Row[] = [];
+        const seen = new Map<string, number>();
+        for (const r of idx.en) {
+            if (r.key !== lemma) continue;
+            const k = strip(r.e.ar);
+            const at = seen.get(k);
+            if (at === undefined) {
+                seen.set(k, rows.length);
+                rows.push(r);
+            } else if (!rows[at].e.sense && r.e.sense) {
+                rows[at] = r;
+            }
+            if (rows.length >= 8) break;
+        }
+        return { lemma, rows };
+    }, [arabic, forms, query, idx]);
 
     // A member shown in the family group is not repeated under the prefix divider: the same headword
     // with the same meaning twice on one screen reads as a duplicate, not as two facts.
@@ -255,7 +298,7 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                     <p className="fm-dim fm-small fm-dicthint">جارٍ تحميل القاموس…</p>
                 ) : query.length === 0 ? (
                     <p className="fm-dim fm-small fm-dicthint">اكتب كلمة واحدة. الإنجليزية تجد العربية، والعربية تجد الإنجليزية.</p>
-                ) : hits.exact.length === 0 && nearOnly.length === 0 && family.rows.length === 0 ? (
+                ) : hits.exact.length === 0 && nearOnly.length === 0 && family.rows.length === 0 && formOf.rows.length === 0 ? (
                     <p className="fm-dim fm-small fm-dicthint">لا توجد نتائج لهذه الكلمة في القاموس بعد.</p>
                 ) : (
                     <div className="fm-dictlist">
@@ -271,7 +314,20 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                                 </div>
                             );
                         })}
-                        {family.rows.length > 0 ? (
+                        {formOf.rows.length > 0 ? (
+                            <>
+                                <p className="fm-dictdiv fm-dictdiv-form">«<bdi>{query}</bdi>» صيغة من «<bdi>{formOf.lemma}</bdi>»</p>
+                                {formOf.rows.map((r, i) => (
+                                    <div className="fm-dictrow" key={'m' + r.e.en + '|' + r.e.ar + '|' + i}>
+                                        <div className="fm-dicthead" dir="ltr">{r.e.en}</div>
+                                        <div className="fm-dictmean" dir="rtl">{r.e.ar}</div>
+                                        {r.e.sense ? <div className="fm-dictsense" dir="ltr">{r.e.sense}</div> : null}
+                                        <div className="fm-dictpos">{POS_AR[r.e.pos] || r.e.pos}</div>
+                                    </div>
+                                ))}
+                            </>
+                        ) : null}
+                        {family.rows.length > 0 && formOf.rows.length === 0 ? (
                             <>
                                 {!inDict ? (
                                     <p className="fm-dictnone">لا يوجد مدخل لهذه الكلمة هنا، وهذه عائلتها.</p>
