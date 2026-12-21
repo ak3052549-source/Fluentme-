@@ -144,13 +144,30 @@ unit asks the learner to do.
 Units 5 and 7 are the closest pair in the level: both are formal inference over a body of evidence. They
 stay apart because unit 5 asks what a body is, and unit 7 asks how far a record reaches.
 
-Proposed for the units still to be re-topicked, to be confirmed by a pool probe before each is built:
+### The registers, allocated as one table
 
-- unit 4, contractual: what was agreed against what was performed.
-- unit 8, statistical: what a sample supports and what it cannot.
-- unit 12, linguistic: definition, stipulation and the difference between them.
-- unit 13, historical: what a source can bear and what it is made to bear.
-- unit 14, procedural: what a process requires and what it merely permits.
+Decided on 21 December 2026, with the whole level in view rather than one unit at a time. Each unit below
+gets a named kind of reasoning; where two units share a kind the repetition is deliberate and the reason is
+written beside it.
+
+| unit | subject | kind of reasoning | why this one |
+|---|---|---|---|
+| 6 | objecting to a number | statistical | the pool's only statistical words, eight of them, all used here |
+| 8 | a condition that cannot be walked around | procedural | conditions, lapse and breach are procedure, not measurement |
+| 9 | defending a decision to someone who argued against it | dialectical | the only unit that asks the learner to state the other side's case at its strongest |
+| 10 | summarising a book in a paragraph | textual, deliberately repeated from unit 3 | compression is a reading of a text; the pool holds one textual vocabulary and it is unit 3's |
+| 11 | arguing about a cause, not a result | causal | mechanism and disconfirmation, which no other unit asks for |
+| 12 | who decides and who carries it out | institutional, deliberately repeated from unit 5 | separation of decision from execution is the same family as unit 5's body and its work |
+| 13 | judging a political promise | accountability, close to unit 4's contractual | promise against delivery is the contract family, with a public promise instead of a private one |
+| 14 | money that is not yours | fiduciary | accountability for another's money, which is its own kind and not unit 13's |
+
+**Kinds the pool cannot carry, and what that costs.** A second linguistic unit is not available: the pool's
+words for meaning - tenor, connotation, undertone, allusion, gist - are unit 3's, and there is no second set
+for a unit about language itself. A second statistical unit is not available either, which is why unit 8 is
+procedural rather than statistical. Historical reasoning the pool carries thinly: the words for sources and
+their reach are unit 7's, so unit 13 is accountability rather than history. The three deliberate repeats -
+10 on 3, 12 on 5, 13 on 4 - are recorded here so that they are a decision rather than a drift, and each is
+still its own subject with its own task.
 
 Where the pool cannot carry one of these, the map says so here rather than the unit being forced into the
 nearest register. The statistical register is the one to watch: the pool's words for quantity and evidence
