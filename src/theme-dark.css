@@ -1,0 +1,182 @@
+/* ==========================================================================
+   FluentMe — night mode (palette 1: midnight navy + orange)
+   Drop-in stylesheet. Nothing here changes layout, structure or behaviour.
+   Scope: html[data-theme="dark"]. Light mode is untouched.
+   ========================================================================== */
+
+html[data-theme="dark"] { color-scheme: dark; background: #0B1020; }
+html[data-theme="dark"] body { background: #0B1020; }
+
+/* --- design tokens ------------------------------------------------------- */
+html[data-theme="dark"],
+html[data-theme="dark"] .fm-app,
+html[data-theme="dark"] .fm-screen,
+html[data-theme="dark"] .fm-lesson,
+html[data-theme="dark"] .fm-celebrate {
+  --ds-page: #0B1020;      /* page */
+  --sand: #0B1020;         /* page */
+  --card: #171F38;         /* cards, pills, inputs */
+  --sunken: #121A2E;       /* inset panels, player box */
+  --neutral: #212C4C;      /* disabled / locked surface */
+  --line2: #2C3757;        /* borders */
+  --ink: #F1ECE5;          /* headings that use --ink */
+  --ink2: #E8E2DB;         /* body text */
+  --ink3: #B7C0D6;         /* secondary text */
+  --dim2: #A6B1C9;         /* dim text, labels, counts */
+  --clay: #FF8A2B;         /* primary / accent */
+  --clay-d: #FFB273;       /* accent text on dark tints, accent borders */
+  --saffron: #FF9E45;      /* gradient start */
+  --saffron-s: #3F2D3C;    /* accent tint surface (selected, tags, today) */
+  --sage: #3ACB84;
+  --ok: #3ACB84;
+  --ok-soft: #12261C;
+  --bad: #F2606A;
+  --bad-soft: #2A1218;
+  --gold: #F5B84A;
+  --gold-soft: #2A2214;
+  --hero: linear-gradient(135deg, #1D2750 0%, #26356B 34%, #2E4180 62%, #3B4F9A 100%);
+  --hero-ink: #F5F0E9;
+  --hero-soft: #CBD5EC;
+  --hero-line: rgba(255, 255, 255, .20);
+}
+
+/* --- surfaces that were hard-coded light --------------------------------- */
+html[data-theme="dark"] .fm-lbar { background: #212C4C; }
+
+html[data-theme="dark"] .fm-circle.fm-locked {
+  background: #1B2440;
+  border-color: #2C3757;
+  color: #8490A8;
+}
+
+html[data-theme="dark"] .fm-thumb-empty { background: #212C4C; }
+
+html[data-theme="dark"] .fm-tile-art,
+html[data-theme="dark"] .fm-tile-wordface,
+html[data-theme="dark"] .fm-thumb,
+html[data-theme="dark"] .fm-wcart {
+  background: radial-gradient(circle at 34% 24%, #26314F, #1A2440);
+}
+
+html[data-theme="dark"] .fm-tile-spk {
+  background: rgba(11, 16, 32, .82);
+  color: var(--clay);
+}
+html[data-theme="dark"] .fm-tile-spk-off {
+  background: rgba(11, 16, 32, .90);
+  color: var(--clay-d);
+}
+
+html[data-theme="dark"] .fm-slot {
+  background: #101827;
+  border-color: #35415F;
+  color: var(--ink2);
+}
+html[data-theme="dark"] .fm-slot-on { box-shadow: none; }
+
+html[data-theme="dark"] .fm-wcback { background: rgba(4, 7, 15, .72); }
+html[data-theme="dark"] .fm-wcnote { color: #C8D2E6; background: rgba(255, 138, 43, .10); }
+
+/* --- answer feedback: green / red kept clearly separate from the accent --- */
+html[data-theme="dark"] .fm-choice.fm-ok {
+  background: rgba(58, 203, 132, .14);
+  border-color: var(--sage);
+  box-shadow: none;
+}
+html[data-theme="dark"] .fm-choice.fm-no {
+  background: rgba(242, 96, 106, .14);
+  border-color: var(--bad);
+  color: #FF9BA2;
+  text-decoration-color: rgba(242, 96, 106, .60);
+}
+html[data-theme="dark"] .fm-choice.fm-no .fm-mark { background: var(--bad); }
+html[data-theme="dark"] .fm-choice.fm-sel { box-shadow: inset 0 0 0 1px rgba(255, 138, 43, .35); }
+
+html[data-theme="dark"] .fm-fb-ok {
+  background: rgba(58, 203, 132, .14);
+  border-color: rgba(58, 203, 132, .45);
+}
+html[data-theme="dark"] .fm-fb-no {
+  background: rgba(242, 96, 106, .14);
+  border-color: rgba(242, 96, 106, .45);
+}
+html[data-theme="dark"] .fm-fb-ok b,
+html[data-theme="dark"] .fm-fb-no b { color: var(--ink2); }
+html[data-theme="dark"] .fm-fb-ok .fm-fb-ar,
+html[data-theme="dark"] .fm-fb-no .fm-fb-ar { color: var(--ink3); }
+
+html[data-theme="dark"] .fm-g-again {
+  background: rgba(242, 96, 106, .14);
+  border-color: rgba(242, 96, 106, .42);
+  color: #FF9BA2;
+}
+html[data-theme="dark"] .fm-g-hard {
+  background: #2A2214;
+  border-color: #4A3A1E;
+  color: #F5B84A;
+}
+html[data-theme="dark"] .fm-g-good {
+  background: rgba(58, 203, 132, .14);
+  border-color: rgba(58, 203, 132, .42);
+  color: #6FE0A8;
+}
+html[data-theme="dark"] .fm-g-easy {
+  background: rgba(58, 203, 132, .20);
+  border-color: rgba(58, 203, 132, .50);
+  color: #8BEBB8;
+}
+
+html[data-theme="dark"] .fm-pip {
+  color: #8E99B2;
+  background: #1B2440;
+  border-color: var(--line2);
+}
+html[data-theme="dark"] .fm-pip.fm-pipon {
+  color: #6FE0A8;
+  background: rgba(58, 203, 132, .14);
+  border-color: rgba(58, 203, 132, .40);
+}
+html[data-theme="dark"] .fm-plno { color: #8490A8; }
+
+/* --- primary button, mission card, accent chips -------------------------- */
+html[data-theme="dark"] .fm-cta {
+  color: #181006;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 14px 26px -16px rgba(255, 138, 43, .50);
+}
+html[data-theme="dark"] .fm-cta-off {
+  background: #212C4C;
+  color: #9AA5BE;
+  box-shadow: none;
+}
+html[data-theme="dark"] .fm-mission-btn {
+  background: var(--clay);
+  color: #181006;
+  box-shadow: none;
+}
+html[data-theme="dark"] .fm-mission-bar i { background: #FFC894; }
+html[data-theme="dark"] .fm-xpchip { background: #2A2214; color: #F5B84A; }
+html[data-theme="dark"] .fm-due { border-color: rgba(255, 138, 43, .35); }
+html[data-theme="dark"] .fm-segbtn-on { border-color: rgba(255, 138, 43, .45); }
+
+html[data-theme="dark"] .fm-playbtn { box-shadow: 0 4px 0 #8A3E08; border-color: #B4560F; }
+html[data-theme="dark"] .fm-circle.fm-next {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .35), 0 16px 28px -14px rgba(255, 138, 43, .45);
+}
+
+/* --- header night-mode toggle -------------------------------------------- */
+.fm-themetog {
+  width: 42px;
+  height: 38px;
+  padding: 0;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font: inherit;
+}
+.fm-themetog .fm-ic { width: 19px; height: 19px; color: var(--clay); }
+.fm-themetog:active { transform: scale(.97); }
+/* the button shows the mode you would switch TO */
+html[data-theme="light"] .fm-themetog .fm-ic-sun { display: none; }
+html[data-theme="dark"] .fm-themetog .fm-ic-moon { display: none; }

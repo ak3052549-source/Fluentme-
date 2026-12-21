@@ -4,6 +4,7 @@ import { D } from './data';
 import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
+import { ThemeToggle } from './ThemeToggle';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
 // The screens a learner does not open on the first tap are loaded when they are
 // opened, so the home screen paints without waiting for the whole app.
@@ -366,6 +367,7 @@ export function App() {
         <AppFrame>
             <div className="fm-app" ref={rev}>
                 <header className="fm-top" data-rev>
+                    <ThemeToggle />
                     <div className="fm-pill"><b>{fmt(p.streak)}</b> <Icon name="flame" /></div>
                     <div className="fm-pill"><b>{fmt(p.xp)}</b> <Icon name="gem" /></div>
                     <div className="fm-level">
