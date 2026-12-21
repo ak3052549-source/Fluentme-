@@ -2,328 +2,328 @@
 export const C2U12_DIALOGUES = [
     {
         "id": "D351",
-        "title_ar": "من قرّر؟",
-        "title_en": "Who decided?",
-        "scene_ar": "عضو مجلس بلدي وموظّف يتجادلان في من أصدر الأمر فعلًا.",
-        "book_ref": "c2 p12 (editorial)",
+        "title_ar": "من يملك القرار",
+        "title_en": "Who holds the decision",
+        "scene_ar": "عضو مجلس بلدي وصحفية يتنازعان من قرّر إغلاق مسبح.",
+        "book_ref": "c2 p12 (who decides)",
         "lines": [
             {
                 "who": "A",
-                "en": "The order came from your office, and a councillor cannot get a name out of it.",
-                "ar": "جاء الأمر من مكتبك، وعضو المجلس البلدي لا يستخرج منه اسمًا."
+                "en": "The council voted on the closure, and the record says who voted.",
+                "ar": "صوّت المجلس على الإغلاق، والمحضر يقول من صوّت."
             },
             {
                 "who": "B",
-                "en": "The commissioner signed it, and I carried it out.",
-                "ar": "وقّعه المفوض، وأنا نفّذته."
+                "en": "The record says a councillor proposed it and the commissioner signed it.",
+                "ar": "المحضر يقول إن عضوًا في المجلس اقترحه والمفوض وقّعه."
             },
             {
                 "who": "A",
-                "en": "On paper the council decides. Say that again with the paper in your hand.",
-                "ar": "على الورق يقرّر المجلس. قل ذلك مرة أخرى والورقة في يدك."
+                "en": "That is the order it happened in, and it is not the same as who decided.",
+                "ar": "هذا ترتيب ما جرى، وليس هو من قرّر."
             },
             {
                 "who": "B",
-                "en": "On paper it does. In practice the commissioner decides and the council is told.",
-                "ar": "على الورق يقرّر. وفي التطبيق يقرّر المفوض ويُبلَّغ المجلس."
+                "en": "Then tell me which constituency you answer to, because the closure is in mine.",
+                "ar": "فقُل لي أي دائرة انتخابية تمثّل، فالإغلاق في دائرتي."
             },
             {
                 "who": "A",
-                "en": "Then the constituency has been told a story it can check.",
-                "ar": "إذن قيل للدائرة الانتخابية ما تستطيع التحقّق منه."
+                "en": "I answer to the whole town, and the decision was presidential in substance.",
+                "ar": "أمثّل البلدة كلها، والقرار كان رئاسيًا في جوهره."
             },
             {
                 "who": "B",
-                "en": "The constituency has been told what the establishment agreed in March.",
-                "ar": "قيل للدائرة الانتخابية ما اتّفقت عليه المؤسسة القائمة في مارس."
+                "en": "It was not. It was legislative, and the council made it.",
+                "ar": "لم يكن كذلك. كان تشريعيًا، والمجلس هو من أصدره."
             },
             {
                 "who": "A",
-                "en": "And what did the establishment agree? Name the room and the hour.",
-                "ar": "وماذا اتّفقت عليه المؤسسة القائمة؟ سمِّ الغرفة والساعة."
+                "en": "The council may nominate a closure. It may not decide one on its own.",
+                "ar": "للمجلس أن يرشّح إغلاقًا، وليس له أن يقرّره وحده."
             },
             {
                 "who": "B",
-                "en": "A presidential order, minuted nowhere, and a legislative note attached to it.",
-                "ar": "أمر رئاسي لم يُدوَّن في أي محضر، ومعه ملاحظة تشريعية."
+                "en": "And the edict from the ministry? Where does that sit in your account?",
+                "ar": "والمرسوم الملكي من الوزارة؟ أين يقع في روايتك؟"
             },
             {
                 "who": "A",
-                "en": "So the note is the rule and the order is the hand. Who nominated the officer?",
-                "ar": "إذن الملاحظة هي القاعدة والأمر هو اليد. من رشّح الموظّف؟"
+                "en": "An edict is announced and nobody is asked. A decree is pronounced by a court.",
+                "ar": "المرسوم الملكي يُعلن ولا يُسأل أحد، والحكم القضائي يُنطق به."
             },
             {
                 "who": "B",
-                "en": "I was nominated in February and appointed in April.",
-                "ar": "رُشّحت في فبراير وعُيّنت في أبريل."
+                "en": "And an ordinance is what a council makes for its own streets.",
+                "ar": "واللائحة البلدية ما يصنعه المجلس لشوارعه."
             },
             {
                 "who": "A",
-                "en": "Then you were in the loop from February and said nothing in April.",
-                "ar": "إذن كنت في الصورة من فبراير ولم تقل شيئًا في أبريل."
+                "en": "Which is why the pool is civic and not national, and why this was never an edict.",
+                "ar": "ولهذا الشأن مدني لا وطني، ولهذا لم يكن هذا مرسومًا ملكيًا قطّ."
             },
             {
                 "who": "B",
-                "en": "I was in the loop about the post, not about the closure.",
-                "ar": "كنت في الصورة بشأن الوظيفة لا بشأن الإغلاق."
+                "en": "So the ministry announced, the council decided, and the commissioner signed.",
+                "ar": "إذن الوزارة أعلنت، والمجلس قرّر، والمفوض وقّع."
             },
             {
                 "who": "A",
-                "en": "Look at me and tell me when you first read the order.",
-                "ar": "انظر إليّ وقل لي متى قرأت الأمر أول مرة."
+                "en": "That is the sentence I will print, and it took four questions.",
+                "ar": "تلك هي الجملة التي سأنشرها، وقد أخذت أربعة أسئلة."
             },
             {
                 "who": "B",
-                "en": "Sometime in June, and the day is missing from the copy.",
-                "ar": "في وقت ما من يونيو، واليوم غائب من النسخة."
+                "en": "Print it. On paper the ministry decided, and in practice an offender could not even be named.",
+                "ar": "انشريها. على الورق قرّرت الوزارة، وفي التطبيق لم يكن في الوسع تسمية جانٍ واحد."
             },
             {
                 "who": "A",
-                "en": "A copy with no day is not a copy. Bring the original to the committee.",
-                "ar": "نسخة بلا يوم ليست نسخة. أحضر الأصل إلى اللجنة."
+                "en": "By the book, a closure needs two readings. How many did it get?",
+                "ar": "وفق القواعد، يحتاج الإغلاق قراءتين. فكم قراءة نال؟"
             },
             {
                 "who": "B",
-                "en": "The original is with the lawyer and it was run by him twice.",
-                "ar": "الأصل عند المحامي وقد استشاره فيه مرتين."
+                "en": "One, and the second was cancelled for lack of a quorum.",
+                "ar": "واحدة، وأُلغيت الثانية لعدم اكتمال النصاب."
             },
             {
                 "who": "A",
-                "en": "And the delivery fell to you, because nobody else would take it.",
-                "ar": "ووقع التنفيذ عليك، لأن أحدًا غيرك لم يقبله."
+                "en": "Was the press kept in the loop?",
+                "ar": "هل بقي الصحفيون في الصورة؟"
             },
             {
                 "who": "B",
-                "en": "It fell to me, and I report to the commissioner, not to the council.",
-                "ar": "وقع عليّ، وأنا أتبع المفوض إداريًا لا المجلس."
+                "en": "We were told on the morning it took effect.",
+                "ar": "أُبلغنا في صباح اليوم الذي سري فيه."
             },
             {
                 "who": "A",
-                "en": "Then the chain has two ends and no middle, and nobody will mobilize the middle.",
-                "ar": "إذن في السلسلة طرفان ولا وسط، ولن يستنفر أحد الوسط."
+                "en": "Then the closure fell to whoever was at the desk that morning.",
+                "ar": "إذن وقع الإغلاق على من كان على المكتب ذلك الصباح."
             },
             {
                 "who": "B",
-                "en": "Write it down, and write that I asked for it in writing in April.",
-                "ar": "اكتبي ذلك، واكتبي أنني طلبته مكتوبًا في أبريل."
+                "en": "It did, and the officer reports to the commissioner, who has said nothing.",
+                "ar": "وقع كذلك، والموظف يتبع المفوض إداريًا، والمفوض لم يقل شيئًا."
             }
         ]
     },
     {
         "id": "D352",
-        "title_ar": "في السلم: ما قيل لي وما فعلته",
-        "title_en": "In the stairwell: what I was told and what I did",
-        "scene_ar": "موظّفة وقّعت الأمر وعامل نفّذه، يتكلّمان في السلم بلا ورقة بينهما.",
-        "book_ref": "c2 p12 (editorial)",
+        "title_ar": "من ينفّذه",
+        "title_en": "Who carries it out",
+        "scene_ar": "موظف في المجلس ومقاول يتنازعان تنفيذ قرار إغلاق.",
+        "book_ref": "c2 p12 (who decides)",
         "lines": [
             {
                 "who": "A",
-                "en": "You closed the parish office on a Tuesday and told nobody.",
-                "ar": "أغلقت مكتب الأبرشية يوم ثلاثاء ولم تقل لأحد."
+                "en": "The secretariat sent the order on Monday and nobody has run it by legal.",
+                "ar": "أرسلت الأمانة العامة الأمر الاثنين ولم يعرضه أحد على الشؤون القانونية."
             },
             {
                 "who": "B",
-                "en": "I was told to close it and I closed it by the book.",
-                "ar": "قيل لي أغلقه فأغلقته وفق القواعد."
+                "en": "I was told to mobilise the crew on Tuesday, so I mobilised them.",
+                "ar": "قيل لي أن أستنفر الفريق الثلاثاء، فاستنفرته."
             },
             {
                 "who": "A",
-                "en": "Look at me. Who told you?",
-                "ar": "انظر إليّ. من قال لك؟"
+                "en": "Who told you? A civilian in my office, or an officer?",
+                "ar": "من قال لك؟ مدني في مكتبي أم ضابط؟"
             },
             {
                 "who": "B",
-                "en": "A call from the civic building, and the caller gave no name.",
-                "ar": "مكالمة من المبنى الخاص بالمدينة، والمتّصل لم يعطِ اسمًا."
+                "en": "A civilian, and she said the parish office had agreed.",
+                "ar": "مدنية، وقالت إن مكتب الأبرشية قد وافق."
             },
             {
                 "who": "A",
-                "en": "A civilian called you and you closed an office the teens used every day.",
-                "ar": "اتصل بك مدني فأغلقت مكتبًا كان المراهقون يستخدمونه كل يوم."
+                "en": "The parish agrees to nothing. It carries out what the council decides.",
+                "ar": "الأبرشية لا توافق على شيء. إنها تنفّذ ما يقرّره المجلس."
             },
             {
                 "who": "B",
-                "en": "He had the wording and he had the date. I did what the wording said.",
-                "ar": "كانت معه الصياغة وكان معه التاريخ. فعلت ما قالته الصياغة."
+                "en": "Then the embassy of it all is that I did what I was told.",
+                "ar": "فخلاصة الأمر أنني فعلت ما قيل لي."
             },
             {
                 "who": "A",
-                "en": "The wording said prioritize the cases with a date, not close the office.",
-                "ar": "قالت الصياغة أولِ الأولوية للقضايا التي تحمل تاريخًا، ولم تقل أغلق المكتب."
+                "en": "The embassy is not involved and neither is the diplomat. Keep to the order.",
+                "ar": "السفارة ليست معنية ولا الدبلوماسي. الزم الأمر."
             },
             {
                 "who": "B",
-                "en": "It said prioritize and it did not say how. I chose the way I could carry.",
-                "ar": "قالت أولِ الأولوية ولم تقل كيف. اخترت الطريق الذي أستطيع حمله."
+                "en": "The order says the pool closes, and the crew was sent to close it.",
+                "ar": "الأمر يقول إن المسبح يُغلق، وقد أُرسل الفريق ليغلقه."
             },
             {
                 "who": "A",
-                "en": "Then you chose, and the choosing was not yours to make.",
-                "ar": "إذن أنت اخترت، والاختيار لم يكن لك."
+                "en": "On paper it closes on the first. In practice the sensors are still running.",
+                "ar": "على الورق يُغلق في الأول، وفي التطبيق ما زالت المستشعرات تعمل."
             },
             {
                 "who": "B",
-                "en": "Somebody chooses every day in that office and it is never the council.",
-                "ar": "أحدهم يختار كل يوم في ذلك المكتب، وهو ليس المجلس أبدًا."
+                "en": "The sensors are on the programming I wrote last year.",
+                "ar": "المستشعرات على البرمجة التي كتبتها العام الماضي."
             },
             {
                 "who": "A",
-                "en": "The council is going to ask you, in public, who decided.",
-                "ar": "المجلس سيسألك علنًا: من قرّر؟"
+                "en": "Then every tonne of water still being treated is yours to explain.",
+                "ar": "إذن كل طنّ من الماء الذي ما زال يُعالج عليك أن تشرحه."
             },
             {
                 "who": "B",
-                "en": "And I will say what I am saying now: it fell to me and I did it.",
-                "ar": "وسأقول ما أقوله الآن: وقع عليّ وفعلته."
+                "en": "I will explain it. What I will not do is pretend the decision was mine.",
+                "ar": "سأشرحه. وما لن أفعله هو أن أدّعي أن القرار كان لي."
             },
             {
                 "who": "A",
-                "en": "Say it differently. Say you were told and you obeyed.",
-                "ar": "قلها على نحو آخر. قل إنك أُمرت فأطعت."
+                "en": "Good. A contractor who thinks he decided is a contractor who will decide.",
+                "ar": "جيد. المقاول الذي يظن أنه قرّر مقاول سيقرّر."
             },
             {
                 "who": "B",
-                "en": "I will not say obeyed. I read the order and I thought it was clear.",
-                "ar": "لن أقول أطعت. قرأت الأمر ورأيته واضحًا."
+                "en": "Who does the stewardship fall to now that the pool is closed?",
+                "ar": "على من يقع الإشراف على التنفيذ الآن وقد أُغلق المسبح؟"
             },
             {
                 "who": "A",
-                "en": "It was clear and it was wrong. The therapist lost her room that week.",
-                "ar": "كان واضحًا وكان خطأً. خسرت المعالجة غرفتها ذلك الأسبوع."
+                "en": "To the council, and to me as its officer, and I will prioritise the report.",
+                "ar": "على المجلس، وعليّ كموظف له، وسأولي التقرير الأولوية."
             },
             {
                 "who": "B",
-                "en": "Then the record says I closed the office and the order was unclear.",
-                "ar": "إذن يقول المحضر إنني أغلقت المكتب وإن الأمر لم يكن واضحًا."
+                "en": "And the miner who used the pool for therapy?",
+                "ar": "وعامل المنجم الذي كان يستخدم المسبح للعلاج؟"
             },
             {
                 "who": "A",
-                "en": "Now tell me about the sensor on the door.",
-                "ar": "قل لي الآن عن المستشعر على الباب."
+                "en": "The therapist will be told before the press is.",
+                "ar": "سيُبلَّغ المعالِج قبل أن يُبلَّغ الصحفيون."
             },
             {
                 "who": "B",
-                "en": "It logged every entry and the log was never read until June.",
-                "ar": "سجّل كل دخول ولم يُقرأ السجل حتى يونيو."
+                "en": "The teens will hear it from their phones first.",
+                "ar": "المراهقون سيعرفونها من هواتفهم أولًا."
             },
             {
                 "who": "A",
-                "en": "Then the log will show you were there on the Tuesday.",
-                "ar": "إذن سيُظهر السجل أنك كنت هناك يوم الثلاثاء."
+                "en": "Then the spokeswoman goes out this afternoon, and not before the therapist.",
+                "ar": "إذن تتحدّث المتحدثة بعد الظهر، وليس قبل المعالِج."
             },
             {
                 "who": "B",
-                "en": "It will show I was there, and it will not show who sent me.",
-                "ar": "سيُظهر أنني كنت هناك، ولن يُظهر من أرسلني."
+                "en": "Send me the wording and I will sign it as the contractor who carried it out.",
+                "ar": "أرسل لي الصياغة وأوقّعها كمقاول نفّذ."
             }
         ]
     },
     {
         "id": "D353",
-        "title_ar": "الفراغ بين القرار والتنفيذ",
-        "title_en": "The gap between the decision and the delivery",
-        "scene_ar": "مراجعة وكاتب تقرير يجرّدان الفراغ بين من قرّر ومن نفّذ.",
-        "book_ref": "c2 p12 (editorial)",
+        "title_ar": "ما يبقى بعد القرار",
+        "title_en": "What is left after the decision",
+        "scene_ar": "متحدثة وساكن ينهيان خلافًا على إغلاق.",
+        "book_ref": "c2 p12 (who decides)",
         "lines": [
             {
                 "who": "A",
-                "en": "Your report says the order was shaped by the establishment.",
-                "ar": "تقريرك يقول إن الأمر مشكّل بالمؤسسة القائمة."
+                "en": "The closure was shaped by the budget, not by anybody's preference.",
+                "ar": "الإغلاق شكّله الميزانية، لا تفضيل أحد."
             },
             {
                 "who": "B",
-                "en": "It was shaped by it and signed by the commissioner.",
-                "ar": "كان مشكّلًا بها وموقّعًا من المفوض."
+                "en": "Then say that in the statement, because the statement says it was shaped by safety.",
+                "ar": "فقولي ذلك في البيان، فالبيان يقول إن الأمان شكّله."
             },
             {
                 "who": "A",
-                "en": "Then name the meeting, the hour and the people in it.",
-                "ar": "فسمِّ الاجتماع والساعة والحاضرين فيه."
+                "en": "Safety was part of it, and the budget was the part that decided.",
+                "ar": "كان الأمان جزءًا منه، والميزانية هي الجزء الذي قرّر."
             },
             {
                 "who": "B",
-                "en": "The meeting had a spokeswoman and no minutes.",
-                "ar": "كان في الاجتماع متحدثة ولم يكن فيه محضر."
+                "en": "Who reports to whom in this, so I know who to write to?",
+                "ar": "من يتبع من إداريًا هنا، حتى أعرف إلى من أكتب؟"
             },
             {
                 "who": "A",
-                "en": "A spokeswoman who decides nothing is not a source.",
-                "ar": "متحدثة لا تقرّر شيئًا ليست مصدرًا."
+                "en": "You write to me, and I report to the commissioner, who reports to the council.",
+                "ar": "تكتب إليّ، وأنا أتبع المفوض، والمفوض يتبع المجلس."
             },
             {
                 "who": "B",
-                "en": "She is the only one who will speak on the record, and she is super at saying nothing.",
-                "ar": "هي الوحيدة التي تتكلّم للمحضر، وهي فائقة في ألا تقول شيئًا."
+                "en": "And the secretariat answers for the work?",
+                "ar": "والأمانة العامة تجيب عن العمل؟"
             },
             {
                 "who": "A",
-                "en": "Then the record has one voice and it is the wrong one.",
-                "ar": "إذن في المحضر صوت واحد وهو الصوت الخطأ."
+                "en": "It does, and it has already answered for it once this week.",
+                "ar": "نعم، وقد أجابت عنه مرة هذا الأسبوع."
             },
             {
                 "who": "B",
-                "en": "There is a diplomat's letter in the annex and a settler's diary in the archive.",
-                "ar": "في الملحق رسالة دبلوماسي، وفي الأرشيف يوميّات مستوطن."
+                "en": "The edict that came in March is what I keep coming back to.",
+                "ar": "المرسوم الملكي الذي صدر في مارس هو ما أعود إليه دائمًا."
             },
             {
                 "who": "A",
-                "en": "An embassy letter about a parish office? Read it to me.",
-                "ar": "رسالة سفارة عن مكتب أبرشية؟ اقرأها لي."
+                "en": "There was no edict in March. There was a decree about fees.",
+                "ar": "لم يكن هناك مرسوم ملكي في مارس. كان هناك حكم قضائي عن الرسوم."
             },
             {
                 "who": "B",
-                "en": "It says the embassy was told and the ministry was not.",
-                "ar": "تقول إن السفارة أُبلغت والوزارة لم تُبلَّغ."
+                "en": "Then a decree, and an ordinance from the council in April.",
+                "ar": "إذن حكم، ولائحة بلدية من المجلس في أبريل."
             },
             {
                 "who": "A",
-                "en": "Then the chain runs abroad and stops at a ministry. Write that.",
-                "ar": "إذن تمتدّ السلسلة إلى الخارج وتتوقّف عند وزارة. اكتب ذلك."
+                "en": "The ordinance is the one that closed the pool, and it was published.",
+                "ar": "اللائحة البلدية هي التي أغلقت المسبح، وقد نُشرت."
             },
             {
                 "who": "B",
-                "en": "It also says the programming changed in May.",
-                "ar": "تقول أيضًا إن البرمجة تغيّرت في مايو."
+                "en": "Published on a page nobody reads, which is not the same as being in the loop.",
+                "ar": "نُشرت في صفحة لا يقرأها أحد، وهذا ليس مثل أن تكون في الصورة."
             },
             {
                 "who": "A",
-                "en": "Who changed the programming, and on whose order?",
-                "ar": "من غيّر البرمجة، وبأمر من؟"
+                "en": "That is fair, and it is the part of this I would change.",
+                "ar": "هذا منصف، وهو الجزء الذي كنت سأغيّره."
             },
             {
                 "who": "B",
-                "en": "The sensor log shows the change and no name.",
-                "ar": "يُظهر سجل المستشعر التغيير ولا يُظهر اسمًا."
+                "en": "Will the council nominate a replacement site?",
+                "ar": "هل سيرشّح المجلس موقعًا بديلًا؟"
             },
             {
                 "who": "A",
-                "en": "A log without a name is a fact without a cause. Say so.",
-                "ar": "سجل بلا اسم واقعة بلا سبب. قل ذلك."
+                "en": "It will nominate two in June, and the constituency meeting decides between them.",
+                "ar": "سيرشّح اثنين في يونيو، واجتماع الدائرة الانتخابية يقرّر بينهما."
             },
             {
                 "who": "B",
-                "en": "And the miner? He was told in March and stopped in May.",
-                "ar": "وعامل المنجم؟ أُبلغ في مارس وتوقّف في مايو."
+                "en": "Is that presidential or legislative?",
+                "ar": "أهذا رئاسي أم تشريعي؟"
             },
             {
                 "who": "A",
-                "en": "Then he is the only person in the file with two dates. Use him.",
-                "ar": "إذن هو الشخص الوحيد في الملف الذي له تاريخان. استخدمه."
+                "en": "Legislative. The council makes the rule and the commissioner applies it.",
+                "ar": "تشريعي. المجلس يصنع القاعدة والمفوض يطبّقها."
             },
             {
                 "who": "B",
-                "en": "There is also a robbery in the same week, an offender never charged, and a jail term.",
-                "ar": "وفي الأسبوع نفسه سرقة بالإكراه، وجانٍ لم يُتهم قط، وعقوبة سجن."
+                "en": "Then I will write to you, by the book, and ask for the two names.",
+                "ar": "إذن سأكتب إليك، وفق القواعد، وأطلب الاسمين."
             },
             {
                 "who": "A",
-                "en": "Keep them out. A report with three stories has none.",
-                "ar": "أخرجها من التقرير. تقرير فيه ثلاث قصص لا قصة فيه."
+                "en": "Do that, and I will run your letter by the council before I answer it.",
+                "ar": "افعل ذلك، وسأعرض خطابك على المجلس قبل أن أجيب."
             },
             {
                 "who": "B",
-                "en": "Then I will write one story with two dates and a gap, and not a tonne of paper.",
-                "ar": "إذن سأكتب قصة واحدة فيها تاريخان وفراغ، لا طنًّا متريًا من الورق."
+                "en": "Then I will say so in my letter: the council decides and you carry it.",
+                "ar": "إذن سأقول ذلك في خطابي: المجلس يقرّر وأنت تحمل التنفيذ."
             }
         ]
     }

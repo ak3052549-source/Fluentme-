@@ -1,0 +1,11 @@
+# Cards whose headword is still written the American way in a level that writes -ise.
+# Found on 21 December 2026 when spelling_ise_test was widened to headwords. May only shrink:
+# a row that is no longer American fails as stale, so the list cannot hide a new one.
+# file	id	word
+c1u15.ts	realization	C1U15-12
+c1u17.ts	authorize	C1U17-11
+c1u23.ts	civilization	C1U23-19
+c1u24.ts	characterize	C1U24-2
+c1u27.ts	maximize	C1U27-17
+c1u27.ts	minimize	C1U27-18
+c1u30.ts	globalization	C1U30-26

@@ -44,20 +44,6 @@
             "phonemes": "kənstˈɪtʃuːənsi"
         },
         {
-            "file": "public/wordaudio/C2U12-4-natural.mp3",
-            "text": "establishment",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪstˈæblɪʃmənt"
-        },
-        {
-            "file": "public/wordaudio/C2U12-4-slow.mp3",
-            "text": "establishment",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪstˈæblɪʃmənt"
-        },
-        {
             "file": "public/wordaudio/C2U12-5-natural.mp3",
             "text": "presidential",
             "voice": "af_heart",
@@ -129,17 +115,17 @@
         },
         {
             "file": "public/wordaudio/C2U12-10-natural.mp3",
-            "text": "mobilize",
+            "text": "mobilise",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "mˈoʊbɪlˌaɪz"
+            "phonemes": "mˈoʊbəlˌaɪz"
         },
         {
             "file": "public/wordaudio/C2U12-10-slow.mp3",
-            "text": "mobilize",
+            "text": "mobilise",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "mˈoʊbɪlˌaɪz"
+            "phonemes": "mˈoʊbəlˌaɪz"
         },
         {
             "file": "public/wordaudio/C2U12-11-natural.mp3",
@@ -170,32 +156,18 @@
             "phonemes": "ˈɛmbəsi"
         },
         {
-            "file": "public/wordaudio/C2U12-13-natural.mp3",
-            "text": "diplomat",
+            "file": "public/wordaudio/C2U12-4-natural.mp3",
+            "text": "secretariat",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "dˈɪpləmˌæt"
+            "phonemes": "sˌɛkɹɪtˈɛɹɪˌæt"
         },
         {
-            "file": "public/wordaudio/C2U12-13-slow.mp3",
-            "text": "diplomat",
+            "file": "public/wordaudio/C2U12-4-slow.mp3",
+            "text": "secretariat",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "dˈɪpləmˌæt"
-        },
-        {
-            "file": "public/wordaudio/C2U12-14-natural.mp3",
-            "text": "prioritize",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹaɪˈɔːɹɪtˌaɪz"
-        },
-        {
-            "file": "public/wordaudio/C2U12-14-slow.mp3",
-            "text": "prioritize",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹaɪˈɔːɹɪtˌaɪz"
+            "phonemes": "sˌɛkɹɪtˈɛɹɪˌæt"
         },
         {
             "file": "public/wordaudio/C2U12-15-natural.mp3",
@@ -296,18 +268,18 @@
             "phonemes": "ɹˈʌn bˈaɪ"
         },
         {
-            "file": "public/wordaudio/C2U12-22-natural.mp3",
-            "text": "jail",
+            "file": "public/wordaudio/C2U12-13-natural.mp3",
+            "text": "diplomat",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "dʒˈeɪl"
+            "phonemes": "dˈɪpləmˌæt"
         },
         {
-            "file": "public/wordaudio/C2U12-22-slow.mp3",
-            "text": "jail",
+            "file": "public/wordaudio/C2U12-13-slow.mp3",
+            "text": "diplomat",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "dʒˈeɪl"
+            "phonemes": "dˈɪpləmˌæt"
         },
         {
             "file": "public/wordaudio/C2U12-23-natural.mp3",
@@ -322,20 +294,6 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "əfˈɛndɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U12-24-natural.mp3",
-            "text": "robbery",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɑːbɚɹi"
-        },
-        {
-            "file": "public/wordaudio/C2U12-24-slow.mp3",
-            "text": "robbery",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɑːbɚɹi"
         },
         {
             "file": "public/wordaudio/C2U12-25-natural.mp3",
@@ -380,18 +338,18 @@
             "phonemes": "sˈɛnsɚ"
         },
         {
-            "file": "public/wordaudio/C2U12-28-natural.mp3",
-            "text": "settler",
+            "file": "public/wordaudio/C2U12-24-natural.mp3",
+            "text": "edict",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈɛtlɚ"
+            "phonemes": "ˈiːdɪkt"
         },
         {
-            "file": "public/wordaudio/C2U12-28-slow.mp3",
-            "text": "settler",
+            "file": "public/wordaudio/C2U12-24-slow.mp3",
+            "text": "edict",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈɛtlɚ"
+            "phonemes": "ˈiːdɪkt"
         },
         {
             "file": "public/wordaudio/C2U12-29-natural.mp3",
@@ -436,20 +394,6 @@
             "phonemes": "θˈɛɹəpˌɪst"
         },
         {
-            "file": "public/wordaudio/C2U12-32-natural.mp3",
-            "text": "super",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈuːpɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U12-32-slow.mp3",
-            "text": "super",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈuːpɚ"
-        },
-        {
             "file": "public/wordaudio/C2U12-33-natural.mp3",
             "text": "shaped",
             "voice": "af_heart",
@@ -464,20 +408,6 @@
             "phonemes": "ʃˈeɪpt"
         },
         {
-            "file": "public/wordaudio/C2U12-34-natural.mp3",
-            "text": "sometime",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈʌmtaɪm"
-        },
-        {
-            "file": "public/wordaudio/C2U12-34-slow.mp3",
-            "text": "sometime",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈʌmtaɪm"
-        },
-        {
             "file": "public/wordaudio/C2U12-35-natural.mp3",
             "text": "tonne",
             "voice": "af_heart",
@@ -490,6 +420,20 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "tˈʌn"
+        },
+        {
+            "file": "public/wordaudio/C2U12-32-natural.mp3",
+            "text": "stewardship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈuːɚdʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/C2U12-32-slow.mp3",
+            "text": "stewardship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈuːɚdʃˌɪp"
         }
     ],
     "gloss_clips": [],
@@ -507,11 +451,6 @@
         {
             "file": "public/wordaudio/C2U12S-3-sentence.mp3",
             "text": "The constituency lost the service and kept the office.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U12S-4-sentence.mp3",
-            "text": "The establishment decided in March and the decision reached us in June.",
             "voice": "af_heart"
         },
         {
@@ -541,7 +480,7 @@
         },
         {
             "file": "public/wordaudio/C2U12S-10-sentence.mp3",
-            "text": "The office will mobilize four departments and tell none of them why.",
+            "text": "The office will mobilise four departments and tell none of them why.",
             "voice": "af_heart"
         },
         {
@@ -555,13 +494,8 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U12S-13-sentence.mp3",
-            "text": "The diplomat wrote the sentence and his capital removed it.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U12S-14-sentence.mp3",
-            "text": "The office will prioritize the cases that carry a date.",
+            "file": "public/wordaudio/C2U12S-4-sentence.mp3",
+            "text": "The decision was the council's; the secretariat did the work and answered for it.",
             "voice": "af_heart"
         },
         {
@@ -600,18 +534,13 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U12S-22-sentence.mp3",
-            "text": "The order put two people in jail and named neither of them.",
+            "file": "public/wordaudio/C2U12S-13-sentence.mp3",
+            "text": "The diplomat wrote the sentence and his capital removed it.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U12S-23-sentence.mp3",
             "text": "The offender was named in the file and never charged.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U12S-24-sentence.mp3",
-            "text": "The robbery is in the report and the order is not.",
             "voice": "af_heart"
         },
         {
@@ -630,8 +559,8 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U12S-28-sentence.mp3",
-            "text": "The first settler kept a diary that the archive now holds.",
+            "file": "public/wordaudio/C2U12S-24-sentence.mp3",
+            "text": "The edict was announced on the radio and nobody had been asked.",
             "voice": "af_heart"
         },
         {
@@ -650,23 +579,18 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U12S-32-sentence.mp3",
-            "text": "The new office is super and the queue is the same.",
-            "voice": "af_heart"
-        },
-        {
             "file": "public/wordaudio/C2U12S-33-sentence.mp3",
             "text": "The order was shaped by a meeting nobody minuted.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U12S-34-sentence.mp3",
-            "text": "The order was signed sometime in June, and the day is missing.",
+            "file": "public/wordaudio/C2U12S-35-sentence.mp3",
+            "text": "The order moved a tonne of paper and no decision.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U12S-35-sentence.mp3",
-            "text": "The order moved a tonne of paper and no decision.",
+            "file": "public/wordaudio/C2U12S-32-sentence.mp3",
+            "text": "The stewardship of the fund passed to the new committee in June.",
             "voice": "af_heart"
         }
     ],

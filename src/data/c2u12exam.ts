@@ -1,169 +1,169 @@
-// C2U12 exam: thirteen items in the 5/3/2/3 shape, Reading Part 5 in shape.
+// C2U12 exam: thirteen items in the 5/3/2/3 shape.
 export const C2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ signed the order and the office carried it out.",
+        "prompt": "The decision was the council's; the ___ did the work and answered for it.",
         "options": [
-            "commissioner",
-            "councillor",
-            "settler",
-            "therapist"
+            "secretariat",
+            "constituency",
+            "stewardship",
+            "embassy"
         ],
         "answer": 0,
-        "why": "The commissioner holds the named area of power and signs for it."
+        "why": "A secretariat is the office that turns a decision into work and answers for the doing."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "On ___ the council decides; in practice it approves what it is given.",
+        "prompt": "The ___ was read out on the radio and nobody had been asked for a view.",
         "options": [
-            "paper",
-            "the record",
-            "the loop",
-            "the book"
+            "edict",
+            "decree",
+            "ordinance",
+            "docket"
         ],
         "answer": 0,
-        "why": "On paper marks what the rule says, as against what happens."
+        "why": "An edict is announced by whoever holds the power, and consultation is not part of it."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ kept the records that the council lost.",
+        "prompt": "The ___ of the fund passed to the new committee after the vote.",
         "options": [
-            "parish",
-            "embassy",
-            "jail",
+            "stewardship",
+            "steward",
+            "constituency",
+            "programming"
+        ],
+        "answer": 0,
+        "why": "Stewardship is the answerability that stays with whoever holds the thing after the decision."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ruling was pronounced in court, so it was a ___, not an announcement.",
+        "options": [
+            "decree",
+            "edict",
+            "ordinance",
             "sensor"
         ],
         "answer": 0,
-        "why": "The parish is the smallest district and it kept its own records."
+        "why": "A decree is pronounced by a court or a head of state, where an edict is only announced."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ log shows the change and gives no name.",
+        "prompt": "The council made a local ___ for its own streets, and it was published.",
         "options": [
-            "sensor",
-            "programming",
-            "robbery",
-            "tonne"
+            "ordinance",
+            "edict",
+            "steering",
+            "mobilisation"
         ],
         "answer": 0,
-        "why": "The sensor notices the change and reports it; the log is what it wrote."
-    },
-    {
-        "kind": "word",
-        "en": true,
-        "prompt": "The office will ___ the cases that carry a date.",
-        "options": [
-            "prioritize",
-            "nominate",
-            "mobilize",
-            "report"
-        ],
-        "answer": 0,
-        "why": "To prioritize is to put one thing ahead of the rest on purpose."
+        "why": "An ordinance is the local rule a council makes for its own area."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "all we asked for was a date in writing.",
-            "all we asked for was to a date in writing.",
-            "all we asked for was asked a date in writing.",
-            "all we asked for it was a date in writing."
+            "all I did was sign the order, and the office carried it out.",
+            "all I did was signed the order, and the office carried it out.",
+            "all I did it was sign the order, and the office carried it out.",
+            "all I did was sign the order, and the office carried out it."
         ],
         "answer": 0,
-        "why": "The cleft names the thing asked for after was, with no second verb and no second subject."
+        "why": "All I did was takes the bare infinitive, and the particle stays after the object."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "what it was, was a decision taken in march.",
-            "what it was, was a decision was taken in march.",
-            "what it was, it was a decision taken in march.",
-            "what was it, was a decision taken in march."
+            "what it was, was a date nobody had written down.",
+            "what it was, it was a date nobody had written down.",
+            "what was it, was a date nobody had written down.",
+            "what it was, was a date nobody had wrote down."
         ],
         "answer": 0,
-        "why": "What it was, was takes one noun phrase and no second clause."
+        "why": "The cleft repeats what it was and then the thing itself, with the past participle after had."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it was the officer who closed the office, not the council.",
-            "it was the officer who he closed the office, not the council.",
-            "it was the officer closed who the office, not the council.",
-            "it was the officer who did closed the office, not the council."
+            "it was the commissioner who signed, not the council.",
+            "it was the commissioner which signed, not the council.",
+            "it was the commissioner who signed it was, not the council.",
+            "it was the commissioner signed, not the council."
         ],
         "answer": 0,
-        "why": "Who is the subject of closed, so it takes no second subject and no did."
+        "why": "It was ... who takes a full relative clause for a person."
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses the one who correctly?",
         "options": [
-            "the officer is the one who carried it out, and the council is the one who decided.",
-            "the officer is the one who carrying it out, and the council is the one who decided.",
-            "the officer is the one who that carried it out, and the council decided it.",
-            "the officer is the one carried it out, and the council is the one decided."
+            "the councillor is the one who asked, and nobody is the one who answered.",
+            "the councillor is the one who asking, and nobody is the one who answered.",
+            "the councillor is the one who that asked, and nobody is the one who answered it.",
+            "the councillor is the one asked, and nobody is the one who answered."
         ],
         "answer": 0,
-        "why": "The one who takes a finite verb and no that, and it names the person the clause is about.",
+        "why": "The one who takes a finite verb, and the who cannot be doubled with that.",
         "target": "the one who"
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses what it comes down to is correctly?",
         "options": [
-            "what it comes down to is a signature nobody can produce.",
-            "what it comes down to is the signature cannot be produced.",
-            "what it comes down to a signature nobody can produce.",
-            "what it comes down to is that the signature nobody can produce."
+            "what it comes down to is one signature and two offices.",
+            "what it comes down to is the date was never written down.",
+            "what it comes down to a date nobody wrote down.",
+            "what it comes down is to one signature and two offices."
         ],
         "answer": 0,
-        "why": "What it comes down to is takes a noun phrase, not a clause and not a bare noun.",
+        "why": "The frame takes a noun phrase after is, not a clause.",
         "target": "what it comes down to is"
     },
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the officer say happens in practice?",
+        "prompt": "In Listening 1, what does the councillor say the edict is?",
         "options": [
-            "The commissioner decides and the council is told.",
-            "The council decides and the commissioner is told.",
-            "The constituency decides.",
-            "Nobody decides at all."
+            "An order announced with no one asked.",
+            "A rule for the council's own streets.",
+            "A ruling pronounced in court.",
+            "A vote taken twice."
         ],
         "answer": 0,
-        "why": "\"On paper it does. In practice the commissioner decides and the council is told.\""
+        "why": "\"An edict is announced and nobody is asked. A decree is pronounced by a court.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what did the caller give?",
+        "prompt": "In Listening 2, who sent the order on Monday?",
         "options": [
-            "The wording and the date, and no name.",
-            "A name, a date, and the wording as well.",
-            "A name, and nothing but a name.",
-            "Nothing at all, in the end."
+            "The secretariat.",
+            "The embassy.",
+            "The parish office.",
+            "The contractor."
         ],
         "answer": 0,
-        "why": "\"A call from the civic building, and the caller gave no name.\""
+        "why": "\"The secretariat sent the order on Monday and nobody has run it by legal.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the reviewer want kept out of the report?",
+        "prompt": "In Listening 3, what shaped the closure?",
         "options": [
-            "The robbery, the offender and the jail term.",
-            "The miner and the two dates in his file.",
-            "The embassy letter about the parish office.",
-            "The sensor log from the door on the Tuesday."
+            "The budget.",
+            "The safety report.",
+            "The press.",
+            "The therapy service."
         ],
         "answer": 0,
-        "why": "\"Keep them out. A report with three stories has none.\""
+        "why": "\"The closure was shaped by the budget, not by anybody's preference.\""
     }
 ];
