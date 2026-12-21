@@ -18,12 +18,12 @@ export const C2U7_EXAM = [
         "en": true,
         "prompt": "The gap is four days wide and nobody has explained the ___.",
         "options": [
-            "discrepancy",
             "paucity",
             "artifice",
+            "discrepancy",
             "subterfuge"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A discrepancy is the gap between two accounts that cannot both be right, which is what four days between a stamp and a log is."
     },
     {
@@ -31,12 +31,12 @@ export const C2U7_EXAM = [
         "en": true,
         "prompt": "One fact is ___: the letter was sent before the meeting it announces.",
         "options": [
-            "incontrovertible",
             "spurious",
+            "incontrovertible",
             "tenuous",
             "provisional"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Incontrovertible is a property of the evidence: it is not open to being argued against on what there is."
     },
     {
@@ -44,12 +44,12 @@ export const C2U7_EXAM = [
         "en": true,
         "prompt": "The ___ is the finding: what the report leaves out is the evidence.",
         "options": [
-            "omission",
             "discrepancy",
             "presumption",
-            "artifice"
+            "artifice",
+            "omission"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "The card is C2U3-12, from a rebuilt unit: an omission is a leaving out that the record does not mark."
     },
     {
@@ -57,12 +57,12 @@ export const C2U7_EXAM = [
         "en": true,
         "prompt": "The defence's reasoning is ___: both numbers are right and they measure different years.",
         "options": [
-            "specious",
             "incontrovertible",
             "verisimilar",
+            "specious",
             "cogent"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The card is C2U1-12, from a rebuilt unit: specious reasoning looks valid and is not, which is what two right numbers from different years make."
     },
     {
@@ -81,24 +81,24 @@ export const C2U7_EXAM = [
         "kind": "grammar",
         "prompt": null,
         "options": [
-            "the clerk could not have known the figures before the vote.",
             "the clerk could not have knew the figures before the vote.",
             "the clerk could not known the figures before the vote.",
-            "the clerk could not have been known the figures before the vote."
+            "the clerk could not have been known the figures before the vote.",
+            "the clerk could not have known the figures before the vote."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "could not have takes the past participle: could not have known."
     },
     {
         "kind": "grammar",
         "prompt": null,
         "options": [
-            "the appendix cannot have been written after the index it revises.",
             "the appendix cannot written after the index it revises.",
+            "the appendix cannot have been written after the index it revises.",
             "the appendix cannot have wrote after the index it revises.",
             "the appendix cannot have being written after the index it revises."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "cannot have denies the inference and takes the past participle; the passive adds been."
     },
     {
@@ -117,24 +117,24 @@ export const C2U7_EXAM = [
         "kind": "pattern",
         "prompt": null,
         "options": [
-            "from where the clerk sat the second page was out of sight.",
             "from where the clerk sat the second page it was out of sight.",
             "from where of the clerk sat the second page was out of sight.",
+            "from where the clerk sat the second page was out of sight.",
             "from where the clerk sitting the second page was out of sight."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "From where takes a subject and a verb, then the main clause; no resumptive pronoun."
     },
     {
         "kind": "listen",
         "prompt": "In Listening 1, what does the file establish?",
         "options": [
-            "That a letter arrived.",
             "Who read the letter.",
+            "That a letter arrived.",
             "Who wrote the minute.",
             "When the meeting ended."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The clerk says the file establishes that the letter arrived and does not establish who read it.",
         "listenIndex": 0
     },
@@ -142,12 +142,12 @@ export const C2U7_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the minute permit but not say?",
         "options": [
-            "That a decision was taken that morning.",
             "That the file is complete in every part and every month.",
             "That the clerk wrote the minute himself.",
-            "That the figures were wrong on the page."
+            "That the figures were wrong on the page.",
+            "That a decision was taken that morning."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "The investigator separates what the record permits from what it says, and the inference about the morning is the one it permits.",
         "listenIndex": 1
     },
@@ -155,12 +155,12 @@ export const C2U7_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the second file do?",
         "options": [
-            "It vindicates the officer.",
             "It hides the payment.",
             "It renumbers the index.",
+            "It vindicates the officer.",
             "It dates the minute."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The secretary says the second file vindicates the officer and that nobody has read it.",
         "listenIndex": 2
     }

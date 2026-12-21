@@ -18,12 +18,12 @@ export const C2U6_EXAM = [
         "en": true,
         "prompt": "The price change and the new opening hours ___ each other, so the rise proves nothing.",
         "options": [
-            "confound",
             "extrapolate",
             "supplement",
+            "confound",
             "round up"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To confound is to mix two causes so that the number cannot separate them."
     },
     {
@@ -31,12 +31,12 @@ export const C2U6_EXAM = [
         "en": true,
         "prompt": "Only a ___ group of cases makes a single average mean anything at all.",
         "options": [
-            "homogeneous",
             "selective",
+            "homogeneous",
             "incremental",
             "sound"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Homogeneous means made of cases alike enough that one average means something."
     },
     {
@@ -44,12 +44,12 @@ export const C2U6_EXAM = [
         "en": true,
         "prompt": "The folder had grown for six years, and what looked like proof was only ___.",
         "options": [
-            "accumulation",
             "omission",
             "deviation",
-            "variance"
+            "variance",
+            "accumulation"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Accumulation is a gradual gathering over time, which can look like proof when it is only quantity."
     },
     {
@@ -57,12 +57,12 @@ export const C2U6_EXAM = [
         "en": true,
         "prompt": "The account is accurate in every line and ___ in what it chose to leave out.",
         "options": [
-            "selective",
             "homogeneous",
             "verbatim",
+            "selective",
             "sound"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Selective means choosing what to include in a way that changes the picture."
     },
     {
@@ -81,24 +81,24 @@ export const C2U6_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the wider the variance, the weaker the claim that rests on it.",
             "the wider the variance, weaker the claim that rests on it.",
             "the wider variance, the weaker the claim that rests on it.",
-            "the wider the variance, the weaker is claim that rests on it."
+            "the wider the variance, the weaker is claim that rests on it.",
+            "the wider the variance, the weaker the claim that rests on it."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "The second the cannot be dropped, and the second half stays a full clause."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the earlier the method is written down, the cheaper the correction.",
             "the earlier the method written down, the cheaper the correction.",
+            "the earlier the method is written down, the cheaper the correction.",
             "the earlier is the method written down, the cheaper the correction.",
             "the earlier the method is written down, cheaper the correction."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The first half keeps its subject before its verb, and both halves keep their the."
     },
     {
@@ -118,12 +118,12 @@ export const C2U6_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses in the region of correctly?",
         "options": [
-            "the difference between the two shops is in the region of eight points.",
             "the difference between the two shops is in the region of it reaches eight points.",
             "the difference between the two shops is in the region because eight points.",
+            "the difference between the two shops is in the region of eight points.",
             "the difference between the two shops is in region of eight points."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "In the region of takes a number and marks it as approximate, not as a target.",
         "target": "in the region of"
     },
@@ -132,12 +132,12 @@ export const C2U6_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the manager want placed beside the average?",
         "options": [
-            "The variance.",
             "The survey.",
+            "The variance.",
             "The ranking.",
             "The listing."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"Flat averages hide a variance, and I want the variance beside it.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U6_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what was counted as a single month's gain?",
         "options": [
-            "An incremental saving.",
             "A price change.",
             "A new shop.",
-            "A supplier's invoice."
+            "A supplier's invoice.",
+            "An incremental saving."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "\"The saving from the new till is incremental, and I counted it as one month's gain.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U6_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the member want instead of the listing?",
         "options": [
-            "The ranking.",
             "The appendix.",
             "The invoice.",
+            "The ranking.",
             "The summary."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"The listing is forty pages long and the ranking is three lines. I want the ranking.\""
     }
 ];

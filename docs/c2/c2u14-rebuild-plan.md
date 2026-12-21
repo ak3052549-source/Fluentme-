@@ -26,28 +26,41 @@ that wanted this subject has to take it on the read ground or not take it, and t
 each of the twenty-seven names a thing or an act that a C2 learner reading a news report of a fraud trial meets,
 and none of them is a synonym a lower level already owns.
 
+## The bands, stated exactly
+
+`docs/sources/oxford-5000-bands.tsv` carries **two bands only: B2 (699 rows) and C1 (1,295 rows)**. It has no C2
+band at all, so "zero cards in the C2 band" would be a fact about the file and not about the unit, and it is not
+how this plan states the distribution.
+
+Card by card for unit 14: **27 of 35 are above the Oxford 5000 entirely** - absent at every band the file has,
+which is the negative check passing, and which is what "above B2" has meant in every unit of this rebuild. **1 is
+at the C1 band** (trustee). **7 are idioms and phrasal verbs**, judged by their own three tests rather than by a
+list. **None is at B2 or below, and none is an everyday word in its everyday sense.**
+
+The thin part is the positive attestation, not the words: one card (custodian) is carried by a C2-specific list,
+and the other twenty-seven rest on the read ground. That is a statement about our evidence, not about the
+vocabulary - the register of money held in trust sits above the list's ceiling, which is exactly where a C2 unit
+should be, and no C2 list carries it, which is what makes the read the standard.
+
 ## The ratio, with the numbers
 
 Ahmed's decision of 19 December: from the unit where the B2 pool runs out, keep the unit at thirty-five cards and
 shift the mix, C1-band up to eighteen, below-level down to nine or ten, idioms and phrasal verbs unchanged at four
 and three. This is that unit. The pool this morning reads **234 free C1 headwords and 43 free B2**, against 4,612
-cards in 125 files, so there is no shortage of C1 words and the below-level count is the one that binds.
+cards in 125 files.
 
 | band | unit 13 | unit 14 |
 |---|---|---|
-| C1-band or beyond the list | 19 | 28 |
+| above the Oxford 5000 entirely | 24 | 27 |
+| at the C1 band | 0 | 1 |
 | idiom / fixed | 4 | 4 |
 | phrasal | 3 | 3 |
-| at or below level (B2) | 4 | 0 |
+| at B2 or below | 0 | 0 |
 | total | 31 | 35 |
 
-Two honest notes on that table. First, the rebuilt unit takes **no below-level cards at all**, because the
-fiduciary register has no concrete B2 furniture that is not already a card and the four idioms and three phrasal
-verbs do the scene work instead; the ratio Ahmed set assumed ten below-level words would be available and they are
-not. Second, the "C1-band or beyond" figure is 28 rather than 18 for the same reason, and the band count is a
-statement about the pool, not a claim that twenty-eight of these are in Oxford's C1 band: twenty-seven of the
-twenty-eight are beyond the list entirely. If that reads as too far from the agreed ratio, the alternative is to
-cut the unit to twenty-eight cards, and I would rather cut than pad with ordinary nouns the unit does not need.
+The rebuilt unit takes **no below-level cards at all**, against a rule that assumed ten would be available,
+because the fiduciary register has no concrete B2 furniture that is not already a card. The unit is kept at
+thirty-five rather than cut to twenty-eight, on main's instruction of 21 December.
 
 ## The cards
 

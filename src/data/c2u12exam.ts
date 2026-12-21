@@ -18,12 +18,12 @@ export const C2U12_EXAM = [
         "en": true,
         "prompt": "The ___ was read out on the radio and nobody had been asked for a view.",
         "options": [
-            "edict",
             "decree",
             "ordinance",
+            "edict",
             "docket"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An edict is announced by whoever holds the power, and consultation is not part of it."
     },
     {
@@ -31,12 +31,12 @@ export const C2U12_EXAM = [
         "en": true,
         "prompt": "The ___ of the fund passed to the new committee after the vote.",
         "options": [
-            "stewardship",
             "steward",
+            "stewardship",
             "constituency",
             "programming"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Stewardship is the answerability that stays with whoever holds the thing after the decision."
     },
     {
@@ -44,12 +44,12 @@ export const C2U12_EXAM = [
         "en": true,
         "prompt": "The ruling was pronounced in court, so it was a ___, not an announcement.",
         "options": [
-            "decree",
             "edict",
             "ordinance",
-            "sensor"
+            "sensor",
+            "decree"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "A decree is pronounced by a court or a head of state, where an edict is only announced."
     },
     {
@@ -57,12 +57,12 @@ export const C2U12_EXAM = [
         "en": true,
         "prompt": "The council made a local ___ for its own streets, and it was published.",
         "options": [
-            "ordinance",
             "edict",
             "steering",
+            "ordinance",
             "mobilisation"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An ordinance is the local rule a council makes for its own area."
     },
     {
@@ -81,24 +81,24 @@ export const C2U12_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "what it was, was a date nobody had written down.",
             "what it was, it was a date nobody had written down.",
             "what was it, was a date nobody had written down.",
-            "what it was, was a date nobody had wrote down."
+            "what it was, was a date nobody had wrote down.",
+            "what it was, was a date nobody had written down."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "The cleft repeats what it was and then the thing itself, with the past participle after had."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it was the commissioner who signed, not the council.",
             "it was the commissioner which signed, not the council.",
+            "it was the commissioner who signed, not the council.",
             "it was the commissioner who signed it was, not the council.",
             "it was the commissioner signed, not the council."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "It was ... who takes a full relative clause for a person."
     },
     {
@@ -118,12 +118,12 @@ export const C2U12_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses what it comes down to is correctly?",
         "options": [
-            "what it comes down to is one signature and two offices.",
             "what it comes down to is the date was never written down.",
             "what it comes down to a date nobody wrote down.",
+            "what it comes down to is one signature and two offices.",
             "what it comes down is to one signature and two offices."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The frame takes a noun phrase after is, not a clause.",
         "target": "what it comes down to is"
     },
@@ -132,12 +132,12 @@ export const C2U12_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the councillor say the edict is?",
         "options": [
-            "An order announced with no one asked.",
             "A rule for the council's own streets.",
+            "An order announced with no one asked.",
             "A ruling pronounced in court.",
             "A vote taken twice."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"An edict is announced and nobody is asked. A decree is pronounced by a court.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U12_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, who sent the order on Monday?",
         "options": [
-            "The secretariat.",
             "The embassy.",
             "The parish office.",
-            "The contractor."
+            "The contractor.",
+            "The secretariat."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "\"The secretariat sent the order on Monday and nobody has run it by legal.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U12_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what shaped the closure?",
         "options": [
-            "The budget.",
             "The safety report.",
             "The press.",
+            "The budget.",
             "The therapy service."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"The closure was shaped by the budget, not by anybody's preference.\""
     }
 ];

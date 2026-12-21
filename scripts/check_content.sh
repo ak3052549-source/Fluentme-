@@ -44,6 +44,7 @@ for t in \
     addressee_visible_test \
     markdown_markup_test \
     exam_count_test \
+    exam_key_spread_test \
     pattern_target_test \
     listen_length_test \
     option_shape_test \

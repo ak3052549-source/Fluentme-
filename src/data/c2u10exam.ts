@@ -18,12 +18,12 @@ export const C2U10_EXAM = [
         "en": true,
         "prompt": "Her ___ answers one question and shows every step of the answer.",
         "options": [
-            "dissertation",
             "epitome",
             "meditation",
+            "dissertation",
             "landmark"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A dissertation answers one question and answers for its method."
     },
     {
@@ -31,12 +31,12 @@ export const C2U10_EXAM = [
         "en": true,
         "prompt": "The book wears its ___ lightly, and no summary can carry it.",
         "options": [
-            "erudition",
             "exposition",
+            "erudition",
             "territory",
             "screening"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Erudition is the wide reading behind what is written, and it is what a summary loses first."
     },
     {
@@ -44,12 +44,12 @@ export const C2U10_EXAM = [
         "en": true,
         "prompt": "It is a ___ book, and later work in the field cannot proceed without it.",
         "options": [
-            "seminal",
             "fierce",
             "utter",
-            "outstanding"
+            "outstanding",
+            "seminal"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Seminal says later work has to build on it, which is more than being important."
     },
     {
@@ -57,12 +57,12 @@ export const C2U10_EXAM = [
         "en": true,
         "prompt": "The ___ of the kind says nothing new within it and does everything right.",
         "options": [
-            "epitome",
             "synopsis",
             "summation",
+            "epitome",
             "prologue"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An epitome is the work the kind is judged by, not merely one example of it."
     },
     {
@@ -81,24 +81,24 @@ export const C2U10_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the review states the claim, and in so doing loses the limit.",
             "the review states the claim, and in so doing it loses the limit it.",
             "the review states the claim, and in doing so it the limit loses.",
-            "the review states the claim, and in so does loses the limit."
+            "the review states the claim, and in so does loses the limit.",
+            "the review states the claim, and in so doing loses the limit."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "In so doing is a fixed participial phrase and needs no second subject."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "such a claim cannot be summarised in one line.",
             "such claim cannot be summarised in one line.",
+            "such a claim cannot be summarised in one line.",
             "a such claim cannot be summarised in one line.",
             "such a claim cannot summarised in one line."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Such takes a before a singular countable noun, and the modal keeps its bare infinitive."
     },
     {
@@ -118,12 +118,12 @@ export const C2U10_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses such that correctly?",
         "options": [
-            "the limit is stated such that no reader can extend the claim.",
             "the limit is stated such that of no reader can extend the claim.",
             "the limit is stated such no reader that can extend the claim.",
+            "the limit is stated such that no reader can extend the claim.",
             "the limit is stated such that no reader. extend the claim."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Such that introduces the result clause whole, with its own subject and verb.",
         "target": "such that"
     },
@@ -132,12 +132,12 @@ export const C2U10_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the editor want stated in one sentence?",
         "options": [
-            "What the book claims.",
             "What the book cost.",
+            "What the book claims.",
             "Who the book is for.",
             "When the book was written."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"The review is four hundred words and it does not say what the book claims.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U10_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what is the student afraid of doing?",
         "options": [
-            "Elevating a small finding.",
             "Compiling six years of notes.",
             "Cutting the appendix.",
-            "Diverting into a second archive."
+            "Diverting into a second archive.",
+            "Elevating a small finding."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "\"I am afraid of elevating a small finding into the whole thesis.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U10_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the second speaker say the book is seminal in?",
         "options": [
-            "One field only.",
             "Both fields.",
             "Neither field.",
+            "One field only.",
             "The general reader's field."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"It is seminal in one field and derivative in the other.\""
     }
 ];

@@ -18,12 +18,12 @@ export const C2U8_EXAM = [
         "en": true,
         "prompt": "The committee could not decide anything, because the meeting never reached a ___.",
         "options": [
-            "quorum",
             "lapse",
             "transit",
+            "quorum",
             "handful"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A quorum is the number that has to be present before a body can decide at all."
     },
     {
@@ -31,12 +31,12 @@ export const C2U8_EXAM = [
         "en": true,
         "prompt": "The clause grades the ___ of a breach, so a late form and a lost file are not the same.",
         "options": [
-            "severity",
             "processing",
+            "severity",
             "passing",
             "ease"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Severity is how harshly a rule applies to a breach, and a clause can grade it or leave it open."
     },
     {
@@ -44,12 +44,12 @@ export const C2U8_EXAM = [
         "en": true,
         "prompt": "The ___ of the fault took three weeks, and the clause allowed exactly that.",
         "options": [
-            "rectification",
             "revival",
             "lapse",
-            "quorum"
+            "quorum",
+            "rectification"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Rectification is the putting right of a fault, which is what the clause provided for."
     },
     {
@@ -57,12 +57,12 @@ export const C2U8_EXAM = [
         "en": true,
         "prompt": "A body has a name anyone can read and an ___ that does the work whatever the name says.",
         "options": [
-            "apparatus",
             "prerequisite",
             "severity",
+            "apparatus",
             "contingency"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "An apparatus is the machinery of a body, which does the work whatever the body is called."
     },
     {
@@ -81,24 +81,24 @@ export const C2U8_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the booking stands unless the committee meets and revokes it.",
             "the booking stands unless the committee meet and revoke it.",
             "the booking stands unless that the committee meets and revokes it.",
-            "the booking stands unless the committee will meets and revokes it."
+            "the booking stands unless the committee will meets and revokes it.",
+            "the booking stands unless the committee meets and revokes it."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Unless takes the clause directly, with no that, and the verb agrees with its subject."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the right does not lapse unless and until the owner is told.",
             "the right does not lapse unless and until the owner tells.",
+            "the right does not lapse unless and until the owner is told.",
             "the right does not lapse unless and until is the owner told.",
             "the right does not lapse unless and until the owner will be told."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Unless and until takes a clause with its subject first and no will."
     },
     {
@@ -118,12 +118,12 @@ export const C2U8_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses barring that correctly?",
         "options": [
-            "the term ends in May, barring that, in June.",
             "the term ends in May, barring that of, in June.",
             "the term ends in May, barring that the term, in June.",
+            "the term ends in May, barring that, in June.",
             "the term ends in May, barring that, in June it."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Barring that stands on its own and names the alternative it opens.",
         "target": "barring that"
     },
@@ -132,12 +132,12 @@ export const C2U8_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what is missing from the booking form?",
         "options": [
-            "A quorum.",
             "A deposit.",
+            "A quorum.",
             "A date.",
             "A signature."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"There is a prerequisite missing here: a quorum of five before any decision.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U8_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, when does the lease lapse?",
         "options": [
-            "Only if he writes to them.",
             "When the thirtieth passes.",
             "When the boiler breaks.",
-            "When the rent rises."
+            "When the rent rises.",
+            "Only if he writes to them."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "\"It is the usual way. The lease lapses only if you write to us.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U8_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what will the supplier write as a date?",
         "options": [
-            "The delivery deadline.",
             "The processing time.",
             "The payment date.",
+            "The delivery deadline.",
             "The order date."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"Then I will write it as a date, and the date will rule where the wording used to.\""
     }
 ];

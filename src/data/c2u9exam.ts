@@ -18,12 +18,12 @@ export const C2U9_EXAM = [
         "en": true,
         "prompt": "Her reply was four pages of ___, and not one sentence of it met the objection.",
         "options": [
-            "diatribe",
             "dissent",
             "quorum",
+            "diatribe",
             "verdict"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A diatribe argues by heat rather than by reason, which is what a case reaches for when it has stopped arguing."
     },
     {
@@ -31,12 +31,12 @@ export const C2U9_EXAM = [
         "en": true,
         "prompt": "One month is missing from the series, and that alone ___ the comparison.",
         "options": [
-            "casts doubt on",
             "dispel a myth about",
+            "casts doubt on",
             "rows back on",
             "gives ground on"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "To cast doubt on is to leave a reason to disbelieve without disproving, which the other side then has to answer."
     },
     {
@@ -44,12 +44,12 @@ export const C2U9_EXAM = [
         "en": true,
         "prompt": "Two branches with the same average can still differ in ___, which is what one number hides.",
         "options": [
-            "variance",
             "severity",
             "prerequisite",
-            "quorum"
+            "quorum",
+            "variance"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Variance is how far the cases spread around the average, which the average itself hides."
     },
     {
@@ -57,12 +57,12 @@ export const C2U9_EXAM = [
         "en": true,
         "prompt": "Nothing in the clause applies until the deposit is paid; that payment is the ___.",
         "options": [
-            "prerequisite",
             "contingency",
             "dissent",
+            "prerequisite",
             "tenor"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A prerequisite is what has to be in place before the condition can apply at all."
     },
     {
@@ -81,24 +81,24 @@ export const C2U9_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "even had she seen the report, she would have signed the same clause.",
             "even she had seen the report, she would have signed the same clause.",
             "even had she seen the report, she would signed the same clause.",
-            "even had she saw the report, she would have signed the same clause."
+            "even had she saw the report, she would have signed the same clause.",
+            "even had she seen the report, she would have signed the same clause."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Even had keeps the inversion, and the past participle follows had."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "had it not been for the delay, the rota would have gone out in June.",
             "had it not been for the delay, the rota would go out in June.",
+            "had it not been for the delay, the rota would have gone out in June.",
             "had not it been for the delay, the rota would have gone out in June.",
             "if it had not been for the delay, the rota would have went out in June."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The negative inversion is had it not been, and the result clause keeps would have with its participle."
     },
     {
@@ -118,12 +118,12 @@ export const C2U9_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses having said that correctly?",
         "options": [
-            "the objection is fair. having said that, the clause was signed in March.",
             "having said that of the clause, the objection is fair and it stands.",
             "having said that because, the clause was signed in March and it stands.",
+            "the objection is fair. having said that, the clause was signed in March.",
             "the objection is fair, having said that it is fair, and it stands here."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Having said that stands at the start of a sentence and turns from the concession to what still holds.",
         "target": "having said that"
     },
@@ -132,12 +132,12 @@ export const C2U9_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does she want to take issue with?",
         "options": [
-            "One line of the decision.",
             "The decision in all of its parts.",
+            "One line of the decision.",
             "The way the meeting was run.",
             "The date the rota was published."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"I want to take issue with one line of the decision, not with all of it.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U9_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, why does the claim become untenable?",
         "options": [
-            "The sample was not random.",
             "The figure was too small.",
             "The note was too long.",
-            "The review was independent."
+            "The review was independent.",
+            "The sample was not random."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "\"It rests on a sample that was not random.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U9_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does he say he will dispel?",
         "options": [
-            "A myth.",
             "A rumour.",
             "A doubt.",
+            "A myth.",
             "A rule."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"And I will dispel a myth while I am there: nobody was overruled.\""
     }
 ];

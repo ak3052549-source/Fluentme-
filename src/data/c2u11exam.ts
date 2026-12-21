@@ -18,12 +18,12 @@ export const C2U11_EXAM = [
         "en": true,
         "prompt": "The second letter ___ the delay it was written to explain.",
         "options": [
-            "exacerbated",
             "instigated",
             "precipitated",
+            "exacerbated",
             "engendered"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To exacerbate is to make a bad condition worse by acting on it, which is what the letter did to the delay."
     },
     {
@@ -31,12 +31,12 @@ export const C2U11_EXAM = [
         "en": true,
         "prompt": "The fault is ___, so replacing the manager will not touch it.",
         "options": [
-            "systemic",
             "vertical",
+            "systemic",
             "technological",
             "seasonal"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Systemic says the cause sits in the arrangement rather than in one part of it."
     },
     {
@@ -44,12 +44,12 @@ export const C2U11_EXAM = [
         "en": true,
         "prompt": "The report gave the reform its ___, and the reform outlived the report.",
         "options": [
-            "impetus",
             "pathway",
             "intake",
-            "installation"
+            "installation",
+            "impetus"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Impetus is the force that keeps a movement going after it has started."
     },
     {
@@ -57,12 +57,12 @@ export const C2U11_EXAM = [
         "en": true,
         "prompt": "A rule that is never enforced ___ exceptions, and every exception produces another.",
         "options": [
-            "spawns",
             "emanates",
             "carves",
+            "spawns",
             "dictates"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "To spawn is to keep producing more of a thing by being its condition, said of a situation."
     },
     {
@@ -81,24 +81,24 @@ export const C2U11_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "insofar as the delay was ours, we paid for it.",
             "insofar as the delay was ours, we paid for it we did.",
             "insofar that the delay was ours, we paid for it.",
-            "insofar as the delay ours, we paid for it."
+            "insofar as the delay ours, we paid for it.",
+            "insofar as the delay was ours, we paid for it."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Insofar as takes a full clause and limits the claim to what it names."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the report is not wrong in that it counts, but in that it stops.",
             "the report is not wrong that it counts, but that it stops.",
+            "the report is not wrong in that it counts, but in that it stops.",
             "the report is not wrong in it counts, but in it stops.",
             "the report is not wrong in that it counts, but in that it stops counting it."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Each in that introduces its own limiting clause, and both are needed for the contrast."
     },
     {
@@ -118,12 +118,12 @@ export const C2U11_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses as evidenced by correctly?",
         "options": [
-            "the mechanism is real, as evidenced by the fall in the intake.",
             "as evidenced by the fall in the intake, the mechanism is real, as it is.",
             "the mechanism is real, as evidenced by the intake fell in March.",
+            "the mechanism is real, as evidenced by the fall in the intake.",
             "the mechanism is real, as evidenced by the fall in the intake fell in March."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "As evidenced by takes a noun phrase, not a clause.",
         "target": "as evidenced by"
     },
@@ -132,12 +132,12 @@ export const C2U11_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, where did the failure break the structure?",
         "options": [
-            "At the spine.",
             "At the intake.",
+            "At the spine.",
             "At the pump.",
             "At the weld."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "\"It broke at the spine of the structure, where the load turns.\""
     },
     {
@@ -145,12 +145,12 @@ export const C2U11_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what is the cause rather than the condition?",
         "options": [
-            "The pressure.",
             "The hurry.",
             "The weld.",
-            "The bench."
+            "The bench.",
+            "The pressure."
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "\"A condition. The cause is the pressure that found it.\""
     },
     {
@@ -158,12 +158,12 @@ export const C2U11_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what can the writer prove?",
         "options": [
-            "That the fault is seasonal.",
             "That the fault is systemic.",
             "That the date is disputed.",
+            "That the fault is seasonal.",
             "That the chart is wrong."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "\"I can prove seasonal. I cannot prove systemic.\""
     }
 ];
