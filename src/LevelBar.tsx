@@ -30,8 +30,14 @@ export function levelState(progress: any) {
         firstUnit[lv] = (open || mine[0] || { id: '' }).id;
         done[lv] = mine.length > 0 && mine.every((u) => passed(u.id));
     });
-    const firstOpen = units.find((u) => !passed(u.id));
-    const current = firstOpen ? firstOpen.level || 'A1' : 'C2';
+    // The level he tested into is a floor: units below it count as done for the bar, so the level he
+    // is on is the one holding his first real unit, not A1 because he has not done A1's lessons.
+    const floor = LEVELS.indexOf(String((progress && progress.placement) || '').toUpperCase());
+    LEVELS.forEach((lv, i) => {
+        if (floor > 0 && i < floor) done[lv] = true;
+    });
+    const firstOpen = units.find((u) => !passed(u.id) && (floor > 0 ? LEVELS.indexOf(u.level || 'A1') >= floor : true));
+    const current = firstOpen ? firstOpen.level || 'A1' : floor > 0 ? LEVELS[Math.min(floor, LEVELS.length - 1)] : 'C2';
     return { current, done, firstUnit, currentAt: LEVELS.indexOf(current) };
 }
 

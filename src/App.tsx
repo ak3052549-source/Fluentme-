@@ -37,6 +37,26 @@ import { answersText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, wee
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics' | 'marathon' | 'dictionary';
 
+const LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+// A placement result has to open the path, not just label it. The path derives the level from the
+// first unit that is not passed, so the units below the level he tested into are recorded as passed
+// on his behalf - marked, so the screen can say where they came from and so nothing pretends he did
+// the work. Everything downstream (the level bar, the units list, the gate on the path) then opens
+// where he actually is.
+function placePath(prev: Progress, level: string): Progress {
+    const at = LEVEL_ORDER.indexOf(level);
+    const next: Progress = { ...prev, placement: level, placed: true };
+    if (at <= 0) return next;
+    const units: any = { ...(prev.units || {}) };
+    for (const u of (D.units || []) as any[]) {
+        if (LEVEL_ORDER.indexOf(u.level || 'A1') < at && !(units[u.id] && units[u.id].passed)) {
+            units[u.id] = { ...(units[u.id] || {}), passed: true, byPlacement: true };
+        }
+    }
+    return { ...next, units };
+}
+
 const MISSION_GOAL = 3;
 const MISSION_XP = 50;
 
@@ -93,7 +113,26 @@ export function App() {
 
     const lessons = useMemo(() => buildLessons(), []);
     const doneCount = lessons.filter((l) => p.lessons[l.id]).length;
-    const nextIndex = lessons.findIndex((l) => !p.lessons[l.id]);
+    // Landing: a learner placed into B1 opens the path at B1, not at the top of A1. Runs once per
+    // mount, after the first paint, because the node has to exist before it can be measured.
+    useEffect(() => {
+        const floor = LEVEL_ORDER.indexOf(String(p.placement || '').toUpperCase());
+        if (floor <= 0) return;
+        const u = (D.units || []).find((x: any) => (x.level || 'A1') === p.placement);
+        if (!u) return;
+        const t = setTimeout(() => {
+            const app = document.querySelector('.fm-app') as HTMLElement | null;
+            const el = document.querySelector('[data-unit="' + u.id + '"]') as HTMLElement | null;
+            if (!app || !el) return;
+            const top = el.getBoundingClientRect().top - app.getBoundingClientRect().top + app.scrollTop;
+            app.scrollTop = Math.max(0, top - 8);
+        }, 250);
+        return () => clearTimeout(t);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
+
+    const placedPast = (u: string) => !!(p.units && p.units[u] && (p.units[u] as any).byPlacement);
+    const nextIndex = lessons.findIndex((l) => !p.lessons[l.id] && !placedPast(l.unitId));
 
     // The path is a course, so it is gated twice over. A unit's own steps open in
     // order, and the next unit opens only when this unit's exam is passed. The
@@ -166,7 +205,7 @@ export function App() {
                         commit({ ...p, placed: true });
                     }}
                     onResult={(level) => {
-                        commit({ ...p, placed: true, placement: level });
+                        commit(placePath(p, level));
                         setScreen('home');
                     }}
                 />
@@ -331,7 +370,7 @@ export function App() {
                         seed={seedView.placement}
                         onExit={home}
                         onResult={(level) => {
-                            commit({ ...p, placement: level });
+                            commit(placePath(p, level));
                             home();
                         }}
                     />
@@ -357,8 +396,6 @@ export function App() {
     const missionPct = Math.min(100, Math.round((doneToday / MISSION_GOAL) * 100));
     const missionDone = doneToday >= MISSION_GOAL;
     const nextLesson = lessons[nextIndex];
-    // A placement above the content we have unlocks the whole path.
-    const placedHigh = ['A2', 'B1', 'B2'].indexOf(p.placement) >= 0;
     const dueN = dueCount(p, todayKey);
     const dueS = dueSplit(p, todayKey);
     const week = [6, 5, 4, 3, 2, 1, 0].map((back) => {
@@ -452,7 +489,7 @@ export function App() {
                     {lessons.map((l, i) => {
                         const done = !!p.lessons[l.id];
                         const open = unitOpen(l.unitId);
-                        const unlocked = placedHigh || (open && i <= nextIndex) || done;
+                        const unlocked = placedPast(l.unitId) || (open && i <= nextIndex) || done;
                         const isNext = open && i === nextIndex;
                         const uId = l.unitId;
                         const lessonsOk = unitLessonsDone(uId);

@@ -13,6 +13,8 @@ import { fmt } from './ar';
 
 export function unitRows(progress: any, level: string) {
     const units = ((D.units || []) as any[]).filter((u: any) => (u.level || 'A1') === level);
+    // A unit he was placed past is done as far as the path is concerned, and the sheet says so
+    // rather than showing it as work he did.
     const passed = (id: string) => !!(progress.units && progress.units[id] && progress.units[id].passed);
     const firstOpen = units.findIndex((u: any) => !passed(u.id));
     return units.map((u: any, i: number) => ({
@@ -27,7 +29,7 @@ export function unitRows(progress: any, level: string) {
 
 // The level in view, read from the path itself rather than from a second copy of the answer: the
 // first unit node whose bottom is below the top of the scroller is the level he is looking at.
-function levelInView(): string {
+function levelInView(progress?: any): string {
     const app = document.querySelector('.fm-app') as HTMLElement | null;
     if (!app) return 'A1';
     const top = app.getBoundingClientRect().top + 8;
@@ -35,7 +37,13 @@ function levelInView(): string {
     const seen = nodes.find((n) => n.getBoundingClientRect().bottom > top);
     const id = seen ? seen.getAttribute('data-unit') || '' : '';
     const u = ((D.units || []) as any[]).find((x: any) => x.id === id);
-    return (u && u.level) || 'A1';
+    const inView = (u && u.level) || 'A1';
+    // A learner who tested into a level is not on A1 whatever the path has scrolled to yet: the
+    // sheet opens the level he is on, not the level at the top of the page.
+    const order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    const floor = order.indexOf(String((progress && progress.placement) || '').toUpperCase());
+    if (floor > order.indexOf(inView)) return order[floor];
+    return inView;
 }
 
 // The same landing the bar uses: the unit's own top, measured against the scroller, because
@@ -56,7 +64,7 @@ export function UnitList({ progress }: { progress: any }) {
         <>
             <div className="fm-pathbar">
                 <span className="fm-pathbar-t">وحدات المستوى</span>
-                <button type="button" className="fm-unitsbtn" onClick={() => setLevel(levelInView())}>
+                <button type="button" className="fm-unitsbtn" onClick={() => setLevel(levelInView(progress))}>
                     <Icon name="library" /> الوحدات
                 </button>
             </div>
