@@ -2,328 +2,328 @@
 export const C2U9_DIALOGUES = [
     {
         "id": "D342",
-        "title_ar": "الزميل الذي عارض القرار",
-        "title_en": "The colleague who argued against it",
-        "scene_ar": "موظّفة ومدير يعيدان فتح القرار في الغرفة التي اتُّخذ فيها.",
-        "book_ref": "c2 p9 (editorial)",
+        "title_ar": "من يعارضك",
+        "title_en": "Who opposes you",
+        "scene_ar": "مدير وموظّفة تناوران قرارًا اعترضت عليه في اجتماع.",
+        "book_ref": "c2 p9 (decision defended)",
         "lines": [
             {
                 "who": "A",
-                "en": "You took the decision without the figure I gave you.",
-                "ar": "اتخذت القرار دون الرقم الذي أعطيتك إياه."
+                "en": "I want to take issue with one line of the decision, not with all of it.",
+                "ar": "أريد أن أعترض على سطر واحد من القرار، لا على القرار كله."
             },
             {
                 "who": "B",
-                "en": "I took it with the figure, and I take issue with the way you gave it.",
-                "ar": "اتخذته بالرقم، وأعترض على طريقة تقديمك له."
+                "en": "Then name the line, and I will answer it line by line.",
+                "ar": "فسمّي السطر، وأجيب عنه سطرًا سطرًا."
             },
             {
                 "who": "A",
-                "en": "Then say what was wrong with it, and do not fend off the number.",
-                "ar": "فقل ما كان خطأً فيه، ولا تصدّ الرقم."
+                "en": "The contentious line about the rota. It is at odds with what we agreed in June.",
+                "ar": "السطر المثير للخلاف الذي عن الجدول. إنه على خلاف مع ما اتفقنا عليه في يونيو."
             },
             {
                 "who": "B",
-                "en": "The number was random. It was one month out of eighteen.",
-                "ar": "الرقم كان عشوائيًا. كان شهرًا واحدًا من ثمانية عشر."
+                "en": "It is. The June agreement assumed two more staff than we have.",
+                "ar": "هو كذلك. اتفاق يونيو افترض موظفين اثنين أكثر مما لدينا."
             },
             {
                 "who": "A",
-                "en": "It was the month you asked for in March.",
-                "ar": "كان الشهر الذي طلبته في مارس."
+                "en": "Nobody has said that in writing, so my dissent stands.",
+                "ar": "لم يقل ذلك أحد كتابةً، فمعارضتي قائمة."
             },
             {
                 "who": "B",
-                "en": "Be that as it may, a random month cannot carry a decision.",
-                "ar": "مهما يكن، شهر عشوائي لا يحمل قرارًا."
+                "en": "Your dissent is recorded, and I am not asking you to withdraw it.",
+                "ar": "معارضتك مسجّلة، وأنا لا أطلب منك سحبها."
             },
             {
                 "who": "A",
-                "en": "Then give me the eighteen months and I will do the count again.",
-                "ar": "فأعطني الثمانية عشر شهرًا وسأعدّها مرة أخرى."
+                "en": "Then why was the decision made before the meeting?",
+                "ar": "فلماذا اتُّخذ القرار قبل الاجتماع؟"
             },
             {
                 "who": "B",
-                "en": "Count them, and swallow the answer if it is worse than mine.",
-                "ar": "عُدّيها، وابلعي الجواب إن كان أسوأ من جوابي."
+                "en": "Because the rota had to be published, and a week's delay costs us the summer.",
+                "ar": "لأن الجدول كان لا بد أن يُنشر، وتأجيل أسبوع يكلّفنا الصيف."
             },
             {
                 "who": "A",
-                "en": "I will swallow it and say so in the minutes.",
-                "ar": "سأبلعه وأقول ذلك في المحضر."
+                "en": "That sounds like interference from above rather than a decision of yours.",
+                "ar": "يبدو ذلك تدخّلًا من فوق لا قرارًا لك."
             },
             {
                 "who": "B",
-                "en": "The interference came from your department, not from mine.",
-                "ar": "التدخّل جاء من قسمك لا من قسمي."
+                "en": "It was mine. I took the call and I will carry it.",
+                "ar": "كان قراري. أنا اتخذته وأنا أحمله."
             },
             {
                 "who": "A",
-                "en": "The interference was mine, and the delay was yours.",
-                "ar": "التدخّل كان منّي، والتأخير كان منك."
+                "en": "And the person who pushed it? He is not the villain here.",
+                "ar": "والشخص الذي دفع إليه؟ ليس هو الوغد هنا."
             },
             {
                 "who": "B",
-                "en": "Spite is the only reason to raise the delay now.",
-                "ar": "الحقد هو السبب الوحيد لرفع التأخير الآن."
+                "en": "He is not, and I have not said so. He asked, I decided.",
+                "ar": "ليس هو، ولم أقل ذلك. هو طلب وأنا قرّرت."
             },
             {
                 "who": "A",
-                "en": "Not spite. The delay haunts the second clause and it will haunt it again.",
-                "ar": "ليس حقدًا. التأخير يظلّ يطارد البند الثاني وسيطارده مرة أخرى."
+                "en": "Some of the team think this was done out of spite.",
+                "ar": "بعض الفريق يظن أن هذا جرى بدافع الحقد."
             },
             {
                 "who": "B",
-                "en": "Look at the second clause, then. It says nothing about a delay.",
-                "ar": "انظري في البند الثاني إذن. لا يقول شيئًا عن التأخير."
+                "en": "Spite would be easier to answer than the rota. I can give ground on one point.",
+                "ar": "الحقد أسهل في الجواب من الجدول. أستطيع أن أتنازل عن نقطة واحدة."
             },
             {
                 "who": "A",
-                "en": "It says nothing, and doubt will creep in the moment it is read.",
-                "ar": "لا يقول شيئًا، وسيتسلّل الشك في اللحظة التي يُقرأ فيها."
+                "en": "Which point?",
+                "ar": "أي نقطة؟"
             },
             {
                 "who": "B",
-                "en": "So the objection is to the wording, and the wording is mine.",
-                "ar": "إذن الاعتراض على الصياغة، والصياغة صياغتي."
+                "en": "The weekend shift. It goes back to the old pattern, and I will say why.",
+                "ar": "وردية نهاية الأسبوع. تعود إلى النمط القديم، وسأقول لماذا."
             },
             {
                 "who": "A",
-                "en": "It is yours, and I take issue with one word in it.",
-                "ar": "إنها صياغتك، وأعترض على كلمة واحدة فيها."
+                "en": "That is a start. Will you row back on the rest?",
+                "ar": "هذه بداية. هل تعدل عن الباقي؟"
             },
             {
                 "who": "B",
-                "en": "Say the word and I will steer the correction through the committee.",
-                "ar": "قولي الكلمة وسأوجّه التصحيح عبر اللجنة."
+                "en": "Not yet. If the numbers hold in July, I will come round to your version.",
+                "ar": "ليس بعد. إن صمدت الأرقام في يوليو، أقتنع بنسختك."
             },
             {
                 "who": "A",
-                "en": "The word is delay, and it belongs in the first line.",
-                "ar": "الكلمة هي التأخير، وموضعها السطر الأول."
+                "en": "And if they do not hold, you will hear from me again, and not through a lawsuit.",
+                "ar": "وإن لم تصمد، ستسمع مني مرة أخرى، لا عبر دعوى قضائية."
             },
             {
                 "who": "B",
-                "en": "Then it goes in the first line, and the decision stands with it.",
-                "ar": "فتدخل في السطر الأول، ويبقى القرار معها."
+                "en": "I would rather hear it from you. Put it in writing and I will answer in writing.",
+                "ar": "أفضّل أن أسمعه منك. اكتبيه وأجيب كتابةً."
             }
         ]
     },
     {
         "id": "D343",
-        "title_ar": "المراجع الذي يريد الاعتراض في المحضر",
-        "title_en": "The reviewer who wants the objection on the record",
-        "scene_ar": "مراجعة وكاتب القرار يتفقان على ما يدخل الملف وما يبقى خارجه.",
-        "book_ref": "c2 p9 (editorial)",
+        "title_ar": "ما تسلّمه وما تتحفّظ به",
+        "title_en": "What you concede and what you reserve",
+        "scene_ar": "مراجعة وكاتب قرار يقرآن تقريرًا قبل نشره.",
+        "book_ref": "c2 p9 (decision defended)",
         "lines": [
             {
                 "who": "A",
-                "en": "Your file has the decision and not the objection.",
-                "ar": "ملفك فيه القرار وليس الاعتراض."
+                "en": "Your report is careful, and I still want to cast doubt on one figure.",
+                "ar": "تقريرك متأنٍّ، وما زلت أريد أن أثير الشك في رقم واحد."
             },
             {
                 "who": "B",
-                "en": "The objection was made in the room and answered in the room.",
-                "ar": "قيل الاعتراض في الغرفة وأُجيب في الغرفة."
+                "en": "Which figure, and on what ground?",
+                "ar": "أي رقم، وعلى أي أساس؟"
             },
             {
                 "who": "A",
-                "en": "Then write the answer, and write who gave it.",
-                "ar": "فاكتب الجواب، واكتب من قدّمه."
+                "en": "The saving. It rests on a sample that was not random.",
+                "ar": "الوفر. إنه يقوم على عيّنة غير عشوائية."
             },
             {
                 "who": "B",
-                "en": "It came from a mate on the second floor, and it was not a strong one.",
-                "ar": "جاء من زميل في الطابق الثاني، ولم يكن قويًّا."
+                "en": "It was not random, and the report says so in the note.",
+                "ar": "لم تكن عشوائية، والتقرير يقول ذلك في الحاشية."
             },
             {
                 "who": "A",
-                "en": "Strong or not, it goes in. A record without the objection is a record of one side.",
-                "ar": "قويًّا كان أو لا، يدخل. محضر بلا اعتراض هو محضر طرف واحد."
+                "en": "The note is two lines and the claim is a paragraph. That leaves the claim untenable.",
+                "ar": "الحاشية سطران والدعوى فقرة. هذا يترك الدعوى لا تصمد."
             },
             {
                 "who": "B",
-                "en": "It was close to nonsense and I did not want it in the file.",
-                "ar": "كان قريبًا من الكلام الفارغ ولم أرده في الملف."
+                "en": "I can shorten the claim. I cannot make the sample random after the fact.",
+                "ar": "أستطيع تقصير الدعوى. ولا أستطيع جعل العيّنة عشوائية بعد وقوعها."
             },
             {
                 "who": "A",
-                "en": "Nonsense written down is evidence. Nonsense left out is a gap.",
-                "ar": "الكلام الفارغ إذا كُتب صار دليلًا. وإذا تُرك خارجًا صار ثغرة."
+                "en": "Then say what it can support and stop there.",
+                "ar": "فقُل ما يمكنها حمله وتوقّف عند ذلك."
             },
             {
                 "who": "B",
-                "en": "And the ridiculous figure he used? Does that go in too?",
-                "ar": "والرقم المثير للسخرية الذي استخدمه؟ أيدخل هو أيضًا؟"
+                "en": "You are fending off the conclusion by attacking the method.",
+                "ar": "أنت تصدّين الاستنتاج بمهاجمة الطريقة."
             },
             {
                 "who": "A",
-                "en": "The figure goes in with his name beside it, and the review of it goes in too.",
-                "ar": "الرقم يدخل واسمه إلى جانبه، والمراجعة التي جرت عليه تدخل أيضًا."
+                "en": "I am attacking the method because the conclusion is what will be quoted.",
+                "ar": "أهاجم الطريقة لأن الاستنتاج هو ما سيُقتبس."
             },
             {
                 "who": "B",
-                "en": "The review found nothing, so there is nothing to write.",
-                "ar": "لم تجد المراجعة شيئًا، فلا شيء يُكتب."
+                "en": "My gut says the saving is real, and the numbers are behind it.",
+                "ar": "حدسي يقول إن الوفر حقيقي، والأرقام وراءه."
             },
             {
                 "who": "A",
-                "en": "The review found the gut of the matter and could not prove it.",
-                "ar": "لمست المراجعة جوهر المسألة ولم تستطع إثباته."
+                "en": "Your gut is not evidence, and you would not accept mine.",
+                "ar": "حدسك ليس دليلًا، ولن تقبل حدسي."
             },
             {
                 "who": "B",
-                "en": "A gut is not a finding. Write it as an opinion and I will sign.",
-                "ar": "الحدس ليس نتيجة. اكتبيها رأيًا وأنا أوقّع."
+                "en": "I would not. That is fair.",
+                "ar": "لن أقبله. هذا عدل."
             },
             {
                 "who": "A",
-                "en": "It is written as an opinion, and your signature goes under it.",
-                "ar": "كُتبت رأيًا، وتوقيعك يجيء تحتها."
+                "en": "There is a doubt that will creep into every reading of this page.",
+                "ar": "هناك شك سيتسلّل إلى كل قراءة لهذه الصفحة."
             },
             {
                 "who": "B",
-                "en": "Sign it, then, and let us be done with a miserable week.",
-                "ar": "وقّعيها إذن، ولننتهِ من أسبوع بائس."
+                "en": "It has been creeping into mine since Monday.",
+                "ar": "إنه يتسلّل إلى قراءتي منذ الاثنين."
             },
             {
                 "who": "A",
-                "en": "One more thing. The lawsuit is mentioned twice and dated once.",
-                "ar": "شيء آخر. الدعوى القضائية مذكورة مرتين ومؤرّخة مرة."
+                "en": "Then answer it in the page rather than in the meeting.",
+                "ar": "فأجب عنه في الصفحة لا في الاجتماع."
             },
             {
                 "who": "B",
-                "en": "The second mention is a so-called reminder and it carries no date.",
-                "ar": "الذكر الثاني تذكير مسمّى ولا يحمل تاريخًا."
+                "en": "I will add the limit beside the figure. What about the so-called independent review?",
+                "ar": "سأضيف الحدّ بجانب الرقم. وماذا عن المراجعة المسمّاة مستقلّة؟"
             },
             {
                 "who": "A",
-                "en": "Then the file has two of them and the record will say one.",
-                "ar": "إذن الملف فيه اثنان والمحضر سيقول واحدًا."
+                "en": "That review was written by the team that produced the numbers.",
+                "ar": "تلك المراجعة كتبها الفريق الذي أنتج الأرقام."
             },
             {
                 "who": "B",
-                "en": "Correct it. The correction is yours to make.",
-                "ar": "صحّحي. التصحيح لك."
+                "en": "So the word independent is doing work it cannot do.",
+                "ar": "إذن كلمة مستقلّة تقوم بعمل لا تقدر عليه."
             },
             {
                 "who": "A",
-                "en": "I will correct the date and leave your wording alone.",
-                "ar": "سأصحّح التاريخ وأترك صياغتك وحدها."
+                "en": "It will haunt the report for a year if you leave it there.",
+                "ar": "سيظلّ يطارد التقرير سنة إن تركتها فيه."
             },
             {
                 "who": "B",
-                "en": "Then the record is whole and the week is over.",
-                "ar": "إذن المحضر كامل والأسبوع انتهى."
+                "en": "Then I will take it out, and my mate on the review can write to me about it.",
+                "ar": "فسأحذفها، وزميلي في المراجعة يستطيع أن يكتب إليّ عنها."
             }
         ]
     },
     {
         "id": "D344",
-        "title_ar": "من خسر الحجّة وعليه أن يحمل القرار",
-        "title_en": "The person who lost and has to carry it",
-        "scene_ar": "موظّفة خسرت التصويت ومديرها يسلّمها تنفيذ القرار.",
-        "book_ref": "c2 p9 (editorial)",
+        "title_ar": "كيف تردّ",
+        "title_en": "How you answer",
+        "scene_ar": "موظّفة ومدير ينهيان خلافًا على قرار جدول الورديات.",
+        "book_ref": "c2 p9 (decision defended)",
         "lines": [
             {
                 "who": "A",
-                "en": "I lost the vote and I will carry the decision.",
-                "ar": "خسرت التصويت وسأحمل القرار."
+                "en": "You steered the meeting to the answer you wanted, and everyone saw it.",
+                "ar": "لقد وجّهت الاجتماع إلى الجواب الذي أردته، ورأى ذلك الجميع."
             },
             {
                 "who": "B",
-                "en": "Carry it and do not cling to the version you wanted.",
-                "ar": "احمليه ولا تتشبّثي بالنسخة التي أردتها."
+                "en": "I steered it because it was going to end in a vote we could not afford.",
+                "ar": "وجّهته لأنه كان سينتهي بتصويت لا نتحمّله."
             },
             {
                 "who": "A",
-                "en": "I give ground on the date and I keep my note in the file.",
-                "ar": "أتنازل عن التاريخ وأبقي ملاحظتي في الملف."
+                "en": "That is a reason for the decision, not for the steering.",
+                "ar": "هذا سبب للقرار، لا للتوجيه."
             },
             {
                 "who": "B",
-                "en": "A note in the file is a thumb on the next reader.",
-                "ar": "ملاحظة في الملف تُبقي القارئ التالي تحت الإبهام."
+                "en": "Be that as it may, the decision stands and the rota is out.",
+                "ar": "مهما يكن، القرار قائم والجدول صادر."
             },
             {
                 "who": "A",
-                "en": "It is a note, not a thumb, and the next reader can weigh it.",
-                "ar": "إنها ملاحظة لا إبهام، والقارئ التالي يستطيع أن يزنها."
+                "en": "Then answer the objection itself. It is not a diatribe, it is three lines.",
+                "ar": "فأجب عن الاعتراض نفسه. ليس خطابًا لاذعًا، بل ثلاثة أسطر."
             },
             {
                 "who": "B",
-                "en": "The last note of yours occupied three pages and changed nothing.",
-                "ar": "ملاحظتك الأخيرة شغلت ثلاث صفحات ولم تغيّر شيئًا."
+                "en": "I have read the three lines, and the first one is fundamentally flawed.",
+                "ar": "قرأت الأسطر الثلاثة، وأولها معيب في أساسه."
             },
             {
                 "who": "A",
-                "en": "It changed the wording in April, and the wording is what we argue about.",
-                "ar": "غيّرت الصياغة في أبريل، والصياغة هي ما نتخاصم عليه."
+                "en": "How?",
+                "ar": "كيف؟"
             },
             {
                 "who": "B",
-                "en": "In hindsight the April wording was a mistake and we both know it.",
-                "ar": "بأثر رجعي كانت صياغة أبريل خطأً ونحن نعرف ذلك."
+                "en": "It assumes the budget is fixed, and the budget is what the decision was about.",
+                "ar": "يفترض أن الميزانية ثابتة، والميزانية هي موضوع القرار."
             },
             {
                 "who": "A",
-                "en": "In hindsight it was a mistake. At the time it was the only line that held.",
-                "ar": "بأثر رجعي كان خطأً. في وقته كان السطر الوحيد الذي صمد."
+                "en": "That is a real answer, and a disturbing one. I will drop the first line.",
+                "ar": "هذا جواب حقيقي ومقلق. سأسقط السطر الأول."
             },
             {
                 "who": "B",
-                "en": "Two clauses collide in the second paragraph and nobody has scrapped either.",
-                "ar": "بندان يتصادمان في الفقرة الثانية ولم يستغنِ أحد عن أي منهما."
+                "en": "Thank you. The second line I cannot answer at all.",
+                "ar": "شكرًا. والسطر الثاني لا أستطيع الجواب عنه أصلًا."
             },
             {
                 "who": "A",
-                "en": "Scrap one of them and the other stands. That is the whole choice.",
-                "ar": "استغنِ عن أحدهما يصمد الآخر. هذا هو الاختيار كله."
+                "en": "So you will cling to the decision and hope the objection goes away.",
+                "ar": "إذن ستتشبّث بالقرار وتأمل أن يذهب الاعتراض."
             },
             {
                 "who": "B",
-                "en": "The choice is yours, because the loss is yours.",
-                "ar": "الاختيار لك، لأن الخسارة خسارتك."
+                "en": "I will cling to it until July, and then we will both look at the numbers.",
+                "ar": "سأتتشبّث به إلى يوليو، ثم ننظر نحن الاثنان في الأرقام."
             },
             {
                 "who": "A",
-                "en": "Then I scrap the shorter one and I take the blame for it.",
-                "ar": "إذن أستغني عن الأقصر وأتحمّل اللوم عنه."
+                "en": "Two rules collide here: the rota has to be published, and the team has to be consulted.",
+                "ar": "قاعدتان تتصادمان هنا: الجدول يجب أن يُنشر، والفريق يجب أن يُستشار."
             },
             {
                 "who": "B",
-                "en": "The blame is not the point. The point is that the file was terribly late.",
-                "ar": "اللوم ليس المقصود. المقصود أن الملف كان متأخّرًا إلى حدّ بعيد."
+                "en": "They do, and the rota won because it had a date.",
+                "ar": "إنهما تتصادمان، والجدول انتصر لأن له موعدًا."
             },
             {
                 "who": "A",
-                "en": "It was late, and the delay was counted in countless meetings.",
-                "ar": "كان متأخّرًا، وقد عُدّ التأخير في اجتماعات لا تُحصى."
+                "en": "You could scrap the rota for August and consult first.",
+                "ar": "تستطيع أن تستغني عن جدول أغسطس وتستشير أولًا."
             },
             {
                 "who": "B",
-                "en": "The nearby office counted them and stopped at forty.",
-                "ar": "عدّها المكتب في الجوار وتوقّف عند أربعين."
+                "en": "I could, and I am not going to. August is the month we cannot move.",
+                "ar": "أستطيع، ولن أفعل. أغسطس هو الشهر الذي لا نستطيع تحريكه."
             },
             {
                 "who": "A",
-                "en": "Forty meetings is a disturbing number for one clause.",
-                "ar": "أربعون اجتماعًا رقم مقلق لبند واحد."
+                "en": "Then say that in the note. People vilify what they cannot see the reason for.",
+                "ar": "فقُل ذلك في المذكّرة. الناس يشهّرون بما لا يرون له سببًا."
             },
             {
                 "who": "B",
-                "en": "The first version was disastrous and this one is only late.",
-                "ar": "النسخة الأولى كانت كارثية وهذه متأخّرة فقط."
+                "en": "I will. And I will dispel a myth while I am there: nobody was overruled.",
+                "ar": "سأفعل. وسأبدّد خرافة وأنا هناك: لم يُغلَب أحد."
             },
             {
                 "who": "A",
-                "en": "The weird part is that neither of them scared anybody.",
-                "ar": "العجيب أن أيًّا منهما لم يُخِف أحدًا."
+                "en": "In hindsight the meeting was the mistake, not the decision.",
+                "ar": "بأثر رجعي كان الاجتماع هو الخطأ، لا القرار."
             },
             {
                 "who": "B",
-                "en": "Then the villain is the calendar, and we can all go home.",
-                "ar": "إذن الوغد هو التقويم، ويمكننا أن نذهب جميعًا إلى البيت."
+                "en": "Ironically, the meeting is the only reason we are still talking.",
+                "ar": "من المفارقة أن الاجتماع هو السبب الوحيد لأننا ما زلنا نتكلم."
             }
         ]
     }

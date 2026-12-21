@@ -1,0 +1,28 @@
+# Spot-audit of the read ground: twenty-five of the 131, taken across the level rather than the first twenty-five.
+# Run on 21 December 2026. Each card read against the band test: is it an everyday word being taught in its everyday sense?
+unit	card	word	verdict	reading
+C2U1	C2U1-1	tenet	above	a principle a position rests on; formal, not an everyday noun
+C2U1	C2U1-13	exigency	above	a fact that forces the judgement; formal
+C2U15	C2U15-1	recant	above	recant is formal and the sense is its own
+C2U15	C2U15-12	waver	below	waver is B2 - to hesitate is its everyday sense, and "feel it give" is a figurative dressing on it
+C2U15	C2U15-29	intransigence	above	intransigence is formal and its sense is settled policy
+C2U16	C2U16-25	industrious	below	industrious is B2 - working hard as a habit is the everyday adjective, and the sense adds nothing
+C2U17	C2U17-20	negligence	above	negligence in the legal sense, which the unit needs
+C2U18	C2U18-23	remnant	borderline	remnant is C1 and the sense is its ordinary one; it survives on the register, not on the sense
+C2U19	C2U19-8	patronage	above	patronage with the right to influence is its own sense
+C2U2	C2U2-12	cajole	above	cajole is C1+ and the sense is exact
+C2U20	C2U20-1	statute	above	statute as the text that can be read
+C2U20	C2U20-25	circumvent	above	circumvent keeping inside the words
+C2U21	C2U21-30	succumb	above	succumb is C1+
+C2U23	C2U23-2	postulate	above	postulate as a starting point granted before the argument
+C2U23	C2U23-30	tractable	above	tractable is formal
+C2U3	C2U3-1	tenor	above	tenor of a text is a C2 sense
+C2U3	C2U3-10	transcribe	above	transcribe
+C2U4	C2U4-3	proviso	above	proviso is formal
+C2U4	C2U4-13	onus	above	onus is formal
+C2U4	C2U4-35	indemnify	above	indemnify is formal
+C2U5	C2U5-7	pretext	above	pretext is C1+ and its sense is exact
+C2U6	C2U6-1	variance	above	variance in the statistical sense
+C2U7	C2U7-5	hearsay	above	hearsay in the legal sense
+C2U7	C2U7-14	belie	above	belie is formal
+C2U7	C2U7-34	subterfuge	above	subterfuge is formal

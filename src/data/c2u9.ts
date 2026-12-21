@@ -1,4 +1,4 @@
-// C2U9 cards: 35 cards in five sections of seven.
+// C2U9 cards, unit and pattern boxes: 31 cards in five sections of seven, six, six, six and six.
 export const C2U9 = [
     {
         "id": "C2U9-1",
@@ -49,26 +49,14 @@ export const C2U9 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U9-5",
+        "id": "C2U9-13",
         "unit": "C2U9",
-        "en": "nonsense",
-        "ar": "كلام فارغ",
-        "pos": "اسم",
-        "sense": "words that sound like an argument and carry nothing",
-        "ex_en": "The second objection is nonsense and the first is not.",
-        "ex_ar": "الاعتراض الثاني كلام فارغ والأول ليس كذلك.",
-        "section": "C2U9S1",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-6",
-        "unit": "C2U9",
-        "en": "ridiculous",
-        "ar": "مثير للسخرية",
-        "pos": "صفة",
-        "sense": "so far from the facts that answering it would be a waste",
-        "ex_en": "The figure he used is ridiculous and he knows it.",
-        "ex_ar": "الرقم الذي استخدمه مثير للسخرية وهو يعرف ذلك.",
+        "en": "at odds with",
+        "ar": "على خلاف مع",
+        "pos": "تعبير",
+        "sense": "holding a view that cannot be squared with another",
+        "ex_en": "His account is at odds with the minutes, and the minutes were written first.",
+        "ex_ar": "روايته على خلاف مع المحضر، والمحضر كُتب أولًا.",
         "section": "C2U9S1",
         "src": "c2-editorial"
     },
@@ -81,6 +69,18 @@ export const C2U9 = [
         "sense": "the person a story blames, named to end the argument instead of answering it",
         "ex_en": "Every account of the delay needs a villain, and mine had none.",
         "ex_ar": "كل رواية عن التأخير تحتاج وغدًا، وروايتي لم يكن فيها وغد.",
+        "section": "C2U9S1",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U9-18",
+        "unit": "C2U9",
+        "en": "dissent",
+        "ar": "معارضة",
+        "pos": "اسم",
+        "sense": "the view held against a decision by someone bound by it",
+        "ex_en": "Two members recorded their dissent, and the decision stood.",
+        "ex_ar": "سجّل عضوان معارضتهما، وبقي القرار قائمًا.",
         "section": "C2U9S1",
         "src": "c2-editorial"
     },
@@ -135,24 +135,12 @@ export const C2U9 = [
     {
         "id": "C2U9-12",
         "unit": "C2U9",
-        "en": "swallow",
-        "ar": "يبلع",
-        "pos": "فعل",
-        "sense": "to accept an unwelcome point without arguing it",
-        "ex_en": "She swallowed the correction and said nothing for a minute.",
-        "ex_ar": "بلعت التصحيح ولم تقل شيئًا دقيقة كاملة.",
-        "section": "C2U9S2",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-13",
-        "unit": "C2U9",
-        "en": "miserable",
-        "ar": "بائس",
-        "pos": "صفة",
-        "sense": "said of a choice that is the best of two and still bad",
-        "ex_en": "It was a miserable compromise and the only one on the table.",
-        "ex_ar": "كانت تسوية بائسة وهي الوحيدة على الطاولة.",
+        "en": "cast doubt on",
+        "ar": "يثير الشك في",
+        "pos": "تعبير",
+        "sense": "to give a reason to disbelieve a claim without disproving it",
+        "ex_en": "One missing month casts doubt on the whole comparison.",
+        "ex_ar": "شهر واحد غائب يثير الشك في المقارنة كلها.",
         "section": "C2U9S2",
         "src": "c2-editorial"
     },
@@ -166,6 +154,54 @@ export const C2U9 = [
         "ex_en": "His mate from the second floor made the same objection.",
         "ex_ar": "زميله من الطابق الثاني قدّم الاعتراض نفسه.",
         "section": "C2U9S2",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U9-6",
+        "unit": "C2U9",
+        "en": "contentious",
+        "ar": "مثير للخلاف",
+        "pos": "صفة",
+        "sense": "said of a point that will be argued over rather than settled",
+        "ex_en": "The most contentious line in the report is the one with the figure in it.",
+        "ex_ar": "أكثر سطر مثير للخلاف في التقرير هو السطر الذي فيه الرقم.",
+        "section": "C2U9S3",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U9-17",
+        "unit": "C2U9",
+        "en": "gut",
+        "ar": "الحدس",
+        "pos": "اسم",
+        "sense": "the judgement made before the reasons are found, and often right",
+        "ex_en": "My gut said the figure was wrong a week before the audit.",
+        "ex_ar": "قال حدسي إن الرقم خطأ قبل التدقيق بأسبوع.",
+        "section": "C2U9S3",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U9-19",
+        "unit": "C2U9",
+        "en": "random",
+        "ar": "عشوائي",
+        "pos": "صفة",
+        "sense": "chosen with no rule, which makes it useless as evidence",
+        "ex_en": "He picked a random month and called it typical.",
+        "ex_ar": "اختار شهرًا عشوائيًا وسمّاه شهرًا نموذجيًا.",
+        "section": "C2U9S3",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U9-21",
+        "unit": "C2U9",
+        "en": "so-called",
+        "ar": "المسمّى",
+        "pos": "صفة",
+        "sense": "named that way by others and not, in the speaker's view, deserving it",
+        "ex_en": "The so-called review never looked at the second page.",
+        "ex_ar": "المراجعة المسمّاة مراجعة لم تنظر في الصفحة الثانية.",
+        "section": "C2U9S3",
         "src": "c2-editorial"
     },
     {
@@ -189,66 +225,6 @@ export const C2U9 = [
         "sense": "to arrive slowly and unnoticed, said of a doubt or a cost",
         "ex_en": "Doubt crept in between the second and the fourth reading.",
         "ex_ar": "تسلّل الشك بين القراءة الثانية والرابعة.",
-        "section": "C2U9S3",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-17",
-        "unit": "C2U9",
-        "en": "gut",
-        "ar": "الحدس",
-        "pos": "اسم",
-        "sense": "the judgement made before the reasons are found, and often right",
-        "ex_en": "My gut said the figure was wrong a week before the audit.",
-        "ex_ar": "قال حدسي إن الرقم خطأ قبل التدقيق بأسبوع.",
-        "section": "C2U9S3",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-18",
-        "unit": "C2U9",
-        "en": "countless",
-        "ar": "لا يُحصى",
-        "pos": "صفة",
-        "sense": "too many to number, said to end a count rather than make one",
-        "ex_en": "Countless meetings had ended the same way.",
-        "ex_ar": "اجتماعات لا تُحصى انتهت بالطريقة نفسها.",
-        "section": "C2U9S3",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-19",
-        "unit": "C2U9",
-        "en": "random",
-        "ar": "عشوائي",
-        "pos": "صفة",
-        "sense": "chosen with no rule, which makes it useless as evidence",
-        "ex_en": "He picked a random month and called it typical.",
-        "ex_ar": "اختار شهرًا عشوائيًا وسمّاه شهرًا نموذجيًا.",
-        "section": "C2U9S3",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-20",
-        "unit": "C2U9",
-        "en": "nearby",
-        "ar": "في الجوار",
-        "pos": "صفة",
-        "sense": "a short distance away, said of a place rather than a person",
-        "ex_en": "The nearby office heard the same objection in March.",
-        "ex_ar": "سمع المكتب في الجوار الاعتراض نفسه في مارس.",
-        "section": "C2U9S3",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-21",
-        "unit": "C2U9",
-        "en": "so-called",
-        "ar": "المسمّى",
-        "pos": "صفة",
-        "sense": "named that way by others and not, in the speaker's view, deserving it",
-        "ex_en": "The so-called review never looked at the second page.",
-        "ex_ar": "المراجعة المسمّاة مراجعة لم تنظر في الصفحة الثانية.",
         "section": "C2U9S3",
         "src": "c2-editorial"
     },
@@ -303,37 +279,49 @@ export const C2U9 = [
     {
         "id": "C2U9-26",
         "unit": "C2U9",
-        "en": "occupy",
-        "ar": "يشغل",
+        "en": "vilify",
+        "ar": "يشهّر ب",
         "pos": "فعل",
-        "sense": "to take up a person's attention or a period of time completely",
-        "ex_en": "The objection occupied the meeting for forty minutes.",
-        "ex_ar": "شغل الاعتراض الاجتماع أربعين دقيقة.",
-        "section": "C2U9S4",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-27",
-        "unit": "C2U9",
-        "en": "thumb",
-        "ar": "الإبهام",
-        "pos": "اسم",
-        "sense": "the digit a person is said to be under when another controls them",
-        "ex_en": "The committee is under his thumb and everyone says so.",
-        "ex_ar": "اللجنة تحت إبهامه والجميع يقول ذلك.",
+        "sense": "to attack a person's character instead of their argument",
+        "ex_en": "They vilified the auditor and never answered the audit.",
+        "ex_ar": "شهّروا بالمدقّق ولم يردّوا على التدقيق قطّ.",
         "section": "C2U9S4",
         "src": "c2-editorial"
     },
     {
         "id": "C2U9-28",
         "unit": "C2U9",
-        "en": "terribly",
-        "ar": "إلى حدّ بعيد",
-        "pos": "ظرف",
-        "sense": "to a great degree, said of a fault rather than a feeling",
-        "ex_en": "The second draft was terribly late and otherwise sound.",
-        "ex_ar": "كانت المسودة الثانية متأخّرة إلى حدّ بعيد وسليمة فيما عدا ذلك.",
+        "en": "fundamentally flawed",
+        "ar": "معيب في أساسه",
+        "pos": "تعبير",
+        "sense": "said of an argument whose first step is what fails",
+        "ex_en": "The objection is fundamentally flawed, because it assumes what it sets out to prove.",
+        "ex_ar": "الاعتراض معيب في أساسه، لأنه يفترض ما يريد إثباته.",
         "section": "C2U9S4",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U9-5",
+        "unit": "C2U9",
+        "en": "dispel a myth",
+        "ar": "يبدّد خرافة",
+        "pos": "تعبير",
+        "sense": "to show that a belief is false instead of answering the argument built on it",
+        "ex_en": "She dispelled a myth in one sentence and left the rest of the case standing.",
+        "ex_ar": "بدّدت خرافة في جملة واحدة وتركت بقيّة الحجة قائمة.",
+        "section": "C2U9S5",
+        "src": "c2-editorial"
+    },
+    {
+        "id": "C2U9-20",
+        "unit": "C2U9",
+        "en": "diatribe",
+        "ar": "خطاب لاذع",
+        "pos": "اسم",
+        "sense": "a long attack in speech or writing that argues by heat rather than by reason",
+        "ex_en": "The reply was a diatribe, and not one of its sentences met the objection.",
+        "ex_ar": "كان الرد خطابًا لاذعًا، ولم يواجه فيه سطر واحد الاعتراض.",
+        "section": "C2U9S5",
         "src": "c2-editorial"
     },
     {
@@ -373,18 +361,6 @@ export const C2U9 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U9-32",
-        "unit": "C2U9",
-        "en": "disastrous",
-        "ar": "كارثي",
-        "pos": "صفة",
-        "sense": "said of a result that goes wrong in every part at once",
-        "ex_en": "The first version was disastrous and the second was late.",
-        "ex_ar": "النسخة الأولى كانت كارثية والثانية جاءت متأخّرة.",
-        "section": "C2U9S5",
-        "src": "c2-editorial"
-    },
-    {
         "id": "C2U9-33",
         "unit": "C2U9",
         "en": "ironically",
@@ -395,30 +371,6 @@ export const C2U9 = [
         "ex_ar": "من المفارقة أن الاعتراض أنقذ البند الذي هاجمه.",
         "section": "C2U9S5",
         "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-34",
-        "unit": "C2U9",
-        "en": "weird",
-        "ar": "عجيب",
-        "pos": "صفة",
-        "sense": "said of a thing that does not fit the pattern and cannot be ignored",
-        "ex_en": "The weird part is that the file has two dates.",
-        "ex_ar": "العجيب أن في الملف تاريخين.",
-        "section": "C2U9S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U9-35",
-        "unit": "C2U9",
-        "en": "scare",
-        "ar": "يُخيف",
-        "pos": "فعل",
-        "sense": "to move someone by fear rather than by argument",
-        "ex_en": "They scared the board with a number nobody checked.",
-        "ex_ar": "أخافوا المجلس برقم لم يتحقّق منه أحد.",
-        "section": "C2U9S5",
-        "src": "c2-editorial"
     }
 ];
 
@@ -427,46 +379,109 @@ export const C2U9_UNIT = {
     "level": "C2",
     "title_ar": "تبرير قرار أمام من عارضه",
     "title_en": "Defending a decision to the person who argued against it",
-    "goal_ar": "تعطي حجّة الطرف الآخر أقوى صورة لها أولًا، ثم تردّ عليها من غير أن تُسقط ما سلّمت به.",
+    "goal_ar": "تعطي حجة الطرف الآخر أقوى صورة لها أولًا، ثم تردّ عليها من غير أن تخسر ما سلّمته.",
     "goal_en": "Give the other side's case its strongest form first, then answer it without losing what you conceded.",
     "vocab_ids": [
-        "C2U9-1", "C2U9-2", "C2U9-3", "C2U9-4", "C2U9-5", "C2U9-6", "C2U9-7",
-        "C2U9-8", "C2U9-9", "C2U9-10", "C2U9-11", "C2U9-12", "C2U9-13", "C2U9-14",
-        "C2U9-15", "C2U9-16", "C2U9-17", "C2U9-18", "C2U9-19", "C2U9-20", "C2U9-21",
-        "C2U9-22", "C2U9-23", "C2U9-24", "C2U9-25", "C2U9-26", "C2U9-27", "C2U9-28",
-        "C2U9-29", "C2U9-30", "C2U9-31", "C2U9-32", "C2U9-33", "C2U9-34", "C2U9-35"
+        "C2U9-1",
+        "C2U9-2",
+        "C2U9-3",
+        "C2U9-4",
+        "C2U9-13",
+        "C2U9-7",
+        "C2U9-18",
+        "C2U9-8",
+        "C2U9-9",
+        "C2U9-10",
+        "C2U9-11",
+        "C2U9-12",
+        "C2U9-14",
+        "C2U9-6",
+        "C2U9-17",
+        "C2U9-19",
+        "C2U9-21",
+        "C2U9-15",
+        "C2U9-16",
+        "C2U9-22",
+        "C2U9-23",
+        "C2U9-24",
+        "C2U9-25",
+        "C2U9-26",
+        "C2U9-28",
+        "C2U9-5",
+        "C2U9-20",
+        "C2U9-29",
+        "C2U9-30",
+        "C2U9-31",
+        "C2U9-33"
     ],
     "sections": [
         {
             "id": "C2U9S1",
             "title_ar": "من يعارضك",
-            "vocab_ids": ["C2U9-1", "C2U9-2", "C2U9-3", "C2U9-4", "C2U9-5", "C2U9-6", "C2U9-7"]
+            "vocab_ids": [
+                "C2U9-1",
+                "C2U9-2",
+                "C2U9-3",
+                "C2U9-4",
+                "C2U9-13",
+                "C2U9-7",
+                "C2U9-18"
+            ]
         },
         {
             "id": "C2U9S2",
-            "title_ar": "ما تقوله حين تسلّم",
-            "vocab_ids": ["C2U9-8", "C2U9-9", "C2U9-10", "C2U9-11", "C2U9-12", "C2U9-13", "C2U9-14"]
+            "title_ar": "ما تسلّمه وما تتحفّظ به",
+            "vocab_ids": [
+                "C2U9-8",
+                "C2U9-9",
+                "C2U9-10",
+                "C2U9-11",
+                "C2U9-12",
+                "C2U9-14"
+            ]
         },
         {
             "id": "C2U9S3",
             "title_ar": "الحجة التي تُقام ضدّك",
-            "vocab_ids": ["C2U9-15", "C2U9-16", "C2U9-17", "C2U9-18", "C2U9-19", "C2U9-20", "C2U9-21"]
+            "vocab_ids": [
+                "C2U9-6",
+                "C2U9-17",
+                "C2U9-19",
+                "C2U9-21",
+                "C2U9-15",
+                "C2U9-16"
+            ]
         },
         {
             "id": "C2U9S4",
             "title_ar": "كيف تردّ",
-            "vocab_ids": ["C2U9-22", "C2U9-23", "C2U9-24", "C2U9-25", "C2U9-26", "C2U9-27", "C2U9-28"]
+            "vocab_ids": [
+                "C2U9-22",
+                "C2U9-23",
+                "C2U9-24",
+                "C2U9-25",
+                "C2U9-26",
+                "C2U9-28"
+            ]
         },
         {
             "id": "C2U9S5",
-            "title_ar": "ما يبقى بعد القرار",
-            "vocab_ids": ["C2U9-29", "C2U9-30", "C2U9-31", "C2U9-32", "C2U9-33", "C2U9-34", "C2U9-35"]
+            "title_ar": "الردّ وما يبقى بعده",
+            "vocab_ids": [
+                "C2U9-5",
+                "C2U9-20",
+                "C2U9-29",
+                "C2U9-30",
+                "C2U9-31",
+                "C2U9-33"
+            ]
         }
     ]
 };
 
+
 export const C2U9_PATTERNS = [
-{
+    {
         "id": "C2U9-P1",
         "unit": "C2U9",
         "frame": "much as + subject + verb",
@@ -474,30 +489,30 @@ export const C2U9_PATTERNS = [
         "en": "Much as I accept the objection, the figure still stands.",
         "ar": "مع كل ما أسلّم به من الاعتراض، فإن الرقم قائم.",
         "when_ar": "much as تعني: مع تسليمي الكامل بما يأتي بعدها، فالحكم الذي بعدها لا يتغيّر. وهي أشدّ من although لأنها تمنح الطرف الآخر كل ما يطلبه ثم تبقى على موقفها. ولا تُستعمل مع اسم مجرّد، ولا في آخر الجملة، ولا بمعنى however much of a quantity.",
-        "examples":     [
-        {
-            "en": "Much as I accept the objection, the figure still stands.",
-            "ok": true
-        },
-        {
-            "en": "Much as the committee disliked the delay, it kept the decision.",
-            "ok": true
-        },
-        {
-            "en": "Much as she wanted to row back, the date had already gone out.",
-            "ok": true
-        },
-        {
-            "en": "Much as the objection, the figure still stands.",
-            "ok": false
-        },
-        {
-            "en": "The figure still stands, much as I accept the objection it does.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "Much as I accept the objection, the figure still stands.",
+                "ok": true
+            },
+            {
+                "en": "Much as the committee disliked the delay, it kept the decision.",
+                "ok": true
+            },
+            {
+                "en": "Much as she wanted to row back, the date had already gone out.",
+                "ok": true
+            },
+            {
+                "en": "Much as the objection, the figure still stands.",
+                "ok": false
+            },
+            {
+                "en": "The figure still stands, much as I accept the objection it does.",
+                "ok": false
+            }
+        ]
     },
-{
+    {
         "id": "C2U9-P2",
         "unit": "C2U9",
         "frame": "having said that, ...",
@@ -505,27 +520,27 @@ export const C2U9_PATTERNS = [
         "en": "Having said that, the date is the part I would move.",
         "ar": "بعد هذا القول، التاريخ هو الجزء الذي كنت سأحرّكه.",
         "when_ar": "having said that تعني: بعد أن سلّمت بما سبق، إليك ما يخالفه. تأتي في أول الجملة أو بعد فاصلة، وتفيد التحوّل عن التسليم لا نقضه، فلا تُستعمل للسبب ولا بمعنى because of that. والفاعل فيها ضمير المتكلّم دائمًا، لأنها تعليق على كلامه هو.",
-        "examples":     [
-        {
-            "en": "Having said that, the date is the part I would move.",
-            "ok": true
-        },
-        {
-            "en": "The objection is fair. Having said that, the clause was signed in March.",
-            "ok": true
-        },
-        {
-            "en": "Having said that, nobody could call the delay a surprise.",
-            "ok": true
-        },
-        {
-            "en": "Having said that of the date, the rest stands.",
-            "ok": false
-        },
-        {
-            "en": "Having said that because, the clause was signed in March.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "Having said that, the date is the part I would move.",
+                "ok": true
+            },
+            {
+                "en": "The objection is fair. Having said that, the clause was signed in March.",
+                "ok": true
+            },
+            {
+                "en": "Having said that, nobody could call the delay a surprise.",
+                "ok": true
+            },
+            {
+                "en": "Having said that of the date, the rest stands.",
+                "ok": false
+            },
+            {
+                "en": "Having said that because, the clause was signed in March.",
+                "ok": false
+            }
+        ]
     }
 ];

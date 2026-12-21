@@ -25,11 +25,19 @@ already cards elsewhere in the tree. The probe against the C2 word list says oth
 disputation are free and unspent. What the pool does not have is a C2 word for the ordinary half of the unit -
 being scared, being nearby, being weird - which is the same finding as units 6 and 8 in a different key.
 
-Eight of the eighteen are used, all distinct lemmas and all free as headwords in the tree: refutation,
-untenable, demur, adversary, dissent, invective, decry, palliate. The rest stay in reserve rather than being
-spent to reach a number: censure, reproach, upbraid, disparage, denigrate and vilify are six ways of saying
-blame, and a unit that teaches six of them teaches one idea six times; dialectic and antithesis are the
-vocabulary of a method rather than of a decision defended; impugn and vindicate are unit 7's.
+Eight of them are used, and every one of the eight stands on the strong ground of the two-ground rule settled
+on 21 December 2026: dispel a myth, contentious, cast doubt on, at odds with, dissent, diatribe, vilify,
+fundamentally flawed. Six of those eight are carried by a C2-specific source (cambridgemocktests' C2 Proficiency
+vocabulary list, which the pool's source column records as mocktests), and dissent and untenable-style pairs
+appear there as well as on esl-lounge.
+
+The first version of this plan used eight words that looked equally good and were not: adversary, refutation,
+demur, invective, decry and palliate rested on esl-lounge alone, which is a general ESL site, and main's rule
+makes a single general source no ground at all. adversary and dissent were the two main asked about, and the
+answer was that neither had more than one general source behind it - dissent's second source is the one that
+turned out to be a C2-specific list, so it stayed, and adversary did not. The remaining free words of the
+register - censure, reproach, upbraid, disparage, denigrate, dialectic, antithesis - all rest on esl-lounge
+alone, so they are not usable under the rule either, and they are recorded here rather than discovered again.
 
 **Band basis:** all eight are carried by a C2 prep source (esl-lounge, with dissent, untenable and vilify also
 on mocktests). No CEFR sense label was consulted and the rows do not claim one.
@@ -38,16 +46,16 @@ on mocktests). No CEFR sense label was consulted and the rows do not claim one.
 
 Thirty-five cards become thirty-one: eight replaced, four dropped and not replaced.
 
-| slot | old word | section | new word | pos | the sense the unit's task needs | beats | what the beaten word loses | arabic |
-|---|---|---|---|---|---|---|---|---|
-| C2U9-5 | nonsense | S5 | refutation | noun | the answer that takes an objection's force away rather than dismissing it | rebuttal | a rebuttal is a reply of the same kind; a refutation is the answer that leaves the objection with nothing | دحض |
-| C2U9-6 | ridiculous | S3 | untenable | adjective | said of a position that cannot be held once the objection is put | indefensible | indefensible judges the conduct of the person; untenable judges the position, which the argument has taken away | لا يصمد |
-| C2U9-12 | swallow | S2 | demur | verb | to raise a mild objection while accepting the rest | object | object is flat and public; a demur concedes the ground and enters a reservation on it | يعترض بلطف |
-| C2U9-13 | miserable | S1 | adversary | noun | the person whose case you have to put at its strongest before you answer it | opponent | an opponent is across a contest; an adversary is the one whose argument you are obliged to meet | الخصم |
-| C2U9-18 | countless | S1 | dissent | noun | the view held against a decision by someone bound by it | disagreement | disagreement is general; dissent is held by a member who is bound by the decision and says so | معارضة |
-| C2U9-20 | nearby | S5 | invective | noun | abuse offered in place of an argument | abuse | abuse is the act; invective is the language, and it is what a case reaches for when it has stopped arguing | سباب |
-| C2U9-26 | occupy | S4 | decry | verb | to say publicly that a decision is wrong without meeting its reasons | condemn | condemn is a verdict delivered; decry is a public saying-so that leaves the reasons standing | يستنكر |
-| C2U9-28 | terribly | S4 | palliate | verb | to make a fault look smaller instead of answering for it | excuse | excuse accepts the fault and asks to be forgiven; palliate keeps the fault and lowers its size | يهوّن من |
+| slot | old word | section | new word | pos | the sense the unit's task needs | beats | what the beaten word loses | ground | arabic |
+|---|---|---|---|---|---|---|---|---|---|
+| C2U9-5 | nonsense | S5 | dispel a myth | expression | to show that a belief is false instead of answering the argument built on it | refute | refute answers an argument; dispelling a myth removes the belief the argument stands on | strong (mocktests) | يبدّد خرافة |
+| C2U9-6 | ridiculous | S3 | contentious | adjective | said of a point that will be argued over rather than settled | debatable | debatable is neutral; contentious says the argument is the point's nature, not its state today | strong (mocktests) | مثير للخلاف |
+| C2U9-12 | swallow | S2 | cast doubt on | expression | to give a reason to disbelieve a claim without disproving it | question | question is the act of asking; casting doubt leaves a reason behind that the other side has to answer | strong (mocktests) | يثير الشك في |
+| C2U9-13 | miserable | S1 | at odds with | expression | holding a view that cannot be squared with another | disagreeing | disagreeing is a moment; at odds with is a standing incompatibility between two accounts | strong (mocktests) | على خلاف مع |
+| C2U9-18 | countless | S1 | dissent | noun | the view held against a decision by someone bound by it | disagreement | disagreement is general; dissent is held by a member who is bound by the decision and says so | strong (mocktests) | معارضة |
+| C2U9-20 | nearby | S5 | diatribe | noun | a long attack that argues by heat rather than by reason | abuse | abuse is the act; a diatribe is the form, and it is what a case reaches for when it has stopped arguing | strong (mocktests) | خطاب لاذع |
+| C2U9-26 | occupy | S4 | vilify | verb | to attack a person's character instead of their argument | criticise | criticise can be aimed at the argument; vilify is aimed at the person and leaves the argument standing | strong (mocktests) | يشهّر ب |
+| C2U9-28 | terribly | S4 | fundamentally flawed | expression | said of an argument whose first step is what fails | weak | weak is a judgement of strength; fundamentally flawed names where the failure is, which is what an answer needs | strong (mocktests) | معيب في أساسه |
 
 **Dropped, not replaced:** thumb, disastrous, weird, scare. thumb is the figure card the read named. The other
 three are the ordinary half of the unit, and the pool has no C2 word for being scared or for a thing not
@@ -81,12 +89,13 @@ unit transcribed, and one gate pass on the unit's own commit.
 
 ## Near-synonyms, and the rule this plan produced
 
-Main made this section a standing requirement of every plan from unit 10 onward, on this unit's refusal to
-teach six words for blame. It is written here as the first instance.
+Main made this section a standing requirement of every plan from unit 10 onward, on this unit's refusal to teach
+six words for blame. It is written here as the first instance, and rewritten after the two-ground rule took six
+of the first eight words out.
 
 | cluster | what the plan does | why |
 |---|---|---|
-| censure, reproach, upbraid, disparage, denigrate, vilify | none taken; all six stay in the pool | six words for criticising in one unit teaches one idea six times, and the unit's distinction is between answering an objection and refusing to, which none of the six carries |
-| refutation, rebuttal | refutation taken, rebuttal not (it is a card elsewhere) | the unit needs the answer that leaves an objection with nothing, not a reply of the same kind |
-| untenable, indefensible | untenable taken | the unit is about a position, not a person's conduct |
-| decry, condemn | decry taken | the unit's fault is public saying-so that leaves the reasons standing; condemn delivers a verdict and would end the argument the unit exists to have |
+| censure, reproach, upbraid, disparage, denigrate, vilify | vilify taken; the other five not taken, and none of them usable under the rule (esl-lounge alone) | six words for criticising in one unit teaches one idea six times; vilify is kept because it names the move the unit is about - attacking the person instead of the argument |
+| diatribe, invective | diatribe taken, invective dropped | same sense, and only diatribe has a C2-specific source |
+| dispel a myth, cast doubt on | both taken, in different sections | they are different acts: one removes the belief, the other leaves a reason the other side must answer |
+| contentious, at odds with | both taken | one is a property of a point, the other a standing relation between two accounts |

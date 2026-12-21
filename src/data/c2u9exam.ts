@@ -1,169 +1,169 @@
-// C2U9 exam: thirteen items in the 5/3/2/3 shape, Reading Part 5 in shape.
+// C2U9 exam: thirteen items in the 5/3/2/3 shape.
 export const C2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ on the record came from a department with no stake in the outcome.",
+        "prompt": "The two accounts cannot both be true; the second is ___ the first.",
         "options": [
-            "interference",
-            "nonsense",
-            "spite",
-            "thumb"
+            "at odds with",
+            "contingent on",
+            "cast doubt on",
+            "in hindsight"
         ],
         "answer": 0,
-        "why": "Interference is a hand put into a decision that is not yours."
+        "why": "At odds with is a standing incompatibility between two accounts, not a passing disagreement."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "He ___ the question twice and then changed the subject.",
+        "prompt": "Her reply was four pages of ___, and not one sentence of it met the objection.",
         "options": [
-            "fended off",
-            "rowed back",
-            "gave ground",
-            "came round"
+            "diatribe",
+            "dissent",
+            "quorum",
+            "verdict"
         ],
         "answer": 0,
-        "why": "To fend off is to keep a question away without answering it."
+        "why": "A diatribe argues by heat rather than by reason, which is what a case reaches for when it has stopped arguing."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The two conditions ___ , and only one of them can survive the redraft.",
+        "prompt": "One month is missing from the series, and that alone ___ the comparison.",
         "options": [
-            "collide",
-            "occupy",
-            "cling",
-            "steer"
+            "casts doubt on",
+            "dispel a myth about",
+            "rows back on",
+            "gives ground on"
         ],
         "answer": 0,
-        "why": "Two rules that meet head on and cannot both stand collide."
+        "why": "To cast doubt on is to leave a reason to disbelieve without disproving, which the other side then has to answer."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The board ___ the clause instead of correcting it.",
+        "prompt": "Two branches with the same average can still differ in ___, which is what one number hides.",
         "options": [
-            "scrapped",
-            "swallowed",
-            "occupied",
-            "haunted"
+            "variance",
+            "severity",
+            "prerequisite",
+            "quorum"
         ],
         "answer": 0,
-        "why": "To scrap is to throw a clause out entirely rather than mend it."
+        "why": "Variance is how far the cases spread around the average, which the average itself hides."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The most ___ line in the file is the one nobody read aloud.",
+        "prompt": "Nothing in the clause applies until the deposit is paid; that payment is the ___.",
         "options": [
-            "disturbing",
-            "nearby",
-            "countless",
-            "miserable"
+            "prerequisite",
+            "contingency",
+            "dissent",
+            "tenor"
         ],
         "answer": 0,
-        "why": "Disturbing is said of news that unsettles a decision already taken."
+        "why": "A prerequisite is what has to be in place before the condition can apply at all."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "had the committee read the annex, it would have asked for the date.",
-            "if had the committee read the annex, it would have asked for the date.",
-            "had the committee read the annex, it would asked for the date.",
-            "had the committee would read the annex, it would have asked for the date."
+            "had the objection come in March, the decision would have been different.",
+            "had the objection came in March, the decision would have been different.",
+            "if had the objection come in March, the decision would have been different.",
+            "had the objection come in March, the decision would be different."
         ],
         "answer": 0,
-        "why": "Had carries the condition without if, and the answer keeps would have."
+        "why": "Had + subject + past participle opens the counterfactual, and the second half takes would have."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "even had she known the cost, she would have signed the order.",
-            "even had she knows the cost, she would have signed the order.",
-            "even she had known the cost, would have signed the order.",
-            "even had she known the cost, she would signed the order."
+            "even had she seen the report, she would have signed the same clause.",
+            "even she had seen the report, she would have signed the same clause.",
+            "even had she seen the report, she would signed the same clause.",
+            "even had she saw the report, she would have signed the same clause."
         ],
         "answer": 0,
-        "why": "Even had takes the past participle, and the answer takes would have."
+        "why": "Even had keeps the inversion, and the past participle follows had."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "had it not been for the second letter, the objection would have been lost.",
-            "had it not been for the second letter, the objection would be lost have.",
-            "if it had not been for the second letter, had the objection been lost.",
-            "had not it been for the second letter, the objection would have been lost."
+            "had it not been for the delay, the rota would have gone out in June.",
+            "had it not been for the delay, the rota would go out in June.",
+            "had not it been for the delay, the rota would have gone out in June.",
+            "if it had not been for the delay, the rota would have went out in June."
         ],
         "answer": 0,
-        "why": "Had it not been for names the cause that did not happen, and not follows it."
+        "why": "The negative inversion is had it not been, and the result clause keeps would have with its participle."
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses much as correctly?",
         "options": [
-            "much as the buyer disliked the date, he signed the order.",
-            "much as the buyer, he signed the order.",
-            "the buyer signed the order much as he disliked the date it did.",
-            "much as of the buyer disliked the date, he signed the order."
+            "much as I respect the objection, the date has already gone out.",
+            "much as the objection, the date has already gone out.",
+            "much as I respect the objection, so the date has already gone out.",
+            "the date has already gone out, much as I respect the objection it has."
         ],
         "answer": 0,
-        "why": "Much as grants the fact in a full clause and keeps the decision.",
+        "why": "Much as + subject + verb concedes a point inside the same sentence that sets it aside.",
         "target": "much as"
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses having said that correctly?",
         "options": [
-            "having said that, the price is the part I would reopen.",
-            "having said that of the price, the rest stands.",
-            "having said that because, the price is the part I would reopen.",
-            "having said that, the price is the part would I reopen."
+            "the objection is fair. having said that, the clause was signed in March.",
+            "having said that of the clause, the objection is fair and it stands.",
+            "having said that because, the clause was signed in March and it stands.",
+            "the objection is fair, having said that it is fair, and it stands here."
         ],
         "answer": 0,
-        "why": "Having said that turns from the concession just made to the part still in dispute.",
+        "why": "Having said that stands at the start of a sentence and turns from the concession to what still holds.",
         "target": "having said that"
     },
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the manager call the figure?",
+        "prompt": "In Listening 1, what does she want to take issue with?",
         "options": [
-            "Random.",
-            "Checked twice.",
-            "Too low.",
-            "Out of date."
+            "One line of the decision.",
+            "The decision in all of its parts.",
+            "The way the meeting was run.",
+            "The date the rota was published."
         ],
         "answer": 0,
-        "why": "\"The number was random. It was one month out of eighteen.\""
+        "why": "\"I want to take issue with one line of the decision, not with all of it.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, why does the objection go into the file?",
+        "prompt": "In Listening 2, why does the claim become untenable?",
         "options": [
-            "It leaves one side unrecorded.",
-            "Because the objection was strong.",
-            "Because the board asked for it.",
-            "Because it changes the decision."
+            "The sample was not random.",
+            "The figure was too small.",
+            "The note was too long.",
+            "The review was independent."
         ],
         "answer": 0,
-        "why": "\"Strong or not, it goes in. A record without the objection is a record of one side.\""
+        "why": "\"It rests on a sample that was not random.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, which clause does she agree to scrap?",
+        "prompt": "In Listening 3, what does he say he will dispel?",
         "options": [
-            "The shorter one.",
-            "The longer one.",
-            "The one she wrote.",
-            "The one the vote removed."
+            "A myth.",
+            "A rumour.",
+            "A doubt.",
+            "A rule."
         ],
         "answer": 0,
-        "why": "\"Then I scrap the shorter one and I take the blame for it.\""
+        "why": "\"And I will dispel a myth while I am there: nobody was overruled.\""
     }
 ];

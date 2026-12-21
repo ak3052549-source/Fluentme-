@@ -1,0 +1,175 @@
+# Every C2 card that rested on one general source, attested once for the level on 21 December 2026.
+# ground	strong = a C2-specific list carries it; weak = one further independent list; none = no attestation found
+unit	card	word	ground	c2_sources	other_sources	sources
+C2U1	C2U1-1	tenet	none	0	0	
+C2U1	C2U1-6	ostensible	none	0	0	
+C2U1	C2U1-7	profess	none	0	0	
+C2U1	C2U1-9	entail	none	0	0	
+C2U1	C2U1-11	kernel	none	0	0	
+C2U1	C2U1-13	exigency	none	0	0	
+C2U1	C2U1-21	salient	weak	0	1	www.examenglishforfree.com
+C2U1	C2U1-30	nuance	strong	0	2	minddory.com;www.examenglishforfree.com
+C2U1	C2U1-32	accentuate	none	0	0	
+C2U1	C2U1-33	upshot	none	0	0	
+C2U1	C2U1-34	acumen	none	0	0	
+C2U1	C2U1-35	crux	none	0	0	
+C2U15	C2U15-1	recant	none	0	0	
+C2U15	C2U15-2	retraction	none	0	0	
+C2U15	C2U15-3	repudiate	none	0	0	
+C2U15	C2U15-4	renounce	weak	0	1	wordlevel.net
+C2U15	C2U15-9	prevaricate	none	0	0	
+C2U15	C2U15-11	vacillate	none	0	0	
+C2U15	C2U15-12	waver	none	0	0	
+C2U15	C2U15-15	capitulate	weak	0	1	minddory.com
+C2U15	C2U15-16	renege	strong	1	0	www.cambridgemocktests.com
+C2U15	C2U15-18	acquiesce	none	0	0	
+C2U15	C2U15-24	misgiving	none	0	0	
+C2U15	C2U15-25	qualm	none	0	0	
+C2U15	C2U15-27	tenacity	none	0	0	
+C2U15	C2U15-29	intransigence	none	0	0	
+C2U15	C2U15-32	contrition	none	0	0	
+C2U15	C2U15-33	remorse	none	0	0	
+C2U16	C2U16-12	tedium	none	0	0	
+C2U16	C2U16-13	drudgery	weak	0	1	minddory.com
+C2U16	C2U16-17	dexterity	none	0	0	
+C2U16	C2U16-23	stamina	none	0	0	
+C2U16	C2U16-25	industrious	none	0	0	
+C2U16	C2U16-30	painstaking	none	0	0	
+C2U16	C2U16-31	meticulous	none	0	0	
+C2U17	C2U17-4	detriment	none	0	0	
+C2U17	C2U17-5	grievance	none	0	0	
+C2U17	C2U17-20	negligence	none	0	0	
+C2U17	C2U17-21	perpetrator	none	0	0	
+C2U17	C2U17-22	redress	strong	1	0	www.cambridgemocktests.com
+C2U18	C2U18-8	manor	none	0	0	
+C2U18	C2U18-15	lineage	none	0	0	
+C2U18	C2U18-21	heirloom	none	0	0	
+C2U18	C2U18-23	remnant	none	0	0	
+C2U18	C2U18-24	lore	none	0	0	
+C2U18	C2U18-29	obsolete	weak	0	1	www.examenglishforfree.com
+C2U18	C2U18-30	defunct	none	0	0	
+C2U19	C2U19-2	benefactor	none	0	0	
+C2U19	C2U19-5	underwriter	none	0	0	
+C2U19	C2U19-8	patronage	none	0	0	
+C2U19	C2U19-15	disinterested	none	0	0	
+C2U19	C2U19-20	candour	weak	0	1	www.examenglishforfree.com
+C2U19	C2U19-29	whitewash	none	0	0	
+C2U19	C2U19-35	stipulate	none	0	0	
+C2U2	C2U2-4	wrath	none	0	0	
+C2U2	C2U2-8	despondency	none	0	0	
+C2U2	C2U2-12	cajole	none	0	0	
+C2U2	C2U2-24	inadvertent	none	0	0	
+C2U2	C2U2-26	reparation	none	0	0	
+C2U2	C2U2-27	placate	none	0	0	
+C2U2	C2U2-28	callous	weak	0	1	minddory.com
+C2U2	C2U2-30	deleterious	weak	0	1	minddory.com
+C2U2	C2U2-31	absolve	weak	0	1	wordlevel.net
+C2U2	C2U2-32	retribution	none	0	0	
+C2U2	C2U2-35	disingenuous	weak	0	1	www.examenglishforfree.com
+C2U20	C2U20-1	statute	none	0	0	
+C2U20	C2U20-2	ordinance	none	0	0	
+C2U20	C2U20-5	decree	none	0	0	
+C2U20	C2U20-10	injunction	weak	0	1	www.examenglishforfree.com
+C2U20	C2U20-16	dormant	none	0	0	
+C2U20	C2U20-21	waiver	none	0	0	
+C2U20	C2U20-25	circumvent	none	0	0	
+C2U20	C2U20-31	summons	none	0	0	
+C2U21	C2U21-2	bereavement	weak	0	1	wordlevel.net
+C2U21	C2U21-11	postmortem	none	0	0	
+C2U21	C2U21-24	eulogy	none	0	0	
+C2U21	C2U21-25	epitaph	none	0	0	
+C2U21	C2U21-30	succumb	none	0	0	
+C2U22	C2U22-8	tacit	strong	1	0	www.cambridgemocktests.com
+C2U22	C2U22-11	germane	none	0	0	
+C2U22	C2U22-19	quibble	none	0	0	
+C2U22	C2U22-23	rebuttal	none	0	0	
+C2U22	C2U22-27	allude	weak	0	1	minddory.com
+C2U22	C2U22-33	retort	none	0	0	
+C2U22	C2U22-35	sophistry	none	0	0	
+C2U23	C2U23-1	axiom	strong	0	2	minddory.com;wordlevel.net
+C2U23	C2U23-2	postulate	none	0	0	
+C2U23	C2U23-5	conjecture	strong	1	1	www.cambridgemocktests.com;minddory.com
+C2U23	C2U23-11	corollary	none	0	0	
+C2U23	C2U23-13	antecedent	none	0	0	
+C2U23	C2U23-24	rigorous	strong	2	0	engxam.com;engxam.com
+C2U23	C2U23-25	rigour	none	0	0	
+C2U23	C2U23-29	parsimony	none	0	0	
+C2U23	C2U23-30	tractable	none	0	0	
+C2U24	C2U24-5	decorum	weak	0	1	minddory.com
+C2U24	C2U24-6	propriety	none	0	0	
+C2U24	C2U24-16	brevity	weak	0	1	minddory.com
+C2U24	C2U24-17	laconic	none	0	0	
+C2U24	C2U24-20	cadence	none	0	0	
+C2U24	C2U24-22	cohesion	weak	0	1	www.examenglishforfree.com
+C2U24	C2U24-29	jargon	none	0	0	
+C2U3	C2U3-1	tenor	none	0	0	
+C2U3	C2U3-2	preamble	none	0	0	
+C2U3	C2U3-3	treatise	none	0	0	
+C2U3	C2U3-4	gist	none	0	0	
+C2U3	C2U3-5	allusion	weak	0	1	minddory.com
+C2U3	C2U3-7	undertone	none	0	0	
+C2U3	C2U3-10	transcribe	none	0	0	
+C2U3	C2U3-11	disjointed	none	0	0	
+C2U3	C2U3-12	omission	strong	1	1	www.cambridgemocktests.com;www.examenglishforfree.com
+C2U3	C2U3-13	juxtaposition	weak	0	1	www.examenglishforfree.com
+C2U3	C2U3-14	verbatim	none	0	0	
+C2U3	C2U3-22	purport	none	0	0	
+C2U3	C2U3-31	exemplify	weak	0	1	depo.btu.edu.tr
+C2U3	C2U3-32	rationale	none	0	0	
+C2U4	C2U4-2	undertaking	none	0	0	
+C2U4	C2U4-3	proviso	none	0	0	
+C2U4	C2U4-4	bilateral	strong	1	0	engxam.com
+C2U4	C2U4-5	abrogate	weak	0	1	wordlevel.net
+C2U4	C2U4-6	rescind	none	0	0	
+C2U4	C2U4-7	rectification	none	0	0	
+C2U4	C2U4-10	forfeiture	none	0	0	
+C2U4	C2U4-12	repudiation	none	0	0	
+C2U4	C2U4-13	onus	none	0	0	
+C2U4	C2U4-14	dilatory	weak	0	1	minddory.com
+C2U4	C2U4-30	acquiescence	weak	0	1	wordlevel.net
+C2U4	C2U4-31	ratify	none	0	0	
+C2U4	C2U4-32	recourse	none	0	0	
+C2U4	C2U4-33	termination	none	0	0	
+C2U4	C2U4-34	restitution	none	0	0	
+C2U4	C2U4-35	indemnify	none	0	0	
+C2U5	C2U5-3	silhouette	none	0	0	
+C2U5	C2U5-4	veneer	none	0	0	
+C2U5	C2U5-5	stratum	none	0	0	
+C2U5	C2U5-6	semblance	none	0	0	
+C2U5	C2U5-7	pretext	none	0	0	
+C2U5	C2U5-12	apparatus	strong	2	0	engxam.com;engxam.com
+C2U5	C2U5-13	hallmark	none	0	0	
+C2U5	C2U5-14	facet	none	0	0	
+C2U5	C2U5-23	remit	none	0	0	
+C2U5	C2U5-29	mannerism	weak	0	1	wordlevel.net
+C2U5	C2U5-30	pretence	none	0	0	
+C2U5	C2U5-35	idiosyncrasy	none	0	0	
+C2U6	C2U6-1	variance	none	0	0	
+C2U6	C2U6-2	deviation	weak	0	1	minddory.com
+C2U6	C2U6-4	proxy	none	0	0	
+C2U6	C2U6-5	regression	none	0	0	
+C2U6	C2U6-6	confound	weak	0	1	minddory.com
+C2U6	C2U6-11	homogeneous	none	0	0	
+C2U7	C2U7-1	ascertain	weak	0	1	minddory.com
+C2U7	C2U7-4	substantiate	none	0	0	
+C2U7	C2U7-5	hearsay	none	0	0	
+C2U7	C2U7-6	veracity	none	0	0	
+C2U7	C2U7-7	affidavit	weak	0	1	wordlevel.net
+C2U7	C2U7-8	surmise	none	0	0	
+C2U7	C2U7-9	presumption	none	0	0	
+C2U7	C2U7-10	construe	none	0	0	
+C2U7	C2U7-13	artifice	strong	0	2	minddory.com;wordlevel.net
+C2U7	C2U7-14	belie	none	0	0	
+C2U7	C2U7-25	paucity	none	0	0	
+C2U7	C2U7-27	verisimilitude	none	0	0	
+C2U7	C2U7-32	impugn	none	0	0	
+C2U7	C2U7-33	discrepancy	none	0	0	
+C2U7	C2U7-34	subterfuge	none	0	0	
+C2U7	C2U7-35	vindicate	none	0	0	
+C2U8	C2U8-1	prerequisite	none	0	0	
+C2U8	C2U8-2	quorum	none	0	0	
+C2U8	C2U8-31	revoke	weak	0	1	wordlevel.net
+C2U8	C2U8-3	lapse	weak	0	1	minddory.com
+C2U8	C2U8-4	contingency	none	0	0	
+C2U8	C2U8-35	henceforth	none	0	0	
+C2U8	C2U8-22	severity	weak	0	1	wordlevel.net
