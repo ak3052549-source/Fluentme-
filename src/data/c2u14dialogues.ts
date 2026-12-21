@@ -2,328 +2,328 @@
 export const C2U14_DIALOGUES = [
     {
         "id": "D357",
-        "title_ar": "السجل والإيصالات",
-        "title_en": "The ledger and the receipts",
-        "scene_ar": "مدقق ورئيس الغرفة، والسجل بينهما على الطاولة.",
-        "book_ref": "c2 p14 (editorial)",
+        "title_ar": "ما الدفتر من أجله",
+        "title_en": "What a ledger is for",
+        "scene_ar": "مدقق وأمين صندوق يتنازعان ما إذا كان الملخص يكفي بدل الدفتر.",
+        "book_ref": "c2 p14 (the ledger)",
         "lines": [
             {
                 "who": "A",
-                "en": "The ledger is on the books from January and the receipts are not.",
-                "ar": "السجل في السجلات من يناير والإيصالات ليست كذلك."
+                "en": "I asked for the ledger, and you gave me a summary.",
+                "ar": "طلبت دفتر الحسابات، فأعطيتني ملخصًا."
             },
             {
                 "who": "B",
-                "en": "The receipts were kept by the aide, and the aide has left with the crown's copy.",
-                "ar": "حفظ المساعد الإيصالات، وقد رحل المساعد ومعه نسخة التاج."
+                "en": "The summary is the ledger, added up.",
+                "ar": "الملخص هو دفتر الحسابات مجموعًا."
             },
             {
                 "who": "A",
-                "en": "Then it falls to the chamber to say where the money went.",
-                "ar": "إذن يقع على الغرفة أن تقول أين ذهب المال."
+                "en": "It is not. A ledger has every movement in it, including the ones you would rather not see.",
+                "ar": "ليس كذلك. دفتر الحسابات فيه كل حركة، بما فيها ما تفضّل ألا تراه."
             },
             {
                 "who": "B",
-                "en": "The chamber met twice. There is no denying the minutes are short.",
-                "ar": "اجتمعت الغرفة مرتين. لا يمكن إنكار أنّ المحضر قصير."
+                "en": "Then take the ledger and do the reconciliation yourself.",
+                "ar": "خذي الدفتر وأجري مطابقة الحسابات بنفسك."
             },
             {
                 "who": "A",
-                "en": "A ton of copper left the yard in March, and a trillion in grants left the bank. The ledger has no line for either.",
-                "ar": "خرج طن من النحاس من الساحة في مارس، وخرج تريليون من المنح من المصرف. ولا سطر لأي منهما في السجل."
+                "en": "I have. Every disbursement above a thousand has two signatures, and four have one.",
+                "ar": "فعلت. كل صرف مبالغ فوق الألف عليه توقيعان، وأربعة عليها توقيع واحد."
             },
             {
                 "who": "B",
-                "en": "The yard is agricultural land now, and the copper was sold as scrap to a man with a cryptocurrency wallet.",
-                "ar": "الساحة أرض زراعية الآن، وقد بيع النحاس خردة لرجل يحمل محفظة عملة رقمية."
+                "en": "Four out of three hundred is a filing problem.",
+                "ar": "أربعة من ثلاث مئة مشكلة أرشفة."
             },
             {
                 "who": "A",
-                "en": "It was sold under the table, and the buyer paid in cash.",
-                "ar": "بيع تحت الطاولة، ودفع المشتري نقدًا."
+                "en": "The procurement file is a filing problem. Four payments with one signature is a duty.",
+                "ar": "ملف المشتريات مشكلة أرشفة. أربع دفعات بتوقيع واحد مسألة واجب."
             },
             {
                 "who": "B",
-                "en": "The buyer is a capitalist with a casino licence. That is not a crime.",
-                "ar": "المشتري رأسمالي لديه رخصة كازينو. وهذا ليس جريمة."
+                "en": "The fiduciary duty is the board's, not mine.",
+                "ar": "الواجب الائتماني على المجلس لا عليّ."
             },
             {
                 "who": "A",
-                "en": "No, but it is not on the books either.",
-                "ar": "لا، لكنه ليس في السجلات أيضًا."
+                "en": "You are the trustee. The board holds the duty and you hold the money.",
+                "ar": "أنت الوصي على المال. المجلس يحمل الواجب وأنت تحمل المال."
             },
             {
                 "who": "B",
-                "en": "What do you want the letter to say?",
-                "ar": "ماذا تريد أن تقول الرسالة؟"
+                "en": "The custodian holds the money. I hold the papers.",
+                "ar": "حافظ المال يحمل المال. أنا أحمل الأوراق."
             },
             {
                 "who": "A",
-                "en": "That the money is not accounted for, and which bench answers for it.",
-                "ar": "أنّ المال غير محسوب، وأي مقعد يجيب عنه."
+                "en": "Then who signed for the escrow account?",
+                "ar": "فمن وقّع على حساب الضمان؟"
             },
             {
                 "who": "B",
-                "en": "The treasurer answers for it. He signed the page.",
-                "ar": "أمين الصندوق يجيب عنه. هو وقّع الصفحة."
+                "en": "I did, because the account cannot sit empty while the roof is argued about, and the bank asked for collateral.",
+                "ar": "أنا، لأن الحساب لا يمكن أن يبقى فارغًا والنقاش قائم على السقف، والبنك طلب ضمانة."
             },
             {
                 "who": "A",
-                "en": "He signed beneath a seal he could not read, and the making of that seal took a week.",
-                "ar": "وقّع تحت خاتم لم يستطع قراءته، وصنع ذلك الخاتم استغرق أسبوعًا."
+                "en": "The arrears are six months old, and the account has been empty since March.",
+                "ar": "المتأخرات عمرها ستة أشهر، والحساب فارغ منذ مارس."
             },
             {
                 "who": "B",
-                "en": "He is not a child. He can read.",
-                "ar": "ليس طفلًا. يستطيع أن يقرأ."
+                "en": "That is on the books and it is explained in the minutes.",
+                "ar": "هذا في الدفاتر رسميًا ومشروح في المحضر."
             },
             {
                 "who": "A",
-                "en": "Then let him foot the bill himself, and say so.",
-                "ar": "فليتحمل الفاتورة بنفسه، وليقل ذلك."
+                "en": "And the two staff who are not on the books at all?",
+                "ar": "والموظفان اللذان ليسا في الدفاتر أصلًا؟"
             },
             {
                 "who": "B",
-                "en": "He will say the fund was a buffer, and that the skull on the poster sold the levy.",
-                "ar": "سيقول إنّ الصندوق كان حاجزًا، وإنّ الجمجمة على الملصق باعت الضريبة."
+                "en": "They are paid under the table because they have no papers to be paid any other way.",
+                "ar": "يُدفع لهما من تحت الطاولة لأنه لا أوراق لهما ليُدفع لهما بأي طريقة أخرى."
             },
             {
                 "who": "A",
-                "en": "A buffer is lawful when it is written down. This one is not.",
-                "ar": "الحاجز مشروع حين يُكتب. وهذا لم يُكتب."
+                "en": "That is not a kindness. It is the thing I am here to find.",
+                "ar": "هذا ليس إحسانًا. إنه ما جئت لأجده."
             },
             {
                 "who": "B",
-                "en": "Write the letter. I will sign what is true.",
-                "ar": "اكتبي الرسالة. سأوقّع ما هو صحيح."
+                "en": "Then find it, and write that the alternative was nobody at all.",
+                "ar": "فجده، واكتبي أن البديل كان ألا يكون أحد."
             },
             {
                 "who": "A",
-                "en": "I will write what the ledger says and what it does not, amid the strike and after it.",
-                "ar": "سأكتب ما يقوله السجل وما لا يقوله، في خضم الإضراب وبعده."
+                "en": "I will write what the ledger says, and the ledger will say what you told me.",
+                "ar": "سأكتب ما يقوله الدفتر، والدفتر سيقول ما قلته لي."
             },
             {
                 "who": "B",
-                "en": "Then we agree on the second half.",
-                "ar": "إذن نتفق على النصف الثاني."
+                "en": "Then write it in the order it happened, and not in the order that reads well.",
+                "ar": "فاكتبه بترتيب ما جرى، لا بترتيب ما يُقرأ جيدًا."
             }
         ]
     },
     {
         "id": "D358",
-        "title_ar": "عند الباب بعد الاجتماع",
-        "title_en": "At the door after the meeting",
-        "scene_ar": "أمين الصندوق وعضو دفع نقدًا، بعد انتهاء الاجتماع، ولا ورقة بينهما.",
-        "book_ref": "c2 p14 (editorial)",
+        "title_ar": "صندوق النقد في الممر",
+        "title_en": "The cash box in the corridor",
+        "scene_ar": "أمين الصندوق ومتطوعة يعيدان صندوق النقد في ممر، بلا ورقة بينهما.",
+        "book_ref": "c2 p14 (the cash box)",
         "lines": [
             {
-                "who": "A",
-                "en": "Sir, where did the money I paid in cash go?",
-                "ar": "يا أستاذ، أين ذهب المال الذي دفعته نقدًا؟"
-            },
-            {
                 "who": "B",
-                "en": "It went into the fund, and the fund pays for the hall.",
-                "ar": "دخل الصندوق، والصندوق يدفع للقاعة."
+                "en": "Here is the cash box. I have kept it for two years and I want it out of my house.",
+                "ar": "هذا صندوق النقد. حفظته عامين وأريده أن يخرج من بيتي."
             },
             {
                 "who": "A",
-                "en": "The hall is closed, the fund has no books, and the file calls me a terrorist.",
-                "ar": "القاعة مغلقة، والصندوق بلا سجلات، والملف يسمّيني إرهابيًا."
+                "en": "Count it with me, and we settle up now rather than later.",
+                "ar": "عُدّه معي، ونسوّي الحساب الآن لا لاحقًا."
             },
             {
                 "who": "B",
-                "en": "The books are with the auditor since Tuesday.",
-                "ar": "السجلات عند المدقق من الثلاثاء."
+                "en": "We counted it in March and the number was right.",
+                "ar": "عدّدناه في مارس وكان الرقم صحيحًا."
             },
             {
                 "who": "A",
-                "en": "You gave me no receipt, and nobody in the office knows anything.",
-                "ar": "حضرتك لم تعطني إيصالًا، ولا أحد في المكتب يعرف شيئًا."
+                "en": "The number was right and the box was short by forty, which is not the same thing.",
+                "ar": "الرقم كان صحيحًا والصندوق كان ناقصًا أربعين، وهذا ليس الشيء نفسه."
             },
             {
                 "who": "B",
-                "en": "I gave you a receipt. You put it in your pocket.",
-                "ar": "أعطيتك إيصالًا. وضعته في جيبك."
+                "en": "Forty is a stipend I did not take.",
+                "ar": "الأربعون مخصَّص دوري لم آخذه."
             },
             {
                 "who": "A",
-                "en": "The receipt says settle up later. It has no amount.",
-                "ar": "الإيصال يقول «نسدّد لاحقًا». ولا مبلغ فيه."
+                "en": "You should have taken it. The stipend is declared and a missing forty is not.",
+                "ar": "كان عليك أخذه. المخصَّص الدوري يُعلَن، والأربعون الناقصة لا تُعلَن."
             },
             {
                 "who": "B",
-                "en": "The amount was the buck you handed me, and I wrote it down.",
-                "ar": "المبلغ هو الدولار الذي ناولتني، وقد كتبته."
+                "en": "I took an honorarium once, in the first year, and I gave it back.",
+                "ar": "أخذت مكافأة رمزية مرة، في السنة الأولى، وأعدتها."
             },
             {
                 "who": "A",
-                "en": "Where did you write it? Not on the books, surely.",
-                "ar": "أين كتبته؟ ليس في السجلات، بالتأكيد."
+                "en": "Then the box is short by an honorarium and not by a theft.",
+                "ar": "إذن الصندوق ناقص بمكافأة رمزية لا بسرقة."
             },
             {
                 "who": "B",
-                "en": "On the sheet in the drawer, and the drawer is locked.",
-                "ar": "على الورقة في الدرج، والدرج مقفل."
+                "en": "Somebody pilfered from it for years. Not me, and not much.",
+                "ar": "أحدهم سرق الهيّن منه سنوات. ليس أنا، وليس كثيرًا."
             },
             {
                 "who": "A",
-                "en": "Then open it now. I have been standing here for an hour.",
-                "ar": "إذن افتحه الآن. أنا واقف هنا منذ ساعة."
+                "en": "Small and often is how it is always done, and it is still the money of people who gave it.",
+                "ar": "القليل المتكرر هو الطريقة الدائمة، وهو مع ذلك مال أناس أعطوه."
             },
             {
                 "who": "B",
-                "en": "I cannot open it. The chair has the key.",
-                "ar": "لا أستطيع فتحه. المفتاح عند الرئيس."
+                "en": "I know. I watched somebody skim the takings and I said nothing.",
+                "ar": "أعرف. رأيت أحدهم يقتطع من الأعلى ولم أقل شيئًا."
             },
             {
                 "who": "A",
-                "en": "Of course he does. He keeps it in the carriage outside.",
-                "ar": "بالطبع هو عنده. يحفظه في العربة في الخارج."
+                "en": "Saying nothing is not taking. Answer for what you took.",
+                "ar": "السكوت ليس أخذًا. سأسألك عمّا أخذت."
             },
             {
                 "who": "B",
-                "en": "That is not fair. It falls to him to keep the key.",
-                "ar": "هذا ليس عدلًا. يقع عليه أن يحفظ المفتاح."
+                "en": "I will pay back the forty and sign for it.",
+                "ar": "سأسدّد الأربعين وأوقّع عليها."
             },
             {
                 "who": "A",
-                "en": "Did anyone pay under the table at that meeting?",
-                "ar": "هل دفع أحد تحت الطاولة في ذلك الاجتماع؟"
+                "en": "And the gratuity you were given when you left the shop?",
+                "ar": "ومكافأة نهاية الخدمة التي أُعطيتها حين تركت الدكان؟"
             },
             {
                 "who": "B",
-                "en": "Two people paid in cash and both got a receipt.",
-                "ar": "دفع اثنان نقدًا وكلاهما أخذ إيصالًا."
+                "en": "That was mine. It was not the fund's money.",
+                "ar": "تلك كانت لي. لم تكن مال الصندوق."
             },
             {
                 "who": "A",
-                "en": "And the third?",
-                "ar": "والثالث؟"
+                "en": "Then say so on the paper, and the paper will say who footed the bill for the rest.",
+                "ar": "فقُل ذلك على الورق، والورق سيقول من تحمّل الفاتورة عن الباقي."
             },
             {
                 "who": "B",
-                "en": "There was no third. The rest went under the name of terrorism.",
-                "ar": "لم يكن هناك ثالث. والباقي نُقل باسم الإرهاب."
+                "en": "You think I embezzled the fund and cooked the books.",
+                "ar": "تظن أنني اختلست الصندوق وزوّرت الدفاتر."
             },
             {
                 "who": "A",
-                "en": "There was. I stood behind him. His name is on the list.",
-                "ar": "كان هناك. وقفت خلفه. اسمه في القائمة."
+                "en": "I think somebody did, and I think you know which quarter.",
+                "ar": "أظن أن أحدًا فعل، وأظنك تعرف أي ربع."
             },
             {
                 "who": "B",
-                "en": "Then I will answer for the list tomorrow, and you will see it.",
-                "ar": "إذن سأجيب عن القائمة غدًا، وستراها."
+                "en": "The quarter when the roof money moved. Ask him, not me.",
+                "ar": "الربع الذي تحرّك فيه مال السقف. اسأله لا أنا."
+            },
+            {
+                "who": "A",
+                "en": "I will. And I will not write your name in a file that is not about you.",
+                "ar": "سأفعل. ولن أكتب اسمك في ملف ليس عنك."
             }
         ]
     },
     {
         "id": "D359",
-        "title_ar": "ما تعترف به الرسالة",
-        "title_en": "What the letter admits",
-        "scene_ar": "كاتبة الرسالة ومن سيوقّعها، يقرران ما تُقِرّ به الرسالة وما تُخفيه.",
-        "book_ref": "c2 p14 (editorial)",
+        "title_ar": "الرقم والواجب والدليل",
+        "title_en": "The amount, the duty and the evidence",
+        "scene_ar": "صحفية تريد الرقم والواجب والدليل في فقرة واحدة، وأمين الصندوق يملك الثلاثة.",
+        "book_ref": "c2 p14 (the evidence)",
         "lines": [
             {
                 "who": "A",
-                "en": "The letter says the grant was spent and does not say whether it catered the meeting or paid for the hall.",
-                "ar": "الرسالة تقول إنّ المنحة صُرفت ولا تقول أقدّمت الطعام للاجتماع أم دفعت للقاعة."
+                "en": "I have the amount, and I have the duty. What I do not have is the evidence.",
+                "ar": "لديّ المبلغ، ولديّ الواجب. وما لا أملكه هو الدليل."
             },
             {
                 "who": "B",
-                "en": "Then it says enough. The grant was spent, and we will pay back what is left.",
-                "ar": "إذن تقول ما يكفي. المنحة صُرفت، وسنردّ ما بقي."
+                "en": "The evidence is the four invoices, and they are fraudulent.",
+                "ar": "الدليل هو الفواتير الأربع، وهي احتيالية."
             },
             {
                 "who": "A",
-                "en": "It was spent on a hall with no windows, and the warming fund paid.",
-                "ar": "صُرفت على قاعة بلا نوافذ، ودفع صندوق الاحترار."
+                "en": "Who wrote them?",
+                "ar": "من كتبها؟"
             },
             {
                 "who": "B",
-                "en": "Put that in. It is true, it is small, and it convicts nobody.",
-                "ar": "اكتبي ذلك. صحيح، وهو صغير، ولا يدين أحدًا."
+                "en": "A supplier who has never delivered anything, and a buyer who signed for it.",
+                "ar": "مورّد لم يسلّم شيئًا قط، ومشترٍ وقّع على ذلك."
             },
             {
                 "who": "A",
-                "en": "It is not small. It means the money was misused.",
-                "ar": "ليس صغيرًا. معناه أنّ المال أُسيء استعماله."
+                "en": "That is collusion, not carelessness.",
+                "ar": "هذا تواطؤ، لا إهمال."
             },
             {
                 "who": "B",
-                "en": "It means the money was used. Let the reader decide, and treat the two letters alike.",
-                "ar": "معناه أنّ المال استُعمل. ولْيقرر القارئ، وعامل الرسالتين على حد سواء."
+                "en": "It is collusion, and there is a kickback in it of ten per cent.",
+                "ar": "إنه تواطؤ، وفيه عمولة سرية بعشرة بالمئة."
             },
             {
                 "who": "A",
-                "en": "A letter that hides the hall will be read as a letter that hides more.",
-                "ar": "الرسالة التي تخفي القاعة ستُقرأ كرسالة تخفي أكثر."
+                "en": "Ten per cent to whom?",
+                "ar": "عشرة بالمئة لمن؟"
             },
             {
                 "who": "B",
-                "en": "There is no denying the hall exists, and there is no denying the racial remark in the minutes.",
-                "ar": "لا يمكن إنكار أنّ القاعة موجودة، ولا إنكار الملاحظة العرقية في المحضر."
+                "en": "To whoever approved the contract. That is bribery by another name.",
+                "ar": "لمن أقرّ العقد. تلك رشوة باسم آخر."
             },
             {
                 "who": "A",
-                "en": "Then name it, and name who signed for it.",
-                "ar": "فسمّها، وسمّ من وقّع عليها."
+                "en": "And when the department does it as a matter of course, what do you call it?",
+                "ar": "وحين تفعلها الإدارة كعادة، ماذا تسمّيها؟"
             },
             {
                 "who": "B",
-                "en": "The aide signed for it, on my instruction, and the file calls that racism.",
-                "ar": "وقّع عليها المساعد بأمري، والملف يسمّي ذلك عنصرية."
+                "en": "Graft. And it has been graft for eleven years.",
+                "ar": "فسادًا ماليًا. وقد كان فسادًا ماليًا إحدى عشرة سنة."
             },
             {
                 "who": "A",
-                "en": "Then the letter names you.",
-                "ar": "إذن الرسالة تسمّيك."
+                "en": "Was anyone threatened?",
+                "ar": "هل هُدّد أحد؟"
             },
             {
                 "who": "B",
-                "en": "The letter names the office. A racist letter with the office on it is still racist.",
-                "ar": "الرسالة تسمّي المكتب. والرسالة العنصرية التي عليها اسم المكتب تبقى عنصرية."
+                "en": "Two suppliers were told they would lose the work. That is extortion, and both of them paid.",
+                "ar": "قيل لمورّدين إنهما سيفقدان العمل. ذلك ابتزاز، وكلاهما دفع."
             },
             {
                 "who": "A",
-                "en": "You sign in your own name, sir, not the office's.",
-                "ar": "أنت توقّع باسمك يا أستاذ، لا باسم المكتب."
+                "en": "Where did the money go afterwards?",
+                "ar": "إلى أين ذهب المال بعد ذلك؟"
             },
             {
                 "who": "B",
-                "en": "I sign for the office, and I will not abolish the fund to please a reader.",
-                "ar": "أوقّع عن المكتب، ولن أُلغي الصندوق إرضاءً لقارئ."
+                "en": "Through a laundry that takes cash, and the laundering is the part that will be proved.",
+                "ar": "عبر مغسلة تأخذ نقدًا، وتبييض الأموال هو الجزء الذي سيُثبت."
             },
             {
                 "who": "A",
-                "en": "And if the auditor asks you in person?",
-                "ar": "وإذا سألك المدقق شخصيًا؟"
+                "en": "Did anybody siphon it out of the grant before it arrived?",
+                "ar": "هل استقطع أحد المال خلسة من المنحة قبل وصولها؟"
             },
             {
                 "who": "B",
-                "en": "I will answer for what I signed and nothing else.",
-                "ar": "سأجيب عمّا وقّعته ولا شيء غيره."
+                "en": "The director misappropriated the first payment and called it a loan.",
+                "ar": "استعمل المدير الدفعة الأولى في غير وجهها وسمّاها قرضًا."
             },
             {
                 "who": "A",
-                "en": "Then let the letter say that too.",
-                "ar": "فَلْتَقل الرسالة ذلك أيضًا."
+                "en": "Is the charity solvent?",
+                "ar": "هل الجمعية قادرة على السداد؟"
             },
             {
                 "who": "B",
-                "en": "Write it. The office signed, and the office answers.",
-                "ar": "اكتبيها. المكتب وقّع، والمكتب يجيب."
+                "en": "Insolvency is two months away, liquidation after that, and bankruptcy closes it.",
+                "ar": "العجز عن السداد على بعد شهرين، والتصفية بعدها، والإفلاس يغلق الملف."
             },
             {
                 "who": "A",
-                "en": "I will write it as you say, and add the date the fund closed.",
-                "ar": "سأكتبها كما تقول، وأضيف تاريخ إغلاق الصندوق."
+                "en": "Who answers for it?",
+                "ar": "من يُسأل عن ذلك؟"
             },
             {
                 "who": "B",
-                "en": "Add it. The date is the only thing nobody can argue with.",
-                "ar": "أضيفيه. التاريخ هو الشيء الوحيد الذي لا يجادل فيه أحد."
+                "en": "The board, in public, and the director, in court. My name is on the ledger and I will answer for that too.",
+                "ar": "المجلس علنًا، والمدير أمام المحكمة. اسمي على دفتر الحسابات وسأُسأل عن ذلك أيضًا."
             }
         ]
     }

@@ -3,199 +3,73 @@
     "word_clips": [
         {
             "file": "public/wordaudio/C2U14-1-natural.mp3",
-            "text": "buck",
+            "text": "trustee",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "bˈʌk"
+            "phonemes": "tɹˈʌstiː"
         },
         {
             "file": "public/wordaudio/C2U14-1-slow.mp3",
-            "text": "buck",
+            "text": "trustee",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "bˈʌk"
+            "phonemes": "tɹˈʌstiː"
         },
         {
             "file": "public/wordaudio/C2U14-2-natural.mp3",
-            "text": "casino",
+            "text": "custodian",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kɐsˈiːnoʊ"
+            "phonemes": "kʌstˈoʊdiən"
         },
         {
             "file": "public/wordaudio/C2U14-2-slow.mp3",
-            "text": "casino",
+            "text": "custodian",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kɐsˈiːnoʊ"
+            "phonemes": "kʌstˈoʊdiən"
         },
         {
             "file": "public/wordaudio/C2U14-3-natural.mp3",
-            "text": "crown",
+            "text": "escrow",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kɹˈaʊn"
+            "phonemes": "ˈɛskɹoʊ"
         },
         {
             "file": "public/wordaudio/C2U14-3-slow.mp3",
-            "text": "crown",
+            "text": "escrow",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kɹˈaʊn"
+            "phonemes": "ˈɛskɹoʊ"
         },
         {
             "file": "public/wordaudio/C2U14-4-natural.mp3",
-            "text": "cryptocurrency",
+            "text": "stipend",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kɹˈɪptəkˌɜːɹənsi"
+            "phonemes": "stˈaɪpənd"
         },
         {
             "file": "public/wordaudio/C2U14-4-slow.mp3",
-            "text": "cryptocurrency",
+            "text": "stipend",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kɹˈɪptəkˌɜːɹənsi"
+            "phonemes": "stˈaɪpənd"
         },
         {
             "file": "public/wordaudio/C2U14-5-natural.mp3",
-            "text": "capitalist",
+            "text": "arrears",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈæpɪɾəlˌɪst"
+            "phonemes": "ɚɹˈɪɹz"
         },
         {
             "file": "public/wordaudio/C2U14-5-slow.mp3",
-            "text": "capitalist",
+            "text": "arrears",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈæpɪɾəlˌɪst"
-        },
-        {
-            "file": "public/wordaudio/C2U14-6-natural.mp3",
-            "text": "copper",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈɑːpɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-6-slow.mp3",
-            "text": "copper",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈɑːpɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-7-natural.mp3",
-            "text": "ton",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈʌn"
-        },
-        {
-            "file": "public/wordaudio/C2U14-7-slow.mp3",
-            "text": "ton",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈʌn"
-        },
-        {
-            "file": "public/wordaudio/C2U14-8-natural.mp3",
-            "text": "chamber",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tʃˈeɪmbɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-8-slow.mp3",
-            "text": "chamber",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tʃˈeɪmbɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-9-natural.mp3",
-            "text": "aide",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈeɪd"
-        },
-        {
-            "file": "public/wordaudio/C2U14-9-slow.mp3",
-            "text": "aide",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈeɪd"
-        },
-        {
-            "file": "public/wordaudio/C2U14-10-natural.mp3",
-            "text": "bench",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈɛntʃ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-10-slow.mp3",
-            "text": "bench",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈɛntʃ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-11-natural.mp3",
-            "text": "carriage",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈæɹɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-11-slow.mp3",
-            "text": "carriage",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈæɹɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-12-natural.mp3",
-            "text": "buffer",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈʌfɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-12-slow.mp3",
-            "text": "buffer",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈʌfɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-13-natural.mp3",
-            "text": "trillion",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tɹˈɪliən"
-        },
-        {
-            "file": "public/wordaudio/C2U14-13-slow.mp3",
-            "text": "trillion",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tɹˈɪliən"
-        },
-        {
-            "file": "public/wordaudio/C2U14-14-natural.mp3",
-            "text": "making",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈeɪkɪŋ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-14-slow.mp3",
-            "text": "making",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈeɪkɪŋ"
+            "phonemes": "ɚɹˈɪɹz"
         },
         {
             "file": "public/wordaudio/C2U14-15-natural.mp3",
@@ -226,6 +100,300 @@
             "phonemes": "ɔnðə bˈʊks"
         },
         {
+            "file": "public/wordaudio/C2U14-6-natural.mp3",
+            "text": "fiduciary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɪdʒˈuːʃɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U14-6-slow.mp3",
+            "text": "fiduciary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɪdʒˈuːʃɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U14-7-natural.mp3",
+            "text": "ledger",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛdʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U14-7-slow.mp3",
+            "text": "ledger",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛdʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U14-8-natural.mp3",
+            "text": "reconciliation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛkənsˌɪlɪˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-8-slow.mp3",
+            "text": "reconciliation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛkənsˌɪlɪˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-9-natural.mp3",
+            "text": "disbursement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsbˈɜːsmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U14-9-slow.mp3",
+            "text": "disbursement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsbˈɜːsmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U14-10-natural.mp3",
+            "text": "procurement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəkjˈʊɹmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U14-10-slow.mp3",
+            "text": "procurement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəkjˈʊɹmənt"
+        },
+        {
+            "file": "public/wordaudio/C2U14-11-natural.mp3",
+            "text": "collateral",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəlˈæɾɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C2U14-11-slow.mp3",
+            "text": "collateral",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəlˈæɾɚɹəl"
+        },
+        {
+            "file": "public/wordaudio/C2U14-12-natural.mp3",
+            "text": "insolvency",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnsˈɑːlvənsi"
+        },
+        {
+            "file": "public/wordaudio/C2U14-12-slow.mp3",
+            "text": "insolvency",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnsˈɑːlvənsi"
+        },
+        {
+            "file": "public/wordaudio/C2U14-13-natural.mp3",
+            "text": "embezzle",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛmbˈɛzəl"
+        },
+        {
+            "file": "public/wordaudio/C2U14-13-slow.mp3",
+            "text": "embezzle",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛmbˈɛzəl"
+        },
+        {
+            "file": "public/wordaudio/C2U14-14-natural.mp3",
+            "text": "siphon",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈaɪfən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-14-slow.mp3",
+            "text": "siphon",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈaɪfən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-19-natural.mp3",
+            "text": "skim",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈɪm"
+        },
+        {
+            "file": "public/wordaudio/C2U14-19-slow.mp3",
+            "text": "skim",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈɪm"
+        },
+        {
+            "file": "public/wordaudio/C2U14-20-natural.mp3",
+            "text": "kickback",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɪkbæk"
+        },
+        {
+            "file": "public/wordaudio/C2U14-20-slow.mp3",
+            "text": "kickback",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɪkbæk"
+        },
+        {
+            "file": "public/wordaudio/C2U14-21-natural.mp3",
+            "text": "bribery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈaɪbɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U14-21-slow.mp3",
+            "text": "bribery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈaɪbɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C2U14-22-natural.mp3",
+            "text": "graft",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈæft"
+        },
+        {
+            "file": "public/wordaudio/C2U14-22-slow.mp3",
+            "text": "graft",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈæft"
+        },
+        {
+            "file": "public/wordaudio/C2U14-23-natural.mp3",
+            "text": "extortion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkstˈɔːɹʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-23-slow.mp3",
+            "text": "extortion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkstˈɔːɹʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-24-natural.mp3",
+            "text": "pilfer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɪlfɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U14-24-slow.mp3",
+            "text": "pilfer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɪlfɚ"
+        },
+        {
+            "file": "public/wordaudio/C2U14-25-natural.mp3",
+            "text": "fraudulent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈɔːdʒuːlənt"
+        },
+        {
+            "file": "public/wordaudio/C2U14-25-slow.mp3",
+            "text": "fraudulent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈɔːdʒuːlənt"
+        },
+        {
+            "file": "public/wordaudio/C2U14-26-natural.mp3",
+            "text": "collusion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəlˈuːʒən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-26-slow.mp3",
+            "text": "collusion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəlˈuːʒən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-27-natural.mp3",
+            "text": "laundering",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɔːndɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U14-27-slow.mp3",
+            "text": "laundering",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɔːndɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C2U14-28-natural.mp3",
+            "text": "misappropriate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mɪsɐpɹˈoʊpɹɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U14-28-slow.mp3",
+            "text": "misappropriate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mɪsɐpɹˈoʊpɹɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C2U14-29-natural.mp3",
+            "text": "liquidation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˌɪkwɪdˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-29-slow.mp3",
+            "text": "liquidation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˌɪkwɪdˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C2U14-30-natural.mp3",
+            "text": "bankruptcy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈæŋkɹʌptsi"
+        },
+        {
+            "file": "public/wordaudio/C2U14-30-slow.mp3",
+            "text": "bankruptcy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈæŋkɹʌptsi"
+        },
+        {
             "file": "public/wordaudio/C2U14-17-natural.mp3",
             "text": "cook the books",
             "voice": "af_heart",
@@ -252,202 +420,6 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "fˈʊt ðə bˈɪl"
-        },
-        {
-            "file": "public/wordaudio/C2U14-19-natural.mp3",
-            "text": "skull",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "skˈʌl"
-        },
-        {
-            "file": "public/wordaudio/C2U14-19-slow.mp3",
-            "text": "skull",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "skˈʌl"
-        },
-        {
-            "file": "public/wordaudio/C2U14-20-natural.mp3",
-            "text": "terrorism",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈɛɹɚɹˌɪzəm"
-        },
-        {
-            "file": "public/wordaudio/C2U14-20-slow.mp3",
-            "text": "terrorism",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈɛɹɚɹˌɪzəm"
-        },
-        {
-            "file": "public/wordaudio/C2U14-21-natural.mp3",
-            "text": "terrorist",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈɛɹɚɹˌɪst"
-        },
-        {
-            "file": "public/wordaudio/C2U14-21-slow.mp3",
-            "text": "terrorist",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈɛɹɚɹˌɪst"
-        },
-        {
-            "file": "public/wordaudio/C2U14-22-natural.mp3",
-            "text": "agricultural",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˌæɡɹɪkˈʌltʃɚɹəl"
-        },
-        {
-            "file": "public/wordaudio/C2U14-22-slow.mp3",
-            "text": "agricultural",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˌæɡɹɪkˈʌltʃɚɹəl"
-        },
-        {
-            "file": "public/wordaudio/C2U14-23-natural.mp3",
-            "text": "amid",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɐmˈɪd"
-        },
-        {
-            "file": "public/wordaudio/C2U14-23-slow.mp3",
-            "text": "amid",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɐmˈɪd"
-        },
-        {
-            "file": "public/wordaudio/C2U14-24-natural.mp3",
-            "text": "alike",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɐlˈaɪk"
-        },
-        {
-            "file": "public/wordaudio/C2U14-24-slow.mp3",
-            "text": "alike",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɐlˈaɪk"
-        },
-        {
-            "file": "public/wordaudio/C2U14-25-natural.mp3",
-            "text": "beneath",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bᵻnˈiːθ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-25-slow.mp3",
-            "text": "beneath",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bᵻnˈiːθ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-26-natural.mp3",
-            "text": "convict",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kənvˈɪkt"
-        },
-        {
-            "file": "public/wordaudio/C2U14-26-slow.mp3",
-            "text": "convict",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kənvˈɪkt"
-        },
-        {
-            "file": "public/wordaudio/C2U14-27-natural.mp3",
-            "text": "cater",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈeɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-27-slow.mp3",
-            "text": "cater",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈeɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-28-natural.mp3",
-            "text": "warming",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɔːɹmɪŋ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-28-slow.mp3",
-            "text": "warming",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɔːɹmɪŋ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-29-natural.mp3",
-            "text": "abolish",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɐbˈɑːlɪʃ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-29-slow.mp3",
-            "text": "abolish",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɐbˈɑːlɪʃ"
-        },
-        {
-            "file": "public/wordaudio/C2U14-30-natural.mp3",
-            "text": "racial",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈeɪʃəl"
-        },
-        {
-            "file": "public/wordaudio/C2U14-30-slow.mp3",
-            "text": "racial",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈeɪʃəl"
-        },
-        {
-            "file": "public/wordaudio/C2U14-31-natural.mp3",
-            "text": "racism",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈeɪsɪzəm"
-        },
-        {
-            "file": "public/wordaudio/C2U14-31-slow.mp3",
-            "text": "racism",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈeɪsɪzəm"
-        },
-        {
-            "file": "public/wordaudio/C2U14-32-natural.mp3",
-            "text": "racist",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈeɪsɪst"
-        },
-        {
-            "file": "public/wordaudio/C2U14-32-slow.mp3",
-            "text": "racist",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈeɪsɪst"
         },
         {
             "file": "public/wordaudio/C2U14-33-natural.mp3",
@@ -490,183 +462,211 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "sˈɛɾəl ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C2U14-31-natural.mp3",
+            "text": "honorarium",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɑːnɚɹˈɛɹiəm"
+        },
+        {
+            "file": "public/wordaudio/C2U14-31-slow.mp3",
+            "text": "honorarium",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɑːnɚɹˈɛɹiəm"
+        },
+        {
+            "file": "public/wordaudio/C2U14-32-natural.mp3",
+            "text": "gratuity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹætjˈuːɪɾi"
+        },
+        {
+            "file": "public/wordaudio/C2U14-32-slow.mp3",
+            "text": "gratuity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹætjˈuːɪɾi"
         }
     ],
     "gloss_clips": [],
     "sentence_clips": [
         {
             "file": "public/wordaudio/C2U14S-1-sentence.mp3",
-            "text": "The buck in the drawer was not his.",
+            "text": "The trustee signed for the fund and answered for it at the hearing.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-2-sentence.mp3",
-            "text": "The casino paid the levy the ministry never collected.",
+            "text": "The custodian kept the cash box, and the box is what the audit asked for.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-3-sentence.mp3",
-            "text": "The crown held the land and the ministry held the ledger.",
+            "text": "The deposit sat in escrow until the roof was finished.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-4-sentence.mp3",
-            "text": "The cryptocurrency left the country in one night.",
+            "text": "The treasurer took a stipend of two hundred a month and declared it.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-5-sentence.mp3",
-            "text": "The capitalist signed the letter and left the room.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U14S-6-sentence.mp3",
-            "text": "The copper in the roof was sold before the audit.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U14S-7-sentence.mp3",
-            "text": "A ton of ore left the yard and no form recorded it.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U14S-8-sentence.mp3",
-            "text": "The chamber voted on the levy and the room emptied.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U14S-9-sentence.mp3",
-            "text": "The aide kept the receipts the minister never saw.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U14S-10-sentence.mp3",
-            "text": "The bench asked for the ledger and was given a summary.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U14S-11-sentence.mp3",
-            "text": "The carriage was paid for and the line was never laid.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U14S-12-sentence.mp3",
-            "text": "The fund was a buffer between the money and the people.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U14S-13-sentence.mp3",
-            "text": "A trillion was promised and a million was spent.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U14S-14-sentence.mp3",
-            "text": "The making of the ledger took a week and the audit took a day.",
+            "text": "The arrears were three months old when the auditor arrived.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-15-sentence.mp3",
-            "text": "The clerk was paid under the table and no receipt was written.",
+            "text": "Half the staff were paid under the table and none of them had a contract.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-16-sentence.mp3",
-            "text": "The van was on the books and the keys were in his pocket.",
+            "text": "The van is on the books, and that is why nobody could sell it quietly.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U14S-17-sentence.mp3",
-            "text": "Someone cooked the books before the auditors arrived.",
+            "file": "public/wordaudio/C2U14S-6-sentence.mp3",
+            "text": "The board owed a fiduciary duty to the donors and not to the staff.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U14S-18-sentence.mp3",
-            "text": "The town footed the bill for a road the ministry promised.",
+            "file": "public/wordaudio/C2U14S-7-sentence.mp3",
+            "text": "The ledger has every payment in it except the ones that mattered.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U14S-8-sentence.mp3",
+            "text": "The reconciliation took four days and the difference was one transfer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U14S-9-sentence.mp3",
+            "text": "Every disbursement above a thousand needs two signatures.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U14S-10-sentence.mp3",
+            "text": "The procurement file was missing the three quotes the rule requires.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U14S-11-sentence.mp3",
+            "text": "He put the house up as collateral and lost the argument about the rate.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U14S-12-sentence.mp3",
+            "text": "Insolvency was visible in the accounts a year before anybody said the word.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U14S-13-sentence.mp3",
+            "text": "She embezzled the fund over four years, a little each quarter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U14S-14-sentence.mp3",
+            "text": "The contractor siphoned the grant into a company with no address.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-19-sentence.mp3",
-            "text": "The skull on the poster was there to sell the levy.",
+            "text": "Somebody skimmed the takings for years and the till always balanced.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-20-sentence.mp3",
-            "text": "The money was moved under the name of terrorism.",
+            "text": "The kickback was ten per cent and it was paid in cash.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-21-sentence.mp3",
-            "text": "The terrorist was named in the file and never charged.",
+            "text": "Bribery is the payment; the file calls it a consultancy fee.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-22-sentence.mp3",
-            "text": "The agricultural grant went to a company with no fields.",
+            "text": "Graft is not one payment; it is how the department has always bought things.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-23-sentence.mp3",
-            "text": "The letter was signed amid the strike and said nothing about it.",
+            "text": "The extortion charge was dropped because the shopkeeper would not testify.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-24-sentence.mp3",
-            "text": "The auditor and the chair were treated alike and neither was named.",
+            "text": "Staff pilfered the stock for years and nobody counted it.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-25-sentence.mp3",
-            "text": "The name was written beneath the seal and nobody read it.",
+            "text": "The fraudulent invoice was the only one with no delivery note.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-26-sentence.mp3",
-            "text": "The court could not convict him, so the ledger was lost.",
+            "text": "Collusion between the buyer and the supplier is what the emails show.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-27-sentence.mp3",
-            "text": "The firm catered the meeting and billed the ministry for it.",
+            "text": "The laundry took cash and the laundering went through its till.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-28-sentence.mp3",
-            "text": "The warming grant was spent on a hall with no windows.",
+            "text": "He misappropriated the grant and bought a car with it.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-29-sentence.mp3",
-            "text": "The chamber voted to abolish the levy and kept the office.",
+            "text": "The liquidation raised less than the arrears, and the donors heard it first.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-30-sentence.mp3",
-            "text": "The file named a racial motive and no evidence.",
+            "text": "Bankruptcy closed the file that the audit had left open.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U14S-31-sentence.mp3",
-            "text": "The report called it racism and the ministry called it a mistake.",
+            "file": "public/wordaudio/C2U14S-17-sentence.mp3",
+            "text": "Somebody cooked the books in March, and March is when the transfer cleared.",
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U14S-32-sentence.mp3",
-            "text": "The letter was racist and the signature was real.",
+            "file": "public/wordaudio/C2U14S-18-sentence.mp3",
+            "text": "The volunteers footed the bill for a mistake they did not make.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-33-sentence.mp3",
-            "text": "The treasurer had to answer for money he never touched.",
+            "text": "The treasurer will answer for the missing quarter in front of the members.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-34-sentence.mp3",
-            "text": "The company paid back the grant a year after the audit.",
+            "text": "He paid back the fund in instalments and hoped nobody would ask why.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U14S-35-sentence.mp3",
-            "text": "They settled up in cash and wrote nothing down.",
+            "text": "They settled up in December, and the receipt is dated the same day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U14S-31-sentence.mp3",
+            "text": "The speaker took an honorarium of fifty and gave it to the fund.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U14S-32-sentence.mp3",
+            "text": "His gratuity was the only money in the account that was his.",
             "voice": "af_heart"
         }
     ],

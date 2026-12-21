@@ -1,169 +1,169 @@
-// C2U14 exam: thirteen items in the 5/3/2/3 shape, Writing Part 2 letter in shape.
+// C2U14 exam: thirteen items in the 5/3/2/3 shape.
 export const C2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ in the drawer was not his, and the drawer was locked.",
+        "prompt": "The ___ had every payment in it except the four that mattered.",
         "options": [
-            "buck",
-            "ton",
-            "buffer",
-            "making"
+            "ledger",
+            "escrow",
+            "gratuity",
+            "collateral"
         ],
         "answer": 0,
-        "why": "A buck is a dollar in informal speech, and it is what a drawer holds."
+        "why": "The ledger is the book in which every movement of money is written once."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The van was ___ and the keys were in his pocket.",
+        "prompt": "She was the ___ of the fund, so the money was hers to hold and not hers to use.",
         "options": [
-            "on the books",
-            "under the table",
-            "in the red",
-            "off the record"
+            "custodian",
+            "trustee",
+            "auditor",
+            "donor"
         ],
-        "answer": 0,
-        "why": "On the books means recorded officially in the accounts."
+        "answer": 1,
+        "why": "The trustee holds the money in law for somebody else."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The town ___ for a road the ministry promised to build.",
+        "prompt": "Four payments went out with one signature, and that is a breach of ___ duty.",
         "options": [
-            "footed the bill",
-            "settled up",
-            "paid back",
-            "cooked the books"
+            "fraudulent",
+            "collateral",
+            "fiduciary",
+            "insolvent"
         ],
-        "answer": 0,
-        "why": "To foot the bill is to pay, often for a decision someone else made."
+        "answer": 2,
+        "why": "A fiduciary duty is the duty to act for another person's money and not your own."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The clerk was paid ___ and no receipt was written.",
+        "prompt": "Somebody ___ the takings for years, a little at a time, and the till always balanced.",
         "options": [
-            "under the table",
-            "on the books",
-            "beneath the seal",
-            "amid the strike"
+            "siphoned",
+            "pilfered",
+            "skimmed",
+            "embezzled"
         ],
-        "answer": 0,
-        "why": "Under the table means paid secretly, so that no record exists."
+        "answer": 2,
+        "why": "To skim is to take a small part off the top, repeatedly, so that the total still looks right."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ asked for the ledger and was given a summary.",
+        "prompt": "The supplier returned ten per cent of the contract to whoever awarded it, which is a ___.",
         "options": [
-            "bench",
-            "aide",
-            "carriage",
-            "chamber"
+            "gratuity",
+            "kickback",
+            "stipend",
+            "arrears"
         ],
-        "answer": 0,
-        "why": "The bench is the court that sits on the seat, and it asks for records."
+        "answer": 1,
+        "why": "A kickback is a part of a contract's value returned to whoever awarded it."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "there is no denying that the receipts were never filed.",
-            "there is no denying the receipts were never filed.",
-            "there is no denying that the receipts never filed.",
-            "there is denying that the receipts were never filed."
+            "there is no denying that the money moved in March, and the ledger agrees.",
+            "there is no denying the money moved in March, and the ledger agrees it.",
+            "there is no deny that the money moved in March, and the ledger agrees.",
+            "there is no denying that the money moved in March, and the ledger agrees it does."
         ],
         "answer": 0,
-        "why": "There is no denying takes a full that-clause, and the negative sits in no denying."
+        "why": "There is no denying that takes a full clause after that, and the second clause stands on its own."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it falls to the aide to keep the receipts.",
-            "it falls the aide to keep the receipts.",
-            "it falls to the aide keeping the receipts.",
-            "it falls to the aide to keeping the receipts."
+            "it falls to the board to explain where the money went.",
+            "it falls on the board explaining where the money went.",
+            "it falls the board to explain where the money went.",
+            "it is falling to the board to explaining where the money went."
         ],
         "answer": 0,
-        "why": "It falls to takes the person, then to and the bare verb."
+        "why": "It falls to plus a person plus to and the infinitive is the impersonal frame for a duty."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "there is no point in cooking the books before an audit.",
-            "there is no point to cook the books before an audit.",
-            "there is no point in cook the books before an audit.",
-            "there is not point in cooking the books before an audit."
+            "there is no point to argue about the arrears now.",
+            "there is no point in arguing about the arrears now.",
+            "there is no point argue about the arrears now.",
+            "there is not point in arguing about the arrears now."
         ],
-        "answer": 0,
-        "why": "There is no point in takes the -ing form, and the negative is no point."
+        "answer": 1,
+        "why": "There is no point in takes the gerund, and the negative sits on point, not on there."
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses there is no denying that correctly?",
         "options": [
-            "there is no denying that the money left the account on the Tuesday.",
-            "there is no denying the money left the account on the Tuesday.",
-            "there is no denying that the money left, the account on the Tuesday.",
-            "there is no denying that left the money the account."
+            "there is no denying that the box was short by forty.",
+            "there is no denying the box was short by forty it.",
+            "there is no denying that was the box short by forty.",
+            "there is no denying that the box short by forty."
         ],
         "answer": 0,
-        "why": "The frame takes a full clause after that, with subject and verb in order.",
+        "why": "There is no denying that takes a complete clause with its own subject and verb.",
         "target": "there is no denying that"
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses it falls to correctly?",
         "options": [
-            "it falls to the treasurer to answer for the cash.",
-            "it falls to the treasurer answering for the cash.",
-            "it falls the treasurer to answer for the cash.",
-            "it falls to the treasurer for answering the cash."
+            "it falls to the treasurer to answer for the missing quarter.",
+            "it falls to the treasurer answering for the missing quarter.",
+            "it falls to the treasurer for answer the missing quarter.",
+            "it falls the treasurer to answer for the missing quarter."
         ],
         "answer": 0,
-        "why": "It falls to takes the person, then to with the bare verb.",
+        "why": "It falls to plus the person plus the infinitive, and no other preposition replaces to.",
         "target": "it falls to"
     },
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the auditor say left the yard in March?",
+        "prompt": "In Listening 1, what does the treasurer say the four single-signature payments are?",
         "options": [
-            "A ton of copper.",
-            "A ledger and a seal.",
-            "A carriage and a van.",
-            "A buffer and a fund."
+            "A filing problem.",
+            "A theft.",
+            "A duty.",
+            "A mistake in the minutes."
         ],
-        "answer": 0,
-        "why": "\"A ton of copper left the yard in March, and a trillion in grants left the bank.\""
+        "answer": 2,
+        "why": "\"The procurement file is a filing problem. Four payments with one signature is a duty.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, who has the key to the drawer?",
+        "prompt": "In Listening 2, what does the volunteer say he did when he watched somebody skim the takings?",
         "options": [
-            "The chair.",
-            "The auditor.",
-            "The member.",
-            "The aide."
+            "He reported it to the board.",
+            "He said nothing.",
+            "He paid the forty back.",
+            "He kept the cash box at home."
         ],
-        "answer": 0,
-        "why": "\"I cannot open it. The chair has the key.\""
+        "answer": 1,
+        "why": "\"I watched somebody skim the takings and I said nothing.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the signer want added to the letter?",
+        "prompt": "In Listening 3, what does the treasurer say happened to the first payment?",
         "options": [
-            "The date the fund closed.",
-            "The name of the aide.",
-            "The amount of the grant.",
-            "The number of the office."
+            "The director misappropriated it and called it a loan.",
+            "It went into the escrow account and stayed there.",
+            "It was paid back in small instalments over a year.",
+            "It was never made, and the file says it was."
         ],
         "answer": 0,
-        "why": "\"Add it. The date is the only thing nobody can argue with.\""
+        "why": "\"The director misappropriated the first payment and called it a loan.\""
     }
 ];
