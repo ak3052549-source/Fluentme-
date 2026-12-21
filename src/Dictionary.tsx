@@ -83,7 +83,9 @@ function useIndex(entries: DictEntry[] | null) {
             // An Arabic lookup answers from the course and from the Arabic entry's own gloss. A
             // translation row taken from the English side is a meaning of the English word, not of
             // the Arabic one - it is how كتاب came to answer "application".
-            if (e.src === 'course' || e.src.indexOf('Arabic entry') >= 0) ar.push({ e, key: strip(e.ar) });
+            // Our own rows are written pairs, so an Arabic lookup reads them the same way it reads the
+            // course. A translation row from the English side is not, which is why it is excluded.
+            if (e.src === 'course' || e.src === 'FluentMe content' || e.src.indexOf('Arabic entry') >= 0) ar.push({ e, key: strip(e.ar) });
         }
         // An Arabic lookup answers from the layers in a different order from an English one: the
         // course first, then the Arabic entry's own gloss, and only then a translation row taken
@@ -257,6 +259,14 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                             The words in this dictionary are not ours. They come from English Wiktionary through the Kaikki
                             extracts and are published under CC BY-SA 4.0. Every entry keeps its source, page URL, licence and a
                             note of what was modified. The full credits list downloads from here.
+                        </p>
+                        <p className="fm-dim fm-small">
+                            وفيه مجموعة صغيرة من الكلمات كتبناها بأنفسنا لسدّ ثغرات لا يغطيها المصدر، وهي مسجّلة في القائمة باسم
+                            «FluentMe content» وعددها ظاهر أمامها.
+                        </p>
+                        <p className="fm-dim fm-small" dir="ltr" style={{ textAlign: 'left' }}>
+                            A small set of words is written in-house to fill gaps the source does not cover. They are listed
+                            as "FluentMe content" with their count beside them.
                         </p>
                         <p className="fm-dim fm-small">
                             الرخصة: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>

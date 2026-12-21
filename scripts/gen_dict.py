@@ -133,6 +133,22 @@ def arabic_extract(path):
         out.extend(sorted(groups[a], key=rank))
     return out
 
+def inhouse_rows():
+    """Words written and reviewed here, to fill a hole no source fills. Their own layer, so the
+    count stays visible and the set can be reviewed and removed as one thing."""
+    rows = []
+    path = os.path.join(ROOT, 'scripts/inhouse.tsv')
+    if not os.path.exists(path):
+        return rows
+    for line in open(path, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        w, a, p = line.rstrip('\n').split('\t')
+        rows.append({'en': w, 'ar': a, 'pos': p, 'sense': '', 'src': 'FluentMe content',
+                     'url': '', 'lic': 'FluentMe', 'mod': 'written in-house'})
+    return rows
+
+
 def gloss_inversion(arabic_rows):
     """Only a bare English term or a short list of terms. No phrase, no "of", no clause."""
     out = []
@@ -193,7 +209,9 @@ def main():
     for r in drop_ar[:5]:
         print('  ar drop:', r['ar'], '->', r['en'][:40], '(bank says', bank_ar.get(strip_ar(r['ar'])), ')')
 
-    layers = [('course', course), ('wiktionary', raw), ('arabic', ar)]
+    house = inhouse_rows()
+    print('in-house rows:', len(house))
+    layers = [('course', course), ('inhouse', house), ('wiktionary', raw), ('arabic', ar)]
     ordered = []
     pairset = set()
     for name, rows in layers:

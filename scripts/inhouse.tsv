@@ -1,0 +1,130 @@
+# FluentMe in-house dictionary layer. Written and reviewed in-house; not from a source.
+# headword	arabic	pos
+acceptable	مقبول	adj
+adjust	يضبط	verb
+ahead	إلى الأمام	adv
+alternative	بديل	noun
+anybody	أي شخص	pron
+anymore	بعد الآن	adv
+anywhere	في أي مكان	adv
+apart	على حدة	adv
+associate	يربط	verb
+assumption	افتراض	noun
+attendance	حضور	noun
+aware	مدرك	adj
+bike	دراجة	noun
+bond	رابطة	noun
+broad	واسع	adj
+characterize	يميّز	verb
+chip	شريحة	noun
+classic	كلاسيكي	adj
+combination	مزيج	noun
+compute	يحسب	verb
+conclude	يستنتج	verb
+conduct	يجري	verb
+consideration	اعتبار	noun
+construct	يبني	verb
+consume	يستهلك	verb
+contrast	تباين	noun
+corporate	مؤسسي	adj
+define	يعرّف	verb
+depend	يعتمد	verb
+depress	يحزن	verb
+determine	يحدد	verb
+disagree	يخالف	verb
+due	مستحق	adj
+elsewhere	في مكان آخر	adv
+enable	يتيح	verb
+engage	يشارك	verb
+enhance	يعزّز	verb
+ensure	يضمن	verb
+entertain	يسلّي	verb
+entire	كامل	adj
+establish	يؤسس	verb
+evaluate	يقيّم	verb
+everyday	يومي	adj
+excite	يثير	verb
+excitement	حماس	noun
+expectation	توقع	noun
+extend	يمدّ	verb
+extensive	شامل	adj
+fellow	زميل	noun
+figure	شكل	noun
+final	نهائي	adj
+gap	فجوة	noun
+generate	يولّد	verb
+glance	نظرة	noun
+grand	فخم	adj
+grin	ابتسامة عريضة	noun
+highlight	يبرز	verb
+historic	تاريخي	adj
+holder	حامل	noun
+household	أسرة معيشية	noun
+illustrate	يوضح	verb
+illustration	رسم توضيحي	noun
+impose	يفرض	verb
+impress	يثير الإعجاب	verb
+impressive	مبهر	adj
+incentive	حافز	noun
+indeed	في الحقيقة	adv
+inquiry	استفسار	noun
+instance	مثال	noun
+insure	يؤمّن	verb
+involve	يتضمن	verb
+involvement	انخراط	noun
+journal	دورية	noun
+judgment	حكم	noun
+limitation	قيد	noun
+locate	يحدد موقع	verb
+massive	ضخم	adj
+maximum	أقصى	adj
+measurement	قياس	noun
+mere	مجرد	adj
+minimum	أدنى	adj
+minor	طفيف	adj
+modify	يعدّل	verb
+nearby	قريب	adj
+off	مطفأ	adj
+offense	إساءة	noun
+online	عبر الإنترنت	adv
+operator	مشغل	noun
+ought	ينبغي	verb
+overall	إجمالي	adj
+owe	يدين	verb
+pace	وتيرة	noun
+photo	صورة	noun
+provision	توفير	noun
+quite	تماما	adv
+rail	سكة حديد	noun
+recruit	يجنّد	verb
+regard	يعتبر	verb
+relate	يرتبط	verb
+response	رد	noun
+retail	تجزئة	noun
+review	مراجعة	noun
+rid	يتخلّص	verb
+secure	آمن	adj
+selection	اختيار	noun
+senior	أقدم	adj
+severe	شديد	adj
+snap	ينكسر	verb
+somewhat	إلى حد ما	adv
+specialize	يتخصّص	verb
+specific	محدد	adj
+storage	تخزين	noun
+stuff	أشياء	noun
+submit	يقدّم	verb
+sufficient	كاف	adj
+supporter	مؤيد	noun
+surprisingly	بشكل مفاجئ	adv
+tend	يميل	verb
+tender	رقيق	adj
+tough	صعب	adj
+tournament	بطولة	noun
+troop	فرقة	noun
+uncertainty	عدم اليقين	noun
+unclear	غير واضح	adj
+unusual	غير عادي	adj
+upon	على	prep
+vary	يتفاوت	verb
+yeah	نعم	interj
