@@ -425,13 +425,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what did the memory turn out to be?", options: ["A photograph.", "A dream.", "A letter.", "A drawing."], answer: 0, why: '"A photograph. My brother\'s photograph, from the year before."' },
     ],
     D339: [
-        { q: "In Listening 1, what does the director say the commitment covers?", options: ["Two deliveries.", "One delivery.", "The annex only.", "The price of the goods."], answer: 0, why: '"Nobody wrote which delivery, and the commitment covers two of them."' },
+        { q: "In Listening 1, what is missing from the booking form?", options: ["A quorum.", "A deposit.", "A date.", "A signature."], answer: 0, why: '"There is a prerequisite missing here: a quorum of five before any decision."' },
     ],
     D340: [
-        { q: "In Listening 2, why does the renewal fall through?", options: ["Two dates are missing.", "The price is too high.", "The buyer has not paid.", "The supplier has withdrawn."], answer: 0, why: '"Two dates missing, and the whole renewal falls through in June."' },
+        { q: "In Listening 2, when does the lease lapse?", options: ["Only if he writes to them.", "When the thirtieth passes.", "When the boiler breaks.", "When the rent rises."], answer: 0, why: '"It is the usual way. The lease lapses only if you write to us."' },
     ],
     D341: [
-        { q: "In Listening 3, where were the strings on the promise?", options: ["In the room, unwritten.", "In the annex, in writing.", "In the minutes, recorded.", "In the board\'s approval."], answer: 0, why: '"The strings were in the room. Nobody wrote them and nobody recorded them."' },
+        { q: "In Listening 3, what will the supplier write as a date?", options: ["The delivery deadline.", "The processing time.", "The payment date.", "The order date."], answer: 0, why: '"Then I will write it as a date, and the date will rule where the wording used to."' },
     ],
     D342: [
         { q: "In Listening 1, what does the manager call the figure?", options: ["Random.", "Checked twice.", "Too low.", "Out of date."], answer: 0, why: '"The number was random. It was one month out of eighteen."' },
@@ -2715,9 +2715,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D336: { a: 'محقّق', b: 'أمين سجل' },
     D337: { a: 'محقّق', b: 'سكرتير لجنة' },
     D338: { a: 'محقّقة', b: 'سكرتير مجلس' },
-    D339: { a: 'محامية', b: 'مدير شركة' },
-    D340: { a: 'مديرة مشتريات', b: 'مورّد' },
-    D341: { a: 'محامية', b: 'شريك' },
+    D339: { a: 'عضوة لجنة سكان', b: 'حارس القاعة' },
+    D340: { a: 'مستأجر', b: 'وكيل المالك' },
+    D341: { a: 'مشترية', b: 'مورّد' },
     D342: { a: 'موظّفة', b: 'مدير' },
     D343: { a: 'مراجعة', b: 'كاتب القرار' },
     D344: { a: 'موظّفة', b: 'مدير' },

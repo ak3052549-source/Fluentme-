@@ -1,7 +1,7 @@
-// C2U8 dialogues: D336-D338, twenty lines each, both languages.
+// C2U8 dialogues: D339-D341, twenty lines each, both languages.
 export const C2U8_DIALOGUES = [
     {
-        "id": "D336",
+        "id": "D339",
         "title_ar": "من يلزمه الشرط",
         "title_en": "Who the condition binds",
         "scene_ar": "عضو في لجنة سكان وحارس القاعة يتنازعان شرط حجز.",
@@ -110,7 +110,7 @@ export const C2U8_DIALOGUES = [
         ]
     },
     {
-        "id": "D337",
+        "id": "D340",
         "title_ar": "متى يسقط الشرط",
         "title_en": "When the condition lapses",
         "scene_ar": "مستأجر ووكيل المالك يقرآن عقد إيجار على وشك الانتهاء.",
@@ -219,7 +219,7 @@ export const C2U8_DIALOGUES = [
         ]
     },
     {
-        "id": "D338",
+        "id": "D341",
         "title_ar": "ما يهدّد الشرط",
         "title_en": "What threatens the condition",
         "scene_ar": "مشترية ومورّد يتنازعان بندًا عن التأخير في التسليم.",
