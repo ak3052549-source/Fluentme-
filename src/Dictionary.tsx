@@ -8,8 +8,8 @@
 // stay word and meaning only, as he asked; the attribution lives one tap away behind the About line.
 //
 // No Arabic-script pronunciation appears here, by his rule.
-import { useMemo, useState } from 'react';
-import { ENTRIES, DictEntry } from './dict/entries';
+import { useEffect, useMemo, useState } from 'react';
+import type { DictEntry } from './dict/entries';
 import { Icon } from './icons';
 
 const AR = /[\u0600-\u06FF]/;
@@ -19,16 +19,33 @@ const strip = (s: string) => s.replace(/[\u064B-\u0652\u0670\u0640]/g, '').toLow
 
 type Row = { e: DictEntry; key: string };
 
-function useIndex() {
+// The dictionary is 64,000 entries and 16 MB of data. It loads as its own chunk the first time the
+// screen opens, so the rest of the app is not carrying it: a learner opening the course should not
+// download a dictionary to see his next lesson.
+function useEntries() {
+    const [entries, setEntries] = useState<DictEntry[] | null>(null);
+    useEffect(() => {
+        let live = true;
+        import('./dict/entries').then((m) => {
+            if (live) setEntries(m.ENTRIES);
+        });
+        return () => {
+            live = false;
+        };
+    }, []);
+    return entries;
+}
+
+function useIndex(entries: DictEntry[] | null) {
     return useMemo(() => {
         const en: Row[] = [];
         const ar: Row[] = [];
-        for (const e of ENTRIES) {
+        for (const e of entries || []) {
             en.push({ e, key: strip(e.en) });
             ar.push({ e, key: strip(e.ar) });
         }
         return { en, ar };
-    }, []);
+    }, [entries]);
 }
 
 const POS_AR: Record<string, string> = {
@@ -50,7 +67,8 @@ const POS_AR: Record<string, string> = {
 export function Dictionary({ onExit }: { onExit: () => void }) {
     const [q, setQ] = useState('');
     const [about, setAbout] = useState(false);
-    const idx = useIndex();
+    const entries = useEntries();
+    const idx = useIndex(entries);
     const query = strip(q);
     const arabic = AR.test(q);
     const pool = arabic ? idx.ar : idx.en;
@@ -70,7 +88,7 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
     function download() {
         // The manifest is generated from the entries themselves, so it cannot drift from what the
         // screen shows. One line per entry, every attribution field included.
-        const rows = ENTRIES.map((e) => [e.en, e.ar, e.pos, e.sense, e.src, e.url, e.lic, e.mod].map((x) => '"' + String(x).replace(/"/g, '""') + '"').join(','));
+        const rows = (entries || []).map((e) => [e.en, e.ar, e.pos, e.sense, e.src, e.url, e.lic, e.mod].map((x) => '"' + String(x).replace(/"/g, '""') + '"').join(','));
         const csv = 'en,ar,pos,sense,source,url,licence,modification\n' + rows.join('\n');
         const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
         const a = document.createElement('a');
@@ -82,7 +100,7 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
 
     if (about) {
         const bySource = new Map<string, number>();
-        for (const e of ENTRIES) bySource.set(e.src, (bySource.get(e.src) || 0) + 1);
+        for (const e of entries || []) bySource.set(e.src, (bySource.get(e.src) || 0) + 1);
         return (
             <div className="fm-screen">
                 <div className="fm-screentop">
@@ -137,7 +155,9 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                     spellCheck={false}
                     dir="auto"
                 />
-                {query.length === 0 ? (
+                {!entries ? (
+                    <p className="fm-dim fm-small fm-dicthint">جارٍ تحميل القاموس…</p>
+                ) : query.length === 0 ? (
                     <p className="fm-dim fm-small fm-dicthint">اكتب كلمة واحدة. الإنجليزية تجد العربية، والعربية تجد الإنجليزية.</p>
                 ) : hits.length === 0 ? (
                     <p className="fm-dim fm-small fm-dicthint">لا توجد نتائج لهذه الكلمة في القاموس بعد.</p>

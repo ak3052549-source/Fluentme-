@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""Build src/dict/entries.ts from the four layers, in the order they answer.
+
+1. The course word bank - his own approved cards, English headword and Arabic meaning. It answers
+   first because it is his content, it is right, and it carries no licence.
+2. English Wiktionary through the raw wiktextract dump, ranked per sense: the translation whose
+   sense matches the entry's first sense wins, then the untagged one over a dialect-tagged one, so
+   "school" answers مدرسة and not the university senses.
+3. The Arabic extract, Arabic headword with an English gloss, form-of glosses dropped.
+4. Gloss inversion, only under the strict filter: a bare English term or a short list of terms, no
+   phrase, no "of" construction, no clause. Marked gloss-derived so it can be counted separately.
+
+Every row keeps source, page URL, licence and modification, because the credits are generated from
+these fields rather than written by hand.
+"""
+import json, re, glob, os, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = '/downloads/dictsrc'
+AR = re.compile(r'[\u0600-\u06FF]')
+LAT = re.compile(r'^[A-Za-z][A-Za-z\'\- ]*$')
+FORM_OF = re.compile(r'^(plural of|singular of|verbal noun of|feminine of|masculine of|alternative (form|spelling) of|obsolete (form|spelling) of|archaic (form|spelling) of|misspelling of|eye dialect of|nonstandard (form|spelling) of|diminutive of|augmentative of|active participle of|passive participle of|inflection of|form of|clipping of|abbreviation of|acronym of|initialism of|short for|ellipsis of|synonym of|compare |see )', re.I)
+WIKT_URL = 'https://en.wiktionary.org/wiki/'
+
+def course_bank():
+    rows = []
+    for f in sorted(glob.glob(os.path.join(ROOT, 'src/data/*.ts'))):
+        txt = open(f, encoding='utf-8').read()
+        for m in re.finditer(r'"id":\s*"([^"]+)",\s*"unit":\s*"([^"]+)",\s*"en":\s*"([^"]+)",\s*"ar":\s*"([^"]+)"', txt):
+            rows.append({
+                'en': m.group(3).strip(), 'ar': m.group(4).strip(), 'pos': '',
+                'sense': '', 'src': 'course', 'url': '', 'lic': 'FluentMe course content',
+                'mod': 'headword and meaning as the course card holds them',
+            })
+    return rows
+
+def raw_wiktionary(path):
+    best = {}
+    for line in open(path, encoding='utf-8'):
+        line = line.strip()
+        if not line.endswith('}'):
+            continue
+        try:
+            o = json.loads(line)
+        except Exception:
+            continue
+        if o.get('lang') != 'English':
+            continue
+        w = (o.get('word') or '').strip()
+        if not w:
+            continue
+        ss = o.get('senses') or []
+        first = ''
+        if ss:
+            g = ss[0].get('glosses') or ['']
+            first = (g[0] if g else '').lower()
+        tr = [t for t in (o.get('translations') or [])
+              if t.get('code') == 'ar' and (t.get('word') or '').strip() and AR.search(t['word'])]
+        if not tr:
+            continue
+        def score(t):
+            s = (t.get('sense') or '').lower()
+            match = 0 if (first and s and (s in first or first in s)) else 1
+            dialect = 1 if any('Arabic' in x for x in (t.get('tags') or [])) else 0
+            return (match, dialect)
+        tr.sort(key=score)
+        for t in tr[:4]:
+            key = (w, t['word'].strip())
+            if key in best:
+                continue
+            best[key] = {
+                'en': w, 'ar': t['word'].strip(), 'pos': o.get('pos') or '',
+                'sense': (t.get('sense') or '').strip(), 'src': 'en.wiktionary',
+                'url': WIKT_URL + w.replace(' ', '_'),
+                'lic': 'CC BY-SA 4.0',
+                'mod': 'translation taken from the entry translation table, ranked by sense',
+            }
+    return list(best.values())
+
+POS_RANK = {'noun': 0, 'adj': 1, 'verb': 2, 'adv': 3, 'pron': 4, 'prep': 5, 'conj': 6, 'phrase': 7}
+
+def arabic_extract(path):
+    rows = []
+    for line in open(path, encoding='utf-8'):
+        try:
+            r = json.loads(line)
+        except Exception:
+            continue
+        if FORM_OF.match((r.get('en') or '').strip()):
+            continue
+        rows.append({
+            'en': r['en'], 'ar': r['ar'], 'pos': r.get('pos', ''), 'sense': '',
+            'src': 'en.wiktionary (Arabic entry)', 'url': r.get('src_url', ''),
+            'lic': 'CC BY-SA 4.0', 'mod': 'gloss shortened to the first definition',
+        })
+    # A learner typing نور wants light, not "to flower": within each Arabic headword the noun
+    # sense comes before the verb, and the shorter gloss before the longer one. Headwords keep the
+    # order they first appear in, so the layer stays stable between runs.
+    order = []
+    groups = {}
+    for r in rows:
+        if r['ar'] not in groups:
+            groups[r['ar']] = []
+            order.append(r['ar'])
+        groups[r['ar']].append(r)
+    out = []
+    for a in order:
+        def rank(r):
+            first = r['en'].split(',')[0].strip()
+            return (POS_RANK.get(r.get('pos', ''), 9), len(first.split()), len(first))
+        out.extend(sorted(groups[a], key=rank))
+    return out
+
+def gloss_inversion(arabic_rows):
+    """Only a bare English term or a short list of terms. No phrase, no "of", no clause."""
+    out = []
+    for r in arabic_rows:
+        g = r['en'].strip()
+        if not LAT.match(g):
+            continue
+        if len(g.split()) > 3:
+            continue
+        if re.search(r'\b(of|the|a|an|to|that|which|who)\b', g, re.I):
+            continue
+        out.append({
+            'en': g, 'ar': r['ar'], 'pos': r.get('pos', ''), 'sense': '',
+            'src': 'en.wiktionary (gloss-derived)', 'url': r.get('url', ''),
+            'lic': 'CC BY-SA 4.0', 'mod': 'English meaning derived from the Arabic entry gloss',
+        })
+    return out
+
+def main():
+    course = course_bank()
+    raw = raw_wiktionary(os.path.join(SRC, 'en_ar_all.jsonl'))
+    ar = arabic_extract(os.path.join(SRC, 'ar_en.jsonl'))
+    inv = gloss_inversion(ar)
+    seen = set()
+    layers = [('course', course), ('wiktionary', raw), ('arabic', ar), ('gloss', inv)]
+    ordered = []
+    for name, rows in layers:
+        kept = 0
+        for r in rows:
+            k = (r['en'].lower(), r['ar'])
+            if k in seen:
+                continue
+            seen.add(k)
+            ordered.append(r)
+            kept += 1
+        print('%-12s rows=%-7d kept=%d' % (name, len(rows), kept))
+    out = os.path.join(ROOT, 'src/dict/entries.ts')
+    with open(out, 'w', encoding='utf-8') as f:
+        f.write('// Generated by scripts/gen_dict.py from the course bank and the Kaikki extracts.\n')
+        f.write('// Do not edit by hand. Layers answer in order: course, en.wiktionary, the Arabic\n')
+        f.write('// extract, then gloss-derived rows last. Every row keeps source, page, licence and\n')
+        f.write('// modification, because the credits are generated from these fields.\n\n')
+        f.write('export type DictEntry = { en: string; ar: string; pos: string; sense: string; src: string; url: string; lic: string; mod: string };\n\n')
+        f.write('export const ENTRIES: DictEntry[] = [\n')
+        for r in ordered:
+            f.write('    { en: %s, ar: %s, pos: %s, sense: %s, src: %s, url: %s, lic: %s, mod: %s },\n' % tuple(
+                json.dumps(r[k], ensure_ascii=False) for k in ('en', 'ar', 'pos', 'sense', 'src', 'url', 'lic', 'mod')))
+        f.write('];\n')
+    print('total', len(ordered), 'bytes', os.path.getsize(out))
+
+if __name__ == '__main__':
+    main()
