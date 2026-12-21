@@ -1,26 +1,26 @@
-// C2U6 cards, unit and pattern boxes: 35 cards in five sections of seven.
+// C2U6 cards, unit and pattern boxes: 29 cards in five sections of six, five, seven, six and five.
 export const C2U6 = [
     {
         "id": "C2U6-1",
         "unit": "C2U6",
-        "en": "figure",
-        "ar": "الرقم في التقرير",
+        "en": "variance",
+        "ar": "تباين",
         "pos": "اسم",
-        "sense": "a number as it is printed in a report, with no definition attached",
-        "ex_en": "The figure is right and nobody can say what it measures.",
-        "ex_ar": "الرقم في التقرير صحيح ولا أحد يستطيع أن يقول ما يقيسه.",
+        "sense": "how far the cases spread around the average, which the single figure hides",
+        "ex_en": "The two branches have the same average and a very different variance.",
+        "ex_ar": "الفرعان لهما المتوسط نفسه وتباين مختلف جدًّا.",
         "section": "C2U6S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U6-2",
         "unit": "C2U6",
-        "en": "average",
-        "ar": "المتوسط",
+        "en": "deviation",
+        "ar": "مقدار الانحراف",
         "pos": "اسم",
-        "sense": "one number standing for a set of values, which can hide every case it was built from",
-        "ex_en": "The average hides the two cases it was built from.",
-        "ex_ar": "المتوسط يخفي الحالتين اللتين بُني منهما.",
+        "sense": "the distance of one case from the average, which the average does not show",
+        "ex_en": "One case with a deviation of forty points was enough to move the average.",
+        "ex_ar": "حالة واحدة مقدار انحرافها أربعون نقطة كانت كافية لتحريك المتوسط.",
         "section": "C2U6S1",
         "src": "c2-editorial"
     },
@@ -39,49 +39,49 @@ export const C2U6 = [
     {
         "id": "C2U6-4",
         "unit": "C2U6",
-        "en": "survey",
-        "ar": "الاستطلاع",
+        "en": "proxy",
+        "ar": "مقياس بديل",
         "pos": "اسم",
-        "sense": "a set of answers collected from people and treated as a measurement",
-        "ex_en": "The survey asked four hundred people and reports one number.",
-        "ex_ar": "الاستطلاع سأل أربعمئة شخص ويقدّم رقمًا واحدًا.",
+        "sense": "a measure used in place of the thing that cannot be measured directly",
+        "ex_en": "Attendance is a proxy for interest, and a poor one.",
+        "ex_ar": "الحضور مقياس بديل عن الاهتمام، وهو مقياس رديء.",
         "section": "C2U6S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U6-5",
         "unit": "C2U6",
-        "en": "range",
-        "ar": "المدى",
+        "en": "regression",
+        "ar": "انحدار",
         "pos": "اسم",
-        "sense": "the distance between the lowest and the highest value",
-        "ex_en": "The range is wider than the figure suggests.",
-        "ex_ar": "المدى أوسع مما يوحيه الرقم.",
+        "sense": "the fitting of a line to cases, which describes and does not explain",
+        "ex_en": "The regression fits the cases and explains none of them.",
+        "ex_ar": "الانحدار يلائم الحالات ولا يفسّر أيًّا منها.",
         "section": "C2U6S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U6-6",
         "unit": "C2U6",
-        "en": "scale",
-        "ar": "المقياس",
-        "pos": "اسم",
-        "sense": "the size or the system a number is read against",
-        "ex_en": "Without the scale, the figure means nothing at all.",
-        "ex_ar": "بلا المقياس، لا يعني الرقم شيئًا على الإطلاق.",
+        "en": "confound",
+        "ar": "يشوّش السبب",
+        "pos": "فعل",
+        "sense": "to mix two causes so that the number cannot separate them",
+        "ex_en": "The two changes confound each other, so the figure proves nothing.",
+        "ex_ar": "التغييران يشوّشان السبب أحدهما في الآخر، فلا يثبت الرقم شيئًا.",
         "section": "C2U6S1",
         "src": "c2-editorial"
     },
     {
         "id": "C2U6-7",
         "unit": "C2U6",
-        "en": "unit",
-        "ar": "الوحدة",
-        "pos": "اسم",
-        "sense": "what one of the number counts, which the sentence usually leaves out",
-        "ex_en": "The unit is missing, so the figure could be days or hours.",
-        "ex_ar": "الوحدة غائبة، فقد يكون الرقم أيامًا أو ساعات.",
-        "section": "C2U6S1",
+        "en": "extrapolate",
+        "ar": "يعمّم خارج المدى",
+        "pos": "فعل",
+        "sense": "to carry a figure beyond the cases it was measured on",
+        "ex_en": "Do not extrapolate from four hundred people to a whole country.",
+        "ex_ar": "لا تعمّم خارج المدى من أربعمئة شخص إلى بلد كامل.",
+        "section": "C2U6S2",
         "src": "c2-editorial"
     },
     {
@@ -93,7 +93,7 @@ export const C2U6 = [
         "sense": "based on a method you can check, said of a number or an argument",
         "ex_en": "The method is sound and the sentence built on it is not.",
         "ex_ar": "الطريقة سليمة الأساس والجملة المبنية عليها ليست كذلك.",
-        "section": "C2U6S2",
+        "section": "C2U6S5",
         "src": "c2-editorial"
     },
     {
@@ -105,7 +105,7 @@ export const C2U6 = [
         "sense": "by a large amount, named without saying how large",
         "ex_en": "The figure rose substantially and nobody asked by how much.",
         "ex_ar": "ارتفع الرقم بدرجة كبيرة ولم يسأل أحد عن مقدارها.",
-        "section": "C2U6S2",
+        "section": "C2U6S5",
         "src": "c2-editorial"
     },
     {
@@ -117,18 +117,18 @@ export const C2U6 = [
         "sense": "coming from more than one kind of source",
         "ex_en": "The evidence is varied and the number is still one number.",
         "ex_ar": "الأدلة متعدّدة المصادر والرقم ما زال رقمًا واحدًا.",
-        "section": "C2U6S2",
+        "section": "C2U6S5",
         "src": "c2-editorial"
     },
     {
         "id": "C2U6-11",
         "unit": "C2U6",
-        "en": "sheer",
-        "ar": "لا شيء غير",
+        "en": "homogeneous",
+        "ar": "متجانس",
         "pos": "صفة",
-        "sense": "nothing but, used to say size is the only thing there",
-        "ex_en": "The sheer size of the sample is offered instead of its design.",
-        "ex_ar": "لا شيء غير حجم العيّنة يُعرض بدل تصميمها.",
+        "sense": "made of cases alike enough that one average means something",
+        "ex_en": "The cases are homogeneous enough that one average means something.",
+        "ex_ar": "الحالات متجانسة بما يكفي ليعني المتوسط الواحد شيئًا.",
         "section": "C2U6S2",
         "src": "c2-editorial"
     },
@@ -141,7 +141,7 @@ export const C2U6 = [
         "sense": "packed closely, said of data or of a page",
         "ex_en": "The table is dense and the summary of it is thin.",
         "ex_ar": "الجدول كثيف وملخّصه ضعيف.",
-        "section": "C2U6S2",
+        "section": "C2U6S5",
         "src": "c2-editorial"
     },
     {
@@ -153,7 +153,7 @@ export const C2U6 = [
         "sense": "how much of something there is in a given space",
         "ex_en": "The density of the data is what makes the average useless.",
         "ex_ar": "كثافة البيانات هي ما يجعل المتوسط عديم الفائدة.",
-        "section": "C2U6S2",
+        "section": "C2U6S5",
         "src": "c2-editorial"
     },
     {
@@ -247,8 +247,8 @@ export const C2U6 = [
         "ar": "ينقص من المبلغ",
         "pos": "فعل مركب",
         "sense": "to take a small amount away from a price or a total",
-        "ex_en": "They knocked off the two cases that did not fit.",
-        "ex_ar": "أنقصا من المبلغ الحالتين اللتين لم تناسبا.",
+        "ex_en": "They knocked twenty pounds off the price and called it a discount.",
+        "ex_ar": "أنقصوا عشرين جنيهًا من السعر وسمّوه خصمًا.",
         "section": "C2U6S3",
         "src": "c2-editorial"
     },
@@ -313,18 +313,6 @@ export const C2U6 = [
         "src": "c2-editorial"
     },
     {
-        "id": "C2U6-27",
-        "unit": "C2U6",
-        "en": "overwhelming",
-        "ar": "طاغٍ",
-        "pos": "صفة",
-        "sense": "so large that it ends the argument by size alone",
-        "ex_en": "The evidence is overwhelming in quantity and thin in kind.",
-        "ex_ar": "الأدلة طاغية في الكمية وضعيفة في النوع.",
-        "section": "C2U6S4",
-        "src": "c2-editorial"
-    },
-    {
         "id": "C2U6-28",
         "unit": "C2U6",
         "en": "scattered",
@@ -333,67 +321,19 @@ export const C2U6 = [
         "sense": "spread out with no pattern, which hides a trend",
         "ex_en": "The cases are scattered across five years.",
         "ex_ar": "الحالات متفرّقة على خمس سنوات.",
-        "section": "C2U6S4",
+        "section": "C2U6S2",
         "src": "c2-editorial"
     },
     {
         "id": "C2U6-29",
         "unit": "C2U6",
-        "en": "drop",
-        "ar": "الانخفاض",
-        "pos": "اسم",
-        "sense": "a fall in a figure between two points",
-        "ex_en": "The drop is real and the sentence about it is not.",
-        "ex_ar": "الانخفاض حقيقي والجملة التي قيلت عنه ليست كذلك.",
-        "section": "C2U6S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U6-30",
-        "unit": "C2U6",
-        "en": "high",
-        "ar": "كبير في المقدار",
+        "en": "incremental",
+        "ar": "متزايد بالخطوات",
         "pos": "صفة",
-        "sense": "large in amount, said of a figure without judging it",
-        "ex_en": "The figure is high for a month and low for a year.",
-        "ex_ar": "الرقم كبير في المقدار لشهر ومنخفض لسنة.",
-        "section": "C2U6S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U6-31",
-        "unit": "C2U6",
-        "en": "low",
-        "ar": "منخفض",
-        "pos": "صفة",
-        "sense": "small in amount, said of a figure without judging it",
-        "ex_en": "A low figure can be the honest one.",
-        "ex_ar": "قد يكون الرقم المنخفض هو الصادق.",
-        "section": "C2U6S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U6-32",
-        "unit": "C2U6",
-        "en": "weight",
-        "ar": "الوزن في الحكم",
-        "pos": "اسم",
-        "sense": "how much a figure counts in a judgement, which is not the same as its size",
-        "ex_en": "The weight of the sample matters less than how it was chosen.",
-        "ex_ar": "الوزن في الحكم للعيّنة أقل أهمية من طريقة اختيارها.",
-        "section": "C2U6S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U6-33",
-        "unit": "C2U6",
-        "en": "phenomenon",
-        "ar": "الظاهرة",
-        "pos": "اسم",
-        "sense": "something that happens and can be measured, before it is explained",
-        "ex_en": "The phenomenon is real and the explanation is a guess.",
-        "ex_ar": "الظاهرة حقيقية والتفسير تخمين.",
-        "section": "C2U6S5",
+        "sense": "added in steps, so that each step's figure is not the whole change",
+        "ex_en": "The saving is incremental, so no single month shows the whole change.",
+        "ex_ar": "الوفر متزايد بالخطوات، فلا يُظهر شهر واحد التغيير كله.",
+        "section": "C2U6S4",
         "src": "c2-editorial"
     },
     {
@@ -405,19 +345,7 @@ export const C2U6 = [
         "sense": "not fitting the pattern, which is the case worth reading",
         "ex_en": "The odd case is the one the average was built to hide.",
         "ex_ar": "الحالة الشاذة عن النمط هي التي بُني المتوسط ليخفيها.",
-        "section": "C2U6S5",
-        "src": "c2-editorial"
-    },
-    {
-        "id": "C2U6-35",
-        "unit": "C2U6",
-        "en": "raw",
-        "ar": "خام غير معالج",
-        "pos": "صفة",
-        "sense": "not adjusted or cleaned, said of data",
-        "ex_en": "The raw figures tell a different story from the published ones.",
-        "ex_ar": "الأرقام الخام غير المعالجة تحكي قصة أخرى غير المنشورة.",
-        "section": "C2U6S5",
+        "section": "C2U6S2",
         "src": "c2-editorial"
     }
 ];
@@ -456,41 +384,32 @@ export const C2U6_UNIT = {
         "C2U6-24",
         "C2U6-25",
         "C2U6-26",
-        "C2U6-27",
         "C2U6-28",
         "C2U6-29",
-        "C2U6-30",
-        "C2U6-31",
-        "C2U6-32",
-        "C2U6-33",
-        "C2U6-34",
-        "C2U6-35"
+        "C2U6-34"
     ],
     "sections": [
         {
             "id": "C2U6S1",
-            "title_ar": "ما يقيسه الرقم",
+            "title_ar": "كيف يُبنى الرقم",
             "vocab_ids": [
                 "C2U6-1",
                 "C2U6-2",
                 "C2U6-3",
                 "C2U6-4",
                 "C2U6-5",
-                "C2U6-6",
-                "C2U6-7"
+                "C2U6-6"
             ]
         },
         {
             "id": "C2U6S2",
-            "title_ar": "كيف يُقال الرقم",
+            "title_ar": "ما لا يغطّيه الرقم",
             "vocab_ids": [
-                "C2U6-8",
-                "C2U6-9",
-                "C2U6-10",
+                "C2U6-7",
                 "C2U6-11",
-                "C2U6-12",
-                "C2U6-13",
-                "C2U6-14"
+                "C2U6-14",
+                "C2U6-28",
+                "C2U6-34"
             ]
         },
         {
@@ -508,35 +427,33 @@ export const C2U6_UNIT = {
         },
         {
             "id": "C2U6S4",
-            "title_ar": "كيف يُرتّب الرقم",
+            "title_ar": "كيف يُرتّب الرقم ويُجمع",
             "vocab_ids": [
                 "C2U6-22",
                 "C2U6-23",
                 "C2U6-24",
                 "C2U6-25",
                 "C2U6-26",
-                "C2U6-27",
-                "C2U6-28"
+                "C2U6-29"
             ]
         },
         {
             "id": "C2U6S5",
-            "title_ar": "ما يبقى بعد الرقم",
+            "title_ar": "هل تصحّ الطريقة",
             "vocab_ids": [
-                "C2U6-29",
-                "C2U6-30",
-                "C2U6-31",
-                "C2U6-32",
-                "C2U6-33",
-                "C2U6-34",
-                "C2U6-35"
+                "C2U6-8",
+                "C2U6-9",
+                "C2U6-10",
+                "C2U6-12",
+                "C2U6-13"
             ]
         }
     ]
 };
 
+
 export const C2U6_PATTERNS = [
-{
+    {
         "id": "C2U6-P1",
         "unit": "C2U6",
         "frame": "to the tune of + amount",
@@ -544,30 +461,30 @@ export const C2U6_PATTERNS = [
         "en": "The saving was to the tune of forty thousand.",
         "ar": "كان الوفر إلى حدّ أربعين ألفًا.",
         "when_ar": "to the tune of + مبلغ تعني: بمقدار ذلك المبلغ. تأخذ مبلغًا أو رقمًا، ولا تأخذ جملة، وتفيد الحجم لا الدقة، فلا تُستعمل حين يكون الرقم مضبوطًا ومقصودًا.",
-        "examples":     [
-        {
-            "en": "The correction cost the paper to the tune of two million.",
-            "ok": true
-        },
-        {
-            "en": "They overstated the drop to the tune of eight points.",
-            "ok": true
-        },
-        {
-            "en": "The survey was wrong to the tune of a third of its sample.",
-            "ok": true
-        },
-        {
-            "en": "The saving was to the tune of it reached forty thousand.",
-            "ok": false
-        },
-        {
-            "en": "The saving was to the tune because forty thousand.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "The correction cost the paper to the tune of two million.",
+                "ok": true
+            },
+            {
+                "en": "They overstated the fall to the tune of eight points.",
+                "ok": true
+            },
+            {
+                "en": "The survey was wrong to the tune of a third of its sample.",
+                "ok": true
+            },
+            {
+                "en": "The estimate was wrong to the tune of a third of its cases.",
+                "ok": false
+            },
+            {
+                "en": "The saving was to the tune because forty thousand.",
+                "ok": false
+            }
+        ]
     },
-{
+    {
         "id": "C2U6-P2",
         "unit": "C2U6",
         "frame": "in the region of + amount",
@@ -575,27 +492,27 @@ export const C2U6_PATTERNS = [
         "en": "The figure is in the region of forty per cent.",
         "ar": "الرقم في حدود أربعين بالمئة.",
         "when_ar": "in the region of + رقم تعني: في حدود ذلك الرقم، أي قريبًا منه بلا دقة. تأخذ رقمًا أو مبلغًا، ولا تأخذ جملة، وتفيد التقريب لا التقدير المضبوط.",
-        "examples":     [
-        {
-            "en": "The drop is in the region of eight points.",
-            "ok": true
-        },
-        {
-            "en": "The cost is in the region of two million.",
-            "ok": true
-        },
-        {
-            "en": "The sample was in the region of four hundred people.",
-            "ok": true
-        },
-        {
-            "en": "The figure is in the region of it reaches forty per cent.",
-            "ok": false
-        },
-        {
-            "en": "The figure is in the region because forty per cent.",
-            "ok": false
-        }
-    ]
+        "examples": [
+            {
+                "en": "The gap between the two shops is in the region of eight points.",
+                "ok": true
+            },
+            {
+                "en": "The cost is in the region of two million.",
+                "ok": true
+            },
+            {
+                "en": "The sample was in the region of four hundred people.",
+                "ok": true
+            },
+            {
+                "en": "The figure is in the region of it reaches forty per cent.",
+                "ok": false
+            },
+            {
+                "en": "The figure is in the region because forty per cent.",
+                "ok": false
+            }
+        ]
     }
 ];

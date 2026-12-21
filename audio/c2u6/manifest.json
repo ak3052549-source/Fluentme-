@@ -3,31 +3,31 @@
     "word_clips": [
         {
             "file": "public/wordaudio/C2U6-1-natural.mp3",
-            "text": "figure",
+            "text": "variance",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "fˈɪɡjɚ"
+            "phonemes": "vˈɛɹiəns"
         },
         {
             "file": "public/wordaudio/C2U6-1-slow.mp3",
-            "text": "figure",
+            "text": "variance",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "fˈɪɡjɚ"
+            "phonemes": "vˈɛɹiəns"
         },
         {
             "file": "public/wordaudio/C2U6-2-natural.mp3",
-            "text": "average",
+            "text": "deviation",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈævɹɪdʒ"
+            "phonemes": "dˌiːvɪˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U6-2-slow.mp3",
-            "text": "average",
+            "text": "deviation",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈævɹɪdʒ"
+            "phonemes": "dˌiːvɪˈeɪʃən"
         },
         {
             "file": "public/wordaudio/C2U6-3-natural.mp3",
@@ -45,59 +45,59 @@
         },
         {
             "file": "public/wordaudio/C2U6-4-natural.mp3",
-            "text": "survey",
+            "text": "proxy",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈɜːveɪ"
+            "phonemes": "pɹˈɑːksi"
         },
         {
             "file": "public/wordaudio/C2U6-4-slow.mp3",
-            "text": "survey",
+            "text": "proxy",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈɜːveɪ"
+            "phonemes": "pɹˈɑːksi"
         },
         {
             "file": "public/wordaudio/C2U6-5-natural.mp3",
-            "text": "range",
+            "text": "regression",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɹˈeɪndʒ"
+            "phonemes": "ɹᵻɡɹˈɛʃən"
         },
         {
             "file": "public/wordaudio/C2U6-5-slow.mp3",
-            "text": "range",
+            "text": "regression",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɹˈeɪndʒ"
+            "phonemes": "ɹᵻɡɹˈɛʃən"
         },
         {
             "file": "public/wordaudio/C2U6-6-natural.mp3",
-            "text": "scale",
+            "text": "confound",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "skˈeɪl"
+            "phonemes": "kənfˈaʊnd"
         },
         {
             "file": "public/wordaudio/C2U6-6-slow.mp3",
-            "text": "scale",
+            "text": "confound",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "skˈeɪl"
+            "phonemes": "kənfˈaʊnd"
         },
         {
             "file": "public/wordaudio/C2U6-7-natural.mp3",
-            "text": "unit",
+            "text": "extrapolate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "jˈuːnɪt"
+            "phonemes": "ɛkstɹˈæpəlˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U6-7-slow.mp3",
-            "text": "unit",
+            "text": "extrapolate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "jˈuːnɪt"
+            "phonemes": "ɛkstɹˈæpəlˌeɪt"
         },
         {
             "file": "public/wordaudio/C2U6-8-natural.mp3",
@@ -143,17 +143,17 @@
         },
         {
             "file": "public/wordaudio/C2U6-11-natural.mp3",
-            "text": "sheer",
+            "text": "homogeneous",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ʃˈɪɹ"
+            "phonemes": "həmˈoʊdʒniəs"
         },
         {
             "file": "public/wordaudio/C2U6-11-slow.mp3",
-            "text": "sheer",
+            "text": "homogeneous",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ʃˈɪɹ"
+            "phonemes": "həmˈoʊdʒniəs"
         },
         {
             "file": "public/wordaudio/C2U6-12-natural.mp3",
@@ -366,20 +366,6 @@
             "phonemes": "sˈʌplɪmənt"
         },
         {
-            "file": "public/wordaudio/C2U6-27-natural.mp3",
-            "text": "overwhelming",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˌoʊvɚwˈɛlmɪŋ"
-        },
-        {
-            "file": "public/wordaudio/C2U6-27-slow.mp3",
-            "text": "overwhelming",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˌoʊvɚwˈɛlmɪŋ"
-        },
-        {
             "file": "public/wordaudio/C2U6-28-natural.mp3",
             "text": "scattered",
             "voice": "af_heart",
@@ -395,73 +381,17 @@
         },
         {
             "file": "public/wordaudio/C2U6-29-natural.mp3",
-            "text": "drop",
+            "text": "incremental",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "dɹˈɑːp"
+            "phonemes": "ˌɪŋkɹɪmˈɛntəl"
         },
         {
             "file": "public/wordaudio/C2U6-29-slow.mp3",
-            "text": "drop",
+            "text": "incremental",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "dɹˈɑːp"
-        },
-        {
-            "file": "public/wordaudio/C2U6-30-natural.mp3",
-            "text": "high",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "hˈaɪ"
-        },
-        {
-            "file": "public/wordaudio/C2U6-30-slow.mp3",
-            "text": "high",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "hˈaɪ"
-        },
-        {
-            "file": "public/wordaudio/C2U6-31-natural.mp3",
-            "text": "low",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈoʊ"
-        },
-        {
-            "file": "public/wordaudio/C2U6-31-slow.mp3",
-            "text": "low",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈoʊ"
-        },
-        {
-            "file": "public/wordaudio/C2U6-32-natural.mp3",
-            "text": "weight",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈeɪt"
-        },
-        {
-            "file": "public/wordaudio/C2U6-32-slow.mp3",
-            "text": "weight",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈeɪt"
-        },
-        {
-            "file": "public/wordaudio/C2U6-33-natural.mp3",
-            "text": "phenomenon",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fɪnˈɑːmɪnən"
-        },
-        {
-            "file": "public/wordaudio/C2U6-33-slow.mp3",
-            "text": "phenomenon",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fɪnˈɑːmɪnən"
+            "phonemes": "ˌɪŋkɹɪmˈɛntəl"
         },
         {
             "file": "public/wordaudio/C2U6-34-natural.mp3",
@@ -476,32 +406,18 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "ˈɑːd"
-        },
-        {
-            "file": "public/wordaudio/C2U6-35-natural.mp3",
-            "text": "raw",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɔː"
-        },
-        {
-            "file": "public/wordaudio/C2U6-35-slow.mp3",
-            "text": "raw",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɔː"
         }
     ],
     "gloss_clips": [],
     "sentence_clips": [
         {
             "file": "public/wordaudio/C2U6S-1-sentence.mp3",
-            "text": "The figure is right and nobody can say what it measures.",
+            "text": "The two branches have the same average and a very different variance.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U6S-2-sentence.mp3",
-            "text": "The average hides the two cases it was built from.",
+            "text": "One case with a deviation of forty points was enough to move the average.",
             "voice": "af_heart"
         },
         {
@@ -511,22 +427,22 @@
         },
         {
             "file": "public/wordaudio/C2U6S-4-sentence.mp3",
-            "text": "The survey asked four hundred people and reports one number.",
+            "text": "Attendance is a proxy for interest, and a poor one.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U6S-5-sentence.mp3",
-            "text": "The range is wider than the figure suggests.",
+            "text": "The regression fits the cases and explains none of them.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U6S-6-sentence.mp3",
-            "text": "Without the scale, the figure means nothing at all.",
+            "text": "The two changes confound each other, so the figure proves nothing.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U6S-7-sentence.mp3",
-            "text": "The unit is missing, so the figure could be days or hours.",
+            "text": "Do not extrapolate from four hundred people to a whole country.",
             "voice": "af_heart"
         },
         {
@@ -546,7 +462,7 @@
         },
         {
             "file": "public/wordaudio/C2U6S-11-sentence.mp3",
-            "text": "The sheer size of the sample is offered instead of its design.",
+            "text": "The cases are homogeneous enough that one average means something.",
             "voice": "af_heart"
         },
         {
@@ -596,7 +512,7 @@
         },
         {
             "file": "public/wordaudio/C2U6S-21-sentence.mp3",
-            "text": "They knocked off the two cases that did not fit.",
+            "text": "They knocked twenty pounds off the price and called it a discount.",
             "voice": "af_heart"
         },
         {
@@ -625,48 +541,18 @@
             "voice": "af_heart"
         },
         {
-            "file": "public/wordaudio/C2U6S-27-sentence.mp3",
-            "text": "The evidence is overwhelming in quantity and thin in kind.",
-            "voice": "af_heart"
-        },
-        {
             "file": "public/wordaudio/C2U6S-28-sentence.mp3",
             "text": "The cases are scattered across five years.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U6S-29-sentence.mp3",
-            "text": "The drop is real and the sentence about it is not.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U6S-30-sentence.mp3",
-            "text": "The figure is high for a month and low for a year.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U6S-31-sentence.mp3",
-            "text": "A low figure can be the honest one.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U6S-32-sentence.mp3",
-            "text": "The weight of the sample matters less than how it was chosen.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U6S-33-sentence.mp3",
-            "text": "The phenomenon is real and the explanation is a guess.",
+            "text": "The saving is incremental, so no single month shows the whole change.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C2U6S-34-sentence.mp3",
             "text": "The odd case is the one the average was built to hide.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U6S-35-sentence.mp3",
-            "text": "The raw figures tell a different story from the published ones.",
             "voice": "af_heart"
         }
     ],

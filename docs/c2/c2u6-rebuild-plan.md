@@ -55,3 +55,30 @@ why the drops are drops.
 **Arabic:** checked against all 11,271 glosses in the tree. Three first choices were taken - انحراف,
 قياس بديل, تدريجي - so deviation, proxy and incremental carry مقدار الانحراف, مقياس بديل and متزايد
 بالخطوات.
+
+## Correction made while building: the section arithmetic
+
+This plan said the sections would hold seven, seven, seven, six and six after the drops. That sums to
+thirty-three, not twenty-nine, and it was prose arithmetic nobody had run: the six drops fall two in the
+fourth section and four in the fifth, which would have left sections of 7, 7, 7, 6 and 2. The cards were
+therefore regrouped by what each one does in the unit's argument, and the unit holds sections of six,
+five, seven, six and five:
+
+| section | title | cards |
+|---|---|---|
+| C2U6S1 | كيف يُبنى الرقم | variance, deviation, statistic, proxy, regression, confound |
+| C2U6S2 | ما لا يغطّيه الرقم | extrapolate, homogeneous, linear, scattered, odd |
+| C2U6S3 | التعبيرات التي تحمل الرقم | the seven idioms, unchanged in place |
+| C2U6S4 | كيف يُرتّب الرقم ويُجمع | array, ranking, listing, substitute, supplement, incremental |
+| C2U6S5 | هل تصحّ الطريقة | sound, substantially, varied, dense, density |
+
+Twenty-nine cards, and no section left carrying two. The two new section titles are C2U6S2 and C2U6S4;
+S1, S3 and S5 keep the titles they had, because those three describe what the rebuilt cards still do.
+
+## What the build kept rather than rewrote
+
+Twenty of the twenty-nine cards keep their sense line and their example: they still read against the
+statistical subject, and a voiced example that still fits is a re-record spent for nothing. Nine cards
+carry new text - the eight replacements and C2U6-21, whose example was on docs/voiced-fix-backlog.tsv for
+using knock off of cases in a data set rather than of an amount taken off a price. That row comes off the
+file in the same commit as the re-recorded clip.

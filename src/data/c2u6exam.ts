@@ -3,112 +3,112 @@ export const C2U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is right and nobody can say what it measures.",
+        "prompt": "Both shops report the same average, and the ___ between them is enormous.",
         "options": [
-            "figure",
-            "scale",
-            "range",
-            "unit"
+            "variance",
+            "deviation",
+            "proxy",
+            "ranking"
         ],
         "answer": 0,
-        "why": "A figure is a number as it is printed in a report, with no definition attached."
+        "why": "Variance is how far the cases spread around the average, which one average hides."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ hides the two cases it was built from.",
+        "prompt": "The price change and the new opening hours ___ each other, so the rise proves nothing.",
         "options": [
-            "average",
-            "survey",
-            "statistic",
-            "listing"
+            "confound",
+            "extrapolate",
+            "supplement",
+            "round up"
         ],
         "answer": 0,
-        "why": "The average is one number standing for a set, and it can hide every case behind it."
+        "why": "To confound is to mix two causes so that the number cannot separate them."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "Four hundred is a ___ for a national claim.",
+        "prompt": "Only a ___ group of cases makes a single average mean anything at all.",
         "options": [
-            "a drop in the ocean",
-            "a ballpark figure",
-            "the lion's share",
-            "a listing"
+            "homogeneous",
+            "selective",
+            "incremental",
+            "sound"
         ],
         "answer": 0,
-        "why": "A drop in the ocean is an amount too small to change anything."
+        "why": "Homogeneous means made of cases alike enough that one average means something."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The method is ___ and the sentence built on it is not.",
+        "prompt": "The folder had grown for six years, and what looked like proof was only ___.",
         "options": [
-            "sound",
-            "dense",
-            "odd",
-            "scattered"
+            "accumulation",
+            "omission",
+            "deviation",
+            "variance"
         ],
         "answer": 0,
-        "why": "Sound here means based on a method you can check."
+        "why": "Accumulation is a gradual gathering over time, which can look like proof when it is only quantity."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The parts ___ more than the figure in the report.",
+        "prompt": "The account is accurate in every line and ___ in what it chose to leave out.",
         "options": [
-            "come to",
-            "knock off",
-            "round up",
-            "supplement"
+            "selective",
+            "homogeneous",
+            "verbatim",
+            "sound"
         ],
         "answer": 0,
-        "why": "To come to is to reach a total when the parts are added."
+        "why": "Selective means choosing what to include in a way that changes the picture."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the higher the figure, the weaker the claim that rests on it.",
-            "the higher the figure, weaker the claim that rests on it.",
-            "higher the figure, the weaker the claim that rests on it.",
-            "the higher figure, the weaker the claim that rests on it."
+            "the more the cases spread, the less the average tells you.",
+            "the more the cases spread, less the average tells you.",
+            "more the cases spread, the less the average tells you.",
+            "the more the cases spreads, the less the average tells you."
         ],
         "answer": 0,
-        "why": "Both halves begin with the comparative, and the second the cannot be dropped."
+        "why": "Both halves begin with the comparative and keep their the, and each half has its own verb."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the more the sample varies, the less the average tells you.",
-            "the more the sample varies, less the average tells you.",
-            "the more the sample varies, the less the average tell you.",
-            "the more the sample vary, the less the average tells you."
+            "the wider the variance, the weaker the claim that rests on it.",
+            "the wider the variance, weaker the claim that rests on it.",
+            "the wider variance, the weaker the claim that rests on it.",
+            "the wider the variance, the weaker is claim that rests on it."
         ],
         "answer": 0,
-        "why": "Each half is a full clause with its own verb, and both keep their the."
+        "why": "The second the cannot be dropped, and the second half stays a full clause."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the sooner the number is checked, the cheaper the correction.",
-            "the sooner the number is checked, cheaper the correction.",
-            "the sooner the number checked, the cheaper the correction.",
-            "the sooner is the number checked, the cheaper the correction."
+            "the earlier the method is written down, the cheaper the correction.",
+            "the earlier the method written down, the cheaper the correction.",
+            "the earlier is the method written down, the cheaper the correction.",
+            "the earlier the method is written down, cheaper the correction."
         ],
         "answer": 0,
-        "why": "The first half keeps its subject before the verb, and the second half keeps the."
+        "why": "The first half keeps its subject before its verb, and both halves keep their the."
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses to the tune of correctly?",
         "options": [
-            "the saving was to the tune of forty thousand.",
-            "the saving was to the tune of it reached forty thousand.",
-            "the saving was to the tune because forty thousand.",
-            "the saving was to tune of forty thousand."
+            "the refund came to the tune of eight hundred.",
+            "the refund came to the tune of it reached eight hundred.",
+            "the refund came to the tune because eight hundred.",
+            "the refund came to tune of eight hundred."
         ],
         "answer": 0,
         "why": "To the tune of takes an amount and names how large it was.",
@@ -118,52 +118,52 @@ export const C2U6_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses in the region of correctly?",
         "options": [
-            "the figure is in the region of forty per cent.",
-            "the figure is in the region of it reaches forty per cent.",
-            "the figure is in the region because forty per cent.",
-            "the figure is in region of forty per cent."
+            "the difference between the two shops is in the region of eight points.",
+            "the difference between the two shops is in the region of it reaches eight points.",
+            "the difference between the two shops is in the region because eight points.",
+            "the difference between the two shops is in region of eight points."
         ],
         "answer": 0,
-        "why": "In the region of takes a number and marks it as approximate.",
+        "why": "In the region of takes a number and marks it as approximate, not as a target.",
         "target": "in the region of"
     },
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what is missing from the headline figure?",
+        "prompt": "In Listening 1, what does the manager want placed beside the average?",
         "options": [
-            "Its unit.",
-            "Its source.",
-            "Its date.",
-            "Its author."
+            "The variance.",
+            "The survey.",
+            "The ranking.",
+            "The listing."
         ],
         "answer": 0,
-        "why": "\"It measures the drop in one unit, and you have not named the unit.\""
+        "why": "\"Flat averages hide a variance, and I want the variance beside it.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what did he leave out?",
+        "prompt": "In Listening 2, what was counted as a single month's gain?",
         "options": [
-            "Two months.",
-            "Two figures.",
-            "Two interviews.",
-            "Two pages."
+            "An incremental saving.",
+            "A price change.",
+            "A new shop.",
+            "A supplier's invoice."
         ],
         "answer": 0,
-        "why": "\"I left out the two months that did not fit the trend.\""
+        "why": "\"The saving from the new till is incremental, and I counted it as one month's gain.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does she want listed?",
+        "prompt": "In Listening 3, what does the member want instead of the listing?",
         "options": [
-            "Every case.",
-            "Every figure.",
-            "Every interview.",
-            "Every month."
+            "The ranking.",
+            "The appendix.",
+            "The invoice.",
+            "The summary."
         ],
         "answer": 0,
-        "why": "\"A listing of every case, and the sheer number will not save it.\""
+        "why": "\"The listing is forty pages long and the ranking is three lines. I want the ranking.\""
     }
 ];

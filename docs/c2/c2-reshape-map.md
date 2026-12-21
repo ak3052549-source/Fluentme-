@@ -13,7 +13,7 @@ register, which is what unit 3's two compromises did and what seven of unit 4's 
 |---|---|---|---|---|---|
 | 4 | Negotiating when no option is good | 16 | 9 | 7 | the pool has eighteen free words in the negotiation register (proviso, onus, ultimatum, stalemate, impasse, standoff, brinkmanship, gambit, ploy, valuation, appraisal, contingency, forfeiture, prudence, thrift, prudent, exorbitant, prodigal) and nine slots take one cleanly; the other seven are about position and feeling, which C2 does not lexicalise |
 | 5 | Describing something that has no name yet | 16 | 9 | 7 | the description register gives silhouette, veneer, sheen, lustre, semblance, timbre, resonance, nuance and more, so the word-shaped slots fill; what does not fill is the ordinary abstract nouns (sense, structure, category) whose C2 equivalents do not exist as single words |
-| 6 | Objecting to a number | 14 | 5 | 9 | numbers are B1 vocabulary by nature: variance, extrapolate and deflate are the whole C2 supply in that register, and the rest of the slots are adjectives and everyday measures |
+| 6 | Objecting to a number | 14 | 5 | 9 | read as five before the probe: numbers are B1 vocabulary by nature, and the everyday measures have no C2 form. The probe found eight statistical words the read had not counted (variance, deviation, proxy, regression, confound, extrapolate, homogeneous, incremental), so the unit is rebuilt on its own subject with eight replacements and six drops rather than re-topicked |
 | 7 | Judging a witness | 21 | 8 | 13 | the evidence half fills well (hearsay, perjury, veracity, discrepancy, corroborate, ascertain, dubious, impartial) and the observation half is ordinary perception verbs, which have no C2 form |
 | 8 | Writing a condition that cannot be walked around | 14 | 3 | 11 | eleven of the fourteen are function words or adverbs; a level does not teach must and fully at C2, and the pool has lapse and rescind and almost nothing else in the drafting register |
 | 9 | Defending a decision to the person who argued against it | 12 | 4 | 8 | the defence register is thin because the words it needs are already cards (rebut, cogent, caveat, premise), and the rest of the slots are everyday adjectives |
@@ -169,10 +169,9 @@ their reach are unit 7's, so unit 13 is accountability rather than history. The 
 10 on 3, 12 on 5, 13 on 4 - are recorded here so that they are a decision rather than a drift, and each is
 still its own subject with its own task.
 
-Where the pool cannot carry one of these, the map says so here rather than the unit being forced into the
-nearest register. The statistical register is the one to watch: the pool's words for quantity and evidence
-(corroborate, discrepancy, presumption) lean forensic rather than numerical, and unit 8 may have to be
-built as evidence-weighing rather than statistics.
+The statistical register was the one to watch, and the watch is over: the pool held eight words of it, all
+eight are unit 6's, and unit 8 takes procedural instead. That is the first row of the table above, and the
+paragraph that used to stand here predicted the opposite.
 
 **A valid sentence can still be a wrong sentence.** After the cards move, every sentence in the unit that
 is not a headword's own definition is read against the new subject: card examples, both pattern boxes and

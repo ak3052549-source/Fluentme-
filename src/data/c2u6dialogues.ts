@@ -4,108 +4,108 @@ export const C2U6_DIALOGUES = [
         "id": "D333",
         "title_ar": "ما يقيسه الرقم",
         "title_en": "What the figure measures",
-        "scene_ar": "محلّلة بيانات ومحرّر يتنازعان رقمًا قبل العنوان.",
+        "scene_ar": "محلّل بيانات ومدير يتنازعان صفحة أرقام قبل اجتماع اللجنة.",
         "book_ref": "c2 p6 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "Tell me what the figure measures before you put it in the headline.",
-                "ar": "قُل لي ما يقيسه الرقم قبل أن تضعه في العنوان."
+                "en": "Before the board sees this page, tell me what the number measures.",
+                "ar": "قبل أن ترى اللجنة هذه الصفحة، قُل لي ما يقيسه الرقم."
             },
             {
                 "who": "B",
-                "en": "It measures the drop, and the drop is what people care about.",
-                "ar": "يقيس الانخفاض، والانخفاض هو ما يهم الناس."
+                "en": "It measures average spend per visit, and it has been flat for a year.",
+                "ar": "يقيس متوسط الإنفاق في الزيارة، وهو ثابت منذ سنة."
             },
             {
                 "who": "A",
-                "en": "It measures the drop in one unit, and you have not named the unit.",
-                "ar": "يقيس الانخفاض في وحدة واحدة، وأنت لم تسمّ الوحدة."
+                "en": "Flat averages hide a variance, and I want the variance beside it.",
+                "ar": "المتوسطات الثابتة تخفي تباينًا، وأريد التباين بجانبه."
             },
             {
                 "who": "B",
-                "en": "Days. Are you satisfied?",
-                "ar": "أيام. هل ارتضيتِ؟"
+                "en": "The variance is wide, and I left it out because it is hard to read.",
+                "ar": "التباين واسع، وتركته خارج الصفحة لأنه صعب القراءة."
             },
             {
                 "who": "A",
-                "en": "No. Name the scale it is drawn on and the range it covers.",
-                "ar": "لا. سمّ المقياس الذي رُسم عليه والمدى الذي يغطيه."
+                "en": "Read me one deviation instead, and I will understand that faster.",
+                "ar": "اقرأ لي مقدار انحراف واحد بدلًا منه، وأفهمه أسرع."
             },
             {
                 "who": "B",
-                "en": "The scale is per thousand and the range is one month.",
-                "ar": "المقياس لكل ألف والمدى شهر واحد."
+                "en": "One regular spends four times what the others spend. That is the deviation.",
+                "ar": "زبون دائم ينفق أربعة أضعاف ما ينفقه الآخرون. هذا هو مقدار الانحراف."
             },
             {
                 "who": "A",
-                "en": "Then say so, or the figure means nothing at all.",
-                "ar": "فقُل ذلك، وإلا فلا يعني الرقم شيئًا."
+                "en": "Then say so. One statistic cannot carry a page on its own.",
+                "ar": "فقُل ذلك. إحصاءة واحدة لا تحمل صفحة كاملة وحدها."
             },
             {
                 "who": "B",
-                "en": "You are asking me to write a paragraph where a number would do.",
-                "ar": "أنتِ تطلبين منّي أن أكتب فقرة حيث يكفي رقم."
+                "en": "It is not one statistic. There is a survey behind it as well.",
+                "ar": "ليست إحصاءة واحدة. وراءها استطلاع أيضًا."
             },
             {
                 "who": "A",
-                "en": "A number without its method is a guess in a suit.",
-                "ar": "الرقم بلا طريقته تخمين في بذلة."
+                "en": "A survey of who, and how many?",
+                "ar": "استطلاع مَن، وكم عددهم؟"
             },
             {
                 "who": "B",
-                "en": "Give me a ballpark figure for how long that takes.",
-                "ar": "أعطني رقمًا تقريبيًا للمدة التي يستغرقها ذلك."
+                "en": "Two hundred people who answered at the till. It is a proxy for the town.",
+                "ar": "مئتا شخص أجابوا عند الصندوق. إنه مقياس بديل عن البلدة."
             },
             {
                 "who": "A",
-                "en": "Ten minutes, give or take two, and it saves the correction.",
-                "ar": "عشر دقائق، يزيد قليلًا أو ينقص دقيقتين، وهو يوفّر التصحيح."
+                "en": "A proxy for the town, taken from people who already shop here.",
+                "ar": "مقياس بديل عن البلدة، مأخوذ من أناس يشترون من هنا أصلًا."
             },
             {
                 "who": "B",
-                "en": "The lion's share of my page is already written.",
-                "ar": "النصيب الأكبر من صفحتي مكتوب أصلًا."
+                "en": "I did not say it was perfect. I said it was the best we had.",
+                "ar": "لم أقل إنه كامل. قلت إنه أفضل ما لدينا."
             },
             {
                 "who": "A",
-                "en": "Then cut the sentence, not the method.",
-                "ar": "فاقتطع الجملة لا الطريقة."
+                "en": "Then name it as a proxy, and do not let it stand for the town.",
+                "ar": "فسمّه مقياسًا بديلًا، ولا تدعه يقوم مقام البلدة."
             },
             {
                 "who": "B",
-                "en": "The statistic came from a survey of four hundred people.",
-                "ar": "الإحصاءة جاءت من استطلاع شمل أربعمئة شخص."
+                "en": "Would a regression help? It would show the trend more honestly.",
+                "ar": "هل يفيد انحدار؟ سيُظهر الاتجاه بأمانة أكثر."
             },
             {
                 "who": "A",
-                "en": "Four hundred is a drop in the ocean for a national claim.",
-                "ar": "أربعمئة قطرة في محيط أمام دعوى وطنية."
+                "en": "A regression describes the trend and explains none of it. Say that too.",
+                "ar": "الانحدار يصف الاتجاه ولا يفسّر منه شيئًا. قُل ذلك أيضًا."
             },
             {
                 "who": "B",
-                "en": "The average is what the survey was built to produce.",
-                "ar": "المتوسط هو ما بُني الاستطلاع لينتجه."
+                "en": "There is one more thing. We changed the prices in March and the hours in April.",
+                "ar": "هناك أمر آخر. غيّرنا الأسعار في مارس وساعات العمل في أبريل."
             },
             {
                 "who": "A",
-                "en": "And the average hides the two cases it was built from.",
-                "ar": "والمتوسط يخفي الحالتين اللتين بُني منهما."
+                "en": "Then the price change and the hours confound each other, and the trend is both at once.",
+                "ar": "إذن تغيير الأسعار وتغيير الساعات يشوّشان السبب أحدهما في الآخر، والاتجاه هو الاثنان معًا."
             },
             {
                 "who": "B",
-                "en": "Show me those two and I will write them in.",
-                "ar": "أرِني الحالتين وأنا أكتبهما."
+                "en": "So I cannot separate them.",
+                "ar": "فلا أستطيع الفصل بينهما."
             },
             {
                 "who": "A",
-                "en": "They are the odd cases, and they are the story.",
-                "ar": "هما الحالتان الشاذتان عن النمط، وهما القصة."
+                "en": "Not with this data. And the cases are not homogeneous enough to pretend otherwise.",
+                "ar": "ليس بهذه البيانات. والحالات ليست متجانسة بما يكفي لندّعي غير ذلك."
             },
             {
                 "who": "B",
-                "en": "Then give me until four and you will have both.",
-                "ar": "فأعطني حتى الرابعة وسيصلك الاثنان."
+                "en": "Then I will not extrapolate. The page will say what it measures and stop.",
+                "ar": "إذن لن أعمّم خارج المدى. ستقول الصفحة ما يقيسه وتسكت."
             }
         ]
     },
@@ -113,217 +113,217 @@ export const C2U6_DIALOGUES = [
         "id": "D334",
         "title_ar": "الرقم الصحيح في جملة خاطئة",
         "title_en": "The right number in the wrong sentence",
-        "scene_ar": "محرّرة ومدير تحرير يقرآن رقمًا وجملته.",
+        "scene_ar": "صاحبة متجر ومحاسبها يقرآن تقرير مبيعات.",
         "book_ref": "c2 p6 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "The number is right and the sentence you put it in is wrong.",
-                "ar": "الرقم صحيح والجملة التي وضعته فيها خطأ."
+                "en": "The figure is right and the sentence I built on it is wrong.",
+                "ar": "الرقم صحيح والجملة التي بنيتها عليه خطأ."
             },
             {
                 "who": "B",
-                "en": "Read the sentence to me and say which word is doing it.",
-                "ar": "اقرئي لي الجملة وقولي أي كلمة تفعل ذلك."
+                "en": "Show me the sentence, and I will tell you which word is doing the damage.",
+                "ar": "أرِني الجملة، وأقول لك أي كلمة تفعل الضرر."
             },
             {
                 "who": "A",
-                "en": "Substantially. It says the figure rose substantially, and it rose by two points.",
-                "ar": "بدرجة كبيرة. تقول إن الرقم ارتفع بدرجة كبيرة، وارتفع نقطتين."
+                "en": "It says sales rose substantially, and they rose by two per cent.",
+                "ar": "تقول إن المبيعات ارتفعت بدرجة كبيرة، وارتفعت اثنين بالمئة."
             },
             {
                 "who": "B",
-                "en": "Two points is substantially in a month.",
-                "ar": "نقطتان بدرجة كبيرة في شهر."
+                "en": "Two per cent is substantial in a month where nothing else moved.",
+                "ar": "اثنان بالمئة بدرجة كبيرة في شهر لم يتحرّك فيه شيء آخر."
             },
             {
                 "who": "A",
-                "en": "Then say in a month, and stop letting the word carry it.",
-                "ar": "فقُل في شهر، ولا تدع الكلمة تحمل المعنى."
+                "en": "Then write the month in, and stop letting the adverb carry it.",
+                "ar": "فاكتب الشهر في الجملة، ولا تدع الظرف يحمل المعنى."
             },
             {
                 "who": "B",
-                "en": "You want me to round up the sentence and keep the number exact.",
-                "ar": "تريدين أن أقرّب الجملة صعودًا وأُبقي الرقم دقيقًا."
+                "en": "The evidence for the month is varied, at least.",
+                "ar": "الأدلة على الشهر متعدّدة المصادر، على الأقل."
             },
             {
                 "who": "A",
-                "en": "I want you to knock off the adverb and keep the figure.",
-                "ar": "أريد أن أحذف من الجملة الظرف وأُبقي الرقم."
+                "en": "Varied in what way? Till receipts and one supplier's invoice are not a set.",
+                "ar": "متعدّدة المصادر بأي معنى؟ فواتير الصندوق وفاتورة مورّد واحد ليست مجموعة."
             },
             {
                 "who": "B",
-                "en": "The parts come to more than the figure in the report.",
-                "ar": "مجموع الأجزاء يصل إلى أكثر من الرقم في التقرير."
+                "en": "They are scattered across five shops, which is why I trusted them.",
+                "ar": "إنها متفرّقة على خمسة متاجر، ولهذا وثقت بها."
             },
             {
                 "who": "A",
-                "en": "Then the figure is not the total, and you are calling it one.",
-                "ar": "إذن الرقم ليس الإجمالي، وأنت تسمّيه كذلك."
+                "en": "Scattered is not the same as sound. Show me the method and not the spread.",
+                "ar": "التفرّق ليس سليم الأساس. أرِني الطريقة لا الانتشار."
             },
             {
                 "who": "B",
-                "en": "The data is dense and I summarised it in one line.",
-                "ar": "البيانات كثيفة ولخّصتها في سطر واحد."
+                "en": "The table is dense. Every shop, every week, in one page.",
+                "ar": "الجدول كثيف. كل متجر وكل أسبوع في صفحة واحدة."
             },
             {
                 "who": "A",
-                "en": "Density is not permission. Say what you left out.",
-                "ar": "الكثافة ليست إذنًا. قُل ما تركته."
+                "en": "Density is not proof. A dense table can hide a thin method.",
+                "ar": "الكثافة ليست دليلًا. جدول كثيف قد يخفي طريقة ضعيفة."
             },
             {
                 "who": "B",
-                "en": "I left out the two months that did not fit the trend.",
-                "ar": "تركت الشهرين اللذين لم يناسبا الاتجاه."
+                "en": "Then read the two shops that do not fit. I left them at the back.",
+                "ar": "فاقرئي المتجرين اللذين لا يناسبان النمط. تركتهما في آخر الصفحة."
             },
             {
                 "who": "A",
-                "en": "And the trend you claim is linear, which the data is not.",
-                "ar": "والاتجاه الذي تدّعيه خطّي، والبيانات ليست كذلك."
+                "en": "The odd cases are the ones worth reading, and you know that.",
+                "ar": "الحالات الشاذة عن النمط هي الجديرة بالقراءة، وأنت تعرف ذلك."
             },
             {
                 "who": "B",
-                "en": "The evidence is varied and it is also overwhelming.",
-                "ar": "الأدلة متعدّدة المصادر وهي أيضًا طاغية."
+                "en": "They are odd because the pattern is linear and they are not.",
+                "ar": "هي شاذة لأن النمط خطّي وهي ليست كذلك."
             },
             {
                 "who": "A",
-                "en": "It is neither until you say what kind of evidence it is.",
-                "ar": "ليست هذا ولا ذاك حتى تقول أي نوع من الأدلة هي."
+                "en": "If the pattern is linear, say how you know it is a line and not a season.",
+                "ar": "إن كان النمط خطًّا، فقُل كيف عرفت أنه خطّ لا فصل."
             },
             {
                 "who": "B",
-                "en": "The method is sound and the sentence is not. I accept that.",
-                "ar": "الطريقة سليمة الأساس والجملة ليست كذلك. أقبل ذلك."
+                "en": "I do not know. The rise looked steady, so I drew a line through it.",
+                "ar": "لا أعرف. بدا الارتفاع ثابتًا، فرسمت خطًّا عبره."
             },
             {
                 "who": "A",
-                "en": "Then rewrite it and bring me the raw figures with it.",
-                "ar": "فأعد كتابته وأحضر معه الأرقام الخام غير المعالجة."
+                "en": "A line you drew is not a line the data drew. That is the whole objection.",
+                "ar": "الخط الذي رسمته ليس خطًّا رسمته البيانات. هذا هو الاعتراض كله."
             },
             {
                 "who": "B",
-                "en": "The raw figures are scattered across five spreadsheets.",
-                "ar": "الأرقام الخام غير المعالجة متفرّقة على خمسة جداول."
+                "en": "The saving from the new till is incremental, and I counted it as one month's gain.",
+                "ar": "الوفر من الصندوق الجديد متزايد بالخطوات، وقد حسبته مكسب شهر واحد."
             },
             {
                 "who": "A",
-                "en": "Bring them anyway, and we will do the ranking together.",
-                "ar": "أحضرها على أي حال، وسنضع الترتيب معًا."
+                "en": "Then count it month by month, or the gain is a figure you invented.",
+                "ar": "فاحسبه شهرًا بشهر، وإلا فالمكسب رقم اختلقته."
             },
             {
                 "who": "B",
-                "en": "You will have them in an hour, with the listing attached.",
-                "ar": "ستصلك في ساعة، ومعها القائمة المفصّلة."
+                "en": "I will rebuild the page tonight: the month, the method, and the cases that do not fit.",
+                "ar": "سأعيد بناء الصفحة الليلة: الشهر، والطريقة، والحالات التي لا تناسب."
             }
         ]
     },
     {
         "id": "D335",
-        "title_ar": "المتوسط الذي يخفي حالته",
-        "title_en": "The average that hides its cases",
-        "scene_ar": "باحثة ومدير يقرّران ما يُنشر عن متوسط.",
+        "title_ar": "ما يبقى بعد الرقم",
+        "title_en": "What is left after the figure",
+        "scene_ar": "أمين صندوق نادٍ وعضو يراجعان حسابات السنة.",
         "book_ref": "c2 p6 (editorial)",
         "lines": [
             {
                 "who": "A",
-                "en": "The average you published hides the two cases it was built from.",
-                "ar": "المتوسط الذي نشرته يخفي الحالتين اللتين بُني منهما."
+                "en": "Give me a ballpark figure for the year before I read the accounts.",
+                "ar": "أعطني رقمًا تقريبيًا للسنة قبل أن أقرأ الحسابات."
             },
             {
                 "who": "B",
-                "en": "Show me the two cases and I will decide whether they matter.",
-                "ar": "أرِني الحالتين وأنا أقرّر إن كانتا تهمّان."
+                "en": "Twelve thousand, give or take five hundred.",
+                "ar": "اثنا عشر ألفًا، يزيد قليلًا أو ينقص خمس مئة."
             },
             {
                 "who": "A",
-                "en": "They are high, they are low, and they are the whole range.",
-                "ar": "إحداهما كبيرة في المقدار والأخرى منخفضة، وهما المدى كله."
+                "en": "And how much of that is the summer event?",
+                "ar": "وكم منها حصة الحفل الصيفي؟"
             },
             {
                 "who": "B",
-                "en": "The phenomenon is real whether or not the average shows it.",
-                "ar": "الظاهرة حقيقية سواء أظهرها المتوسط أم لم يُظهرها."
+                "en": "The lion's share. Eight thousand of the twelve.",
+                "ar": "النصيب الأكبر. ثمانية آلاف من الاثني عشر."
             },
             {
                 "who": "A",
-                "en": "Then do not substitute the mean for the median and keep the word average.",
-                "ar": "فلا تستبدل المتوسط الحسابي بالوسيط وتُبقِ كلمة متوسط."
+                "en": "So one weekend is nearly the whole year, and the rest is a drop in the ocean.",
+                "ar": "إذن عطلة نهاية أسبوع واحدة تكاد تكون السنة كلها، والباقي قطرة في محيط."
             },
             {
                 "who": "B",
-                "en": "The weight of the sample is what the committee will ask about.",
-                "ar": "وزن العيّنة في الحكم هو ما ستسأل عنه اللجنة."
+                "en": "It is, and the members who were here all winter know it.",
+                "ar": "هو كذلك، والأعضاء الذين كانوا هنا طوال الشتاء يعرفون ذلك."
             },
             {
                 "who": "A",
-                "en": "And you will answer with the design, not with the size.",
-                "ar": "وستجيب بالتصميم لا بالحجم."
+                "en": "Do the parts come to the total, or is the total a wish?",
+                "ar": "هل مجموعه يصل إلى الإجمالي، أم أن الإجمالي أمنية؟"
             },
             {
                 "who": "B",
-                "en": "There is an array of numbers in the appendix and one conclusion here.",
-                "ar": "في الملحق مجموعة متعدّدة من الأرقام وهنا استنتاج واحد."
+                "en": "They come to eleven thousand four hundred, and I rounded up.",
+                "ar": "مجموعه يصل إلى أحد عشر ألفًا وأربع مئة، وقد جعلته صحيحًا صاعدًا."
             },
             {
                 "who": "A",
-                "en": "Then the appendix contradicts the page, and you know it.",
-                "ar": "إذن الملحق يناقض الصفحة، وأنت تعرف ذلك."
+                "en": "You rounded up, and then you told me twelve. Which is it?",
+                "ar": "جعلته صحيحًا صاعدًا ثم قلت لي اثني عشر. فأيّهما؟"
             },
             {
                 "who": "B",
-                "en": "I supplemented the survey with two interviews. It changed nothing.",
-                "ar": "أضفت إلى الاستطلاع مقابلتين زيادة. لم يغيّر ذلك شيئًا."
+                "en": "Eleven thousand four hundred. I will not round up again.",
+                "ar": "أحد عشر ألفًا وأربع مئة. لن أجعله صحيحًا صاعدًا مرة أخرى."
             },
             {
                 "who": "A",
-                "en": "Two interviews are nothing against four hundred, and both are nothing against a claim this size.",
-                "ar": "مقابلتان لا شيء أمام أربعمئة، والاثنان لا شيء أمام دعوى بهذا الحجم."
+                "en": "And the discount the printer gave us? Was that knocked off?",
+                "ar": "والخصم الذي أعطتنا إياه المطبعة؟ هل أُنقص من المبلغ؟"
             },
             {
                 "who": "B",
-                "en": "Say what would be enough, and I will ask for it.",
-                "ar": "قولي ما يكفي، وأنا سأطلبه."
+                "en": "Two hundred was knocked off the invoice, and I left it in the total.",
+                "ar": "أُنقص مئتان من الفاتورة، وتركتهما في الإجمالي."
             },
             {
                 "who": "A",
-                "en": "A listing of every case, and the sheer number will not save it.",
-                "ar": "قائمة مفصّلة بكل حالة، والعدد المجرّد لن ينقذها."
+                "en": "Then the total is wrong in the other direction. Put the array of figures in front of me.",
+                "ar": "إذن الإجمالي خطأ في الاتجاه الآخر. ضع مجموعة الأرقام المتعدّدة أمامي."
             },
             {
                 "who": "B",
-                "en": "The sheer size is the only thing the committee understands.",
-                "ar": "الحجم المجرّد هو الشيء الوحيد الذي تفهمه اللجنة."
+                "en": "There is an array in the appendix, one line per month.",
+                "ar": "في الملحق مجموعة متعدّدة، سطر لكل شهر."
             },
             {
                 "who": "A",
-                "en": "Then write for the committee and not for the data.",
-                "ar": "فاكتب للجنة لا للبيانات."
+                "en": "And the ranking of the costs? Which three took the most?",
+                "ar": "والترتيب للتكاليف؟ أيّ ثلاثة أخذت الأكثر؟"
             },
             {
                 "who": "B",
-                "en": "You are right, and it is not the first time today.",
-                "ar": "أنتِ محقّة، وليست المرة الأولى اليوم."
+                "en": "The venue, the catering, and the insurance, in that order.",
+                "ar": "المكان، والضيافة، والتأمين، بهذا الترتيب."
             },
             {
                 "who": "A",
-                "en": "Then say it in the report, in the sentence after the figure.",
-                "ar": "فقُلها في التقرير، في الجملة التي بعد الرقم."
+                "en": "The listing is forty pages long and the ranking is three lines. I want the ranking.",
+                "ar": "القائمة المفصّلة أربعون صفحة والترتيب ثلاثة أسطر. أريد الترتيب."
             },
             {
                 "who": "B",
-                "en": "The figure, then the sentence, then the cases.",
-                "ar": "الرقم، ثم الجملة، ثم الحالتان."
+                "en": "Then read the ranking and let me substitute the summary for the listing.",
+                "ar": "فقرأ الترتيب ودعني أضع الملخّص بديلًا عن القائمة المفصّلة."
             },
             {
                 "who": "A",
-                "en": "That is the order, and it is the only defence you have.",
-                "ar": "هذا هو الترتيب، وهو الدفاع الوحيد الذي لديك."
+                "en": "You may substitute the summary, as long as you supplement it with the venue's invoice.",
+                "ar": "تستطيع أن تضع الملخّص بديلًا، بشرط أن تضيف إليه زيادة فاتورة المكان."
             },
             {
                 "who": "B",
-                "en": "Give me the afternoon and you will have the page.",
-                "ar": "أعطني بعد الظهر وستصلك الصفحة."
+                "en": "I will. The summary, the invoice, and no rounded figures anywhere.",
+                "ar": "سأفعل. الملخّص، والفاتورة، ولا أرقام صاعدة في أي مكان."
             }
         ]
     }
