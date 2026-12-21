@@ -707,3 +707,26 @@ body { background: var(--ds-page, #F3F4F8); }
 .fm-clipbtn { display: inline-flex; align-items: center; gap: 8px; border: 2px solid var(--clay); background: var(--saffron-s); color: var(--clay-d); border-radius: 14px; padding: 9px 14px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
 .fm-clipbtn:disabled { opacity: .5; cursor: default; }
 .fm-clipbtn svg { width: 18px; height: 18px; }
+
+/* The reading under an English word and under its sentence (scripts/gen_readings.py). */
+.fm-read { display: block; font-size: 15px; line-height: 1.7; color: var(--dim2, #6B7891); margin: 1px 0 3px; }
+.fm-read-s { font-size: 13px; margin: 0 0 2px; }
+.fm-silent { display: block; font-size: 12px; color: var(--clay-d, #B4530A); margin: 0 0 6px; }
+
+/* The card: word, its reading, gloss and part of speech, the sentence, its reading, the silent
+   letter - one column, nothing beside anything. */
+.fm-wcread { font-size: 18px; line-height: 1.8; color: var(--dim2, #6B7891); margin: 0 0 8px; }
+.fm-wcread-s { font-size: 14px; margin: 4px 0 2px; }
+.fm-wcsilent { font-size: 13px; color: var(--clay-d, #B4530A); margin: 6px 0 0; }
+.fm-wcsay { font-size: 13px; color: var(--ink3, #6B7891); margin: 4px 0 0; }
+
+/* Direction is a rule, not a per-element choice: English starts where English starts, Arabic starts
+   where Arabic starts, and a reading sits with the language it transcribes. The app is an RTL page,
+   so without this every English line inherits the right edge and the learner reads a sentence from
+   the wrong end on the one screen where direction is the lesson. */
+.fm-en, .fm-bigword, .fm-wcexen, .fm-libterm .fm-en { direction: ltr; unicode-bidi: isolate; }
+.fm-wchead, .fm-wcexrow { direction: ltr; justify-content: flex-start; }
+.fm-wchead .fm-wcen, .fm-wcread, .fm-wcexen { text-align: left; }
+.fm-wcar, .fm-wcpos, .fm-wcnote, .fm-wcexar, .fm-wcsilent, .fm-wcsay { text-align: right; }
+.fm-wchead { text-align: left; }
+.fm-wcread, .fm-wcsilent, .fm-wcsay { direction: rtl; }

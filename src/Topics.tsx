@@ -10,6 +10,7 @@
 // word and on the sentence.
 import React, { useState } from 'react';
 import { D } from './data';
+import { READING_BY_EN } from './readings';
 import { fmt, glossPlain, wordNoun } from './ar';
 import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE } from './audio';
 import { playWordAudio } from './wordAudio';
@@ -111,10 +112,12 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
                         <Icon name="speaker" />
                     </button>
                 </div>
+                {/* No reading in Arabic letters: the user does not want English written in Arabic
+                    script. What the card keeps is the note naming a letter and what it does. */}
                 <div className="fm-wcar">{w.ar}</div>
-                {broken ? (
-                    <div className="fm-wcvoice fm-voicenote"><Mixed text={VOICE_MESSAGE[broken]} /></div>
-                ) : null}
+                {/* The screen behind the card already says when this device cannot speak (fm-screen's
+                    own note), so the card does not repeat it: two copies of the same warning on one
+                    screen read as two different faults. */}
                 {w.pos ? <div className="fm-wcpos">{w.pos}</div> : null}
                 {w.note_ar ? <div className="fm-wcnote">{w.note_ar}</div> : null}
                 {w.ex_en ? (
@@ -126,6 +129,14 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
                             </button>
                         </div>
                         {w.ex_ar ? <div className="fm-wcexar">{w.ex_ar}</div> : null}
+                        {READING_BY_EN[w.en] && READING_BY_EN[w.en].silent.length > 0 ? (
+                            <div className="fm-wcsilent">لا تُنطق: {READING_BY_EN[w.en].silent.join('، ')}</div>
+                        ) : null}
+                        {READING_BY_EN[w.en]
+                            ? READING_BY_EN[w.en].say.map((line: string, k: number) => (
+                                  <div className="fm-wcsay" key={k}>{line}</div>
+                              ))
+                            : null}
                     </div>
                 ) : null}
                 <button type="button" className="fm-cta fm-wcdone" onClick={onClose}>تمام</button>
