@@ -5,7 +5,7 @@ import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
 import { ThemeToggle } from './ThemeToggle';
-import { LevelBar } from './LevelBar';
+import { LevelBar, levelState } from './LevelBar';
 import { UnitList } from './UnitList';
 import { Dictionary } from './Dictionary';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
@@ -78,6 +78,14 @@ export function App() {
     const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : migrateLessons(seedFromUrl() || load())));
     const seedView = seedScreen();
     const [screen, setScreen] = useState<Screen>(() => (DEMO === 'celebrate' ? 'lesson' : ((seedView.screen as Screen) || 'home')));
+    // The path is one level at a time. A learner inside A1 sees A1's units and
+    // nothing else; the whole book is a choice he makes, not the default, and a
+    // level he taps is the level he sees.
+    const [shownLevel, setShownLevel] = useState<string | null>(null);
+    const [wholeBook, setWholeBook] = useState(false);
+    // A unit he has finished is one row he can open, not twenty steps he must
+    // scroll past to reach the unit he is actually in.
+    const [openUnits, setOpenUnits] = useState<Record<string, boolean>>({});
     const [grammarId, setGrammarId] = useState<string | null>(seedView.grammarId || null);
     const [examUnit, setExamUnit] = useState<string | null>(seedView.examUnit || null);
     const [unitDone, setUnitDone] = useState<string | null>(null);
@@ -115,6 +123,38 @@ export function App() {
     }, [party]);
 
     const lessons = useMemo(() => buildLessons(), []);
+    const myLevel = levelState(p).current;
+    const pathLevel = wholeBook ? null : shownLevel || myLevel;
+    const pathLessons = useMemo(() => {
+        if (!pathLevel) return lessons;
+        return lessons.filter((l) => {
+            const u = (D.units || []).find((x: any) => x.id === l.unitId) as any;
+            return ((u && u.level) || 'A1') === pathLevel;
+        });
+    }, [lessons, pathLevel]);
+    const pathGroups = useMemo(() => {
+        const out: { unitId: string; items: Lesson[] }[] = [];
+        pathLessons.forEach((l) => {
+            const g = out[out.length - 1];
+            if (g && g.unitId === l.unitId) g.items.push(l);
+            else out.push({ unitId: l.unitId, items: [l] });
+        });
+        return out;
+    }, [pathLessons]);
+    const nextNode = useRef<HTMLDivElement | null>(null);
+    // Opening the app lands on the step he is on, not the top of the book.
+    useEffect(() => {
+        const el = nextNode.current;
+        if (!el) return;
+        const app = el.closest('.fm-app') as HTMLElement | null;
+        if (!app) return;
+        const top = el.getBoundingClientRect().top - app.getBoundingClientRect().top + app.scrollTop;
+        app.scrollTop = Math.max(0, Math.round(top - app.clientHeight / 2));
+        // The page is right-to-left and the path is a little wider than the
+        // frame, so scrolling down in it also slides it sideways and cuts the
+        // rows in half. Landing on his step must not move it horizontally.
+        app.scrollLeft = 0;
+    }, [screen, pathLevel]);
     const doneCount = lessons.filter((l) => p.lessons[l.id]).length;
     // Landing: a learner placed into B1 opens the path at B1, not at the top of A1. Runs once per
     // mount, after the first paint, because the node has to exist before it can be measured.
@@ -440,7 +480,7 @@ export function App() {
     return (
         <AppFrame>
             <div className="fm-app" ref={rev}>
-                <LevelBar progress={p} />
+                <LevelBar progress={p} onLevel={(lv) => { setWholeBook(false); setShownLevel(lv); }} />
                 <header className="fm-top" data-rev>
                     <ThemeToggle />
                     <div className="fm-pill"><b>{fmt(p.streak)}</b> <Icon name="flame" /></div>
@@ -545,8 +585,38 @@ export function App() {
 
                 <UnitList progress={p} />
 
+                <div className="fm-pathhead">
+                    <span className="fm-pathh">{pathLevel ? pathLevel : 'كل الكتاب'}</span>
+                    <button
+                        type="button"
+                        className={'fm-pathswitch' + (wholeBook ? ' fm-pathswitch-on' : '')}
+                        onClick={() => { setWholeBook(!wholeBook); if (!wholeBook) setShownLevel(null); }}
+                    >
+                        {wholeBook ? 'مستواي فقط' : 'كل الكتاب'}
+                    </button>
+                </div>
                 <div className="fm-path">
-                    {lessons.map((l, i) => {
+                    {pathGroups.map((g) => {
+                        const unitDone = g.items.every((l) => !!p.lessons[l.id]);
+                        if (unitDone && !openUnits[g.unitId]) {
+                            const u = (D.units || []).find((x: any) => x.id === g.unitId) as any;
+                            return (
+                                <div key={'done-' + g.unitId} className="fm-unitrow" data-unit={g.unitId} data-rev>
+                                    <button
+                                        type="button"
+                                        className="fm-unitrow-btn"
+                                        onClick={() => setOpenUnits({ ...openUnits, [g.unitId]: true })}
+                                    >
+                                        <span className="fm-unitrow-t">{(u && u.title_ar) || g.unitId}</span>
+                                        <span className="fm-unitrow-c">
+                                            <Icon name="check" /> {lessonNoun(g.items.length)} {fmt(g.items.length)} · تم
+                                        </span>
+                                    </button>
+                                </div>
+                            );
+                        }
+                        return g.items.map((l) => {
+                        const i = pathLessons.indexOf(l);
                         const done = !!p.lessons[l.id];
                         const open = unitOpen(l.unitId);
                         const unlocked = placedPast(l.unitId) || (open && i <= nextIndex) || done;
@@ -556,11 +626,12 @@ export function App() {
                         const gOk = lessonsOk && grammarDone(uId);
                         const cOk = gOk && convDone(uId);
                         const unit = D.units.find((u: any) => u.id === l.unitId);
-                        const first = i === 0 || lessons[i - 1].unitId !== l.unitId;
-                        const last = i === lessons.length - 1 || lessons[i + 1].unitId !== l.unitId;
+                        const first = i === 0 || pathLessons[i - 1].unitId !== l.unitId;
+                        const last = i === pathLessons.length - 1 || pathLessons[i + 1].unitId !== l.unitId;
                         return (
                             <div
                                 key={l.id}
+                                ref={isNext ? nextNode : undefined}
                                 className={'fm-node fm-node-' + (i % 4)}
                                 data-unit={l.unitId}
                                 data-rev
@@ -643,6 +714,7 @@ export function App() {
                                 )}
                             </div>
                         );
+                        });
                     })}
                 </div>
 

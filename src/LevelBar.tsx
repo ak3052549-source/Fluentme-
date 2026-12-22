@@ -41,7 +41,7 @@ export function levelState(progress: any) {
     return { current, done, firstUnit, currentAt: LEVELS.indexOf(current) };
 }
 
-export function LevelBar({ progress }: { progress: any }) {
+export function LevelBar({ progress, onLevel }: { progress: any; onLevel?: (lv: string) => void }) {
     const { current, done, firstUnit, currentAt } = levelState(progress);
     // His place is remembered per level, so going to A2 and coming back to B1 puts him where he was
     // rather than back at B1's first unit. The first visit to a level lands on its open unit.
@@ -53,6 +53,13 @@ export function LevelBar({ progress }: { progress: any }) {
     function go(lv: string) {
         const app = document.querySelector('.fm-app') as HTMLElement | null;
         if (!app) return;
+        // The path now shows one level at a time, so a tap on the bar switches
+        // what the path draws; the path itself lands on his step, so the bar
+        // does not also scroll.
+        if (onLevel) {
+            onLevel(lv);
+            return;
+        }
         const from = here.current;
         if (from !== lv) where.current[from] = app.scrollTop;
         const id = firstUnit[lv];
