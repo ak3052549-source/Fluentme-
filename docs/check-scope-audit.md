@@ -255,3 +255,22 @@ command shapes derived from the tree and then read, the way the dual and plural 
 and that is a reading pass with its own review, not a widening. It is left here deliberately, behind
 the content faults and the audio batch, which are things a learner would notice first. If the rest
 closes early it can be taken up then; it should not be relitigated as an oversight.
+
+
+### The two exam shapes are a design split, not a backlog
+
+Written 22 December 2026, when exam_order_test was widened from C1 to every exam file (6ab4e293).
+
+The tree builds its exams in two shapes. C1 and C2 read 5 word, 3 grammar, 2 pattern, 3 listening
+in all 58 of their files; B2 reads 6 word, 2 grammar, 2 pattern, 3 listening in all 40 of its own.
+Both total thirteen items. The only difference is whether the extra item is a vocabulary item or a
+grammar one.
+
+That is a level's design, and it is not to be opened as a backlog. Forty files with one shape and
+fifty-eight with another, each identical inside its level, is not forty accidents; rewriting B2's
+exams to match C1 would be content work with no learner benefit and a re-record behind it. The
+check asserts the order of the four sections and that none is missing, which is the fault unit 1
+actually had - a grammar item after the listening items - and it prints both shapes with their file
+counts so the split stays visible.
+
+A check that pins one level's item counts is asking the wrong question of every other level.
