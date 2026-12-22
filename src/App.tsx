@@ -606,7 +606,7 @@ export function App() {
                                     >
                                         <span className="fm-unitrow-t">{(u && u.title_ar) || g.unitId}</span>
                                         <span className="fm-unitrow-c">
-                                            <Icon name="check" /> {lessonNoun(g.items.length)} {fmt(g.items.length)} · تم
+                                            <Icon name="check" /> {lessonNoun(g.items.length)} · تم
                                         </span>
                                     </button>
                                 </div>
