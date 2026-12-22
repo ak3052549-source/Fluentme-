@@ -1,0 +1,9 @@
+# Cards whose pattern box prints the same English line in a different Arabic form,
+# found when imperative_match_test was widened from C1 to every card file on
+# 22 December 2026. C1 has none. A file that may only shrink.
+unit	allowed
+A2U3	1
+A2U4	1
+A2U7	1
+A2U8	2
+B1U3	1
