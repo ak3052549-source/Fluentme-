@@ -127,3 +127,67 @@ a word belongs, sometimes a calque, sometimes a definition after a colon, someti
 card teaches a verb. The last of those became tests/verb_gloss_test.py. The rest is the read's, and
 the read is why it is now small.
 
+
+## The third axis: a check written for vocalized Arabic
+
+Added 22 December 2026, after `addressee_visible_test` reported 191 dialogues as silent that
+were not. The first axis asked which levels a check reads; the second asked which file types.
+This one asks whether a check's pattern can see unvocalized text at all.
+
+The tree is deliberately unvocalized. The rule approved on 14 December 2026 is that a diacritic
+goes only on a word that would otherwise be ambiguous, so a mostly bare page with marks on the
+hard cases is what the app is meant to look like. Measured on every card file, share of Arabic
+words carrying each mark:
+
+| level | Arabic words | with shadda | with harakat |
+|---|---|---|---|
+| A1 | 1,182 | 1.3% | 3.3% |
+| A2 | 3,795 | 2.5% | 3.6% |
+| B1 | 4,018 | 3.3% | 4.2% |
+| B2 | 16,050 | 5.0% | 4.6% |
+| C1 | 14,565 | 5.7% | 5.5% |
+| C2 | 12,268 | 5.4% | 6.6% |
+
+No level is vocalized and no level is bare; all six sit between 1% and 7% on either mark. So a
+pattern that needs a vocalized form does not measure one level differently from another, it
+measures almost nothing everywhere.
+
+The checks that depend on vocalization today, and what each misses:
+
+| check | the dependency | what it misses |
+|---|---|---|
+| `tests/speaker_gender_test.py` | `FEM_ADDRESS`, `MASC_ADDRESS` list vocalized forms: أنتِ، كتبتِ، عليكَ، لكَ، لديكَ | an unvocalized ـك suffix, an unvocalized imperative, and every plural or dual address; this is the source of the 191 false "silent" dialogues |
+| `tests/addressee_visible_test.py` | imports those same patterns | the same |
+| `tests/arabic_carry_test.py` | a literal تكبّد | a line that writes تكبد without the shadda |
+| `tests/rule_example_test.py` | تُستعمل with its damma | the same verb written تستعمل |
+| `tests/num_test.py` | MONEY_AR lists the tanwin forms first: دولارًا، جنيهًا | nothing today, because bare forms are in the same alternation, but the pattern reads as if the vocalized form were the norm |
+| `tests/arabic_subject_test.py` | يتمّ with its shadda as one alternative | nothing, because يتم is also listed |
+| `tests/arabic_time_expression_test.py` | الحادية and the like inside HOUR | a bare الحاديه spelling, and any hour written without the ordinal |
+| `tests/prefer_shadda_test.py` | it is about shadda | nothing: the dependency is the subject of the check |
+
+The rule that follows, for whoever writes the next Arabic check: write the pattern against the
+bare form, and treat the vocalized form as an extra alternative it can use when the text carries
+it, never as the thing the pattern depends on. A pattern that only matches vocalized text is a
+check that is green because the tree is bare.
+
+**One limit that cannot be widened away, found while fixing `addressee_visible_test`.** Stripping
+the marks from both the text and the pattern does not recover the information, because for most
+address forms the gender was only ever in the marks: أنتَ and أنتِ are the same three letters, and
+كتبتَ and كتبتِ are the same five. A check that matched the bare form of those would report every
+address as masculine, which is worse than reporting nothing.
+
+What does survive in the letters is a smaller set, and it is the set the check can honestly cover:
+feminine plural ـكن against masculine ـكم, feminine plural verbs تفعلن against تفعلون, the feminine
+singular imperative اكتبي against اكتب, and the feminine present تكتبين against تكتب. Those are
+recoverable from bare text because the difference is a letter, not a mark.
+
+So the fix for this check is to add that set and to say in its own docstring what it cannot see,
+rather than to widen a pattern until the number goes green. The rest of the class stays with the
+read, like the Arabic-syntax class above, and for the same reason: it needs a reader who can tell
+which of two readings the line intends, not a pattern that can only see what is written.
+
+One instance of the same fault on the writing side, recorded because it happened in this audit:
+the first measurement of the table above said 0.1% per level, because the word regex matched only
+the bare letters `[\u0621-\u064A]+` and left the marks outside the match, so a mark was only ever
+seen at the start of a word. The number was wrong in the direction that flatters the check. The
+table above is measured on the full Arabic run including marks.
