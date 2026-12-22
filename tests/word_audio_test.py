@@ -9,17 +9,15 @@ a headword a voice cannot say, is a word the learner taps and hears nothing -
 which reads as a broken app rather than a missing file. So this walks the whole
 bank, not a sample, and names any word that fails by the word itself.
 
-What it cannot check: the sound that leaves the phone. It checks that the word
-is sayable text and that the row is wired to the player; the spoken result is
-verified in a browser by tests/walk_words.py.
+This checks voiceable text, clip paths, and the wiring to the player. The
+browser harness in tests/walk_words.py separately checks which clip and voice
+requests a learner's tap makes; neither check measures sound from a speaker.
 """
-import json, os, re, sys
+import os, re, sys
+
+import word_bank
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, 'src', 'data')
-
-FILES = ['topics.ts'] + ['u%d.ts' % i for i in range(1, 10)] + ['a2u%d.ts' % i for i in range(1, 9)]
-
 # A headword is voiceable when it is English letters, spaces and the marks that
 # appear inside a word. A slash, a bracket or a digit is a note to the reader,
 # not something to say, and a voice either skips it or reads it out.
@@ -29,85 +27,25 @@ fails = []
 checked = 0
 
 
-def load_first_array(name):
-    s = open(os.path.join(DATA, name), encoding='utf-8').read()
-    i = s.index('= [') + 2
-    depth = 0
-    for j in range(i, len(s)):
-        if s[j] == '[':
-            depth += 1
-        elif s[j] == ']':
-            depth -= 1
-            if depth == 0:
-                break
-    return json.loads(s[i:j + 1])
-
-
-def load_core():
-    s = open(os.path.join(DATA, 'core.ts'), encoding='utf-8').read()
-    return json.loads(s[s.index('{'):s.rindex('}') + 1])
-
-
-def load_alias():
-    s = open(os.path.join(DATA, 'index.ts'), encoding='utf-8').read()
-    i = s.index('ALIAS: Record<string, string> = {')
-    i = s.index('{', i)
-    j = s.index('};', i)
-    return json.loads(s[i:j + 1])
-
-
-core = load_core()
-alias = load_alias()
-
-# Assemble the bank the way src/data/index.ts does: first headword wins, later
-# repeats are dropped and their ids are aliased onto the entry that survived.
-vocab = []
-by_id = {}
-by_en = {}
-per_file = {}
-dropped = []
-for name in FILES:
-    arr = load_first_array(name)
-    per_file[name] = len(arr)
-    for w in arr:
-        key = str(w.get('en', '')).strip().lower()
-        if not key:
-            fails.append('%s: empty headword' % w.get('id'))
-            continue
-        if key in by_en:
-            alias.setdefault(w['id'], by_en[key])
-            dropped.append((w['id'], w['en'], by_en[key]))
-            continue
-        by_en[key] = w['id']
-        by_id[w['id']] = w
-        vocab.append(w)
+bank = word_bank.snapshot()
+vocab = bank['vocab']
+units = bank['units']
+alias = bank['aliases']
+by_id = {w['id']: w for w in vocab}
 
 
 def resolve(wid):
-    if wid in by_id:
-        return by_id[wid]
-    tgt = alias.get(wid)
-    if tgt and tgt in by_id:
-        return by_id[tgt]
-    return None
+    return by_id.get(wid) or by_id.get(alias.get(wid))
 
 
-# 1. Every word a unit lists resolves to a word in the bank.
-unit_ids = [u['id'] for u in core.get('units', [])] + ['A2U1', 'A2U2', 'A2U3', 'A2U4']
-unit_words = {}
-for uid in unit_ids:
-    listing = load_first_array(uid.lower() + '.ts') if os.path.exists(os.path.join(DATA, uid.lower() + '.ts')) else None
-    if listing is None:
-        continue
-    unit_words[uid] = listing
-    for w in listing:
+# 1. Read the actual unit lists, including A1's aliases to other entries.
+for unit in units:
+    if not unit.get('vocab_ids'):
+        fails.append('%s: an empty unit word list' % unit['id'])
+    for wid in unit.get('vocab_ids') or []:
         checked += 1
-        got = resolve(w['id'])
-        if got is None:
-            fails.append('%s: %s (%s) does not resolve to a word' % (uid, w.get('en'), w['id']))
-        elif got['en'].strip().lower() != w['en'].strip().lower():
-            fails.append('%s: %s (%s) resolves to a different word, %s'
-                         % (uid, w.get('en'), w['id'], got['en']))
+        if not resolve(wid):
+            fails.append('%s: row %s does not resolve to a word' % (unit['id'], wid))
 
 # 2. Every word in the bank is sayable text.
 for w in vocab:
@@ -168,15 +106,9 @@ else:
     if 'slowRate' not in fn or '0.6' not in fn or '0.9' not in fn:
         fails.append('audio.ts speakWord: does not play the word slow then natural')
 
-print('files: %s' % ', '.join('%s=%d' % (k, v) for k, v in per_file.items()))
-print('units listed: %d, unit word rows checked: %d' % (len(unit_words), checked))
-print('bank words: %d (A1 %d, A2 %d)'
-      % (len(vocab),
-         len([w for w in vocab if not w['id'].startswith('A2U')]),
-         len([w for w in vocab if w['id'].startswith('A2U')])))
-print('repeated headwords dropped at assembly: %d' % len(dropped))
-for d in dropped:
-    print('   %s (%s) -> %s' % d)
+print('units listed: %d, unit word rows checked: %d' % (len(units), checked))
+print('bank words: %d, clip paths checked: %d, registered aliases: %d'
+      % (len(vocab), 2 * len(vocab) if os.path.isdir(CLIPS) else 0, len(alias)))
 
 if fails:
     print('\nFAIL: %d' % len(fails))
@@ -184,4 +116,4 @@ if fails:
         print('  ' + f)
     sys.exit(1)
 
-print('\nPASS: every listed word resolves and is sayable, and every row plays it twice.')
+print('\nPASS: all unit rows resolve and all bank entries have voiceable text and both clip paths.')
