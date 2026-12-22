@@ -107,15 +107,16 @@ def main():
             print('FAIL stale row %s: %d finding(s) where the backlog records %d' % (k, found.get(k, 0), known[k]))
             bad.append((k, '', 0, 'stale backlog row', ''))
     print('exercise_reuse_test: %d grammar file(s), %d box(es), %d exercise(s) reprint their own box (%d unit(s))'
-          % (len(files), boxes, sum(found.values()), len(found)))
+          % (len(files) - len(unreadable), boxes, sum(found.values()), len(found)))
     if unreadable:
-        print('  could not be read: %s' % ', '.join(unreadable))
+        print('FAIL: %d of %d grammar file(s) could not be read: %s'
+              % (len(unreadable), len(files), ', '.join(unreadable)))
     for k, bid, i, what, txt in bad:
         print('  %s %s exercise %d: %s: %s' % (k, bid, i, what, txt))
     if bad:
         print('FAIL: %d exercise(s) reprint their own box, or the backlog is stale' % len([b for b in bad if b[3] != 'stale backlog row']))
         return 1
-    return 0
+    return int(bool(unreadable))
 
 
 if __name__ == '__main__':

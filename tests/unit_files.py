@@ -104,7 +104,21 @@ def load(path):
     raw = _io.open(path, encoding='utf-8').read()
     start = raw.index('export const')
     eq = raw.index('=', start)
-    return _json.JSONDecoder().raw_decode(raw[raw.index('[', eq):])[0]
+    text = raw[raw.index('[', eq):]
+    decoder = _json.JSONDecoder()
+    try:
+        return decoder.raw_decode(text)[0]
+    except _json.JSONDecodeError as error:
+        # Some TS exports have a trailing comma on the outer array. Only
+        # accept that exact form, not missing values or invalid nested entries.
+        before = text[:error.pos].rstrip()
+        if text[error.pos:error.pos + 1] != ']' or not before.endswith(','):
+            raise
+        comma = len(before) - 1
+        value, end = decoder.raw_decode(text[:comma] + text[comma + 1:])
+        if end != error.pos:
+            raise error
+        return value
 
 
 def longest_shared_run(a, b):
