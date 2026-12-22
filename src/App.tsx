@@ -156,7 +156,7 @@ export function App() {
         const n = unitIds.indexOf(u);
         return n <= 0 || examPassed(unitIds[n - 1]);
     };
-    const rev = useReveal<HTMLDivElement>([screen, skipped, p.placed]);
+    const rev = useReveal<HTMLDivElement>();
 
     function commit(next: Progress) {
         writePlace(next);
