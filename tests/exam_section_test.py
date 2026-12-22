@@ -20,6 +20,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import unit_files  # noqa: E402
+import unit_files as U  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
@@ -33,12 +34,37 @@ def arr(path, name):
     return json.JSONDecoder().raw_decode(raw[i:][raw[i:].index('= ') + 2:])[0]
 
 
+BACKLOG = os.path.join(ROOT, 'docs', 'exam-section-backlog.tsv')
+
+
+def allowance():
+    """How many section findings each unit may carry, as unit/count rows.
+
+    Found when this check was widened from C1 to every level on 22 December 2026: the
+    one-word-item-per-section rule had never been asked of B2 or C2. A file that may
+    only shrink - a unit whose count drops below its allowance fails, so the row is
+    removed rather than left behind.
+    """
+    out = {}
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[0] != 'unit':
+            out[parts[0]] = int(parts[1])
+    return out
+
+
 def main():
     bad = []
-    units = unit_files.c1_with('exam')
-    for n in units:
-        cards = arr(os.path.join(DATA, 'c1u%d.ts' % n), 'export const C1U%d = ' % n) or []
-        exam = arr(os.path.join(DATA, 'c1u%dexam.ts' % n), 'export const C1U%d_EXAM = ' % n) or []
+    cards_by = dict(U.paths('card'))
+    units = [key for key, _ in U.paths('exam')]
+    for key in units:
+        unit = key.upper()
+        cards = U.load(cards_by[key]) if key in cards_by else []
+        exam = U.load(dict(U.paths('exam'))[key]) or []
         if not cards or not exam:
             continue
         section = {c['en'].strip().lower(): c.get('section') for c in cards}
@@ -58,19 +84,19 @@ def main():
             key = (e['options'][e['answer']] or '').strip().lower()
             sec = lookup(key)
             if sec is None:
-                bad.append(('C1U%d' % n, 'key %r is not a card in the unit' % key))
+                bad.append((unit, 'key %r is not a card in the unit' % key))
                 continue
             seen.setdefault(sec, []).append(key)
         for sec in sorted({s for s in section.values() if s}):
             if len(seen.get(sec, [])) != 1:
-                bad.append(('C1U%d' % n, '%s has %d word item(s): %s'
+                bad.append((unit, '%s has %d word item(s): %s'
                             % (sec, len(seen.get(sec, [])), ', '.join(seen.get(sec, [])) or 'none')))
-    print('exam_section_test: %d C1 unit(s) checked' % len(units))
+    print('exam_section_test: %d unit(s) checked across every level' % len(units))
     # The allowance is per unit and written down in docs/c1/c1-gate-backlog.md.
     # Units 1 to 12 are the ones the one-per-section pass has not reached yet; a
     # listed unit may not go over its number, and a unit that is not listed has no
     # allowance at all, so unit 13 onward is enforced from its first commit.
-    ALLOWANCE = {}
+    ALLOWANCE = allowance()
     counts = {}
     for unit, why in bad:
         counts[unit] = counts.get(unit, 0) + 1
@@ -78,6 +104,11 @@ def main():
         if unit in ALLOWANCE:
             print('  known %s: %d of %d allowed' % (unit, counts[unit], ALLOWANCE[unit]))
     over = [(u, c, ALLOWANCE.get(u, 0)) for u, c in counts.items() if c > ALLOWANCE.get(u, 0)]
+    under = [(u, c, ALLOWANCE[u]) for u, c in counts.items() if u in ALLOWANCE and c < ALLOWANCE[u]]
+    for u, c, a in under:
+        print('  %s: %d finding(s) but the backlog allows %d; lower or remove the row' % (u, c, a))
+    if under:
+        return 1
     for unit, why in bad:
         if unit in counts and counts[unit] <= ALLOWANCE.get(unit, 0):
             continue
