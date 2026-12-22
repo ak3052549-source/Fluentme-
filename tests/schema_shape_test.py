@@ -21,6 +21,9 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import unit_files as U  # noqa: E402
+
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 POS = {'اسم', 'فعل', 'صفة', 'فعل مركب', 'ظرف', 'أداة ربط'}
@@ -32,31 +35,62 @@ def payload(path):
     return json.JSONDecoder().raw_decode(s[i:])[0] if i >= 0 else []
 
 
+BACKLOG = os.path.join(ROOT, 'docs', 'schema-shape-backlog.tsv')
+
+
+def backlog():
+    """The shape faults the tree already carries, as unit/id rows.
+
+    A file that may only shrink: a row whose fault is gone is a stale row and fails,
+    so the file is pruned rather than kept.
+    """
+    out = set()
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[0] != 'unit':
+            out.add((parts[0], parts[1]))
+    return out
+
+
 def norm(x):
     return re.sub(r'[^a-z ]', ' ', (x or '').lower()).strip()
 
 
 def main():
     bad = []
-    for n in range(1, 41):
-        for c in payload(os.path.join(DATA, 'b2u%d.ts' % n)):
+    exams = dict(U.paths('exam'))
+    for unit_key, cards_path in U.paths('card'):
+        unit = unit_key.upper()
+        for c in U.load(cards_path):
             sense, ex = norm(c.get('sense')), norm(c.get('ex_en'))
             if sense and ex and (sense == ex or (len(sense) > 20 and sense in ex)):
-                bad.append(('B2U%d' % n, c['id'], 'sense line contains its example'))
+                bad.append((unit, c['id'], 'sense line contains its example'))
             if c.get('pos') not in POS:
-                bad.append(('B2U%d' % n, c['id'], 'part of speech %r is not in the label set' % c.get('pos')))
-        for i, it in enumerate(payload(os.path.join(DATA, 'b2u%dexam.ts' % n)), 1):
+                bad.append((unit, c['id'], 'part of speech %r is not in the label set' % c.get('pos')))
+        if unit_key not in exams:
+            continue
+        for i, it in enumerate(U.load(exams[unit_key]), 1):
             opts = it.get('options') or []
             if len(set(opts)) != len(opts):
-                bad.append(('B2U%d' % n, 'item %d' % i, 'two options are the same'))
+                bad.append((unit, 'item %d' % i, 'two options are the same'))
             if not (0 <= it.get('answer', -1) < len(opts)) or not opts[it['answer']].strip():
-                bad.append(('B2U%d' % n, 'item %d' % i, 'the key does not point at an option'))
-    if bad:
-        print('schema_shape_test: %d fault(s)' % len(bad))
-        for unit, ident, why in bad[:40]:
-            print('  %s %s: %s' % (unit, ident, why))
+                bad.append((unit, 'item %d' % i, 'the key does not point at an option'))
+    known = backlog()
+    new = [b for b in bad if (b[0], b[1]) not in known]
+    stale = [k for k in known if k not in {(b[0], b[1]) for b in bad}]
+    for unit, ident, why in new[:40]:
+        print('FAIL %s %s: %s' % (unit, ident, why))
+    for unit, ident in stale[:20]:
+        print('FAIL stale backlog row %s %s no longer faults; remove it' % (unit, ident))
+    print('schema_shape_test: %d card file(s) and %d exam file(s) read, %d fault(s) '
+          '(%d new, %d in the backlog), %d stale row(s)'
+          % (len(U.paths('card')), len(exams), len(bad), len(new), len(bad) - len(new), len(stale)))
+    if new or stale:
         return 1
-    print('schema_shape_test: sense lines, labels and keys are shaped as the level requires')
     return 0
 
 

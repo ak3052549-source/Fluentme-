@@ -86,6 +86,27 @@ def paths(kind='card'):
     return out
 
 
+def load(path):
+    """The first exported array in a unit file, whatever the file calls it.
+
+    The array is found from the export's '=', not from the first '[' in the file:
+    'export const U1: any[] = [' puts a bracket in the type annotation before the
+    array starts, so a loader that takes the first bracket reads the annotation.
+    That bug is why a check could sit on B2 for months and look fine - B2's files
+    happen to be untyped.
+
+    It raises rather than returning None. A loader that answers None for a file it
+    cannot read turns a check into a green line about nothing, which is the fault
+    this whole sweep exists to remove.
+    """
+    import io as _io
+    import json as _json
+    raw = _io.open(path, encoding='utf-8').read()
+    start = raw.index('export const')
+    eq = raw.index('=', start)
+    return _json.JSONDecoder().raw_decode(raw[raw.index('[', eq):])[0]
+
+
 def longest_shared_run(a, b):
     """The longest run of consecutive words that appears in both sentences.
 
