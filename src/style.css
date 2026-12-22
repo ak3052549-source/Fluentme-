@@ -142,7 +142,10 @@ body { background: var(--ds-page, #F3F4F8); }
 .fm-hellosub { margin: 0 0 14px; color: var(--dim2); font-size: 14px; }
 
 /* path */
-.fm-path { display: flex; flex-direction: column; align-items: center; padding: 12px 0 8px; }
+/* The path zig-zags its nodes by 38px each way, and a node is the full width of
+   the frame, so the shifted ones hung 22px outside it: on a right-to-left page
+   that clipped the right edge of every row. The gutter is the shift. */
+.fm-path { display: flex; flex-direction: column; align-items: center; padding: 12px 38px 8px; }
 /* The path shows one level, opens where he is, and folds the units he has
    finished into one row each, so the unit he is in is reachable without
    scrolling past everything he has already done. */

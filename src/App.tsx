@@ -150,10 +150,7 @@ export function App() {
         if (!app) return;
         const top = el.getBoundingClientRect().top - app.getBoundingClientRect().top + app.scrollTop;
         app.scrollTop = Math.max(0, Math.round(top - app.clientHeight / 2));
-        // The page is right-to-left and the path is a little wider than the
-        // frame, so scrolling down in it also slides it sideways and cuts the
-        // rows in half. Landing on his step must not move it horizontally.
-        app.scrollLeft = 0;
+
     }, [screen, pathLevel]);
     const doneCount = lessons.filter((l) => p.lessons[l.id]).length;
     // Landing: a learner placed into B1 opens the path at B1, not at the top of A1. Runs once per
