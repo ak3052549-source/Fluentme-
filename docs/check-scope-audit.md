@@ -222,3 +222,36 @@ treatment for it: a measurement that cannot cry wolf, not a rule over every impe
 The pronoun half of the same reader finding is covered elsewhere: a pronoun attached to a verb that
 refers to the addressee is ـكَ or ـكِ, which the address patterns see. What is left open is only a
 line that addresses both people at once, and no such line exists in the tree today.
+
+
+### What the 115 unaddressed scenes are, and why they are not a job
+
+Written 22 December 2026, after addressee_visible_test was rebuilt on the curated pairs (a633a69f)
+and the first run put 115 of 324 scenes in the "no address a reader can see" column.
+
+That column is an observation, not a backlog, and the number is allowed to stay where it is.
+
+The reason is what the scenes are. A question-and-answer scene addresses its reader through the
+question - من أين أنت؟ asks the other person directly - and the curated pairs are imperatives, so
+that address is invisible to the instrument without being absent from the page. Nobody's gender is
+at stake in those scenes either: the thing the check was built to catch is a line that points at a
+person whose sex the reader cannot tell, and a question that names no sex does not do that. Turning
+the 115 into a must-shrink-to-zero list would rewrite correct scenes and re-record their audio to
+satisfy a measurement, which is the opposite of what the check is for.
+
+So the gate asserts the narrow claim - every dialogue addresses someone at least once, in a form
+this tree can detect - and the wide count is printed by the audit with its number.
+
+### A gap left open on purpose
+
+The narrow case that would cost a reader something is a scene that contains a command the curated
+pairs do not know, and shows no address anywhere. That question is real, and it is not answered by
+this check, because the instrument for "shows an address" is the same curated list: a scene holding
+one of those imperatives has a detectable address by construction, so the count comes out at zero
+as a tautology rather than a measurement.
+
+Answering it honestly needs a different instrument on the imperative side - a candidate list of
+command shapes derived from the tree and then read, the way the dual and plural imperatives were -
+and that is a reading pass with its own review, not a widening. It is left here deliberately, behind
+the content faults and the audio batch, which are things a learner would notice first. If the rest
+closes early it can be taken up then; it should not be relitigated as an oversight.

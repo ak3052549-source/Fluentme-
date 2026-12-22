@@ -29,7 +29,10 @@ RULES = [
 
 def main():
     bad = []
-    paths = sorted(glob.glob(os.path.join(DATA, 'c1u*.ts')) + glob.glob(os.path.join(DATA, 'lang', 'ar', 'c1u*.ts')))
+    paths = sorted(glob.glob(os.path.join(DATA, '*.ts')) + glob.glob(os.path.join(DATA, 'lang', 'ar', '*.ts')))
+    if not paths:
+        print('arabic_carry_test: FAIL -- no data files matched, so this check asserted nothing')
+        return 1
     for path in paths:
         text = io.open(path, encoding='utf-8').read()
         for rx, why in RULES:
@@ -39,9 +42,9 @@ def main():
     for b in bad:
         print('FAIL %s' % b)
     if bad:
-        print('arabic_carry_test: %d Arabic fault(s)' % len(bad))
+        print('arabic_carry_test: %d Arabic fault(s) in %d data file(s)' % (len(bad), len(paths)))
         return 1
-    print('arabic_carry_test: no تكبّد with the cost as its subject, and the known shadda cases are right')
+    print('arabic_carry_test: %d data file(s) scanned; no تكبّد with the cost as its subject, and the known shadda cases are right' % len(paths))
     return 0
 
 
