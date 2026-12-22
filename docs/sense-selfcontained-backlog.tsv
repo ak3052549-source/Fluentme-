@@ -1,0 +1,5 @@
+# Sense lines that repeat their own headword, listed by the widened check on 22 December 2026.
+# A file that may only shrink: fix the sense, delete the row. A row that stops offending fails.
+unit	card	sense
+c1u30	C1U30-6	CO2 is a shorthand for carbon dioxide in climate figures; the sense says carbon.
+c2u4	C2U4-33	the ending of the agreement under its own terms; the sense says termination.

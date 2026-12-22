@@ -31,18 +31,27 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import unit_files as U  # noqa: E402
+
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 
 
 def payload(path):
+    """The card array, found after the export's '=', not at the first '[' in the file.
+
+    'export const U1: any[] = [' puts a '[' in the type annotation before the array
+    starts, so the first bracket in the file is not the array. Reading from the '='
+    is what makes this check able to read a card file of any level.
+    """
     s = io.open(path, encoding='utf-8').read()
-    return json.JSONDecoder().raw_decode(s[s.index('['):])[0]
+    eq = s.index('= ', s.index('export const'))
+    return json.JSONDecoder().raw_decode(s[s.index('[', eq):])[0]
 
 
 def units():
-    for n in range(1, 41):
-        yield 'b2u%d' % n, os.path.join(DATA, 'b2u%d.ts' % n)
+    return U.paths('card')
 
 
 def offending():
@@ -50,7 +59,12 @@ def offending():
     for unit, path in units():
         for card in payload(path):
             hw = (card['en'] or '').lower()
-            sense = card['sense'] or ''
+            sense = card.get('sense') or ''
+            if not sense:
+                # A1 and part of A2 carry no sense line at all: the rule is about a
+                # sense that repeats its own headword, and a card with no sense has
+                # nothing for it to be about.
+                continue
             if re.search(r'\b' + re.escape(hw) + r'(s|es|ed|ing)?\b', sense, re.I):
                 rows.append((unit, card['id'], card['en'], sense))
     return rows
@@ -71,18 +85,46 @@ def synthetic():
           'does not is not (%d)' % (len(caught), len(passed)))
 
 
+BACKLOG = os.path.join(ROOT, 'docs', 'sense-selfcontained-backlog.tsv')
+
+
+def backlog():
+    """The sense lines the tree already carries that repeat their own headword.
+
+    A file that may only shrink, the way dialogue-reuse-backlog.tsv works: a listed
+    row that stops offending is a stale row and fails, so the file is pruned rather
+    than kept, and a new one fails until it is either fixed or listed with a reason.
+    """
+    out = set()
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[0] != 'unit':
+            out.add((parts[0], parts[1]))
+    return out
+
+
 def main():
     synthetic()
     rows = offending()
     if '--list' in sys.argv:
         for unit, cid, en, sense in rows:
             print('%s %s %s: %s' % (unit, cid, en, sense))
-    if rows:
-        print('sense_selfcontained_test: %d sense line(s) use their own headword: %s'
-              % (len(rows), ', '.join(r[2] for r in rows[:8])))
-        return 1
-    print('sense_selfcontained_test: every sense line defines its word without saying it')
-    return 0
+    known = backlog()
+    new = [r for r in rows if (r[0], r[1]) not in known]
+    stale = [k for k in known if k not in {(r[0], r[1]) for r in rows}]
+    for unit, cid, en, sense in new:
+        print('FAIL %s %s: %r says its own headword' % (unit, cid, sense[:70]))
+    for unit, cid in stale:
+        print('FAIL stale backlog row %s %s no longer repeats its headword; remove it'
+              % (unit, cid))
+    print('sense_selfcontained_test: %d card file(s), %d sense line(s) repeat their own '
+          'headword (%d new, %d in the backlog)'
+          % (len(U.paths('card')), len(rows), len(new), len(rows) - len(new)))
+    return 1 if (new or stale) else 0
 
 
 if __name__ == '__main__':
