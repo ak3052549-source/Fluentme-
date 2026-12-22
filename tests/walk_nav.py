@@ -1,23 +1,27 @@
 # -*- coding: utf-8 -*-
-"""Walk the way back: a lesson, the path it was opened from, and the level bar.
+"""Walk the app's navigation: every screen in, and back out, drawn.
 
-Run: python3 tests/walk_nav.py            every level
-     python3 tests/walk_nav.py A1         one level
+Run: python3 tests/walk_nav.py                 every level, the lesson path
+     python3 tests/walk_nav.py A1              one level
+     python3 tests/walk_nav.py --depth A1      every screen of that level, in and out
+     python3 tests/walk_nav.py --depth A1 B2   several levels
 
 A learner's most common move is not forward. He opens a lesson from the path,
-closes it, and is back on the path - and on 22 December 2026 that path came
-back blank: the level bar drawn, the screen above it empty, every time. The
-blocks were in the page and none of them was visible, so a check that only
-asked whether the path existed would have called that screen healthy.
+closes it, and is back on the path - and on 22 December 2026 that path came back
+blank: the level bar drawn, the screen above it empty, every time. The blocks
+were in the page and none of them was visible, so a check that only asked
+whether the path existed would have called that screen healthy.
 
-So this walks it in a browser and asks what a learner sees: open the first
-lesson the path offers, close it, and require the path back with its blocks
-actually drawn, not merely mounted. It does that for every level, because the
-path is rebuilt per level and A1 alone says nothing about the rest.
+So this walks in a browser and asks what a learner sees. Every block on a screen
+is at opacity 0 until the screen reveals it, so "drawn" here means the reveal ran
+and the block is visible, not that the element exists. Each step is walked twice
+where it can be: once out through the app's own X, once out through the phone's
+back (history.back), because those are two different ways to the same place and
+the second one used to leave the app entirely.
 
-What it cannot check: whether the drawn path is the one he expects, or the
-lesson's own content. It checks that the way back lands on a screen with
-something on it.
+What it cannot check: whether the screen behind is the one he expected, or that
+its content is right. It checks that every step lands on a screen with something
+drawn on it.
 """
 import json, os, re, shutil, subprocess, sys, time
 
@@ -65,95 +69,251 @@ root.render(
 
 AUDIT = """<script>
 (function () {
-  var MODE = new URLSearchParams(location.search).get('back') || 'x';
-  var out = { level: null, mode: MODE, steps: [] };
+  var DEPTH = new URLSearchParams(location.search).get('depth') === '1';
+  var out = { mode: DEPTH ? 'depth' : 'lesson', steps: [], fails: [] };
   function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   function q(sel) { return document.querySelector(sel); }
   function all(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
   function opacity(el) {
-    if (!el) return null;
     var cs = window.getComputedStyle(el);
     var o = parseFloat(cs.opacity);
-    // An element with no box is not drawn however its opacity reads.
     var box = el.getBoundingClientRect();
     if (!box.height && !box.width) return 0;
     return isNaN(o) ? 1 : o;
   }
-  // What a learner can see: the path's blocks, and how many of them are drawn.
+  // The app draws an overlay over the path rather than replacing it, so the
+  // path is still in the page while a screen is open: the screen has to be
+  // asked for first or every overlay reads as the home screen.
+  function screenName() {
+    if (q('.fm-celebrate')) return 'celebrate';
+    if (q('.fm-lessontop')) return 'lesson';
+    if (q('.fm-lesson')) return 'lesson';
+    if (q('.fm-screen')) return 'screen';
+    if (q('.fm-app')) return 'home';
+    return 'unknown';
+  }
+  // What a learner sees: which screen, how many of its blocks are drawn, and the
+  // first words of it, so a blank screen is named by what it is not showing.
+  // What is actually on the screen: text-bearing elements with a box, whether
+  // or not they animate. A screen whose blocks carry no [data-rev] used to
+  // measure "0 of 0 drawn", which is a vacuous pass dressed as a measurement.
+  function content() {
+    var els = all('button, p, h1, h2, h3, .fm-bigcard, .fm-card, .fm-prompt, .fm-answers');
+    var shown = els.filter(function (e) {
+      var b = e.getBoundingClientRect();
+      if (!b.height || !b.width) return false;
+      var cs = window.getComputedStyle(e);
+      if (cs.visibility === 'hidden' || Number(cs.opacity) === 0) return false;
+      return (e.innerText || e.textContent || '').replace(/\s+/g, '').length > 0;
+    });
+    return shown.length;
+  }
   function look() {
-    var path = q('.fm-path');
-    var nodes = all('.fm-node');
     var revs = all('[data-rev]');
-    var shown = revs.filter(function (e) { return e.classList.contains('fm-in'); });
-    var drawn = shown.filter(function (e) { return opacity(e) > 0.5; });
-    var nodesShown = nodes.filter(function (e) { return e.classList.contains('fm-in'); });
+    var drawn = revs.filter(function (e) {
+      return e.classList.contains('fm-in') && opacity(e) > 0.5;
+    });
     return {
-      path: !!path,
-      pathOpacity: opacity(path),
-      nodes: nodes.length,
-      nodeIn: nodesShown.length,
-      nodeDrawn: nodesShown.filter(function (e) { return opacity(e) > 0.5; }).length,
-      nodeOpacity: nodes.length ? opacity(nodes[0]) : null,
+      screen: screenName(),
+      content: content(),
       revs: revs.length,
-      revShown: shown.length,
-      revDrawn: drawn.length,
-      lesson: !!q('.fm-lessontop'),
-      scrollY: Math.round(window.scrollY || 0),
-      scrollH: Math.round(document.documentElement.scrollHeight || 0),
-      innerH: Math.round(window.innerHeight || 0),
-      text: (document.body.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 160),
+      drawn: drawn.length,
+      text: (document.body.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 70),
     };
   }
-
-  async function openLesson() {
-    var start = all('.fm-circle').filter(function (b) { return !b.disabled; })[0];
-    if (!start) return false;
-    out.opened = out.opened || (start.getAttribute('aria-label') || '').slice(0, 80);
-    start.click();
-    var tries = 0;
-    while (tries < 120 && !q('.fm-lessontop')) { await wait(25); tries++; }
-    await wait(120);
-    return !!q('.fm-lessontop');
+  function where() {
+    var b = q('.fm-screenh') || q('.fm-h3') || q('.fm-lessontop') || q('.fm-screen');
+    return b ? (b.textContent || '').replace(/\\s+/g, ' ').trim().slice(0, 40) : '';
+  }
+  async function waitHome() {
+    var t = 0;
+    while (t < 80 && !q('.fm-node') && !q('.fm-lessontop')) { await wait(25); t++; }
+    await wait(250);
+    return look();
+  }
+  async function homeAgain(label, before, how, step) {
+    var back = q('.fm-x');
+    if (how === 'history') {
+      history.back();
+    } else if (back) {
+      back.click();
+    } else {
+      out.fails.push(label + ': opened ' + step.inside.screen + ' with no back control');
+      return false;
+    }
+    await wait(800);
+    var after = await waitHome();
+    step.after = after;
+    if (after.screen !== 'home') {
+      out.fails.push(label + ' (' + how + '): back did not return to the path, it landed on ' + after.screen);
+      history.back();
+      await wait(800);
+      await waitHome();
+      return false;
+    }
+    if (after.drawn === 0 && after.content === 0) {
+      out.fails.push(label + ' (' + how + '): the path came back blank - ' + after.text);
+      return false;
+    }
+    if (before && after.drawn < before.drawn) {
+      out.fails.push(label + ' (' + how + '): the path came back with ' + after.drawn + ' of ' +
+                     after.revs + ' blocks drawn and had ' + before.drawn + ' before');
+      return false;
+    }
+    return true;
   }
 
-  async function run() {
-    var tries = 0;
-    while (tries < 120 && !q('.fm-node') && !q('.fm-lessontop')) { await wait(25); tries++; }
-    out.steps.push({ at: 'home', state: look() });
-
-    if (!(await openLesson())) {
-      out.fail = 'the path offered no lesson to open';
-      return finish();
-    }
-    // A learner answers before he leaves: the lesson writes progress on every
-    // answer, and a screen that comes back blank after real work is the report
-    // this check exists for.
+  async function lessonWalk() {
+    var home = await waitHome();
+    out.steps.push({ at: 'home', state: home });
+    var start = all('.fm-circle').filter(function (b) { return !b.disabled; })[0];
+    if (!start) { out.fails.push('the path offered no lesson to open'); return; }
+    out.opened = (start.getAttribute('aria-label') || '').slice(0, 80);
+    start.click();
+    var t = 0;
+    while (t < 200 && !q('.fm-lessontop')) { await wait(25); t++; }
+    await wait(150);
     var opt = q('.fm-opts button');
     if (opt) { opt.click(); await wait(400); }
     out.steps.push({ at: 'lesson', state: look() });
+    var step = { inside: look() };
+    await homeAgain('lesson', home, 'x', step);
+    out.steps.push({ at: 'back', state: step.after || {} });
 
-    // First the app's own X, then the phone's back from the same place: a
-    // history pop must land on the screen the X lands on.
-    var back = q('.fm-lessontop .fm-x') || q('.fm-x');
-    if (!back) { out.fail = 'the lesson had no way back'; return finish(); }
-    back.click();
-    await wait(900);
-    out.steps.push({ at: 'back', state: look() });
-
-    if (await openLesson()) {
-      out.steps.push({ at: 'before-history', state: look() });
-      history.back();
-      await wait(1400);
-      out.steps.push({ at: 'back-history', state: look() });
+    var again = all('.fm-circle').filter(function (b) { return !b.disabled; })[0];
+    if (again) {
+      again.click();
+      t = 0;
+      while (t < 200 && !q('.fm-lessontop')) { await wait(25); t++; }
+      await wait(150);
+      var step2 = { inside: look() };
+      await homeAgain('lesson', home, 'history', step2);
+      out.steps.push({ at: 'back-history', state: step2.after || {} });
     }
-    finish();
   }
 
-  function finish() {
-    var pre = document.createElement('pre');
-    pre.id = 'nav';
+  // Every entry on the path and every tool on the home screen, opened and closed
+  // twice: once with the app's X, once with the phone's back.
+  async function depthWalk() {
+    var home = await waitHome();
+    out.steps.push({ at: 'home', state: home });
+    var tools = all('.fm-tool').length;
+    var unitSteps = all('.fm-step').length;
+    var entries = [];
+    for (var i = 0; i < tools; i++) {
+      var el = all('.fm-tool')[i];
+      entries.push({ kind: 'tool', idx: i, label: 'tool ' + (el.innerText || '').replace(/\\s+/g, ' ').trim() });
+    }
+    for (var j = 0; j < unitSteps; j++) {
+      var st = all('.fm-step')[j];
+      entries.push({ kind: 'step', idx: j, label: 'step ' + (st.innerText || '').replace(/\\s+/g, ' ').trim() });
+    }
+    out.entries = entries.map(function (e) { return e.label; });
+
+    for (var k = 0; k < entries.length; k++) {
+      var e = entries[k];
+      var before = look();
+      if (before.screen !== 'home') {
+        out.fails.push(e.label + ': the walk was not on the path when it started this entry');
+        break;
+      }
+      var target = (e.kind === 'tool' ? all('.fm-tool') : all('.fm-step'))[e.idx];
+      if (!target) { out.fails.push(e.label + ': the entry disappeared from the path'); continue; }
+      // A locked step is not a defect: it is closed until the unit's lessons are
+      // done, and the walk counts it as not walked instead of calling it broken.
+      if (target.disabled) { out.locked = (out.locked || 0) + 1; continue; }
+      target.click();
+      await wait(800);
+      var inside = look();
+      if (inside.screen === 'home') {
+        out.fails.push(e.label + ': tapping it opened nothing');
+        continue;
+      }
+      var counterEl = q('.fm-count') || q('.fm-ask.fm-dim') || q('.fm-ask');
+      var counter = counterEl ? (counterEl.textContent || '').replace(/\s+/g, ' ').trim() : '';
+      out.steps.push({ at: e.label + ' in', state: inside, where: where(), counter: counter });
+      // A counter that reads 1 of 0 is a lesson that does not know how long it is.
+      var zero = counter.match(/\/\s*([\u0660-\u0669]+|\d+)/);
+      if (zero) {
+        var n = zero[1].replace(/[\u0660-\u0669]/g, function (c) {
+          return String(c.charCodeAt(0) - 0x0660);
+        });
+        if (Number(n) === 0) out.fails.push(e.label + ': the screen counted 1 of 0 - ' + where());
+      }
+      dump();
+      if (inside.content === 0) {
+        out.fails.push(e.label + ': opened ' + inside.screen + ' with nothing on it - ' + inside.text);
+      } else if (inside.revs > 0 && inside.drawn === 0) {
+        out.fails.push(e.label + ': opened ' + inside.screen + ' with every block invisible - ' + inside.text);
+      }
+      var step = { inside: inside };
+      var okX = await homeAgain(e.label, before, 'x', step);
+      if (okX) {
+        var again = (e.kind === 'tool' ? all('.fm-tool') : all('.fm-step'))[e.idx];
+        if (again) {
+          again.click();
+          await wait(800);
+          var step2 = { inside: look() };
+          await homeAgain(e.label, before, 'history', step2);
+        }
+      }
+    }
+
+    // One deep chain: the picture shelf, a topic, a word card, and back out.
+    var shelf = all('.fm-tool').filter(function (b) {
+      return (b.innerText || '').indexOf('بالصور') >= 0;
+    })[0];
+    if (shelf) {
+      shelf.click();
+      await wait(800);
+      var card = q('.fm-topiccard');
+      if (card) {
+        card.click();
+        await wait(600);
+        var tile = q('.fm-tile');
+        if (tile) {
+          tile.click();
+          await wait(500);
+          var wordCard = q('.fm-wcback') || q('.fm-wcspk');
+          var deep = { at: 'word card', state: look(), where: where() };
+          out.steps.push(deep);
+          if (q('.fm-wcback')) { q('.fm-wcback').click(); await wait(400); }
+          var tiles = look();
+          out.steps.push({ at: 'back to tiles', state: tiles });
+          if (tiles.revs > 0 && tiles.drawn === 0) {
+            out.fails.push('word card back: the tile grid came back blank - ' + tiles.text);
+          }
+        }
+        var backTopic = q('.fm-x');
+        if (backTopic) { backTopic.click(); await wait(600); }
+        var list = look();
+        out.steps.push({ at: 'back to shelf', state: list });
+        if (list.revs > 0 && list.drawn === 0) {
+          out.fails.push('topic back: the shelf came back blank - ' + list.text);
+        }
+      }
+      var backHome = q('.fm-x');
+      if (backHome) { backHome.click(); await wait(700); }
+      var home2 = look();
+      out.steps.push({ at: 'back home', state: home2 });
+      if (home2.screen !== 'home') out.fails.push('shelf: back did not return to the path');
+      else if (home2.drawn === 0) out.fails.push('shelf: the path came back blank - ' + home2.text);
+    }
+  }
+
+  function dump() {
+    var pre = document.getElementById('nav');
+    if (!pre) { pre = document.createElement('pre'); pre.id = 'nav'; document.body.appendChild(pre); }
     pre.textContent = JSON.stringify(out);
-    document.body.appendChild(pre);
+  }
+
+  async function run() {
+    try {
+      if (DEPTH) await depthWalk(); else await lessonWalk();
+    } catch (e) {
+      out.fails.push('the walk threw: ' + (e && e.message ? e.message : String(e)));
+    }
+    dump();
     document.title = 'NAV_DONE';
   }
   window.addEventListener('load', function () { setTimeout(run, 60); });
@@ -186,15 +346,17 @@ def build():
         sys.exit('build failed')
 
 
-def run(level, back='x'):
+def run(level, depth):
+    query = '?level=%s' % level + ('&depth=1' if depth else '')
     srv = subprocess.Popen(['python3', '-m', 'http.server', str(PORT)], cwd=os.path.join(WORK, 'dist'),
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.2)
     try:
+        budget = 600000 if depth else 180000
         r = subprocess.run([
             'google-chrome', '--headless=new', '--disable-gpu', '--hide-scrollbars',
-            '--window-size=430,900', '--virtual-time-budget=60000', '--dump-dom',
-            'http://localhost:%d/?level=%s&back=%s' % (PORT, level, back),
+            '--window-size=430,900', '--virtual-time-budget=%d' % budget, '--dump-dom',
+            'http://localhost:%d/%s' % (PORT, query),
         ], capture_output=True, text=True, timeout=300)
         dom = r.stdout
     finally:
@@ -210,13 +372,11 @@ def run(level, back='x'):
 
 def main():
     args = [a for a in sys.argv[1:]]
-    back = 'x'
-    if '--back' in args:
-        i = args.index('--back')
-        back = args[i + 1]
-        del args[i:i + 2]
+    depth = '--depth' in args
+    args = [a for a in args if a != '--depth']
     no_build = '--no-build' in args
-    levels = [a.upper() for a in args if a != '--no-build'] or LEVELS
+    args = [a for a in args if a != '--no-build']
+    levels = [a.upper() for a in args] or LEVELS
     for lv in levels:
         if lv not in LEVELS:
             sys.exit('unknown level %r; one of %s' % (lv, ', '.join(LEVELS)))
@@ -224,51 +384,36 @@ def main():
         build()
     fails = []
     for lv in levels:
-        got = run(lv, back)
-        steps = {s['at']: s['state'] for s in got['steps']}
-        home, back = steps.get('home', {}), steps.get('back', {})
-        hist = steps.get('back-history', {})
-        lesson = steps.get('lesson', {})
-        print('%s: path %d blocks, %d drawn before (scroll %s/%s); lesson opened: %s; after back: '
-              'path %d blocks, %d drawn, %d of %d animated blocks drawn, opacity %s, scroll %s/%s'
-              % (lv, home.get('nodes', 0), home.get('revDrawn', 0), home.get('scrollY'), home.get('scrollH'),
-                 'yes' if lesson.get('lesson') else 'no',
-                 back.get('nodes', 0), back.get('nodeIn', 0), back.get('revDrawn', 0),
-                 back.get('revs', 0), back.get('pathOpacity'), back.get('scrollY'), back.get('scrollH')))
-        if got.get('fail'):
-            fails.append('%s: %s' % (lv, got['fail']))
-            continue
-        if not lesson.get('lesson'):
-            fails.append('%s: the lesson never opened, so the way back was not walked' % lv)
-            continue
-        if not back.get('path'):
-            fails.append('%s: the path did not come back at all' % lv)
-            continue
-        if back.get('nodes', 0) == 0:
-            fails.append('%s: the path came back with no lesson blocks in it' % lv)
-            continue
-        if not hist:
-            fails.append('%s: the phone back was never walked' % lv)
-        elif hist.get('nodeDrawn', 0) == 0 or hist.get('revDrawn', 0) == 0:
-            fails.append('%s: after the phone back the screen drew nothing (path %s blocks, %s drawn, '
-                         'opacity %s, text %r)'
-                         % (lv, hist.get('nodes'), hist.get('nodeDrawn'), hist.get('pathOpacity'),
-                            hist.get('text', '')[:80]))
-        if back.get('nodeDrawn', 0) == 0:
-            fails.append('%s: the path came back with every block invisible (opacity %s, '
-                         '%d of %d blocks marked drawn, text: %r)'
-                         % (lv, back.get('pathOpacity'), back.get('nodeDrawn'), back.get('revs'),
-                            back.get('text', '')[:80]))
-        elif back.get('revDrawn', 0) < home.get('revDrawn', 0):
-            fails.append('%s: the path came back with %d of %d blocks drawn, and had %d before '
-                         'the lesson' % (lv, back.get('revDrawn', 0), back.get('revs', 0),
-                                         home.get('revDrawn', 0)))
+        got = run(lv, depth)
+        fails.extend('%s: %s' % (lv, f) for f in got.get('fails', []))
+        if depth:
+            ins = [s for s in got.get('steps', []) if s.get('at', '').endswith(' in')]
+            locked = got.get('locked', 0)
+            print('%s: %d entries, %d opened and walked, %d locked and not walked, %d failures'
+                  % (lv, len(got.get('entries', [])), len(ins), locked, len(got.get('fails', []))))
+            for s in ins:
+                st = s['state']
+                print('   %-28s %-9s %3d of %3d blocks drawn  %s'
+                      % (s['at'][:28], st['screen'], st['drawn'], st['revs'], s.get('where', '')[:28]))
+        else:
+            steps = {s['at']: s['state'] for s in got.get('steps', [])}
+            home = steps.get('home', {})
+            back = steps.get('back', {})
+            hist = steps.get('back-history', {})
+            print('%s: path %d blocks, %d drawn before; after the X: %d drawn; after the phone back: %s'
+                  % (lv, home.get('revs', 0), home.get('drawn', 0), back.get('drawn', 0),
+                     hist.get('drawn', 'not walked')))
+            if not hist:
+                fails.append('%s: the phone back was never walked' % lv)
+            elif hist.get('drawn', 0) == 0:
+                fails.append('%s: after the phone back the screen drew nothing - %s'
+                             % (lv, hist.get('text', '')[:70]))
     if fails:
         print('\nFAIL: %d' % len(fails))
         for f in fails:
             print('  ' + f)
         sys.exit(1)
-    print('\nPASS: the way back lands on a drawn path at every level walked.')
+    print('\nPASS: every step walked landed on a screen that draws its own content.')
 
 
 if __name__ == '__main__':
