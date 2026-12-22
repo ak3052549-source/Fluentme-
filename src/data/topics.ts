@@ -4226,7 +4226,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "so",
         "ar": "لذلك",
-        "pos": "أداة ربط",
+        "pos": "حرف ربط",
         "ex_en": "It was late, so I went home.",
         "ex_ar": "كان الوقت متأخرًا، لذلك عدت إلى البيت.",
         "src": "added"

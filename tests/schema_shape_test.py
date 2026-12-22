@@ -26,7 +26,21 @@ import unit_files as U  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
-POS = {'اسم', 'فعل', 'صفة', 'فعل مركب', 'ظرف', 'أداة ربط'}
+# The item type a card carries. It was written as a part-of-speech set from B2's own
+# six labels, and B2 was the only level the check read, so the set and the tree agreed
+# by construction while A1, A2, B1, C1 and C2 used fourteen labels it had never seen.
+# The set is now the tree's, term by term, and the field is named for what it is: an
+# item type. تعبير, عبارة, تحية and تعبير كمي are categories rather than parts of speech,
+# and they are kept deliberately - تعبير on "face the music" tells a learner something
+# true, and all 101 rows carrying it are multiword.
+POS = {
+    # parts of speech
+    'اسم', 'فعل', 'صفة', 'ظرف', 'فعل مركب',
+    'ضمير', 'حرف جر', 'حرف ربط', 'أداة سؤال', 'حال', 'فعل مساعد', 'حرف',
+    'ظرف زمان', 'ظرف مكان', 'ظرف اتجاه',
+    # categories an item can belong to
+    'تعبير', 'عبارة', 'تحية', 'تعبير كمي',
+}
 
 
 def payload(path):
@@ -70,7 +84,7 @@ def main():
             if sense and ex and (sense == ex or (len(sense) > 20 and sense in ex)):
                 bad.append((unit, c['id'], 'sense line contains its example'))
             if c.get('pos') not in POS:
-                bad.append((unit, c['id'], 'part of speech %r is not in the label set' % c.get('pos')))
+                bad.append((unit, c['id'], 'item type %r is not in the label set' % c.get('pos')))
         if unit_key not in exams:
             continue
         for i, it in enumerate(U.load(exams[unit_key]), 1):

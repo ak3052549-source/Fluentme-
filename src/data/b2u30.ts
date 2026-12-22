@@ -291,7 +291,7 @@ export const B2U30 = [
         "id": "B2U30-27",
         "unit": "B2U30",
         "en": "whereas",
-        "pos": "أداة ربط",
+        "pos": "حرف ربط",
         "sense": "the word that puts two positions side by side",
         "ex_en": "One side wants a car park, whereas the other wants the trees kept.",
         "ex_ar": "يريد أحد الجانبين موقف سيارات، بينما يريد الآخر الحفاظ على الأشجار.",
