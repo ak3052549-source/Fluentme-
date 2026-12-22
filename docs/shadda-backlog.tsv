@@ -1,0 +1,42 @@
+# Shadda cases found when shadda_test was widened from B2 to every level on 22 December 2026.
+# A file that may only shrink: fix the word, delete the row, and a listed row that
+# stops missing its shadda fails the check.
+unit	location	found	wanted
+B1U6	D85.30	يتوقف	يتوقّف
+B1U7	D87.8	يتوقف	يتوقّف
+B1U9	D95.4	توقفت	توقّفت
+C1U12	D251.17	يتوقف	يتوقّف
+C1U13	C1U13-20 ex_ar	يتوقف	يتوقّف
+C1U13	C1U13-29 ex_ar	تتوقف	تتوقّف
+C1U13	D253.2	يتوقف	يتوقّف
+C1U13	D254.11	تتوقف	تتوقّف
+C1U14	C1U14-8 ex_ar	وتتوقف	تتوقّف
+C1U14	D256.1	وتتوقف	تتوقّف
+C1U14	D257.16	ونتوقف	نتوقّف
+C1U19	C1U19-8 ar	يتوقف	يتوقّف
+C1U20	D275.8	يتوقف	يتوقّف
+C1U21	C1U21-5 ex_ar	توقفت	توقّفت
+C1U22	C1U22-24 ex_ar	وتوقفت	توقّفت
+C1U23	D283.18	توقفت	توقّفت
+C1U25	D290.9	يتوقف	يتوقّف
+C1U27	D294.16	تتوقف	تتوقّف
+C1U27	D294.17	تتوقف	تتوقّف
+C1U28	D298.20	توقفت	توقّفت
+C1U33	C1U33-31 ex_ar	يتوقف	يتوقّف
+C1U33	D314.11	توقفت	توقّفت
+C1U33	D314.16	تتوقف	تتوقّف
+C1U34	D315.18	تتوقف	تتوقّف
+C1U5	D229.5	يتوقف	يتوقّف
+C1U5	D230.20	يتوقف	يتوقّف
+C1U6	D233.1	توقفت	توقّفت
+C2U1	C2U1-4 ex_ar	تتوقف	تتوقّف
+C2U1	D318.10	تتوقف	تتوقّف
+C2U16	C2U16-23 ex_ar	التحمل	التحمّل
+C2U16	C2U16-28 ar	يتوقف	يتوقّف
+C2U16	D364.8	تتوقف	تتوقّف
+C2U16	D364.9	تتوقف	تتوقّف
+C2U2	C2U2-8 ex_ar	توقفت	توقّفت
+C2U21	D379.10	تتوقف	تتوقّف
+C2U21	D379.10	يتوقف	يتوقّف
+C2U22	C2U22-3 ex_ar	توقفت	توقّفت
+C2U22	C2U22-3 ex_ar	توقفت	توقّفت
