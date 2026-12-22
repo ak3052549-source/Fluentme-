@@ -1,0 +1,26 @@
+# Grammar exercises that reprint their own box, found when exercise_reuse_test
+# was widened from C1 to every grammar file on 22 December 2026. A file that
+# may only shrink: a unit whose count drops below its row fails, so the row is
+# removed rather than left behind.
+unit	allowed
+A2U2	3
+C2U1	3
+C2U10	3
+C2U11	3
+C2U12	3
+C2U13	3
+C2U15	2
+C2U16	3
+C2U17	2
+C2U2	2
+C2U20	1
+C2U21	3
+C2U22	3
+C2U23	2
+C2U24	3
+C2U3	3
+C2U4	3
+C2U5	3
+C2U6	3
+C2U8	3
+C2U9	3

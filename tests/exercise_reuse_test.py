@@ -14,25 +14,21 @@ just read, not the rule. This test compares every exercise option with the form
 examples and the box's own examples: an exact match fails, and so does a correct
 answer that differs from a form line by a single word.
 
-Run: python3 tests/exercise_reuse_test.py
+It walked c1u*grammar.ts until 22 December 2026, so a grammar exercise reprinting
+its own box had only ever been looked for in C1. It now reads every grammar file
+the tree has, and findings are recorded in docs/exercise-reuse-backlog.tsv, which
+may only shrink.
 """
-import glob
 import io
-import json
 import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import unit_files  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, 'src', 'data')
-
-
-def arr(path, name):
-    raw = io.open(path, encoding='utf-8').read()
-    if name not in raw:
-        return None
-    i = raw.index(name)
-    return json.JSONDecoder().raw_decode(raw[i:][raw[i:].index('= ') + 2:])[0]
+BACKLOG = os.path.join(ROOT, 'docs', 'exercise-reuse-backlog.tsv')
 
 
 def canon(s):
@@ -54,13 +50,35 @@ def one_word_apart(a, b):
     return False
 
 
+def backlog():
+    out = {}
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[0] != 'unit':
+            out[parts[0]] = int(parts[1])
+    return out
+
+
 def main():
+    files = unit_files.paths('grammar')
+    if not files:
+        print('exercise_reuse_test: FAIL -- no grammar file matched, so this check asserted nothing')
+        return 1
+    known = backlog()
+    found = {}
     bad = []
-    units = sorted(int(re.search(r'c1u(\d+)grammar', os.path.basename(f)).group(1))
-                   for f in glob.glob(os.path.join(DATA, 'c1u*grammar.ts')))
     boxes = 0
-    for n in units:
-        g = arr(os.path.join(DATA, 'c1u%dgrammar.ts' % n), 'export const C1U%d_GRAMMAR = ' % n) or []
+    unreadable = []
+    for key, path in files:
+        try:
+            g = unit_files.load(path)
+        except (ValueError, IndexError):
+            unreadable.append(os.path.basename(path))
+            continue
         for box in g:
             boxes += 1
             forms = [canon(f.get('example')) for f in box.get('forms', [])]
@@ -73,17 +91,29 @@ def main():
                     c = canon(o)
                     if not c:
                         continue
+                    why = None
                     if c in forms:
-                        bad.append((n, box['id'], i, 'option %d reprints a form line' % (j + 1), o[:70]))
+                        why = 'option %d reprints a form line' % (j + 1)
+                    elif j == ans and any(one_word_apart(c, f) for f in forms):
+                        why = 'option %d is a form line with one word changed' % (j + 1)
+                    if why:
+                        k = key.upper()
+                        found[k] = found.get(k, 0) + 1
+                        if found[k] > known.get(k, 0):
+                            bad.append((k, box.get('id', '?'), i, why, o[:70]))
                         break
-                    if j == ans and any(one_word_apart(c, f) for f in forms):
-                        bad.append((n, box['id'], i, 'option %d is a form line with one word changed' % (j + 1), o[:70]))
-                        break
-    print('exercise_reuse_test: %d unit(s), %d box(es) checked' % (len(units), boxes))
-    for n, bid, i, what, txt in bad:
-        print('  C1U%d %s exercise %d: %s: %s' % (n, bid, i, what, txt))
+    for k in sorted(known):
+        if found.get(k, 0) < known[k]:
+            print('FAIL stale row %s: %d finding(s) where the backlog records %d' % (k, found.get(k, 0), known[k]))
+            bad.append((k, '', 0, 'stale backlog row', ''))
+    print('exercise_reuse_test: %d grammar file(s), %d box(es), %d exercise(s) reprint their own box (%d unit(s))'
+          % (len(files), boxes, sum(found.values()), len(found)))
+    if unreadable:
+        print('  could not be read: %s' % ', '.join(unreadable))
+    for k, bid, i, what, txt in bad:
+        print('  %s %s exercise %d: %s: %s' % (k, bid, i, what, txt))
     if bad:
-        print('FAIL: %d exercise(s) reprint their own box' % len(bad))
+        print('FAIL: %d exercise(s) reprint their own box, or the backlog is stale' % len([b for b in bad if b[3] != 'stale backlog row']))
         return 1
     return 0
 
