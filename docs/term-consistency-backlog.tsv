@@ -1,0 +1,4 @@
+# Term renderings a unit uses that its level does not, found when term_consistency_test
+# was widened from B2 to every level on 22 December 2026. A file that may only shrink.
+unit	term	rendering	level says
+C1U18	applicant	متقدّم	مقدّم الطلب

@@ -19,6 +19,9 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import unit_files as U  # noqa: E402
+
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 LANG = os.path.join(DATA, 'lang', 'ar')
@@ -36,28 +39,58 @@ def rows():
     return out
 
 
+BACKLOG = os.path.join(ROOT, 'docs', 'term-consistency-backlog.tsv')
+
+
+def backlog():
+    """The term renderings the tree already carries, as unit/term rows.
+
+    A file that may only shrink: a row whose rendering is gone fails, so the file is
+    pruned rather than kept.
+    """
+    out = set()
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[0] != 'unit':
+            out.add((parts[0], parts[1]))
+    return out
+
+
 def main():
     bad = []
-    for n in range(1, 41):
-        fields = []
-        for name in ('b2u%d.ts' % n, 'b2u%ddialogues.ts' % n, 'b2u%dexam.ts' % n):
-            path = os.path.join(DATA, name)
-            if os.path.exists(path):
-                fields.append(io.open(path, encoding='utf-8').read())
-        lang = os.path.join(LANG, 'b2u%d.ts' % n)
+    siblings = {}
+    for kind in ('card', 'dialogues', 'exam'):
+        for key, path in U.paths(kind):
+            siblings.setdefault(key, []).append(path)
+    for unit_key in sorted(siblings):
+        unit = unit_key.upper()
+        fields = [io.open(p, encoding='utf-8').read() for p in siblings[unit_key]]
+        lang = os.path.join(LANG, unit_key + '.ts')
         if os.path.exists(lang):
             fields.append(io.open(lang, encoding='utf-8').read())
         blob = '\n'.join(fields)
         for term, approved, rejected in rows():
             for r in rejected:
                 if r.strip() and re.search(r'(?<![\u0621-\u064A])' + re.escape(r.strip()) + r'(?![\u0621-\u064A])', blob):
-                    bad.append(('B2U%d' % n, term, r.strip(), approved))
-    if bad:
-        print('term_consistency_test: %d rendering(s) a unit does not use' % len(bad))
-        for unit, term, r, approved in bad[:40]:
-            print('  %s %s: %r where the level says %r' % (unit, term, r, approved))
+                    bad.append((unit, term, r.strip(), approved))
+    known = backlog()
+    new = [b for b in bad if (b[0], b[1]) not in known]
+    stale = [k for k in known if k not in {(b[0], b[1]) for b in bad}]
+    for unit, term, r, approved in new[:40]:
+        print('FAIL %s %s: %r where the level says %r' % (unit, term, r, approved))
+    for unit, term in stale[:20]:
+        print('FAIL stale backlog row %s %s no longer renders differently; remove it'
+              % (unit, term))
+    print('term_consistency_test: %d unit(s) read, %d rendering(s) a unit does not use '
+          '(%d new, %d in the backlog), %d stale row(s)'
+          % (len(siblings), len(bad), len(new), len(bad) - len(new), len(stale)))
+    if new or stale:
         return 1
-    print('term_consistency_test: every unit uses one rendering for each term')
+
     return 0
 
 
