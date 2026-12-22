@@ -6,10 +6,13 @@
 # and five Arabic examples that did not use the word they glossed. So the cheap
 # ones run here, from scripts/precommit.sh, on every commit.
 #
-# The build-heavy one that stays out is pattern_pool_test (about 20s). The exam
-# count sweep is in, at twenty builds, because it is the check that catches a
-# unit whose exam file drifts away from its level's shape - and that check sat
-# outside the gate for long enough for six units to ship the wrong mix.
+# pattern_pool_test used to be the build-heavy one that stayed out, at about 20s
+# because it compiled the app to read the phrase list. It reads the data files
+# directly now and costs 0.3s, so it is in - a check outside the gate is one
+# nobody reads. The exam count sweep is in at twenty builds, because it is the
+# check that catches a unit whose exam file drifts away from its level's shape,
+# and that check sat outside the gate long enough for six units to ship the wrong
+# mix.
 set -u
 cd "$(dirname "$0")/.." || exit 1
 
@@ -105,6 +108,7 @@ for t in \
     audio_files_test \
     audio_voice_test \
     audio_provenance_test \
+    pattern_pool_test \
     stress_gate_test \
     b2u2_pilot_test \
     b2u3_pilot_test \
