@@ -161,17 +161,38 @@ def transcribe(mp3, model, beam=5):
     return ([(0.0, w) for w in text.split()] if text else []), text
 
 
+def _dialogues_from(path, marker=None):
+    """The dialogue array in a data file, wherever that file keeps it.
+
+    A2 keeps its dialogues in <unit>grammar.ts rather than <unit>dialogues.ts, so a lookup that only
+    read the second name called 21 clips scriptless that had scripts all along. The marker picks the
+    dialogues array when a file holds more than one array."""
+    raw = io.open(path, encoding='utf-8').read()
+    at = raw.index(marker) if marker and marker in raw else 0
+    i = raw.index('= [', at)
+    arr = json.JSONDecoder().raw_decode(raw[i + 2:])[0]
+    scripts = {}
+    for d in arr:
+        if isinstance(d, dict) and 'id' in d and 'lines' in d:
+            scripts[d['id']] = [l['en'] for l in d['lines']]
+    return scripts
+
+
 def dialogue_lines(unit):
     """id -> list of english lines, and id -> list of line start times."""
     if unit == 'core':
         return core_dialogues()
-    raw = io.open(os.path.join(DATA, unit + 'dialogues.ts'), encoding='utf-8').read()
-    i = raw.index('= [')
-    arr = json.JSONDecoder().raw_decode(raw[i + 2:])[0]
-    scripts = {}
-    for d in arr:
-        scripts[d['id']] = [l['en'] for l in d['lines']]
-    return scripts
+    for name, marker in ((unit + 'dialogues.ts', None), (unit + 'grammar.ts', '_DIALOGUES')):
+        path = os.path.join(DATA, name)
+        if not os.path.exists(path):
+            continue
+        try:
+            scripts = _dialogues_from(path, marker)
+        except ValueError:
+            continue
+        if scripts:
+            return scripts
+    raise ValueError('no dialogue file for %s' % unit)
 
 
 def core_dialogues():
@@ -197,10 +218,11 @@ def unit_of_clip(path):
     did = os.path.basename(path)[:-4]
     if did in core_dialogues():
         return 'core'
-    for p in sorted(glob.glob(os.path.join(DATA, '*dialogues.ts'))):
-        raw = io.open(p, encoding='utf-8').read()
-        if '"id": "%s"' % did in raw:
-            return os.path.basename(p).split('dialogues')[0]
+    for pattern, cut in (('*dialogues.ts', 'dialogues'), ('*grammar.ts', 'grammar')):
+        for p in sorted(glob.glob(os.path.join(DATA, pattern))):
+            raw = io.open(p, encoding='utf-8').read()
+            if '"id": "%s"' % did in raw:
+                return os.path.basename(p).split(cut)[0]
     return None
 
 
