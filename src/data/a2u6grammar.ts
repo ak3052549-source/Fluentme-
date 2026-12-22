@@ -157,6 +157,127 @@ export const A2U6_GRAMMAR: any[] = [
             }
         ],
         "quiz_ids": []
+    },
+    {
+        "id": "A2G19",
+        "order": 80,
+        "level": "A2",
+        "unit": "A2U6",
+        "block": "F",
+        "family": "G55",
+        "from": "A1 U8 G55",
+        "title_ar": "must للالتزام و must not للمنع",
+        "title_en": "must and must not",
+        "book_ref": "",
+        "rule_ar": "نقول ما هو واجب بـ must ثم المصدر:\nYou must turn left at the roundabout.\nونقول ما هو ممنوع بـ must not أو mustn't:\nYou mustn't park on the pavement.\nو must ليست مثل can: لا تتغير مع الفاعل، ولا يأتي بعدها to.",
+        "forms": [
+            {
+                "label": "واجب",
+                "example": "You must turn left at the roundabout. / You must cross at the crossing."
+            },
+            {
+                "label": "ممنوع",
+                "example": "You mustn't park on the pavement. / You mustn't ride a bicycle in the tunnel."
+            },
+            {
+                "label": "اختصار",
+                "example": "must not -> mustn't"
+            },
+            {
+                "label": "سؤال عن القاعدة",
+                "example": "Must I turn here? — Yes, you must. / No, you needn't."
+            }
+        ],
+        "common_mistake_ar": "بعد must يأتي الفعل في المصدر بلا to\nالخطأ|\nYou must to turn left\nالصواب|\nYou must turn left\n",
+        "example": "You must turn left at the roundabout. / You mustn't park on the pavement. / You must buy a ticket before the platform.",
+        "examples": [
+            "You must turn left at the roundabout.",
+            "You mustn't park on the pavement.",
+            "You must buy a ticket before the platform."
+        ],
+        "words_used": [
+            "turn",
+            "roundabout",
+            "cross",
+            "crossing",
+            "park",
+            "pavement",
+            "bicycle",
+            "tunnel",
+            "ticket",
+            "platform"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "You ___ turn left at the roundabout.",
+                "options": [
+                    "must",
+                    "must to",
+                    "are must",
+                    "musts"
+                ],
+                "answer": 0,
+                "why": "بعد must المصدر بلا to."
+            },
+            {
+                "kind": "choice",
+                "q": "You ___ park on the pavement.",
+                "options": [
+                    "mustn't",
+                    "don't must",
+                    "must not to",
+                    "not must"
+                ],
+                "answer": 0,
+                "why": "المنع بـ mustn't ثم المصدر."
+            },
+            {
+                "kind": "choice",
+                "q": "You must ___ a ticket before the platform.",
+                "options": [
+                    "buy",
+                    "to buy",
+                    "buying",
+                    "bought"
+                ],
+                "answer": 0,
+                "why": "بعد must المصدر: buy."
+            },
+            {
+                "kind": "fix",
+                "wrong": "You must to cross at the crossing.",
+                "accept": [
+                    "You must cross at the crossing."
+                ],
+                "why": "must ثم المصدر مباشرة."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "You",
+                    "mustn't",
+                    "ride",
+                    "a",
+                    "bicycle",
+                    "in",
+                    "the",
+                    "tunnel"
+                ],
+                "answer": "You mustn't ride a bicycle in the tunnel.",
+                "why": "الفاعل ثم mustn't ثم المصدر."
+            },
+            {
+                "kind": "answer",
+                "q": "Must I turn here?",
+                "accept": [
+                    "Yes, you must.",
+                    "No, you needn't.",
+                    "No, you don't have to."
+                ],
+                "why": "الجواب: Yes, you must. / No, you needn't."
+            }
+        ]
     }
 ];
 

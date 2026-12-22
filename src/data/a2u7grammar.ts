@@ -141,6 +141,242 @@ export const A2U7_GRAMMAR: any[] = [
             }
         ],
         "quiz_ids": []
+    },
+    {
+        "id": "A2G17",
+        "order": 78,
+        "level": "A2",
+        "unit": "A2U7",
+        "block": "F",
+        "family": "G59",
+        "from": "A1 U9 G59",
+        "title_ar": "النفي في الماضي بـ didn't",
+        "title_en": "past simple: negative with did not",
+        "book_ref": "",
+        "rule_ar": "نقول ما لم يحدث ليلة العاصفة بـ didn't ثم الفعل في المصدر:\nI didn't hear the doorbell.\nو didn't وحدها تحمل الماضي، فالفعل بعدها لا يأخذ ed. وهي نفسها مع كل الفاعلين: he didn't, they didn't.",
+        "forms": [
+            {
+                "label": "منفي",
+                "example": "I didn't hear the doorbell. / The power didn't come back."
+            },
+            {
+                "label": "منفي مع فاعل غائب",
+                "example": "She didn't hear the knock. / He didn't repair the tap."
+            },
+            {
+                "label": "اختصار",
+                "example": "did not -> didn't"
+            },
+            {
+                "label": "منفي مع السبب",
+                "example": "I didn't go out because the street was wet."
+            }
+        ],
+        "common_mistake_ar": "بعد didn't يعود الفعل إلى المصدر\nالخطأ|\nI didn't heard the doorbell\nالصواب|\nI didn't hear the doorbell\n",
+        "example": "I didn't hear the doorbell. / The power didn't come back until midnight. / We didn't have a torch.",
+        "examples": [
+            "I didn't hear the doorbell.",
+            "The power didn't come back until midnight.",
+            "We didn't have a torch."
+        ],
+        "words_used": [
+            "doorbell",
+            "knock",
+            "power",
+            "midnight",
+            "torch",
+            "repair",
+            "tap",
+            "wet",
+            "street",
+            "candle"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "I ___ the doorbell because I was asleep.",
+                "options": [
+                    "didn't hear",
+                    "didn't heard",
+                    "not hear",
+                    "don't hear"
+                ],
+                "answer": 0,
+                "why": "بعد didn't المصدر: hear."
+            },
+            {
+                "kind": "choice",
+                "q": "The power ___ back until midnight.",
+                "options": [
+                    "didn't come",
+                    "didn't came",
+                    "not came",
+                    "doesn't come"
+                ],
+                "answer": 0,
+                "why": "بعد didn't المصدر: come."
+            },
+            {
+                "kind": "choice",
+                "q": "We ___ a torch, so we used a candle.",
+                "options": [
+                    "didn't have",
+                    "didn't had",
+                    "not have",
+                    "don't have"
+                ],
+                "answer": 0,
+                "why": "بعد didn't المصدر: have."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I didn't heard the knock.",
+                "accept": [
+                    "I didn't hear the knock."
+                ],
+                "why": "بعد didn't المصدر بلا ed."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "The",
+                    "tap",
+                    "didn't",
+                    "leak",
+                    "last",
+                    "night"
+                ],
+                "answer": "The tap didn't leak last night.",
+                "why": "الفاعل ثم didn't ثم المصدر."
+            },
+            {
+                "kind": "answer",
+                "q": "Did the power come back?",
+                "accept": [
+                    "No, it didn't.",
+                    "No, the power didn't come back."
+                ],
+                "why": "الجواب القصير المنفي: No, it didn't."
+            }
+        ]
+    },
+    {
+        "id": "A2G18",
+        "order": 79,
+        "level": "A2",
+        "unit": "A2U7",
+        "block": "F",
+        "family": "G60",
+        "from": "A1 U9 G60",
+        "title_ar": "السؤال في الماضي بـ Did",
+        "title_en": "past simple: questions with did",
+        "book_ref": "",
+        "rule_ar": "نسأل عما حدث ليلة العاصفة بـ Did ثم الفاعل ثم المصدر:\nDid you hear the doorbell?\nوبعد Did لا يأخذ الفعل ed، لأن Did تحمل الماضي. والجواب القصير Yes, I did. / No, I didn't.",
+        "forms": [
+            {
+                "label": "سؤال",
+                "example": "Did you hear the doorbell? / Did the power come back?"
+            },
+            {
+                "label": "سؤال بأداة",
+                "example": "What did you do? / Where did the water come from?"
+            },
+            {
+                "label": "جواب قصير",
+                "example": "Yes, I did. / No, I didn't. / Yes, she did."
+            },
+            {
+                "label": "أداة ثم فاعل",
+                "example": "When did the power go off?"
+            }
+        ],
+        "common_mistake_ar": "بعد Did يعود الفعل إلى المصدر\nالخطأ|\nDid you heard the doorbell?\nالصواب|\nDid you hear the doorbell?\n",
+        "example": "Did you hear the doorbell? / What did you do when the power went off? / No, I didn't.",
+        "examples": [
+            "Did you hear the doorbell?",
+            "What did you do when the power went off?",
+            "No, I didn't."
+        ],
+        "words_used": [
+            "doorbell",
+            "knock",
+            "power",
+            "midnight",
+            "water",
+            "torch",
+            "candle",
+            "asleep",
+            "hear"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "___ you hear the doorbell?",
+                "options": [
+                    "Did",
+                    "Do",
+                    "Was",
+                    "Were"
+                ],
+                "answer": 0,
+                "why": "السؤال في الماضي يبدأ بـ Did."
+            },
+            {
+                "kind": "choice",
+                "q": "Did the power ___ back?",
+                "options": [
+                    "come",
+                    "came",
+                    "comes",
+                    "coming"
+                ],
+                "answer": 0,
+                "why": "بعد Did المصدر: come."
+            },
+            {
+                "kind": "choice",
+                "q": "What ___ you do when the power went off?",
+                "options": [
+                    "did",
+                    "do",
+                    "was",
+                    "were"
+                ],
+                "answer": 0,
+                "why": "أداة الاستفهام ثم did ثم الفاعل."
+            },
+            {
+                "kind": "fix",
+                "wrong": "Did you heard the knock?",
+                "accept": [
+                    "Did you hear the knock?"
+                ],
+                "why": "بعد Did المصدر بلا ed."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "Did",
+                    "the",
+                    "tap",
+                    "leak",
+                    "last",
+                    "night",
+                    "?"
+                ],
+                "answer": "Did the tap leak last night?",
+                "why": "Did ثم الفاعل ثم المصدر."
+            },
+            {
+                "kind": "answer",
+                "q": "Did you hear the doorbell during the storm?",
+                "accept": [
+                    "Yes, I did.",
+                    "No, I didn't."
+                ],
+                "why": "الجواب القصير: Yes, I did. / No, I didn't."
+            }
+        ]
     }
 ];
 
