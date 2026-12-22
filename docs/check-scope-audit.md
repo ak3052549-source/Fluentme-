@@ -274,3 +274,17 @@ actually had - a grammar item after the listening items - and it prints both sha
 counts so the split stays visible.
 
 A check that pins one level's item counts is asking the wrong question of every other level.
+
+### Reader packet coverage and C2's post-fix review
+
+`packet_exam_test.py` checks real formatted output from the B2 and C1 reader-packet builders.
+The widening checked 74 of 98 exam files (962 items) and found no missing stems, missing
+items, wrong kinds or wrong item numbers. There is no C2 reader-packet builder in this sweep,
+so 24 of 98 exam files are not packet-checked. This is a limit of the check, not a pass for C2.
+
+The C2 read closed on 20 December at `06fcd8de`, with whole-unit entries for all 24 units in
+`docs/c2/review-findings.tsv` and follow-up sweeps recorded at `73b6b39c`. The review read the app's
+source exports directly. It did not test a separately formatted packet. After the C2 content fixes,
+produce the same formatted reader view as B2 and C1 for all 24 C2 units at the post-fix revision,
+and read C2 from that view. Do not treat that post-fix reading as a new automated check or a reason
+to rerun the read before the content that will be reviewed has settled.

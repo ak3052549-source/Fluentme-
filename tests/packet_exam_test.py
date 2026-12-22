@@ -15,27 +15,20 @@ item and a renumbered list, none of which a successful build would notice.
 Run over every unit that has a packet section, by calling the builder's own
 unit_lines(), so the test measures the printed text and not a copy of the rule.
 """
-import glob
-import io
-import json
 import os
 import re
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(ROOT, 'scripts'))
-import build_c1_packet as B  # noqa: E402
+import unit_files
 
-DATA = os.path.join(ROOT, 'src', 'data')
+sys.path.insert(0, os.path.join(unit_files.ROOT, 'scripts'))
+import build_c1_packet as C1  # noqa: E402
+import build_packets as B2  # noqa: E402
 
 
-def exam_of(n):
-    path = os.path.join(DATA, 'c1u%dexam.ts' % n)
-    if not os.path.exists(path):
-        return None
-    raw = io.open(path, encoding='utf-8').read()
-    i = raw.find('export const ')
-    return json.JSONDecoder().raw_decode(raw[raw.index('= ', i) + 2:])[0]
+def printed_b2(lines, key):
+    prompt = re.compile(rf'^{re.escape(key)} exam item (\d+) \(([a-z]+)\) prompt: (.*)$')
+    return [(int(m[1]), m[2], m[3].strip()) for line in lines if (m := prompt.match(line))]
 
 
 def printed(lines):
@@ -65,6 +58,9 @@ def self_test():
     if len(got) != 2 or got[0][2] != '':
         print('FAIL: the detector did not see an item with no stem')
         return False
+    if printed_b2(['b2u1 exam item 1 (word) prompt: '], 'b2u1') != [(1, 'word', '')]:
+        print('FAIL: the B2 detector did not see an item with no stem')
+        return False
     return True
 
 
@@ -72,27 +68,44 @@ def main():
     if not self_test():
         return 1
     bad = []
-    checked = 0
-    units = sorted(int(re.search(r'c1u(\d+)exam', os.path.basename(f)).group(1))
-                   for f in glob.glob(os.path.join(DATA, 'c1u*exam.ts')))
-    for n in units:
-        exam = exam_of(n)
-        if exam is None:
+    files = unit_files.paths('exam')
+    checked = {}
+    deferred = []
+    item_count = 0
+    builders = {'b2': B2.unit_lines, 'c1': C1.unit_lines}
+    if not files:
+        print('FAIL: no exam files matched; the packet check asserted nothing')
+        return 1
+    for key, path in files:
+        level, num = key.split('u', 1)
+        if level == 'c2':
+            deferred.append(key.upper())
             continue
-        lines = B.unit_lines(n)
-        got = printed(lines)
-        checked += 1
+        if level not in builders:
+            bad.append('%s: no packet builder registered for this new exam level' % key.upper())
+            continue
+        exam = unit_files.load(path)
+        lines = builders[level](int(num))
+        got = printed_b2(lines, key) if level == 'b2' else printed(lines)
+        checked[level] = checked.get(level, 0) + 1
+        item_count += len(exam)
         if len(got) != len(exam):
-            bad.append('C1U%d: packet prints %d item(s) of %d' % (n, len(got), len(exam)))
+            bad.append('%s: packet prints %d item(s) of %d' % (key.upper(), len(got), len(exam)))
             continue
-        for (num, kind, stem), e in zip(got, exam):
+        for index, ((num, kind, stem), e) in enumerate(zip(got, exam), 1):
+            if num != index:
+                bad.append('%s: item %d printed as %d' % (key.upper(), index, num))
             if not stem:
-                bad.append('C1U%d item %d: printed with no stem' % (n, num))
+                bad.append('%s item %d: printed with no stem' % (key.upper(), index))
             if kind != e.get('kind'):
-                bad.append('C1U%d item %d: printed as %s, data says %s'
-                           % (n, num, kind, e.get('kind')))
-    print('packet_exam_test: %d unit(s), %d exam item(s) checked against the printed packet'
-          % (checked, sum(len(exam_of(n) or []) for n in units)))
+                bad.append('%s item %d: printed as %s, data says %s'
+                           % (key.upper(), index, kind, e.get('kind')))
+    for level in builders.keys() - checked.keys():
+        bad.append('%s: no exam files checked for its packet builder' % level.upper())
+    print('packet_exam_test: %d/%d exam files and %d exam items checked against B2 and C1 packet output'
+          % (sum(checked.values()), len(files), item_count))
+    print('  %d C2 files not packet-checked: no C2 formatter; formatted review follows the C2 content fixes'
+          % len(deferred))
     for b in bad:
         print('  ' + b)
     if bad:
