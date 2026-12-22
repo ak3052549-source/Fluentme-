@@ -35,6 +35,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import unit_files as U  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 
@@ -43,7 +46,7 @@ DANGLING = re.compile(r'\b(on|to|with|of|in|at|for|about|from|into)\W*$', re.I)
 
 
 def items():
-    for path in sorted(glob.glob(os.path.join(DATA, 'b2u*exam.ts'))):
+    for unit_key, path in U.paths('exam'):
         raw = io.open(path, encoding='utf-8').read()
         unit = os.path.basename(path).split('exam')[0].upper()
         for i, item in enumerate(json.JSONDecoder().raw_decode(raw[raw.index('['):])[0], 1):
@@ -52,7 +55,13 @@ def items():
 
 def main():
     problems = []
+    files = len(U.paths('exam'))
+    if files == 0:
+        print('option_shape_test: no exam file matched, so this check has not run')
+        return 1
+    seen = 0
     for unit, i, item in items():
+        seen += 1
         for j, opt in enumerate(item.get('options') or []):
             if TAIL.search(opt):
                 problems.append('%s item %d option %s: padded tail: %r'
@@ -65,7 +74,8 @@ def main():
     if problems:
         print('option_shape_test: %d option(s) that are not sentences' % len(problems))
         return 1
-    print('option_shape_test: every exam option is a sentence that stands on its own')
+    print('option_shape_test: %d item(s) across %d exam file(s), every option a sentence '
+          'that stands on its own' % (seen, files))
     return 0
 
 

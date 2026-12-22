@@ -66,6 +66,26 @@ def c1_with(kind):
     return numbers('c1', kind)
 
 
+KIND_SUFFIX = {'card': '', 'grammar': 'grammar', 'dialogues': 'dialogues', 'exam': 'exam'}
+
+
+def paths(kind='card'):
+    """Every unit file of one kind, across every level, as (key, path).
+
+    The replacement for `glob('b2u*.ts')` and for `range(1, 41)`: a check that
+    asks this reads every level, and a level that is added tomorrow is read
+    without the check being edited. `kind` is one of card, grammar, dialogues,
+    exam. Only files that exist are returned.
+    """
+    suffix = KIND_SUFFIX[kind]
+    out = []
+    for level, num in units():
+        path = os.path.join(DATA, '%su%d%s.ts' % (level, num, suffix))
+        if os.path.exists(path):
+            out.append(('%su%d' % (level, num), path))
+    return out
+
+
 def longest_shared_run(a, b):
     """The longest run of consecutive words that appears in both sentences.
 

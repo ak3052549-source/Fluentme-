@@ -7,12 +7,16 @@ across every installed unit, not remembered per unit, and the control below prov
 the rule can fail.
 """
 import glob
+import sys
 import json
 import os
 import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import unit_files as U  # noqa: E402
+
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import bank_test as B  # noqa: E402  the one implementation of "the example shows it"
@@ -45,9 +49,7 @@ def check():
     bad = []
     total = 0
     units = 0
-    for path in sorted(glob.glob(os.path.join(DATA, 'b2u*.ts'))):
-        if any(k in path for k in ('grammar', 'dialogues', 'exam')):
-            continue
+    for unit_key, path in U.paths('card'):
         cards = cards_of(path)
         if not cards:
             continue
