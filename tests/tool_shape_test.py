@@ -18,20 +18,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 import make_clip_manifest as M  # noqa: E402
 
-UNITS = ['U%d' % i for i in range(1, 10)] + \
-        ['A2U%d' % i for i in range(1, 9)] + \
-        ['B1U%d' % i for i in range(1, 10)] + ['B2U1', 'B2U2']
+import unit_files  # noqa: E402
 
 
 def main():
+    files = unit_files.paths('card')
+    if not files:
+        print('FAIL: no card files matched; tool shape checked nothing')
+        return 1
     bad = []
     rows = 0
-    for unit in UNITS:
-        path = os.path.join(ROOT, 'src/data/%s.ts' % unit.lower())
-        if not os.path.exists(path):
-            bad.append('%s: listed unit has no card file at %s'
-                       % (unit, os.path.relpath(path, ROOT)))
-            continue
+    for key, path in files:
+        unit = key.upper()
         cards = M.arr(path)
         try:
             man, _ = M.build_manifest(unit)
@@ -55,7 +53,7 @@ def main():
                 if not os.path.exists(os.path.join(ROOT, clip['file'])):
                     bad.append('%s: %s names a file that is not there: %s' % (unit, key, clip['file']))
         rows += len(cards)
-    print('checked %d units, %d cards, every manifest entry resolved to a real file' % (len(UNITS), rows))
+    print('tool shape: %d units, %d cards checked for generated word, gloss and sentence clip paths' % (len(files), rows))
 
     # The fault this test exists for, planted: a card with no gloss anywhere and a
     # unit that ships gloss audio. The builder must stop and name the card.
@@ -68,8 +66,8 @@ def main():
         else:
             print('planted: a card with no gloss stops the builder and names it')
 
-    # A Kokoro unit's manifest belongs to its generator: the tool must refuse to
-    # rewrite it rather than replace the voice and the clip text.
+    # These two existing Kokoro manifests are regression fixtures for the
+    # ownership marker. They do not select which units are checked above.
     for unit in ('B2U1', 'B2U2'):
         man_path = os.path.join(ROOT, 'audio/%s/manifest.json' % unit.lower())
         if not os.path.exists(man_path):
@@ -84,7 +82,7 @@ def main():
         for b in bad[:20]:
             print('FAIL: ' + b)
         return 1
-    print('tool shape: every unit reads through the tools unchanged')
+    print('tool shape: every generated clip entry has text and a real file')
     return 0
 
 
