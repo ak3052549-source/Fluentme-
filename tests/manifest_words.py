@@ -17,84 +17,34 @@ Columns:
   natural_file  in without a rename step
   listed_in   every unit whose word list shows this entry
 """
-import csv, json, os, re, sys
+from collections import Counter
+import csv, json, sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, 'src', 'data')
-
-FILES = ['topics.ts'] + ['u%d.ts' % i for i in range(1, 10)] + ['a2u%d.ts' % i for i in range(1, 9)]
-
-
-def load_first_array(path):
-    s = open(path, encoding='utf-8').read()
-    i = s.index('= [') + 2
-    depth = 0
-    for j in range(i, len(s)):
-        if s[j] == '[':
-            depth += 1
-        elif s[j] == ']':
-            depth -= 1
-            if depth == 0:
-                break
-    return json.loads(s[i:j + 1])
-
-
-def load_core():
-    s = open(os.path.join(DATA, 'core.ts'), encoding='utf-8').read()
-    return json.loads(s[s.index('{'):s.rindex('}') + 1])
-
-
-def load_alias():
-    s = open(os.path.join(DATA, 'index.ts'), encoding='utf-8').read()
-    i = s.index('ALIAS: Record<string, string> = {')
-    i = s.index('{', i)
-    return json.loads(s[i:s.index('};', i) + 1])
-
+import word_bank
 
 def build():
-    core = load_core()
-    alias = load_alias()
-    by_id, by_en, order = {}, {}, []
-    for name in FILES:
-        for w in load_first_array(os.path.join(DATA, name)):
-            key = w['en'].strip().lower()
-            if key in by_en:
-                alias.setdefault(w['id'], by_en[key])
-                continue
-            by_en[key] = w['id']
-            by_id[w['id']] = w
-            order.append(w['id'])
+    bank = word_bank.snapshot()
+    by_id = {w['id']: w for w in bank['vocab']}
+    alias = bank['aliases']
+    listings = {u['id']: (u.get('vocab_ids') or []) for u in bank['units']}
+    levels = {unit['id']: unit['level'] for unit in bank['units']}
+    for topic in bank['topics']:
+        listings['topic:' + topic['id']] = topic.get('vocab_ids') or []
 
-    def resolve(wid):
-        if wid in by_id:
-            return by_id[wid]
-        t = alias.get(wid)
-        return by_id.get(t) if t else None
-
-    # which units list each entry, exactly as the screens render them
-    listings = {u['id']: (u.get('vocab_ids') or []) for u in core.get('units', [])}
-    for uid in ['A2U1', 'A2U2', 'A2U3', 'A2U4']:
-        p = os.path.join(DATA, uid.lower() + '.ts')
-        if os.path.exists(p):
-            listings[uid] = [w['id'] for w in load_first_array(p)]
-    # The topic shelf is a listing too: a word on it is reachable from that
-    # topic's grid, so the column is never empty.
-    for t in core.get('topics', []):
-        listings['topic:' + t['id']] = t.get('vocab_ids') or []
     listed_in = {}
-    for uid in [u['id'] for u in core.get('units', [])] + ['A2U1', 'A2U2', 'A2U3', 'A2U4'] + \
-            ['topic:' + t['id'] for t in core.get('topics', [])]:
-        for wid in listings.get(uid, []):
-            got = resolve(wid)
-            if got:
-                listed_in.setdefault(got['id'], []).append(uid)
+    for location, ids in listings.items():
+        for wid in ids:
+            # UnitWords uses aliases. A topic's standalone shelf uses live IDs.
+            got = by_id.get(wid) or (by_id.get(alias.get(wid)) if location in levels else None)
+            if not got:
+                raise ValueError('%s lists an unresolved word: %s' % (location, wid))
+            listed_in.setdefault(got['id'], []).append(location)
 
     rows = []
-    for wid in order:
-        w = by_id[wid]
+    for wid, w in by_id.items():
         en = w['en']
         home = w.get('unit') or ('shelf:' + str(w.get('topic')) if w.get('topic') else 'shelf')
-        level = 'A2' if wid.startswith('A2U') else 'A1'
+        level = levels[w['unit']] if w.get('unit') else 'A1'
         rows.append({
             'id': wid,
             'en': en,
@@ -121,15 +71,14 @@ def main():
         json.dump(rows, f, ensure_ascii=False, indent=1)
 
     phrases = [r for r in rows if r['kind'] == 'phrase']
-    print('words: %d (A1 %d, A2 %d)' % (len(rows),
-                                        len([r for r in rows if r['level'] == 'A1']),
-                                        len([r for r in rows if r['level'] == 'A2'])))
+    by_level = Counter(r['level'] for r in rows)
+    print('words: %d (%s)' % (len(rows), ', '.join('%s %d' % row for row in sorted(by_level.items()))))
     print('phrases: %d, single words: %d' % (len(phrases), len(rows) - len(phrases)))
-    print('clips to record: %d (two per word)' % (len(rows) * 2))
+    print('clip slots: %d (two per word)' % (len(rows) * 2))
     print('ids unique: %s, headwords unique: %s'
           % (len({r['id'] for r in rows}) == len(rows),
              len({r['en'].lower() for r in rows}) == len(rows)))
-    print('entries no unit lists (shelf only): %d'
+    print('entries not linked from a unit or topic: %d'
           % len([r for r in rows if not r['listed_in']]))
     print('written: %s and .json' % out)
     for r in phrases[:6]:
