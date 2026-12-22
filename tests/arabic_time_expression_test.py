@@ -20,6 +20,9 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import unit_files as U  # noqa: E402
+
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 
@@ -35,8 +38,15 @@ HOUR = re.compile(r'(?:يبدأ|تبدأ|تسافر|يسافر|يصل|تصل|ي�
 
 
 def payload(path):
+    """The exported array, found after the export's '=', not at the first bracket.
+
+    'export const U1: any[] = [' has a bracket in its type annotation before the array,
+    so a loader that takes the first bracket reads the annotation. Reading from the '='
+    is what lets this check open a card file of any level.
+    """
     s = io.open(path, encoding='utf-8').read()
-    i = s.find('[', s.find('export const'))
+    eq = s.find('=', s.find('export const'))
+    i = s.find('[', eq)
     return json.JSONDecoder().raw_decode(s[i:])[0] if i >= 0 else []
 
 
@@ -51,13 +61,39 @@ def arabic_strings(node, out):
         for v in node:
             arabic_strings(v, out)
 
+FILES = {}
+for _kind in ('card', 'exam', 'dialogues'):
+    for _key, _path in U.paths(_kind):
+        FILES.setdefault(_key, []).append(_path)
+
+
+BACKLOG = os.path.join(ROOT, 'docs', 'arabic-time-backlog.tsv')
+
+
+def backlog():
+    """The time expressions the tree already carries, as unit/ident/rule rows.
+
+    A file that may only shrink: a row whose expression is gone fails, so the file is
+    pruned rather than kept.
+    """
+    out = set()
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 3 and parts[0] != 'unit':
+            out.add((parts[0], parts[1], parts[2]))
+    return out
+
 
 def main():
     bad = []
-    for n in range(1, 41):
-        for name in ('b2u%d.ts' % n, 'b2u%ddialogues.ts' % n):
-            path = os.path.join(DATA, name)
-            if not os.path.exists(path):
+    for key in sorted(FILES):
+        unit = key.upper()
+        for path in FILES[key]:
+            if path.endswith('exam.ts'):
                 continue
             for item in payload(path):
                 out = []
@@ -67,13 +103,19 @@ def main():
                                      ('يوم missing after كل or أول', BAD_KULL),
                                      ('minutes word missing', HOUR)):
                         if rx.search(text):
-                            bad.append(('B2U%d' % n, item.get('id') or item.get('kind'), field, rule, text[:60]))
-    if bad:
-        print('arabic_time_expression_test: %d expression(s) to correct' % len(bad))
-        for unit, ident, field, rule, text in bad[:30]:
-            print('  %s %s (%s): %s | %s' % (unit, ident, field, rule, text))
+                            bad.append((unit, item.get('id') or item.get('kind'), field, rule, text[:60]))
+    known = backlog()
+    new = [b for b in bad if (b[0], b[1], b[3]) not in known]
+    stale = [k for k in known if k not in {(b[0], b[1], b[3]) for b in bad}]
+    for unit, ident, field, rule, text in new[:30]:
+        print('FAIL %s %s (%s): %s | %s' % (unit, ident, field, rule, text))
+    for unit, ident, rule in stale[:20]:
+        print('FAIL stale backlog row %s %s %s; remove it' % (unit, ident, rule))
+    print('arabic_time_expression_test: %d unit(s) read, %d expression(s) to correct '
+          '(%d new, %d in the backlog), %d stale row(s)'
+          % (len(FILES), len(bad), len(new), len(bad) - len(new), len(stale)))
+    if new or stale:
         return 1
-    print('arabic_time_expression_test: time and weekday expressions are written the Arabic way')
     return 0
 
 

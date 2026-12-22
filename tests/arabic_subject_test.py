@@ -22,6 +22,9 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import unit_files as U  # noqa: E402
+
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 
@@ -30,29 +33,48 @@ EN_PASSIVE = re.compile(r'\b(?:is|are|was|were|be|been|being)\s+\w+(?:ed|en|wn|n
 
 
 def payload(path):
+    """The exported array, found after the export's '=', not at the first bracket.
+
+    'export const U1: any[] = [' has a bracket in its type annotation before the array,
+    so a loader that takes the first bracket reads the annotation. Reading from the '='
+    is what lets this check open a card file of any level.
+    """
     s = io.open(path, encoding='utf-8').read()
-    i = s.find('[', s.find('export const'))
+    eq = s.find('=', s.find('export const'))
+    i = s.find('[', eq)
     return json.JSONDecoder().raw_decode(s[i:])[0] if i >= 0 else []
+
+FILES = {}
+for _kind in ('card', 'exam', 'dialogues'):
+    for _key, _path in U.paths(_kind):
+        FILES.setdefault(_key, []).append(_path)
 
 
 def main():
     bad = []
-    for n in range(1, 41):
-        for d in payload(os.path.join(DATA, 'b2u%ddialogues.ts' % n)):
+    for key in sorted(FILES):
+        unit = key.upper()
+        for path in FILES[key]:
+          if not path.endswith('dialogues.ts'):
+            continue
+          for d in payload(path):
             for i, l in enumerate(d.get('lines') or [], 1):
                 ar, en = l.get('ar') or '', l.get('en') or ''
                 if ar and en and AR_PASSIVE.search(ar) and not EN_PASSIVE.search(en):
-                    bad.append(('B2U%d' % n, '%s.%d' % (d['id'], i), en[:50], ar[:50]))
-        for c in payload(os.path.join(DATA, 'b2u%d.ts' % n)):
-            ar, en = c.get('ex_ar') or '', c.get('ex_en') or ''
-            if ar and en and AR_PASSIVE.search(ar) and not EN_PASSIVE.search(en):
-                bad.append(('B2U%d' % n, c['id'], en[:50], ar[:50]))
+                    bad.append((unit, '%s.%d' % (d['id'], i), en[:50], ar[:50]))
+        for path in FILES[key]:
+            if not path.endswith('.ts') or path.endswith(('dialogues.ts', 'exam.ts')):
+                continue
+            for c in payload(path):
+                ar, en = c.get('ex_ar') or '', c.get('ex_en') or ''
+                if ar and en and AR_PASSIVE.search(ar) and not EN_PASSIVE.search(en):
+                    bad.append((unit, c['id'], en[:50], ar[:50]))
     if bad:
         print('arabic_subject_test: %d line(s) turn an active English clause passive in Arabic' % len(bad))
         for unit, loc, en, ar in bad[:25]:
             print('  %s %s: "%s" -> %s' % (unit, loc, en, ar))
         return 1
-    print('arabic_subject_test: every line keeps its English voice')
+    print('arabic_subject_test: %d unit(s) read, every line keeps its English voice' % len(FILES))
     return 0
 
 

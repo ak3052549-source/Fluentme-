@@ -1,0 +1,15 @@
+# Time expressions to correct, found when arabic_time_expression_test was widened from
+# B2 to every level on 22 December 2026. A file that may only shrink.
+# Note for the content pass: كل جمعة without يوم is standard Arabic, so the كل rule
+# needs checking against the tree before these rows are fixed as written.
+unit	ident	rule	sample
+A2U8	D67	في before a weekday	شكرًا. ثانيًا، زفاف أختي في السبت بعد القادم، وخالتي ستستضيف
+B1U2	B1U2-37	يوم missing after كل or أول	نذهب إلى الريف كل جمعة.
+B1U2	D72	يوم missing after كل or أول	كنّا نزور جدّتي كل جمعة، حتى في المراهقة.
+B1U3	D76	يوم missing after كل or أول	كل شيء يُكتب في دفتر واحد. أكتب تقريرًا قصيرًا كل أحد. وأراج
+B1U5	D81	يوم missing after كل or أول	كل جمعة. المحاضِرة جديدة، وتشرح كل شيء بوضوح.
+B1U8	D90	يوم missing after كل or أول	هذا بديهي لكل أحد إلا أنت.
+C1U16	C1U16-13	في before a weekday	هو مساهم في اثنين من التقارير الأربعة.
+C1U30	D303	يوم missing after كل or أول	ملحّن، من بين كل أحد، ويكتب أفضل من محاسبينا.
+C2U11	D349	في before a weekday	في الاثنين. معيار يفترض نصف الحمل سببٌ.
+C2U20	C2U20-15	يوم missing after كل or أول	القاعدة قائمة وغير مطبَّقة ويعرف ذلك كل أحد.
