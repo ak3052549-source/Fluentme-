@@ -1,63 +1,83 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Every unit file carries its unit object and its pattern block.
+"""Check each unit's metadata and patterns at the source its level uses.
 
-A rebuild script that rewrites a unit file from its cards silently drops any
-block appended earlier, and the module still compiles: index.ts imports the unit
-object by name, so the failure appears as a missing export only when something
-tries to use it, which for the pattern block is never. Unit 31 lost both that
-way, and the audio bank was the thing that noticed.
-
-This check names the file and the missing block, and it runs over every unit.
-
-It globbed c1u*.ts until 22 December 2026, so a rebuild that dropped a block in
-B2 or C2 would have been invisible. It now reads every card file the tree has.
-
-The tree holds two kinds of unit file. The full units - 115 of them, every level
-that has a grammar file - carry both blocks. A1's nine are vocabulary lists with
-no grammar, no dialogues and no exam, and they carry neither block, which is what
-those files are rather than something a rebuild dropped: they are counted and
-printed, and the check does not pretend to assert anything about them. A unit
-file that has a grammar file beside it and no blocks fails.
+A rebuild of a later-level card array once dropped both declarations in
+its module. Those modules must still declare the unit and pattern exports.
+A1 is split intentionally: index.ts imports the card arrays from u*.ts and
+merges metadata and patterns from CORE.units and CORE.phrases. Check that
+A1 source instead of requiring duplicate declarations in its card modules.
 """
-import io
-import os
+from collections import Counter
+import json
+from pathlib import Path
 import re
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import unit_files  # noqa: E402
+import unit_files
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, 'src', 'data')
+CORE = Path(unit_files.DATA) / 'core.ts'
+INDEX = Path(unit_files.DATA) / 'index.ts'
 
-bad = []
-full = 0
-vocab_only = []
-files = unit_files.paths('card')
-if not files:
-    print('unit_blocks_test: FAIL -- no card file matched, so this check asserted nothing')
-    sys.exit(1)
-for key, path in files:
-    K = key.upper()
-    raw = io.open(path, encoding='utf-8').read()
-    has_grammar = os.path.exists(os.path.join(DATA, '%sgrammar.ts' % key))
-    present = ('export const %s_UNIT' % K in raw, 'export const %s_PATTERNS' % K in raw)
-    if not has_grammar and not any(present):
-        vocab_only.append(os.path.basename(path))
-        continue
-    full += 1
-    for block, ok in (('%s_UNIT' % K, present[0]), ('%s_PATTERNS' % K, present[1])):
-        if not ok:
-            bad.append((os.path.basename(path), block))
 
-print('unit_blocks_test: %d card file(s); %d full unit(s) checked for the unit object and the pattern block; '
-      '%d vocabulary-only file(s) carry neither by design'
-      % (len(files), full, len(vocab_only)))
-if vocab_only:
-    print('  vocabulary-only: %s' % ', '.join(vocab_only))
-for name, block in bad:
-    print('  %s: missing export const %s' % (name, block))
-if bad:
-    print('FAIL: %d missing block(s); a rebuild dropped them' % len(bad))
-    sys.exit(1)
+def load_object(path, name):
+    raw = path.read_text(encoding='utf-8')
+    start = re.search(rf'^\s*export\s+const\s+{name}\s*(?::[^=\n]+)?=\s*(?=\{{)', raw, re.M)
+    if not start:
+        raise ValueError(f'{path}: no exported {name} object')
+    return json.JSONDecoder().raw_decode(raw, start.end())[0]
+
+
+def core_errors(unit, cards, metadata, phrases, aliases):
+    rows = [row for row in metadata if row.get('id') == unit]
+    if len(rows) != 1:
+        return ['%s: expected one unit record in CORE.units, found %d' % (unit, len(rows))]
+    row = rows[0]
+    sections = row.get('sections') or []
+    errors = []
+    if row.get('level') != 'A1' or not sections:
+        errors.append('%s: CORE unit has no sections or is not marked A1' % unit)
+    section_cards = Counter((sid, sec['id']) for sec in sections for sid in sec['vocab_ids'])
+    card_sections = Counter((card['id'], card['section']) for card in cards)
+    listed = row['vocab_ids']
+    actual = {card['id'] for card in cards}
+    # A deduplicated word can legitimately be listed via its old ID. The
+    # ID test checks those aliases' live targets in the assembled bank.
+    if (section_cards != card_sections or len(listed) != len(set(listed))
+            or actual - set(listed) or set(listed) - actual - aliases):
+        errors.append('%s: CORE unit or section membership does not match its cards or registered aliases' % unit)
+    if not any(p.get('unit') == unit and p.get('en') and p.get('ar') for p in phrases):
+        errors.append('%s: CORE.phrases has no bilingual pattern for this unit' % unit)
+    return errors
+
+
+def main():
+    files = unit_files.paths('card')
+    if not files:
+        print('FAIL: no card file matched; unit blocks checked nothing')
+        return 1
+    core = load_object(CORE, 'CORE')
+    aliases = set(load_object(INDEX, 'ALIAS'))
+    a1 = {key.upper() for key, _ in files if re.fullmatch(r'u\d+', key)}
+    meta = {row['id'] for row in core['units'] if row.get('level') == 'A1'}
+    bad = ['%s: CORE lists an A1 unit without a card file' % unit for unit in sorted(meta - a1)]
+    for key, path in files:
+        unit = key.upper()
+        if unit in a1:
+            bad.extend(core_errors(unit, unit_files.load(path), core['units'], core['phrases'], aliases))
+            continue
+        raw = Path(path).read_text(encoding='utf-8')
+        exports = set(re.findall(r'^\s*export\s+const\s+(\w+)\s*[:=]', raw, re.M))
+        for suffix in ('UNIT', 'PATTERNS'):
+            name = unit + '_' + suffix
+            if name not in exports:
+                bad.append('%s: missing export const %s' % (key, name))
+    print('unit_blocks_test: %d card files; %d checked against shared A1 data, %d checked for unit and pattern exports'
+          % (len(files), len(a1), len(files) - len(a1)))
+    for error in bad:
+        print('FAIL: ' + error)
+    return int(bool(bad))
+
+
+if __name__ == '__main__':
+    sys.exit(main())
