@@ -176,10 +176,14 @@ address forms the gender was only ever in the marks: أنتَ and أنتِ are t
 كتبتَ and كتبتِ are the same five. A check that matched the bare form of those would report every
 address as masculine, which is worse than reporting nothing.
 
-What does survive in the letters is a smaller set, and it is the set the check can honestly cover:
-feminine plural ـكن against masculine ـكم, feminine plural verbs تفعلن against تفعلون, the feminine
-singular imperative اكتبي against اكتب, and the feminine present تكتبين against تكتب. Those are
-recoverable from bare text because the difference is a letter, not a mark.
+What does survive in the letters is a smaller set - feminine plural ـكن against masculine ـكم,
+feminine plural verbs تفعلن against تفعلون, the feminine singular imperative اكتبي against اكتب -
+but "recoverable" turned out to be too strong a word for most of it, and the measurement below
+is why. In the dialogue tree, 218 tokens end in كن and only 84 of them are address forms: لكن 62,
+يمكن 48 and يكن 44 between them outnumber every pronoun. A pattern on the bare ending would cry
+wolf on the commonest words in the language, which is the failure the imperatives file warns
+about. Only the forms with a distinctive shape, like the feminine imperative اكتبي, are safe, and
+those the curated pairs already cover.
 
 So the fix for this check is to add that set and to say in its own docstring what it cannot see,
 rather than to widen a pattern until the number goes green. The rest of the class stays with the
@@ -191,3 +195,30 @@ the first measurement of the table above said 0.1% per level, because the word r
 the bare letters `[\u0621-\u064A]+` and left the marks outside the match, so a mark was only ever
 seen at the start of a word. The number was wrong in the direction that flatters the check. The
 table above is measured on the full Arabic run including marks.
+
+
+### The dual and plural address, measured rather than ruled
+
+Written 22 December 2026, after two attempts at a check for it were withdrawn.
+
+The first attempt ruled that a cast the scene declares dual or plural may not be given a singular
+imperative. It reported ten faults and every one was correct Arabic: D288's scene is two women
+critics, and one says ابدئي to the other - a dual cast is addressed one person at a time, which is
+what a two-speaker dialogue does throughout. The rule was false, not the tree.
+
+So the class was measured instead. Every dual and plural imperative shape that can be derived from
+the curated pairs was looked for across all 108 dialogue files, and each occurrence was read:
+
+- 9 occurrences.
+- 5 are not verbs at all: سجلًا and سجلين and قولًا are nouns, and they appear only because the
+  feminine imperative سجلي derives سجلين, which is also "two records".
+- 4 are real plural verbs, and all four are correct where they stand: D109.15 and D203.1 are a
+  plural imperative given to a room (ادخلوا بهدوء, اجلسوا وسأقول لكم), and D95.40 and D329.9 are
+  third-person perfect (وضعوا العنوان, وأرسلوا بريدًا) rather than imperatives at all.
+
+Zero faults. The list is short enough to read whenever a dialogue is added, and that is the right
+treatment for it: a measurement that cannot cry wolf, not a rule over every imperative.
+
+The pronoun half of the same reader finding is covered elsewhere: a pronoun attached to a verb that
+refers to the addressee is ـكَ or ـكِ, which the address patterns see. What is left open is only a
+line that addresses both people at once, and no such line exists in the tree today.
