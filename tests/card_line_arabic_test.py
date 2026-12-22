@@ -20,6 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'scripts'))
 
 import unit_audio_key as K  # noqa: E402
+import unit_files as U  # noqa: E402
 
 DATA = os.path.join(os.path.dirname(HERE), 'src', 'data')
 
@@ -32,19 +33,18 @@ def load(path):
 
 def main():
     pairs, bad, skipped = 0, [], []
-    for n in range(1, 41):
-        unit = 'b2u%d' % n
-        cards_path = os.path.join(DATA, unit + '.ts')
-        dial_path = os.path.join(DATA, unit + 'dialogues.ts')
-        if not os.path.exists(cards_path) or not os.path.exists(dial_path):
+    dials = dict(U.paths('dialogues'))
+    for unit, cards_path in U.paths('card'):
+        if unit not in dials:
             skipped.append(unit)
             continue
+        dial_path = dials[unit]
         lines = {}
-        for d in load(dial_path):
+        for d in U.load(dial_path):
             for i, line in enumerate(d.get('lines', []), 1):
                 lines.setdefault(K.spoken(line.get('en', '')), []).append(
                     ('%s.%d' % (d.get('id'), i), line.get('ar', '')))
-        for i, card in enumerate(load(cards_path), 1):
+        for i, card in enumerate(U.load(cards_path), 1):
             key = K.spoken(card.get('ex_en', ''))
             for loc, ar in lines.get(key, []):
                 pairs += 1
@@ -56,7 +56,8 @@ def main():
     if skipped:
         print('card_line_arabic_test: %d unit(s) not read, no cards or no dialogue script: %s'
               % (len(skipped), ', '.join(skipped)))
-    print('card_line_arabic_test: %d shared sentence(s), %d disagree' % (pairs, len(bad)))
+    print('card_line_arabic_test: %d unit(s) read, %d shared sentence(s), %d disagree'
+          % (len(U.paths('card')) - len(skipped), pairs, len(bad)))
     return 1 if bad else 0
 
 

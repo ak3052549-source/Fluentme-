@@ -32,6 +32,9 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import unit_files as U  # noqa: E402
+
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 
@@ -55,13 +58,15 @@ def main():
     listing = '--list' in sys.argv
     fails = []
     total = 0
-    for n in range(1, 41):
-        unit = 'B2U%d' % n
-        exam = load(os.path.join(DATA, 'b2u%dexam.ts' % n), unit + '_EXAM')
-        dlgs = load(os.path.join(DATA, 'b2u%ddialogues.ts' % n), unit + '_DIALOGUES')
-        if exam is None or dlgs is None:
+    exams = dict(U.paths('exam'))
+    dials = dict(U.paths('dialogues'))
+    for unit_key in sorted(exams):
+        unit = unit_key.upper()
+        if unit_key not in dials:
             fails.append((unit, 'missing data'))
             continue
+        exam = U.load(exams[unit_key])
+        dlgs = U.load(dials[unit_key])
         for i, it in enumerate(exam, 1):
             if it.get('kind') != 'listen':
                 continue
