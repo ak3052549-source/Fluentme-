@@ -169,7 +169,7 @@ export function GrammarReturn({ unitId, onExit, onDone }: { unitId: string; onEx
                             type="button"
                             key={n}
                             disabled={checked}
-                            className={'fm-choice fm-en' + (checked && n === it.answer ? ' fm-ok' : '') + (checked && n === pick && n !== it.answer ? ' fm-no' : '')}
+                            className={'fm-choice fm-en' + (checked && n === it.answer ? ' fm-ok' : '') + (checked && n === pick && n !== it.answer ? ' fm-no' : '') + (pick === n && !checked ? ' fm-sel' : '')}
                             onClick={() => setPick(n)}
                         >
                             <Mixed text={o} />

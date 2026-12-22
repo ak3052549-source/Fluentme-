@@ -170,7 +170,34 @@ body { background: var(--ds-page, #F3F4F8); }
 .fm-opts { width: 100%; display: flex; flex-direction: column; gap: 10px; }
 .fm-choice { position: relative; width: 100%; border: 2px solid var(--line2); background: var(--card); border-radius: 20px; padding: 16px 16px; padding-inline-end: 46px; font-size: 16px; color: var(--ink2); cursor: pointer; font-family: inherit; box-shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 8px 18px -14px rgba(15, 23, 42, .45); transition: transform .1s ease, border-color .15s ease; }
 .fm-choice:active { transform: scale(.99); }
-.fm-choice.fm-sel { border-color: var(--clay); background: var(--saffron-s); }
+/* A tapped option has to look tapped before it is graded: a fill that differs
+   from the card in either theme, a heavier border, and a mark, so the answer he
+   picked is unmistakable and still readable without colour. The old state was
+   the accent-50 tint, which against the dark card is the card. */
+.fm-choice.fm-sel {
+    border-color: var(--clay);
+    border-width: 2.5px;
+    background: #DCE6FF;
+    color: #16307A;
+    box-shadow: 0 0 0 3px rgba(53, 96, 224, .25);
+}
+.fm-choice.fm-sel::after {
+    content: '✓';
+    position: absolute;
+    inset-inline-end: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--clay);
+}
+html[data-theme="dark"] .fm-choice.fm-sel {
+    background: #24365F;
+    border-color: #8FAEF5;
+    color: #EAF0FF;
+    box-shadow: 0 0 0 3px rgba(143, 174, 245, .30);
+}
+html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 .fm-choice.fm-ok { border-color: var(--sage); background: #ECFDF5; box-shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 10px 20px -14px rgba(4, 120, 87, .40); }
 .fm-choice.fm-no { border-color: #B91C1C; background: #FEF2F2; color: #B91C1C; text-decoration: line-through; text-decoration-color: rgba(53, 96, 224, .6); text-decoration-thickness: 1.5px; box-shadow: none; }
 .fm-choice.fm-en { text-align: center; }

@@ -213,7 +213,7 @@ export function GrammarRun({
                                 type="button"
                                 key={n}
                                 disabled={checked}
-                                className={'fm-choice fm-en' + (checked && n === od.ans ? ' fm-ok' : '') + (checked && n === picked && n !== od.ans ? ' fm-no' : '')}
+                                className={'fm-choice fm-en' + (checked && n === od.ans ? ' fm-ok' : '') + (checked && n === picked && n !== od.ans ? ' fm-no' : '') + (picked === n && !checked ? ' fm-sel' : '')}
                                 onClick={() => setPicked(n)}
                             >
                                 <Mixed text={o} />

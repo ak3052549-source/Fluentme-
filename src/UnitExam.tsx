@@ -503,7 +503,7 @@ export function UnitExam({
                         type="button"
                         key={n}
                         disabled={checked}
-                        className={'fm-choice' + (it.en ? ' fm-en' : ' fm-ar') + (checked && n === it.answer ? ' fm-ok' : '') + (checked && n === pick && n !== it.answer ? ' fm-no' : '')}
+                        className={'fm-choice' + (it.en ? ' fm-en' : ' fm-ar') + (checked && n === it.answer ? ' fm-ok' : '') + (checked && n === pick && n !== it.answer ? ' fm-no' : '') + (pick === n && !checked ? ' fm-sel' : '')}
                         onClick={() => setPick(n)}
                     >
                         <Mixed text={o} />
