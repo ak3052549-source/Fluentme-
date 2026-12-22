@@ -1,0 +1,4 @@
+# Word items whose stem carries no blank, found when word_stem_blank_test was widened
+# from C1 to every exam file on 22 December 2026. A file that may only shrink.
+file	item	stem
+b2u1exam.ts	1	The shop says the repair will cost about $80, but they have not opened
