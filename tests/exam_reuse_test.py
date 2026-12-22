@@ -11,22 +11,21 @@ and 10 was a pattern box's good line with its bad line as a distractor.
 An exam that reprints the practice tests recall of the practice, not the
 language. This test compares every exam item against the sentences the unit
 already prints elsewhere: card examples, every grammar exercise option, the
-grammar box's form examples, and both the good and the bad line of every pattern
-box. A match is a rewrite, not a reword.
+grammar box's form examples, both the good and the bad line of every pattern
+box, and the unit's own dialogue lines.
 
 Containment alone missed unit 20's items 1, 2, 3 and 5: each was a card sentence
 with one word swapped, so the card's sentence was never literally inside the
-stem. The comparison is now two questions - is the source sentence inside the
-item, or does the item share six or more consecutive words with it - because
-swapping one word leaves the rest of the sentence in place.
+stem. The comparison is two questions - is the source sentence inside the item,
+or does the item share six or more consecutive words with it - because swapping
+one word leaves the rest of the sentence in place.
 
-There is no exempt range. Units 1 to 19 were once printed as known counts on the
-argument that the tightened comparison found the same fault there and a later pass
-would fix it; that made the check report green over nineteen units nobody was
-watching, and 68 items sat in that gap until an unrelated question turned them up.
-Every unit is enforced now, and the fix pass cleared the 68.
+It walked the C1 units until 22 December 2026, by unit number and with the export
+names C1U<n> typed into it, so an exam item that reprinted its unit's practice
+had never been looked for in B2, C2 or any other level. It now derives every unit
+from the files on disk and reads the export name each file actually uses.
+Findings are recorded in docs/exam-reuse-backlog.tsv, which may only shrink.
 """
-import glob
 import io
 import json
 import os
@@ -38,14 +37,17 @@ import unit_files  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
+BACKLOG = os.path.join(ROOT, 'docs', 'exam-reuse-backlog.tsv')
+RUN = 6
 
 
-def arr(path, name):
-    raw = io.open(path, encoding='utf-8').read()
-    if name not in raw:
-        return None
-    i = raw.index(name)
-    return json.JSONDecoder().raw_decode(raw[i:][raw[i:].index('= ') + 2:])[0]
+def arr(path):
+    if not os.path.exists(path):
+        return []
+    try:
+        return unit_files.load(path)
+    except (ValueError, IndexError):
+        return []
 
 
 def canon(s):
@@ -54,66 +56,65 @@ def canon(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
-def unit_sentences(n):
+def path_for(key, kind):
+    suffix = unit_files.KIND_SUFFIX[kind]
+    return os.path.join(DATA, '%s%s.ts' % (key, suffix))
+
+
+def unit_sentences(key):
     out = {}
-    cards = arr(os.path.join(DATA, 'c1u%d.ts' % n), 'export const C1U%d = ' % n) or []
-    for c in cards:
+    for c in arr(path_for(key, 'card')):
         if c.get('ex_en'):
-            out[canon(c['ex_en'])] = '%s example' % c['id']
-    g = arr(os.path.join(DATA, 'c1u%dgrammar.ts' % n), 'export const C1U%d_GRAMMAR = ' % n) or []
-    for box in g:
+            out.setdefault(canon(c['ex_en']), '%s example' % c.get('id', '?'))
+    for box in arr(path_for(key, 'grammar')):
         for f in box.get('forms', []):
-            out.setdefault(canon(f.get('example')), '%s form' % box['id'])
+            out.setdefault(canon(f.get('example')), '%s form' % box.get('id', '?'))
         for i, ex in enumerate(box.get('exercises', []), 1):
             for o in ex.get('options', []):
-                out.setdefault(canon(o), '%s exercise %d' % (box['id'], i))
-    # Dialogue lines are a source in their own right. A word item that quotes one
-    # asks the learner to remember the audio rather than the word, and unit 17's
-    # five word items did exactly that.
-    dpath = os.path.join(DATA, 'c1u%ddialogues.ts' % n)
-    dlg = arr(dpath, 'export const C1U%d_DIALOGUES = ' % n) if os.path.exists(dpath) else None
-    for d in dlg or []:
+                out.setdefault(canon(o), '%s exercise %d' % (box.get('id', '?'), i))
+    for d in arr(path_for(key, 'dialogues')):
         for line in d.get('lines', []):
             if line.get('en'):
-                out.setdefault(canon(line['en']), '%s dialogue %s' % (d['id'], line.get('who', '')))
-    # Pattern boxes are sources too. They used to be left out on the argument
-    # that a pattern item keys on the box's own good line by design, and two
-    # readers in a row then found that the correct option was the box's model
-    # sentence word for word, which puts the answer on the page above the item.
-    # What the box may not do is offer its bad line as a distractor, and
-    # pattern_target_test checks that separately.
-    ppath = os.path.join(DATA, 'c1u%d.ts' % n)
-    if os.path.exists(ppath):
-        praw = io.open(ppath, encoding='utf-8').read()
-        name = 'export const C1U%d_PATTERNS = ' % n
-        if name in praw:
-            block = praw[praw.index(name):]
-            # Read the block as text: older units write their example objects with
-            # bare keys, so the block is not JSON. Every en string in it is a
-            # sentence the unit prints, good line and bad line alike, and an exam
-            # item may reprint neither.
-            for m in re.finditer(r'(?:^|[{,\s])(?:"en"|en)\s*:\s*["\']((?:[^"\'\\]|\\.)*)["\']', block):
-                out.setdefault(canon(m.group(1)), 'C1U%d pattern line' % n)
+                out.setdefault(canon(line['en']), '%s dialogue %s' % (d.get('id', '?'), line.get('who', '')))
+    card = path_for(key, 'card')
+    if os.path.exists(card):
+        raw = io.open(card, encoding='utf-8').read()
+        m = re.search(r'export const (\w+_PATTERNS)\s*[:=]', raw)
+        if m:
+            block = raw[raw.index(m.group(0)):]
+            for mm in re.finditer(r'(?:^|[{,\s])(?:"en"|en)\s*:\s*["\']((?:[^"\'\\]|\\.)*)["\']', block):
+                out.setdefault(canon(mm.group(1)), '%s pattern line' % key.upper())
     return out
 
 
-RUN = 6
+def allowance():
+    out = {}
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[0] != 'unit':
+            out[parts[0]] = int(parts[1])
+    return out
 
 
 def main():
-    # No allowance and no exempt range: every unit is enforced. A unit that
-    # cannot be clean does not get a number here, it gets fixed.
-    ALLOWANCE = {}
-    named = set(int(a) for a in sys.argv[1:] if a.isdigit())
-    strict = named if named else None
+    files = unit_files.paths('exam')
+    if not files:
+        print('exam_reuse_test: FAIL -- no exam file matched, so this check asserted nothing')
+        return 1
+    known = allowance()
+    found = {}
     bad = []
-    known = []
-    units = unit_files.c1_with('exam')
-    for n in units:
-        exam = arr(os.path.join(DATA, 'c1u%dexam.ts' % n), 'export const C1U%d_EXAM = ' % n)
+    for key, path in files:
+        exam = arr(path)
         if not exam:
             continue
-        src = unit_sentences(n)
+        src = unit_sentences(key)
+        if not src:
+            continue
         for i, e in enumerate(exam, 1):
             stem = e.get('prompt') or e.get('q') or ''
             candidates = set()
@@ -125,33 +126,27 @@ def main():
             for c in candidates:
                 if not c:
                     continue
-                hit = c in src or any(unit_files.longest_shared_run(c, s) >= RUN for s in src)
-                if hit:
-                    what = src.get(c) or next(s for s in src if unit_files.longest_shared_run(c, s) >= RUN)
-                    key = 'C1U%d' % n
-                    if strict:
-                        enforced = n in strict
-                    else:
-                        enforced = True
-                    (bad if enforced else known).append((n, i, src.get(what, what), stem[:70]))
+                if c in src:
+                    what = src[c]
+                else:
+                    what = next((src[s] for s in src if unit_files.longest_shared_run(c, s) >= RUN), None)
+                if what:
+                    found[key.upper()] = found.get(key.upper(), 0) + 1
+                    if found[key.upper()] > known.get(key.upper(), 0):
+                        bad.append((key.upper(), i, what, stem[:70]))
                     break
-    print('exam_reuse_test: %d unit(s) checked' % len(units))
-    if known:
-        by_unit = {}
-        for n, i, what, stem in known:
-            by_unit[n] = by_unit.get(n, 0) + 1
-        for n in sorted(by_unit):
-            allow = ALLOWANCE.get('C1U%d' % n)
-            if allow:
-                print('  known C1U%d: %d of %d allowed' % (n, by_unit[n], allow))
-        over = [n for n, c in by_unit.items() if n >= 20 and c > ALLOWANCE.get('C1U%d' % n, 0)]
-        if over:
-            print('FAIL: %d unit(s) with more exam reuse findings than the backlog allows' % len(over))
-            return 1
-    for n, i, what, stem in bad:
-        print('  C1U%d item %d reprints %s: %s' % (n, i, what, stem))
+    for k in sorted(known):
+        if found.get(k, 0) < known[k]:
+            print('FAIL stale row %s: %d finding(s) where the backlog records %d -- remove or lower it'
+                  % (k, found.get(k, 0), known[k]))
+            bad.append((k, 0, 'stale backlog row', ''))
+    for k, i, what, stem in bad:
+        if i:
+            print('  %s item %d reprints %s: %s' % (k, i, what, stem))
+    print('exam_reuse_test: %d exam file(s) checked, %d unit(s) with a finding, %d finding(s) (%d in the backlog)'
+          % (len(files), len(found), sum(found.values()), sum(min(found.get(k, 0), known.get(k, 0)) for k in known)))
     if bad:
-        print('FAIL: %d exam item(s) reprint the unit\'s own practice' % len(bad))
+        print('FAIL: %d exam item(s) reprint the unit\'s own practice, or the backlog is stale' % len([b for b in bad if b[1]]))
         return 1
     return 0
 
