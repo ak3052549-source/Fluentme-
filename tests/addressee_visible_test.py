@@ -1,102 +1,146 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Every character's gender is visible somewhere in the lines addressed to them.
+"""Every dialogue addresses someone at least once, in a form this tree can detect.
 
-The seventh Arabic reader named what its method cannot see: unvocalized Arabic writes
-"you (a man) do" and "she does" identically, so a wrong address can hide behind a form
-nobody can adjudicate on the page. It reported only the slips where a neighbouring
-word made the gender visible.
+This replaces the old addressee_visible_test, which asked a narrower question in a way that
+could not be answered: it asserted that each line's Arabic addressed the other speaker with a
+visible gender form, using patterns built on vocalized Arabic. The tree is deliberately
+unvocalized - marks go only on words that would otherwise be ambiguous - so on 22 December 2026
+that check reported 191 dialogues as silent, and 188 of them did carry an address written
+without the diacritics its patterns needed. A check that can only see 5% of the text was green
+about nothing and red about the wrong things.
 
-This is the shape that matters and it is mechanical: a dialogue where no line
-addressed to a character shows that character's gender is a dialogue where neither a
-learner nor a reader can tell who is being spoken to. It does not check whether the
-gender is right - speaker_gender_test does that. It checks whether it is there.
+What it asks now, and why this one can be answered:
 
-The check exists to tell a reader where it cannot adjudicate, not to count defects.
-A line whose addressee is invisible on the page is not a defect for the learner: they
-are hearing a voice, and the recording carries the gender. So the baseline is a
-measurement of a reader's blind spot and not a backlog, and main has ruled that the
-pass to make gender visible in 109 dialogues is not to be run. What stays a defect is
-the case speaker_gender_test owns: a line whose Arabic contradicts the voice.
+  does this dialogue contain at least one address a reader can actually see?
 
-    python3 tests/addressee_visible_test.py [--list]
+Not "does every line". A line-level claim needs to know who that line speaks to, and the data
+does not carry it: a scene declaring two women is addressed one woman at a time, so a feminine
+singular imperative there is correct, and a rule that said otherwise reported ten faults on
+correct Arabic before it was withdrawn. A dialogue-level claim needs only that one address exist
+somewhere in the scene, which is a fact about the text.
+
+Detection uses the instrument that works on this tree: the curated pairs in
+docs/arabic-imperatives.tsv, whose forms are distinctive shapes - اكتبي cannot be a noun or a
+perfect verb - plus the vocalized patterns as an extra, used when the text carries marks and
+never depended on. What it cannot see is a line whose only address is an unvocalized ـك suffix
+on a verb, because that ending is also لكن and يمكن and يكن and a pattern on it fires on the
+commonest words in the language.
+
+A dialogue with no detectable address is a finding: the scene has no line a learner can read an
+address from. Those are recorded in docs/addressee-backlog.tsv, which may only shrink - a
+dialogue that gains an address fails until its row is removed. If the pairs turn out too narrow
+and most dialogues come back with nothing, that count is the answer to whether this check should
+exist at all, and it is printed on every run.
+
+Run: python3 tests/addressee_visible_test.py [--list]
 """
-import importlib.util
+import glob
 import io
 import json
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import unit_files as U  # noqa: E402
+import arabic_address_test as A  # noqa: E402  the curated pairs
+import speaker_gender_test as G  # noqa: E402  the vocalized patterns, used as an extra
+
 ROOT = os.path.dirname(HERE)
-DATA = os.path.join(ROOT, 'src', 'data')
+BACKLOG = os.path.join(ROOT, 'docs', 'addressee-backlog.tsv')
 
-spec = importlib.util.spec_from_file_location(
-    'g', os.path.join(HERE, 'speaker_gender_test.py'))
-G = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(G)
+DIAC = re.compile('[\u064B-\u0652\u0670]')
 
 
-def payload(path):
-    s = io.open(path, encoding='utf-8').read()
-    return json.JSONDecoder().raw_decode(s[s.index('['):])[0]
+def bare(text):
+    return DIAC.sub('', text or '')
 
 
-BASELINE = os.path.join(ROOT, 'docs', 'b2', 'addressee-invisible.tsv')
-
-
-def baseline():
+def forms():
+    """The curated imperative forms, both genders, as a set of bare words."""
     out = set()
-    if not os.path.exists(BASELINE):
+    for masculine, feminine in A.pairs():
+        out.add(bare(masculine))
+        out.add(bare(feminine))
+    return out
+
+
+def tokens(ar):
+    return re.findall('[\u0621-\u064A\u064B-\u0652\u0670]+', ar or '')
+
+
+def strip_prefix(tok):
+    for prefix in A.PREFIXES:
+        if tok.startswith(prefix) and len(tok) > len(prefix) + 1:
+            return tok[len(prefix):]
+    return tok
+
+
+def addressed(ar, table):
+    """True when this line addresses someone in a form the check can see."""
+    if not ar:
+        return False
+    # The curated forms: a distinctive shape, no guessing.
+    for tok in tokens(ar):
+        if bare(strip_prefix(tok)) in table:
+            return True
+    # The vocalized patterns, when the line carries marks. An extra, never the basis.
+    if DIAC.search(ar) and (G.FEM_ADDRESS.search(ar) or G.MASC_ADDRESS.search(ar)
+                            or G.feminine_after_an(ar)):
+        return True
+    return False
+
+
+def backlog():
+    """Dialogues the tree carries with no detectable address. May only shrink."""
+    out = set()
+    if not os.path.exists(BACKLOG):
         return out
-    for line in io.open(BASELINE, encoding='utf-8'):
+    for line in io.open(BACKLOG, encoding='utf-8'):
         if not line.strip() or line.startswith('#'):
             continue
-        p = line.rstrip('\n').split('\t')
-        if p[0] != 'dialogue':
-            out.add(p[0])
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 1 and parts[0] != 'dialogue':
+            out.add(parts[0])
     return out
 
 
 def main():
     listing = '--list' in sys.argv
+    table = forms()
     silent = []
     checked = 0
-    for n in range(1, 41):
-        path = os.path.join(DATA, 'b2u%ddialogues.ts' % n)
-        if not os.path.exists(path):
-            continue
-        for d in payload(path):
-            who = [l.get('who') for l in d['lines'] if l.get('who')]
-            speakers = sorted(set(who))
-            if len(speakers) != 2:
-                continue
+    with_address = 0
+    for key, path in U.paths('dialogues'):
+        for dialogue in U.load(path):
             checked += 1
-            evidence = {s: 0 for s in speakers}
-            for line in d['lines']:
-                ar, w = line.get('ar') or '', line.get('who')
-                if not ar or not w:
-                    continue
-                other = [s for s in speakers if s != w][0]
-                if (G.FEM_ADDRESS.search(ar) or G.MASC_ADDRESS.search(ar)
-                        or G.feminine_after_an(ar)):
-                    evidence[other] += 1
-            for s in speakers:
-                if not evidence[s]:
-                    silent.append(('B2U%d' % n, d['id'], s))
-    if listing:
-        for unit, did, who in silent:
-            print('invisible %s %s: nothing addressed to %s shows their gender'
-                  % (unit, did, who))
-    base = baseline()
-    new = [s for s in silent if s[1] not in base]
-    if new:
-        print('addressee_visible_test: %d dialogue(s) are new to the silent list: %s'
-              % (len({s[1] for s in new}), ', '.join(sorted({s[1] for s in new})[:8])))
+            hits = sum(1 for line in dialogue.get('lines') or []
+                       if addressed(line.get('ar'), table))
+            if hits:
+                with_address += 1
+            else:
+                silent.append((key.upper(), dialogue['id'],
+                               (dialogue.get('scene_ar') or '')[:50]))
+            if listing:
+                print('%s %s: %d addressed line(s)' % (key.upper(), dialogue['id'], hits))
+
+    known = backlog()
+    new = [s for s in silent if s[1] not in known]
+    stale = [k for k in known if k not in {s[1] for s in silent}]
+    for unit, did, scene in new[:40]:
+        print('FAIL %s %s: no line addresses anyone in a form this tree can show | %s'
+              % (unit, did, scene))
+    for did in stale[:20]:
+        print('FAIL stale backlog row %s now addresses someone; remove it' % did)
+    print('addressee_visible_test: %d dialogue(s) read, %d address someone detectably, '
+          '%d do not (%d new, %d in the backlog), %d stale row(s)'
+          % (checked, with_address, len(silent), len(new), len(silent) - len(new), len(stale)))
+    if checked == 0:
+        print('addressee_visible_test: no dialogue file matched, so this check has not run')
         return 1
-    print('addressee_visible_test: %d dialogues, %d still on the silent baseline, no new ones'
-          % (checked, len(baseline())))
-    return 0
+    return 1 if (new or stale) else 0
 
 
 if __name__ == '__main__':
