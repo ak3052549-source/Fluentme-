@@ -2183,7 +2183,9 @@ export const CORE: any = {
             "examples": [
                 "What is your sister's name?",
                 "His family is small.",
-                "Her brother is a student."
+                "Her brother is a student.",
+                "My sister's child is two years old.",
+                "Her birthday is in May."
             ],
             "exercises": [
                 {
@@ -3470,7 +3472,8 @@ export const CORE: any = {
             "examples": [
                 "I like tea.",
                 "I like reading.",
-                "I would like some water."
+                "I would like some water.",
+                "I like milk in my tea."
             ],
             "exercises": [
                 {

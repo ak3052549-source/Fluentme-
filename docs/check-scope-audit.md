@@ -288,3 +288,78 @@ source exports directly. It did not test a separately formatted packet. After th
 produce the same formatted reader view as B2 and C1 for all 24 C2 units at the post-fix revision,
 and read C2 from that view. Do not treat that post-fix reading as a new automated check or a reason
 to rerun the read before the content that will be reviewed has settled.
+
+### Eleven more B2-only checks, found 23 December
+
+A re-audit while widening `tests/check_grammar_words.py` found eleven test files that read B2 and
+nothing else. Each one builds its paths from the level's own naming and iterates B2's forty units:
+
+| check | how it is wired to B2 |
+|---|---|
+| grammar_shape_test | `B2U%d_GRAMMAR`, `range(1, 41)` |
+| headword_in_dialogue_test | `b2u%d` prefixes |
+| option_sets_test | `B2U%d_GRAMMAR`, `range(1, 41)` |
+| pattern_discrimination_test | `b2u%dexam.ts`, `range(1, 41)` |
+| pattern_target_test | `b2u%d` files |
+| reason_matches_item_test | `b2u%d` files |
+| reason_scope_test | `b2u%dexam.ts`, `b2u%ddialogues.ts`, `range(1, 41)` |
+| unit_identity_test | `b2u%d` files |
+| unit_levels_test | B2-heavy, no C2 at all |
+| vocab_render_test | `b2u%d` files |
+| word_item_fresh_test | `b2u%d.ts`, `range(1, 41)` |
+
+Only eight of the suite's 216 test files iterate levels at all. So a green run of any of the eleven
+above is a statement about B2 and about nothing else, and five levels have no content-shape check
+of this kind. The first widening will be red on real content at a level nobody has looked at, which
+is the point of doing it: widen the check, record its count, then fix the class in a separate commit.
+
+The count of known scoped checks is therefore 42 from the first audit plus these eleven. The honest
+headline is that the gate's coverage is a third of what a green line suggests.
+
+### The English Grammar Profile capture limit, measured 23 December
+
+`docs/egp/egp-captured-654.json` holds 654 of the Profile's 1,222 entries with their levels. The
+rest do not come out of the page: with Display set to All the results group renders about 654 rows
+and unrenders rows behind you, so further scrolling returns nothing new; with Display set to 100 it
+pages thirteen times but renders only about 55 rows per page, which is worse; and Download XLSX
+lands on the browser's disk, out of reach. A1 (87 entries) and A2 (191) are complete enough to
+answer the band question that started this; the missing rows are B1 and above, which only affect
+the "listed at this level but not taught" column above A2.
+
+### Two faults in a check, found by widening it, 23 December
+
+Widening `tests/check_grammar_words.py` from the A1 cards to every grammar card in the tree exposed
+two faults in the check itself, both the same class as the scope faults above: a check that reads
+the wrong set and reports a green line about it.
+
+The first: the card reader assumed a field order (`id`, `order`, `level`, `unit`). A2 and A1 write
+that order; B2, C1 and C2 write `id`, `unit`, `level`, `order`. So the check silently read 84 cards
+and never saw B2 and above, and reported zero failures over them. It now finds every `"id"` and
+reads the fields from its own chunk, whatever order they are written in: 176 cards.
+
+The second: B2 and above list word ids in `words_used` (`b2u10-1`), not headwords. Read as words,
+all 79 of them were "untaught vocabulary" - a check that would have demanded a rewrite of correct
+cards. It now resolves an id against the bank's own headword before judging it.
+
+With both fixed: 176 cards, 0 failures, 112 words skipped as closed class or the card's own target
+forms. The lesson is the same one the scope audit keeps teaching - a check is only as honest as the
+set it reads, and it will report green over the set it cannot see.
+
+### A scripted edit across 115 files, 23 December
+
+The script that derived `words_used` for the cards that lacked it re-serialised each grammar array and
+indented it four spaces inside the export. The arrays were still valid TypeScript and the type checker
+and the build both passed, but eleven pilot tests parse those files with `json.JSONDecoder().raw_decode`
+from `content.index('= ') + 2`, which lands on the first space of the new indentation and fails. The
+gate caught it in slice 115-202, and all 115 grammar files were normalised back to `= [`.
+
+The lesson is not "do not script edits", it is that a scripted edit across 115 files that changes
+whitespace is a scripted edit that can break a parser nobody was thinking about, and the only reason
+it was caught is that the tests read the files the same way the app does.
+
+The same pass also produced a real content finding, found by `card_context_test` and not by any
+grammar check: moving fourteen cards out of A1 left three A1 words with no context outside their own
+drill - u2 `child` and `birthday` (from G16 irregular plurals and G23 question words) and u4 `milk`
+(from G30 some/any). A committed change that looked clean at the grammar level had left a hole three
+cards deep. The fix belongs in those units' own material, in sentences that need the word, not in a
+baseline that records the gap.

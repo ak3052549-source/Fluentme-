@@ -2,204 +2,222 @@
 // A2G7 is the present continuous for what is happening now and for a temporary
 // arrangement, and A2G8 is there is / there are, both of which a hotel desk
 // makes you use on the first night.
-export const A2U4_GRAMMAR: any[] = [{
-    "id": "A2G7",
-    "order": 68,
-    "level": "A2",
-    "block": "A",
-    "family": "",
-    "unit": "A2U4",
-    "title_ar": "المضارع المستمر",
-    "title_en": "Present continuous: happening now",
-    "rule_ar": "المضارع المستمر يُبنى من am أو is أو are ثم الفعل مع ing، ويصف ما يحدث الآن أو ترتيبًا مؤقتًا:\nI am staying in this hotel for two nights.\nوالنفي:\nI am not staying tonight.\nوالسؤال:\nAre you staying tonight?",
-    "forms": [
+export const A2U4_GRAMMAR: any[] = [
         {
-            "label": "إيجاب",
-            "example": "I am staying for two nights."
-        },
-        {
-            "label": "نفي",
-            "example": "I am not staying tonight."
-        },
-        {
-            "label": "سؤال",
-            "example": "Are you staying tonight?"
-        }
-    ],
-    "common_mistake_ar": "بعد am أو is أو are يأتي الفعل مع ing.\nالخطأ|\nI am stay in room twelve.\nالصواب|\nI am staying in room twelve.\n",
-    "example": "I am staying in this hotel for two nights, and my friend is waiting in the room.",
-    "examples": [
-        "I am staying for two nights.",
-        "I am not staying tonight.",
-        "Are you staying tonight?"
-],
-    "exercises": [
-        {
-            "kind": "choice",
-            "q": "I ___ staying in room twelve.",
-            "options": [
-                "am",
-                "is",
-                "are",
-                "be"
+            "id": "A2G7",
+            "order": 68,
+            "level": "A2",
+            "block": "A",
+            "family": "",
+            "unit": "A2U4",
+            "title_ar": "المضارع المستمر",
+            "title_en": "Present continuous: happening now",
+            "rule_ar": "المضارع المستمر يُبنى من am أو is أو are ثم الفعل مع ing، ويصف ما يحدث الآن أو ترتيبًا مؤقتًا:\nI am staying in this hotel for two nights.\nوالنفي:\nI am not staying tonight.\nوالسؤال:\nAre you staying tonight?",
+            "forms": [
+                {
+                    "label": "إيجاب",
+                    "example": "I am staying for two nights."
+                },
+                {
+                    "label": "نفي",
+                    "example": "I am not staying tonight."
+                },
+                {
+                    "label": "سؤال",
+                    "example": "Are you staying tonight?"
+                }
             ],
-            "answer": 0,
-            "why": "مع I نستخدم am."
-        },
-        {
-            "kind": "choice",
-            "q": "He ___ waiting in the room.",
-            "options": [
-                "am",
-                "are",
-                "is",
-                "be"
-            ],
-            "answer": 2,
-            "why": "مع he نستخدم is."
-        },
-        {
-            "kind": "fix",
-            "wrong": "I am stay for two nights.",
-            "accept": [
-                "I am staying for two nights."
-            ],
-            "why": "بعد am يأتي الفعل مع ing."
-        },
-        {
-            "kind": "order",
-            "tokens": [
-                "staying",
-                "I",
-                "am",
-                "tonight"
-            ],
-            "answer": "I am staying tonight.",
-            "why": "am ثم الفعل مع ing."
-        },
-        {
-            "kind": "choice",
-            "q": "___ you staying for two nights?",
-            "options": [
-                "Do",
-                "Are",
-                "Is",
-                "Am"
-            ],
-            "answer": 1,
-            "why": "السؤال يبدأ بـ Are مع you."
-        },
-        {
-            "kind": "say",
-            "prompt_ar": "تقول إنك تقيم في الفندق لليلتين.",
-            "accept": [
+            "common_mistake_ar": "بعد am أو is أو are يأتي الفعل مع ing.\nالخطأ|\nI am stay in room twelve.\nالصواب|\nI am staying in room twelve.\n",
+            "example": "I am staying in this hotel for two nights, and my friend is waiting in the room.",
+            "examples": [
                 "I am staying for two nights.",
-                "I'm staying for two nights."
+                "I am not staying tonight.",
+                "Are you staying tonight?"
             ],
-            "why": "I am staying for two nights."
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ staying in room twelve.",
+                    "options": [
+                        "am",
+                        "is",
+                        "are",
+                        "be"
+                    ],
+                    "answer": 0,
+                    "why": "مع I نستخدم am."
+                },
+                {
+                    "kind": "choice",
+                    "q": "He ___ waiting in the room.",
+                    "options": [
+                        "am",
+                        "are",
+                        "is",
+                        "be"
+                    ],
+                    "answer": 2,
+                    "why": "مع he نستخدم is."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I am stay for two nights.",
+                    "accept": [
+                        "I am staying for two nights."
+                    ],
+                    "why": "بعد am يأتي الفعل مع ing."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "staying",
+                        "I",
+                        "am",
+                        "tonight"
+                    ],
+                    "answer": "I am staying tonight.",
+                    "why": "am ثم الفعل مع ing."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ you staying for two nights?",
+                    "options": [
+                        "Do",
+                        "Are",
+                        "Is",
+                        "Am"
+                    ],
+                    "answer": 1,
+                    "why": "السؤال يبدأ بـ Are مع you."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك تقيم في الفندق لليلتين.",
+                    "accept": [
+                        "I am staying for two nights.",
+                        "I'm staying for two nights."
+                    ],
+                    "why": "I am staying for two nights."
+                }
+            ],
+            "quiz_ids": [],
+            "words_used": [
+                "friend",
+                "hotel",
+                "nights",
+                "room",
+                "staying",
+                "waiting"
+            ]
+        },
+        {
+            "id": "A2G8",
+            "order": 69,
+            "level": "A2",
+            "block": "A",
+            "family": "",
+            "unit": "A2U4",
+            "title_ar": "there is و there are",
+            "title_en": "there is and there are",
+            "rule_ar": "there is\nمع المفرد وغير المعدود:\nThere is a towel.\nThere is a lot of luggage.\nو there are\nمع الجمع:\nThere are two towels.\nوالنفي:\nThere isn't\nو\nThere aren't.\nوالسؤال:\nIs there.\n..? و\nAre there.\n..?",
+            "forms": [
+                {
+                    "label": "مفرد",
+                    "example": "There is a towel in the room."
+                },
+                {
+                    "label": "جمع",
+                    "example": "There are two towels in the room."
+                },
+                {
+                    "label": "سؤال",
+                    "example": "Is there a garage?"
+                }
+            ],
+            "common_mistake_ar": "مع الجمع نستخدم\nthere are.\nالخطأ|\nThere is two towels in the room.\nالصواب|\nThere are two towels in the room.\n",
+            "example": "There is a lot of luggage in the car, and there are two towels in the room.",
+            "examples": [
+                "There is a towel in the room.",
+                "There are two towels in the room.",
+                "Is there a garage?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ a garage under the hotel.",
+                    "options": [
+                        "There are",
+                        "It is",
+                        "They are",
+                        "There is"
+                    ],
+                    "answer": 3,
+                    "why": "المفرد: There is."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ two towels in the bathroom.",
+                    "options": [
+                        "There is",
+                        "It is",
+                        "There are",
+                        "There be"
+                    ],
+                    "answer": 2,
+                    "why": "الجمع: There are."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "There is two towels in the room.",
+                    "accept": [
+                        "There are two towels in the room."
+                    ],
+                    "why": "مع الجمع there are."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "a",
+                        "is",
+                        "There",
+                        "garage"
+                    ],
+                    "answer": "There is a garage.",
+                    "why": "There is ثم المفرد."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ a lot of luggage in the car?",
+                    "options": [
+                        "Is there",
+                        "Are there",
+                        "There is",
+                        "Has there"
+                    ],
+                    "answer": 0,
+                    "why": "luggage غير معدود: Is there."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن في الغرفة منشفتين.",
+                    "accept": [
+                        "There are two towels in the room."
+                    ],
+                    "why": "There are two towels in the room."
+                }
+            ],
+            "quiz_ids": [],
+            "words_used": [
+                "car",
+                "garage",
+                "lot",
+                "luggage",
+                "room",
+                "towel",
+                "towels"
+            ]
         }
-    ],
-    "quiz_ids": []
-},
-{
-    "id": "A2G8",
-    "order": 69,
-    "level": "A2",
-    "block": "A",
-    "family": "",
-    "unit": "A2U4",
-    "title_ar": "there is و there are",
-    "title_en": "there is and there are",
-    "rule_ar": "there is\nمع المفرد وغير المعدود:\nThere is a towel.\nThere is a lot of luggage.\nو there are\nمع الجمع:\nThere are two towels.\nوالنفي:\nThere isn't\nو\nThere aren't.\nوالسؤال:\nIs there.\n..? و\nAre there.\n..?",
-    "forms": [
-        {
-            "label": "مفرد",
-            "example": "There is a towel in the room."
-        },
-        {
-            "label": "جمع",
-            "example": "There are two towels in the room."
-        },
-        {
-            "label": "سؤال",
-            "example": "Is there a garage?"
-        }
-    ],
-    "common_mistake_ar": "مع الجمع نستخدم\nthere are.\nالخطأ|\nThere is two towels in the room.\nالصواب|\nThere are two towels in the room.\n",
-    "example": "There is a lot of luggage in the car, and there are two towels in the room.",
-    "examples": [
-        "There is a towel in the room.",
-        "There are two towels in the room.",
-        "Is there a garage?"
-],
-    "exercises": [
-        {
-            "kind": "choice",
-            "q": "___ a garage under the hotel.",
-            "options": [
-                "There are",
-                "It is",
-                "They are"
-            ,
-                "There is"],
-            "answer": 3,
-            "why": "المفرد: There is."
-        },
-        {
-            "kind": "choice",
-            "q": "___ two towels in the bathroom.",
-            "options": [
-                "There is",
-                "It is",
-                "There are",
-                "There be"
-            ],
-            "answer": 2,
-            "why": "الجمع: There are."
-        },
-        {
-            "kind": "fix",
-            "wrong": "There is two towels in the room.",
-            "accept": [
-                "There are two towels in the room."
-            ],
-            "why": "مع الجمع there are."
-        },
-        {
-            "kind": "order",
-            "tokens": [
-                "a",
-                "is",
-                "There",
-                "garage"
-            ],
-            "answer": "There is a garage.",
-            "why": "There is ثم المفرد."
-        },
-        {
-            "kind": "choice",
-            "q": "___ a lot of luggage in the car?",
-            "options": [
-                "Is there",
-                "Are there",
-                "There is",
-                "Has there"
-            ],
-            "answer": 0,
-            "why": "luggage غير معدود: Is there."
-        },
-        {
-            "kind": "say",
-            "prompt_ar": "تقول إن في الغرفة منشفتين.",
-            "accept": [
-                "There are two towels in the room."
-            ],
-            "why": "There are two towels in the room."
-        }
-    ],
-    "quiz_ids": []
-}
-];
+    ];
 
 export const A2U4_DIALOGUES = [    {
         "id": "D54",

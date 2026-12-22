@@ -106,20 +106,34 @@ def core_phrases():
     return {u: "\n".join(v) for u, v in by_unit.items()}
 
 
+def bank_words():
+    """Word id -> headword, so a card may list ids and still be checked."""
+    bank = {}
+    for path in glob.glob(os.path.join(ROOT, "src", "data", "*.ts")):
+        text = open(path, encoding="utf-8").read()
+        for m in re.finditer(r'"id": "([A-Za-z0-9]+-\d+)",\s*"unit": "[A-Z0-9]+",\s*"en": "([^"]+)"', text):
+            bank[m.group(1).lower()] = m.group(2).lower().strip()
+    return bank
+
+
 def cards():
+    """Every grammar card, whatever order its fields are written in."""
     for path in sorted(glob.glob(os.path.join(ROOT, "src", "data", "*.ts"))):
         text = open(path, encoding="utf-8").read()
-        for m in re.finditer(r'\{\s*"id": "([A-Z0-9]+)",\s*"order": \d+,\s*"level": "([A-Z0-9]+)",\s*"unit": "([A-Z0-9]+)"', text):
-            cid, level, unit = m.group(1), m.group(2), m.group(3)
+        for m in re.finditer(r'"id": "([A-Z0-9]+)"', text):
             nxt = text.find('"id": "', m.end())
             chunk = text[m.start():nxt if nxt > 0 else len(text)]
+            lm = re.search(r'"level": "([A-Z0-9]+)"', chunk)
+            um = re.search(r'"unit": "([A-Z0-9]+)"', chunk)
+            if not lm or not um:
+                continue
             wm = re.search(r'"words_used": \[([^\]]*)\]', chunk, re.S)
             if not wm:
                 continue
             used = [w.strip().strip('"').lower() for w in wm.group(1).split(",") if w.strip().strip('"')]
             tm = re.search(r'"title_en": "([^"]*)"', chunk)
             title = tm.group(1) if tm else ""
-            yield cid, level, unit, used, os.path.basename(path), title, chunk
+            yield m.group(1), lm.group(1), um.group(1), used, os.path.basename(path), title, chunk
 
 
 def main():
@@ -151,6 +165,7 @@ def main():
         taught_to[lv] = set(running)
     everywhere = set(running) | core_all
 
+    bank = bank_words()
     bad, checked, skipped = [], 0, {}
     for cid, level, unit, used, src, title, chunk_text in cards():
         key = level
@@ -166,6 +181,7 @@ def main():
             corpus = taught_to[key]
         words = []
         for entry in used:
+            entry = bank.get(entry.lower(), entry)
             words.extend(entry.split())
         # A card's own target forms are the grammar it teaches, not vocabulary it
         # borrows: "something and anything" has to contain both words.
