@@ -40,12 +40,15 @@ finding rather than a text fault.
     python3 tests/speaker_gender_test.py
     python3 tests/speaker_gender_test.py --list
 """
+import io
 import json
 import os
 import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import unit_files as U  # noqa: E402
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 
@@ -117,9 +120,15 @@ SELF_FEM = re.compile(r'(?:^|\s)(?:أكون|أنا|أبقى|أصبحت|صرت|أ
 
 
 def payload(path):
+    """The exported array, found after the export's '=', not at the first bracket.
+
+    'export const U1: any[] = [' has a bracket in its type annotation before the array,
+    so a loader that takes the first bracket reads the annotation. Reading from the '='
+    is what lets this check open a dialogue file of any level.
+    """
     s = open(path, encoding='utf-8').read()
-    i = s.find('[', s.find('export const'))
-    return json.JSONDecoder().raw_decode(s[i:])[0]
+    eq = s.find('=', s.find('export const'))
+    return json.JSONDecoder().raw_decode(s[s.find('[', eq):])[0]
 
 
 VOICE_GENDER = {'A': 'f', 'B': 'm', 'C': 'f'}
@@ -152,13 +161,36 @@ def worklist():
     return out
 
 
+BACKLOG = os.path.join(ROOT, 'docs', 'speaker-gender-backlog.tsv')
+
+
+def backlog():
+    """The speaker-gender faults the tree carries outside B2's worklist, as unit/loc rows.
+
+    Found when this check was widened to every level on 22 December 2026. Separate from
+    docs/b2/voice-gender-fixes.tsv, which is B2's own worklist and is left as it was. A
+    file that may only shrink: a row whose fault is gone fails, so the file is pruned.
+    """
+    out = set()
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[0] != 'unit':
+            out.add((parts[0], parts[1]))
+    return out
+
+
 def main():
     listing = '--list' in sys.argv
     exc, wl = exceptions(), worklist()
     fails, listed, silent = [], [], 0
     checked = 0
-    for n in range(1, 41):
-        for d in payload(os.path.join(DATA, 'b2u%ddialogues.ts' % n)):
+    for key, path in U.paths('dialogues'):
+        unit = key.upper()
+        for d in payload(path):
             who = [l.get('who') for l in d['lines'] if l.get('who')]
             speakers = sorted(set(who))
             if len(speakers) != 2:
@@ -187,7 +219,7 @@ def main():
                 if gender.get(w) == 'm' and SELF_FEM.search(ar):
                     why = 'describes itself with a feminine predicate, and %s is male in this dialogue' % w
                 if why:
-                    (listed if loc in wl else fails).append(('B2U%d' % n, '%s.%d' % (d['id'], i), w, why))
+                    (listed if loc in wl else fails).append((unit, '%s.%d' % (d['id'], i), w, why))
             for s in speakers:
                 if not evidence[s]:
                     silent += 1
@@ -195,9 +227,16 @@ def main():
         print('%d line(s) checked, %d speaker(s) with no gender evidence at all' % (checked, silent))
         for unit, loc, w, why in listed:
             print('  listed: %s %s (speaker %s): %s' % (unit, loc, w, why))
-    if fails:
-        print('speaker_gender_test: %d line(s) disagree with the voice that says them' % len(fails))
-        for unit, loc, w, why in fails[:60]:
+    known = backlog()
+    new = [f for f in fails if (f[0], f[1]) not in known]
+    stale = [k for k in known if k not in {(f[0], f[1]) for f in fails}]
+    for unit, loc in stale[:20]:
+        print('FAIL stale backlog row %s %s no longer faults; remove it' % (unit, loc))
+    if stale:
+        return 1
+    if new:
+        print('speaker_gender_test: %d line(s) disagree with the voice that says them' % len(new))
+        for unit, loc, w, why in new[:60]:
             print('  %s %s (speaker %s): %s' % (unit, loc, w, why))
         return 1
     print('speaker_gender_test: %d line(s) checked, Arabic agrees with the voice' % checked)
