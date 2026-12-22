@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AppFrame } from './shell';
 import { D } from './data';
 import { DRILL } from './data/drill';
@@ -157,6 +157,35 @@ export function App() {
         return n <= 0 || examPassed(unitIds[n - 1]);
     };
     const rev = useReveal<HTMLDivElement>();
+
+    // A phone's back button must walk out of the app, not out of the browser.
+    // The app is a single history entry, so Android's back threw the learner out
+    // of the page from a lesson - worse than a blank screen, and the reason he
+    // never uses it. One spare entry is kept: a back press spends it on the
+    // screen he is on, closing the lesson, then an overlay, then the path, and
+    // only leaves the app when there is nothing left to close.
+    const backAction = useRef<() => boolean>(() => false);
+    backAction.current = () => {
+        if (party) { home(); return true; }
+        if (lesson) { home(); return true; }
+        if (wordsUnit) { setWordsUnit(null); return true; }
+        if (grammarId) { setGrammarId(null); return true; }
+        if (examUnit) { setExamUnit(null); return true; }
+        if (talkUnit) { setTalkUnit(null); return true; }
+        if (drillUnit) { setDrillUnit(null); return true; }
+        if (returnUnit) { setReturnUnit(null); return true; }
+        if (screen !== 'home') { setScreen('home'); return true; }
+        return false;
+    };
+    useEffect(() => {
+        history.pushState({ fm: 1 }, '');
+        const onPop = () => {
+            if (backAction.current()) history.pushState({ fm: 1 }, '');
+            else history.back();
+        };
+        window.addEventListener('popstate', onPop);
+        return () => window.removeEventListener('popstate', onPop);
+    }, []);
 
     function commit(next: Progress) {
         writePlace(next);

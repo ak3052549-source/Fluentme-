@@ -65,7 +65,8 @@ root.render(
 
 AUDIT = """<script>
 (function () {
-  var out = { level: null, steps: [] };
+  var MODE = new URLSearchParams(location.search).get('back') || 'x';
+  var out = { level: null, mode: MODE, steps: [] };
   function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   function q(sel) { return document.querySelector(sel); }
   function all(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
@@ -104,34 +105,47 @@ AUDIT = """<script>
     };
   }
 
+  async function openLesson() {
+    var start = all('.fm-circle').filter(function (b) { return !b.disabled; })[0];
+    if (!start) return false;
+    out.opened = out.opened || (start.getAttribute('aria-label') || '').slice(0, 80);
+    start.click();
+    var tries = 0;
+    while (tries < 120 && !q('.fm-lessontop')) { await wait(25); tries++; }
+    await wait(120);
+    return !!q('.fm-lessontop');
+  }
+
   async function run() {
     var tries = 0;
     while (tries < 120 && !q('.fm-node') && !q('.fm-lessontop')) { await wait(25); tries++; }
     out.steps.push({ at: 'home', state: look() });
 
-    var start = all('.fm-circle').filter(function (b) { return !b.disabled; })[0];
-    if (!start) {
+    if (!(await openLesson())) {
       out.fail = 'the path offered no lesson to open';
       return finish();
     }
-    out.opened = (start.getAttribute('aria-label') || '').slice(0, 80);
-    start.click();
-    tries = 0;
-    while (tries < 120 && !q('.fm-lessontop')) { await wait(25); tries++; }
-    await wait(120);
-    out.steps.push({ at: 'lesson', state: look() });
-
     // A learner answers before he leaves: the lesson writes progress on every
     // answer, and a screen that comes back blank after real work is the report
     // this check exists for.
     var opt = q('.fm-opts button');
     if (opt) { opt.click(); await wait(400); }
+    out.steps.push({ at: 'lesson', state: look() });
 
+    // First the app's own X, then the phone's back from the same place: a
+    // history pop must land on the screen the X lands on.
     var back = q('.fm-lessontop .fm-x') || q('.fm-x');
     if (!back) { out.fail = 'the lesson had no way back'; return finish(); }
     back.click();
     await wait(900);
     out.steps.push({ at: 'back', state: look() });
+
+    if (await openLesson()) {
+      out.steps.push({ at: 'before-history', state: look() });
+      history.back();
+      await wait(1400);
+      out.steps.push({ at: 'back-history', state: look() });
+    }
     finish();
   }
 
@@ -172,7 +186,7 @@ def build():
         sys.exit('build failed')
 
 
-def run(level):
+def run(level, back='x'):
     srv = subprocess.Popen(['python3', '-m', 'http.server', str(PORT)], cwd=os.path.join(WORK, 'dist'),
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.2)
@@ -180,7 +194,7 @@ def run(level):
         r = subprocess.run([
             'google-chrome', '--headless=new', '--disable-gpu', '--hide-scrollbars',
             '--window-size=430,900', '--virtual-time-budget=60000', '--dump-dom',
-            'http://localhost:%d/?level=%s' % (PORT, level),
+            'http://localhost:%d/?level=%s&back=%s' % (PORT, level, back),
         ], capture_output=True, text=True, timeout=300)
         dom = r.stdout
     finally:
@@ -195,16 +209,25 @@ def run(level):
 
 
 def main():
-    levels = [a.upper() for a in sys.argv[1:]] or LEVELS
+    args = [a for a in sys.argv[1:]]
+    back = 'x'
+    if '--back' in args:
+        i = args.index('--back')
+        back = args[i + 1]
+        del args[i:i + 2]
+    no_build = '--no-build' in args
+    levels = [a.upper() for a in args if a != '--no-build'] or LEVELS
     for lv in levels:
         if lv not in LEVELS:
             sys.exit('unknown level %r; one of %s' % (lv, ', '.join(LEVELS)))
-    build()
+    if not no_build:
+        build()
     fails = []
     for lv in levels:
-        got = run(lv)
+        got = run(lv, back)
         steps = {s['at']: s['state'] for s in got['steps']}
         home, back = steps.get('home', {}), steps.get('back', {})
+        hist = steps.get('back-history', {})
         lesson = steps.get('lesson', {})
         print('%s: path %d blocks, %d drawn before (scroll %s/%s); lesson opened: %s; after back: '
               'path %d blocks, %d drawn, %d of %d animated blocks drawn, opacity %s, scroll %s/%s'
@@ -224,6 +247,13 @@ def main():
         if back.get('nodes', 0) == 0:
             fails.append('%s: the path came back with no lesson blocks in it' % lv)
             continue
+        if not hist:
+            fails.append('%s: the phone back was never walked' % lv)
+        elif hist.get('nodeDrawn', 0) == 0 or hist.get('revDrawn', 0) == 0:
+            fails.append('%s: after the phone back the screen drew nothing (path %s blocks, %s drawn, '
+                         'opacity %s, text %r)'
+                         % (lv, hist.get('nodes'), hist.get('nodeDrawn'), hist.get('pathOpacity'),
+                            hist.get('text', '')[:80]))
         if back.get('nodeDrawn', 0) == 0:
             fails.append('%s: the path came back with every block invisible (opacity %s, '
                          '%d of %d blocks marked drawn, text: %r)'
