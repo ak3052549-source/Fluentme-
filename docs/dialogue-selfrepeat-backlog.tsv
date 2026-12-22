@@ -1,0 +1,18 @@
+# Pairs of lines inside one dialogue that share a six-word run, found when
+# dialogue_selfrepeat_test was widened from C1 to every dialogue file on
+# 22 December 2026. A file that may only shrink: a pair that no longer repeats
+# fails as a stale row, and a pair that is not here fails as new.
+dialogue	line_a	line_b
+D154	7	8
+D155	21	22
+D161	12	13
+D162	8	9
+D162	12	13
+D162	16	17
+D169	20	21
+D188	20	21
+D190	13	14
+D193	5	6
+D328	3	4
+D332	14	15
+D377	19	20
