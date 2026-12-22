@@ -36,9 +36,33 @@ def is_month(text, m, hit):
     return bool(DATE_BEFORE.search(before) or DATE_AFTER.search(after))
 
 
+BACKLOG = os.path.join(ROOT, 'docs', 'month-case-backlog.tsv')
+
+
+def backlog():
+    """Months written without a capital, found when this check was widened to every data
+    file on 22 December 2026. A file that may only shrink: a row whose month is fixed
+    fails the check, so the row is removed rather than left behind.
+    """
+    out = set()
+    if not os.path.exists(BACKLOG):
+        return out
+    for line in io.open(BACKLOG, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[0] != 'file':
+            out.add((parts[0], parts[1]))
+    return out
+
+
 def main():
     bad = []
-    for path in sorted(glob.glob(os.path.join(DATA, 'c1u*.ts'))):
+    paths = sorted(glob.glob(os.path.join(DATA, '*.ts')))
+    if not paths:
+        print('month_case_test: no data file matched, so this check has not run')
+        return 1
+    for path in paths:
         text = io.open(path, encoding='utf-8').read()
         for m in MONTHS:
             for hit in re.finditer(r'(?<![A-Za-z])%s(?![A-Za-z])' % m, text):
@@ -46,12 +70,19 @@ def main():
                     continue
                 line = text.count('\n', 0, hit.start()) + 1
                 bad.append('%s:%d %s' % (os.path.basename(path), line, m))
-    for b in bad:
+    known = backlog()
+    rows = [(b.split(':')[0], b.split(':')[1].split(' ')[0]) for b in bad]
+    new = [b for b, r in zip(bad, rows) if r not in known]
+    stale = [k for k in known if k not in set(rows)]
+    for b in new:
         print('FAIL %s' % b)
-    if bad:
-        print('month_case_test: %d month(s) written without a capital' % len(bad))
+    for f, line in stale[:20]:
+        print('FAIL stale backlog row %s:%s no longer a lower-case month; remove it' % (f, line))
+    print('month_case_test: %d data file(s) read, %d month(s) without a capital '
+          '(%d new, %d in the backlog), %d stale row(s)'
+          % (len(paths), len(bad), len(new), len(bad) - len(new), len(stale)))
+    if new or stale:
         return 1
-    print('month_case_test: every month in the C1 units carries its capital')
     return 0
 
 
