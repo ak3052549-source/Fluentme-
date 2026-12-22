@@ -104,6 +104,7 @@ for t in \
     exam_shuffle_test \
     audio_files_test \
     audio_voice_test \
+    audio_provenance_test \
     stress_gate_test \
     b2u2_pilot_test \
     b2u3_pilot_test \
