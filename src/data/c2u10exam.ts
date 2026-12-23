@@ -24,7 +24,7 @@ export const C2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "What her lectures are admired for is their ___: she has read everything the field has written, and none of it is on display.",
+        "prompt": "Her lectures are admired for their ___: she has read everything the field has written, and she wears it lightly.",
         "options": [
             "exposition",
             "erudition",

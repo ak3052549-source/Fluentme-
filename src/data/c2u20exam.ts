@@ -16,7 +16,7 @@ export const C2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ applies only inside the old city wall.",
+        "prompt": "The ___ was passed by the city council and applies only inside the old city wall.",
         "options": ["statute", "bill", "ordinance", "decree"],
         "answer": 2,
         "why": "An ordinance is a rule a local body makes for its own ground."
@@ -24,7 +24,7 @@ export const C2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ took effect at midnight, and no vote was taken in any chamber.",
+        "prompt": "The ___ was issued by the president at midnight, and no vote was taken in any chamber.",
         "options": [
             "bylaw",
             "decree",
