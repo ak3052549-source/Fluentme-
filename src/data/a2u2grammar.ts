@@ -1,941 +1,941 @@
 // A2 U2's two points: one and ones (the shop's way of naming an item without
 // repeating it) and too / enough (the shop's way of saying a size is wrong).
 export const A2U2_GRAMMAR: any[] = [
-        {
-            "id": "A2G3",
-            "order": 64,
-            "level": "A2",
-            "unit": "A2U2",
-            "block": "A",
-            "family": "G4",
-            "title_ar": "one و ones بدل تكرار الاسم",
-            "title_en": "one and ones instead of repeating the noun",
-            "book_ref": "",
-            "rule_ar": "نستخدم one بدل الاسم المفرد الذي ذكرناه من قبل، و ones بدل الجمع:\nI'd like the leather one.\nوبعد الصفة أو بعد this و that و the نضع one ولا نكرر الاسم:\nthe large one\n،\nthese ones.\nوفي السؤال عن الاختيار نقول\nwhich one\n؟",
-            "forms": [
-                {
-                    "label": "مفرد",
-                    "example": "the leather one / a large one / this one"
-                },
-                {
-                    "label": "جمع",
-                    "example": "the wool ones / looser ones / these ones"
-                },
-                {
-                    "label": "سؤال",
-                    "example": "Which one? / Which ones do you want?"
-                },
-                {
-                    "label": "بعد صفة",
-                    "example": "I'd like a large one. / Do you have cotton ones?"
-                }
-            ],
-            "common_mistake_ar": "الخطأ|\nI'd like the leather.\nالصواب|\nI'd like the leather one.\n",
-            "example": "I'd like the leather one. / These socks are too tight. Do you have looser ones? / Which one do you prefer, the cotton or the wool?",
-            "examples": [
-                "I'd like the leather one.",
-                "These socks are too tight. Do you have looser ones?",
-                "Which one do you prefer, the cotton or the wool?"
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "I'd like the blue ___.",
-                    "options": [
-                        "one",
-                        "ones",
-                        "it",
-                        "them"
-                    ],
-                    "answer": 0,
-                    "why": "المفرد المذكور سابقًا يعود بـ one."
-                },
-                {
-                    "kind": "choice",
-                    "q": "These shoes are small. Do you have larger ___?",
-                    "options": [
-                        "one",
-                        "them",
-                        "ones",
-                        "some"
-                    ],
-                    "answer": 2,
-                    "why": "الجمع يعود بـ ones."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "I'd like the black.",
-                    "accept": [
-                        "I'd like the black one.",
-                        "I'd like the black one"
-                    ],
-                    "why": "بعد الصفة نضع one بدل تكرار الاسم."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "do",
-                        "you",
-                        "one",
-                        "Which",
-                        "?",
-                        "prefer"
-                    ],
-                    "answer": "Which one do you prefer?",
-                    "why": "السؤال عن الاختيار: Which one."
-                },
-                {
-                    "kind": "choice",
-                    "q": "This shirt is too big. Could I see a smaller ___?",
-                    "options": [
-                        "ones",
-                        "one",
-                        "it",
-                        "this"
-                    ],
-                    "answer": 1,
-                    "why": "المفرد يعود بـ one."
-                },
-                {
-                    "kind": "say",
-                    "prompt_ar": "تطلب من البائع مقاسًا أكبر من دون تكرار كلمة القميص.",
-                    "accept": [
-                        "Do you have a larger one?",
-                        "Could I have a larger one?",
-                        "Do you have larger ones?"
-                    ],
-                    "why": "Do you have a larger one?"
-                }
-            ],
-            "quiz_ids": [],
-            "words_used": [
-                "cotton",
-                "i'd",
-                "large",
-                "leather",
-                "looser",
-                "ones",
-                "prefer",
-                "socks",
-                "tight",
-                "wool"
-            ]
-        },
-        {
-            "id": "A2G4",
-            "order": 65,
-            "level": "A2",
-            "unit": "A2U2",
-            "block": "E",
-            "family": "G48",
-            "title_ar": "too و enough",
-            "title_en": "too and enough",
-            "book_ref": "",
-            "rule_ar": "too تعني أكثر من اللازم، فتقول إن الشيء لا يناسبك:\nIt's too tight.\nو enough تعني بالقدر الكافي، وتأتي بعد الصفة:\nIt's not big enough.\nولا نستخدم very مكان too، لأن very تصف ولا تشكو.",
-            "forms": [
-                {
-                    "label": "أكثر من اللازم",
-                    "example": "It's too tight. / These are too small."
-                },
-                {
-                    "label": "ليس بالقدر الكافي",
-                    "example": "It's not big enough. / The queue is not short enough."
-                },
-                {
-                    "label": "كمية",
-                    "example": "too much money / too many people"
-                },
-                {
-                    "label": "بعدها",
-                    "example": "too + صفة / صفة + enough"
-                }
-            ],
-            "common_mistake_ar": "الخطأ|\nIt's very tight for me.\nالصواب|\nIt's too tight for me.\n",
-            "example": "It's too tight. / It's not big enough. / These shoes are too small for me.",
-            "examples": [
-                "It's too tight.",
-                "It's not big enough.",
-                "These shoes are too small for me."
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "This jacket is ___ small. I need a larger size.",
-                    "options": [
-                        "very",
-                        "enough",
-                        "much",
-                        "too"
-                    ],
-                    "answer": 3,
-                    "why": "الشكوى من المقاس تكون بـ too."
-                },
-                {
-                    "kind": "choice",
-                    "q": "The shirt is not big ___.",
-                    "options": [
-                        "too",
-                        "very",
-                        "enough",
-                        "much"
-                    ],
-                    "answer": 2,
-                    "why": "enough تأتي بعد الصفة."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "It's very expensive for me.",
-                    "accept": [
-                        "It's too expensive for me."
-                    ],
-                    "why": "الشكوى من السعر تكون بـ too لا very."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "enough",
-                        "not",
-                        "It's",
-                        "big"
-                    ],
-                    "answer": "It's not big enough.",
-                    "why": "not ثم الصفة ثم enough."
-                },
-                {
-                    "kind": "choice",
-                    "q": "There are ___ people in the queue today.",
-                    "options": [
-                        "too many",
-                        "too much",
-                        "enough many",
-                        "very much"
-                    ],
-                    "answer": 0,
-                    "why": "مع الجمع المعدود نستخدم too many."
-                },
-                {
-                    "kind": "say",
-                    "prompt_ar": "تقول للبائع إن المقاس ضيّق جدًا.",
-                    "accept": [
-                        "It's too tight.",
-                        "This one is too tight.",
-                        "It is too tight."
-                    ],
-                    "why": "It's too tight."
-                }
-            ],
-            "quiz_ids": [],
-            "words_used": [
-                "big",
-                "enough",
-                "it's",
-                "money",
-                "people",
-                "queue",
-                "shoes",
-                "short",
-                "small",
-                "tight"
-            ]
-        },
-        {
-            "id": "A2G25",
-            "order": 86,
-            "level": "A2",
-            "unit": "A2U2",
-            "block": "F",
-            "family": "G14",
-            "from": "A1 U1 G14",
-            "title_ar": "أسماء الإشارة: this و that و these و those",
-            "title_en": "this, that, these and those",
-            "book_ref": "",
-            "rule_ar": "نشير إلى القريب بـ this للمفرد و these للجمع، وإلى البعيد بـ that للمفرد و those للجمع:\nThese boots are tight.\nThat belt is leather.\nوالاسم بعدها يكون مفردًا مع this و that وجمعًا مع these و those.",
-            "forms": [
-                {
-                    "label": "قريب مفرد",
-                    "example": "This shirt is cotton."
-                },
-                {
-                    "label": "قريب جمع",
-                    "example": "These boots are tight."
-                },
-                {
-                    "label": "بعيد مفرد",
-                    "example": "That belt is leather."
-                },
-                {
-                    "label": "بعيد جمع",
-                    "example": "Those socks are wool."
-                }
-            ],
-            "common_mistake_ar": "الاسم بعد these و those جمع\nالخطأ|\nThese boot are tight\nالصواب|\nThese boots are tight\n",
-            "example": "These boots are tight. / That belt is leather. / Those socks are wool.",
-            "examples": [
-                "These boots are tight.",
-                "That belt is leather.",
-                "Those socks are wool."
-            ],
-            "words_used": [
-                "boots",
-                "belt",
-                "socks",
-                "cotton",
-                "wool",
-                "leather",
-                "shirt",
-                "tight"
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "___ boots are tight.",
-                    "options": [
-                        "These",
-                        "This",
-                        "That",
-                        "It"
-                    ],
-                    "answer": 0,
-                    "why": "boots جمع قريب فنستخدم These."
-                },
-                {
-                    "kind": "choice",
-                    "q": "___ belt is leather.",
-                    "options": [
-                        "That",
-                        "Those",
-                        "These",
-                        "They"
-                    ],
-                    "answer": 0,
-                    "why": "belt مفرد بعيد فنستخدم That."
-                },
-                {
-                    "kind": "choice",
-                    "q": "___ socks are wool.",
-                    "options": [
-                        "Those",
-                        "That",
-                        "This",
-                        "It"
-                    ],
-                    "answer": 0,
-                    "why": "socks جمع بعيد فنستخدم Those."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "These boot are tight.",
-                    "accept": [
-                        "These boots are tight."
-                    ],
-                    "why": "بعد These يأتي الاسم جمعًا."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "That",
-                        "belt",
-                        "is",
-                        "leather"
-                    ],
-                    "answer": "That belt is leather.",
-                    "why": "That ثم الاسم المفرد."
-                },
-                {
-                    "kind": "answer",
-                    "q": "Are these boots leather?",
-                    "accept": [
-                        "Yes, they are.",
-                        "No, they aren't."
-                    ],
-                    "why": "الجواب القصير: Yes, they are."
-                }
-            ]
-        },
-        {
-            "id": "A2G26",
-            "order": 87,
-            "level": "A2",
-            "unit": "A2U2",
-            "block": "F",
-            "family": "G16",
-            "from": "A1 U2 G16",
-            "title_ar": "الجمع الشاذ",
-            "title_en": "irregular plurals",
-            "book_ref": "",
-            "rule_ar": "بعض الأسماء لا تأخذ s في الجمع بل تتغير:\none shelf -> two shelves\none woman -> two women\none child -> two children\none foot -> two feet\nونستخدم معها فعلًا جمعًا: The shelves are full.",
-            "forms": [
-                {
-                    "label": "f إلى ves",
-                    "example": "shelf -> shelves / knife -> knives"
-                },
-                {
-                    "label": "تغيّر الحرف",
-                    "example": "woman -> women / man -> men"
-                },
-                {
-                    "label": "جمع مختلف",
-                    "example": "child -> children / foot -> feet / tooth -> teeth"
-                },
-                {
-                    "label": "مع الفعل الجمع",
-                    "example": "The shelves are full. / Two women work at the counter."
-                }
-            ],
-            "common_mistake_ar": "الجمع الشاذ لا يأخذ s\nالخطأ|\nThe shelves is full\nالصواب|\nThe shelves are full\n",
-            "example": "The shelves are full. / Two women work at the counter. / The children are at the fitting room.",
-            "examples": [
-                "The shelves are full.",
-                "Two women work at the counter.",
-                "The children are at the fitting room."
-            ],
-            "words_used": [
-                "shelf",
-                "shelves",
-                "counter",
-                "assistant",
-                "child",
-                "children",
-                "woman",
-                "women"
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "The ___ are full.",
-                    "options": [
-                        "shelves",
-                        "shelfs",
-                        "shelfes",
-                        "shelf"
-                    ],
-                    "answer": 0,
-                    "why": "جمع shelf هو shelves."
-                },
-                {
-                    "kind": "choice",
-                    "q": "Two ___ work at the counter.",
-                    "options": [
-                        "women",
-                        "womans",
-                        "womens",
-                        "woman"
-                    ],
-                    "answer": 0,
-                    "why": "جمع woman هو women."
-                },
-                {
-                    "kind": "choice",
-                    "q": "The ___ are at the fitting room.",
-                    "options": [
-                        "children",
-                        "childs",
-                        "childes",
-                        "child"
-                    ],
-                    "answer": 0,
-                    "why": "جمع child هو children."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "The shelves is full.",
-                    "accept": [
-                        "The shelves are full."
-                    ],
-                    "why": "الجمع يأخذ are."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "The",
-                        "shelves",
-                        "are",
-                        "full"
-                    ],
-                    "answer": "The shelves are full.",
-                    "why": "The ثم الاسم الجمع ثم are."
-                },
-                {
-                    "kind": "answer",
-                    "q": "Are the shelves full?",
-                    "accept": [
-                        "Yes, they are.",
-                        "No, they aren't."
-                    ],
-                    "why": "الجواب القصير: Yes, they are."
-                }
-            ]
-        },
-        {
-            "id": "A2G27",
-            "order": 88,
-            "level": "A2",
-            "unit": "A2U2",
-            "block": "F",
-            "family": "G30",
-            "from": "A1 U4 G30",
-            "title_ar": "some و any",
-            "title_en": "some and any",
-            "book_ref": "",
-            "rule_ar": "نستخدم some في المثبت و any في النفي والسؤال:\nI need some cash.\nWe don't have any socks in the sale.\nAre there any boots in your size?\nو some أيضًا في العرض والطلب المؤدب: Would you like some help?",
-            "forms": [
-                {
-                    "label": "some مثبت",
-                    "example": "I need some cash. / There are some boots on the shelf."
-                },
-                {
-                    "label": "any نفي",
-                    "example": "We don't have any socks in the sale."
-                },
-                {
-                    "label": "any سؤال",
-                    "example": "Are there any boots in your size?"
-                },
-                {
-                    "label": "some في العرض",
-                    "example": "Would you like some help?"
-                }
-            ],
-            "common_mistake_ar": "any في النفي والسؤال\nالخطأ|\nI need any cash\nالصواب|\nI need some cash\n",
-            "example": "I need some cash. / We don't have any socks in the sale. / Are there any boots in your size?",
-            "examples": [
-                "I need some cash.",
-                "We don't have any socks in the sale.",
-                "Are there any boots in your size?"
-            ],
-            "words_used": [
-                "cash",
-                "socks",
-                "boots",
-                "sale",
-                "shelf",
-                "size",
-                "help",
-                "counter"
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "I need ___ cash.",
-                    "options": [
-                        "some",
-                        "any",
-                        "a",
-                        "many"
-                    ],
-                    "answer": 0,
-                    "why": "في المثبت نستخدم some."
-                },
-                {
-                    "kind": "choice",
-                    "q": "We don't have ___ socks in the sale.",
-                    "options": [
-                        "any",
-                        "some",
-                        "a",
-                        "much"
-                    ],
-                    "answer": 0,
-                    "why": "في النفي نستخدم any."
-                },
-                {
-                    "kind": "choice",
-                    "q": "Are there ___ boots in your size?",
-                    "options": [
-                        "any",
-                        "some",
-                        "a",
-                        "much"
-                    ],
-                    "answer": 0,
-                    "why": "في السؤال نستخدم any."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "I need any cash.",
-                    "accept": [
-                        "I need some cash."
-                    ],
-                    "why": "المثبت يأخذ some."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "Are",
-                        "there",
-                        "any",
-                        "boots",
-                        "in",
-                        "your",
-                        "size",
-                        "?"
-                    ],
-                    "answer": "Are there any boots in your size?",
-                    "why": "any في السؤال."
-                },
-                {
-                    "kind": "answer",
-                    "q": "Do you have any socks in the sale?",
-                    "accept": [
-                        "Yes, we do.",
-                        "No, we don't."
-                    ],
-                    "why": "الجواب القصير: Yes, we do."
-                }
-            ]
-        },
-        {
-            "id": "A2G28",
-            "order": 89,
-            "level": "A2",
-            "unit": "A2U2",
-            "block": "F",
-            "family": "G42",
-            "from": "A1 U6 G42",
-            "title_ar": "much و many و a lot of",
-            "title_en": "much, many and a lot of",
-            "book_ref": "",
-            "rule_ar": "نستخدم many مع الجمع و much مع غير المعدود، و a lot of مع الاثنين في المثبت:\nHow many boots are there?\nHow much is the total?\nThere are a lot of things in the sale.",
-            "forms": [
-                {
-                    "label": "many مع الجمع",
-                    "example": "How many boots are there? / There aren't many in the sale."
-                },
-                {
-                    "label": "much مع غير المعدود",
-                    "example": "How much is the total? / We don't have much time."
-                },
-                {
-                    "label": "a lot of مع الاثنين",
-                    "example": "There are a lot of things in the sale. / She spends a lot of cash."
-                },
-                {
-                    "label": "السؤال عن الثمن",
-                    "example": "How much does it cost?"
-                }
-            ],
-            "common_mistake_ar": "many للجمع و much لغير المعدود\nالخطأ|\nHow much boots are there?\nالصواب|\nHow many boots are there?\n",
-            "example": "How many boots are there? / How much is the total? / There are a lot of things in the sale.",
-            "examples": [
-                "How many boots are there?",
-                "How much is the total?",
-                "There are a lot of things in the sale."
-            ],
-            "words_used": [
-                "boots",
-                "total",
-                "sale",
-                "cash",
-                "price",
-                "discount",
-                "things",
-                "cost"
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "How ___ boots are there?",
-                    "options": [
-                        "many",
-                        "much",
-                        "a lot",
-                        "any"
-                    ],
-                    "answer": 0,
-                    "why": "boots جمع فنستخدم many."
-                },
-                {
-                    "kind": "choice",
-                    "q": "How ___ is the total?",
-                    "options": [
-                        "much",
-                        "many",
-                        "a lot",
-                        "any"
-                    ],
-                    "answer": 0,
-                    "why": "total غير معدود فنستخدم much."
-                },
-                {
-                    "kind": "choice",
-                    "q": "There are ___ things in the sale.",
-                    "options": [
-                        "a lot of",
-                        "much",
-                        "any",
-                        "a"
-                    ],
-                    "answer": 0,
-                    "why": "a lot of مع الجمع في المثبت."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "How much boots are there?",
-                    "accept": [
-                        "How many boots are there?"
-                    ],
-                    "why": "الجمع يأخذ many."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "How",
-                        "much",
-                        "is",
-                        "the",
-                        "total",
-                        "?"
-                    ],
-                    "answer": "How much is the total?",
-                    "why": "much مع غير المعدود."
-                },
-                {
-                    "kind": "answer",
-                    "q": "How much does it cost?",
-                    "accept": [
-                        "It costs twenty pounds.",
-                        "Twenty pounds."
-                    ],
-                    "why": "الجواب يذكر الثمن."
-                }
-            ]
-        },
-        {
-            "id": "A2G29",
-            "order": 90,
-            "level": "A2",
-            "unit": "A2U2",
-            "block": "F",
-            "family": "G43",
-            "from": "A1 U6 G43",
-            "title_ar": "المقارنة بـ than",
-            "title_en": "comparative adjectives",
-            "book_ref": "",
-            "rule_ar": "نقارن بين شيئين بإضافة er للصفة القصيرة أو more للطويلة ثم than:\nThis one is cheaper than that one.\nThe leather belt is more expensive than the cotton one.\nو good تصبح better.",
-            "forms": [
-                {
-                    "label": "-er + than",
-                    "example": "cheaper than / tighter than"
-                },
-                {
-                    "label": "more + than",
-                    "example": "more expensive than / more comfortable than"
-                },
-                {
-                    "label": "شاذ",
-                    "example": "good -> better / bad -> worse"
-                },
-                {
-                    "label": "than في الجملة",
-                    "example": "This one is cheaper than that one."
-                }
-            ],
-            "common_mistake_ar": "الصفة القصيرة تأخذ er وحدها\nالخطأ|\nmore cheaper than\nالصواب|\ncheaper than\n",
-            "example": "This one is cheaper than that one. / The leather belt is more expensive than the cotton one.",
-            "examples": [
-                "This one is cheaper than that one.",
-                "The leather belt is more expensive than the cotton one."
-            ],
-            "words_used": [
-                "cheap",
-                "expensive",
-                "leather",
-                "cotton",
-                "belt",
-                "price",
-                "quality",
-                "comfortable"
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "This one is ___ than that one.",
-                    "options": [
-                        "cheaper",
-                        "more cheap",
-                        "cheapest",
-                        "cheap"
-                    ],
-                    "answer": 0,
-                    "why": "الصفة القصيرة تأخذ er."
-                },
-                {
-                    "kind": "choice",
-                    "q": "The leather belt is ___ than the cotton one.",
-                    "options": [
-                        "more expensive",
-                        "expensiver",
-                        "most expensive",
-                        "expensive"
-                    ],
-                    "answer": 0,
-                    "why": "الصفة الطويلة تأخذ more."
-                },
-                {
-                    "kind": "choice",
-                    "q": "The quality is ___ than the price.",
-                    "options": [
-                        "better",
-                        "gooder",
-                        "more good",
-                        "best"
-                    ],
-                    "answer": 0,
-                    "why": "good تصبح better."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "This one is more cheaper than that one.",
-                    "accept": [
-                        "This one is cheaper than that one."
-                    ],
-                    "why": "لا نجمع more مع er."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "This",
-                        "bag",
-                        "is",
-                        "cheaper",
-                        "than",
-                        "that",
-                        "one"
-                    ],
-                    "answer": "This bag is cheaper than that one.",
-                    "why": "الصفة + er ثم than."
-                },
-                {
-                    "kind": "answer",
-                    "q": "Is the leather belt more expensive?",
-                    "accept": [
-                        "Yes, it is.",
-                        "No, it isn't."
-                    ],
-                    "why": "الجواب القصير: Yes, it is."
-                }
-            ]
-        },
-        {
-            "id": "A2G30",
-            "order": 91,
-            "level": "A2",
-            "unit": "A2U2",
-            "block": "F",
-            "family": "G44",
-            "from": "A1 U6 G44",
-            "title_ar": "التفضيل بـ the",
-            "title_en": "superlative adjectives",
-            "book_ref": "",
-            "rule_ar": "نقول إن شيئًا الأفضل بين مجموعة بـ the + الصفة + est أو the most + الصفة الطويلة:\nThis is the cheapest bag in the store.\nIt's the most expensive brand.\nو good تصبح the best.",
-            "forms": [
-                {
-                    "label": "the + est",
-                    "example": "the cheapest bag / the largest size"
-                },
-                {
-                    "label": "the most + صفة طويلة",
-                    "example": "the most expensive brand"
-                },
-                {
-                    "label": "شاذ",
-                    "example": "good -> the best / bad -> the worst"
-                },
-                {
-                    "label": "in + المكان",
-                    "example": "the cheapest bag in the store"
-                }
-            ],
-            "common_mistake_ar": "التفضيل يحتاج the\nالخطأ|\nIt is most expensive brand\nالصواب|\nIt is the most expensive brand\n",
-            "example": "This is the cheapest bag in the store. / It's the most expensive brand. / She chose the best quality.",
-            "examples": [
-                "This is the cheapest bag in the store.",
-                "It's the most expensive brand.",
-                "She chose the best quality."
-            ],
-            "words_used": [
-                "cheap",
-                "expensive",
-                "brand",
-                "store",
-                "quality",
-                "size",
-                "choose",
-                "bag"
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "This is ___ bag in the store.",
-                    "options": [
-                        "the cheapest",
-                        "cheapest",
-                        "the cheaper",
-                        "cheap"
-                    ],
-                    "answer": 0,
-                    "why": "التفضيل يحتاج the + est."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "It",
-                        "is",
-                        "the",
-                        "most",
-                        "expensive",
-                        "brand"
-                    ],
-                    "answer": "It is the most expensive brand.",
-                    "why": "الصفة الطويلة تأخذ the most."
-                },
-                {
-                    "kind": "choice",
-                    "q": "She chose ___ quality.",
-                    "options": [
-                        "the best",
-                        "the better",
-                        "best",
-                        "good"
-                    ],
-                    "answer": 0,
-                    "why": "good تصبح the best."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "It is most expensive brand.",
-                    "accept": [
-                        "It is the most expensive brand."
-                    ],
-                    "why": "التفضيل يحتاج the."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "This",
-                        "is",
-                        "the",
-                        "cheapest",
-                        "bag",
-                        "in",
-                        "the",
-                        "store"
-                    ],
-                    "answer": "This is the cheapest bag in the store.",
-                    "why": "the + est ثم in + المكان."
-                },
-                {
-                    "kind": "answer",
-                    "q": "Is it the most expensive brand?",
-                    "accept": [
-                        "Yes, it is.",
-                        "No, it isn't."
-                    ],
-                    "why": "الجواب القصير: Yes, it is."
-                }
-            ]
-        }
-    ];
+    {
+        "id": "A2G3",
+        "order": 64,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "A",
+        "family": "G4",
+        "title_ar": "one و ones بدل تكرار الاسم",
+        "title_en": "one and ones instead of repeating the noun",
+        "book_ref": "",
+        "rule_ar": "نستخدم one بدل الاسم المفرد الذي ذكرناه من قبل، و ones بدل الجمع:\nI'd like the leather one.\nوبعد الصفة أو بعد this و that و the نضع one ولا نكرر الاسم:\nthe large one\n،\nthese ones.\nوفي السؤال عن الاختيار نقول\nwhich one\n؟",
+        "forms": [
+            {
+                "label": "مفرد",
+                "example": "the leather one / a large one / this one"
+            },
+            {
+                "label": "جمع",
+                "example": "the wool ones / looser ones / these ones"
+            },
+            {
+                "label": "سؤال",
+                "example": "Which one? / Which ones do you want?"
+            },
+            {
+                "label": "بعد صفة",
+                "example": "I'd like a large one. / Do you have cotton ones?"
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nI'd like the leather.\nالصواب|\nI'd like the leather one.\n",
+        "example": "I'd like the leather one. / These socks are too tight. Do you have looser ones? / Which one do you prefer, the cotton or the wool?",
+        "examples": [
+            "I'd like the leather one.",
+            "These socks are too tight. Do you have looser ones?",
+            "Which one do you prefer, the cotton or the wool?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "I'd like the blue ___.",
+                "options": [
+                    "one",
+                    "ones",
+                    "it",
+                    "them"
+                ],
+                "answer": 0,
+                "why": "المفرد المذكور سابقًا يعود بـ one."
+            },
+            {
+                "kind": "choice",
+                "q": "These shoes are small. Do you have larger ___?",
+                "options": [
+                    "them",
+                    "ones",
+                    "some",
+                    "one"
+                ],
+                "answer": 1,
+                "why": "الجمع يعود بـ ones."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I'd like the black.",
+                "accept": [
+                    "I'd like the black one.",
+                    "I'd like the black one"
+                ],
+                "why": "بعد الصفة نضع one بدل تكرار الاسم."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "do",
+                    "you",
+                    "one",
+                    "Which",
+                    "?",
+                    "prefer"
+                ],
+                "answer": "Which one do you prefer?",
+                "why": "السؤال عن الاختيار: Which one."
+            },
+            {
+                "kind": "choice",
+                "q": "This shirt is too big. Could I see a smaller ___?",
+                "options": [
+                    "this",
+                    "ones",
+                    "one",
+                    "it"
+                ],
+                "answer": 2,
+                "why": "المفرد يعود بـ one."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تطلب من البائع مقاسًا أكبر من دون تكرار كلمة القميص.",
+                "accept": [
+                    "Do you have a larger one?",
+                    "Could I have a larger one?",
+                    "Do you have larger ones?"
+                ],
+                "why": "Do you have a larger one?"
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "cotton",
+            "i'd",
+            "large",
+            "leather",
+            "looser",
+            "ones",
+            "prefer",
+            "socks",
+            "tight",
+            "wool"
+        ]
+    },
+    {
+        "id": "A2G4",
+        "order": 65,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "E",
+        "family": "G48",
+        "title_ar": "too و enough",
+        "title_en": "too and enough",
+        "book_ref": "",
+        "rule_ar": "too تعني أكثر من اللازم، فتقول إن الشيء لا يناسبك:\nIt's too tight.\nو enough تعني بالقدر الكافي، وتأتي بعد الصفة:\nIt's not big enough.\nولا نستخدم very مكان too، لأن very تصف ولا تشكو.",
+        "forms": [
+            {
+                "label": "أكثر من اللازم",
+                "example": "It's too tight. / These are too small."
+            },
+            {
+                "label": "ليس بالقدر الكافي",
+                "example": "It's not big enough. / The queue is not short enough."
+            },
+            {
+                "label": "كمية",
+                "example": "too much money / too many people"
+            },
+            {
+                "label": "بعدها",
+                "example": "too + صفة / صفة + enough"
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nIt's very tight for me.\nالصواب|\nIt's too tight for me.\n",
+        "example": "It's too tight. / It's not big enough. / These shoes are too small for me.",
+        "examples": [
+            "It's too tight.",
+            "It's not big enough.",
+            "These shoes are too small for me."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "This jacket is ___ small. I need a larger size.",
+                "options": [
+                    "very",
+                    "enough",
+                    "much",
+                    "too"
+                ],
+                "answer": 3,
+                "why": "الشكوى من المقاس تكون بـ too."
+            },
+            {
+                "kind": "choice",
+                "q": "The shirt is not big ___.",
+                "options": [
+                    "enough",
+                    "much",
+                    "too",
+                    "very"
+                ],
+                "answer": 0,
+                "why": "enough تأتي بعد الصفة."
+            },
+            {
+                "kind": "fix",
+                "wrong": "It's very expensive for me.",
+                "accept": [
+                    "It's too expensive for me."
+                ],
+                "why": "الشكوى من السعر تكون بـ too لا very."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "enough",
+                    "not",
+                    "It's",
+                    "big"
+                ],
+                "answer": "It's not big enough.",
+                "why": "not ثم الصفة ثم enough."
+            },
+            {
+                "kind": "choice",
+                "q": "There are ___ people in the queue today.",
+                "options": [
+                    "very much",
+                    "too many",
+                    "too much",
+                    "enough many"
+                ],
+                "answer": 1,
+                "why": "مع الجمع المعدود نستخدم too many."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول للبائع إن المقاس ضيّق جدًا.",
+                "accept": [
+                    "It's too tight.",
+                    "This one is too tight.",
+                    "It is too tight."
+                ],
+                "why": "It's too tight."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "big",
+            "enough",
+            "it's",
+            "money",
+            "people",
+            "queue",
+            "shoes",
+            "short",
+            "small",
+            "tight"
+        ]
+    },
+    {
+        "id": "A2G25",
+        "order": 86,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "F",
+        "family": "G14",
+        "from": "A1 U1 G14",
+        "title_ar": "أسماء الإشارة: this و that و these و those",
+        "title_en": "this, that, these and those",
+        "book_ref": "",
+        "rule_ar": "نشير إلى القريب بـ this للمفرد و these للجمع، وإلى البعيد بـ that للمفرد و those للجمع:\nThese boots are tight.\nThat belt is leather.\nوالاسم بعدها يكون مفردًا مع this و that وجمعًا مع these و those.",
+        "forms": [
+            {
+                "label": "قريب مفرد",
+                "example": "This shirt is cotton."
+            },
+            {
+                "label": "قريب جمع",
+                "example": "These boots are tight."
+            },
+            {
+                "label": "بعيد مفرد",
+                "example": "That belt is leather."
+            },
+            {
+                "label": "بعيد جمع",
+                "example": "Those socks are wool."
+            }
+        ],
+        "common_mistake_ar": "الاسم بعد these و those جمع\nالخطأ|\nThese boot are tight\nالصواب|\nThese boots are tight\n",
+        "example": "These boots are tight. / That belt is leather. / Those socks are wool.",
+        "examples": [
+            "These boots are tight.",
+            "That belt is leather.",
+            "Those socks are wool."
+        ],
+        "words_used": [
+            "boots",
+            "belt",
+            "socks",
+            "cotton",
+            "wool",
+            "leather",
+            "shirt",
+            "tight"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "___ boots are tight.",
+                "options": [
+                    "That",
+                    "It",
+                    "These",
+                    "This"
+                ],
+                "answer": 2,
+                "why": "boots جمع قريب فنستخدم These."
+            },
+            {
+                "kind": "choice",
+                "q": "___ belt is leather.",
+                "options": [
+                    "Those",
+                    "These",
+                    "They",
+                    "That"
+                ],
+                "answer": 3,
+                "why": "belt مفرد بعيد فنستخدم That."
+            },
+            {
+                "kind": "choice",
+                "q": "___ socks are wool.",
+                "options": [
+                    "Those",
+                    "That",
+                    "This",
+                    "It"
+                ],
+                "answer": 0,
+                "why": "socks جمع بعيد فنستخدم Those."
+            },
+            {
+                "kind": "fix",
+                "wrong": "These boot are tight.",
+                "accept": [
+                    "These boots are tight."
+                ],
+                "why": "بعد These يأتي الاسم جمعًا."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "That",
+                    "belt",
+                    "is",
+                    "leather"
+                ],
+                "answer": "That belt is leather.",
+                "why": "That ثم الاسم المفرد."
+            },
+            {
+                "kind": "answer",
+                "q": "Are these boots leather?",
+                "accept": [
+                    "Yes, they are.",
+                    "No, they aren't."
+                ],
+                "why": "الجواب القصير: Yes, they are."
+            }
+        ]
+    },
+    {
+        "id": "A2G26",
+        "order": 87,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "F",
+        "family": "G16",
+        "from": "A1 U2 G16",
+        "title_ar": "الجمع الشاذ",
+        "title_en": "irregular plurals",
+        "book_ref": "",
+        "rule_ar": "بعض الأسماء لا تأخذ s في الجمع بل تتغير:\none shelf -> two shelves\none woman -> two women\none child -> two children\none foot -> two feet\nونستخدم معها فعلًا جمعًا: The shelves are full.",
+        "forms": [
+            {
+                "label": "f إلى ves",
+                "example": "shelf -> shelves / knife -> knives"
+            },
+            {
+                "label": "تغيّر الحرف",
+                "example": "woman -> women / man -> men"
+            },
+            {
+                "label": "جمع مختلف",
+                "example": "child -> children / foot -> feet / tooth -> teeth"
+            },
+            {
+                "label": "مع الفعل الجمع",
+                "example": "The shelves are full. / Two women work at the counter."
+            }
+        ],
+        "common_mistake_ar": "الجمع الشاذ لا يأخذ s\nالخطأ|\nThe shelves is full\nالصواب|\nThe shelves are full\n",
+        "example": "The shelves are full. / Two women work at the counter. / The children are at the fitting room.",
+        "examples": [
+            "The shelves are full.",
+            "Two women work at the counter.",
+            "The children are at the fitting room."
+        ],
+        "words_used": [
+            "shelf",
+            "shelves",
+            "counter",
+            "assistant",
+            "child",
+            "children",
+            "woman",
+            "women"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "The ___ are full.",
+                "options": [
+                    "shelf",
+                    "shelves",
+                    "shelfs",
+                    "shelfes"
+                ],
+                "answer": 1,
+                "why": "جمع shelf هو shelves."
+            },
+            {
+                "kind": "choice",
+                "q": "Two ___ work at the counter.",
+                "options": [
+                    "womens",
+                    "woman",
+                    "women",
+                    "womans"
+                ],
+                "answer": 2,
+                "why": "جمع woman هو women."
+            },
+            {
+                "kind": "choice",
+                "q": "The ___ are at the fitting room.",
+                "options": [
+                    "childs",
+                    "childes",
+                    "child",
+                    "children"
+                ],
+                "answer": 3,
+                "why": "جمع child هو children."
+            },
+            {
+                "kind": "fix",
+                "wrong": "The shelves is full.",
+                "accept": [
+                    "The shelves are full."
+                ],
+                "why": "الجمع يأخذ are."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "The",
+                    "shelves",
+                    "are",
+                    "full"
+                ],
+                "answer": "The shelves are full.",
+                "why": "The ثم الاسم الجمع ثم are."
+            },
+            {
+                "kind": "answer",
+                "q": "Are the shelves full?",
+                "accept": [
+                    "Yes, they are.",
+                    "No, they aren't."
+                ],
+                "why": "الجواب القصير: Yes, they are."
+            }
+        ]
+    },
+    {
+        "id": "A2G27",
+        "order": 88,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "F",
+        "family": "G30",
+        "from": "A1 U4 G30",
+        "title_ar": "some و any",
+        "title_en": "some and any",
+        "book_ref": "",
+        "rule_ar": "نستخدم some في المثبت و any في النفي والسؤال:\nI need some cash.\nWe don't have any socks in the sale.\nAre there any boots in your size?\nو some أيضًا في العرض والطلب المؤدب: Would you like some help?",
+        "forms": [
+            {
+                "label": "some مثبت",
+                "example": "I need some cash. / There are some boots on the shelf."
+            },
+            {
+                "label": "any نفي",
+                "example": "We don't have any socks in the sale."
+            },
+            {
+                "label": "any سؤال",
+                "example": "Are there any boots in your size?"
+            },
+            {
+                "label": "some في العرض",
+                "example": "Would you like some help?"
+            }
+        ],
+        "common_mistake_ar": "any في النفي والسؤال\nالخطأ|\nI need any cash\nالصواب|\nI need some cash\n",
+        "example": "I need some cash. / We don't have any socks in the sale. / Are there any boots in your size?",
+        "examples": [
+            "I need some cash.",
+            "We don't have any socks in the sale.",
+            "Are there any boots in your size?"
+        ],
+        "words_used": [
+            "cash",
+            "socks",
+            "boots",
+            "sale",
+            "shelf",
+            "size",
+            "help",
+            "counter"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "I need ___ cash.",
+                "options": [
+                    "some",
+                    "any",
+                    "a",
+                    "many"
+                ],
+                "answer": 0,
+                "why": "في المثبت نستخدم some."
+            },
+            {
+                "kind": "choice",
+                "q": "We don't have ___ socks in the sale.",
+                "options": [
+                    "much",
+                    "any",
+                    "some",
+                    "a"
+                ],
+                "answer": 1,
+                "why": "في النفي نستخدم any."
+            },
+            {
+                "kind": "choice",
+                "q": "Are there ___ boots in your size?",
+                "options": [
+                    "a",
+                    "much",
+                    "any",
+                    "some"
+                ],
+                "answer": 2,
+                "why": "في السؤال نستخدم any."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I need any cash.",
+                "accept": [
+                    "I need some cash."
+                ],
+                "why": "المثبت يأخذ some."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "Are",
+                    "there",
+                    "any",
+                    "boots",
+                    "in",
+                    "your",
+                    "size",
+                    "?"
+                ],
+                "answer": "Are there any boots in your size?",
+                "why": "any في السؤال."
+            },
+            {
+                "kind": "answer",
+                "q": "Do you have any socks in the sale?",
+                "accept": [
+                    "Yes, we do.",
+                    "No, we don't."
+                ],
+                "why": "الجواب القصير: Yes, we do."
+            }
+        ]
+    },
+    {
+        "id": "A2G28",
+        "order": 89,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "F",
+        "family": "G42",
+        "from": "A1 U6 G42",
+        "title_ar": "much و many و a lot of",
+        "title_en": "much, many and a lot of",
+        "book_ref": "",
+        "rule_ar": "نستخدم many مع الجمع و much مع غير المعدود، و a lot of مع الاثنين في المثبت:\nHow many boots are there?\nHow much is the total?\nThere are a lot of things in the sale.",
+        "forms": [
+            {
+                "label": "many مع الجمع",
+                "example": "How many boots are there? / There aren't many in the sale."
+            },
+            {
+                "label": "much مع غير المعدود",
+                "example": "How much is the total? / We don't have much time."
+            },
+            {
+                "label": "a lot of مع الاثنين",
+                "example": "There are a lot of things in the sale. / She spends a lot of cash."
+            },
+            {
+                "label": "السؤال عن الثمن",
+                "example": "How much does it cost?"
+            }
+        ],
+        "common_mistake_ar": "many للجمع و much لغير المعدود\nالخطأ|\nHow much boots are there?\nالصواب|\nHow many boots are there?\n",
+        "example": "How many boots are there? / How much is the total? / There are a lot of things in the sale.",
+        "examples": [
+            "How many boots are there?",
+            "How much is the total?",
+            "There are a lot of things in the sale."
+        ],
+        "words_used": [
+            "boots",
+            "total",
+            "sale",
+            "cash",
+            "price",
+            "discount",
+            "things",
+            "cost"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "How ___ boots are there?",
+                "options": [
+                    "much",
+                    "a lot",
+                    "any",
+                    "many"
+                ],
+                "answer": 3,
+                "why": "boots جمع فنستخدم many."
+            },
+            {
+                "kind": "choice",
+                "q": "How ___ is the total?",
+                "options": [
+                    "much",
+                    "many",
+                    "a lot",
+                    "any"
+                ],
+                "answer": 0,
+                "why": "total غير معدود فنستخدم much."
+            },
+            {
+                "kind": "choice",
+                "q": "There are ___ things in the sale.",
+                "options": [
+                    "a",
+                    "a lot of",
+                    "much",
+                    "any"
+                ],
+                "answer": 1,
+                "why": "a lot of مع الجمع في المثبت."
+            },
+            {
+                "kind": "fix",
+                "wrong": "How much boots are there?",
+                "accept": [
+                    "How many boots are there?"
+                ],
+                "why": "الجمع يأخذ many."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "How",
+                    "much",
+                    "is",
+                    "the",
+                    "total",
+                    "?"
+                ],
+                "answer": "How much is the total?",
+                "why": "much مع غير المعدود."
+            },
+            {
+                "kind": "answer",
+                "q": "How much does it cost?",
+                "accept": [
+                    "It costs twenty pounds.",
+                    "Twenty pounds."
+                ],
+                "why": "الجواب يذكر الثمن."
+            }
+        ]
+    },
+    {
+        "id": "A2G29",
+        "order": 90,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "F",
+        "family": "G43",
+        "from": "A1 U6 G43",
+        "title_ar": "المقارنة بـ than",
+        "title_en": "comparative adjectives",
+        "book_ref": "",
+        "rule_ar": "نقارن بين شيئين بإضافة er للصفة القصيرة أو more للطويلة ثم than:\nThis one is cheaper than that one.\nThe leather belt is more expensive than the cotton one.\nو good تصبح better.",
+        "forms": [
+            {
+                "label": "-er + than",
+                "example": "cheaper than / tighter than"
+            },
+            {
+                "label": "more + than",
+                "example": "more expensive than / more comfortable than"
+            },
+            {
+                "label": "شاذ",
+                "example": "good -> better / bad -> worse"
+            },
+            {
+                "label": "than في الجملة",
+                "example": "This one is cheaper than that one."
+            }
+        ],
+        "common_mistake_ar": "الصفة القصيرة تأخذ er وحدها\nالخطأ|\nmore cheaper than\nالصواب|\ncheaper than\n",
+        "example": "This one is cheaper than that one. / The leather belt is more expensive than the cotton one.",
+        "examples": [
+            "This one is cheaper than that one.",
+            "The leather belt is more expensive than the cotton one."
+        ],
+        "words_used": [
+            "cheap",
+            "expensive",
+            "leather",
+            "cotton",
+            "belt",
+            "price",
+            "quality",
+            "comfortable"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "This one is ___ than that one.",
+                "options": [
+                    "cheapest",
+                    "cheap",
+                    "cheaper",
+                    "more cheap"
+                ],
+                "answer": 2,
+                "why": "الصفة القصيرة تأخذ er."
+            },
+            {
+                "kind": "choice",
+                "q": "The leather belt is ___ than the cotton one.",
+                "options": [
+                    "expensiver",
+                    "most expensive",
+                    "expensive",
+                    "more expensive"
+                ],
+                "answer": 3,
+                "why": "الصفة الطويلة تأخذ more."
+            },
+            {
+                "kind": "choice",
+                "q": "The quality is ___ than the price.",
+                "options": [
+                    "better",
+                    "gooder",
+                    "more good",
+                    "best"
+                ],
+                "answer": 0,
+                "why": "good تصبح better."
+            },
+            {
+                "kind": "fix",
+                "wrong": "This one is more cheaper than that one.",
+                "accept": [
+                    "This one is cheaper than that one."
+                ],
+                "why": "لا نجمع more مع er."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "This",
+                    "bag",
+                    "is",
+                    "cheaper",
+                    "than",
+                    "that",
+                    "one"
+                ],
+                "answer": "This bag is cheaper than that one.",
+                "why": "الصفة + er ثم than."
+            },
+            {
+                "kind": "answer",
+                "q": "Is the leather belt more expensive?",
+                "accept": [
+                    "Yes, it is.",
+                    "No, it isn't."
+                ],
+                "why": "الجواب القصير: Yes, it is."
+            }
+        ]
+    },
+    {
+        "id": "A2G30",
+        "order": 91,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "F",
+        "family": "G44",
+        "from": "A1 U6 G44",
+        "title_ar": "التفضيل بـ the",
+        "title_en": "superlative adjectives",
+        "book_ref": "",
+        "rule_ar": "نقول إن شيئًا الأفضل بين مجموعة بـ the + الصفة + est أو the most + الصفة الطويلة:\nThis is the cheapest bag in the store.\nIt's the most expensive brand.\nو good تصبح the best.",
+        "forms": [
+            {
+                "label": "the + est",
+                "example": "the cheapest bag / the largest size"
+            },
+            {
+                "label": "the most + صفة طويلة",
+                "example": "the most expensive brand"
+            },
+            {
+                "label": "شاذ",
+                "example": "good -> the best / bad -> the worst"
+            },
+            {
+                "label": "in + المكان",
+                "example": "the cheapest bag in the store"
+            }
+        ],
+        "common_mistake_ar": "التفضيل يحتاج the\nالخطأ|\nIt is most expensive brand\nالصواب|\nIt is the most expensive brand\n",
+        "example": "This is the cheapest bag in the store. / It's the most expensive brand. / She chose the best quality.",
+        "examples": [
+            "This is the cheapest bag in the store.",
+            "It's the most expensive brand.",
+            "She chose the best quality."
+        ],
+        "words_used": [
+            "cheap",
+            "expensive",
+            "brand",
+            "store",
+            "quality",
+            "size",
+            "choose",
+            "bag"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "This is ___ bag in the store.",
+                "options": [
+                    "cheap",
+                    "the cheapest",
+                    "cheapest",
+                    "the cheaper"
+                ],
+                "answer": 1,
+                "why": "التفضيل يحتاج the + est."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "It",
+                    "is",
+                    "the",
+                    "most",
+                    "expensive",
+                    "brand"
+                ],
+                "answer": "It is the most expensive brand.",
+                "why": "الصفة الطويلة تأخذ the most."
+            },
+            {
+                "kind": "choice",
+                "q": "She chose ___ quality.",
+                "options": [
+                    "best",
+                    "good",
+                    "the best",
+                    "the better"
+                ],
+                "answer": 2,
+                "why": "good تصبح the best."
+            },
+            {
+                "kind": "fix",
+                "wrong": "It is most expensive brand.",
+                "accept": [
+                    "It is the most expensive brand."
+                ],
+                "why": "التفضيل يحتاج the."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "This",
+                    "is",
+                    "the",
+                    "cheapest",
+                    "bag",
+                    "in",
+                    "the",
+                    "store"
+                ],
+                "answer": "This is the cheapest bag in the store.",
+                "why": "the + est ثم in + المكان."
+            },
+            {
+                "kind": "answer",
+                "q": "Is it the most expensive brand?",
+                "accept": [
+                    "Yes, it is.",
+                    "No, it isn't."
+                ],
+                "why": "الجواب القصير: Yes, it is."
+            }
+        ]
+    }
+];
 
 export const A2U2_DIALOGUES = [
     {

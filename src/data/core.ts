@@ -4155,7 +4155,8 @@ export const CORE: any = {
                     "q": "He ___ drink tea.",
                     "options": [
                         "doesn't",
-                        "don't"
+                        "don't",
+                        "not"
                     ],
                     "answer": 0,
                     "why": "he تأخذ doesn't."

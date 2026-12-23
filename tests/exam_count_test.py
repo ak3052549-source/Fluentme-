@@ -57,9 +57,12 @@ def main():
     # content gate, and a check that slow gets switched off. The invariant is the
     # same one, and the long sweep is still one flag away.
     runs = '200'
+    scope = ''
     for i, a in enumerate(sys.argv):
         if a == '--runs' and i + 1 < len(sys.argv):
             runs = sys.argv[i + 1]
+        if a == '--units' and i + 1 < len(sys.argv):
+            scope = sys.argv[i + 1]
     shutil.rmtree(BUILD, ignore_errors=True)
     for e in ('mp3', 'png', 'jpg', 'svg', 'css'):
         open('/tmp/stub.' + e, 'w').close()
@@ -71,15 +74,17 @@ def main():
         print('FAIL: the app did not compile')
         return 1
     env = dict(os.environ, NODE_PATH=NODE_PATH, EXAMBUILD=BUILD,
-               EXAM_SHAPES=json.dumps(data_shapes()), EXAM_RUNS=runs)
+               EXAM_SHAPES=json.dumps(data_shapes()), EXAM_RUNS=runs,
+               EXAM_UNITS=scope)
     r = subprocess.run(['node', os.path.join(ROOT, 'tests/exam_count_probe.cjs')],
                        cwd=ROOT, env=env, capture_output=True, text=True)
     print(r.stdout.strip())
     if r.returncode != 0:
         print('FAIL: an exam does not hold thirteen items on every build')
         return 1
-    print('PASS: every unit builds the shape its own exam file declares, on every build, '
-          'and a starved pool fails instead of shrinking the exam.')
+    where = ('units ' + scope) if scope else 'every unit'
+    print('PASS: %s builds the shape its own exam file declares, on every build, '
+          'and a starved pool fails instead of shrinking the exam.' % where)
     return 0
 
 

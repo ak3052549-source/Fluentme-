@@ -1,0 +1,68 @@
+# Items whose option list is not four. Written 23 December 2026 by the honest gate run.
+# The tree's convention is four options: 1,854 of 1,916 items have four.
+# src/UnitExam.tsx drops any item with fewer than three (it warns and shortens the exam),
+# so a two-option item is a fault: the learner sits one item short. Three-option items
+# render and grade, but they are off the convention and easier to guess (1 in 3, not 1 in 4).
+file	prompt	options	why
+data/core.ts	He ___ drink tea.	2	dropped at render: the exam loses this item
+data/core.ts	How many ___ does she have?	3	three options: legal at render, off the four-option convention
+data/core.ts	This is ___ small family.	3	three options: legal at render, off the four-option convention
+data/core.ts	Who ___ he?	3	three options: legal at render, off the four-option convention
+data/core.ts	My teacher ___ my friend are here.	3	three options: legal at render, off the four-option convention
+data/core.ts	Is it a brother ___ a sister?	3	three options: legal at render, off the four-option convention
+data/core.ts	The family is small ___ nice.	3	three options: legal at render, off the four-option convention
+data/core.ts	I have five ___.	3	three options: legal at render, off the four-option convention
+data/core.ts	I work eight ___ a day.	3	three options: legal at render, off the four-option convention
+data/core.ts	My birthday is ___ Monday.	3	three options: legal at render, off the four-option convention
+data/core.ts	I study ___ the morning.	3	three options: legal at render, off the four-option convention
+data/core.ts	She is ___ here.	3	three options: legal at render, off the four-option convention
+data/core.ts	We ___ tea in the morning.	3	three options: legal at render, off the four-option convention
+data/core.ts	They ___ rice every day.	3	three options: legal at render, off the four-option convention
+data/core.ts	He ___ rice every day.	3	three options: legal at render, off the four-option convention
+data/core.ts	Her mother ___ vegetables.	3	three options: legal at render, off the four-option convention
+data/core.ts	I like ___.	3	three options: legal at render, off the four-option convention
+data/core.ts	I like ___.	3	three options: legal at render, off the four-option convention
+data/core.ts	She ___ fish.	3	three options: legal at render, off the four-option convention
+data/core.ts	Can I ___ the bill?	3	three options: legal at render, off the four-option convention
+data/core.ts	The ___ is clean.	3	three options: legal at render, off the four-option convention
+data/core.ts	We are in the ___.	3	three options: legal at render, off the four-option convention
+data/core.ts	___ two chairs.	3	three options: legal at render, off the four-option convention
+data/core.ts	___ any chairs in the kitchen?	3	three options: legal at render, off the four-option convention
+data/core.ts	___ the window, please.	3	three options: legal at render, off the four-option convention
+data/core.ts	The key is ___ the table.	3	three options: legal at render, off the four-option convention
+data/core.ts	The phone is ___ the room.	3	three options: legal at render, off the four-option convention
+data/core.ts	The chair is ___ the table and the window.	3	three options: legal at render, off the four-option convention
+data/core.ts	I ___ drink coffee.	3	three options: legal at render, off the four-option convention
+data/core.ts	She ___ eat meat.	3	three options: legal at render, off the four-option convention
+data/core.ts	The shoes are ___.	3	three options: legal at render, off the four-option convention
+data/core.ts	I want a ___ jacket.	3	three options: legal at render, off the four-option convention
+data/core.ts	I ___ looking for a shirt.	3	three options: legal at render, off the four-option convention
+data/core.ts	She ___ trying on a jacket.	3	three options: legal at render, off the four-option convention
+data/core.ts	We ___ buying shoes.	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention
+data/core.ts	?	3	three options: legal at render, off the four-option convention

@@ -21,9 +21,9 @@ for t in "${tests[@]}"; do
   i=$((i+1))
   [ $i -lt $start ] && continue
   [ $i -gt $end ] && break
-  args=""
-  [ "$t" = exam_count_test ] && args="--runs 20"
-  if python3 "tests/$t.py" $args >"/tmp/content-$t.log" 2>&1; then
+  name="${t%@*}"; args=""
+  [ "$t" != "$name" ] && args="--runs 20 --units ${t#*@}"
+  if python3 "tests/$name.py" $args >"/tmp/content-$t.log" 2>&1; then
     printf 'ok   %s\n' "$t"
   else
     printf 'FAIL %s\n' "$t"; tail -8 "/tmp/content-$t.log"; fail=1

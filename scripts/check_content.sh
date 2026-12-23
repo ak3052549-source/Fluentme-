@@ -18,6 +18,11 @@ cd "$(dirname "$0")/.." || exit 1
 
 fail() { printf 'check_content: %s\n' "$1" >&2; exit 1; }
 
+# The exam count sweep is sliced by unit range, not by flag: one process over 124
+# units does not finish inside a shell call, and a check that cannot be run to a
+# summary line is a check that gets skipped. Each slice prints its own summary
+# naming the units it read, so eight slices cover the tree with nothing inferred
+# from where a run stopped.
 for t in \
     id_test \
     card_headword_unique_test \
@@ -46,7 +51,14 @@ for t in \
     speaker_gender_test \
     addressee_visible_test \
     markdown_markup_test \
-    exam_count_test \
+    exam_count_test@1-17 \
+    exam_count_test@18-34 \
+    exam_count_test@35-51 \
+    exam_count_test@52-68 \
+    exam_count_test@69-85 \
+    exam_count_test@86-102 \
+    exam_count_test@103-119 \
+    exam_count_test@120-124 \
     exam_key_spread_test \
     pattern_target_test \
     listen_length_test \
@@ -225,12 +237,13 @@ do
     # The exam count sweep is the one test here that compiles and builds: twenty
     # builds keep it inside the gate's budget, and the two-hundred-build sweep is
     # still one flag away when someone wants it.
+    name="${t%@*}"; scope=""
     args=""
-    [ "$t" = exam_count_test ] && args="--runs 20"
+    if [ "$t" != "$name" ]; then scope="${t#*@}"; args="--runs 20 --units $scope"; fi
     # shellcheck disable=SC2086
-    python3 "tests/$t.py" $args >"/tmp/content-$t.log" 2>&1 || {
+    python3 "tests/$name.py" $args >"/tmp/content-$t.log" 2>&1 || {
         tail -20 "/tmp/content-$t.log" >&2
-        fail "tests/$t.py failed"
+        fail "tests/$name.py ${scope:+--units $scope }failed"
     }
     printf 'check_content: %-20s ok\n' "$t"
 done

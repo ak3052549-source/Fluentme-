@@ -291,12 +291,12 @@ to rerun the read before the content that will be reviewed has settled.
 
 ### Eleven more B2-only checks, found 23 December
 
-A re-audit while widening `tests/check_grammar_words.py` found eleven test files that read B2 and
-nothing else. Each one builds its paths from the level's own naming and iterates B2's forty units:
+A re-audit while widening `tests/check_grammar_words.py` found ten test files that read B2 and
+nothing else. Each one builds its paths from the level's own naming and iterates B2's forty units,
+or reads a B2-only worklist:
 
 | check | how it is wired to B2 |
 |---|---|
-| grammar_shape_test | `B2U%d_GRAMMAR`, `range(1, 41)` |
 | headword_in_dialogue_test | `b2u%d` prefixes |
 | option_sets_test | `B2U%d_GRAMMAR`, `range(1, 41)` |
 | pattern_discrimination_test | `b2u%dexam.ts`, `range(1, 41)` |
@@ -308,12 +308,16 @@ nothing else. Each one builds its paths from the level's own naming and iterates
 | vocab_render_test | `b2u%d` files |
 | word_item_fresh_test | `b2u%d.ts`, `range(1, 41)` |
 
+`grammar_shape_test` was in the first draft of this list and is not in it: it globs `*grammar.ts`
+now and its docstring records that it walked `range(1, 41)` over `b2u%dgrammar.ts` until 20 December
+2026. It is the one of the group already widened, and the pattern to copy for the other ten.
+
 Only eight of the suite's 216 test files iterate levels at all. So a green run of any of the eleven
 above is a statement about B2 and about nothing else, and five levels have no content-shape check
 of this kind. The first widening will be red on real content at a level nobody has looked at, which
 is the point of doing it: widen the check, record its count, then fix the class in a separate commit.
 
-The count of known scoped checks is therefore 42 from the first audit plus these eleven. The honest
+The count of known scoped checks is therefore 42 from the first audit plus these ten. The honest
 headline is that the gate's coverage is a third of what a green line suggests.
 
 ### The English Grammar Profile capture limit, measured 23 December
@@ -363,3 +367,23 @@ drill - u2 `child` and `birthday` (from G16 irregular plurals and G23 question w
 (from G30 some/any). A committed change that looked clean at the grammar level had left a hole three
 cards deep. The fix belongs in those units' own material, in sentences that need the word, not in a
 baseline that records the gap.
+## A check that cannot finish is a check that is not read
+
+The worst fault in this gate was not a check reading the wrong set. It was a check that could not be
+run to its own summary line, and a green being inferred from the silence where that line should have
+been. `exam_key_spread_test` was added in `f4399dad` on 21 December 2026 at 13:42. Sixty-nine commits
+landed between it and `6a1b12dd`, and seventy-one before the fix that followed, and for all of them
+the check was failing: three B1 unit files had every exam key at one index, and the four A2 files
+written on the night of 22 December had the same fault from their first draft. Every one of those
+commits was made over a red check, because the slice that holds the check also holds the slowest
+tests in the gate and every run of it was cut by the shell call limit. A cut run prints no summary
+line, and a run with no summary line was read as a pass.
+
+The lesson for whoever builds the next gate: a check whose runtime does not fit the harness is not a
+check with a slow runtime, it is a check that has been switched off without anyone deciding to switch
+it off. The fix is the same at both levels - slice it and require its own summary line from every
+slice, naming what that slice read. `exam_count_test` is now eight slices by unit range in
+`scripts/check_content.sh`, each printing the units it covered, for exactly this reason: one process
+over 124 units at twenty builds each could never print a summary inside a call, so for as long as it
+stood as one entry the gate's real coverage was 208 checks, not 209, and nobody could see which one
+was missing.
