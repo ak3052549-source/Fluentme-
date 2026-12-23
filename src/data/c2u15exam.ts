@@ -29,7 +29,7 @@ export const C2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The buyer ___ on the price agreed in June.",
+        "prompt": "The supplier ___ on the delivery date three days before it was due.",
         "options": [
             "relented",
             "reneged",
@@ -55,7 +55,7 @@ export const C2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The chamber ___ and the levy passed without a vote.",
+        "prompt": "The committee ___ without a vote, and the levy took effect in April.",
         "options": [
             "recanted",
             "dissembled",

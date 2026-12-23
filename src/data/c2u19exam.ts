@@ -40,7 +40,7 @@ export const C2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The chart ___ the fall by starting the axis at ninety.",
+        "prompt": "A chart that starts its axis at ninety ___ the size of the fall.",
         "options": [
             "papers over",
             "brushes aside",

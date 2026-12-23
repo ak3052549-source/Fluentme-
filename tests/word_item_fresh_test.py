@@ -48,6 +48,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from word_forms import base_of, shows_en  # noqa: E402
+import unit_files as U  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -65,6 +66,57 @@ def loadarr(path):
 def norm(x):
     x = re.sub(r'[^a-z ]', ' ', (x or '').lower())
     return re.sub(r'\s+', ' ', x).strip()
+
+
+def card_for(key, cards):
+    """The card an item's key belongs to, or None.
+
+    The key is not always a card's headword and not always one word: "spell"
+    belongs to the card "spell out", "claw" to "claw back", "comes down" to "come
+    down to", "purports" to "purport", and "albeit briefly" to the two cards
+    "albeit" and "briefly" together. Comparing the key to the card list as strings
+    calls all five of those faults.
+    """
+    k = (key or '').strip().lower()
+    if not k:
+        return None
+    if k in cards:
+        return cards[k]
+    b = base_of(k)
+    if b in cards:
+        return cards[b]
+    if k.endswith('s') and k[:-1] in cards:
+        return cards[k[:-1]]
+    words = [base_of(w) for w in k.split()]
+    # "comes down" against the card "come down to": the verb's -s is inflection
+    words = [w[:-1] if w.endswith('s') and len(w) > 3 else w for w in words]
+    for word, card in cards.items():
+        parts = [base_of(x) for x in word.split()]
+        if len(parts) > 1 and parts[0] == words[0]:
+            return card
+        if len(parts) > 1 and all(x in words for x in parts):
+            return card
+    if len(words) > 1:
+        hits = [card for word, card in cards.items()
+                if any(base_of(x) in words for x in word.split())]
+        if len(hits) >= 2:
+            return hits[0]
+    return None
+
+
+def sentence_asked(it):
+    """The sentence an item actually puts in front of the learner.
+
+    A word item asks about its prompt with the key filled in. A grammar or pattern
+    item asks "Which sentence is correct?", so the sentence it asks about is the
+    keyed option. Comparing prompts says every grammar item in a C1 or C2 unit asks
+    the same sentence, which is true of the instruction and false of the question.
+    """
+    key = it['options'][it['answer']] if isinstance(it.get('answer'), int) else ''
+    prompt = it.get('prompt') or it.get('q') or ''
+    if it.get('kind') == 'word':
+        return prompt.replace('___', key)
+    return key or prompt
 
 
 def worklist():
@@ -85,17 +137,16 @@ def main():
     listed = worklist()
     copies, shared, still, fixed = [], [], 0, []
     unresolved = []
-    for n in range(1, 41):
-        unit = 'b2u%d' % n
-        cards = dict((c['en'], c) for c in loadarr(os.path.join(DATA, unit + '.ts')))
-        items = loadarr(os.path.join(DATA, unit + 'exam.ts'))
+    card_path = dict(U.paths('card'))
+    # Every unit with an exam file, from the tree: this walked b2u1 to b2u40 until
+    # 23 December 2026, so C1's and C2's word items were never asked whether they are
+    # their own card's example with the word taken out.
+    for unit, exam_path in U.paths('exam'):
+        cards = dict((c['en'].strip().lower(), c) for c in U.load(card_path[unit])) if unit in card_path else {}
+        items = U.load(exam_path)
         sentences = {}
         for i, it in enumerate(items, 1):
-            body = it.get('prompt', '')
-            if it.get('kind') == 'word':
-                key = it['options'][it['answer']]
-                body = body.replace('___', key)
-            k = norm(body)
+            k = norm(sentence_asked(it))
             if k and k in sentences:
                 shared.append((unit, sentences[k], i))
             sentences.setdefault(k, i)
@@ -103,8 +154,7 @@ def main():
             if it.get('kind') != 'word':
                 continue
             key = it['options'][it['answer']]
-            lk = key.strip().lower()
-            card = cards.get(key) or cards.get(lk) or cards.get(base_of(lk))
+            card = card_for(key, cards)
             if not card:
                 found = [c for c in cards.values() if shows_en(key, c['en'])]
                 card = found[0] if len(found) == 1 else None
@@ -133,11 +183,13 @@ def main():
               % len(shared))
         for unit, a, b in shared[:20]:
             print('  %s items %d and %d' % (unit, a, b))
+    # A key with no card in its unit has nothing here to copy, so it is not a finding
+    # of this check: exam_section_test owns the question of whether an item tests a
+    # word its unit teaches. The count is printed so the two are not confused.
     if unresolved:
-        print('word_item_fresh_test: %d word item(s) whose key is no card in their unit'
-              % len(unresolved))
-        for unit, i, key in unresolved[:20]:
-            print('  %s item %d: %r' % (unit, i, key))
+        print('word_item_fresh_test: %d word item(s) whose key is no card in their unit, '
+              'which exam_section_test owns: %s'
+              % (len(unresolved), ', '.join('%s %d' % (u, i) for u, i, _ in unresolved[:12])))
     if '--top' in sys.argv:
         want = int(sys.argv[sys.argv.index('--top') + 1])
         scored = []

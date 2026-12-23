@@ -55,7 +55,7 @@ export const C2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A rule that is never enforced ___ exceptions, and every exception produces another.",
+        "prompt": "Every exception to the rule ___ another exception, and the list keeps growing.",
         "options": [
             "emanates",
             "carves",

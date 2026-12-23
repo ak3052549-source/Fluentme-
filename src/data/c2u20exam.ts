@@ -50,7 +50,7 @@ export const C2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The wall ___ the limit by two metres.",
+        "prompt": "By two metres the extension ___ the limit set in the permit.",
         "options": [
             "contravenes",
             "flouts",

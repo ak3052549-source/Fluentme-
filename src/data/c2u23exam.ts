@@ -24,7 +24,7 @@ export const C2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The whole chapter ___ a date that nobody has checked.",
+        "prompt": "Everything in the chapter ___ one date that nobody has checked.",
         "options": [
             "follows from",
             "rests on",

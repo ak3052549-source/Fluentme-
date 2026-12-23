@@ -42,7 +42,7 @@ export const C2U16_EXAM = [
     { "kind": "pattern", "q": "Which sentence uses the work done correctly?",
       "options": [
                   "the work did, she counted the trays and left.",
-                  "the work done and she counted the trays and left.","the work done, she counted the trays and left.",
+                  "the work done and she counted the trays and left.","the work done, she counted the trays and left early.",
                   "the work being done, she counted the trays and left."], "answer": 2,
       "why": "The absolute puts a past participle before the clause that follows it.", "target": "the work done" },
     { "kind": "listen", "listenIndex": 1, "prompt": "In Listening 1, what does the supervisor say the other three hours are?",

@@ -24,7 +24,7 @@ export const C2U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The new figure ___ the earlier objection pointless.",
+        "prompt": "One sentence in the appendix ___ the whole objection pointless.",
         "options": [
             "manifests",
             "renders",
@@ -37,7 +37,7 @@ export const C2U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The disagreement ___ to one sentence nobody wants to read aloud.",
+        "prompt": "In the end the dispute ___ to who signed the second page.",
         "options": [
             "chips away",
             "shores up",

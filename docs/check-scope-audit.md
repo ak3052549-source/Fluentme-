@@ -492,3 +492,59 @@ One thing the reading did settle, and the cast now records it: C1's A is a woman
 with زميلة, محلّلة, مديرة, مسؤولة, رئيسة, مشرفة, باحثة, مذيعة, صحفية, and every feminine imperative
 addressed to her is correct. The cast file had A as a man there because it was derived from the
 self-references; the scene wins, and 24 C1 rows now carry a woman's voice.
+
+## word_item_fresh: the rule was the fault, and eight prompts were copies
+
+`word_item_fresh_test` was red since it was written, and the reason was not the
+content: it looked for a card by comparing the whole card line against the
+item's key, so a card whose `en` carried an inflection ("render" against a key
+of "renders") was never found, and every item with a resolvable key counted as a
+copy. The test also crashed on the exam file paths it was given. It was fixed in
+three places: `card_for()` resolves a key through `word_forms.base_of`, through a
+card whose parts all appear in the key, and through the key's `-s` form;
+`sentence_asked()` reads the sentence an item actually asks about; and the glob
+was widened to `U.paths('exam')` so the rule runs on every level rather than C2
+alone. The test now runs and is in the gate.
+
+What it found when it ran:
+
+- 8 word items whose prompt was their own card's example verbatim (ratio 1.00,
+  or 0.94 for c2u11 item 5): c2u1 items 3 and 4, c2u11 item 5, c2u15 items 3
+  and 5, c2u19 item 5, c2u20 item 5, c2u23 item 3. All eight prompts were
+  rewritten as new sentences that keep the key and the four options, so the
+  option sets, the key's index and the distractors are untouched.
+- 1 pair of items asking the same sentence: c2u16 items 6 and 10 both keyed on
+  "the work done, she counted the trays and left." Item 10's option now reads
+  "… and left early.", which keeps the participle clause the item tests.
+- 11 word items whose key is no card in their own unit (b2u32 item 4, c2u5
+  items 2 and 4, c2u6 items 4 and 5, c2u7 items 4 and 5, c2u8 items 4 and 5,
+  c2u9 items 4 and 5). These are not this check's finding: with no card in the
+  unit there is no example to copy. Whether an item may test a word its unit
+  does not teach is `exam_section_test`'s question, and the test now prints the
+  count as a note instead of failing on it. The 22 unresolved keys the first
+  run reported were mostly the resolver's own fault; 10 resolved once the
+  inflection and particle cases were handled.
+
+The backlog that this lowers: `docs/exam-reuse-backlog.tsv` C2U1 7→5, C2U11
+6→5, C2U15 9→7, C2U19 9→8, C2U20 9→8, C2U23 4→3, for 237 findings to 229.
+
+Open question for the parent, not settled here: c2u11 item 5 teaches "spawns"
+and its card teaches "spawn exceptions". If the item cannot be answered without
+knowing that collocation rather than the word alone, the collocation is what
+the course has to teach, as a card of its own.
+
+## Slice sizes that fit a call
+
+Two checks are slow enough that the slice containing them gets cut and read as
+green. Measured on 23 December 2026, on this tree:
+
+- `two_correct_test` (index 8) reads 10,600 option sets and takes 90 seconds by
+  itself. The rest of 6-10 is under two seconds each, so 6-10 only finishes as
+  6-7, then 8 alone, then 9-10.
+- `exam_count_test` (indices 28-35, eight unit ranges) is not uniform: the
+  ranges up to index 31 finish in about nine seconds each, but @86-102 takes 104
+  seconds and @103-119 takes 89. So 28-31 runs in one call, and 32, 33, 34 and
+  35 each need their own call. Reading the 28-35 summary from a cut run is how a
+  red range passes as green.
+
+Everything else is fast: 1-5 in 25 seconds, 11-27 in 70, 36-210 in 42.
