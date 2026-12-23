@@ -241,7 +241,10 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
                             <h3 className="fm-bigh">ما أخطأت فيه</h3>
                             {wrong.map(({ it, k, picked }) => (
                                 <div key={k} className="fm-wrongitem">
-                                    <p className="fm-dim">{SECTION_AR[it.kind]} · {fmt(k + 1)}</p>
+                                    {/* The number is the item's place in the paper, so it is
+                                        named as one: a bare number beside a section name reads
+                                        as the item's place inside that section. */}
+                                    <p className="fm-dim">{SECTION_AR[it.kind]} · سؤال {fmt(k + 1)}</p>
                                     <p className="fm-ptext" dir={it.en ? 'ltr' : undefined}>{it.prompt}</p>
                                     <p className="fm-dim">
                                         إجابتك: {picked === null ? 'لم تجب' : it.options[picked]}
