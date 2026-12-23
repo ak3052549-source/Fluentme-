@@ -664,6 +664,8 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 .fm-wcvoice { text-align: center; font-size: 12.5px; margin-top: 8px; }
 
 .fm-examaudio { width: auto; margin: 0 auto 10px; display: block; padding: 10px 22px; font-size: 15px; }
+/* The icon carries the gap the label used to carry as a leading space. */
+.fm-examaudio svg { margin-inline-end: 6px; }
 
 /* A word's note: one line of Arabic that explains a second name for the word in
    the scene where the learner meets it. Set apart from the gloss so it reads as

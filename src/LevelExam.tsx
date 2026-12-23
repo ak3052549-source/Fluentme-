@@ -247,7 +247,16 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
                                         إجابتك: {picked === null ? 'لم تجب' : it.options[picked]}
                                     </p>
                                     <p className="fm-good">الصحيح: {it.options[it.answer]}</p>
-                                    {it.why ? <p className="fm-dim">{it.why}</p> : null}
+                                    {/* The explanation is usually an English sentence. Left in the
+                                        page's right-to-left flow it renders its full stop at the left
+                                        edge, which reads as a typo. fm-en sets the direction and Mixed
+                                        isolates each Latin run, the same way the options are set. */}
+                                    {it.why ? (
+                                        <p className={'fm-dim' + (/[A-Za-z]/.test(it.why) ? ' fm-en' : '')}
+                                           dir={/[A-Za-z]/.test(it.why) ? 'ltr' : undefined}>
+                                            <Mixed text={it.why} />
+                                        </p>
+                                    ) : null}
                                 </div>
                             ))}
                         </div>
@@ -279,10 +288,13 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
                 <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(total)}</p>
                 <div className="fm-prompt">
                     <p className="fm-kicker">{kicker}</p>
+                    {/* The gap between the icon and the word is the icon's own margin:
+                        a space here became part of the button's label (" استمع"), which
+                        reads as a typo to a screen reader and to any test reading it. */}
                     {it.audioId && DLG_AUDIO[it.audioId] && (
-                        <button type="button" className="fm-cta fm-cta-sm fm-examaudio"
+                        <button type="button" className="fm-cta fm-cta-sm fm-examaudio" aria-label="استمع"
                             onClick={() => { const a = new Audio(DLG_AUDIO[it.audioId as string]); a.play().catch(() => {}); }}>
-                            <Icon name="headphones" /> استمع
+                            <Icon name="headphones" />استمع
                         </button>
                     )}
                     <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
