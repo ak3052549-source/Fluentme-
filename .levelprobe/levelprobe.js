@@ -137106,7 +137106,7 @@ var EXAM_UNITS = [
 	"C2U23",
 	"C2U24"
 ];
-["A1"].concat(EXAM_UNITS.map((u) => (u.match(/^[A-C][12]/) || [""])[0]).filter((lv, i, all) => !!lv && all.indexOf(lv) === i));
+["A1", "A2"].concat(EXAM_UNITS.map((u) => (u.match(/^[A-C][12]/) || [""])[0]).filter((lv, i, all) => !!lv && all.indexOf(lv) === i));
 // src/data/b2u1exam.ts
 var B2U1_EXAM = [
 	{
@@ -155470,6 +155470,579 @@ var A1_LEVEL_EXAM = [
 		"en": true
 	}
 ];
+// src/data/a2levelexam.ts
+var A2_LEVEL_EXAM = [
+	{
+		"kind": "word",
+		"unit": "A2U1",
+		"prompt": "My ___ and I started on the same day and sit next to each other.",
+		"options": [
+			"colleague",
+			"manager",
+			"boss",
+			"visitor"
+		],
+		"answer": 0,
+		"why": "A colleague works beside you; the sentence says they started together and sit side by side.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U1",
+		"prompt": "Let me ___ you to the new manager.",
+		"options": [
+			"meet",
+			"introduce",
+			"glad",
+			"sure"
+		],
+		"answer": 1,
+		"why": "To introduce is to bring two people together by name.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U2",
+		"prompt": "Keep the ___ ; you need it to return the shoes.",
+		"options": [
+			"receipt",
+			"label",
+			"tag",
+			"shelf"
+		],
+		"answer": 0,
+		"why": "The receipt is the proof of payment a shop asks for.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U2",
+		"prompt": "These shoes are too ___ ; my feet hurt.",
+		"options": [
+			"loose",
+			"tight",
+			"large",
+			"medium"
+		],
+		"answer": 1,
+		"why": "Tight shoes hurt; loose ones do not.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U3",
+		"prompt": "A headache is a ___ , not an illness.",
+		"options": [
+			"symptom",
+			"patient",
+			"nurse",
+			"appointment"
+		],
+		"answer": 0,
+		"why": "A symptom is a sign of something, not the thing itself.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U4",
+		"prompt": "We have no rooms ___ tonight; the hotel is full.",
+		"options": [
+			"available",
+			"single",
+			"double",
+			"full"
+		],
+		"answer": 0,
+		"why": "Available is what the hotel does not have when it is full.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U4",
+		"prompt": "You can leave your ___ at reception and the porter will take it up to your room.",
+		"options": [
+			"towel",
+			"luggage",
+			"soap",
+			"passport"
+		],
+		"answer": 1,
+		"why": "Luggage is what a porter carries up; a passport you keep with you.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U5",
+		"prompt": "Can you ___ a dish for me? I do not know the menu.",
+		"options": [
+			"recommend",
+			"taste",
+			"special",
+			"portion"
+		],
+		"answer": 0,
+		"why": "To recommend is to say what is good.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U5",
+		"prompt": "The ___ was small, so I ordered dessert.",
+		"options": [
+			"plate",
+			"portion",
+			"bowl",
+			"napkin"
+		],
+		"answer": 1,
+		"why": "A portion is how much food you get.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U6",
+		"prompt": "At the ___ , take the second exit.",
+		"options": [
+			"roundabout",
+			"crossing",
+			"corner",
+			"bridge"
+		],
+		"answer": 0,
+		"why": "A roundabout is where roads meet in a circle with exits.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U6",
+		"prompt": "The bank is ___ the station, on the other side of the road.",
+		"options": [
+			"along",
+			"opposite",
+			"through",
+			"straight"
+		],
+		"answer": 1,
+		"why": "Opposite means facing it across the road.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U7",
+		"prompt": "I was cooking when ___ the lights went out.",
+		"options": [
+			"suddenly",
+			"almost",
+			"nearly",
+			"instead"
+		],
+		"answer": 0,
+		"why": "Suddenly marks something unexpected and quick.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U7",
+		"prompt": "The rain was so heavy that the road had a ___ .",
+		"options": [
+			"leak",
+			"flood",
+			"tap",
+			"wet"
+		],
+		"answer": 1,
+		"why": "A flood is water covering the road.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U8",
+		"prompt": "We have to ___ the meeting to Friday; Thursday is impossible.",
+		"options": [
+			"postpone",
+			"arrange",
+			"decide",
+			"refuse"
+		],
+		"answer": 0,
+		"why": "To postpone is to move it later.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "A2U8",
+		"prompt": "Do you have a ___ moment? I need to ask you something.",
+		"options": [
+			"whole",
+			"spare",
+			"noon",
+			"advance"
+		],
+		"answer": 1,
+		"why": "A spare moment is a little free time.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U1",
+		"prompt": "___ you working today?",
+		"options": [
+			"Do",
+			"Is",
+			"Are",
+			"Be"
+		],
+		"answer": 2,
+		"why": "Present continuous question: are + -ing with you.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U1",
+		"prompt": "She introduced ___ to the team.",
+		"options": [
+			"himself",
+			"myself",
+			"yourself",
+			"herself"
+		],
+		"answer": 3,
+		"why": "The subject is she, so the reflexive is herself.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U2",
+		"prompt": "This jacket is ___ than the other one.",
+		"options": [
+			"cheap",
+			"cheapest",
+			"cheaper",
+			"more cheap"
+		],
+		"answer": 2,
+		"why": "Comparison with than takes -er.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U2",
+		"prompt": "The shoes are ___ small for me.",
+		"options": [
+			"enough",
+			"much",
+			"many",
+			"too"
+		],
+		"answer": 3,
+		"why": "Too + adjective means more than is wanted.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U3",
+		"prompt": "You ___ see a doctor about that cough.",
+		"options": [
+			"should to",
+			"should",
+			"would to",
+			"must to"
+		],
+		"answer": 1,
+		"why": "Should + base verb is the form of advice; the others are not English.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U4",
+		"prompt": "There ___ two guests waiting in reception.",
+		"options": [
+			"is",
+			"be",
+			"are",
+			"was"
+		],
+		"answer": 2,
+		"why": "There are with a plural noun.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U5",
+		"prompt": "How ___ sugar do you take in your tea?",
+		"options": [
+			"many",
+			"some",
+			"much",
+			"any"
+		],
+		"answer": 2,
+		"why": "Much with an uncountable noun.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U6",
+		"prompt": "You ___ park here; it is a bus stop.",
+		"options": [
+			"must",
+			"should",
+			"must not",
+			"can"
+		],
+		"answer": 2,
+		"why": "Must not is prohibition.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U7",
+		"prompt": "I ___ dinner when the phone rang.",
+		"options": [
+			"cook",
+			"cooked",
+			"was cooking",
+			"am cooking"
+		],
+		"answer": 2,
+		"why": "Past continuous for what was happening when something else occurred.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "A2U8",
+		"prompt": "We ___ visit my parents next week; we have already booked.",
+		"options": [
+			"is going to",
+			"are going for to",
+			"are going to",
+			"are go to"
+		],
+		"answer": 2,
+		"why": "Going to for a plan already decided; the others are not English.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "A2U1",
+		"prompt": "You want a colleague to help you for a minute. What do you say?",
+		"options": [
+			"Could you help me for a minute, please?",
+			"You help me for a minute, please.",
+			"Could you helping me a minute?",
+			"Help me a minute, could you please to?"
+		],
+		"answer": 0,
+		"why": "Could you + base verb is the polite request.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "A2U3",
+		"prompt": "Your friend has a bad cough. What do you say?",
+		"options": [
+			"You should to see a doctor.",
+			"You must not see a doctor.",
+			"You should see a doctor.",
+			"You should seeing a doctor."
+		],
+		"answer": 2,
+		"why": "Should + base verb for advice.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "A2U4",
+		"prompt": "You arrive at a hotel with a booking. What do you say?",
+		"options": [
+			"I have reservation two nights.",
+			"I am have a reservation for two nights.",
+			"I have a reserving for two nights.",
+			"I have a reservation for two nights."
+		],
+		"answer": 3,
+		"why": "Have + a reservation.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "A2U5",
+		"prompt": "You want to order fish in a restaurant. What do you say?",
+		"options": [
+			"Could I to have the grilled fish, please?",
+			"I could have the grilled fish, please?",
+			"Could I having the grilled fish, please?",
+			"Could I have the grilled fish, please?"
+		],
+		"answer": 3,
+		"why": "Could I have for ordering.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "A2U6",
+		"prompt": "Someone asks the way to the station. What do you say?",
+		"options": [
+			"Go straight on and turn left in the corner.",
+			"Go straight on and turning left at the corner.",
+			"You go straight and left turn at corner.",
+			"Go straight on and turn left at the corner."
+		],
+		"answer": 3,
+		"why": "Imperatives joined by and.",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P1",
+		"prompt": "How many nights is the reservation for?",
+		"options": [
+			"two",
+			"three",
+			"one",
+			"four"
+		],
+		"answer": 0,
+		"why": "From the passage: Good evening. I have a reservation for two nights. My room is on the third floor, and the lift is not working, so I take the stairs.",
+		"audioId": "A2P1",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P1",
+		"prompt": "Why does the speaker take the stairs?",
+		"options": [
+			"her room is on the ground floor",
+			"the lift is not working",
+			"she likes walking",
+			"the stairs are faster"
+		],
+		"answer": 1,
+		"why": "From the passage: Good evening. I have a reservation for two nights. My room is on the third floor, and the lift is not working, so I take the stairs.",
+		"audioId": "A2P1",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P2",
+		"prompt": "What size did the speaker buy?",
+		"options": [
+			"large",
+			"medium",
+			"small",
+			"extra large"
+		],
+		"answer": 0,
+		"why": "From the passage: I tried the boots in a medium, but they were too tight. The assistant brought a large, and those fit well. I paid at the counter and kept the receipt.",
+		"audioId": "A2P2",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P2",
+		"prompt": "What did he keep?",
+		"options": [
+			"the boots",
+			"the receipt",
+			"the label",
+			"the change"
+		],
+		"answer": 1,
+		"why": "From the passage: I tried the boots in a medium, but they were too tight. The assistant brought a large, and those fit well. I paid at the counter and kept the receipt.",
+		"audioId": "A2P2",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P3",
+		"prompt": "When did the sore throat start?",
+		"options": [
+			"Monday",
+			"Sunday",
+			"Tuesday",
+			"last week"
+		],
+		"answer": 0,
+		"why": "From the passage: I have had a sore throat since Monday and a headache every evening. The nurse took my temperature, and the doctor said I should rest and drink water.",
+		"audioId": "A2P3",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P3",
+		"prompt": "What did the doctor tell her to do?",
+		"options": [
+			"take a medicine",
+			"rest and drink water",
+			"stay in bed for a week",
+			"come back tomorrow"
+		],
+		"answer": 1,
+		"why": "From the passage: I have had a sore throat since Monday and a headache every evening. The nurse took my temperature, and the doctor said I should rest and drink water.",
+		"audioId": "A2P3",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P4",
+		"prompt": "Why did they ask for the dessert menu?",
+		"options": [
+			"the portions were small",
+			"the dessert was free",
+			"they did not like the starter",
+			"the waiter offered it"
+		],
+		"answer": 0,
+		"why": "From the passage: We ordered a starter and a main dish, but the portions were small, so we asked for the dessert menu. The waiter recommended the chocolate cake.",
+		"audioId": "A2P4",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P4",
+		"prompt": "What did the waiter recommend?",
+		"options": [
+			"the grilled fish",
+			"the chocolate cake",
+			"the starter",
+			"the coffee"
+		],
+		"answer": 1,
+		"why": "From the passage: We ordered a starter and a main dish, but the portions were small, so we asked for the dessert menu. The waiter recommended the chocolate cake.",
+		"audioId": "A2P4",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P5",
+		"prompt": "What was she doing when it started to rain?",
+		"options": [
+			"walking to work",
+			"waiting for the bus",
+			"crossing the bridge",
+			"driving through the tunnel"
+		],
+		"answer": 0,
+		"why": "From the passage: I was walking to work when it started to rain. The traffic was heavy, so I took the bus through the tunnel instead of walking across the bridge.",
+		"audioId": "A2P5",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A2P5",
+		"prompt": "How did she travel?",
+		"options": [
+			"on foot",
+			"by bus",
+			"by car",
+			"by train"
+		],
+		"answer": 1,
+		"why": "From the passage: I was walking to work when it started to rain. The traffic was heavy, so I took the bus through the tunnel instead of walking across the bridge.",
+		"audioId": "A2P5",
+		"en": true
+	}
+];
 // src/LevelExam.tsx
 var QUOTA = {
 	word: 15,
@@ -155508,7 +156081,10 @@ function normalise(item, unit) {
 		en: item.en
 	};
 }
-var LEVEL_EXAMS = { A1: A1_LEVEL_EXAM };
+var LEVEL_EXAMS = {
+	A1: A1_LEVEL_EXAM,
+	A2: A2_LEVEL_EXAM
+};
 function buildLevelItems(level) {
 	const authored = LEVEL_EXAMS[level];
 	if (authored) return authored.map((it) => normalise(it, it.unit || level)).filter((x) => !!x);

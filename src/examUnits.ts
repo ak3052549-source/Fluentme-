@@ -24,7 +24,7 @@ export function hasExam(unitId: string): boolean {
 // B1 are in that position until their content is written.
 // Levels whose paper is authored as one paper rather than assembled from unit
 // exams. A1 is the first; A2 and B1 follow.
-export const LEVEL_PAPERS: string[] = ['A1'];
+export const LEVEL_PAPERS: string[] = ['A1', 'A2'];
 
 export const LEVELS_WITH_EXAMS: string[] = LEVEL_PAPERS.concat(
     EXAM_UNITS
@@ -38,6 +38,7 @@ export const LEVELS_WITH_EXAMS: string[] = LEVEL_PAPERS.concat(
 // and the exam appears the moment the list is empty.
 export const PENDING_AUDIO: Record<string, string[]> = {
     A1: ['A1P1', 'A1P2', 'A1P3', 'A1P4', 'A1P5'],
+    A2: ['A2P1', 'A2P2', 'A2P3', 'A2P4', 'A2P5'],
 };
 
 export function levelHasExam(level: string): boolean {

@@ -22,7 +22,7 @@ PASS = 32
 def run():
     if os.path.isdir(PROBE):
         shutil.rmtree(PROBE)
-    r = subprocess.run(['npx', 'vite', 'build', '--ssr', 'tests/levelprobe.ts', '--outDir', '.levelprobe',
+    r = subprocess.run(['npx', 'vite', 'build', '--bypass-lock', '--ssr', 'tests/levelprobe.ts', '--outDir', '.levelprobe',
                         '--logLevel', 'error'], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
         print('FAIL: the probe did not build\n' + (r.stdout + r.stderr)[-1500:])

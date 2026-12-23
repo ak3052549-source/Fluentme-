@@ -24,7 +24,16 @@ the Arabic the learner is reading next to the clip.
 
 ## A2 (5 passages)
 
-Not written yet. Same shape and the same rule about the voice matching the Arabic.
+A2P1, A2P3 and A2P5 need a woman's voice (the Arabic says المتحدثة); A2P2 and A2P4
+a man's.
+
+| id | voice | text |
+| --- | --- | --- |
+| A2P1 | woman | Good evening. I have a reservation for two nights. My room is on the third floor, and the lift is not working, so I take the stairs. |
+| A2P2 | man | I tried the boots in a medium, but they were too tight. The assistant brought a large, and those fit well. I paid at the counter and kept the receipt. |
+| A2P3 | woman | I have had a sore throat since Monday and a headache every evening. The nurse took my temperature, and the doctor said I should rest and drink water. |
+| A2P4 | man | We ordered a starter and a main dish, but the portions were small, so we asked for the dessert menu. The waiter recommended the chocolate cake. |
+| A2P5 | woman | I was walking to work when it started to rain. The traffic was heavy, so I took the bus through the tunnel instead of walking across the bridge. |
 
 ## B1 (5 passages)
 

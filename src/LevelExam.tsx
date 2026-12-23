@@ -14,6 +14,7 @@ import { STORED_EXAMS } from './UnitExam';
 import { EXAM_UNITS } from './examUnits';
 import { UNIT_TEXTS } from './pathmap';
 import { A1_LEVEL_EXAM } from './data/a1levelexam';
+import { A2_LEVEL_EXAM } from './data/a2levelexam';
 
 export type Section = 'word' | 'grammar' | 'pattern' | 'listen';
 
@@ -78,6 +79,7 @@ function normalise(item: any, unit: string): LevelItem | null {
 // away. A level assembled from its units' exams goes through the pools below.
 export const LEVEL_EXAMS: Record<string, any[]> = {
     A1: A1_LEVEL_EXAM,
+    A2: A2_LEVEL_EXAM,
 };
 
 export function buildLevelItems(level: string): LevelItem[] {

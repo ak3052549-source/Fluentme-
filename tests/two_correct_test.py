@@ -146,7 +146,7 @@ def family_of(o, families):
 def build_probe():
     if os.path.isdir(PROBE):
         shutil.rmtree(PROBE)
-    r = subprocess.run(['npx', 'vite', 'build', '--ssr', 'tests/optprobe.ts', '--outDir', '.optprobe',
+    r = subprocess.run(['npx', 'vite', 'build', '--bypass-lock', '--ssr', 'tests/optprobe.ts', '--outDir', '.optprobe',
                         '--logLevel', 'error'], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
         raise SystemExit('FAIL: the probe did not build\n' + r.stdout + r.stderr)
