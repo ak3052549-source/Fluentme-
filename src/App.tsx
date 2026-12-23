@@ -23,10 +23,12 @@ const Topics = React.lazy(() => import('./Topics').then((m) => ({ default: m.Top
 const UnitWords = React.lazy(() => import('./Screens').then((m) => ({ default: m.UnitWords })));
 const GrammarRun = React.lazy(() => import('./GrammarRun').then((m) => ({ default: m.GrammarRun })));
 const UnitExam = React.lazy(() => import('./UnitExam').then((m) => ({ default: m.UnitExam })));
+const LevelExam = React.lazy(() => import('./LevelExam').then((m) => ({ default: m.LevelExam })));
 const UnitTalk = React.lazy(() => import('./UnitTalk').then((m) => ({ default: m.UnitTalk })));
 const Drill = React.lazy(() => import('./Drill').then((m) => ({ default: m.Drill })));
 const Marathon = React.lazy(() => import('./Drill').then((m) => ({ default: m.Marathon })));
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
+import { levelPassed } from './progress';
 import { loadNewest as load, save, writePlace, askPersistent, touchDay, markWord, Progress, persists, today, dayKey, pendingPlace, applyPendingPlace, dropPendingPlace } from './progress';
 import { DEMO, seeded } from './demo';
 import { seedFromUrl, seedScreen } from './devseed';
@@ -40,6 +42,15 @@ type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 
 
 const LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
+// The level a unit belongs to, taken from the unit list first and from the id
+// prefix second, so a level can never be guessed wrong from an id alone.
+function levelOfUnitId(id: string): string {
+    const u = ((D.units || []) as any[]).find((x) => x.id === id);
+    if (u && u.level) return u.level;
+    const m = /^([A-C][12])U/.exec(id);
+    return m ? m[1] : '';
+}
+
 // A placement result has to open the path, not just label it. The path derives the level from the
 // first unit that is not passed, so the units below the level he tested into are recorded as passed
 // on his behalf - marked, so the screen can say where they came from and so nothing pretends he did
@@ -50,12 +61,20 @@ function placePath(prev: Progress, level: string): Progress {
     const next: Progress = { ...prev, placement: level, placed: true };
     if (at <= 0) return next;
     const units: any = { ...(prev.units || {}) };
+    const levels: Record<string, { passed: boolean; day: string; route: string }> = { ...(prev.levels || {}) };
     for (const u of (D.units || []) as any[]) {
         if (LEVEL_ORDER.indexOf(u.level || 'A1') < at && !(units[u.id] && units[u.id].passed)) {
             units[u.id] = { ...(units[u.id] || {}), passed: true, byPlacement: true };
         }
     }
-    return { ...next, units };
+    // The record the gate reads: the levels the placement skipped are passed by
+    // 'placement', written here rather than inferred later from unit flags.
+    for (let k = 0; k < at; k += 1) {
+        if (!(levels[LEVEL_ORDER[k]] && levels[LEVEL_ORDER[k]].passed)) {
+            levels[LEVEL_ORDER[k]] = { passed: true, day: today(), route: 'placement' };
+        }
+    }
+    return { ...next, units, levels };
 }
 
 const MISSION_GOAL = 3;
@@ -89,6 +108,7 @@ export function App() {
     const [openUnits, setOpenUnits] = useState<Record<string, boolean>>({});
     const [grammarId, setGrammarId] = useState<string | null>(seedView.grammarId || null);
     const [examUnit, setExamUnit] = useState<string | null>(seedView.examUnit || null);
+    const [levelExam, setLevelExam] = useState<string | null>(seedView.levelExam || null);
     const [unitDone, setUnitDone] = useState<string | null>(null);
     const [talkUnit, setTalkUnit] = useState<string | null>(seedView.talkUnit || null);
     const [wordsUnit, setWordsUnit] = useState<string | null>(seedView.wordsUnit || null);
@@ -343,6 +363,23 @@ export function App() {
                     />
                 </AppFrame>
             )}
+            {levelExam && (
+                <AppFrame>
+                    <LevelExam
+                        level={levelExam}
+                        failSeed={!!seedView.levelExamFail}
+                        onExit={() => setLevelExam(null)}
+                        onDone={(passed: boolean, score: number, total: number) => {
+                            const lv = levelExam;
+                            setLevelExam(null);
+                            if (!passed || !lv) return;
+                            // The one record the gate reads. A level exam pass is
+                            // the 'exam' route; nothing else is written here.
+                            commit({ ...p, levels: { ...(p.levels || {}), [lv]: { passed: true, day: today(), route: 'exam' } } });
+                        }}
+                    />
+                </AppFrame>
+            )}
             {examUnit && hasExam(examUnit) && (
                 <AppFrame>
                     <UnitExam
@@ -352,7 +389,17 @@ export function App() {
                             const u = examUnit;
                             setExamUnit(null);
                             if (!passed || !u) return;
-                            commit({ ...p, units: { ...p.units, [u]: { passed: true, day: today() } } });
+                            const units = { ...p.units, [u]: { passed: true, day: today() } };
+                            // Closing a unit can close its level. The record is
+                            // written here, once, so nothing downstream has to
+                            // count the level's units again.
+                            const mine = ((D.units || []) as any[]).filter(
+                                (x) => (x.level || 'A1') === (levelOfUnitId(u) || 'A1'));
+                            const closed = mine.length > 0 && mine.every((x) => units[x.id] && units[x.id].passed);
+                            const levels = closed
+                                ? { ...(p.levels || {}), [levelOfUnitId(u)]: { passed: true, day: today(), route: 'units' } }
+                                : p.levels;
+                            commit({ ...p, units, levels });
                             setUnitDone(u);
                         }}
                     />
@@ -585,6 +632,18 @@ export function App() {
 
                 <div className="fm-pathhead">
                     <span className="fm-pathh">{pathLevel ? pathLevel : 'كل الكتاب'}</span>
+                    {pathLevel && levelPassed(p, pathLevel) && (
+                        <span className="fm-dim">نجحت في هذا المستوى</span>
+                    )}
+                    {pathLevel && (
+                        <button
+                            type="button"
+                            className="fm-pathswitch"
+                            onClick={() => setLevelExam(pathLevel)}
+                        >
+                            امتحان المستوى
+                        </button>
+                    )}
                     <button
                         type="button"
                         className={'fm-pathswitch' + (wholeBook ? ' fm-pathswitch-on' : '')}

@@ -24,5 +24,5 @@ export function seeded(): Progress {
     });
     srs['g:G2'] = { due: today(), ivl: 1, ease: 2.5, reps: 1 };
     srs['g:G6'] = { due: today(), ivl: 1, ease: 2.5, reps: 1 };
-    return { xp: 240, streak: 7, lastDay: today(), lessons: done, weak: {}, seen: {}, placement: 'A1', days, paid: {}, placed: true, srs, units: {}, steps: {}, start: '' };
+    return { xp: 240, streak: 7, lastDay: today(), lessons: done, weak: {}, seen: {}, placement: 'A1', days, paid: {}, placed: true, srs, units: {}, steps: {}, levels: {}, start: '' };
 }

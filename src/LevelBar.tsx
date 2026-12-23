@@ -11,6 +11,7 @@
 // after that is locked. Switching levels moves the path, it does not change progress.
 import { useEffect, useRef } from 'react';
 import { D } from './data';
+import { levelPassed } from './progress';
 import { Icon } from './icons';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -28,7 +29,11 @@ export function levelState(progress: any) {
         // no scrolling afterwards.
         const open = mine.find((u) => !passed(u.id));
         firstUnit[lv] = (open || mine[0] || { id: '' }).id;
-        done[lv] = mine.length > 0 && mine.every((u) => passed(u.id));
+        // The record, not a second count: a level is done when progress.levels
+        // says so, which is written when its last unit closes or its exam is
+        // passed. An older save has no levels field, so the units answer once
+        // and the app writes the record the next time a unit closes.
+        done[lv] = levelPassed(progress, lv) || (mine.length > 0 && mine.every((u) => passed(u.id)));
     });
     // The level he tested into is a floor: units below it count as done for the bar, so the level he
     // is on is the one holding his first real unit, not A1 because he has not done A1's lessons.

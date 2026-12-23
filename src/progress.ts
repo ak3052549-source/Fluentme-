@@ -18,6 +18,11 @@ export type Progress = {
     // Steps finished inside a unit: a grammar point's id, or "D:<unit>" for its
     // conversation. The exam is read from units, not from here.
     steps: Record<string, number>;
+    // Whether the learner has this level. The single record the gate reads:
+    // route 'units' when every unit of the level is passed (written when the
+    // last one closes), 'exam' when the level exam was passed, 'placement' when
+    // the placement test put them there. Nothing recomputes "all units passed".
+    levels: Record<string, { passed: boolean; day: string; route: string }>;
     // The day the learner says they started the course, as a local day key.
     // Empty means they have not said, and the app asks rather than guessing.
     start: string;
@@ -27,10 +32,18 @@ const KEY = 'fm3';
 // Saved places are versioned: an older object is migrated on read, never
 // discarded, and a newer one is left alone rather than overwritten blindly.
 const STORAGE_VERSION = 2;
-const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {}, start: '' };
+const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {}, levels: {}, start: '' };
 
 let memory: Progress | null = null;
 let storageOk = true;
+
+// Has the learner got this level? One place, so the bar, the gate and any
+// screen that asks all get the same answer.
+export function levelPassed(progress: Progress | null | undefined, level: string): boolean {
+    if (!progress || !progress.levels) return false;
+    const row = progress.levels[level];
+    return !!(row && row.passed);
+}
 
 export function dayKey(back = 0): string {
     const d = new Date();

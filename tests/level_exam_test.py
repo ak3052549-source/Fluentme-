@@ -1,0 +1,71 @@
+"""The level exam's paper, built the way the app builds it.
+
+Ahmed's numbers: 40 items, 15 words, 10 grammar, 5 patterns, 10 listening, 32 to
+pass. The build is done by buildLevelItems() in src/LevelExam.tsx, so this check
+runs that function rather than reading the exam files: a paper the app cannot
+assemble is the fault this is here for, the same class as C1 and C2 being
+written and never imported.
+"""
+import json
+import os
+import shutil
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PROBE = os.path.join(ROOT, '.levelprobe')
+QUOTA = {'word': 15, 'grammar': 10, 'pattern': 5, 'listen': 10}
+TOTAL = 40
+PASS = 32
+
+
+def run():
+    if os.path.isdir(PROBE):
+        shutil.rmtree(PROBE)
+    r = subprocess.run(['npx', 'vite', 'build', '--ssr', 'tests/levelprobe.ts', '--outDir', '.levelprobe',
+                        '--logLevel', 'error'], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        print('FAIL: the probe did not build\n' + (r.stdout + r.stderr)[-1500:])
+        return 1
+    r = subprocess.run(['node', os.path.join(PROBE, 'levelprobe.js')], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        print('FAIL: the probe did not run\n' + r.stderr[-1500:])
+        return 1
+    return json.loads(r.stdout.strip().split('\n')[-1])
+
+
+def main():
+    shape = run()
+    if isinstance(shape, int):
+        return shape
+    bad = []
+    authored = []
+    for lv, row in shape.items():
+        if row['total'] == 0:
+            continue          # a level with no exam data: A1, A2, B1 today
+        authored.append(lv)
+        if row['total'] != TOTAL:
+            bad.append('%s builds %d items, not %d' % (lv, row['total'], TOTAL))
+        for k, want in QUOTA.items():
+            got = row['by'].get(k, 0)
+            if got < want:
+                bad.append('%s has %d %s item(s), needs %d' % (lv, got, k, want))
+        if row['withAudio'] < QUOTA['listen']:
+            bad.append('%s has %d listening item(s) with a clip, needs %d'
+                       % (lv, row['withAudio'], QUOTA['listen']))
+    for line in bad[:20]:
+        print('  ' + line)
+    print('level_exam_test: %d level(s) with a paper (%s), %d item(s) each, %d to pass, %d problem(s)'
+          % (len(authored), ', '.join(authored) or 'none', TOTAL, PASS, len(bad)))
+    if not authored:
+        print('FAIL: no level builds a paper at all')
+        return 1
+    if bad:
+        print('FAIL: a level exam does not build to the approved shape')
+        return 1
+    print('PASS: every level with exam data builds the approved paper')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
