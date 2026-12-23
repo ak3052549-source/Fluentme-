@@ -1,0 +1,25 @@
+{
+"id": "B1P3",
+"duration": 8.15,
+"voice": "af_heart",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "I have been revising for the exam since Monday."
+},
+{
+"i": 1,
+"who": "A",
+"start": 2.79,
+"en": "I concentrate better in the morning, so I get up at six."
+},
+{
+"i": 2,
+"who": "A",
+"start": 6.0,
+"en": "My grade depends on this paper."
+}
+]
+}

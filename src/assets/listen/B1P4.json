@@ -1,0 +1,19 @@
+{
+"id": "B1P4",
+"duration": 9.37,
+"voice": "am_onyx",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "This laptop was made in Taiwan and the battery was replaced last year."
+},
+{
+"i": 1,
+"who": "A",
+"start": 4.92,
+"en": "The software updates itself, but the keyboard has never worked well."
+}
+]
+}

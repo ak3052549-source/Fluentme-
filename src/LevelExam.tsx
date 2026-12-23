@@ -15,6 +15,7 @@ import { EXAM_UNITS } from './examUnits';
 import { UNIT_TEXTS } from './pathmap';
 import { A1_LEVEL_EXAM } from './data/a1levelexam';
 import { A2_LEVEL_EXAM } from './data/a2levelexam';
+import { B1_LEVEL_EXAM } from './data/b1levelexam';
 
 export type Section = 'word' | 'grammar' | 'pattern' | 'listen';
 
@@ -77,6 +78,7 @@ function normalise(item: any, unit: string): LevelItem | null {
 export const LEVEL_EXAMS: Record<string, any[]> = {
     A1: A1_LEVEL_EXAM,
     A2: A2_LEVEL_EXAM,
+    B1: B1_LEVEL_EXAM,
 };
 
 // The draw. Every unit of the level is examined in every sitting: the round-robin

@@ -1,0 +1,25 @@
+{
+"id": "B1P2",
+"duration": 10.52,
+"voice": "am_onyx",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "I used to cycle to work every day, but since we moved I take the bus."
+},
+{
+"i": 1,
+"who": "A",
+"start": 4.69,
+"en": "It is more crowded, though it is quicker in the rain."
+},
+{
+"i": 2,
+"who": "A",
+"start": 8.03,
+"en": "I still miss the exercise."
+}
+]
+}

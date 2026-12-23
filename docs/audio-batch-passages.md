@@ -37,4 +37,12 @@ a man's.
 
 ## B1 (5 passages)
 
-Not written yet.
+B1P1, B1P3 and B1P5 need a woman's voice; B1P2 and B1P4 a man's.
+
+| id | voice | text |
+| --- | --- | --- |
+| B1P1 | woman | My flight was delayed by three hours because of fog. I missed my connection, and the airline put me in a hotel near the airport. I have never been so relieved to see a bed. |
+| B1P2 | man | I used to cycle to work every day, but since we moved I take the bus. It is more crowded, though it is quicker in the rain. I still miss the exercise. |
+| B1P3 | woman | I have been revising for the exam since Monday. I concentrate better in the morning, so I get up at six. My grade depends on this paper. |
+| B1P4 | man | This laptop was made in Taiwan and the battery was replaced last year. The software updates itself, but the keyboard has never worked well. |
+| B1P5 | woman | If I had taken the job in Cairo, I would have moved last spring. I regret saying no, but I did not want to leave my family. |

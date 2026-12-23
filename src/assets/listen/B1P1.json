@@ -1,0 +1,25 @@
+{
+"id": "B1P1",
+"duration": 10.16,
+"voice": "af_heart",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "My flight was delayed by three hours because of fog."
+},
+{
+"i": 1,
+"who": "A",
+"start": 3.19,
+"en": "I missed my connection, and the airline put me in a hotel near the airport."
+},
+{
+"i": 2,
+"who": "A",
+"start": 7.6,
+"en": "I have never been so relieved to see a bed."
+}
+]
+}

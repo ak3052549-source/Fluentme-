@@ -24,7 +24,7 @@ export function hasExam(unitId: string): boolean {
 // B1 are in that position until their content is written.
 // Levels whose paper is authored as one paper rather than assembled from unit
 // exams. A1 is the first; A2 and B1 follow.
-export const LEVEL_PAPERS: string[] = ['A1', 'A2'];
+export const LEVEL_PAPERS: string[] = ['A1', 'A2', 'B1'];
 
 export const LEVELS_WITH_EXAMS: string[] = LEVEL_PAPERS.concat(
     EXAM_UNITS
@@ -37,9 +37,9 @@ export const LEVELS_WITH_EXAMS: string[] = LEVEL_PAPERS.concat(
 // is worse than no exam. The audio batch generates them with their timing JSONs,
 // and the exam appears the moment the list is empty.
 export const PENDING_AUDIO: Record<string, string[]> = {
-    // A1 and A2 are recorded: A1P1-A1P5 and A2P1-A2P5 are in src/assets/listen
-    // with their timing JSONs and their voices, so both levels are offered.
-    // B1P1-B1P5 join this list when B1's paper is written.
+    // Every level exam's passages are recorded: A1P1-A1P5, A2P1-A2P5 and
+    // B1P1-B1P5 are in src/assets/listen with their timing JSONs and their
+    // voices, so all six levels are offered.
 };
 
 export function levelHasExam(level: string): boolean {
