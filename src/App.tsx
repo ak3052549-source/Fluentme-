@@ -460,7 +460,7 @@ export function App() {
 
     // A grammar point, a conversation or a unit exam opens over whatever screen
     // the learner came from, so it replaces the screen rather than sitting below it.
-    if (grammarId || examUnit || talkUnit || wordsUnit || drillUnit || unitDone || returnUnit) {
+    if (grammarId || examUnit || levelExam || talkUnit || wordsUnit || drillUnit || unitDone || returnUnit) {
         return <AppFrame>{overlays}</AppFrame>;
     }
 

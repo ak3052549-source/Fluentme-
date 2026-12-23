@@ -167,6 +167,14 @@ export function seedFromUrl(): Progress | null {
     const p = base();
     const units: string[] = (D.units || []).map((u: any) => u.id);
     const first = units[0];
+    // A level exam being sat, and its fail screen: the two screens a learner
+    // judges the exam by. Placed at B2 so the path is on the level being tested.
+    if (state === 'levelExamB2' || state === 'levelExamFailB2') {
+        p.placement = 'B2';
+        p.placed = true;
+        ['A1', 'A2', 'B1'].forEach((lv) => { p.levels[lv] = { passed: true, day: today(), route: 'placement' }; });
+        return p;
+    }
     if (state === 'empty') return p;
     if (state === 'lesson') {
         const l = buildLessons()[0];
