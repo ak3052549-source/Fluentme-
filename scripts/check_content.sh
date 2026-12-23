@@ -61,6 +61,7 @@ for t in \
     exam_count_test@120-124 \
     exam_key_spread_test \
     pattern_target_test \
+    pattern_discrimination_test \
     listen_length_test \
     option_shape_test \
     listening_names_test \

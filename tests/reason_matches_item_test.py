@@ -34,6 +34,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import unit_files as U  # noqa: E402
+
 STOP = set('''a an the and or but if so to of in on at by for with from into over after before
 about as than that this these those it its is are was were be been being has have had do does
 did not no nobody never all any both each few more most other some such only own same too very
@@ -74,7 +77,7 @@ def jaccard(a, b):
 
 
 def load_exam(unit, commit=None):
-    name = 'src/data/%s_exam.ts' % unit if False else 'src/data/%sexam.ts' % unit
+    name = 'src/data/%sexam.ts' % unit
     if commit:
         r = subprocess.run(['git', 'show', '%s:%s' % (commit, name)], cwd=ROOT,
                            capture_output=True, text=True)
@@ -82,29 +85,29 @@ def load_exam(unit, commit=None):
             return None
         text = r.stdout
     else:
-        path = os.path.join(ROOT, name)
-        if not os.path.exists(path):
+        path = dict(U.paths('exam')).get(unit)
+        if not path:
             return None
-        text = io.open(path, encoding='utf-8').read()
+        return U.load(path)
     text = '\n'.join(l for l in text.split('\n') if not l.strip().startswith('//'))
     return json.loads(text[text.index('['):text.index('\n];') + 2])
 
 
 def load_senses(unit):
-    path = os.path.join(DATA, unit + '.ts')
-    if not os.path.exists(path):
+    path = dict(U.paths('card')).get(unit)
+    if not path:
         return {}
-    text = io.open(path, encoding='utf-8').read()
-    text = '\n'.join(l for l in text.split('\n') if not l.strip().startswith('//'))
-    cards = json.loads(text[text.index('['):text.index('\n];') + 2])
-    return dict((c.get('en', '').strip().lower(), c.get('sense', '')) for c in cards)
+    return dict((c.get('en', '').strip().lower(), c.get('sense', '')) for c in U.load(path))
 
 
 def check(items, senses=None):
     fails = []
     for i, it in enumerate(items, 1):
         kind = it.get('kind', '')
-        prompt = it.get('prompt', '')
+        # C1 and C2 write their grammar and pattern stems in 'q'; B2 writes 'prompt'.
+        # The item shape is the level's own, and a check that reads one key reads
+        # nothing at all in the bands that use the other.
+        prompt = it.get('prompt') or it.get('q') or ''
         why = it.get('why', '')
         key = it.get('answer')
         options = it.get('options') or []
@@ -132,10 +135,13 @@ def check(items, senses=None):
 
 
 def units():
-    out = []
-    for n in range(1, 41):
-        out.append('b2u%d' % n)
-    return out
+    """Every unit with an exam file, from the tree.
+
+    This walked range(1, 41) over b2u until 23 December 2026, so C1's and C2's 58
+    units - the two bands with the most exam items in the tree - were never asked
+    whether their reasons are about their own items.
+    """
+    return [key for key, _ in U.paths('exam')]
 
 
 def main():

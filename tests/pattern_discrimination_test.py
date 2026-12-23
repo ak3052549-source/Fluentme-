@@ -23,6 +23,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 
+sys.path.insert(0, HERE)
+import unit_files as U  # noqa: E402
+
 
 def payload(path):
     s = io.open(path, encoding='utf-8').read()
@@ -42,22 +45,30 @@ def window(text, target):
 
 def main():
     bad = []
-    for n in range(1, 41):
-        for i, it in enumerate(payload(os.path.join(DATA, 'b2u%dexam.ts' % n)), 1):
+    # Every level, from the tree: this read b2u*exam.ts until 23 December 2026, so
+    # every C1 and C2 pattern item was unasked. The unit list comes from unit_files,
+    # which derives it from the file names, so a level added tomorrow is read without
+    # this check being edited.
+    units = U.paths('exam')
+    for key, path in units:
+        unit = key.upper()
+        for i, it in enumerate(U.load(path), 1):
             if it.get('kind') != 'pattern' or not it.get('target'):
                 continue
             wins = {window(o, it['target']) for o in it['options']}
             if any(not w for w in wins):
                 continue
             if len(wins) == 1:
-                bad.append(('B2U%d' % n, i, it['target'], list(wins)[0]))
+                bad.append((unit, i, it['target'], list(wins)[0]))
     if bad:
-        print('pattern_discrimination_test: %d item(s) test nothing at their own target' % len(bad))
+        print('pattern_discrimination_test: %d item(s) test nothing at their own target, '
+              'over %d exam file(s)' % (len(bad), len(units)))
         for unit, i, target, w in bad[:20]:
             print('  %s item %d: every option has %s with the same words around it: %s'
                   % (unit, i, target, ' '.join(w)))
         return 1
-    print('pattern_discrimination_test: every pattern item differs at its own target')
+    print('pattern_discrimination_test: every pattern item in %d exam file(s) differs at '
+          'its own target' % len(units))
     return 0
 
 

@@ -1,0 +1,13 @@
+# Pattern items whose target is not something their unit teaches. Written 23 December 2026
+# by widening pattern_target_test to every level with exam files (was b2u* only).
+# C2's pattern band carries two sorts of item: discourse markers, which its unit teaches in
+# its own notes, and grammar structures, whose "target" is a fragment of the answer
+# sentence - "the men farming that land", "had the summary rewritten". A fragment cannot
+# be taught by the unit in the sense this check asks, so those four are recorded here as
+# a shape question for the C2 band, not as faults to fix by editing the target.
+# The list may only shrink: a row whose item now passes fails as stale.
+unit	target	why
+C2U18	the men farming that land	a reduced relative clause, so the target is a fragment of the answer rather than a phrase the unit teaches
+C2U19	had the summary rewritten	a causative, target is a fragment of the answer
+C2U21	as if the ward were	a subjunctive, target is a fragment of the answer
+C2U22	rarely does a briefing	inversion, target is a fragment of the answer

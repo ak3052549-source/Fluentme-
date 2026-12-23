@@ -387,3 +387,25 @@ slice, naming what that slice read. `exam_count_test` is now eight slices by uni
 over 124 units at twenty builds each could never print a summary inside a call, so for as long as it
 stood as one entry the gate's real coverage was 208 checks, not 209, and nobody could see which one
 was missing.
+## The B2-only sweep, first pass: three widened, one left alone
+
+Three of the ten checks listed as B2-only above now read every level, and one was left alone on
+purpose. The numbers are the checks' own output.
+
+| check | before | after | what the widening did |
+|---|---|---|---|
+| `pattern_discrimination_test` | `b2u*exam.ts`, 40 units | every exam file, 98 units | green; **it was not in the gate at all**, so it is now added - a check outside the gate is one nobody reads |
+| `pattern_target_test` | `b2u*exam.ts`, 40 units | every exam file, 98 units | green, and it forced the C2 band's rule to be named: C2's pattern items are discourse markers taught in the unit's own notes, not cards, so 24 units are judged on "the unit's material carries the target" and 74 on "the target is a phrasal-verb card". Four C2 targets are fragments of the answer sentence (`the men farming that land`, `had the summary rewritten`, `as if the ward were`, `rarely does a briefing`) and cannot be taught in either sense; they are recorded in `docs/pattern-target-backlog.tsv` |
+| `reason_matches_item_test` | `b2u*exam.ts`, 520 items | every exam file, 1,274 items | green, and it needed a second key: C1 and C2 write their grammar and pattern stems in `q`, not `prompt`, so a check reading `prompt` alone reads those two bands as items with no question |
+
+`reason_scope_test` is not widened, and it is worth saying why plainly. It is **not in the gate**. Run
+at HEAD over its own B2 set it reports 163 reasons, not zero: its rule flags any content word a reason
+shares with the unit's dialogue, and ordinary definition vocabulary - *price*, *thing* - is in the
+dialogue. That rule cannot separate the fault it was written for from the way a definition is worded,
+which is the same reason `option_shape_test` dropped its third rule rather than ship a check that
+flags correct-by-design content. Widening it would have multiplied a number nobody trusts. It needs a
+rule that names the fault's own signature before it can be trusted, let alone widened or gated.
+
+The six still B2-only: `option_sets_test` (needs its baseline extended per level), `unit_levels_test`,
+`word_item_fresh_test`, `unit_identity_test`, `vocab_render_test`, `headword_in_dialogue_test` (its list
+is curated per level, so widening means building that list for five more bands, not editing a glob).
