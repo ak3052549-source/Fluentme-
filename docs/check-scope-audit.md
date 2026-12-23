@@ -409,3 +409,32 @@ rule that names the fault's own signature before it can be trusted, let alone wi
 The six still B2-only: `option_sets_test` (needs its baseline extended per level), `unit_levels_test`,
 `word_item_fresh_test`, `unit_identity_test`, `vocab_render_test`, `headword_in_dialogue_test` (its list
 is curated per level, so widening means building that list for five more bands, not editing a glob).
+
+### word_item_fresh_test, measured before widening
+
+The rule is sound and the widening is not mechanical, so it was measured first and left B2-only.
+
+Its question is whether a word item is its own card's example with the word blanked, scored 0.85 and
+above. Measured across every unit with an exam file, over 530 word items:
+
+| band | word items | highest score | 95th percentile | at or above 0.85 |
+|---|---|---|---|---|
+| B2 | 239 | 0.794 | 0.590 | 0 |
+| C1 | 167 | 0.847 | 0.732 | 0 |
+| C2 | 102 | 1.000 | 1.000 | **74** |
+
+C2's word items are its cards' examples. The 95th percentile is 1.000, which means most of them are the
+card sentence character for character with the word taken out - the exact fault this check was written
+for, in 72 per cent of C2's word items. That is a content pass on one band, not an edit to a glob, and
+it is the largest single finding of the scope sweep so far.
+
+Two things have to be settled before this check can read the whole tree:
+
+  * the shared-sentence rule compares prompts, and C1 and C2 write "Which sentence is correct?" on every
+    grammar item, so widening as it stands reports 26 pairs of items that ask the same generic
+    instruction rather than the same sentence;
+  * 22 word items have a key that is no card in their unit (`b2u32` *Loyalty*, `c1u2` *albeit briefly*),
+    which the check reports as a failure and which may be a multiword card or a real gap.
+
+Both are rule work, not scope work. The measurement above is the finding; the widening follows once the
+two rules can tell a fault from a generic prompt.
