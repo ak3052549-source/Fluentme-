@@ -2,7 +2,9 @@
 # Ahmed's rule, 21 Dec 2026: no pronunciation in Arabic letters anywhere. A note names a
 # letter and says what it does. No note on a word that reads as it is written.
 # Convention: the stressed syllable in caps, "uh" for the weak sound, hyphens between
-# syllables, nothing else. A note may compare only to a word the learner has already met
+# syllables, nothing else. Short and long are said the same way by every member of a
+# sound family (short e: FREND, BRED, HED; short i: LIV, MIN-ut, SIB-lingz; short a;
+# short u; long e; long u). A note may compare only to a word the learner has already met
 # by that unit: the short u of son (U2-5) is the one anchor, and uncle, cousin, money,
 # come, study, nothing, someone and somebody all point back to it.
 # unit	word	note

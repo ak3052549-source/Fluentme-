@@ -773,7 +773,7 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 .fm-wchead .fm-wcen, .fm-wcread, .fm-wcexen { text-align: left; }
 .fm-wcar, .fm-wcpos, .fm-wcnote, .fm-wcexar, .fm-wcsilent, .fm-wcsay { text-align: right; }
 .fm-wchead { text-align: left; }
-.fm-wcpron { margin: 6px 0 2px; font-size: 13.5px; line-height: 1.6; color: var(--clay-d); text-align: left; }
+.fm-wcpron { margin: 6px 0 2px; font-size: 13.5px; line-height: 1.6; color: var(--dim2); text-align: left; }
 .fm-wcread, .fm-wcsilent, .fm-wcsay { direction: rtl; }
 
 /* ===== The level bar: six levels across the bottom of the path. ===== */
