@@ -438,3 +438,31 @@ Two things have to be settled before this check can read the whole tree:
 
 Both are rule work, not scope work. The measurement above is the finding; the widening follows once the
 two rules can tell a fault from a generic prompt.
+
+## arabic_address_test took a global cast as fact, and reported the text as the fault
+
+The check resolves who is addressed from the voice map: A and C are women, B is a man, in every
+dialogue of every level. On that premise its 22 findings across eight B1 and B2 units were faults.
+They are not. B1U5's D81 is a student and his guide, and B1U6's D86 is two friends; in both, A speaks
+about himself in the masculine - "أنا جيد في الأدب", "أنا خائف منه" - and B addresses him in the
+masculine, "اجلس. تبدو شاحبًا". Across every level the count is 431 masculine self-references by A and
+not one feminine: A2 34, B1 53, B2 158, C1 113, C2 73. The text writes A as a man everywhere, and the
+map says A is a woman everywhere. The 22 findings are withdrawn.
+
+What that costs and what it means:
+
+  * the audio is affected, not the Arabic: the dialogue clips are synthesised from each line's English
+    (`line['en']`, Kokoro `lang='en-us'`), so what a learner hears is a woman's voice reading "I'm good
+    at literature" for a character the scene and the Arabic both make a man. No Arabic is synthesised
+    anywhere in the pipeline.
+  * the cast is recorded per dialogue and speaker in `docs/b2/voice-cast.tsv`, 266 rows, derived from
+    each speaker's own lines and then from the scene, with the text winning where the two disagree.
+    `scripts/generate_dialogue_audio.py` already reads that file, so regenerating the audio follows the
+    cast. Nothing is regenerated yet: the content fixes change these lines and the audio batch comes
+    after them.
+  * the check still reads the global map. Wiring it to the cast file is a separate change: done
+    naively it moves the findings from B1 and B2 to C1, where the addressee is a woman in the text, and
+    that has to be decided rather than discovered. Until then its green means nothing on this axis and
+    its 22 findings are not content faults.
+  * `docs/b2/voice-exceptions.tsv` is a patch over a global map. Once the cast is per dialogue it is
+    either folded into `voice-cast.tsv` or deleted; that is the same change.
