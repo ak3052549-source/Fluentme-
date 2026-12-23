@@ -466,3 +466,29 @@ What that costs and what it means:
     its 22 findings are not content faults.
   * `docs/b2/voice-exceptions.tsv` is a patch over a global map. Once the cast is per dialogue it is
     either folded into `voice-cast.tsv` or deleted; that is the same change.
+
+## The gender counters were wrong, and the axis is read by a person now
+
+Three numbers were produced for this axis in one evening - 55, then 266, then 59 - and all three were
+artefacts of the same two faults in the measuring script, not of the data. The scene parser read any
+feminine noun as a person, so b1u1's "جائزة" (a prize) made it report a woman in a scene that names
+nobody; and it did not read singular masculine person-nouns at all, so b1u4's "مسافر ... وصاحبة البيت"
+made A a woman when A is the traveller. On top of that the adjective list matched ordinary words used
+about things - جيد, متأخر, صغير, مسؤول - and reported them as first-person self-reference.
+
+Reading the units by hand found no line that contradicts its scene in b1u1, b1u4 or c1u18, and the one
+shape that can only be a contradiction once the scene is right - a dialogue where a speaker is addressed
+with a feminine imperative and also uses a masculine first-person form - turned up 29 dialogues across
+B2, C1 and C2, of which every one read consistent: b2u3's A is دينا and her own forms are feminine, and
+the feminine imperative addressed to her agrees; the flagged "self" lines were adverbs like جيدًا and
+متأخرًا, not gender at all.
+
+So this axis is not counted, it is read. A counter that reads a prize as a person will keep producing
+numbers that somebody sizes work on, and this one did: it was behind a recommendation to sweep 42 units.
+Where it is still useful is as a pointer - it narrows 345 dialogues to the 29 that can be a
+contradiction - and that is the only use it should be put to.
+
+One thing the reading did settle, and the cast now records it: C1's A is a woman. Its scenes name her
+with زميلة, محلّلة, مديرة, مسؤولة, رئيسة, مشرفة, باحثة, مذيعة, صحفية, and every feminine imperative
+addressed to her is correct. The cast file had A as a man there because it was derived from the
+self-references; the scene wins, and 24 C1 rows now carry a woman's voice.
