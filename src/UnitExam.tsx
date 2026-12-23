@@ -5,6 +5,7 @@
 import React, { useState } from 'react';
 import { sameEnglish, sameGloss } from './meaning';
 import { D } from './data';
+import { EXAM_UNITS } from './examUnits';
 import { B2U1_EXAM } from './data/b2u1exam';
 import { B2U2_EXAM } from './data/b2u2exam';
 import { B2U3_EXAM } from './data/b2u3exam';
@@ -45,6 +46,64 @@ import { B2U37_EXAM } from './data/b2u37exam';
 import { B2U38_EXAM } from './data/b2u38exam';
 import { B2U39_EXAM } from './data/b2u39exam';
 import { B2U40_EXAM } from './data/b2u40exam';
+import { C1U1_EXAM } from './data/c1u1exam';
+import { C1U2_EXAM } from './data/c1u2exam';
+import { C1U3_EXAM } from './data/c1u3exam';
+import { C1U4_EXAM } from './data/c1u4exam';
+import { C1U5_EXAM } from './data/c1u5exam';
+import { C1U6_EXAM } from './data/c1u6exam';
+import { C1U7_EXAM } from './data/c1u7exam';
+import { C1U8_EXAM } from './data/c1u8exam';
+import { C1U9_EXAM } from './data/c1u9exam';
+import { C1U10_EXAM } from './data/c1u10exam';
+import { C1U11_EXAM } from './data/c1u11exam';
+import { C1U12_EXAM } from './data/c1u12exam';
+import { C1U13_EXAM } from './data/c1u13exam';
+import { C1U14_EXAM } from './data/c1u14exam';
+import { C1U15_EXAM } from './data/c1u15exam';
+import { C1U16_EXAM } from './data/c1u16exam';
+import { C1U17_EXAM } from './data/c1u17exam';
+import { C1U18_EXAM } from './data/c1u18exam';
+import { C1U19_EXAM } from './data/c1u19exam';
+import { C1U20_EXAM } from './data/c1u20exam';
+import { C1U21_EXAM } from './data/c1u21exam';
+import { C1U22_EXAM } from './data/c1u22exam';
+import { C1U23_EXAM } from './data/c1u23exam';
+import { C1U24_EXAM } from './data/c1u24exam';
+import { C1U25_EXAM } from './data/c1u25exam';
+import { C1U26_EXAM } from './data/c1u26exam';
+import { C1U27_EXAM } from './data/c1u27exam';
+import { C1U28_EXAM } from './data/c1u28exam';
+import { C1U29_EXAM } from './data/c1u29exam';
+import { C1U30_EXAM } from './data/c1u30exam';
+import { C1U31_EXAM } from './data/c1u31exam';
+import { C1U32_EXAM } from './data/c1u32exam';
+import { C1U33_EXAM } from './data/c1u33exam';
+import { C1U34_EXAM } from './data/c1u34exam';
+import { C2U1_EXAM } from './data/c2u1exam';
+import { C2U2_EXAM } from './data/c2u2exam';
+import { C2U3_EXAM } from './data/c2u3exam';
+import { C2U4_EXAM } from './data/c2u4exam';
+import { C2U5_EXAM } from './data/c2u5exam';
+import { C2U6_EXAM } from './data/c2u6exam';
+import { C2U7_EXAM } from './data/c2u7exam';
+import { C2U8_EXAM } from './data/c2u8exam';
+import { C2U9_EXAM } from './data/c2u9exam';
+import { C2U10_EXAM } from './data/c2u10exam';
+import { C2U11_EXAM } from './data/c2u11exam';
+import { C2U12_EXAM } from './data/c2u12exam';
+import { C2U13_EXAM } from './data/c2u13exam';
+import { C2U14_EXAM } from './data/c2u14exam';
+import { C2U15_EXAM } from './data/c2u15exam';
+import { C2U16_EXAM } from './data/c2u16exam';
+import { C2U17_EXAM } from './data/c2u17exam';
+import { C2U18_EXAM } from './data/c2u18exam';
+import { C2U19_EXAM } from './data/c2u19exam';
+import { C2U20_EXAM } from './data/c2u20exam';
+import { C2U21_EXAM } from './data/c2u21exam';
+import { C2U22_EXAM } from './data/c2u22exam';
+import { C2U23_EXAM } from './data/c2u23exam';
+import { C2U24_EXAM } from './data/c2u24exam';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
@@ -127,6 +186,120 @@ export function pickWordItems(pool: any[], metWords: any[], askedIds: Set<string
     return out;
 }
 
+// Every unit whose exam is authored, by unit id. This used to be a chain of
+// 40 if-statements naming only B2, so C1's 34 exam files and C2's 24 were never
+// read by the app: a C1 or C2 learner sat an exam generated from the unit's own
+// words instead of the exam the course had written, and the pass was recorded
+// either way. A map cannot be short by accident.
+export const STORED_EXAMS: Record<string, any[]> = {
+    B2U1: B2U1_EXAM,
+    B2U2: B2U2_EXAM,
+    B2U3: B2U3_EXAM,
+    B2U4: B2U4_EXAM,
+    B2U5: B2U5_EXAM,
+    B2U6: B2U6_EXAM,
+    B2U7: B2U7_EXAM,
+    B2U8: B2U8_EXAM,
+    B2U9: B2U9_EXAM,
+    B2U10: B2U10_EXAM,
+    B2U11: B2U11_EXAM,
+    B2U12: B2U12_EXAM,
+    B2U13: B2U13_EXAM,
+    B2U14: B2U14_EXAM,
+    B2U15: B2U15_EXAM,
+    B2U16: B2U16_EXAM,
+    B2U17: B2U17_EXAM,
+    B2U18: B2U18_EXAM,
+    B2U19: B2U19_EXAM,
+    B2U20: B2U20_EXAM,
+    B2U21: B2U21_EXAM,
+    B2U22: B2U22_EXAM,
+    B2U23: B2U23_EXAM,
+    B2U24: B2U24_EXAM,
+    B2U25: B2U25_EXAM,
+    B2U26: B2U26_EXAM,
+    B2U27: B2U27_EXAM,
+    B2U28: B2U28_EXAM,
+    B2U29: B2U29_EXAM,
+    B2U30: B2U30_EXAM,
+    B2U31: B2U31_EXAM,
+    B2U32: B2U32_EXAM,
+    B2U33: B2U33_EXAM,
+    B2U34: B2U34_EXAM,
+    B2U35: B2U35_EXAM,
+    B2U36: B2U36_EXAM,
+    B2U37: B2U37_EXAM,
+    B2U38: B2U38_EXAM,
+    B2U39: B2U39_EXAM,
+    B2U40: B2U40_EXAM,
+    C1U1: C1U1_EXAM,
+    C1U2: C1U2_EXAM,
+    C1U3: C1U3_EXAM,
+    C1U4: C1U4_EXAM,
+    C1U5: C1U5_EXAM,
+    C1U6: C1U6_EXAM,
+    C1U7: C1U7_EXAM,
+    C1U8: C1U8_EXAM,
+    C1U9: C1U9_EXAM,
+    C1U10: C1U10_EXAM,
+    C1U11: C1U11_EXAM,
+    C1U12: C1U12_EXAM,
+    C1U13: C1U13_EXAM,
+    C1U14: C1U14_EXAM,
+    C1U15: C1U15_EXAM,
+    C1U16: C1U16_EXAM,
+    C1U17: C1U17_EXAM,
+    C1U18: C1U18_EXAM,
+    C1U19: C1U19_EXAM,
+    C1U20: C1U20_EXAM,
+    C1U21: C1U21_EXAM,
+    C1U22: C1U22_EXAM,
+    C1U23: C1U23_EXAM,
+    C1U24: C1U24_EXAM,
+    C1U25: C1U25_EXAM,
+    C1U26: C1U26_EXAM,
+    C1U27: C1U27_EXAM,
+    C1U28: C1U28_EXAM,
+    C1U29: C1U29_EXAM,
+    C1U30: C1U30_EXAM,
+    C1U31: C1U31_EXAM,
+    C1U32: C1U32_EXAM,
+    C1U33: C1U33_EXAM,
+    C1U34: C1U34_EXAM,
+    C2U1: C2U1_EXAM,
+    C2U2: C2U2_EXAM,
+    C2U3: C2U3_EXAM,
+    C2U4: C2U4_EXAM,
+    C2U5: C2U5_EXAM,
+    C2U6: C2U6_EXAM,
+    C2U7: C2U7_EXAM,
+    C2U8: C2U8_EXAM,
+    C2U9: C2U9_EXAM,
+    C2U10: C2U10_EXAM,
+    C2U11: C2U11_EXAM,
+    C2U12: C2U12_EXAM,
+    C2U13: C2U13_EXAM,
+    C2U14: C2U14_EXAM,
+    C2U15: C2U15_EXAM,
+    C2U16: C2U16_EXAM,
+    C2U17: C2U17_EXAM,
+    C2U18: C2U18_EXAM,
+    C2U19: C2U19_EXAM,
+    C2U20: C2U20_EXAM,
+    C2U21: C2U21_EXAM,
+    C2U22: C2U22_EXAM,
+    C2U23: C2U23_EXAM,
+    C2U24: C2U24_EXAM,
+};
+
+// A unit with an authored exam but no entry in the map above would open an
+// exam generated from its words instead, which is how C1 and C2 were lost.
+EXAM_UNITS.forEach((u) => {
+    if (!Object.prototype.hasOwnProperty.call(STORED_EXAMS, u) && typeof console !== 'undefined') {
+        console.error('exam: ' + u + ' has an authored exam but no entry in STORED_EXAMS');
+    }
+});
+
 export function buildItems(unitId: string): Item[] {
     // A stored exam names its listening item by position in the unit's own
     // dialogue list, never by id: an id copied from another unit's file is a
@@ -136,130 +309,17 @@ export function buildItems(unitId: string): Item[] {
         const options = shuffle(item.options);
         const texts = UNIT_TEXTS[unitId] || [];
         const audioId = item.audioId || (item.listenIndex ? texts[item.listenIndex - 1] : undefined);
-        return { ...item, audioId, kind: item.kind as Item['kind'], options,
+        // C1 and C2 author their grammar and pattern items with a "q" key where
+        // B2 uses "prompt". The screen renders prompt, so without this the item
+        // showed a blank line and the learner had nothing to answer.
+        return { ...item, prompt: item.prompt || item.q, audioId, kind: item.kind as Item['kind'], options,
                  answer: options.indexOf(item.options[item.answer]) };
     };
-    if (unitId === 'B2U34') {
-        return B2U34_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U35') {
-        return B2U35_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U36') {
-        return B2U36_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U37') {
-        return B2U37_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U38') {
-        return B2U38_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U39') {
-        return B2U39_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U40') {
-        return B2U40_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U33') {
-        return B2U33_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U32') {
-        return B2U32_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U31') {
-        return B2U31_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U30') {
-        return B2U30_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U29') {
-        return B2U29_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U28') {
-        return B2U28_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U27') {
-        return B2U27_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U26') {
-        return B2U26_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U25') {
-        return B2U25_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U24') {
-        return B2U24_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U23') {
-        return B2U23_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U22') {
-        return B2U22_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U21') {
-        return B2U21_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U20') {
-        return B2U20_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U19') {
-        return B2U19_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U18') {
-        return B2U18_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U17') {
-        return B2U17_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U16') {
-        return B2U16_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U15') {
-        return B2U15_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U14') {
-        return B2U14_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U13') {
-        return B2U13_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U12') {
-        return B2U12_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U11') {
-        return B2U11_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U10') {
-        return B2U10_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U9') {
-        return B2U9_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U8') {
-        return B2U8_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U7') {
-        return B2U7_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U6') {
-        return B2U6_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U5') {
-        return B2U5_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U4') {
-        return B2U4_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U3') {
-        return B2U3_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U2') {
-        return B2U2_EXAM.map(resolveStored);
-    }
-    if (unitId === 'B2U1') {
-        // Keep the approved authored questions and exact mix. Shuffle only the
-        // options, then move the answer index with its option.
-        return B2U1_EXAM.map(resolveStored);
+    // A stored exam keeps the authored questions and exact mix: shuffle only
+    // the options, then move the answer index with its option.
+    const stored = STORED_EXAMS[unitId];
+    if (stored) {
+        return stored.map(resolveStored);
     }
     const unitWords = WORDS.filter((w: any) => w.unit === unitId);
     const pool = unitWords.filter((w: any) => w.en && w.ar);

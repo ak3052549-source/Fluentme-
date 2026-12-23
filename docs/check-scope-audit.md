@@ -547,4 +547,31 @@ green. Measured on 23 December 2026, on this tree:
   35 each need their own call. Reading the 28-35 summary from a cut run is how a
   red range passes as green.
 
-Everything else is fast: 1-5 in 25 seconds, 11-27 in 70, 36-210 in 42.
+Everything else is fast: 1-5 in 25 seconds, 11-27 in 70, 36-211 in 42 (the gate has 211 checks since exam_wiring_test was added).
+
+
+## An authored exam the app never read
+
+C1's 34 exam files and C2's 24 were written, edited and committed across five
+commits, and every content check read them directly and went green. The app
+never imported one of them. `src/UnitExam.tsx` looked up exam data in a chain of
+40 if-statements naming only B2, so a C1 or C2 learner who tapped "امتحان
+الوحدة" sat an exam generated on the fly from that unit's own words and
+dialogues, and `App.tsx` committed the unit as passed on the strength of it.
+Neither the empty-looking count nor the green gate could show this, because a
+content check reads the file and the app reads the import.
+
+The fix, in three parts:
+
+- The 40-branch chain is a map, `STORED_EXAMS`, keyed by unit id, holding all
+  98 authored exams (B2 40, C1 34, C2 24).
+- `src/examUnits.ts` holds the one list of units that have an authored exam, and
+  `hasExam()` is the only thing the button and the screen ask. A unit with no
+  exam data is not offered the button and cannot have a result committed.
+- `tests/exam_wiring_test.py` is in the gate. It fails when a file exists that
+  the list does not name, when the list names a unit with no file, when the list
+  and the map disagree, and when either guard in `App.tsx` goes missing. It was
+  checked against a broken tree: removing one map entry makes it fail by name.
+
+A1, A2 and B1 have no exam data of any kind, so their button is gone until the
+product decision on level exams reaches them.

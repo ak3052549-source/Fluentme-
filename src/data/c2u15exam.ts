@@ -107,7 +107,7 @@ export const C2U15_EXAM = [
         "options": [
             "it turns out that the quote was never checked.",
             "it turns out the quote was never checked, it.",
-            "it turns out that, the quote was never checked.",
+            "it turns out that, the quote was never checked by anyone.",
             "it turns that out the quote was never checked."
         ],
         "answer": 0,

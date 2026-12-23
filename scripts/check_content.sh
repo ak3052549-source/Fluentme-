@@ -233,6 +233,7 @@ for t in \
     form_duplicate_test \
     baseline_coverage_test \
     glob_scope_test \
+    exam_wiring_test \
     verb_gloss_test
 do
     # The exam count sweep is the one test here that compiles and builds: twenty

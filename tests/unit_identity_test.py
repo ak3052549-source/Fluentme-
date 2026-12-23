@@ -253,17 +253,15 @@ def check_exam(n, ids, seen_prompts, seen_whys):
             elif item.get('audioId') and item['audioId'] != ids[idx - 1]:
                 fail('B2U%d exam %d: audioId %r disagrees with listenIndex %d (%r)'
                      % (n, i, item['audioId'], idx, ids[idx - 1]))
+    # The lookup used to be a chain of if-statements, one per unit; it is now a
+    # map keyed by unit id (STORED_EXAMS), which exam_wiring_test checks in full.
+    # This check keeps its original question: is this unit's exam reachable.
     tsx = (SRC / 'UnitExam.tsx').read_text(encoding='utf-8')
-    at = tsx.find("unitId === 'B2U%d'" % n)
-    if at == -1:
-        fail('B2U%d: UnitExam.tsx has no branch for it' % n)
-    else:
-        window = tsx[at:at + 400]
-        found = re.findall(r'(B2U\d+)_EXAM', window)
-        if not found:
-            fail('B2U%d: UnitExam.tsx\'s branch returns no exam' % n)
-        elif found[0] != 'B2U%d' % n:
-            fail('B2U%d: UnitExam.tsx\'s branch returns %s_EXAM' % (n, found[0]))
+    m = re.search(r"^\s{4}B2U%d: (\w+_EXAM)," % n, tsx, re.M)
+    if not m:
+        fail('B2U%d: UnitExam.tsx has no entry for it in STORED_EXAMS' % n)
+    elif m.group(1) != 'B2U%d_EXAM' % n:
+        fail('B2U%d: UnitExam.tsx\'s entry names %s' % (n, m.group(1)))
 
 
 def check_drill(units):

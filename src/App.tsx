@@ -1,3 +1,4 @@
+import { hasExam } from './examUnits';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AppFrame } from './shell';
 import { D } from './data';
@@ -342,7 +343,7 @@ export function App() {
                     />
                 </AppFrame>
             )}
-            {examUnit && (
+            {examUnit && hasExam(examUnit) && (
                 <AppFrame>
                     <UnitExam
                         unitId={examUnit}
@@ -699,14 +700,14 @@ export function App() {
                                                 </button>
                                             );
                                         })}
-                                        <button
+                                        {hasExam(uId) && <button
                                             type="button"
                                             className={'fm-step fm-step-exam' + (cOk ? '' : ' fm-step-off') + (examPassed(uId) ? ' fm-step-done' : '')}
                                             disabled={!cOk}
                                             onClick={() => setExamUnit(uId)}
                                         >
                                             {examPassed(uId) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة
-                                        </button>
+                                        </button>}
                                     </div>
                                 )}
                             </div>

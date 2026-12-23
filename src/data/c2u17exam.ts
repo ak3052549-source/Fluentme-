@@ -31,7 +31,7 @@ export const C2U17_EXAM = [
       "why": "Only then at the front inverts verb and subject.", "target": "only then" },
     { "kind": "pattern", "q": "Which sentence uses even so correctly?",
       "options": [
-                  "even so the cost landed on the families downstream.",
+                  "even so the cost landed downstream on the families.",
                   "even so, the cost, landed on the families.","even so, the cost landed on the families downstream.",
                   "even so landed the cost on the families."], "answer": 2,
       "why": "Even so takes a comma and a full clause.", "target": "even so" },

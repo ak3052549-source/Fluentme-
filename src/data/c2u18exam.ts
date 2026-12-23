@@ -118,8 +118,8 @@ export const C2U18_EXAM = [
         "kind": "pattern",
         "q": "Which sentence sets off the renaming phrase with commas on both sides?",
         "options": [
-            "the last worker, a man of ninety keeps the key.",
-            "the last worker a man of ninety, keeps the key.",
+            "the last worker, a man of ninety keeps the keys.",
+            "the last worker a man of ninety, keeps the keys to the yard.",
             "the last worker, a man of ninety, keeps the key.",
             "the last worker, who a man of ninety, keeps the key."
         ],

@@ -35,7 +35,7 @@ export const C2U16_EXAM = [
       "why": "The absolute takes the participle alone, with no finite verb of its own." },
     { "kind": "pattern", "q": "Which sentence uses that being so correctly?",
       "options": ["that being so, the shift sheet is the only record we have.",
-                  "that being so the shift sheet is the only record we have.",
+                  "that being so the shift sheet is the only record we keep.",
                   "that being so, the shift sheet being the only record.",
                   "that is being so, the shift sheet is the only record."], "answer": 0,
       "why": "The frame closes an argument and takes a comma and a full clause.", "target": "that being so" },
