@@ -3,7 +3,7 @@ export const C2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ held the land and the seats that came with it.",
+        "prompt": "The ___ owned most of the county and supplied its officers.",
         "options": [
             "aristocracy",
             "tenantry",
@@ -16,7 +16,7 @@ export const C2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A ___ could not leave the land he worked.",
+        "prompt": "A ___ belonged to the estate and could be sold with it.",
         "options": [
             "squire",
             "peasant",
@@ -55,7 +55,7 @@ export const C2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The seat was ___ and never put to a vote.",
+        "prompt": "The title was ___ and passed to a cousin nobody had met.",
         "options": [
             "archaic",
             "obsolete",

@@ -3,7 +3,7 @@ export const C2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ family asked for no flowers and no speeches.",
+        "prompt": "The ___ were kept in a side room until the service began.",
         "options": [
             "bereaved",
             "mourning",
@@ -16,7 +16,7 @@ export const C2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is at eleven and the gathering is at the house.",
+        "prompt": "The ___ will follow the service, and the family asks for privacy at the graveside.",
         "options": [
             "cremation",
             "epitaph",
@@ -29,7 +29,7 @@ export const C2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The form asks for the name of the ___ and nothing else.",
+        "prompt": "The account was closed as soon as the bank learned the ___ had died.",
         "options": [
             "bereaved",
             "deceased",
@@ -55,7 +55,7 @@ export const C2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "She ___ in the fourth week, and the ward had known since the second.",
+        "prompt": "He ___ ten days after the operation, though the surgeon had expected a recovery.",
         "options": [
             "perished",
             "mourned",

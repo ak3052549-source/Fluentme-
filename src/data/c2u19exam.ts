@@ -3,7 +3,7 @@ export const C2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ asked to see the draft before it went to the journal.",
+        "prompt": "The ___ of the trial insisted on approving the protocol before it was sent out.",
         "options": [
             "funder",
             "benefactor",
@@ -16,7 +16,7 @@ export const C2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The hall still carries the name of its ___ over the door.",
+        "prompt": "A ___ paid for the new wing and his name is on it.",
         "options": [
             "backer",
             "underwriter",
@@ -42,7 +42,7 @@ export const C2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The board has a ___ interest in the finding standing as it does.",
+        "prompt": "The chair has a ___ interest in the report saying nothing.",
         "options": [
             "beholden",
             "undisclosed",

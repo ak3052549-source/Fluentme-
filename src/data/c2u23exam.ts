@@ -3,7 +3,7 @@ export const C2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is not defended here; everything that comes after it is.",
+        "prompt": "In this proof the ___ is the claim that two parallel lines never meet; nothing before it is argued.",
         "options": [
             "axiom",
             "postulate",
@@ -16,7 +16,7 @@ export const C2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "One ___ ended a generalisation the chapter had carried for years.",
+        "prompt": "A single ___ was enough to bring down a rule that had stood for a century.",
         "options": [
             "corollary",
             "inference",
@@ -42,7 +42,7 @@ export const C2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Whether the claim is ___ is the first question an editor asks.",
+        "prompt": "A claim that is not ___ in any way is not a scientific claim at all.",
         "options": [
             "tenable",
             "cogent",
@@ -55,7 +55,7 @@ export const C2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The link between the two figures is ___ and both authors know it.",
+        "prompt": "The connection between the two reports is ___, and the reporter said as much.",
         "options": [
             "speculative",
             "rigorous",

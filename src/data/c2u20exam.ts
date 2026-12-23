@@ -3,7 +3,7 @@ export const C2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ names the register and the officer who keeps it.",
+        "prompt": "The right to see the file comes from a ___, not from the office's own practice.",
         "options": [
             "statute",
             "ordinance",
@@ -16,7 +16,7 @@ export const C2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The city passed an ___ about the yards and never printed it.",
+        "prompt": "The ___ applies only inside the old city wall.",
         "options": [
             "statute",
             "enactment",
@@ -29,7 +29,7 @@ export const C2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A ___ closed the market and no vote was taken.",
+        "prompt": "The ___ took effect at midnight and parliament had not been asked.",
         "options": [
             "bylaw",
             "decree",
@@ -42,7 +42,7 @@ export const C2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The rule is a ___ and has been since 1961.",
+        "prompt": "The clause about annual inspections is a ___ and no school has ever been visited.",
         "options": [
             "loophole",
             "exemption",

@@ -3,7 +3,7 @@ export const C2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ question ended the briefing and nobody wrote down an answer.",
+        "prompt": "Was that a real question or a ___ one? Nobody wrote down an answer.",
         "options": [
             "rhetorical",
             "loaded",
@@ -16,7 +16,7 @@ export const C2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ in 'when did you stop' is that you did.",
+        "prompt": "The ___ behind 'why did you stop paying' is that you were paying.",
         "options": [
             "deflection",
             "rebuttal",
@@ -29,7 +29,7 @@ export const C2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "That is a ___ question and it is not the one I asked.",
+        "prompt": "That is ___ to the point in dispute, and the committee should hear it.",
         "options": [
             "evasive",
             "pertinent",
@@ -42,7 +42,7 @@ export const C2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The second briefing was a ___, and the note was in the first.",
+        "prompt": "The missing signature is a ___: the real problem is the date.",
         "options": [
             "counter-question",
             "pivot",
@@ -55,7 +55,7 @@ export const C2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The answer was ___, and it took the room ten minutes to see it.",
+        "prompt": "His reply was ___, and it took the panel a while to see that the figures did not support it.",
         "options": [
             "rebuttal",
             "retort",

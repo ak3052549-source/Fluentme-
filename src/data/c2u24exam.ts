@@ -3,7 +3,7 @@ export const C2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ of the letter was the first thing the editor cut.",
+        "prompt": "The ___ of the covering letter did not match the plainness of the report.",
         "options": [
             "formality",
             "diction",
@@ -16,7 +16,7 @@ export const C2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Every ___ in the paragraph hides who did the deciding.",
+        "prompt": "Each ___ in the sentence pushes the person who decided out of sight.",
         "options": [
             "periphrasis",
             "tautology",
@@ -29,7 +29,7 @@ export const C2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ is a decision about what the reader can do without.",
+        "prompt": "___ is what makes a two-page memo possible.",
         "options": [
             "Ornament",
             "Concision",
@@ -42,7 +42,7 @@ export const C2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ of the trade is not there to explain anything to a reader.",
+        "prompt": "The ___ of the newsroom kept the readers out of the story.",
         "options": [
             "diction",
             "cadence",
@@ -55,7 +55,7 @@ export const C2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ the journal assumes has read the earlier paper.",
+        "prompt": "The paper changed its style when it realised its ___ had aged.",
         "options": [
             "vernacular",
             "propriety",
