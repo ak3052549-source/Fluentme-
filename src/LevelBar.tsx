@@ -41,9 +41,15 @@ export function levelState(progress: any) {
     LEVELS.forEach((lv, i) => {
         if (floor > 0 && i < floor) done[lv] = true;
     });
-    const firstOpen = units.find((u) => !passed(u.id) && (floor > 0 ? LEVELS.indexOf(u.level || 'A1') >= floor : true));
-    const current = firstOpen ? firstOpen.level || 'A1' : floor > 0 ? LEVELS[Math.min(floor, LEVELS.length - 1)] : 'C2';
-    return { current, done, firstUnit, currentAt: LEVELS.indexOf(current) };
+    // The level he is on is the first one that is not done, and done[] already
+    // reads both ways a level can be finished: its record (an exam pass, or the
+    // last unit closing) and its own units. This used to be the first unit not
+    // passed, which meant an exam pass wrote levels.A1 and moved nothing: the
+    // result screen said the next level was open and the bar kept it locked.
+    let currentAt = LEVELS.findIndex((lv, i) => i >= Math.max(floor, 0) && !done[lv]);
+    if (currentAt < 0) currentAt = LEVELS.length - 1;
+    const current = LEVELS[currentAt];
+    return { current, done, firstUnit, currentAt };
 }
 
 export function LevelBar({ progress, onLevel }: { progress: any; onLevel?: (lv: string) => void }) {

@@ -368,6 +368,13 @@ export function App() {
                     <LevelExam
                         level={levelExam}
                         failSeed={!!seedView.levelExamFail}
+                        nextOpen={levelState({
+                            ...(p as any),
+                            levels: {
+                                ...((p as any).levels || {}),
+                                [levelExam]: { ...(((p as any).levels || {})[levelExam] || {}), passed: true, route: 'exam' },
+                            },
+                        }).currentAt > LEVEL_ORDER.indexOf(levelExam)}
                         onExit={() => setLevelExam(null)}
                         onDone={(passed: boolean, score: number, total: number) => {
                             const lv = levelExam;

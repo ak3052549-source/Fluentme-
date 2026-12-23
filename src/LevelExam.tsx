@@ -159,9 +159,12 @@ type Props = {
     // Review seed only: opens the results screen as a fail, so the screen a
     // learner judges the exam by can be looked at without answering 40 items.
     failSeed?: boolean;
+    // Whether the level after this one is open once this pass is recorded. The
+    // pass screen may only promise the next level when the bar really opens it.
+    nextOpen?: boolean;
 };
 
-export function LevelExam({ level, onExit, onDone, failSeed }: Props) {
+export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) {
     const [items, setItems] = useState<LevelItem[]>(() => buildLevelItems(level));
     const [i, setI] = useState(0);
     const [answers, setAnswers] = useState<(number | null)[]>(() =>
@@ -217,7 +220,8 @@ export function LevelExam({ level, onExit, onDone, failSeed }: Props) {
                         </div>
                         <h2 className="fm-bigh">{fmt(score)} من {fmt(total)}</h2>
                         <p className="fm-dim">
-                            {passed ? 'نجحت في امتحان المستوى. المستوى التالي مفتوح لك.'
+                            {passed ? (nextOpen === false ? 'نجحت في امتحان المستوى.'
+                                                            : 'نجحت في امتحان المستوى. المستوى التالي مفتوح لك.')
                                     : 'لم تصل إلى ' + fmt(pass) + ' من ' + fmt(total) + '. راجع ما أخطأت فيه ثم أعد الامتحان.'}
                         </p>
                     </div>
