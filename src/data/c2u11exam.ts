@@ -3,7 +3,7 @@ export const C2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The failures ___ from one clause, and every one of them can be traced back to it.",
+        "prompt": "The complaints all ___ from the same clause, and each one names it.",
         "options": [
             "emanate",
             "dictate",
@@ -16,7 +16,7 @@ export const C2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The second letter ___ the delay it was written to explain.",
+        "prompt": "The reply ___ the confusion it was meant to clear up.",
         "options": [
             "instigated",
             "precipitated",
@@ -29,7 +29,7 @@ export const C2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The fault is ___, so replacing the manager will not touch it.",
+        "prompt": "The delays are ___, so changing one supplier will not shorten them.",
         "options": [
             "vertical",
             "systemic",
@@ -42,7 +42,7 @@ export const C2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The report gave the reform its ___, and the reform outlived the report.",
+        "prompt": "The grant gave the project its ___, and the work went on after the money ran out.",
         "options": [
             "pathway",
             "intake",

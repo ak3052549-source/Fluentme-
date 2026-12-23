@@ -3,7 +3,7 @@ export const C2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He ___ on the air the sentence he had read a week before.",
+        "prompt": "Under cross-examination the witness ___ the account he had given in writing.",
         "options": [
             "recanted",
             "relented",
@@ -16,7 +16,7 @@ export const C2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The paper printed a ___ beside the first column.",
+        "prompt": "The journal printed a ___ three months after the article appeared.",
         "options": [
             "misgiving",
             "qualm",
@@ -42,7 +42,7 @@ export const C2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "In ___ the fund should have been written down.",
+        "prompt": "It is ___ that makes the earlier decision look obvious, though nobody said so at the time.",
         "options": [
             "retrospect",
             "misgiving",

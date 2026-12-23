@@ -55,7 +55,7 @@ export const C2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was already downward when the promise was made, and nobody said so.",
+        "prompt": "The ___ of her career turned upward the year she moved to Cairo.",
         "options": [
             "deliverable",
             "imprisonment",

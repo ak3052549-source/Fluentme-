@@ -16,7 +16,7 @@ export const C2U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ basis for the claim is a sentence the writer never returns to.",
+        "prompt": "The ___ reason the panel gave was the cost of the roof, and no other reason is minuted.",
         "options": [
             "mere",
             "overly",

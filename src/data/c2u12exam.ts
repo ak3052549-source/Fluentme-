@@ -3,7 +3,7 @@ export const C2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The decision was the council's; the ___ did the work and answered for it.",
+        "prompt": "The committee set the policy; the ___ booked the rooms and wrote the minutes.",
         "options": [
             "secretariat",
             "constituency",
@@ -29,7 +29,7 @@ export const C2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ of the fund passed to the new committee after the vote.",
+        "prompt": "Under her ___, the fund grew while the rules stayed exactly as they were.",
         "options": [
             "steward",
             "stewardship",

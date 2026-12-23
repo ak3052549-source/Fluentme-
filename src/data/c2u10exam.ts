@@ -3,7 +3,7 @@ export const C2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ keeps the argument and loses the order it was made in.",
+        "prompt": "Her ___ of the novel ran to a page and gave away the ending.",
         "options": [
             "synopsis",
             "exposition",
@@ -16,7 +16,7 @@ export const C2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her ___ answers one question and shows every step of the answer.",
+        "prompt": "He spent four years on his ___, and the examiners asked him to defend every step.",
         "options": [
             "epitome",
             "meditation",
@@ -29,7 +29,7 @@ export const C2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The book wears its ___ lightly, and no summary can carry it.",
+        "prompt": "Her lectures are admired for their ___, though the reading behind them is never shown.",
         "options": [
             "exposition",
             "erudition",

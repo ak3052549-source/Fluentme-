@@ -42,7 +42,7 @@ export const C2U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The quotation is ___ right and false as reported.",
+        "prompt": "His account is ___ true: the dates are right and the amounts are not.",
         "options": [
             "respectively",
             "supposedly",

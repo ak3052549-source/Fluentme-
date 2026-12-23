@@ -3,7 +3,7 @@ export const C2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "What he called a mistake the family called an ___.",
+        "prompt": "She took the remark as an ___ and stopped attending the meetings.",
         "options": [
             "offence",
             "intention",
@@ -16,7 +16,7 @@ export const C2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He left the line in ___, knowing who would read it.",
+        "prompt": "He left the name out ___, and everyone in the room knew why.",
         "options": [
             "innocent",
             "severe",
@@ -29,7 +29,7 @@ export const C2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was not in the figure but in who was told and who was not.",
+        "prompt": "The ___ was done long before the letter was written.",
         "options": [
             "vow",
             "harm",
@@ -42,7 +42,7 @@ export const C2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "She asked for ___ and named what she would do instead of the fine.",
+        "prompt": "The judge showed ___ and reduced the fine to a warning.",
         "options": [
             "punishment",
             "abuse",
@@ -55,7 +55,7 @@ export const C2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The file records ___ in three complaints, each one dated.",
+        "prompt": "She reported the ___ and the file records four separate dates.",
         "options": [
             "tribute",
             "virtue",

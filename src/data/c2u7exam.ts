@@ -3,7 +3,7 @@ export const C2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The inquiry could not ___ when the file was moved, only that it was.",
+        "prompt": "The auditors could not ___ what the second payment was for.",
         "options": [
             "ascertain",
             "surmise",
@@ -29,7 +29,7 @@ export const C2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "One fact is ___: the letter was sent before the meeting it announces.",
+        "prompt": "The signature is ___: two experts have dated it to the same week.",
         "options": [
             "spurious",
             "incontrovertible",

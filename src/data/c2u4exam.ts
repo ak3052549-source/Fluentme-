@@ -3,7 +3,7 @@ export const C2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The landlord gave a written ___ to fix the boiler before winter.",
+        "prompt": "The builder gave a written ___ to finish the roof by October.",
         "options": [
             "undertaking",
             "tactic",
@@ -16,7 +16,7 @@ export const C2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Paying late means ___ of the discount, and the bill says so.",
+        "prompt": "A missed payment means ___ of the deposit, as the contract says twice.",
         "options": [
             "restitution",
             "rectification",
@@ -29,7 +29,7 @@ export const C2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is on them to show the work was done, and they have no photographs.",
+        "prompt": "The ___ is on the tenant to prove the damage was already there.",
         "options": [
             "proviso",
             "onus",
@@ -42,7 +42,7 @@ export const C2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The clause is ___: it binds and it hides.",
+        "prompt": "The ___ purpose of the clause is to bind them and to keep the price out of sight.",
         "options": [
             "wholly",
             "dilatory",
@@ -55,7 +55,7 @@ export const C2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Their ___ of the agreement came in an email, three lines long.",
+        "prompt": "Their ___ of the lease left the landlord with an empty flat and no notice.",
         "options": [
             "restitution",
             "undertaking",

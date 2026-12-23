@@ -3,7 +3,7 @@ export const C2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ had every payment in it except the four that mattered.",
+        "prompt": "Every payment is entered in the ___ on the day it is made.",
         "options": [
             "ledger",
             "escrow",
@@ -42,7 +42,7 @@ export const C2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Somebody ___ the takings for years, a little at a time, and the till always balanced.",
+        "prompt": "For two years he ___ a few pounds off each delivery, and the invoices still added up.",
         "options": [
             "siphoned",
             "pilfered",
