@@ -250,16 +250,16 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
                                         إجابتك: {picked === null ? 'لم تجب' : it.options[picked]}
                                     </p>
                                     <p className="fm-good">الصحيح: {it.options[it.answer]}</p>
-                                    {/* The explanation is usually an English sentence. Left in the
-                                        page's right-to-left flow it renders its full stop at the left
-                                        edge, which reads as a typo. fm-en sets the direction and Mixed
-                                        isolates each Latin run, the same way the options are set. */}
-                                    {it.why ? (
-                                        <p className={'fm-dim' + (/[A-Za-z]/.test(it.why) ? ' fm-en' : '')}
-                                           dir={/[A-Za-z]/.test(it.why) ? 'ltr' : undefined}>
-                                            <Mixed text={it.why} />
-                                        </p>
-                                    ) : null}
+                                    {/* dir=auto, not a forced ltr: an explanation is usually
+                                        an English sentence, and in the page's right-to-left flow
+                                        its full stop renders at the left edge and reads as a typo.
+                                        auto gives the line the direction of its first strong
+                                        character, so English reads left to right and an Arabic
+                                        explanation still reads right to left - and an Arabic word
+                                        inside an English sentence, like (العمة), stays where the
+                                        sentence put it. Isolating each run by hand moved that word
+                                        to the end of the line and left the brackets empty. */}
+                                    {it.why ? <p className="fm-dim" dir="auto">{it.why}</p> : null}
                                 </div>
                             ))}
                         </div>
