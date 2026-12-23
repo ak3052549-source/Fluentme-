@@ -3,15 +3,10 @@ export const C2U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The objection is ___ of an answer, which is why the silence is telling.",
-        "options": [
-            "worthy",
-            "apparent",
-            "deliberate",
-            "logical"
-        ],
+        "prompt": "The ___ of the objection is a single sentence nobody has answered.",
+        "options": ["kernel", "apparent", "deliberate", "logical"],
         "answer": 0,
-        "why": "Worthy of an answer means it deserves one."
+        "why": "The kernel is the central part, once everything around it is stripped away."
     },
     {
         "kind": "word",
@@ -55,15 +50,10 @@ export const C2U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "One ___ cannot carry a rule that is meant to cover a country.",
-        "options": [
-            "insight",
-            "extent",
-            "instance",
-            "consideration"
-        ],
+        "prompt": "The objection rests on a ___: the two figures measure different years.",
+        "options": ["insight", "extent", "fallacy", "consideration"],
         "answer": 2,
-        "why": "An instance is a single case."
+        "why": "A fallacy is a mistake in reasoning that looks like an argument."
     },
     {
         "kind": "grammar",

@@ -16,28 +16,18 @@ export const C2U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The headline ___ the finding without stating it.",
-        "options": [
-            "reproduces",
-            "discards",
-            "resembles",
-            "spans"
-        ],
+        "prompt": "The headline carries an ___ to the finding without ever stating it.",
+        "options": ["reproduces", "discards", "allusion", "spans"],
         "answer": 2,
-        "why": "To resemble is to look like something without being it or saying it."
+        "why": "An allusion points at something without naming it or quoting it."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is written in the form of a fact.",
-        "options": [
-            "reason",
-            "opinion",
-            "meaning",
-            "example"
-        ],
+        "prompt": "The ___ of the report is that the decision was already taken.",
+        "options": ["reason", "gist", "example", "reader"],
         "answer": 1,
-        "why": "An opinion is what someone holds to be true, as distinct from what is shown."
+        "why": "The gist is what a text comes to once its detail is set aside."
     },
     {
         "kind": "word",
@@ -55,15 +45,10 @@ export const C2U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The absence of any review is the ___ of the report, and the summary hides it.",
-        "options": [
-            "passage",
-            "phrase",
-            "content",
-            "reader"
-        ],
+        "prompt": "The ___ of the report is in what it leaves out, and the summary hides it.",
+        "options": ["passage", "phrase", "tenor", "reader"],
         "answer": 2,
-        "why": "The content is what a text actually says, as distinct from the order it puts it in."
+        "why": "The tenor is the drift of a text, which can sit in what it avoids."
     },
     {
         "kind": "grammar",

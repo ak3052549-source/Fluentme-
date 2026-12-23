@@ -42,28 +42,18 @@ export const C2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ruling was pronounced in court, so it was a ___, not an announcement.",
-        "options": [
-            "edict",
-            "ordinance",
-            "sensor",
-            "decree"
-        ],
+        "prompt": "The governor's ___ closed the market with the stroke of a pen.",
+        "options": ["ordinance", "sensor", "bulletin", "edict"],
         "answer": 3,
-        "why": "A decree is pronounced by a court or a head of state, where an edict is only announced."
+        "why": "An edict is an order issued by a ruler or a governor, without a vote."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The council made a local ___ for its own streets, and it was published.",
-        "options": [
-            "edict",
-            "steering",
-            "ordinance",
-            "mobilisation"
-        ],
+        "prompt": "The ___ council made a rule for its own streets, and it was published.",
+        "options": ["edict", "steering", "parish", "mobilisation"],
         "answer": 2,
-        "why": "An ordinance is the local rule a council makes for its own area."
+        "why": "A parish is the smallest unit of local government, and its council makes rules for its own streets."
     },
     {
         "kind": "grammar",
