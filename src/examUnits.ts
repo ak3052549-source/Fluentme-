@@ -22,10 +22,25 @@ export function hasExam(unitId: string): boolean {
 // The levels that have any authored exam at all. A level with none cannot offer
 // a level exam: the button would open a paper the app cannot build. A1, A2 and
 // B1 are in that position until their content is written.
-export const LEVELS_WITH_EXAMS: string[] = EXAM_UNITS
-    .map((u) => (u.match(/^[A-C][12]/) || [''])[0])
-    .filter((lv, i, all) => !!lv && all.indexOf(lv) === i);
+// Levels whose paper is authored as one paper rather than assembled from unit
+// exams. A1 is the first; A2 and B1 follow.
+export const LEVEL_PAPERS: string[] = ['A1'];
+
+export const LEVELS_WITH_EXAMS: string[] = LEVEL_PAPERS.concat(
+    EXAM_UNITS
+        .map((u) => (u.match(/^[A-C][12]/) || [''])[0])
+        .filter((lv, i, all) => !!lv && all.indexOf(lv) === i)
+);
+
+// Passages whose text is written but whose clip is not generated yet. A level
+// with any of these is not offered: ten listening items a learner cannot hear
+// is worse than no exam. The audio batch generates them with their timing JSONs,
+// and the exam appears the moment the list is empty.
+export const PENDING_AUDIO: Record<string, string[]> = {
+    A1: ['A1P1', 'A1P2', 'A1P3', 'A1P4', 'A1P5'],
+};
 
 export function levelHasExam(level: string): boolean {
-    return LEVELS_WITH_EXAMS.indexOf(level) >= 0;
+    if (LEVELS_WITH_EXAMS.indexOf(level) < 0) return false;
+    return (PENDING_AUDIO[level] || []).length === 0;
 }

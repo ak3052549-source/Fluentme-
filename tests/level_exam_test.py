@@ -53,6 +53,14 @@ def main():
         if row['withAudio'] < QUOTA['listen']:
             bad.append('%s has %d listening item(s) with a clip, needs %d'
                        % (lv, row['withAudio'], QUOTA['listen']))
+    # A listening item with no clip yet is a known pending step, not a pass: the
+    # count is printed and the level is not offered until the clips exist.
+    pending = {}
+    for lv, row in shape.items():
+        if row['total'] and row.get('withoutClip'):
+            pending[lv] = row['withoutClip']
+    for lv, n in sorted(pending.items()):
+        print('  %s: %d listening item(s) whose clip is not generated yet' % (lv, n))
     for line in bad[:20]:
         print('  ' + line)
     print('level_exam_test: %d level(s) with a paper (%s), %d item(s) each, %d to pass, %d problem(s)'

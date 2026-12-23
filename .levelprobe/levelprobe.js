@@ -137106,7 +137106,7 @@ var EXAM_UNITS = [
 	"C2U23",
 	"C2U24"
 ];
-EXAM_UNITS.map((u) => (u.match(/^[A-C][12]/) || [""])[0]).filter((lv, i, all) => !!lv && all.indexOf(lv) === i);
+["A1"].concat(EXAM_UNITS.map((u) => (u.match(/^[A-C][12]/) || [""])[0]).filter((lv, i, all) => !!lv && all.indexOf(lv) === i));
 // src/data/b2u1exam.ts
 var B2U1_EXAM = [
 	{
@@ -154897,6 +154897,579 @@ var STORED_EXAMS = {
 EXAM_UNITS.forEach((u) => {
 	if (!Object.prototype.hasOwnProperty.call(STORED_EXAMS, u) && typeof console !== "undefined") console.error("exam: " + u + " has an authored exam but no entry in STORED_EXAMS");
 });
+// src/data/a1levelexam.ts
+var A1_LEVEL_EXAM = [
+	{
+		"kind": "word",
+		"unit": "U1",
+		"prompt": "___ , my name is Sami.",
+		"options": [
+			"hello",
+			"goodbye",
+			"sorry",
+			"please"
+		],
+		"answer": 0,
+		"why": "A greeting when you meet someone.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U1",
+		"prompt": "___ me, is this seat free?",
+		"options": [
+			"thank you",
+			"excuse me",
+			"welcome",
+			"goodbye"
+		],
+		"answer": 1,
+		"why": "Excuse me is what you say to get attention politely.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U2",
+		"prompt": "My father's sister is my ___ .",
+		"options": [
+			"aunt",
+			"uncle",
+			"sister",
+			"mother"
+		],
+		"answer": 0,
+		"why": "A father’s sister is an aunt (العمة), not the mother’s sister, who is الخالة.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U2",
+		"prompt": "My mother's father is my ___ .",
+		"options": [
+			"grandmother",
+			"grandfather",
+			"father",
+			"uncle"
+		],
+		"answer": 1,
+		"why": "A mother’s father is a grandfather.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U3",
+		"prompt": "There are sixty ___ in one hour.",
+		"options": [
+			"minutes",
+			"hours",
+			"days",
+			"weeks"
+		],
+		"answer": 0,
+		"why": "Sixty minutes make an hour.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U4",
+		"prompt": "There is no ___ left in the bottle, only milk.",
+		"options": [
+			"water",
+			"bread",
+			"rice",
+			"meat"
+		],
+		"answer": 0,
+		"why": "Water is the drink a bottle would hold.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U4",
+		"prompt": "I eat ___ every morning with my tea.",
+		"options": [
+			"tea",
+			"an egg",
+			"juice",
+			"cheese"
+		],
+		"answer": 1,
+		"why": "An egg is the thing you eat, not drink, with tea.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U5",
+		"prompt": "The plates are in the ___ , next to the oven.",
+		"options": [
+			"kitchen",
+			"bedroom",
+			"bathroom",
+			"door"
+		],
+		"answer": 0,
+		"why": "The oven is in the kitchen.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U5",
+		"prompt": "Open the ___ , it is hot in here.",
+		"options": [
+			"key",
+			"window",
+			"bed",
+			"chair"
+		],
+		"answer": 1,
+		"why": "You open a window to let air in.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U6",
+		"prompt": "The ___ of these trousers is wrong; I need a bigger one.",
+		"options": [
+			"size",
+			"colour",
+			"name",
+			"price"
+		],
+		"answer": 0,
+		"why": "A bigger or smaller fit is the size.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U7",
+		"prompt": "My ___ hurts after I ate too much.",
+		"options": [
+			"stomach",
+			"tooth",
+			"hand",
+			"back"
+		],
+		"answer": 0,
+		"why": "Eating too much hurts the stomach.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U8",
+		"prompt": "I buy a ___ and get on the train.",
+		"options": [
+			"ticket",
+			"book",
+			"pen",
+			"car"
+		],
+		"answer": 0,
+		"why": "You buy a ticket to travel.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U8",
+		"prompt": "She ___ for the test with a book every evening.",
+		"options": [
+			"learns",
+			"studies",
+			"teaches",
+			"sits"
+		],
+		"answer": 1,
+		"why": "To study is to prepare for a test.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U9",
+		"prompt": "She was ___ in Cairo in 1990.",
+		"options": [
+			"born",
+			"known",
+			"seen",
+			"spoken"
+		],
+		"answer": 0,
+		"why": "Be born names the place and time someone came into the world.",
+		"en": true
+	},
+	{
+		"kind": "word",
+		"unit": "U9",
+		"prompt": "He ___ me the way to the station.",
+		"options": [
+			"said",
+			"told",
+			"spoke",
+			"saw"
+		],
+		"answer": 1,
+		"why": "Tell takes the person told; say does not.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U1",
+		"prompt": "She ___ a teacher.",
+		"options": [
+			"am",
+			"are",
+			"is",
+			"be"
+		],
+		"answer": 2,
+		"why": "He, she and it take is.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U2",
+		"prompt": "I have ___ orange and a banana.",
+		"options": [
+			"a",
+			"the",
+			"an",
+			"some"
+		],
+		"answer": 2,
+		"why": "An before a vowel sound.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U2",
+		"prompt": "One box, two ___ .",
+		"options": [
+			"boxs",
+			"boxies",
+			"box",
+			"boxes"
+		],
+		"answer": 3,
+		"why": "A regular plural of a word ending in x adds -es.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U3",
+		"prompt": "The class starts ___ nine o'clock.",
+		"options": [
+			"in",
+			"at",
+			"on",
+			"for"
+		],
+		"answer": 1,
+		"why": "At is used with clock times.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U4",
+		"prompt": "He ___ coffee every morning.",
+		"options": [
+			"drink",
+			"drinking",
+			"drinks",
+			"drank"
+		],
+		"answer": 2,
+		"why": "Present simple with he adds -s.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U5",
+		"prompt": "___ two chairs in the room.",
+		"options": [
+			"There is",
+			"It is",
+			"There are",
+			"They is"
+		],
+		"answer": 2,
+		"why": "There are with a plural noun.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U6",
+		"prompt": "I want the ___ shoes.",
+		"options": [
+			"black colour",
+			"black",
+			"colour black",
+			"blackly"
+		],
+		"answer": 1,
+		"why": "The adjective comes before the noun.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U7",
+		"prompt": "They ___ at home yesterday.",
+		"options": [
+			"was",
+			"were",
+			"are",
+			"be"
+		],
+		"answer": 1,
+		"why": "They takes were in the past.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U8",
+		"prompt": "We ___ the museum last week.",
+		"options": [
+			"visit",
+			"visits",
+			"visited",
+			"visiting"
+		],
+		"answer": 2,
+		"why": "The regular past adds -ed.",
+		"en": true
+	},
+	{
+		"kind": "grammar",
+		"unit": "U9",
+		"prompt": "She ___ the answer at once, but she said nothing.",
+		"options": [
+			"know",
+			"knows",
+			"knew",
+			"known"
+		],
+		"answer": 2,
+		"why": "At once and said nothing put the sentence in the past; the past of know is knew.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "U1",
+		"prompt": "You meet someone at nine in the morning. What do you say?",
+		"options": [
+			"Good evening.",
+			"Goodbye.",
+			"Sorry.",
+			"Good morning."
+		],
+		"answer": 3,
+		"why": "A morning greeting.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "U3",
+		"prompt": "Someone asks the time. It is 7:30.",
+		"options": [
+			"It’s seven thirty hours.",
+			"It’s half to seven.",
+			"It’s half past seven.",
+			"It is seven and half."
+		],
+		"answer": 2,
+		"why": "Half past seven.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "U4",
+		"prompt": "You want a cup of tea in a cafe. What do you say?",
+		"options": [
+			"I have a tea, please.",
+			"Do I a tea, please?",
+			"Can I to have a tea?",
+			"Can I have a tea, please?"
+		],
+		"answer": 3,
+		"why": "Can I + have for a request.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "U5",
+		"prompt": "A friend is in your house and it is cold. What do you say?",
+		"options": [
+			"You close the window, please.",
+			"The window closes, please.",
+			"Closing the window, please.",
+			"Close the window, please."
+		],
+		"answer": 3,
+		"why": "The imperative has no subject.",
+		"en": true
+	},
+	{
+		"kind": "pattern",
+		"unit": "U8",
+		"prompt": "You and a friend are leaving now. What do you say?",
+		"options": [
+			"Let’s to go.",
+			"We let go.",
+			"Let go we.",
+			"Let’s go."
+		],
+		"answer": 3,
+		"why": "Let us + the base verb.",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P1",
+		"prompt": "What is the speaker’s name?",
+		"options": [
+			"Hana",
+			"Sara",
+			"Mona",
+			"Layla"
+		],
+		"answer": 0,
+		"why": "From the passage: Hello. My name is Hana. I am from Egypt, and I live in a small flat with my sister. She is a teacher.",
+		"audioId": "A1P1",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P1",
+		"prompt": "Who does she live with?",
+		"options": [
+			"her brother",
+			"her sister",
+			"her mother",
+			"her friend"
+		],
+		"answer": 1,
+		"why": "From the passage: Hello. My name is Hana. I am from Egypt, and I live in a small flat with my sister. She is a teacher.",
+		"audioId": "A1P1",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P2",
+		"prompt": "What does the speaker drink in the morning?",
+		"options": [
+			"tea",
+			"coffee",
+			"milk",
+			"juice"
+		],
+		"answer": 0,
+		"why": "From the passage: Every morning I eat bread and cheese, and I drink tea. I do not drink coffee. My brother drinks coffee, but he does not eat breakfast.",
+		"audioId": "A1P2",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P2",
+		"prompt": "What does the brother not do?",
+		"options": [
+			"drink coffee",
+			"eat breakfast",
+			"go to work",
+			"drink tea"
+		],
+		"answer": 1,
+		"why": "From the passage: Every morning I eat bread and cheese, and I drink tea. I do not drink coffee. My brother drinks coffee, but he does not eat breakfast.",
+		"audioId": "A1P2",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P3",
+		"prompt": "What colour does the speaker want?",
+		"options": [
+			"blue",
+			"red",
+			"white",
+			"black"
+		],
+		"answer": 0,
+		"why": "From the passage: I want a blue shirt. The shop has red and white shirts, but no blue ones. The red shirt is small, so I buy the white shirt.",
+		"audioId": "A1P3",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P3",
+		"prompt": "What does she buy?",
+		"options": [
+			"the blue shirt",
+			"the white shirt",
+			"the red shirt",
+			"nothing"
+		],
+		"answer": 1,
+		"why": "From the passage: I want a blue shirt. The shop has red and white shirts, but no blue ones. The red shirt is small, so I buy the white shirt.",
+		"audioId": "A1P3",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P4",
+		"prompt": "How was the speaker yesterday?",
+		"options": [
+			"sick",
+			"fine",
+			"hungry",
+			"late"
+		],
+		"answer": 0,
+		"why": "From the passage: Yesterday I was sick. My head hurt and I was very tired. I went to the doctor and he gave me medicine.",
+		"audioId": "A1P4",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P4",
+		"prompt": "What did the doctor give her?",
+		"options": [
+			"money",
+			"medicine",
+			"a book",
+			"a ticket"
+		],
+		"answer": 1,
+		"why": "From the passage: Yesterday I was sick. My head hurt and I was very tired. I went to the doctor and he gave me medicine.",
+		"audioId": "A1P4",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P5",
+		"prompt": "How does Tom usually go to work?",
+		"options": [
+			"by bus",
+			"by taxi",
+			"by train",
+			"on foot"
+		],
+		"answer": 0,
+		"why": "From the passage: Tom goes to work by bus. The bus takes thirty minutes. Today the bus was late, so he took a taxi.",
+		"audioId": "A1P5",
+		"en": true
+	},
+	{
+		"kind": "listen",
+		"unit": "A1P5",
+		"prompt": "Why did he take a taxi today?",
+		"options": [
+			"he was sick",
+			"the bus was late",
+			"he had no ticket",
+			"the bus was full"
+		],
+		"answer": 1,
+		"why": "From the passage: Tom goes to work by bus. The bus takes thirty minutes. Today the bus was late, so he took a taxi.",
+		"audioId": "A1P5",
+		"en": true
+	}
+];
 // src/LevelExam.tsx
 var QUOTA = {
 	word: 15,
@@ -154935,7 +155508,10 @@ function normalise(item, unit) {
 		en: item.en
 	};
 }
+var LEVEL_EXAMS = { A1: A1_LEVEL_EXAM };
 function buildLevelItems(level) {
+	const authored = LEVEL_EXAMS[level];
+	if (authored) return authored.map((it) => normalise(it, it.unit || level)).filter((x) => !!x);
 	const units = (D.units || []).filter((u) => (u.level || "A1") === level);
 	const pools = {
 		word: [],
@@ -155007,7 +155583,8 @@ for (const lv of [
 	out[lv] = {
 		total: items.length,
 		by,
-		withAudio: items.filter((it) => !!it.audioId).length
+		withAudio: items.filter((it) => !!it.audioId).length,
+		withoutClip: items.filter((it) => it.kind === "listen" && (!it.audioId || !DLG_AUDIO[it.audioId])).length
 	};
 }
 console.log(JSON.stringify(out));

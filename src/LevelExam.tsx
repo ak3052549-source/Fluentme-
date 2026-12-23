@@ -13,6 +13,7 @@ import { Mixed } from './bidi';
 import { STORED_EXAMS } from './UnitExam';
 import { EXAM_UNITS } from './examUnits';
 import { UNIT_TEXTS } from './pathmap';
+import { A1_LEVEL_EXAM } from './data/a1levelexam';
 
 export type Section = 'word' | 'grammar' | 'pattern' | 'listen';
 
@@ -72,7 +73,19 @@ function normalise(item: any, unit: string): LevelItem | null {
 
 // Every unit of the level contributes, in turn, so a level of 40 units is
 // covered once rather than sampled from three units that happen to have items.
+// A level whose paper is written as a paper (A1 for now) uses it whole: the
+// items were chosen to cover the level, so drawing a subset would throw that
+// away. A level assembled from its units' exams goes through the pools below.
+export const LEVEL_EXAMS: Record<string, any[]> = {
+    A1: A1_LEVEL_EXAM,
+};
+
 export function buildLevelItems(level: string): LevelItem[] {
+    const authored = LEVEL_EXAMS[level];
+    if (authored) {
+        return authored.map((it) => normalise(it, it.unit || level))
+            .filter((x): x is LevelItem => !!x);
+    }
     const units = ((D.units || []) as any[]).filter((u) => (u.level || 'A1') === level);
     const pools: Record<Section, LevelItem[][]> = { word: [], grammar: [], pattern: [], listen: [] };
     units.forEach((u) => {

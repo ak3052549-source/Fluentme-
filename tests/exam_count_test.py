@@ -39,7 +39,9 @@ def data_shapes():
     out = {}
     for name in sorted(os.listdir(os.path.join(ROOT, 'src', 'data'))):
         m = re.fullmatch(r'([a-z0-9]+)exam\.ts', name)
-        if not m:
+        if not m or name.endswith('levelexam.ts'):
+            # A level paper (a1levelexam.ts) is not a unit exam: it is not built
+            # per unit and has no unit id to key it by.
             continue
         text = open(os.path.join(ROOT, 'src', 'data', name), encoding='utf-8').read()
         arr = json.JSONDecoder().raw_decode(text[text.index('= ') + 2:])[0]

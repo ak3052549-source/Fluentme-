@@ -2,12 +2,14 @@
 // paper a learner would actually sit: 40 items, 15/10/5/10 across the sections,
 // and enough listening items with a clip to be heard.
 import { buildLevelItems } from '../src/LevelExam';
+import { DLG_AUDIO } from '../src/listenAudio';
 
 const out: any = {};
 for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
     const items = buildLevelItems(lv);
     const by: any = { word: 0, grammar: 0, pattern: 0, listen: 0 };
     items.forEach((it) => { by[it.kind] = (by[it.kind] || 0) + 1; });
-    out[lv] = { total: items.length, by, withAudio: items.filter((it) => !!it.audioId).length };
+    out[lv] = { total: items.length, by, withAudio: items.filter((it) => !!it.audioId).length,
+           withoutClip: items.filter((it) => it.kind === 'listen' && (!it.audioId || !DLG_AUDIO[it.audioId])).length };
 }
 console.log(JSON.stringify(out));

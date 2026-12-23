@@ -113,8 +113,16 @@ def scan():
             # listening question and has no dialogue file is a hole this check used
             # to skip in silence, and the green line then covered the quotes it
             # never read.
-            if any(isinstance(q, dict) and q.get('kind') == 'listen' for q in load(p)):
-                bad.append('%s: listening items but no dialogues file' % unit)
+            items = load(p)
+            listening = [q for q in items if isinstance(q, dict) and q.get('kind') == 'listen']
+            # A level paper's listening items are purpose-written passages with
+            # their own clips (A1P1...), not quotes from a unit dialogue, so a
+            # level file legitimately has listening items and no dialogues.
+            passage = re.compile(r'^[A-C][12]P\d+$')
+            if listening and all(passage.match(str(q.get('audioId') or '')) for q in listening):
+                continue
+            if listening:
+                bad.append((unit, 'listen', 'listening items but no dialogues file'))
             continue
         texts = [norm(' '.join(l['en'] for l in d['lines'])) for d in load(dp)]
         boxes = box_sentences(unit)
