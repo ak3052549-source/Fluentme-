@@ -9,6 +9,7 @@ import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { DLG_AUDIO } from './listenAudio';
+import { Mixed } from './bidi';
 import { STORED_EXAMS } from './UnitExam';
 import { EXAM_UNITS } from './examUnits';
 import { UNIT_TEXTS } from './pathmap';
@@ -238,12 +239,25 @@ export function LevelExam({ level, onExit, onDone, failSeed }: Props) {
                             <Icon name="headphones" /> استمع
                         </button>
                     )}
-                    <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}>{it.prompt}</p>
+                    <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
                 </div>
                 <div className="fm-opts">
-                    {it.options.map((o, k) => (
-                        <button key={k} type="button" className="fm-opt" onClick={() => pick(k)}>{o}</button>
-                    ))}
+                    {it.options.map((o, k) => {
+                        // An English option inside an RTL page renders its full
+                        // stop on the left without this: fm-en sets the
+                        // direction and isolates the run, and Mixed wraps each
+                        // Latin stretch in <bdi> so the punctuation stays where
+                        // the sentence put it.
+                        const latin = /[A-Za-z]/.test(o);
+                        return (
+                            <button key={k} type="button"
+                                className={'fm-choice' + (latin ? ' fm-en' : ' fm-ar')}
+                                dir={latin ? 'ltr' : undefined}
+                                onClick={() => pick(k)}>
+                                <Mixed text={o} />
+                            </button>
+                        );
+                    })}
                 </div>
             </div>
         </div>
