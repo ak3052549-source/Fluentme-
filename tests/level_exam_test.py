@@ -50,6 +50,11 @@ def main():
             got = row['by'].get(k, 0)
             if got < want:
                 bad.append('%s has %d %s item(s), needs %d' % (lv, got, k, want))
+        # Every unit of the level must be examined. A paper that only asks about
+        # the first fifteen units of a forty-unit level does not measure it.
+        if row['missing']:
+            bad.append('%s never asks about %d of its %d units: %s'
+                       % (lv, len(row['missing']), row['units'], ', '.join(row['missing'][:8])))
         if row['withAudio'] < QUOTA['listen']:
             bad.append('%s has %d listening item(s) with a clip, needs %d'
                        % (lv, row['withAudio'], QUOTA['listen']))
@@ -63,6 +68,10 @@ def main():
         print('  %s: %d listening item(s) whose clip is not generated yet' % (lv, n))
     for line in bad[:20]:
         print('  ' + line)
+    for lv in authored:
+        row = shape[lv]
+        print('  %s: %d items over %d units, %d unit(s) not asked about'
+              % (lv, row['total'], row['units'], len(row['missing'])))
     print('level_exam_test: %d level(s) with a paper (%s), %d item(s) each, %d to pass, %d problem(s)'
           % (len(authored), ', '.join(authored) or 'none', TOTAL, PASS, len(bad)))
     if not authored:

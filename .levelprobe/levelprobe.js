@@ -156100,10 +156100,10 @@ function buildLevelItems(level) {
 	if (authored) return authored.map((it) => normalise(it, it.unit || level)).filter((x) => !!x);
 	const units = (D.units || []).filter((u) => (u.level || "A1") === level);
 	const pools = {
-		word: [],
-		grammar: [],
-		pattern: [],
-		listen: []
+		word: {},
+		grammar: {},
+		pattern: {},
+		listen: {}
 	};
 	units.forEach((u) => {
 		if (!EXAM_UNITS.includes(u.id)) return;
@@ -156114,37 +156114,46 @@ function buildLevelItems(level) {
 			"pattern",
 			"listen"
 		].forEach((k) => {
-			const mine = stored.map((it) => normalise(it, u.id)).filter((x) => !!x && x.kind === k);
-			if (mine.length) pools[k].push(shuffle(mine));
+			const mine = stored.map((it) => normalise(it, u.id)).filter((x) => !!x && x.kind === k && (k !== "listen" || !x.audioId || !!DLG_AUDIO[x.audioId]));
+			if (mine.length) pools[k][u.id] = shuffle(mine);
 		});
 	});
-	const draw = (k) => {
-		const want = QUOTA[k];
-		const queues = pools[k].map((q) => q.slice());
-		const out = [];
-		let guard = 0;
-		while (out.length < want && guard < 400) {
-			guard += 1;
-			let took = false;
-			for (const q of queues) {
-				if (out.length >= want) break;
-				const next = q.shift();
-				if (next) {
-					out.push(next);
-					took = true;
-				}
-			}
-			if (!took) break;
-		}
-		return out;
+	const budget = { ...QUOTA };
+	const out = [];
+	const used = {};
+	const take = (unitId, k) => {
+		const pool = pools[k][unitId];
+		if (!pool || !pool.length || budget[k] <= 0) return false;
+		out.push(pool.shift());
+		budget[k] -= 1;
+		used[unitId] = (used[unitId] || 0) + 1;
+		return true;
 	};
-	const listen = draw("listen").filter((it) => !it.audioId || DLG_AUDIO[it.audioId]);
-	return shuffle([
-		...draw("word"),
-		...draw("grammar"),
-		...draw("pattern"),
-		...listen
-	]);
+	const order = shuffle(units.map((u) => u.id));
+	const KINDS = [
+		"pattern",
+		"grammar",
+		"listen",
+		"word"
+	];
+	order.forEach((unitId, i) => {
+		const pref = KINDS.map((_, n) => KINDS[(n + i) % KINDS.length]);
+		for (const k of pref) if (budget[k] > 0 && take(unitId, k)) return;
+	});
+	let guard = 0;
+	while (guard < 400) {
+		guard += 1;
+		let took = false;
+		for (const unitId of order) {
+			for (const k of KINDS) if (budget[k] > 0 && take(unitId, k)) {
+				took = true;
+				break;
+			}
+			if (Object.values(budget).every((n) => n === 0)) break;
+		}
+		if (!took || Object.values(budget).every((n) => n === 0)) break;
+	}
+	return shuffle(out);
 }
 // tests/levelprobe.ts
 var out = {};
@@ -156157,6 +156166,9 @@ for (const lv of [
 	"C2"
 ]) {
 	const items = buildLevelItems(lv);
+	const units = (D.units || []).filter((u) => (u.level || "A1") === lv).map((u) => u.id);
+	const seen = new Set(items.map((it) => it.unit));
+	const missing = units.filter((u) => !seen.has(u));
 	const by = {
 		word: 0,
 		grammar: 0,
@@ -156169,6 +156181,8 @@ for (const lv of [
 	out[lv] = {
 		total: items.length,
 		by,
+		units: units.length,
+		missing,
 		withAudio: items.filter((it) => !!it.audioId).length,
 		withoutClip: items.filter((it) => it.kind === "listen" && (!it.audioId || !DLG_AUDIO[it.audioId])).length
 	};

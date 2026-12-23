@@ -72,16 +72,19 @@ function normalise(item: any, unit: string): LevelItem | null {
              why: item.why || '', audioId, en: item.en };
 }
 
-// Every unit of the level contributes, in turn, so a level of 40 units is
-// covered once rather than sampled from three units that happen to have items.
-// A level whose paper is written as a paper (A1 for now) uses it whole: the
-// items were chosen to cover the level, so drawing a subset would throw that
-// away. A level assembled from its units' exams goes through the pools below.
+// A level whose paper is written as a paper uses it whole: the items were chosen
+// to cover the level, so drawing a subset would throw that away.
 export const LEVEL_EXAMS: Record<string, any[]> = {
     A1: A1_LEVEL_EXAM,
     A2: A2_LEVEL_EXAM,
 };
 
+// The draw. Every unit of the level is examined in every sitting: the round-robin
+// walks the whole unit list and wraps when there are fewer units than slots, so
+// B2's 40 units take one item each and C1's 34 or C2's 24 take one and then a
+// second for the units that come round again. Before this the walk went in data
+// order and stopped when the section was full, so B2's paper only ever asked
+// about U1-U15 and the rest of the level was never examined at all.
 export function buildLevelItems(level: string): LevelItem[] {
     const authored = LEVEL_EXAMS[level];
     if (authored) {
@@ -89,35 +92,57 @@ export function buildLevelItems(level: string): LevelItem[] {
             .filter((x): x is LevelItem => !!x);
     }
     const units = ((D.units || []) as any[]).filter((u) => (u.level || 'A1') === level);
-    const pools: Record<Section, LevelItem[][]> = { word: [], grammar: [], pattern: [], listen: [] };
+    const pools: Record<Section, Record<string, LevelItem[]>> = { word: {}, grammar: {}, pattern: {}, listen: {} };
     units.forEach((u) => {
         if (!EXAM_UNITS.includes(u.id)) return;
         const stored = STORED_EXAMS[u.id] || [];
         (['word', 'grammar', 'pattern', 'listen'] as Section[]).forEach((k) => {
-            const mine = stored.map((it: any) => normalise(it, u.id)).filter((x): x is LevelItem => !!x && x.kind === k);
-            if (mine.length) pools[k].push(shuffle(mine));
+            const mine = stored.map((it: any) => normalise(it, u.id))
+                .filter((x): x is LevelItem => !!x && x.kind === k && (k !== 'listen' || !x.audioId || !!DLG_AUDIO[x.audioId]));
+            if (mine.length) pools[k][u.id] = shuffle(mine);
         });
     });
-    const draw = (k: Section): LevelItem[] => {
-        const want = QUOTA[k];
-        const queues = pools[k].map((q) => q.slice());
-        const out: LevelItem[] = [];
-        let guard = 0;
-        while (out.length < want && guard < 400) {
-            guard += 1;
-            let took = false;
-            for (const q of queues) {
-                if (out.length >= want) break;
-                const next = q.shift();
-                if (next) { out.push(next); took = true; }
-            }
-            if (!took) break;
-        }
-        return out;
+
+    const budget: Record<Section, number> = { ...QUOTA };
+    const out: LevelItem[] = [];
+    const used: Record<string, number> = {};
+    const take = (unitId: string, k: Section): boolean => {
+        const pool = pools[k][unitId];
+        if (!pool || !pool.length || budget[k] <= 0) return false;
+        out.push(pool.shift() as LevelItem);
+        budget[k] -= 1;
+        used[unitId] = (used[unitId] || 0) + 1;
+        return true;
     };
-    // Listening items need a clip; one without audio cannot be listened to.
-    const listen = draw('listen').filter((it) => !it.audioId || DLG_AUDIO[it.audioId]);
-    return shuffle([...draw('word'), ...draw('grammar'), ...draw('pattern'), ...listen]);
+
+    // The units are shuffled, so a retry changes which unit gets which section and
+    // which item of that unit, while the coverage stays the whole level.
+    const order = shuffle(units.map((u) => u.id));
+    const KINDS: Section[] = ['pattern', 'grammar', 'listen', 'word'];
+    // One pass over every unit: each takes a section it can supply, preferring the
+    // scarcest budget first and starting the preference at a different point per
+    // unit, so the sections spread instead of the first units taking the patterns.
+    order.forEach((unitId, i) => {
+        const pref = KINDS.map((_, n) => KINDS[(n + i) % KINDS.length]);
+        for (const k of pref) {
+            if (budget[k] > 0 && take(unitId, k)) return;
+        }
+    });
+    // Whatever is left fills by wrapping the same order, so a level with fewer
+    // units than slots gives the second item to the units that come round again.
+    let guard = 0;
+    while (guard < 400) {
+        guard += 1;
+        let took = false;
+        for (const unitId of order) {
+            for (const k of KINDS) {
+                if (budget[k] > 0 && take(unitId, k)) { took = true; break; }
+            }
+            if (Object.values(budget).every((n) => n === 0)) break;
+        }
+        if (!took || Object.values(budget).every((n) => n === 0)) break;
+    }
+    return shuffle(out);
 }
 
 export function levelExamAvailable(level: string): boolean {
