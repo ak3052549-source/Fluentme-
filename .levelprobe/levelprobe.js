@@ -137106,6 +137106,7 @@ var EXAM_UNITS = [
 	"C2U23",
 	"C2U24"
 ];
+EXAM_UNITS.map((u) => (u.match(/^[A-C][12]/) || [""])[0]).filter((lv, i, all) => !!lv && all.indexOf(lv) === i);
 // src/data/b2u1exam.ts
 var B2U1_EXAM = [
 	{

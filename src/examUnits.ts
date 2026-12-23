@@ -18,3 +18,14 @@ export const EXAM_UNITS: string[] = [
 export function hasExam(unitId: string): boolean {
     return EXAM_UNITS.indexOf(unitId) >= 0;
 }
+
+// The levels that have any authored exam at all. A level with none cannot offer
+// a level exam: the button would open a paper the app cannot build. A1, A2 and
+// B1 are in that position until their content is written.
+export const LEVELS_WITH_EXAMS: string[] = EXAM_UNITS
+    .map((u) => (u.match(/^[A-C][12]/) || [''])[0])
+    .filter((lv, i, all) => !!lv && all.indexOf(lv) === i);
+
+export function levelHasExam(level: string): boolean {
+    return LEVELS_WITH_EXAMS.indexOf(level) >= 0;
+}

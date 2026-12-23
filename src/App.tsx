@@ -1,4 +1,4 @@
-import { hasExam } from './examUnits';
+import { hasExam, levelHasExam } from './examUnits';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AppFrame } from './shell';
 import { D } from './data';
@@ -363,7 +363,7 @@ export function App() {
                     />
                 </AppFrame>
             )}
-            {levelExam && (
+            {levelExam && levelHasExam(levelExam) && (
                 <AppFrame>
                     <LevelExam
                         level={levelExam}
@@ -635,7 +635,7 @@ export function App() {
                     {pathLevel && levelPassed(p, pathLevel) && (
                         <span className="fm-dim">نجحت في هذا المستوى</span>
                     )}
-                    {pathLevel && (
+                    {pathLevel && levelHasExam(pathLevel) && (
                         <button
                             type="button"
                             className="fm-pathswitch"

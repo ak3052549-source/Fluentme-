@@ -56,6 +56,8 @@ def main():
         bad.append('resolveStored no longer normalises a "q" item to prompt')
     if 'hasExam(uId)' not in app_src:
         bad.append('the exam button in App.tsx is not guarded by hasExam(uId)')
+    if 'levelHasExam(pathLevel)' not in app_src:
+        bad.append('the level exam button in App.tsx is not guarded by levelHasExam(pathLevel)')
     if 'examUnit && hasExam(examUnit)' not in app_src:
         bad.append('the exam screen in App.tsx is not guarded by hasExam(examUnit)')
 
