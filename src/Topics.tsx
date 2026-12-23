@@ -10,12 +10,12 @@
 // word and on the sentence.
 import React, { useState } from 'react';
 import { D } from './data';
-import { READING_BY_EN } from './readings';
 import { fmt, glossPlain, wordNoun } from './ar';
 import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE } from './audio';
 import { playWordAudio } from './wordAudio';
 import { Mixed } from './bidi';
 import { Icon } from './icons';
+import { PRON } from './pron';
 import { ArtDefs, WordArt, hasArt } from './art';
 import { Word, WORDS, wordById } from './types';
 
@@ -129,14 +129,11 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
                             </button>
                         </div>
                         {w.ex_ar ? <div className="fm-wcexar">{w.ex_ar}</div> : null}
-                        {READING_BY_EN[w.en] && READING_BY_EN[w.en].silent.length > 0 ? (
-                            <div className="fm-wcsilent">لا تُنطق: {READING_BY_EN[w.en].silent.join('، ')}</div>
-                        ) : null}
-                        {READING_BY_EN[w.en]
-                            ? READING_BY_EN[w.en].say.map((line: string, k: number) => (
-                                  <div className="fm-wcsay" key={k}>{line}</div>
-                              ))
-                            : null}
+                        {/* The letter note: what the letters do where the spelling misleads.
+                            English, so it takes its own direction from its first letter and
+                            reads left to right on an Arabic card. A word with no note has
+                            nothing to explain, and shows nothing. */}
+                        {PRON[w.en] ? <div className="fm-wcpron" dir="auto">{PRON[w.en]}</div> : null}
                     </div>
                 ) : null}
                 <button type="button" className="fm-cta fm-wcdone" onClick={onClose}>تمام</button>

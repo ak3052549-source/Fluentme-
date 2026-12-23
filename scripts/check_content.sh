@@ -236,7 +236,9 @@ for t in \
     exam_wiring_test \
     level_exam_test \
     verb_gloss_test \
-    levelbar_test
+    levelbar_test \
+    pron_note_test \
+    pron_arabic_test
 do
     # The exam count sweep is the one test here that compiles and builds: twenty
     # builds keep it inside the gate's budget, and the two-hundred-build sweep is
