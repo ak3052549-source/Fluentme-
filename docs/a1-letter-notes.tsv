@@ -7,54 +7,56 @@
 # short u; long e; long u). A note may compare only to a word the learner has already met
 # by that unit: the short u of son (U2-5) is the one anchor, and uncle, cousin, money,
 # come, study, nothing, someone and somebody all point back to it.
+# THIS FILE IS THE SOURCE. src/pron.ts is generated from it; tests/pron_note_test.py fails
+# if the two differ in any word or note.
 # unit	word	note
 U1	good morning	the oo in good is short, not long
 U1	good evening	the oo in good is short, not long
 U1	goodbye	the oo in goodbye is short, and the d and the b are both said
 U1	please	the s in please says z
 U1	excuse me	the x in excuse says ks, and the s says z
-U1	friend	the ie in friend says e: FREND
-U1	live	the i in live is short: LIV, not LYV
+U1	friend	the ie in friend says the short e: FREND
+U1	live	the i in live is short: LIV
 U1	work	the or in work says er: WERK
-U1	student	the u in student is long: STOO-dent, not STYOO-dent
+U1	student	the u in student says the long u: STOO-dent
 U2	son	the o in son says the short u: SUN
 U2	daughter	the gh in daughter is not said, and the au says aw: DAW-ter
 U2	uncle	the u in uncle says the same short u as son
-U2	aunt	the au in aunt is the flat a: ANT
+U2	aunt	the au in aunt says the a: ANT
 U2	cousin	the ou in cousin says the same short u as son: CUZ-un
 U2	parents	the a in parents says air: PAIR-unts
-U2	siblings	the ie in siblings is short: SIB-lingz
+U2	siblings	the ie in siblings says the short i: SIB-lingz
 U2	family	the i in family is a weak uh: FAM-uh-lee
 U3	money	the o in money says the same short u as son: MUN-ee
 U3	hour	the h in hour is not said
-U3	minute	the u in minute is short: MIN-ut
+U3	minute	the u in minute says the short i: MIN-ut
 U3	year	the ea in year is not ee: YIR
 U3	morning	the or in morning says aw: MAW-ning
-U3	evening	the first e in evening is long: EEV-ning
+U3	evening	the first e in evening says the long e: EEV-ning
 U3	night	the gh in night is not said
-U4	bread	the ea in bread says e: BRED
+U4	bread	the ea in bread says the short e: BRED
 U4	cheese	the s in cheese says z
 U4	water	the a in water says aw: WAW-ter
-U4	juice	the ui in juice says oo: JOOS
+U4	juice	the ui in juice says the long u: JOOS
 U4	vegetables	the g in vegetables says j: VEJ-tuh-bulz
-U4	soup	the ou in soup says oo: SOOP
+U4	soup	the ou in soup says the long u: SOOP
 U4	delicious	the c in delicious says sh: di-LISH-us
 U5	house	the ou in house says ow: HOWS
 U5	door	the oo in door says aw: DAWR
 U5	chair	the ai in chair says air
-U5	key	the ey in key says ee: KEE
+U5	key	the ey in key says the long e: KEE
 U5	phone	the ph in phone says f
 U5	light	the gh in light is not said
 U5	close	the s in close says z
 U5	where	the h in where is not said
 U6	trousers	the ou in trousers says ow: TROW-zers
-U6	shoes	the oe in shoes says oo: SHOOZ
+U6	shoes	the oe in shoes says the long u: SHOOZ
 U6	size	the s in size says z
 U6	colour	the our in colour says er: CUL-er
 U6	white	the h in white is not said
 U6	buy	the uy in buy says eye: BY
 U6	change	the ge at the end says j
-U7	head	the ea in head says e: HED
+U7	head	the ea in head says the short e: HED
 U7	eye	eye is said as the letter i
 U7	stomach	the ch in stomach says k
 U7	doctor	the or at the end says er: DOC-ter
@@ -66,16 +68,16 @@ U8	book	the oo in book is short, not long
 U8	learn	the ear in learn says er: LERN
 U8	study	the u in study says the same short u as son: STUD-ee
 U8	right	the gh in right is not said
-U8	near	the ear in near says eer: NEER
+U8	near	the ear in near is not er: NIR
 U8	come	the o in come says the same short u as son, and the e at the end is not said
 U8	arrive	the first a in arrive is a soft uh: uh-RIVE
-U9	have	the a in have is short, and the e at the end is not said
+U9	have	the a in have says the short a, and the e at the end is not said
 U9	know	the k in know is not said
 U9	write	the w in write is not said
 U9	born	the or in born says aw: BAWN
 U9	nothing	the o in nothing says the same short u as son
 U9	someone	the o in some says the same short u as son
-U9	anyone	the y in anyone says ee: EN-ee-wun
-U9	everyone	the y in everyone says ee: EV-ree-wun
+U9	anyone	the y in anyone says the long e: EN-ee-wun
+U9	everyone	the y in everyone says the long e: EV-ree-wun
 U9	somebody	the o in some says the same short u as son
 U9	whose	the wh in whose says h: HOOZ
