@@ -43,12 +43,7 @@ export const C2U14_EXAM = [
         "kind": "word",
         "en": true,
         "prompt": "For two years he ___ a few pounds off each delivery, and the invoices still added up.",
-        "options": [
-            "siphoned",
-            "pilfered",
-            "skimmed",
-            "embezzled"
-        ],
+        "options": ["audited", "itemised", "skimmed", "embezzled"],
         "answer": 2,
         "why": "To skim is to take a small part off the top, repeatedly, so that the total still looks right."
     },

@@ -1,12 +1,12 @@
 // C2U16 exam: thirteen items in the 5/3/2/3 shape, Writing Part 1 and non-finite clauses.
 export const C2U16_EXAM = [
-    { "kind": "word", "en": true, "prompt": "Much of the work of a night porter is ___: nobody watches the corridors at three.",
+    { "kind": "word", "en": true, "prompt": "Nobody watches a night porter work, and that is what makes the job ___: the corridors are checked at three with no one there to see it.",
       "options": ["unseen", "menial", "meticulous", "industrious"], "answer": 0,
       "why": "Unseen means the work is not looked at while it is done." },
-    { "kind": "word", "en": true, "prompt": "Looking after the building is ___ work, and the residents only write when something goes wrong.",
+    { "kind": "word", "en": true, "prompt": "Clearing the hall after every event is ___ work: it is done at midnight, and no one has ever thanked the person who does it.",
       "options": [ "unglamorous", "repetitive","thankless", "unskilled"], "answer": 2,
       "why": "Thankless means the work earns no thanks from the people it serves." },
-    { "kind": "word", "en": true, "prompt": "He passed the test by ___ alone and could not explain a single rule.",
+    { "kind": "word", "en": true, "prompt": "He learned the list by ___ alone, repeating it until the words meant nothing.",
       "options": [ "knack","rote", "chore", "toil"], "answer": 1,
       "why": "Rote is learning by repeating without understanding." },
     { "kind": "word", "en": true, "prompt": "What wore her down was not the hours but the ___ of the same six forms.",

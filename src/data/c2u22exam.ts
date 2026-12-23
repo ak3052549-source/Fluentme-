@@ -3,7 +3,7 @@ export const C2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Was that a real question or a ___ one? Nobody wrote down an answer.",
+        "prompt": "Was that a real question or a ___ one? Nobody in the room was expected to answer it.",
         "options": [
             "rhetorical",
             "loaded",
@@ -42,7 +42,7 @@ export const C2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The missing signature is a ___: the real problem is the date.",
+        "prompt": "The missing signature is a ___: it has nothing to do with the date, and it is what the meeting spent an hour on.",
         "options": [
             "counter-question",
             "pivot",

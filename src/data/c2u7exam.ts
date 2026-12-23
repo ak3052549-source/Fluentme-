@@ -4,12 +4,7 @@ export const C2U7_EXAM = [
         "kind": "word",
         "en": true,
         "prompt": "The auditors could not ___ what the second payment was for.",
-        "options": [
-            "ascertain",
-            "surmise",
-            "construe",
-            "impugn"
-        ],
+        "options": ["ascertain", "allocate", "construe", "impugn"],
         "answer": 0,
         "why": "To ascertain is to establish a fact by checking, so that it is no longer open; the inquiry could not do that and could only show that the file moved."
     },

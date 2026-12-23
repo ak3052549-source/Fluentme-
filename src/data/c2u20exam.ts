@@ -3,7 +3,7 @@ export const C2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The right to see the file comes from a ___, not from the office's own practice.",
+        "prompt": "The right to see the file comes from a ___ passed by parliament, not from the office's own practice.",
         "options": [
             "statute",
             "ordinance",
@@ -17,19 +17,14 @@ export const C2U20_EXAM = [
         "kind": "word",
         "en": true,
         "prompt": "The ___ applies only inside the old city wall.",
-        "options": [
-            "statute",
-            "enactment",
-            "ordinance",
-            "decree"
-        ],
+        "options": ["statute", "bill", "ordinance", "decree"],
         "answer": 2,
         "why": "An ordinance is a rule a local body makes for its own ground."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ took effect at midnight and parliament had not been asked.",
+        "prompt": "The ___ took effect at midnight, and no vote was taken in any chamber.",
         "options": [
             "bylaw",
             "decree",

@@ -3,13 +3,8 @@ export const C2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her ___ of the novel ran to a page and gave away the ending.",
-        "options": [
-            "synopsis",
-            "exposition",
-            "summation",
-            "prologue"
-        ],
+        "prompt": "The ___ of the novel gives the whole plot in a page, scene by scene, without a line of the prose.",
+        "options": ["synopsis", "exposition", "epilogue", "prologue"],
         "answer": 0,
         "why": "A synopsis keeps a book's shape while the order it was made in goes."
     },
@@ -29,7 +24,7 @@ export const C2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her lectures are admired for their ___, though the reading behind them is never shown.",
+        "prompt": "What her lectures are admired for is their ___: she has read everything the field has written, and none of it is on display.",
         "options": [
             "exposition",
             "erudition",

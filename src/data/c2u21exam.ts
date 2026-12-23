@@ -3,7 +3,7 @@ export const C2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ were kept in a side room until the service began.",
+        "prompt": "The ___ were taken to a side room, and the funeral director spoke to them before the service.",
         "options": [
             "bereaved",
             "mourning",
@@ -16,7 +16,7 @@ export const C2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ will follow the service, and the family asks for privacy at the graveside.",
+        "prompt": "The ___ will be at the graveside, and the family asks for privacy while the earth is filled in.",
         "options": [
             "cremation",
             "epitaph",
@@ -29,7 +29,7 @@ export const C2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The account was closed as soon as the bank learned the ___ had died.",
+        "prompt": "The account was closed as soon as the bank learned the account holder was ___.",
         "options": [
             "bereaved",
             "deceased",
@@ -55,7 +55,7 @@ export const C2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He ___ ten days after the operation, though the surgeon had expected a recovery.",
+        "prompt": "He ___ to the infection ten days after the operation, though the surgeon had expected a recovery.",
         "options": [
             "perished",
             "mourned",

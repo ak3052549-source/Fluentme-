@@ -3,13 +3,8 @@ export const C2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ of the trial insisted on approving the protocol before it was sent out.",
-        "options": [
-            "funder",
-            "benefactor",
-            "backer",
-            "reviewer"
-        ],
+        "prompt": "The trial could not start until the ___ released the second instalment.",
+        "options": ["funder", "benefactor", "auditor", "reviewer"],
         "answer": 0,
         "why": "The funder is the one whose money the work depends on, and who therefore asks."
     },
@@ -17,12 +12,7 @@ export const C2U19_EXAM = [
         "kind": "word",
         "en": true,
         "prompt": "A ___ paid for the new wing and his name is on it.",
-        "options": [
-            "backer",
-            "underwriter",
-            "benefactor",
-            "reviewer"
-        ],
+        "options": ["contractor", "underwriter", "benefactor", "reviewer"],
         "answer": 2,
         "why": "A benefactor gives a gift that carries a name; a backer puts money behind a person."
     },
@@ -42,13 +32,8 @@ export const C2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The chair has a ___ interest in the report saying nothing.",
-        "options": [
-            "beholden",
-            "undisclosed",
-            "impartial"
-        ,
-            "vested"],
+        "prompt": "The chair has a ___ interest in the report saying nothing, and he should not have chaired the inquiry.",
+        "options": ["beholden", "academic", "impartial", "vested"],
         "answer": 3,
         "why": "A vested interest is one held by someone who gains from the outcome."
     },

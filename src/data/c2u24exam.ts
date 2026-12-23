@@ -3,13 +3,8 @@ export const C2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ of the covering letter did not match the plainness of the report.",
-        "options": [
-            "formality",
-            "diction",
-            "cadence",
-            "brevity"
-        ],
+        "prompt": "The ___ of the covering letter was wrong for the occasion: it addressed a colleague as Dear Sir.",
+        "options": ["formality", "length", "cadence", "brevity"],
         "answer": 0,
         "why": "Formality is the level of speech a situation asks for."
     },
@@ -43,12 +38,7 @@ export const C2U24_EXAM = [
         "kind": "word",
         "en": true,
         "prompt": "The ___ of the newsroom kept the readers out of the story.",
-        "options": [
-            "diction",
-            "cadence",
-            "cohesion"
-        ,
-            "argot"],
+        "options": ["punctuation", "cadence", "cohesion", "argot"],
         "answer": 3,
         "why": "Argot is the words a group uses to keep others out."
     },

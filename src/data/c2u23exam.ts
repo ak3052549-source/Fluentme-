@@ -4,12 +4,7 @@ export const C2U23_EXAM = [
         "kind": "word",
         "en": true,
         "prompt": "In this proof the ___ is the claim that two parallel lines never meet; nothing before it is argued.",
-        "options": [
-            "axiom",
-            "postulate",
-            "conjecture",
-            "supposition"
-        ],
+        "options": ["axiom", "corollary", "conjecture", "supposition"],
         "answer": 0,
         "why": "An axiom is a starting point taken as true without argument, because the work is done after it."
     },
@@ -42,7 +37,7 @@ export const C2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A claim that is not ___ in any way is not a scientific claim at all.",
+        "prompt": "A claim that is not ___ can never be shown wrong, and a claim that can never be shown wrong is not science.",
         "options": [
             "tenable",
             "cogent",
@@ -55,13 +50,8 @@ export const C2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The connection between the two reports is ___, and the reporter said as much.",
-        "options": [
-            "speculative",
-            "rigorous",
-            "tenuous",
-            "demonstrable"
-        ],
+        "prompt": "Their case rests on a ___ connection: one shared word, and nothing else holding it.",
+        "options": ["explicit", "rigorous", "tenuous", "demonstrable"],
         "answer": 2,
         "why": "Tenuous means holding by a thread, and still holding."
     },

@@ -1,10 +1,10 @@
 // C2U17 exam: thirteen items in the 5/3/2/3 shape, Reading Part 5 in shape.
 export const C2U17_EXAM = [
-    { "kind": "word", "en": true, "prompt": "The ___ was never told that the waste had reached his water.", "options": ["sufferer", "profiteer", "claimant", "perpetrator"], "answer": 0, "why": "The sufferer is the person the harm lands on." },
+    { "kind": "word", "en": true, "prompt": "The ___ was never told that the waste had reached his water.", "options": ["sufferer", "profiteer", "offender", "perpetrator"], "answer": 0, "why": "The sufferer is the person the harm lands on." },
     { "kind": "word", "en": true, "prompt": "The compensation came as a ___ and the family had not counted on it.", "options": [ "detriment", "grievance","windfall", "liability"], "answer": 2, "why": "A windfall is a gain nobody worked for." },
     { "kind": "word", "en": true, "prompt": "The inquiry found the site manager ___ and the company not.", "options": [ "compensable","culpable", "aggrieved", "afflicted"], "answer": 1, "why": "Culpable is deserving blame in law." },
     { "kind": "word", "en": true, "prompt": "The damage was put down to ___: the inspection was due in March and never happened.", "options": [ "indemnity", "remediation", "precaution","negligence"], "answer": 3, "why": "Negligence is the failure of care the law measures." },
-    { "kind": "word", "en": true, "prompt": "What the surveyor called ___ had been moving through the clay since the eighties.", "options": [ "runoff", "contamination","seepage", "detriment"], "answer": 2, "why": "Seepage is the harm that arrives slowly through the ground." },
+    { "kind": "word", "en": true, "prompt": "The ___ through the clay was so slow that the well was poisoned thirty years later.", "options": ["runoff", "drainage", "seepage", "detriment"], "answer": 2, "why": "Seepage is the harm that arrives slowly through the ground." },
     { "kind": "grammar", "q": "Which sentence puts the focus on the company and nothing else?",
       "options": ["only the company knew about the lining.",
                   "the company knew only about the lining.",

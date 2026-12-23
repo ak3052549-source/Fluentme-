@@ -16,7 +16,7 @@ export const C2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The reply ___ the confusion it was meant to clear up.",
+        "prompt": "The reply ___ the confusion it was meant to clear up, and the muddle is worse now than before it was sent.",
         "options": [
             "instigated",
             "precipitated",
@@ -29,7 +29,7 @@ export const C2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The delays are ___, so changing one supplier will not shorten them.",
+        "prompt": "The delays are ___: they come from the way the work is arranged, so changing one supplier will not shorten them.",
         "options": [
             "vertical",
             "systemic",
