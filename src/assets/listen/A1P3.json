@@ -1,0 +1,25 @@
+{
+"id": "A1P3",
+"duration": 7.6,
+"voice": "af_heart",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "I want a blue shirt."
+},
+{
+"i": 1,
+"who": "A",
+"start": 1.53,
+"en": "The shop has red and white shirts, but no blue ones."
+},
+{
+"i": 2,
+"who": "A",
+"start": 4.7,
+"en": "The red shirt is small, so I buy the white shirt."
+}
+]
+}

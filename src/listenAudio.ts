@@ -684,6 +684,26 @@ import D106Src from './assets/listen/D106.mp3';
 import D106Timing from './assets/listen/D106.json';
 import D107Src from './assets/listen/D107.mp3';
 import D107Timing from './assets/listen/D107.json';
+import A1P1Src from './assets/listen/A1P1.mp3';
+import A1P1Timing from './assets/listen/A1P1.json';
+import A1P2Src from './assets/listen/A1P2.mp3';
+import A1P2Timing from './assets/listen/A1P2.json';
+import A1P3Src from './assets/listen/A1P3.mp3';
+import A1P3Timing from './assets/listen/A1P3.json';
+import A1P4Src from './assets/listen/A1P4.mp3';
+import A1P4Timing from './assets/listen/A1P4.json';
+import A1P5Src from './assets/listen/A1P5.mp3';
+import A1P5Timing from './assets/listen/A1P5.json';
+import A2P1Src from './assets/listen/A2P1.mp3';
+import A2P1Timing from './assets/listen/A2P1.json';
+import A2P2Src from './assets/listen/A2P2.mp3';
+import A2P2Timing from './assets/listen/A2P2.json';
+import A2P3Src from './assets/listen/A2P3.mp3';
+import A2P3Timing from './assets/listen/A2P3.json';
+import A2P4Src from './assets/listen/A2P4.mp3';
+import A2P4Timing from './assets/listen/A2P4.json';
+import A2P5Src from './assets/listen/A2P5.mp3';
+import A2P5Timing from './assets/listen/A2P5.json';
 export const DLG_AUDIO: Record<string, string> = {
     D96: D96Src,
     D97: D97Src,
@@ -1074,6 +1094,16 @@ export const DLG_AUDIO: Record<string, string> = {
     D93: D93Src,
     D94: D94Src,
     D95: D95Src,
+    A1P1: A1P1Src,
+    A1P2: A1P2Src,
+    A1P3: A1P3Src,
+    A1P4: A1P4Src,
+    A1P5: A1P5Src,
+    A2P1: A2P1Src,
+    A2P2: A2P2Src,
+    A2P3: A2P3Src,
+    A2P4: A2P4Src,
+    A2P5: A2P5Src,
 };
 
 export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; who: string; start: number }[] }> = {
@@ -1371,6 +1401,16 @@ export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; 
     D105: D105Timing,
     D106: D106Timing,
     D107: D107Timing,
+    A1P1: A1P1Timing,
+    A1P2: A1P2Timing,
+    A1P3: A1P3Timing,
+    A1P4: A1P4Timing,
+    A1P5: A1P5Timing,
+    A2P1: A2P1Timing,
+    A2P2: A2P2Timing,
+    A2P3: A2P3Timing,
+    A2P4: A2P4Timing,
+    A2P5: A2P5Timing,
 };
 
 // Byte sizes of the audio files, so the download button can show the size
@@ -1474,4 +1514,14 @@ export const DLG_BYTES: Record<string, number> = {
     D66: 623222,
     D67: 1250474,
     D68: 787480,
+    A1P1: 90951,
+    A1P2: 98787,
+    A1P3: 91891,
+    A1P4: 82174,
+    A1P5: 100982,
+    A2P1: 98787,
+    A2P2: 122611,
+    A2P3: 100668,
+    A2P4: 108818,
+    A2P5: 91891,
 };

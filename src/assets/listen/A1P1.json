@@ -1,0 +1,31 @@
+{
+"id": "A1P1",
+"duration": 7.51,
+"voice": "af_heart",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "Hello."
+},
+{
+"i": 1,
+"who": "A",
+"start": 1.02,
+"en": "My name is Hana."
+},
+{
+"i": 2,
+"who": "A",
+"start": 2.46,
+"en": "I am from Egypt, and I live in a small flat with my sister."
+},
+{
+"i": 3,
+"who": "A",
+"start": 6.15,
+"en": "She is a teacher."
+}
+]
+}

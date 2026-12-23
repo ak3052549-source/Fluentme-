@@ -1,0 +1,25 @@
+{
+"id": "A2P1",
+"duration": 8.17,
+"voice": "af_heart",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "Good evening."
+},
+{
+"i": 1,
+"who": "A",
+"start": 1.12,
+"en": "I have a reservation for two nights."
+},
+{
+"i": 2,
+"who": "A",
+"start": 3.38,
+"en": "My room is on the third floor, and the lift is not working, so I take the stairs."
+}
+]
+}

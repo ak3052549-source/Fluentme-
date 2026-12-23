@@ -1,0 +1,19 @@
+{
+"id": "A2P4",
+"duration": 8.99,
+"voice": "am_onyx",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "We ordered a starter and a main dish, but the portions were small, so we asked for the dessert menu."
+},
+{
+"i": 1,
+"who": "A",
+"start": 5.88,
+"en": "The waiter recommended the chocolate cake."
+}
+]
+}

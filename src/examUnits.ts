@@ -37,8 +37,9 @@ export const LEVELS_WITH_EXAMS: string[] = LEVEL_PAPERS.concat(
 // is worse than no exam. The audio batch generates them with their timing JSONs,
 // and the exam appears the moment the list is empty.
 export const PENDING_AUDIO: Record<string, string[]> = {
-    A1: ['A1P1', 'A1P2', 'A1P3', 'A1P4', 'A1P5'],
-    A2: ['A2P1', 'A2P2', 'A2P3', 'A2P4', 'A2P5'],
+    // A1 and A2 are recorded: A1P1-A1P5 and A2P1-A2P5 are in src/assets/listen
+    // with their timing JSONs and their voices, so both levels are offered.
+    // B1P1-B1P5 join this list when B1's paper is written.
 };
 
 export function levelHasExam(level: string): boolean {

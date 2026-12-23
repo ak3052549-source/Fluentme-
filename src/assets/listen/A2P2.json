@@ -1,0 +1,25 @@
+{
+"id": "A2P2",
+"duration": 10.14,
+"voice": "am_onyx",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "I tried the boots in a medium, but they were too tight."
+},
+{
+"i": 1,
+"who": "A",
+"start": 3.54,
+"en": "The assistant brought a large, and those fit well."
+},
+{
+"i": 2,
+"who": "A",
+"start": 7.01,
+"en": "I paid at the counter and kept the receipt."
+}
+]
+}

@@ -137003,7 +137003,17 @@ var DLG_AUDIO = {
 	D92: "/assets/D92-D_WExyHw.mp3",
 	D93: "/assets/D93-CHdqlJAJ.mp3",
 	D94: "/assets/D94-D5hOkyec.mp3",
-	D95: "/assets/D95-NRSMl4Eq.mp3"
+	D95: "/assets/D95-NRSMl4Eq.mp3",
+	A1P1: "/assets/A1P1-Cfwf6Oil.mp3",
+	A1P2: "/assets/A1P2-BPCoZ-1g.mp3",
+	A1P3: "/assets/A1P3-DxQccLgW.mp3",
+	A1P4: "/assets/A1P4-Cez6PGux.mp3",
+	A1P5: "/assets/A1P5-Cv77OMT6.mp3",
+	A2P1: "/assets/A2P1-CUckBbud.mp3",
+	A2P2: "/assets/A2P2-D5JY8JxG.mp3",
+	A2P3: "/assets/A2P3-BKVtZrh2.mp3",
+	A2P4: "/assets/A2P4-Dj2DHuv6.mp3",
+	A2P5: "/assets/A2P5-B_sL300x.mp3"
 };
 // src/examUnits.ts
 var EXAM_UNITS = [

@@ -1,0 +1,19 @@
+{
+"id": "A2P3",
+"duration": 8.33,
+"voice": "af_heart",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "I have had a sore throat since Monday and a headache every evening."
+},
+{
+"i": 1,
+"who": "A",
+"start": 3.83,
+"en": "The nurse took my temperature, and the doctor said I should rest and drink water."
+}
+]
+}

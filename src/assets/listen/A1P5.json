@@ -1,0 +1,25 @@
+{
+"id": "A1P5",
+"duration": 8.34,
+"voice": "am_onyx",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "Tom goes to work by bus."
+},
+{
+"i": 1,
+"who": "A",
+"start": 2.51,
+"en": "The bus takes thirty minutes."
+},
+{
+"i": 2,
+"who": "A",
+"start": 4.98,
+"en": "Today the bus was late, so he took a taxi."
+}
+]
+}

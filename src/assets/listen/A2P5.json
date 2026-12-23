@@ -1,0 +1,19 @@
+{
+"id": "A2P5",
+"duration": 7.58,
+"voice": "af_heart",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "I was walking to work when it started to rain."
+},
+{
+"i": 1,
+"who": "A",
+"start": 2.47,
+"en": "The traffic was heavy, so I took the bus through the tunnel instead of walking across the bridge."
+}
+]
+}

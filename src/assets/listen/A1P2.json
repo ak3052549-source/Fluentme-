@@ -1,0 +1,25 @@
+{
+"id": "A1P2",
+"duration": 8.15,
+"voice": "af_heart",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "Every morning I eat bread and cheese, and I drink tea."
+},
+{
+"i": 1,
+"who": "A",
+"start": 3.32,
+"en": "I do not drink coffee."
+},
+{
+"i": 2,
+"who": "A",
+"start": 4.94,
+"en": "My brother drinks coffee, but he does not eat breakfast."
+}
+]
+}

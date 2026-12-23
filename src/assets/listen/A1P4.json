@@ -1,0 +1,25 @@
+{
+"id": "A1P4",
+"duration": 6.77,
+"voice": "af_heart",
+"lines": [
+{
+"i": 0,
+"who": "A",
+"start": 0.0,
+"en": "Yesterday I was sick."
+},
+{
+"i": 1,
+"who": "A",
+"start": 1.59,
+"en": "My head hurt and I was very tired."
+},
+{
+"i": 2,
+"who": "A",
+"start": 3.98,
+"en": "I went to the doctor and he gave me medicine."
+}
+]
+}
