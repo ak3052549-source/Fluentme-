@@ -290,6 +290,100 @@ def check_index(units):
                 fail('index.ts never registers %s' % name)
 
 
+def every_unit():
+    """Every unit of every level: (level, unit id, number, file). A1 keeps its words in
+    u1.ts to u9.ts and its unit objects in core.ts, so its file is named differently."""
+    out = []
+    for n in range(1, 10):
+        if (DATA / ('u%d.ts' % n)).exists():
+            out.append(('A1', 'A1U%d' % n, n, 'u%d.ts' % n))
+    for lv in ('a2', 'b1', 'b2', 'c1', 'c2'):
+        for n in range(1, 41):
+            f = DATA / ('%su%d.ts' % (lv, n))
+            if f.exists():
+                out.append((lv.upper(), '%sU%d' % (lv.upper(), n), n, f.name))
+    return out
+
+
+def field(block, name):
+    m = re.search(r"['\"]?%s['\"]?\s*:\s*(['\"])(.*?)\1" % name, block, re.S)
+    return m.group(2) if m else None
+
+
+def unit_titles(level, unit, n, fname):
+    """The unit's own name. Read textually because the early units build the object with
+    .map() calls rather than as a JSON dump, the same reason unit_block() reads them that way.
+    A1's unit objects live in core.ts, keyed by U1 to U9."""
+    if level == 'A1':
+        text = (DATA / 'core.ts').read_text(encoding='utf-8')
+        m = re.search(r'"id":\s*"U%d",.*?"title_ar":\s*"([^"]*)",\s*"title_en":\s*"([^"]*)"' % n,
+                      text, re.S)
+        return (m.group(1), m.group(2)) if m else (None, None)
+    text = (DATA / fname).read_text(encoding='utf-8')
+    m = re.search(r'export const %s_UNIT\s*=' % unit, text)
+    if not m:
+        return (None, None)
+    tail = text[m.end():]
+    stop = tail.find('export const')
+    block = tail[:stop] if stop >= 0 else tail
+    return (field(block, 'title_ar'), field(block, 'title_en'))
+
+
+def duplicate_titles(pairs):
+    """No two units in a level may carry the same name: a builder copied and hand-edited
+    leaves the old name behind and every count still passes."""
+    seen = {}
+    out = []
+    for level, unit, ar, en in pairs:
+        for key, val in (('ar', ar), ('en', en)):
+            if not val:
+                continue
+            slot = seen.setdefault((level, key), {})
+            if val in slot:
+                out.append('%s and %s share the same %s unit name %r' % (slot[val], unit, key, val))
+            else:
+                slot[val] = unit
+    return out
+
+
+def check_every_level():
+    """The fault this check was written for was a unit carrying another unit's identity,
+    and it was found in B2 only because B2 is where someone looked. Drafts exist for B2
+    alone, so the draft comparison stays there; what every level can be held to is that a
+    unit's own name is its own (no two units in a level share one), that index.ts registers
+    it, and that its drill entries belong to it."""
+    units = every_unit()
+    pairs = []
+    for level, unit, n, fname in units:
+        ar, en = unit_titles(level, unit, n, fname)
+        if not ar:
+            fail('%s: no UNIT object with a title' % unit)
+            continue
+        pairs.append((level, unit, ar, en))
+    for msg in duplicate_titles(pairs):
+        fail(msg)
+    # Control: the rule must be able to fail. Two units in one level with one name is the
+    # fault B2U9, B2U10 and B2U11 shipped, and a pass cannot come from a rule that sees nothing.
+    if not duplicate_titles([('A1', 'A1U1', 'التحيات', 'Greetings'),
+                             ('A1', 'A1U2', 'التحيات', 'Shopping')]):
+        fail('control: two units sharing a name would have passed the uniqueness rule')
+    index = (DATA / 'index.ts').read_text(encoding='utf-8')
+    for level, unit, n, fname in units:
+        text = (DATA / fname).read_text(encoding='utf-8')
+        for suffix in ('', '_UNIT', '_PATTERNS', '_GRAMMAR', '_DIALOGUES'):
+            if ('export const %s%s' % (unit, suffix)) in text and (unit + suffix) not in index:
+                fail('%s: index.ts never registers %s%s' % (unit, unit, suffix))
+    drill = (DATA / 'drill.ts').read_text(encoding='utf-8')
+    starts = [(m.start(), m.group(1)) for m in re.finditer(r'^    ([A-Z][A-Z0-9]*U\d+): \{', drill, re.M)]
+    for k, (pos, key) in enumerate(starts):
+        end = starts[k + 1][0] if k + 1 < len(starts) else len(drill)
+        for entry_id in re.findall(r"id: '([^']+)'", drill[pos:end]):
+            if not entry_id.startswith(key + '-'):
+                fail('drill %s: an entry is %r, from another unit' % (key, entry_id))
+                break
+    return units
+
+
 def main():
     units = sorted(int(m.group(1)) for p in DATA.glob('b2u*.ts')
                    for m in [re.fullmatch(r'b2u(\d+)', p.stem)] if m)
@@ -325,12 +419,15 @@ def main():
             fail('control: the stale header would have passed the name rule')
             break
 
+    check_every_level()
+
     if problems:
         for p in problems:
             print(p, file=sys.stderr)
         return 1
-    print('unit identity: %d units, %d dialogues, names and scripts matching their drafts'
-          % (len(units), len(all_ids)))
+    print('unit identity: %d B2 units against their drafts, %d dialogues; %d units across all '
+          'six levels held to their own name, their registration and their drill entries'
+          % (len(units), len(all_ids), len(every_unit())))
     return 0
 
 
