@@ -1,0 +1,1561 @@
+# American pronunciation for every word that carries a note: CMUdict, first entry,
+# ARPAbet, stress stripped. British spellings are looked up through their American
+# form (our->or, ise->ize, ll->l, ae->e, oe->e, ce->se, re->er, ogue->og), and
+# hyphenated and compound words part by part. This is the reference
+# tests/us_vowel_test.py checks the respellings against.
+abandoned	AH B AE N D AH N D
+aboard	AH B AO R D
+abroad	AH B R AO D
+absence	AE B S AH N S
+absolve	AH B Z AA L V
+absorb	AH B Z AO R B
+abundance	AH B AH N D AH N S
+abuse	AH B Y UW S
+accelerate	AE K S EH L ER EY T
+accent	AH K S EH N T
+accentuate	AE K S EH N CH UW EY T
+accept	AE K S EH P T
+acceptance	AE K S EH P T AH N S
+accessibility	AE K S EH S AH B IH L IH T IY
+accessible	AE K S EH S AH B AH L
+accident	AE K S AH D AH N T
+accidentally	AE K S AH D EH N T AH L IY
+accommodate	AH K AA M AH D EY T
+accommodation	AH K AA M AH D EY SH AH N
+accompany	AH K AH M P AH N IY
+accomplish	AH K AA M P L IH SH
+accomplishment	AH K AA M P L IH SH M AH N T
+accordance	AH K AO R D AH N S
+account	AH K AW N T
+accountability	AH K AW N T AH B IH L IH T IY
+accountable	AH K AW N T AH B AH L
+accountant	AH K AW N T AH N T
+accumulate	AH K Y UW M Y AH L EY T
+accumulation	AH K Y UW M Y AH L EY SH AH N
+accuracy	AE K Y ER AH S IY
+accurate	AE K Y ER AH T
+accurately	AE K Y ER AH T L IY
+accusation	AE K Y AH Z EY SH AH N
+accuse	AH K Y UW Z
+accused	AH K Y UW Z D
+ache	EY K
+achieve	AH CH IY V
+achievement	AH CH IY V M AH N T
+acid	AE S AH D
+acknowledge	AE K N AA L IH JH
+acquiesce	AE K W IY EH S
+acquiescence	AE K W IY EH S AH N S
+acquisition	AE K W AH Z IH SH AH N
+activate	AE K T AH V EY T
+activist	AE K T AH V AH S T
+acumen	AH K Y UW M AH N
+acute	AH K Y UW T
+addiction	AH D IH K SH AH N
+adequate	AE D AH K W AH T
+adjustment	AH JH AH S T M AH N T
+administer	AH D M IH N AH S T ER
+administrative	AH D M IH N AH S T R EY T IH V
+administrator	AH D M IH N AH S T R EY T ER
+admire	AE D M AY R
+advance	AH D V AE N S
+advice	AE D V AY S
+advise	AE D V AY Z
+advocate	AE D V AH K AH T
+aerobics	ER OW B IH K S
+aesthetic	EH S TH EH T IH K
+afford	AH F AO R D
+agenda	AH JH EH N D AH
+ages	EY JH AH Z
+aggrieved	AH G R IY V D
+aisle	AY L
+albeit	AO L B IY IH T
+alien	EY L IY AH N
+align	AH L AY N
+alignment	AH L AY N M AH N T
+allege	AH L EH JH
+allegedly	AH L EH JH AH D L IY
+allergic	AH L ER JH IH K
+allergy	AE L ER JH IY
+allocate	AE L AH K EY T
+alongside	AH L AO NG S AY D
+ambiguous	AE M B IH G Y UW AH S
+ambulance	AE M B Y AH L AH N S
+amplifier	AE M P L AH F AY ER
+amusing	AH M Y UW Z IH NG
+analogy	AH N AE L AH JH IY
+anaphora	AH N AE F ER AH
+ancestor	AE N S EH S T ER
+ancestral	AE N S EH S T R AH L
+anchor	AE NG K ER
+ancient	EY N CH AH N T
+announce	AH N AW N S
+announcement	AH N AW N S M AH N T
+antecedent	AE N T EH S AH D AH N T
+anticipate	AE N T IH S AH P EY T
+antique	AE N T IY K
+anxiety	AE NG Z AY AH T IY
+anxious	AE NG K SH AH S
+anxiously	AE NG K SH AH S L IY
+anyone	EH N IY W AH N
+applicable	AE P L AH K AH B AH L
+applicant	AE P L IH K AH N T
+appreciation	AH P R IY SH IY EY SH AH N
+apprenticeship	AH P R EH N T AH S SH IH P
+approval	AH P R UW V AH L
+archaic	AA R K EY IH K
+archive	AA R K AY V
+archivist	AA R K AH V IH S T
+arena	ER IY N AH
+arguably	AA R G Y UW AH B L IY
+aristocracy	EH R AH S T AA K R AH S IY
+arrange	ER EY N JH
+arrangement	ER EY N JH M AH N T
+arrival	ER AY V AH L
+arrive	ER AY V
+articulate	AA R T IH K Y AH L EY T
+artifice	AA R T AH F IH S
+ascertain	AE S ER T EY N
+aspire	AH S P AY R
+assault	AH S AO L T
+assignment	AH S AY N M AH N T
+assistant	AH S IH S T AH N T
+assurance	AH SH UH R AH N S
+assure	AH SH UH R
+asylum	AH S AY L AH M
+atmosphere	AE T M AH S F IH R
+attitude	AE T AH T UW D
+attorney	AH T ER N IY
+attract	AH T R AE K T
+audience	AA D IY AH N S
+audition	AA D IH SH AH N
+aunt	AE N T
+authentic	AH TH EH N T IH K
+authoritative	AH TH AO R AH T EY T IH V
+automatic	AO T AH M AE T IH K
+automatically	AO T AH M AE T IH K L IY
+autonomy	AO T AA N AH M IY
+available	AH V EY L AH B AH L
+axiom	AE K S IY AH M
+badge	B AE JH
+baggage	B AE G AH JH
+ballet	B AE L EY
+bankruptcy	B AE NG K R AH P S IY
+barbecue	B AA R B IH K Y UW
+barely	B EH R L IY
+bargain	B AA R G AH N
+behalf	B IH HH AE F
+belie	B IH L AY
+beloved	B IH L AH V D
+benefactor	B EH N AH F AE K T ER
+beneficial	B EH N AH F IH SH AH L
+beneficiary	B EH N AH F IH SH IY EH R IY
+betray	B IH T R EY
+bicycle	B AY S IH K AH L
+biological	B AY AH L AA JH IH K AH L
+biology	B AY AA L AH JH IY
+blood pressure	B L AH D P R EH SH ER
+book	B UH K
+booking	B UH K IH NG
+born	B AO R N
+boundary	B AW N D ER IY
+bravery	B R EY V ER IY
+breach	B R IY CH
+bread	B R EH D
+break	B R EY K
+breakthrough	B R EY K TH R UW
+breath	B R EH TH
+breathe	B R IY DH
+bridge	B R IH JH
+broadcast	B R AO D K AE S T
+broadly	B R AO D L IY
+brochure	B R OW SH UH R
+bruise	B R UW Z
+budget	B AH JH IH T
+bully	B UH L IY
+bureaucracy	B Y UH R AA K R AH S IY
+burglar	B ER G L ER
+burglary	B ER G L ER IY
+burial	B EH R IY AH L
+burn	B ER N
+busy	B IH Z IY
+buy	B AY
+bygone	B AY G AO N
+cadence	K EY D AH N S
+calendar	K AE L AH N D ER
+callous	K AE L AH S
+calm	K AA M
+calmly	K AA M L IY
+campaign	K AE M P EY N
+cancel	K AE N S AH L
+cancellation	K AE N S AH L EY SH AH N
+candidate	K AE N D AH D EY T
+candour	K AE N D ER
+capability	K EY P AH B IH L AH T IY
+capacity	K AH P AE S AH T IY
+capitalism	K AE P IH T AH L IH Z AH M
+capitulate	K AH P IH CH UW L IH T
+career	K ER IH R
+cashier	K AE SH IH R
+castle	K AE S AH L
+casual	K AE ZH AH W AH L
+casualty	K AE ZH AH W AH L T IY
+catalogue	K AE T AH L AO G
+cataphora	MISSING
+caution	K AA SH AH N
+cautious	K AO SH AH S
+caveat	K EY V IY AE T
+ceiling	S IY L IH NG
+cellar	S EH L ER
+centre	S EH N T ER
+century	S EH N CH ER IY
+ceremony	S EH R AH M OW N IY
+certainty	S ER T AH N T IY
+certificate	S ER T IH F IH K AH T
+certification	S ER T AH F AH K EY SH AH N
+chair	CH EH R
+challenge	CH AE L AH N JH
+change	CH EY N JH
+chaos	K EY AA S
+characterise	K EH R AH K T ER AY Z
+charge	CH AA R JH
+cheese	CH IY Z
+chef	SH EH F
+chemistry	K EH M AH S T R IY
+childhood	CH AY L D HH UH D
+choir	K W AY ER
+chronic	K R AA N IH K
+circuit	S ER K AH T
+circulate	S ER K Y AH L EY T
+circumstance	S ER K AH M S T AE N S
+circumvent	S ER K AH M V EH N T
+cite	S AY T
+clerk	K L ER K
+client	K L AY AH N T
+clinic	K L IH N IH K
+clinical	K L IH N AH K AH L
+close	K L OW S
+closure	K L OW ZH ER
+cogent	K OW JH AH N T
+coherent	K OW HH IH R AH N T
+cohesion	K OW HH IY ZH AH N
+coincide	K OW IH N S AY D
+coincidence	K OW IH N S IH D AH N S
+colleague	K AA L IY G
+college	K AA L IH JH
+collide	K AH L AY D
+colloquialism	MISSING
+collusion	K AH L UW ZH AH N
+colour	K AH L ER
+colourful	K AH L ER F AH L
+come	K AH M
+comic	K AA M IH K
+commence	K AH M EH N S
+commentary	K AA M AH N T EH R IY
+commerce	K AA M ER S
+commercial	K AH M ER SH AH L
+communication	K AH M Y UW N AH K EY SH AH N
+companion	K AH M P AE N Y AH N
+company	K AH M P AH N IY
+comparable	K AA M P ER AH B AH L
+comparative	K AH M P EH R AH T IH V
+compatible	K AH M P AE T AH B AH L
+compensation	K AA M P AH N S EY SH AH N
+competence	K AA M P AH T IH N S
+competent	K AA M P AH T IH N T
+compile	K AH M P AY L
+complacency	K AH M P L EY S AH N S IY
+complexity	K AH M P L EH K S AH T IY
+compliance	K AH M P L AY AH N S
+complicate	K AA M P L AH K EY T
+complicated	K AA M P L AH K EY T AH D
+compliment	K AA M P L AH M EH N T
+compose	K AH M P OW Z
+composer	K AH M P OW Z ER
+comprise	K AH M P R AY Z
+compromise	K AA M P R AH M AY Z
+concede	K AH N S IY D
+conceive	K AH N S IY V
+concentrate	K AA N S AH N T R EY T
+concerned	K AH N S ER N D
+concert	K AA N S ER T
+concession	K AH N S EH SH AH N
+concision	MISSING
+conclude	K AH N K L UW D
+conclusion	K AH N K L UW ZH AH N
+concrete	K AH N K R IY T
+concur	K AH N K ER
+condemn	K AH N D EH M
+conductor	K AH N D AH K T ER
+confidence	K AA N F AH D AH N S
+confidently	K AA N F AH D AH N T L IY
+confine	K AH N F AY N
+confront	K AH N F R AH N T
+confused	K AH N F Y UW Z D
+confusion	K AH N F Y UW ZH AH N
+congressional	K AH N G R EH SH AH N AH L
+connection	K AH N EH K SH AH N
+conquer	K AA NG K ER
+conscience	K AA N SH AH N S
+conscientious	K AA N SH IY EH N SH AH S
+consciousness	K AA N SH AH S N AH S
+consecutive	K AH N S EH K Y AH T IH V
+consensus	K AH N S EH N S AH S
+consent	K AH N S EH N T
+consequent	K AA N S AH K W AH N T
+consequently	K AA N S AH K W AH N T L IY
+consistent	K AH N S IH S T AH N T
+constituency	K AH N S T IH CH UW AH N S IY
+constitute	K AA N S T AH T UW T
+construe	K AH N S T R UW
+contemplate	K AA N T AH M P L EY T
+contempt	K AH N T EH M P T
+contend	K AH N T EH N D
+contender	K AH N T EH N D ER
+contentious	K AH N T EH N SH AH S
+contingency	K AH N T IH N JH AH N S IY
+continue	K AH N T IH N Y UW
+contractor	K AA N T R AE K T ER
+contradict	K AA N T R AH D IH K T
+contradictory	K AA N T R AH D IH K T ER IY
+contrary	K AA N T R EH R IY
+contravene	K AA N T R AH V IY N
+contribute	K AH N T R IH B Y UW T
+contribution	K AA N T R AH B Y UW SH AH N
+contributor	K AH N T R IH B Y AH T ER
+contrite	K AH N T R AY T
+convenience	K AH N V IY N Y AH N S
+convenient	K AH N V IY N Y AH N T
+conversion	K AH N V ER ZH AH N
+convey	K AH N V EY
+convince	K AH N V IH N S
+convinced	K AH N V IH N S T
+convincing	K AH N V IH N S IH NG
+cooperate	K OW AA P ER EY T
+cooperation	K OW AA P ER EY SH AH N
+coordinate	K OW AO R D AH N AH T
+corner	K AO R N ER
+correct	K ER EH K T
+correction	K ER EH K SH AH N
+correspond	K AO R AH S P AA N D
+cough	K AA F
+council	K AW N S AH L
+councillor	K AW N S AH L ER
+counter	K AW N T ER
+counterpart	K AW N T ER P AA R T
+countryside	K AH N T R IY S AY D
+coup	K UW
+courtesy	K ER T AH S IY
+courtier	K AO R T IY ER
+cousin	K AH Z AH N
+creativity	K R IY EY T IH V AH T IY
+credibility	K R EH D AH B IH L IH T IY
+credible	K R EH D AH B AH L
+crew	K R UW
+crisis	K R AY S AH S
+criterion	K R AY T IH R IY AH N
+critic	K R IH T IH K
+critical	K R IH T IH K AH L
+critically	K R IH T IH K AH L IY
+criticise	K R IH T IH S AY Z
+critique	K R AH T IY K
+crude	K R UW D
+cruel	K R UW AH L
+cruise	K R UW Z
+crux	K R AH K S
+culpable	K AH L P AH B AH L
+cultivate	K AH L T AH V EY T
+cupboard	K AH B ER D
+currency	K ER AH N S IY
+curriculum	K ER IH K Y AH L AH M
+curtain	K ER T AH N
+custodian	K AH S T OW D IY AH N
+dairy	D EH R IY
+dare	D EH R
+daughter	D AO T ER
+deadly	D EH D L IY
+deathbed	D EH TH B EH D
+debris	D AH B R IY
+debt	D EH T
+deceased	D IH S IY S T
+deceive	D IH S IY V
+decide	D IH S AY D
+decision	D IH S IH ZH AH N
+decision-making	D IH S IH ZH AH N M EY K IH NG
+decisive	D IH S AY S IH V
+declare	D IH K L EH R
+decorum	D IH K AO R AH M
+dedicated	D EH D AH K EY T AH D
+default	D IH F AO L T
+defect	D IY F EH K T
+defence	D IH F EH N S
+deficiency	D IH F IH SH AH N S IY
+deficit	D EH F AH S AH T
+delegate	D EH L AH G EY T
+deleterious	D EH L AH T IH R IY AH S
+deliberate	D IH L IH B ER AH T
+deliberately	D IH L IH B ER AH T L IY
+delicate	D EH L AH K AH T
+delicious	D IH L IH SH AH S
+delighted	D IH L AY T AH D
+delivery	D IH L IH V ER IY
+demagogic	D EH M AH G AA JH IH K
+democracy	D IH M AA K R AH S IY
+democratic	D EH M AH K R AE T IH K
+denial	D IH N AY AH L
+denounce	D IH N AW N S
+deposit	D AH P AA Z IH T
+deprive	D IH P R AY V
+deputy	D EH P Y AH T IY
+derive	D ER AY V
+descend	D IH S EH N D
+descendant	D IH S EH N D AH N T
+deserve	D IH Z ER V
+design	D IH Z AY N
+designate	D EH Z AH G N EY T
+designer	D IH Z AY N ER
+despair	D IH S P EH R
+desperate	D EH S P R IH T
+despondency	D IH S P AA N D AH N S IY
+dessert	D IH Z ER T
+detect	D IH T EH K T
+deteriorate	D IH T IH R IY ER EY T
+devastating	D EH V AH S T EY T IH NG
+development	D IH V EH L AH P M AH N T
+device	D IH V AY S
+devise	D IH V AY Z
+dexterity	D EH K S T EH R AH T IY
+diabetes	D AY AH B IY T IY Z
+dialect	D AY AH L EH K T
+diary	D AY ER IY
+diatribe	D AY AH T R AY B
+dictate	D IH K T EY T
+differentiate	D IH F ER EH N SH IY EY T
+difficulty	D IH F AH K AH L T IY
+diligence	D IH L AH JH AH N S
+diploma	D IH P L OW M AA
+diplomatic	D IH P L AH M AE T IH K
+discard	D IH S K AA R D
+discipline	D IH S AH P L AH N
+disclosure	D IH S K L OW ZH ER
+discount	D IH S K AW N T
+discourage	D IH S K ER IH JH
+discourse	D IH S K AO R S
+discover	D IH S K AH V ER
+discredit	D IH S K R EH D AH T
+discrepancy	D IH S K R EH P AH N S IY
+discretion	D IH S K R EH SH AH N
+discriminate	D IH S K R IH M AH N EY T
+disgusting	D IH S G AH S T IH NG
+disingenuous	D IH S IH N JH EH N Y UW AH S
+displace	D IH S P L EY S
+disposal	D IH S P OW Z AH L
+dispose	D IH S P OW Z
+dissolve	D IH Z AA L V
+distinguish	D IH S T IH NG G W IH SH
+distraction	D IH S T R AE K SH AH N
+distribute	D IH S T R IH B Y UW T
+distributor	D IH S T R IH B Y AH T ER
+district	D IH S T R IH K T
+disturb	D IH S T ER B
+disturbing	D IH S T ER B IH NG
+dive	D AY V
+diversion	D AY V ER ZH AH N
+divorce	D IH V AO R S
+doctor	D AA K T ER
+documentary	D AA K Y AH M EH N T ER IY
+dominance	D AA M AH N AH N S
+dominant	D AA M AH N AH N T
+door	D AO R
+double	D AH B AH L
+doubt	D AW T
+doubtful	D AW T F AH L
+dozen	D AH Z AH N
+draconian	D R EY K OW N IY AH N
+dramatically	D R AH M AE T IH K L IY
+drought	D R AW T
+drudgery	D R AH JH ER IY
+dual	D UW AH L
+duration	D UH R EY SH AH N
+during	D UH R IH NG
+dynamic	D AY N AE M IH K
+early	ER L IY
+earn	ER N
+echo	EH K OW
+economics	EH K AH N AA M IH K S
+economist	IH K AA N AH M IH S T
+economy	IH K AA N AH M IY
+ecosystem	IY K OW S IH S T AH M
+edge	EH JH
+edition	AH D IH SH AH N
+education	EH JH AH K EY SH AH N
+efficiency	IH F IH SH AH N S IY
+efficient	IH F IH SH AH N T
+efficiently	IH F IH SH AH N T L IY
+elaborate	IH L AE B R AH T
+electoral	IH L EH K T ER AH L
+electorate	IH L EH K T ER AH T
+electrician	IH L EH K T R IH SH AH N
+electricity	IH L EH K T R IH S AH T IY
+electronics	IH L EH K T R AA N IH K S
+elementary	EH L AH M EH N T R IY
+eligible	EH L AH JH AH B AH L
+embarrassed	IH M B EH R AH S T
+embarrassing	IH M B EH R AH S IH NG
+embrace	EH M B R EY S
+emergence	IH M ER JH AH N S
+emphasis	EH M F AH S AH S
+empire	EH M P AY ER
+encourage	EH N K ER IH JH
+encouragement	EH N K ER IH JH M AH N T
+encouraging	EH N K ER IH JH IH NG
+endeavour	IH N D EH V ER
+endorsement	EH N D AO R S M AH N T
+endurance	EH N D ER AH N S
+endure	EH N D Y UH R
+energy	EH N ER JH IY
+enforce	EH N F AO R S
+enforcement	EH N F AO R S M AH N T
+enforcer	EH N F AO R S ER
+engage	EH N G EY JH
+engagement	EH N G EY JH M AH N T
+engaging	EH N G EY JH IH NG
+engender	EH N JH EH N D ER
+engine	EH N JH AH N
+engineer	EH N JH AH N IH R
+engineering	EH N JH AH N IH R IH NG
+enquire	IH N K W AY ER
+enquiry	IH N K W AY R IY
+ensue	IH N S UW
+entail	EH N T EY L
+entailment	MISSING
+enterprise	EH N T ER P R AY Z
+entrepreneur	AA N T R AH P R AH N ER
+envelope	EH N V AH L OW P
+environment	IH N V AY R AH N M AH N T
+epidemic	EH P AH D EH M IH K
+episode	EH P AH S OW D
+epitaph	EH P AH T AE F
+epitome	IH P IH T AH M IY
+equal	IY K W AH L
+equality	IH K W AA L AH T IY
+equation	IH K W EY ZH AH N
+equip	IH K W IH P
+equipment	IH K W IH P M AH N T
+equity	EH K W AH T IY
+equivalent	IH K W IH V AH L AH N T
+equivocate	IH K W IH V AH K EY T
+erudite	EH R AH D AY T
+escalate	EH S K AH L EY T
+escape	IH S K EY P
+essence	EH S AH N S
+estimate	EH S T AH M AH T
+eulogy	Y UW L AH JH IY
+euthanasia	Y UW TH AH N EY ZH AH
+evacuate	IH V AE K Y AH EY T
+evaluate	IH V AE L Y UW EY T
+evening	IY V N IH NG
+eventually	IH V EH N CH AH W AH L IY
+everyone	EH V R IY W AH N
+evidence	EH V AH D AH N S
+exacerbate	IH G Z AE S ER B EY T
+exaggerate	IH G Z AE JH ER EY T
+exaggeration	IH G Z AE JH ER EY SH AH N
+exam	IH G Z AE M
+examine	IH G Z AE M IH N
+exceed	IH K S IY D
+excellence	EH K S AH L AH N S
+exception	IH K S EH P SH AH N
+excess	EH K S EH S
+excessive	IH K S EH S IH V
+exchange	IH K S CH EY N JH
+exclude	IH K S K L UW D
+exclusion	IH K S K L UW ZH AH N
+excursion	IH K S K ER ZH AH N
+excuse	IH K S K Y UW S
+excuse me	IH K S K Y UW S M IY
+execute	EH K S AH K Y UW T
+exemplify	IH G Z EH M P L AH F AY
+exercise	EH K S ER S AY Z
+exhausted	IH G Z AO S T IH D
+exhausting	IH G Z AO S T IH NG
+exhibition	EH K S AH B IH SH AH N
+exigency	EH K S IH JH AH N S IY
+exile	EH G Z AY L
+exit	EH G Z IH T
+exonerate	IH G Z AA N ER EY T
+exotic	IH G Z AA T IH K
+expansion	IH K S P AE N SH AH N
+expectation	EH K S P EH K T EY SH AH N
+expedient	IH K S P IY D IY AH N T
+expense	IH K S P EH N S
+experience	IH K S P IH R IY AH N S
+experienced	IH K S P IH R IY AH N S T
+experimental	IH K S P EH R IH M EH N T AH L
+expertise	EH K S P ER T IY Z
+explicit	IH K S P L IH S AH T
+explode	IH K S P L OW D
+exposure	IH K S P OW ZH ER
+expression	IH K S P R EH SH AH N
+externality	MISSING
+extra	EH K S T R AH
+extract	EH K S T R AE K T
+extrapolate	EH K S T R AE P AH L EY T
+extremist	EH K S T R IY M IH S T
+eye	AY
+eyesight	AY S AY T
+fabric	F AE B R IH K
+facet	F AE S AH T
+facilitate	F AH S IH L AH T EY T
+facilities	F AH S IH L AH T IY Z
+facility	F AH S IH L IH T IY
+faculty	F AE K AH L T IY
+fall	F AO L
+family	F AE M AH L IY
+fare	F EH R
+farewell	F EH R W EH L
+fasten	F AE S AH N
+faulty	F AO L T IY
+favour	F EY V ER
+favourable	F EY V ER AH B AH L
+feudal	F Y UW D AH L
+fiduciary	F AH D UW SH IY EH R IY
+fief	F IY F
+fierce	F IH R S
+figure out	F IH G Y ER AW T
+financial	F AH N AE N SH AH L
+flavour	F L EY V ER
+flexibility	F L EH K S AH B IH L AH T IY
+flexible	F L EH K S AH B AH L
+flight	F L AY T
+flood	F L AH D
+flourish	F L ER IH SH
+fluctuate	F L AH K CH AH W EY T
+fluid	F L UW AH D
+folklore	F OW K L AO R
+footage	F UH T IH JH
+footprint	F UH T P R IH N T
+forbid	F ER B IH D
+forebear	F AO R B EH R
+forge	F AO R JH
+forget	F ER G EH T
+fork	F AO R K
+form	F AO R M
+formula	F AO R M Y AH L AH
+formulate	F AO R M Y AH L EY T
+fortnight	F AO R T N AY T
+fortunate	F AO R CH AH N AH T
+fragile	F R AE JH AH L
+framework	F R EY M W ER K
+franchise	F R AE N CH AY Z
+fraudulent	F R AO JH AH L AH N T
+frequent	F R IY K W AH N T
+fried	F R AY D
+friend	F R EH N D
+frightened	F R AY T AH N D
+frightening	F R AY T AH N IH NG
+fuel	F Y UW AH L
+fulfil	F UH L F IH L
+function	F AH NG K SH AH N
+funeral	F Y UW N ER AH L
+garage	G ER AA ZH
+gear	G IH R
+generic	JH AH N EH R IH K
+generosity	JH EH N ER AA S AH T IY
+generous	JH EH N ER AH S
+genetic	JH AH N EH T IH K
+genius	JH IY N Y AH S
+genocide	JH EH N AH S AY D
+genre	ZH AA N R AH
+gentle	JH EH N T AH L
+gentry	JH EH N T R IY
+genuine	JH EH N Y AH W AH N
+genuinely	JH EH N Y AH W AH N L IY
+geography	JH IY AA G R AH F IY
+germane	JH ER M EY N
+get through	G EH T TH R UW
+gist	JH IH S T
+glorious	G L AO R IY AH S
+good evening	G UH D IY V N IH NG
+good morning	G UH D M AO R N IH NG
+goodbye	G UH D B AY
+goods	G UH D Z
+gorgeous	G AO R JH AH S
+governance	G AH V ER N AH N S
+graphic	G R AE F IH K
+graphics	G R AE F IH K S
+grateful	G R EY T F AH L
+gratuity	G R AH T UW IH T IY
+greatly	G R EY T L IY
+grief	G R IY F
+grievance	G R IY V AH N S
+grocery	G R OW S ER IY
+guarantee	G EH R AH N T IY
+guest	G EH S T
+guidance	G AY D AH N S
+guide	G AY D
+guideline	G AY D L AY N
+guilty	G IH L T IY
+gym	JH IH M
+haircut	HH EH R K AH T
+hairdresser	HH EH R D R EH S ER
+hallmark	HH AA L M AA R K
+handful	HH AE N D F UH L
+harbour	HH AA R B ER
+haunt	HH AO N T
+have	HH AE V
+head	HH EH D
+headache	HH EH D EY K
+headline	HH EH D L AY N
+headquarters	HH EH D K W AO R T ER Z
+healthy	HH EH L TH IY
+hear	HH IY R
+hearing	HH IY R IH NG
+hearsay	HH IY R S EY
+heavy	HH EH V IY
+hedge	HH EH JH
+heighten	HH AY T AH N
+herb	ER B
+hereditary	HH ER EH D AH T EH R IY
+heritage	HH EH R AH T AH JH
+hesitate	HH EH Z AH T EY T
+hesitation	HH EH Z AH T EY SH AH N
+hierarchy	HH AY ER AA R K IY
+high-profile	HH AY P R OW F AY L
+highlight	HH AY L AY T
+hilarious	HH IH L EH R IY AH S
+hire	HH AY ER
+homogeneous	HH OW M AH JH IY N IY AH S
+honest	AA N AH S T
+honesty	AA N AH S T IY
+hospice	HH AA S P AH S
+hostile	HH AA S T AH L
+hour	AW ER
+house	HH AW S
+humanitarian	HH Y UW M AE N AH T EH R IY AH N
+humour	HH Y UW M ER
+hurry	HH ER IY
+hygiene	HH AY JH IY N
+hypothesis	HH AY P AA TH AH S AH S
+identical	AY D EH N T IH K AH L
+identification	AY D EH N T AH F AH K EY SH AH N
+identity	AY D EH N T IH T IY
+ignorance	IH G N ER AH N S
+ignore	IH G N AO R
+immediate	IH M IY D IY AH T
+immediately	IH M IY D IY AH T L IY
+immune	IH M Y UW N
+immunity	IH M Y UW N AH T IY
+impatiently	IH M P EY SH AH N T L IY
+impetus	IH M P AH T AH S
+implication	IH M P L AH K EY SH AH N
+implicit	IH M P L IH S AH T
+improve	IH M P R UW V
+improvement	IH M P R UW V M AH N T
+impugn	IH M P Y UW N
+impulse	IH M P AH L S
+inaccurate	IH N AE K Y ER AH T
+inadequate	IH N AE D AH K W AH T
+incentive	IH N S EH N T IH V
+incidence	IH N S AH D AH N S
+inclined	IH N K L AY N D
+inclusion	IH N K L UW ZH AH N
+income	IH N K AH M
+incontrovertible	IH NG K AA N T R OW V ER T IH B AH L
+incorporate	IH N K AO R P ER EY T
+incorrect	IH N K ER EH K T
+incremental	IH N K R AH M EH N T AH L
+incumbent	IH N K AH M B AH N T
+incur	IH N K ER
+independence	IH N D IH P EH N D AH N S
+independently	IH N D IH P EH N D AH N T L IY
+index	IH N D EH K S
+indicate	IH N D AH K EY T
+indicator	IH N D AH K EY T ER
+indictment	IH N D AY T M AH N T
+indigenous	IH N D IH JH AH N AH S
+induce	IH N D UW S
+industrious	IH N D AH S T R IY AH S
+inequality	IH N IH K W AA L AH T IY
+infamous	IH N F AH M AH S
+infect	IH N F EH K T
+infectious	IH N F EH K SH AH S
+inference	IH N F ER AH N S
+inflict	IH N F L IH K T
+influence	IH N F L UW AH N S
+inform	IH N F AO R M
+infringe	IH N F R IH N JH
+inherent	IH N HH IH R AH N T
+initiate	IH N IH SH IY EY T
+initiative	IH N IH SH AH T IH V
+inquest	IH N K W EH S T
+inscribe	IH N S K R AY B
+inscription	IH N S K R IH P SH AH N
+insolvency	IH N S AA L V AH N S IY
+inspection	IH N S P EH K SH AH N
+inspector	IH N S P EH K T ER
+inspectorate	IH N S P EH K T ER AH T
+install	IH N S T AO L
+instead	IH N S T EH D
+instruct	IH N S T R AH K T
+instruction	IH N S T R AH K SH AH N
+insufficient	IH N S AH F IH SH AH N T
+insurance	IH N SH UH R AH N S
+integrity	IH N T EH G R AH T IY
+intellectual	IH N T AH L EH K CH UW AH L
+interact	IH N T ER AE K T
+interactive	IH N T ER AE K T IH V
+interface	IH N T ER F EY S
+interfere	IH N T ER F IH R
+interference	IH N T ER F IH R AH N S
+intervene	IH N T ER V IY N
+interview	IH N T ER V Y UW
+intimate	IH N T AH M AH T
+intransigence	IH N T R AE N S AH JH AH N S
+introduce	IH N T R AH D UW S
+introduction	IH N T R AH D AH K SH AH N
+invasion	IH N V EY ZH AH N
+invisible	IH N V IH Z AH B AH L
+invite	IH N V AY T
+iron	AY ER N
+ironically	AY R AA N IH K L IY
+irony	AY R AH N IY
+irrelevant	IH R EH L AH V AH N T
+isolate	AY S AH L EY T
+isolated	AY S AH L EY T AH D
+issue	IH SH UW
+jealous	JH EH L AH S
+journal	JH ER N AH L
+journalist	JH ER N AH L AH S T
+journey	JH ER N IY
+judge	JH AH JH
+judicial	JH UW D IH SH AH L
+juice	JH UW S
+key	K IY
+kidney	K IH D N IY
+kilometre	K IH L AO M AH T ER
+knack	N AE K
+kneel	N IY L
+knife	N AY F
+knock	N AA K
+know	N OW
+knowledge	N AA L AH JH
+label	L EY B AH L
+laboratory	L AE B R AH T AO R IY
+laconic	L AA K AA N IH K
+large	L AA R JH
+laser	L EY Z ER
+laugh	L AE F
+laundering	L AO N D ER IH NG
+laundry	L AO N D R IY
+learn	L ER N
+leather	L EH DH ER
+ledger	L EH JH ER
+legend	L EH JH AH N D
+legendary	L EH JH AH N D EH R IY
+legislation	L EH JH AH S L EY SH AH N
+legislative	L EH JH AH S L EY T IH V
+legitimate	L AH JH IH T AH M AH T
+leisure	L EH ZH ER
+liability	L AY AH B IH L IH T IY
+liable	L AY AH B AH L
+licence	L AY S AH N S
+light	L AY T
+lightning	L AY T N IH NG
+limb	L IH M
+lineage	L IH N IY AH JH
+linear	L IH N IY ER
+literacy	L IH T ER AH S IY
+literally	L IH T ER AH L IY
+literary	L IH T ER EH R IY
+logic	L AA JH IH K
+lore	L AO R
+loud	L AW D
+luxury	L AH G ZH ER IY
+machine	M AH SH IY N
+machinery	M AH SH IY N ER IY
+magistrate	M AE JH AH S T R EY T
+magnificent	M AE G N IH F AH S AH N T
+magnitude	M AE G N AH T UW D
+maintenance	M EY N T AH N AH N S
+manage	M AE N AH JH
+management	M AE N AH JH M AH N T
+manager	M AE N AH JH ER
+manipulate	M AH N IH P Y AH L EY T
+manor	M AE N ER
+manual	M AE N Y UW AH L
+marginal	M AA R JH AH N AH L
+marketplace	M AA R K AH T P L EY S
+marriage	M EH R IH JH
+massage	M AH S AA ZH
+masterpiece	M AE S T ER P IY S
+maximise	M AE K S AH M AY Z
+maximum	M AE K S AH M AH M
+mayor	M EY ER
+measure	M EH ZH ER
+mechanic	M AH K AE N IH K
+mechanical	M AH K AE N IH K AH L
+mechanism	M EH K AH N IH Z AH M
+medicine	M EH D AH S AH N
+medium	M IY D IY AH M
+memoir	M EH M W AA R
+memorable	M EH M ER AH B AH L
+menial	M IY N IY AH L
+mercy	M ER S IY
+merely	M IH R L IY
+merge	M ER JH
+merger	M ER JH ER
+metaphor	M EH T AH F AO R
+meticulous	M AH T IH K Y AH L AH S
+metre	M IY T ER
+microphone	M AY K R AH F OW N
+midnight	M IH D N AY T
+militia	M AH L IH SH AH
+miner	M AY N ER
+minimise	M IH N AH M AY Z
+minimum	M IH N AH M AH M
+minor	M AY N ER
+minute	M IH N AH T
+mitigate	M IH T AH G EY T
+mobilise	M OW B AH L AY Z
+moderate	M AA D ER AH T
+money	M AH N IY
+monument	M AA N Y UW M AH N T
+morning	M AO R N IH NG
+mortgage	M AO R G AH JH
+mosque	M AA S K
+mourner	M AO R N ER
+mourning	M AO R N IH NG
+moving	M UW V IH NG
+municipal	M Y UW N IH S AH P AH L
+muscle	M AH S AH L
+mystery	M IH S T ER IY
+myth	M IH TH
+near	N IH R
+nearly	N IH R L IY
+necessity	N AH S EH S AH T IY
+negligence	N EH G L AH JH AH N S
+negotiate	N AH G OW SH IY EY T
+negotiation	N IH G OW SH IY EY SH AH N
+neighbour	N EY B ER
+neighbourhood	N EY B ER HH UH D
+neighbouring	N EY B ER IH NG
+neutral	N UW T R AH L
+newsletter	N UW Z L EH T ER
+niche	N IH CH
+night	N AY T
+north	N AO R TH
+nothing	N AH TH IH NG
+notice	N OW T AH S
+noticeable	N OW T AH S AH B AH L
+noticeboard	MISSING
+notorious	N OW T AO R IY AH S
+nuance	N UW AA N S
+nurse	N ER S
+nursery	N ER S ER IY
+obduracy	MISSING
+obfuscate	AA B F AH S K EY T
+obituary	OW B IH CH UW EH R IY
+oblige	AH B L AY JH
+observer	AH B Z ER V ER
+obsolete	AA B S AH L IY T
+obstacle	AA B S T AH K AH L
+obvious	AA B V IY AH S
+occasion	AH K EY ZH AH N
+occasional	AH K EY ZH AH N AH L
+occupation	AA K Y AH P EY SH AH N
+occurrence	AH K ER AH N S
+offence	AH F EH N S
+official	AH F IH SH AH L
+officially	AH F IH SH AH L IY
+onion	AH N Y AH N
+optical	AA P T IH K AH L
+orchestra	AO R K AH S T R AH
+organic	AO R G AE N IH K
+originally	ER IH JH AH N AH L IY
+originate	ER IH JH AH N EY T
+orphan	AO R F AH N
+outbreak	AW T B R EY K
+outline	AW T L AY N
+outskirts	AW T S K ER T S
+oxygen	AA K S AH JH AH N
+palliative	P AE L IY AH T IH V
+pandemic	P AE N D EH M IH K
+parade	P ER EY D
+parents	P EH R AH N T S
+parliamentary	P AA R L AH M EH N T ER IY
+passenger	P AE S AH N JH ER
+passionate	P AE SH AH N AH T
+passport	P AE S P AO R T
+pasta	P AA S T AH
+patience	P EY SH AH N S
+patient	P EY SH AH N T
+patiently	P EY SH AH N T L IY
+patrician	P AH T R IH SH AH N
+paucity	P AO S AH T IY
+peasant	P EH Z AH N T
+pedantic	P AH D AE N T IH K
+peer	P IH R
+penalty	P EH N AH L T IY
+pension	P EH N SH AH N
+perceive	P ER S IY V
+percentage	P ER S EH N T AH JH
+perception	P ER S EH P SH AH N
+performance	P ER F AO R M AH N S
+periphrasis	MISSING
+permanent	P ER M AH N AH N T
+permanently	P ER M AH N AH N T L IY
+perpetrator	P ER P AH T R EY T ER
+personally	P ER S AH N AH L IY
+persuade	P ER S W EY D
+pharmaceutical	F AA R M AH S UW T IH K AH L
+pharmacy	F AA R M AH S IY
+phase	F EY Z
+philanthropy	F IH L AE N TH R AH P IY
+phone	F OW N
+photograph	F OW T AH G R AE F
+photographer	F AH T AA G R AH F ER
+physician	F AH Z IH SH AH N
+physics	F IH Z IH K S
+piecework	P IY S W ER K
+pioneer	P AY AH N IH R
+pipeline	P AY P L AY N
+pivot	P IH V AH T
+placate	P L EY K EY T
+plastic	P L AE S T IH K
+platform	P L AE T F AO R M
+platitude	P L AE T IH T UW D
+playwright	P L EY R AY T
+plead	P L IY D
+pleasant	P L EH Z AH N T
+please	P L IY Z
+pleasure	P L EH ZH ER
+pledge	P L EH JH
+plumber	P L AH M ER
+plunge	P L AH N JH
+poem	P OW AH M
+polemic	P AH L EH M IH K
+policy	P AA L AH S IY
+polite	P AH L AY T
+port	P AO R T
+postpone	P OW S T P OW N
+postulate	P AA S CH AH L EY T
+potato	P AH T EY T OW
+potential	P AH T EH N SH AH L
+pour	P AO R
+practitioner	P R AE K T IH SH AH N ER
+precede	P R IH S IY D
+precedent	P R EH S IH D AH N T
+precious	P R EH SH AH S
+precipitate	P R IH S IH P IH T EY T
+precise	P R IH S AY S
+precisely	P R IH S AY S L IY
+precision	P R IY S IH ZH AH N
+precooked	P R IY K UH K T
+predecessor	P R EH D AH S EH S ER
+predictable	P R IH D IH K T AH B AH L
+pregnancy	P R EH G N AH N S IY
+prejudice	P R EH JH AH D IH S
+preliminary	P R IH L IH M AH N EH R IY
+premium	P R IY M IY AH M
+prerequisite	P R IY R EH K W AH Z AH T
+prescribe	P R AH S K R AY B
+prescription	P R AH S K R IH P SH AH N
+preside	P R IH Z AY D
+prestigious	P R EH S T IH JH AH S
+presumably	P R AH Z UW M AH B L IY
+presume	P R IH Z UW M
+pretence	P R IY T EH N S
+pretext	P R IY T EH K S T
+prevail	P R IH V EY L
+prevalence	P R EH V AH L AH N S
+prevaricate	P R AH V EH R AH K EY T
+preview	P R IY V Y UW
+previous	P R IY V IY AH S
+previously	P R IY V IY AH S L IY
+primarily	P R AY M EH R AH L IY
+principal	P R IH N S AH P AH L
+prior	P R AY ER
+prioritise	P R AY AO R AH T AY Z
+private	P R AY V AH T
+privilege	P R IH V L AH JH
+prize	P R AY Z
+problematic	P R AA B L AH M AE T IH K
+procedure	P R AH S IY JH ER
+proceed	P R AH S IY D
+proceedings	P R OW S IY D IH NG Z
+proceeds	P R AH S IY D Z
+processing	P R AA S EH S IH NG
+processor	P R AA S EH S ER
+producer	P R AH D UW S ER
+productive	P R AH D AH K T IH V
+productivity	P R OW D AH K T IH V AH T IY
+profession	P R AH F EH SH AH N
+professional	P R AH F EH SH AH N AH L
+professor	P R AH F EH S ER
+profile	P R OW F AY L
+prolix	MISSING
+prologue	P R OW L AA G
+promote	P R AH M OW T
+pronunciation	P R OW N AH N S IY EY SH AH N
+proposal	P R AH P OW Z AH L
+prosecute	P R AA S AH K Y UW T
+prosecutor	P R AA S IH K Y UW T ER
+protection	P R AH T EH K SH AH N
+proud	P R AW D
+prove	P R UW V
+provenance	P R AA V AH N AH N S
+provision	P R AH V IH ZH AH N
+proviso	P R AH V AY Z OW
+proxy	P R AA K S IY
+psychological	S AY K AH L AA JH IH K AH L
+publicity	P AH B L IH S AH T IY
+punctual	P AH NG K CH UW AH L
+punctuality	P AH NG K CH UW AE L IH T IY
+pupil	P Y UW P AH L
+purely	P Y UH R L IY
+purport	P ER P AO R T
+purpose	P ER P AH S
+pursue	P ER S UW
+pursuit	P ER S UW T
+qualification	K W AA L AH F AH K EY SH AH N
+qualified	K W AA L AH F AY D
+qualify	K W AA L AH F AY
+quality	K W AA L AH T IY
+qualm	MISSING
+quantify	K W AA N T IH F AY
+quantity	K W AA N T AH T IY
+quarrel	K W AO R AH L
+query	K W IY R IY
+quest	K W EH S T
+questionnaire	K W EH S CH AH N EH R
+queue	K Y UW
+quibble	K W IH B AH L
+quiet	K W AY AH T
+quorum	K W AO R AH M
+quota	K W OW T AH
+quotable	K W OW T AH B AH L
+quotation	K W OW T EY SH AH N
+radical	R AE D AH K AH L
+rarely	R EH R L IY
+ratio	R EY SH IY OW
+rationale	R AE SH AH N AE L
+readily	R EH D AH L IY
+realise	R IY AH L AY Z
+realistic	R IY AH L IH S T IH K
+realm	R EH L M
+reasonably	R IY Z AH N AH B L IY
+reassure	R IY AH SH UH R
+receipt	R IH S IY T
+receiver	R AH S IY V ER
+recently	R IY S AH N T L IY
+recession	R IH S EH SH AH N
+recipe	R EH S AH P IY
+recipient	R AH S IH P IY AH N T
+recognition	R EH K AH G N IH SH AH N
+recommendation	R EH K AH M AH N D EY SH AH N
+recount	R IH K AW N T
+recourse	R IY K AO R S
+recovery	R IH K AH V R IY
+recruit	R AH K R UW T
+recruitment	R AH K R UW T M AH N T
+recusal	R IH K Y UW Z AH L
+recuse	R IH K Y UW Z
+recycling	R IY S AY K AH L IH NG
+reduce	R AH D UW S
+redundancy	R IH D AH N D AH N S IY
+redundant	R IH D AH N D AH N T
+reflective	R IH F L EH K T IH V
+refrigerator	R AH F R IH JH ER EY T ER
+refuge	R EH F Y UW JH
+refund	R IH F AH N D
+refusal	R AH F Y UW Z AH L
+refuse	R AH F Y UW Z
+refute	R IH F Y UW T
+regime	R AH ZH IY M
+register	R EH JH IH S T ER
+regulate	R EH G Y AH L EY T
+rehearsal	R IH HH ER S AH L
+reign	R EY N
+reinforce	R IY IH N F AO R S
+relaxed	R IH L AE K S T
+relevance	R EH L AH V AH N S
+relevant	R EH L AH V AH N T
+reliability	R IY L AY AH B IH L AH T IY
+reliable	R IH L AY AH B AH L
+relic	R EH L IH K
+relieve	R IH L IY V
+relieved	R IH L IY V D
+relocate	R IY L OW K EY T
+reluctant	R IH L AH K T AH N T
+remediate	R IY M IY D IY AH T
+remind	R IY M AY N D
+remit	R IY M IH T
+remote	R IH M OW T
+renege	R IH N IH G
+renew	R IH N UW
+renounce	R IH N AW N S
+repair	R IH P EH R
+repetitious	R EH P AH T IH SH AH S
+reply	R IH P L AY
+report	R IY P AO R T
+repression	R IY P R EH SH AH N
+republic	R IY P AH B L AH K
+repudiate	R IY P Y UW D IY EY T
+reschedule	R IY S K EH JH UW L
+rescind	R IH S IH N D
+reserve	R IH Z ER V
+reside	R IH Z AY D
+resign	R IH Z AY N
+resignation	R EH Z AH G N EY SH AH N
+resilience	R IH Z IH L IY AH N S
+resist	R IH Z IH S T
+resistance	R IH Z IH S T AH N S
+resolution	R EH Z AH L UW SH AH N
+resort	R IH Z AO R T
+resource	R IY S AO R S
+respective	R IH S P EH K T IH V
+respectively	R IH S P EH K T IH V L IY
+resume	R IH Z UW M
+retire	R IH T AY R
+retirement	R IY T AY ER M AH N T
+retrieve	R IH T R IY V
+revenge	R IY V EH N JH
+revenue	R EH V AH N UW
+reviewer	R IY V Y UW ER
+revise	R IH V AY Z
+revision	R IY V IH ZH AH N
+revival	R IH V AY V AH L
+revive	R IH V AY V
+rhetoric	R EH T ER IH K
+rhetorical	R IH T AO R IH K AH L
+rhythm	R IH DH AH M
+right	R AY T
+rigour	R IH G ER
+riot	R AY AH T
+ritual	R IH CH UW AH L
+rough	R AH F
+roughly	R AH F L IY
+roundabout	R AW N D AH B AW T
+route	R UW T
+routine	R UW T IY N
+run through	R AH N TH R UW
+sacred	S EY K R AH D
+sacrifice	S AE K R AH F AY S
+safeguard	S EY F G AA R D
+salient	S EY L IY AH N T
+salty	S AO L T IY
+sanctuary	S AE NG K CH UW EH R IY
+sanitise	S AE N IH T AY Z
+satisfied	S AE T AH S F AY D
+sauce	S AO S
+scenario	S IH N EH R IY OW
+scenery	S IY N ER IY
+sceptical	S K EH P T AH K AH L
+schedule	S K EH JH UH L
+scheduled	S K EH JH UH L D
+scheme	S K IY M
+scholar	S K AA L ER
+scholarship	S K AA L ER SH IH P
+school	S K UW L
+scientific	S AY AH N T IH F IH K
+scope	S K OW P
+screw	S K R UW
+scrutiny	S K R UW T AH N IY
+secondary	S EH K AH N D EH R IY
+secretary	S EH K R AH T EH R IY
+secular	S EH K Y AH L ER
+secure	S IH K Y UH R
+security	S IH K Y UH R AH T IY
+seize	S IY Z
+self-service	S EH L F S ER V AH S
+semi-final	S EH M IY F AY N AH L
+sequel	S IY K W AH L
+sequence	S IY K W AH N S
+serial	S IH R IY AH L
+seriously	S IH R IY AH S L IY
+service	S ER V AH S
+session	S EH SH AH N
+severely	S AH V IH R L IY
+share	SH EH R
+shareholder	SH EH R HH OW L D ER
+shiftwork	MISSING
+shoes	SH UW Z
+shore up	SH AO R AH P
+shout	SH AW T
+siblings	S IH B L IH NG Z
+sight	S AY T
+sign	S AY N
+sign in	S AY N IH N
+sign up	S AY N AH P
+signature	S IH G N AH CH ER
+signpost	S AY N P OW S T
+silhouette	S IH L AH W EH T
+sincere	S IH N S IH R
+sincerity	S IH N S EH R AH T IY
+siphon	S AY F AH N
+size	S AY Z
+skew	S K Y UW
+slice	S L AY S
+smoke	S M OW K
+soar	S AO R
+sociable	S OW SH AH B AH L
+society	S AH S AY AH T IY
+solicitor	S AH L IH S AH T ER
+somebody	S AH M B AA D IY
+someone	S AH M W AH N
+son	S AH N
+sophisticated	S AH F IH S T AH K EY T IH D
+sophistry	S AO F IH S T R IY
+soup	S UW P
+sour	S AW ER
+source	S AO R S
+souvenir	S UW V AH N IH R
+sovereignty	S AA V R AH N T IY
+spare	S P EH R
+special	S P EH SH AH L
+specification	S P EH S IH F IH K EY SH AH N
+specimen	S P EH S AH M AH N
+specious	S P IY SH AH S
+spectacular	S P EH K T AE K Y AH L ER
+spectator	S P EH K T EY T ER
+spectrum	S P EH K T R AH M
+speculate	S P EH K Y AH L EY T
+speculative	S P EH K Y AH L AH T IH V
+spicy	S P AY S IY
+sponsorship	S P AA N S ER SH IH P
+spreadsheet	S P R EH D SH IY T
+spurious	S P Y UH R IY AH S
+square	S K W EH R
+squeeze	S K W IY Z
+squire	S K W AY R
+stairs	S T EH R Z
+statement	S T EY T M AH N T
+statistic	S T AH T IH S T IH K
+statue	S T AE CH UW
+statute	S T AE CH UW T
+steadfast	S T EH D F AE S T
+steadily	S T EH D AH L IY
+steady	S T EH D IY
+stereotype	S T EH R IY AH T AY P
+stew	S T UW
+stewardship	S T UW ER D SH IH P
+stimulate	S T IH M Y AH L EY T
+stimulus	S T IH M Y AH L AH S
+stingy	S T IH N JH IY
+stipend	S T AY P AH N D
+stipulate	S T IH P Y AH L EY T
+stomach	S T AH M AH K
+storm	S T AO R M
+straight	S T R EY T
+straightforward	S T R EY T F AO R W ER D
+strategic	S T R AH T IY JH IH K
+stratum	S T R AE T AH M
+strengthen	S T R EH NG TH AH N
+striking	S T R AY K IH NG
+strive	S T R AY V
+structural	S T R AH K CH ER AH L
+struggle	S T R AH G AH L
+student	S T UW D AH N T
+study	S T AH D IY
+subject	S AH B JH EH K T
+subscribe	S AH B S K R AY B
+subscriber	S AH B S K R AY B ER
+subscription	S AH B S K R IH P SH AH N
+subsequent	S AH B S AH K W AH N T
+subsequently	S AH B S AH K W AH N T L IY
+substance	S AH B S T AH N S
+substantiate	S AH B S T AE N CH IY EY T
+subterfuge	S AH B T ER F Y UW JH
+subtle	S AH T AH L
+suburb	S AH B ER B
+succeed	S AH K S IY D
+success	S AH K S EH S
+succession	S AH K S EH SH AH N
+successive	S AH K S EH S IH V
+successor	S AH K S EH S ER
+succumb	S AH K AH M
+sufficient	S AH F IH SH AH N T
+suggest	S AH JH EH S T
+suitcase	S UW T K EY S
+summarise	S AH M ER AY Z
+superior	S UW P IH R IY ER
+supplier	S AH P L AY ER
+suppose	S AH P OW Z
+sure	SH UH R
+surge	S ER JH
+surgery	S ER JH ER IY
+surgical	S ER JH IH K AH L
+surmise	S ER M AY Z
+survival	S ER V AY V AH L
+suspicion	S AH S P IH SH AH N
+suspicious	S AH S P IH SH AH S
+swear	S W EH R
+sweat	S W EH T
+symbolic	S IH M B AA L IH K
+symptom	S IH M P T AH M
+systemic	S IH S T EH M IH K
+tacit	T AE S IH T
+tactic	T AE K T IH K
+tactical	T AE K T IH K AH L
+teamwork	T IY M W ER K
+tease	T IY Z
+technical	T EH K N IH K AH L
+technique	T EH K N IY K
+tedium	T IY D IY AH M
+temporarily	T EH M P ER EH R AH L IY
+temporary	T EH M P ER EH R IY
+tenacity	T AH N AE S IH T IY
+tenant	T EH N AH N T
+tenor	T EH N ER
+tenuous	T EH N Y AH W AH S
+tenure	T EH N Y ER
+terrain	T ER EY N
+testimony	T EH S T AH M OW N IY
+theatre	TH IY AH T ER
+thereafter	DH EH R AE F T ER
+thereby	DH EH R B AY
+thirst	TH ER S T
+thirsty	TH ER S T IY
+thorough	TH ER OW
+thoroughly	TH ER OW L IY
+thoughtful	TH AO T F AH L
+thread	TH R EH D
+threaten	TH R EH T AH N
+thrive	TH R AY V
+through	TH R UW
+tight	T AY T
+tighten	T AY T AH N
+tired	T AY ER D
+tiring	T AY R IH NG
+tobacco	T AH B AE K OW
+tomato	T AH M EY T OW
+tonne	T AH N
+torch	T AO R CH
+touch	T AH CH
+tour	T UH R
+tragedy	T R AE JH AH D IY
+tragic	T R AE JH IH K
+transcribe	T R AE N S K R AY B
+transcript	T R AE N S K R IH P T
+transition	T R AE N Z IH SH AH N
+translate	T R AE N Z L EY T
+transmission	T R AE N S M IH SH AH N
+transparency	T R AE N S P EH R AH N S IY
+transparent	T R AE N S P EH R AH N T
+trauma	T R AO M AH
+treatise	T R IY T AH S
+trial	T R AY AH L
+tribunal	T R AH B Y UW N AH L
+triumph	T R AY AH M F
+trolley	T R AA L IY
+trophy	T R OW F IY
+trousers	T R AW Z ER Z
+trustworthy	T R AH S T W ER DH IY
+tuition	T Y UW IH SH AH N
+turn	T ER N
+tutor	T UW T ER
+twice	T W AY S
+ultimate	AH L T AH M AH T
+unable	AH N EY B AH L
+unacceptable	AH N AE K S EH P T AH B AH L
+uncertainty	AH N S ER T AH N T IY
+uncle	AH NG K AH L
+unclear	AH N K L IH R
+uncomfortable	AH N K AH M F ER T AH B AH L
+undercut	AH N D ER K AH T
+underestimate	AH N D ER EH S T AH M EY T
+undertake	AH N D ER T EY K
+undertaking	AH N D ER T EY K IH NG
+undoubtedly	AH N D AW T IH D L IY
+unenforceable	AH N EH N F AO R S AH B AH L
+unenforced	AH N EH N F AO R S T
+unfair	AH N F EH R
+unfairly	AH N F EH R L IY
+union	Y UW N Y AH N
+unite	Y UW N AY T
+unity	Y UW N AH T IY
+unlikely	AH N L AY K L IY
+unprecedented	AH N P R EH S IH D EH N T IH D
+unveil	AH N V EY L
+urgent	ER JH AH N T
+urgently	ER JH AH N T L IY
+use	Y UW S
+usually	Y UW ZH AH W AH L IY
+vacancy	V EY K AH N S IY
+vacant	V EY K AH N T
+vaccinate	V AE K S AH N EY T
+vaccination	V AE K S AH N EY SH AH N
+vacillate	V AE S AH L EY T
+vague	V EY G
+valuable	V AE L Y AH B AH L
+value	V AE L Y UW
+variable	V EH R IY AH B AH L
+variance	V EH R IY AH N S
+varied	V EH R IY D
+various	V EH R IY AH S
+vegetables	V EH JH T AH B AH L Z
+vegetarian	V EH JH AH T EH R IY AH N
+vendor	V EH N D ER
+veneer	V AH N IH R
+veracity	V ER AE S IH T IY
+verisimilitude	V EH R AH S AH M IH L AH T UW D
+vernacular	V ER N AE K Y AH L ER
+version	V ER ZH AH N
+vertical	V ER T IH K AH L
+vestige	V EH S T IH JH
+veteran	V EH T ER AH N
+viable	V AY AH B AH L
+vicious	V IH SH AH S
+victim	V IH K T AH M
+view	V Y UW
+viewpoint	V Y UW P OY N T
+vindicate	V IH N D AH K EY T
+viral	V AY R AH L
+virtue	V ER CH UW
+visible	V IH Z AH B AH L
+visual	V IH ZH AH W AH L
+vocabulary	V OW K AE B Y AH L EH R IY
+voicemail	V OY S M EY L
+volunteer	V AA L AH N T IH R
+vulnerable	V AH L N ER AH B AH L
+wander	W AA N D ER
+warehouse	W EH R HH AW S
+warn	W AO R N
+warrant	W AO R AH N T
+warranty	W AO R AH N T IY
+water	W AO T ER
+waver	W EY V ER
+wealthy	W EH L TH IY
+weigh	W EY
+welfare	W EH L F EH R
+whatsoever	W AH T S OW EH V ER
+where	W EH R
+whereas	W EH R AE Z
+whether	W EH DH ER
+while	W AY L
+whistle	W IH S AH L
+white	W AY T
+whole	HH OW L
+whose	HH UW Z
+widen	W AY D AH N
+widespread	W AY D S P R EH D
+wifi	W AY F AY
+wind down	W AY N D D AW N
+wonder	W AH N D ER
+wool	W UH L
+work	W ER K
+workforce	W ER K F AO R S
+worry	W ER IY
+worse	W ER S
+worsen	W ER S AH N
+worship	W ER SH AH P
+worth	W ER TH
+worthwhile	W ER TH W AY L
+wound	W AW N D
+wrath	R AE TH
+wrist	R IH S T
+write	R AY T
+year	Y IH R
+yeoman	Y OW M AH N
+yield	Y IY L D
+youthful	Y UW TH F AH L

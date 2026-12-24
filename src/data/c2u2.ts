@@ -43,8 +43,8 @@ export const C2U2 = [
         "ar": "سخط",
         "pos": "اسم",
         "sense": "anger held against a person and acted on later, not the heat of the moment",
-        "ex_en": "The letter is written in wrath, and it is answered a month later.",
-        "ex_ar": "الرسالة مكتوبة بسخط، ويُردّ عليها بعد شهر.",
+        "ex_en": "She never forgave him, and her wrath lasted for years.",
+        "ex_ar": "لم تسامحه قط، وسخطها استمرّ سنوات.",
         "section": "C2U2S1",
         "src": "c2-editorial"
     },

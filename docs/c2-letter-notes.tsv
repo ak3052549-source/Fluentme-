@@ -15,7 +15,7 @@ C2U1	deliberate	the ate in deliberate says ut: di-LIB-ur-ut
 C2U1	accentuate	the cc in accentuate says ks
 C2U1	acumen	the c in acumen says k
 C2U1	crux	the x in crux says ks
-C2U2	assault	the au in assault says uh: uh-SAWLT
+C2U2	assault	the au in assault says aw: uh-SAWLT
 C2U2	vicious	the ci in vicious says sh: VISH-us
 C2U2	wrath	the w in wrath is not said: RATH
 C2U2	abuse	the s in abuse says z
@@ -40,7 +40,7 @@ C2U3	purport	the ur in purport says er
 C2U3	respectively	the c in respectively says s
 C2U3	respective	the c in respective says s
 C2U3	thread	the ea in thread says the short e: THRED
-C2U3	erudite	the u in erudite is weak: AIR-yoo-dyte
+C2U3	erudite	the u in erudite says yoo: air-yoo-DYTE
 C2U3	exemplify	the x in exemplify says gz: ig-ZEM-pluh-fy
 C2U3	rationale	the t in rationale says sh: rash-uh-NAL
 C2U3	polemic	the c in polemic says k
@@ -53,12 +53,11 @@ C2U4	dual	the u in dual says yoo: DYOO-ul
 C2U4	tactic	the c in tactic says k
 C2U4	tactical	the c in tactical says k
 C2U4	terrain	the ai in terrain says ayn: tuh-RAYN
-C2U4	halfway	the a in halfway says ah: HAHF-way
 C2U4	acquiescence	the sc in acquiescence says s
 C2U4	recourse	the our in recourse says or: REE-kors
 C2U5	silhouette	the ou in silhouette says oo: sil-oo-ET
 C2U5	veneer	the ee in veneer says eer: vuh-NEER
-C2U5	stratum	the a in stratum says ah: STRAH-tum
+C2U5	stratum	the a in stratum says ay: STRAY-tum
 C2U5	pretext	the x in pretext says ks
 C2U5	fluid	the u in fluid says the long oo: FLOO-id
 C2U5	hallmark	the al in hallmark says awl: HAWL-mark
@@ -72,7 +71,7 @@ C2U6	variance	the i in variance says air: VAIR-ee-uns
 C2U6	statistic	the c in statistic says k
 C2U6	proxy	the x in proxy says ks
 C2U6	extrapolate	the x in extrapolate says ks
-C2U6	varied	the ie in varied says eye: VAIR-eed
+C2U6	varied	the ari in varied says air: VAIR-eed
 C2U6	homogeneous	the eous in homogeneous says ee-us: hoh-muh-JEE-nee-us
 C2U6	linear	the ear in linear says ee-ur: LIN-ee-ur
 C2U6	incremental	the c in incremental says s
@@ -177,7 +176,6 @@ C2U16	drudgery	the dg in drudgery says j
 C2U16	apprenticeship	the tice in apprenticeship says tis
 C2U16	knack	the k in knack is not said: NAK
 C2U16	dexterity	the x in dexterity says ks
-C2U16	craftsmanship	the a in craftsmanship says ah: KRAFTS-mun-ship
 C2U16	diligence	the g in diligence says j
 C2U16	industrious	the u in industrious is weak: in-DUS-tree-us
 C2U16	menial	the e in menial says the long ee: MEE-nee-ul
@@ -213,7 +211,6 @@ C2U18	obsolete	the sc in obsolete says s
 C2U18	bygone	the y in bygone says eye: BY-gon
 C2U18	archaic	the ch in archaic says k
 C2U19	benefactor	the c in benefactor says k
-C2U19	underwriter	the w in underwriter is not said: UN-dur-ry-tur
 C2U19	philanthropy	the ph in philanthropy says f
 C2U19	recuse	the s in recuse says z
 C2U19	recusal	the s in recusal says z
@@ -256,7 +253,7 @@ C2U22	undercut	the c in undercut says k
 C2U22	pedantic	the c in pedantic says k
 C2U22	sophistry	the ph in sophistry says f
 C2U23	axiom	the x in axiom says ks
-C2U23	postulate	the u in postulate says yoo: POS-chuh-layt
+C2U23	postulate	the tu in postulate says chuh: POS-chuh-layt
 C2U23	inference	the c in inference says s
 C2U23	entailment	the ai in entailment says ay
 C2U23	consequent	the qu in consequent says kw
