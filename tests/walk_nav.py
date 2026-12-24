@@ -37,6 +37,10 @@ import './style.css';
 import { D } from './data';
 import { buildLessons } from './Lesson';
 
+// The walk's own script runs outside this module, so the units and points it checks against are
+// handed over here rather than imported twice.
+(window as any).__D = D;
+
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const q = new URLSearchParams(location.search);
 const level = q.get('level') || 'A1';
@@ -97,6 +101,42 @@ AUDIT = """<script>
   // What is actually on the screen: text-bearing elements with a box, whether
   // or not they animate. A screen whose blocks carry no [data-rev] used to
   // measure "0 of 0 drawn", which is a vacuous pass dressed as a measurement.
+  // A unit whose grammar all moved away must read as a unit with no grammar. The heading over the
+  // unit's step list used to say "قواعد الوحدة" whatever the unit held, so an emptied unit promised
+  // grammar and then listed none. The heading now follows the unit, and this holds both directions
+  // to it: a heading that promises grammar must have a grammar step under it, and one that does not
+  // must have none. The fixed steps are the words button, the review, the dialogues and the exam,
+  // so anything else in the group is a grammar point. The step list sits on the path screen under a
+  // unit's last lesson, so this runs there and after every screen the walk opens.
+  var FIXED_STEPS = ['كلمات الوحدة', 'مراجعة من', 'المحادثة', 'استماع', 'امتحان الوحدة'];
+  function headingCheck(label) {
+    try {
+      var heads = all('.fm-stepgroup');
+      for (var h = 0; h < heads.length; h++) {
+        var text = (heads[h].textContent || '').trim();
+        if (text.indexOf('قواعد') < 0 && text.indexOf('خطوات') < 0) continue;
+        var box = heads[h].parentElement;
+        var kids = box ? Array.prototype.slice.call(box.children) : [];
+        var at = kids.indexOf(heads[h]);
+        var grammarSteps = 0;
+        for (var k = at + 1; k < kids.length; k++) {
+          if (!kids[k].classList || !kids[k].classList.contains('fm-step')) continue;
+          var t = (kids[k].textContent || '').replace(/\s+/g, ' ').trim();
+          var fixed = FIXED_STEPS.some(function (f) { return t.indexOf(f) >= 0; });
+          if (!fixed) grammarSteps++;
+        }
+        out.headed = (out.headed || 0) + 1;
+        if (text.indexOf('قواعد') >= 0 && grammarSteps === 0) {
+          out.fails.push(label + ': the heading promises grammar ("' + text + '") and the unit lists none');
+        }
+        if (text.indexOf('خطوات') >= 0 && grammarSteps > 0) {
+          out.fails.push(label + ': the heading says "' + text + '" and the unit lists ' + grammarSteps + ' grammar step(s)');
+        }
+      }
+    } catch (err) {
+      out.fails.push(label + ': the heading check itself threw - ' + err);
+    }
+  }
   function content() {
     var els = all('button, p, h1, h2, h3, .fm-bigcard, .fm-card, .fm-prompt, .fm-answers');
     var shown = els.filter(function (e) {
@@ -197,6 +237,7 @@ AUDIT = """<script>
   async function depthWalk() {
     var home = await waitHome();
     out.steps.push({ at: 'home', state: home });
+    headingCheck('path');
     var tools = all('.fm-tool').length;
     var unitSteps = all('.fm-step').length;
     var entries = [];
@@ -229,6 +270,23 @@ AUDIT = """<script>
         out.fails.push(e.label + ': tapping it opened nothing');
         continue;
       }
+      // A unit with no grammar point must read as a unit with no grammar, not as one where the
+      // list failed to load. A2U4 is the case: its points moved to A1, so its group holds the words
+      // button and nothing else. What that must never become is a heading with nothing under it.
+      var heads = all('.fm-stepgroup');
+      for (var h = 0; h < heads.length; h++) {
+        var after = heads[h].parentElement ? heads[h].parentElement.children : [];
+        var at = Array.prototype.indexOf.call(after, heads[h]);
+        var steps = 0;
+        for (var k = at + 1; k < after.length; k++) {
+          if (after[k].classList && after[k].classList.contains('fm-step')) steps++;
+        }
+        if (steps === 0) {
+          out.fails.push(e.label + ': the group "' + (heads[h].textContent || '').trim()
+            + '" has no step under it - ' + where());
+        }
+      }
+      headingCheck(e.label);
       var counterEl = q('.fm-count') || q('.fm-ask.fm-dim') || q('.fm-ask');
       var counter = counterEl ? (counterEl.textContent || '').replace(/\s+/g, ' ').trim() : '';
       out.steps.push({ at: e.label + ' in', state: inside, where: where(), counter: counter });
@@ -451,8 +509,9 @@ def main():
             ins = [s for s in got.get('steps', [])
                    if s.get('at', '').endswith(' in') or 'deeper' in s.get('at', '')]
             locked = got.get('locked', 0)
-            print('%s: %d entries, %d opened and walked, %d locked and not walked, %d failures'
-                  % (lv, len(got.get('entries', [])), len(ins), locked, len(got.get('fails', []))))
+            print('%s: %d entries, %d opened and walked, %d locked and not walked, %d failures, %d unit heading(s) checked'
+                  % (lv, len(got.get('entries', [])), len(ins), locked, len(got.get('fails', [])),
+                     got.get('headed', 0)))
             for s in ins:
                 st = s['state']
                 print('   %-28s %-9s %3d of %3d blocks drawn  %s'

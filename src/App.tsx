@@ -719,7 +719,10 @@ export function App() {
                                 <div className="fm-nodelabel">{done ? 'تم' : isNext ? 'ابدأ' : 'درس ' + fmt(l.n)}</div>
                                 {last && (
                                     <div className="fm-unitsteps">
-                                        <p className="fm-stepgroup">قواعد الوحدة</p>
+                                        {/* A unit whose points all moved away keeps its words, its dialogue and
+                                            its exam, and nothing about grammar - so the heading must not promise
+                                            grammar it does not have. */}
+                                        <p className="fm-stepgroup">{unitGrammar(uId).length ? 'قواعد الوحدة' : 'خطوات الوحدة'}</p>
                                         <button type="button" className="fm-step" onClick={() => setWordsUnit(uId)}>
                                             <Icon name="library" /> كلمات الوحدة
                                         </button>
