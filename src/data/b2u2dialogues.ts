@@ -41,8 +41,8 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "What the flat features is a small balcony off the kitchen, and the surroundings are quiet in the evening.",
-                "ar": "ما يميّز الشقة شرفة صغيرة خارج المطبخ، والمحيط هادئ في المساء."
+                "en": "The flat features a balcony out there, two chairs fit, and the surroundings are quiet in the evening.",
+                "ar": "الشقة فيها شرفة في الخارج، يتّسع فيها كرسيّان، والمنطقة المحيطة هادئة في المساء."
             },
             {
                 "who": "C",
@@ -56,8 +56,8 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is a brown mark above the shower, on the ceiling.",
-                "ar": "هناك أثر بنّي فوق الدش، على السقف."
+                "en": "Look up: the mark above the shower is on the ceiling, and that paint is newer than the rest.",
+                "ar": "انظري إلى الأعلى: الأثر فوق الحمّام على السقف، وطلاء السقف أحدث من بقيّته."
             },
             {
                 "who": "A",

@@ -45,8 +45,8 @@ export const B2U35_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Every ingredient on the list is here except the one that matters.",
-                "ar": "كل مكوّن في القائمة موجود إلا الذي يهم."
+                "en": "Everything is in the basket except one ingredient, and the dish cannot do without it.",
+                "ar": "كل شيء في السلة إلا مكوّن واحد، والطبق لا يقبل بدونه."
             },
             {
                 "who": "A",
@@ -179,8 +179,8 @@ export const B2U35_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "While they are still hot, mash the potatoes.",
-                "ar": "وهي ما زالت ساخنة، اهْرِس البطاطس."
+                "en": "Take them off the heat and mash them while they still steam.",
+                "ar": "ارفعها عن النار واهرِسها وهي ما زالت يتصاعد منها البخار."
             },
             {
                 "who": "B",

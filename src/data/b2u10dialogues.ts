@@ -91,8 +91,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The drop in March is the highlight of the report.",
-                "ar": "انخفاض مارس هو أبرز ما في التقرير."
+                "en": "March is the highlight of the line, and it is the only month that falls.",
+                "ar": "مارس هو أبرز ما في الخط، وهو الشهر الوحيد الذي ينخفض."
             },
             {
                 "who": "B",

@@ -209,8 +209,8 @@ export const B2U18_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The hotline is useless, the app is worse, and neither of them is my fault.",
-                "ar": "الخط الساخن عديم الفائدة، والتطبيق أسوأ، ولا شيء منهما خطئي."
+                "en": "I called three times, and each time the line went dead before anyone spoke.",
+                "ar": "اتصلت ثلاث مرات، وفي كل مرة انقطع الخط قبل أن يتكلم أحد."
             },
             {
                 "who": "A",

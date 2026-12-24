@@ -279,13 +279,13 @@ export const B2U38_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The last mile is the tiring one, and the quietest as well.",
-                "ar": "الميل الأخير هو المتعب، وهو الأهدأ أيضًا."
+                "en": "You will feel it in your legs, and you will hear nothing but your own steps.",
+                "ar": "ستشعر به في ساقيك، ولن تسمع إلا وقع خطواتك."
             },
             {
                 "who": "A",
-                "en": "On the bridge he slipped, and the flask went into the stream.",
-                "ar": "على الجسر انزلق، وسقطت القارورة في الجدول."
+                "en": "He slipped where the plank was wet, and the flask went over the rail.",
+                "ar": "انزلق حيث كان اللوح مبللًا، وسقطت القارورة خلف الدرابزين."
             },
             {
                 "who": "B",

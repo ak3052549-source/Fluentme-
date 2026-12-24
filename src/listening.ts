@@ -2222,7 +2222,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D215: [
         { q: "In Listening 3, what does the director ask after endorsing the plan?", options: ["Who executes it.", "Who wrote it.", "Who pays for it.", "Who reviews it again."], answer: 0, why: "\"He endorses it and he asks who executes it.\"" },
         { q: "In Listening 3, what has to be signed before the work restarts?", options: ["The invoice.", "The plan.", "The extension.", "The report."], answer: 0, why: "\"The invoice has to be signed before the work restarts.\"" },
-        { q: "In Listening 3, what is on page one of the report?", options: ["The bad week.", "The budget.", "The extension.", "The new plan."], answer: 0, why: "\"The report is transparent now, with the bad week on page one.\"" },
+        { q: "In Listening 3, what is on page one of the report?", options: ["The bad week.", "The budget.", "The extension.", "The new plan."], answer: 0, why: "\"The report is transparent now: the bad week is on page one.\"" },
     ],
     D204: [
         { q: "In Listening 1, why is the second quote not cheaper?", options: ["Because it covers more work.", "Because it is a longer document.", "Because the first quote was wrong.", "Because the bank refused it."], answer: 0, why: "\"Then the second is not cheaper, it is only larger.\"" },

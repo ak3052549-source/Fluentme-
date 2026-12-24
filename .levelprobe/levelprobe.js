@@ -10817,8 +10817,8 @@ var B2U2_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "What the flat features is a small balcony off the kitchen, and the surroundings are quiet in the evening.",
-				"ar": "ما يميّز الشقة شرفة صغيرة خارج المطبخ، والمحيط هادئ في المساء."
+				"en": "The flat features a balcony out there, two chairs fit, and the surroundings are quiet in the evening.",
+				"ar": "الشقة فيها شرفة في الخارج، يتّسع فيها كرسيّان، والمنطقة المحيطة هادئة في المساء."
 			},
 			{
 				"who": "C",
@@ -10832,8 +10832,8 @@ var B2U2_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "There is a brown mark above the shower, on the ceiling.",
-				"ar": "هناك أثر بنّي فوق الدش، على السقف."
+				"en": "Look up: the mark above the shower is on the ceiling, and that paint is newer than the rest.",
+				"ar": "انظري إلى الأعلى: الأثر فوق الحمّام على السقف، وطلاء السقف أحدث من بقيّته."
 			},
 			{
 				"who": "A",
@@ -11783,8 +11783,8 @@ var B2U3_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "Nobody ever discussed the division of the chores, so nobody did them.",
-				"ar": "لم يناقش أحد تقسيم الأعمال المنزلية قط، فلم يفعلها أحد."
+				"en": "We never wrote down the division of the work, so it fell to whoever noticed first.",
+				"ar": "لم نكتب قط تقسيم العمل، فصار لمن يلاحظ أولًا."
 			},
 			{
 				"who": "B",
@@ -18851,8 +18851,8 @@ var B2U10_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The drop in March is the highlight of the report.",
-				"ar": "انخفاض مارس هو أبرز ما في التقرير."
+				"en": "March is the highlight of the line, and it is the only month that falls.",
+				"ar": "مارس هو أبرز ما في الخط، وهو الشهر الوحيد الذي ينخفض."
 			},
 			{
 				"who": "B",
@@ -26247,8 +26247,8 @@ var B2U17_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The greenhouse uses a tenth of the water, gives three harvests, and the yield is three times the field.",
-				"ar": "الدفيئة تستهلك عُشر الماء وتعطي ثلاثة حصادات، والمحصول ثلاثة أمثال الحقل."
+				"en": "The greenhouse pays for itself in one season, and the yield is three times the field.",
+				"ar": "بيت الزجاج يغطّي تكلفته في موسم واحد، والمحصول ثلاثة أضعاف الحقل."
 			},
 			{
 				"who": "B",
@@ -27154,8 +27154,8 @@ var B2U18_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "The hotline is useless, the app is worse, and neither of them is my fault.",
-				"ar": "الخط الساخن عديم الفائدة، والتطبيق أسوأ، ولا شيء منهما خطئي."
+				"en": "I called three times, and each time the line went dead before anyone spoke.",
+				"ar": "اتصلت ثلاث مرات، وفي كل مرة انقطع الخط قبل أن يتكلم أحد."
 			},
 			{
 				"who": "A",
@@ -41897,8 +41897,8 @@ var B2U33_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The key to the cupboard is with somebody who has gone home.",
-				"ar": "مفتاح الخزانة مع شخص ذهب إلى بيته."
+				"en": "The only key went home with the caretaker an hour ago.",
+				"ar": "المفتاح الوحيد ذهب مع الحارس إلى بيته قبل ساعة."
 			},
 			{
 				"who": "B",
@@ -43608,8 +43608,8 @@ var B2U35_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Every ingredient on the list is here except the one that matters.",
-				"ar": "كل مكوّن في القائمة موجود إلا الذي يهم."
+				"en": "Everything is in the basket except one ingredient, and the dish cannot do without it.",
+				"ar": "كل شيء في السلة إلا مكوّن واحد، والطبق لا يقبل بدونه."
 			},
 			{
 				"who": "A",
@@ -43742,8 +43742,8 @@ var B2U35_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "While they are still hot, mash the potatoes.",
-				"ar": "وهي ما زالت ساخنة، اهْرِس البطاطس."
+				"en": "Take them off the heat and mash them while they still steam.",
+				"ar": "ارفعها عن النار واهرِسها وهي ما زالت يتصاعد منها البخار."
 			},
 			{
 				"who": "B",
@@ -44621,8 +44621,8 @@ var B2U36_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "In a flat nobody is using, a fire can break out.",
-				"ar": "في شقة لا يستعملها أحد، قد ينشب حريق."
+				"en": "An empty flat on the fourth floor, where a fire can break out, and one guard for the whole building.",
+				"ar": "شقة خالية في الطابق الرابع، حيث يمكن أن ينشب حريق، وحارس واحد للمبنى كله."
 			},
 			{
 				"who": "B",
@@ -44685,8 +44685,8 @@ var B2U36_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "In the first minute the stairwell is choked with smoke.",
-				"ar": "في الدقيقة الأولى يختنق بئر السلم بالدخان."
+				"en": "The smoke chokes the stairwell by the first minute, and you cannot see the steps.",
+				"ar": "الدخان يخنق بئر الدرج في الدقيقة الأولى، فلا ترى الدرجات."
 			},
 			{
 				"who": "A",
@@ -45802,8 +45802,8 @@ var B2U37_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Through the window the storm had broken came the intruder.",
-				"ar": "عبر النافذة التي كسرتها العاصفة دخل المتسلل."
+				"en": "The window was broken by the storm; the intruder came in through the door.",
+				"ar": "النافذة كسرتها العاصفة؛ والدخيل جاء من الباب."
 			},
 			{
 				"who": "A",
@@ -69710,8 +69710,8 @@ var C2U21_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The postmortem gave the family a cause they had not been told, and the inquest will say it in public.",
-				"ar": "أعطى التشريح الأسرة سببًا لم يُقَل لها، وسيقوله التحقيق علنًا."
+				"en": "The postmortem told the family the cause at the same hour as the newspaper.",
+				"ar": "أخبر التشريح بعد الوفاة الأسرة بالسبب في الساعة نفسها التي عرفتها الصحيفة."
 			},
 			{
 				"who": "A",
@@ -105320,13 +105320,13 @@ var B2U38_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The last mile is the tiring one, and the quietest as well.",
-				"ar": "الميل الأخير هو المتعب، وهو الأهدأ أيضًا."
+				"en": "You will feel it in your legs, and you will hear nothing but your own steps.",
+				"ar": "ستشعر به في ساقيك، ولن تسمع إلا وقع خطواتك."
 			},
 			{
 				"who": "A",
-				"en": "On the bridge he slipped, and the flask went into the stream.",
-				"ar": "على الجسر انزلق، وسقطت القارورة في الجدول."
+				"en": "He slipped where the plank was wet, and the flask went over the rail.",
+				"ar": "انزلق حيث كان اللوح مبللًا، وسقطت القارورة خلف الدرابزين."
 			},
 			{
 				"who": "B",
@@ -105472,8 +105472,8 @@ var B2U39_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Money is the subject that comes up at dinner, and the room goes quiet.",
-				"ar": "المال هو الموضوع الذي يطرأ على العشاء، فيسكت الجميع."
+				"en": "Dinner is where the money comes up, and after that nobody speaks.",
+				"ar": "العشاء هو حيث يُطرح المال، وبعدها لا يتكلم أحد."
 			},
 			{
 				"who": "A",
@@ -105571,8 +105571,8 @@ var B2U39_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Every decision the family calls a mistake is explained by his passion for the house.",
-				"ar": "كل قرار يسمّيه أهل البيت خطأً يفسّره شغفه بالبيت."
+				"en": "His passion for the house is why he gives up the land, and why he calls it a mistake afterwards.",
+				"ar": "شغفه بالبيت هو سبب تخليه عن الأرض، وسبب تسميته خطأً بعد ذلك."
 			},
 			{
 				"who": "A",
@@ -105620,8 +105620,8 @@ var B2U39_DIALOGUES = [
 		"lines": [
 			{
 				"who": "B",
-				"en": "The theme, put plainly, is that a promise outlives the person who made it.",
-				"ar": "الفكرة، ببساطة، أن الوعد يبقى بعد من قطعه."
+				"en": "A promise made in the first chapter is still being kept forty years later: that is the theme, and nobody says it aloud.",
+				"ar": "وعدٌ قُطع في الفصل الأول لا يزال يُحفظ بعد أربعين سنة: هذه هي الفكرة، ولا أحد يقولها بصوت عالٍ."
 			},
 			{
 				"who": "A",
@@ -105650,8 +105650,8 @@ var B2U39_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Thirty years later the last scene plays out in the same kitchen.",
-				"ar": "بعد ثلاثين سنة يجري المشهد الأخير في المطبخ نفسه."
+				"en": "The kitchen has not changed in thirty years, and the last scene plays out there.",
+				"ar": "المطبخ لم يتغيّر في ثلاثين سنة، والمشهد الأخير يُلعب فيه."
 			},
 			{
 				"who": "A",
@@ -105911,13 +105911,13 @@ var B2U40_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The cautious estimate is the one that turned out right.",
-				"ar": "التقدير الحذر هو الذي تبيّن أنه الصحيح."
+				"en": "We took the cautious number and it was the only one June did not embarrass.",
+				"ar": "أخذنا الرقم الحذر، وكان الوحيد الذي لم يحرجه يونيو."
 			},
 			{
 				"who": "A",
-				"en": "He is stubborn about the date and relaxed about everything else.",
-				"ar": "هو عنيد في مسألة الموعد ومتساهل في كل ما عداها."
+				"en": "He is stubborn about the date; the rest he will change before lunch.",
+				"ar": "هو عنيد في التاريخ؛ وما عداه يغيّره قبل الغداء."
 			},
 			{
 				"who": "B",
@@ -105926,8 +105926,8 @@ var B2U40_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Once the scope was written down, the other team became cooperative.",
-				"ar": "حين كُتب نطاق العمل صار الفريق الآخر متعاونًا."
+				"en": "Once the scope was on paper they became cooperative and lent us two of their people.",
+				"ar": "حين كُتب النطاق على الورق صاروا متعاونين وأعارونا اثنين من فريقهم."
 			},
 			{
 				"who": "B",
@@ -105965,8 +105965,8 @@ var B2U40_DIALOGUES = [
 		"lines": [
 			{
 				"who": "A",
-				"en": "The director endorses the plan in the same meeting, which surprised nobody.",
-				"ar": "أيّد المدير الخطة في الاجتماع نفسه، ولم يفاجئ ذلك أحدًا."
+				"en": "The director endorses the plan before the coffee arrives, and nobody is surprised.",
+				"ar": "يؤيّد المدير الخطة قبل أن يصل القهوة، ولا أحد يتفاجأ."
 			},
 			{
 				"who": "B",
@@ -105975,13 +105975,13 @@ var B2U40_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "On Monday we implement the first change and nothing else.",
-				"ar": "يوم الاثنين ننفّذ التغيير الأول ولا شيء غيره."
+				"en": "Monday is for implementing the first change only; the second waits for the review.",
+				"ar": "الاثنين لتنفيذ التغيير الأول فقط؛ والثاني ينتظر المراجعة."
 			},
 			{
 				"who": "B",
-				"en": "The plan is fine; the question is whether we can execute it.",
-				"ar": "الخطة جيدة، والسؤال هو هل نستطيع تنفيذها."
+				"en": "Nobody doubts the document; they doubt the hands that will execute it.",
+				"ar": "لا أحد يشك في الوثيقة؛ يشكّون في الأيدي التي ستنفّذها."
 			},
 			{
 				"who": "A",
@@ -106020,13 +106020,13 @@ var B2U40_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The report is transparent now, with the bad week on page one.",
-				"ar": "التقرير شفاف الآن، والأسبوع السيئ في الصفحة الأولى."
+				"en": "The report is transparent now: the bad week is on page one, and the board read it before the good news.",
+				"ar": "التقرير شفّاف الآن: الأسبوع السيئ في الصفحة الأولى، وقرأه المجلس قبل الأخبار الجيدة."
 			},
 			{
 				"who": "A",
-				"en": "Nobody could reproduce the measurement, which was a percentage.",
-				"ar": "لم يستطع أحد إعادة إنتاج القياس، وكان نسبة مئوية."
+				"en": "Two people took the same measurement and got two different answers.",
+				"ar": "اثنان أخذا القياس نفسه فوصلا إلى جوابين مختلفين."
 			},
 			{
 				"who": "B",

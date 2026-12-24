@@ -180,13 +180,13 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The cautious estimate is the one that turned out right.",
-                "ar": "التقدير الحذر هو الذي تبيّن أنه الصحيح."
+                "en": "We took the cautious number and it was the only one June did not embarrass.",
+                "ar": "أخذنا الرقم الحذر، وكان الوحيد الذي لم يحرجه يونيو."
             },
             {
                 "who": "A",
-                "en": "He is stubborn about the date and relaxed about everything else.",
-                "ar": "هو عنيد في مسألة الموعد ومتساهل في كل ما عداها."
+                "en": "He is stubborn about the date; the rest he will change before lunch.",
+                "ar": "هو عنيد في التاريخ؛ وما عداه يغيّره قبل الغداء."
             },
             {
                 "who": "B",
@@ -195,8 +195,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Once the scope was written down, the other team became cooperative.",
-                "ar": "حين كُتب نطاق العمل صار الفريق الآخر متعاونًا."
+                "en": "Once the scope was on paper they became cooperative and lent us two of their people.",
+                "ar": "حين كُتب النطاق على الورق صاروا متعاونين وأعارونا اثنين من فريقهم."
             },
             {
                 "who": "B",
@@ -234,8 +234,8 @@ export const B2U40_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The director endorses the plan in the same meeting, which surprised nobody.",
-                "ar": "أيّد المدير الخطة في الاجتماع نفسه، ولم يفاجئ ذلك أحدًا."
+                "en": "The director endorses the plan before the coffee arrives, and nobody is surprised.",
+                "ar": "يؤيّد المدير الخطة قبل أن يصل القهوة، ولا أحد يتفاجأ."
             },
             {
                 "who": "B",
@@ -244,13 +244,13 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "On Monday we implement the first change and nothing else.",
-                "ar": "يوم الاثنين ننفّذ التغيير الأول ولا شيء غيره."
+                "en": "Monday is for implementing the first change only; the second waits for the review.",
+                "ar": "الاثنين لتنفيذ التغيير الأول فقط؛ والثاني ينتظر المراجعة."
             },
             {
                 "who": "B",
-                "en": "The plan is fine; the question is whether we can execute it.",
-                "ar": "الخطة جيدة، والسؤال هو هل نستطيع تنفيذها."
+                "en": "Nobody doubts the document; they doubt the hands that will execute it.",
+                "ar": "لا أحد يشك في الوثيقة؛ يشكّون في الأيدي التي ستنفّذها."
             },
             {
                 "who": "A",
@@ -289,13 +289,13 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The report is transparent now, with the bad week on page one.",
-                "ar": "التقرير شفاف الآن، والأسبوع السيئ في الصفحة الأولى."
+                "en": "The report is transparent now: the bad week is on page one, and the board read it before the good news.",
+                "ar": "التقرير شفّاف الآن: الأسبوع السيئ في الصفحة الأولى، وقرأه المجلس قبل الأخبار الجيدة."
             },
             {
                 "who": "A",
-                "en": "Nobody could reproduce the measurement, which was a percentage.",
-                "ar": "لم يستطع أحد إعادة إنتاج القياس، وكان نسبة مئوية."
+                "en": "Two people took the same measurement and got two different answers.",
+                "ar": "اثنان أخذا القياس نفسه فوصلا إلى جوابين مختلفين."
             },
             {
                 "who": "B",

@@ -86,8 +86,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Money is the subject that comes up at dinner, and the room goes quiet.",
-                "ar": "المال هو الموضوع الذي يطرأ على العشاء، فيسكت الجميع."
+                "en": "Dinner is where the money comes up, and after that nobody speaks.",
+                "ar": "العشاء هو حيث يُطرح المال، وبعدها لا يتكلم أحد."
             },
             {
                 "who": "A",
@@ -185,8 +185,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Every decision the family calls a mistake is explained by his passion for the house.",
-                "ar": "كل قرار يسمّيه أهل البيت خطأً يفسّره شغفه بالبيت."
+                "en": "His passion for the house is why he gives up the land, and why he calls it a mistake afterwards.",
+                "ar": "شغفه بالبيت هو سبب تخليه عن الأرض، وسبب تسميته خطأً بعد ذلك."
             },
             {
                 "who": "A",
@@ -234,8 +234,8 @@ export const B2U39_DIALOGUES = [
         "lines": [
             {
                 "who": "B",
-                "en": "The theme, put plainly, is that a promise outlives the person who made it.",
-                "ar": "الفكرة، ببساطة، أن الوعد يبقى بعد من قطعه."
+                "en": "A promise made in the first chapter is still being kept forty years later: that is the theme, and nobody says it aloud.",
+                "ar": "وعدٌ قُطع في الفصل الأول لا يزال يُحفظ بعد أربعين سنة: هذه هي الفكرة، ولا أحد يقولها بصوت عالٍ."
             },
             {
                 "who": "A",
@@ -264,8 +264,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Thirty years later the last scene plays out in the same kitchen.",
-                "ar": "بعد ثلاثين سنة يجري المشهد الأخير في المطبخ نفسه."
+                "en": "The kitchen has not changed in thirty years, and the last scene plays out there.",
+                "ar": "المطبخ لم يتغيّر في ثلاثين سنة، والمشهد الأخير يُلعب فيه."
             },
             {
                 "who": "A",

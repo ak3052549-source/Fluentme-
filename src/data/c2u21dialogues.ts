@@ -54,8 +54,8 @@ export const C2U21_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The postmortem gave the family a cause they had not been told, and the inquest will say it in public.",
-                "ar": "أعطى التشريح الأسرة سببًا لم يُقَل لها، وسيقوله التحقيق علنًا."
+                "en": "The postmortem told the family the cause at the same hour as the newspaper.",
+                "ar": "أخبر التشريح بعد الوفاة الأسرة بالسبب في الساعة نفسها التي عرفتها الصحيفة."
             },
             {
                 "who": "A",

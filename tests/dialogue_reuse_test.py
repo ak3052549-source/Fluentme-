@@ -18,6 +18,15 @@ word inside the sentence. So the comparison is now on the longest run of
 consecutive words the line shares with the source: six or more in order means
 the line was built from that sentence rather than written for the dialogue.
 
+What the rule is for, in Ahmed's words (24 Dec 2026): a learner who has just met
+the card sentence must not meet it again in the dialogue. A line that can be
+rebuilt from the card sentence by reordering it, or by swapping one word, still
+shows them the same sentence - breaking the string is not the same as doing the
+scene's own work. The line has to say something the card sentence does not: a
+consequence, a reaction, a detail from the scene. A passing check here is
+therefore necessary and not sufficient; the read that applies this test to the
+text is what closes a row, not the green line.
+
 Sources are the unit's card examples, the grammar box's form examples and every
 grammar exercise option. Short sources cannot reach six words, so a two-word
 example does not fail every line that shares a verb.

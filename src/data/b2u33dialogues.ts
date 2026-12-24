@@ -264,8 +264,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The key to the cupboard is with somebody who has gone home.",
-                "ar": "مفتاح الخزانة مع شخص ذهب إلى بيته."
+                "en": "The only key went home with the caretaker an hour ago.",
+                "ar": "المفتاح الوحيد ذهب مع الحارس إلى بيته قبل ساعة."
             },
             {
                 "who": "B",

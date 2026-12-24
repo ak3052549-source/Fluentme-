@@ -40,8 +40,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Nobody ever discussed the division of the chores, so nobody did them.",
-                "ar": "لم يناقش أحد تقسيم الأعمال المنزلية قط، فلم يفعلها أحد."
+                "en": "We never wrote down the division of the work, so it fell to whoever noticed first.",
+                "ar": "لم نكتب قط تقسيم العمل، فصار لمن يلاحظ أولًا."
             },
             {
                 "who": "B",

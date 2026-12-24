@@ -323,8 +323,8 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The greenhouse uses a tenth of the water, gives three harvests, and the yield is three times the field.",
-                "ar": "الدفيئة تستهلك عُشر الماء وتعطي ثلاثة حصادات، والمحصول ثلاثة أمثال الحقل."
+                "en": "The greenhouse pays for itself in one season, and the yield is three times the field.",
+                "ar": "بيت الزجاج يغطّي تكلفته في موسم واحد، والمحصول ثلاثة أضعاف الحقل."
             },
             {
                 "who": "B",
