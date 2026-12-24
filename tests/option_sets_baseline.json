@@ -1,5 +1,166 @@
 {
- "count": 0,
- "pairs": [],
- "note": "Zero shared option sets across the level. This number may never go up: the test fails if any pair appears."
+ "count": 32,
+ "pairs": [
+  [
+   "C1U7",
+   "exam item 2",
+   "exam item 4"
+  ],
+  [
+   "C2U15",
+   "C2G15 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U15",
+   "C2G15 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U15",
+   "C2G15 practice",
+   "exam item 8"
+  ],
+  [
+   "C2U16",
+   "C2G16 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U16",
+   "C2G16 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U16",
+   "C2G16 practice",
+   "exam item 8"
+  ],
+  [
+   "C2U17",
+   "C2G17 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U17",
+   "C2G17 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U17",
+   "C2G17 practice",
+   "exam item 8"
+  ],
+  [
+   "C2U18",
+   "C2G18 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U18",
+   "C2G18 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U18",
+   "C2G18 practice",
+   "exam item 8"
+  ],
+  [
+   "C2U19",
+   "C2G19 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U20",
+   "C2G20 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U20",
+   "C2G20 practice",
+   "exam item 8"
+  ],
+  [
+   "C2U21",
+   "C2G21 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U21",
+   "C2G21 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U21",
+   "C2G21 practice",
+   "exam item 8"
+  ],
+  [
+   "C2U22",
+   "C2G22 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U22",
+   "C2G22 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U22",
+   "C2G22 practice",
+   "exam item 8"
+  ],
+  [
+   "C2U2",
+   "C2G2 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U3",
+   "C2G3 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U3",
+   "C2G3 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U3",
+   "C2G3 practice",
+   "exam item 8"
+  ],
+  [
+   "C2U4",
+   "C2G4 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U4",
+   "C2G4 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U4",
+   "C2G4 practice",
+   "exam item 8"
+  ],
+  [
+   "C2U5",
+   "C2G5 practice",
+   "exam item 6"
+  ],
+  [
+   "C2U5",
+   "C2G5 practice",
+   "exam item 7"
+  ],
+  [
+   "C2U5",
+   "C2G5 practice",
+   "exam item 8"
+  ]
+ ],
+ "note": "Recorded 24 December 2026 when this check stopped reading B2 alone and read every level. The pairs are real: a grammar practice item and an exam item, or two exam items, offering the same options, so one gives the other away. This number may only go down."
 }

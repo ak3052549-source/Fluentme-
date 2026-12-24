@@ -8,7 +8,7 @@ learner the exam answer before the exam does.
 The rule: within a unit, no two items may offer the same set of options, compared
 after trimming and casefolding each option and sorting the set.
 """
-import json
+import glob, json, os, re
 import os
 import sys
 
@@ -25,17 +25,17 @@ def load(path, name):
     return json.JSONDecoder().raw_decode(s[min(opens):])[0]
 
 
-def sets_of_unit(n):
+def sets_of_unit(level, n):
     out = []
-    g = os.path.join(DATA, 'b2u%dgrammar.ts' % n)
-    e = os.path.join(DATA, 'b2u%dexam.ts' % n)
+    g = os.path.join(DATA, '%su%dgrammar.ts' % (level, n))
+    e = os.path.join(DATA, '%su%dexam.ts' % (level, n))
     if not (os.path.exists(g) and os.path.exists(e)):
         return out
-    for point in load(g, 'B2U%d_GRAMMAR' % n):
+    for point in load(g, '%sU%d_GRAMMAR' % (level.upper(), n)):
         for ex in point.get('exercises', []):
             out.append(('%s practice' % point['id'], ex.get('q', ''),
                         tuple(sorted(o.strip().casefold() for o in ex['options']))))
-    for i, item in enumerate(load(e, 'B2U%d_EXAM' % n), 1):
+    for i, item in enumerate(load(e, '%sU%d_EXAM' % (level.upper(), n)), 1):
         out.append(('exam item %d' % i, item.get('prompt', ''),
                     tuple(sorted(o.strip().casefold() for o in item['options']))))
     return out
@@ -68,13 +68,18 @@ BASELINE = os.path.join(HERE, 'option_sets_baseline.json')
 def current_pairs():
     bad = []
     units = 0
-    for n in range(1, 41):
-        items = sets_of_unit(n)
+    # Every level, not B2 alone: the rule is that no two options in one set may both be right, and
+    # it says nothing about which level the set is in. B2 alone was the scope the fault was found in.
+    for path in sorted(glob.glob(os.path.join(DATA, '*u[0-9]*grammar.ts'))):
+        m = re.match(r'([a-z0-9]+)u(\d+)grammar\.ts$', os.path.basename(path))
+        if not m:
+            continue
+        items = sets_of_unit(m.group(1), int(m.group(2)))
         if not items:
             continue
         units += 1
         for i, j in shared_sets(items):
-            bad.append([n, items[i][0], items[j][0]])
+            bad.append(['%sU%d' % (m.group(1).upper(), int(m.group(2))), items[i][0], items[j][0]])
     return units, bad
 
 
@@ -85,7 +90,7 @@ def check():
     known = {tuple(p) for p in base['pairs']}
     new = [p for p in bad if tuple(p) not in known]
     for n, a, b in new:
-        print('FAIL B2U%d: %s and %s offer the same options, and that pair is not in '
+        print('FAIL %s: %s and %s offer the same options, and that pair is not in '
               'the baseline' % (n, a, b))
     print('Option sets: %d unit(s) checked, %d shared pair(s) remaining, baseline %d.'
           % (units, len(bad), base['count']))
