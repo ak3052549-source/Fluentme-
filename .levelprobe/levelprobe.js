@@ -143880,7 +143880,7 @@ var B2U38_EXAM = [
 			"A mile of the trail."
 		],
 		"answer": 2,
-		"why": "\"The pond took an hour of our day and gave us the best photograph of it.\"",
+		"why": "\"We lost an hour at the pond and came away with the best photograph of the day.\"",
 		"listenIndex": 3
 	}
 ];
@@ -153128,7 +153128,7 @@ var C2U18_EXAM = [
 			"The tenantry was written down name by name in the ledger."
 		],
 		"answer": 1,
-		"why": "\"It says they counted the tenantry as one holding when the estate was sold.\""
+		"why": "\"the tenantry went with the estate, counted as one holding\""
 	},
 	{
 		"kind": "listen",

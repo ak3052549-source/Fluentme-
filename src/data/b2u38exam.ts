@@ -172,7 +172,7 @@ export const B2U38_EXAM = [
             "A mile of the trail."
         ],
         "answer": 2,
-        "why": "\"The pond took an hour of our day and gave us the best photograph of it.\"",
+        "why": "\"We lost an hour at the pond and came away with the best photograph of the day.\"",
         "listenIndex": 3
     }
 ];

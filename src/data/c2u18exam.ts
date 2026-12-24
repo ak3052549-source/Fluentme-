@@ -138,7 +138,7 @@ export const C2U18_EXAM = [
             "The tenantry was written down name by name in the ledger."
         ],
         "answer": 1,
-        "why": "\"It says they counted the tenantry as one holding when the estate was sold.\""
+        "why": "\"the tenantry went with the estate, counted as one holding\""
     },
     {
         "kind": "listen",
