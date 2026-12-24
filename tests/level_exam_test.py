@@ -25,7 +25,7 @@ PASS = 32
 # numbers are the coverage check's own output (tests/grammar_exam_coverage_test.py prints them, and
 # asserts them against this table), recorded here because the paper's shape has to be predictable
 # without building the paper first.
-GAP = {'A1': 13, 'A2': 10, 'B1': 0, 'B2': 0, 'C1': 0, 'C2': 0}
+GAP = {'A1': 13, 'A2': 11, 'B1': 0, 'B2': 0, 'C1': 0, 'C2': 0}
 
 
 def run():

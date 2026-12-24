@@ -834,7 +834,124 @@ export const A2U1_GRAMMAR: any[] = [
             }
         ]
     }
-];
+,
+    {
+        "id": "A2G31",
+        "order": 325,
+        "level": "A2",
+        "unit": "A2U1",
+        "block": "A",
+        "family": "G1",
+        "title_ar": "الضمائر: الفاعل والمفعول والملكية",
+        "title_en": "subject, object and possessive pronouns",
+        "book_ref": "",
+        "rule_ar": "الضمير يحل مكان الاسم فلا نكرره:\nMy manager called me, so I called her back.\nفي المثال my ملكية، وme مفعول، وI فاعل، وher مفعول.\nالفاعل يأتي قبل الفعل (I, you, he, she, it, we, they)، والمفعول يأتي بعد الفعل أو بعد حرف الجر (me, you, him, her, it, us, them)، والملكية تأتي قبل الاسم (my, your, his, her, its, our, their). والفاعل لا يُستعمل مفعولًا، والمفعول لا يُستعمل فاعلًا.",
+        "forms": [
+            {
+                "label": "فاعل",
+                "example": "I / you / he / she / it / we / they"
+            },
+            {
+                "label": "مفعول",
+                "example": "me / you / him / her / it / us / them"
+            },
+            {
+                "label": "ملكية",
+                "example": "my / your / his / her / its / our / their"
+            },
+            {
+                "label": "مع الاسم",
+                "example": "my badge / our team / his meeting"
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nI sent an email to he.\nالصواب|\nI sent an email to him.\n",
+        "example": "My manager called me, so I called her back.",
+        "examples": [
+            "My manager called me, so I called her back.",
+            "Our team meets at nine and I bring the forms.",
+            "The visitor lost his badge at the entrance."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "This is my badge. Can you keep ___ for me?",
+                "options": [
+                    "it",
+                    "its",
+                    "it's",
+                    "they"
+                ],
+                "answer": 0,
+                "why": "بعد الفعل يأتي ضمير المفعول it، وهو ضمير الشيء نفسه."
+            },
+            {
+                "kind": "choice",
+                "q": "Our manager is busy. ___ is in a meeting.",
+                "options": [
+                    "She",
+                    "Her",
+                    "Hers",
+                    "Him"
+                ],
+                "answer": 0,
+                "why": "الفاعل قبل الفعل is، فنجد ضمير الفاعل She."
+            },
+            {
+                "kind": "choice",
+                "q": "The visitors are waiting. Please show ___ the entrance.",
+                "options": [
+                    "they",
+                    "them",
+                    "their",
+                    "theirs"
+                ],
+                "answer": 1,
+                "why": "المفعول بعد الفعل show، فنستخدم them."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I gave the form to she.",
+                "accept": [
+                    "I gave the form to her."
+                ],
+                "why": "بعد حرف الجر to يأتي ضمير المفعول her لا ضمير الفاعل."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "to",
+                    "the",
+                    "gave",
+                    "I",
+                    "her",
+                    "form",
+                    "."
+                ],
+                "answer": "I gave the form to her.",
+                "why": "الفاعل I ثم الفعل gave ثم الشيء ثم to ثم المفعول her."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إن مديرك اتصل بك وأنك أرسلت له بريدًا.",
+                "accept": [
+                    "My manager called me and I sent him an email.",
+                    "My manager called me, so I sent him an email."
+                ],
+                "why": "My manager called me and I sent him an email."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "manager",
+            "colleague",
+            "team",
+            "meeting",
+            "entrance",
+            "badge",
+            "form",
+            "visitor"
+        ]
+    }];
 
 export const A2U1_DIALOGUES = [
     {
