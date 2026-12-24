@@ -1,0 +1,9 @@
+# Points per level before and after the moves. "after" is a lower bound: points whose
+# destination is still two levels leave without arriving anywhere.
+# level	before	leaving	arriving	after	removals
+A1	47	5	0	42	0
+A2	30	2	9	37	2
+B1	20	6	12	26	1
+B2	40	11	6	35	2
+C1	34	17	5	22	6
+C2	24	12	0	12	6

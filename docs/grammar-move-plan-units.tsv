@@ -1,0 +1,51 @@
+# One row per unit a move touches. label_only means no card text changes, so no clip.
+# unit	points_leaving	cards_touched	work
+A1	G1->A2	0	no card text changes
+A1U2	G20->A2	0	no card text changes
+A1U3	G26->A2	0	no card text changes
+A1U8	G53->A2	0	no card text changes
+A1U9	G61->A2	0	no card text changes
+A2U4	A2G7->A1 A2G8->A1	3	cards to edit
+B1U1	B1G1->A2 B1G19->A1/A2	1	cards to edit
+B1U3	B1G5->A2 B1G6->B2	5	cards to edit
+B1U7	B1G13->A2 B1G14->A2	6	cards to edit
+B2U10	B2G10->C1	1	cards to edit
+B2U13	B2G13->B1	1	cards to edit
+B2U14	B2G14->B1	1	cards to edit
+B2U17	B2G17->B1	4	cards to edit
+B2U2	B2G2->A2	1	cards to edit
+B2U22	B2G22->B1	3	cards to edit
+B2U24	B2G24->A2/B1	2	cards to edit
+B2U26	B2G26->B1	4	cards to edit
+B2U29	B2G29->C1	1	cards to edit
+B2U31	B2G31->B1	1	cards to edit
+B2U39	B2G39->B1	1	cards to edit
+C1U10	C1G10->B1/B2	2	cards to edit
+C1U11	C1G11->B2	2	cards to edit
+C1U16	C1G16->B1	1	cards to edit
+C1U18	C1G18->B2	1	cards to edit
+C1U20	C1G20->B1	1	cards to edit
+C1U22	C1G22->B1	1	cards to edit
+C1U25	C1G25->B1	1	cards to edit
+C1U26	C1G26->B2	1	cards to edit
+C1U27	C1G27->B1	1	cards to edit
+C1U28	C1G28->B1	1	cards to edit
+C1U29	C1G29->B1	1	cards to edit
+C1U30	C1G30->B1	1	cards to edit
+C1U31	C1G31->B2	1	cards to edit
+C1U33	C1G33->B2	1	cards to edit
+C1U34	C1G34->A2/B1	1	cards to edit
+C1U6	C1G6->B1	1	cards to edit
+C1U8	C1G8->B2	2	cards to edit
+C2U1	C2G1->C1	2	cards to edit
+C2U14	C2G14->C1	3	cards to edit
+C2U15	C2G15->B2	3	cards to edit
+C2U18	C2G18->C1	4	cards to edit
+C2U19	C2G19->C1	3	cards to edit
+C2U2	C2G2->B2	3	cards to edit
+C2U20	C2G20->B2	3	cards to edit
+C2U3	C2G3->C1	3	cards to edit
+C2U5	C2G5->B2	2	cards to edit
+C2U6	C2G6->B2	1	cards to edit
+C2U7	C2G7->C1	3	cards to edit
+C2U8	C2G8->B2	3	cards to edit
