@@ -70,6 +70,12 @@ def collect():
     for path in sorted(glob.glob(os.path.join(DATA, '*.ts'))):
         if os.sep + 'lang' + os.sep in path:
             continue
+        # A level paper is not a unit exam. Its items are grouped here by the unit they name, so a
+        # paper's three items for A2U1 used to be judged as part of A2U1's exam and could fail a unit
+        # whose own exam is fine. The paper's grammar section is also built at render (LevelExam's
+        # derived section), so its key positions are not in the data at all.
+        if 'levelexam' in os.path.basename(path):
+            continue
         got = items_in(path)
         for it in got:
             units[it.get('unit') or unit_of(path)].append(it)
