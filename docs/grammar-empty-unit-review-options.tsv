@@ -1,0 +1,46 @@
+# If a unit ends with no grammar point: could its own topic carry a review of a point its level keeps?
+# Proposal only - nothing is written until the choice is made. Fit: STRONG, WEAK, or NONE.
+# unit	topic	candidate_point	candidate_title	fit	why
+A2U4	في الفندق	A2G1	could for polite requests	STRONG	A hotel desk is where a polite request is the whole transaction.
+B1U3	العمل والفلوس: gerund و infinitive	B1G11	adjectives ending in -ed and -ing	WEAK	Talking about a job as boring or tiring is natural here, but the unit is built round gerund and infinitive.
+B1U7	الأشياء التي نستعملها	B1G9	relative clauses: who, which and where	STRONG	Describing the thing you use and where it is kept is exactly a relative clause.
+B2U2	الانتقال إلى منزل جديد	B2G3	each other and one another	STRONG	Neighbours and a move are the setting for mutual action.
+B2U10	بناء عرض شفهي	B2G20	impersonal passive reporting	WEAK	Presenting evidence without naming who said it fits, but it stretches the unit's own aim.
+B2U13	شرح مشروع صغير	B2G6	will have + past participle with by	STRONG	A project explained with deadlines is what by-phrases are for.
+B2U14	تغيّر الأسعار والمخزون	B2G12	the more … the less	STRONG	Prices and stock moving together is the comparative correlative's home.
+B2U17	شرح الاستجابة للجفاف	B2G40	Despite / in spite of + noun or -ing	WEAK	Response in spite of conditions is plausible, but the unit already argues by cause and effect.
+B2U22	حقوق العاملين عند الاستغناء عنهم	B2G5	require that + base verb	STRONG	A redundancy policy is written in exactly this form.
+B2U24	إتاحة الأماكن للجميع	B2G38	need + -ing with passive meaning	STRONG	A building that needs widening is the passive-meaning need.
+B2U26	هوايات في عطلة الأسبوع	B2G34	worth + -ing	STRONG	A weekend hobby is worth doing or not worth the drive.
+B2U29	التعافي بعد إصابة	B2G23	be / get used to + noun or -ing	STRONG	Getting used to a new range of movement after injury.
+B2U31	توجيه نشاط رياضي	B2G37	told + object + not to	STRONG	Instructions to a group are told not to do things.
+B2U39	تتبّع أحداث قصة	B2G4	would for repeated past actions	STRONG	Narrative habit in the past is what would does in a story.
+C1U6	تقييم مخاطر مشروع	C1G15	Distancing with seem and appear	STRONG	Risk assessed without committing is distance in exactly this form.
+C1U8	تحليل سبب فشل سياسة	C1G12	Nominalisation of clauses	STRONG	Explaining a failure formally turns clauses into nouns.
+C1U10	الرد على نقد	C1G2	might well / could arguably	STRONG	Conceding a critic's point is hedged in these forms.
+C1U11	تقييم مصدر إعلامي	C1G3	Passive with reporting verbs	STRONG	A source is reported on, not spoken for.
+C1U16	تقييم أداء زميل	C1G13	Ellipsis and substitution	WEAK	A performance review does repeat itself, but ellipsis is not its natural move. (this point is proposed for 2 units, so at most one can have it)
+C1U18	تفسير تغيّر تنظيمي	C1G17	The impersonal passive in formal writing	STRONG	An organisational change is announced impersonally.
+C1U20	مناقشة سياسة صحية	C1G19	Should + inversion in a formal condition	STRONG	Policy recommendation in a formal register.
+C1U22	تقييم أداء حكومي	C1G7	Concession with albeit and however much	STRONG	Judging a government means conceding and still concluding.
+C1U25	كتابة مراجعة نقدية	C1G4	It-cleft for emphasis	STRONG	A review singles out what mattered.
+C1U26	التعامل مع غموض تعاقدي	C1G5	Conditional inversion	STRONG	Contract ambiguity is read as conditions.
+C1U27	توجيه فريق عن بُعد	C1G9	The mandative subjunctive after insist, suggest and recommend	STRONG	Directing a team is insisting and recommending.
+C1U28	ما تخلّفه الكارثة	C1G1	Inversion after a negative adverbial	STRONG	Never before, rarely since: the register of an aftermath.
+C1U29	المحاكم والعقاب	C1G24	Rhetorical conditionals	WEAK	Legal argument can be rhetorical, but the unit is descriptive.
+C1U30	حركة المال وظهور الشركات	C1G21	Inversion after so and such	WEAK	Financial scale invites so-inversion, but it is a flourish rather than the unit's need.
+C1U31	صناعة الادعاء العلمي واختباره	C1G13	Ellipsis and substitution	WEAK	Repeated claims invite substitution, but this is the second use of C1G13 and it strains. (this point is proposed for 2 units, so at most one can have it)
+C1U33	الرحيل عن المكان والانتماء إلى غيره	C1G23	Be used to + -ing against used to + infinitive	STRONG	Leaving one place and getting used to another is the contrast itself.
+C1U34	الطموح والمسيرة المهنية وثمن القمة	C1G32	However + adjective + subject + verb	WEAK	Career cost is measured concessively, but it is a stretch.
+C2U1	وزن الحجّة قبل الكلام	C2G10	Ellipsis of the verb phrase: do so, so doing, such	STRONG	Weighing an argument is done by substituting for the verb rather than repeating it.
+C2U2	الاعتراف بالخطأ أمام من تضرّر	C2G21	as if / as though with the past subjunctive and perfect forms	WEAK	Admitting fault invites as if, but the unit's register is plain.
+C2U3	قراءة نصّ ضدّ نفسه	C2G9	Concessive and counterfactual combined: even had he known	STRONG	A text that argues against itself is exactly concession meeting counterfactual.
+C2U5	هيئة تسمّي نفسها شيئًا وتفعل شيئًا آخر	C2G13	Wh-ever nominal relatives and free relatives	WEAK	Whoever and whatever fit a body that names itself, but loosely.
+C2U6	الاعتراض على رقم	C2G23	Result and extent clauses: such that / to the extent that	STRONG	Objecting to a figure is arguing about the extent it supports.
+C2U7	قراءة سجل: ما يثبته وما يسمح به فقط	C2G11	Restrictive and limiting clauses: in that and insofar as	STRONG	A record that only permits so much is limited in exactly this form.
+C2U8	صياغة شرط لا يُلتفّ عليه	C2G22	Inversion after little / nowhere / seldom and their variants	WEAK	A watertight condition is closed by inversion, but that is a flourish.
+C2U14	الحديث عن مال ليس لك	C2G12	Cleft variants: All I did was … / What it was, was …	STRONG	Accounting for money that is not yours leans on the cleft.
+C2U15	الاعتراف بأنك غيّرت رأيك	C2G24	Nominal and verbal style shifting in the same text	WEAK	A change of mind narrated formally then plainly does shift style, but this is thin.
+C2U18	طبقة لم تبق	C2G16	Absolute constructions	STRONG	A class that no longer exists is described in absolutes: its power gone, its name kept.
+C2U19	نقد مصدر يموّله صاحبه	C2G17	Focus particles and their placement	STRONG	Naming who funded a source is focus placement doing the work.
+C2U20	قانون لم يُطبَّق	C2G4	Gapping and verbless clauses in coordinated structures	WEAK	A law unapplied invites parallel verbless clauses, but it is a small point to hang the unit on.
