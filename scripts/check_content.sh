@@ -239,7 +239,8 @@ for t in \
     levelbar_test \
     pron_note_test \
     pron_arabic_test \
-    us_vowel_test
+    us_vowel_test \
+    c2_bands_test
 do
     # The exam count sweep is the one test here that compiles and builds: twenty
     # builds keep it inside the gate's budget, and the two-hundred-build sweep is
