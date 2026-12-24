@@ -1,0 +1,16 @@
+# The nine points that arrive at A2, and the unit each one lands in.
+# Written by hand from docs/grammar-move-plan-points.tsv: the move plan says which level a
+# point belongs to, and this says where inside the level it is taught, because a point that
+# arrives without a home is the same fault as a point that was never examined.
+# words_used is the plan's count of the unit's own words a point can be written from; it is
+# what decides the unit as much as the topic does.
+point	title	from_level	to_unit	why	words_used
+G1	Subject, object and possessive pronouns	A1	A2U1	The unit is introducing yourself and other people: my name, your team, he is my manager. Possessive and object pronouns are what those lines are made of.	0
+G20	be: wh-questions	A1	A2U1	The same unit asks where someone is from, who they report to, what their job is - all of it be with a question word.	5
+G26	it as an empty subject	A1	A2U6	The transport unit is where it is far, it takes twenty minutes, it is quicker by metro: it with no thing behind it.	5
+G53	can for permission	A1	A2U4	The hotel unit asks for things politely: can I have a room, can I see it, can I leave my bag.	8
+G61	something / anything / nothing	A1	A2U2	The shopping unit asks do you have anything cheaper, nothing else, something in blue.	11
+B1G1	the present perfect: what it is and when	B1	A2U7	Yesterday is past simple, and the present perfect is the form a learner confuses it with. Taught here the two are side by side.	9
+B1G5	gerund or infinitive after a verb	B1	A2U8	Next week is plans: I want to go, I would like to stay, I am thinking of leaving - every one of them a verb after a verb.	9
+B1G13	the passive: is made and was built	B1	A2U2	The shopping unit says where a thing is made and what it is made of.	7
+B1G14	must, mustn't, have to and don't have to	B1	A2U6	The transport unit is rules: you must take the 12, you don't have to change, you mustn't cross here.	11
