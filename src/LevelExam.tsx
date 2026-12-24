@@ -1,4 +1,6 @@
-// The level exam: one per level, 40 items, 32 to pass. It asks whether the
+// The level exam: one paper per level, 80% to pass. The word, pattern and listening
+// sections are authored; the grammar section is derived from the points the level's unit
+// exams never ask about, so a level with a gap sits a longer paper. It asks whether the
 // learner has the level, which is a different question from the placement test
 // (where should they start, across four skills) and from a unit exam (is this
 // unit's work done). The items come from the units' own authored exams, drawn

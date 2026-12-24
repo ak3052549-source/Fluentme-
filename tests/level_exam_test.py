@@ -7,6 +7,7 @@ assemble is the fault this is here for, the same class as C1 and C2 being
 written and never imported.
 """
 import json
+import math
 import os
 import shutil
 import subprocess
@@ -83,6 +84,12 @@ def main():
         row = shape[lv]
         print('  %s: %d items over %d units, %d unit(s) not asked about'
               % (lv, row['total'], row['units'], len(row['missing'])))
+    # The pass mark is 80% of each level's own paper, rounded up: 35 of 43 at A1 (81.4%), 32 of 40
+    # at the rest. Printed rather than assumed, because the papers are no longer all the same size.
+    for lv in authored:
+        tot = shape[lv]['total']
+        print('   %s: %d of %d to pass (%.1f%%)' % (lv, math.ceil(tot * PASS / TOTAL), tot,
+                                                    100.0 * math.ceil(tot * PASS / TOTAL) / tot))
     # A level whose units leave points unexamined sits a longer paper, so the count is per level.
     print('level_exam_test: %d level(s) with a paper, items %s, %d to pass, %d problem(s)'
           % (len(authored), ', '.join('%s %d' % (lv, shape[lv]['total']) for lv in authored),
