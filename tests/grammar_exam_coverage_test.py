@@ -8,12 +8,14 @@ the level paper carries whatever the units do not - and this check is how that c
 
 It replicates the builder's selection exactly rather than running the app: same order, same
 "usable" filter, same six rounds and the same stop at three. A point counts as examined if a unit
-exam picks it; the level paper's grammar items are not tagged by point yet, so they are counted
-separately rather than credited.
+exam picks it, or if the level paper carries it: the paper's grammar section is built from exactly
+the points no unit exam asks about, so this check builds the real paper through the level probe and
+credits the point ids it reports. A point whose only exercise the paper cannot use therefore still
+shows up here as examined nowhere.
 
     python3 tests/grammar_exam_coverage_test.py
 """
-import glob, io, json, os, re, sys
+import glob, io, json, os, re, shutil, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
@@ -70,25 +72,57 @@ def picked(points):
     return got
 
 
+PROBE = os.path.join(ROOT, '.levelprobe')
+
+
+def paper_points():
+    """The points each level's real paper examines, built by the app's own builder."""
+    if os.path.isdir(PROBE):
+        shutil.rmtree(PROBE)
+    r = subprocess.run(['npx', 'vite', 'build', '--bypass-lock', '--ssr', 'tests/levelprobe.ts',
+                        '--outDir', '.levelprobe', '--logLevel', 'error'],
+                       cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        print('FAIL: the level probe did not build\n' + (r.stdout + r.stderr)[-1200:])
+        sys.exit(1)
+    r = subprocess.run(['node', os.path.join(PROBE, 'levelprobe.js')], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        print('FAIL: the level probe did not run\n' + r.stderr[-1200:])
+        sys.exit(1)
+    shape = json.loads(r.stdout.strip().split('\n')[-1])
+    return {lv: set(row.get('pointIds') or []) for lv, row in shape.items()}
+
+
 def main():
     units = points_by_unit()
-    rows, uncovered = [], []
+    paper = paper_points()
+    rows, uncovered, gaps = [], [], {}
     for lv in LEVELS:
         pts = [(u, g) for u, gs in units.items() if u.startswith(lv) for g in gs]
         if not pts:
             continue
-        seen = set()
+        unit_seen = set()
         for u, gs in units.items():
             if u.startswith(lv):
-                seen.update(picked(gs))
+                unit_seen.update(picked(gs))
+        seen = unit_seen | set(paper.get(lv) or ())
         miss = [(u, g['id'], g['title_en']) for u, g in pts if g['id'] not in seen]
         rows.append((lv, len(pts), len(seen), len(miss)))
+        gaps[lv] = len(pts) - len(unit_seen)
         uncovered.extend((lv, u, i, t) for u, i, t in miss)
+    # The level paper's length follows this gap, and level_exam_test holds the recorded copy of it.
+    table = {'A1': 13, 'A2': 10, 'B1': 0, 'B2': 0, 'C1': 0, 'C2': 0}
+    drift = [(lv, gaps[lv], table[lv]) for lv in gaps if gaps[lv] != table[lv]]
+    for lv, got, want in drift:
+        print('   %s: unit exams miss %d point(s), level_exam_test records %d' % (lv, got, want))
+    if drift:
+        print('grammar_exam_coverage_test: FAILED the unit gap changed; update GAP in level_exam_test.py')
+        sys.exit(1)
     for lv, n, s, m in rows:
-        print('%s: %d points, %d picked by a unit exam, %d examined nowhere' % (lv, n, s, m))
+        print('%s: %d points, %d examined (unit exam or level paper), %d examined nowhere' % (lv, n, s, m))
     base = os.path.join(ROOT, 'tests', 'grammar_exam_coverage_baseline.json')
     known = json.load(io.open(base, encoding='utf-8')) if os.path.exists(base) else {'count': 0, 'points': []}
-    print('grammar_exam_coverage_test: %d point(s) examined by no unit exam, baseline %d'
+    print('grammar_exam_coverage_test: %d point(s) examined nowhere, baseline %d'
           % (len(uncovered), known['count']))
     for lv, u, i, t in uncovered[:40]:
         print('   %s %-6s %-7s %s' % (lv, u, i, t[:60]))

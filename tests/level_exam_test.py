@@ -17,6 +17,14 @@ PROBE = os.path.join(ROOT, '.levelprobe')
 QUOTA = {'word': 15, 'grammar': 10, 'pattern': 5, 'listen': 10}
 TOTAL = 40
 PASS = 32
+# The grammar section is not a fixed ten any more: it carries every point no unit exam in the level
+# asks about, so a level with a gap builds a longer paper. The gap is measured by
+# tests/grammar_exam_coverage_test.py and kept in its baseline, so the two checks agree.
+# The gap per level: points its unit exams never reach, which is what the paper has to carry. These
+# numbers are the coverage check's own output (tests/grammar_exam_coverage_test.py prints them, and
+# asserts them against this table), recorded here because the paper's shape has to be predictable
+# without building the paper first.
+GAP = {'A1': 13, 'A2': 10, 'B1': 0, 'B2': 0, 'C1': 0, 'C2': 0}
 
 
 def run():
@@ -40,13 +48,16 @@ def main():
         return shape
     bad = []
     authored = []
+    gap = GAP
     for lv, row in shape.items():
         if row['total'] == 0:
             continue          # a level with no exam data: A1, A2, B1 today
         authored.append(lv)
-        if row['total'] != TOTAL:
-            bad.append('%s builds %d items, not %d' % (lv, row['total'], TOTAL))
-        for k, want in QUOTA.items():
+        need_grammar = max(QUOTA['grammar'], gap.get(lv, 0))
+        want_total = TOTAL - QUOTA['grammar'] + need_grammar
+        if row['total'] != want_total:
+            bad.append('%s builds %d items, not %d' % (lv, row['total'], want_total))
+        for k, want in dict(QUOTA, grammar=need_grammar).items():
             got = row['by'].get(k, 0)
             if got < want:
                 bad.append('%s has %d %s item(s), needs %d' % (lv, got, k, want))
@@ -72,8 +83,10 @@ def main():
         row = shape[lv]
         print('  %s: %d items over %d units, %d unit(s) not asked about'
               % (lv, row['total'], row['units'], len(row['missing'])))
-    print('level_exam_test: %d level(s) with a paper (%s), %d item(s) each, %d to pass, %d problem(s)'
-          % (len(authored), ', '.join(authored) or 'none', TOTAL, PASS, len(bad)))
+    # A level whose units leave points unexamined sits a longer paper, so the count is per level.
+    print('level_exam_test: %d level(s) with a paper, items %s, %d to pass, %d problem(s)'
+          % (len(authored), ', '.join('%s %d' % (lv, shape[lv]['total']) for lv in authored),
+             PASS, len(bad)))
     if not authored:
         print('FAIL: no level builds a paper at all')
         return 1

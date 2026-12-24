@@ -10,7 +10,7 @@ import { Icon } from './icons';
 import { fmt } from './ar';
 import { DLG_AUDIO } from './listenAudio';
 import { Mixed } from './bidi';
-import { STORED_EXAMS } from './UnitExam';
+import { STORED_EXAMS, pickedGrammarPointIds } from './UnitExam';
 import { EXAM_UNITS } from './examUnits';
 import { UNIT_TEXTS } from './pathmap';
 import { A1_LEVEL_EXAM } from './data/a1levelexam';
@@ -29,6 +29,7 @@ export type LevelItem = {
     why: string;
     audioId?: string;
     en?: boolean;
+    pointId?: string;
 };
 
 // 40 items: 15 words, 10 grammar, 5 patterns, 10 listening. The split follows
@@ -87,11 +88,48 @@ export const LEVEL_EXAMS: Record<string, any[]> = {
 // second for the units that come round again. Before this the walk went in data
 // order and stopped when the section was full, so B2's paper only ever asked
 // about U1-U15 and the rest of the level was never examined at all.
+// The grammar a unit exam never asks about. A unit samples three items from its points, so a unit
+// with seven points leaves four untouched; the level paper is where those are examined, and it
+// takes exactly those rather than a fixed ten. That makes "every point a level teaches is examined
+// somewhere" structural instead of a thing to hope for.
+function uncoveredGrammar(level: string): any[] {
+    const units = ((D.units || []) as any[]).filter((u) => (u.level || 'A1') === level).map((u) => u.id);
+    const covered = new Set<string>();
+    units.forEach((id: string) => pickedGrammarPointIds(id).forEach((g) => covered.add(g)));
+    const out: any[] = [];
+    ((D.grammar || []) as any[]).forEach((g) => {
+        if (!units.includes(g.unit) || covered.has(g.id) || g.reference) return;
+        const ex = (g.exercises || []).filter((e: any) => (e.kind === 'choice' || e.kind === 'answer')
+            && Array.isArray(e.options) && e.options.length >= 3 && typeof e.answer === 'number')[0];
+        if (!ex) return;
+        const options: string[] = shuffle(ex.options.map((o: any) => String(o)));
+        const key = String(ex.options[ex.answer]);
+        const at = options.indexOf(key);
+        if (at < 0) return;
+        out.push({
+            kind: 'grammar', unit: g.unit, pointId: g.id,
+            prompt: ex.kind === 'say' ? ex.prompt_ar : ex.q, promptAr: g.title_ar,
+            options, answer: at, why: ex.why || '', en: ex.kind !== 'say',
+        });
+    });
+    return out;
+}
+
 export function buildLevelItems(level: string): LevelItem[] {
     const authored = LEVEL_EXAMS[level];
     if (authored) {
-        return authored.map((it) => normalise(it, it.unit || level))
+        const base = authored.map((it) => normalise(it, it.unit || level))
             .filter((x): x is LevelItem => !!x);
+        // pointId rides along so a check can prove which points the paper examines; normalise()
+        // builds its own item and would drop it otherwise.
+        const derived = uncoveredGrammar(level)
+            .map((it) => {
+                const built = normalise(it, it.unit || level);
+                return built ? ({ ...built, pointId: it.pointId } as LevelItem) : null;
+            })
+            .filter((x): x is LevelItem => !!x);
+        if (!derived.length) return base;
+        return base.filter((it) => it.kind !== 'grammar').concat(derived);
     }
     const units = ((D.units || []) as any[]).filter((u) => (u.level || 'A1') === level);
     const pools: Record<Section, Record<string, LevelItem[]>> = { word: {}, grammar: {}, pattern: {}, listen: {} };

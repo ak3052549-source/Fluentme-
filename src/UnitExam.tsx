@@ -303,6 +303,24 @@ EXAM_UNITS.forEach((u) => {
     }
 });
 
+// Which of a unit's grammar points its own exam actually takes. The exam samples three items
+// round-robin over the unit's points, so a unit with seven points leaves four untested - and the
+// level paper is what closes that gap. This is the same loop the builder runs, in the same order,
+// so the level paper and the unit exam cannot disagree about what has been examined.
+export function pickedGrammarPointIds(unitId: string): string[] {
+    const points = (D.grammar || []).filter((g: any) => g.unit === unitId && g.exercises);
+    const usable = (ex: any) => ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say';
+    const got: string[] = [];
+    for (let round = 0; round < 6; round += 1) {
+        for (const g of points) {
+            const ex = (g.exercises || []).filter(usable)[round];
+            if (ex) got.push(g.id);
+            if (got.length >= 3) return got;
+        }
+    }
+    return got;
+}
+
 export function buildItems(unitId: string): Item[] {
     // A stored exam names its listening item by position in the unit's own
     // dialogue list, never by id: an id copied from another unit's file is a

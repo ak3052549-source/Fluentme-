@@ -14,6 +14,7 @@ for (const lv of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
     const by: any = { word: 0, grammar: 0, pattern: 0, listen: 0 };
     items.forEach((it) => { by[it.kind] = (by[it.kind] || 0) + 1; });
     out[lv] = { total: items.length, by, units: units.length, missing,
+                pointIds: items.filter((it: any) => it.kind === 'grammar').map((it: any) => it.pointId).filter(Boolean),
                 withAudio: items.filter((it) => !!it.audioId).length,
            withoutClip: items.filter((it) => it.kind === 'listen' && (!it.audioId || !DLG_AUDIO[it.audioId])).length };
 }
