@@ -1056,6 +1056,123 @@ export const A2U2_GRAMMAR: any[] = [
             "counter",
             "store"
         ]
+    },
+    {
+        "id": "A2G34",
+        "order": 328,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "A",
+        "family": "B1G13",
+        "title_ar": "المبني للمجهول: is made وwas built",
+        "title_en": "the passive: is made and was built",
+        "book_ref": "",
+        "pattern": "شيء + be + التصريف الثالث (made / built / sold)",
+        "rule_ar": "نستخدم المبني للمجهول عندما يكون الشيء أهم من الفاعل:\nThis bag is made in Italy. / The shop was built in 1990.\nالترتيب: الشيء ثم be ثم الفعل في التصريف الثالث، والفاعل لا يلزم.\nوالزمن يتبع be: is made الآن، was made في الماضي، are sold للجمع.\nوإذا ذكرنا الفاعل جاء بعد by: It is made by a small company.",
+        "forms": [
+            {
+                "label": "المضارع",
+                "example": "It is made in Italy. / They are sold here."
+            },
+            {
+                "label": "الماضي",
+                "example": "The shop was built in 1990. / The boots were made by hand."
+            },
+            {
+                "label": "مع الفاعل",
+                "example": "It is made by a small company."
+            },
+            {
+                "label": "سؤال",
+                "example": "Where is it made? / When was it built?"
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nIt is make in Italy.\nالصواب|\nIt is made in Italy.\n",
+        "example": "This bag is made in Italy and the shop was built in 1990.",
+        "examples": [
+            "This bag is made in Italy and the shop was built in 1990.",
+            "The boots are sold in every store in the mall.",
+            "Where is this brand made?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "This label says the shirt ___ in Egypt.",
+                "options": [
+                    "is made",
+                    "is make",
+                    "makes",
+                    "made"
+                ],
+                "answer": 0,
+                "why": "المبني للمجهول: be ثم التصريف الثالث made."
+            },
+            {
+                "kind": "choice",
+                "q": "The store ___ in 1990, before the mall opened.",
+                "options": [
+                    "was build",
+                    "was built",
+                    "is built",
+                    "built"
+                ],
+                "answer": 1,
+                "why": "الماضي المجهول: was ثم built."
+            },
+            {
+                "kind": "choice",
+                "q": "These boots ___ by hand, so they cost more.",
+                "options": [
+                    "is made",
+                    "are made",
+                    "are make",
+                    "makes"
+                ],
+                "answer": 1,
+                "why": "الجمع boots يأخذ are ثم made."
+            },
+            {
+                "kind": "fix",
+                "wrong": "The receipt is print at the counter.",
+                "accept": [
+                    "The receipt is printed at the counter."
+                ],
+                "why": "التصريف الثالث printed بعد is."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "in",
+                    "made",
+                    "is",
+                    "Italy",
+                    "it",
+                    "."
+                ],
+                "answer": "It is made in Italy.",
+                "why": "الشيء ثم is ثم made ثم المكان."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إن هذه الحقيبة صُنعت في إيطاليا.",
+                "accept": [
+                    "This bag is made in Italy.",
+                    "The bag is made in Italy."
+                ],
+                "why": "This bag is made in Italy."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "label",
+            "receipt",
+            "counter",
+            "store",
+            "mall",
+            "brand",
+            "boots",
+            "shelf"
+        ]
     }];
 
 export const A2U2_DIALOGUES = [
