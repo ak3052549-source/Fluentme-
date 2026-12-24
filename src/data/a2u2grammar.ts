@@ -935,7 +935,128 @@ export const A2U2_GRAMMAR: any[] = [
             }
         ]
     }
-];
+,
+    {
+        "id": "A2G33",
+        "order": 327,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "A",
+        "family": "G61",
+        "title_ar": "something وanything وnothing",
+        "title_en": "something / anything / nothing",
+        "book_ref": "",
+        "pattern": "something (إثبات وعرض) / anything (سؤال ونفي) / nothing (نفي بلا not)",
+        "rule_ar": "نتحدث عن شيء بلا أن نسميه:\nDo you have anything cheaper? / There is nothing on the shelf.\nsomething في الإثبات والعرض، وanything في النفي والسؤال، وnothing في النفي وحده بلا not.\nولا نضيف صفة بعدها إلا بعدها: something cheaper لا cheaper something.\nوكلها مفردة: anything is fine، لا anything are.",
+        "forms": [
+            {
+                "label": "إثبات",
+                "example": "I want something cheaper."
+            },
+            {
+                "label": "سؤال",
+                "example": "Do you have anything in blue?"
+            },
+            {
+                "label": "نفي",
+                "example": "There is nothing on the shelf."
+            },
+            {
+                "label": "عرض",
+                "example": "Would you like something to drink?"
+            },
+            {
+                "label": "صفة بعدها",
+                "example": "something small / nothing new"
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nI don't want nothing.\nالصواب|\nI don't want anything. / I want nothing.\n",
+        "example": "Do you have anything cheaper? There is nothing on the shelf, but I can order something.",
+        "examples": [
+            "Do you have anything cheaper? There is nothing on the shelf, but I can order something.",
+            "Would you like something to drink while you wait?",
+            "There is something wrong with the receipt."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Do you have ___ cheaper in this size?",
+                "options": [
+                    "anything",
+                    "something",
+                    "nothing",
+                    "everything"
+                ],
+                "answer": 0,
+                "why": "في السؤال نستخدم anything."
+            },
+            {
+                "kind": "choice",
+                "q": "There is ___ on the shelf, so I will order it.",
+                "options": [
+                    "anything",
+                    "nothing",
+                    "something",
+                    "any"
+                ],
+                "answer": 1,
+                "why": "الجملة نفي بالمعنى: الرفّ خالٍ، فنستخدم nothing بلا not."
+            },
+            {
+                "kind": "choice",
+                "q": "Would you like ___ to drink?",
+                "options": [
+                    "anything",
+                    "nothing",
+                    "something",
+                    "any"
+                ],
+                "answer": 2,
+                "why": "العرض بـ Would you like يأخذ something."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I don't need nothing else.",
+                "accept": [
+                    "I don't need anything else.",
+                    "I need nothing else."
+                ],
+                "why": "لا نستخدم nothing مع don't: إما anything مع النفي أو nothing وحدها."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "cheaper",
+                    "anything",
+                    "have",
+                    "you",
+                    "do",
+                    "?"
+                ],
+                "answer": "Do you have anything cheaper?",
+                "why": "السؤال بـ Do ثم you ثم have ثم anything ثم الصفة."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تسأل البائع إن كان عنده شيء أرخص.",
+                "accept": [
+                    "Do you have anything cheaper?",
+                    "Do you have anything cheaper than this?"
+                ],
+                "why": "Do you have anything cheaper?"
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "shelf",
+            "receipt",
+            "cheap",
+            "size",
+            "order",
+            "counter",
+            "store"
+        ]
+    }];
 
 export const A2U2_DIALOGUES = [
     {
