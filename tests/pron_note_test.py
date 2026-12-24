@@ -62,7 +62,7 @@ def bank():
         if not pattern.match(name):
             continue
         s = io.open(os.path.join(data, name), encoding='utf-8').read()
-        m = re.search(r'export const [A-Z0-9_]+: any\[\] = (\[[\s\S]*?\n\];)', s)
+        m = re.search(r'export const [A-Z0-9_]+(?:\s*:\s*[^=]+)? = (\[[\s\S]*?\n\];)', s)
         if not m:
             continue
         try:
@@ -85,7 +85,7 @@ def order():
             if not os.path.exists(path):
                 continue
             s = io.open(path, encoding='utf-8').read()
-            m = re.search(r'export const [A-Z0-9_]+: any\[\] = (\[[\s\S]*?\n\];)', s)
+            m = re.search(r'export const [A-Z0-9_]+(?:\s*:\s*[^=]+)? = (\[[\s\S]*?\n\];)', s)
             if not m:
                 continue
             arr = json.JSONDecoder().raw_decode(m.group(1)[:-1])[0]

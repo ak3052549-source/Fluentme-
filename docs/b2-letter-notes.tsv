@@ -1,0 +1,466 @@
+# B2 letter notes: the words whose spelling misleads, and what the letters do.
+# Same rule and frozen convention as A1, A2 and B1: no Arabic letters anywhere; a note only
+# where the letters do NOT say what they usually say - silent letters, changed consonants,
+# a letter group saying something other than its usual value, a written vowel not said.
+# THIS FILE IS THE SOURCE. src/pron.ts is generated from it with the other lists.
+# unit	word	note
+B2U1	relevant	the ant at the end is weak: REL-uh-vunt
+B2U1	query	the qu in query says kw: KWEER-ee
+B2U1	genuine	the g in genuine says j, and the ine is weak: JEN-yoo-in
+B2U1	suspicious	the ci in suspicious says sh: suh-SPISH-us
+B2U1	consistent	the sc in consistent says s
+B2U1	estimate	the ate at the end is weak: EST-im-ut
+B2U1	underestimate	the ate at the end is weak: un-der-EST-im-ut
+B2U1	potential	the ti in potential says sh: puh-TEN-shul
+B2U1	implication	the c in implication says k
+B2U1	supplier	the ier in supplier says eye-er
+B2U1	compensation	the c in compensation says k
+B2U1	figure out	the gue in figure says g: FIG-yer
+B2U2	suburb	the ur in suburb says er: SUB-erb
+B2U2	previously	the i in previously says the long ee: PREE-vee-us-lee
+B2U2	originally	the g in originally says j
+B2U2	convert	the o in convert is short: kun-VERT
+B2U2	vacant	the c in vacant says k
+B2U2	detect	the c in detect says k
+B2U2	ceiling	the ei in ceiling says the long ee, and the c says s: SEE-ling
+B2U2	scratch	the tch says ch
+B2U2	utility	the t in utility says t, and the i is short: yoo-TIL-uh-tee
+B2U2	adequate	the qu in adequate says kw, and the ate is weak: AD-uh-kwut
+B2U2	lease	the s in lease says s
+B2U2	withdraw	the aw in withdraw says aw
+B2U2	belongings	the g in belongings says g
+B2U2	guarantee	the gu in guarantee says g, and the ee says the long ee: gar-un-TEE
+B2U2	additionally	the tion says shun
+B2U3	expectation	the c in expectation says k
+B2U3	willing	the ll says l
+B2U3	dispute	the s in dispute says s
+B2U3	flexibility	the x in flexibility says ks
+B2U3	reluctant	the c in reluctant says k
+B2U3	tolerate	the o in tolerate is short: TOL-uh-rayt
+B2U3	offend	the ff says f
+B2U3	unacceptable	the cc in unacceptable says k
+B2U3	resolution	the s in resolution says z: rez-uh-LOO-shun
+B2U3	unwilling	the ll says l
+B2U3	compromise	the mise says myz: KOM-pruh-myz
+B2U3	frankly	the a in frankly is short
+B2U3	abruptly	the u in abruptly is short: uh-BRUPT-lee
+B2U3	distraction	the c in distraction says k
+B2U3	generosity	the g in generosity says j
+B2U3	thoughtful	the gh in thoughtful is not said
+B2U3	quarrel	the qu in quarrel says kw, and the arr says or: KWOR-ul
+B2U3	interruption	the u in interruption is short
+B2U4	nursery	the ur in nursery says er, and the s says s: NER-suh-ree
+B2U4	upbringing	the br in upbringing is said: UP-bring-ing
+B2U4	discipline	the sc in discipline says s, and the i is short: DIS-uh-plin
+B2U4	secondary	the c in secondary says k
+B2U4	peer	the ee in peer says eer
+B2U4	bully	the u in bully is short: BUL-ee
+B2U4	tease	the s in tease says z
+B2U4	cheat	the ch in cheat says ch, and the ea says the long ee
+B2U4	assessment	the ss in assessment says s
+B2U4	tuition	the tu in tuition says too: too-ISH-un
+B2U4	diploma	the o in diploma says oh: di-PLOH-muh
+B2U4	mentor	the or in mentor says or
+B2U4	rehearsal	the ear in rehearsal says er: ri-HER-sul
+B2U4	trophy	the ph in trophy says f
+B2U4	semi-final	the semi says SEM-ee
+B2U4	scar	the ar in scar says ar
+B2U4	bravery	the a in bravery says ay: BRAY-vuh-ree
+B2U4	aspiration	the tion says shun, and the pi says p
+B2U4	rebellious	the ll says l, and the ious says yus: ri-BEL-yus
+B2U4	youthful	the ou in youthful says the long oo: YOOTH-ful
+B2U4	independently	the ent is weak: in-di-PEN-dunt-lee
+B2U4	impulse	the se at the end says s: IM-puls
+B2U4	reflective	the tive says tiv
+B2U4	fictional	the tion says shun
+B2U4	legend	the g in legend says j
+B2U4	photograph	the ph in photograph says f
+B2U4	reward	the ard in reward says ard
+B2U5	provision	the s in provision says zh: pruh-VIZH-un
+B2U5	recommendation	the c in recommendation says k
+B2U5	faculty	the c in faculty says k
+B2U5	eligible	the g in eligible says j
+B2U5	correspond	the o in correspond is a weak uh: kor-uh-SPOND
+B2U5	evaluate	the u in evaluate says yoo: i-VAL-yoo-ayt
+B2U5	guideline	the ui in guideline says eye: GYD-lyne
+B2U5	preliminary	the first e in preliminary is weak: pri-LIM-uh-nuh-ree
+B2U5	applicant	the c in applicant says k
+B2U5	competent	the c in competent says k, and the ent is weak
+B2U5	bureaucracy	the ch in bureaucracy says k: byoo-ROK-ruh-see
+B2U5	profile	the i in profile says the long ee: PROH-feel
+B2U5	tutor	the u in tutor says the long oo: TOO-ter
+B2U5	certification	the first c in certification says s and the second says k
+B2U5	sign up	the g in sign is not said
+B2U5	sign in	the g in sign is not said
+B2U6	client	the ie in client says eye: KLY-unt
+B2U6	resume	the su in resume says zoo: ri-ZOOM
+B2U6	phase	the ph in phase says f
+B2U6	struggle	the gue in struggle says g: STRUG-ul
+B2U6	outline	the ou in outline says ow: OWT-lyne
+B2U6	urgently	the g in urgently says j
+B2U6	spreadsheet	the ea in spreadsheet says the short e: SPRED-sheet
+B2U6	get through	the gh in through is not said
+B2U7	volunteer	the eer at the end says eer: vol-un-TEER
+B2U7	recruit	the ui in recruit says the long oo: ri-KROOT
+B2U7	campaign	the gn in campaign is not said: kam-PAYN
+B2U7	consent	the c in consent says k
+B2U7	equip	the qu in equip says k: i-KWIP
+B2U7	flexible	the x in flexible says ks
+B2U7	hygiene	the y in hygiene says eye, and the ie says the long ee: HY-jeen
+B2U7	neighbouring	the eigh in neighbouring says ay
+B2U7	procedure	the ure in procedure says yer: pruh-SEE-jer
+B2U7	punctual	the c in punctual says k, and the tu says choo
+B2U7	safeguard	the gu in safeguard says g
+B2U7	contribute	the u in contribute says yoo: kun-TRIB-yoot
+B2U7	distribute	the u in distribute says yoo
+B2U7	equipment	the qu in equipment says kw
+B2U7	neighbourhood	the eigh in neighbourhood says ay
+B2U7	policy	the c in policy says s
+B2U7	council	the c in council says s
+B2U8	arrangement	the ge in arrangement says j
+B2U8	capacity	the c in capacity says k
+B2U8	session	the ss in session says sh
+B2U8	register	the g in register says j
+B2U8	closure	the sure in closure says zher: KLOH-zher
+B2U8	facilities	the c in facilities says s
+B2U8	technical	the ch in technical says k
+B2U8	microphone	the ph in microphone says f
+B2U8	amplifier	the ph in amplifier says f
+B2U8	security	the c in security says k
+B2U8	facilitate	the c in facilitate says s
+B2U9	function	the c in function says k
+B2U9	management	the g in management says j
+B2U9	administrative	the strative says strut-iv: ad-MIN-uh-strut-iv
+B2U9	approval	the oa in approval says the long oo: uh-PROO-vul
+B2U9	delegate	the ate at the end is weak: DEL-uh-gut
+B2U9	record	the o in record is short: REK-ord
+B2U9	teamwork	the or in teamwork says er: TEEM-werk
+B2U9	absence	the sc in absence says s
+B2U9	transition	the s in transition says z
+B2U9	temporary	the or in temporary is weak: TEM-pruh-ree
+B2U9	deputy	the u in deputy says yoo: DEP-yoo-tee
+B2U9	superior	the e in superior says eer: soo-PEER-ee-er
+B2U9	successive	the cc in successive says ks
+B2U9	resignation	the g in resignation is not said: rez-ig-NAY-shun
+B2U9	retirement	the ire in retirement says eye-er
+B2U9	noticeboard	the c in noticeboard says s
+B2U9	agenda	the g in agenda says j
+B2U10	introduction	the du in introduction says dyoo
+B2U10	coherent	the co in coherent says koh: koh-HEER-unt
+B2U10	emphasis	the ph in emphasis says f
+B2U10	summarise	the s in summarise says z
+B2U10	conclude	the c in conclude says k
+B2U10	highlight	the gh in highlight is not said
+B2U10	visual	the s in visual says zh: VIZH-oo-ul
+B2U10	delivery	the c in delivery says s
+B2U10	confidence	the c in confidence says k
+B2U10	anxiety	the x in anxiety says z: ang-ZY-uh-tee
+B2U10	signpost	the g in signpost is not said
+B2U10	questionnaire	the que in questionnaire says k, and the aire says air
+B2U10	metaphor	the ph in metaphor says f
+B2U10	analogy	the g in analogy says j
+B2U10	humour	the our in humour says er: HYOO-mer
+B2U10	engage	the ge in engage says j
+B2U10	engagement	the ge in engagement says j
+B2U10	convince	the c in convince says k
+B2U10	run through	the gh in through is not said
+B2U11	negotiate	the ti in negotiate says shee: ni-GOH-shee-ayt
+B2U11	proposal	the s in proposal says z
+B2U11	quotation	the qu in quotation says kw
+B2U11	percentage	the c in percentage says s
+B2U11	penalty	the al in penalty is weak: PEN-ul-tee
+B2U11	concession	the cc in concession says k, and the ss says sh: kun-SESH-un
+B2U11	bargain	the ai in bargain says er: BAR-gun
+B2U11	maximum	the x in maximum says ks
+B2U11	minimum	the x in minimum says ks
+B2U11	worthwhile	the or in worthwhile says er
+B2U11	renew	the ew in renew says the long oo: ri-NOO
+B2U11	acceptance	the cc in acceptance says ks
+B2U11	incentive	the c in incentive says s
+B2U11	expense	the x in expense says ks
+B2U11	deposit	the s in deposit says z
+B2U12	income	the o in income says the short u: IN-cum
+B2U12	mortgage	the g in mortgage is not said: MOR-gij
+B2U12	debt	the b in debt is not said: DET
+B2U12	luxury	the x in luxury says ks
+B2U12	economy	the c in economy says k
+B2U12	financial	the ci in financial says sh: fuh-NAN-shul
+B2U12	pension	the s in pension says sh: PEN-shun
+B2U12	reduce	the c in reduce says s
+B2U12	budget	the dg in budget says j
+B2U12	deficit	the c in deficit says s
+B2U12	stingy	the g in stingy says j
+B2U12	wealthy	the ea in wealthy says the short e: WEL-thee
+B2U13	entrepreneur	the eur in entrepreneur says er: on-truh-pruh-NER
+B2U13	revenue	the enue in revenue says uh-noo: REV-uh-noo
+B2U13	commercial	the c in commercial says k, and the cial says shul: kuh-MER-shul
+B2U13	inspection	the c in inspection says k
+B2U14	soar	the oa in soar says or: SOR
+B2U14	quantity	the qua in quantity says kwon: KWON-tuh-tee
+B2U14	purchase	the ch in purchase says s: PER-chus
+B2U14	distributor	the u in distributor says yoo
+B2U14	producer	the c in producer says s
+B2U14	organic	the g in organic says j
+B2U15	assembly	the bl in assembly is said: uh-SEM-blee
+B2U15	device	the c in device says s
+B2U15	design	the g in design is not said: di-ZYN
+B2U15	trial	the ia in trial is two sounds: TRY-ul
+B2U15	faulty	the al in faulty is weak: FAWL-tee
+B2U15	tighten	the gh in tighten is not said
+B2U15	screw	the ew in screw says the long oo: SKROO
+B2U15	plastic	the c in plastic says k
+B2U15	engine	the g in engine says j
+B2U15	gear	the ear in gear says eer
+B2U15	manual	the u in manual says yoo: MAN-yoo-ul
+B2U15	instruction	the c in instruction says k
+B2U16	critical	the c in critical says k
+B2U16	secure	the c in secure says k
+B2U16	accessible	the cc in accessible says ks
+B2U16	compatible	the c in compatible says k
+B2U16	permanent	the a in permanent is weak: PER-muh-nunt
+B2U17	drought	the ough in drought says ow: DROWT
+B2U17	yield	the ie in yield says the long ee: YEELD
+B2U17	cultivate	the c in cultivate says k
+B2U17	crisis	the i in crisis says eye: KRY-sis
+B2U17	official	the c in official says sh: uh-FISH-ul
+B2U17	inspector	the c in inspector says k
+B2U17	resource	the ource in resource says ors: REE-sors
+B2U17	energy	the g in energy says j
+B2U17	environment	the i in environment says eye: en-VY-run-munt
+B2U18	refrigerator	the g in refrigerator says j
+B2U18	mechanical	the ch in mechanical says k
+B2U18	self-service	the c in service says s
+B2U18	scheduled	the sch in scheduled says sk
+B2U18	patience	the ti in patience says sh: PAY-shuns
+B2U19	source	the our in source says or: SORS
+B2U19	evidence	the c in evidence says s
+B2U19	catalogue	the ogue in catalogue says og: KAT-uh-log
+B2U19	index	the x in index says ks
+B2U19	librarian	the br in librarian is said: ly-BRAIR-ee-un
+B2U19	journal	the our in journal says er: JER-nul
+B2U19	edition	the ti in edition says sh: i-DISH-un
+B2U19	extract	the x in extract says ks
+B2U19	transcript	the sc in transcript says s
+B2U19	accurate	the cc in accurate says k
+B2U19	accuracy	the cc in accuracy says k
+B2U19	inaccurate	the cc in inaccurate says k
+B2U19	quotable	the qu in quotable says kw
+B2U19	authoritative	the ti in authoritative says tay: aw-THOR-uh-tay-tiv
+B2U19	originate	the g in originate says j
+B2U20	announce	the ou in announce says ow: uh-NOWNCE
+B2U20	statement	the a in statement is weak: STAYT-munt
+B2U20	broadcast	the oa in broadcast says aw: BRAWD-kast
+B2U20	photographer	the ph in photographer says f
+B2U20	immediate	the first e in immediate is weak: i-MEE-dee-ut
+B2U20	officially	the c in officially says sh
+B2U20	doubtful	the b in doubtful is not said
+B2U20	discredit	the c in discredit says k
+B2U20	trustworthy	the wor in trustworthy says wer
+B2U20	manipulate	the u in manipulate says yoo: muh-NIP-yoo-layt
+B2U20	exaggerate	the gg in exaggerate says j: ig-ZAJ-uh-rayt
+B2U20	exaggeration	the gg in exaggeration says j
+B2U20	undoubtedly	the b in undoubtedly is not said
+B2U20	incorrect	the cc in incorrect says k
+B2U20	correction	the cc in correction says k
+B2U20	outbreak	the ea in outbreak says ay: OWT-brayk
+B2U20	breakthrough	the ou in breakthrough says the long oo: BRAY-throo
+B2U21	accusation	the cc in accusation says k
+B2U21	accuse	the cc in accuse says k
+B2U21	acknowledge	the g in acknowledge is not said: uk-NOL-ij
+B2U21	concede	the c in concede says k
+B2U21	defence	the c in defence says s
+B2U21	contradict	the cc in contradict says k
+B2U21	contradictory	the cc in contradictory says k
+B2U21	refute	the u in refute says yoo: ri-FYOOT
+B2U21	criticise	the s in criticise says z
+B2U21	hesitate	the s in hesitate says z
+B2U21	hesitation	the s in hesitation says z
+B2U21	convinced	the c in convinced says k
+B2U21	confront	the o in confront is weak: kun-FRUNT
+B2U21	refusal	the s in refusal says z
+B2U22	redundant	the u in redundant is weak: ri-DUN-dunt
+B2U22	resign	the g in resign is not said: ri-ZYN
+B2U22	union	the u in union says yoo: YOON-yun
+B2U22	repression	the ssion in repression says shun: ri-PRESH-un
+B2U22	discriminate	the c in discriminate says k
+B2U22	hearing	the ear in hearing says eer: HEER-ing
+B2U22	negotiation	the ti in negotiation says shee: ni-goh-shee-AY-shun
+B2U22	noticeable	the c in noticeable says s: NOH-tis-uh-bul
+B2U22	unfairly	the ai in unfairly says air: un-FAIR-lee
+B2U23	vacancy	the c in vacancy says k, and the cy says see: VAY-kun-see
+B2U23	qualified	the qu in qualified says kw
+B2U23	qualify	the qu in qualify says kw
+B2U23	initiative	the ti in initiative says tish: i-NISH-uh-tiv
+B2U23	punctuality	the t in punctuality says ch: punk-choo-AL-uh-tee
+B2U23	rearrange	the ea in rearrange says ay: ree-uh-RAYNJ
+B2U23	thorough	the ough in thorough says uh: THUR-uh
+B2U23	improvement	the ove in improvement says oov: im-PROOV-munt
+B2U23	confidently	the ti in confidently says sh
+B2U23	patiently	the ti in patiently says sh: PAY-shunt-lee
+B2U23	exhausted	the x in exhausted says gz: ig-ZAWS-tid
+B2U24	widen	the i in widen says eye: WY-dun
+B2U24	aisle	the s in aisle is not said: ILE
+B2U24	audience	the i in audience says the long ee: AW-dee-uns
+B2U24	eyesight	the gh in eyesight is not said: EYE-syt
+B2U24	companion	the io in companion says yun: kum-PAN-yun
+B2U24	accompany	the cc in accompany says k
+B2U24	accessibility	the cc in accessibility says ks
+B2U25	transmission	the ssion in transmission says shun: tranz-MISH-un
+B2U25	aboard	the oa in aboard says or: uh-BORD
+B2U25	conductor	the c in conductor says k
+B2U25	diversion	the sion in diversion says zhun: dy-VER-zhun
+B2U25	indicate	the c in indicate says k
+B2U25	threaten	the ea in threaten says the short e: THRET-un
+B2U25	evacuate	the u in evacuate says yoo: i-VAK-yoo-ayt
+B2U25	anticipate	the ci in anticipate says s: an-TIS-uh-payt
+B2U25	anxious	the x in anxious says ks, and the ious says shus: ANK-shus
+B2U25	anxiously	the x in anxiously says ks: ANK-shus-lee
+B2U25	desperate	the e in desperate is weak: DES-pruht
+B2U25	complicate	the c in complicate says k
+B2U25	complicated	the c in complicated says k
+B2U26	leisure	the ei in leisure says the short e: LEZH-ur
+B2U26	pursue	the ue in pursue says the long oo: per-SOO
+B2U26	society	the ci in society says sy: suh-SY-uh-tee
+B2U26	choir	the ch in choir says kw, and the oi says eye: KWY-ur
+B2U26	orchestra	the ch in orchestra says k
+B2U26	sociable	the ci in sociable says sh: SOH-shuh-bul
+B2U26	exhausting	the x in exhausting says gz
+B2U26	excursion	the sion in excursion says zhun
+B2U26	barbecue	the que in barbecue says kyoo: BAR-bi-kyoo
+B2U27	audition	the ti in audition says sh: aw-DISH-un
+B2U27	playwright	the w in playwright is not said: PLAY-ryt
+B2U27	scenery	the sc in scenery says s
+B2U27	whistle	the t in whistle is not said: WIS-ul
+B2U27	expression	the x in expression says ks
+B2U27	breath	the ea in breath says the short e: BRETH
+B2U27	professional	the c in professional says sh
+B2U28	heritage	the age in heritage says ij: HAIR-uh-tij
+B2U28	exhibition	the ti in exhibition says sh: ek-si-BISH-un
+B2U28	relic	the c in relic says k
+B2U28	monument	the u in monument is weak: MON-yoo-munt
+B2U28	inscription	the sc in inscription says s
+B2U28	century	the t in century says ch: SEN-chuh-ree
+B2U28	ancient	the ci in ancient says sh: AYN-shunt
+B2U28	ancestor	the c in ancestor says s
+B2U28	myth	the y in myth is short: MITH
+B2U28	antique	the que in antique says k: an-TEEK
+B2U28	statue	the tu in statue says choo: STACH-oo
+B2U28	castle	the t in castle is not said: KAS-ul
+B2U29	wound	the ou in wound says the long oo: WOOND
+B2U29	bruise	the ui in bruise says the long oo: BROOZ
+B2U29	recovery	the c in recovery says k
+B2U29	strengthen	the g in strengthen is not said: STREN-thun
+B2U29	massage	the ge in massage says zh: muh-SAHZH
+B2U29	discourage	the ou in discourage says the short u: dis-KUR-ij
+B2U29	surgery	the g in surgery says j
+B2U29	muscle	the c in muscle is not said: MUS-ul
+B2U29	wrist	the w in wrist is not said: RIST
+B2U29	ache	the ch in ache says k: AYK
+B2U30	mayor	the yor in mayor says ur: MAY-ur
+B2U30	scheme	the sch in scheme says sk: SKEEM
+B2U30	consensus	the c in consensus says k: kun-SEN-sus
+B2U30	candidate	the a in candidate is weak: KAN-di-dit
+B2U30	district	the t in district is not said: DIS-trikt
+B2U30	facility	the c in facility says s
+B2U30	whereas	the ea in whereas says air: wair-AZ
+B2U31	aerobics	the aer in aerobics says air: air-OH-biks
+B2U31	sequence	the qu in sequence says kw
+B2U31	circuit	the ui in circuit says er, and the last c is not said: SER-kit
+B2U31	endurance	the dur in endurance says dyoor: in-DYOOR-uns
+B2U31	kneel	the k in kneel is not said: NEEL
+B2U31	rhythm	the h in rhythm is not said: RITH-um
+B2U31	sweat	the ea in sweat says the short e: SWET
+B2U31	steady	the ea in steady says the short e: STED-ee
+B2U32	sincere	the c in sincere says s
+B2U32	sincerity	the c in sincerity says s
+B2U32	honesty	the h in honesty is not said: ON-uh-stee
+B2U32	swear	the ear in swear says air: SWAIR
+B2U32	betray	the ea in betray says ay: bi-TRAY
+B2U32	nasty	the a in nasty says ah: NAH-stee
+B2U33	identity	the i in identity says eye: eye-DEN-tuh-tee
+B2U33	temporarily	the o in temporarily is not said: TEM-puh-rair-uh-lee
+B2U33	refuge	the u in refuge says yoo: REF-yooj
+B2U33	displace	the c in displace says s
+B2U33	protection	the c in protection says k
+B2U33	cupboard	the p in cupboard is not said, and the oo says the short u: KUB-urd
+B2U33	minor	the i in minor says eye: MY-nur
+B2U33	pregnant	the g in pregnant is not said: PREG-nunt
+B2U33	ambulance	the u in ambulance is weak: AM-byuh-luns
+B2U34	circumstance	the c in circumstance says s
+B2U34	deserve	the s in deserve says z
+B2U34	exception	the x in exception says ks
+B2U34	eventually	the tual in eventually says choo-ul: i-VEN-choo-uh-lee
+B2U34	identical	the c in identical says k
+B2U34	delicate	the c in delicate says k
+B2U34	fasten	the t in fasten is not said: FAS-un
+B2U34	inscribe	the sc in inscribe says sk
+B2U34	identification	the c in identification says k
+B2U34	suspicion	the ci in suspicion says sh: suh-SPISH-un
+B2U34	deceive	the c in deceive says s
+B2U34	burglar	the ar in burglar says er: BER-glur
+B2U34	burglary	the ar in burglary says er
+B2U34	abandoned	the a in abandoned is weak: uh-BAN-dund
+B2U34	linger	the g in linger says j
+B2U34	impatiently	the ti in impatiently says sh: im-PAY-shunt-lee
+B2U35	courtesy	the our in courtesy says er: KER-tuh-see
+B2U35	assignment	the g in assignment is not said: uh-SYNE-munt
+B2U35	contribution	the u in contribution says yoo: kon-tri-BYOO-shun
+B2U35	recipe	the e in recipe says uh, and the last e is not said: RES-uh-pee
+B2U35	sufficient	the ci in sufficient says sh: suh-FISH-unt
+B2U35	insufficient	the ci in insufficient says sh
+B2U35	abundance	the u in abundance is weak: uh-BUN-duns
+B2U35	rough	the ough in rough says uff: RUF
+B2U35	squeeze	the qu in squeeze says kw
+B2U35	stew	the ew in stew says the long oo: STOO
+B2U35	compliment	the o in compliment is weak: KOM-pluh-munt
+B2U35	disgusting	the g in disgusting says j
+B2U35	salty	the al in salty says awl: SAWL-tee
+B2U35	sour	the our in sour says ow-er: SOW-ur
+B2U35	recycling	the cy in recycling says sy: ree-SY-klung
+B2U35	disposal	the s in disposal says z
+B2U35	dozen	the o in dozen says the short u: DUZ-un
+B2U36	calmly	the al in calmly says ahm: KAHM-lee
+B2U36	cellar	the c in cellar says s
+B2U36	oxygen	the x in oxygen says ks, and the y is short: OK-si-jun
+B2U36	debris	the s in debris is not said: DEB-ree
+B2U36	victim	the c in victim says k
+B2U37	exclusion	the sion in exclusion says zhun
+B2U37	maintenance	the tenance in maintenance says tuh-nuns: MAYN-tuh-nuns
+B2U37	lightning	the g in lightning is not said: LYTE-ning
+B2U37	plumber	the b in plumber is not said: PLUM-ur
+B2U37	electrician	the ci in electrician says sh: i-lek-TRISH-un
+B2U37	assemble	the bl in assemble is said: uh-SEM-bul
+B2U37	hedge	the dg in hedge says j
+B2U37	concrete	the e at the end of concrete is not said: KON-kreet
+B2U37	caution	the ti in caution says sh: KAW-shun
+B2U38	brochure	the ch in brochure says sh, and the ure says oor: broh-SHOOR
+B2U38	instruct	the c in instruct says k
+B2U38	viewpoint	the iew in viewpoint says yoo: VYOO-poynt
+B2U38	outskirts	the ir in outskirts says er: OWT-skerits
+B2U38	thirst	the ir in thirst says er
+B2U38	tiring	the i in tiring says eye: TY-ring
+B2U38	farewell	the fare in farewell says fair: fair-WEL
+B2U39	atmosphere	the ph in atmosphere says f
+B2U39	genre	the g in genre says zh: ZHAHN-ruh
+B2U39	revenge	the ge in revenge says j
+B2U39	coincidence	the co in coincidence says koh, and the ci says s: koh-IN-si-duns
+B2U39	despair	the ai in despair says air: di-SPAIR
+B2U39	grief	the ie in grief says the long ee: GREEF
+B2U39	critic	the c in critic says k
+B2U39	masterpiece	the iece in masterpiece says ees: MAS-ter-pees
+B2U40	obstacle	the b in obstacle is not said: OB-stuh-kul
+B2U40	scope	the c in scope says k
+B2U40	uncertainty	the c in uncertainty says s
+B2U40	unclear	the ear in unclear says eer: un-KLEER
+B2U40	vague	the gue in vague says g: VAYG
+B2U40	ambiguous	the u in ambiguous says yoo: am-BIG-yoo-us
+B2U40	transparent	the ar in transparent says air: trans-PAIR-unt
+B2U40	quantify	the qu in quantify says kw
+B2U40	concerned	the c in concerned says s
+B2U40	adjustment	the dj in adjustment says j
+B2U40	realistic	the ea in realistic says ree-uh: ree-uh-LIS-tik
+B2U40	efficient	the ci in efficient says sh: i-FISH-unt
+B2U40	cautious	the ti in cautious says sh: KAW-shus
+B2U40	execute	the x in execute says ks
+B2U40	resist	the s in resist says z
+B2U40	straightforward	the ough in straightforward says or
