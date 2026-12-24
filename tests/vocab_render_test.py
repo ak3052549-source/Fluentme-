@@ -32,7 +32,7 @@ def build():
     if not os.path.exists(os.path.join(base, 'index.js')):
         raise SystemExit('could not compile the data: ' + r.stderr[-1200:])
     node = ("const m=require(process.argv[1]+'/index.js');"
-            "const units=m.D.units.map(u=>({id:u.id,declared:(u.vocab_ids||[]).length}));"
+            "const units=m.D.units.map(u=>({id:u.id,declared:(u.vocab_ids||[]).length,ids:u.vocab_ids||[]}));"
             "const cards={};"
             "m.D.units.forEach(u=>(u.vocab_ids||[]).forEach(id=>{cards[id]={id:id,unit:u.id};}));"
             "const path=require('path');"
@@ -70,13 +70,23 @@ def audit(vocab, units, alias, quiet=False):
     rendered = {}
     for w in kept:
         rendered[w['unit']] = rendered.get(w['unit'], 0) + 1
+    # A unit is short when the app builds fewer cards than it declares and something is not
+    # accounted for. A card that the bank carries once and a higher unit teaches again is the
+    # A2-on-top-of-A1 design, and ALIAS names it; a card that vanishes with no alias is the
+    # fault. The two are counted separately so neither can hide inside the other.
+    built = {}
+    for w in kept:
+        built.setdefault(w['unit'], set()).add(w['id'])
     short = []
     for u in units:
-        if not u['id'].startswith('B2'):
-            continue
         got = rendered.get(u['id'], 0)
-        if got != u['declared']:
-            short.append((u['id'], u['declared'], got))
+        if got == u['declared']:
+            continue
+        missing = set(u.get('ids') or []) - built.get(u['id'], set())
+        unexplained = sorted(m for m in missing if m not in alias)
+        explained = len(missing) - len(unexplained)
+        if unexplained or len(missing) == 0:
+            short.append((u['id'], u['declared'], got, unexplained, explained))
     b2_alias = {k: v for k, v in alias.items() if str(k).startswith('B2')}
     return dupes, short, b2_alias
 
@@ -94,8 +104,6 @@ def dropped_cards(cards, vocab, owner):
     out = []
     for c in cards:
         if c['id'] in kept:
-            continue
-        if not str(c.get('unit') or '').startswith('B2'):
             continue
         if not str(c.get('en') or '').strip():
             continue
@@ -117,7 +125,7 @@ def control():
     units = [{'id': 'B2U16', 'declared': 1}, {'id': 'B2U18', 'declared': 2}]
     dupes, short, b2_alias = audit(vocab, units, {'B2U18-2': 'B2U16-8'})
     assert dupes and dupes[0][0] == 'crash', dupes
-    assert short == [('B2U18', 2, 1)], short
+    assert short and short[0][:3] == ('B2U18', 2, 1) and short[0][3] == [], short
     assert b2_alias == {'B2U18-2': 'B2U16-8'}, b2_alias
     # and the same data with the duplicate spelled differently is still a duplicate
     vocab[2]['en'] = 'CRASH\t'
@@ -160,21 +168,29 @@ def check():
     for w in vocab:
         rendered[w['unit']] = rendered.get(w['unit'], 0) + 1
     bad = short
-    for uid, declared, got in bad:
-        print('FAIL %s declares %d cards and the app builds %d' % (uid, declared, got))
+    for uid, declared, got, unexplained, explained in bad:
+        print('FAIL %s declares %d cards and the app builds %d; %d unexplained (%s), %d aliased'
+              % (uid, declared, got, len(unexplained), ', '.join(unexplained[:4]), explained))
     assert not bad, '%d unit(s) whose rendered vocabulary is short' % len(bad)
 
-    total = sum(u['declared'] for u in data['units'] if u['id'].startswith('B2'))
-    print('Vocabulary render: %d B2 units, %d cards declared, %d cards built, no duplicated '
-          'headword, %d alias(es) in the whole level.' % (
-              sum(1 for u in data['units'] if u['id'].startswith('B2')), total,
-              sum(rendered.get(u['id'], 0) for u in data['units'] if u['id'].startswith('B2')),
+    # A short unit that an alias explains is reported, not hidden: the number of units the
+    # widening found short is part of the output whether or not it is a fault.
+    aliased_short = [(u['id'], u['declared'], rendered.get(u['id'], 0))
+                     for u in data['units'] if rendered.get(u['id'], 0) != u['declared']]
+    for uid, declared, got in aliased_short:
+        print('Note %s declares %d cards and builds %d: the difference is a card the bank keeps '
+              'once and an alias names, which is the A2-on-top-of-A1 design.' % (uid, declared, got))
+    total = sum(u['declared'] for u in data['units'])
+    print('Vocabulary render: %d units across all six levels, %d cards declared, %d cards built, '
+          'no duplicated headword, %d alias(es) in the whole bank.' % (
+              len(data['units']), total, sum(rendered.get(u['id'], 0) for u in data['units']),
               len(alias)))
     for k, v in sorted(b2_alias.items()):
         print('FAIL B2 alias: %s was dropped and points at %s' % (k, v))
     assert not b2_alias, 'B2 still carries %d dropped card(s): %s' % (len(b2_alias), sorted(b2_alias)[:5])
-    print('B2 aliases: none. Older levels carry %d, which is the A2-on-top-of-A1 design, not a B2 '
-          'duplicate.' % (len(alias) - len(b2_alias)))
+    print('B2 aliases: none. The other levels carry %d, which is the A2-on-top-of-A1 design: a word '
+          'taught again at a higher level is the same card, not a duplicate. That rule stays B2-only '
+          'on purpose.' % (len(alias) - len(b2_alias)))
 
 
 if __name__ == '__main__':
