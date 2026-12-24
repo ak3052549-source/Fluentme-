@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# A blank screen must not ship, and pushing is what ships.
+#
+# The navigation walker builds the app and walks every path in all six levels: each entry opened,
+# each screen asserted to draw its own content, and each closed again both through the app's own X
+# and through the phone's back. A failure here blocks the push, so the blank-screen class Ahmed hit
+# on 22 December cannot reach the preview.
+#
+# It runs on push and not on commit on purpose: every commit would pay a build and a browser for
+# work that is not shippable yet, and there are far more commits than pushes. The whole walk is
+# about three and a half minutes on a clean tree, most of it the build.
+#
+# Bypass is possible with --no-verify. Do not use it: a bypassed walk is how a blank screen ships.
+set -u
+cd "$(dirname "$0")/.." || exit 1
+echo "pre-push: walking the navigation - build plus six levels, about 3.5 minutes"
+if ! python3 tests/walk_nav.py; then
+    echo "pre-push: blocked - the navigation walk failed; a screen did not draw its own content" >&2
+    exit 1
+fi
+echo "pre-push: the navigation walk passed"

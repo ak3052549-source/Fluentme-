@@ -299,7 +299,68 @@ AUDIT = """<script>
       if (home2.screen !== 'home') out.fails.push('shelf: back did not return to the path');
       else if (home2.drawn === 0) out.fails.push('shelf: the path came back blank - ' + home2.text);
     }
+
+    // The dictionary's own controls are an about panel and the rows themselves, so the depth here is
+    // a row, not the first button. The progress screen is one report with no screen inside it; the
+    // "in" step is its depth, and deepen records that there is nothing further to open.
+    await deepen('dictionary', 'قاموس', '.fm-dictrow');
+    await deepen('progress', 'تقدّمي');
   }
+
+    // The dictionary and my progress are opened and backed out by the path walk above, which is not
+    // depth. This takes each one a level further: the first control inside the screen is pressed, and
+    // what it opens has to draw its own content and then come back to a screen that still does.
+    async function deepen(label, match, innerSel) {
+      var tool = all('.fm-tool').filter(function (b) {
+        return (b.innerText || '').indexOf(match) >= 0;
+      })[0];
+      if (!tool) return;
+      tool.click();
+      await wait(800);
+      var inside = look();
+      out.steps.push({ at: label + ' in', state: inside, where: where() });
+      if (inside.content === 0) out.fails.push(label + ': opened with nothing on it - ' + inside.text);
+      if (innerSel === '.fm-dictrow') {
+        // The dictionary lists nothing until something is typed, so depth here means a real lookup:
+        // type a word the bank certainly holds, wait for the rows, then open one.
+        var inp = q('input');
+        if (inp) {
+          var setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
+          setter.call(inp, 'work');
+          inp.dispatchEvent(new Event('input', { bubbles: true }));
+          await wait(900);
+        }
+      }
+      var inner = all(innerSel || 'button, [role="button"], .fm-card, .fm-bigcard').filter(function (e) {
+        if (e.closest('.fm-x') || e.classList.contains('fm-x')) return false;
+        var b = e.getBoundingClientRect();
+        return b.height > 0 && b.width > 0;
+      })[0];
+      if (inner) {
+        inner.click();
+        await wait(700);
+        var deeper = look();
+        out.steps.push({ at: label + ' deeper', state: deeper, where: where() });
+        if (deeper.content === 0) {
+          out.fails.push(label + ': the first control inside opened a screen with nothing on it - ' + deeper.text);
+        }
+        var x = q('.fm-x');
+        if (x) { x.click(); await wait(600); }
+        var backIn = look();
+        out.steps.push({ at: label + ' back', state: backIn });
+        if (backIn.content === 0) {
+          out.fails.push(label + ': coming back from inside left the screen empty - ' + backIn.text);
+        }
+      } else {
+        out.steps.push({ at: label + ' no inner navigation', state: inside });
+      }
+      var out2 = q('.fm-x');
+      if (out2) { out2.click(); await wait(700); }
+      var home3 = look();
+      out.steps.push({ at: label + ' home', state: home3 });
+      if (home3.screen !== 'home') out.fails.push(label + ': back did not return to the path, it landed on ' + home3.screen);
+      else if (home3.drawn === 0 && home3.content === 0) out.fails.push(label + ': the path came back blank - ' + home3.text);
+    }
 
   function dump() {
     var pre = document.getElementById('nav');
@@ -387,7 +448,8 @@ def main():
         got = run(lv, depth)
         fails.extend('%s: %s' % (lv, f) for f in got.get('fails', []))
         if depth:
-            ins = [s for s in got.get('steps', []) if s.get('at', '').endswith(' in')]
+            ins = [s for s in got.get('steps', [])
+                   if s.get('at', '').endswith(' in') or 'deeper' in s.get('at', '')]
             locked = got.get('locked', 0)
             print('%s: %d entries, %d opened and walked, %d locked and not walked, %d failures'
                   % (lv, len(got.get('entries', [])), len(ins), locked, len(got.get('fails', []))))
