@@ -951,6 +951,128 @@ export const A2U1_GRAMMAR: any[] = [
             "form",
             "visitor"
         ]
+    },
+    {
+        "id": "A2G32",
+        "order": 326,
+        "level": "A2",
+        "unit": "A2U1",
+        "block": "A",
+        "family": "G20",
+        "title_ar": "السؤال بـ be: where وwho وwhat",
+        "title_en": "be: wh-questions",
+        "book_ref": "",
+        "rule_ar": "نسأل عن المكان أو الشخص أو الشيء بـ be، فنقدّم أداة السؤال على الفعل:\nWhere is the meeting? / Who is your manager?\nالترتيب: أداة السؤال ثم be ثم الفاعل. ولا نكرر be بعد الفاعل.\nمع الجمع نستخدم are: Where are the forms? ومع I نستخدم am: Why am I here?\nوالجواب القصير يعيد be وحدها: It is in reception. / He is my manager.",
+        "forms": [
+            {
+                "label": "عن المكان",
+                "example": "Where is the entrance? / Where are the forms?"
+            },
+            {
+                "label": "عن الشخص",
+                "example": "Who is your manager? / Who are the visitors?"
+            },
+            {
+                "label": "عن الشيء",
+                "example": "What is this? / What are these?"
+            },
+            {
+                "label": "عن الوقت",
+                "example": "When is the meeting?"
+            },
+            {
+                "label": "عن السبب",
+                "example": "Why are you late?"
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nWhere the meeting is?\nالصواب|\nWhere is the meeting?\n",
+        "example": "Where is the meeting? It is in reception on the first floor.",
+        "examples": [
+            "Where is the meeting? It is in reception on the first floor.",
+            "Who is the visitor at the entrance?",
+            "What is your email address?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "___ is the printer? It is next to the entrance.",
+                "options": [
+                    "Where",
+                    "Who",
+                    "What",
+                    "When"
+                ],
+                "answer": 0,
+                "why": "السؤال عن المكان يبدأ بـ Where."
+            },
+            {
+                "kind": "choice",
+                "q": "___ is your manager? The man with the blue badge.",
+                "options": [
+                    "What",
+                    "Who",
+                    "Where",
+                    "Why"
+                ],
+                "answer": 1,
+                "why": "السؤال عن شخص يبدأ بـ Who."
+            },
+            {
+                "kind": "choice",
+                "q": "___ are the forms? They are on your desk.",
+                "options": [
+                    "Where",
+                    "Who",
+                    "What",
+                    "Why"
+                ],
+                "answer": 0,
+                "why": "الجمع forms يحتاج are، والسؤال عن مكانها Where."
+            },
+            {
+                "kind": "fix",
+                "wrong": "Where the reception is?",
+                "accept": [
+                    "Where is the reception?"
+                ],
+                "why": "be يأتي قبل الفاعل في السؤال: Where is the reception?"
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "?",
+                    "the",
+                    "is",
+                    "Where",
+                    "meeting"
+                ],
+                "answer": "Where is the meeting?",
+                "why": "أداة السؤال ثم be ثم الفاعل."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تسأل زميلك عن مكان الاجتماع.",
+                "accept": [
+                    "Where is the meeting?",
+                    "Where is the meeting, please?"
+                ],
+                "why": "Where is the meeting?"
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "manager",
+            "colleague",
+            "team",
+            "meeting",
+            "entrance",
+            "badge",
+            "form",
+            "email",
+            "visitor",
+            "reception",
+            "printer"
+        ]
     }];
 
 export const A2U1_DIALOGUES = [
