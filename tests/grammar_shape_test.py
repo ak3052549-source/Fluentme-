@@ -104,6 +104,41 @@ def baseline():
     return out
 
 
+def order_solvable(ex):
+    """Whether an order exercise can be answered at all: its tokens, in some order, must be
+    exactly the words of its answer. A2G12 shipped lunch/call/me/before for "Call me before
+    lunch" and B1G6 remember/to/the/door/lock for "Remember to lock the door" - a learner
+    dragging those tokens could never reach the answer, and nothing said so until this check
+    could read the files they sit in."""
+    toks = [t for t in (ex.get('tokens') or []) if t not in '.?!,']
+    words = [re.sub(r'[.?!,]+$', '', w) for w in
+             re.split(r'\s+', (ex.get('answer') or '').strip()) if w]
+    words = [w for w in words if w and w not in '.?!,']
+    return sorted(t.lower() for t in toks) == sorted(w.lower() for w in words)
+
+
+def control():
+    """The two shapes that shipped, run through the same rule. A pass cannot come from a rule
+    that sees nothing."""
+    bad = [
+        # A word the answer needs and the tokens do not have.
+        {'kind': 'order', 'tokens': ['lunch', 'call', 'before'],
+         'answer': 'Call me before lunch.'},
+        # A token that is in no answer.
+        {'kind': 'order', 'tokens': ['remember', 'to', 'the', 'door', 'lock', 'now'],
+         'answer': 'Remember to lock the door.'},
+    ]
+    good = {'kind': 'order', 'tokens': ['me', 'before', 'lunch', 'call'],
+            'answer': 'Call me before lunch.'}
+    problems = []
+    for ex in bad:
+        if order_solvable(ex):
+            problems.append('an unsolvable token list passed: %r' % (ex['tokens'],))
+    if not order_solvable(good):
+        problems.append('a solvable token list failed')
+    return problems
+
+
 def main():
     listing = '--list' in sys.argv
     base = baseline()
@@ -129,12 +164,7 @@ def main():
                 if opts[ans].strip().lower() in examples:
                     repeated.append((g['id'], i, opts[ans]))
             elif kind == 'order':
-                # An order exercise's answer must be its own tokens, in some order.
-                toks = [t for t in (ex.get('tokens') or []) if t not in '.?!,']
-                words = [re.sub(r'[.?!,]+$', '', w) for w in
-                         re.split(r'\s+', (ex.get('answer') or '').strip()) if w]
-                words = [w for w in words if w and w not in '.?!,']
-                if sorted(t.lower() for t in toks) != sorted(w.lower() for w in words):
+                if not order_solvable(ex):
                     bad_order.append((g['id'], i))
             elif kind in ('fix', 'say'):
                 if not (ex.get('accept') or []):
@@ -151,6 +181,12 @@ def main():
         for gid, shared, allowed in worse:
             print('worse %s: %d form lines repeat an example, baseline %d'
                   % (gid, shared, allowed))
+    control_problems = control()
+    for msg in control_problems:
+        print('FAIL control: %s' % msg)
+    if control_problems:
+        print('grammar_shape_test: the order rule cannot see the shape it exists for')
+        return 1
     if bad_key:
         print('grammar_shape_test: %d exercise key(s) are not one of their options: %s'
               % (len(bad_key), bad_key[:6]))
