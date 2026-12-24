@@ -40,7 +40,12 @@ for (const u of units) {
         seen[sig] = (seen[sig] || 0) + 1;
     }
     const keys = Object.keys(seen);
-    const expected = SHAPES[u.id] || {word:5, grammar:3, pattern:2, listen:3};
+    const raw = SHAPES[u.id] || {word:5, grammar:3, pattern:2, listen:3};
+    // A kind with no items is absent from what the builder reports, so a zero in the
+    // expectation has to be dropped before the two are compared - otherwise a unit that
+    // teaches no grammar fails for reporting no grammar key rather than for a wrong shape.
+    const expected = {};
+    for (const k of Object.keys(raw)) if (raw[k]) expected[k] = raw[k];
     const want = Object.values(expected).reduce((a, b) => a + b, 0) + ':' + JSON.stringify(expected);
     const ok = keys.length === 1 && keys[0] === want;
     if (!ok) { bad += 1; console.log('UNSTABLE ' + u.id + ' want ' + want + ' got ' + JSON.stringify(seen)); }

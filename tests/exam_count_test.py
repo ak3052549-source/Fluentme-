@@ -49,6 +49,25 @@ def data_shapes():
         for item in arr:
             by[item['kind']] = by.get(item['kind'], 0) + 1
         out[m.group(1).upper()] = by
+    # A unit that teaches no grammar point has no grammar items in its exam: the items were
+    # built from the point, so when the point leaves the unit, so do they. That shape is
+    # written here from the unit's own grammar count rather than tolerated as a fault, so an
+    # emptied unit's exam is still held to a shape - a ten-item one - and a unit that quietly
+    # loses items it should still have is caught.
+    for path in sorted(os.listdir(os.path.join(ROOT, 'src', 'data'))):
+        g = re.fullmatch(r'([a-z0-9]+u\d+)grammar\.ts', path)
+        if not g:
+            continue
+        text = open(os.path.join(ROOT, 'src', 'data', path), encoding='utf-8').read()
+        try:
+            arr = json.JSONDecoder().raw_decode(text[text.index('[', text.index('=')):])[0]
+        except ValueError:
+            continue
+        unit = g.group(1).upper()
+        if unit in out:
+            continue
+        if not [x for x in arr if isinstance(x, dict) and x.get('title_en')]:
+            out[unit] = {'word': 5, 'grammar': 0, 'pattern': 2, 'listen': 3}
     return out
 
 

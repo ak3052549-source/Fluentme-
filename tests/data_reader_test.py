@@ -43,7 +43,7 @@ def main():
     except Unreadable:
         pass
 
-    banks, annotated, empty, failed = 0, 0, [], []
+    banks, annotated, empty, failed, emptied = 0, 0, [], [], []
     for p in sorted(glob.glob(os.path.join(DATA, '*.ts'))):
         if os.path.basename(p) in CODE:
             continue
@@ -60,7 +60,13 @@ def main():
             failed.append(str(e))
             continue
         if not arr:
-            empty.append(os.path.basename(p))
+            # A grammar file with no points is a legitimate shape since the moves began: a unit
+            # whose points all went to another level keeps its file and its export, empty. Any
+            # other empty array is still a fault, because it means a bank went missing.
+            if os.path.basename(p).endswith('grammar.ts'):
+                emptied.append(os.path.basename(p))
+            else:
+                empty.append(os.path.basename(p))
     if failed or empty:
         for f in failed[:10]:
             print('data_reader_test: %s' % f)
@@ -68,8 +74,8 @@ def main():
             print('data_reader_test: %s exports an empty array' % f)
         print('data_reader_test: FAILED %d unreadable, %d empty, of %d files' % (len(failed), len(empty), banks))
         sys.exit(1)
-    print('data_reader_test: ok, %d data files read (%d declared with a type annotation, %d without)'
-          % (banks, annotated, banks - annotated))
+    print('data_reader_test: ok, %d data files read (%d declared with a type annotation, %d without), '
+          '%d grammar file(s) hold no points' % (banks, annotated, banks - annotated, len(emptied)))
 
 
 if __name__ == '__main__':
