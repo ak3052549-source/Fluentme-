@@ -29,7 +29,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRON = os.path.join(ROOT, 'src', 'pron.ts')
 TSV_GLOB = os.path.join(ROOT, 'docs', '*-letter-notes.tsv')
 ARABIC = re.compile(r'[\u0600-\u06ff]')
-CITED = re.compile(r'the ([a-z]{1,3}(?: [a-z]{1,3})?) in ([a-z][a-z\'\- ]*)')
+CITED = re.compile(r'the ([a-z]{1,6}(?: [a-z]{1,6})?) in ([a-z][a-z\'\- ]*)')
 
 
 def pron_map():
