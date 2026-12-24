@@ -47,6 +47,7 @@ C1U3	subsequent	the qu in subsequent says kw
 C1U3	subsequently	the qu in subsequently says kw
 C1U3	incur	the ur in incur says er
 C1U4	accountable	the cc in accountable says k
+C1U4	breach	the ea in breach says the long ee: BREECH
 C1U4	condemn	the n in condemn is not said: kun-DEM
 C1U4	denial	the ia in denial is two sounds: di-NY-ul
 C1U4	disclosure	the s in disclosure says zh: dis-KLOH-zhur
@@ -95,7 +96,7 @@ C1U7	endure	the u in endure says yoor: in-DYOOR
 C1U7	beneficiary	the ci in beneficiary says sh: ben-uh-FISH-uh-ree
 C1U7	beneficial	the ci in beneficial says sh
 C1U7	tribunal	the tri in tribunal says try: try-BYOO-nul
-C1U7	fulfil	the l at the end of fulfil is written once: ful-FIL
+C1U7	fulfil	the l at the end of fulfil is said once: ful-FIL
 C1U8	deficiency	the ci in deficiency says sh: di-FISH-un-see
 C1U8	inadequate	the qu in inadequate says kw
 C1U8	defect	the c in defect says k
@@ -205,6 +206,7 @@ C1U14	presumably	the s in presumably says z: pri-ZYOO-muh-blee
 C1U14	elaborate	the ate in elaborate says ut: i-LAB-ur-ut
 C1U14	accumulate	the cc in accumulate says k
 C1U14	circulate	the first c in circulate says s
+C1U15	plead	the ea in plead says the long ee: PLEED
 C1U15	prevail	the ai in prevail says ay: pri-VAYL
 C1U15	recipient	the c in recipient says s
 C1U15	recount	the ou in recount says ow: ri-KOWNT
@@ -266,3 +268,209 @@ C1U18	succession	the cc in succession says ks
 C1U18	successor	the cc in successor says ks
 C1U18	sophisticated	the ph in sophisticated says f
 C1U18	inclined	the i in inclined says eye: in-KLYND
+C1U19	devise	the s in devise says z
+C1U19	administer	the a in administer is weak: ud-MIN-uh-stur
+C1U19	consecutive	the c in consecutive says k
+C1U19	behalf	the half in behalf says hahf: bi-HAHF
+C1U19	continually	the tual in continually says choo-ul: kun-TIN-yoo-uh-lee
+C1U19	coincide	the co in coincide says koh
+C1U19	ensue	the ue in ensue says the long oo: in-SOO
+C1U19	relieve	the ie in relieve says the long ee: ri-LEEV
+C1U19	dissolve	the ss in dissolve says z: di-ZOLV
+C1U19	comprise	the i in comprise says eye: kum-PRYZ
+C1U19	greatly	the ea in greatly says ay: GRAYT-lee
+C1U19	unprecedented	the c in unprecedented says s
+C1U20	epidemic	the c in epidemic says k
+C1U20	infect	the c in infect says k
+C1U20	infectious	the c in infectious says k, and the ious says shus: in-FEK-shus
+C1U20	immunity	the u in immunity says yoo: i-MYOO-nuh-tee
+C1U20	vaccination	the cc in vaccination says ks
+C1U20	tobacco	the cc in tobacco says k
+C1U20	pharmaceutical	the ph in pharmaceutical says f
+C1U20	reside	the i in reside says eye: ri-ZYD
+C1U20	alongside	the oa in alongside says uh: uh-LONG-syd
+C1U20	cooperate	the oo in cooperate says oh
+C1U20	inequality	the qu in inequality says kw
+C1U20	literacy	the c in literacy says s
+C1U20	diabetes	the e in diabetes says the long ee: dy-uh-BEE-teez
+C1U20	immune	the u in immune says yoo: i-MYOON
+C1U20	vaccinate	the cc in vaccinate says ks
+C1U21	premium	the i in premium says the long ee: PREE-mee-um
+C1U21	purely	the ure in purely says yoor: PYOO-ur-lee
+C1U21	vendor	the or in vendor says er
+C1U21	marketplace	the a in marketplace says ah: MAR-kit-plays
+C1U21	commerce	the c in commerce says k
+C1U21	induce	the c in induce says s
+C1U21	footprint	the oo in footprint says the short oo: FUT-print
+C1U21	viral	the i in viral says eye: VY-rul
+C1U21	flourish	the our in flourish says the short u: FLUR-ish
+C1U21	hilarious	the i in hilarious says air: hi-LAIR-ee-us
+C1U21	subscription	the sc in subscription says sk
+C1U21	preview	the iew in preview says yoo: PREE-vyoo
+C1U22	legislation	the g in legislation says j
+C1U22	unveil	the ei in unveil says ay: un-VAYL
+C1U22	democracy	the c in democracy says k
+C1U22	democratic	the c in democratic says k
+C1U22	headquarters	the quar in headquarters says kwor: HED-kwor-turz
+C1U22	economist	the c in economist says k
+C1U22	thrive	the i in thrive says eye: THRYV
+C1U22	worsen	the or in worsen says er
+C1U22	recession	the c in recession says s
+C1U22	municipal	the c in municipal says s
+C1U22	sovereignty	the eign in sovereignty says un: SOV-rin-tee
+C1U22	stimulus	the u in stimulus is weak: STIM-yuh-lus
+C1U22	tenure	the ure in tenure says yer: TEN-yur
+C1U22	regime	the g in regime says zh: ray-ZHEEM
+C1U23	ritual	the tual in ritual says choo-ul: RICH-oo-ul
+C1U23	worship	the wor in worship says wer: WER-ship
+C1U23	sacred	the a in sacred says ay: SAY-krid
+C1U23	funeral	the e in funeral is weak: FYOO-nur-ul
+C1U23	revival	the i in revival says eye: ry-VY-vul
+C1U23	pioneer	the eer in pioneer says eer: py-uh-NEER
+C1U23	symbolic	the c in symbolic says k
+C1U23	secular	the c in secular says k
+C1U23	indigenous	the g in indigenous says j: in-DIJ-uh-nus
+C1U23	spectrum	the c in spectrum says k
+C1U23	exotic	the x in exotic says gz: ig-ZOT-ik
+C1U23	mosque	the que in mosque says k: MOSK
+C1U23	parade	the a in parade says ay: puh-RAYD
+C1U23	scholar	the ch in scholar says k
+C1U24	conceive	the ei in conceive says the long ee: kun-SEEV
+C1U24	characterise	the ch in characterise says k
+C1U24	boundary	the ou in boundary says ow: BOWN-duh-ree
+C1U24	complexity	the x in complexity says ks
+C1U24	psychological	the ph in psychological says f
+C1U24	interact	the c in interact says k
+C1U24	consciousness	the sc in consciousness says sh: KON-shus-nus
+C1U24	genius	the i in genius says y: JEE-nyus
+C1U24	heighten	the gh in heighten is not said
+C1U24	intervene	the ene in intervene says een: in-tur-VEEN
+C1U24	spectator	the c in spectator says k
+C1U24	irony	the i in irony says eye: EYE-ruh-nee
+C1U24	intimate	the ate in intimate says ut: IN-ti-mut
+C1U24	creativity	the a in creativity says ay: kree-ay-TIV-uh-tee
+C1U24	dare	the are in dare says air: DAIR
+C1U24	scholarship	the ch in scholarship says k
+C1U24	intellectual	the tual in intellectual says choo-ul
+C1U25	aesthetic	the ae in aesthetic says es: es-THET-ik
+C1U25	excellence	the cc in excellence says ks
+C1U25	glorious	the i in glorious says y: GLOR-yus
+C1U25	magnificent	the ci in magnificent says s: mag-NIF-uh-sunt
+C1U25	gorgeous	the geous in gorgeous says jus: GOR-jus
+C1U25	crude	the u in crude says the long oo: KROOD
+C1U25	echo	the ch in echo says k
+C1U25	comic	the c in comic says k
+C1U25	tragic	the g in tragic says j
+C1U25	moving	the o in moving says the long oo: MOO-ving
+C1U25	formula	the u in formula says yoo: FOR-myoo-luh
+C1U25	spectacular	the c in spectacular says k
+C1U26	attorney	the ey in attorney says ee: uh-TUR-nee
+C1U26	clerk	the er in clerk says ar: KLARK
+C1U26	chaos	the ch in chaos says k
+C1U26	forbid	the or in forbid says er
+C1U26	tenant	the a in tenant is weak: TEN-unt
+C1U26	prosecute	the c in prosecute says s
+C1U26	accused	the cc in accused says k
+C1U26	accountant	the cc in accountant says k
+C1U26	cancellation	the cc in cancellation says k
+C1U26	casualty	the sual in casualty says zhoo-ul: KAZH-oo-ul-tee
+C1U26	conversion	the sion in conversion says zhun
+C1U26	economics	the c in economics says k
+C1U26	fortunate	the ate in fortunate says ut: FOR-chuh-nut
+C1U27	encouragement	the ou in encouragement says the short u
+C1U27	interface	the c in interface says s
+C1U27	encouraging	the ou in encouraging says the short u
+C1U27	engaging	the g in engaging says j
+C1U27	productive	the c in productive says k
+C1U27	interactive	the c in interactive says k
+C1U27	maximise	the x in maximise says ks
+C1U27	minimise	the x in minimise says ks
+C1U27	newsletter	the ews in newsletter says ooz: NOOZ-let-ur
+C1U27	accent	the cc in accent says ks
+C1U27	amusing	the s in amusing says z
+C1U27	ballet	the et in ballet says ay: bal-AY
+C1U28	trauma	the au in trauma says aw: TRAW-muh
+C1U28	deadly	the ea in deadly says the short e: DED-lee
+C1U28	dive	the i in dive says eye: DYV
+C1U28	devastating	the ea in devastating says the short e: DEV-uh-stay-ting
+C1U28	riot	the io in riot says eye-ut: RY-ut
+C1U28	genocide	the c in genocide says s
+C1U28	ecosystem	the y in ecosystem says eye: EYE-koh-sis-tum
+C1U28	humanitarian	the tarian in humanitarian says tair-ee-un
+C1U29	judicial	the ci in judicial says sh: joo-DISH-ul
+C1U29	magistrate	the g in magistrate says j
+C1U29	prosecutor	the c in prosecutor says s
+C1U29	acid	the c in acid says s
+C1U29	addiction	the cc in addiction says k
+C1U29	alien	the ie in alien says the long ee: AY-lee-un
+C1U29	compose	the s in compose says z
+C1U29	parliamentary	the ary in parliamentary says air-ee
+C1U29	curriculum	the c in curriculum says k
+C1U29	empire	the i in empire says eye: EM-pyre
+C1U29	electoral	the c in electoral says k
+C1U29	republic	the c in republic says k
+C1U29	coup	the ou in coup says the long oo: KOO
+C1U29	herb	the h in herb is not said: ERB
+C1U29	exile	the x in exile says ks
+C1U29	militia	the ti in militia says sh: mi-LISH-uh
+C1U29	extremist	the x in extremist says ks
+C1U29	seize	the ei in seize says the long ee: SEEZ
+C1U30	proceeds	the oe in proceeds says the long oo: PROH-seedz
+C1U30	composer	the s in composer says z
+C1U30	enterprise	the ise in enterprise says yz: EN-tur-pryz
+C1U30	franchise	the ch in franchise says sh, and the ise says yz: FRAN-chyz
+C1U30	dairy	the ai in dairy says air: DAIR-ee
+C1U30	electronics	the c in electronics says k
+C1U30	fabric	the c in fabric says k
+C1U30	flavour	the our in flavour says er: FLAY-vur
+C1U30	genetic	the g in genetic says j
+C1U30	warehouse	the ouse in warehouse says hows: WAIR-hows
+C1U30	grocery	the c in grocery says s
+C1U30	subscriber	the sc in subscriber says sk
+C1U30	subscribe	the sc in subscribe says sk
+C1U30	niche	the ch in niche says sh: NEESH
+C1U31	equation	the qu in equation says kw
+C1U31	specimen	the c in specimen says s
+C1U31	laser	the s in laser says z
+C1U31	optical	the c in optical says k
+C1U31	isolate	the o in isolate is weak: EYE-suh-layt
+C1U31	physician	the ci in physician says sh: fi-ZISH-un
+C1U31	practitioner	the ti in practitioner says sh: prak-TISH-un-ur
+C1U31	prescribe	the sc in prescribe says sk
+C1U31	surgical	the g in surgical says j
+C1U31	processor	the c in processor says s
+C1U31	pregnancy	the c in pregnancy says s
+C1U31	kidney	the ey in kidney says ee: KID-nee
+C1U31	limb	the b in limb is not said: LIM
+C1U32	footage	the oo in footage says the short oo: FUT-ij
+C1U32	colourful	the our in colourful says er
+C1U32	high-profile	the i in profile says eye
+C1U32	legendary	the ary in legendary says air-ee
+C1U32	prestigious	the ti in prestigious says tish: pres-TIJ-us
+C1U32	notorious	the ious in notorious says ee-us: noh-TOR-ee-us
+C1U32	infamous	the a in infamous is weak: IN-fuh-mus
+C1U32	divorce	the c in divorce says s
+C1U32	sequel	the qu in sequel says kw
+C1U32	serial	the e in serial says eer: SEER-ee-ul
+C1U33	burial	the ial in burial says ee-ul: BAIR-ee-ul
+C1U33	ancestral	the c in ancestral says s
+C1U33	descendant	the sc in descendant says s
+C1U33	elementary	the ary in elementary says air-ee
+C1U33	dialect	the dia in dialect says dy-uh: DY-uh-lekt
+C1U33	beloved	the ove in beloved says uv: bi-LUV-id
+C1U33	wander	the an in wander says on: WON-dur
+C1U33	relocate	the c in relocate says k
+C1U33	asylum	the y in asylum says eye: uh-SY-lum
+C1U33	sanctuary	the c in sanctuary says k
+C1U33	independence	the c in independence says s
+C1U33	invasion	the sion in invasion says zhun
+C1U34	aspire	the ire in aspire says eye-ur: uh-SPY-ur
+C1U34	triumph	the ph in triumph says f
+C1U34	strive	the i in strive says eye: STRYV
+C1U34	tragedy	the g in tragedy says j
+C1U34	arena	the e in arena says the long ee: uh-REE-nuh
+C1U34	conquer	the qu in conquer says k: KON-kur
+C1U34	dominance	the a in dominance is weak: DOM-uh-nuns
+C1U34	occupation	the cc in occupation says k
+C1U34	predecessor	the c in predecessor says s
+C1U34	precious	the ci in precious says sh: PRESH-us
