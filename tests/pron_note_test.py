@@ -18,6 +18,7 @@ This check holds the two halves together:
 
 Run: python3 tests/pron_note_test.py
 """
+import glob
 import io
 import json
 import os
@@ -26,7 +27,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRON = os.path.join(ROOT, 'src', 'pron.ts')
-TSV = os.path.join(ROOT, 'docs', 'a1-letter-notes.tsv')
+TSV_GLOB = os.path.join(ROOT, 'docs', '*-letter-notes.tsv')
 ARABIC = re.compile(r'[\u0600-\u06ff]')
 CITED = re.compile(r'the ([a-z]{1,3}(?: [a-z]{1,3})?) in ([a-z][a-z\'\- ]*)')
 
@@ -42,38 +43,67 @@ def pron_map():
 
 def tsv_rows():
     rows = []
-    for line in io.open(TSV, encoding='utf-8').read().splitlines():
-        if not line.strip() or line.startswith('#'):
-            continue
-        cells = line.split('\t')
-        if len(cells) >= 3:
-            rows.append((cells[0], cells[1], cells[2]))
+    for path in sorted(glob.glob(TSV_GLOB)):
+        for line in io.open(path, encoding='utf-8').read().splitlines():
+            if not line.strip() or line.startswith('#'):
+                continue
+            cells = line.split('\t')
+            if len(cells) >= 3:
+                rows.append((cells[0], cells[1], cells[2]))
     return rows
 
 
 def bank():
+    """Every card in the app's word bank, by its English headword."""
     words = {}
-    for i in range(1, 10):
-        path = os.path.join(ROOT, 'src', 'data', 'u%d.ts' % i)
-        s = io.open(path, encoding='utf-8').read()
-        m = re.search(r'export const U%d: any\[\] = (\[[\s\S]*?\n\];)' % i, s)
-        arr = json.JSONDecoder().raw_decode(m.group(1)[:-1])[0]
+    pattern = re.compile(r'^(u\d+|a2u\d+|b1u\d+|b2u\d+|c1u\d+|c2u\d+)\.ts$')
+    data = os.path.join(ROOT, 'src', 'data')
+    for name in sorted(os.listdir(data)):
+        if not pattern.match(name):
+            continue
+        s = io.open(os.path.join(data, name), encoding='utf-8').read()
+        m = re.search(r'export const [A-Z0-9_]+: any\[\] = (\[[\s\S]*?\n\];)', s)
+        if not m:
+            continue
+        try:
+            arr = json.JSONDecoder().raw_decode(m.group(1)[:-1])[0]
+        except Exception:
+            continue
         for c in arr:
             if isinstance(c, dict) and c.get('en'):
                 words[c['en']] = c.get('id', '')
     return words
 
 
+def order():
+    """Every card in the order the learner meets it: A1 first, then A2."""
+    seq = []
+    for level, count in (('', 9), ('a2', 8)):
+        for i in range(1, count + 1):
+            name = ('u%d.ts' % i) if not level else ('a2u%d.ts' % i)
+            path = os.path.join(ROOT, 'src', 'data', name)
+            if not os.path.exists(path):
+                continue
+            s = io.open(path, encoding='utf-8').read()
+            m = re.search(r'export const [A-Z0-9_]+: any\[\] = (\[[\s\S]*?\n\];)', s)
+            if not m:
+                continue
+            arr = json.JSONDecoder().raw_decode(m.group(1)[:-1])[0]
+            seq.extend(c['en'] for c in arr if isinstance(c, dict) and c.get('en'))
+    return seq
+
+
 def main():
     bad = []
+    order_ = order()
     pron = pron_map()
     rows = tsv_rows()
     cards = bank()
     if not pron or not rows:
-        print('FAIL: the list is empty in %s or %s' % (PRON, TSV))
+        print('FAIL: the list is empty in %s or %s' % (PRON, TSV_GLOB))
         return 1
     if len(pron) != len(rows):
-        bad.append('pron.ts has %d note(s), the tsv has %d' % (len(pron), len(rows)))
+        bad.append('pron.ts has %d note(s), the tsv files have %d' % (len(pron), len(rows)))
     tsv_map = {w: n for _, w, n in rows}
     for w, n in pron.items():
         if w not in tsv_map:
@@ -88,8 +118,12 @@ def main():
             bad.append('%s: not a card in the bank' % w)
         if ARABIC.search(n):
             bad.append('%s: the note contains Arabic letters' % w)
-        if ' as in ' in n:
-            bad.append('%s: the note compares to another word' % w)
+        for m in re.finditer(r' as in ([a-z][a-z\'\- ]*?)(?=[,.:;]|$)', n):
+            model = m.group(1).strip()
+            if model not in order_:
+                bad.append('%s: the note compares to "%s", which is not a card' % (w, model))
+            elif model in order_ and w in order_ and order_.index(model) >= order_.index(w):
+                bad.append('%s: the note compares to "%s", which the learner has not met yet' % (w, model))
         for m in CITED.finditer(n):
             letters, word = m.group(1).replace(' ', ''), m.group(2).strip()
             if word in pron or word in cards:
