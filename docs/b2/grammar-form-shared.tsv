@@ -1,7 +1,36 @@
 # box	form lines that repeat an example line
 # A form line and an example line carrying the same sentence means the learner
 # never sees the pattern as a pattern. This baseline may only shrink.
-box	shared
+box	shared form lines
+A2G13	1
+A2G14	1
+A2G15	1
+A2G16	3
+A2G22	1
+A2G25	3
+A2G27	2
+A2G29	1
+A2G5	3
+A2G6	3
+B1G10	3
+B1G11	3
+B1G12	3
+B1G13	3
+B1G14	3
+B1G15	1
+B1G16	1
+B1G17	1
+B1G18	2
+B1G19	3
+B1G2	2
+B1G20	2
+B1G3	3
+B1G4	2
+B1G5	3
+B1G6	2
+B1G7	3
+B1G8	3
+B1G9	3
 B2G1	3
 B2G10	3
 B2G11	3

@@ -203,10 +203,10 @@ export const A2U6_GRAMMAR: any[] = [
             {
                 "kind": "order",
                 "tokens": [
+                    "before",
                     "lunch",
                     "call",
-                    "me",
-                    "before"
+                    "me"
                 ],
                 "answer": "Call me before lunch.",
                 "why": "before ثم الاسم مباشرة."

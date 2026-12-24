@@ -187,11 +187,11 @@ export const B1U3_GRAMMAR: any[] = [
             {
                 "kind": "order",
                 "tokens": [
-                    "remember",
+                    "door",
                     "to",
                     "the",
-                    "door",
-                    "lock"
+                    "lock",
+                    "remember"
                 ],
                 "answer": "Remember to lock the door.",
                 "why": "remember to + مصدر: شيء عليك أن تفعله."

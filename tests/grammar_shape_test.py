@@ -20,6 +20,7 @@ box that gets worse fails here and a box that gets fixed lowers the number.
 import glob
 import io
 import json
+import re
 import os
 import sys
 
@@ -30,8 +31,18 @@ BASELINE = os.path.join(ROOT, 'docs', 'b2', 'grammar-form-shared.tsv')
 
 
 def payload(path):
+    """The grammar array in a file, read by its declaration rather than by the first bracket.
+
+    This used to decode from the first '[' in the file, which in a file declared
+    `export const A2U1_GRAMMAR: any[] = [` is the '[' of `any[]`: 16 of the 115 grammar files
+    read as zero boxes, every A2 file among them, and the check reported 98 boxes over a tree
+    that holds more. A check that cannot read a level's file reports it clean.
+    """
     s = io.open(path, encoding='utf-8').read()
-    return json.JSONDecoder().raw_decode(s[s.index('['):])[0]
+    m = re.search(r'export const [A-Za-z0-9_]+[^=]*=\s*\[', s)
+    if not m:
+        return []
+    return json.JSONDecoder().raw_decode(s[m.end() - 1:])[0]
 
 
 def boxes():
@@ -47,6 +58,23 @@ def boxes():
 
 
 KEY_BACKLOG = os.path.join(ROOT, 'docs', 'grammar-key-backlog.tsv')
+# The boxes that have no pattern line. This check could not read an A2 file until 25 December
+# 2026 (it decoded from the first bracket, which is the one in `any[]`), so 50 boxes across A2,
+# B1 and C2 have never been asked for one. The list may only shrink: a box here that gains a
+# pattern fails as stale, and a new box without one fails on the day it lands.
+PATTERN_BACKLOG = os.path.join(ROOT, 'docs', 'grammar-pattern-backlog.tsv')
+
+
+def pattern_backlog():
+    if not os.path.exists(PATTERN_BACKLOG):
+        return set()
+    out = set()
+    for line in io.open(PATTERN_BACKLOG, encoding='utf-8'):
+        if line.strip() and not line.startswith('#'):
+            cell = line.split('\t')[0].strip()
+            if cell and cell != 'box':
+                out.add(cell)
+    return out
 
 
 def key_backlog():
@@ -80,6 +108,7 @@ def main():
     listing = '--list' in sys.argv
     base = baseline()
     bad_key, repeated, worse, bare = [], [], [], []
+    bad_order, bad_accept = [], []
     shared_total = 0
     box_count = 0
     for g in boxes():
@@ -88,13 +117,28 @@ def main():
             bare.append(g['id'])
         examples = [e.strip().lower() for e in (g.get('examples') or [])]
         for i, ex in enumerate(g.get('exercises') or [], 1):
+            kind = ex.get('kind')
             opts = ex.get('options') or []
             ans = ex.get('answer')
-            if not isinstance(ans, int) or not 0 <= ans < len(opts):
-                bad_key.append((g['id'], i))
-                continue
-            if opts[ans].strip().lower() in examples:
-                repeated.append((g['id'], i, opts[ans]))
+            if opts:
+                # A choice exercise's key is a position in its options, and it must not be the
+                # box's own example read back.
+                if not isinstance(ans, int) or not 0 <= ans < len(opts):
+                    bad_key.append((g['id'], i))
+                    continue
+                if opts[ans].strip().lower() in examples:
+                    repeated.append((g['id'], i, opts[ans]))
+            elif kind == 'order':
+                # An order exercise's answer must be its own tokens, in some order.
+                toks = [t for t in (ex.get('tokens') or []) if t not in '.?!,']
+                words = [re.sub(r'[.?!,]+$', '', w) for w in
+                         re.split(r'\s+', (ex.get('answer') or '').strip()) if w]
+                words = [w for w in words if w and w not in '.?!,']
+                if sorted(t.lower() for t in toks) != sorted(w.lower() for w in words):
+                    bad_order.append((g['id'], i))
+            elif kind in ('fix', 'say'):
+                if not (ex.get('accept') or []):
+                    bad_accept.append((g['id'], i))
         forms = [(f.get('example') or '').strip().lower() for f in (g.get('forms') or [])]
         shared = len([f for f in forms if f and f in examples])
         shared_total += shared
@@ -110,6 +154,14 @@ def main():
     if bad_key:
         print('grammar_shape_test: %d exercise key(s) are not one of their options: %s'
               % (len(bad_key), bad_key[:6]))
+        return 1
+    if bad_order:
+        print('grammar_shape_test: %d order exercise(s) whose answer is not its own tokens: %s'
+              % (len(bad_order), bad_order[:6]))
+        return 1
+    if bad_accept:
+        print('grammar_shape_test: %d fix/say exercise(s) with nothing accepted: %s'
+              % (len(bad_accept), bad_accept[:6]))
         return 1
     known = key_backlog()
     fresh = [r for r in repeated if (r[0], str(r[1])) not in known]
@@ -127,17 +179,37 @@ def main():
         print('grammar_shape_test: %d exercise key(s) repeat the box\'s own example, '
               'all of them in docs/grammar-key-backlog.tsv: %s'
               % (len(repeated), ', '.join('%s ex%d' % (r[0], r[1]) for r in repeated[:12])))
-    if bare:
-        print('grammar_shape_test: %d box(es) have no pattern line: %s'
-              % (len(bare), ', '.join(bare[:8])))
+    if '--write-pattern-backlog' in sys.argv:
+        rows = ['# Grammar boxes with no pattern line. Written by tests/grammar_shape_test.py.',
+                '# The list may only shrink: a box here that gains a pattern fails as stale.',
+                '# These are the boxes the check could not read before 25 December 2026.',
+                'box']
+        io.open(PATTERN_BACKLOG, 'w', encoding='utf-8').write(
+            '\n'.join(rows + sorted(bare)) + '\n')
+        print('grammar_shape_test: wrote %s with %d box(es)'
+              % (os.path.relpath(PATTERN_BACKLOG, ROOT), len(bare)))
+        return 0
+    known_pattern = pattern_backlog()
+    fresh = [b for b in bare if b not in known_pattern]
+    stale = sorted(known_pattern - set(bare))
+    for b in fresh:
+        print('FAIL no pattern line %s' % b)
+    for b in stale:
+        print('FAIL stale pattern-backlog row %s now has a pattern' % b)
+    if fresh or stale:
+        print('grammar_shape_test: %d new box(es) without a pattern line, %d stale row(s), '
+              '%d in the backlog' % (len(fresh), len(stale), len(bare) - len(fresh)))
         return 1
+    if bare:
+        print('grammar_shape_test: %d box(es) have no pattern line, all of them in '
+              'docs/grammar-pattern-backlog.tsv' % len(bare))
     if worse:
         print('grammar_shape_test: %d box(es) repeat more form lines than their baseline: %s'
               % (len(worse), ', '.join('%s %d>%d' % w for w in worse)))
         return 1
-    print('grammar_shape_test: %d boxes over every level, every key is an option, no key '
-          'repeats an example outside docs/grammar-key-backlog.tsv, and %d form lines still '
-          'double an example (the recorded baseline)'
+    print('grammar_shape_test: %d boxes over every level, every choice key is an option, no key '
+          'repeats an example outside docs/grammar-key-backlog.tsv, every order answer is its own '
+          'tokens, and %d form lines still double an example (the recorded baseline)'
           % (box_count, shared_total))
     return 0
 
