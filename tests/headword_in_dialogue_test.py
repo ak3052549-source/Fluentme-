@@ -60,9 +60,20 @@ def bare(tok):
     return tok
 
 
+def dialogue_path(unit):
+    """The unit's dialogue file, whatever its level. This used to be written for B2 alone,
+    so a term from any other level had nowhere to be looked for and the list could only ever
+    describe B2."""
+    m = re.match(r'^([A-C][12])U(\d+)$', unit.upper())
+    if not m:
+        return None
+    return os.path.join(DATA, '%su%sdialogues.ts' % (m.group(1).lower(), m.group(2)))
+
+
 def dialogue_text(unit):
-    n = unit.lower().replace('b2u', '', 1)
-    path = os.path.join(DATA, 'b2u%sdialogues.ts' % n)
+    path = dialogue_path(unit)
+    if not path or not os.path.exists(path):
+        return None
     s = io.open(path, encoding='utf-8').read()
     i = s.find('[', s.find('export const'))
     arr = json.JSONDecoder().raw_decode(s[i:])[0]
@@ -75,13 +86,110 @@ def dialogue_text(unit):
     return words
 
 
+def glosses(level, n):
+    """The Arabic meanings for a unit, keyed by card id. Most cards carry their English in the
+    unit file and their meaning in src/data/lang/ar, so a scan that read only the card would see
+    a gloss for B2U1 and nothing for the other 39 units."""
+    path = os.path.join(DATA, 'lang', 'ar', '%su%d.ts' % (level.lower(), n))
+    if not os.path.exists(path):
+        return {}
+    s = io.open(path, encoding='utf-8').read()
+    m = re.search(r'export const [A-Za-z0-9_]+[^=]*=\s*\{', s)
+    if not m:
+        return {}
+    try:
+        return json.JSONDecoder().raw_decode(s[m.end() - 1:])[0]
+    except ValueError:
+        return {}
+
+
+def cards_of(level):
+    """Every card of the level, from the files the app builds it from. A1 keeps its words in
+    u1.ts to u9.ts and its unit objects in core.ts."""
+    out = []
+    if level == 'A1':
+        for n in range(1, 10):
+            path = os.path.join(DATA, 'u%d.ts' % n)
+            if not os.path.exists(path):
+                continue
+            s = io.open(path, encoding='utf-8').read()
+            m = re.search(r'export const [A-Za-z0-9_]+[^=]*=\s*\[', s)
+            gl = glosses('A1', n)
+            for c in json.JSONDecoder().raw_decode(s[m.end() - 1:])[0]:
+                c.setdefault('ar', gl.get(c.get('id')))
+                out.append(('A1U%d' % n, c))
+        return out
+    for n in range(1, 41):
+        path = os.path.join(DATA, '%su%d.ts' % (level.lower(), n))
+        if not os.path.exists(path):
+            continue
+        s = io.open(path, encoding='utf-8').read()
+        m = re.search(r'export const [A-Za-z0-9_]+[^=]*=\s*\[', s)
+        gl = glosses(level, n)
+        for c in json.JSONDecoder().raw_decode(s[m.end() - 1:])[0]:
+            if not c.get('ar'):
+                c['ar'] = gl.get(c.get('id'))
+            out.append(('%sU%d' % (level, n), c))
+    return out
+
+
+def scan(level):
+    """Every card of a level whose gloss is not spoken in its unit's dialogue.
+
+    This is not a fault list: a translation cannot always reuse the gloss's own form, and 645
+    of B2's 1,393 cards are absent this way while only 20 are terms the unit was meant to
+    speak. The scan is how the term list for a level gets built - by reading the candidates
+    and keeping the ones that are terms rather than paraphrase."""
+    units = sorted({u for u, _ in cards_of(level)})
+    have = [u for u in units if dialogue_text(u) is not None]
+    if not have:
+        print('scan %s: none of its %d units has a dialogue file where this check looks '
+              '(a %su<N>dialogues.ts), so a card-by-card scan of this level would report every '
+              'card as missing and mean nothing. B2 is the only level whose dialogues sit in '
+              'per-unit files; the others are not scanned until that is settled.'
+              % (level, len(units), level.lower()))
+        return 0
+    cache = {}
+    missing = []
+    total = 0
+    for unit, card in cards_of(level):
+        ar = str(card.get('ar') or '')
+        if not ar.strip():
+            continue
+        total += 1
+        if unit not in cache:
+            cache[unit] = dialogue_text(unit)
+        words = cache[unit]
+        if words is None:
+            missing.append((unit, card.get('id'), ar, 'no dialogue file'))
+            continue
+        ok = all(any(w.startswith(bare(t)) for w in words) for t in norm(ar).split())
+        if not ok:
+            missing.append((unit, card.get('id'), ar, ''))
+    nodlg = [x for x in missing if x[3]]
+    real = [x for x in missing if not x[3]]
+    print('scan %s: %d cards, %d whose gloss is not spoken in their unit\'s dialogue, and %d in '
+          'the %d unit(s) with no dialogue file to look in'
+          % (level, total, len(real), len(nodlg), len(units) - len(have)))
+    for unit, cid, ar, why in missing[:40]:
+        print('  %s %s %s %s' % (unit, cid, ar, why))
+    if len(missing) > 40:
+        print('  ... and %d more' % (len(missing) - 40))
+    return 0
+
+
 def main():
     listing = '--list' in sys.argv
+    if '--scan' in sys.argv:
+        return scan(sys.argv[sys.argv.index('--scan') + 1])
     cache = {}
     fails = []
     for unit, card, word in rows():
         if unit not in cache:
             cache[unit] = dialogue_text(unit)
+        if cache[unit] is None:
+            fails.append((unit, card, word + ' (the unit has no dialogue file to look in)'))
+            continue
         ok = all(any(w.startswith(bare(t)) for w in cache[unit])
                  for t in norm(word).split())
         if listing:
