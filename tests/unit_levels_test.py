@@ -144,9 +144,13 @@ def main():
                 '# unit\tcard\theadword\n')
         io.open(C1, 'w', encoding='utf-8').write(
             head + ''.join('%s\t%s\t%s\n' % row for row in c1 if row[0].startswith('b2')))
-        rows_b = ['# Units with cards above their own level band. Written by tests/unit_levels_test.py.',
-                  '# The list may only shrink: a unit here that now passes fails as stale.',
-                  '# A card may be at its unit\'s level or below (docs/content-rules.md).',
+        rows_b = ['# Accepted stretch vocabulary, not debt. Written by tests/unit_levels_test.py.',
+                  '# A card may be at its unit\'s level or below (docs/content-rules.md), so these',
+                  '# units carry cards above their band on purpose: on 16 December 2026 Ahmed decided',
+                  '# the C1 words stay in the B2 units that need them, and docs/b2/c1-cards.tsv is the',
+                  '# same list read the other way. Nothing here is to be paid off by deleting cards.',
+                  '# The list may still only shrink: if a unit stops carrying cards above its band,',
+                  '# this file says so rather than going quietly stale.',
                   'unit\tcards above the band']
         rows_b += ['%s\t%d' % (u, above[u]) for u in sorted(above)]
         io.open(BACKLOG, 'w', encoding='utf-8').write('\n'.join(rows_b) + '\n')

@@ -1,6 +1,10 @@
-# Units with cards above their own level band. Written by tests/unit_levels_test.py.
-# The list may only shrink: a unit here that now passes fails as stale.
-# A card may be at its unit's level or below (docs/content-rules.md).
+# Accepted stretch vocabulary, not debt. Written by tests/unit_levels_test.py.
+# A card may be at its unit's level or below (docs/content-rules.md), so these
+# units carry cards above their band on purpose: on 16 December 2026 Ahmed decided
+# the C1 words stay in the B2 units that need them, and docs/b2/c1-cards.tsv is the
+# same list read the other way. Nothing here is to be paid off by deleting cards.
+# The list may still only shrink: if a unit stops carrying cards above its band,
+# this file says so rather than going quietly stale.
 unit	cards above the band
 B2U1	8
 B2U10	2

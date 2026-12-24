@@ -70,20 +70,82 @@ def dialogue_path(unit):
     return os.path.join(DATA, '%su%sdialogues.ts' % (m.group(1).lower(), m.group(2)))
 
 
-def dialogue_text(unit):
-    path = dialogue_path(unit)
-    if not path or not os.path.exists(path):
-        return None
+def dialogues_in(path, name=None):
+    """The dialogue arrays a file holds: the first array export, or every *_DIALOGUES export."""
+    if not os.path.exists(path):
+        return []
     s = io.open(path, encoding='utf-8').read()
-    i = s.find('[', s.find('export const'))
-    arr = json.JSONDecoder().raw_decode(s[i:])[0]
+    out = []
+    for m in re.finditer(r'export const ([A-Za-z0-9_]+)[^=]*=\s*\[', s):
+        if name and m.group(1) != name:
+            continue
+        try:
+            arr = json.JSONDecoder().raw_decode(s[m.end() - 1:])[0]
+        except ValueError:
+            continue
+        if any(isinstance(d, dict) and d.get('lines') for d in arr):
+            out.extend(arr)
+    return out
+
+
+def core_dialogues():
+    """A1's dialogues are one list in core.ts, mapped to units by pathmap's UNIT_TEXTS, so a
+    unit has no dialogue file of its own to find."""
+    core = os.path.join(DATA, 'core.ts')
+    if not os.path.exists(core):
+        return {}
+    s = io.open(core, encoding='utf-8').read()
+    m = re.search(r'export const [A-Za-z0-9_]+[^=]*=\s*\{', s)
+    if not m:
+        return {}
+    try:
+        obj = json.JSONDecoder().raw_decode(s[m.end() - 1:])[0]
+    except ValueError:
+        return {}
+    return {d['id']: d for d in obj.get('dialogues') or [] if d.get('lines')}
+
+
+def unit_texts():
+    """pathmap's UNIT_TEXTS: the dialogue ids each unit carries, whatever the level."""
+    path = os.path.join(ROOT, 'src', 'pathmap.ts')
+    s = io.open(path, encoding='utf-8').read()
+    i = s.find('UNIT_TEXTS')
+    if i < 0:
+        return {}
+    out = {}
+    for m in re.finditer(r"(\w+):\s*\[([^\]]*)\]", s[i:]):
+        out[m.group(1)] = re.findall(r"'(D\d+)'", m.group(2))
+    return out
+
+
+def words_of(dialogues):
     words = set()
-    for d in arr:
-        for l in d['lines']:
-            for t in re.findall('[\u0621-\u064A]+', norm(l['ar'])):
+    for d in dialogues:
+        for l in d.get('lines') or []:
+            for t in re.findall('[\u0621-\u064A]+', norm(l.get('ar') or '')):
                 words.add(t)
                 words.add(bare(t))
     return words
+
+
+def dialogue_text(unit):
+    path = dialogue_path(unit)
+    found = []
+    if path:
+        found.extend(dialogues_in(path))
+        # A2 and B1 keep their dialogues in the unit's own files rather than a dialogues file.
+        stem = os.path.splitext(path)[0].replace('dialogues', '')
+        found.extend(dialogues_in(stem + '.ts'))
+        found.extend(dialogues_in(stem + 'grammar.ts'))
+    if not found:
+        # A1 has no per-unit dialogue files at all: its dialogues are one list in core.ts,
+        # and pathmap's UNIT_TEXTS says which of them each unit carries.
+        core = core_dialogues()
+        ids = unit_texts().get(unit[2:], [])   # A1U8 -> U8
+        found = [core[i] for i in ids if i in core]
+    if not found:
+        return None
+    return words_of(found)
 
 
 def glosses(level, n):
@@ -143,10 +205,10 @@ def scan(level):
     units = sorted({u for u, _ in cards_of(level)})
     have = [u for u in units if dialogue_text(u) is not None]
     if not have:
-        print('scan %s: none of its %d units has a dialogue file where this check looks '
-              '(a %su<N>dialogues.ts), so a card-by-card scan of this level would report every '
-              'card as missing and mean nothing. B2 is the only level whose dialogues sit in '
-              'per-unit files; the others are not scanned until that is settled.'
+        print('scan %s: none of its %d units has dialogues this check can find (a '
+              '%su<N>dialogues.ts, a *_DIALOGUES export in the unit or grammar file, or, for A1, '
+              'the core.ts list that pathmap maps to the unit), so a card-by-card scan would '
+              'report every card as missing and mean nothing.'
               % (level, len(units), level.lower()))
         return 0
     cache = {}
