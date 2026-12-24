@@ -76,8 +76,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The plot uses fate whenever it has no better reason.",
-                "ar": "يستعمل الحبك القدر كلما لم يجد سببًا أفضل."
+                "en": "When the plot runs out of reasons it reaches for fate, and the reader notices.",
+                "ar": "حين تنفد أسباب الحبكة تمدّ يدها إلى القدر، والقارئ يلاحظ."
             },
             {
                 "who": "A",

@@ -314,8 +314,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Clothing is the first donation anybody brings and the last thing anybody sorts. Two hours tomorrow.",
-                "ar": "الملابس أول ما يجلبه المتبرعون وآخر ما يُفرز. ساعتان غدًا."
+                "en": "Clothing comes first and gets sorted last, so it will be tomorrow’s two hours.",
+                "ar": "الملابس تأتي أولًا وتُفرز أخيرًا، فستأخذ ساعتي الغد."
             },
             {
                 "who": "B",

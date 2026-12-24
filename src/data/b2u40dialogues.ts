@@ -140,8 +140,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "If we need more time we ask for an extension once, give a date, and accept the answer.",
-                "ar": "إن احتجنا وقتًا أكثر طلبنا تمديدًا مرة واحدة، وأعطينا موعدًا، وقبلنا الجواب."
+                "en": "One extension, asked for once and never twice: that is the rule we agreed.",
+                "ar": "تمديد واحد، يُطلب مرة واحدة ولا يُطلب مرتين: هذا ما اتفقنا عليه."
             },
             {
                 "who": "A",
@@ -160,8 +160,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It is a realistic plan for one reason: the person doing the work wrote it.",
-                "ar": "إنها خطة واقعية لسبب واحد: من يقوم بالعمل هو من كتبها."
+                "en": "It is realistic in the only way that matters: the person doing the work wrote it.",
+                "ar": "هو واقعي بالمعنى الوحيد المهم: من سينفّذ العمل هو من كتبه."
             },
             {
                 "who": "A",
@@ -175,8 +175,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Being adaptable means changing the plan on Tuesday and saying so on Wednesday.",
-                "ar": "أن تكون قابلًا للتكيّف يعني أن تغيّر الخطة الثلاثاء وتقول ذلك الأربعاء."
+                "en": "Adaptable means the plan can move on Tuesday and everyone hears about it on Wednesday.",
+                "ar": "المرونة تعني أن الخطة قد تتحرك الثلاثاء ويسمع الجميع بذلك الأربعاء."
             },
             {
                 "who": "B",
@@ -274,8 +274,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "There is a straightforward answer: we took on too much.",
-                "ar": "هناك جواب مباشر: لقد أخذنا على عاتقنا أكثر من طاقتنا."
+                "en": "Ask what went wrong and the straightforward answer is one word: too much.",
+                "ar": "اسأل ما الذي أخفق، والجواب المباشر كلمة واحدة: أكثر من طاقتنا."
             },
             {
                 "who": "B",

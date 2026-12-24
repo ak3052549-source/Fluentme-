@@ -2192,7 +2192,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D209: [
         { q: "In Listening 3, where does the path stop?", options: ["At the pond.", "At the cliff.", "At the bridge.", "At the gate."], answer: 1, why: "\"The fence stops short of the cliff, and the path goes right up to it.\"" },
         { q: "In Listening 3, where do they cross the stream?", options: ["At the stones.", "At the bridge.", "At the gate.", "They do not cross it."], answer: 1, why: "\"Then we cross at the bridge and not at the stones.\"" },
-        { q: "In Listening 3, what did the pond cost them?", options: ["An hour and the best photograph.", "Two hours and a flask.", "Nothing, they walked past it.", "A mile of the trail."], answer: 0, why: "\"The pond took an hour of our day and gave us the best photograph of it.\"" },
+        { q: "In Listening 3, what did the pond cost them?", options: ["An hour and the best photograph.", "Two hours and a flask.", "Nothing, they walked past it.", "A mile of the trail."], answer: 0, why: "\"We lost an hour at the pond and came away with the best photograph of the day.\"" },
     ],
     D210: [
         { q: "In Listening 1, why does Salma let the meeting on the ferry pass?", options: ["Because one coincidence is allowed in a novel.", "Because the ferry is in the first chapter.", "Because the narrator arranges it.", "Because the critic praises it."], answer: 0, why: "\"One coincidence is allowed, and the second costs the writer the reader.\"" },

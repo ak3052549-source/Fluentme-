@@ -234,8 +234,8 @@ export const B2U38_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "A hundred metres past the gate there is a viewpoint, and it is worth every one of them.",
-                "ar": "بعد مئة متر من البوابة هناك مطلّ، ويستحق كل متر منها."
+                "en": "A hundred metres past the gate is the viewpoint, and from it the whole valley is worth the climb.",
+                "ar": "بعد البوابة بمئة متر يقع المنظر، ومنه يستحقّ الوادي كله الصعود."
             },
             {
                 "who": "B",
@@ -259,8 +259,8 @@ export const B2U38_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The pond took an hour of our day and gave us the best photograph of it.",
-                "ar": "أخذت البركة ساعة من يومنا وأعطتنا أفضل صورة فيه."
+                "en": "We lost an hour at the pond and came away with the best photograph of the day.",
+                "ar": "خسرنا ساعة عند البركة وخرجنا بأفضل صورة في اليوم."
             },
             {
                 "who": "A",
@@ -319,8 +319,8 @@ export const B2U38_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Four words and a hand on the shoulder: that was the farewell.",
-                "ar": "أربع كلمات ويد على الكتف: كان ذلك الوداع."
+                "en": "He said four words, put a hand on my shoulder, and that was the farewell.",
+                "ar": "قال أربع كلمات، ووضع يده على كتفي، وكان ذلك الوداع."
             },
             {
                 "who": "A",

@@ -30963,8 +30963,8 @@ var B2U22_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "You treat the night shift as though it were a different job, and that treatment is what I am asking about.",
-				"ar": "تعامل الوردية الليلية كأنها وظيفة أخرى، وهذا التعامل هو ما أسأل عنه."
+				"en": "The night shift gets a different treatment, and I am asking who decided to treat it that way.",
+				"ar": "الوردية الليلية تلقى معاملة مختلفة، وأنا أسأل من قرّر ذلك."
 			},
 			{
 				"who": "B",
@@ -41947,8 +41947,8 @@ var B2U33_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Clothing is the first donation anybody brings and the last thing anybody sorts. Two hours tomorrow.",
-				"ar": "الملابس أول ما يجلبه المتبرعون وآخر ما يُفرز. ساعتان غدًا."
+				"en": "Clothing comes first and gets sorted last, so it will be tomorrow’s two hours.",
+				"ar": "الملابس تأتي أولًا وتُفرز أخيرًا، فستأخذ ساعتي الغد."
 			},
 			{
 				"who": "B",
@@ -68070,8 +68070,8 @@ var C2U16_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The stamina is the skill here; the dexterity comes later, after ten thousand of the same cut.",
-				"ar": "التحمّل هو المهارة هنا، والبراعة تأتي لاحقًا، بعد عشرة آلاف من القطع نفسه."
+				"en": "The stamina is the skill here; nobody starts with the dexterity.",
+				"ar": "التحمّل هو المهارة هنا؛ ولا أحد يبدأ وهو يملك البراعة."
 			},
 			{
 				"who": "A",
@@ -68685,8 +68685,8 @@ var C2U18_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "You have read the second page, then. It says they counted the tenantry as one holding when the estate was sold.",
-				"ar": "إذن قرأت الصفحة الثانية. تقول إنهم عدّوا المزارعين المستأجرين حيازة واحدة حين بِيعت الضيعة."
+				"en": "You have read the second page, then: the tenantry went with the estate, counted as one holding.",
+				"ar": "إذًا قرأت الصفحة الثانية: الفلّاحون المستأجرون ذهبوا مع الضيعة، محسوبين حيازة واحدة."
 			},
 			{
 				"who": "B",
@@ -105275,8 +105275,8 @@ var B2U38_DIALOGUES = [
 		"lines": [
 			{
 				"who": "A",
-				"en": "A hundred metres past the gate there is a viewpoint, and it is worth every one of them.",
-				"ar": "بعد مئة متر من البوابة هناك مطلّ، ويستحق كل متر منها."
+				"en": "A hundred metres past the gate is the viewpoint, and from it the whole valley is worth the climb.",
+				"ar": "بعد البوابة بمئة متر يقع المنظر، ومنه يستحقّ الوادي كله الصعود."
 			},
 			{
 				"who": "B",
@@ -105300,8 +105300,8 @@ var B2U38_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The pond took an hour of our day and gave us the best photograph of it.",
-				"ar": "أخذت البركة ساعة من يومنا وأعطتنا أفضل صورة فيه."
+				"en": "We lost an hour at the pond and came away with the best photograph of the day.",
+				"ar": "خسرنا ساعة عند البركة وخرجنا بأفضل صورة في اليوم."
 			},
 			{
 				"who": "A",
@@ -105360,8 +105360,8 @@ var B2U38_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Four words and a hand on the shoulder: that was the farewell.",
-				"ar": "أربع كلمات ويد على الكتف: كان ذلك الوداع."
+				"en": "He said four words, put a hand on my shoulder, and that was the farewell.",
+				"ar": "قال أربع كلمات، ووضع يده على كتفي، وكان ذلك الوداع."
 			},
 			{
 				"who": "A",
@@ -105462,8 +105462,8 @@ var B2U39_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The plot uses fate whenever it has no better reason.",
-				"ar": "يستعمل الحبك القدر كلما لم يجد سببًا أفضل."
+				"en": "When the plot runs out of reasons it reaches for fate, and the reader notices.",
+				"ar": "حين تنفد أسباب الحبكة تمدّ يدها إلى القدر، والقارئ يلاحظ."
 			},
 			{
 				"who": "A",
@@ -105871,8 +105871,8 @@ var B2U40_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "If we need more time we ask for an extension once, give a date, and accept the answer.",
-				"ar": "إن احتجنا وقتًا أكثر طلبنا تمديدًا مرة واحدة، وأعطينا موعدًا، وقبلنا الجواب."
+				"en": "One extension, asked for once and never twice: that is the rule we agreed.",
+				"ar": "تمديد واحد، يُطلب مرة واحدة ولا يُطلب مرتين: هذا ما اتفقنا عليه."
 			},
 			{
 				"who": "A",
@@ -105891,8 +105891,8 @@ var B2U40_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "It is a realistic plan for one reason: the person doing the work wrote it.",
-				"ar": "إنها خطة واقعية لسبب واحد: من يقوم بالعمل هو من كتبها."
+				"en": "It is realistic in the only way that matters: the person doing the work wrote it.",
+				"ar": "هو واقعي بالمعنى الوحيد المهم: من سينفّذ العمل هو من كتبه."
 			},
 			{
 				"who": "A",
@@ -105906,8 +105906,8 @@ var B2U40_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Being adaptable means changing the plan on Tuesday and saying so on Wednesday.",
-				"ar": "أن تكون قابلًا للتكيّف يعني أن تغيّر الخطة الثلاثاء وتقول ذلك الأربعاء."
+				"en": "Adaptable means the plan can move on Tuesday and everyone hears about it on Wednesday.",
+				"ar": "المرونة تعني أن الخطة قد تتحرك الثلاثاء ويسمع الجميع بذلك الأربعاء."
 			},
 			{
 				"who": "B",
@@ -106005,8 +106005,8 @@ var B2U40_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "There is a straightforward answer: we took on too much.",
-				"ar": "هناك جواب مباشر: لقد أخذنا على عاتقنا أكثر من طاقتنا."
+				"en": "Ask what went wrong and the straightforward answer is one word: too much.",
+				"ar": "اسأل ما الذي أخفق، والجواب المباشر كلمة واحدة: أكثر من طاقتنا."
 			},
 			{
 				"who": "B",
