@@ -5,6 +5,7 @@
 # may only be one the learner has already met - A1 words are met, and so is near.
 # THIS FILE IS THE SOURCE. src/pron.ts is generated from it and the A1 file together.
 # unit	word	note
+A2U1	quiet	the ie in quiet says eye, and the e is said: KWY-et
 A2U1	colleague	the ue in colleague is not said: COL-eeg
 A2U1	manager	the a in manager is a weak uh: MAN-uh-jer
 A2U1	badge	the dg in badge says j
@@ -16,7 +17,6 @@ A2U1	signature	the g in signature is not said: SIG-nuh-cher
 A2U1	sign	the g in sign is not said
 A2U1	hear	the ea in hear says the same vowel as near
 A2U1	worry	the o in worry says the short u: WUR-ee
-A2U1	quiet	the ie in quiet says eye, and the e is said: KWY-et
 A2U1	loud	the ou in loud says ow: LOWD
 A2U1	busy	the u in busy says the short i: BIZ-ee
 A2U1	early	the ear in early says er: ER-lee
@@ -64,7 +64,6 @@ A2U4	passport	the or in passport says aw: PAS-pawrt
 A2U4	double	the ou in double says the short u: DUB-ul
 A2U4	available	the a before ble in available is a weak uh: uh-VAY-luh-bul
 A2U4	stairs	the ai in stairs says air
-A2U4	luggage	the u in luggage is short: LUG-ij
 A2U4	suitcase	the ui in suitcase says the long oo: SOOT-kays
 A2U4	view	the iew in view says yoo: VYOO
 A2U4	wifi	both i in wifi say eye: WY-FY
@@ -122,7 +121,6 @@ A2U7	midnight	the gh in midnight is not said
 A2U7	whole	the wh in whole says h, and the o says oh: HOHL
 A2U7	flood	the oo in flood says the short u: FLUD
 A2U7	repair	the ai in repair says air
-A2U7	switch	the tch in switch says ch
 A2U7	electricity	the c in electricity says s
 A2U7	torch	the or in torch says aw
 A2U7	knock	the k in knock is not said
@@ -131,7 +129,6 @@ A2U7	laugh	the au in laugh says the short a: LAF
 A2U7	fall	the all in fall says aw: FAWL
 A2U7	burn	the ur in burn says er
 A2U7	storm	the or in storm says aw
-A2U7	wind	the i in wind is short
 A2U7	neighbour	the eigh in neighbour says ay: NAY-ber
 A2U7	accident	the cc in accident says ks
 A2U8	arrange	the ge in arrange says j

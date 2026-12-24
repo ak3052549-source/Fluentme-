@@ -20,7 +20,7 @@ B1U1	success	the cc in success says ks
 B1U1	improve	the o in improve says the long oo: im-PROOV
 B1U1	realise	the s in realise says z
 B1U1	decision	the s in decision says zh: di-SIZH-un
-B1U1	challenge	the a in challenge is short, and the ge says j: CHAL-inj
+B1U1	challenge	the ge in challenge says j: CHAL-inj
 B1U1	experience	the x in experience says ks
 B1U1	recently	the c in recently says s
 B1U1	immediately	the first e in immediately is a weak uh: im-EE-dee-ut-lee
@@ -45,10 +45,8 @@ B1U2	calm	the l in calm is not said: KAHM
 B1U2	countryside	the ou in countryside says the short u: CUN-tree-syd
 B1U2	use	the s in use says z
 B1U3	suggest	the gg in suggest says j: sug-JEST
-B1U3	manage	the a in manage is short, and the ge says j: MAN-ij
+B1U3	manage	the ge in manage says j: MAN-ij
 B1U3	afford	the or in afford says aw: uh-FAWRD
-B1U3	employee	the oy in employee says oy: em-PLOY-ee
-B1U3	employ	the oy in employ says oy
 B1U3	experienced	the x in experienced says ks, and the ie says eer
 B1U3	profession	the ss in profession says sh: pruh-FESH-un
 B1U3	engineer	the g in engineer says j, and the ee says the long ee
@@ -57,7 +55,6 @@ B1U3	secretary	the c in secretary says s, and the a is weak: SEK-ruh-tree
 B1U3	report	the or in report says aw
 B1U3	account	the cc in account says k, and the ou says ow: uh-COWNT
 B1U3	value	the u in value says yoo: VAL-yoo
-B1U3	advertise	the i in advertise is short: AD-ver-tyz
 B1U3	promote	the o in promote says oh, and the e at the end is not said
 B1U3	company	the o in company says the short u: CUM-puh-nee
 B1U3	designer	the g in designer is not said: di-ZY-ner
@@ -66,7 +63,7 @@ B1U3	smoke	the o in smoke says oh, and the e at the end is not said
 B1U4	arrival	the i in arrival says eye: uh-RY-vul
 B1U4	passenger	the enger in passenger is weak: PAS-in-jer
 B1U4	crew	the ew in crew says the long oo: KROO
-B1U4	baggage	the gg says g, and the a is short: BAG-ij
+B1U4	baggage	the ge in baggage says j: BAG-ij
 B1U4	currency	the c in currency says k, and the ur says er: KUR-un-see
 B1U4	accommodation	the cc says k: uh-KOM-uh-day-shun
 B1U4	resort	the or in resort says aw
@@ -78,7 +75,6 @@ B1U4	mechanic	the ch in mechanic says k: muh-KAN-ik
 B1U4	hairdresser	the ai in hairdresser says air
 B1U4	envelope	the o in envelope says oh
 B1U4	licence	the c in licence says s
-B1U4	contract	the o in contract is short: KON-tract
 B1U4	announcement	the ou in announcement says ow: uh-NOWNCE-munt
 B1U5	subject	the b in subject is not said: SUB-jikt
 B1U5	exam	the x in exam says gz: eg-ZAM
@@ -91,7 +87,6 @@ B1U5	qualification	the qu in qualification says kw
 B1U5	certificate	the c in certificate says s
 B1U5	professor	the or in professor says er: pruh-FES-er
 B1U5	education	the du in education says joo: ej-oo-KAY-shun
-B1U5	progress	the o in progress is short: PROG-res
 B1U5	geography	the ph in geography says f, and the g says j
 B1U5	biology	the o in biology says eye: by-OL-uh-jee
 B1U5	chemistry	the ch in chemistry says k
@@ -120,13 +115,10 @@ B1U6	pleasant	the ea in pleasant says the short e: PLEZ-unt
 B1U6	warn	the ar in warn says aw: WAWN
 B1U6	persuade	the u in persuade says ay: per-SWAYD
 B1U6	reliable	the ia in reliable is two sounds: ri-LY-uh-bul
-B1U7	battery	the a in battery is short: BAT-uh-ree
-B1U7	update	the u in update is short: UP-dayt
 B1U7	version	the s in version says zh: VER-zhun
 B1U7	laboratory	the bor in laboratory is weak: LAB-ruh-tor-ee
 B1U7	technique	the que in technique says k: tek-NEEK
 B1U7	engineering	the g in engineering says j
-B1U7	production	the u in production is short: pruh-DUK-shun
 B1U7	development	the o in development is weak: di-VEL-up-munt
 B1U7	scientific	the sc in scientific says s: sy-un-TIF-ik
 B1U7	measure	the ea in measure says the short e: MEZH-er
@@ -137,7 +129,7 @@ B1U7	goods	the oo in goods says the short oo
 B1U7	pour	the our in pour says or: POR
 B1U7	machine	the ch in machine says sh: muh-SHEEN
 B1U7	touch	the ou in touch says the short u: TUCH
-B1U8	purpose	the o in purpose is short, and the se says s: PUR-pus
+B1U8	purpose	the se in purpose says s: PUR-pus
 B1U8	advise	the s in advise says z
 B1U8	difficulty	the c in difficulty says k
 B1U8	pleasure	the ea in pleasure says the short e: PLEZH-er
@@ -151,14 +143,11 @@ B1U8	whether	the h in whether is not said
 B1U8	suppose	the s in suppose says z
 B1U8	obvious	the i in obvious says the long ee: OB-vee-us
 B1U8	unlikely	the u in unlikely is a weak uh: un-LY-klee
-B1U8	suffer	the u in suffer is short: SUF-er
 B1U8	mystery	the y in mystery says i: MIS-tuh-ree
 B1U8	unfair	the ai in unfair says air
 B1U8	equal	the qu in equal says kw, and the a is weak: EE-kwul
 B1U9	declare	the are in declare says air: di-KLAIR
-B1U9	interrupt	the u in interrupt is short: in-tuh-RUPT
 B1U9	inform	the or in inform says aw
-B1U9	apology	the o in apology is short: uh-POL-uh-jee
 B1U9	excuse	the x in excuse says ks, and the s says z
 B1U9	enquiry	the uir in enquiry says eye: in-KWY-ree
 B1U9	urgent	the g in urgent says j
@@ -171,7 +160,7 @@ B1U9	admire	the ire in admire says eye-er: ad-MY-er
 B1U9	uncomfortable	the o in uncomfortable is a weak uh: un-KUMF-tuh-bul
 B1U9	unable	the a in unable says ay: un-AY-bul
 B1U9	convenient	the ie in convenient says the long ee: kun-VEEN-yunt
-B1U9	private	the a in private is short: PRY-vut
+B1U9	private	the i in private says eye: PRY-vut
 B1U9	various	the a in various says air: VAIR-ee-us
 B1U9	issue	the ss in issue says sh: ISH-oo
 B1U9	communication	the cc in communication says k
