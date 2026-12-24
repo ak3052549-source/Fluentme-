@@ -1,6 +1,6 @@
 # Every grammar point by level and unit, with its English Grammar Profile band.
 # A1 is judged point by point, the profile form named in the evidence column.
-# A2 to C2 are inventoried and not yet banded: TODO_BAND, not a guess.
+# A2 is judged the same way; B1 to C2 are inventoried and not yet banded: TODO_BAND, not a guess.
 # level	unit	id	order	title_en	egp_band	evidence	flag
 A1	A1U?	G1	1	Subject, object and possessive pronouns	A2	PRONOUNS > possessive :: 'MINE' (A2); subject and object pronouns are A1	ABOVE_LEVEL
 A1	A1U?	G2	2	The verb to be: am / is / are	A1	VERBS > types :: LINKING VERB, 'BE'	
@@ -49,36 +49,36 @@ A1	U5	G38	38	Prepositions of place	A1	PREPOSITIONS > prepostions :: SIMPLE
 A1	U5	G39	39	Present simple: negative	A1	PRESENT > present simple :: NEGATIVE	
 A1	U6	G41	41	Adjectives before a noun and after be	A1	ADJECTIVES > position :: ATTRIBUTIVE (WITH NOUNS); PREDICATIVE, WITH BE	
 A1	U6	G45	45	Present continuous: affirmative	A1	PRESENT > present continuous :: AFFIRMATIVE	
-A2	A2U1	A2G1	62	could for polite requests			TODO_BAND
-A2	A2U1	A2G2	63	reflexive pronouns			TODO_BAND
-A2	A2U1	A2G20	81	question words			TODO_BAND
-A2	A2U1	A2G21	82	present simple: yes/no questions with do and does			TODO_BAND
-A2	A2U1	A2G22	83	present continuous: negative			TODO_BAND
-A2	A2U1	A2G23	84	present continuous: questions and short answers			TODO_BAND
-A2	A2U1	A2G24	85	present simple: wh-questions			TODO_BAND
-A2	A2U2	A2G3	64	one and ones instead of repeating the noun			TODO_BAND
-A2	A2U2	A2G4	65	too and enough			TODO_BAND
-A2	A2U2	A2G25	86	this, that, these and those			TODO_BAND
-A2	A2U2	A2G26	87	irregular plurals			TODO_BAND
-A2	A2U2	A2G27	88	some and any			TODO_BAND
-A2	A2U2	A2G28	89	much, many and a lot of			TODO_BAND
-A2	A2U2	A2G29	90	comparative adjectives			TODO_BAND
-A2	A2U2	A2G30	91	superlative adjectives			TODO_BAND
-A2	A2U3	A2G5	66	should: advice			TODO_BAND
-A2	A2U3	A2G6	67	to, because and so			TODO_BAND
-A2	A2U4	A2G7	68	Present continuous: happening now			TODO_BAND
-A2	A2U4	A2G8	69	there is and there are			TODO_BAND
-A2	A2U5	A2G9	70	countable and uncountable in negatives and questions			TODO_BAND
-A2	A2U5	A2G10	71	some and any in offers and requests			TODO_BAND
-A2	A2U6	A2G11	72	prepositions of movement			TODO_BAND
-A2	A2U6	A2G12	73	when, before and after			TODO_BAND
-A2	A2U6	A2G19	80	must and must not			TODO_BAND
-A2	A2U7	A2G13	74	the past continuous			TODO_BAND
-A2	A2U7	A2G14	75	past simple against past continuous			TODO_BAND
-A2	A2U7	A2G17	78	past simple: negative with did not			TODO_BAND
-A2	A2U7	A2G18	79	past simple: questions with did			TODO_BAND
-A2	A2U8	A2G15	76	be going to: plans and intentions			TODO_BAND
-A2	A2U8	A2G16	77	present continuous for future arrangements			TODO_BAND
+A2	A2U1	A2G1	62	could for polite requests	A2	MODALITY > could :: QUESTIONS	
+A2	A2U1	A2G2	63	reflexive pronouns	B1	PRONOUNS > reflexive :: SINGULAR, AFTER PREPOSITIONS (B1)	ABOVE_LEVEL
+A2	A2U1	A2G20	81	question words	A2	QUESTIONS > wh- :: WITH AUXILIARY 'DO'	
+A2	A2U1	A2G21	82	present simple: yes/no questions with do and does	A2	QUESTIONS > yes/no :: LEXICAL VERBS WITH 'DO'	
+A2	A2U1	A2G22	83	present continuous: negative	A2	PRESENT > present continuous :: NEGATIVE	
+A2	A2U1	A2G23	84	present continuous: questions and short answers	A2	PRESENT > present continuous :: QUESTIONS	
+A2	A2U1	A2G24	85	present simple: wh-questions	A2	QUESTIONS > wh- :: WITH AUXILIARY 'DO'	
+A2	A2U2	A2G3	64	one and ones instead of repeating the noun	A2	PRONOUNS > substitution :: 'ONE' (A2); 'ONES' is B1	
+A2	A2U2	A2G4	65	too and enough	B1	ADJECTIVES > modifying :: WITH 'ENOUGH' (B1); WITH 'TOO' is A2	ABOVE_LEVEL
+A2	A2U2	A2G25	86	this, that, these and those	A2	DETERMINERS > demonstratives :: 'THESE'; 'THOSE'	
+A2	A2U2	A2G26	87	irregular plurals	A2	NOUNS > plural :: IRREGULAR PLURAL NOUNS	
+A2	A2U2	A2G27	88	some and any	A2	PRONOUNS > quantity :: 'SOME' AND 'ANY'	
+A2	A2U2	A2G28	89	much, many and a lot of	A2	DETERMINERS > quantity :: 'MUCH' / 'MANY' WITH NEGATIVES	
+A2	A2U2	A2G29	90	comparative adjectives	A2	ADJECTIVES > comparatives :: BEFORE NOUNS	
+A2	A2U2	A2G30	91	superlative adjectives	A2	ADJECTIVES > superlatives :: WITH '-EST'	
+A2	A2U3	A2G5	66	should: advice	A2	MODALITY > should :: AFFIRMATIVE	
+A2	A2U3	A2G6	67	to, because and so	A2	CONJUNCTIONS > subordinating :: SIMPLE (A2); 'BECAUSE' alone is A1	
+A2	A2U4	A2G7	68	Present continuous: happening now	A1	PRESENT > present continuous :: AFFIRMATIVE	
+A2	A2U4	A2G8	69	there is and there are	A1	VERBS > there is/are :: 'THERE IS'; 'THERE ARE'	
+A2	A2U5	A2G9	70	countable and uncountable in negatives and questions	A2	DETERMINERS > quantity :: WITH PLURAL AND UNCOUNTABLE NOUNS	
+A2	A2U5	A2G10	71	some and any in offers and requests	A2	PRONOUNS > quantity :: 'SOME' AND 'ANY'	
+A2	A2U6	A2G11	72	prepositions of movement	A2	PREPOSITIONS > prepostions :: COMPLEX (A2); SIMPLE is A1	
+A2	A2U6	A2G12	73	when, before and after	A2	PAST > past simple :: WITH 'WHEN'; CONJUNCTIONS > subordinating :: SIMPLE	
+A2	A2U6	A2G19	80	must and must not	A2	MODALITY > must :: AFFIRMATIVE; NEGATIVE	
+A2	A2U7	A2G13	74	the past continuous	A2	PAST > past continuous :: AFFIRMATIVE	
+A2	A2U7	A2G14	75	past simple against past continuous	A2	PAST > past continuous :: AFFIRMATIVE against PAST > past simple :: AFFIRMATIVE	
+A2	A2U7	A2G17	78	past simple: negative with did not	A2	PAST > past simple :: NEGATIVE; NEGATION > AUXILIARY VERB 'DO', PAST	
+A2	A2U7	A2G18	79	past simple: questions with did	A2	PAST > past simple :: QUESTIONS	
+A2	A2U8	A2G15	76	be going to: plans and intentions	A2	FUTURE > future with be going to :: AFFIRMATIVE	
+A2	A2U8	A2G16	77	present continuous for future arrangements		the profile has no entry for the present continuous for future arrangements; not guessed	TODO_BAND
 B1	B1U1	B1G1	78	the present perfect: what it is and when			TODO_BAND
 B1	B1U1	B1G2	79	for, since, just, already and yet			TODO_BAND
 B1	B1U1	B1G19	96	been to or gone to			TODO_BAND
