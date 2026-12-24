@@ -338,6 +338,20 @@
             "phonemes": "mɪsɡˈɪvɪŋ"
         },
         {
+            "file": "public/wordaudio/C2U15-25-natural.mp3",
+            "text": "qualm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈɑːm"
+        },
+        {
+            "file": "public/wordaudio/C2U15-25-slow.mp3",
+            "text": "qualm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈɑːm"
+        },
+        {
             "file": "public/wordaudio/C2U15-26-natural.mp3",
             "text": "inconsistency",
             "voice": "af_heart",
@@ -392,6 +406,20 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "ɪntɹˈænsɪdʒəns"
+        },
+        {
+            "file": "public/wordaudio/C2U15-30-natural.mp3",
+            "text": "obduracy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɒbdjʊrəsi"
+        },
+        {
+            "file": "public/wordaudio/C2U15-30-slow.mp3",
+            "text": "obduracy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɒbdjʊrəsi"
         },
         {
             "file": "public/wordaudio/C2U15-31-natural.mp3",
@@ -462,34 +490,6 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "ˈoʊn ˈʌp tuː"
-        },
-        {
-            "file": "public/wordaudio/C2U15-25-natural.mp3",
-            "text": "qualm",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kwˈɑːm"
-        },
-        {
-            "file": "public/wordaudio/C2U15-25-slow.mp3",
-            "text": "qualm",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kwˈɑːm"
-        },
-        {
-            "file": "public/wordaudio/C2U15-30-natural.mp3",
-            "text": "obduracy",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈɒbdjʊrəsi"
-        },
-        {
-            "file": "public/wordaudio/C2U15-30-slow.mp3",
-            "text": "obduracy",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈɒbdjʊrəsi"
         }
     ],
     "gloss_clips": [],
@@ -615,6 +615,11 @@
             "voice": "af_heart"
         },
         {
+            "file": "public/wordaudio/C2U15S-25-sentence.mp3",
+            "text": "He had no qualms about naming the officer who signed it.",
+            "voice": "af_heart"
+        },
+        {
             "file": "public/wordaudio/C2U15S-26-sentence.mp3",
             "text": "The auditor found one inconsistency between the two pages.",
             "voice": "af_heart"
@@ -632,6 +637,11 @@
         {
             "file": "public/wordaudio/C2U15S-29-sentence.mp3",
             "text": "The intransigence of the office cost the town the grant.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C2U15S-30-sentence.mp3",
+            "text": "Her obduracy outlasted three appeals.",
             "voice": "af_heart"
         },
         {
@@ -657,16 +667,6 @@
         {
             "file": "public/wordaudio/C2U15S-35-sentence.mp3",
             "text": "He owned up to the signature and nothing else.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U15S-25-sentence.mp3",
-            "text": "She had no qualm about the second letter.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/C2U15S-30-sentence.mp3",
-            "text": "Her obduracy outlasted three appeals.",
             "voice": "af_heart"
         }
     ],

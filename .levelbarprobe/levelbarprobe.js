@@ -55439,8 +55439,8 @@ var C2U15 = [
 		"ar": "وخزة ضمير",
 		"pos": "اسم",
 		"sense": "a small doubt of conscience",
-		"ex_en": "She had no qualm about the second letter.",
-		"ex_ar": "لم تكن لديها وخزة ضمير بشأن الرسالة الثانية.",
+		"ex_en": "He had no qualms about naming the officer who signed it.",
+		"ex_ar": "لم تكن لديه أي هواجس بشأن تسمية الضابط الذي وقّع عليه.",
 		"section": "C2U15S4",
 		"src": "c2-editorial"
 	},
