@@ -23,24 +23,24 @@ A2U1	busy	the u in busy says the short i: BIZ-ee
 A2U1	early	the ear in early says er: ER-lee
 A2U1	break	the ea in break says ay: BRAYK
 A2U1	notice	the c in notice says s
-A2U2	medium	the i in medium is long: MEE-dee-um
-A2U2	large	the ar in large says ar, and the ge says j
+A2U2	medium	the i in medium says the long ee: MEE-dee-um
+A2U2	large	the ge in large says j
 A2U2	tight	the gh in tight is not said
-A2U2	loose	the oo in loose is long, as in shoes
+A2U2	loose	the oo in loose says the long oo, as in shoes
 A2U2	assistant	the first a in assistant is a weak uh: uh-SIS-tunt
 A2U2	label	the a in label says ay: LAY-bul
-A2U2	boots	the oo in boots is long
+A2U2	boots	the oo in boots says the long oo
 A2U2	receipt	the p in receipt is not said: ri-SEET
 A2U2	cashier	the ier in cashier says eer: ka-SHEER
 A2U2	counter	the ou in counter says ow: COWN-ter
 A2U2	queue	the ue in queue is not said: KYOO
 A2U2	discount	the ou in discount says ow: DIS-cownt
-A2U2	trolley	the ey in trolley says ee
+A2U2	trolley	the ey in trolley says the long ee
 A2U2	refund	the e in refund is long: REE-fund
 A2U2	exchange	the a in exchange says ay, and the ge says j
 A2U2	warranty	the a in warranty says aw: WAW-run-tee
 A2U2	service	the c in service says s
-A2U2	choose	the oo in choose is long, and the s says z
+A2U2	choose	the oo in choose says the long oo, and the s says z
 A2U2	quality	the qua in quality says kwaw: KWAW-luh-tee
 A2U2	wool	the oo in wool is short, as in book
 A2U2	leather	the ea in leather says the short e: LETH-er
@@ -72,11 +72,10 @@ A2U4	double	the ou in double says the short u: DUB-ul
 A2U4	available	the ai in available says ay, and the a before ble is a weak uh: uh-VAY-luh-bul
 A2U4	stairs	the ai in stairs says air
 A2U4	luggage	the u in luggage is short: LUG-ij
-A2U4	suitcase	the ui in suitcase says oo: SOOT-kays
-A2U4	towel	the ow in towel says ow: TOW-ul
+A2U4	suitcase	the ui in suitcase says the long oo: SOOT-kays
 A2U4	soap	the oa in soap says oh
 A2U4	pillow	the ow in pillow says oh
-A2U4	sheet	the ee in sheet is long
+A2U4	sheet	the ee in sheet says the long ee
 A2U4	view	the iew in view says yoo: VYOO
 A2U4	noisy	the oi in noisy says oy
 A2U4	wifi	both i in wifi say eye: WY-FY
@@ -94,7 +93,7 @@ A2U5	special	the c in special says sh: SPESH-ul
 A2U5	bowl	the ow in bowl says oh
 A2U5	fried	the ie in fried says eye: FRYD
 A2U5	spicy	the c in spicy says s
-A2U5	sweet	the ee in sweet is long
+A2U5	sweet	the ee in sweet says the long ee
 A2U5	chef	the ch in chef says sh: SHEF
 A2U5	sauce	the au in sauce says aw
 A2U5	onion	the o in onion is a weak uh: UN-yun
@@ -107,8 +106,8 @@ A2U5	reserve	the s in reserve says z
 A2U5	slice	the c in slice says s
 A2U5	fork	the or in fork says aw
 A2U5	knife	the k in knife is not said
-A2U5	spoon	the oo in spoon is long
-A2U5	thirsty	the ir in thirsty says er, and the y says ee
+A2U5	spoon	the oo in spoon says the long oo
+A2U5	thirsty	the ir in thirsty says er, and the y says the long ee
 A2U6	straight	the gh in straight is not said: STRAYT
 A2U6	turn	the ur in turn says er
 A2U6	corner	the or in corner says aw
@@ -132,19 +131,18 @@ A2U6	tour	the ou in tour says oor: TOOR
 A2U6	guide	the ui in guide says eye, and the e at the end is not said: GYD
 A2U7	while	the h in while is not said
 A2U7	during	the ur in during says oor: DOOR-ing
-A2U7	nearly	the ear in nearly says eer
+A2U7	nearly	the ear in nearly says eer: NEER-lee
 A2U7	instead	the ea in instead says the short e: in-STED
 A2U7	midnight	the gh in midnight is not said
 A2U7	whole	the wh in whole says h, and the o says oh: HOHL
-A2U7	leak	the ea in leak says ee
+A2U7	leak	the ea in leak says the long ee
 A2U7	flood	the oo in flood says the short u: FLUD
 A2U7	repair	the ai in repair says air
 A2U7	switch	the tch in switch says ch
-A2U7	power	the ow in power says ow: POW-er
 A2U7	electricity	the c in electricity says s
 A2U7	torch	the or in torch says aw
-A2U7	asleep	the ee in asleep is long
-A2U7	dream	the ea in dream says ee
+A2U7	asleep	the ee in asleep says the long ee
+A2U7	dream	the ea in dream says the long ee
 A2U7	knock	the k in knock is not said
 A2U7	noise	the oi in noise says oy
 A2U7	shout	the ou in shout says ow
@@ -163,7 +161,7 @@ A2U8	diary	the i in diary says eye: DY-ree
 A2U8	calendar	the first a in calendar is a weak uh: KAL-un-der
 A2U8	schedule	the sch in schedule says sk: SKED-jool
 A2U8	advance	the first a in advance is a weak uh: ud-VANS
-A2U8	noon	the oo in noon is long
+A2U8	noon	the oo in noon says the long oo
 A2U8	postpone	the o in postpone says oh, and the e at the end is not said
 A2U8	reschedule	the sch in reschedule says sk
 A2U8	refuse	the s in refuse says z
@@ -176,11 +174,11 @@ A2U8	invite	the i in invite says eye, and the e at the end is not said
 A2U8	ceremony	the c in ceremony says s
 A2U8	concert	the first c in concert says k and the second says s
 A2U8	theatre	the atre says uh-ter: THEE-uh-ter
-A2U8	venue	the u in venue says the short e: VEN-yoo
+A2U8	venue	the u in venue says yoo, and the e at the end is not said: VEN-yoo
 A2U8	abroad	the oa in abroad says aw: uh-BRAWD
 A2U8	flight	the gh in flight is not said
-A2U8	booking	the oo in booking is short
+A2U8	booking	the oo in booking says the short oo
 A2U8	row	the ow in row says oh
-A2U8	haircut	the air in haircut says air
+A2U8	haircut	the ai in haircut says air
 A2U8	interview	the iew in interview says yoo
 A2U8	gym	the g in gym says j
