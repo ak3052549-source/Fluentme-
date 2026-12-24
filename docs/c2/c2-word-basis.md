@@ -133,20 +133,20 @@ is the number worth looking at, because those are the cards whose level the list
 
 | unit | cards | above B2 | listed at |
 |---|---|---|---|
-| C2U1 | 35 | 17 | A2 2 B1 12 B2 4 |
-| C2U2 | 35 | 13 | A2 5 B1 8 B2 9 |
-| C2U3 | 35 | 14 | A1 4 A2 7 B1 7 B2 3 |
-| C2U4 | 35 | 16 | A1 3 A2 11 B1 2 B2 3 |
-| C2U5 | 35 | 13 | A2 7 B1 9 B2 6 |
-| C2U6 | 35 | 15 | A1 2 A2 9 B1 3 B2 6 |
-| C2U7 | 35 | 9 | A1 3 A2 5 B1 14 B2 4 |
-| C2U8 | 35 | 15 | A1 2 A2 7 B1 8 B2 3 |
-| C2U9 | 35 | 16 | A2 1 B1 11 B2 7 |
-| C2U10 | 35 | 15 | A2 4 B1 8 B2 8 |
-| C2U11 | 35 | 16 | A2 2 B1 10 B2 7 |
-| C2U12 | 35 | 20 | A1 1 A2 1 B1 4 B2 9 |
-| C2U13 | 35 | 18 | A1 2 A2 3 B1 3 B2 9 |
-| C2U14 | 35 | 21 | A2 2 B1 7 B2 5 |
+| C2U1 | 35 | 31 | B2 4 |
+| C2U2 | 35 | 26 | B2 9 |
+| C2U3 | 35 | 31 | A1 1 B2 3 |
+| C2U4 | 34 | 31 | B2 3 |
+| C2U5 | 31 | 25 | B2 6 |
+| C2U6 | 29 | 23 | B2 6 |
+| C2U7 | 29 | 28 | A1 1 |
+| C2U8 | 28 | 22 | A2 2 B1 1 B2 3 |
+| C2U9 | 31 | 24 | B2 7 |
+| C2U10 | 32 | 23 | B1 1 B2 8 |
+| C2U11 | 31 | 24 | A2 1 B2 6 |
+| C2U12 | 31 | 22 | B2 9 |
+| C2U13 | 31 | 26 | A2 1 B2 4 |
+| C2U14 | 35 | 33 | B2 2 |
 | C2U15 | 35 | 33 | B1 1 B2 1 |
 | C2U16 | 35 | 33 | B1 1 B2 1 |
 | C2U17 | 35 | 35 | - |
@@ -157,7 +157,18 @@ is the number worth looking at, because those are the cards whose level the list
 | C2U22 | 35 | 33 | B1 1 B2 1 |
 | C2U23 | 35 | 34 | B2 1 |
 | C2U24 | 35 | 34 | B2 1 |
-| all 24 units | 840 | 551 | 289 listed |
+| all 24 units | 797 | 702 | 95 listed |
+
+**24 December: this table is re-derived, and the numbers it carried were wrong.** The file it was
+drawn from, `docs/c2/c2-bands.tsv`, had drifted out of date: it still held 840 rows, 43 of them for
+cards the rebuilds had removed, and it banded the *words that used to sit in those slots*. Units 1 to
+14 were rebuilt with new headwords under the same ids, so a row that said B1 could describe a card
+that now teaches an above-B2 word. Regenerated from the official CEFR-J 1.6 list: 797 cards, 702
+above B2, 95 at or below it (B2 81, B1 7, A2 5, A1 2) where the old file said 289 below. The lesson is
+in the gate now: `tests/c2_bands_test.py` fails unless the file's ids are exactly the cards' ids.
+The paragraphs below this table describe the earlier banding and the read done against it; they are
+kept as the record of that read, not as current counts.
+
 
 **What the shape says.** Units 1 to 14 hold between 9 and 21 above-B2 cards out of 35; units 15 to 24
 hold between 30 and 35, and unit 17 is 35 of 35. The early units lean on words CEFR-J places at A2 and
