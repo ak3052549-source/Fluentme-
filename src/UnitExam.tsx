@@ -116,6 +116,9 @@ import { TitleText } from './unitTitle';
 
 type Item = {
     kind: 'word' | 'grammar' | 'pattern' | 'listen';
+    // Which grammar point a grammar item came from. Without it a level cannot say which of its
+    // points any exam actually examines, and a unit with seven points has four that no exam reaches.
+    pointId?: string;
     audioId?: string;
     patternId?: string;
     prompt: string;
@@ -368,6 +371,7 @@ export function buildItems(unitId: string): Item[] {
                     : ex.answer;
                 grammarItems.push({
                     kind: 'grammar',
+                    pointId: g.id,
                     prompt: ex.kind === 'say' ? ex.prompt_ar : ex.q,
                     promptAr: g.title_ar,
                     en: ex.kind !== 'say',
