@@ -56,42 +56,6 @@ export const C2U1_EXAM = [
         "why": "A fallacy is a mistake in reasoning that looks like an argument."
     },
     {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "down came the verdict, and nobody moved.",
-            "down came it, and nobody moved.",
-            "down the verdict came, and nobody moved.",
-            "down came verdict, and nobody moved."
-        ],
-        "answer": 0,
-        "why": "A fronted direction takes the verb before a full noun subject; a pronoun stays before it."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "such the weight of the objection was that the section was rewritten.",
-            "such was the weight of the objection the section was rewritten.",
-            "such was the weight of the objection that the section was rewrite."
-        ,
-            "such was the weight of the objection that the section was rewritten."],
-        "answer": 3,
-        "why": "Such, then be, then the noun phrase, then that with the result."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "so thin the evidence was that the claim could not stand.",
-            "so thin was the evidence that the claim could not stand.",
-            "so was thin the evidence that the claim could not stand.",
-            "so thin was the evidence that the claim could not standing."
-        ],
-        "answer": 1,
-        "why": "So + adjective, then be, then the subject, then that and the result."
-    },
-    {
         "kind": "pattern",
         "q": "Which sentence uses on the face of it correctly?",
         "options": [
