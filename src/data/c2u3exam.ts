@@ -1,4 +1,4 @@
-// C2U3 exam: thirteen items in the 5/3/2/3 shape.
+// C2U3 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U3_EXAM = [
     {
         "kind": "word",
@@ -49,42 +49,6 @@ export const C2U3_EXAM = [
         "options": ["passage", "phrase", "tenor", "reader"],
         "answer": 2,
         "why": "The tenor is the drift of a text, which can sit in what it avoids."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "its never having been reviewed is the reason the rule still stands.",
-            "its never been reviewed is the reason the rule still stands.",
-            "it never having reviewed is the reason the rule still stands.",
-            "its never having been review is the reason the rule still stands."
-        ],
-        "answer": 0,
-        "why": "The possessive takes having been and the past participle, and the whole phrase is the subject."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the absence of any reviewed explains why nobody could say who approved it.",
-            "the absent of any review explains why nobody could say who approved it.",
-            "the absence of any review explain why nobody could say who approved it."
-        ,
-            "the absence of any review explains why nobody could say who approved it."],
-        "answer": 3,
-        "why": "An abstract noun carries the clause's meaning, and the verb agrees with that noun."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "their refusal of publish the figure ended the argument.",
-            "their refusal to publish the figure ended the argument.",
-            "their refusing to published the figure ended the argument.",
-            "their refusal to publishing the figure ended the argument."
-        ],
-        "answer": 1,
-        "why": "A noun made from refuse takes to and the bare infinitive."
     },
     {
         "kind": "pattern",
