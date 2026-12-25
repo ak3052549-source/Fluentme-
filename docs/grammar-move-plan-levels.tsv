@@ -7,3 +7,15 @@ B1	20	6	12	26	1
 B2	40	11	6	35	2
 C1	34	17	5	22	6
 C2	24	12	0	12	6
+
+# The level papers as they build on 25 December 2026, and what each one is for.
+# A paper's grammar section is the points its unit exams never reach; when that gap is
+# smaller than the ten a paper asks about, authored grammar items fill the rest, so the
+# paper stays forty items and still examines every point the level teaches.
+# level	items	uncovered points	to pass	pass share
+A1	40	10	32	80.0%
+A2	48	18	39	81.2%	A2 is longer on purpose, not drifting: its units teach eight to eleven points each, so its unit exams leave eighteen uncovered, and a forty-eight item paper that examines the level is better than a forty item one that skips eight points. Its pass mark is the same eighty per cent, rounded up.
+B1	40	3	32	80.0%
+B2	40	0	32	80.0%
+C1	40	0	32	80.0%
+C2	40	0	32	80.0%
