@@ -66,7 +66,7 @@ export const B2U6_GRAMMAR = [
         },
         {
             "id": "B2G47",
-            "unit": "b2u6",
+            "unit": "B2U6",
             "level": "B2",
             "order": 353,
             "guide_before_practice": true,
@@ -111,7 +111,9 @@ export const B2U6_GRAMMAR = [
                         "by March the two teams will have been share one spreadsheet for a year.",
                         "by March the two teams will been sharing one spreadsheet for a year."
                     ],
-                    "answer": 0
+                    "answer": 0,
+                    "q": "Which sentence is correct?",
+                    "why": "A duration up to a future point takes will have been + -ing."
                 },
                 {
                     "kind": "choice",
@@ -121,7 +123,9 @@ export const B2U6_GRAMMAR = [
                         "by July the consultant will have closed the review.",
                         "by July the consultant will have close the review."
                     ],
-                    "answer": 2
+                    "answer": 2,
+                    "q": "Which sentence is correct?",
+                    "why": "A completed result takes will have + past participle."
                 },
                 {
                     "kind": "choice",
@@ -131,7 +135,9 @@ export const B2U6_GRAMMAR = [
                         "how long will the client have been work on the review by June?",
                         "how long the client will have been working on the review by June?"
                     ],
-                    "answer": 1
+                    "answer": 1,
+                    "q": "Which sentence is correct?",
+                    "why": "The question takes will have been + -ing, and the subject follows will."
                 }
             ]
         }

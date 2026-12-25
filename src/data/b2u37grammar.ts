@@ -75,7 +75,7 @@ export const B2U37_GRAMMAR = [
         },
         {
             "id": "B2G46",
-            "unit": "b2u37",
+            "unit": "B2U37",
             "level": "B2",
             "order": 352,
             "guide_before_practice": true,
@@ -120,7 +120,9 @@ export const B2U37_GRAMMAR = [
                         "the builder denied of fitting the pipe without a survey.",
                         "the builder denied fit the pipe without a survey."
                     ],
-                    "answer": 0
+                    "answer": 0,
+                    "q": "Which sentence is correct?",
+                    "why": "Deny takes -ing with no preposition: denied leaking."
                 },
                 {
                     "kind": "choice",
@@ -130,7 +132,9 @@ export const B2U37_GRAMMAR = [
                         "the owner accused the plumber of breaking the tile in the hall.",
                         "the owner accused of the plumber breaking the tile in the hall."
                     ],
-                    "answer": 2
+                    "answer": 2,
+                    "q": "Which sentence is correct?",
+                    "why": "Accuse takes the person, then of + -ing: accused the editor of paying."
                 },
                 {
                     "kind": "choice",
@@ -140,7 +144,9 @@ export const B2U37_GRAMMAR = [
                         "the intruder admitted of forcing the shed door.",
                         "the intruder admitted force the shed door."
                     ],
-                    "answer": 1
+                    "answer": 1,
+                    "q": "Which sentence is correct?",
+                    "why": "Admit takes -ing, and to + -ing is also right; to with the bare verb is not: admitted reading."
                 }
             ]
         }

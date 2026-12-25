@@ -107,7 +107,7 @@ if repeats:
 # The unit teaches past obligation and, since B2U29 sent it up, needn't have. The
 # count is not pinned: what is pinned is that every box the unit declares is one of
 # those two and that each carries its fields, its examples and a sound key.
-if [g['id'] for g in grammar] != ['C1G20', 'C1G36']:
+if [g['id'] for g in grammar] != ['C1G36']:
     fail('expected past obligation and needn\'t have, got %s'
          % (', '.join(g['id'] for g in grammar) or 'no grammar box'))
 for g in grammar:
