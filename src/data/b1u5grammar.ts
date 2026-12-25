@@ -297,4 +297,71 @@ export const B1U5_GRAMMAR: any[] = [
         "guide_before_practice": true,
         "pattern": "-ing clause, main clause",
         "pattern_ar": "جملة -ing، ثم الجملة الرئيسية"
+    },
+{
+        "id": "B1G25",
+        "order": 344,
+        "level": "B1",
+        "unit": "B1U5",
+        "family": "B2G24",
+        "title_ar": "جملة الوصل غير المحدِّدة",
+        "title_en": "non-defining relative clauses",
+        "rule_ar": "جملة الوصل غير المحدِّدة تضيف معلومة عن شيء معروف أصلًا، وتوضع بين فاصلتين، ولا نستخدم فيها that. ومعناها أن المعلومة إضافية: لو حذفناها بقي المعنى قائمًا.",
+        "forms": [
+            {
+                "label": "which بين فاصلتين",
+                "example": "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair."
+            },
+            {
+                "label": "who بين فاصلتين",
+                "example": "The manager, who had not measured the doorway, promised a ramp."
+            },
+            {
+                "label": "which للمفعول به بين فاصلتين",
+                "example": "The letter, which two hundred people signed, asked for one thing."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nThe side door, that is locked after eight, is the only entrance wide enough for a wheelchair.\nالصواب|\nThe side door, which is locked after eight, is the only entrance wide enough for a wheelchair.\n",
+        "example": "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair. / The manager, who had not measured the doorway, promised a ramp. / The letter, which two hundred people signed, asked for one thing.",
+        "examples": [
+            "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair.",
+            "The manager, who had not measured the doorway, promised a ramp.",
+            "The letter, which two hundred people signed, asked for one thing."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Which sentence adds extra information between commas?",
+                "options": [
+                    "the caretaker, who keeps the keys, lives on the ground floor.",
+                    "the caretaker, that keeps the keys, lives on the ground floor.",
+                    "the caretaker, who keeps the keys, he lives on the ground floor.",
+                    "the caretaker, who keeps the keys, were living on the ground floor."
+                ],
+                "answer": 0,
+                "why": "Two commas and no that: the clause adds information rather than identifying."
+            },
+            {
+                "kind": "choice",
+                "q": "“The letters, which arrived on Monday, are in the drawer.” What does the clause do?",
+                "options": [
+                    "it tells us which of several letters is meant.",
+                    "it says the letters arrived in the drawer.",
+                    "it adds information about letters already identified.",
+                    "it says somebody else brought the letters."
+                ],
+                "answer": 2,
+                "why": "A non-defining clause adds information; it does not identify."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "aisle",
+            "stage",
+            "audience",
+            "step"
+        ],
+        "guide_before_practice": true,
+        "pattern": ", which + clause,",
+        "pattern_ar": "، which + جملة،"
     }];

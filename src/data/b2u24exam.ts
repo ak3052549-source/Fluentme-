@@ -1,4 +1,6 @@
-// The 13-item unit exam for B2U24: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// The 13-item unit exam for B2U24: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more - its non-defining relative clauses moved down to
+// B1U5 - so the eight words are the budget the builder would leave with grammar at zero.
 // Every vocabulary item asks the sense its own card teaches.
 export const B2U24_EXAM = [
     {
@@ -80,30 +82,30 @@ export const B2U24_EXAM = [
         "why": "Subtitles translate the speech into another language, which is what the Arabic is here; captions are the other thing the film also had."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence uses a non-defining relative clause correctly?",
+        "prompt": "The ___ is too narrow for a wheelchair: the chairs on both sides leave no room.",
         "options": [
-            "The side door, which is locked after eight, are the only entrance for a chair.",
-            "The side door, that is locked after eight, is the only entrance for a chair.",
-            "The side door, which is locked after eight, it is the only entrance for a chair."
-        ,
-            "The side door, which is locked after eight, is the only entrance for a chair."],
-        "answer": 3,
-        "why": "Two commas and no that: the clause is extra information."
+            "aisle",
+            "stage",
+            "ramp",
+            "slope"
+        ],
+        "answer": 0,
+        "why": "The aisle is the space between the rows, and its width is the point."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "“The manager, who had not measured the doorway, promised a ramp.” What does the clause tell us?",
+        "prompt": "The ___ is a metre above the floor, so the band needs a ramp to reach it.",
         "options": [
-            "Which of several managers promised the ramp, and when.",
-            "Extra information about a manager already identified.",
-            "That the manager measured the doorway before promising it.",
-            "That the ramp was promised by somebody else entirely."
+            "audience",
+            "crowd",
+            "stage",
+            "doorway"
         ],
-        "answer": 1,
-        "why": "A non-defining clause adds information; it does not identify."
+        "answer": 2,
+        "why": "The stage is the raised platform the band stands on."
     },
     {
         "kind": "pattern",
