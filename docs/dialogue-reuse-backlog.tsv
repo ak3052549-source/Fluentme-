@@ -1,29 +1,50 @@
 # Dialogue lines that contain a sentence their own unit already prints.
-# Written by tests/dialogue_reuse_test.py --write-backlog on 25 December 2026,
-# when the check started reading every grammar file by declaration instead of by
-# its exact text: 45 of the tree's data files carry a type annotation, and a file
-# declared `export const X_GRAMMAR: any[] = [` read as empty until then.
+# Written by tests/dialogue_reuse_test.py --write-backlog on 25 December 2026.
+# This count has moved three times in one afternoon, so each number keeps its rule:
+#   475 - a source matched as a bare substring of the line. Counted "is" inside
+#         "listen", and one- and two-word options as sentences met twice.
+#   420 - a source matched as whole words. Still counted "is", "are" and "Yes, please."
+#    34 - a source that is itself a run of at least RUN (4) words. This is the rule in
+#         force. A five-word sentence reprinted whole is the same fault as a ten-word
+#         one: the learner meets the sentence twice and the second time teaches nothing.
+# By source at this rule: 32 card sentences, 1 grammar exercise option, 1 form line.
 # The check fails on any whole copy not listed here and on any row here whose line
-# no longer copies, so this file can only shrink. Fixing a line means re-recording
-# its dialogue, not only rewriting it.
+# no longer copies, so this file can only shrink. Fixing a line means rewriting the
+# dialogue, not the option, and re-recording its clip: a new option that is still
+# correct in that gap reprints the form elsewhere, and one that is not changes the
+# answer, so the item keeps its difficulty only when the line moves.
 # unit	dialogue	line	card
 a2u8	D66	1	A2U8-1
 a2u8	D66	3	A2U8-5
 a2u8	D66	4	A2U8-7
 a2u8	D66	8	A2U8-11
+a2u8	D67	2	A2U8-8
+a2u8	D67	4	A2U8-12
+a2u8	D67	6	A2U8-21
 a2u8	D67	9	A2U8-3
 a2u8	D67	14	A2U8-34
 a2u8	D67	16	A2U8-9
+a2u8	D67	18	A2U8-43
 a2u8	D67	19	A2U8-15
+a2u8	D68	4	A2U8-26
+a2u8	D68	10	A2U8-21
 b1u2	D72	3	B1U2-35
 b1u2	D72	13	B1U2-10
+b1u2	D73	6	B1U2-36
+b1u2	D73	18	B1U2-21
 b1u3	D76	14	B1U3-35
+b1u4	D78	1	B1G7 exercise 5
+b1u5	D81	5	B1U5-29
+b1u5	D81	14	B1U5-19
+b1u5	D82	6	B1U5-10
 b1u5	D82	7	B1U5-32
+b1u5	D82	10	B1U5-19
 b1u5	D82	14	B1G10 form
 b1u5	D83	4	B1U5-8
 b1u5	D83	28	B1U5-16
 b1u6	D86	37	B1U6-27
 b1u7	D88	26	B1U7-31
+b1u7	D88	28	B1U7-33
 b1u7	D89	10	B1U7-4
 b1u8	D91	10	B1U8-32
 b1u9	D94	8	B1U9-14

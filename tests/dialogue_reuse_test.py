@@ -49,7 +49,7 @@ import unit_files  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
-RUN = 6
+RUN = 4
 BACKLOG = os.path.join(ROOT, 'docs', 'dialogue-reuse-backlog.tsv')
 
 
@@ -209,13 +209,20 @@ def main():
                     partial[base] = partial.get(base, 0) + 1
     if '--write-backlog' in sys.argv:
         rows = ['# Dialogue lines that contain a sentence their own unit already prints.',
-                '# Written by tests/dialogue_reuse_test.py --write-backlog on 25 December 2026,',
-                '# when the check started reading every grammar file by declaration instead of by',
-                '# its exact text: 45 of the tree\'s data files carry a type annotation, and a file',
-                '# declared `export const X_GRAMMAR: any[] = [` read as empty until then.',
+                '# Written by tests/dialogue_reuse_test.py --write-backlog on 25 December 2026.',
+                '# This count has moved three times in one afternoon, so each number keeps its rule:',
+                '#   475 - a source matched as a bare substring of the line. Counted "is" inside',
+                '#         "listen", and one- and two-word options as sentences met twice.',
+                '#   420 - a source matched as whole words. Still counted "is", "are" and "Yes, please."',
+                '#    34 - a source that is itself a run of at least RUN (4) words. This is the rule in',
+                '#         force. A five-word sentence reprinted whole is the same fault as a ten-word',
+                '#         one: the learner meets the sentence twice and the second time teaches nothing.',
+                '# By source at this rule: 32 card sentences, 1 grammar exercise option, 1 form line.',
                 '# The check fails on any whole copy not listed here and on any row here whose line',
-                '# no longer copies, so this file can only shrink. Fixing a line means re-recording',
-                '# its dialogue, not only rewriting it.',
+                '# no longer copies, so this file can only shrink. Fixing a line means rewriting the',
+                '# dialogue, not the option, and re-recording its clip: a new option that is still',
+                '# correct in that gap reprints the form elsewhere, and one that is not changes the',
+                '# answer, so the item keeps its difficulty only when the line moves.',
                 '# unit\tdialogue\tline\tcard']
         rows += ['%s\t%s\t%d\t%s' % (b, d, i, w) for b, d, i, w, _ in sorted(whole)]
         io.open(BACKLOG, 'w', encoding='utf-8').write('\n'.join(rows) + '\n')
