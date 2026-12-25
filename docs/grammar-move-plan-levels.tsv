@@ -14,8 +14,8 @@ C2	24	12	0	12	6
 # paper stays forty items and still examines every point the level teaches.
 # level	items	uncovered points	to pass	pass share
 A1	40	10	32	80.0%
-A2	48	18	39	81.2%	A2 is longer on purpose, not drifting: its units teach eight to eleven points each, so its unit exams leave eighteen uncovered, and a forty-eight item paper that examines the level is better than a forty item one that skips eight points. Its pass mark is the same eighty per cent, rounded up.
+A2	49	19	40	81.6%	A2 is longer on purpose, not drifting: its units teach eight to eleven points each, so its unit exams leave nineteen uncovered, and a forty-nine item paper that examines the level is better than a forty item one that skips nine points. Its pass mark is the same eighty per cent, rounded up.
 B1	40	3	32	80.0%
-B2	40	0	32	80.0%
+B2	40	1	32	80.0%	B2's gap is one: B2U37 holds four points and a unit exam asks three, so the paper carries the fourth. Before the paper derived its own uncovered points this gap had nowhere to go, which is why a destination was once chosen by counting a unit's boxes.
 C1	40	0	32	80.0%
 C2	40	0	32	80.0%

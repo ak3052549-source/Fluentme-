@@ -167,6 +167,11 @@ export function buildLevelItems(level: string): LevelItem[] {
     const budget: Record<Section, number> = { ...QUOTA, grammar: Math.max(0, QUOTA.grammar - derived.length) };
     const out: LevelItem[] = [];
     const used: Record<string, number> = {};
+    // A derived item already asks about its own unit, and it takes a slot the pool no longer
+    // has. Counting it as that unit's item keeps the paper asking about every unit: without
+    // this, the pool has one slot fewer than the level has units and one unit drops out
+    // unseen - B2U21 did, the moment B2U37's fourth point was taken into the paper.
+    derived.forEach((it) => { if (it.unit) used[it.unit] = (used[it.unit] || 0) + 1; });
     const take = (unitId: string, k: Section): boolean => {
         const pool = pools[k][unitId];
         if (!pool || !pool.length || budget[k] <= 0) return false;
@@ -184,6 +189,7 @@ export function buildLevelItems(level: string): LevelItem[] {
     // scarcest budget first and starting the preference at a different point per
     // unit, so the sections spread instead of the first units taking the patterns.
     order.forEach((unitId, i) => {
+        if (used[unitId]) return;
         const pref = KINDS.map((_, n) => KINDS[(n + i) % KINDS.length]);
         for (const k of pref) {
             if (budget[k] > 0 && take(unitId, k)) return;

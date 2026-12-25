@@ -231,5 +231,88 @@ export const B2U37_GRAMMAR = [
                     "why": "A report in the past takes was, and the comment on it stays in the present."
                 }
             ]
+        },
+        {
+            "id": "B2G51",
+            "unit": "B2U37",
+            "level": "B2",
+            "order": 374,
+            "guide_before_practice": true,
+            "title_ar": "النقل بلا رجوع: حين تبقى الحقيقة صحيحة",
+            "title_en": "Reported speech without backshift for standing truths",
+            "rule_ar": "إذا كان الكلام ما زال صحيحًا وقت النقل، يبقى المضارع ولا يرجع خطوة:\nHe said the shed is locked, and it still is.\nوإذا كان صحيحًا وقتها فقط رجع إلى الماضي: She said the hedge was cut, and it was, in March.\nوالمضارع التام يبقى إذا بقي أثره: He said he has not signed the deed, and that is still true.",
+            "pattern": "said + clause with the tense kept, when the truth still stands",
+            "pattern_ar": "فعل النقل + جملة يبقى زمنها إن كانت الحقيقة قائمة",
+            "forms": [
+                {
+                    "label": "حقيقة ثابتة: المضارع يبقى",
+                    "example": "He said the shed is locked, and it still is."
+                },
+                {
+                    "label": "قانون أو موعد: لا رجوع",
+                    "example": "She said the maintenance starts at nine on Monday."
+                },
+                {
+                    "label": "مضارع تام بقي أثره",
+                    "example": "He said he has not signed the deed, and that is still true."
+                },
+                {
+                    "label": "كلام كان صحيحًا وقتها فقط: يرجع إلى الماضي",
+                    "example": "She said the hedge was cut, and it was, in March."
+                }
+            ],
+            "examples": [
+                "He said the shed is locked, and it still is.",
+                "She said the maintenance starts at nine on Monday.",
+                "He said he has not signed the deed, and that is still true.",
+                "She said the hedge was cut, and it was, in March."
+            ],
+            "example": "He said the shed is locked, and it still is. / She said the maintenance starts at nine on Monday. / He said he has not signed the deed, and that is still true. / She said the hedge was cut, and it was, in March.",
+            "common_mistake_ar": "ردّ فعل ما زال صحيحًا|\nHe said the shed was locked, and it still is.\nصياغة صحيحة|\nHe said the shed is locked, and it still is.\n",
+            "words_used": [
+                "shed",
+                "maintenance",
+                "deed",
+                "hedge"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "he said the path is closed, and it still is.",
+                        "he said the path was closed, and it still is.",
+                        "he said the path is closed, and it still was.",
+                        "he said the path will be closed, and it still is."
+                    ],
+                    "answer": 0,
+                    "why": "A report that is still true keeps its present tense."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "she said the inspection start at nine on Monday.",
+                        "she said the inspection started at nine on Monday.",
+                        "she said the inspection starting at nine on Monday.",
+                        "she said the inspection will start at nine on Monday."
+                    ],
+                    "answer": 2,
+                    "why": "A timetable that still stands is reported in the present."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "he said he did not sign the deed, and he still has not.",
+                        "he said he has not signed the deed, and he still has not.",
+                        "he said he has not sign the deed, and he still has not.",
+                        "he said he had not signed the deed, and he still has not."
+                    ],
+                    "answer": 1,
+                    "why": "The present perfect stays when its result is still true."
+                }
+            ],
+            "quiz_ids": []
         }
     ];
