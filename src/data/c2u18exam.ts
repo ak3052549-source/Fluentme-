@@ -1,4 +1,4 @@
-// C2U18 exam: 13 items in the 5/3/2/3 shape.
+// C2U18 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U18_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C2U18_EXAM = [
         ],
         "answer": 2,
         "why": "Hereditary means it passed down the line rather than being earned or chosen."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence reduces the relative clause correctly?",
-        "options": [
-            "the families farming that land left in the 1960s.",
-            "the families who farming that land left in the 1960s.",
-            "the families farmed that land left in the 1960s.",
-            "the families which farming that land left in the 1960s."
-        ],
-        "answer": 0,
-        "why": "The clause loses who and was and keeps the -ing form, because its subject is the noun."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence drops the relative pronoun from a passive clause correctly?",
-        "options": [
-            "the house was built in 1870 has no roof.",
-            "the house building in 1870 has no roof.",
-            "the house which built in 1870 has no roof."
-        ,
-            "the house built in 1870 has no roof."],
-        "answer": 3,
-        "why": "A passive clause reduces to the past participle alone, with no was and no which."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence sets off the renaming phrase correctly?",
-        "options": [
-            "the manor, which a stone house of forty rooms, is empty.",
-            "the manor, a stone house of forty rooms, is empty.",
-            "the manor, a stone house of forty rooms, are empty.",
-            "the manor, a stone house of forty rooms, were empty by 1900."
-        ],
-        "answer": 1,
-        "why": "An appositive takes a comma on both sides and no relative pronoun."
     },
     {
         "kind": "pattern",
