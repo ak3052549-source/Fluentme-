@@ -19,8 +19,8 @@ export const B1U4_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Sorry I'm late. Have you been waiting long?",
-                "ar": "آسف على التأخير. هل كنت تنتظر طويلًا؟"
+                "en": "Sorry I'm late. Have you been here long?",
+                "ar": "آسف على التأخير. هل أنت هنا منذ وقت طويل؟"
             },
             {
                 "who": "B",
