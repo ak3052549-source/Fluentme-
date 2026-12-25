@@ -72,13 +72,23 @@ def backlog():
 
 
 def arr(path, name):
+    """The array a file declares, read by declaration rather than by its exact text.
+
+    This used to look for the literal `export const X = ` and give up when it was not
+    there, so a file declared `export const B1U4_GRAMMAR: any[] = [` read as empty and
+    the check reported it clean. That is the same blindness grammar_shape_test and
+    grammar_rule_example_test had, and it hid 66 whole copies in one unit alone.
+    """
     if not os.path.exists(path):
         return None
     raw = io.open(path, encoding='utf-8').read()
-    if name not in raw:
+    m = re.search(r'export const %s\b[^=]*=\s*\[' % re.escape(name), raw)
+    if not m:
         return None
-    i = raw.index(name)
-    return json.JSONDecoder().raw_decode(raw[i:][raw[i:].index('= ') + 2:])[0]
+    try:
+        return json.JSONDecoder().raw_decode(raw[m.end() - 1:])[0]
+    except ValueError:
+        return None
 
 
 PRONOUNS = {'i': 'p', 'you': 'p', 'we': 'p', 'they': 'p', 'me': 'p', 'us': 'p',
@@ -99,11 +109,11 @@ def canon(s):
 def sources_for(base, unit_id):
     """Every sentence the unit already prints outside its dialogues, for any level."""
     out = []
-    for c in arr(os.path.join(DATA, '%s.ts' % base), 'export const %s = ' % unit_id) or []:
+    for c in arr(os.path.join(DATA, '%s.ts' % base), unit_id) or []:
         e = canon(c.get('ex_en'))
         if e:
             out.append((c['id'], e))
-    for box in arr(os.path.join(DATA, '%sgrammar.ts' % base), 'export const %s_GRAMMAR = ' % unit_id) or []:
+    for box in arr(os.path.join(DATA, '%sgrammar.ts' % base), '%s_GRAMMAR' % unit_id) or []:
         for f in box.get('forms', []):
             e = canon(f.get('example'))
             if e:
@@ -119,11 +129,11 @@ def sources_for(base, unit_id):
 def sources(n):
     """Every sentence the C1 unit already prints outside its dialogues."""
     out = []
-    for c in arr(os.path.join(DATA, 'c1u%d.ts' % n), 'export const C1U%d = ' % n) or []:
+    for c in arr(os.path.join(DATA, 'c1u%d.ts' % n), 'C1U%d' % n) or []:
         e = canon(c.get('ex_en'))
         if e:
             out.append((c['id'], e))
-    for box in arr(os.path.join(DATA, 'c1u%dgrammar.ts' % n), 'export const C1U%d_GRAMMAR = ' % n) or []:
+    for box in arr(os.path.join(DATA, 'c1u%dgrammar.ts' % n), 'C1U%d_GRAMMAR' % n) or []:
         for f in box.get('forms', []):
             e = canon(f.get('example'))
             if e:
@@ -156,11 +166,19 @@ def main():
     known = backlog()
     whole = []
     partial = {}
+    unread = []
     units = unit_files.units(kind='dialogues')
     for lvl, n in units:
         base = ('%su%d' % (lvl, n)) if lvl else ('u%d' % n)
         unit_id = base.upper()
-        dlg = arr(os.path.join(DATA, '%sdialogues.ts' % base), 'export const %s_DIALOGUES = ' % unit_id) or []
+        # A file on disk that this check cannot read is not a clean unit: it is the blindness
+        # that hid 475 whole copies across the tree until 25 December 2026.
+        for path, name in ((os.path.join(DATA, '%sdialogues.ts' % base), '%s_DIALOGUES' % unit_id),
+                           (os.path.join(DATA, '%s.ts' % base), unit_id),
+                           (os.path.join(DATA, '%sgrammar.ts' % base), '%s_GRAMMAR' % unit_id)):
+            if os.path.exists(path) and arr(path, name) is None:
+                unread.append(os.path.basename(path))
+        dlg = arr(os.path.join(DATA, '%sdialogues.ts' % base), '%s_DIALOGUES' % unit_id) or []
         srcs = sources_for(base, unit_id)
         for d in dlg:
             for i, line in enumerate(d['lines'], 1):
@@ -180,6 +198,20 @@ def main():
                     whole.append((base, d['id'], i, copied, line['en'][:70]))
                 elif best >= RUN:
                     partial[base] = partial.get(base, 0) + 1
+    if '--write-backlog' in sys.argv:
+        rows = ['# Dialogue lines that contain a sentence their own unit already prints.',
+                '# Written by tests/dialogue_reuse_test.py --write-backlog on 25 December 2026,',
+                '# when the check started reading every grammar file by declaration instead of by',
+                '# its exact text: 45 of the tree\'s data files carry a type annotation, and a file',
+                '# declared `export const X_GRAMMAR: any[] = [` read as empty until then.',
+                '# The check fails on any whole copy not listed here and on any row here whose line',
+                '# no longer copies, so this file can only shrink. Fixing a line means re-recording',
+                '# its dialogue, not only rewriting it.',
+                '# unit\tdialogue\tline\tcard']
+        rows += ['%s\t%s\t%d\t%s' % (b, d, i, w) for b, d, i, w, _ in sorted(whole)]
+        io.open(BACKLOG, 'w', encoding='utf-8').write('\n'.join(rows) + '\n')
+        print('wrote %d rows to %s' % (len(whole), os.path.relpath(BACKLOG, ROOT)))
+        return 0
     new = [w for w in whole if (w[0], w[1], str(w[2])) not in known]
     seen = {(w[0], w[1], str(w[2])) for w in whole}
     stale = sorted(known - seen)
@@ -192,8 +224,13 @@ def main():
         print('counted %s: %d line(s) share six words with a unit sentence without containing it'
               % (base, partial[base]))
     print('dialogue_reuse_test: %d unit(s) checked, %d whole cop(y/ies) (%d in the backlog, '
-          '%d new), %d partial share(s) counted'
+          '%d new), %d partial share(s) counted, every file on disk read'
           % (len(units), len(whole), len(whole) - len(new), len(new), sum(partial.values())))
+    for name in sorted(set(unread)):
+        print('FAIL %s exists and this check cannot read it, so it is not checked' % name)
+    if unread:
+        print('FAIL: %d file(s) on disk were not read' % len(set(unread)))
+        return 1
     if new or stale:
         print('FAIL: %d new whole cop(y/ies), %d stale backlog row(s)' % (len(new), len(stale)))
         return 1
