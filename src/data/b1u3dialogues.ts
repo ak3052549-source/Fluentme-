@@ -210,8 +210,8 @@ export const B1U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Very. I pay the rent on the first day of the month.",
-                "ar": "جدًا. أدفع الإيجار في أول يوم من الشهر."
+                "en": "Very. The rent leaves my account on the first of the month.",
+                "ar": "جدًا. الإيجار يخرج من حسابي في أول الشهر."
             },
             {
                 "who": "A",

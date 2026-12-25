@@ -1871,7 +1871,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "When is trade slow?", options: ["in summer", "in winter", "on Sundays", "in the morning"], answer: 0, why: "\"Trade is slow in summer.\"" },
         { q: "How does the shopkeeper advertise?", options: ["online", "in a newspaper", "on the radio", "by post"], answer: 0, why: "\"I keep advertising online.\"" },
         { q: "What does he do every Sunday?", options: ["he writes a short report", "he pays the rent", "he pays tax", "he closes the shop"], answer: 0, why: "\"I write a short report every Sunday.\"" },
-        { q: "When does he pay the rent?", options: ["on the first day of the month", "at the end of the month", "twice a year", "every Sunday"], answer: 0, why: "\"I pay the rent on the first day of the month.\"" },
+        { q: "When does he pay the rent?", options: ["on the first day of the month", "at the end of the month", "twice a year", "every Sunday"], answer: 0, why: "\"The rent leaves my account on the first of the month.\"" },
     ],
     D79: [
         { q: "Which room is the traveller in?", options: ["eight", "six", "twelve", "three"], answer: 0, why: "\"Room eight, and your baggage is already upstairs.\"" },
