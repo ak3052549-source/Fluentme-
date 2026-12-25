@@ -131,7 +131,15 @@ export function buildLevelItems(level: string): LevelItem[] {
             })
             .filter((x): x is LevelItem => !!x);
         if (!derived.length) return base;
-        return base.filter((it) => it.kind !== 'grammar').concat(derived);
+        // The paper is forty items whatever the gap is. When a level's units leave fewer points
+        // uncovered than the ten a paper asks about, the derived items alone would build a
+        // thirty-one item paper - the shape a learner sees and the one the level check records as
+        // wrong. The uncovered points come first, because those are the ones nothing else
+        // examines, and the rest of the grammar section is the authored items.
+        const authoredGrammar = base.filter((it) => it.kind === 'grammar');
+        const keep = Math.max(0, QUOTA.grammar - derived.length);
+        const grammar = derived.concat(authoredGrammar.slice(0, keep));
+        return base.filter((it) => it.kind !== 'grammar').concat(grammar);
     }
     const units = ((D.units || []) as any[]).filter((u) => (u.level || 'A1') === level);
     const pools: Record<Section, Record<string, LevelItem[]>> = { word: {}, grammar: {}, pattern: {}, listen: {} };
