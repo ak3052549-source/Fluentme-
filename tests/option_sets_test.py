@@ -33,6 +33,11 @@ def sets_of_unit(level, n):
         return out
     for point in load(g, '%sU%d_GRAMMAR' % (level.upper(), n)):
         for ex in point.get('exercises', []):
+            # A fix, order or say exercise has no options, so it cannot share a set of them.
+            # This check read ex['options'] directly and crashed on the first such exercise it
+            # met - which no B2 unit had until a point was written into one.
+            if not ex.get('options'):
+                continue
             out.append(('%s practice' % point['id'], ex.get('q', ''),
                         tuple(sorted(o.strip().casefold() for o in ex['options']))))
     for i, item in enumerate(load(e, '%sU%d_EXAM' % (level.upper(), n)), 1):
