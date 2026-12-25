@@ -348,8 +348,8 @@ export const B1U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I came to the same conclusion he had. It is our side.",
-                "ar": "وصلت إلى الاستنتاج نفسه الذي وصل إليه. الأمر من جهتنا."
+                "en": "He had reached the same conclusion, and so had I. It is our side.",
+                "ar": "هو وصل إلى الاستنتاج نفسه، وأنا كذلك. الأمر من جهتنا."
             },
             {
                 "who": "A",

@@ -437,8 +437,8 @@ export const B1U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Let's mix it by hand. There is a tin of coffee in the cupboard.",
-                "ar": "لنخلطها يدويًا. هناك علبة قهوة في الخزانة."
+                "en": "Let's mix it by hand. A tin of coffee is in the cupboard.",
+                "ar": "لنخلطها يدويًا. علبة قهوة في الخزانة."
             },
             {
                 "who": "A",
@@ -447,8 +447,8 @@ export const B1U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Pour the water slowly, and don't hang the cable over the sink.",
-                "ar": "اسكب الماء ببطء، ولا تعلّق الكابل فوق الحوض."
+                "en": "The water goes in slowly, and don't hang the cable over the sink.",
+                "ar": "الماء يُسكب ببطء، ولا تعلّق الكابل فوق الحوض."
             },
             {
                 "who": "A",
@@ -536,8 +536,8 @@ export const B1U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is no signal in this room. Write your number on this paper.",
-                "ar": "لا توجد إشارة في هذه الغرفة. اكتب رقمك على هذه الورقة."
+                "en": "No signal reaches this room. Write your number on this paper.",
+                "ar": "لا تصل إشارة إلى هذه الغرفة. اكتب رقمك على هذه الورقة."
             },
             {
                 "who": "A",

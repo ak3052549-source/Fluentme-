@@ -303,8 +303,8 @@ export const B1U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It is a mystery to me why I wait.",
-                "ar": "إنه لغز بالنسبة لي لماذا أنتظر."
+                "en": "Why I wait is a mystery to me.",
+                "ar": "سبب انتظاري لغز بالنسبة لي."
             },
             {
                 "who": "A",

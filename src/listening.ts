@@ -1942,7 +1942,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D88: [
         { q: "Why is the machine not working?", options: ["a part is broken", "the battery is dead", "the water is cold", "the box is lost"], answer: 0, why: "\"this part is broken. It was packed badly.\"" },
         { q: "What has to be kept before the shop answers?", options: ["the box", "the receipt", "the file", "the pin"], answer: 0, why: "\"It mustn't be thrown away before they answer.\"" },
-        { q: "What do they use instead?", options: ["a tin of coffee and a kettle", "a cup of tea", "cold water", "the old machine"], answer: 0, why: "\"There is a tin of coffee in the cupboard.\"" },
+        { q: "What do they use instead?", options: ["a tin of coffee and a kettle", "a cup of tea", "cold water", "the old machine"], answer: 0, why: "\"A tin of coffee is in the cupboard.\"" },
         { q: "How long did the old machine last?", options: ["eight years", "two years", "ten years", "a year"], answer: 0, why: "\"The old machine lasted eight years.\"" },
     ],
     D89: [

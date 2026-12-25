@@ -568,8 +568,8 @@ export const B1U6_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "My mother encouraged me to ask last week. I didn't listen.",
-                "ar": "شجعتني أمي على أن أسأل الأسبوع الماضي. لم أسمع كلامها."
+                "en": "Last week my mother pushed me to ask. I didn't listen.",
+                "ar": "الأسبوع الماضي حثّتني أمي على السؤال. لم أسمع كلامها."
             },
             {
                 "who": "B",
