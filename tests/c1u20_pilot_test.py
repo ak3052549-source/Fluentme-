@@ -104,18 +104,21 @@ repeats = [c['en'] for c in cards if canon(c['en']) in earlier]
 if repeats:
     fail('these headwords are already taught below C1: %s' % ', '.join(repeats))
 
-if len(grammar) != 1 or grammar[0]['id'] != 'C1G20':
-    fail('expected one grammar box, C1G20')
-else:
-    g = grammar[0]
+# The unit teaches past obligation and, since B2U29 sent it up, needn't have. The
+# count is not pinned: what is pinned is that every box the unit declares is one of
+# those two and that each carries its fields, its examples and a sound key.
+if [g['id'] for g in grammar] != ['C1G20', 'C1G36']:
+    fail('expected past obligation and needn\'t have, got %s'
+         % (', '.join(g['id'] for g in grammar) or 'no grammar box'))
+for g in grammar:
     for k in ('title_ar', 'title_en', 'rule_ar', 'pattern', 'pattern_ar', 'common_mistake_ar'):
         if not g.get(k):
-            fail('C1G20 is missing %s' % k)
+            fail('%s is missing %s' % (g['id'], k))
     if len(g['forms']) != len(g['examples']) or len(g['forms']) < 3:
-        fail('C1G20 forms and examples must match, at least three each')
+        fail('%s forms and examples must match, at least three each' % g['id'])
     for ex in g['exercises']:
         if len(ex['options']) != 4 or not 0 <= ex['answer'] < 4:
-            fail('C1G20 exercise key out of range')
+            fail('%s exercise key out of range' % g['id'])
 
 if len(dialogues) != 3:
     fail('expected three dialogues')
@@ -193,4 +196,4 @@ if problems:
         print('FAIL %s' % p)
     raise SystemExit(1)
 print('c1u20_pilot: 35 cards (20 C1, 12 B2, 3 phrasal), five sections of seven, '
-      'one grammar box, three dialogues of twenty lines, 13 exam items, 105 clips, wiring ok')
+      'two grammar boxes (past obligation and needn\'t have), three dialogues of twenty lines, 13 exam items, 105 clips, wiring ok')

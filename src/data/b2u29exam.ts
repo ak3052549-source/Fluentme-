@@ -1,5 +1,6 @@
-// The 13-item unit exam for B2U29: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
-// Every vocabulary item asks the sense its own card teaches.
+// The 13-item unit exam for B2U29: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more - needn't have moved up to C1U20 - so the eight
+// words are the budget the builder would leave with grammar at zero.
 export const B2U29_EXAM = [
     {
         "kind": "word",
@@ -80,30 +81,30 @@ export const B2U29_EXAM = [
         "why": "Stiff means unable to move freely, and it is worst in the morning."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence says that something was done and did not need to be done?",
+        "prompt": "The ___ is twice a week: the physio works the shoulder and then you do the exercises at home.",
         "options": [
-            "You didn't need to come yesterday.",
-            "You don't need to come yesterday.",
-            "You needn't come yesterday."
-        ,
-            "You needn't have come yesterday."],
-        "answer": 3,
-        "why": "needn't have + past participle: the action happened, and it was not necessary."
+            "therapy",
+            "surgery",
+            "recovery",
+            "tenderness"
+        ],
+        "answer": 0,
+        "why": "Therapy is the treatment itself; recovery is what follows it."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "“I didn't need to book; they took me the same day.” What does this mean?",
+        "prompt": "The ___ in his calf was torn, so he could not push off the bad leg.",
         "options": [
-            "I booked, and it was not necessary after all.",
-            "I did not book, and it was not necessary.",
-            "I booked because it was necessary that day.",
-            "I did not book, and I regretted it later."
+            "joint",
+            "muscle",
+            "wrist",
+            "bruise"
         ],
         "answer": 1,
-        "why": "didn't need to + infinitive: no action, and no necessity."
+        "why": "A muscle is the tissue that pulls the bone; a joint is where two bones meet."
     },
     {
         "kind": "pattern",
