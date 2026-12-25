@@ -424,73 +424,77 @@ export const C1U6 = [
 ];;;;;
 
 export const C1U6_PATTERNS = [
-    {
-        "id": "C1U6-P1",
-        "unit": "C1U6",
-        "frame": "allow for",
-        "title_ar": "يضع حسابًا لـ",
-        "en": "The plan allows for one delay and not two.",
-        "ar": "الخطة تراعي تأخيرًا واحدًا، لا اثنين.",
-        "when_ar": "نستخدم allow for حين تُدخل في الحساب شيئًا قد يحدث. ما يُحسب يأتي بعد for، والفاعل يكون الخطة أو الميزانية أو شخصًا: Allow for the second review.",
-        "examples": [
-            {
-                "en": "The plan allows for one delay and not two.",
-                "ok": true
-            },
-            {
-                "en": "The budget allows for two extra days on each delivery.",
-                "ok": true
-            },
-            {
-                "en": "Allow for the second review before you give me a date.",
-                "ok": true
-            },
-            {
-                "en": "The plan allows one delay for.",
-                "ok": false,
-                "why_ar": "for تأتي قبل ما يُحسب: allows for one delay"
-            },
-            {
-                "en": "One delay is allowed for by the plan.",
-                "ok": true
-            }
-        ],
-        "src": "added"
-    },
-    {
-        "id": "C1U6-P2",
-        "unit": "C1U6",
-        "frame": "head off",
-        "title_ar": "يتجنّب مسبقًا",
-        "en": "A letter in March would have headed off the whole problem.",
-        "ar": "خطاب في مارس كان سيتفادى المشكلة كلها.",
-        "when_ar": "نستخدم head off حين نمنع شيئًا قبل أن يقع. المفعول الاسمي يأتي بعدها، والضمير بين الفعل والحرف: headed it off.",
-        "examples": [
-            {
-                "en": "A letter in March would have headed off the whole problem.",
-                "ok": true
-            },
-            {
-                "en": "The second review heads off the worst scenario.",
-                "ok": true
-            },
-            {
-                "en": "We headed it off with one phone call.",
-                "ok": true
-            },
-            {
-                "en": "We headed off it with one phone call.",
-                "ok": false,
-                "why_ar": "الضمير يأتي بين head و off: headed it off"
-            },
-            {
-                "en": "The problem was headed off by a letter.",
-                "ok": true
-            }
-        ],
-        "src": "added"
-    }
-];
+        {
+            "id": "C1U6-P1",
+            "unit": "C1U6",
+            "frame": "allow for",
+            "title_ar": "يضع حسابًا لـ",
+            "en": "The plan allows for one delay and not two.",
+            "ar": "الخطة تراعي تأخيرًا واحدًا، لا اثنين.",
+            "when_ar": "نستخدم allow for حين تُدخل في الحساب شيئًا قد يحدث. ما يُحسب يأتي بعد for، والفاعل يكون الخطة أو الميزانية أو شخصًا: Allow for the second review.",
+            "examples": [
+                {
+                    "en": "The plan allows for one delay and not two.",
+                    "ok": true
+                },
+                {
+                    "en": "The budget allows for two extra days on each delivery.",
+                    "ok": true
+                },
+                {
+                    "en": "Allow for the second review before you give me a date.",
+                    "ok": true
+                },
+                {
+                    "en": "The plan allows one delay for.",
+                    "ok": false,
+                    "why_ar": "for تأتي قبل ما يُحسب: allows for one delay"
+                },
+                {
+                    "en": "One delay is allowed for by the plan.",
+                    "ok": true
+                }
+            ],
+            "src": "added"
+        },
+        {
+            "id": "C1U6-P2",
+            "unit": "C1U6",
+            "frame": "head off",
+            "title_ar": "يتجنّب مسبقًا",
+            "en": "A letter in March would have headed off the whole problem.",
+            "ar": "خطاب في مارس كان سيتفادى المشكلة كلها.",
+            "when_ar": "نستخدم head off حين نمنع شيئًا قبل أن يقع. المفعول الاسمي يأتي بعدها، والضمير بين الفعل والحرف: headed it off.",
+            "examples": [
+                {
+                    "en": "A letter in March would have headed off the whole problem.",
+                    "ok": true
+                },
+                {
+                    "en": "The second review heads off the worst scenario.",
+                    "ok": true
+                },
+                {
+                    "en": "We headed it off with one phone call.",
+                    "ok": true
+                },
+                {
+                    "en": "We headed off it with one phone call.",
+                    "ok": false,
+                    "why_ar": "الضمير يأتي بين head و off: headed it off"
+                },
+                {
+                    "en": "The problem was headed off by a letter.",
+                    "ok": true
+                },
+                {
+                    "en": "An audit in March would have headed off the whole problem.",
+                    "ok": true
+                }
+            ],
+            "src": "added"
+        }
+    ];;
 
 export const C1U6_UNIT = {
     "id": "C1U6",

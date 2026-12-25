@@ -67,45 +67,6 @@ export const C1U6_EXAM = [
         "why": "Duration is the length of time something lasts."
     },
     {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "the review was to have closed in March, and it is still open.",
-            "the review was to have close in March, and it is still open.",
-            "the review were to have closed in March, and it is still open.",
-            "the review was to closed in March, and it is still open."
-        ],
-        "answer": 0,
-        "why": "Was to have takes the participle, and was agrees with a singular subject."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "had the payment arrive, the team would have stayed.",
-            "had the payment arrived, the team would have stay.",
-            "if had the payment arrived, the team would have stayed."
-        ,
-            "had the payment arrived, the team would have stayed."],
-        "answer": 3,
-        "why": "Had replaces if, and both clauses take the past participle."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "the second team was to have been pay in June.",
-            "the second team was to have been paid in June.",
-            "the second team were to have been paid in June.",
-            "the second team was to been paid in June."
-        ],
-        "answer": 1,
-        "why": "Was to have been takes the participle, and the passive needs been."
-    },
-    {
         "kind": "pattern",
         "en": true,
         "prompt": "The schedule expects two extra nights and has room for them. Which sentence says this?",

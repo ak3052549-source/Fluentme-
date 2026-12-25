@@ -39,7 +39,7 @@ C1G30	Purpose clauses	C1	C1U30	B1	RELOCATION	1	1	MOVE_DOWN
 C1G31	Reported speech with backshift and deixis	C1	C1U31	B2	RELOCATION	1	1	MOVE_DOWN	
 C1G33	as if and as though, with the past for an unreal comparison	C1	C1U33	B2	REMOVAL	1	1	MOVE_DOWN	
 C1G34	Future forms for plans	C1	C1U34	A2/B1	RELOCATION	1	1	MOVE_DOWN	DESTINATION_TO_DECIDE
-C1G6	Future in the past	C1	C1U6	B1	RELOCATION	1	1	MOVE_DOWN	
+C1G6	Future in the past	C1	C1U6	B1	RELOCATION	1	1	MOVE_DOWN	B1U8 - was/were going to already sits there and was/were to have is the same family; the unit also carries the past perfect the form is built on
 C1G8	Past modals of deduction	C1	C1U8	B2	REMOVAL	2	2	MOVE_DOWN	
 C2G1	Fronting with inversion beyond the negative adverbials	C2	C2U1	C1	RELOCATION	2	2	MOVE_DOWN	
 C2G14	Impersonal constructions	C2	C2U14	C1	REMOVAL	3	3	MOVE_DOWN	REMOVAL stands - C1G17 is the impersonal passive in formal writing, which is the same form, so the row adds nothing C1 lacks (checked against the tree, 25 December)
