@@ -1,4 +1,4 @@
-// C1U29 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U29 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U29_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C1U29_EXAM = [
         ],
         "answer": 2,
         "why": "A militia is an armed group outside the army."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the elderly wait longest for a hearing in that region.",
-            "the elderlies wait longest for a hearing in that region.",
-            "an elderly wait longest for a hearing in that region.",
-            "elderly wait longest for a hearing in that region."
-        ],
-        "answer": 0,
-        "why": "The plus an adjective names a group, and the adjective never takes a plural."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the usher showed us in and an usher said nothing.",
-            "usher showed us in and usher said nothing.",
-            "an usher showed us in and an usher said nothing."
-        ,
-            "an usher showed us in and the usher said nothing."],
-        "answer": 3,
-        "why": "A introduces the first mention and the the second, when the reader knows which one."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the witnesses in that province are rarely told the date.",
-            "witnesses in that province are rarely told the date.",
-            "a witnesses in that province are rarely told the date.",
-            "witness in that province are rarely told the date."
-        ],
-        "answer": 1,
-        "why": "People in general take a plural with no article."
     },
     {
         "kind": "pattern",
