@@ -496,6 +496,128 @@ export const A2U6_GRAMMAR: any[] = [
             "distance",
             "kilometre"
         ]
+    },
+    {
+        "id": "A2G37",
+        "order": 331,
+        "level": "A2",
+        "unit": "A2U6",
+        "block": "A",
+        "family": "B1G14",
+        "title_ar": "must وmustn't وhave to",
+        "title_en": "must, mustn't, have to and don't have to",
+        "book_ref": "",
+        "pattern": "must / mustn't + المصدر — have to / don't have to + المصدر",
+        "rule_ar": "must للواجب الذي تراه أنت قويًّا، وhave to للواجب المفروض من الخارج:\nYou must take the 12 bus. / I have to change at the square.\nوmustn't منع: You mustn't cross here.\nوdon't have to ليس منعًا بل عدم لزوم: You don't have to change - الخط مباشر.\nوبعد must وhave to يأتي الفعل في المصدر بلا to، إلا have to نفسها فيها to.",
+        "forms": [
+            {
+                "label": "واجب من رأيك",
+                "example": "You must take the 12 bus."
+            },
+            {
+                "label": "واجب مفروض",
+                "example": "I have to change at the square."
+            },
+            {
+                "label": "منع",
+                "example": "You mustn't cross here."
+            },
+            {
+                "label": "عدم لزوم",
+                "example": "You don't have to change - the line is direct."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nYou don't have to cross here, it is dangerous.\nالصواب|\nYou mustn't cross here, it is dangerous.\n",
+        "example": "You must take the 12 bus, but you don't have to change - the line is direct.",
+        "examples": [
+            "You must take the 12 bus, but you don't have to change - the line is direct.",
+            "You mustn't cross at the roundabout.",
+            "I have to be at the bridge by nine."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "You ___ cross here; the traffic is fast.",
+                "options": [
+                    "mustn't",
+                    "don't have to",
+                    "must",
+                    "have to"
+                ],
+                "answer": 0,
+                "why": "المنع بـ mustn't، وdon't have to تعني عدم اللزوم."
+            },
+            {
+                "kind": "choice",
+                "q": "It is Sunday, so you ___ get up early.",
+                "options": [
+                    "mustn't",
+                    "don't have to",
+                    "must",
+                    "have"
+                ],
+                "answer": 1,
+                "why": "لا لزوم للاستيقاظ: don't have to."
+            },
+            {
+                "kind": "choice",
+                "q": "I ___ change at the square to reach the bridge.",
+                "options": [
+                    "must to",
+                    "have to",
+                    "have",
+                    "must"
+                ],
+                "answer": 1,
+                "why": "الواجب المفروض من الجدول: have to."
+            },
+            {
+                "kind": "fix",
+                "wrong": "You must to take the 12 bus.",
+                "accept": [
+                    "You must take the 12 bus."
+                ],
+                "why": "لا to بعد must."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "here",
+                    "mustn't",
+                    "you",
+                    "cross",
+                    "."
+                ],
+                "answer": "You mustn't cross here.",
+                "why": "الفاعل ثم mustn't ثم الفعل ثم المكان."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إن عليه أن يستقل الحافلة ١٢ وإنه ليس عليه أن يغيّر الخط.",
+                "accept": [
+                    "You must take the 12 bus, but you don't have to change.",
+                    "You must take the 12 bus but you don't have to change."
+                ],
+                "why": "You must take the 12 bus, but you don't have to change."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "way",
+            "direction",
+            "straight",
+            "turn",
+            "corner",
+            "crossing",
+            "traffic",
+            "roundabout",
+            "bridge",
+            "square",
+            "exit",
+            "pavement",
+            "junction",
+            "lane"
+        ]
     }];
 
 export const A2U6_DIALOGUES = [
