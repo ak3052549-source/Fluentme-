@@ -43,7 +43,7 @@ C1G6	Future in the past	C1	C1U6	B1	RELOCATION	1	1	MOVE_DOWN	B1U8 - was/were goin
 C1G8	Past modals of deduction	C1	C1U8	B2	REMOVAL	2	2	MOVE_DOWN	
 C2G1	Fronting with inversion beyond the negative adverbials	C2	C2U1	C1	RELOCATION	2	2	MOVE_DOWN	
 C2G14	Impersonal constructions	C2	C2U14	C1	REMOVAL	3	3	MOVE_DOWN	C1U17 - C1G17 is the impersonal passive in formal writing, the same form, so the row adds nothing C1 lacks; re-checked against the tree on 25 December before the box was removed
-C2G15	Reported speech without backshift for standing truths	C2	C2U15	B2	RELOCATION	3	3	MOVE_DOWN	
+C2G15	Reported speech without backshift for standing truths	C2	C2U15	B2	RELOCATION	3	3	MOVE_DOWN	B2U20 - the other B2 reporting unit, beside B2G20 impersonal passive reporting. B2U37 holds four points and its stored exam samples three, so a fourth box there is examined nowhere; B2U20 has one point and its exam picks up to three
 C2G18	Reduced relatives and appositives in writing	C2	C2U18	C1	RELOCATION	4	4	MOVE_DOWN	
 C2G19	Passive and get-passive with a causative chain	C2	C2U19	C1	RELOCATION	3	3	MOVE_DOWN	C1U3 - the row named C1U28, but the get-passive left that unit for B1U7 as B1G30, so C1U28 holds nothing; C1U3 is the C1 unit that carries a passive (C1G3), which is the half this box builds on
 C2G2	Complex noun phrases with chained pre- and post-modification	C2	C2U2	B2	RELOCATION	3	3	MOVE_DOWN	

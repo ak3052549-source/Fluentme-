@@ -1,4 +1,4 @@
-// C2U15 exam: thirteen items in the 5/3/2/3 shape, Listening Part 1 in shape.
+// C2U15 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U15_EXAM = [
     {
         "kind": "word",
@@ -66,42 +66,6 @@ export const C2U15_EXAM = [
         "why": "To acquiesce is to agree by not objecting."
     },
     {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "he said the road is closed, and it still is.",
-            "he said the road was closed, and it still is.",
-            "he said the road is closed, and it still was.",
-            "he said that the road is closed it."
-        ],
-        "answer": 0,
-        "why": "A truth that still stands keeps its present tense after said."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "she said the levy is collected in march, and it was.",
-            "she said the levy was collected in march, and it is.",
-            "she said the levy collected in march."
-        ,
-            "she said the levy was collected in march, and it was."],
-        "answer": 3,
-        "why": "A statement true only at the time keeps its past tense."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "he said he had not signed it, and he still has not.",
-            "he said he has not signed it, and he still has not.",
-            "he said he has not signed it, and he still had not.",
-            "he said he not signed it, and he still has not."
-        ],
-        "answer": 1,
-        "why": "A present perfect whose result still stands is not pushed back."
-    },
-    {
         "kind": "pattern",
         "q": "Which sentence uses it turns out that correctly?",
         "options": [
@@ -161,7 +125,7 @@ export const C2U15_EXAM = [
             "That the clerk was absent.",
             "That the vote was unanimous.",
             "That the tenacity was his.",
-            "That the next meeting is in march."
+            "That the next meeting is in March."
         ],
         "answer": 2,
         "why": "\"It must also say that the tenacity was mine, not the office's.\""
