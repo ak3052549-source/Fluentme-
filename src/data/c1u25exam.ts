@@ -1,4 +1,4 @@
-// C1U25 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U25 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U25_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C1U25_EXAM = [
         ],
         "answer": 2,
         "why": "To get something across is to make it understood."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "it is worth checking whether the index was ever tested.",
-            "it is worth to ask whether the index was ever tested.",
-            "it is worth ask whether the index was ever tested.",
-            "it is worth for asking whether the index was ever tested."
-        ],
-        "answer": 0,
-        "why": "Worth takes -ing, and the clause after whether keeps normal word order."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "it is fair saying the second half is rushed.",
-            "it is fair that to say the second half is rushed.",
-            "it is fair for say the second half is rushed."
-        ,
-            "it is fair to describe the second half as rushed."],
-        "answer": 3,
-        "why": "An evaluative it takes a to-infinitive after the adjective."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "it is not clear that did the author read the second source.",
-            "it is not clear that the author read the second source.",
-            "it is not clear that the author did he read the second source.",
-            "it is not clear that why the author read the second source."
-        ],
-        "answer": 1,
-        "why": "One conjunction introduces the clause, and the clause keeps normal word order."
     },
     {
         "kind": "pattern",
