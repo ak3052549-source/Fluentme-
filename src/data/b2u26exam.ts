@@ -84,26 +84,26 @@ export const B2U26_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "I would rather to stay in than go out.",
-            "I would rather staying in than going out.",
-            "I would rather stay in than go out.",
-            "I would rather stay in than to go out."
+            "I stopped to work for that company last year.",
+            "I stopped working for that company last year.",
+            "I stopped work for that company last year.",
+            "I stopped for working at that company."
         ],
-        "answer": 2,
-        "why": "would rather takes the bare infinitive, and than takes the bare infinitive too."
+        "answer": 1,
+        "why": "Stop + -ing means the activity ended; stop + to means you paused in order to do it."
     },
     {
         "kind": "grammar",
         "en": true,
-        "prompt": "“I would rather you came on Saturday.” What does this mean?",
+        "prompt": "“We stopped to check the map.” What does it mean?",
         "options": [
-            "You came on Saturday, and I did not.",
-            "You would rather come on Saturday than I would.",
-            "I came on Saturday instead of you.",
-            "I would prefer it if you came on Saturday."
+            "We no longer check maps.",
+            "We stopped the map from being checked.",
+            "We paused so that we could check the map.",
+            "We checked the map after stopping the car for good."
         ],
-        "answer": 3,
-        "why": "would rather + subject + past is a preference about someone else's action."
+        "answer": 2,
+        "why": "Stop + to + verb gives the reason for stopping, not the activity that ended."
     },
     {
         "kind": "pattern",

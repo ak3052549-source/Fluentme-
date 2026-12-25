@@ -34,7 +34,8 @@ def check(no_audio):
     # and that every box it declares is read and well formed.
     boxes = load_ts(DATA / 'b2u26grammar.ts')
     assert boxes, 'the unit declares no grammar box'
-    grammar = [b for b in boxes if b['id'] == 'B2G26'][0]
+    # would rather left for B1U7; the box this unit still teaches is stop doing / stop to do.
+    grammar = [b for b in boxes if b['id'] == 'B2G45'][0]
     dialogues = load_ts(DATA / 'b2u26dialogues.ts')
     exam = load_ts(DATA / 'b2u26exam.ts')
     media = json.loads((ROOT / 'audio/b2u26/manifest.json').read_text())
@@ -72,7 +73,7 @@ def check(no_audio):
     print('Vocabulary: 35 cards (32 single, 3 phrasal), 35 Arabic glosses in the language file,'
           ' zero duplicated headwords, none seen in an earlier unit.')
 
-    assert grammar['id'] == 'B2G26' and len(grammar['examples']) == len(grammar['forms']) == 3
+    assert grammar['id'] == 'B2G45' and len(grammar['examples']) == len(grammar['forms']) == 3
     assert [e['example'] for e in grammar['forms']] == grammar['examples']
     assert grammar['example'] == ' / '.join(grammar['examples'])
     assert grammar['rule_ar'].strip()
@@ -81,7 +82,7 @@ def check(no_audio):
         assert [e['example'] for e in box['forms']] == box['examples'], box['id']
         assert box['example'] == ' / '.join(box['examples']), box['id']
     print('Grammar: %d point(s), every one with a rule, its examples and its forms in step;'
-          ' B2G26 (would rather + bare infinitive) is the one this unit was written around.'
+          ' B2G45 (stop doing or stop to do) is the one this unit still teaches.'
           % len(boxes))
 
     src = (DATA / 'b2u26.ts').read_text()

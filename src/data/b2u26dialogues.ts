@@ -299,8 +299,8 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I would rather do both, and I would rather not choose before nine.",
-                "ar": "أفضّل الاثنين، وأفضّل ألا أختار قبل التاسعة."
+                "en": "I would rather do both, and my preference is not to choose before nine.",
+                "ar": "أفضّل الاثنين، وتفضيلي ألّا أختار قبل التاسعة."
             },
             {
                 "who": "A",
