@@ -1,4 +1,6 @@
-// C1U28 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U28 exam: 10 items, 5 word, 2 pattern, 3 listening. The unit teaches no grammar
+// point any more - the get-passive moved down to B1U7 - so the exam asks none, and its
+// words stay one per section.
 export const C1U28_EXAM = [
     {
         "kind": "word",
@@ -64,42 +66,6 @@ export const C1U28_EXAM = [
         ],
         "answer": 2,
         "why": "Detention is being kept in a place without being free to leave."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the clinic got closed for two weeks after the flood.",
-            "the clinic got close for two weeks after the flood.",
-            "the clinic got closing for two weeks after the flood.",
-            "the clinic got shut for two weeks after the flood."
-        ],
-        "answer": 0,
-        "why": "The get-passive is get plus a past participle."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the files got check before anyone left.",
-            "the files got checking before anyone left.",
-            "the files got to checked before anyone left."
-        ,
-            "the files got checked before anyone left."],
-        "answer": 3,
-        "why": "Checked is the past participle the get-passive needs."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the roof got repair twice that summer.",
-            "the roof got repaired twice that summer.",
-            "the roof got repairing twice that summer.",
-            "the roof got to repair twice that summer."
-        ],
-        "answer": 1,
-        "why": "Repaired is the participle, and get carries the passive."
     },
     {
         "kind": "pattern",
