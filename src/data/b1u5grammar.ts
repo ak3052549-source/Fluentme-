@@ -589,5 +589,87 @@ export const B1U5_GRAMMAR: any[] = [
             "guide_before_practice": true,
             "pattern": "so that / in order that + subject + verb / to / so as to + infinitive",
             "pattern_ar": "so that + فاعل + فعل، أو to / so as to + مصدر"
+        },
+        {
+            "id": "B1G38",
+            "order": 362,
+            "level": "B1",
+            "unit": "B1U5",
+            "title_ar": "شبه الجملة للمرجع والنتيجة",
+            "title_en": "Participle clauses of reason and result",
+            "rule_ar": "شبه الجملة بـ -ing أو having + التصريف الثالث تشرح السبب، وفاعلها هو فاعل الجملة الرئيسية:\nHaving revised every week, she kept her grade.\nوبـ -ing بعد الجملة الرئيسية تأتي النتيجة:\nThe grades were posted in June, leaving two pupils without a place.\nوحين يكون الفاعل مفعولًا تأتي -ed: Written in March, the rule reached the library in June.",
+            "forms": [
+                {
+                    "label": "السبب بـ -ing",
+                    "example": "Reading the essay twice, the tutor found the same error in both drafts."
+                },
+                {
+                    "label": "السبب",
+                    "example": "Having revised every week, she kept her grade."
+                },
+                {
+                    "label": "النتيجة",
+                    "example": "The grades were posted in June, leaving two pupils without a place."
+                },
+                {
+                    "label": "المبني للمجهول",
+                    "example": "Written in March, the rule reached the library in June."
+                }
+            ],
+            "common_mistake_ar": "صياغة يختلف فيها فاعل شبه الجملة عن فاعل الجملة الرئيسية|\nHaving revised every week, the grade was kept.\nصياغة يكون فاعل شبه الجملة هو فاعل الجملة الرئيسية|\nHaving revised every week, she kept her grade.\n",
+            "example": "Reading the essay twice, the tutor found the same error in both drafts. / Having revised every week, she kept her grade. / The grades were posted in June, leaving two pupils without a place. / Written in March, the rule reached the library in June.",
+            "examples": [
+                "Reading the essay twice, the tutor found the same error in both drafts.",
+                "Having revised every week, she kept her grade.",
+                "The grades were posted in June, leaving two pupils without a place.",
+                "Written in March, the rule reached the library in June."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "having checked the grades twice, she found the same error.",
+                        "having checked the grades twice, she find the same error.",
+                        "having check the grades twice, she found the same error.",
+                        "checked the grades twice, having she found the same error."
+                    ],
+                    "answer": 0,
+                    "why": "Having + participle names the reason, and the main clause keeps its own tense: she found."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "the rule was written in March, left two sites out.",
+                        "the rule was written in March, leaves two sites out.",
+                        "the rule was written in March, leaving two sites out.",
+                        "the rule was written in March, leaving two sites out it."
+                    ],
+                    "answer": 2,
+                    "why": "The result is -ing whatever the main clause tense: leaving two sites out."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "writing in June, the guidance reached only one region.",
+                        "written in June, the guidance reached only one region.",
+                        "written in June, the guidance reach only one region.",
+                        "written in June, the guidance was reached only one region."
+                    ],
+                    "answer": 1,
+                    "why": "The guidance was written, so the clause is passive: written in June."
+                }
+            ],
+            "words_used": [
+                "essay",
+                "revise",
+                "pupil",
+                "library"
+            ],
+            "guide_before_practice": true,
+            "pattern": "-ing or having + past participle for reason, -ing for result, -ed for a passive subject",
+            "pattern_ar": "شبه جملة بـ -ing أو having + التصريف الثالث للسبب، وبـ -ing للنتيجة، وبـ -ed حين يكون الفاعل مفعولًا"
         }
     ];

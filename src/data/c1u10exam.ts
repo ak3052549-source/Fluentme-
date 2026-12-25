@@ -1,4 +1,4 @@
-// C1U10 exam: 13 items, 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U10 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U10_EXAM = [
     {
         "kind": "word",
@@ -64,45 +64,6 @@ export const C1U10_EXAM = [
         ],
         "answer": 2,
         "why": "To prohibit is to forbid."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "Walking into the room, the chair asked for the file.",
-            "Walking into the room, the file was on the table.",
-            "Walked into the room, the chair asked for the file.",
-            "Walking into the room, the file asked for the chair."
-        ],
-        "answer": 0,
-        "why": "The subject of the participle clause is the subject of the sentence: the chair walked in."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "The notice was sent in May, left two depots uninformed.",
-            "The notice was sent in May, leave two depots uninformed.",
-            "The notice was sent in May, leaves two depots uninformed."
-        ,
-            "The notice was sent in May, leaving two depots uninformed."],
-        "answer": 3,
-        "why": "A result is expressed with -ing: leaving."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "Writing in a hurry, the notice contained two errors.",
-            "Written in a hurry, the notice contained two errors.",
-            "Wrote in a hurry, the notice contained two errors.",
-            "Written in a hurry, the notice was contained two errors."
-        ],
-        "answer": 1,
-        "why": "The notice was written, so the clause is passive: written in a hurry."
     },
     {
         "kind": "pattern",
