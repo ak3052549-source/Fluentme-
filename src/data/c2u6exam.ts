@@ -1,4 +1,4 @@
-// C2U6 exam: thirteen items in the 5/3/2/3 shape.
+// C2U6 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U6_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C2U6_EXAM = [
         ],
         "answer": 2,
         "why": "Selective means choosing what to include in a way that changes the picture."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the more the cases spread, the less the average tells you.",
-            "the more the cases spread, less the average tells you.",
-            "more the cases spread, the less the average tells you.",
-            "the more the cases spreads, the less the average tells you."
-        ],
-        "answer": 0,
-        "why": "Both halves begin with the comparative and keep their the, and each half has its own verb."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the wider the variance, weaker the claim that rests on it.",
-            "the wider variance, the weaker the claim that rests on it.",
-            "the wider the variance, the weaker is claim that rests on it.",
-            "the wider the variance, the weaker the claim that rests on it."
-        ],
-        "answer": 3,
-        "why": "The second the cannot be dropped, and the second half stays a full clause."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the earlier the method written down, the cheaper the correction.",
-            "the earlier the method is written down, the cheaper the correction.",
-            "the earlier is the method written down, the cheaper the correction.",
-            "the earlier the method is written down, cheaper the correction."
-        ],
-        "answer": 1,
-        "why": "The first half keeps its subject before its verb, and both halves keep their the."
     },
     {
         "kind": "pattern",
