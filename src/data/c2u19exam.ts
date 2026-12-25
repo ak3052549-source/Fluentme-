@@ -1,4 +1,4 @@
-// C2U19 exam: 13 items in the 5/3/2/3 shape.
+// C2U19 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U19_EXAM = [
     {
         "kind": "word",
@@ -49,42 +49,6 @@ export const C2U19_EXAM = [
         ],
         "answer": 2,
         "why": "To distort is to bend a result so it no longer shows what was there."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence uses have + object + past participle correctly?",
-        "options": [
-            "the funder had the report rewritten before publication.",
-            "the funder had the report rewrite before publication.",
-            "the funder had rewritten the report before publication.",
-            "the funder was had the report rewritten before publication."
-        ],
-        "answer": 0,
-        "why": "have takes the object and then the past participle, and the doer may stay unnamed."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence uses the get-passive correctly?",
-        "options": [
-            "the finding was got buried in an appendix and nobody asked.",
-            "the finding got bury in an appendix and nobody asked.",
-            "the finding got buried by nobody in an appendix asked."
-        ,
-            "the finding got buried in an appendix and nobody asked."],
-        "answer": 3,
-        "why": "get takes the past participle and no was, and it carries that somebody let it happen."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence puts the two steps of the chain in the right order?",
-        "options": [
-            "the draft got leaked, and the funder had rewritten the file.",
-            "the draft got leaked, and the funder had the file rewritten.",
-            "the draft was got leaked, and the funder had the file rewrite.",
-            "the draft got leak, and the funder had the file rewritten."
-        ],
-        "answer": 1,
-        "why": "The first step is what happened to the draft; the second is what was arranged for the file."
     },
     {
         "kind": "pattern",

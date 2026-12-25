@@ -104,8 +104,8 @@ repeats = [c['en'] for c in cards if canon(c['en']) in earlier]
 if repeats:
     fail('these headwords are already taught below C1: %s' % ', '.join(repeats))
 
-if len(grammar) != 1 or grammar[0]['id'] != 'C1G3':
-    fail('expected one grammar box, C1G3')
+if [g['id'] for g in grammar] != ['C1G3', 'C1G38']:
+    fail('expected the two grammar boxes C1G3 and C1G38, got %s' % ', '.join(g['id'] for g in grammar))
 else:
     g = grammar[0]
     for k in ('title_ar', 'title_en', 'rule_ar', 'pattern', 'pattern_ar', 'common_mistake_ar'):
