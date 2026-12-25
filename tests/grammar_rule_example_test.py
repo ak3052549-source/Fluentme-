@@ -71,10 +71,19 @@ def grammar_paths():
 
 
 def boxes():
+    """Every grammar box, read by its declaration rather than by the first bracket.
+
+    This decoded from the first '[' in the file, which in a file declared
+    `export const A2U1_GRAMMAR: any[] = [` is the '[' of `any[]`. Every A2 file read as no
+    boxes, so this check has never seen an A2 point - the same fault grammar_shape_test had.
+    """
     out = []
     for path in grammar_paths():
         raw = io.open(path, encoding='utf-8').read()
-        for box in json.JSONDecoder().raw_decode(raw[raw.index('['):])[0]:
+        m = re.search(r'export const [A-Za-z0-9_]+[^=]*=\s*\[', raw)
+        if not m:
+            continue
+        for box in json.JSONDecoder().raw_decode(raw[m.end() - 1:])[0]:
             out.append(box)
     return out
 
