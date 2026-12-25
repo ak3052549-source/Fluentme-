@@ -475,8 +475,131 @@ export const A2U7_GRAMMAR: any[] = [
                 "why": "الجواب القصير: Yes, I did. / No, I didn't."
             }
         ]
-    }
-];
+    },
+    {
+        "id": "A2G38",
+        "order": 332,
+        "level": "A2",
+        "unit": "A2U7",
+        "block": "A",
+        "family": "B1G1",
+        "title_ar": "المضارع التام: what it is and when",
+        "title_en": "the present perfect: what it is and when",
+        "book_ref": "",
+        "pattern": "have / has + التصريف الثالث",
+        "rule_ar": "المضارع التام يربط الماضي بالآن: حدث وقع ولا نعرف متى بالضبط، أو نتيجته ظاهرة الآن.\nI have lost my key, so I can't get in. / She has just arrived.\nالترتيب: have أو has ثم التصريف الثالث: have repaired، has happened.\nولا نستخدمه مع وقت ماضٍ محدد: نقول I repaired it yesterday، لا I have repaired it yesterday.\nومعه just وalready وyet وsince وfor.",
+        "forms": [
+            {
+                "label": "الحدث ونتيجته",
+                "example": "I have lost my key, so I can't get in."
+            },
+            {
+                "label": "قريب جدًا",
+                "example": "She has just arrived. / They have already left."
+            },
+            {
+                "label": "النفي والسؤال",
+                "example": "I haven't finished yet. / Have you repaired it?"
+            },
+            {
+                "label": "مع since وfor",
+                "example": "It has leaked since Monday. / I have waited for two hours."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nI have repaired it yesterday.\nالصواب|\nI repaired it yesterday. / I have just repaired it.\n",
+        "example": "The tap has leaked since Monday, so I have called a plumber.",
+        "examples": [
+            "The tap has leaked since Monday, so I have called a plumber.",
+            "She has just arrived and the power has gone off.",
+            "Have you repaired the switch yet?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "The tap ___ since Monday, so the floor is wet.",
+                "options": [
+                    "leaks",
+                    "has leaked",
+                    "leaked",
+                    "is leaking"
+                ],
+                "answer": 1,
+                "why": "حدث بدأ في الماضي ونتيجته الآن: has leaked."
+            },
+            {
+                "kind": "choice",
+                "q": "I ___ the switch yet.",
+                "options": [
+                    "haven't repaired",
+                    "didn't repair",
+                    "don't repair",
+                    "am not repairing"
+                ],
+                "answer": 0,
+                "why": "yet مع المضارع التام في النفي: haven't repaired."
+            },
+            {
+                "kind": "choice",
+                "q": "She ___ arrived, so she is still in the hall.",
+                "options": [
+                    "yet",
+                    "just",
+                    "ago",
+                    "since"
+                ],
+                "answer": 1,
+                "why": "just مع المضارع التام للحدث القريب."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I have repaired it yesterday.",
+                "accept": [
+                    "I repaired it yesterday.",
+                    "I have repaired it."
+                ],
+                "why": "مع yesterday نستخدم الماضي البسيط."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "the",
+                    "repaired",
+                    "have",
+                    "switch",
+                    "I",
+                    "."
+                ],
+                "answer": "I have repaired the switch.",
+                "why": "الفاعل ثم have ثم التصريف الثالث."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إن الحنفية تسرّب منذ الاثنين.",
+                "accept": [
+                    "The tap has leaked since Monday.",
+                    "The tap has been leaking since Monday."
+                ],
+                "why": "The tap has leaked since Monday."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "while",
+            "during",
+            "suddenly",
+            "happen",
+            "ago",
+            "leak",
+            "tap",
+            "flood",
+            "wet",
+            "dry",
+            "repair",
+            "switch",
+            "power",
+            "electricity"
+        ]
+    }];
 
 export const A2U7_DIALOGUES = [
     {
