@@ -186,8 +186,8 @@ export const B2U22_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then we fight back with the list, not with a strike.",
-                "ar": "إذن نردّ بالقائمة لا بالإضراب."
+                "en": "Then we walk out, and the strike goes on until the list is handed over.",
+                "ar": "إذن نخرج في إضراب، ويستمرّ الإضراب حتى تُسلَّم القائمة."
             },
             {
                 "who": "B",

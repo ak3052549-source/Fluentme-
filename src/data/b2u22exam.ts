@@ -1,4 +1,6 @@
-// The 13-item unit exam for B2U22: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// The 13-item unit exam for B2U22: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more - the third conditional moved down to B1U2 - so
+// the eight words are the budget the builder would leave with grammar at zero.
 // Every vocabulary item asks the sense its own card teaches.
 export const B2U22_EXAM = [
     {
@@ -80,30 +82,30 @@ export const B2U22_EXAM = [
         "why": "To walk out is to leave a meeting in protest, which is what half the committee did when the vote went ahead without them."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence is a third conditional?",
+        "prompt": "The staff complained about their ___ at work: no breaks, no water and no chairs.",
         "options": [
-            "If they told the members today, the dismissal would be legal tomorrow.",
-            "If they tell the members this week, the dismissal will be legal.",
-            "If they had told the members, the dismissal would still be legal now."
-        ,
-            "If they had told the members, the dismissal would have been legal."],
-        "answer": 3,
-        "why": "Both halves are past: had + past participle, would have + past participle."
+            "treatment",
+            "hearing",
+            "settlement",
+            "union"
+        ],
+        "answer": 0,
+        "why": "Treatment is how someone is dealt with, not what is decided about them."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "“If she had seen the list, she would have walked out sooner.” Did she see it?",
+        "prompt": "The workers were ___ sacked, so the union took the case to a hearing.",
         "options": [
-            "She saw it and walked out sooner.",
-            "She did not see it.",
-            "The sentence does not say whether she saw it.",
-            "She saw it but chose not to walk out."
+            "legal",
+            "illegally",
+            "legally",
+            "noticeable"
         ],
         "answer": 1,
-        "why": "The third conditional describes a past that did not happen."
+        "why": "Illegally says the sacking broke the law, which is why there was a case."
     },
     {
         "kind": "pattern",

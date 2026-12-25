@@ -222,4 +222,71 @@ export const B1U2_GRAMMAR: any[] = [
             "walk"
         ]
     }
-];
+,
+{
+        "id": "B1G24",
+        "order": 343,
+        "level": "B1",
+        "unit": "B1U2",
+        "family": "B2G22",
+        "title_ar": "الشرط الثالث",
+        "title_en": "the third conditional",
+        "rule_ar": "الشرط الثالث يتحدّث عن الماضي الذي لم يحدث: if + had + التصريف الثالث، ثم would have + التصريف الثالث. ونستخدمه للندم أو للاحتجاج: «لو أنهم فعلوا كذا لكان كذا»، وهو صيغة الشكوى في الجلسة.",
+        "forms": [
+            {
+                "label": "if + had + التصريف الثالث",
+                "example": "If they had told the members, the dismissal would have been legal."
+            },
+            {
+                "label": "would have + التصريف الثالث",
+                "example": "If she had seen the list, she would have walked out sooner."
+            },
+            {
+                "label": "if + had been + التصريف الثالث (مبني للمجهول)",
+                "example": "If the union had been told, the hearing would not have been needed."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nIf they would have told the members, the dismissal would have been legal.\nالصواب|\nIf they had told the members, the dismissal would have been legal.\n",
+        "example": "If they had told the members, the dismissal would have been legal. / If she had seen the list, she would have walked out sooner. / If the union had been told, the hearing would not have been needed.",
+        "examples": [
+            "If they had told the members, the dismissal would have been legal.",
+            "If she had seen the list, she would have walked out sooner.",
+            "If the union had been told, the hearing would not have been needed."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Which sentence is a third conditional?",
+                "options": [
+                    "if the part had arrived, the machine would have run on Monday.",
+                    "if the part arrived, the machine would run on Monday.",
+                    "if the part arrives, the machine will run on Monday.",
+                    "if the part had arrived, the machine would run on Monday."
+                ],
+                "answer": 0,
+                "why": "Both halves are past: had + past participle, would have + past participle."
+            },
+            {
+                "kind": "choice",
+                "q": "“If they had answered the letter, we would have stayed.” Did they answer?",
+                "options": [
+                    "yes, and we stayed.",
+                    "the sentence does not say.",
+                    "no, and we left.",
+                    "they answered but we left anyway."
+                ],
+                "answer": 2,
+                "why": "The third conditional describes a past that did not happen."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "habit",
+            "routine",
+            "childhood",
+            "regret"
+        ],
+        "guide_before_practice": true,
+        "pattern": "if + had + past participle, would have + past participle",
+        "pattern_ar": "if + had + التصريف الثالث، would have + التصريف الثالث"
+    }];
