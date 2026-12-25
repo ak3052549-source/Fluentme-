@@ -1,4 +1,4 @@
-// C2U14 exam: thirteen items in the 5/3/2/3 shape.
+// C2U14 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U14_EXAM = [
     {
         "kind": "word",
@@ -59,42 +59,6 @@ export const C2U14_EXAM = [
         ],
         "answer": 1,
         "why": "A kickback is a part of a contract's value returned to whoever awarded it."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "there is no denying that the money moved in March, and the ledger agrees.",
-            "there is no denying the money moved in March, and the ledger agrees it.",
-            "there is no deny that the money moved in March, and the ledger agrees.",
-            "there is no denying that the money moved in March, and the ledger agrees it does."
-        ],
-        "answer": 0,
-        "why": "There is no denying that takes a full clause after that, and the second clause stands on its own."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "it falls to the board to explain where the money went.",
-            "it falls on the board explaining where the money went.",
-            "it falls the board to explain where the money went.",
-            "it is falling to the board to explaining where the money went."
-        ],
-        "answer": 0,
-        "why": "It falls to plus a person plus to and the infinitive is the impersonal frame for a duty."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "there is no point to argue about the arrears now.",
-            "there is no point in arguing about the arrears now.",
-            "there is no point argue about the arrears now.",
-            "there is not point in arguing about the arrears now."
-        ],
-        "answer": 1,
-        "why": "There is no point in takes the gerund, and the negative sits on point, not on there."
     },
     {
         "kind": "pattern",
