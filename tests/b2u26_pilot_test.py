@@ -28,7 +28,13 @@ def sha(path):
 def check(no_audio):
     words = load_ts(DATA / 'b2u26.ts')
     lang = load_ts(DATA / 'lang/ar/b2u26.ts')
-    grammar, = load_ts(DATA / 'b2u26grammar.ts')
+    # The unit's grammar count is a thing the plan is deliberately changing, so it is read rather
+    # than unpacked: a pilot that demands exactly one box fails the day a point legitimately
+    # lands here, and passes a change nobody looked at. What stays pinned is the unit's identity
+    # and that every box it declares is read and well formed.
+    boxes = load_ts(DATA / 'b2u26grammar.ts')
+    assert boxes, 'the unit declares no grammar box'
+    grammar = [b for b in boxes if b['id'] == 'B2G26'][0]
     dialogues = load_ts(DATA / 'b2u26dialogues.ts')
     exam = load_ts(DATA / 'b2u26exam.ts')
     media = json.loads((ROOT / 'audio/b2u26/manifest.json').read_text())
@@ -70,7 +76,13 @@ def check(no_audio):
     assert [e['example'] for e in grammar['forms']] == grammar['examples']
     assert grammar['example'] == ' / '.join(grammar['examples'])
     assert grammar['rule_ar'].strip()
-    print('Grammar: 1 point (would rather + bare infinitive), 3 examples, 5 synchronized fields.')
+    for box in boxes:
+        assert box['rule_ar'].strip() and box['examples'], box['id']
+        assert [e['example'] for e in box['forms']] == box['examples'], box['id']
+        assert box['example'] == ' / '.join(box['examples']), box['id']
+    print('Grammar: %d point(s), every one with a rule, its examples and its forms in step;'
+          ' B2G26 (would rather + bare infinitive) is the one this unit was written around.'
+          % len(boxes))
 
     src = (DATA / 'b2u26.ts').read_text()
     patterns = re.findall(r'"id": "B2U26-P\d+"', src)

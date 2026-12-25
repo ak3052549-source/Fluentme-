@@ -28,7 +28,12 @@ def sha(path):
 def check(no_audio):
     words = load_ts(DATA / 'b2u28.ts')
     lang = load_ts(DATA / 'lang/ar/b2u28.ts')
-    grammar, = load_ts(DATA / 'b2u28grammar.ts')
+    # The unit's grammar count is a thing the plan is deliberately changing, so the boxes
+    # are read rather than unpacked: a pilot demanding exactly one fails the day a point
+    # legitimately lands, and a change nobody looked at would pass.
+    boxes = load_ts(DATA / 'b2u28grammar.ts')
+    assert boxes, 'the unit declares no grammar box'
+    grammar = boxes[0]
     dialogues = load_ts(DATA / 'b2u28dialogues.ts')
     exam = load_ts(DATA / 'b2u28exam.ts')
     media = json.loads((ROOT / 'audio/b2u28/manifest.json').read_text())
