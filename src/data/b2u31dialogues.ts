@@ -21,8 +21,8 @@ export const B2U31_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That is why the beginner always stands at the back.",
-                "ar": "ولهذا يقف القادم الجديد دائمًا في الخلف."
+                "en": "That is why the newcomer always starts at an easier level.",
+                "ar": "ولهذا يبدأ القادم الجديد دائمًا بمستوى أسهل."
             },
             {
                 "who": "B",

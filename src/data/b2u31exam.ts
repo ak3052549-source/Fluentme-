@@ -1,5 +1,6 @@
-// The 13-item unit exam for B2U31: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
-// Every vocabulary item asks the sense its own card teaches.
+// The 13-item unit exam for B2U31: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more - so that moved down to B1U5 - so the eight words
+// are the budget the builder would leave with grammar at zero.
 export const B2U31_EXAM = [
     {
         "kind": "word",
@@ -80,30 +81,30 @@ export const B2U31_EXAM = [
         "why": "Unfit means not strong enough for the work, and someone who cannot climb the stairs is unfit."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence gives an intended purpose?",
+        "prompt": "Keep a steady ___ : the same pace for the whole run, not fast then slow.",
         "options": [
-            "I count out loud so that everybody hearing.",
-            "I counted so loudly that the room laughed.",
-            "I count out loud because everybody hears."
-        ,
-            "I count out loud so that everybody can hear."],
-        "answer": 3,
-        "why": "so that + can + infinitive gives an intended purpose."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence gives a result rather than a purpose?",
-        "options": [
-            "I demonstrate slowly so that the newcomers can copy it.",
-            "The room was so quiet that I heard my own counting.",
-            "He lowered the music so that the room would hear him.",
-            "She counts in four so that the room moves together."
+            "target",
+            "rhythm",
+            "level",
+            "grip"
         ],
         "answer": 1,
-        "why": "so + adjective + that gives a result rather than a purpose."
+        "why": "Rhythm is the pattern of the pace; the target is what you are aiming at."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ at the start of the class is five minutes of easy movement.",
+        "options": [
+            "circuit",
+            "endurance",
+            "warm up",
+            "grip"
+        ],
+        "answer": 2,
+        "why": "A warm up is the easy movement before the work."
     },
     {
         "kind": "pattern",

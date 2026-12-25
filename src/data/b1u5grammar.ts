@@ -364,4 +364,71 @@ export const B1U5_GRAMMAR: any[] = [
         "guide_before_practice": true,
         "pattern": ", which + clause,",
         "pattern_ar": "، which + جملة،"
+    },
+{
+        "id": "B1G27",
+        "order": 347,
+        "level": "B1",
+        "unit": "B1U5",
+        "family": "B2G31",
+        "title_ar": "so that + الفعل المساعد",
+        "title_en": "so that + modal",
+        "rule_ar": "نستخدم so that + الفاعل + can/could/will/would + المصدر للحديث عن غرض مقصود، ويصحّ مع المضارع أن يأتي الفعل في المضارع البسيط: so that the back row sees the movement. وso + صفة + that تعطي نتيجة لا غرضًا. وbecause تعطي سببًا لا غرضًا.",
+        "forms": [
+            {
+                "label": "so that + can + المصدر",
+                "example": "I demonstrate it slowly so that the newcomers can copy it."
+            },
+            {
+                "label": "so that + would + المصدر",
+                "example": "He lowered the music so that the room would hear him."
+            },
+            {
+                "label": "so + صفة + that",
+                "example": "The room was so quiet that I heard my own counting."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nI count out loud so that everybody hearing.\nالصواب|\nI count out loud so that everybody can hear.",
+        "example": "I demonstrate it slowly so that the newcomers can copy it. / He lowered the music so that the room would hear him. / The room was so quiet that I heard my own counting.",
+        "examples": [
+            "I demonstrate it slowly so that the newcomers can copy it.",
+            "He lowered the music so that the room would hear him.",
+            "The room was so quiet that I heard my own counting."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Which sentence gives the intended purpose of the instruction?",
+                "options": [
+                    "I stand at the front so that the back row can see the movement.",
+                    "I stand at the front so that the back row seeing the movement.",
+                    "I stood at the front so loudly that the room laughed.",
+                    "I stand at the front because the back row sees the movement."
+                ],
+                "answer": 0,
+                "why": "so that takes a modal: can see, not sees."
+            },
+            {
+                "kind": "choice",
+                "q": "Which sentence gives a result rather than a purpose?",
+                "options": [
+                    "I turned the music down so that the room could hear me.",
+                    "She counts in four so that the room moves together.",
+                    "The music was so loud that the room could not hear me.",
+                    "He demonstrated twice so that the newcomers could copy it."
+                ],
+                "answer": 2,
+                "why": "so + adjective + that gives a result; so that + modal gives a purpose."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "subject",
+            "essay",
+            "revise",
+            "exam"
+        ],
+        "guide_before_practice": true,
+        "pattern": "so that + subject + can / could + base verb",
+        "pattern_ar": "so that + فاعل + can / could + المصدر"
     }];
