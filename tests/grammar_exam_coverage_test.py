@@ -111,7 +111,7 @@ def main():
         gaps[lv] = len(pts) - len(unit_seen)
         uncovered.extend((lv, u, i, t) for u, i, t in miss)
     # The level paper's length follows this gap, and level_exam_test holds the recorded copy of it.
-    table = {'A1': 13, 'A2': 14, 'B1': 0, 'B2': 0, 'C1': 0, 'C2': 0}
+    table = {'A1': 13, 'A2': 15, 'B1': 0, 'B2': 0, 'C1': 0, 'C2': 0}
     drift = [(lv, gaps[lv], table[lv]) for lv in gaps if gaps[lv] != table[lv]]
     for lv, got, want in drift:
         print('   %s: unit exams miss %d point(s), level_exam_test records %d' % (lv, got, want))

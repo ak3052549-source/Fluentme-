@@ -374,8 +374,129 @@ export const A2U6_GRAMMAR: any[] = [
                 "why": "الجواب: Yes, you must. / No, you needn't."
             }
         ]
-    }
-];
+    },
+    {
+        "id": "A2G36",
+        "order": 330,
+        "level": "A2",
+        "unit": "A2U6",
+        "block": "A",
+        "family": "G26",
+        "title_ar": "it بلا معنى: للوقت والمسافة والجو",
+        "title_en": "it as an empty subject",
+        "book_ref": "",
+        "pattern": "It is + صفة / It takes + مدة",
+        "rule_ar": "في الإنجليزية جملة بلا فاعل لا تقف، فنضع it وإن لم تكن تعني شيئًا:\nIt is far. / It takes twenty minutes. / It is raining.\nit هنا ليست شيئًا بعينه، بل تحمل الجملة عن الوقت والمسافة والجو.\nوللوصول نقول: How far is it? وHow long does it take?\nولا نقول The way is far بمعنى المسافة، بل It is far.",
+        "forms": [
+            {
+                "label": "المسافة",
+                "example": "It is far from here. / It is two kilometres."
+            },
+            {
+                "label": "الوقت",
+                "example": "It takes twenty minutes by metro."
+            },
+            {
+                "label": "الجو",
+                "example": "It is raining. / It is cold today."
+            },
+            {
+                "label": "سؤال",
+                "example": "How far is it? / How long does it take?"
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nIs far from here.\nالصواب|\nIt is far from here.\n",
+        "example": "It is far from here, so it takes twenty minutes by metro.",
+        "examples": [
+            "It is far from here, so it takes twenty minutes by metro.",
+            "It is raining, so take the bus.",
+            "How long does it take to the square?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "___ is far from the station, so take a taxi.",
+                "options": [
+                    "It",
+                    "There",
+                    "This",
+                    "That"
+                ],
+                "answer": 0,
+                "why": "نضع it فاعلًا للجملة بلا فاعل حقيقي."
+            },
+            {
+                "kind": "choice",
+                "q": "How long ___ it take to the square?",
+                "options": [
+                    "is",
+                    "does",
+                    "do",
+                    "takes"
+                ],
+                "answer": 1,
+                "why": "السؤال عن المدة: does it take."
+            },
+            {
+                "kind": "choice",
+                "q": "___ twenty minutes by metro from here.",
+                "options": [
+                    "It takes",
+                    "It take",
+                    "Takes it",
+                    "There takes"
+                ],
+                "answer": 0,
+                "why": "it ثم take ثم المدة."
+            },
+            {
+                "kind": "fix",
+                "wrong": "Is far from the tunnel.",
+                "accept": [
+                    "It is far from the tunnel."
+                ],
+                "why": "الجملة تحتاج فاعلًا، فنضع it."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "minutes",
+                    "twenty",
+                    "takes",
+                    "it",
+                    "."
+                ],
+                "answer": "It takes twenty minutes.",
+                "why": "it ثم takes ثم المدة."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إن المكان بعيد وإن الطريق يستغرق عشرين دقيقة بالمترو.",
+                "accept": [
+                    "It is far and it takes twenty minutes by metro.",
+                    "It is far, and it takes twenty minutes by metro."
+                ],
+                "why": "It is far and it takes twenty minutes by metro."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "way",
+            "direction",
+            "map",
+            "straight",
+            "turn",
+            "corner",
+            "crossing",
+            "traffic",
+            "bridge",
+            "square",
+            "tunnel",
+            "exit",
+            "distance",
+            "kilometre"
+        ]
+    }];
 
 export const A2U6_DIALOGUES = [
     {
