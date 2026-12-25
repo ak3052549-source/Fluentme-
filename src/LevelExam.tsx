@@ -141,6 +141,17 @@ export function buildLevelItems(level: string): LevelItem[] {
         const grammar = derived.concat(authoredGrammar.slice(0, keep));
         return base.filter((it) => it.kind !== 'grammar').concat(grammar);
     }
+    // A level with no written paper still has to examine the points its unit exams leave alone.
+    // B2, C1 and C2 had no paper, so their whole paper came from unit exams, and a unit exam
+    // samples three points - a unit holding four left one examined nowhere, and the only way to
+    // keep the level honest was to choose destinations by counting boxes. The uncovered points
+    // are taken first here too, and the pool supplies the rest of the grammar section.
+    const derived = uncoveredGrammar(level)
+        .map((it) => {
+            const built = normalise(it, it.unit || level);
+            return built ? ({ ...built, pointId: it.pointId } as LevelItem) : null;
+        })
+        .filter((x): x is LevelItem => !!x);
     const units = ((D.units || []) as any[]).filter((u) => (u.level || 'A1') === level);
     const pools: Record<Section, Record<string, LevelItem[]>> = { word: {}, grammar: {}, pattern: {}, listen: {} };
     units.forEach((u) => {
@@ -153,7 +164,7 @@ export function buildLevelItems(level: string): LevelItem[] {
         });
     });
 
-    const budget: Record<Section, number> = { ...QUOTA };
+    const budget: Record<Section, number> = { ...QUOTA, grammar: Math.max(0, QUOTA.grammar - derived.length) };
     const out: LevelItem[] = [];
     const used: Record<string, number> = {};
     const take = (unitId: string, k: Section): boolean => {
@@ -192,7 +203,7 @@ export function buildLevelItems(level: string): LevelItem[] {
         }
         if (!took || Object.values(budget).every((n) => n === 0)) break;
     }
-    return shuffle(out);
+    return shuffle(out.concat(derived));
 }
 
 export function levelExamAvailable(level: string): boolean {
