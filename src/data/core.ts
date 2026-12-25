@@ -3976,6 +3976,110 @@ export const CORE: any = {
                 "buy"
             ],
             "quiz_ids": []
+        },
+        {
+            "id": "G62",
+            "order": 340,
+            "level": "A1",
+            "unit": "U9",
+            "block": "H",
+            "family": "B1G19",
+            "title_ar": "been to وgone to",
+            "title_en": "been to or gone to",
+            "book_ref": "",
+            "pattern": "have been to (ذهبت وعُدت) — has gone to (ذهب ولم يعد)",
+            "rule_ar": "نفرّق بين been وgone بعد have وhas:\nI have been to Alexandria twice - ذهبت وعُدت، فالتجربة في ذاكرتي.\nShe has gone to the market - ذهبت ولم تعد بعد.\nفـ have been to يعني زيارة انتهت ورجعت منها، وhas gone to يعني أنه هناك الآن.\nولا نقول I have gone to Alexandria بمعنى التجربة، لأن gone تعني أنه ما زال هناك.",
+            "forms": [
+                {
+                    "label": "تجربة ورجوع",
+                    "example": "I have been to Alexandria twice."
+                },
+                {
+                    "label": "ذهاب بلا عودة بعد",
+                    "example": "She has gone to the market."
+                },
+                {
+                    "label": "سؤال",
+                    "example": "Have you ever been to the sea?"
+                }
+            ],
+            "common_mistake_ar": "الخطأ|\nI have gone to Alexandria twice.\nالصواب|\nI have been to Alexandria twice.\n",
+            "example": "I have been to Alexandria twice. / She has gone to the market. / Have you ever been to the sea?",
+            "examples": [
+                "I have been to Alexandria twice.",
+                "She has gone to the market.",
+                "Have you ever been to the sea?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ to Alexandria twice, and I want to go again.",
+                    "options": [
+                        "have gone",
+                        "have been",
+                        "has been",
+                        "went"
+                    ],
+                    "answer": 1,
+                    "why": "تجربة ورجوع: have been to."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She isn't here - she ___ to the market.",
+                    "options": [
+                        "has been",
+                        "have gone",
+                        "has gone",
+                        "went"
+                    ],
+                    "answer": 2,
+                    "why": "ذهبت ولم تعد: has gone to."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ you ever been to the sea in winter?",
+                    "options": [
+                        "Did",
+                        "Have",
+                        "Has",
+                        "Are"
+                    ],
+                    "answer": 1,
+                    "why": "السؤال عن تجربة: Have you ever been."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "My brother has been to the shop, so he is not home yet.",
+                    "accept": [
+                        "My brother has gone to the shop, so he is not home yet."
+                    ],
+                    "why": "ما زال في الطريق، فنستخدم has gone to."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "been",
+                        "have",
+                        "twice",
+                        "I",
+                        "Alexandria",
+                        "to",
+                        "."
+                    ],
+                    "answer": "I have been to Alexandria twice.",
+                    "why": "الفاعل ثم have ثم been ثم to ثم المكان."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك زرت الإسكندرية مرتين.",
+                    "accept": [
+                        "I have been to Alexandria twice.",
+                        "I've been to Alexandria twice."
+                    ],
+                    "why": "I have been to Alexandria twice."
+                }
+            ],
+            "quiz_ids": []
         }
     ],
     "phrases": [
