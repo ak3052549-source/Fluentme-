@@ -38,7 +38,9 @@ def check(no_audio):
     dialogues = load_ts(DATA / 'b2u17dialogues.ts')
     exam = load_ts(DATA / 'b2u17exam.ts')
     media = json.loads((ROOT / 'audio/b2u17/manifest.json').read_text())
-    expected = {'word': 6, 'grammar': 2, 'pattern': 2, 'listen': 3}
+    # The mix follows the unit: grammar takes the slots its points fill, and an
+    # emptied unit leaves those slots to the words, which is what the builder does.
+    expected = {'word': 8, 'grammar': 0, 'pattern': 2, 'listen': 3}
 
     assert len(words) == 36, len(words)
     assert sum(w['pos'] == 'فعل مركب' for w in words) == 3
@@ -69,11 +71,15 @@ def check(no_audio):
     print('Vocabulary: 36 cards (33 single, 3 phrasal), 36 Arabic glosses in the language file,'
           ' zero duplicated headwords, none seen in an earlier unit.')
 
-    assert grammar['id'] == 'B2G17' and len(grammar['examples']) == len(grammar['forms']) == 3
-    assert [e['example'] for e in grammar['forms']] == grammar['examples']
-    assert grammar['example'] == ' / '.join(grammar['examples'])
-    assert grammar['rule_ar'].strip()
-    print('Grammar: 1 point (the -ing clause of reason), 3 examples, 5 synchronized fields.')
+    if grammar is not None:
+        assert grammar['id'] == 'B2G17'
+        assert len(grammar['examples']) == len(grammar['forms']) == 3
+        assert [e['example'] for e in grammar['forms']] == grammar['examples']
+        assert grammar['example'] == ' / '.join(grammar['examples'])
+        assert grammar['rule_ar'].strip()
+        print('Grammar: 1 point (the -ing clause of reason), 3 examples, 5 synchronized fields.')
+    else:
+        print('Grammar: the unit teaches no point any more - B2G17 moved to B1U5 as B1G23.')
 
     src = (DATA / 'b2u17.ts').read_text()
     patterns = re.findall(r'"id": "B2U17-P\d+"', src)
@@ -106,7 +112,8 @@ def check(no_audio):
           ' Hoda keeps one voice, Adel keeps another, and the inspector is the third.')
 
     count = Counter(i['kind'] for i in exam)
-    assert count == expected and len(exam) == 13
+    # Counter drops a zero-count kind, so the expectation is compared as a Counter.
+    assert count == Counter(expected) and len(exam) == 13
     assert len({q['prompt'].casefold() for q in exam}) == 13
     for item in exam:
         assert item['en'] and len(item['options']) == 4

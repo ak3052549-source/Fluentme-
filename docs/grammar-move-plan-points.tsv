@@ -16,7 +16,7 @@ B1G14	must, mustn't, have to and don't have to	B1	B1U7	A2	RELOCATION	11	5	MOVE_D
 B2G10	the what-cleft	B2	B2U10	C1	RELOCATION	1	1	MOVE_UP	C1U4 - the cleft unit, where the it-cleft already is; a what-cleft belongs beside the it-cleft rather than in a unit of its own
 B2G13	was/were going to	B2	B2U13	B1	RELOCATION	1	1	MOVE_DOWN	
 B2G14	as much as / as many as	B2	B2U14	B1	RELOCATION	1	1	MOVE_DOWN	B1U6 - so and such already sit there, and both points are about how much; a comparison of quantity belongs beside the degree words
-B2G17	the -ing clause of reason	B2	B2U17	B1	RELOCATION	4	4	MOVE_DOWN	
+B2G17	the -ing clause of reason	B2	B2U17	B1	RELOCATION	4	4	MOVE_DOWN	B1U5 - its other points are about clauses too, so a clause of reason goes beside the relative clauses and the first conditional rather than into a verb-tense unit
 B2G2	Describing something by what happened to it	B2	B2U2	A2	RELOCATION	1	1	MOVE_DOWN	A2U2 - no A2 unit teaches relative clauses, so a reduced passive relative goes to the noun unit (one and ones, the determiners) rather than to a past-tense unit
 B2G22	the third conditional	B2	B2U22	B1	REMOVAL	3	3	MOVE_DOWN	
 B2G24	non-defining relative clauses	B2	B2U24	A2/B1	RELOCATION	2	2	MOVE_DOWN	DESTINATION_TO_DECIDE

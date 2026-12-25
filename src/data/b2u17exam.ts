@@ -1,5 +1,6 @@
-// The 13-item unit exam for B2U17: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
-// Every vocabulary item asks the sense its own card teaches.
+// The 13-item unit exam for B2U17: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more - its -ing clause of reason moved down to B1U5 -
+// so the eight words are the budget the builder would leave with grammar at zero.
 export const B2U17_EXAM = [
     {
         "kind": "word",
@@ -80,30 +81,30 @@ export const B2U17_EXAM = [
         "why": "A resource is something useful that a place has, and water is the scarcest one."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence gives the reason with an -ing clause?",
+        "prompt": "The farm runs on ___ power: the panels on the barn roof charge the pumps.",
         "options": [
-            "Faced a second dry winter, the council banned watering in the morning.",
-            "Facing a second dry winter, the council was banned watering.",
-            "Because facing a second dry winter, the council banned watering."
-        ,
-            "Facing a second dry winter, the council banned watering in the morning."],
-        "answer": 3,
-        "why": "The -ing clause carries the reason and shares the subject with the main clause."
+            "solar",
+            "greenhouse",
+            "agriculture",
+            "conservation"
+        ],
+        "answer": 0,
+        "why": "Solar power comes from the sun, which is what the panels collect."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "“Having lost half the rainfall, the farmers planted barley.” Who planted?",
+        "prompt": "The ___ was down by a third: less rain, fewer sacks of barley.",
         "options": [
-            "The rainfall.",
-            "The farmers.",
-            "The barley.",
-            "Nobody."
+            "soil",
+            "canal",
+            "yield",
+            "ration"
         ],
-        "answer": 1,
-        "why": "The -ing clause and the main clause share one subject, so the farmers planted."
+        "answer": 2,
+        "why": "The yield is how much the land produced."
     },
     {
         "kind": "pattern",
