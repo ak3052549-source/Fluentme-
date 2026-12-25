@@ -188,7 +188,11 @@ def main():
                 best = 0
                 copied = None
                 for what, e in srcs:
-                    if e and e in le:
+                    # Word-bounded, not a bare substring: a one-word option like "is" sits inside
+                    # "listen", and 55 of the 475 rows this check first recorded were that and
+                    # nothing else. A source that is not a run of whole words in the line is not
+                    # a sentence the learner meets twice.
+                    if e and re.search(r'(?<![a-z0-9])' + re.escape(e) + r'(?![a-z0-9])', le):
                         copied = what
                         break
                     run = unit_files.longest_shared_run(e, le)
