@@ -239,5 +239,131 @@ export const A2U8_GRAMMAR: any[] = [
                 "noon",
                 "plan"
             ]
-        }
-    ];
+        },
+    {
+        "id": "A2G39",
+        "order": 333,
+        "level": "A2",
+        "unit": "A2U8",
+        "block": "A",
+        "family": "B1G5",
+        "title_ar": "الفعل بعد الفعل: المصدر أم -ing",
+        "title_en": "gerund or infinitive after a verb",
+        "book_ref": "",
+        "pattern": "want / decide / plan + to + مصدر — enjoy / think of / finish + -ing",
+        "rule_ar": "بعض الأفعال يأتي بعدها المصدر بـ to، وبعضها يأتي بعده -ing، والحفظ هنا ضروري:\nI want to go. / I would like to stay. / We decided to postpone.\nI enjoy meeting people. / I am thinking of leaving. / I have finished writing.\nوإذا وقع الفعل بعد حرف جر جاء -ing دائمًا: thinking of leaving، good at planning.\nوبعد would like يأتي to: I would like to book a table.",
+        "forms": [
+            {
+                "label": "to + مصدر",
+                "example": "want to go / decide to postpone / would like to stay"
+            },
+            {
+                "label": "-ing بعد الفعل",
+                "example": "enjoy meeting / finish writing / avoid calling"
+            },
+            {
+                "label": "-ing بعد حرف الجر",
+                "example": "thinking of leaving / good at planning"
+            },
+            {
+                "label": "الماضي",
+                "example": "I wanted to go. / I enjoyed meeting them."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nI want going to the party.\nالصواب|\nI want to go to the party.\n",
+        "example": "I want to go on Friday, but I am thinking of staying until noon.",
+        "examples": [
+            "I want to go on Friday, but I am thinking of staying until noon.",
+            "We decided to postpone the meeting.",
+            "She enjoys planning her week."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "I want ___ a table for two on Friday.",
+                "options": [
+                    "booking",
+                    "to book",
+                    "book",
+                    "booked"
+                ],
+                "answer": 1,
+                "why": "بعد want يأتي to ثم المصدر."
+            },
+            {
+                "kind": "choice",
+                "q": "She enjoys ___ her week on Sunday evening.",
+                "options": [
+                    "to plan",
+                    "planning",
+                    "plan",
+                    "planned"
+                ],
+                "answer": 1,
+                "why": "بعد enjoy يأتي -ing."
+            },
+            {
+                "kind": "choice",
+                "q": "We are thinking of ___ the meeting to next week.",
+                "options": [
+                    "postpone",
+                    "to postpone",
+                    "postponing",
+                    "postponed"
+                ],
+                "answer": 2,
+                "why": "بعد حرف الجر of يأتي -ing."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I would like staying until noon.",
+                "accept": [
+                    "I would like to stay until noon."
+                ],
+                "why": "بعد would like يأتي to ثم المصدر."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "to",
+                    "meeting",
+                    "decided",
+                    "we",
+                    "the",
+                    "postpone",
+                    "."
+                ],
+                "answer": "We decided to postpone the meeting.",
+                "why": "الفاعل ثم decided ثم to ثم المصدر ثم المفعول."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إنك تريد أن تحجز طاولة لشخصين يوم الجمعة.",
+                "accept": [
+                    "I want to book a table for two on Friday.",
+                    "I'd like to book a table for two on Friday."
+                ],
+                "why": "I want to book a table for two on Friday."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "arrange",
+            "plan",
+            "decide",
+            "spare",
+            "weekday",
+            "diary",
+            "calendar",
+            "schedule",
+            "slot",
+            "advance",
+            "postpone",
+            "reschedule",
+            "delay",
+            "refuse",
+            "accept",
+            "remind",
+            "reply"
+        ]
+    }];
