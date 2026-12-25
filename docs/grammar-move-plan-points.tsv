@@ -13,7 +13,7 @@ B1G5	gerund or infinitive after a verb	B1	B1U3	A2	RELOCATION	9	1	MOVE_DOWN
 B1G6	stop doing or stop to do	B1	B1U3	B2	RELOCATION	9	4	MOVE_UP	
 B1G13	the passive: is made and was built	B1	B1U7	A2	RELOCATION	7	1	MOVE_DOWN	
 B1G14	must, mustn't, have to and don't have to	B1	B1U7	A2	RELOCATION	11	5	MOVE_DOWN	
-B2G10	the what-cleft	B2	B2U10	C1	RELOCATION	1	1	MOVE_UP	
+B2G10	the what-cleft	B2	B2U10	C1	RELOCATION	1	1	MOVE_UP	C1U4 - the cleft unit, where the it-cleft already is; a what-cleft belongs beside the it-cleft rather than in a unit of its own
 B2G13	was/were going to	B2	B2U13	B1	RELOCATION	1	1	MOVE_DOWN	
 B2G14	as much as / as many as	B2	B2U14	B1	RELOCATION	1	1	MOVE_DOWN	
 B2G17	the -ing clause of reason	B2	B2U17	B1	RELOCATION	4	4	MOVE_DOWN	

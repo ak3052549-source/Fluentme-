@@ -1,4 +1,6 @@
-// The 13-item unit exam for B2U10: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// The 13-item unit exam for B2U10: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more - its what-cleft moved up to C1U4 - so the
+// eight words are the budget the builder would leave with grammar at zero.
 // Every vocabulary item asks the sense its own card teaches.
 export const B2U10_EXAM = [
     {
@@ -80,30 +82,30 @@ export const B2U10_EXAM = [
         "why": "Simplify means make something easier to understand."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence puts the emphasis on one number?",
+        "prompt": "Before the talk, let me ___ the slides once so we both know the order.",
         "options": [
-            "The room remembers one number.",
-            "What does the room remember is one number.",
-            "What the room remember is one number."
-        ,
-            "What the room remembers is one number."],
-        "answer": 3,
-        "why": "The what-clause carries the rest of the sentence and be carries the point."
+            "run through",
+            "lay out",
+            "put together",
+            "illustrate"
+        ],
+        "answer": 0,
+        "why": "Run through is to go over something quickly; lay out is to arrange it."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "“What changed the talk was the story at the start.” What does this mean?",
+        "prompt": "The ___ are the numbers themselves: percentages, averages and totals.",
         "options": [
-            "The talk changed the story at the start, and the ending stayed.",
-            "The story at the start was the thing that changed the talk.",
-            "The start of the talk changed nothing, and the story came later.",
-            "Nothing changed the talk after the start, and the story was cut."
+            "diagrams",
+            "statistics",
+            "gestures",
+            "signposts"
         ],
         "answer": 1,
-        "why": "The what-clause names the thing that did the changing."
+        "why": "Statistics are the numbers; a diagram is the picture of them."
     },
     {
         "kind": "pattern",
