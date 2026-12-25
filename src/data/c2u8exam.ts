@@ -1,4 +1,4 @@
-// C2U8 exam: thirteen items in the 5/3/2/3 shape.
+// C2U8 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U8_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C2U8_EXAM = [
         ],
         "answer": 2,
         "why": "An apparatus is the machinery of a body, which does the work whatever the body is called."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the tenant may leave early, provided that he gives a month's notice.",
-            "the tenant may leave early, provided that gives a month's notice.",
-            "the tenant may leave early, provided he gives a month's notice that.",
-            "the tenant may leave early, provided that he will gives a month's notice."
-        ],
-        "answer": 0,
-        "why": "Provided that takes a full clause after it, with its own subject and a verb in the present."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the booking stands unless the committee meet and revoke it.",
-            "the booking stands unless that the committee meets and revokes it.",
-            "the booking stands unless the committee will meets and revokes it.",
-            "the booking stands unless the committee meets and revokes it."
-        ],
-        "answer": 3,
-        "why": "Unless takes the clause directly, with no that, and the verb agrees with its subject."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the right does not lapse unless and until the owner tells.",
-            "the right does not lapse unless and until the owner is told.",
-            "the right does not lapse unless and until is the owner told.",
-            "the right does not lapse unless and until the owner will be told."
-        ],
-        "answer": 1,
-        "why": "Unless and until takes a clause with its subject first and no will."
     },
     {
         "kind": "pattern",
