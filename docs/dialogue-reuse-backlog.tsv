@@ -14,10 +14,6 @@
 # correct in that gap reprints the form elsewhere, and one that is not changes the
 # answer, so the item keeps its difficulty only when the line moves.
 # unit	dialogue	line	card
-b1u2	D72	3	B1U2-35
-b1u2	D72	13	B1U2-10
-b1u2	D73	6	B1U2-36
-b1u2	D73	18	B1U2-21
 b1u3	D76	14	B1U3-35
 b1u4	D78	1	B1G7 exercise 5
 b1u5	D81	5	B1U5-29

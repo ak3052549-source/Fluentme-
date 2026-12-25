@@ -28,8 +28,8 @@ export const B1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Mine too. I used to be lazy in the morning.",
-                "ar": "وأنا أيضًا. كنت كسولًا في الصباح."
+                "en": "Mine too. In the morning I used to be lazy.",
+                "ar": "وأنا أيضًا. في الصباح كنت كسولًا."
             },
             {
                 "who": "B",
@@ -78,8 +78,8 @@ export const B1U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "My street used to be crowded.",
-                "ar": "كان شارعي مزدحمًا."
+                "en": "The street I live on used to be crowded.",
+                "ar": "الشارع الذي أسكن فيه كان مزدحمًا."
             },
             {
                 "who": "B",
@@ -162,8 +162,8 @@ export const B1U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I was not. My teacher was calm. He was never rude.",
-                "ar": "لم أكن. كان معلّمي هادئًا. ولم يكن وقحًا أبدًا."
+                "en": "I was not. My teacher stayed calm. He was never rude.",
+                "ar": "لم أكن. بقي معلّمي هادئًا. ولم يكن وقحًا أبدًا."
             },
             {
                 "who": "A",
@@ -222,8 +222,8 @@ export const B1U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Twice. We moved here in 2015.",
-                "ar": "مرتين. انتقلنا إلى هنا عام ٢٠١٥."
+                "en": "Twice. In 2015 we moved here.",
+                "ar": "مرتين. في عام ٢٠١٥ انتقلنا إلى هنا."
             },
             {
                 "who": "A",
