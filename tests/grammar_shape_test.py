@@ -57,6 +57,35 @@ def boxes():
             yield g
 
 
+def box_homes():
+    """A box's unit must be the unit whose file it lives in, and a choice drill must ask something.
+
+    Both faults shipped on 25 December 2026 and neither check existed. A box moved into
+    another unit's file kept a lower-case unit, so the level paper's unit list never
+    matched it and the point read as examined nowhere; and three boxes were written with
+    exercises carrying no q and no why, so the drill showed a blank question and no
+    explanation. Every check in the gate was green through all of it, because none of
+    them looks at a box's unit field or at an exercise's question.
+
+    Only choice and answer drills are held to q and why: fix, order and say exercises
+    carry accept or prompt_ar instead, and all 145 of them in the tree are that shape.
+    """
+    wrong_unit, no_question = [], []
+    for path in sorted(glob.glob(os.path.join(DATA, '*grammar.ts'))):
+        stem = os.path.basename(path)[:-3].replace('grammar', '').upper()
+        for g in payload(path):
+            if (g.get('unit') or '') != stem:
+                wrong_unit.append((g.get('id'), g.get('unit'), stem))
+            if (g.get('level') or '') != stem[:2]:
+                wrong_unit.append((g.get('id'), g.get('level'), stem[:2]))
+            for i, ex in enumerate(g.get('exercises') or [], 1):
+                if ex.get('kind') not in ('choice', 'answer'):
+                    continue
+                if not (ex.get('q') or '').strip() or not (ex.get('why') or '').strip():
+                    no_question.append((g.get('id'), i))
+    return wrong_unit, no_question
+
+
 KEY_BACKLOG = os.path.join(ROOT, 'docs', 'grammar-key-backlog.tsv')
 # The boxes that have no pattern line. This check could not read an A2 file until 25 December
 # 2026 (it decoded from the first bracket, which is the one in `any[]`), so 50 boxes across A2,
@@ -198,6 +227,15 @@ def main():
     if bad_accept:
         print('grammar_shape_test: %d fix/say exercise(s) with nothing accepted: %s'
               % (len(bad_accept), bad_accept[:6]))
+        return 1
+    wrong_unit, no_question = box_homes()
+    for bid, got, want in wrong_unit:
+        print('FAIL %s sits in %s but declares %s' % (bid, want, got))
+    for bid, i in no_question:
+        print('FAIL %s exercise %d has no question or no reason' % (bid, i))
+    if wrong_unit or no_question:
+        print('grammar_shape_test: %d box(es) in the wrong unit, %d drill(s) with no '
+              'question or reason' % (len(wrong_unit), len(no_question)))
         return 1
     known = key_backlog()
     fresh = [r for r in repeated if (r[0], str(r[1])) not in known]
