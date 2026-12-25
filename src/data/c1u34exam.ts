@@ -1,4 +1,4 @@
-// C1U34 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U34 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U34_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C1U34_EXAM = [
         ],
         "answer": 2,
         "why": "A portfolio is a set of work someone has done."
-    },
-    {
-        "kind": "grammar",
-        "q": "The room is booked and the order is placed. Which sentence is correct?",
-        "options": [
-            "We are meeting the supplier on Friday.",
-            "We will meet the supplier on Friday.",
-            "We meet the supplier on Friday.",
-            "We are about to meet the supplier on Friday."
-        ],
-        "answer": 0,
-        "why": "A plan already arranged takes the present continuous."
-    },
-    {
-        "kind": "grammar",
-        "q": "The interview starts in five minutes and nothing is prepared. Which sentence is correct?",
-        "options": [
-            "I am answering the first question honestly.",
-            "I answer the first question honestly.",
-            "I answering the first question honestly."
-        ,
-            "I will answer the first question honestly."],
-        "answer": 3,
-        "why": "A decision made as you speak takes will."
-    },
-    {
-        "kind": "grammar",
-        "q": "She has decided, and nothing is arranged yet. Which sentence is correct?",
-        "options": [
-            "She will ask for a raise in June, she has decided.",
-            "She is going to ask for a raise in June.",
-            "She asks for a raise in June, she has decided.",
-            "She is asking for a raise in June, she has decided to."
-        ],
-        "answer": 1,
-        "why": "An intention decided but not arranged takes going to."
     },
     {
         "kind": "pattern",
