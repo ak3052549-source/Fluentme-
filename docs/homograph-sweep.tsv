@@ -1,0 +1,802 @@
+# Every occurrence of a two-sound spelling in the dialogues and card sentences.
+# The engine reads the text it is given, so the clip is right only if the sentence
+# wants the reading the engine chose. RISK = the sentence wants the less common sound.
+# unit	dialogue or card	line	word	reading the sentence wants	flag	the sentence
+A2U8	D67	11	refuse	verb reading	default	The wedding. I will accept the invitation and refuse the concert ticket, and invite a friend instead.
+A2U8	D67	20	row	verb reading	default	Then travel in advance and hold a seat in the front row. And do not forget the anniversary on Sunday.
+A2U8	D68	8	refuse	verb reading	default	I decided to refuse the ticket, because it clashes with the wedding.
+A2U8	D68	14	row	verb reading	default	I will check the booking, leave in advance, hold a seat in the front row, and not forget the anniversary.
+B1U1	D70	3	live	/lɪv/ verb	default	Did you always live in this city?
+B1U1	D71	5	read	/riːd/ present	default	I was delighted when I read it.
+B1U2	D72	1	use	?	CHECK	Did you use to get up early?
+B1U2	D73	3	use	?	CHECK	What did you use to do there?
+B1U2	D73	9	use	?	CHECK	Did you use to save money?
+B1U2	D73	17	house	verb reading	default	Did you move house?
+B1U2	D73	23	use	?	CHECK	Did you use to waste your weekends?
+B1U2	D74	1	live	/lɪv/ verb	default	Did you use to live in the countryside?
+B1U2	D74	1	use	?	CHECK	Did you use to live in the countryside?
+B1U3	D76	17	record	noun reading (check the sound)	CHECK	Do you keep a record of the money?
+B1U3	D76	24	read	/riːd/ present	default	Then he should ask a lawyer first. He will read the contract before your cousin signs it.
+B1U3	D76	28	does	verb reading	default	Everyone does. I expected to lose money at the start.
+B1U4	D78	19	house	verb reading	default	A guest house near the harbour. The transfer from the airport goes there, and the hostel was full.
+B1U4	D79	6	use	?	CHECK	It is, and we deliver it to the room. Guests can also use the campsite behind us.
+B1U4	D79	8	use	?	CHECK	The campsite is separate. Guests use the pool there. The hostel next door sends people too.
+B1U4	D80	25	house	verb reading	default	To the guest house? That would help. Can you deliver it there?
+B1U4	D80	26	house	verb reading	default	We can. The destination on the delivery note is the guest house, so it goes straight there.
+B1U4	D80	31	house	verb reading	default	Two hours earlier than I booked. There was an announcement this morning, and my baggage is still at the guest house.
+B1U5	D81	24	read	/riːd/ present	default	That is a small problem. Read the essay aloud before you hand it in. The words you stumble on are the ones you cannot spell.
+B1U5	D81	28	read	/riːd/ present	default	Good. If you read one book a week, the essay will be easy.
+B1U5	D83	5	use	?	CHECK	The course gave you knowledge you can use at work.
+B1U5	D83	9	use	?	CHECK	That is a good topic. Did you use the library?
+B1U5	D83	12	read	/riːd/ present	default	Better. I read every line aloud before I hand it in, and I correct the grammar myself.
+B1U5	D83	16	read	/riːd/ present	default	The lecturer who sits at the front corrects me when I read.
+B1U6	D85	32	use	?	CHECK	Then encourage him to use headphones.
+B1U7	D87	15	does	verb reading	default	Does the robot have a battery?
+B1U7	D87	47	use	?	CHECK	Does the factory use much fuel?
+B1U7	D87	47	does	verb reading	default	Does the factory use much fuel?
+B1U7	D87	48	does	verb reading	default	The lorry does. The machines run on electricity.
+B1U7	D88	8	read	/riːd/ present	default	Then read the instructions. They must be in the box.
+B1U7	D88	10	does	verb reading	default	What does it say first?
+B1U7	D89	11	does	verb reading	default	Where does the rest of the laptop go?
+B1U8	D90	15	learned	verb reading	default	You did not waste it. You learned how to apply.
+B1U8	D90	36	does	verb reading	default	She does. She has more talent for this than I have.
+B1U8	D90	40	read	/riːd/ present	default	I would. Give me the letter and I will read the name.
+B1U8	D90	42	read	/red/ past	RISK	I see it. I had not read that part.
+B1U8	D91	13	refuse	verb reading	default	It is unlikely that they refuse a good song.
+B1U8	D91	45	read	/riːd/ present	default	Read them. They are essential.
+B1U8	D91	48	excuse	verb reading	default	I will. Unless I find another excuse.
+B1U8	D92	32	read	/riːd/ present	default	Write the plan. I will read it.
+B1U9	D93	11	close	?	CHECK	He declared that we would close at seven from Sunday.
+B1U9	D93	39	excuse	verb reading	default	He said that was not a good excuse.
+B1U9	D93	53	read	/riːd/ present	default	A poem and two songs. The woman who read it said the market had been there for a hundred years.
+B1U9	D93	57	close	?	CHECK	Come. It is the last one before they close the doors.
+B1U9	D94	51	excuse	noun reading (check the sound)	CHECK	Was there an excuse for the way he started?
+B1U9	D95	34	read	/riːd/ present	default	Yes. She read it without notes.
+B2U10	D123	9	use	?	CHECK	The narrative opening is the story of the client who stopped reading the leaflet. I could use the metaphor of a door instead.
+B2U10	D123	19	minute	verb reading	default	I will set out the plan in the first minute so nobody wonders where we are going.
+B2U10	D124	2	minute	verb reading	default	My hands were shaking for the first minute.
+B2U10	D124	7	does	verb reading	default	Leave a silence after the question; it buys more than an answer does. Try one next time.
+B2U10	D124	10	minute	verb reading	default	Confidence came after the third minute, not before.
+B2U10	D124	17	use	?	CHECK	Then use the analogy twice, not four times, and drop it before it wears out.
+B2U10	D125	19	use	?	CHECK	Book the room for an hour and use the projector, not the wall.
+B2U11	D127	11	object	verb reading	default	What will your partner object to?
+B2U12	D129	17	row	noun reading (check the sound)	CHECK	Then the deficit is small, and it is the third month in a row.
+B2U12	D129	20	close	?	CHECK	Then we are doing something right. Close the notebook, and we start again next month.
+B2U12	D131	19	use	?	CHECK	Then you use it, and you start again. That is not failure, and you are not bankrupt either.
+B2U12	D131	21	does	verb reading	default	A pot at home is a start, but it does not grow, and keeping money in a pot is the only financial advice anyone has given her.
+B2U13	D133	16	close	?	CHECK	I did not know that. I have seen a shop close over a sign, and the loss came to two months of rent.
+B2U13	D133	17	does	verb reading	default	Nobody does, and everybody learns it here.
+B2U14	D135	13	does	verb reading	default	That is what inflation does. It does not ask.
+B2U14	D137	9	does	verb reading	default	A reasonable customer does both.
+B2U14	D137	17	does	verb reading	default	Until the season ends. After that the price recovers or it does not.
+B2U15	D138	14	does	verb reading	default	Who does it?
+B2U16	D141	6	does	verb reading	default	Then the release does not go on Thursday.
+B2U16	D141	20	read	/riːd/ present	default	Write the alert in Arabic and English, and I will read both.
+B2U16	D143	22	does	verb reading	default	And put it in the application itself, so the next person does not have to ask for assistance.
+B2U17	D144	3	record	verb reading	default	The rainfall was a third of average, and the moisture in the soil is the lowest on record.
+B2U17	D145	13	does	verb reading	default	The water is the same, but the rule is the rule, and the environment does not answer to the rule.
+B2U17	D145	19	read	/riːd/ present	default	Then I will read the meter myself, and you will see the number before I leave, and I will note that the solar panels on the roof are not on the drawing.
+B2U17	D146	3	does	verb reading	default	It does. That is why the hours are before eight.
+B2U18	D147	11	does	verb reading	default	Why does the guarantee matter more than the wash?
+B2U18	D148	11	minute	verb reading	default	A bulb is a two-minute job and the part is a four-day one. They are not the same kind of fault.
+B2U19	D150	2	does	verb reading	default	Which edition does the catalogue list?
+B2U19	D150	6	does	verb reading	default	Ask the librarian. She knows what the catalogue does not.
+B2U19	D150	13	read	/riːd/ present	default	So I can read it tonight.
+B2U19	D150	14	read	/riːd/ present	default	You can read the extract tonight. The full article is behind a login.
+B2U19	D151	3	record	verb reading	default	The book is the secondary source; these letters are the primary ones. They are kept here, they are the authoritative record, and the story originated in them.
+B2U19	D151	6	read	/riːd/ present	default	So I read four hundred letters.
+B2U19	D151	7	read	/riːd/ present	default	You read the years that matter. Which claim are you checking?
+B2U19	D152	20	read	/riːd/ present	default	Shorter, defensible and quotable. That is the only reason anyone will read it, and the originality is in the sentence, not in the figure.
+B2U1	D96	2	does	verb reading	default	Of course. What room does it say?
+B2U1	D96	8	read	/riːd/ present	default	No, there is a contradiction. You've read both messages correctly.
+B2U1	D96	9	does	verb reading	default	Does the new message specify an entrance?
+B2U1	D97	23	does	verb reading	default	Does the price ever change after a customer pays?
+B2U1	D98	11	use	?	CHECK	Can I use this one for tomorrow's class?
+B2U1	D98	16	close	?	CHECK	Yes. But there's one implication: you'll need to bring it back before we close.
+B2U1	D98	20	use	?	CHECK	You're welcome. And don't use the damaged charger again.
+B2U20	D155	12	does	verb reading	default	Where does it run?
+B2U21	D156	6	close	?	CHECK	Those are close together.
+B2U21	D158	18	record	noun reading (check the sound)	CHECK	One date, on the record, from the minister, given without a silence before it.
+B2U22	D159	4	does	verb reading	default	Somebody does it differently now.
+B2U22	D160	5	use	?	CHECK	Nothing. And nothing is an answer we can use.
+B2U22	D160	16	refuse	verb reading	default	And if they refuse it forever, is that repression or just a bad office?
+B2U22	D161	4	object	verb reading	default	We object to the request for the list.
+B2U22	D161	18	produce	verb reading	default	Then produce the order.
+B2U22	D161	19	produce	verb reading	default	We will produce it within fourteen days, and we will compensate the six.
+B2U23	D164	4	does	verb reading	default	Does it have the hours?
+B2U23	D164	8	does	verb reading	default	The rota already relies on me, and it does not pay for it.
+B2U23	D164	17	does	verb reading	default	The post does not come in pieces.
+B2U24	D165	4	does	verb reading	default	Then the chair does not go in through the front.
+B2U24	D166	9	use	?	CHECK	Two of the performers use wheelchairs, and the programme does not mention that they are disabled.
+B2U24	D166	9	does	verb reading	default	Two of the performers use wheelchairs, and the programme does not mention that they are disabled.
+B2U24	D166	17	row	verb reading	default	The sponsors can sit in row two. The subtitles go on the screen at the side, and the captions can be switched on for the second half. The announcements can be written as well as spoken, which is what a deaf visitor needs.
+B2U24	D166	19	row	verb reading	default	I am asking you to move two chairs one row, and the screen is a laptop and a projector.
+B2U24	D166	21	row	verb reading	default	The echo impairs hearing for the back six rows, and the elderly in row one cannot read the small print, because their eyesight is not what it was.
+B2U24	D166	21	read	/riːd/ present	default	The echo impairs hearing for the back six rows, and the elderly in row one cannot read the small print, because their eyesight is not what it was.
+B2U24	D167	3	use	?	CHECK	The person who needs it does not use the internet, and her blindness is not the reason.
+B2U24	D167	3	does	verb reading	default	The person who needs it does not use the internet, and her blindness is not the reason.
+B2U24	D167	15	does	verb reading	default	You do it, and the sign at the door does not say so.
+B2U24	D167	17	use	?	CHECK	The sign is no use to a blind visitor at all, and that leaves her helpless at the door.
+B2U25	D168	15	does	verb reading	default	Does it reach the coast?
+B2U25	D170	3	does	verb reading	default	What does stormy mean here?
+B2U25	D170	18	close	?	CHECK	A door would not close. One door.
+B2U26	D172	2	live	/lɪv/ verb	default	Both. The orchestra rehearses here on Wednesdays, so the boards live in the cupboard.
+B2U26	D172	9	does	verb reading	default	Does the club count anything else?
+B2U26	D172	15	does	verb reading	default	What does membership cost?
+B2U27	D174	7	does	verb reading	default	And if the room does not wait?
+B2U27	D174	16	row	verb reading	default	It is a whisper that the back row has to hear. Whisper with the breath.
+B2U27	D175	11	bow	verb reading	default	The blackout waits for the last bow. If you fade early, the cast bows in the dark, and the tension goes out of the room.
+B2U27	D176	5	does	verb reading	default	It proves the fright does not show.
+B2U27	D176	13	does	verb reading	default	And if it does not come?
+B2U27	D176	22	bow	noun reading (check the sound)	CHECK	Take the breath now, in the wings, and not on the mark, and when they clap, do not hurry the bow.
+B2U28	D178	14	does	verb reading	default	It does not look like yesterday to me.
+B2U28	D178	15	does	verb reading	default	That is because you know what it cost. The visitor does not.
+B2U28	D179	10	read	/riːd/ present	default	Then somebody will read it wrong in fifty years.
+B2U28	D179	11	does	verb reading	default	Somebody already does. My cousin reads it as a different name.
+B2U28	D179	12	does	verb reading	default	Does the city commemorate the date?
+B2U28	D179	18	does	verb reading	default	Then the museum has the list and the wall does not.
+B2U29	D180	4	tear	noun reading (check the sound)	CHECK	For this strain. The scan shows a tear at the back of the calf, and there is no wound, but the tear goes deep into the muscle.
+B2U29	D180	4	wound	/wuːnd/ noun	default	For this strain. The scan shows a tear at the back of the calf, and there is no wound, but the tear goes deep into the muscle.
+B2U29	D180	20	does	verb reading	default	Then believe the scan, because the scan does not care what you believe.
+B2U29	D181	5	does	verb reading	default	Then why does it hurt more than last week?
+B2U29	D181	12	does	verb reading	default	It does. And it is the reason you will run in April.
+B2U29	D182	15	does	verb reading	default	So what do I do now, and does it need surgery?
+B2U2	D99	6	does	verb reading	default	Does the flat have any outside space?
+B2U2	D99	14	does	verb reading	default	The floor was scratched near the door too. Does the lease mention repairs?
+B2U2	D100	12	does	verb reading	default	Understood. Can I put up shelves in the hall, or does that need permission?
+B2U2	D101	10	does	verb reading	default	Thank you. One more thing: the restriction on pets. Does it cover a small cat?
+B2U2	D101	11	does	verb reading	default	It does, I am afraid. The building decided that years ago.
+B2U30	D183	1	close	?	CHECK	I came because the letter said the road would close.
+B2U30	D183	2	close	?	CHECK	The letter said the road may close. The difference is the whole debate.
+B2U30	D184	19	read	/red/ past	RISK	I have read the whole document, and I will speak out at the next meeting.
+B2U30	D185	4	does	verb reading	default	This one says the district gets a facility. It does not say which.
+B2U31	D186	19	does	verb reading	default	The music holds the rhythm when the counting stops, so that the room does not slow down, and I will hand out the plan on paper afterwards.
+B2U31	D187	11	does	verb reading	default	Lighter than it looks. The grip fails before the arm does.
+B2U31	D187	15	does	noun reading (check the sound)	CHECK	The sixth station, and it is the one that does the work.
+B2U31	D187	16	does	verb reading	default	Why does everybody skip it?
+B2U31	D187	21	does	verb reading	default	Say something if it changes, and nothing if it does not. That is the whole deal, and it is the same deal in the yoga class on Thursday.
+B2U32	D189	15	read	/riːd/ present	default	And the message was written to be read twice.
+B2U32	D189	16	read	/riːd/ present	default	It was. And I read it four times, and it was not funny on the second read.
+B2U32	D189	19	live	/lɪv/ verb	default	I can live with that, and I can forgive the message if you forgive the silence.
+B2U32	D190	5	read	/red/ past	RISK	I said you had not read the drawings.
+B2U32	D190	7	does	noun reading (check the sound)	CHECK	No. But I said it to the room, not to you, and the honesty of that does not help.
+B2U32	D190	18	read	/red/ past	RISK	I had not read them, and I told you so on Monday.
+B2U32	D191	7	does	verb reading	default	I know. And it is still mine to tell, and the relationship does not change that.
+B2U32	D191	10	read	/riːd/ present	default	You read them in the morning.
+B2U32	D191	11	read	/red/ past	RISK	I read them at three, and then I am awake.
+B2U33	D194	12	does	verb reading	default	How does the distribution work?
+B2U33	D194	14	row	verb reading	default	That is not the same as order of need, and this week the need is a pregnant woman in the third row and a pensioner in poverty in the fifth.
+B2U34	D195	4	does	verb reading	default	The strap helps. The form does not, but the strap does.
+B2U34	D197	7	does	verb reading	default	What does the form want?
+B2U35	D198	16	does	verb reading	default	A courtesy: tell me now if anyone does not eat meat.
+B2U36	D202	6	minute	verb reading	default	The smoke chokes the stairwell by the first minute, and you cannot see the steps.
+B2U36	D203	15	use	?	CHECK	Three times without changing a word is an account I can use.
+B2U37	D204	1	read	/riːd/ present	default	Before you compare anything, read what each quote will decorate.
+B2U37	D204	5	refuse	verb reading	default	A comparison of four quotes, and two of them refuse to cover the shed.
+B2U37	D204	14	house	noun reading (check the sound)	CHECK	The maintenance on this house is a list, not a habit.
+B2U37	D205	3	close	?	CHECK	The thunder was close enough that the dog went under the bed.
+B2U37	D206	5	does	verb reading	default	Then the builder comes next and he does not touch the chimney.
+B2U37	D206	11	row	noun reading (check the sound)	CHECK	One nail let go and the row followed it, so check the nails.
+B2U39	D210	2	does	verb reading	default	The tale is told by a voice that knows more than the boy does.
+B2U39	D210	5	house	noun reading (check the sound)	CHECK	The atmosphere in the first chapter is a house waiting for news.
+B2U39	D210	17	lead	/liːd/ verb	default	Those are the chapters that lead up to the fire.
+B2U39	D210	18	lead	/liːd/ verb	default	The chapters lead up to the fire, and the fire is not the climax.
+B2U39	D211	14	house	noun reading (check the sound)	CHECK	His passion for the house is why he gives up the land, and why he calls it a mistake afterwards.
+B2U39	D211	16	lead	/liːd/ verb	default	Those scenes lead up to the fire in the kitchen.
+B2U39	D212	4	read	/riːd/ present	default	The same critic read it again every year after that.
+B2U3	D103	3	does	verb reading	default	It does, and I start at seven tomorrow. It is a distraction, and I have not slept properly all week.
+B2U40	D215	12	read	/riːd/ present	default	The report is transparent now: the bad week is on page one, and the board read it before the good news.
+B2U4	D105	15	wound	/wuːnd/ noun	default	And I wound up teaching maths. Nobody plans that.
+B2U4	D106	21	learned	verb reading	default	Then you learned something no diploma records.
+B2U4	D107	10	wound	/wuːnd/ noun	default	It did. I wound up working in a hospital, then in a nursery, because of one summer job I took on impulse.
+B2U5	D108	5	read	/riːd/ present	default	I read them. They say the office requires that every applicant submit two documents.
+B2U5	D108	12	read	/riːd/ present	default	Here it is. The fee is affordable if you pay in four instalments, but read the clause about refunds.
+B2U5	D110	13	read	/riːd/ present	default	It is in the clause on withdrawal. Read it tonight, and consult the office if it is unclear.
+B2U6	D112	15	does	verb reading	default	What does that mean in practice?
+B2U6	D113	17	record	noun reading (check the sound)	CHECK	Good. Any risk you want to put on the record?
+B2U7	D114	7	close	?	CHECK	Some do. Others hear the word charity and close the door.
+B2U7	D116	16	record	noun reading (check the sound)	CHECK	I will write to the council on Monday about storage, and I will safeguard the record of every family we turn away.
+B2U7	D116	22	use	?	CHECK	Then no photograph. We do not use a family's face to raise awareness, and we do not turn the isolation of one family into a campaign.
+B2U8	D117	18	does	verb reading	default	And if the rain comes, the permit does not cover the outdoor part at all.
+B2U8	D118	4	row	verb reading	default	Then he stays, and we move the reserved sign to the third row.
+B2U8	D118	21	close	?	CHECK	I will. And when the doors close at seven fifteen, nobody else comes in.
+B2U8	D119	7	close	?	CHECK	Close the south door before the last speech, and keep the north one open.
+B2U8	D119	21	read	/riːd/ present	default	Thank you. Write the note tonight while it is fresh, and I will read it tomorrow.
+B2U9	D120	2	read	/red/ past	RISK	I have read the last three months. It is complete, but the codes are not in it.
+B2U9	D120	8	does	verb reading	default	And if the depot does not answer?
+B2U9	D120	19	does	verb reading	default	It does, but I step down from the rota a week before, so you own it while I am still here.
+B2U9	D121	3	does	verb reading	default	Agreed. First item on the agenda: the function of the post changes from Monday, and the title does not.
+B2U9	D121	8	does	verb reading	default	Someone will ask the administrative question: does the rota change?
+B2U9	D121	9	does	verb reading	default	It does not change for four weeks, and after that it is mine to change.
+B2U9	D121	19	does	verb reading	default	Then questions first, and I will stay behind for anyone who does not want to ask in the room.
+B2U9	D121	20	record	noun reading (check the sound)	CHECK	Good. And the record of this briefing goes to management tonight.
+C1U10	D243	14	read	/riːd/ present	default	It read as an indictment of the clerks, and they did nothing wrong.
+C1U10	D243	16	record	noun reading (check the sound)	CHECK	It always moves on. The record is what survives, not the column.
+C1U10	D243	17	record	noun reading (check the sound)	CHECK	The record has one distinctive weakness: it never says what should have happened instead.
+C1U10	D243	20	read	/riːd/ present	default	Do that first. A reply that thanks the people it corrects is read differently.
+C1U10	D244	6	read	/riːd/ present	default	The office perceived the whole review as an attack, so a concession will read as weakness, which is absurd.
+C1U10	D244	10	does	verb reading	default	It helped, and it does not answer the figures. The reviewers read them critically: two errors, both in our table.
+C1U10	D244	10	read	/riːd/ present	default	It helped, and it does not answer the figures. The reviewers read them critically: two errors, both in our table.
+C1U10	D244	14	read	/riːd/ present	default	It answers laziness, and not the two figures absent from the version the board read. That is on me.
+C1U10	D245	1	does	verb reading	default	Here is the second reply, and it does the opposite of the first.
+C1U10	D245	18	record	noun reading (check the sound)	CHECK	The aim is that the record is right.
+C1U11	D246	18	does	verb reading	default	What does the archive hold?
+C1U12	D249	4	record	noun reading (check the sound)	CHECK	Then the consent record cannot tell us what they knew, and their autonomy rests on that record.
+C1U12	D250	16	does	verb reading	default	Then the form does not embody the promise that was made in the meeting.
+C1U12	D251	5	does	verb reading	default	The biological samples are kept for ten years, and the form does not say so.
+C1U12	D251	18	read	/riːd/ present	default	Exactly. Put it early, where it is read before they stop.
+C1U12	D251	20	read	/riːd/ present	default	And I will read it before it goes out.
+C1U13	D252	2	read	/riːd/ present	default	Then read it, and I will tell you whether the six sections earn it.
+C1U13	D252	7	read	/riːd/ present	default	The inclusion of one example in section four decides how the whole rule is read.
+C1U13	D252	16	does	verb reading	default	And the page's graphic makes that clearer than the paragraph does.
+C1U13	D252	19	does	verb reading	default	Where does the writer begin the argument? The first sentence is its marker.
+C1U13	D253	10	does	verb reading	default	The second report doubled in length, literally, and the third does likewise; I can show you the figures for both.
+C1U13	D254	1	does	verb reading	default	What does the piece assert about the second payment?
+C1U14	D256	6	record	noun reading (check the sound)	CHECK	Then we can call it a record and not evidence.
+C1U14	D257	18	does	verb reading	default	Then they only add up because of the double count, and we say so before anyone else does.
+C1U15	D258	6	does	verb reading	default	Then send it to the right one today; the proposition itself does not change.
+C1U15	D258	10	read	/riːd/ present	default	The confusion is mine as well: I readily read the date as missed, and they read it as never set.
+C1U15	D258	13	read	/riːd/ present	default	The realisation came when we read both accounts side by side.
+C1U15	D258	20	read	/riːd/ present	default	Then let us write the sentence together and read it back to them.
+C1U15	D259	9	read	/riːd/ present	default	Show me the line, and I will read it out to both teams.
+C1U15	D259	10	record	verb reading	default	Here is the line: the minutes record no agreed date, only a casual word in the corridor that set the whole thing off.
+C1U15	D259	13	read	/riːd/ present	default	The same minutes, read by a diverse group, can be useful.
+C1U15	D260	4	record	noun reading (check the sound)	CHECK	You can watch the argument's evolution in the emails, and they are the record.
+C1U15	D260	20	read	/riːd/ present	default	It still goes at eight, and we will read it out loud together.
+C1U16	D261	2	does	verb reading	default	What he does is stay silent in meetings, and I have three dates for it.
+C1U16	D261	3	read	/riːd/ present	default	That wording is harsh, and he will read it on his own at home.
+C1U16	D261	11	record	verb reading	default	Record the interaction itself, not your impression of it.
+C1U16	D261	12	record	noun reading (check the sound)	CHECK	Then the record will show two outstanding weeks and the ordinary ones beside them.
+C1U16	D262	19	read	/riːd/ present	default	The review follows shortly after the month closes, and I will read it.
+C1U16	D263	17	close	?	CHECK	Do that, and keep the two files apart, because the names are close.
+C1U16	D263	18	close	?	CHECK	The names are close and the cases are not, and that is worth saying.
+C1U16	D263	19	read	/riːd/ present	default	Then the page is done, and I will read it before it goes out.
+C1U16	D263	20	read	/red/ past	RISK	I will send his tonight, and hers on Tuesday, and nothing leaves before you have read them.
+C1U17	D264	8	record	noun reading (check the sound)	CHECK	Then the personnel file is the record that decides when he left.
+C1U17	D264	19	read	/riːd/ present	default	The reply went out automatically and instantly, and no one read it.
+C1U17	D265	9	read	/riːd/ present	default	The letter may be read outside the company, because the regulatory body has the file.
+C1U17	D266	20	read	/riːd/ present	default	That is a letter a customer can read twice and still respect.
+C1U18	D267	1	live	/laɪv/ adjective	RISK	From 1 June the merger is live, and the two desks will be run by one head from that day.
+C1U18	D267	3	record	verb reading	default	In July the two files become a single integrated record, and nothing is dropped.
+C1U18	D267	4	does	verb reading	default	Where does deployment start, and when does the first office follow?
+C1U18	D267	8	does	verb reading	default	Does the functional split move?
+C1U18	D267	15	record	verb reading	default	One thing slipped: moving the second office's files lost a month, so the single record lands in August, not July.
+C1U18	D268	2	does	verb reading	default	Does governance move?
+C1U18	D268	10	does	verb reading	default	How long does a change this size take?
+C1U18	D269	9	produce	verb reading	default	Cooperation is asked for in one sentence, and no chart is expected to produce it.
+C1U18	D269	15	wound	/wuːnd/ noun	default	The old desk is wound down over two months, and the last day is given.
+C1U19	D270	18	read	/red/ past	RISK	The suspension holds until we have read the second audit, and then it lifts.
+C1U19	D271	11	read	/riːd/ present	default	Somehow nobody read the second letter before it was filed.
+C1U19	D272	10	read	/riːd/ present	default	The suspension lifts when the audit is read, and the date is written.
+C1U1	D216	7	refuse	verb reading	default	Not only did he refuse to vote, he set a date for the next meeting.
+C1U1	D216	9	record	noun reading (check the sound)	CHECK	And neither of us is lying. I do not question your conviction, only the record.
+C1U1	D216	20	record	verb reading	default	Two versions, one record, and a lesson about listening.
+C1U1	D217	1	does	verb reading	default	The headline says the council wasted two million. Where does that number come from?
+C1U1	D217	13	does	verb reading	default	Their letter is legitimate as a response, and it does not make our figure right.
+C1U1	D218	7	does	verb reading	default	Does that make the finding wrong, or only narrower than the title?
+C1U20	D273	9	does	verb reading	default	Then who pays for the ward, and does anyone say out loud that tobacco drains this service?
+C1U20	D274	6	minute	verb reading	default	The board never asked what an outsider notices in the first minute.
+C1U20	D275	4	does	verb reading	default	If the figure does not fall by December, the policy has failed and we say so.
+C1U20	D275	19	does	verb reading	default	The page goes out on the first of each month, and it does not change shape.
+C1U21	D276	7	does	verb reading	default	Who does that price leave out? The family that cannot afford the table in the picture.
+C1U21	D276	18	does	verb reading	default	Then we name who pays for it, because somebody always does.
+C1U21	D277	1	does	verb reading	default	Now the harder question: what does the campaign soften, and how?
+C1U21	D277	2	read	/riːd/ present	default	The layout induces a click before a single word is read.
+C1U21	D277	6	does	verb reading	default	Placement does the rest. The same sentence works on a bus and dies in a magazine.
+C1U21	D277	9	does	verb reading	default	Why does it work? Because a face we recognise carries the claim for free.
+C1U21	D278	2	read	/riːd/ present	default	First, I read the promise and ask what would prove it false.
+C1U21	D278	6	use	?	CHECK	If the wording is not there, it was never approved for use.
+C1U22	D279	1	record	noun reading (check the sound)	CHECK	Before we judge this government, let us put the promise next to the record.
+C1U22	D279	13	record	noun reading (check the sound)	CHECK	So our job is comparison: the promise against the record, in the same column.
+C1U22	D279	14	record	noun reading (check the sound)	CHECK	And the record begins with what was actually legislated, not what was announced.
+C1U22	D280	4	does	verb reading	default	In the two wealthiest streets, and the annex does not say which they were.
+C1U22	D280	18	excuse	noun reading (check the sound)	CHECK	The recession had ended the year before, so that is not the excuse.
+C1U23	D282	14	house	verb reading	default	There was none here: the opera house was full in 1970 and empty by 1990, and nobody from this street ever went in.
+C1U23	D284	9	does	verb reading	default	What does the exhibition about the old street say about all this?
+C1U24	D285	1	does	verb reading	default	He does not believe a word of the report, and he is not stupid.
+C1U24	D285	2	does	verb reading	default	Then we start from what he does believe.
+C1U24	D285	16	does	verb reading	default	So the two causes interact, and we say so before he does.
+C1U24	D285	19	refuse	verb reading	default	Then he can test it, and a testable claim is harder to refuse.
+C1U24	D286	1	does	verb reading	default	So where does his doubt actually sit?
+C1U24	D286	15	does	verb reading	default	Does he come across as hostile, or as careful?
+C1U24	D286	17	read	/riːd/ present	default	Then we bring the source and let him read it there.
+C1U24	D287	11	does	verb reading	default	Which is thin, and we should say so before he does.
+C1U25	D288	1	does	verb reading	default	Start with what the book does. What does it depict?
+C1U25	D288	8	does	verb reading	default	Because it allows itself one image, on the cover, and the verse there does the rest of the work.
+C1U25	D288	10	does	verb reading	default	A melody that returns, and it does hold them.
+C1U25	D289	10	close	?	CHECK	Its tragic close is justified, and that is rare.
+C1U25	D290	2	live	/lɪv/ verb	default	The second half fails to live up to what the first promises, the third chapter, the one on the fire, excepted.
+C1U25	D290	5	does	verb reading	default	And the formula: does following it help or hurt?
+C1U25	D290	7	does	verb reading	default	So the formula buys readability. What does the cover do?
+C1U25	D290	9	does	verb reading	default	Where does it stop working?
+C1U25	D290	12	does	verb reading	default	Does it get its argument across? Yes, in the third chapter.
+C1U25	D290	18	read	/riːd/ present	default	Then the reader can disagree with us and still know what we read.
+C1U26	D291	1	read	/riːd/ present	default	Read the clause aloud, slowly, and stop at the comma.
+C1U26	D291	4	does	verb reading	default	Who inserted it? The clerk who stamped the page does not remember.
+C1U26	D291	7	read	/riːd/ present	default	And the treaty uses 'shall', which the two states read differently.
+C1U26	D293	5	does	verb reading	default	Then how does it treat the report itself?
+C1U27	D294	12	read	/riːd/ present	default	Dull is fine. Will anyone read what I write?
+C1U27	D295	19	live	/lɪv/ verb	default	Then we make one short animation for the training, so nobody has to follow her live.
+C1U28	D297	4	wind	/wɪnd/ noun	default	The trauma shows up in the winter, when the wind sounds the same.
+C1U28	D298	2	wind	/wɪnd/ noun	default	Which part was the most destructive, the wind or the water?
+C1U28	D298	15	minute	noun reading (check the sound)	CHECK	There is a date for it, and a minute of silence.
+C1U28	D298	16	record	noun reading (check the sound)	CHECK	And who keeps the record of the genocide?
+C1U28	D299	10	read	/red/ past	RISK	It reached the valley on day four. Then two ministers weighed in, and neither had read the file.
+C1U28	D299	18	minute	noun reading (check the sound)	CHECK	And on the minute of silence, which is the only thing everyone agreed to.
+C1U29	D300	9	does	verb reading	default	Why does that matter if the charge is gone?
+C1U29	D300	15	does	verb reading	default	Why does the acid matter?
+C1U29	D301	1	does	verb reading	default	How does a case like that reach the legislature at all?
+C1U29	D301	6	read	/red/ past	RISK	Some. The rest are with a senator who has not read them.
+C1U29	D301	14	object	verb reading	default	The electoral map changed before anyone could object.
+C1U29	D301	20	does	verb reading	default	Except the comedian who does five minutes on it every year.
+C1U2	D219	6	does	verb reading	default	Does the delay warrant a second review?
+C1U2	D220	1	read	/riːd/ present	default	Read the draft and tell me what an outsider would hear.
+C1U2	D220	6	read	/riːd/ present	default	That is evident from the file, and the file is what they will read.
+C1U2	D221	1	read	/riːd/ present	default	The panel read the objection and voted to uphold it this morning.
+C1U2	D221	10	use	?	CHECK	Then use it well, after the last launch.
+C1U30	D303	9	does	verb reading	default	The earnings look better than the cash does.
+C1U31	D306	1	does	verb reading	default	You read the paper before me. What does it actually claim?
+C1U31	D306	1	read	/riːd/ present	default	You read the paper before me. What does it actually claim?
+C1U31	D306	15	read	/riːd/ present	default	And how did they read it?
+C1U31	D307	12	row	verb reading	default	A bug in the export lost every fourth row, so the backup was empty.
+C1U31	D307	13	record	verb reading	default	What did the machine record?
+C1U31	D308	9	object	verb reading	default	Did anyone object at the time?
+C1U32	D309	8	row	verb reading	default	The footage is from a phone in row three, and its owner wants paying.
+C1U32	D309	9	does	verb reading	default	Does he have the right to ask?
+C1U32	D310	11	does	verb reading	default	Does anyone defend it?
+C1U32	D310	12	does	verb reading	default	I am fond of it myself, and I say so less often than she does.
+C1U32	D311	8	does	verb reading	default	Her medal lives in a drawer; the interview about it does not.
+C1U33	D312	1	does	verb reading	default	Where does the family start?
+C1U33	D312	4	house	verb reading	default	One house, which the family calls ancestral and will not sell.
+C1U33	D314	10	minute	verb reading	default	They decided to settle down in 1994 and have not moved since; the cousin who came for the funeral hugged my mother for a full minute, and his hip still troubles him.
+C1U33	D314	15	does	verb reading	default	Does she still talk about it?
+C1U34	D315	14	minute	verb reading	default	A championship that a referee decided in the last minute.
+C1U34	D315	18	does	verb reading	default	She calls it a grind she does not complain about, and says they strive for a figure nobody can define, which she had to overcome before she could stop.
+C1U34	D316	2	read	/red/ past	RISK	Her ego signed it before she had read a line of it.
+C1U34	D316	11	does	verb reading	default	How does she describe that?
+C1U34	D316	15	does	verb reading	default	Does she see it as bad luck?
+C1U34	D317	9	does	verb reading	default	What does the form call her?
+C1U34	D317	13	does	verb reading	default	Does she want sympathy?
+C1U3	D222	19	read	/red/ past	RISK	I will notify the panel in writing once you have read it.
+C1U4	D225	19	does	verb reading	default	I will draft both letters, and oversight will read them before the paper does.
+C1U4	D225	19	read	/riːd/ present	default	I will draft both letters, and oversight will read them before the paper does.
+C1U4	D226	6	does	verb reading	default	Ignorance does not defend him, since the file sat on his desk.
+C1U4	D226	20	read	/riːd/ present	default	Offer them in the same paragraph as the admission, or they read as a price.
+C1U4	D227	5	read	/riːd/ present	default	And a second letter is imminent, which they will read before ours.
+C1U5	D228	1	does	verb reading	default	Before we cut anything, what does the second team actually cost us?
+C1U5	D229	1	does	verb reading	default	What does the saving cost us in year two?
+C1U5	D229	5	does	verb reading	default	Why does it stop being small?
+C1U5	D229	15	does	verb reading	default	Does the second hire offset the year-one loss?
+C1U5	D230	9	does	verb reading	default	Roughly what does it cost?
+C1U5	D230	17	does	verb reading	default	Does the workforce know?
+C1U6	D231	11	does	verb reading	default	What does an adverse month look like?
+C1U6	D231	20	read	/riːd/ present	default	I do, and I date it, so the claim is visible and the next review cannot read it as a rumour.
+C1U6	D232	1	does	verb reading	default	Where does the launch plan actually break?
+C1U6	D232	3	does	verb reading	default	What does the specification say about that week?
+C1U6	D233	5	present	verb reading	default	Run me the scenario you would present.
+C1U6	D233	13	does	verb reading	default	What does the ongoing review cover?
+C1U7	D234	4	does	verb reading	default	And what does it cost? You have not said that yet.
+C1U7	D236	9	read	/riːd/ present	default	The press did not read the specification.
+C1U8	D237	4	produce	verb reading	default	The design has a deficiency: the rule asks for a document nobody can produce.
+C1U8	D238	12	read	/riːd/ present	default	The same sentence, read in two offices, produced a different interpretation in each.
+C1U8	D238	19	close	?	CHECK	That the second market would close in the same month. Nobody could have known that.
+C1U8	D238	20	excuse	noun reading (check the sound)	CHECK	Then write that down, and put it in the report as a fact, not as an excuse.
+C1U9	D241	2	does	verb reading	default	The report does not differentiate between the two risks.
+C2U10	D345	1	does	verb reading	default	The review is four hundred words and it does not say what the book claims.
+C2U10	D345	9	does	verb reading	default	And the meditation on grief in the middle - does it hold the claim or stop it?
+C2U10	D345	11	does	verb reading	default	Then say so. A landmark does not have to be even.
+C2U10	D345	15	does	verb reading	default	In a nutshell, what does the review say?
+C2U10	D346	3	read	/red/ past	RISK	It is for the argument that the archive was read selectively.
+C2U10	D347	2	does	verb reading	default	It is, and the summation at the end does not follow from it.
+C2U10	D347	5	does	verb reading	default	Is the book seminal, or does it only look it?
+C2U10	D347	10	does	verb reading	default	It does, and the publishing of it as a general book made that worse.
+C2U10	D347	11	does	verb reading	default	Does the book transmit anything to a reader outside the field?
+C2U10	D347	13	read	/riːd/ present	default	My sibling read it and said the same, and she is a chemist.
+C2U10	D347	14	does	verb reading	default	Then the idea transmits further than the argument does.
+C2U10	D347	19	read	/riːd/ present	default	Would you read the next one?
+C2U10	D347	20	read	/riːd/ present	default	I would, and I would read the review of it first.
+C2U11	D348	7	does	verb reading	default	What instigated the break? A load does not start itself.
+C2U11	D348	10	record	noun reading (check the sound)	CHECK	One, and the record of it is in the log.
+C2U11	D348	11	does	verb reading	default	Then the log sets off the argument and the report does not.
+C2U11	D349	3	does	verb reading	default	Does the crack engender the failure, or only allow it?
+C2U11	D349	9	does	verb reading	default	Then the test carved a shape that the plant does not have.
+C2U11	D350	5	does	verb reading	default	A vertical axis shows a rise. It does not show where the rise emanates from.
+C2U12	D351	1	record	noun reading (check the sound)	CHECK	The council voted on the closure, and the record says who voted.
+C2U12	D351	2	record	noun reading (check the sound)	CHECK	The record says a councillor proposed it and the commissioner signed it.
+C2U12	D351	8	does	verb reading	default	And the edict from the ministry? Where does that sit in your account?
+C2U12	D352	8	close	?	CHECK	The order says the pool closes, and the crew was sent to close it.
+C2U12	D352	14	does	verb reading	default	Who does the stewardship fall to now that the pool is closed?
+C2U12	D353	7	does	verb reading	default	It does, and it has already answered for it once this week.
+C2U13	D354	1	record	noun reading (check the sound)	CHECK	You gave me the manifesto, and I have read it against the record.
+C2U13	D354	1	read	/red/ past	RISK	You gave me the manifesto, and I have read it against the record.
+C2U13	D354	2	read	/red/ past	RISK	Then you have read a platitude about hard-working families and a promise about a clinic.
+C2U13	D354	6	record	verb reading	default	Two lines out of ninety is a good record for an incumbent.
+C2U13	D354	7	record	verb reading	default	It is a good record until the two lines are the clinic and the levy.
+C2U13	D356	10	record	verb reading	default	The organisers were imprisoned, and the imprisonment is in the court record.
+C2U13	D356	14	does	verb reading	default	Capitalism is doing what it does: the district was sold before the clinic was built.
+C2U13	D356	16	read	/riːd/ present	default	He read the manifesto line by line and found the clinic in it. He is the only source who did.
+C2U13	D356	20	record	noun reading (check the sound)	CHECK	The slave in the file has no name. I will write that the record has no name for him.
+C2U14	D358	1	house	noun reading (check the sound)	CHECK	Here is the cash box. I have kept it for two years and I want it out of my house.
+C2U14	D359	9	does	verb reading	default	And when the department does it as a matter of course, what do you call it?
+C2U15	D360	1	read	/riːd/ present	default	The first draft says the minister made clear, and the tape says he read a sentence.
+C2U15	D360	2	read	/red/ past	RISK	He read it and then he said it in his own words.
+C2U15	D360	5	read	/red/ past	RISK	A retraction is printed. What he did was read a sentence, climb down from it, and walk it back.
+C2U15	D360	11	read	/riːd/ present	default	Write the sentence down as he read it, and the date he stopped defending it.
+C2U15	D361	4	read	/riːd/ present	default	The tape has a sentence I read from a page. I read it as it was written.
+C2U15	D361	5	read	/red/ past	RISK	You said afterwards that you had not read it. That is the part I quoted.
+C2U15	D361	16	record	verb reading	default	I will say it in the chamber on Monday, and the minutes will record it.
+C2U15	D361	17	does	verb reading	default	And if the chair does not put it in the minutes?
+C2U15	D362	4	object	verb reading	default	Acquiesce means I did not object. I objected for an hour.
+C2U15	D362	6	read	/red/ past	RISK	In hindsight the clerk should have read it back.
+C2U15	D362	11	record	noun reading (check the sound)	CHECK	That is not the record.
+C2U15	D362	12	record	noun reading (check the sound)	CHECK	Then we correct the record. Now.
+C2U15	D362	14	minute	verb reading	default	The next meeting is in March. That is four months of a false minute.
+C2U16	D363	4	record	noun reading (check the sound)	CHECK	I did. Otherwise the record says the hall cleans itself.
+C2U16	D363	18	read	/riːd/ present	default	Put the drudgery in the column and let them read the word.
+C2U16	D364	9	does	verb reading	default	It does not stop. You get the knack and it hurts less.
+C2U16	D364	19	does	verb reading	default	Start with the floor, and be industrious where nobody looks. The floor does not lie.
+C2U16	D365	9	read	/riːd/ present	default	It is an invoice with the hours on it. I slogged away at that join for four days. Read the second line.
+C2U16	D365	17	read	/riːd/ present	default	Write why, and be conscientious about the second line: the next buyer will read it.
+C2U16	D365	18	record	noun reading (check the sound)	CHECK	Then the piece is sold twice: once to me and once to the record.
+C2U17	D366	20	read	/riːd/ present	default	Then I will read the second page. Nobody has, and the afflicted families know it.
+C2U17	D367	12	does	verb reading	default	Then the company will pass the buck, as it always does.
+C2U17	D368	6	read	/riːd/ present	default	The claim will be read as a claim for water.
+C2U17	D368	18	read	/riːd/ present	default	That will not be read.
+C2U17	D368	19	read	/riːd/ present	default	I will read it at the review, and I will read it with whoever carries the can.
+C2U18	D369	2	house	noun reading (check the sound)	CHECK	A manor was the house and the land and the right to hold court, and the right went first.
+C2U18	D369	3	read	/red/ past	RISK	You have read the second page, then: the tenantry went with the estate, counted as one holding.
+C2U18	D369	4	read	/riːd/ present	default	I read it, and I asked what happened to the fief that came with the land. Nobody in the office knew the word.
+C2U18	D369	8	house	noun reading (check the sound)	CHECK	Then take the clock tonight. An heirloom in a house for sale becomes furniture by Friday.
+C2U18	D369	17	house	noun reading (check the sound)	CHECK	The particulars say the house is obsolete as a house and valuable as a site.
+C2U18	D369	18	read	/red/ past	RISK	That sentence is archaic and it is also the whole decision. Read the last line.
+C2U18	D370	1	record	noun reading (check the sound)	CHECK	You worked that land for forty years, and the record has your name once, in 1974.
+C2U18	D370	11	record	noun reading (check the sound)	CHECK	That man's name is in the other register. I will look for it, and if it is there the record has a chain.
+C2U18	D370	13	record	noun reading (check the sound)	CHECK	Then I will write that sentence exactly, and the report will say the record is incomplete because of it.
+C2U18	D370	14	house	noun reading (check the sound)	CHECK	Will they print that? The council likes the house better than the people who worked it.
+C2U18	D371	1	house	noun reading (check the sound)	CHECK	Your report runs to nine pages, and the first eight are about the house.
+C2U18	D371	2	house	noun reading (check the sound)	CHECK	The house is what the council can list, and a class of people is not a building.
+C2U18	D371	6	read	/riːd/ present	default	The council will read the manner and vote for the roof. That is how these reports work.
+C2U19	D372	2	read	/riːd/ present	default	A funder who asks to see the draft is not asking to read it; he is asking to change it.
+C2U19	D373	6	read	/riːd/ present	default	The board will read that as ingratitude from someone who is beholden to us for two years of salary.
+C2U19	D373	16	minute	noun reading (check the sound)	CHECK	I remember. I wrote the minute that said the second failure was not material.
+C2U19	D373	17	minute	noun reading (check the sound)	CHECK	Then you are the witness, and the minute is the document, and I am the author who signs.
+C2U19	D373	18	minute	noun reading (check the sound)	CHECK	If I give you the minute I lose my post, and if I do not you write a report about a silence.
+C2U19	D373	19	minute	noun reading (check the sound)	CHECK	Give me the minute and the report will say who kept it and who was asked for it.
+C2U19	D374	18	read	/riːd/ present	default	Page nine is where a caveat goes when the author wants it read by nobody.
+C2U1	D318	7	does	verb reading	default	The kernel of the case is doing all the work, and the second study does not entail the first.
+C2U1	D318	9	does	verb reading	default	Where does the weakness manifest itself?
+C2U1	D318	16	does	verb reading	default	Which does not make the study false, but it does imply a limit.
+C2U1	D318	18	read	/riːd/ present	default	I would rather say what would change our mind, so the answer cannot be read as evasion.
+C2U1	D319	2	read	/riːd/ present	default	Read the objection again: it is about the fourth.
+C2U1	D319	9	does	verb reading	default	What does the fourth sentence say that the third does not?
+C2U1	D320	8	does	verb reading	default	The conclusion survives, but the phrase "in every case" does not.
+C2U1	D320	13	record	noun reading (check the sound)	CHECK	So the fault is not in the arithmetic but in the record.
+C2U20	D376	10	excuse	verb reading	default	The waiver was yours to sign. It does not excuse the roof; it excuses the survey.
+C2U20	D376	10	does	verb reading	default	The waiver was yours to sign. It does not excuse the roof; it excuses the survey.
+C2U20	D377	1	record	verb reading	default	The minutes record that the committee considered the inspection report and took no decision.
+C2U20	D377	8	record	verb reading	default	I am asking it to record that the bylaw is in force and unenforced, in those words, in the minutes.
+C2U20	D377	9	read	/riːd/ present	default	Those words would be read as an admission, and the council's litigation would follow within the month.
+C2U21	D378	4	does	verb reading	default	That is what a deathbed does. The words are ready before the fact is, and the bereavement starts when the visitors go.
+C2U21	D378	17	house	noun reading (check the sound)	CHECK	The neighbours want to pay respects and I cannot have the whole street in the house on Thursday.
+C2U21	D380	13	does	verb reading	default	She does know. The mourning of a widow is a thing she has practised, and yours is not; and a man of fifty is not an orphan, whatever he feels tonight.
+C2U21	D380	15	record	noun reading (check the sound)	CHECK	Two of them were on the night shift. I will write their names on the back, and then the card is a record.
+C2U21	D380	20	read	/riːd/ present	default	Then give me the file, and I will read it before the funeral, and I will not be handled.
+C2U22	D381	2	read	/riːd/ present	default	Read the answer and you will see it answers a question nobody asked.
+C2U22	D381	9	house	noun reading (check the sound)	CHECK	It is pertinent, and it is germane to what she told the House, whatever the folder's colour.
+C2U22	D381	14	read	/riːd/ present	default	The note was written by a civil servant and the minister read it on the day.
+C2U22	D381	17	use	?	CHECK	It will. And I will throw back the phrase 'fully briefed' every time you use it.
+C2U22	D382	10	record	noun reading (check the sound)	CHECK	It is a red herring and it is also the only thing on the record, and the editor will run it.
+C2U22	D382	13	minute	noun reading (check the sound)	CHECK	I can check it. The note has a time on it and the move has a minute.
+C2U22	D382	14	minute	noun reading (check the sound)	CHECK	Then let us cross-examine the minute and interrogate the time, and see which came first.
+C2U22	D382	15	minute	noun reading (check the sound)	CHECK	You do the minute and I will do the note, and we will not allude to each other's work in the piece.
+C2U22	D383	12	read	/riːd/ present	default	It is not sophistry to want a reply before I print an accusation, and whether she read the note is moot; whether it was quoted is not.
+C2U23	D384	3	does	verb reading	default	Then say so in the first line, because a reader who does not know it is an axiom will ask me for the proof.
+C2U23	D384	10	refuse	verb reading	default	Spell it out and the syllogism becomes two premises and a conclusion nobody can refuse.
+C2U23	D384	11	refuse	verb reading	default	Nobody can refuse the form; the antecedent is where the argument will be attacked.
+C2U23	D385	4	does	verb reading	default	Fair. What I meant is that the first step does not need defending.
+C2U23	D386	10	read	/riːd/ present	default	That is parsimony, and it is the only reason the piece will be read to the end.
+C2U24	D387	18	read	/riːd/ present	default	Then write it up tonight and send it, and I will read it once for cadence only.
+C2U24	D387	19	read	/riːd/ present	default	One read for cadence, one for the claim, and I will not argue with either.
+C2U24	D388	8	use	?	CHECK	Every trade has it, and the level taught us to hear it rather than to use it.
+C2U24	D388	10	read	/red/ past	RISK	It assumed one: somebody patient, and somebody who has read the last paper.
+C2U24	D389	1	read	/red/ past	RISK	I have read the file twice and the second half is where I lose the thread.
+C2U24	D389	9	read	/riːd/ present	default	Can I recover it? I read the clause twice and supplied two different verbs.
+C2U2	D321	11	does	verb reading	default	And if he does, the rule they apply is draconian enough for a formal warning.
+C2U2	D321	15	record	noun reading (check the sound)	CHECK	His wrath when it was raised is on the record too.
+C2U2	D323	14	live	/lɪv/ verb	default	I will, and then I will have to live down the month I said nothing.
+C2U3	D324	1	close	?	CHECK	Before you close the file, compare the preamble with the sixth paragraph.
+C2U3	D324	2	read	/red/ past	RISK	I have read it twice, and it says what the seventh denies.
+C2U3	D324	9	read	/riːd/ present	default	Read the sixth and the seventh one after the other, aloud.
+C2U3	D324	19	read	/riːd/ present	default	I will write it tonight, and you read it before the meeting.
+C2U3	D324	20	read	/riːd/ present	default	I will read it twice, as I read the report.
+C2U3	D325	1	read	/riːd/ present	default	Read me your summary, and say what the allusion on page two is doing.
+C2U3	D325	18	does	verb reading	default	By the same token, the report's own summary does the same thing.
+C2U3	D326	8	does	verb reading	default	That is a double standard: the other paper does the same.
+C2U3	D326	13	read	/riːd/ present	default	Read them side by side and you have the whole of it.
+C2U3	D326	19	read	/riːd/ present	default	Rewrite it, and read between the lines of your own draft before you send it.
+C2U4	D327	15	does	verb reading	default	Restitution does not cover it, and nobody promised it in writing.
+C2U4	D327	19	read	/riːd/ present	default	Write the letter and read it to me; there is no give and take left to add.
+C2U4	D328	2	does	verb reading	default	What does the agreement say about termination?
+C2U4	D328	6	read	/riːd/ present	default	It can be read that way, so say in the letter that the payments were not agreement.
+C2U4	D328	17	does	verb reading	default	A settlement does not need ratifying; it needs signing by both of you.
+C2U4	D329	1	house	verb reading	default	I cancelled the internet contract in June, in the midst of moving house, and they are still billing me.
+C2U4	D329	5	does	verb reading	default	What does rescinded mean here, exactly?
+C2U4	D329	9	read	/riːd/ present	default	After, and they sent an email about it that I did not read.
+C2U4	D329	17	does	verb reading	default	Who has to prove what here, and does it cover the charges after June?
+C2U4	D329	19	record	verb reading	default	Then I will ask for the call record in the same letter, with no strings attached.
+C2U5	D330	1	does	verb reading	default	Before we publish it, say what this body does and not what it calls itself.
+C2U5	D331	2	read	/riːd/ present	default	Read the first sentence aloud, and I will tell you if it holds.
+C2U5	D331	12	read	/riːd/ present	default	Keep the mannerism and change the substance, and the page will be read.
+C2U5	D332	5	does	verb reading	default	It is a hybrid office with a title and a realm it does not police.
+C2U5	D332	9	does	verb reading	default	Say instead what the office does: it signs and it does not decide.
+C2U5	D332	13	minute	verb reading	default	Then minute the correction, in the same file, on the same page.
+C2U5	D332	15	read	/riːd/ present	default	It will come across as an admission and be read as one.
+C2U6	D333	4	read	/riːd/ present	default	The variance is wide, and I left it out because it is hard to read.
+C2U6	D333	5	read	/riːd/ present	default	Read me one deviation instead, and I will understand that faster.
+C2U6	D334	12	read	/riːd/ present	default	Then read the two shops that do not fit. I left them at the back.
+C2U6	D335	1	read	/riːd/ present	default	Give me a ballpark figure for the year before I read the accounts.
+C2U6	D335	18	read	/riːd/ present	default	Then read the ranking and let me substitute the summary for the listing.
+C2U7	D336	2	does	verb reading	default	It establishes that the letter arrived. It does not establish who read it.
+C2U7	D336	2	read	/riːd/ present	default	It establishes that the letter arrived. It does not establish who read it.
+C2U7	D336	8	read	/riːd/ present	default	At a glance the page looks complete; read to the end and two months are missing.
+C2U7	D336	11	minute	noun reading (check the sound)	CHECK	The veracity of the minute is not the question. Its completeness is.
+C2U7	D336	12	minute	noun reading (check the sound)	CHECK	I can piece together the morning from the log and the stamp, and not from the minute.
+C2U7	D336	19	read	/riːd/ present	default	Call up the original and read it with the naked eye before you scan it.
+C2U7	D337	1	does	verb reading	default	The minute permits an inference and it does not make one.
+C2U7	D337	1	minute	noun reading (check the sound)	CHECK	The minute permits an inference and it does not make one.
+C2U7	D337	3	record	noun reading (check the sound)	CHECK	Surmise is what the record allows. It is not what the record says.
+C2U7	D337	20	record	noun reading (check the sound)	CHECK	I will mark every place where the record stops and the reading begins.
+C2U7	D338	3	minute	noun reading (check the sound)	CHECK	Taking notes is not the same as writing the minute, and the minute is dated early.
+C2U7	D338	9	does	verb reading	default	Say what the second file does.
+C2U7	D338	10	read	/red/ past	RISK	It vindicates the officer and nobody has read it.
+C2U7	D338	12	does	verb reading	default	The appendix does not hide the payment. It obfuscates it over forty pages.
+C2U8	D339	3	does	verb reading	default	And what happens if the committee does not meet?
+C2U8	D339	6	read	/red/ past	RISK	The rule was laid down two years ago and nobody has read it since.
+C2U8	D339	7	read	/riːd/ present	default	A rule that is not read is a passing mention, not a condition.
+C2U8	D339	8	read	/riːd/ present	default	It is written, and it binds us whether we read it or not.
+C2U8	D339	18	does	verb reading	default	If it does not meet, the booking falls through?
+C2U8	D340	11	read	/riːd/ present	default	Then read me the clause, because I have been paying for a repair I did not ask for.
+C2U9	D342	17	row	verb reading	default	That is a start. Will you row back on the rest?
+C2U9	D344	6	read	/red/ past	RISK	I have read the three lines, and the first one is fundamentally flawed.
+A2U1	card:A2U1-27	-	does	verb reading	default	What does this word mean?
+A2U2	card:A2U2-5	-	does	verb reading	default	Does it fit well?
+A2U4	card:A2U4-35	-	does	verb reading	default	The heater does not work.
+A2U4	card:A2U4-38	-	does	verb reading	default	The curtain does not close.
+A2U4	card:A2U4-38	-	close	?	CHECK	The curtain does not close.
+A2U7	card:A2U7-41	-	wind	/wɪnd/ noun	default	The wind was very strong.
+A2U8	card:A2U8-16	-	refuse	verb reading	default	I will refuse the concert ticket.
+A2U8	card:A2U8-37	-	row	verb reading	default	I want a seat in the front row.
+B1U2	card:B1U2-5	-	read	/riːd/ present	default	I read the news daily.
+B1U2	card:B1U2-38	-	use	?	CHECK	I use my phone for the news.
+B1U3	card:B1U3-1	-	minute	noun reading (check the sound)	CHECK	Do you mind waiting a minute?
+B1U3	card:B1U3-20	-	read	/riːd/ present	default	The lawyer read the report.
+B1U3	card:B1U3-28	-	house	noun reading (check the sound)	CHECK	The value of the house went up.
+B1U4	card:B1U4-12	-	does	verb reading	default	Which gate does the plane leave from?
+B1U4	card:B1U4-25	-	house	noun reading (check the sound)	CHECK	Can you deliver it to my house?
+B1U5	card:B1U5-9	-	read	/riːd/ present	default	My spelling is better when I read aloud.
+B1U5	card:B1U5-31	-	use	?	CHECK	The course gave me knowledge I use at work.
+B1U7	card:B1U7-8	-	does	verb reading	default	A robot does this work in the factory.
+B1U9	card:B1U9-6	-	excuse	verb reading	default	That is not a good excuse.
+B1U9	card:B1U9-33	-	read	/riːd/ present	default	She read a poem about the sea.
+B2U1	card:B2U1-8	-	use	?	CHECK	Could you specify which entrance I should use?
+B2U11	card:B2U11-15	-	object	verb reading	default	I don't object to the price; I object to the payment date.
+B2U12	card:B2U12-18	-	row	noun reading (check the sound)	CHECK	The deficit this month is small, but it is the third in a row.
+B2U13	card:B2U13-16	-	does	verb reading	default	The location decides more than the price does.
+B2U13	card:B2U13-17	-	minute	noun reading (check the sound)	CHECK	There is no parking in front, so people stop for a minute and leave.
+B2U14	card:B2U14-12	-	does	verb reading	default	The quantity on the shelf decides the price more than the cost does.
+B2U14	card:B2U14-22	-	does	verb reading	default	The retailer takes thirty per cent and does none of the transport.
+B2U14	card:B2U14-26	-	does	verb reading	default	The bakery raises its price every time the flour does.
+B2U15	card:B2U15-25	-	use	?	CHECK	The cable is too short for the bench we use.
+B2U15	card:B2U15-27	-	minute	noun reading (check the sound)	CHECK	The pump is noisy at the start and quiet after a minute.
+B2U16	card:B2U16-10	-	read	/riːd/ present	default	The warning came three days early and we read it as noise.
+B2U16	card:B2U16-20	-	close	?	CHECK	Upload the file before you close the form, or it is lost.
+B2U16	card:B2U16-31	-	live	/lɪv/ verb	default	We speed up the check by running it on the copy, not on the live data.
+B2U17	card:B2U17-7	-	use	?	CHECK	The sun heats the tank until the water is too warm to use at noon.
+B2U17	card:B2U17-13	-	read	/red/ past	RISK	The regulation runs to four pages, and nobody has read the last one.
+B2U17	card:B2U17-32	-	use	?	CHECK	Conservation here means lining canals before it means asking people to use less.
+B2U18	card:B2U18-11	-	house	noun reading (check the sound)	CHECK	A bulb is the cheapest thing in the house to replace, and people put up with a broken one for weeks.
+B2U18	card:B2U18-26	-	does	verb reading	default	The confirmation never arrived, and without it the visit does not exist.
+B2U18	card:B2U18-36	-	minute	noun reading (check the sound)	CHECK	Turn it off at the wall, wait a minute, and turn it on again.
+B2U19	card:B2U19-35	-	read	/riːd/ present	default	Seek out the original, even when the summary is easier to read.
+B2U20	card:B2U20-5	-	does	verb reading	default	The broadcaster corrected it on air, which almost nobody does.
+B2U21	card:B2U21-26	-	minute	noun reading (check the sound)	CHECK	The room was tense for a minute and then the questions got easier.
+B2U21	card:B2U21-35	-	excuse	noun reading (check the sound)	CHECK	She shot down the excuse in one sentence and moved on.
+B2U23	card:B2U23-7	-	does	verb reading	default	The work is skilled, but the pay does not show it.
+B2U23	card:B2U23-25	-	does	verb reading	default	Every learner needs one shift where nothing goes wrong and one where it does.
+B2U24	card:B2U24-8	-	use	?	CHECK	The other entrance is wide, and it is the one the staff use.
+B2U24	card:B2U24-15	-	does	verb reading	default	Staff can assist, and the sign does not say where they are.
+B2U25	card:B2U25-31	-	does	verb reading	default	One closed road does not complicate a journey; three do.
+B2U26	card:B2U26-6	-	does	verb reading	default	Pottery asks for dedication: the wheel does not care how you feel.
+B2U27	card:B2U27-16	-	row	verb reading	default	A whisper on stage has to reach the back row, which is the trick of it.
+B2U27	card:B2U27-31	-	row	verb reading	default	The back row cheered, and the front row looked at them.
+B2U27	card:B2U27-33	-	row	verb reading	default	Call out the last line; the back row has paid for it.
+B2U28	card:B2U28-6	-	object	noun reading (check the sound)	CHECK	The cabinet keeps the dust off and the object out of reach.
+B2U28	card:B2U28-18	-	house	noun reading (check the sound)	CHECK	The wall is a century older than the house it protects.
+B2U28	card:B2U28-27	-	does	verb reading	default	The colonial building is the one the label does not explain.
+B2U28	card:B2U28-35	-	read	/riːd/ present	default	The last man who could read the inscription passed away in March.
+B2U29	card:B2U29-3	-	wound	/wuːnd/ noun	default	The wound closed in a week and the leg was useless for a month.
+B2U29	card:B2U29-6	-	does	verb reading	default	The bandage does the work the muscle is not allowed to do.
+B2U29	card:B2U29-7	-	minute	noun reading (check the sound)	CHECK	The specialist looked at the scan for a minute and asked about the stairs.
+B2U3	card:B2U3-31	-	does	verb reading	default	The flat stays neat when everyone does ten minutes a day.
+B2U30	card:B2U30-3	-	close	?	CHECK	They propose to close the road on Sundays, and to open it again in September.
+B2U30	card:B2U30-10	-	read	/red/ past	RISK	The voter who came at nine had read the whole document.
+B2U30	card:B2U30-32	-	minute	verb reading	default	Each speaker gets two minutes and the second minute is the honest one.
+B2U31	card:B2U31-5	-	does	verb reading	default	I count four up and four down, and the room does the same thing at the same time.
+B2U31	card:B2U31-7	-	minute	verb reading	default	Yoga is the only class where the quiet minute is part of the exercise.
+B2U31	card:B2U31-17	-	does	verb reading	default	The core does the work in every movement that looks like an arm movement.
+B2U31	card:B2U31-20	-	does	verb reading	default	The grip fails before the arm does, which is why the weight is lighter than it looks.
+B2U31	card:B2U31-29	-	row	verb reading	default	The beginner class is the only one where the back row is the best place.
+B2U32	card:B2U32-11	-	excuse	noun reading (check the sound)	CHECK	Guilt is useful for a day and then it becomes an excuse.
+B2U33	card:B2U33-8	-	use	?	CHECK	A refuge is a building until you need one, and then it is a word you use carefully.
+B2U33	card:B2U33-27	-	does	verb reading	default	Poverty is the part of the disaster that the news does not photograph.
+B2U34	card:B2U34-5	-	does	verb reading	default	The shelf disappoints more people than the queue does.
+B2U34	card:B2U34-32	-	read	/riːd/ present	default	He read the form impatiently and signed the wrong line.
+B2U34	card:B2U34-33	-	house	noun reading (check the sound)	CHECK	I got it back in April, and I have not let it out of the house since.
+B2U36	card:B2U36-16	-	minute	verb reading	default	The smoke chokes the stairwell in the first minute.
+B2U37	card:B2U37-10	-	close	?	CHECK	The thunder was close enough to stop the conversation.
+B2U37	card:B2U37-20	-	row	verb reading	default	One nail let go and the whole row followed it.
+B2U37	card:B2U37-21	-	house	noun reading (check the sound)	CHECK	The chimney came down on the shed and not on the house.
+B2U38	card:B2U38-22	-	does	verb reading	default	Thirst decides the second stop more than the timetable does.
+B2U39	card:B2U39-1	-	does	verb reading	default	The tale takes forty minutes if nobody interrupts and two hours if somebody does.
+B2U39	card:B2U39-3	-	does	verb reading	default	The setting is a port town in the winter, and the weather does half the work.
+B2U39	card:B2U39-5	-	house	noun reading (check the sound)	CHECK	The atmosphere in the first chapter is a house waiting for bad news.
+B2U39	card:B2U39-10	-	excuse	noun reading (check the sound)	CHECK	Fate is the excuse the plot uses when it has no better reason.
+B2U39	card:B2U39-26	-	house	noun reading (check the sound)	CHECK	His passion for the house explains every decision the family calls a mistake.
+B2U4	card:B2U4-35	-	wind	/waɪnd/ verb	RISK	We always wind up in the same class by accident.
+B2U5	card:B2U5-17	-	read	/riːd/ present	default	Read the clause about changing groups before you sign.
+B2U9	card:B2U9-12	-	record	noun reading (check the sound)	CHECK	The department keeps its own copy of the record.
+B2U9	card:B2U9-13	-	record	noun reading (check the sound)	CHECK	Keep a record of every call for six months.
+B2U9	card:B2U9-19	-	read	/riːd/ present	default	A teammate covers the phones while you read the file.
+C1U1	card:C1U1-6	-	does	verb reading	default	The testimony of the two witnesses does not agree on the time.
+C1U1	card:C1U1-18	-	does	noun reading (check the sound)	CHECK	The paper lost credibility when it named a source that does not exist.
+C1U1	card:C1U1-22	-	read	/riːd/ present	default	The case is compelling until you read the footnote.
+C1U10	card:C1U10-26	-	read	/riːd/ present	default	The review read the figures critically and found two errors.
+C1U11	card:C1U11-12	-	does	verb reading	default	The paper has an ideology and does not hide it.
+C1U11	card:C1U11-13	-	read	/riːd/ present	default	The most influential page is not the most read.
+C1U11	card:C1U11-18	-	read	/riːd/ present	default	The anchor read the correction without comment.
+C1U12	card:C1U12-32	-	does	verb reading	default	The form does not spell out what will be done with the samples.
+C1U13	card:C1U13-6	-	read	/riːd/ present	default	The inclusion of one example decides how the rule is read.
+C1U13	card:C1U13-11	-	does	verb reading	default	The rule survives the cut intact and the example does not.
+C1U13	card:C1U13-22	-	does	verb reading	default	The second report does likewise and reaches the opposite end.
+C1U13	card:C1U13-28	-	use	?	CHECK	The frequent use of the passive keeps the doer out of the sentence.
+C1U14	card:C1U14-17	-	does	verb reading	default	The charter says what the office must publish and it does not.
+C1U14	card:C1U14-32	-	does	verb reading	default	The second table does not tally with the first, and nobody asked why.
+C1U15	card:C1U15-6	-	read	/riːd/ present	default	One proposition is on the table and both sides read it differently.
+C1U15	card:C1U15-12	-	read	/red/ past	RISK	The realisation came when both accounts were read side by side.
+C1U16	card:C1U16-10	-	record	verb reading	default	Record the interaction, not your impression of it.
+C1U16	card:C1U16-26	-	read	/riːd/ present	default	The coordinator writes the one page both teams read.
+C1U17	card:C1U17-10	-	read	/riːd/ present	default	A solicitor read the letter before we sent it.
+C1U18	card:C1U18-4	-	record	verb reading	default	The two files become one integrated record in July.
+C1U18	card:C1U18-21	-	wind	/waɪnd/ verb	RISK	We wind down the old desk over two months.
+C1U18	card:C1U18-23	-	does	verb reading	default	The governance stays with the board and does not move.
+C1U19	card:C1U19-7	-	record	noun reading (check the sound)	CHECK	The board was firm and the record shows why.
+C1U19	card:C1U19-17	-	read	/riːd/ present	default	The suspension lasts until the second audit is read.
+C1U2	card:C1U2-5	-	does	verb reading	default	The delay does not warrant a second review.
+C1U2	card:C1U2-13	-	does	verb reading	default	Say it in writing; a meeting does not convey a reservation well.
+C1U2	card:C1U2-35	-	read	/red/ past	RISK	I can assure you the file was read before it was signed.
+C1U21	card:C1U21-15	-	read	/riːd/ present	default	The design induces you to click before you read.
+C1U21	card:C1U21-20	-	read	/riːd/ present	default	The ad mentions the footprint in type too small to read.
+C1U21	card:C1U21-26	-	does	verb reading	default	Fame does the work that evidence should be doing.
+C1U22	card:C1U22-14	-	read	/riːd/ present	default	A jury decided the case, and the ministry read the verdict as advice.
+C1U23	card:C1U23-7	-	house	verb reading	default	The opera house was built for a public that never came.
+C1U23	card:C1U23-27	-	house	noun reading (check the sound)	CHECK	She inherited the house and the debt with it.
+C1U24	card:C1U24-9	-	excuse	noun reading (check the sound)	CHECK	The complexity is real, and it is not an excuse for doing nothing.
+C1U24	card:C1U24-10	-	does	verb reading	default	The cognitive effort of reading the table is the reason nobody does.
+C1U24	card:C1U24-27	-	does	verb reading	default	A spectator sees the foul that the player does not.
+C1U24	card:C1U24-29	-	read	/riːd/ present	default	The irony is that the report was right and nobody read it.
+C1U24	card:C1U24-30	-	does	verb reading	default	An intimate detail persuades where a statistic does not.
+C1U25	card:C1U25-9	-	does	verb reading	default	The second chapter is superb and the rest does not reach it.
+C1U25	card:C1U25-10	-	read	/riːd/ present	default	It is a terrific read and a weak piece of research.
+C1U25	card:C1U25-33	-	live	/lɪv/ verb	default	The book does not live up to its first chapter.
+C1U25	card:C1U25-33	-	does	verb reading	default	The book does not live up to its first chapter.
+C1U26	card:C1U26-1	-	read	/riːd/ present	default	Our attorney read the clause and found two meanings.
+C1U26	card:C1U26-5	-	read	/red/ past	RISK	The clerk stamped the page that nobody had read.
+C1U26	card:C1U26-11	-	read	/riːd/ present	default	The confrontation came before anyone read the annex.
+C1U26	card:C1U26-15	-	read	/riːd/ present	default	The tenant read "the end of the month" as the last working day.
+C1U26	card:C1U26-18	-	read	/riːd/ present	default	The accused read the same clause and understood the opposite.
+C1U26	card:C1U26-21	-	read	/riːd/ present	default	The dealer read "delivery" as the day the truck leaves.
+C1U27	card:C1U27-2	-	does	verb reading	default	A short note of encouragement does more than a long meeting.
+C1U27	card:C1U27-24	-	does	verb reading	default	An amusing subject line gets opened; a clever one does not.
+C1U28	card:C1U28-18	-	wind	/wɪnd/ noun	default	The water was the destructive force, not the wind.
+C1U29	card:C1U29-2	-	read	/riːd/ present	default	The magistrate read the file in nine minutes and asked one question.
+C1U29	card:C1U29-14	-	read	/riːd/ present	default	He composed the letter in the corridor and read it once.
+C1U29	card:C1U29-22	-	object	verb reading	default	The electoral map was redrawn before anyone could object.
+C1U29	card:C1U29-23	-	record	noun reading (check the sound)	CHECK	A senator read the petition into the record.
+C1U29	card:C1U29-23	-	read	/riːd/ present	default	A senator read the petition into the record.
+C1U3	card:C1U3-5	-	read	/red/ past	RISK	The submission went in on Monday and was read on Tuesday.
+C1U3	card:C1U3-14	-	read	/red/ past	RISK	The terms were read aloud before anyone signed.
+C1U31	card:C1U31-21	-	row	verb reading	default	A bug in the export dropped every fourth row.
+C1U31	card:C1U31-23	-	record	verb reading	default	The processor was too slow to record both channels.
+C1U32	card:C1U32-4	-	row	verb reading	default	The footage came from a phone in the third row.
+C1U33	card:C1U33-2	-	house	verb reading	default	The ancestral house is empty and nobody will sell it.
+C1U33	card:C1U33-9	-	live	/lɪv/ verb	default	Her nearest kin live four hours away.
+C1U33	card:C1U33-19	-	learned	verb reading	default	The migrant worked three jobs and learned two languages.
+C1U33	card:C1U33-29	-	house	verb reading	default	They settled down two streets from the old house.
+C1U34	card:C1U34-5	-	read	/riːd/ present	default	His ego signed the contract before he read it.
+C1U8	card:C1U8-13	-	read	/riːd/ present	default	Two offices read the same line and reached a different interpretation.
+C1U9	card:C1U9-12	-	does	verb reading	default	The report does not differentiate the two risks.
+C2U1	card:C2U1-26	-	read	/riːd/ present	default	The disagreement comes down to one sentence nobody wants to read aloud.
+C2U10	card:C2U10-8	-	read	/riːd/ present	default	She compiled the evidence in a week and read it in a month.
+C2U12	card:C2U12-5	-	does	verb reading	default	A presidential order does not need the council, and this one did.
+C2U12	card:C2U12-27	-	read	/red/ past	RISK	The sensor logged the door and the log was read in June.
+C2U13	card:C2U13-13	-	record	noun reading (check the sound)	CHECK	The manifesto promised a clinic in every district, and the record shows one.
+C2U13	card:C2U13-17	-	minute	verb reading	default	The hearing was grandstanding from the first minute to the last.
+C2U13	card:C2U13-3	-	record	verb reading	default	The congressional record shows the vote and not the speech.
+C2U13	card:C2U13-4	-	read	/red/ past	RISK	The rebel was the only person in the room who had read the manifesto.
+C2U13	card:C2U13-23	-	record	noun reading (check the sound)	CHECK	The imprisonment of the organisers was the part of the record nobody defended.
+C2U14	card:C2U14-11	-	house	noun reading (check the sound)	CHECK	He put the house up as collateral and lost the argument about the rate.
+C2U15	card:C2U15-1	-	read	/red/ past	RISK	He recanted on the air the sentence he had read a week before.
+C2U15	card:C2U15-19	-	record	verb reading	default	Two members concurred and the minutes record it.
+C2U16	card:C2U16-8	-	learned	verb reading	default	The names were learned by rote and forgotten by Monday.
+C2U16	card:C2U16-24	-	record	noun reading (check the sound)	CHECK	Her diligence kept the record straight for nine years.
+C2U16	card:C2U16-31	-	read	/riːd/ present	default	Her notes were meticulous and nobody read them.
+C2U18	card:C2U18-29	-	does	verb reading	default	The office is obsolete; the county does the work from a desk.
+C2U19	card:C2U19-18	-	minute	noun reading (check the sound)	CHECK	She recused herself before the vote and said why in the minute.
+C2U19	card:C2U19-19	-	minute	noun reading (check the sound)	CHECK	The recusal is in the minute; the meeting that followed is not.
+C2U19	card:C2U19-32	-	record	noun reading (check the sound)	CHECK	A footnote papers over the missing year in the record.
+C2U2	card:C2U2-3	-	minute	noun reading (check the sound)	CHECK	The exchange turned vicious within a minute and neither side stepped back.
+C2U2	card:C2U2-21	-	live	/lɪv/ verb	default	He said he would never live down the week the figures were wrong.
+C2U2	card:C2U2-22	-	excuse	noun reading (check the sound)	CHECK	His contrite note named the cost to her before it named his excuse.
+C2U2	card:C2U2-25	-	read	/riːd/ present	default	He left the line in deliberately, knowing who would read it.
+C2U20	card:C2U20-3	-	read	/red/ past	RISK	The enactment is dated 1911 and nobody has read it since.
+C2U20	card:C2U20-11	-	does	verb reading	default	A law that is not promulgated does not exist for the public.
+C2U21	card:C2U21-7	-	does	verb reading	default	Somebody has to break the news to her mother before the paper does.
+C2U21	card:C2U21-19	-	house	noun reading (check the sound)	CHECK	The interment is at eleven and the gathering is at the house.
+C2U21	card:C2U21-35	-	does	verb reading	default	He has not come to terms with it and does not intend to.
+C2U22	card:C2U22-5	-	read	/red/ past	RISK	Whether the note existed is moot; whether it was read is not.
+C2U22	card:C2U22-28	-	read	/red/ past	RISK	They had not read the note, let alone written it.
+C2U23	card:C2U23-3	-	read	/red/ past	RISK	The report posits a reader who has read nothing before page one.
+C2U23	card:C2U23-12	-	does	verb reading	default	If the antecedent holds, the consequent holds with it; here it does not.
+C2U23	card:C2U23-27	-	record	noun reading (check the sound)	CHECK	Only one of the five claims is verifiable from the record.
+C2U24	card:C2U24-5	-	minute	noun reading (check the sound)	CHECK	Decorum kept the word out of the minute and put it in the corridor.
+C2U24	card:C2U24-10	-	minute	noun reading (check the sound)	CHECK	The minute calls the payment a transfer, which is circumlocution with a purpose.
+C2U24	card:C2U24-31	-	read	/red/ past	RISK	The readership the journal assumes has read the earlier paper.
+C2U3	card:C2U3-6	-	does	verb reading	default	The connotation of the word does the work that the sentence denies.
+C2U3	card:C2U3-14	-	minute	noun reading (check the sound)	CHECK	The minute is quoted verbatim, and it says the opposite in context.
+C2U3	card:C2U3-15	-	read	/riːd/ present	default	Read between the lines and the warning is there.
+C2U3	card:C2U3-18	-	read	/riːd/ present	default	There is a double standard here: one page is read closely and the other is forgiven.
+C2U3	card:C2U3-34	-	does	verb reading	default	He discards the witness who does not suit the chapter.
+C2U4	card:C2U4-15	-	read	/riːd/ present	default	They cut a deal at midnight and read it in the morning.
+C2U4	card:C2U4-18	-	read	/riːd/ present	default	The offer came with no strings attached, which made us read it twice.
+C2U4	card:C2U4-32	-	does	verb reading	default	If the builder does not come back, my only recourse is the small-claims court.
+C2U5	card:C2U5-2	-	record	verb reading	default	The texture of the minutes is formal and what they record is not.
+C2U5	card:C2U5-11	-	does	verb reading	default	They weave the description out of what it does, not what it looks like.
+C2U5	card:C2U5-12	-	does	verb reading	default	The apparatus does the deciding, and the board does the announcing.
+C2U5	card:C2U5-16	-	refuse	verb reading	default	The office has no power to refuse, so to speak, and it refuses.
+C2U5	card:C2U5-19	-	read	/riːd/ present	default	The foundation comes across as a charity until you read its filings.
+C2U5	card:C2U5-20	-	does	verb reading	default	The description amounts to a list of what it does.
+C2U5	card:C2U5-27	-	read	/riːd/ present	default	The layout of the report tells you what the body wants read first.
+C2U7	card:C2U7-6	-	minute	noun reading (check the sound)	CHECK	The veracity of the minute is not in question; its completeness is.
+C2U7	card:C2U7-9	-	record	noun reading (check the sound)	CHECK	The presumption is that the record is complete, and the record is what is in question.
+C2U7	card:C2U7-10	-	read	/riːd/ present	default	Read alone the clause is harmless; read with the schedule it can be construed as a refusal.
+C2U7	card:C2U7-20	-	minute	noun reading (check the sound)	CHECK	They pieced together the minute from four accounts.
+C2U7	card:C2U7-28	-	does	verb reading	default	The appendix does not hide the payment; it obfuscates it across forty pages.
+C2U7	card:C2U7-35	-	read	/red/ past	RISK	The second file vindicates the officer and nobody has read it.
+C2U8	card:C2U8-15	-	does	verb reading	default	We sign on the understanding that the date does not move.
+C2U8	card:C2U8-30	-	read	/red/ past	RISK	From that day forth the term was read aloud.
+C2U8	card:C2U8-33	-	read	/red/ past	RISK	Confusion reigned until the fourth paragraph was read.
+C2U9	card:C2U9-9	-	read	/red/ past	RISK	She came round once she had read the fourth paragraph.
+C2U9	card:C2U9-31	-	read	/riːd/ present	default	The most disturbing line was the one nobody read out.
+TOPICS	card:T10-6	-	house	noun reading (check the sound)	CHECK	There is a big tree in front of the house.
+TOPICS	card:T15-7	-	house	noun reading (check the sound)	CHECK	The train station is ten minutes from my house.
+TOPICS	card:T22-6	-	read	/riːd/ present	default	I read a little before I sleep.
+TOPICS	card:T24-3	-	live	/lɪv/ verb	default	They live in a big house.
+TOPICS	card:T24-3	-	house	verb reading	default	They live in a big house.
+TOPICS	card:T24-32	-	live	/lɪv/ verb	default	I live in a small flat.
+TOPICS	card:T28-49	-	house	noun reading (check the sound)	CHECK	I clean the house on Saturday.
+TOPICS	card:T29-4	-	house	noun reading (check the sound)	CHECK	The garden is behind the house.
+TOPICS	card:T29-28	-	live	/lɪv/ verb	default	I live in Cairo.
+TOPICS	card:T29-42	-	house	noun reading (check the sound)	CHECK	Our house is small.
+TOPICS	card:T29-51	-	live	/lɪv/ verb	default	They live near here.
+TOPICS	card:T29-57	-	live	/lɪv/ verb	default	We live in a flat.
+U1	card:U1-9	-	excuse	verb reading	default	Excuse me, where is the station?
+U1	card:U1-17	-	live	/lɪv/ verb	default	I live near the market, with my brother.
+U2	card:U2-16	-	live	/lɪv/ verb	default	Her parents live in Cairo.
+U3	card:U3-9	-	minute	noun reading (check the sound)	CHECK	Wait a minute, please.
+U5	card:U5-1	-	house	noun reading (check the sound)	CHECK	My house is near the school.
+U5	card:U5-3	-	close	?	CHECK	Please close the door.
+U5	card:U5-17	-	close	?	CHECK	Close the door, please.
+U6	card:U6-17	-	does	verb reading	default	How much does it cost?
+U8	card:U8-2	-	house	noun reading (check the sound)	CHECK	The school is near my house.
+U8	card:U8-3	-	read	/riːd/ present	default	I read a book every month.
+U8	card:U8-14	-	live	/lɪv/ verb	default	I live on a quiet street.

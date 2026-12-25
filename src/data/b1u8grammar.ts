@@ -222,5 +222,118 @@ export const B1U8_GRAMMAR: any[] = [
                 "previous",
                 "started"
             ]
-        }
-    ];
+        },
+    {
+        "id": "B1G21",
+        "order": 341,
+        "level": "B1",
+        "unit": "B1U8",
+        "block": "C",
+        "family": "B2G13",
+        "title_ar": "was going to: خطة لم تتم",
+        "title_en": "was/were going to",
+        "book_ref": "",
+        "pattern": "was / were going to + مصدر (خطة كانت، ثم لم تتم)",
+        "rule_ar": "نتحدث عن خطة عزمنا عليها ثم تغيّر كل شيء:\nI was going to call you, but the phone died.\nwas going to تعني أن الخطة كانت قائمة قبل أن يمنعها شيء، ولا تقول إنها تمت.\nوللجمع were: We were going to leave early.\nوإذا أردت أن تقول إنها تمت فعلًا فاستخدم الماضي البسيط: I called you.",
+        "forms": [
+            {
+                "label": "خطة لم تتم",
+                "example": "I was going to call you, but the phone died."
+            },
+            {
+                "label": "مع الجمع",
+                "example": "We were going to leave early."
+            },
+            {
+                "label": "سؤال",
+                "example": "Were you going to say something?"
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nI was going to call you, and I did.\nالصواب|\nI was going to call you, but I didn't.\n",
+        "example": "I was going to call you, but the phone died. / We were going to leave early. / Were you going to say something?",
+        "examples": [
+            "I was going to call you, but the phone died.",
+            "We were going to leave early.",
+            "Were you going to say something?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "I ___ call you, but my phone died.",
+                "options": [
+                    "am going to",
+                    "was going to",
+                    "were going to",
+                    "go to"
+                ],
+                "answer": 1,
+                "why": "خطة كانت ثم لم تتم: was going to."
+            },
+            {
+                "kind": "choice",
+                "q": "We ___ leave early, but the train was late.",
+                "options": [
+                    "was going to",
+                    "were going to",
+                    "are going to",
+                    "going to"
+                ],
+                "answer": 1,
+                "why": "الجمع we يأخذ were going to."
+            },
+            {
+                "kind": "choice",
+                "q": "___ you going to say something before I interrupted?",
+                "options": [
+                    "Was",
+                    "Were",
+                    "Are",
+                    "Did"
+                ],
+                "answer": 1,
+                "why": "you مع were في السؤال."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I was going to call you, and I called.",
+                "accept": [
+                    "I was going to call you, but I didn't."
+                ],
+                "why": "was going to تعني أن الخطة لم تتم."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "to",
+                    "was",
+                    "call",
+                    "I",
+                    "you",
+                    "going",
+                    "."
+                ],
+                "answer": "I was going to call you.",
+                "why": "was ثم going to ثم المصدر."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إنك كنت تنوي الاتصال به لكن الهاتف نفد شحنه.",
+                "accept": [
+                    "I was going to call you, but my phone died.",
+                    "I was going to call you but my phone died."
+                ],
+                "why": "I was going to call you, but my phone died."
+            }
+        ],
+        "quiz_ids": [],
+        "words_used": [
+            "chance",
+            "miss",
+            "plan",
+            "decide",
+            "change",
+            "luck",
+            "instead",
+            "almost"
+        ]
+    }];

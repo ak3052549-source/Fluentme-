@@ -32,8 +32,9 @@ def check(no_audio):
     # are read rather than unpacked: a pilot demanding exactly one fails the day a point
     # legitimately lands, and a change nobody looked at would pass.
     boxes = load_ts(DATA / 'b2u8grammar.ts')
-    assert boxes, 'the unit declares no grammar box'
-    grammar = boxes[0]
+    # A unit the band plan empties has no box, and that is not a fault - what must not
+    # disappear is the teaching, which grammar_exam_coverage_test holds at the level.
+    grammar = boxes[0] if boxes else None
     dialogues = load_ts(DATA / 'b2u8dialogues.ts')
     exam = load_ts(DATA / 'b2u8exam.ts')
     media = json.loads((ROOT / 'audio/b2u8/manifest.json').read_text())
