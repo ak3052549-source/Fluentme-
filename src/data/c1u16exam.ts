@@ -1,4 +1,6 @@
-// C1U16 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U16 exam: 10 items, 5 word, 2 pattern, 3 listening. The unit teaches no grammar
+// point any more - the adjective clauses moved down to B1U6 - so the exam asks none,
+// and its words stay one per section.
 export const C1U16_EXAM = [
     {
         "kind": "word",
@@ -64,42 +66,6 @@ export const C1U16_EXAM = [
         ],
         "answer": 2,
         "why": "A meaningful note has real content rather than comfort."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "it is fair that the second case is reviewed by someone else.",
-            "it is fair the second case is reviewed by someone else that.",
-            "it is fair to the second case is reviewed by someone else.",
-            "it is fair for the second case is reviewed by someone else."
-        ],
-        "answer": 0,
-        "why": "it + adjective + that carries a clause about an event."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "we are sure to hold the date once it is written.",
-            "we are sure for the date to hold once it is written.",
-            "we are sure that to hold the date once it is written."
-        ,
-            "we are sure that the date will hold once it is written."],
-        "answer": 3,
-        "why": "An adjective of judgement takes that and then a clause in its normal order."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "it is odd hearing the same hour described two ways that.",
-            "it is odd to hear the same hour described two ways.",
-            "it is odd to hearing the same hour described two ways.",
-            "it is odd for hear the same hour described two ways."
-        ],
-        "answer": 1,
-        "why": "it + adjective + to takes the bare infinitive."
     },
     {
         "kind": "pattern",
