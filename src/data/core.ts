@@ -2187,111 +2187,6 @@ export const CORE: any = {
             "quiz_ids": []
         },
         {
-            "id": "G20",
-            "order": 20,
-            "level": "A1",
-            "unit": "U2",
-            "block": "B",
-            "family": "G2",
-            "title_ar": "السؤال بأداة استفهام",
-            "title_en": "be: wh-questions",
-            "book_ref": "",
-            "rule_ar": "أداة السؤال ثم am أو is أو are ثم الفاعل:\nWhere are you from?\nو\nHow old is she?",
-            "forms": [
-                {
-                    "label": "سؤال",
-                    "example": "Where are you from? / How old is she? / Who is he?"
-                },
-                {
-                    "label": "جواب",
-                    "example": "I am from Canada. / She is ten."
-                }
-            ],
-            "common_mistake_ar": "في السؤال يتقدم الفعل على الفاعل\nالخطأ|\nWhere you are from\nالصواب|\nWhere are you from?\n",
-            "example": "Where are you from? / How old is she?",
-            "examples": [
-                "Where are you from?",
-                "How old is she?",
-                "Who is he?"
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "Where ___ you from?",
-                    "options": [
-                        "are",
-                        "is",
-                        "am",
-                        "do"
-                    ],
-                    "answer": 0,
-                    "why": "you تأخذ are."
-                },
-                {
-                    "kind": "choice",
-                    "q": "How old ___ she?",
-                    "options": [
-                        "is",
-                        "are",
-                        "am",
-                        "does"
-                    ],
-                    "answer": 0,
-                    "why": "she تأخذ is."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "Where you are from?",
-                    "accept": [
-                        "Where are you from?"
-                    ],
-                    "why": "الفعل قبل الفاعل في السؤال."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "from",
-                        "Where",
-                        "you",
-                        "are"
-                    ],
-                    "answer": "Where are you from?",
-                    "why": "الأداة ثم الفعل ثم الفاعل."
-                },
-                {
-                    "kind": "choice",
-                    "q": "Who ___ he?",
-                    "options": [
-                        "is",
-                        "are",
-                        "am"
-                    ],
-                    "answer": 0,
-                    "why": "he تأخذ is."
-                },
-                {
-                    "kind": "say",
-                    "prompt_ar": "تسأل صديقك عن عمره.",
-                    "options": [
-                        "How old are you?",
-                        "How old you are?",
-                        "How many old are you?",
-                        "How old is you?"
-                    ],
-                    "answer": 0,
-                    "why": "how old ثم are ثم you."
-                }
-            ],
-            "words_used": [
-                "where",
-                "who",
-                "how old",
-                "from",
-                "name"
-            ],
-            "quiz_ids": []
-        },
-        {
             "id": "G21",
             "order": 21,
             "level": "A1",
@@ -6119,6 +6014,11 @@ export const CORE: any = {
                     "who": "A",
                     "en": "I work with the bride.",
                     "ar": "بشتغل مع العروسة."
+                },
+                {
+                    "who": "B",
+                    "en": "How old is her daughter now?",
+                    "ar": "بنتها عندها كام سنة دلوقتي؟"
                 },
                 {
                     "who": "B",
