@@ -67,12 +67,12 @@ export const B1U7_GRAMMAR = [
                 },
                 {
                     "kind": "choice",
-                    "q": "Complete: I would rather ___ the train than drive in that traffic.",
+                    "q": "Which sentence is correct?",
                     "options": [
-                        "to take",
-                        "take",
-                        "taking",
-                        "took"
+                        "I would rather to take the train.",
+                        "I would rather take the train.",
+                        "I would rather taking the train.",
+                        "I would rather took the train."
                     ],
                     "answer": 1,
                     "why": "Would rather takes the bare infinitive: would rather take."
@@ -81,4 +81,4 @@ export const B1U7_GRAMMAR = [
             "quiz_ids": [],
             "family": "B2G26"
         }
-    ];;
+    ];;;
