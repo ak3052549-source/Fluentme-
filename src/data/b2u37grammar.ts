@@ -149,5 +149,87 @@ export const B2U37_GRAMMAR = [
                     "why": "Admit takes -ing, and to + -ing is also right; to with the bare verb is not: admitted reading."
                 }
             ]
+        },
+        {
+            "id": "B2G49",
+            "unit": "B2U37",
+            "level": "B2",
+            "order": 361,
+            "guide_before_practice": true,
+            "title_ar": "الكلام المنقول مع ردّ الأزمنة",
+            "title_en": "Reported speech with backshift and deixis",
+            "rule_ar": "حين ننقل كلامًا قاله أحدهم في الماضي، نرجع الفعل خطوة إلى الوراء: المضارع يصير ماضيًا، والمستقبل يصير would، والمضارع المستمر يصير ماضيًا مستمرًا. وتتغير كلمات الزمان والمكان معه:\nThe builder said he would check the damp course again.\nوإذا كان الأمر ما زال صحيحًا وقت الكلام يبقى المضارع:\nShe said the foundation is still sound.",
+            "pattern": "said (that) + one tense back / time and place words shift (today → that day, here → there)",
+            "pattern_ar": "said + فعل مُرجَع خطوة، مع تغيير كلمات الزمان والمكان",
+            "forms": [
+                {
+                    "label": "إرجاع المستقبل",
+                    "example": "The builder said he would check the damp course again."
+                },
+                {
+                    "label": "إرجاع المضارع المستمر",
+                    "example": "The plumber said he was fitting the new landing pipe."
+                },
+                {
+                    "label": "تغيير الزمان",
+                    "example": "They said the maintenance would start the next day."
+                },
+                {
+                    "label": "بلا إرجاع لأن الأمر ما زال صحيحًا",
+                    "example": "She said the foundation is still sound."
+                }
+            ],
+            "examples": [
+                "The builder said he would check the damp course again.",
+                "The plumber said he was fitting the new landing pipe.",
+                "They said the maintenance would start the next day.",
+                "She said the foundation is still sound."
+            ],
+            "example": "The builder said he would check the damp course again. / The plumber said he was fitting the new landing pipe. / They said the maintenance would start the next day. / She said the foundation is still sound.",
+            "common_mistake_ar": "بلا إرجاع مع said في الماضي|\nThe builder said he will check the damp course again.\nصياغة صحيحة|\nThe builder said he would check the damp course again.\n",
+            "words_used": [
+                "builder",
+                "plumber",
+                "maintenance",
+                "foundation"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "he said the roof had failed twice that winter.",
+                        "he said the roof has failed twice that winter.",
+                        "he said the roof failed twice this winter.",
+                        "he said the roof had failed twice this winter."
+                    ],
+                    "answer": 0,
+                    "why": "Said in the past takes one tense back, and this winter becomes that winter."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "they said they are sending the tiles the next morning.",
+                        "they said they were sending the tiles tomorrow morning.",
+                        "they said they were sending the tiles the next morning.",
+                        "they said they send the tiles the next morning."
+                    ],
+                    "answer": 2,
+                    "why": "Were sending is one step back, and tomorrow becomes the next day."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "she said the boiler is still working, which it was.",
+                        "she said the boiler was still working, which it is.",
+                        "she said the boiler has been still working.",
+                        "she said the boiler would still working."
+                    ],
+                    "answer": 1,
+                    "why": "A report in the past takes was, and the comment on it stays in the present."
+                }
+            ]
         }
     ];

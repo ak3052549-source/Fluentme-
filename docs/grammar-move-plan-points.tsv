@@ -36,7 +36,7 @@ C1G27	Verb + object + infinitive against verb + -ing	C1	C1U27	B1	RELOCATION	1	1	
 C1G28	The get-passive	C1	C1U28	B1	RELOCATION	1	1	MOVE_DOWN	B1U7 - the unit that carried the passive before the plain form went to A2; the get-passive is its own form and the unit has room for it
 C1G29	Articles and generic reference	C1	C1U29	B1	RELOCATION	1	1	MOVE_DOWN	B1U3 - the B1 unit with no grammar point of its own, and no B1 unit carries articles; the point goes where the level has room and its words (lawyer, engineer, report, experienced) carry the examples
 C1G30	Purpose clauses	C1	C1U30	B1	RELOCATION	1	1	MOVE_DOWN	B1U5 - beside B1G27 so that + modal: the same purpose clause, and the destination teaches part of the form rather than the whole of it, so the row stays a relocation
-C1G31	Reported speech with backshift and deixis	C1	C1U31	B2	RELOCATION	1	1	MOVE_DOWN	
+C1G31	Reported speech with backshift and deixis	C1	C1U31	B2	RELOCATION	1	1	MOVE_DOWN	B2U37 - the reporting unit: told + object + not to and the reporting verb patterns, so the backshift and the time words belong beside them. B1U9 teaches one step back for statements and questions but not the deixis, so the point stays at B2 rather than going to B1
 C1G33	as if and as though, with the past for an unreal comparison	C1	C1U33	B2	REMOVAL	1	1	MOVE_DOWN	
 C1G34	Future forms for plans	C1	C1U34	A2/B1	RELOCATION	1	1	MOVE_DOWN	DESTINATION_TO_DECIDE
 C1G6	Future in the past	C1	C1U6	B1	RELOCATION	1	1	MOVE_DOWN	B1U8 - was/were going to already sits there and was/were to have is the same family; the unit also carries the past perfect the form is built on

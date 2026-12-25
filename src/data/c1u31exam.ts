@@ -1,4 +1,4 @@
-// C1U31 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U31 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U31_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C1U31_EXAM = [
         ],
         "answer": 2,
         "why": "Pregnancy is the state of carrying a child."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "she said the reading had changed twice that month.",
-            "she said the reading has changed twice that month.",
-            "she said the reading changed twice this month.",
-            "she said the reading had changed twice this month."
-        ],
-        "answer": 0,
-        "why": "Said in the past takes one tense back, and this month becomes that month."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "he said the samples are coming the following week.",
-            "he said the samples were coming next week.",
-            "he said the samples come the following week."
-        ,
-            "he said the samples were coming the following week."],
-        "answer": 3,
-        "why": "Were coming is one step back, and next week becomes the following week."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "they said the sensor is fine, which it was.",
-            "they said the sensor was fine, which it is.",
-            "they said the sensor has been fine still.",
-            "they said the sensor would fine."
-        ],
-        "answer": 1,
-        "why": "A report in the past takes was, and the comment on it stays in the present."
     },
     {
         "kind": "pattern",
