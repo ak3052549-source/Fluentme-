@@ -1,4 +1,4 @@
-// C2U2 exam: thirteen items in the 5/3/2/3 shape.
+// C2U2 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U2_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C2U2_EXAM = [
         ],
         "answer": 2,
         "why": "Harassment is repeated unwanted attention that makes a working day unsafe."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the delay in the answer that we gave them cost a week.",
-            "the delay that we gave them in the answer cost a week.",
-            "the delay in the answer we gave them it cost a week.",
-            "the delay of the answer that we gave them cost a week."
-        ],
-        "answer": 0,
-        "why": "The head noun takes its prepositional phrase first and the relative clause after it, and the relative clause leaves no pronoun behind."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the person that responsible for the file we sent has not been told.",
-            "the responsible person for the file we sent has not been told.",
-            "the person responsible for the file we sent it has not been told."
-        ,
-            "the person responsible for the file we sent has not been told."],
-        "answer": 3,
-        "why": "A postposed adjective follows the head noun, and the phrase after it takes no that and no pronoun."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "their refusal to name the figure that they had used it ended the meeting.",
-            "their refusal to name the figure that they had used ended the meeting.",
-            "their refusal to name that the figure they had used ended the meeting.",
-            "their refusal of naming the figure that they had used ended the meeting."
-        ],
-        "answer": 1,
-        "why": "The head noun takes a to-infinitive and then a relative clause, and the verb after that takes its own object."
     },
     {
         "kind": "pattern",
