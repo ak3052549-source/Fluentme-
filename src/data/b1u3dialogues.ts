@@ -128,6 +128,11 @@ export const B1U3_DIALOGUES = [
                 "who": "B",
                 "en": "Two weeks. They teach you the system.",
                 "ar": "أسبوعان. يعلّمونك النظام."
+            },
+            {
+                "who": "A",
+                "en": "And you mustn't smoke in the building - not even by the door.",
+                "ar": "وممنوع التدخين في المبنى، ولا حتى عند الباب."
             }
         ]
     },
