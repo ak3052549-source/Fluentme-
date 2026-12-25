@@ -1220,124 +1220,6 @@ export const CORE: any = {
             "quiz_ids": []
         },
         {
-            "id": "G61",
-            "order": 24,
-            "level": "A1",
-            "unit": "U9",
-            "block": "B",
-            "family": "",
-            "title_ar": "الضمائر غير المحددة",
-            "title_en": "something / anything / nothing",
-            "book_ref": "",
-            "rule_ar": "something و someone في الإثبات، و anything و anyone في النفي والسؤال، و nothing و nobody تنفي وحدها:\nI have something\n/\nI don't have anything\n/\nI have nothing.",
-            "forms": [
-                {
-                    "label": "إثبات",
-                    "example": "I have something. / Someone is at the door."
-                },
-                {
-                    "label": "نفي وسؤال",
-                    "example": "I don't have anything. / Is anyone at home?"
-                },
-                {
-                    "label": "نفي وحده",
-                    "example": "I have nothing. / Nobody is in the office."
-                }
-            ],
-            "common_mistake_ar": "نفيان في جملة واحدة خطأ\nالخطأ|\nI don't have nothing\nالصواب|\nI don't have anything\n",
-            "example": "I want something cold. / I don't have anything to say. / Nobody is in the office.",
-            "examples": [
-                "I want something cold.",
-                "I don't have anything to say.",
-                "Nobody is in the office."
-            ],
-            "exercises": [
-                {
-                    "kind": "choice",
-                    "q": "I want ___ cold.",
-                    "options": [
-                        "something",
-                        "anything",
-                        "nothing",
-                        "anyone"
-                    ],
-                    "answer": 0,
-                    "why": "الإثبات يأخذ something."
-                },
-                {
-                    "kind": "choice",
-                    "q": "I don't have ___ to say.",
-                    "options": [
-                        "anything",
-                        "something",
-                        "nothing",
-                        "everything"
-                    ],
-                    "answer": 0,
-                    "why": "النفي يأخذ anything."
-                },
-                {
-                    "kind": "fix",
-                    "wrong": "I don't have nothing.",
-                    "accept": [
-                        "I don't have anything.",
-                        "I have nothing."
-                    ],
-                    "why": "نفي واحد يكفي."
-                },
-                {
-                    "kind": "choice",
-                    "q": "___ is in the office today.",
-                    "options": [
-                        "Nobody",
-                        "Anybody",
-                        "Everywhere",
-                        "Anything"
-                    ],
-                    "answer": 0,
-                    "why": "nobody تنفي وحدها."
-                },
-                {
-                    "kind": "order",
-                    "tokens": [
-                        "at",
-                        "Someone",
-                        "door",
-                        "the",
-                        "is"
-                    ],
-                    "answer": "Someone is at the door.",
-                    "why": "something و someone في الإثبات."
-                },
-                {
-                    "kind": "say",
-                    "prompt_ar": "تقول إنك لا تريد شيئًا.",
-                    "options": [
-                        "I don't want anything.",
-                        "I don't want nothing.",
-                        "I not want anything.",
-                        "I don't want something."
-                    ],
-                    "answer": 0,
-                    "why": "النفي مع anything."
-                }
-            ],
-            "words_used": [
-                "something",
-                "anything",
-                "nothing",
-                "someone",
-                "anyone",
-                "nobody",
-                "cold",
-                "say",
-                "office",
-                "door",
-                "want"
-            ],
-            "quiz_ids": []
-        },
-        {
             "id": "G10",
             "order": 10,
             "level": "A1",
@@ -6581,6 +6463,21 @@ export const CORE: any = {
                         "who": "A",
                         "en": "Whose idea was the new job, hers or her father's?",
                         "ar": "فكرة من كانت الوظيفة الجديدة، فكرتها أم فكرة أبيها؟"
+                    },
+                    {
+                    "who": "A",
+                    "en": "Did anyone call while I was out?",
+                    "ar": "حد اتصل وأنا برّه؟"
+                    },
+                    {
+                    "who": "B",
+                    "en": "Someone did, but nobody left a name.",
+                    "ar": "حد اتصل، بس محدش ساب اسمه."
+                    },
+                    {
+                    "who": "A",
+                    "en": "So nothing happened, and everything is still waiting.",
+                    "ar": "يعني مفيش حاجة حصلت، وكل حاجة لسه مستنية."
                     }]
         }
     ],
