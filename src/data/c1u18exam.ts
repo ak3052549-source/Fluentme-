@@ -1,4 +1,4 @@
-// C1U18 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U18 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U18_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C1U18_EXAM = [
         ],
         "answer": 2,
         "why": "Succession is the process of one person following another."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "by June the team will have been working in one office for a year.",
-            "by June the team will have worked in one office for a year.",
-            "by June the team will have been work in one office for a year.",
-            "by June the team will been working in one office for a year."
-        ],
-        "answer": 0,
-        "why": "A duration up to a future point takes will have been + -ing."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "by October the two records will have been merging into one.",
-            "by October the two records will have merge into one.",
-            "by October the two records will has been merged into one."
-        ,
-            "by October the two records will have been merged into one."],
-        "answer": 3,
-        "why": "A completed result takes will have + past participle, not the continuous."
-    },
-    {
-        "kind": "grammar",
-        "q": "The page says the move will be complete by December. Which sentence asks how long one system will have been running by then?",
-        "options": [
-            "how long will the system have been run by December?",
-            "how long will the system have been running by December?",
-            "how long the system will have been running by December?",
-            "how long will have the system been running by December?"
-        ],
-        "answer": 1,
-        "why": "The question keeps the subject after will and takes have been + -ing."
     },
     {
         "kind": "pattern",
