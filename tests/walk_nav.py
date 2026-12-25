@@ -441,9 +441,40 @@ AUDIT = """<script>
 """
 
 
-def build():
+def tree_bytes(root):
+    """What the walk is about to copy: the repo without the parts it excludes."""
+    total = 0
+    for base, dirs, files in os.walk(root):
+        dirs[:] = [d for d in dirs if d not in ('node_modules', 'dist', '.git')]
+        for f in files:
+            try:
+                total += os.path.getsize(os.path.join(base, f))
+            except OSError:
+                pass
+    return total
+
+
+def clean():
+    """Leave no copy behind.
+
+    The walk copies the repo into /tmp and builds there. That copy is the size of
+    the repo - gigabytes, because the audio and the cards live in src/assets - and
+    it used to stay behind after the walk passed, so a second walk started on a
+    disk already full and the machine went over its cap during the one command
+    that runs before every push. A push that fails because the machine ran out of
+    room is a bad way to lose a morning.
+    """
     if os.path.exists(WORK):
-        shutil.rmtree(WORK)
+        shutil.rmtree(WORK, ignore_errors=True)
+
+
+def build():
+    clean()
+    need = tree_bytes(ROOT)
+    free = shutil.disk_usage(os.path.dirname(WORK)).free
+    if free < need + (512 << 20):
+        sys.exit('walk: not enough room in %s for the copy: %d MB free, %d MB needed'
+                 % (os.path.dirname(WORK), free >> 20, (need >> 20) + 512))
     os.makedirs(WORK)
     subprocess.run(['rsync', '-a', '--exclude', 'node_modules', '--exclude', 'dist', '--exclude', '.git',
                     ROOT + '/', WORK + '/'], check=True)
@@ -529,6 +560,7 @@ def main():
             elif hist.get('drawn', 0) == 0:
                 fails.append('%s: after the phone back the screen drew nothing - %s'
                              % (lv, hist.get('text', '')[:70]))
+    clean()
     if fails:
         print('\nFAIL: %d' % len(fails))
         for f in fails:
