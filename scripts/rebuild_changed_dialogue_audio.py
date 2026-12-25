@@ -56,7 +56,11 @@ def locate(unit, texts):
     if not os.path.exists(path):
         return []
     raw = io.open(path, encoding='utf-8').read()
-    data = json.JSONDecoder().raw_decode(raw[raw.index('['):])[0]
+    # Read by declaration, not by the first bracket: in a file declared
+    # `export const B1U3_DIALOGUES: any[] = [` the first '[' is the one in `any[]`, so this
+    # decoded an empty array and reported "no clip to rebuild" for every unit.
+    m = re.search(r'export const [A-Za-z0-9_]+[^=]*=\s*\[', raw)
+    data = json.JSONDecoder().raw_decode(raw[m.end() - 1:])[0]
     want = set(texts)
     hits = []
     for d in data:
