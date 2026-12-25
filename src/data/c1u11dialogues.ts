@@ -104,8 +104,8 @@ export const C1U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the correction goes out on air, and the reader can compare it with the first version in print.",
-                "ar": "إذن يُقرأ التصحيح على الهواء، ويستطيع القارئ أن يقارنه بالنسخة الأولى المطبوعة."
+                "en": "Then the anchor reads the correction on air, and the reader can compare it with the first version in print.",
+                "ar": "إذن يقرأ المذيع التصحيح على الهواء، ويستطيع القارئ أن يقارنه بالنسخة الأولى المطبوعة."
             }
         ]
     },

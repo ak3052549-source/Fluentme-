@@ -1,4 +1,4 @@
-// C1U11 exam: 13 items, 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U11 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U11_EXAM = [
     {
         "kind": "word",
@@ -64,45 +64,6 @@ export const C1U11_EXAM = [
         ],
         "answer": 2,
         "why": "Speculation is a guess presented as fact."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "The review accused the office of ignoring the second warning.",
-            "The review accused the office to ignore the second warning.",
-            "The review accused that the office ignored the second warning.",
-            "The review accused of the office ignoring the second warning."
-        ],
-        "answer": 0,
-        "why": "Accuse takes the body, then of + -ing."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "The chair denied of signing the second letter.",
-            "The chair denied to sign the second letter.",
-            "The chair denied sign the second letter."
-        ,
-            "The chair denied signing the second letter."],
-        "answer": 3,
-        "why": "Deny takes -ing with no preposition."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "The clerk admitted to lose the first file.",
-            "The clerk admitted losing the first file.",
-            "The clerk admitted of losing the first file.",
-            "The clerk admitted lose the first file."
-        ],
-        "answer": 1,
-        "why": "Admit takes -ing: admitted losing."
     },
     {
         "kind": "pattern",

@@ -72,5 +72,76 @@ export const B2U37_GRAMMAR = [
                 }
             ],
             "quiz_ids": []
+        },
+        {
+            "id": "B2G46",
+            "unit": "b2u37",
+            "level": "B2",
+            "order": 352,
+            "guide_before_practice": true,
+            "title_ar": "أفعال النقل وأنماطها: accuse of و deny و admit",
+            "title_en": "Reporting verb patterns",
+            "rule_ar": "نستعمل accuse somebody of + -ing حين نتهم شخصًا بفعل: The owner accused the builder of fitting a damp course.\nونستعمل deny + -ing بلا of حين ينكر شخص فعلًا: The plumber denied touching the pipe.\nونستعمل admit + -ing حين يعترف شخص بفعل: The electrician admitted running the cable through the damp wall.",
+            "pattern": "accuse of + -ing, deny + -ing, admit + -ing",
+            "pattern_ar": "accuse of + -ing، و deny + -ing، و admit + -ing",
+            "forms": [
+                {
+                    "label": "accuse of",
+                    "example": "The owner accused the builder of fitting a damp course that nobody needed."
+                },
+                {
+                    "label": "deny",
+                    "example": "The plumber denied touching the pipe under the landing."
+                },
+                {
+                    "label": "admit",
+                    "example": "The electrician admitted running the cable through the damp wall."
+                }
+            ],
+            "examples": [
+                "The owner accused the builder of fitting a damp course that nobody needed.",
+                "The plumber denied touching the pipe under the landing.",
+                "The electrician admitted running the cable through the damp wall."
+            ],
+            "example": "The owner accused the builder of fitting a damp course that nobody needed. / The plumber denied touching the pipe under the landing. / The electrician admitted running the cable through the damp wall.",
+            "common_mistake_ar": "صياغة تضع of بعد deny|\nThe plumber denied of touching the pipe.\nصياغة صحيحة|\nThe plumber denied touching the pipe.\n",
+            "words_used": [
+                "builder",
+                "theft",
+                "maintenance",
+                "foundation"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "options": [
+                        "the builder denied fitting the pipe without a survey.",
+                        "the builder denied to fit the pipe without a survey.",
+                        "the builder denied of fitting the pipe without a survey.",
+                        "the builder denied fit the pipe without a survey."
+                    ],
+                    "answer": 0
+                },
+                {
+                    "kind": "choice",
+                    "options": [
+                        "the owner accused the plumber to break the tile in the hall.",
+                        "the owner accused that the plumber broke the tile in the hall.",
+                        "the owner accused the plumber of breaking the tile in the hall.",
+                        "the owner accused of the plumber breaking the tile in the hall."
+                    ],
+                    "answer": 2
+                },
+                {
+                    "kind": "choice",
+                    "options": [
+                        "the intruder admitted to force the shed door.",
+                        "the intruder admitted forcing the shed door.",
+                        "the intruder admitted of forcing the shed door.",
+                        "the intruder admitted force the shed door."
+                    ],
+                    "answer": 1
+                }
+            ]
         }
     ];

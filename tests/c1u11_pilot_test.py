@@ -104,18 +104,19 @@ repeats = [c['en'] for c in cards if canon(c['en']) in earlier]
 if repeats:
     fail('these headwords are already taught below C1: %s' % ', '.join(repeats))
 
-if len(grammar) != 1 or grammar[0]['id'] != 'C1G11':
-    fail('expected one grammar box, C1G11')
-else:
-    g = grammar[0]
+# A unit the band plan empties declares no box, and that is not a fault: what must not
+# disappear is the teaching, which grammar_exam_coverage_test holds at the level.
+if [g['id'] for g in grammar] not in ([], ['C1G11']):
+    fail('expected no grammar box or C1G11, got %s' % ', '.join(g['id'] for g in grammar))
+for g in grammar:
     for k in ('title_ar', 'title_en', 'rule_ar', 'pattern', 'pattern_ar', 'common_mistake_ar'):
         if not g.get(k):
-            fail('C1G11 is missing %s' % k)
+            fail('%s is missing %s' % (g['id'], k))
     if len(g['forms']) != len(g['examples']) or len(g['forms']) < 3:
-        fail('C1G11 forms and examples must match, at least three each')
+        fail('%s forms and examples must match, at least three each' % g['id'])
     for ex in g['exercises']:
         if len(ex['options']) != 4 or not 0 <= ex['answer'] < 4:
-            fail('C1G11 exercise key out of range')
+            fail('%s exercise key out of range' % g['id'])
 
 if len(dialogues) != 3:
     fail('expected three dialogues')
@@ -131,7 +132,10 @@ for d in dialogues:
         fail('%s: title or scene missing' % d['id'])
 
 kinds = Counter(e['kind'] for e in exam)
-if len(exam) != 13 or kinds != {'word': 5, 'grammar': 3, 'pattern': 2, 'listen': 3}:
+# The mix follows the unit: grammar takes the slots its points fill, so an emptied unit
+# asks none and its exam is the ten items that are left.
+want = {'word': 5, 'grammar': 3, 'pattern': 2, 'listen': 3} if grammar else {'word': 5, 'pattern': 2, 'listen': 3}
+if dict(kinds) != want or len(exam) != sum(want.values()):
     fail('exam mix is wrong: %d items, %r' % (len(exam), kinds))
 for i, e in enumerate(exam, 1):
     if len(e['options']) != 4 or len({o.strip().lower() for o in e['options']}) != 4:
