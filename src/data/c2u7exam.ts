@@ -1,4 +1,4 @@
-// C2U7 exam: thirteen items in the 5/3/2/3 shape.
+// C2U7 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U7_EXAM = [
     {
         "kind": "word",
@@ -59,42 +59,6 @@ export const C2U7_EXAM = [
         ],
         "answer": 2,
         "why": "The card is C2U1-12, from a rebuilt unit: specious reasoning looks valid and is not, which is what two right numbers from different years make."
-    },
-    {
-        "kind": "grammar",
-        "prompt": null,
-        "options": [
-            "he must have been drafting the minute that the file now obfuscates.",
-            "he must have drafted the minute that the file now obfuscates.",
-            "he must been drafting the minute that the file now obfuscates entirely.",
-            "he must have drafting the minute that the file now obfuscates."
-        ],
-        "answer": 0,
-        "why": "A continuing act in the past takes must have been and the -ing form."
-    },
-    {
-        "kind": "grammar",
-        "prompt": null,
-        "options": [
-            "the clerk could not have knew the figures before the vote.",
-            "the clerk could not known the figures before the vote.",
-            "the clerk could not have been known the figures before the vote.",
-            "the clerk could not have known the figures before the vote."
-        ],
-        "answer": 3,
-        "why": "could not have takes the past participle: could not have known."
-    },
-    {
-        "kind": "grammar",
-        "prompt": null,
-        "options": [
-            "the appendix cannot written after the index it revises.",
-            "the appendix cannot have been written after the index it revises.",
-            "the appendix cannot have wrote after the index it revises.",
-            "the appendix cannot have being written after the index it revises."
-        ],
-        "answer": 1,
-        "why": "cannot have denies the inference and takes the past participle; the passive adds been."
     },
     {
         "kind": "pattern",

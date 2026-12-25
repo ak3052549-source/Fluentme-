@@ -66,5 +66,88 @@ export const C1U20_GRAMMAR = [
             ],
             "quiz_ids": [],
             "family": "B2G29"
+        },
+        {
+            "id": "C1G40",
+            "unit": "C1U20",
+            "level": "C1",
+            "order": 370,
+            "guide_before_practice": true,
+            "title_ar": "ما كان يمكن أن يحدث: the file cannot have been written before the meeting",
+            "title_en": "Past modal perfect continuous and speculative past",
+            "rule_ar": "حين تحكم على ما وقع في الماضي من غير أن تراه، تبني الحكم على modal ثم have ثم الصيغة المناسبة:\nThe ward must have been running short of staff that winter.\nوmust have been تفيد استنتاجًا قويًا من دليل حاضر، وcould not have تفيد استحالة، وmight have been احتمالًا مستمرًا:\nThe medication might have been sitting in the store for a year.\nوcannot have تنفي الاستنتاج، ومع المبني للمجهول تأتي been قبل اسم المفعول.",
+            "pattern": "modal + have been + -ing / modal + have + past participle",
+            "pattern_ar": "modal + have been + اسم فاعل للحدث الممتد، وmodal + have + اسم مفعول للحدث التام",
+            "forms": [
+                {
+                    "label": "must have been + اسم فاعل: استنتاج قوي",
+                    "example": "The ward must have been running short of staff that winter."
+                },
+                {
+                    "label": "could not have + اسم مفعول: استحالة",
+                    "example": "The clinic could not have known about the outbreak before the vote."
+                },
+                {
+                    "label": "might have been + اسم فاعل: احتمال مستمر",
+                    "example": "The medication might have been sitting in the store for a year."
+                },
+                {
+                    "label": "cannot have + اسم مفعول: نفي الاستنتاج",
+                    "example": "The letter cannot have arrived after the ward it describes, and that is certain."
+                }
+            ],
+            "examples": [
+                "The ward must have been running short of staff that winter.",
+                "The clinic could not have known about the outbreak before the vote.",
+                "The medication might have been sitting in the store for a year.",
+                "The letter cannot have arrived after the ward it describes, and that is certain."
+            ],
+            "example": "The ward must have been running short of staff that winter. / The clinic could not have known about the outbreak before the vote. / The medication might have been sitting in the store for a year. / The letter cannot have arrived after the ward it describes, and that is certain.",
+            "common_mistake_ar": "استعمال الماضي البسيط بعد modal|\nthe clinic could not have knew about the outbreak\nصياغة صحيحة|\nthe clinic could not have known about the outbreak\n",
+            "words_used": [
+                "ward",
+                "epidemic",
+                "medication",
+                "healthcare"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "she must have been reading the file when the meeting began.",
+                        "she must have read the file when the meeting began.",
+                        "she must been reading the file when the meeting began.",
+                        "she must have reading the file when the meeting began."
+                    ],
+                    "answer": 0,
+                    "why": "A continuing act in the past takes must have been and the -ing form."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "the nurse could not have saw the schedule before it was signed.",
+                        "the nurse could not seen the schedule before it was signed.",
+                        "the nurse could not have seen the schedule before it was signed.",
+                        "the nurse could not have been seen the schedule before it was signed."
+                    ],
+                    "answer": 2,
+                    "why": "could not have takes the past participle: could not have seen."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "the pill might have lain in the drawer for a month were it.",
+                        "the pill might have been lying in the drawer for a month.",
+                        "the pill might been lying in the drawer for a month.",
+                        "the pill might have lie in the drawer for a month."
+                    ],
+                    "answer": 1,
+                    "why": "might have been with the -ing form is the continuing possibility in the past."
+                }
+            ],
+            "quiz_ids": []
         }
     ];
