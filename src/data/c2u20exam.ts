@@ -1,4 +1,4 @@
-// C2U20 exam: 13 items in the 5/3/2/3 shape.
+// C2U20 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C2U20_EXAM = [
     {
         "kind": "word",
@@ -59,42 +59,6 @@ export const C2U20_EXAM = [
         ],
         "answer": 2,
         "why": "To infringe is to go past a limit set for you, and a wall goes past a limit."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence states a requirement of the text without naming who does it?",
-        "options": [
-            "the register is to be kept at the town hall.",
-            "the register is to keep at the town hall.",
-            "the register is to be keep at the town hall.",
-            "the register must to be kept at the town hall."
-        ],
-        "answer": 0,
-        "why": "is to be takes the past participle and leaves the doer unnamed, which is the form contracts use."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence puts the duty on a named person?",
-        "options": [
-            "the landlord must to repair the roof before the winter.",
-            "the landlord must repairing the roof before the winter.",
-            "the landlord is to repairing the roof before the winter."
-        ,
-            "the landlord must repair the roof before the winter."],
-        "answer": 3,
-        "why": "must takes the bare verb and names the person who carries the duty."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence says what the text expects to happen?",
-        "options": [
-            "the tenant is to reporting the leak within two days.",
-            "the tenant is to report the leak within two days.",
-            "the tenant is to be report the leak within two days.",
-            "the tenant must to report the leak within two days."
-        ],
-        "answer": 1,
-        "why": "is to with the bare verb states the expectation rather than the duty on a named person."
     },
     {
         "kind": "pattern",
