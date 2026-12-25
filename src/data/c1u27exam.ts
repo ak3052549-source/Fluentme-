@@ -1,4 +1,4 @@
-// C1U27 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U27 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U27_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C1U27_EXAM = [
         ],
         "answer": 2,
         "why": "To get back to someone is to reply to them later."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "we told the two leads to send their notes by noon.",
-            "we asked the team sending the notes before noon.",
-            "we asked the team send the notes before noon.",
-            "we asked for the team to send the notes before noon."
-        ],
-        "answer": 0,
-        "why": "Ask takes an object and then to with the infinitive."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "I suggest to meet on Thursday instead of Friday.",
-            "I suggest meet on Thursday instead of Friday.",
-            "I suggest that meeting on Thursday instead of Friday."
-        ,
-            "I suggest booking the room before Thursday."],
-        "answer": 3,
-        "why": "Suggest takes -ing; suggest that needs a full clause with its own subject, so suggest that keeping is wrong."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "she avoided to say anything about the delay.",
-            "she avoided naming the person responsible.",
-            "she avoided say anything about the delay.",
-            "she avoided that saying anything about the delay."
-        ],
-        "answer": 1,
-        "why": "Avoid takes -ing and cannot take a to-infinitive."
     },
     {
         "kind": "pattern",
