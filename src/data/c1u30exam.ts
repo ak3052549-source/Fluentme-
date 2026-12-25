@@ -1,4 +1,4 @@
-// C1U30 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U30 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U30_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C1U30_EXAM = [
         ],
         "answer": 2,
         "why": "A subscriber pays regularly for a service."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the team moved the stock so that the shop could open on time.",
-            "the team moved the stock so that the shop can opened on time.",
-            "the team moved the stock for to open the shop on time.",
-            "the team moved the stock so that to open the shop on time."
-        ],
-        "answer": 0,
-        "why": "So that takes a subject and a full verb, and for to is never correct."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "he rang the bank twice for to avoid paying twice.",
-            "he rang the bank twice so that avoid paying twice.",
-            "he rang the bank twice so as avoid paying twice."
-        ,
-            "he rang the bank twice to avoid paying twice."],
-        "answer": 3,
-        "why": "One subject takes to and the infinitive; so as needs to before the verb."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "we printed the list twice so as not lose a name.",
-            "we printed the list twice so as not to lose a name.",
-            "we printed the list twice for not to lose a name.",
-            "we printed the list twice so that not lose a name."
-        ],
-        "answer": 1,
-        "why": "The negative purpose is so as not to with the infinitive."
     },
     {
         "kind": "pattern",

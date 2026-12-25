@@ -507,5 +507,87 @@ export const B1U5_GRAMMAR: any[] = [
             "guide_before_practice": true,
             "pattern": "noun + whose + noun ... / noun, of which + number ...",
             "pattern_ar": "اسم + whose + اسم، واسم + فاصلة + of which + عدد"
+        },
+        {
+            "id": "B1G37",
+            "order": 360,
+            "level": "B1",
+            "unit": "B1U5",
+            "title_ar": "جمل الغرض",
+            "title_en": "Purpose clauses",
+            "rule_ar": "نستعمل so that + فاعل + فعل حين يختلف الفاعلان:\nThe college prints the timetable so that pupils can plan the week.\nونستعمل to + المصدر حين يكون الفاعل واحدًا:\nShe revised every evening to keep her grade.\nوالنفي so as not to، وفي الماضي in order that + could.",
+            "forms": [
+                {
+                    "label": "فاعلان مختلفان",
+                    "example": "The college prints the timetable so that pupils can plan the week."
+                },
+                {
+                    "label": "فاعل واحد",
+                    "example": "She revised every evening to keep her grade."
+                },
+                {
+                    "label": "غرض منفي",
+                    "example": "We checked the essay twice so as not to lose marks."
+                },
+                {
+                    "label": "غرض في الماضي",
+                    "example": "The library opened late in order that students could finish."
+                }
+            ],
+            "common_mistake_ar": "for قبل المصدر|\nShe revised every evening for to keep her grade.\nصياغة صحيحة|\nShe revised every evening to keep her grade.\n",
+            "example": "The college prints the timetable so that pupils can plan the week. / She revised every evening to keep her grade. / We checked the essay twice so as not to lose marks. / The library opened late in order that students could finish.",
+            "examples": [
+                "The college prints the timetable so that pupils can plan the week.",
+                "She revised every evening to keep her grade.",
+                "We checked the essay twice so as not to lose marks.",
+                "The library opened late in order that students could finish."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "the college opened a second library so that pupils could reach it.",
+                        "the college opened a second library so that pupils can reached it.",
+                        "the college opened a second library for to reach pupils.",
+                        "the college opened a second library so that to reach pupils."
+                    ],
+                    "answer": 0,
+                    "why": "So that takes a subject and a full verb, and for to is never correct."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "she checked the essay twice for to avoid a mistake.",
+                        "she checked the essay twice so that avoid a mistake.",
+                        "she checked the essay twice to avoid a mistake.",
+                        "she checked the essay twice so as avoid a mistake."
+                    ],
+                    "answer": 2,
+                    "why": "One subject takes to and the infinitive; so as needs to before the verb."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "we moved the class so as not lose the notes.",
+                        "we moved the class so as not to lose the notes.",
+                        "we moved the class for not to lose the notes.",
+                        "we moved the class so that not lose the notes."
+                    ],
+                    "answer": 1,
+                    "why": "The negative purpose is so as not to with the infinitive."
+                }
+            ],
+            "words_used": [
+                "pupil",
+                "grade",
+                "essay",
+                "library"
+            ],
+            "guide_before_practice": true,
+            "pattern": "so that / in order that + subject + verb / to / so as to + infinitive",
+            "pattern_ar": "so that + فاعل + فعل، أو to / so as to + مصدر"
         }
     ];
