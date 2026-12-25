@@ -1894,7 +1894,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D82: [
         { q: "Why could the first speaker not concentrate?", options: ["the room was too hot", "the lecturer spoke fast", "he had no notebook", "he was late"], answer: 0, why: "\"I couldn't concentrate. The room was too hot.\"" },
         { q: "Who marks the essays?", options: ["the lecturer", "the professor", "the pupil", "the classmate"], answer: 0, why: "\"She marks our essays, and he marks the exam papers.\"" },
-        { q: "When is the exam?", options: ["in June", "in March", "next month", "in a week"], answer: 0, why: "\"In June. If you revise every week, you will pass easily.\"" },
+        { q: "When is the exam?", options: ["in June", "in March", "next month", "in a week"], answer: 0, why: "\"In June. Revise every week and you will pass easily.\"" },
         { q: "What mark is needed to pass?", options: ["sixty", "eighty", "forty", "a hundred"], answer: 0, why: "\"Sixty to pass, eighty for a good grade.\"" },
     ],
     D83: [

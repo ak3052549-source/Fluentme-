@@ -40,8 +40,8 @@ export const B1U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Biology is fine. Chemistry is the hard one.",
-                "ar": "الأحياء جيدة. الكيمياء هي الصعبة."
+                "en": "Biology is fine. It is chemistry I find hard.",
+                "ar": "الأحياء جيدة. لكن الكيمياء هي التي أجدها صعبة."
             },
             {
                 "who": "B",
@@ -85,8 +85,8 @@ export const B1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "No, the professor leads the department. He has been here for twenty years.",
-                "ar": "لا، الأستاذ الجامعي يرأس القسم. هو هنا منذ عشرين سنة."
+                "en": "No, it is the professor who leads the department. He has been here for twenty years.",
+                "ar": "لا، الأستاذ الجامعي هو من يرأس القسم. هو هنا منذ عشرين سنة."
             },
             {
                 "who": "A",
@@ -204,13 +204,13 @@ export const B1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Her pronunciation is clear, though. You will get used to her in a month.",
-                "ar": "لكن نطقها واضح. ستعتاد عليها في شهر."
+                "en": "She pronounces clearly, though. Give it a month and you will get used to her.",
+                "ar": "لكنها تنطق بوضوح. امهلها شهرًا وستعتاد عليها."
             },
             {
                 "who": "A",
-                "en": "I translate every new word into Arabic. That is how I remember it.",
-                "ar": "أترجم كل كلمة جديدة إلى العربية. بهذه الطريقة أتذكرها."
+                "en": "Every new word goes into Arabic in my notebook. That is how I remember it.",
+                "ar": "كل كلمة جديدة أكتبها بالعربية في دفتري. بهذه الطريقة أتذكرها."
             },
             {
                 "who": "B",
@@ -224,8 +224,8 @@ export const B1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "No, she is a lecturer. The professor leads the department and gives two lectures a term.",
-                "ar": "لا، هي محاضِرة. الأستاذ الجامعي يرأس القسم ويلقي محاضرتين في الفصل."
+                "en": "No, she is a lecturer. It is the professor who runs the department, two lectures a term.",
+                "ar": "لا، هي محاضِرة. الأستاذ الجامعي هو من يدير القسم، بمحاضرتين في الفصل."
             },
             {
                 "who": "A",
@@ -244,8 +244,8 @@ export const B1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "In June. If you revise every week, you will pass easily.",
-                "ar": "في يونيو. إن راجعت كل أسبوع، ستنجح بسهولة."
+                "en": "In June. Revise every week and you will pass easily.",
+                "ar": "في يونيو. راجع كل أسبوع وستنجح بسهولة."
             },
             {
                 "who": "A",
@@ -383,8 +383,8 @@ export const B1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Yes, and my progress is slow. I concentrate better in the morning, but the library opens late.",
-                "ar": "نعم، وتقدّمي بطيء. أركّز أفضل في الصباح، لكن المكتبة تفتح متأخرة."
+                "en": "Yes, and my progress is slow. Mornings are when I concentrate better, but the library opens late.",
+                "ar": "نعم، وتقدّمي بطيء. الصباح هو حين أركّز أفضل، لكن المكتبة تفتح متأخرة."
             },
             {
                 "who": "A",
@@ -503,8 +503,8 @@ export const B1U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Next to it. Take your old certificate with you.",
-                "ar": "بجوارها. خذ شهادتك القديمة معك."
+                "en": "Next to it. Your old certificate has to come with you.",
+                "ar": "بجوارها. شهادتك القديمة يجب أن تأتي معك."
             },
             {
                 "who": "A",
