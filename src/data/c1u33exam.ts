@@ -1,4 +1,6 @@
-// C1U33 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U33 exam: 10 items, 5 word, 2 pattern, 3 listening. The unit teaches no grammar
+// point any more - as if moved down to B2 - so the exam asks none, and its words stay
+// one per section.
 export const C1U33_EXAM = [
     {
         "kind": "word",
@@ -39,42 +41,6 @@ export const C1U33_EXAM = [
         "options": [ "independence", "immigration","invasion", "exile"],
         "answer": 2,
         "why": "An invasion is entering a country with an army."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "she describes the town as if she had grown up there.",
-            "she describes the town as if she has grown up there.",
-            "she describes the town as if she will grow up there.",
-            "she describes the town as if she grows up there."
-        ],
-        "answer": 0,
-        "why": "An unreal comparison about the past takes the past perfect."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the file looks as though nobody opened it since 1998.",
-            "the file looks as though nobody will open it since 1998.",
-            "the file looks as though nobody open it since 1998."
-        ,
-            "the file looks as though nobody has opened it since 1998."],
-        "answer": 3,
-        "why": "The evidence is present, so the present perfect stays."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "he guards the key as if it still opens something.",
-            "he guards the key as if it still opened something.",
-            "he guards the key as if it will still open something.",
-            "he guards the key as if it still open something."
-        ],
-        "answer": 1,
-        "why": "An unreal comparison about now takes the past tense."
     },
     {
         "kind": "pattern",
