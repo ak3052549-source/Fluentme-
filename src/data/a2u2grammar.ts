@@ -1,5 +1,7 @@
-// A2 U2's two points: one and ones (the shop's way of naming an item without
-// repeating it) and too / enough (the shop's way of saying a size is wrong).
+// A2 U2's points: one and ones (the shop's way of naming an item without
+// repeating it), too / enough (the shop's way of saying a size is wrong), and the
+// reduced passive relative - the shoes made in Italy - which came down from B2U2
+// because that is where the band judgement puts it.
 export const A2U2_GRAMMAR: any[] = [
     {
         "id": "A2G3",
@@ -1173,7 +1175,81 @@ export const A2U2_GRAMMAR: any[] = [
             "boots",
             "shelf"
         ]
-    }];
+    },
+    {
+        "id": "A2G40",
+        "order": 334,
+        "level": "A2",
+        "unit": "A2U2",
+        "block": "A",
+        "family": "B2G2",
+        "title_ar": "نصف شيئًا بما حدث له",
+        "title_en": "Describing something by what happened to it",
+        "book_ref": "",
+        "pattern": "noun + past participle (+ by + agent)",
+        "pattern_ar": "اسم + التصريف الثالث (+ by + الفاعل)",
+        "rule_ar": "لوصف شيء بما جرى له نضع التصريف الثالث بعد الاسم مباشرة، من غير who أو which أو that، ومن غير was أو were:\nthe shoes made in Italy\nthe price reduced yesterday\nونذكر من فعلها بعد by:\nthe receipt given by the assistant",
+        "forms": [
+            {
+                "label": "التصريف الثالث بعد الاسم",
+                "example": "The shoes made in Italy are cheaper."
+            },
+            {
+                "label": "مع by",
+                "example": "The receipt given by the assistant is in the bag."
+            },
+            {
+                "label": "مع عبارة زمان",
+                "example": "The price reduced last week is still on the label."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nThe shoes which made in Italy are cheaper.\nالصواب|\nThe shoes made in Italy are cheaper.\n",
+        "example": "The shoes made in Italy are cheaper. / The receipt given by the assistant is in the bag. / The price reduced last week is still on the label.",
+        "examples": [
+            "The shoes made in Italy are cheaper.",
+            "The receipt given by the assistant is in the bag.",
+            "The price reduced last week is still on the label."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Choose the correct sentence.",
+                "options": [
+                    "I like the table made by my uncle.",
+                    "I like the table making by my uncle.",
+                    "I like the table which made by my uncle.",
+                    "I like the table is made by my uncle."
+                ],
+                "answer": 0,
+                "why": "Made by my uncle describes the table: the participle follows the noun, with no which and no was."
+            },
+            {
+                "kind": "choice",
+                "q": "\u201cThe window broken in the storm is being repaired.\u201d What does it mean?",
+                "options": [
+                    "someone broke the window and then repaired it.",
+                    "the window that was broken in the storm is being repaired.",
+                    "the window broke the storm.",
+                    "the window will break in the storm."
+                ],
+                "answer": 1,
+                "why": "Broken in the storm describes the window; the window did not break anything."
+            },
+            {
+                "kind": "choice",
+                "q": "Complete: We stayed in a hotel ___ last year.",
+                "options": [
+                    "building",
+                    "which built",
+                    "built",
+                    "was built"
+                ],
+                "answer": 2,
+                "why": "Built last year describes the hotel. No which and no was: the participle does the work alone."
+            }
+        ]
+    }
+];
 
 export const A2U2_DIALOGUES = [
     {

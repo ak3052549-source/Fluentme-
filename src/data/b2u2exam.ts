@@ -1,4 +1,6 @@
-// The 13-item unit exam for B2U2: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// The 13-item unit exam for B2U2: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more - its reduced passive relative moved to A2U2 -
+// so the eight words are the budget the builder would leave with grammar at zero.
 // The listening items point at the three scripts and quote the line that answers
 // them, so the answer can be checked against the audio rather than trusted.
 export const B2U2_EXAM = [
@@ -87,30 +89,30 @@ export const B2U2_EXAM = [
         "asked": true
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence puts the participle directly after the noun, with no relative pronoun and no be?",
+        "prompt": "The best ___ of the flat is the light: three big windows face south.",
         "options": [
-            "The flat which rented by the previous tenant has a new boiler.",
-            "The flat rented by the previous tenant has a new boiler.",
-            "The flat was rented by the previous tenant has a new boiler.",
-            "The flat renting by the previous tenant has a new boiler."
+            "scratch",
+            "concern",
+            "restriction",
+            "feature"
         ],
-        "answer": 1,
-        "why": "The participle rented follows the noun flat with no which and no be."
+        "answer": 3,
+        "why": "A feature is a good thing a place has; the others are faults or limits."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "“We checked every door damaged in the move.” What does this mean?",
+        "prompt": "The ___ runs for twelve months, and after that we can renew it.",
         "options": [
-            "We damaged every door during the move, and then we checked them.",
-            "We checked the doors before the move started, and none was damaged.",
-            "We checked every door that was damaged during the move.",
-            "Every door will be damaged in the move, and we will check it then."
+            "utility",
+            "reference",
+            "lease",
+            "paperwork"
         ],
         "answer": 2,
-        "why": "The participle damaged names which doors: the ones damaged in the move."
+        "why": "The lease is the agreement that sets how long you rent the flat."
     },
     {
         "kind": "pattern",

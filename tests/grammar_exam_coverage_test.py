@@ -57,6 +57,13 @@ def points_by_unit():
     return out
 
 
+def level_gap():
+    """The GAP table from tests/level_exam_test.py, the one recorded copy of it."""
+    src = io.open(os.path.join(ROOT, 'tests', 'level_exam_test.py'), encoding='utf-8').read()
+    m = re.search(r"GAP = \{([^}]*)\}", src)
+    return {k: int(v) for k, v in re.findall(r"'(\w+)': (\d+)", m.group(1))}
+
+
 def picked(points):
     """The point ids a unit exam takes: the builder's own loop, in the builder's own order."""
     got = []
@@ -111,7 +118,9 @@ def main():
         gaps[lv] = len(pts) - len(unit_seen)
         uncovered.extend((lv, u, i, t) for u, i, t in miss)
     # The level paper's length follows this gap, and level_exam_test holds the recorded copy of it.
-    table = {'A1': 10, 'A2': 17, 'B1': 0, 'B2': 0, 'C1': 0, 'C2': 0}
+    # Read from that file rather than copied here: two copies of one number is how the paper's
+    # shape and its gap drift apart without either check failing.
+    table = level_gap()
     drift = [(lv, gaps[lv], table[lv]) for lv in gaps if gaps[lv] != table[lv]]
     for lv, got, want in drift:
         print('   %s: unit exams miss %d point(s), level_exam_test records %d' % (lv, got, want))
