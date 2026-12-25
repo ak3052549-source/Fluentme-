@@ -1,4 +1,6 @@
-// C1U8 exam: 13 items, 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U8 exam: 10 items, 5 word, 2 pattern, 3 listening. The unit teaches no grammar
+// point any more - past modals of deduction moved down to B2 - so the exam asks none,
+// and its words stay one per section.
 export const C1U8_EXAM = [
     {
         "kind": "word",
@@ -65,45 +67,6 @@ export const C1U8_EXAM = [
         ],
         "answer": 2,
         "why": "A violation is an act that breaks a rule."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "The forms must have been checked before June.",
-            "The forms must have checked before June.",
-            "The forms must have been check before June.",
-            "The forms must been checked before June."
-        ],
-        "answer": 0,
-        "why": "must have takes the past participle: must have been checked."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "The clerk can't have readed the second line.",
-            "The clerk can't has read the second line.",
-            "The clerk can't read have the second line."
-        ,
-            "The clerk can't have read the second line."],
-        "answer": 3,
-        "why": "can't have takes the past participle: can't have read."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "Which sentence is correct?",
-        "options": [
-            "We needn't have reprint the whole form.",
-            "We needn't have reprinted the whole form.",
-            "We needn't reprinted the whole form.",
-            "We didn't need have reprinted the whole form."
-        ],
-        "answer": 1,
-        "why": "needn't have takes the past participle, and the reprinting happened."
     },
     {
         "kind": "pattern",
