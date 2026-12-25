@@ -1,4 +1,4 @@
-// C1U26 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U26 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U26_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C1U26_EXAM = [
         ],
         "answer": 2,
         "why": "An alliance is an agreement to work together."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the deposit is to be returned within five days.",
-            "the deposit is to return within five days.",
-            "the deposit is to returning within five days.",
-            "the deposit is to returned within five days."
-        ],
-        "answer": 0,
-        "why": "The form is be plus the past participle."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the copies are not to send to the other office.",
-            "the copies are not to be send to the other office.",
-            "the copies not are to be sent to the other office."
-        ,
-            "the copies are not to be sent to the other office."],
-        "answer": 3,
-        "why": "Not goes after be, and a past participle follows it."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the annex was to attached to every copy.",
-            "the annex was to be attached to every copy.",
-            "the annex was to be attach to every copy.",
-            "the annex were to be attached to every copy."
-        ],
-        "answer": 1,
-        "why": "A singular subject takes was, and the participle follows be."
     },
     {
         "kind": "pattern",
