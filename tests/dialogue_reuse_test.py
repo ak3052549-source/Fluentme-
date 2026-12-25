@@ -192,7 +192,12 @@ def main():
                     # "listen", and 55 of the 475 rows this check first recorded were that and
                     # nothing else. A source that is not a run of whole words in the line is not
                     # a sentence the learner meets twice.
-                    if e and re.search(r'(?<![a-z0-9])' + re.escape(e) + r'(?![a-z0-9])', le):
+                    # A source shorter than the run this check measures cannot be a sentence the
+                    # learner meets twice: "is" and "are" are options and also words a dialogue
+                    # says. 390 of the 420 rows the first version recorded were that, and the rule
+                    # for a short source is the shared-run rule below, not containment.
+                    if (e and len(e.split()) >= RUN
+                            and re.search(r'(?<![a-z0-9])' + re.escape(e) + r'(?![a-z0-9])', le)):
                         copied = what
                         break
                     run = unit_files.longest_shared_run(e, le)
