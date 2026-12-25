@@ -30,6 +30,24 @@ import unit_files
 ORDER = ['word', 'grammar', 'pattern', 'listen']
 
 
+def declares_points(path):
+    """Whether the unit this exam belongs to teaches a grammar point at all.
+
+    A unit the band plan empties has no point, so its exam has no grammar item and
+    requiring one would demand the exam ask what the unit does not teach. Read from
+    the unit's own grammar file; a file that is missing or will not load counts as
+    teaching a point, so nothing is loosened by not knowing.
+    """
+    g = path[:-len('exam.ts')] + 'grammar.ts'
+    if not os.path.exists(g):
+        return True
+    try:
+        boxes = unit_files.load(g)
+    except (ValueError, IndexError):
+        return True
+    return any(isinstance(b, dict) and b.get('title_en') for b in boxes)
+
+
 def items(path):
     try:
         return unit_files.load(path)
@@ -47,7 +65,8 @@ for path in files:
     name = os.path.basename(path)
     got = [i.get('kind') for i in items(path)]
     shapes.setdefault('/'.join(got), []).append(name)
-    missing = [k for k in ORDER if k not in got]
+    required = [k for k in ORDER if k != 'grammar' or declares_points(path)]
+    missing = [k for k in required if k not in got]
     if missing:
         bad.append((name, 'no %s item' % ' or '.join(missing)))
         continue

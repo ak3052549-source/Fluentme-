@@ -1,4 +1,6 @@
-// The 13-item unit exam for B2U13: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// The 13-item unit exam for B2U13: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more, so it asks none: the eight words are the
+// budget the builder would leave when grammar takes no slot.
 // Every vocabulary item asks the sense its own card teaches.
 export const B2U13_EXAM = [
     {
@@ -80,30 +82,30 @@ export const B2U13_EXAM = [
         "why": "Cash flow is the movement of money, and a busy shop can still run out."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence describes a past plan that did not happen?",
+        "prompt": "\u201cJust do it\u201d is a ___ : a short line the shop puts on its adverts.",
         "options": [
-            "We were going to open in April, but the licence came late.",
-            "We were going to opened in April, but the licence came late.",
-            "We was going to open in April, but the licence came late.",
-            "We are going to open in April, but the licence came late."
+            "slogan",
+            "logo",
+            "reputation",
+            "loyalty"
         ],
         "answer": 0,
-        "why": "Was/were going to marks a plan that was changed or never carried out."
+        "why": "A slogan is the short line; the logo is the picture."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "“I was going to print the price list, and then the printer stopped.” What does this mean?",
+        "prompt": "We do not make the shoes here: we ___ them in a workshop outside the city.",
         "options": [
-            "The price list is printed.",
-            "The printer is working now.",
-            "The plan to print was interrupted.",
-            "The price list was never planned."
+            "retail",
+            "inspect",
+            "manufacture",
+            "expand"
         ],
         "answer": 2,
-        "why": "The second clause interrupts the plan to print."
+        "why": "Manufacturing is making the goods; retailing is selling them."
     },
     {
         "kind": "pattern",

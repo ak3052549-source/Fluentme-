@@ -197,7 +197,22 @@ def check_exam(n, ids, seen_prompts, seen_whys):
     # seventh vocabulary item takes its place, so the exam is still thirteen. The
     # second shape is allowed only when the unit really has one box, counted from
     # its own PATTERNS export rather than assumed.
-    standard = ['word'] * 6 + ['grammar'] * 2 + ['pattern'] * 2 + ['listen'] * 3
+    # A unit the band plan empties teaches no point, so its exam asks no grammar
+    # item and the eight word items are the budget the builder would leave it.
+    # Read from the unit's own grammar file rather than assumed either way: a file
+    # that will not load is not knowing, and not knowing is the failure.
+    gfile = DATA / ('b2u%dgrammar.ts' % n)
+    if gfile.exists():
+        try:
+            points = len(load_export(gfile, 'B2U%d_GRAMMAR' % n))
+        except Exception as e:
+            fail('B2U%d: the grammar export will not load, so the point count is unknown: %s'
+                 % (n, e))
+            points = 2
+    else:
+        points = 0
+    grammar_slots = 2 if points else 0
+    standard = ['word'] * (13 - grammar_slots - 2 - 3) + ['grammar'] * grammar_slots + ['pattern'] * 2 + ['listen'] * 3
     boxes = 2
     try:
         boxes = len(load_export(DATA / ('b2u%d.ts' % n), 'B2U%d_PATTERNS' % n))
@@ -206,7 +221,7 @@ def check_exam(n, ids, seen_prompts, seen_whys):
         # box passed as a unit with two. Not knowing is the failure.
         fail('B2U%d: the PATTERNS export will not load, so the box count is unknown: %s'
              % (n, e))
-    single = ['word'] * 7 + ['grammar'] * 2 + ['pattern'] * 1 + ['listen'] * 3
+    single = ['word'] * (13 - grammar_slots - 1 - 3) + ['grammar'] * grammar_slots + ['pattern'] * 1 + ['listen'] * 3
     if kinds != standard and not (boxes == 1 and kinds == single):
         fail('B2U%d: exam kinds are %r, expected %r (%d pattern box(es))'
              % (n, kinds, standard if boxes != 1 else single, boxes))
