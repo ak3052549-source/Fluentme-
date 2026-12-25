@@ -1,6 +1,6 @@
 # The grammar moves, one row per point. Levels are the judgement; no source wording.
 # id	title	from_level	from_unit	to_level	kind	words_used	cards_touched	verdict	flag
-G1	Subject, object and possessive pronouns	A1		A2	RELOCATION	0	0	MOVE_UP	
+G1	Subject, object and possessive pronouns	A1		A2	RELOCATION	0	0	MOVE_UP	OVERVIEW_KEPT
 G20	be: wh-questions	A1	U2	A2	RELOCATION	5	0	MOVE_UP	
 G26	it as an empty subject	A1	U3	A2	RELOCATION	5	0	MOVE_UP	
 G53	can for permission	A1	U8	A2	RELOCATION	8	0	MOVE_UP	
