@@ -1,4 +1,4 @@
-// C1U22 exam: 5 word, 3 grammar, 2 pattern, 3 listening.
+// C1U22 exam: 10 items, 5 word, 2 pattern, 3 listening.
 export const C1U22_EXAM = [
     {
         "kind": "word",
@@ -64,42 +64,6 @@ export const C1U22_EXAM = [
         ],
         "answer": 2,
         "why": "Claw back means to take back money already given."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the district whose clinic closed kept its staff on payroll.",
-            "the district whose its clinic closed kept its staff on payroll.",
-            "the district who's clinic closed kept its staff on payroll.",
-            "the district which clinic closed kept its staff on payroll."
-        ],
-        "answer": 0,
-        "why": "Whose replaces the possessive, so no second possessive follows it."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the scheme had four offices, of which one of them was ever inspected.",
-            "the scheme had four offices, which of one was ever inspected.",
-            "the scheme had four offices, of that one was ever inspected."
-        ,
-            "the scheme had four offices, of which one was ever inspected."],
-        "answer": 3,
-        "why": "Of which already means of them, so them cannot be added."
-    },
-    {
-        "kind": "grammar",
-        "q": "Which sentence is correct?",
-        "options": [
-            "the accounts, of which two of them were never published, told the same story.",
-            "the accounts, of which two were never published, told the same story.",
-            "the accounts, which of two were never published, told the same story.",
-            "the accounts, of whose two were never published, told the same story."
-        ],
-        "answer": 1,
-        "why": "Of which carries of them already, so them cannot follow it."
     },
     {
         "kind": "pattern",

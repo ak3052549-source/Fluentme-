@@ -229,206 +229,283 @@ export const B1U5_GRAMMAR: any[] = [
                 "study",
                 "week"
             ]
+        },
+        {
+            "id": "B1G23",
+            "order": 336,
+            "level": "B1",
+            "unit": "B1U5",
+            "family": "B2G17",
+            "title_ar": "جملة السبب بـ -ing",
+            "title_en": "the -ing clause of reason",
+            "rule_ar": "نستخدم جملة تبدأ بـ -ing لبيان سبب الحدث في الجملة الرئيسية، بمعنى «إذ» أو «لأنه». وفاعلها هو فاعل الجملة الرئيسية نفسه. وتأتي في أول الجملة أو بعدها، ولا تُقدَّم عليها because: نقول Knowing the tank was low, they restricted use to four hours a day.",
+            "forms": [
+                {
+                    "label": "بفعل بسيط",
+                    "example": "Facing a second dry winter, the council banned watering in the morning."
+                },
+                {
+                    "label": "بـ having + تصريف ثالث",
+                    "example": "Having lost half the rainfall, the farmers planted barley instead of wheat."
+                },
+                {
+                    "label": "مع know",
+                    "example": "Knowing the tank was low, they restricted use to four hours a day."
+                }
+            ],
+            "common_mistake_ar": "الخطأ|\nBecause facing a second dry winter, the council banned watering.\nالصواب|\nFacing a second dry winter, the council banned watering.\n",
+            "example": "Facing a second dry winter, the council banned watering in the morning. / Having lost half the rainfall, the farmers planted barley instead of wheat. / Knowing the tank was low, they restricted use to four hours a day.",
+            "examples": [
+                "Facing a second dry winter, the council banned watering in the morning.",
+                "Having lost half the rainfall, the farmers planted barley instead of wheat.",
+                "Knowing the tank was low, they restricted use to four hours a day."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Which sentence opens with an -ing clause of reason?",
+                    "options": [
+                        "having read the report twice, she changed her mind about the vote.",
+                        "she changed her mind about the vote having read the report twice.",
+                        "having read the report twice, her mind changed about the vote.",
+                        "because having read the report twice, she changed her mind."
+                    ],
+                    "answer": 0,
+                    "why": "The -ing clause carries the reason and shares its subject with the main clause."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence keeps one subject in both clauses?",
+                    "options": [
+                        "knowing the road was closed, the longer way round was taken by us.",
+                        "knowing the road was closed, it took us the longer way round.",
+                        "knowing the road was closed, we took the longer way round.",
+                        "known the road was closed, we took the longer way round."
+                    ],
+                    "answer": 2,
+                    "why": "The -ing clause and the main clause must share the same subject: we."
+                }
+            ],
+            "quiz_ids": [],
+            "words_used": [
+                "essay",
+                "exam",
+                "revise",
+                "grade"
+            ],
+            "guide_before_practice": true,
+            "pattern": "-ing clause, main clause",
+            "pattern_ar": "جملة -ing، ثم الجملة الرئيسية"
+        },
+        {
+            "id": "B1G25",
+            "order": 344,
+            "level": "B1",
+            "unit": "B1U5",
+            "family": "B2G24",
+            "title_ar": "جملة الوصل غير المحدِّدة",
+            "title_en": "non-defining relative clauses",
+            "rule_ar": "جملة الوصل غير المحدِّدة تضيف معلومة عن شيء معروف أصلًا، وتوضع بين فاصلتين، ولا نستخدم فيها that. ومعناها أن المعلومة إضافية: لو حذفناها بقي المعنى قائمًا.",
+            "forms": [
+                {
+                    "label": "which بين فاصلتين",
+                    "example": "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair."
+                },
+                {
+                    "label": "who بين فاصلتين",
+                    "example": "The manager, who had not measured the doorway, promised a ramp."
+                },
+                {
+                    "label": "which للمفعول به بين فاصلتين",
+                    "example": "The letter, which two hundred people signed, asked for one thing."
+                }
+            ],
+            "common_mistake_ar": "الخطأ|\nThe side door, that is locked after eight, is the only entrance wide enough for a wheelchair.\nالصواب|\nThe side door, which is locked after eight, is the only entrance wide enough for a wheelchair.\n",
+            "example": "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair. / The manager, who had not measured the doorway, promised a ramp. / The letter, which two hundred people signed, asked for one thing.",
+            "examples": [
+                "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair.",
+                "The manager, who had not measured the doorway, promised a ramp.",
+                "The letter, which two hundred people signed, asked for one thing."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Which sentence adds extra information between commas?",
+                    "options": [
+                        "the caretaker, who keeps the keys, lives on the ground floor.",
+                        "the caretaker, that keeps the keys, lives on the ground floor.",
+                        "the caretaker, who keeps the keys, he lives on the ground floor.",
+                        "the caretaker, who keeps the keys, were living on the ground floor."
+                    ],
+                    "answer": 0,
+                    "why": "Two commas and no that: the clause adds information rather than identifying."
+                },
+                {
+                    "kind": "choice",
+                    "q": "“The letters, which arrived on Monday, are in the drawer.” What does the clause do?",
+                    "options": [
+                        "it tells us which of several letters is meant.",
+                        "it says the letters arrived in the drawer.",
+                        "it adds information about letters already identified.",
+                        "it says somebody else brought the letters."
+                    ],
+                    "answer": 2,
+                    "why": "A non-defining clause adds information; it does not identify."
+                }
+            ],
+            "quiz_ids": [],
+            "words_used": [
+                "aisle",
+                "stage",
+                "audience",
+                "step"
+            ],
+            "guide_before_practice": true,
+            "pattern": ", which + clause,",
+            "pattern_ar": "، which + جملة،"
+        },
+        {
+            "id": "B1G27",
+            "order": 347,
+            "level": "B1",
+            "unit": "B1U5",
+            "family": "B2G31",
+            "title_ar": "so that + الفعل المساعد",
+            "title_en": "so that + modal",
+            "rule_ar": "نستخدم so that + الفاعل + can/could/will/would + المصدر للحديث عن غرض مقصود، ويصحّ مع المضارع أن يأتي الفعل في المضارع البسيط: so that the back row sees the movement. وso + صفة + that تعطي نتيجة لا غرضًا. وbecause تعطي سببًا لا غرضًا.",
+            "forms": [
+                {
+                    "label": "so that + can + المصدر",
+                    "example": "I demonstrate it slowly so that the newcomers can copy it."
+                },
+                {
+                    "label": "so that + would + المصدر",
+                    "example": "He lowered the music so that the room would hear him."
+                },
+                {
+                    "label": "so + صفة + that",
+                    "example": "The room was so quiet that I heard my own counting."
+                }
+            ],
+            "common_mistake_ar": "الخطأ|\nI count out loud so that everybody hearing.\nالصواب|\nI count out loud so that everybody can hear.",
+            "example": "I demonstrate it slowly so that the newcomers can copy it. / He lowered the music so that the room would hear him. / The room was so quiet that I heard my own counting.",
+            "examples": [
+                "I demonstrate it slowly so that the newcomers can copy it.",
+                "He lowered the music so that the room would hear him.",
+                "The room was so quiet that I heard my own counting."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Which sentence gives the intended purpose of the instruction?",
+                    "options": [
+                        "I stand at the front so that the back row can see the movement.",
+                        "I stand at the front so that the back row seeing the movement.",
+                        "I stood at the front so loudly that the room laughed.",
+                        "I stand at the front because the back row sees the movement."
+                    ],
+                    "answer": 0,
+                    "why": "so that takes a modal: can see, not sees."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence gives a result rather than a purpose?",
+                    "options": [
+                        "I turned the music down so that the room could hear me.",
+                        "She counts in four so that the room moves together.",
+                        "The music was so loud that the room could not hear me.",
+                        "He demonstrated twice so that the newcomers could copy it."
+                    ],
+                    "answer": 2,
+                    "why": "so + adjective + that gives a result; so that + modal gives a purpose."
+                }
+            ],
+            "quiz_ids": [],
+            "words_used": [
+                "subject",
+                "essay",
+                "revise",
+                "exam"
+            ],
+            "guide_before_practice": true,
+            "pattern": "so that + subject + can / could + base verb",
+            "pattern_ar": "so that + فاعل + can / could + المصدر"
+        },
+        {
+            "id": "B1G33",
+            "order": 355,
+            "level": "B1",
+            "unit": "B1U5",
+            "title_ar": "الجملة الوصلية بـ whose و of which",
+            "title_en": "Relative clauses with whose and of which",
+            "rule_ar": "نستعمل whose للمالك بدل المضاف إليه، ولا نكرر الضمير بعدها:\nThe lecturer whose essay was published teaches in the same room.\nونستعمل of which للجزء من كل بعد اسم، ويأتي بعدها العدد مباشرة بلا them:\nThe library holds nine hundred subjects, of which two are taught here.",
+            "forms": [
+                {
+                    "label": "whose للمالك",
+                    "example": "The lecturer whose essay was published teaches in the same room."
+                },
+                {
+                    "label": "of which للجزء من كل",
+                    "example": "The library holds nine hundred subjects, of which two are taught here."
+                },
+                {
+                    "label": "of which بعد الفاصلة",
+                    "example": "The notebooks, of which only one set survived, went to every pupil."
+                }
+            ],
+            "common_mistake_ar": "تكرار المضاف إليه بعد whose|\nThe lecturer whose his essay was published teaches here.\nصياغة صحيحة|\nThe lecturer whose essay was published teaches here.\n",
+            "example": "The lecturer whose essay was published teaches in the same room. / The library holds nine hundred subjects, of which two are taught here. / The notebooks, of which only one set survived, went to every pupil.",
+            "examples": [
+                "The lecturer whose essay was published teaches in the same room.",
+                "The library holds nine hundred subjects, of which two are taught here.",
+                "The notebooks, of which only one set survived, went to every pupil."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "the pupil whose grade was raised moved to the top set.",
+                        "the pupil whose its grade was raised moved to the top set.",
+                        "the pupil who's grade was raised moved to the top set.",
+                        "the pupil which grade was raised moved to the top set."
+                    ],
+                    "answer": 0,
+                    "why": "Whose replaces the possessive and takes no second possessive after it."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "the college has four libraries, of which two of them have no catalogue.",
+                        "the college has four libraries, which of two have no catalogue.",
+                        "the college has four libraries, of which two have no catalogue.",
+                        "the college has four libraries, of that two have no catalogue."
+                    ],
+                    "answer": 2,
+                    "why": "Of which already means of them, so them cannot be added."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Which sentence is correct?",
+                    "options": [
+                        "the lecturer whose subject we are revising it answered the same day.",
+                        "the lecturer whose subject we are revising answered the same day.",
+                        "the lecturer whose we are revising subject answered the same day.",
+                        "the lecturer of whose subject we are revising answered the same day."
+                    ],
+                    "answer": 1,
+                    "why": "Whose comes before the noun it possesses and the clause carries no second subject."
+                }
+            ],
+            "words_used": [
+                "lecturer",
+                "essay",
+                "library",
+                "subject"
+            ],
+            "guide_before_practice": true,
+            "pattern": "noun + whose + noun ... / noun, of which + number ...",
+            "pattern_ar": "اسم + whose + اسم، واسم + فاصلة + of which + عدد"
         }
-    ,
-{
-        "id": "B1G23",
-        "order": 336,
-        "level": "B1",
-        "unit": "B1U5",
-        "family": "B2G17",
-        "title_ar": "جملة السبب بـ -ing",
-        "title_en": "the -ing clause of reason",
-        "rule_ar": "نستخدم جملة تبدأ بـ -ing لبيان سبب الحدث في الجملة الرئيسية، بمعنى «إذ» أو «لأنه». وفاعلها هو فاعل الجملة الرئيسية نفسه. وتأتي في أول الجملة أو بعدها، ولا تُقدَّم عليها because: نقول Knowing the tank was low, they restricted use to four hours a day.",
-        "forms": [
-            {
-                "label": "بفعل بسيط",
-                "example": "Facing a second dry winter, the council banned watering in the morning."
-            },
-            {
-                "label": "بـ having + تصريف ثالث",
-                "example": "Having lost half the rainfall, the farmers planted barley instead of wheat."
-            },
-            {
-                "label": "مع know",
-                "example": "Knowing the tank was low, they restricted use to four hours a day."
-            }
-        ],
-        "common_mistake_ar": "الخطأ|\nBecause facing a second dry winter, the council banned watering.\nالصواب|\nFacing a second dry winter, the council banned watering.\n",
-        "example": "Facing a second dry winter, the council banned watering in the morning. / Having lost half the rainfall, the farmers planted barley instead of wheat. / Knowing the tank was low, they restricted use to four hours a day.",
-        "examples": [
-            "Facing a second dry winter, the council banned watering in the morning.",
-            "Having lost half the rainfall, the farmers planted barley instead of wheat.",
-            "Knowing the tank was low, they restricted use to four hours a day."
-        ],
-        "exercises": [
-            {
-                "kind": "choice",
-                "q": "Which sentence opens with an -ing clause of reason?",
-                "options": [
-                    "having read the report twice, she changed her mind about the vote.",
-                    "she changed her mind about the vote having read the report twice.",
-                    "having read the report twice, her mind changed about the vote.",
-                    "because having read the report twice, she changed her mind."
-                ],
-                "answer": 0,
-                "why": "The -ing clause carries the reason and shares its subject with the main clause."
-            },
-            {
-                "kind": "choice",
-                "q": "Which sentence keeps one subject in both clauses?",
-                "options": [
-                    "knowing the road was closed, the longer way round was taken by us.",
-                    "knowing the road was closed, it took us the longer way round.",
-                    "knowing the road was closed, we took the longer way round.",
-                    "known the road was closed, we took the longer way round."
-                ],
-                "answer": 2,
-                "why": "The -ing clause and the main clause must share the same subject: we."
-            }
-        ],
-        "quiz_ids": [],
-        "words_used": [
-            "essay",
-            "exam",
-            "revise",
-            "grade"
-        ],
-        "guide_before_practice": true,
-        "pattern": "-ing clause, main clause",
-        "pattern_ar": "جملة -ing، ثم الجملة الرئيسية"
-    },
-{
-        "id": "B1G25",
-        "order": 344,
-        "level": "B1",
-        "unit": "B1U5",
-        "family": "B2G24",
-        "title_ar": "جملة الوصل غير المحدِّدة",
-        "title_en": "non-defining relative clauses",
-        "rule_ar": "جملة الوصل غير المحدِّدة تضيف معلومة عن شيء معروف أصلًا، وتوضع بين فاصلتين، ولا نستخدم فيها that. ومعناها أن المعلومة إضافية: لو حذفناها بقي المعنى قائمًا.",
-        "forms": [
-            {
-                "label": "which بين فاصلتين",
-                "example": "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair."
-            },
-            {
-                "label": "who بين فاصلتين",
-                "example": "The manager, who had not measured the doorway, promised a ramp."
-            },
-            {
-                "label": "which للمفعول به بين فاصلتين",
-                "example": "The letter, which two hundred people signed, asked for one thing."
-            }
-        ],
-        "common_mistake_ar": "الخطأ|\nThe side door, that is locked after eight, is the only entrance wide enough for a wheelchair.\nالصواب|\nThe side door, which is locked after eight, is the only entrance wide enough for a wheelchair.\n",
-        "example": "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair. / The manager, who had not measured the doorway, promised a ramp. / The letter, which two hundred people signed, asked for one thing.",
-        "examples": [
-            "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair.",
-            "The manager, who had not measured the doorway, promised a ramp.",
-            "The letter, which two hundred people signed, asked for one thing."
-        ],
-        "exercises": [
-            {
-                "kind": "choice",
-                "q": "Which sentence adds extra information between commas?",
-                "options": [
-                    "the caretaker, who keeps the keys, lives on the ground floor.",
-                    "the caretaker, that keeps the keys, lives on the ground floor.",
-                    "the caretaker, who keeps the keys, he lives on the ground floor.",
-                    "the caretaker, who keeps the keys, were living on the ground floor."
-                ],
-                "answer": 0,
-                "why": "Two commas and no that: the clause adds information rather than identifying."
-            },
-            {
-                "kind": "choice",
-                "q": "“The letters, which arrived on Monday, are in the drawer.” What does the clause do?",
-                "options": [
-                    "it tells us which of several letters is meant.",
-                    "it says the letters arrived in the drawer.",
-                    "it adds information about letters already identified.",
-                    "it says somebody else brought the letters."
-                ],
-                "answer": 2,
-                "why": "A non-defining clause adds information; it does not identify."
-            }
-        ],
-        "quiz_ids": [],
-        "words_used": [
-            "aisle",
-            "stage",
-            "audience",
-            "step"
-        ],
-        "guide_before_practice": true,
-        "pattern": ", which + clause,",
-        "pattern_ar": "، which + جملة،"
-    },
-{
-        "id": "B1G27",
-        "order": 347,
-        "level": "B1",
-        "unit": "B1U5",
-        "family": "B2G31",
-        "title_ar": "so that + الفعل المساعد",
-        "title_en": "so that + modal",
-        "rule_ar": "نستخدم so that + الفاعل + can/could/will/would + المصدر للحديث عن غرض مقصود، ويصحّ مع المضارع أن يأتي الفعل في المضارع البسيط: so that the back row sees the movement. وso + صفة + that تعطي نتيجة لا غرضًا. وbecause تعطي سببًا لا غرضًا.",
-        "forms": [
-            {
-                "label": "so that + can + المصدر",
-                "example": "I demonstrate it slowly so that the newcomers can copy it."
-            },
-            {
-                "label": "so that + would + المصدر",
-                "example": "He lowered the music so that the room would hear him."
-            },
-            {
-                "label": "so + صفة + that",
-                "example": "The room was so quiet that I heard my own counting."
-            }
-        ],
-        "common_mistake_ar": "الخطأ|\nI count out loud so that everybody hearing.\nالصواب|\nI count out loud so that everybody can hear.",
-        "example": "I demonstrate it slowly so that the newcomers can copy it. / He lowered the music so that the room would hear him. / The room was so quiet that I heard my own counting.",
-        "examples": [
-            "I demonstrate it slowly so that the newcomers can copy it.",
-            "He lowered the music so that the room would hear him.",
-            "The room was so quiet that I heard my own counting."
-        ],
-        "exercises": [
-            {
-                "kind": "choice",
-                "q": "Which sentence gives the intended purpose of the instruction?",
-                "options": [
-                    "I stand at the front so that the back row can see the movement.",
-                    "I stand at the front so that the back row seeing the movement.",
-                    "I stood at the front so loudly that the room laughed.",
-                    "I stand at the front because the back row sees the movement."
-                ],
-                "answer": 0,
-                "why": "so that takes a modal: can see, not sees."
-            },
-            {
-                "kind": "choice",
-                "q": "Which sentence gives a result rather than a purpose?",
-                "options": [
-                    "I turned the music down so that the room could hear me.",
-                    "She counts in four so that the room moves together.",
-                    "The music was so loud that the room could not hear me.",
-                    "He demonstrated twice so that the newcomers could copy it."
-                ],
-                "answer": 2,
-                "why": "so + adjective + that gives a result; so that + modal gives a purpose."
-            }
-        ],
-        "quiz_ids": [],
-        "words_used": [
-            "subject",
-            "essay",
-            "revise",
-            "exam"
-        ],
-        "guide_before_practice": true,
-        "pattern": "so that + subject + can / could + base verb",
-        "pattern_ar": "so that + فاعل + can / could + المصدر"
-    }];
+    ];
