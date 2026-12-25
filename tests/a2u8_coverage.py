@@ -87,7 +87,7 @@ for f in glob.glob(os.path.join(ROOT, 'src/data/*.ts')):
     except Exception:
         continue
     for r in rows:
-        if isinstance(r, dict) and r.get('en'):
+        if isinstance(r, dict) and isinstance(r.get('en'), str) and r.get('en'):
             bank.add(r['en'].strip().lower())
 
 bad = 0
