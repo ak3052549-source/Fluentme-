@@ -1,4 +1,6 @@
-// The 13-item unit exam for B2U14: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// The 13-item unit exam for B2U14: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more - as much as moved down to B1U6 - so the eight
+// words are the budget the builder would leave with grammar at zero.
 // Every vocabulary item asks the sense its own card teaches.
 export const B2U14_EXAM = [
     {
@@ -80,30 +82,30 @@ export const B2U14_EXAM = [
         "why": "The crop is what one season grows."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence uses as much as to mark a surprisingly high amount?",
+        "prompt": "The ___ matters more than the price: we need four hundred jars, not forty.",
         "options": [
-            "The price went up as many as forty pounds in one week.",
-            "The price went up as much forty pounds in one week.",
-            "The price went up so much as forty pounds in one week."
-        ,
-            "The price went up as much as forty pounds in one week."],
-        "answer": 3,
-        "why": "Money is uncountable, so the form is as much as."
-    },
-    {
-        "kind": "grammar",
-        "en": true,
-        "prompt": "“As many as three pallets arrived on the same day.” What does this tell you?",
-        "options": [
-            "Three pallets is the usual number.",
-            "Three pallets is more than expected.",
-            "The pallets arrived late.",
-            "Only one pallet arrived."
+            "package",
+            "quantity",
+            "checkout",
+            "pallet"
         ],
         "answer": 1,
-        "why": "As many as marks the number as surprisingly high."
+        "why": "Quantity is how much there is; a package is one wrapped unit of it."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "We got a good ___ on the pallets: twenty per cent off if we took the lot.",
+        "options": [
+            "deal",
+            "inflation",
+            "export",
+            "season"
+        ],
+        "answer": 0,
+        "why": "A good deal is a price worth taking; inflation is prices rising."
     },
     {
         "kind": "pattern",

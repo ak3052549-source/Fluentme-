@@ -216,4 +216,69 @@ export const B1U6_GRAMMAR: any[] = [
                 "timetable"
             ]
         }
-    ];
+    ,
+{
+        "id": "B1G22",
+        "order": 335,
+        "level": "B1",
+        "unit": "B1U6",
+        "family": "B2G14",
+        "title_ar": "as much as و as many as: المقدار",
+        "title_en": "as much as / as many as",
+        "rule_ar": "نستخدم as much as مع غير المعدود و as many as مع المعدود للمقارنة في المقدار، بمعنى «بقدر ما» أو «مثل ما»، وهذا هو المعنى الأساسي: I have as many books as you. ويمكن أن تحمل معنى المفاجأة أيضًا، بمعنى «حتى»: As many as three pallets arrived.",
+        "forms": [
+            {
+                "label": "مع غير المعدود",
+                "example": "The price went up as much as forty pounds in one week."
+            },
+            {
+                "label": "مع المعدود",
+                "example": "As many as three pallets arrived on the same day."
+            },
+            {
+                "label": "as many as + اسم معدود (المقارنة)",
+                "example": "I have as many books as you."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nThe price went up as many as forty pounds.\nالصواب|\nThe price went up as much as forty pounds.\n",
+        "example": "The price went up as much as forty pounds in one week. / As many as three pallets arrived on the same day. / I have as many books as you.",
+        "examples": [
+            "The price went up as much as forty pounds in one week.",
+            "As many as three pallets arrived on the same day.",
+            "I have as many books as you."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Which sentence is correct?",
+                "options": [
+                    "we ordered as many chairs as the room holds.",
+                    "we ordered as much chairs as the room holds.",
+                    "we ordered as many chair as the room holds.",
+                    "we ordered as many chairs than the room holds."
+                ],
+                "answer": 0,
+                "why": "As many as is for countable nouns, and the second as stays."
+            },
+            {
+                "kind": "choice",
+                "q": "Which sentence is correct?",
+                "options": [
+                    "the fee rose as many as fifteen pounds in a week.",
+                    "the fee rose as much than fifteen pounds in a week.",
+                    "the queue stretched as much as two hundred metres at the gate.",
+                    "the fee rose as much as fifteen pound in a week."
+                ],
+                "answer": 2,
+                "why": "As much as is for amounts and uncountable quantities."
+            }
+        ],
+        "words_used": [
+            "annoyed",
+            "mood",
+            "timetable",
+            "doubt"
+        ],
+        "pattern": "as much as / as many as + noun",
+        "pattern_ar": "as much as / as many as + اسم"
+    }];
