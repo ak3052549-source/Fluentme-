@@ -23,7 +23,7 @@ B2G24	non-defining relative clauses	B2	B2U24	B1	RELOCATION	2	2	MOVE_DOWN	B1U5 - 
 B2G26	would rather + bare infinitive	B2	B2U26	B1	RELOCATION	4	4	MOVE_DOWN	B1U7 - a modal unit that had lost its points to A2, so a modal of preference gives it one again; the unit exam reaches a single point
 B2G29	needn't have + past participle	B2	B2U29	C1	RELOCATION	13	1	MOVE_UP	C1U20 - past obligation and regret already sit there, and needn't have is the same territory
 B2G31	so that + modal	B2	B2U31	B1	RELOCATION	1	1	MOVE_DOWN	B1U5 - the clause unit: relative clauses, the first conditional and the -ing clause of reason, so a purpose clause belongs with them
-B2G39	Past perfect continuous for activity in progress before a past event	B2	B2U39	B1	REMOVAL	12	1	MOVE_DOWN	
+B2G39	Past perfect continuous for activity in progress before a past event	B2	B2U39	B1	RELOCATION	12	1	MOVE_DOWN	B1U4 - beside the present perfect continuous, which is the same form in the present. The row said REMOVAL at B1, which assumed B1 taught it; the tree does not, so the kind was corrected rather than dropping the point
 C1G10	Participle clauses of reason and result	C1	C1U10	B1/B2	RELOCATION	2	2	MOVE_DOWN	DESTINATION_TO_DECIDE
 C1G11	Reporting verb patterns	C1	C1U11	B2	RELOCATION	2	2	MOVE_DOWN	
 C1G16	Adjective + that-clause, and it + adjective + to	C1	C1U16	B1	RELOCATION	1	1	MOVE_DOWN	

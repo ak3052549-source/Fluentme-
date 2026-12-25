@@ -40,7 +40,9 @@ def check(no_audio):
     media = json.loads((ROOT / 'audio/b2u39/manifest.json').read_text())
     # This unit has one pattern box, so the exam carries one pattern item and a
     # seventh vocabulary item: 7/2/1/3 is still thirteen.
-    expected = {'word': 6, 'grammar': 2, 'pattern': 2, 'listen': 3}
+    # The mix follows the unit: grammar takes the slots its points fill, and an
+    # emptied unit leaves those slots to the words, which is what the builder does.
+    expected = {'word': 8, 'grammar': 0, 'pattern': 2, 'listen': 3}
 
     assert len(words) == 33, len(words)
     # This spine gives the unit three phrasal cards: break out, cut off, step up.
@@ -72,10 +74,12 @@ def check(no_audio):
     print('Vocabulary: 33 cards (30 single, 3 phrasal), 33 Arabic glosses in the language file,'
           ' zero duplicated headwords, none seen in an earlier unit.')
 
-    assert grammar['id'] == 'B2G39' and len(grammar['examples']) == len(grammar['forms']) == 3
-    assert [e['example'] for e in grammar['forms']] == grammar['examples']
-    assert grammar['example'] == ' / '.join(grammar['examples'])
-    assert grammar['rule_ar'].strip()
+    if grammar is not None:
+        assert grammar['id'] == 'B2G39'
+        assert len(grammar['examples']) == len(grammar['forms']) == 3
+        assert [e['example'] for e in grammar['forms']] == grammar['examples']
+        assert grammar['example'] == ' / '.join(grammar['examples'])
+        assert grammar['rule_ar'].strip()
     print("Grammar: 1 point (worth + -ing), 3 examples, 5 synchronized fields.")
 
     src = (DATA / 'b2u39.ts').read_text()
@@ -113,7 +117,8 @@ def check(no_audio):
           ' Karim and Dina plan the day, Sami and Nour wait at the outskirts, Randa and Tamer reach the gate.')
 
     count = Counter(i['kind'] for i in exam)
-    assert count == expected and len(exam) == 13
+    # Counter drops a zero-count kind, so the expectation is compared as a Counter.
+    assert count == Counter(expected) and len(exam) == 13
     assert len({q['prompt'].casefold() for q in exam}) == 13
     for item in exam:
         assert item['en'] and len(item['options']) == 4

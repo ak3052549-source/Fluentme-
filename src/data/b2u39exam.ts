@@ -1,5 +1,6 @@
-// The 13-item unit exam for B2U39: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
-// Every vocabulary item asks the sense its own card teaches.
+// The 13-item unit exam for B2U39: 8 vocabulary, 2 pattern, 3 listening. The unit
+// teaches no grammar point any more - the past perfect continuous moved down to B1U4 -
+// so the eight words are the budget the builder would leave with grammar at zero.
 export const B2U39_EXAM = [
     {
         "kind": "word",
@@ -80,30 +81,30 @@ export const B2U39_EXAM = [
         "why": "Despair is the bottom a character reaches before the last chapter, and here it is page two hundred."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence uses the past perfect continuous correctly?",
+        "prompt": "The ___ in the Sunday paper called it the best first novel of the year.",
         "options": [
-            "I had been read for an hour before I noticed the narrator.",
-            "I was been reading for an hour before I noticed the narrator.",
-            "I had reading for an hour before I noticed the narrator.",
-            "I had been reading for an hour before I noticed the narrator."
+            "critic",
+            "narrator",
+            "tale",
+            "theme"
         ],
-        "answer": 3,
-        "why": "Past perfect continuous: had been + -ing before a past event."
+        "answer": 0,
+        "why": "The critic is the person who reviews the book, not the one who tells the story."
     },
     {
-        "kind": "grammar",
+        "kind": "word",
         "en": true,
-        "prompt": "Which sentence says how long the activity had gone on before the past event?",
+        "prompt": "The book sold badly for twenty years and is now called a ___ of its period.",
         "options": [
-            "She had been carrying the letter when she opened it at last.",
-            "She was carried the letter for two days before she finally opened it.",
-            "She had been carrying the letter for two days before she opened it.",
-            "She had carry the letter for two days before she opened it."
+            "critic",
+            "popularity",
+            "masterpiece",
+            "moral"
         ],
         "answer": 2,
-        "why": "for two days before she opened it is the duration the form carries."
+        "why": "A masterpiece is a work of the highest quality; popularity is only how many bought it."
     },
     {
         "kind": "pattern",
