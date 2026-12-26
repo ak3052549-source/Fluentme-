@@ -70,6 +70,35 @@ def recover(did):
 _KOKORO = None
 
 
+def same_voice(did, segs, lines, replacing):
+    """Was this dialogue's stored audio made by the voice we can reproduce?
+
+    A fresh take of a line that is NOT being replaced is compared with the segment
+    already in the join. A correlation near 1 means today's voice is the one that
+    made this audio, so a replacement will blend in. A low one means the join came
+    from an older voice model: splicing a new line into it would leave two voices
+    in one conversation, which sounds stitched and is worse than the fault being
+    repaired. Returns (ok, corr, line_number).
+    """
+    import numpy as np
+    for k, (who, text) in enumerate(lines):
+        if (k + 1) in replacing:
+            continue
+        seg = segs[k]
+        if seg is None or len(seg) < A.SR:
+            continue
+        x = synth(text, voice_for(did, who))
+        best = -1.0
+        span = max(1, min(len(seg) - len(x), int(0.8 * A.SR))) if len(seg) > len(x) else 1
+        for lag in range(0, span, 64):
+            n = min(len(x), len(seg) - lag)
+            if n < 4000:
+                continue
+            best = max(best, float(np.corrcoef(x[:n], seg[lag:lag + n])[0, 1]))
+        return best >= 0.9, best, k + 1
+    return False, 0.0, 0
+
+
 def synth(text, voice):
     global _KOKORO
     if _KOKORO is None:
@@ -145,6 +174,15 @@ def main():
         if not want:
             print('%s: nothing to replace' % did)
             continue
+        if not whole:
+            ok_voice, corr, probe = same_voice(did, segs, lines, set(want))
+            if not ok_voice:
+                print('%s: the stored audio was not made by the voice we can reproduce '
+                      '(line %d correlates %.3f with a fresh take) - not touching it, because '
+                      'splicing would leave two voices in one dialogue' % (did, probe, corr))
+                bad += 1
+                continue
+            print('%s: voice check passed (line %d correlates %.3f with a fresh take)' % (did, probe, corr))
         durs = [(len(s) / float(A.SR)) if s is not None else 0.0 for s in segs]
         new = list(segs)
         for n in want:
