@@ -1,1 +1,52 @@
-{"id": "D6", "duration": 19.41, "lines": [{"i": 0, "who": "A", "start": 0.0}, {"i": 1, "who": "B", "start": 2.869}, {"i": 2, "who": "A", "start": 7.515}, {"i": 3, "who": "B", "start": 9.293}, {"i": 4, "who": "A", "start": 11.895}, {"i": 5, "who": "B", "start": 13.778}, {"i": 6, "who": "A", "start": 15.927}, {"i": 7, "who": "B", "start": 17.868}]}
+{
+  "id": "D6",
+  "duration": 15.07,
+  "lines": [
+    {
+      "i": 0,
+      "who": "A",
+      "start": 0.0
+    },
+    {
+      "i": 1,
+      "who": "B",
+      "start": 2.59
+    },
+    {
+      "i": 2,
+      "who": "A",
+      "start": 4.56
+    },
+    {
+      "i": 3,
+      "who": "B",
+      "start": 6.4
+    },
+    {
+      "i": 4,
+      "who": "A",
+      "start": 8.73
+    },
+    {
+      "i": 5,
+      "who": "B",
+      "start": 10.5
+    },
+    {
+      "i": 6,
+      "who": "A",
+      "start": 12.25
+    },
+    {
+      "i": 7,
+      "who": "B",
+      "start": 14.02
+    }
+  ],
+  "engine": "kokoro",
+  "voices": {
+    "A": "af_heart",
+    "B": "am_michael"
+  },
+  "source_rate": 24000
+}

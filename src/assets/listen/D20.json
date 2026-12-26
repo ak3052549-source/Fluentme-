@@ -1,1 +1,37 @@
-{"id": "D20", "duration": 9.81, "lines": [{"i": 0, "who": "A", "start": 0.0}, {"i": 1, "who": "B", "start": 2.219}, {"i": 2, "who": "A", "start": 3.997}, {"i": 3, "who": "B", "start": 6.936}, {"i": 4, "who": "A", "start": 8.494}]}
+{
+  "id": "D20",
+  "duration": 9.05,
+  "lines": [
+    {
+      "i": 0,
+      "who": "A",
+      "start": 0.0
+    },
+    {
+      "i": 1,
+      "who": "B",
+      "start": 2.07
+    },
+    {
+      "i": 2,
+      "who": "A",
+      "start": 3.81
+    },
+    {
+      "i": 3,
+      "who": "B",
+      "start": 6.44
+    },
+    {
+      "i": 4,
+      "who": "A",
+      "start": 8.12
+    }
+  ],
+  "engine": "kokoro",
+  "voices": {
+    "A": "af_heart",
+    "B": "am_michael"
+  },
+  "source_rate": 24000
+}
