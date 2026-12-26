@@ -1,2 +1,4 @@
 unit	clip	expected	heard	phonemes	why
-C1U23	D283-18-B.mp3	The council counted the shops, and the ones whose skill stopped being worth money were not counted at all.	The council counted the shops, and the ones whose skills stopped being worth money were not counted at all.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U23	D284-09-A.mp3	What does the exhibition about the old street say about all this?	What does the exhibition about the old streets say about all this?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U23	D284-10-B.mp3	It puts the civilisation behind glass, like pots.	It puts the civilization behind glass, like pots.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U23	D284-18-B.mp3	The mosque held on to its courtyard, and the loudspeaker went up into the minaret.	The mosque held onto its courtyard, and the loudspeaker went up into the minaret.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
