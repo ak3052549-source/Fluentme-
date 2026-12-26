@@ -1,1 +1,112 @@
-{"id": "D153", "duration": 82.44, "lines": [{"i": 0, "who": "A", "start": 0.0}, {"i": 1, "who": "B", "start": 3.53}, {"i": 2, "who": "A", "start": 8.48}, {"i": 3, "who": "B", "start": 13.48}, {"i": 4, "who": "A", "start": 18.46}, {"i": 5, "who": "B", "start": 23.47}, {"i": 6, "who": "A", "start": 29.18}, {"i": 7, "who": "B", "start": 33.71}, {"i": 8, "who": "A", "start": 37.54}, {"i": 9, "who": "B", "start": 40.35}, {"i": 10, "who": "A", "start": 46.46}, {"i": 11, "who": "B", "start": 48.16}, {"i": 12, "who": "A", "start": 53.0}, {"i": 13, "who": "B", "start": 55.93}, {"i": 14, "who": "A", "start": 57.32}, {"i": 15, "who": "B", "start": 61.76}, {"i": 16, "who": "A", "start": 66.71}, {"i": 17, "who": "B", "start": 70.25}, {"i": 18, "who": "A", "start": 77.41}, {"i": 19, "who": "B", "start": 79.74}]}
+{
+  "id": "D153",
+  "duration": 88.4,
+  "lines": [
+    {
+      "i": 0,
+      "who": "A",
+      "start": 0.0
+    },
+    {
+      "i": 1,
+      "who": "B",
+      "start": 4.19
+    },
+    {
+      "i": 2,
+      "who": "A",
+      "start": 9.14
+    },
+    {
+      "i": 3,
+      "who": "B",
+      "start": 14.85
+    },
+    {
+      "i": 4,
+      "who": "A",
+      "start": 19.83
+    },
+    {
+      "i": 5,
+      "who": "B",
+      "start": 25.71
+    },
+    {
+      "i": 6,
+      "who": "A",
+      "start": 31.42
+    },
+    {
+      "i": 7,
+      "who": "B",
+      "start": 36.55
+    },
+    {
+      "i": 8,
+      "who": "A",
+      "start": 40.38
+    },
+    {
+      "i": 9,
+      "who": "B",
+      "start": 43.56
+    },
+    {
+      "i": 10,
+      "who": "A",
+      "start": 49.67
+    },
+    {
+      "i": 11,
+      "who": "B",
+      "start": 51.66
+    },
+    {
+      "i": 12,
+      "who": "A",
+      "start": 56.5
+    },
+    {
+      "i": 13,
+      "who": "B",
+      "start": 60.02
+    },
+    {
+      "i": 14,
+      "who": "A",
+      "start": 61.41
+    },
+    {
+      "i": 15,
+      "who": "B",
+      "start": 66.65
+    },
+    {
+      "i": 16,
+      "who": "A",
+      "start": 71.6
+    },
+    {
+      "i": 17,
+      "who": "B",
+      "start": 75.62
+    },
+    {
+      "i": 18,
+      "who": "A",
+      "start": 82.78
+    },
+    {
+      "i": 19,
+      "who": "B",
+      "start": 85.7
+    }
+  ],
+  "engine": "kokoro",
+  "voices": {
+    "A": "bm_george",
+    "B": "am_michael"
+  },
+  "source_rate": 24000
+}
