@@ -95,11 +95,11 @@ D125	A	bm_george	derived: 2 masculine and 0 feminine self-reference(s) in this s
 D126	A	bm_george	derived: 3 masculine and 0 feminine self-reference(s) in this speaker's lines
 D126	B	am_michael	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
 D128	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
-D128	C	am_onyx	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines
+D128	C	am_michael	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines ; am_michael/bm_george: am_onyx is not in the cast
 D129	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
 D129	B	am_michael	derived: 3 masculine and 0 feminine self-reference(s) in this speaker's lines
 D131	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
-D131	C	am_onyx	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines
+D131	C	am_michael	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines ; am_michael/bm_george: am_onyx is not in the cast
 D132	A	bm_george	derived: 3 masculine and 0 feminine self-reference(s) in this speaker's lines
 D133	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
 D134	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
@@ -112,12 +112,12 @@ D140	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this s
 D141	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
 D142	B	am_michael	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
 D143	B	am_michael	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
-D145	C	am_onyx	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines
+D145	C	bm_george	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines ; am_michael/bm_george: am_onyx is not in the cast
 D146	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
 D147	B	am_michael	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines
 D149	B	am_michael	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines
 D150	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
-D151	C	am_onyx	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
+D151	C	am_michael	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines ; am_michael/bm_george: am_onyx is not in the cast
 D153	A	bm_george	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines
 D154	A	bm_george	derived: 1 masculine and 0 feminine self-reference(s) in this speaker's lines
 D156	B	am_michael	derived: 2 masculine and 0 feminine self-reference(s) in this speaker's lines
