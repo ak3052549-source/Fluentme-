@@ -482,7 +482,7 @@ def _pcm(path):
     return np.frombuffer(raw, dtype='<i2').astype(float)
 
 
-def same_as_synthesis(path, text, name):
+def same_as_synthesis(path, text, name, min_corr=0.99):
     """Is this clip exactly what the synthesiser makes of this line?
 
     Returns (ok, correlation, why). A clip is rescued only on positive evidence:
@@ -510,7 +510,7 @@ def same_as_synthesis(path, text, name):
         if abs(len(a) - len(b)) > 0.02 * max(len(a), len(b)):
             return False, 0.0, 'the clip and a fresh take differ in length'
         corr = float(np.corrcoef(a[:n], b[:n])[0, 1])
-        return corr >= 0.99, corr, 'correlation %.3f with a fresh synthesis of the same text' % corr
+        return corr >= min_corr, corr, 'correlation %.3f with a fresh synthesis of the same text' % corr
     except Exception as exc:  # no synthesiser, no ffmpeg, unreadable file
         return False, 0.0, 'could not compare with a synthesis (%s)' % exc
 
