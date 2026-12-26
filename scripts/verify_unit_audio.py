@@ -556,7 +556,21 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
         want = norm(info['text']) if slot == 'sentence' else norm('the word is ' + info['text'])
         # Sound, not spelling: the phoneme comparison decides, and the string
         # normalisation above only exists to hand the phonemiser clean text.
-        heard_for_check = _spelling(_numbers(_times(got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got))))
+        raw_heard = got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got)
+        # A price written as "$50" is the recogniser's notation for "fifty dollars", and
+        # the word it stands for is part of the line: dropping it turned a correct clip
+        # into a mismatch on A2U8's D66-08-B, which says "Fifty dollars." and came back
+        # "$50, payment in advance or on the day." The sign is expanded to the currency
+        # the line actually names, so the comparison is word for word and no allowance is
+        # spent on it. A line that names no currency is untouched, so a stray sign in a
+        # transcript cannot invent a word the line never had.
+        m_cur = re.search(r'\b(dollars?|pounds?|euros?)\b', info['text'] or '', re.I)
+        if m_cur:
+            word = m_cur.group(1).lower()
+            # The word follows the number it belongs to: "$50" is "fifty dollars", and
+            # putting the currency first turns a correct clip into a word-order mismatch.
+            raw_heard = re.sub(r'[$\u00a3\u20ac]\s*([\d,]+)', lambda m2: m2.group(1) + ' ' + word + ' ', raw_heard)
+        heard_for_check = _spelling(_numbers(_times(raw_heard)))
         # A hyphen in a transcript is punctuation, and which side of the card it
         # belongs to decides what it means. "sign in" is two words and a
         # recogniser that writes "sign-in" has heard the same two words; the
