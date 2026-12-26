@@ -274,7 +274,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "So let us set a limit now. What can you tolerate?",
-                "ar": "فلنضع حدًّا الآن. ما الذي تستطيعين تحمّله؟"
+                "ar": "فلنضع حدًّا الآن. ما الذي تستطيع تحمّله؟"
             },
             {
                 "who": "A",

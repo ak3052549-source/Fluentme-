@@ -47,7 +47,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You can walk on it. You cannot run on it, and you cannot stand on a ladder, and the ankle cannot take the landing.",
-                "ar": "تستطيعين المشي عليها. ولا تستطيعين الجري، ولا الوقوف على سلّم، والكاحل لا يتحمّل الهبوط."
+                "ar": "تستطيع المشي عليها. ولا تستطيع الجري، ولا الوقوف على سلّم، والكاحل لا يتحمّل الهبوط."
             },
             {
                 "who": "A",
@@ -67,7 +67,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Twice a week, and the other five days are yours. If you do nothing on the other five, the muscle will not strengthen.",
-                "ar": "مرتان في الأسبوع، والأيام الخمسة الأخرى لك. وإن لم تفعلي شيئًا فيها، فلن تقوى العضلة."
+                "ar": "مرتان في الأسبوع، والأيام الخمسة الأخرى لك. وإن لم تفعل شيئًا فيها، فلن تقوى العضلة."
             },
             {
                 "who": "A",

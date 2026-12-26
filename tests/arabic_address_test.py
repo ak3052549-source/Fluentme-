@@ -43,6 +43,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 PAIRS = os.path.join(ROOT, 'docs', 'arabic-imperatives.tsv')
 EXCEPTIONS = os.path.join(ROOT, 'docs', 'b2', 'voice-exceptions.tsv')
+ROLES = {}
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import speaker_gender_test as SGT  # noqa: E402  the label reader, one copy
 WOMEN = {'A', 'C'}
 
 
@@ -160,6 +164,8 @@ def tokens(ar):
 
 
 def main():
+    global ROLES
+    ROLES = SGT.roles()
     prs = pairs()
     excs = exceptions()
     if not prs:
@@ -180,7 +186,14 @@ def main():
                 other = next((l['who'] for l in d['lines'] if l['who'] != who), who)
                 exc = excs.get(d['id'])
                 scene = scene_gender(d.get('scene_ar'), unit.lower())
-                if scene and not exc:
+                # The on-screen label decides, as it does in speaker_gender_test:
+                # the letter a character is recorded in stopped being the truth on
+                # 26 December 2026, when 133 dialogues were found voicing a speaker
+                # against their label and the label was ruled the authority.
+                label_g = SGT.label_gender(ROLES.get(d['id'], {}).get(other))
+                if label_g:
+                    to_woman = label_g == 'f'
+                elif scene and not exc:
                     to_woman = scene == 'f'
                 elif exc in ('f', 'm') and who in ('A', 'B', 'C'):
                     # whole-dialogue recast: the letter no longer decides

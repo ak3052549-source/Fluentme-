@@ -76,7 +76,14 @@ def main():
     levels = J.dialogue_levels()
     todo = a.ids or J.joins(level=a.level)
     rows = []
+    seen = set()
+    if os.path.exists(a.report):
+        for line in io.open(a.report, encoding='utf-8').read().splitlines()[1:]:
+            if line.strip():
+                seen.add(line.split('\t')[1])
     for did in todo:
+        if did in seen:
+            continue
         lines = data.get(did)
         if not lines:
             continue
@@ -87,8 +94,16 @@ def main():
         lv = levels.get(did, '?')
         n, seg, new = held
         tag = 'reproduces' if corr >= 0.9 else 'UNREPRODUCIBLE'
-        print('%s %s line %d: %.3f %s' % (did, lv, n, corr, tag))
-        rows.append((lv, did, n, round(corr, 3), tag))
+        print('%s %s line %d: %.3f %s' % (did, lv, n, corr, tag), flush=True)
+        row = (lv, did, n, round(corr, 3), tag)
+        rows.append(row)
+        # Written as it is measured: a probe that outruns its shell call must not
+        # lose the joins it already did.
+        new_file = not os.path.exists(a.report)
+        with io.open(a.report, 'a', encoding='utf-8') as fh:
+            if new_file:
+                fh.write('level\tdialogue\tline\tcorrelation\tverdict\n')
+            fh.write('%s\t%s\t%s\t%s\t%s\n' % row)
         if a.export and corr < 0.9:
             old_p = os.path.join(OUT, '%s-%s-old.mp3' % (lv, did))
             new_p = os.path.join(OUT, '%s-%s-new.mp3' % (lv, did))
@@ -96,12 +111,6 @@ def main():
                 write_wav(old_p, seg)
                 write_wav(new_p, new)
                 print('  wrote %s and %s' % (old_p, new_p))
-    new = not os.path.exists(a.report)
-    with io.open(a.report, 'a', encoding='utf-8') as fh:
-        if new:
-            fh.write('level\tdialogue\tline\tcorrelation\tverdict\n')
-        for r in rows:
-            fh.write('%s\t%s\t%s\t%s\t%s\n' % r)
     bad = [r for r in rows if r[4] == 'UNREPRODUCIBLE']
     print('TOTAL: %d probed, %d unreproducible' % (len(rows), len(bad)))
     return 0

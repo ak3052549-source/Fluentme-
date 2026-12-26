@@ -146,7 +146,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "What do you want to do?",
-                "ar": "وماذا تريدين أن تفعلي؟"
+                "ar": "وماذا تريد أن تفعل؟"
             },
             {
                 "who": "A",

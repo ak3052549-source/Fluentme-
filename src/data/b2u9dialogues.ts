@@ -27,7 +27,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then write that on the first page, or the next person will look for them here.",
-                "ar": "إذن اكتبي ذلك في الصفحة الأولى، وإلا سيبحث عنها الشخص القادم هنا."
+                "ar": "إذن اكتب ذلك في الصفحة الأولى، وإلا سيبحث عنها الشخص القادم هنا."
             },
             {
                 "who": "A",
@@ -52,7 +52,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Call in the deputy and let him decide. You can delegate the call to him and still stop a delivery.",
-                "ar": "اتصل بالنائب ودعه يقرّر. تستطيع أن تفوّض المكالمة إليه وأن توقف توصيلًا في الوقت نفسه."
+                "ar": "اتصلي بالنائب ودعه يقرّر. تستطيعين أن تفوّضي المكالمة إليه وأن توقفي توصيلًا في الوقت نفسه."
             },
             {
                 "who": "B",
@@ -126,7 +126,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then start with what changes for them, not with the process.",
-                "ar": "إذن ابدأ بما يتغيّر لهم، لا بالإجراء."
+                "ar": "إذن ابدئي بما يتغيّر لهم، لا بالإجراء."
             },
             {
                 "who": "B",
@@ -136,7 +136,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Say who they call when you are on leave.",
-                "ar": "قل من يتصلون به في إجازتك."
+                "ar": "قولي من يتصلون به في إجازتك."
             },
             {
                 "who": "B",
@@ -191,7 +191,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Write it into the handover file with the date.",
-                "ar": "اكتبيه في ملف التسليم مع التاريخ."
+                "ar": "اكتبه في ملف التسليم مع التاريخ."
             },
             {
                 "who": "A",
@@ -201,7 +201,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Mention that. People relax when they hear it worked last time.",
-                "ar": "اذكري ذلك. يطمئن الناس حين يسمعون أنه نجح في المرة الماضية."
+                "ar": "اذكر ذلك. يطمئن الناس حين يسمعون أنه نجح في المرة الماضية."
             },
             {
                 "who": "A",

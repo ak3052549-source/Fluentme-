@@ -105,7 +105,7 @@ export const C1U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Start with the one in June. That is where the year turns.",
-                "ar": "ابدئي بواحدة يونيو. هناك ينعطف العام."
+                "ar": "ابدأ بالواحدة التي في يونيو. هناك ينعطف العام."
             }
         ]
     },

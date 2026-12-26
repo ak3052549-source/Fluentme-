@@ -24,12 +24,18 @@ Two things are checked, because they fail differently:
   self      A first-person description of the speaker ("I am quiet") takes the
             speaker's own gender.
 
-The voice is authoritative, and that is the level's decision, not this test's: A
-and C are women in every recording and B is a man, so the letter a character is
-recorded in is the character's gender. Arabic that treats a speaker otherwise is
-the thing to fix, because the recording cannot be edited afterwards. The
-exceptions are scenes genuinely written for the other gender, listed with their
-evidence in docs/b2/voice-exceptions.tsv; those dialogues are recast instead.
+The gender comes from the on-screen role label, because that is what the learner
+reads: "المدير" is a man and "المديرة" is a woman whatever the recording does.
+Until 26 December 2026 this check took the gender from the letter a character is
+recorded in (A and C women, B a man), on the reasoning that the recording could
+not be edited afterwards. That reasoning died with the cast rebuild: 133
+dialogues were found voicing a speaker against their label, the label was ruled
+the authority, and the recordings are being redone. Holding the letter as the
+truth here would have made the check defend the wrong voice and flag the correct
+text - which is exactly what it did to D238, D247 and D303 when their feminine
+imperatives were corrected to match a masculine label.
+The exceptions are scenes genuinely written for the other gender, listed with
+their evidence in docs/b2/voice-exceptions.tsv.
 
 What this cannot see, and does not pretend to: a feminine noun used about the
 speaker in the third person, and gender that only the scene knows. Those stay a
@@ -64,17 +70,27 @@ PREFIX = r'(?:^|\s)[وفلب]?'
 FEM_ADDRESS = re.compile(
     PREFIX + r'(?:أنتِ|كنتِ|أصبحتِ|صرتِ|ظننتِ|درّستِ|ساعديني|علّمتِ|تعلّمتِ|أردتِ|قلتِ|فعلتِ|'
     r'وعدتِ|عدتِ|عملتِ|كتبتِ|أخذتِ|ذهبتِ|فهمتِ|قصدتِ|جعلتِ|اكتبيه|أرسليه|'
+    r'اكتبي|ضعي|ضعيه|قولي|أعيدي|انظري|ابدئي|أضيفي|خذي|تفضلي|أريني|اسماعي|اسمعي|اقرئي|'
+    r'سجلي|سجّلي|حددي|أكملي|أرسلي|استخدمي|تذكري|انتظري|ساعديني|أظهري|احسبي|قارني|اشرحي|'
+    r'أكدي|أخبريني|راجعي|اذكري|افتحي|أغلقي|انظري|استمعي|اكتبيه|ضعيه|'
+    r'تستطيعي|تعرفي|تقولي|تريدي|تكتبي|تفعلي|تكوني|تجدي|تحتاجي|'
+    
     r'ستكونين|تكونين|تستطيعين|تفضّلين|تفضلين|تحملين|تجلسين|تقولين|تعرفين|تريدين|تظنين|'
     r'تعتقدين|تسمعين|تعملين|تفوّضين|توقفين|تكتبين|تذهبين|تأخذين|تحتاجين|تدرّسين|'
     r'لديكِ|عليكِ|إليكِ|معكِ|بكِ|منكِ|عنكِ|لكِ|عندكِ|وحدكِ|أمامكِ|خلفكِ|بجانبكِ)(?=\s|$|[.,!؟?":;،؛])')
 
-# Masculine: the diacritic where it is written, the bare pronoun, the bare
-# imperfect after أن (a woman writes أن تفعلي), and the masculine imperative.
+# Masculine: the diacritic where it is written, and the masculine imperative.
+#
+# A bare "أنت" is NOT evidence. Unvocalized Arabic writes it for both genders, and
+# reading it as masculine put twelve lines in this check's report on 26 December 2026
+# that were correct Arabic - a woman addressed with a bare أنت. The old rule tried to
+# rescue it with a lookahead at the next word's ending; that was a guess dressed as a
+# rule, and it is gone. What counts now is a form that carries the gender itself.
+# A bare imperfect after أن is not evidence either (see below).
 MASC_ADDRESS = re.compile(
     PREFIX + r'(?:أنتَ|كنتَ|أصبحتَ|صرتَ|ظننتَ|درّستَ|أردتَ|قلتَ|فعلتَ|وعدتَ|عدتَ|عملتَ|كتبتَ|'
     r'أخذتَ|ذهبتَ|فهمتَ|قصدتَ|جعلتَ|غششتَ|ألقيتَ|رسمتَ|تعلّمتَ|عرفتَ|رأيتَ|'
     r'لديكَ|عليكَ|إليكَ|معكَ|بكَ|منكَ|عنكَ|لكَ|عندكَ|وحدكَ|أمامكَ|خلفكَ|بجانبكَ)(?=\s|$|[.,!؟?":;،؛])'
-    r'|(?:^|\s)[وفلب]?أنت(?!ِ)(?=\s+(?![^\s]*ين(?:ه|ها|هما|هم|هن|ك|كما|كم|كن|نا|ني)?\b|[^\s]*ي\b))'
     r'|(?:^|\s)(?:اتصل|اكتب|اقرأ|اسمع|استمع|خذ|دع|قل|حدّد|ابدأ|انظر|'
     r'تعال|ركّز|تأكّد|اشرح|أعط|ضع|اجلس|اسأل|سجّل|اختر)(?=\s|$|[.,!?":;،؛])')
 
@@ -119,6 +135,16 @@ SELF_FEM = re.compile(r'(?:^|\s)(?:أكون|أنا|أبقى|أصبحت|صرت|أ
                       r'|(?:^|[.!؟?:]\s+)كنت\s+\S*ة(?=\s|$|[.,!?":;،؛])')
 
 
+# What this still cannot see, and did not see on 26 December 2026: the feminine
+# imperative of a defective verb (اكتبي، ضعي، قولي، أعيدي، انظري، ابدئي، أضيفي).
+# None of them is in FEM_ADDRESS, so four C1 dialogues carried a feminine command
+# addressed to a masculine label without this check saying a word - D238, D244,
+# D247 and D303. They were found by reading, and corrected by hand. Adding the forms
+# to the list is the fix, and it waits on main's decision about the same shape in
+# B2 (fourteen dialogues) and C2 (three): a check widened tonight would red the
+# tree for a sweep nobody has approved yet.
+
+
 def payload(path):
     """The exported array, found after the export's '=', not at the first bracket.
 
@@ -132,6 +158,42 @@ def payload(path):
 
 
 VOICE_GENDER = {'A': 'f', 'B': 'm', 'C': 'f'}
+ROLES = {}
+
+# The labels the app shows, from src/listening.ts. Read here rather than assumed
+# from the letter, so a masculine label is defended as a man.
+FEM_NAMES = {'مريم', 'هند', 'سلمى', 'ليلى', 'نور', 'رنا', 'هدى', 'أمل', 'سميرة',
+             'فاطمة', 'زينب', 'دينا', 'منى', 'سارة', 'فريدة', 'هالة', 'نادية',
+             'ياسمين', 'رانيا', 'شيماء', 'أسماء', 'إيمان', 'بسمة', 'سناء',
+             'هناء', 'أخت', 'أم', 'زوجة', 'ابنة'}
+
+
+def roles():
+    """The role label for each speaker: dialogue -> speaker -> label."""
+    path = os.path.join(ROOT, 'src', 'listening.ts')
+    if not os.path.exists(path):
+        return {}
+    s = io.open(path, encoding='utf-8').read()
+    out = {}
+    for d, a, b in re.findall(r"(D\d+): \{ a: '([^']*)', b: '([^']*)' \}", s):
+        out[d] = {'A': a, 'B': b}
+    return out
+
+
+def label_gender(label):
+    """The gender the label writes, or None where it does not settle it."""
+    lab = (label or '').strip()
+    if not lab or lab == '\u0623\u0646\u062a':
+        return None                              # أنت: the learner's own part
+    words = [w for w in re.split(r'[\s\u060c,]+', lab) if w and w not in ('في', 'من', 'على', 'يا')]
+    head = words[0] if words else lab
+    if '\u0629' in head or head.endswith('\u0647'):
+        return 'f'
+    if head in FEM_NAMES:
+        return 'f'
+    if head.endswith('\u0627') or head.endswith('\u0649'):
+        return None                              # a name like دينا: unsettled
+    return 'm'
 EXCEPTIONS = os.path.join(ROOT, 'docs', 'b2', 'voice-exceptions.tsv')
 WORKLIST = os.path.join(ROOT, 'docs', 'b2', 'voice-gender-fixes.tsv')
 
@@ -185,6 +247,8 @@ def backlog():
 
 def main():
     listing = '--list' in sys.argv
+    global ROLES
+    ROLES = roles()
     exc, wl = exceptions(), worklist()
     fails, listed, silent = [], [], 0
     checked = 0
@@ -196,8 +260,11 @@ def main():
             if len(speakers) != 2:
                 continue
             gender = {}
+            lab = ROLES.get(d['id'], {})
             for s in speakers:
-                gender[s] = exc.get((d['id'], s), VOICE_GENDER.get(s))
+                gender[s] = (exc.get((d['id'], s))
+                             or label_gender(lab.get(s))
+                             or VOICE_GENDER.get(s))
             evidence = {s: 0 for s in speakers}
             for i, l in enumerate(d['lines'], 1):
                 ar, w = l.get('ar') or '', l.get('who')

@@ -64,6 +64,17 @@ def forms():
     for masculine, feminine in A.pairs():
         out.add(bare(masculine))
         out.add(bare(feminine))
+    # A bare pronoun is a visible address to the learner even unvocalized: "أنت
+    # الشخص الهادئ" is someone being spoken to, and the learner sees it. The
+    # speaker-gender check must not read a bare أنت as masculine evidence - it is
+    # written for women too - but visibility is a different question from evidence,
+    # and this check only asks whether the line addresses anyone at all.
+    out.update({'أنت', 'أنتم', 'أنتما', 'أنتن'})
+    # A second-person preposition with its pronoun is visible too, in either gender:
+    # "فعليك أن تسرع" is addressed to somebody and the learner reads it as such. The
+    # pair table is verbs, so these were invisible and a corrected line could lose
+    # the only address a dialogue had.
+    out.update({'عليك', 'لك', 'معك', 'منك', 'عنك', 'عندك', 'إليك', 'بك', 'أمامك', 'خلفك'})
     return out
 
 

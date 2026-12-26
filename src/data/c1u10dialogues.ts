@@ -214,7 +214,7 @@ export const C1U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then give them that, and add a line of compassion for the clerk who took the calls.",
-                "ar": "إذن أعطي ذلك، وأضيفي سطرًا من التعاطف للموظف الذي تلقى الاتصالات."
+                "ar": "إذن أعطِ ذلك، وأضف سطرًا من التعاطف للموظف الذي تلقى الاتصالات."
             }
         ]
     },

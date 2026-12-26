@@ -2,11 +2,6 @@
 # on 22 December 2026. The B2 worklist in docs/b2/voice-gender-fixes.tsv is untouched.
 # A file that may only shrink.
 unit	location	speaker	fault
-A2U8	D66.2	B	addresses A, who is female, with a masculine form
-B1U4	D78.8	B	addresses A, who is female, with a masculine form
-B1U4	D78.12	B	addresses A, who is female, with a masculine form
-B1U4	D79.4	B	addresses A, who is female, with a masculine form
-B1U4	D79.18	B	addresses A, who is female, with a masculine form
 B1U4	D79.30	B	addresses A, who is female, with a masculine form
 B1U4	D80.20	B	addresses A, who is female, with a masculine form
 B1U5	D81.2	B	addresses A, who is female, with a masculine form
@@ -24,20 +19,7 @@ B1U6	D86.38	B	addresses A, who is female, with a masculine form
 B1U7	D88.8	B	addresses A, who is female, with a masculine form
 B1U7	D88.32	B	addresses A, who is female, with a masculine form
 B1U7	D89.10	B	addresses A, who is female, with a masculine form
-B1U8	D91.30	B	addresses A, who is female, with a masculine form
 B1U8	D92.32	B	addresses A, who is female, with a masculine form
 B1U8	D92.45	A	addresses B, who is male, with a feminine form
-B1U9	D93.18	B	addresses A, who is female, with a masculine form
-C1U8	D237.13	A	addresses B, who is male, with a feminine form
-C1U28	D299.13	A	addresses B, who is male, with a feminine form
-C1U29	D300.1	A	addresses B, who is male, with a feminine form
-C1U31	D306.19	A	addresses B, who is male, with a feminine form
-C1U32	D310.12	B	describes itself with a feminine predicate
-C1U33	D312.17	A	addresses B, who is male, with a feminine form
-C2U12	D353.20	B	addresses A, who is female, with a masculine form
 C2U13	D354.14	B	addresses A, who is female, with a masculine form
-C2U16	D364.16	B	addresses A, who is female, with a masculine form
-C2U17	D367.8	B	addresses A, who is female, with a masculine form
-C2U18	D369.12	B	addresses A, who is female, with a masculine form
 C2U21	D378.14	B	addresses A, who is female, with a masculine form
-C2U21	D378.16	B	addresses A, who is female, with a masculine form

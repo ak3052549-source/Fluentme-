@@ -86,7 +86,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Say that on the phone, and they will send the right engineer first time.",
-                "ar": "قولي ذلك على الهاتف، وسيرسلون الفنّي الصحيح من أول مرة."
+                "ar": "قل ذلك على الهاتف، وسيرسلون الفنّي الصحيح من أول مرة."
             },
             {
                 "who": "A",
@@ -106,7 +106,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then write one email with all of it, and put the breakdown in the first line.",
-                "ar": "إذن اكتبي بريدًا واحدًا فيه كل ذلك، وضعي التعطّل الكبير في السطر الأول."
+                "ar": "إذن اكتب بريدًا واحدًا فيه كل ذلك، وضع التعطّل الكبير في السطر الأول."
             }
         ]
     },
@@ -299,12 +299,12 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Good. Now write the second one with the dates in it, because the dates are the proof.",
-                "ar": "جيد. اكتبي الآن الثانية وفيها التواريخ، لأن التواريخ هي الدليل."
+                "ar": "جيد. اكتب الآن الثانية وفيها التواريخ، لأن التواريخ هي الدليل."
             },
             {
                 "who": "A",
                 "en": "I was furious when I wrote the first one, and it reads that way.",
-                "ar": "كنت غاضبة جدًا حين كتبت الأولى، وهي تُقرأ كذلك."
+                "ar": "كنت غاضبًا جدًا حين كتبت الأولى، وهي تُقرأ كذلك."
             },
             {
                 "who": "B",
@@ -329,7 +329,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then shut it down at the wall and tell me what the screen says.",
-                "ar": "إذن أغلقيه من المفتاح وقولي لي ماذا تقول الشاشة."
+                "ar": "إذن أغلقه من المفتاح وقل لي ماذا تقول الشاشة."
             },
             {
                 "who": "A",
@@ -339,7 +339,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Write the dates, not the feelings. Four calls, four dates, one appointment that did not happen.",
-                "ar": "اكتبي التواريخ لا المشاعر. أربع مكالمات، أربعة تواريخ، وموعد لم يحدث."
+                "ar": "اكتب التواريخ لا المشاعر. أربع مكالمات، أربعة تواريخ، وموعد لم يحدث."
             }
         ]
     }

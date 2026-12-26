@@ -95,6 +95,30 @@ def data_dialogues():
 
 
 def dialogue_levels():
+    """Which level each dialogue belongs to, from the app's own unit map first.
+
+    pathmap.ts is the map the app uses to decide what a unit plays, so it is the
+    authority: a dialogue that lives in a grammar file rather than a
+    *dialogues.ts still belongs to the unit that lists it there, and keying the
+    level off file names alone put 21 A2 dialogues in no level at all.
+    """
+    out = {}
+    pm = os.path.join(ROOT, 'src', 'pathmap.ts')
+    if os.path.exists(pm):
+        text = io.open(pm, encoding='utf-8').read()
+        for m in re.finditer(r"([A-Z][A-Z0-9]+)\s*:\s*\[([^\]]*)\]", text):
+            unit = m.group(1)
+            lvl = re.match(r'([A-Z]+\d)', unit)
+            if not lvl:
+                continue
+            # A1's units are named U1..U9 in pathmap rather than A1U1.
+            level = 'A1' if re.match(r'^U\d+$', unit) else lvl.group(1)
+            for did in re.findall(r"['\"](D\d+)['\"]", m.group(2)):
+                out[did] = level
+    return out
+
+
+def _dialogue_levels_by_file():
     """Which level each dialogue belongs to, from the data file that holds it.
 
     a2u8dialogues.ts holds A2's, b1u7dialogues.ts B1's, and A1 keeps its

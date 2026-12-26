@@ -174,7 +174,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then reorder them, and see whether the story still stands.",
-                "ar": "إذن أعيدي ترتيبها، وانظري هل تبقى القصة قائمة."
+                "ar": "إذن أعد ترتيبها، وانظر هل تبقى القصة قائمة."
             },
             {
                 "who": "A",
@@ -214,7 +214,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then say in the piece what you could not know, and write that ethic into the first line.",
-                "ar": "إذن قولي في النص ما لم تستطيعي معرفته، واكتبي ذلك المبدأ في السطر الأول."
+                "ar": "إذن قل في النص ما لم تستطع معرفته، واكتب ذلك المبدأ في السطر الأول."
             }
         ]
     },

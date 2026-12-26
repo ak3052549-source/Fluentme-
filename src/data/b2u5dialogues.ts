@@ -17,7 +17,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Certainly. Are you eligible for the reduced fee, or will you pay the full amount?",
-                "ar": "بالتأكيد. هل أنتِ مستوفية لشروط الرسم المخفّض أم ستدفعين المبلغ الكامل؟"
+                "ar": "بالتأكيد. هل أنت مستوفٍ لشروط الرسم المخفّض أم ستدفع المبلغ الكامل؟"
             },
             {
                 "who": "A",
@@ -57,7 +57,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "There is a scanner behind you. After that, send everything to the office by email.",
-                "ar": "هناك ماسح خلفك. بعد ذلك، أرسلي كل شيء إلى المكتب بالبريد الإلكتروني."
+                "ar": "هناك ماسح خلفك. بعد ذلك، أرسل كل شيء إلى المكتب بالبريد الإلكتروني."
             },
             {
                 "who": "A",
@@ -67,7 +67,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Here it is. The fee is affordable if you pay in four instalments, but read the clause about refunds.",
-                "ar": "تفضّلي. الرسم في متناول الميزانية إن دفعتِ على أربعة أقساط، لكن اقرئي البند الخاص بالاسترداد."
+                "ar": "تفضّل. الرسم في متناول الميزانية إن دفعتَ على أربعة أقساط، لكن اقرأ البند الخاص بالاسترداد."
             },
             {
                 "who": "A",

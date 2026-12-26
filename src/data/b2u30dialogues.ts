@@ -260,7 +260,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then it should say a room with a roof, and people would vote for a room.",
-                "ar": "إذن يجب أن تقولي غرفة بسقف، والناس سيصوّتون لغرفة."
+                "ar": "إذن يجب أن تقول غرفة بسقف، والناس سيصوّتون لغرفة."
             },
             {
                 "who": "A",
@@ -340,7 +340,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then put the clerk in the sentence, and you will have my vote, and we can work out the cost before Friday.",
-                "ar": "إذن ضعي الكاتب في الجملة، وسيكون لك صوتي، ويمكننا حساب التكلفة قبل الجمعة."
+                "ar": "إذن ضع الكاتب في الجملة، وسيكون لك صوتي، ويمكننا حساب التكلفة قبل الجمعة."
             }
         ]
     }

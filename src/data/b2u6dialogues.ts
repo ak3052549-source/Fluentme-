@@ -216,7 +216,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Thank you. Send the figures before six and nothing changes.",
-                "ar": "شكرًا. أرسلي الأرقام قبل السادسة ولن يتغيّر شيء."
+                "ar": "شكرًا. أرسل الأرقام قبل السادسة ولن يتغيّر شيء."
             },
             {
                 "who": "A",

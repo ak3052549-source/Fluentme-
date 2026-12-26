@@ -25,7 +25,7 @@ export const C2U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then take the ledger and do the reconciliation yourself.",
-                "ar": "خذي الدفتر وأجري مطابقة الحسابات بنفسك."
+                "ar": "خذ الدفتر وأجرِ مطابقة الحسابات بنفسك."
             },
             {
                 "who": "A",
@@ -95,7 +95,7 @@ export const C2U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then find it, and write that the alternative was nobody at all.",
-                "ar": "فجده، واكتبي أن البديل كان ألا يكون أحد."
+                "ar": "فجده، واكتب أن البديل كان ألا يكون أحد."
             },
             {
                 "who": "A",

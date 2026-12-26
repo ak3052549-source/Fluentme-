@@ -235,7 +235,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Start with the water, because water decides the rest.",
-                "ar": "ابدأ بالماء، لأن الماء يقرّر الباقي."
+                "ar": "ابدئي بالماء، لأن الماء يقرّر الباقي."
             },
             {
                 "who": "B",

@@ -114,7 +114,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Good. The workshop starts in five minutes, so you'll need to be quick.",
-                "ar": "جيد. تبدأ الورشة بعد خمس دقائق، فعليكِ أن تسرعي."
+                "ar": "جيد. تبدأ الورشة بعد خمس دقائق، فعليك أن تسرع."
             }
         ]
     },
@@ -143,7 +143,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Take your time. I can investigate it once I have the number.",
-                "ar": "خذي وقتك. يمكنني التحرّي في الأمر عندما أعرف الرقم."
+                "ar": "خذ وقتك. يمكنني التحرّي في الأمر عندما أعرف الرقم."
             },
             {
                 "who": "A",

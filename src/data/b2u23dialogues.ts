@@ -126,7 +126,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Watch first, and write the four things you will forget.",
-                "ar": "شاهد أولًا، واكتب الأشياء الأربعة التي ستنساها."
+                "ar": "شاهدي أولًا، واكتبي الأشياء الأربعة التي ستنساها."
             },
             {
                 "who": "B",

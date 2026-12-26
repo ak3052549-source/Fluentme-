@@ -323,7 +323,7 @@ export const C2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then write steadfast and remorse, and let the reader see what it cost.",
-                "ar": "فاكتبي «ثابتًا لا يتزحزح» و«تأنيبًا باقيًا»، ودعي القارئ يرى الثمن."
+                "ar": "فاكتب «ثابتًا لا يتزحزح» و«تأنيبًا باقيًا»، ودع القارئ يرى الثمن."
             }
         ]
     }

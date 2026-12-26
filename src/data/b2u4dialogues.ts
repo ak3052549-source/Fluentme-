@@ -234,7 +234,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I know that face. You sat behind me in secondary school.",
-                "ar": "أعرف هذا الوجه. كنتَ تجلس خلفي في الثانوية."
+                "ar": "أعرف هذا الوجه. كنتِ تجلسين خلفي في الثانوية."
             },
             {
                 "who": "B",
@@ -264,7 +264,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And now? What did you become?",
-                "ar": "والآن؟ ماذا أصبحتَ؟"
+                "ar": "والآن؟ ماذا أصبحتِ؟"
             },
             {
                 "who": "B",

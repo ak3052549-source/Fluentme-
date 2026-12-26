@@ -136,7 +136,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Better. Say what you said.",
-                "ar": "أفضل. قولي ما قلته."
+                "ar": "أفضل. قل ما قلته."
             },
             {
                 "who": "A",
@@ -196,7 +196,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Say what you got wrong, not who was right.",
-                "ar": "قولي ما أخطأت فيه، لا من كان على حق."
+                "ar": "قل ما أخطأت فيه، لا من كان على حق."
             },
             {
                 "who": "A",
@@ -216,7 +216,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then say that on Monday to the room, and we are finished.",
-                "ar": "إذن قولي ذلك الاثنين للغرفة، وننتهي."
+                "ar": "إذن قل ذلك الاثنين للغرفة، وننتهي."
             },
             {
                 "who": "A",
@@ -255,7 +255,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You tell my news before I do.",
-                "ar": "أنتَ تخبر بأخباري قبلي."
+                "ar": "أنتِ تخبرين بأخباري قبلي."
             },
             {
                 "who": "B",
@@ -315,7 +315,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You did. And that is why I am saying it in a park and not in a message.",
-                "ar": "فعلتَ. ولهذا أقوله في حديقة لا في رسالة."
+                "ar": "فعلتِ. ولهذا أقوله في حديقة لا في رسالة."
             },
             {
                 "who": "B",
