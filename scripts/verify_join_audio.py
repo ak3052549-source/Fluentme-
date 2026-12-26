@@ -71,21 +71,26 @@ def data_dialogues():
     the lines a join should say are read from src/data - the same source the
     screen draws - and the ledger is the fallback.
     """
+    # Every data file, not just the ones named *dialogues.ts: A2's dialogues live
+    # inside its grammar files, and a loader that read only the dialogue-named
+    # files called 21 of the app's own joins scriptless.
     out = {}
-    files = sorted(glob.glob(os.path.join(ROOT, 'src', 'data', '*dialogues.ts')))
-    core = os.path.join(ROOT, 'src', 'data', 'core.ts')
-    if os.path.exists(core):
-        files.append(core)
-    for f in files:
+    dec = json.JSONDecoder()
+    for f in sorted(glob.glob(os.path.join(ROOT, 'src', 'data', '*.ts'))):
         try:
             s = io.open(f, encoding='utf-8').read()
-            data = json.loads(s.split('= ', 1)[1].rstrip().rstrip(';'))
         except Exception:
             continue
-        items = data.get('dialogues') if isinstance(data, dict) else data
-        for d in items or []:
-            if isinstance(d, dict) and d.get('id') and d.get('lines'):
-                out[d['id']] = [(l.get('who', 'A'), l.get('en', '')) for l in d['lines']]
+        for m in re.finditer(r'"id"\s*:\s*"(D\d+)"', s):
+            brace = s.rfind('{', 0, m.start())
+            if brace < 0:
+                continue
+            try:
+                obj, _ = dec.raw_decode(s[brace:])
+            except ValueError:
+                continue
+            if isinstance(obj, dict) and obj.get('id') == m.group(1) and obj.get('lines'):
+                out[obj['id']] = [(l.get('who', 'A'), l.get('en', '')) for l in obj['lines']]
     return out
 
 
