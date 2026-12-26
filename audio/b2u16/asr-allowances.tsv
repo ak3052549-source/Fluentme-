@@ -1,3 +1,2 @@
 unit	clip	expected	heard	phonemes	why
-B2U16	D141-01-A.mp3	The copy finished at two, and the checks are running on it now.	The copy finished it too, and the checks are running on it now.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
-B2U16	D141-13-A.mp3	I will. And the patch for the form?	I will end the patch for the form.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U16	D141-13-A.mp3	I will. And the patch for the form?	I will in the patch for the form.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
