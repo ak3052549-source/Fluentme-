@@ -16,7 +16,7 @@ B1 Preliminary and the CEFR contains no word lists at all. The sources above are
 that a word is taught as C2 vocabulary, and the level's own reason still carries the claim.
 
 Two mechanical filters, both by name and both printed with the count:
-  absent from Oxford 5000 at every band   docs/sources/oxford-5000-bands.tsv
+  absent from the CEFR-J list at every band   docs/sources/cefrj-bands.tsv
   absent from the CEFR-J Wordlist 1.6    A1 to B2, the same file the re-base used
 
 Run:
@@ -31,7 +31,7 @@ import argparse, io, json, os, re, sys
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OXFORD = os.path.join(ROOT, 'docs', 'sources', 'oxford-5000-bands.tsv')
+CEFRJ_TABLE = os.path.join(ROOT, 'docs', 'sources', 'cefrj-bands.tsv')
 OUT = os.path.join(ROOT, 'docs', 'c2', 'c2-word-list.tsv')
 POSMAP = {'v': 'verb', 'n': 'noun', 'adj': 'adjective', 'adv': 'adverb', 'phr v': 'phrasal verb',
           'idiom': 'idiom', 'conj': 'conjunction', 'prep': 'preposition'}
@@ -71,7 +71,7 @@ def main():
     more = json.load(io.open(a.more, encoding='utf-8'))
     table_words(more[0]['text'], 'engxam', src, pos)
     table_words(more[1]['text'], 'mocktests', src, pos)
-    oxford = {l.split('\t')[0].strip().lower() for l in io.open(OXFORD, encoding='utf-8')}
+    listed = {l.split('\t')[0].strip().lower() for l in io.open(CEFRJ_TABLE, encoding='utf-8') if not l.startswith('#')}
     try:
         import openpyxl
     except ImportError:
@@ -87,7 +87,7 @@ def main():
     seen, nfiles, nskip = pool_query.taken()
     rows = []
     for w in sorted(src):
-        if w in oxford or w in cefrj:
+        if w in listed or w in cefrj:
             continue
         rows.append((w, '/'.join(sorted(pos.get(w) or [])), ','.join(sorted(src[w])),
                      'yes' if w.lower() in seen else 'no'))

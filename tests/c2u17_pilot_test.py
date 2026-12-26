@@ -216,14 +216,18 @@ if problems:
 # The split is counted, not typed. It was a typed line inherited from unit 13 and it
 # went on saying fourteen and fourteen while the unit held eighteen and ten, which is
 # a check telling the reader something it never looked at.
+# The bands come from the CEFR-J table, which stops at B2: a card the list does not
+# carry is above its ceiling rather than banded, and that is the class a C2 unit is
+# expected to hold.
 _bands = {}
-for _line in (ROOT / 'docs' / 'sources' / 'oxford-5000-bands.tsv').read_text(encoding='utf-8').splitlines()[1:]:
-    if _line.strip():
-        _w, _b = _line.split('\t')[:2]
-        _bands[_w.strip().lower()] = _b.strip()
+for _line in (ROOT / 'docs' / 'sources' / 'cefrj-bands.tsv').read_text(encoding='utf-8').splitlines():
+    if _line.startswith('#') or not _line.strip():
+        continue
+    _w, _b = _line.split('\t')[:2]
+    _bands[_w.strip().lower()] = _b.strip()
 _idioms = [c for c in cards if c['pos'] == 'تعبير']
 _phrasal = [c for c in cards if c['pos'] == 'فعل مركب']
-_c1 = [c for c in cards if _bands.get(c['en'].lower()) == 'C1']
+_c1 = [c for c in cards if c['en'].lower() not in _bands]
 _below = [c for c in cards if _bands.get(c['en'].lower()) == 'B2']
 _beyond = [c for c in cards if c['en'].lower() not in _bands]
 if len(_c1) + len(_below) + len(_beyond) != len(cards):

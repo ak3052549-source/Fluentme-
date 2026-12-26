@@ -29,7 +29,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
-BANDS = os.path.join(ROOT, 'docs', 'sources', 'oxford-5000-bands.tsv')
+BANDS = os.path.join(ROOT, 'docs', 'sources', 'cefrj-bands.tsv')
 
 
 def card_files():
@@ -87,9 +87,11 @@ def taken():
 def bands():
     out = {}
     for line in open(BANDS, encoding='utf-8'):
+        if line.startswith('#'):
+            continue
         parts = line.rstrip('\n').split('\t')
-        if len(parts) >= 2:
-            out.setdefault(parts[1], []).append(parts[0].lower())
+        if len(parts) >= 2 and parts[0].strip():
+            out.setdefault(parts[1].strip(), []).append(parts[0].strip().lower())
     return out
 
 
