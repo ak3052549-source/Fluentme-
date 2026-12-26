@@ -1,0 +1,783 @@
+level	dialogue	speaker	gender_from_text	evidence	voice	mapping	pitch_hz	verdict	flag
+A1	D1	A	learner	نعم، هي كذلك. أنا من إيطاليا. اسمي ماركو.	af_heart	fallback	183	learner-part	
+A1	D1	B	m		am_michael	fallback	111	agree	no text evidence
+A1	D10	A	learner		af_heart	fallback	174	learner-part	no text evidence
+A1	D10	B	m	صباح الخير. أريد فتح حساب.	am_michael	fallback	93	agree	
+B2	D100	A	m		af_heart	fallback	176	AGAINST	no text evidence
+B2	D100	B	m	احتفظ به حتى الجمعة. الخط يبقى فعّالًا، ويمكنك تغيير الحساب لاحقًا.	am_michael	cast	111	agree	
+B2	D101	A	m	هذا كرم منك. التدفئة كافية والحالة الإجمالية لا تزال جيدة بعد شهر من ا	bm_george	cast	179	AGAINST	
+B2	D101	B	m	نعم، للأسف. قرّر أهل المبنى ذلك قبل سنوات.	am_michael	cast	111	agree	
+B2	D102	A	?	كان حاسوبي على الطاولة يومين، فجزء من ذلك خطئي.	bm_george	cast	177	unproven	conflicting text evidence
+B2	D102	B	?	قبل أن يخرج أحد، هل نرتّب أمر المطبخ؟ بصراحة، كان كابوسًا هذا الأسبوع.	am_michael	cast	113	unproven	conflicting text evidence
+B2	D102	C	m	قبل أن يخرج أحد، هل نرتّب أمر المطبخ؟ بصراحة، كان كابوسًا هذا الأسبوع.	af_heart	fallback	176	AGAINST	
+B2	D103	A	f	هذا معقول. طلب أقل من ذلك سيكون غير معقول.	bm_george	cast	177	agree	conflicting text evidence
+B2	D103	B	m	إذن لدينا قرار يُنهي الخلاف ولم يضطر أحد إلى رفع صوته.	am_michael	cast	113	agree	
+B2	D104	A	m	أعرف. شقتها تُدهن ولا مكان آخر لها.	bm_george	cast	175	AGAINST	
+B2	D104	B	f	ليلتان أخريان، حتى الخميس، ثم تبحث عن مكان آخر.	am_michael	fallback	112	AGAINST	
+B2	D105	A	f	وكنتِ تبكين لأن فستانك ضيّق.	af_heart	fallback	182	agree	conflicting text evidence
+B2	D105	B	f	انظري إلى هذه. عمرك نحو ست سنوات، وشعرك كارثة.	af_bella	cast	180	agree	
+B2	D106	A	f	تركت المدرسة قبل اثني عشر عامًا. درّستِني في السنة الأخيرة من الثانوية	af_heart	fallback	176	agree	
+B2	D106	B	f	لم تكوني هادئة في التمارين المسرحية. كنتِ أعلى صوت في القاعة.	af_bella	cast	180	agree	
+B2	D107	A	m	تغيّرت. وانتهى بي الأمر أعمل في مستشفى، ثم في حضانة، بسبب عمل صيفي واح	am_michael	cast	112	agree	
+B2	D107	B	f	أعرف هذا الوجه. كنتَ تجلس خلفي في الثانوية.	am_michael	fallback	114	AGAINST	conflicting text evidence
+B2	D108	A	m	بالتأكيد. هل أنتِ مستوفية لشروط الرسم المخفّض أم ستدفعين المبلغ الكامل	af_heart	fallback	177	AGAINST	conflicting text evidence
+B2	D108	B	m	قرأتها. تقول إن المكتب يشترط أن يقدّم كل مقدّم طلب مستندين.	am_michael	cast	112	agree	
+B2	D109	A	m	نعم. سجّلت في سبتمبر، لكن لم يصلني رقم القاعة.	af_heart	fallback	180	AGAINST	conflicting text evidence
+B2	D109	B	m	على ذلك المكتب، وجهّز رقم ملفك التعريفي.	am_michael	fallback	114	agree	
+A1	D11	A	learner		af_heart	fallback	181	learner-part	no text evidence
+A1	D11	B	m		am_michael	fallback	100	agree	no text evidence
+B2	D110	A	f	رُفض طلبي العام الماضي من مدرسة أخرى. جعلني ذلك حذرًا.	bm_george	cast	175	agree	
+B2	D110	B	?	لا تحصل على الشهادة. يمكنك إعادة الدورة، لكنك تدفع مرة أخرى.	am_michael	fallback	113	unproven	conflicting text evidence
+B2	D110	C	?	لا تحصل على الشهادة. يمكنك إعادة الدورة، لكنك تدفع مرة أخرى.	af_heart	fallback	179	unproven	conflicting text evidence
+B2	D111	A	f	فلنرتّبها أولًا. عاجل، وهذا الأسبوع، والشهر القادم.	bm_george	cast	174	agree	conflicting text evidence
+B2	D111	B	m	قبل أن نبدأ، انظر إلى هذه الكومة. لم يتحرك شيء الأسبوع الماضي.	am_michael	fallback	112	agree	
+B2	D112	A	m	تقديري أننا ننتهي ليلة الأربعاء، مع يوم احتياطي.	bm_george	cast	179	AGAINST	conflicting text evidence
+B2	D112	B	m	سأل مديري إن كانت الجمعة ممكنة.	am_michael	cast	110	agree	conflicting text evidence
+B2	D113	A	m	واحد. إن وصلت الأرقام متأخرة مرة أخرى، فلن نكون قد أنهينا الأعمال المت	bm_george	cast	181	AGAINST	
+B2	D113	B	m	إذن سننقل مكتبك. أرسل لي الجدول قبل أن تغادر.	am_michael	cast	110	agree	
+B2	D114	A	f	إذن نتواصل مع المجتمع مباشرة، في هذا الجانب من الشارع، بدلًا من انتظار	bm_george	cast	179	agree	
+B2	D114	B	m	جيد. أرسل الجدول الليلة ليتبادل الناس قبل السبت.	am_michael	cast	111	agree	
+B2	D115	A	f	من يأخذها عليه أن يعرف الطريق قبل السبت لا في الصباح، والنقل يجب أن يُ	bm_george	cast	179	agree	
+B2	D115	B	m	احتاج واحدًا في أكتوبر لأن الأسر كانت إحدى عشرة.	am_michael	fallback	110	agree	
+B2	D116	A	f	السياسة تقول نخدم الأسر المسجّلة أولًا ثم من بقي.	bm_george	cast	177	agree	conflicting text evidence
+B2	D116	B	m	ينقصنا الحليب مرة أخرى، والصف عند البوابة بالفعل.	am_michael	fallback	110	agree	
+B2	D117	A	f	إذن نعدّ عند الباب، ومن يأتي بلا اسم ينتظر في الخارج.	bm_george	cast	175	agree	
+B2	D117	B	m	جيد. ترتيب الدخول: باب واحد، الشمالي، والأمن سيقف عند الباب الجنوبي.	am_michael	fallback	112	agree	
+B2	D118	A	f	صار الدخول بطيئًا لأن السجل في صفحة واحدة.	af_heart	fallback	176	agree	
+B2	D118	B	m	اطلب منهم أن يجلسوا على الجانب بدلًا من ذلك، وأبقِ المقدّمة خالية.	am_michael	fallback	111	agree	
+B2	D119	A	f	جمع الكشك أكثر من المنحة نفسها، والباقي يذهب إلى ورشة العمل.	bm_george	cast	176	agree	
+B2	D119	B	m	أغلق الباب الجنوبي قبل الخطاب الأخير، وأبقِ الشمالي مفتوحًا.	am_michael	fallback	111	agree	
+A1	D12	A	learner	نعم، لكن يجب أن تغيّر في الميدان.	af_heart	fallback	191	learner-part	
+A1	D12	B	m	كم سعر التذكرة؟	am_michael	fallback	99	agree	
+B2	D120	A	m	إذن اكتبي ذلك في الصفحة الأولى، وإلا سيبحث عنها الشخص القادم هنا.	bm_george	cast	177	AGAINST	
+B2	D120	B	f	كلام منصف. سأضيف ملاحظة قبل أن أسلّم الملف.	am_michael	cast	112	AGAINST	
+B2	D121	A	m	إذن أقولها بوضوح: لن أغيّر الجدول قبل أن أسأل كل واحد منكم.	bm_george	cast	177	AGAINST	
+B2	D121	B	f	إذن ابدأ بما يتغيّر لهم، لا بالإجراء.	am_michael	fallback	111	AGAINST	
+B2	D122	A	?	ضعي الحدّ كتابةً.	bm_george	cast	176	unproven	conflicting text evidence
+B2	D122	C	?		af_heart	fallback	179	unproven	no text evidence
+B2	D123	A	f	أبقي رقمًا واحدًا وقولي من أين جاء.	af_heart	fallback	180	agree	
+B2	D123	B	m	والرسم البياني الذي فيه ثلاث سنوات؟	am_michael	fallback	110	agree	
+B2	D124	A	f	التوتّر يظهر في اليدين قبل الصوت، ولا أحد ينظر إلى اليدين.	af_heart	fallback	177	agree	conflicting text evidence
+B2	D124	B	m	كانت الوتيرة سريعة جدًا عند الأرقام.	am_michael	cast	114	agree	
+B2	D125	A	m	حرّكيه إلى البداية فتجذبين النصف الأول قبل أن يشرد الناس.	bm_george	cast	175	AGAINST	
+B2	D125	C	m	لأن القصة جاءت متأخرة. عليّ أن أنقلها إلى وقت أبكر.	af_heart	fallback	180	AGAINST	
+B2	D126	A	f	عرض السعر جاهز، والسعر ثابت حتى نهاية الشهر.	bm_george	cast	174	agree	
+B2	D126	B	m	إذن اعرض السعرين جنبًا إلى جنب حتى أرى الفرق.	am_michael	cast	110	agree	
+B2	D127	A	f		af_heart	fallback	175	agree	no text evidence
+B2	D127	B	m	اعتراضي ليس على السعر، بل على تاريخ الدفع.	am_michael	fallback	112	agree	conflicting text evidence
+B2	D128	A	f	أرسل المورّد العرض الرسمي، وهو أربع صفحات.	bm_george	cast	179	agree	
+B2	D128	C	m	الغرامة تبقى عند واحد في المئة في الأسبوع.	am_onyx	cast	179	AGAINST	
+B2	D129	A	f	أقل لأن الكهرباء ارتفعت، لا لأننا أنفقنا أكثر.	bm_george	cast	178	agree	
+B2	D129	B	m	أربعة آلاف ومئتان، وهذا أقل من الشهر الماضي، لأن دخلي هو نفسه والفواتي	am_michael	cast	112	agree	conflicting text evidence
+A1	D13	A	learner		af_heart	fallback	181	learner-part	no text evidence
+A1	D13	B	m	كم سعر الطماطم؟	am_michael	fallback	124	agree	
+B2	D130	B	m	الكشف يُظهر خصمًا بستمئة هذا الشهر، والخصم جاء بعد أن سدّدت المبلغ كام	am_michael	fallback	111	agree	
+B2	D130	C	f	هذا يطابق ما عندي. والآن البطاقة.	af_heart	fallback	182	agree	
+B2	D131	A	?	تريدين حسابًا للمدّخرات. كم تستطيعين أن تعزلي كل شهر؟	bm_george	cast	177	unproven	conflicting text evidence
+B2	D131	C	?	نعم. والباقي يذهب بمبالغ صغيرة ويختفي، ولا أفهم الجانب المالي منه.	am_onyx	cast	181	unproven	conflicting text evidence
+B2	D132	A	m	هذا ثالث مكان ننظر فيه، وهو الأصغر.	bm_george	cast	183	AGAINST	
+B2	D132	B	f	إذن التفتيش هو الخطوة التالية، والمشروع يبدأ بدفع الإيجار قبل أن يبيع 	am_michael	fallback	110	AGAINST	
+B2	D133	A	m	إذن المطبخ يحتاج مغسلة ثانية، وهذا الرسم فيه واحدة.	bm_george	cast	175	AGAINST	
+B2	D133	C	?		af_heart	fallback	181	unproven	no text evidence
+B2	D134	A	m	صاحب العقار جاء في العاشرة وطلب الشهر الثاني.	bm_george	cast	177	AGAINST	
+B2	D134	B	f	ستمئة وأربعون، والمخزون كلّفنا مئتين منها، وسعر البيع على اللوحة.	am_michael	cast	111	AGAINST	
+B2	D135	A	f	سعر البرطمان الصغير يرتفع من أول الشهر القادم.	af_heart	fallback	181	agree	conflicting text evidence
+B2	D135	B	m	سعري تنافسي الآن. وبعد هذا لن يكون.	am_michael	cast	112	agree	conflicting text evidence
+B2	D136	A	m	القائمة كُتبت الأحد، قبل نهاية الأسبوع.	bm_george	cast	179	AGAINST	
+B2	D136	C	m	القائمة تقول أربعين برطمانًا من الحجم الصغير، وأنا أعدّ تسعة عشر.	af_heart	fallback	179	AGAINST	
+B2	D137	A	f	سيعودون حين يكون الخصم القادم، والمصنّع سيرسل عرضًا آخر في الربيع، بعد	bm_george	cast	178	agree	conflicting text evidence
+B2	D137	B	m	ليست كذلك، لأن البرطمان الثاني هو الذي يحمل الربح.	am_michael	fallback	112	agree	
+B2	D138	A	m		bm_george	cast	176	AGAINST	no text evidence
+B2	D138	B	m	الورشة عند الزاوية، وسأراقبهم وهم يفعلون.	am_michael	fallback	109	agree	
+B2	D139	A	m	إذن اكتبيه في الدليل قبل أن تخرج الوحدة القادمة.	af_heart	fallback	178	AGAINST	
+B2	D139	C	m	هذه. الإطار فيه انحناء عند الزاوية.	af_heart	fallback	181	AGAINST	
+A1	D14	A	learner	شيء قبل ذلك؟	af_heart	fallback	179	learner-part	
+A1	D14	B	m		am_michael	fallback	114	agree	no text evidence
+B2	D140	A	m	إذن الأربع والثلاثون الأخرى تخرج من الخط الشهر القادم.	bm_george	cast	176	AGAINST	
+B2	D140	B	m	إذن ملاحظات التجربة تحتاج صفحة أخرى، وسأطرق الزاوية حتى تستوي قبل الخم	am_michael	fallback	115	agree	
+B2	D141	A	f	أحضريهم غدًا صباحًا، قبل الإصدار لا بعده.	bm_george	cast	178	agree	conflicting text evidence
+B2	D141	B	m	إذن خمسة بالمئة، ونراقب أي حادث قبل أن نرفعه.	am_michael	fallback	115	agree	
+B2	D142	A	?	التاسعة. ابدئي.	af_heart	fallback	179	unproven	conflicting text evidence
+B2	D142	B	m	أخضر في كل مكان، والنسخة جاهزة للاستعادة منها.	am_michael	cast	115	agree	
+B2	D143	B	?		am_michael	cast	113	unproven	no text evidence
+B2	D143	C	m	إذن الاستمارة غير متوافقة معه، وكنا نعرف.	af_heart	fallback	180	AGAINST	
+B2	D144	A	f	الترعة تفقد عند الحواف أكثر مما تفقد في الحقول، والحرارة تأخذ الباقي.	af_heart	fallback	179	agree	
+B2	D144	B	m	الخزّان عند ثمانية عشر بالمئة، والنموذج قال اثنين وعشرين.	am_michael	fallback	109	agree	
+B2	D145	B	?	غرفة العدّاد مقفلة منذ مارس. من معه المفتاح، ومن المسؤول الرسمي؟	am_michael	fallback	112	unproven	conflicting text evidence
+B2	D145	C	?		am_onyx	cast	181	unproven	no text evidence
+B2	D146	A	f	المزارعون سيقولون إن الماء يتبخر قبل التاسعة.	bm_george	cast	174	agree	conflicting text evidence
+B2	D146	B	m	القيد أربع ساعات للسقي، قبل الثامنة صباحًا.	am_michael	fallback	110	agree	
+B2	D147	A	m	إذن لا تفتحي ظهر هذه، لأن الضمان يذهب في اللحظة التي تفعل فيها ذلك.	af_heart	fallback	177	AGAINST	conflicting text evidence
+B2	D147	B	f		am_michael	cast	111	AGAINST	no text evidence
+B2	D148	A	m	الضمان قائم لأن أحدًا لم يفتحه. وهذا هو السبب كله.	af_heart	fallback	182	AGAINST	
+B2	D148	C	m	الشاشة تتجمّد عند النقطة نفسها كل مرة أشغّله، وهذا هو الجزء المزعج.	af_heart	fallback	179	AGAINST	
+B2	D149	A	m	إذن كانت الزيارة في وقت غير مناسب لهم والعطل غير مناسب لك، وليس أي منه	af_heart	fallback	180	AGAINST	conflicting text evidence
+B2	D149	B	f	الفنّي غير متاح إلى الخميس.	am_michael	cast	112	AGAINST	
+A1	D15	A	learner		af_heart	fallback	187	learner-part	no text evidence
+A1	D15	B	m	توقف هاتفي عن الشحن منذ أمس.	am_michael	fallback	108	agree	
+B2	D150	A	f	اسألي أمينة المكتبة. تعرف ما لا يعرفه الفهرس.	bm_george	cast	178	agree	conflicting text evidence
+B2	D150	B	m	هي ليست عند المكتب.	am_michael	fallback	113	agree	
+B2	D151	A	?	صندوق واحد، أربعمئة خطاب، ولا فهرس غير قائمة سنوات.	af_heart	fallback	179	unproven	conflicting text evidence
+B2	D151	C	m	إذن أقرأ أربعمئة خطاب.	am_onyx	cast	182	AGAINST	
+B2	D152	A	f	الافتتاحية رأي. وليست مصدرًا لرقم.	af_heart	fallback	176	agree	conflicting text evidence
+B2	D152	B	m	التقرير متقادم والرقم تغيّر، والمصدر الثاني غير موثوق.	am_michael	fallback	113	agree	conflicting text evidence
+B2	D153	A	f	هكذا يُقال في كل مكان قبل الغداء، ومما لا شك فيه أنه سيكون حقيقة قبل ا	bm_george	cast	178	agree	
+B2	D153	B	m	والصورة؟ مكتب الإعلام أرسل لنا صورة أربعين شخصًا واقفين في المقدّمة.	am_michael	fallback	112	agree	
+B2	D154	A	m	إذن تبيّن أنه من مكان آخر، والشخص الذي تُجرى معه المقابلة ليس فيه أصلً	bm_george	cast	174	AGAINST	
+B2	D154	C	m	التعليق يقول هنا. والظلال تقول مكانًا آخر.	af_heart	fallback	185	AGAINST	
+B2	D155	A	f	ستين. والباقي عُدّ مرتين عند البوابة.	af_heart	fallback	177	agree	
+B2	D155	B	m		am_michael	fallback	109	agree	no text evidence
+B2	D156	A	m		af_heart	fallback	179	AGAINST	no text evidence
+B2	D156	B	m	عملي كمحاوِر أن أطرح السؤال الصعب، فها هو. متى عرفتم؟	am_michael	cast	112	agree	
+B2	D157	A	m	قلت إن الخطاب غير موجود.	af_heart	fallback	179	AGAINST	
+B2	D157	B	m	تسع سنوات على هذا الملف مراسلةً له، ومعي الخطاب.	am_michael	fallback	110	agree	conflicting text evidence
+B2	D158	A	m	كان الانطباع أنه قرار.	af_heart	fallback	178	AGAINST	
+B2	D158	B	m	وضّح أي نقطة؟	am_michael	fallback	110	agree	
+B2	D159	A	m	هذا ما يقوله القانون، والقانون هو ما عليّ اتباعه.	af_heart	fallback	178	AGAINST	conflicting text evidence
+B2	D159	B	m	أنت تقول لي إن الوظيفة ذهبت.	am_michael	cast	110	agree	
+A1	D16	A	learner	المخبز عند الناصية يفتح في السادسة.	af_heart	fallback	168	learner-part	
+A1	D16	B	m		am_michael	fallback	106	agree	no text evidence
+B2	D160	A	m	اختيار له استمارة، والاستمارة هي موضع التفاوض.	af_heart	fallback	178	AGAINST	
+B2	D160	B	m	هذا ليس استغناءً عن عاملين. هذا اختيار.	am_michael	fallback	112	agree	
+B2	D161	A	m	نعترض على طلب القائمة.	af_heart	fallback	181	AGAINST	
+B2	D161	B	?		am_michael	fallback	113	unproven	no text evidence
+B2	D161	C	m	نعترض على طلب القائمة.	af_heart	fallback	181	AGAINST	
+B2	D162	A	?		af_heart	fallback	175	unproven	no text evidence
+B2	D162	B	m	هناك اسم الجمعة مرتين واسم الاثنين غائب تمامًا.	am_michael	fallback	110	agree	
+B2	D163	A	m	كم من الوقت قبل أن يصير طبيعيًا؟	af_heart	fallback	178	AGAINST	
+B2	D163	B	f	شاهد أولًا، واكتب الأشياء الأربعة التي ستنساها.	am_michael	fallback	111	AGAINST	
+B2	D164	A	?	إذن خذي المنصب وغيّري الجدول، وأظهري بعض المبادرة في أثناء ذلك.	bm_george	cast	176	unproven	conflicting text evidence
+B2	D164	B	m	أنا بدوام جزئي وأغطّي أسبوعين كاملين في الشهر.	am_michael	fallback	112	agree	
+B2	D165	A	f	اكتبيهما، وأرسلي الخطاب إليّ لا إلى المكتب.	bm_george	cast	176	agree	
+B2	D165	B	m	انظر إلى الباب لا إلى المخطط، ووسّع الفتحة قبل الشتاء.	am_michael	fallback	114	agree	
+B2	D166	A	f	هذا غير ممكن.	bm_george	cast	172	agree	
+B2	D166	B	m	يدخل ولا يستطيع أن يستدير، لأن الممر ضيّق في المقدّمة.	am_michael	fallback	112	agree	
+B2	D167	A	f	سأرسل لك المسوّدة قبل الطبع.	af_heart	fallback	178	agree	
+B2	D167	B	m	من تحتاجها لا تستخدم الإنترنت، وليس عماها هو السبب.	am_michael	fallback	111	agree	
+B2	D168	A	m		af_heart	fallback	179	AGAINST	no text evidence
+B2	D168	B	m	لم نتحرّك أربعين دقيقة واللوحة تقول في الموعد.	am_michael	fallback	111	agree	
+B2	D169	A	m	الطريق مغلق عند المفرق.	bm_george	cast	172	AGAINST	
+B2	D169	B	f	اللافتة تقول إنه مفتوح.	am_michael	cast	112	AGAINST	
+A1	D17	A	learner		af_heart	fallback	196	learner-part	no text evidence
+A1	D17	B	m	هذا الملف لا يفتح عندي. كلمة المرور لا تعمل.	am_michael	fallback	97	agree	
+B2	D170	A	m	نفدت القسائم عند الظهر.	af_heart	fallback	181	AGAINST	
+B2	D170	B	f	لحسن الحظ ليس عليّ أن أكون في مكان الليلة، فانتظار ليلي ومبيت ممكن.	am_michael	cast	112	AGAINST	
+B2	D171	A	m	هذا هو الطبق الرابع هذا الشهر. والحرفة أقدم من كل منها.	af_heart	fallback	176	AGAINST	conflicting text evidence
+B2	D171	B	f	والرسم؟	am_michael	fallback	112	AGAINST	
+B2	D172	A	m	هي الحجة التي تعمل. أحضري صديقًا، وسأتفاخر بافتتاحيتي.	af_heart	fallback	180	AGAINST	
+B2	D172	B	m		am_michael	fallback	112	agree	no text evidence
+B2	D173	A	m	للنادي رحلة كل شهر. والساحل سيكون هناك الشهر القادم.	bm_george	cast	179	AGAINST	conflicting text evidence
+B2	D173	B	m	تقول ذلك كل يوم خميس، وكل يوم سبت تكون في السيارة قبل التاسعة.	am_michael	cast	111	agree	
+B2	D174	A	f	من الباب. الدخول هو المشكلة لا الكلمات، ويحتاج تكرارًا قبل الخميس.	af_heart	fallback	177	agree	
+B2	D174	B	m	وإن لم تنتظر القاعة؟	am_michael	fallback	111	agree	
+B2	D175	A	f		af_heart	fallback	181	agree	no text evidence
+B2	D175	B	m	إذن تنتظر السطر. لا تخمّن إشارة؛ الإشارة المخمّنة أسوأ من المتأخرة.	am_michael	cast	110	agree	
+B2	D176	A	f	مدير المسرح سيلقّنك، ولن يعرف أحد في القاعة.	bm_george	cast	181	agree	conflicting text evidence
+B2	D176	B	f	عندي سطر واحد لا أتذكره.	am_michael	fallback	112	AGAINST	
+B2	D177	A	f	اللافتة قرار. كتبها أمين المتحف السابق ولم يدافع أحد عن إعادة كتابتها.	af_heart	fallback	180	agree	
+B2	D177	B	f	إذن يدان يفصل بينهما مئة عام.	am_michael	fallback	111	AGAINST	
+B2	D178	A	m		bm_george	cast	176	AGAINST	no text evidence
+B2	D178	B	m	إذن قل لهم إن إطارًا مكسورًا من ١٧٨٠ وثيقة، وإطارًا معاد البناء أثاث.	am_michael	cast	114	agree	
+B2	D179	A	f	إذن القائمة عند المتحف وليست على الجدار.	bm_george	cast	174	agree	conflicting text evidence
+B2	D179	B	m	أحدهم يقرأه خطأ بالفعل. ابن عمي يقرأه اسمًا آخر.	am_michael	fallback	110	agree	
+A1	D18	A	learner	صباح الخير. تفضل بالجلوس.	af_heart	fallback	175	learner-part	
+A1	D18	B	m		am_michael	fallback	114	agree	no text evidence
+B2	D180	A	m	لهذا الشدّ. الأشعة تُظهر تمزّقًا في خلف الساق، ولا يوجد جرح، لكن التمز	af_heart	fallback	184	AGAINST	
+B2	D180	B	f	هذا معظم أسبوعي.	am_michael	fallback	111	AGAINST	
+B2	D181	A	f	كان عليك أن تنتظري ثلاثة أسابيع. النسيج لم يكن جاهزًا والتمارين كانت س	af_heart	fallback	177	agree	
+B2	D181	B	m		am_michael	cast	110	agree	no text evidence
+B2	D182	A	f	لأن طبيعية تعني أنك توقّفت عن التمارين.	bm_george	cast	181	agree	conflicting text evidence
+B2	D182	B	m		am_michael	fallback	112	agree	no text evidence
+B2	D183	A	m	هي الوحيدة التي عندي. والباقي ميزانية، والقمامة مشكلة الميزانية.	af_heart	fallback	179	AGAINST	conflicting text evidence
+B2	D183	B	m	جئت لأن الخطاب قال إن الطريق سيُغلق.	am_michael	fallback	111	agree	
+B2	D184	A	f		af_heart	fallback	182	agree	no text evidence
+B2	D184	B	f	هل هذه الغرفة الصحيحة؟ اللافتة تقول صالة رياضة.	am_michael	fallback	113	AGAINST	conflicting text evidence
+B2	D185	A	m	لأن النسختين الأوليين كانتا صادقتين.	af_heart	fallback	184	AGAINST	conflicting text evidence
+B2	D185	B	f	تقول مرفق لأن المال لا يكفي لحوض سباحة، والجمهور طُلب منه حوض.	am_michael	cast	111	AGAINST	
+B2	D186	A	f		bm_george	cast	175	agree	no text evidence
+B2	D186	B	m	لكل حركة تنويع، وسأُريه قبل أن تحتاجه.	am_michael	cast	116	agree	
+B2	D187	A	m		af_heart	fallback	181	AGAINST	no text evidence
+B2	D187	B	m	قبل أن نبدأ: هل هناك ما يؤلم اليوم؟	am_michael	fallback	112	agree	
+B2	D188	A	f	الأسبوع الأول صاخب لأن الجميع متوتّر.	af_heart	fallback	175	agree	
+B2	D188	B	f	الأسبوع الثالث هادئ لأن الجميع يعمل.	am_michael	cast	114	AGAINST	
+B2	D189	A	m	إذن نسمّي الصداقة قبل أن نفترق، لأن أحدًا لم يقل الكلمة طوال الأسبوع، 	af_heart	fallback	174	AGAINST	
+B2	D189	B	f	طلبت مجيئك لأن أسبوعًا بلا كلام ليس خطة.	am_michael	fallback	110	AGAINST	
+A1	D19	A	learner	خمسون دولارًا، وهناك سعر للطلبة.	af_heart	fallback	179	learner-part	
+A1	D19	B	m	لو سمحت. كم يبلغ سعر الشهر هنا؟	am_michael	fallback	117	agree	
+B2	D190	A	m	توقّفي. هذا ليس اعتذارًا، هذا تقرير عن مشاعري.	af_heart	fallback	180	AGAINST	
+B2	D190	B	m	لا. لكنني قلتها للغرفة لا لك، وصدق ذلك لا ينفع.	am_michael	fallback	113	agree	
+B2	D191	A	f	ابدئي بالأصعب عليّ.	af_heart	fallback	176	agree	conflicting text evidence
+B2	D191	B	f	أنتَ تخبر بأخباري قبلي.	am_michael	fallback	113	AGAINST	conflicting text evidence
+B2	D192	A	f		af_heart	fallback	176	agree	no text evidence
+B2	D192	B	m	القائمة عند أربعين والقاعة تتسع لأربعين، والأرملة من الطابق الثاني علي	am_michael	fallback	110	agree	
+B2	D193	A	f		af_heart	fallback	175	agree	no text evidence
+B2	D193	B	m	الأنابيب يمكن أن تنتظر إلى الاثنين. الليلة لا.	am_michael	fallback	112	agree	
+B2	D194	A	f		bm_george	cast	176	agree	no text evidence
+B2	D194	B	m	المفتاح الوحيد ذهب مع الحارس إلى بيته قبل ساعة.	am_michael	fallback	116	agree	
+B2	D195	A	m		af_heart	fallback	181	AGAINST	no text evidence
+B2	D195	B	m	إذن أشكّ في أنك سمعت هذه القصة من قبل.	am_michael	fallback	108	agree	
+B2	D196	A	f	عندنا اثنان متطابقان من عند الباب: الحجم نفسه، والبني نفسه.	af_heart	fallback	181	agree	
+B2	D196	B	m	كان في حالة جيدة عند الطبيب في مارس.	am_michael	cast	110	agree	conflicting text evidence
+B2	D197	A	f	الناس يتمهّلون على ما هو أسوأ. الرجل عند الشبّاك ينتظر بنفاد صبر دوره.	af_heart	fallback	180	agree	
+B2	D197	B	f		am_michael	fallback	111	AGAINST	no text evidence
+B2	D198	A	m	ضاعفها واقبل أن شيئًا سيكون غير كافٍ.	af_heart	fallback	176	AGAINST	
+B2	D198	B	m	تقول الوصفة أربعة، ولا أستطيع مضاعفتها ولو مرة.	am_michael	fallback	115	agree	
+B2	D199	A	f		af_heart	fallback	174	agree	no text evidence
+B2	D199	B	m	اعصر اثنتين، وتوقّف قبل الثالثة.	am_michael	fallback	115	agree	
+A1	D2	A	learner		af_heart	fallback	172	learner-part	no text evidence
+A1	D2	B	m	تفضل.	am_michael	fallback	99	agree	
+A1	D20	A	learner		af_heart	fallback	181	learner-part	no text evidence
+A1	D20	B	m		am_michael	fallback	96	agree	no text evidence
+B2	D200	A	f		bm_george	cast	180	agree	no text evidence
+B2	D200	B	m	إعادة التدوير في السلة الزرقاء عند الباب.	am_michael	fallback	108	agree	
+B2	D201	A	m	ذاب البلاستيك عند العدّاد ولم يستبدله أحد.	bm_george	cast	175	AGAINST	
+B2	D201	B	m	الوقاية هنا فحص واحد في الشهر واسم على الورقة.	am_michael	cast	112	agree	
+B2	D202	A	f	هناك رجل عند النافذة يحتاج أكسجينًا.	af_heart	fallback	173	agree	
+B2	D202	B	m	إذن أنت تصيح، وتصيح رقم الطابق لا كلمة حريق.	am_michael	fallback	109	agree	
+B2	D203	A	m	ابدئي بالخوذة على الطاولة.	bm_george	cast	178	AGAINST	conflicting text evidence
+B2	D203	B	m	ست دقائق لمئتي شخص رقم جيد.	am_michael	fallback	113	agree	
+B2	D204	A	f	إذن نراجع الصفحة التاسعة معًا قبل أن أوقّع أي شيء.	af_heart	fallback	175	agree	
+B2	D204	B	m	قبل أن تقارن أي شيء، اقرأ ما سيدهنه كل عرض.	am_michael	fallback	111	agree	
+B2	D205	A	f	هناك شقّ في الخرسانة عند الباب.	af_heart	fallback	177	agree	
+B2	D205	B	m		am_michael	fallback	109	agree	no text evidence
+B2	D206	A	m	إذن أكتب المطالبة وأثبّت سعر السقف الآن.	bm_george	cast	181	AGAINST	
+B2	D206	B	f	ابدأ بالماء، لأن الماء يقرّر الباقي.	am_michael	fallback	109	AGAINST	
+B2	D207	A	m	إذن يحتاج الطريق إلى مراجعة قبل أن نعطي أي تعليمات.	af_heart	fallback	176	AGAINST	
+B2	D207	B	f	اركب حين أقول لا قبل ذلك.	am_michael	fallback	112	AGAINST	
+B2	D208	A	m		af_heart	fallback	176	AGAINST	no text evidence
+B2	D208	B	f	هذا توقّف، وليس اختياريًا في أغسطس.	am_michael	cast	111	AGAINST	
+B2	D209	A	m	السور يتوقّف قبل الجرف، والممر يصل إليه تمامًا.	af_heart	fallback	175	AGAINST	
+B2	D209	B	m	إذن نعبر عند الجسر لا عند الحجارة.	am_michael	cast	111	agree	
+A1	D21	A	learner	رقم تليفونك لو سمحت.	af_heart	fallback	177	learner-part	
+A1	D21	B	m	صباح الخير. أريد موعدًا عند الطبيب عادل.	am_michael	fallback	100	agree	
+B2	D210	A	f	الحكاية يرويها صوت يعرف أكثر مما يعرفه الصبي.	af_heart	fallback	174	agree	
+B2	D210	B	m	مكان الحدث وزمانه بلدة ميناء في الشتاء، وهذا نصف الأمر.	am_michael	fallback	110	agree	
+B2	D211	A	f		af_heart	fallback	177	agree	no text evidence
+B2	D211	B	m		am_michael	cast	110	agree	no text evidence
+B2	D212	A	f	المراجعات لم تفعل شيئًا لشعبيتها، أما منهج مدرسي فقد فعل.	af_heart	fallback	173	agree	
+B2	D212	B	m	تقول العمة المغزى الأخلاقي وتناقضها النهاية.	am_michael	cast	113	agree	
+B2	D213	A	f	توقّف المشروع تمامًا في الأسبوع الذي لم تصل فيه الدفعة.	af_heart	fallback	177	agree	
+B2	D213	B	m	إذن قل ما كان النطاق وما صار إليه.	am_michael	fallback	111	agree	
+B2	D214	A	f	تعديل واحد، وهو نقل الاختبار قبل البناء، وفّر علينا ثلاثة أسابيع.	af_heart	fallback	176	agree	
+B2	D214	B	m	إذن على الخطة أن تكون واقعية قبل أكتوبر.	am_michael	fallback	110	agree	
+B2	D215	A	f	التقرير شفّاف الآن: الأسبوع السيئ في الصفحة الأولى، وقرأه المجلس قبل ا	af_heart	fallback	180	agree	
+B2	D215	B	m	يؤيّد المدير الخطة قبل أن يصل القهوة، ولا أحد يتفاجأ.	am_michael	fallback	113	agree	
+C1	D216	A	m	أجادل بأنه كان يحمي الموظف المالي، ولا أستطيع إثبات ذلك.	af_heart	fallback	177	AGAINST	
+C1	D216	B	m	ملاحظتك تقول إن القرار أُجّل، وملاحظتي تقول إنه رُفض.	am_michael	fallback	108	agree	conflicting text evidence
+C1	D217	A	f	الفقرة السادسة، في تقدير المدقّق للبرنامج كله.	af_heart	fallback	180	agree	conflicting text evidence
+C1	D217	B	m	إذن نتحقّق من الدفعتين قبل أن ننشر عنهما شيئًا.	am_michael	fallback	111	agree	
+C1	D218	A	f	إذن أريد الافتراض الذي تقوم عليه الدراسة في جملة واحدة، ولم أستطع أن أ	af_heart	fallback	176	agree	conflicting text evidence
+C1	D218	B	m		am_michael	fallback	113	agree	no text evidence
+C1	D219	A	f	تفضّلي، وكوني مختصرة كما تشائين تمامًا.	af_heart	fallback	176	agree	
+C1	D219	B	m	قبل أن نثبّت التاريخ، لديّ ما أطرحه.	am_michael	fallback	112	agree	
+A1	D22	A	learner		af_heart	fallback	175	learner-part	no text evidence
+A1	D22	B	m	في العربة الثانية، عند النافذة.	am_michael	fallback	103	agree	
+C1	D220	A	f	ومع ذلك، الخطر صغير، والتوقيع توقيعكِ.	af_heart	fallback	178	agree	conflicting text evidence
+C1	D220	B	m	اقرأ المسوّدة وقل لي ماذا سيفهم منها شخص من الخارج.	am_michael	cast	111	agree	
+C1	D221	A	f	في الوقت الحالي. قرار سابق يمكن إعادة فتحه بدليل جديد.	af_heart	cast	178	agree	
+C1	D221	B	m		am_michael	cast	112	agree	no text evidence
+C1	D222	A	f	قولي ذلك بدقة، واذكري الموعد الذي تأخّرت إليه.	af_heart	cast	179	agree	conflicting text evidence
+C1	D222	B	m	علينا أن نُعدّ تقرير القرار قبل الخميس.	am_michael	fallback	108	agree	
+C1	D223	A	f	أي بند، ومن طلب التغيير؟	af_heart	fallback	177	agree	conflicting text evidence
+C1	D223	B	m	سأضع ذلك في قسم ما تغيّر.	am_michael	cast	112	agree	
+C1	D224	A	f	هذا هو المقياس الصحيح، لأن التوقيع هو ما يطلق المال.	af_heart	fallback	179	agree	conflicting text evidence
+C1	D224	B	m	سأعيّن شخصًا واحدًا لجمع الأرقام.	am_michael	fallback	111	agree	
+C1	D225	A	f	إذن قوليه قبل أن تجده اللجنة، لأن الإنكار الآن يكلّفنا ضعفًا.	af_heart	cast	178	agree	
+C1	D225	B	m	سأصوغ الخطابين، وستقرأهما الرقابة قبل الصحيفة.	am_michael	cast	113	agree	
+C1	D226	A	f	إذن اقتبسي الأرقام لا البيان.	af_heart	fallback	175	agree	conflicting text evidence
+C1	D226	B	m		am_michael	fallback	113	agree	no text evidence
+C1	D227	A	f	قولي الاثنين، والصمت هو الجزء الذي نفسّره.	af_heart	fallback	178	agree	conflicting text evidence
+C1	D227	B	m	وخطاب ثانٍ وشيك، وسيقرأونه قبل خطابنا.	am_michael	cast	110	agree	
+C1	D228	A	f	دفعة متأخرة أخرى والمراجعة تصل قبل أن نكتب المحضر.	af_heart	fallback	178	agree	
+C1	D228	B	m	قبل أن نقطع أي شيء، كم يكلفنا الفريق الثاني فعلًا؟	am_michael	fallback	110	agree	
+C1	D229	A	f	لأن التغطية تتضاءل شهرًا بعد شهر حتى لا يستطيع الفريق ردم الفجوة إطلاق	af_heart	fallback	172	agree	
+C1	D229	B	m		am_michael	fallback	108	agree	no text evidence
+A1	D23	A	learner	نعم، متاحة من الشهر القادم.	af_heart	fallback	180	learner-part	
+A1	D23	B	m		am_michael	fallback	96	agree	no text evidence
+C1	D230	A	f	يعرفون. ثلثهم بعقود مؤقتة، وقد خرجت الإشعارات قبل اجتماعنا.	af_heart	fallback	176	agree	
+C1	D230	B	m		am_michael	fallback	109	agree	no text evidence
+C1	D231	A	f		af_heart	fallback	182	agree	no text evidence
+C1	D231	B	m	وكيف يبدو الشهر السلبي؟	am_michael	cast	110	agree	
+C1	D232	A	f	لا شيء. تحدّد مدة للبناء كله ولا تقول شيئًا عن الأسبوع الذي داخله.	af_heart	fallback	179	agree	
+C1	D232	B	m	وماذا تقول المواصفة عن ذلك الأسبوع؟	am_michael	cast	112	agree	
+C1	D233	A	f		af_heart	fallback	175	agree	no text evidence
+C1	D233	B	m	اعرض عليّ السيناريو الذي ستقدمه.	am_michael	cast	111	agree	
+C1	D234	A	f	إذن قولي ما يوفّره، وكوني حاسمة فيه، بلا شرائح.	af_heart	fallback	180	agree	conflicting text evidence
+C1	D234	B	m		am_michael	fallback	110	agree	no text evidence
+C1	D235	A	f		af_heart	fallback	179	agree	no text evidence
+C1	D235	B	m	التقرير يقول إن التغيير مفيد وغير مثير للجدل، وهذا غير صحيح.	am_michael	fallback	112	agree	
+C1	D236	A	f	إذن اكتبي شرط المراجعة، واكتبيه بحيث يمكن استخدامه.	af_heart	fallback	180	agree	
+C1	D236	B	m		am_michael	fallback	113	agree	no text evidence
+C1	D237	A	f	فرضيتي أن النموذج تغيّر والإرشادات لم تتغيّر.	af_heart	cast	177	agree	
+C1	D237	B	f	فشلت السياسة، وأريد التشخيص قبل الاجتماع.	am_michael	fallback	109	AGAINST	
+C1	D238	A	m	فشل الكشف عند سطر سقط من الإرشادات، ولم أره.	af_heart	fallback	180	AGAINST	conflicting text evidence
+C1	D238	B	m	اشرح لي الفحص الذي طُلب منك إجراؤه.	am_michael	fallback	113	agree	
+C1	D239	A	f	لم ينظر أحد إلى التعرض في الشهر الأول.	af_heart	fallback	176	agree	
+C1	D239	B	m	عمل المكتبان بلا توافق بينهما.	am_michael	cast	108	agree	
+A1	D24	A	learner		af_heart	fallback	172	learner-part	no text evidence
+A1	D24	B	m		am_michael	fallback	112	agree	no text evidence
+C1	D240	A	f	إذن اعرضي عليّ الخيارين القابلين للمقارنة جنبًا إلى جنب.	af_heart	fallback	178	agree	
+C1	D240	B	m	لا، لكن المال يُلزمنا بالبتّ قبل سبتمبر.	am_michael	cast	112	agree	
+C1	D241	A	f		af_heart	fallback	175	agree	no text evidence
+C1	D241	B	f	تجربته لشهر تعزز الاتفاق بكلفة ضئيلة.	am_michael	fallback	111	AGAINST	
+C1	D242	A	f	الخيار التقليدي آمن وبطيء.	af_heart	cast	182	agree	
+C1	D242	B	m		am_michael	cast	113	agree	no text evidence
+C1	D243	A	f	يزعمون أن النموذج تغيّر في يونيو ولا يعطون رقمًا لذلك.	af_heart	fallback	176	agree	conflicting text evidence
+C1	D243	B	m	إذن خطاب الموظفين يهم أكثر من الجدل في الجريدة، وقد انتقلت الجريدة إلى	am_michael	fallback	112	agree	
+C1	D244	A	m		af_heart	fallback	177	AGAINST	no text evidence
+C1	D244	B	m	إذن الاجتماع كان مكان إصلاح ذلك: تحدّث الرئيس بصراحة عن التأخير، وهذا 	am_michael	fallback	111	agree	
+C1	D245	A	f	إذن يحتاج الرقم إلى القاعدة إلى جانبه: قولي متى وصلت الشكوى وما تسمح ب	af_heart	fallback	179	agree	conflicting text evidence
+C1	D245	B	m	القاعدة تحظر الدفع مرتين قبل يونيو، وهذا هو القيد كله.	am_michael	cast	110	agree	
+C1	D246	A	f		bm_george	cast	175	agree	no text evidence
+C1	D246	B	m	قبل أن تقتبس الرقم في تلك القصة، يجب أن تعرف ما هذه الصحيفة.	am_michael	fallback	113	agree	conflicting text evidence
+C1	D247	A	m	إذن أعيدي ترتيبها، وانظري هل تبقى القصة قائمة.	af_heart	fallback	176	AGAINST	
+C1	D247	B	f	المتحدث باسم الوزارة أكّد رقمًا واحدًا وتوقف عند ذلك.	am_michael	fallback	110	AGAINST	
+C1	D248	A	f	تستطيع معرفة الرقم والتاريخ ومن وقّع الأمر.	af_heart	cast	174	agree	conflicting text evidence
+C1	D248	B	f	قبل أن ننشر هذه القطعة عن أمر الوزارة، أخبريني بما تستطيع هذه الصحيفة 	am_michael	fallback	113	AGAINST	
+C1	D249	A	f	إذن يفتتح التقرير بترتيب الحدثين، لأن هذا الترتيب هو ما يجعله خطأ.	af_heart	cast	174	agree	conflicting text evidence
+C1	D249	B	m	بدأت التجربة السريرية قبل أن يجتمع هذا المجلس أصلًا، وهذا أول خطأ.	am_michael	fallback	112	agree	
+A1	D25	A	learner		af_heart	fallback	172	learner-part	no text evidence
+A1	D25	B	m		am_michael	fallback	101	agree	no text evidence
+C1	D250	A	f	إذن من لم يُخبروا بما كانت المقابلة الثانية من أجله هم من وقع عليهم ال	af_heart	fallback	178	agree	
+C1	D250	B	m	مكتب الجهة الراعية طلب من المحللة أن تحذف صفّين.	am_michael	fallback	114	agree	
+C1	D251	A	f	ما سيحدث للعينات بعد السنوات العشر غير موضّح في أي مكان: من يجوز له ال	af_heart	fallback	176	agree	
+C1	D251	B	m		am_michael	fallback	108	agree	no text evidence
+C1	D252	A	f	ولا رقم منهما هو الذي سيقتبسه المجلس.	af_heart	fallback	178	agree	conflicting text evidence
+C1	D252	B	m	قراءة جزئية للقسم الثاني تعطي رقمًا مختلفًا عن رقم العنوان.	am_michael	fallback	112	agree	
+C1	D253	A	f	أجبت عنها في النهاية لأن الجواب غير مريح.	af_heart	fallback	173	agree	
+C1	D253	B	m	افتتاحية مطولة تقول الشيء نفسه ثلاث مرات ولا تسمي أحدًا.	am_michael	fallback	111	agree	
+C1	D254	A	m	مثال واحد لا يحمل النتيجة.	af_heart	fallback	174	AGAINST	
+C1	D254	B	f	القصد واضح، وحساسية الموضوع هي السبب في عدم ظهور أي اسم.	am_michael	fallback	112	AGAINST	
+C1	D255	A	f	إذن اكتبي تلك الجملة في المسودة وليتبعها الجدول.	af_heart	fallback	177	agree	conflicting text evidence
+C1	D255	B	m	الجدول كله يقوم على حساب واحد لم يفحصه أحد.	am_michael	cast	112	agree	
+C1	D256	A	f	إذن اعرضي المدى، لا المتوسط.	af_heart	fallback	177	agree	conflicting text evidence
+C1	D256	B	m	يتقلب بخُمس من شهر إلى التالي، والمتوسط يسطّح التأرجح.	am_michael	fallback	112	agree	
+C1	D257	A	f	إذن هو يعرض مارس لا السنة، وعلى الشريحة أن تقول أيهما.	af_heart	cast	174	agree	conflicting text evidence
+C1	D257	B	m	الشهر الغائب من المفترض أنه في الملحق، ولم ينظر أحد.	am_michael	fallback	112	agree	
+C1	D258	A	f	أريد الملف قبل الاجتماع، لا بعده.	af_heart	fallback	174	agree	conflicting text evidence
+C1	D258	B	m	قل ما تحتاجه بكلماتك، وسأعيده إليك قبل أن أجيب.	am_michael	fallback	110	agree	
+C1	D259	A	f	الفريق الثاني هو بالضبط ما غيّر عبء العمل وطبيعة العلاقة بين المديرين.	af_heart	fallback	181	agree	
+C1	D259	B	m	تشكيل فريق ثانٍ غيّر عبء العمل، ولم يسألنا أحد.	am_michael	fallback	109	agree	
+A1	D26	A	learner		af_heart	fallback	168	learner-part	no text evidence
+A1	D26	B	m		am_michael	fallback	97	agree	no text evidence
+C1	D260	A	f	إذن كوني جسورة واتركي التفاصيل لنا.	af_heart	fallback	174	agree	
+C1	D260	B	m	اترك لهما أسبوعًا للتفكير، وضع التاريخ كتابة.	am_michael	fallback	112	agree	
+C1	D261	A	f	إذن خففي الصياغة، فحساسية التعامل مع العملاء جزء من هذا العمل، وعلى ال	af_heart	cast	174	agree	
+C1	D261	B	m	قبل أن نكتب سطرًا، أخبرني بما فعله، لا بالسمة التي تسميها.	am_michael	fallback	113	agree	
+C1	D262	A	f	أريد أن أسمّي إنجازًا واحدًا قبل أن نكمل.	af_heart	fallback	179	agree	
+C1	D262	B	m	سمّه، ثم ننظر إلى الشهر ككل.	am_michael	cast	112	agree	
+C1	D263	A	f	ضعي التاريخ إلى جانب كل جملة وإلا قُرئت كرأي.	af_heart	cast	176	agree	conflicting text evidence
+C1	D263	B	m	صفحة واحدة، ثلاث جمل، ولا صفة بلا مثال ذي معنى إلى جانبها.	am_michael	fallback	111	agree	
+C1	D264	A	f	إذن ملف الموظفين هو السجل الذي يحسم متى ترك.	af_heart	cast	174	agree	
+C1	D264	B	m	الموظف الإداري الذي وقّع الرد على الشكوى ترك الشركة.	am_michael	cast	109	agree	
+C1	D265	A	f	إذن قولي من غيّره ومتى، لأنه جرى التدخّل في الملف وهو مفتوح.	af_heart	fallback	176	agree	conflicting text evidence
+C1	D265	B	m	الرد الأول كان غير مقبول على الإطلاق، والانقطاع لم يُشرح للعملاء أبدًا	am_michael	fallback	110	agree	
+C1	D266	A	f	ابدئي بالحادثة، فهي المتفق عليها.	af_heart	fallback	175	agree	conflicting text evidence
+C1	D266	B	m	ملف شؤون الموظّفين يذهب إلى المحامي لا إلى الخطاب.	am_michael	fallback	111	agree	
+C1	D267	A	f	من يدير مكتب الدعم المندمج من يونيو؟	af_heart	cast	177	agree	
+C1	D267	B	m	ننشّطه في مكتب الدعم الثاني في أول يونيو، مباشرة بعد هذه الإحاطة، ويتب	am_michael	fallback	112	agree	
+C1	D268	A	f	وما الذي يحرك الناس أسرع من خطاب؟	af_heart	cast	176	agree	
+C1	D268	B	m	مخطّط له الآن، حتى يكون سبتمبر مملًا: رئيسة مكتب الدعم الثاني تدير الم	am_michael	cast	115	agree	
+C1	D269	A	f	التوجيه يومان، والتكيّف يُمنح ربع سنة، لأن هذا تغيير واسع النطاق.	af_heart	cast	174	agree	
+C1	D269	B	m	إذن تقول الصفحة إن الاندماج في 1 يونيو والدمج متدرج ويستمر إلى ديسمبر.	am_michael	fallback	110	agree	
+A1	D27	A	learner		af_heart	fallback	175	learner-part	no text evidence
+A1	D27	B	m		am_michael	fallback	94	agree	no text evidence
+C1	D270	A	f		af_heart	cast	178	agree	no text evidence
+C1	D270	B	m	قبل أن يدافع أحد عن القاعدة، لنقل ما كانت من أجله.	am_michael	fallback	111	agree	
+C1	D271	A	f	مدافع القاعدة كان المكتب الثاني، والمجلس وقّع فقط.	af_heart	cast	181	agree	
+C1	D271	B	m	بطريقة ما لم يقرأ أحد الرسالة الثانية قبل حفظها.	am_michael	fallback	111	agree	
+C1	D272	A	f	التغيير ساعد المكتب الثاني مساعدة كبيرة، والأرقام تقول بقدر أي شيء.	af_heart	fallback	176	agree	
+C1	D272	B	m	قل ما ابتكرناه، ومتى أُصدر، ومن يديره.	am_michael	cast	109	agree	
+C1	D273	A	f	تحمي الجناح أولًا، والجناح هو حيث وقع الوباء.	af_heart	cast	179	agree	
+C1	D273	B	m	قبل أن نتناقش في السياسة، قل من تحميها ومن تكلّفها.	am_michael	cast	111	agree	
+C1	D274	A	f	ما كان ممكنًا في يونيو هو العيادة، والمال لم يكن هناك.	af_heart	fallback	177	agree	
+C1	D274	B	m	قبل نشر التقرير أخبر شخص من الداخل الصحيفة، وذهبت الثقة معه.	am_michael	fallback	110	agree	
+C1	D275	A	f	المال يذهب إلى أحد الاضطرابين والطابور إلى الآخر، وهذا هو الظلم في سطر	af_heart	cast	177	agree	
+C1	D275	B	m	نعزو قصر الانتظار إلى مكتب الحجز الجديد، وننشر الرقم شهريًّا.	am_michael	fallback	112	agree	
+C1	D276	A	f	وكل رقم عليه صحيح؛ المقياس هو ما يخفي الهبوط.	af_heart	fallback	175	agree	
+C1	D276	B	f	قبل أن نحكم على الفيلم، لنقل ما الذي يبيعه.	am_michael	fallback	113	AGAINST	conflicting text evidence
+C1	D277	A	f	التصميم يدفعك إلى النقر قبل أن تقرئي كلمة واحدة.	af_heart	cast	181	agree	
+C1	D277	B	f	انظري إلى النصف الثاني من الفيلم: إنه باهت عن قصد.	am_michael	fallback	110	AGAINST	conflicting text evidence
+C1	D278	A	f	ويُعدّ المتابعون قبل أي بيع بوقت طويل.	af_heart	fallback	176	agree	
+C1	D278	B	f	فكيف تفحصين حملة قبل أن تصدقيها؟	am_michael	fallback	113	AGAINST	conflicting text evidence
+C1	D279	A	f	فابدئي بالبرنامج، لأنهم طلبوا أن يُحكموا عليه.	af_heart	cast	174	agree	conflicting text evidence
+C1	D279	B	f	قبل أن نحكم على هذه الحكومة، لنضع الوعد بجانب السجل.	am_michael	cast	111	AGAINST	
+A1	D28	A	learner		af_heart	fallback	185	learner-part	no text evidence
+A1	D28	B	m	نعم، افعل ذلك.	am_michael	fallback	94	agree	
+C1	D280	A	f	منهجيتهم تحصل على حاشية، والعينة لا تحصل على شيء.	af_heart	cast	179	agree	
+C1	D280	B	f	فلا شيء هنا منهجي، ولا يمكن مقارنة جدولين.	am_michael	fallback	111	AGAINST	conflicting text evidence
+C1	D281	A	f	لأن السيادة كانت الكلمة التي استخدموها حين رُفض التدقيق.	af_heart	fallback	175	agree	
+C1	D281	B	f	فأي رقم هنا يستحق الثقة؟	am_michael	fallback	112	AGAINST	
+C1	D282	A	f	كانت البئر مقدسة، فكان الغسل في مكان آخر.	af_heart	fallback	179	agree	conflicting text evidence
+C1	D282	B	f	وغسل ما قبل العرس؟	am_michael	cast	110	AGAINST	
+C1	D283	A	f	الإحياء استغرق عشرين سنة: لم يكن أحد يشتري العمل قبل ذلك.	af_heart	fallback	176	agree	
+C1	D283	B	f	لا شيء في هذا الشارع تغير في سنة. كيف تؤرخين شيئًا هنا؟	am_michael	fallback	110	AGAINST	
+C1	D284	A	f	نعم، في السنة نفسها: كان الشريط رمزيًا، فالطريق كان يحمل السيارات منذ 	af_heart	fallback	180	agree	
+C1	D284	B	f		am_michael	fallback	108	AGAINST	no text evidence
+C1	D285	A	f	فنرسم حد الجدال قبل أن نبدأ.	af_heart	cast	178	agree	
+C1	D285	B	f	يقبل أن العينة اختارها مكتب الوزارة نفسه.	am_michael	cast	110	AGAINST	
+C1	D286	A	f	وهذا يوصلنا إلى الأحجية: شهر من البيانات غائب ببساطة.	af_heart	fallback	179	agree	
+C1	D286	B	f	هل قيس ذلك الشهر قط؟ لم تستطع الحلقة الدراسية أن تقول.	am_michael	fallback	112	AGAINST	
+C1	D287	A	f	لم يصل إليه أحد، فأقوى دليل عمل أقل عمل.	af_heart	fallback	176	agree	
+C1	D287	B	f	إن لم يستطع الرد على ذلك، يقوم التقرير على شهر أقل.	am_michael	fallback	111	AGAINST	
+C1	D288	A	f	التركيب بسيط: أربعة فصول، أربعة مواسم، وصوت واحد.	af_heart	fallback	182	agree	
+C1	D288	B	f	ابدئي بما يفعله الكتاب. ماذا يصوّر؟	am_michael	cast	112	AGAINST	
+C1	D289	A	f	ارجع إلى المقاطع الغنائية واترك الباقي؛ الحجة في الفصل الثالث، وفيه حك	af_heart	fallback	176	agree	
+C1	D289	B	f		am_michael	cast	111	AGAINST	no text evidence
+A1	D29	A	learner		af_heart	fallback	206	learner-part	no text evidence
+A1	D29	B	m		am_michael	fallback	98	agree	no text evidence
+C1	D290	A	f	في الصفحات العشر الأخيرة، وهي مبهرة ولا تفسر شيئًا. والنكات تسقط لأن ا	af_heart	fallback	179	agree	
+C1	D290	B	f	فأعطيني الحكم في جملة واحدة، ثم دافعي عنه.	am_michael	cast	112	AGAINST	conflicting text evidence
+C1	D291	A	f	توقف محامينا عند الفاصلة وبقي هناك.	af_heart	fallback	179	agree	
+C1	D291	B	f	بجانب تاريخ التسليم كتب أحدهم "أو لاحقًا".	am_michael	fallback	111	AGAINST	conflicting text evidence
+C1	D292	A	f	المستأجر يعدّ الشهر حتى آخر يوم عمل.	af_heart	cast	182	agree	
+C1	D292	B	f	أي قراءة ثالثة؟ تلك التي بجانبها سهم في الهامش؟	am_michael	fallback	112	AGAINST	
+C1	D293	A	f	يكلّف الإلغاء رسم شهر في قراءة ولا شيء في الأخرى.	af_heart	cast	179	agree	
+C1	D293	B	f		am_michael	fallback	111	AGAINST	no text evidence
+C1	D294	A	f	إذن اللقاء الشهري هو المكان الذي سأسأل فيه.	af_heart	fallback	176	agree	
+C1	D294	B	m	أنت في أسبوعك الثالث، فقل لي ما هو غير واضح.	am_michael	fallback	112	agree	
+C1	D295	A	f	انتظار ثلاثة أيام للحصول على موافقة أمر محبط.	af_heart	fallback	178	agree	
+C1	D295	B	m	سأتابع اثنتين منها قبل الجمعة.	am_michael	cast	111	agree	
+C1	D296	A	f	وفي الغرفة شيء واحد أقدم من الفريق: مضرب الكريكيت القديم خلف الباب.	af_heart	fallback	176	agree	
+C1	D296	B	m	ستسمع مني قبل السادسة، حتى إن لم يكن لدي شيء.	am_michael	cast	112	agree	
+C1	D297	A	f	صدرت أرقام انبعاث المصنع بعد عام.	af_heart	fallback	177	agree	
+C1	D297	B	f	والجدال حول من وقّع التقرير؟	am_michael	cast	110	AGAINST	
+C1	D298	A	f	والشغب عند نقطة المياه؟	af_heart	fallback	183	agree	
+C1	D298	B	f	أُلقيت بجانب النهر، حيث يفيض.	am_michael	fallback	111	AGAINST	
+C1	D299	A	f	عيب قاتل واحد في التصميم، وجدته العاصفة الثانية. وفي غرفة مغلقة الغاز 	af_heart	fallback	179	agree	
+C1	D299	B	f		am_michael	cast	110	AGAINST	no text evidence
+A1	D3	A	learner	نعم، لدينا. تفضل.	af_heart	fallback	182	learner-part	
+A1	D3	B	m	هذه ستون. احتفظ بالباقي.	am_michael	fallback	111	agree	
+A1	D30	A	learner	اكتبه الآن إذن. الدورة تبدأ الشهر القادم.	af_heart	fallback	175	learner-part	
+A1	D30	B	m	نعم. كتبت اسمي ليل أمس، لكن ليس التاريخ.	am_michael	fallback	118	agree	
+C1	D300	A	f	لا. سحب المدّعي العام التهمة قبل أن يجيب.	af_heart	fallback	186	agree	
+C1	D300	B	f		am_michael	fallback	112	AGAINST	no text evidence
+C1	D301	A	f	بعضها. والباقي عند عضو مجلس شيوخ لم يقرأها.	af_heart	fallback	181	agree	
+C1	D301	B	f		am_michael	fallback	111	AGAINST	no text evidence
+C1	D302	A	f	شُدّد الخناق على الاتجار عند المعبر، فللوزارة من يقوم بالعمل.	af_heart	fallback	175	agree	
+C1	D302	B	f	وماذا عن القاضي الذي وقّع الأمر؟	am_michael	fallback	111	AGAINST	
+C1	D303	A	m	بقائمة المعاملات، لأن كل معاملة تترك سجلين.	af_heart	fallback	174	AGAINST	conflicting text evidence
+C1	D303	B	f	قرار من كان ذلك؟	am_michael	fallback	110	AGAINST	
+C1	D304	A	m	لأن رسم الامتياز يُدفع مرة وتُقتسم المبيعات كل شهر.	af_heart	fallback	182	AGAINST	
+C1	D304	B	f	وهل كان هناك انخفاض طفيف قبل الدين؟	am_michael	cast	112	AGAINST	
+C1	D305	A	m	تغيّر المورّد، وتغيّرت النكهة معه.	af_heart	fallback	182	AGAINST	
+C1	D305	B	f	ومن يقرر سعر العام القادم؟	am_michael	fallback	109	AGAINST	
+C1	D306	A	f	معادلة واحدة ورسم واحد، والرسم هو المعادلة.	af_heart	fallback	182	agree	
+C1	D306	B	f	قرأتِ الورقة قبلي. فماذا تدّعي فعلًا؟	am_michael	fallback	109	AGAINST	
+C1	D307	A	f	أنجز فريق جراحي النصف الثاني واحتفظ بملاحظاته.	af_heart	fallback	188	agree	
+C1	D307	B	f		am_michael	fallback	112	AGAINST	no text evidence
+C1	D308	A	f	قيس الطرف مرة، قبل العلاج، ولم يقس بعده قط.	af_heart	fallback	181	agree	
+C1	D308	B	f	وهل ظهرت المتلازمة في أي مكان في البيانات؟	am_michael	cast	109	AGAINST	
+C1	D309	A	f	مقطع صار حدثًا جماهيريًا أحد عشر يومًا ثم توقف.	af_heart	fallback	182	agree	
+C1	D309	B	f	وماذا عن الرجل الذي وقّع المقال الأول؟	am_michael	fallback	111	AGAINST	
+A1	D31	A	learner	نعم، وجدي وجدتي، عند الباب.	af_heart	fallback	184	learner-part	
+A1	D31	B	m		am_michael	fallback	114	agree	no text evidence
+C1	D310	A	f	معلّق أخطأ في اسم الشارع، مرتين، على الهواء.	bm_george	cast	179	agree	
+C1	D310	B	f		am_michael	fallback	110	AGAINST	no text evidence
+C1	D311	A	f	كانت السنوات الذهبية أول سنتين، قبل أن يُدفع لأحد.	af_heart	fallback	187	agree	
+C1	D311	B	f		am_michael	fallback	110	AGAINST	no text evidence
+C1	D312	A	f	بيت واحد، تسميه العائلة موروثًا عن الأسلاف ولا تريد بيعه.	af_heart	fallback	177	agree	
+C1	D312	B	f		am_michael	cast	109	AGAINST	no text evidence
+C1	D313	A	f	ابن عم رحّال كان يعرف كل بئر على الطريق.	af_heart	fallback	183	agree	
+C1	D313	B	f	وهل طلب أحد الحماية من بلد؟	am_michael	fallback	111	AGAINST	
+C1	D314	A	f	ابن عم واحد ذهب إلى مدينة كان فيها الرجال المثليون أمرًا عاديًا.	af_heart	fallback	181	agree	
+C1	D314	B	f	ومن يحمل اسم العائلة الآن؟	am_michael	fallback	111	AGAINST	
+C1	D315	A	f	في مخزن، وتقول إنها ما زالت تفكر بأرفف.	af_heart	fallback	191	agree	
+C1	D315	B	f		am_michael	fallback	111	AGAINST	no text evidence
+C1	D316	A	f	أناها وقّعته قبل أن تقرأ سطرًا منه.	af_heart	fallback	185	agree	
+C1	D316	B	f		am_michael	fallback	112	AGAINST	no text evidence
+C1	D317	A	f		bm_george	cast	187	agree	no text evidence
+C1	D317	B	f	وأي اسم هو الأبرز في الملف؟	am_michael	fallback	113	AGAINST	
+C2	D318	A	f		af_heart	fallback	178	agree	no text evidence
+C2	D318	B	m	قبل أن نجيبها، لنقل ما تقوم عليه.	am_michael	cast	113	agree	
+C2	D319	A	f	اقرئي الاعتراض مرة أخرى: إنه عن الرابعة.	bm_george	cast	176	agree	conflicting text evidence
+C2	D319	B	m	ماذا تقول الرابعة ولا تقوله الثالثة؟	am_michael	cast	110	agree	
+A1	D32	A	learner	بالتأكيد. تفضل.	af_heart	fallback	192	learner-part	
+A1	D32	B	m		am_michael	fallback	106	agree	no text evidence
+C2	D320	A	f	إذن الاستبدال وقع بعد كتابة الملخص، ويبدو متعمدًا.	bm_george	cast	177	agree	
+C2	D320	B	m	إذن نطلب المصدر قبل أن نطلب أي شيء آخر.	am_michael	fallback	110	agree	
+C2	D321	A	f	ما وقع كان مخالفة تُغضب، وظلّ يُسمّى خطأ شهرًا.	af_heart	fallback	177	agree	
+C2	D321	B	m	أُغلق الملف، فيمكننا الآن أن نقول ما وقع فعلًا.	am_michael	cast	109	agree	
+C2	D322	A	m	كما ينبغي يعني أن تسمّي ما كلّفني، لا أن تقول إنك آسف فقط.	af_heart	fallback	181	AGAINST	
+C2	D322	B	f		am_michael	fallback	114	AGAINST	no text evidence
+C2	D323	A	f	فقولي لي بما أستطيع أن أعد، وسأعد به.	bm_george	cast	175	agree	conflicting text evidence
+C2	D323	B	m	قبل أن تعد بشيء، أريد أن أقول ما ستكلّفه الوعود.	am_michael	fallback	110	agree	
+C2	D324	A	f	قرأتُها مرتين، وهي تقول ما تنفيه السابعة.	af_heart	fallback	175	agree	
+C2	D324	B	m	قبل أن تُغلق الملف، قارن التصدير بالفقرة السادسة.	am_michael	fallback	112	agree	
+C2	D325	A	f	فقولي لي أين أخطأت، جملةً جملة.	af_heart	fallback	178	agree	conflicting text evidence
+C2	D325	B	m	اقرأ لي ملخّصك، وقُل ما تفعله الإشارة العابرة في الصفحة الثانية.	am_michael	fallback	112	agree	
+C2	D326	A	f	تقول الحاشية إن الرقم بحسب ما نُشر ثلاثة أضعاف الأصل.	af_heart	fallback	173	agree	
+C2	D326	B	m	قُل صريحًا: الرقم كان خطأ، وكنت تعرف ذلك حين كتبت.	am_michael	fallback	112	agree	
+C2	D327	A	f	كان ردّه مماطلًا: طلب اجتماعًا بدل أن يجيب.	af_heart	fallback	177	agree	
+C2	D327	B	m	تشرين الأول هو حين يبرد الجو. اطلب أيلول واعرض دفع النصف.	am_michael	fallback	112	agree	
+C2	D328	A	f	تستطيع، وحينها يأتي سؤال سقوط الحق: من يحتفظ بالعربون؟	af_heart	fallback	178	agree	
+C2	D328	B	m	توقّف البنّاء في آذار، والخسارة بالغة الضخامة لأن العربون ذهب معه.	am_michael	fallback	111	agree	conflicting text evidence
+C2	D329	A	f	يعني أن يعامل العقد كأنه لم يُبرم، ويعود المال.	af_heart	fallback	175	agree	conflicting text evidence
+C2	D329	B	m	ألغيت عقد الإنترنت في حزيران، في وسط انتقالي إلى بيت آخر، وما زالوا يف	am_michael	fallback	111	agree	
+A1	D33	A	learner		af_heart	fallback	178	learner-part	no text evidence
+A1	D33	B	m	حسنًا. توقف عند باب المغادرة، من فضلك.	am_michael	fallback	102	agree	
+C2	D330	A	f	المنظومة ثلاث لجان ومكتب واحد يوقّع.	af_heart	fallback	178	agree	conflicting text evidence
+C2	D330	B	m	قبل أن ننشره، قُل ما تفعله هذه الهيئة لا ما تسمّي به نفسها.	am_michael	fallback	110	agree	
+C2	D331	A	f	اقرئي الجملة الأولى بصوت عالٍ، وأنا أقول لكِ إن كانت تصمد.	af_heart	fallback	176	agree	conflicting text evidence
+C2	D331	B	m		am_michael	fallback	110	agree	no text evidence
+C2	D332	A	f	إذن قُولي ما هي، وأنا أغيّر الملف.	af_heart	fallback	174	agree	
+C2	D332	B	m	إنه مكتب هجين له لقب ونطاق لا يراقبه.	am_michael	fallback	110	agree	
+C2	D333	A	f	مئتا شخص أجابوا عند الصندوق. إنه مقياس بديل عن البلدة.	af_heart	fallback	180	agree	
+C2	D333	B	m	قبل أن ترى اللجنة هذه الصفحة، قُل لي ما يقيسه الرقم.	am_michael	fallback	113	agree	
+C2	D334	A	f	اثنان بالمئة بدرجة كبيرة في شهر لم يتحرّك فيه شيء آخر.	af_heart	fallback	172	agree	conflicting text evidence
+C2	D334	B	m	تقول إن المبيعات ارتفعت بدرجة كبيرة، وارتفعت اثنين بالمئة.	am_michael	cast	112	agree	
+C2	D335	A	f	في الملحق مجموعة متعدّدة، سطر لكل شهر.	af_heart	fallback	180	agree	
+C2	D335	B	m	أعطني رقمًا تقريبيًا للسنة قبل أن أقرأ الحسابات.	am_michael	fallback	112	agree	
+C2	D336	A	m	تقول إنه كان في الغرفة ولا تقول شيئًا عن الظرف.	af_heart	fallback	176	AGAINST	
+C2	D336	B	m	ابدأ بما يثبته الملف وتوقّف حيث يتوقّف.	am_michael	fallback	110	agree	
+C2	D337	A	m	الافتراض المسبق أن ملفًا تامًّا يعني رواية تامة.	af_heart	fallback	173	AGAINST	
+C2	D337	B	m	التخمين الاستنتاجي ما يسمح به السجل، وليس ما يقوله السجل.	am_michael	fallback	110	agree	conflicting text evidence
+C2	D338	A	f	تستطيع، وهو الموضع الوحيد الذي تختلف فيه النسختان.	af_heart	fallback	174	agree	
+C2	D338	B	m	لا يمكن أن يكون الملف قد كُتب قبل الاجتماع، والورقة تقول إنه كُتب.	am_michael	cast	109	agree	conflicting text evidence
+C2	D339	A	f	تقول إن على اللجنة أن تجتمع قبل تثبيت الحجز.	af_heart	fallback	177	agree	
+C2	D339	B	m	استمارة الحجز تقول إن القاعة لنا أيام السبت، ولا تقول غير ذلك.	am_michael	fallback	110	agree	
+A1	D34	A	learner	نعم، عندنا. تفضل.	af_heart	fallback	177	learner-part	
+A1	D34	B	m		am_michael	fallback	104	agree	no text evidence
+C2	D340	A	m	سأرسله، ومن الآن فصاعدًا سيقتبس كل خطاب البند الذي يستند إليه.	af_heart	fallback	174	AGAINST	
+C2	D340	B	m	فاقرأ لي البند، فأنا أدفع مقابل إصلاح لم أطلبه.	am_michael	fallback	111	agree	
+C2	D341	A	f	يسكت عند ذلك لأننا لم نتأخر قطّ.	af_heart	fallback	176	agree	
+C2	D341	B	m	يقول العقد إن التأخير في التسليم إخلال، ويسكت عند ذلك.	am_michael	cast	111	agree	
+C2	D342	A	f	لأن الجدول كان لا بد أن يُنشر، وتأجيل أسبوع يكلّفنا الصيف.	af_heart	fallback	179	agree	conflicting text evidence
+C2	D342	B	m	فلماذا اتُّخذ القرار قبل الاجتماع؟	am_michael	fallback	111	agree	
+C2	D343	A	f	أي رقم، وعلى أي أساس؟	af_heart	fallback	174	agree	
+C2	D343	B	m	تقريرك متأنٍّ، وما زلت أريد أن أثير الشك في رقم واحد.	am_michael	fallback	111	agree	
+C2	D344	A	f	إنهما تتصادمان، والجدول انتصر لأن له موعدًا.	af_heart	fallback	176	agree	
+C2	D344	B	m	تستطيع أن تستغني عن جدول أغسطس وتستشير أولًا.	am_michael	cast	110	agree	
+C2	D345	A	f		af_heart	fallback	174	agree	no text evidence
+C2	D345	B	m	المراجعة أربعمئة كلمة ولا تقول ما يدّعيه الكتاب.	am_michael	fallback	113	agree	
+C2	D346	A	f	احفظي المصطلحات التي يستخدمها الأرشيف وأعيدي صياغة الباقي.	af_heart	fallback	176	agree	
+C2	D346	B	m	ينحدر الفصل إلى التفصيل عند الصفحة العشرين.	am_michael	fallback	111	agree	
+C2	D347	A	f	فكرة واحدة، وهي تنتقل جيدًا: أن الصمت قرار.	af_heart	fallback	181	agree	
+C2	D347	B	m	هناك عرض للفيلم الوثائقي الشهر القادم.	am_michael	cast	111	agree	
+C2	D348	A	f	المسار بيّن لكل من عمل على الآلات.	bm_george	cast	180	agree	
+C2	D348	B	m	الاستنتاج ليس آلية. وما الذي يُظهر خطأك؟	am_michael	fallback	112	agree	
+C2	D349	A	f	عند اللحام، واللحام أُجري على عجل.	af_heart	fallback	174	agree	
+C2	D349	B	m		am_michael	fallback	111	agree	no text evidence
+A1	D35	A	learner		af_heart	fallback	177	learner-part	no text evidence
+A1	D35	B	m	تفضل خمسين.	am_michael	fallback	95	agree	
+C2	D350	A	f	الاستنتاج هو ما طلبه مستقبِل التقرير.	af_heart	fallback	178	agree	conflicting text evidence
+C2	D350	B	m	المستقبِل طلب سببًا لا استنتاجًا.	am_michael	cast	112	agree	
+C2	D351	A	m	إذن الوزارة أعلنت، والمجلس قرّر، والمفوض وقّع.	af_heart	fallback	176	AGAINST	
+C2	D351	B	m	صوّت المجلس على الإغلاق، والمحضر يقول من صوّت.	am_michael	fallback	111	agree	
+C2	D352	A	f	مدنية، وقالت إن مكتب الأبرشية قد وافق.	bm_george	cast	174	agree	
+C2	D352	B	m	من قال لك؟ مدني في مكتبي أم ضابط؟	am_michael	fallback	112	agree	conflicting text evidence
+C2	D353	A	f	فقولي ذلك في البيان، فالبيان يقول إن الأمان شكّله.	af_heart	fallback	177	agree	
+C2	D353	B	m	كان الأمان جزءًا منه، والميزانية هي الجزء الذي قرّر.	am_michael	fallback	110	agree	
+C2	D354	A	f	تراجعنا عن العيادة في الشهر الأول. وقد قلنا ذلك.	bm_george	cast	185	agree	
+C2	D354	B	m		am_michael	cast	112	agree	no text evidence
+C2	D355	A	f	وأنا لن أنسحب من التزامي الآن وقد صار الملف ملفي.	af_heart	fallback	176	agree	
+C2	D355	B	m	وقفت على درجة بيتي في الربيع ووعدت بعيادة في هذا الشارع.	am_michael	fallback	111	agree	conflicting text evidence
+C2	D356	A	f	اغتيال، ولا تهمة، وملف أُغلق في أسبوع.	af_heart	fallback	177	agree	
+C2	D356	B	m		am_michael	cast	110	agree	no text evidence
+C2	D357	A	m	خذي الدفتر وأجري مطابقة الحسابات بنفسك.	bm_george	cast	179	AGAINST	conflicting text evidence
+C2	D357	B	m	ليس كذلك. دفتر الحسابات فيه كل حركة، بما فيها ما تفضّل ألا تراه.	am_michael	cast	110	agree	
+C2	D358	A	m	هذا صندوق النقد. حفظته عامين وأريده أن يخرج من بيتي.	af_heart	fallback	175	AGAINST	
+C2	D358	B	m	سأفعل. ولن أكتب اسمك في ملف ليس عنك.	am_michael	fallback	111	agree	
+C2	D359	A	f	مورّد لم يسلّم شيئًا قط، ومشترٍ وقّع على ذلك.	af_heart	fallback	183	agree	conflicting text evidence
+C2	D359	B	m	إلى أين ذهب المال بعد ذلك؟	am_michael	fallback	112	agree	
+A1	D36	A	learner		af_heart	fallback	176	learner-part	no text evidence
+A1	D36	B	m		am_michael	fallback	113	agree	no text evidence
+C2	D360	A	m	سأكتبها، وسأضع اسمي على النصف الثاني.	af_heart	fallback	179	AGAINST	
+C2	D360	B	m	تقول المسودة الأولى إن الوزير أوضح، والشريط يقول إنه قرأ جملة.	am_michael	fallback	110	agree	
+C2	D361	A	m	لأن المكتب طلب ذلك، وقبلت بلا اعتراض.	af_heart	fallback	179	AGAINST	
+C2	D361	B	f	قبلت بلا اعتراض. وهذه كلمة تعني أنك لم تقرر، وليست تغيرًا في الشعور.	am_michael	cast	109	AGAINST	
+C2	D362	A	m	القبول بلا اعتراض يعني أنني لم أعترض. وقد اعترضت ساعة.	af_heart	fallback	179	AGAINST	conflicting text evidence
+C2	D362	B	m	كتب الموظف أن الغرفة قبلت بلا اعتراض، وهذا ما لم يحدث.	am_michael	fallback	112	agree	
+C2	D363	A	f	ضعي العمل الشاق الممل في العمود ودعهم يقرأون الكلمة.	bm_george	cast	175	agree	
+C2	D363	B	m	العمل غير مرئي إذن، والكشف هو المكان الوحيد الذي يظهر فيه.	am_michael	fallback	110	agree	
+C2	D364	A	m	كم من الوقت قبل أن تتوقف الحركة المتكررة عن الإيلام؟	af_heart	fallback	178	AGAINST	
+C2	D364	B	m	تتفقد الكشف. أما الأرضية فغير مرئية.	am_michael	cast	113	agree	
+C2	D365	A	m	سعري كان للقطعة لا للأيام.	af_heart	fallback	177	AGAINST	conflicting text evidence
+C2	D365	B	m	سعرك يدفع للقطعة. أما الأيام فهي الجزء غير المرئي.	am_michael	fallback	112	agree	
+C2	D366	A	m	كان التبطين احتياطًا قبل الضرر لا شرطًا، وقد قُدمت الشكوى الرسمية في ي	af_heart	fallback	176	AGAINST	
+C2	D366	B	m	هذا حساب الشركة لا حساب القانون، والكسب غير المتوقع كان سعر الأرض.	am_michael	cast	112	agree	conflicting text evidence
+C2	D367	A	f	سأقوله للمفتش، وسأقوله عند هذه البوابة.	af_heart	fallback	177	agree	
+C2	D367	B	m	الشركة تقول إن التلوث من الجريان، والجريان من الساحة.	am_michael	cast	112	agree	
+C2	D368	A	f	الهامش للتواريخ.	af_heart	fallback	179	agree	
+C2	D368	B	m	فاكتبه في الهامش.	am_michael	fallback	113	agree	conflicting text evidence
+C2	D369	A	f	فهو الأرشيف إذًا، وينبغي أن يسمعه أمين الأرشيف في المقاطعة قبل البيع.	bm_george	cast	172	agree	conflicting text evidence
+C2	D369	B	m	تقول الورقة إن العقار ذو طابع منصرم. هكذا يقول البيع إن النظام القديم 	am_michael	fallback	112	agree	
+A1	D37	A	learner		af_heart	fallback	188	learner-part	no text evidence
+A1	D37	B	m		am_michael	fallback	88	agree	no text evidence
+C2	D370	A	f	مرة واحدة صحيحة. استُؤجرت لموسم وبقيت لأن أحدًا لم يُبطل الترتيب.	af_heart	fallback	180	agree	conflicting text evidence
+C2	D370	B	m	فالأسرة كانت من المزارعين المستأجرين لا من الأعيان، والورقة في الردهة 	am_michael	fallback	108	agree	
+C2	D371	A	f	كانت تلك صياغة أمين الأرشيف ولم أغيّرها. قولي ما تريدين بدلًا منها.	af_heart	fallback	175	agree	conflicting text evidence
+C2	D371	B	m	فاكتب الترتيبات الإقطاعية فيه بصراحة، ودع السقف يبقى بقيّةً لها.	am_michael	cast	111	agree	
+C2	D372	A	f	المال الموقوف يُحفظ لينفق من ريعه، وريعه يدفع راتب اثنين من زملائك؛ وذ	af_heart	fallback	177	agree	conflicting text evidence
+C2	D372	B	m	وصل خطاب المموّل هذا الصباح، ويطلب أن يرى المسودة قبل أن تُطبع.	am_michael	fallback	110	agree	
+C2	D373	A	f	نحن طلبنا العمل ودفعنا ثمنه قبل صنعه، والتقرير المطلوب هكذا يجيب عادةً	bm_george	cast	177	agree	conflicting text evidence
+C2	D373	B	m	أنا مدينة، والجملة تقول ذلك؛ وصراحة القول عن الدين أرخص من إخفائه.	am_michael	fallback	113	agree	
+C2	D374	A	f	أنتِ تتهمين مؤلفًا بلَيّ نتيجة. قوليه نتيجةً عن الرسم، لا عنه.	af_heart	fallback	175	agree	
+C2	D374	B	m	السبب أن الرسم يلوي الهبوط، ولويه ليس مصادفة.	am_michael	fallback	110	agree	conflicting text evidence
+C2	D375	A	f	ليست ميتة. هي قائمة قابلة للإيقاظ: السلطة موجودة ويستطيع المجلس إيقاظه	af_heart	fallback	173	agree	conflicting text evidence
+C2	D375	B	m	مرة في السنة تُفتّش الساحات، كما تقول اللائحة، ويُحفظ السجل هنا.	am_michael	fallback	110	agree	
+C2	D376	A	f	إن أردت التنفيذ فاذهبي إلى المجلس واطلبي تفتيشًا كتابةً.	af_heart	fallback	175	agree	
+C2	D376	B	m	أنت الوكيل، فقل لي هنا، بلا ملف: من كان سيأتي وينظر؟	am_michael	fallback	112	agree	
+C2	D377	A	f	المحضر هو الوثيقة الوحيدة التي لا تقول شيئًا. التقرير يقول أربعون ساحة	af_heart	fallback	172	agree	conflicting text evidence
+C2	D377	B	m	لم تفعل لأن الأمر بالكفّ أوقف الأعمال في الوادي، وكانت الأعمال القضية 	am_michael	fallback	110	agree	
+C2	D378	A	m	هذا ما يفعله سرير الموت وأيامه. الكلمات تكون جاهزة قبل الواقعة، ويبدأ 	af_heart	fallback	175	AGAINST	conflicting text evidence
+C2	D378	B	m	يقول خطاب متعهد الجنازة إن الدفن في الحادية عشرة وإن الإحراق مدفوع سلف	am_michael	cast	110	agree	
+C2	D379	A	f	لم أتوصّل، ولا أنوي، ولن أدعها ميتة لم يُحَدّ عليها علنًا لأن صحيفة أخ	bm_george	cast	175	agree	conflicting text evidence
+C2	D379	B	m	الشارع يريد الوقوف عند الأسرة أو القبر ولا أحد يعرف متى يجيء، وأنت رجل	am_michael	fallback	112	agree	
+A1	D38	A	learner		af_heart	fallback	188	learner-part	no text evidence
+A1	D38	B	m		am_michael	fallback	108	agree	no text evidence
+C2	D380	A	f	فكلمة التأبين ينبغي أن تقول الاثنين، لأن الأسرة ستذكر الثلاثاء وتظن أن	bm_george	cast	174	agree	
+C2	D380	B	m	تقول الملاحظات إن جرعة التخفيف رُفعت مرتين في الأسبوع الأخير، وإنه نام	am_michael	fallback	112	agree	
+C2	D381	A	f	اقرئي الجواب وسترين أنه يجيب عن سؤال لم يسأله أحد.	bm_george	cast	177	agree	conflicting text evidence
+C2	D381	B	m	تقول المذكرة إن الوزيرة ستُسأل عن الإفادة الثانية، والجواب مكتوب تحتها	am_michael	fallback	111	agree	
+C2	D382	A	f	لم تُجب بشيء، وكانت مبادرة بالجواب في الحال قبل أن ينتهي السؤال.	bm_george	cast	181	agree	conflicting text evidence
+C2	D382	B	m	أنت تتولى المحضر وأنا أتولى المذكرة، ولن نشير في المقال إلى عمل الآخر 	am_michael	cast	110	agree	
+C2	D383	A	f	تفتتح بالجواب لأن الجواب هو ما سيسمعه القارئ في التسجيل.	af_heart	fallback	178	agree	
+C2	D383	B	m	فضع السؤال أولًا والتسجيل ثانيًا، فيسمع القارئ الفجوة.	am_michael	fallback	109	agree	
+C2	D384	A	f	الافتراض ليس إلا ليبان ما يلزم عنه؛ احذفه فيصير النصف الثاني بلا معنى.	af_heart	fallback	176	agree	
+C2	D384	B	f	فقُلها في السطر الأول، لأن القارئ الذي لا يعلم أنها مبدأ مسلَّم سيسألن	am_michael	fallback	111	AGAINST	
+C2	D385	A	f	الخطوة الثانية فرضية عمل مؤقتة: أمسكها مؤقتًا ويمضي العمل.	af_heart	fallback	173	agree	
+C2	D385	B	m	فدافع عن الثانية، فهناك فقدتُك.	am_michael	fallback	111	agree	
+C2	D386	A	f	فأجيبي عن الأضيق، وضعي عبء الإثبات حيث يقع.	af_heart	fallback	177	agree	conflicting text evidence
+C2	D386	B	m	اعتراض المراجعة أضيق، والجواب عن الأوسع أسهل في الكتابة.	am_michael	fallback	111	agree	
+C2	D387	A	f	في الصفحة الأخيرة أحسن وقع جملة في النص، وأقلّ حجة فيه.	af_heart	fallback	178	agree	conflicting text evidence
+C2	D387	B	m	فاحذف الزينة التي تُزاد على المعنى وأبقِ وقع الجملة إن استطعت.	am_michael	fallback	113	agree	
+C2	D388	A	f	إعادة القول نفسه ليَبيَن: تتعلّم المستوى الرسمي بأن تدفع ثمنه في جملك.	af_heart	fallback	177	agree	conflicting text evidence
+C2	D388	B	m	التقليد مفيد، إن صحّ الاستئذان في اللفظة، كطريق إلى سماع ثمن المستوى.	am_michael	cast	109	agree	
+C2	D389	A	f	هذا ضمير يعود على ما تقدم ولا شيء يتقدمه، فهو ثقب لا إحالة.	af_heart	fallback	177	agree	
+C2	D389	B	f	وفيها أيضًا جملة تقول الشيء نفسه مرتين بلفظين.	am_michael	cast	112	AGAINST	
+A1	D39	A	learner		af_heart	fallback	184	learner-part	no text evidence
+A1	D39	B	m	عندي صداع وأنا متعب جدًّا.	am_michael	fallback	117	agree	
+A1	D4	A	learner	نعم. امشِ مستقيمًا، ثم انعطف يسارًا عند إشارة المرور.	af_heart	fallback	185	learner-part	
+A1	D4	B	m		am_michael	fallback	113	agree	no text evidence
+A1	D40	A	learner		af_heart	fallback	196	learner-part	no text evidence
+A1	D40	B	m	شكرًا. لم أكن أسمعك قبل ذلك.	am_michael	fallback	88	agree	
+A1	D41	A	learner	نعم، عندي واحد في حقيبتي. ما نوع هاتفك؟	af_heart	fallback	190	learner-part	
+A1	D41	B	m		am_michael	fallback	91	agree	no text evidence
+A1	D42	A	learner		af_heart	fallback	187	learner-part	no text evidence
+A1	D42	B	m		am_michael	fallback	105	agree	no text evidence
+A1	D43	A	learner		af_heart	fallback	175	learner-part	no text evidence
+A1	D43	B	m		am_michael	fallback	97	agree	no text evidence
+A1	D44	A	learner	حد اتصل، بس محدش ساب اسمه.	af_heart	fallback	180	learner-part	
+A1	D44	B	m	أخبرتني بالكثير. لديها عمل جديد.	am_michael	fallback	113	agree	
+?	D45	A	learner	بالتأكيد. تعال معي وسأريك المكتب.	bm_george	cast	177	learner-part	
+?	D45	B	m		am_michael	cast	128	agree	no text evidence
+?	D46	A	learner	طبعًا. أولًا، هذا نموذج يومك الأول. من فضلك وقّع هنا واكتب توقيعك هناك	bm_george	cast	168	learner-part	
+?	D46	B	m	بالتأكيد. عرّفت نفسي على الطاقم عند الاستقبال، ولم ألاحظ اللافتة عند ا	am_michael	cast	116	agree	conflicting text evidence
+?	D47	A	learner	هل يمكنك إرسال البريد إلى العميل قبل الاجتماع؟	af_heart	fallback	170	learner-part	
+?	D47	B	m		am_michael	cast	115	agree	no text evidence
+?	D48	A	learner	نعم. غرفة القياس بجانب المرآة.	af_heart	fallback	166	learner-part	
+?	D48	B	m		am_michael	cast	134	agree	no text evidence
+?	D49	A	learner	مرحبًا. قال الموظف عند الباب إنك تبحث عن قميص.	bm_george	cast	179	learner-part	
+?	D49	B	m	إنه ضيّق جدًا عند الكتفين. هل لديكم مقاس أكبر؟	am_michael	cast	113	agree	
+A1	D5	A	learner	خذ هذا الدواء مرتين في اليوم واشرب ماءً كثيرًا.	af_heart	fallback	185	learner-part	
+A1	D5	B	m	عندي صداع والتهاب في الحلق.	am_michael	fallback	115	agree	
+?	D50	A	learner	طبعًا، أو استرداد المال نقدًا إن فضّلت. المجموع مكتوب على الإيصال.	af_heart	fallback	164	learner-part	ambiguous pitch
+?	D50	B	m	نعم، تفضل. هل يمكنني استبدالها بواحدة أكبر؟	am_michael	fallback	122	agree	
+?	D51	A	?		af_heart	fallback	165	unproven	no text evidence; ambiguous pitch
+?	D51	B	f	شكرًا. عندي صداع والتهاب في الحلق.	am_michael	cast	142	AGAINST	
+?	D52	A	m	سأكتب لك وصفة. خذ حبة مرتين في اليوم، والجرعة مكتوبة على العلبة.	af_heart	fallback	174	AGAINST	
+?	D52	B	f	هذه الاستمارة. عندي صداع والتهاب في الحلق وسعال شديد.	am_michael	cast	126	AGAINST	
+?	D53	A	m	تفضل. كيف تشعر اليوم؟	af_heart	fallback	170	AGAINST	
+?	D53	B	?		am_michael	cast	147	unproven	no text evidence; ambiguous pitch
+?	D54	A	m	خلفك، بجانب السلالم.	bm_george	cast	170	AGAINST	
+?	D54	B	?		am_michael	fallback	127	unproven	no text evidence
+?	D55	A	m	خلفك، بجانب السلالم. الغرفة في الطابق الثالث.	bm_george	cast	173	AGAINST	
+?	D55	B	?		am_michael	fallback	127	unproven	no text evidence
+?	D56	A	m	المحول عند المكتب، وعلاقة الملابس في الخزانة. هل هناك سيارة في المرآب؟	bm_george	cast	178	AGAINST	
+?	D56	B	?		am_michael	fallback	114	unproven	no text evidence
+?	D57	A	learner		bm_george	cast	168	learner-part	no text evidence
+?	D57	B	m	جيد. أريد الشوربة مقبلات، واللحم غير مكتمل النضج طبقًا رئيسيًا. هل الل	am_michael	cast	129	agree	
+?	D58	A	learner		bm_george	cast	167	learner-part	no text evidence
+?	D58	B	m	أنا عطشان، فالشوربة أولًا. سآخذها مقبلات، والطبق المميز رئيسيًا، غير م	am_michael	cast	129	agree	
+?	D59	A	learner		bm_george	cast	177	learner-part	no text evidence
+?	D59	B	m		am_michael	fallback	132	agree	no text evidence
+A1	D6	A	learner		af_heart	fallback	182	learner-part	no text evidence
+A1	D6	B	m		am_michael	fallback	100	agree	no text evidence
+?	D60	A	learner	نعم. امشِ على طول هذا الشارع، ثم انعطف يسارًا عند إشارة المرور.	bm_george	cast	172	learner-part	
+?	D60	B	m	على طول، ثم يسارًا عند الإشارة. هل هي بعيدة؟	am_michael	cast	129	agree	
+?	D61	A	learner	انعطف يسارًا عند التقاطع بعد النفق، والمحطة مقابل الميدان، بجوار حديقة	bm_george	cast	177	learner-part	
+?	D61	B	m	جيد. لديّ خريطة، لكن الاتجاهات غير واضحة. ما المسافة؟	am_michael	cast	114	agree	
+?	D62	A	learner	نحو كيلومترين. خذ الأتوبيس من الموقف في الخارج. رقم خط السير أربعة.	bm_george	cast	186	learner-part	
+?	D62	B	m		am_michael	fallback	128	agree	no text evidence
+?	D63	A	learner		bm_george	cast	175	learner-part	no text evidence
+?	D63	B	m	أطفأت الكهرباء ووضعت وعاءً تحت التسريب، لأني سكبت بعض الماء على الأرض.	am_michael	cast	123	agree	
+?	D64	A	learner	من اتصل بك؟	bm_george	cast	181	learner-part	
+?	D64	B	m	أطفأت الكهرباء خلال العاصفة، لأن الماء والكهرباء خطران معًا، وأشعلت شم	am_michael	cast	139	agree	
+?	D65	A	learner	جاء في منتصف الليل. عمل ساعة كاملة، والآن الصنبور جاف. كدت أسقط على ال	bm_george	cast	197	learner-part	
+?	D65	B	m		am_michael	cast	106	agree	no text evidence
+A2	D66	A	learner	نعم. سأضعه في التقويم وأذكّرك قبل الموعد بيوم.	af_heart	fallback	178	learner-part	
+A2	D66	B	m	أنا في العمل الثلاثاء، لأنه يوم عمل. هل تجد لي موعدًا بعد السادسة؟	am_michael	cast	117	agree	
+A2	D67	A	learner	تفضّل. تقويمي مفتوح أمامي.	bm_george	cast	133	learner-part	
+A2	D67	B	m	الخميس مناسب. من فضلك احجزه وأرسل لي تذكيرًا، لأني أنسى دائمًا.	am_michael	cast	114	agree	
+A2	D68	A	learner		bm_george	cast	135	learner-part	no text evidence
+A2	D68	B	m	إذن خطّط بعناية، وأعد تحديد ما تستطيع، وتوقّع تأخيرًا، ولا تتأخر.	am_michael	fallback	113	agree	
+B1	D69	A	learner	درست كل مساء لمدة شهر. لم يكن كافيًا.	bm_george	cast	170	learner-part	conflicting text evidence
+B1	D69	B	m	هذا قرار جيد. أنا طلبت واحدة العام الماضي.	am_michael	cast	116	agree	
+A1	D7	A	learner	العاشرة والنصف، عند البوابة السادسة.	af_heart	fallback	188	learner-part	
+A1	D7	B	m	تفضل. وأريد مقعدًا عند النافذة، من فضلك.	am_michael	fallback	115	agree	
+B1	D70	A	learner	بدأت عام ٢٠١٩. أعرف هذا الشارع منذ سنوات طويلة.	af_heart	fallback	186	learner-part	
+B1	D70	B	m	ما الذي تغيّر؟	am_michael	cast	127	agree	
+B1	D71	A	learner	سمعته قبل ساعة. ما زلت مذهولًا.	af_heart	fallback	176	learner-part	conflicting text evidence
+B1	D71	B	m	هل فزت بجائزة من قبل؟	am_michael	cast	118	agree	
+B1	D72	A	learner	كنت أهدر ساعة في الصباح قبل العمل.	af_heart	fallback	179	learner-part	
+B1	D72	B	m		am_michael	cast	110	agree	no text evidence
+B1	D73	A	learner	عام ١٩٩٨، في مصنع. كنت أكسب قليلًا في البداية.	af_heart	fallback	183	learner-part	conflicting text evidence
+B1	D73	B	m	هل كنت توفّر المال؟	am_michael	cast	111	agree	
+B1	D74	A	learner		af_heart	fallback	174	learner-part	no text evidence
+B1	D74	B	m		am_michael	cast	123	agree	no text evidence
+B1	D75	A	learner	تركت عملي القديم. كانت الساعات طويلة جدًا.	bm_george	cast	137	learner-part	conflicting text evidence
+B1	D75	B	m	هل تتوقّع أن تحصل عليها؟	am_michael	cast	112	agree	
+B1	D76	A	learner	نعم، واحد. روجت للدكان على صفحة محلية الشهر الماضي.	af_heart	fallback	179	learner-part	conflicting text evidence
+B1	D76	B	m	ابن عمي مهندس. يريد أن يفتح دكانًا، لكنه لا يستطيع تحمّل تكلفته.	am_michael	cast	110	agree	
+B1	D77	A	learner	آمل أن أحصل على راتب عادل. الإيجار هنا مرتفع، فكل جنيه في حسابي مهم.	bm_george	cast	184	learner-part	
+B1	D77	B	m	تفضّل بالدخول. لقد تقدّمت لوظيفة المحرّر. نحن نغطي التجارة والمال.	am_michael	cast	123	agree	conflicting text evidence
+B1	D78	A	learner	عشرون دقيقة، كما تقول الشاشة. الطقس سيئ.	bm_george	cast	133	learner-part	
+B1	D78	B	m	منذ الخامسة. هل يوجد بنك للعملة قبل التفتيش؟	am_michael	cast	114	agree	
+B1	D79	A	learner	المخيّم منفصل. الضيوف يستخدمون المسبح هناك. بيت الشباب المجاور يرسل نا	bm_george	cast	182	learner-part	
+B1	D79	B	f	جيد. هل الفطور داخل الرسم؟	am_michael	cast	130	AGAINST	conflicting text evidence
+A1	D8	A	learner		af_heart	fallback	179	learner-part	no text evidence
+A1	D8	B	m	تفضل.	am_michael	fallback	101	agree	
+B1	D80	A	learner	عشرة يوروات. تستطيع الدفع بالبطاقة، أليس كذلك؟	bm_george	cast	176	learner-part	
+B1	D80	B	m	أستطيع. مكان إقامتي قريب من الميناء، لذلك سأعود ماشيًا.	am_michael	cast	123	agree	
+B1	D81	A	learner	ابدأ بالجدول. التاريخ والجغرافيا يوم الاثنين، والأدب يوم الثلاثاء.	bm_george	cast	133	learner-part	
+B1	D81	B	m	أقرأ عنه طوال الأسبوع، فعندي ملاحظات كثيرة في دفتري.	am_michael	cast	112	agree	
+B1	D82	A	learner	اجلس قرب النافذة الأسبوع القادم.	af_heart	fallback	179	learner-part	conflicting text evidence
+B1	D82	B	m	أراجع منذ مارس، لكن قواعدي ما زالت ضعيفة.	am_michael	cast	113	agree	conflicting text evidence
+B1	D83	A	learner	نعم، وتقدّمي بطيء. الصباح هو حين أركّز أفضل، لكن المكتبة تفتح متأخرة.	bm_george	cast	137	learner-part	conflicting text evidence
+B1	D83	B	m	أعطاك الدورة معرفة تستطيع استخدامها في العمل.	am_michael	cast	110	agree	conflicting text evidence
+B1	D84	A	learner	إنه كذلك. كنت منزعجًا من نفسي لأني قبلت بسرعة.	bm_george	cast	178	learner-part	conflicting text evidence
+B1	D84	B	m	جيد. تعال واجلس معنا يوم الجمعة.	am_michael	cast	127	agree	
+B1	D85	A	learner	وهل هو مسؤول في المال؟	bm_george	cast	179	learner-part	
+B1	D85	B	m	ليس جيدًا. هو صديق ابن عمي.	am_michael	cast	134	agree	
+B1	D86	A	learner	هل طلبت منه من قبل؟	bm_george	cast	137	learner-part	conflicting text evidence
+B1	D86	B	m	سأطلب من مديري إجازة يوم الجمعة.	am_michael	cast	112	agree	conflicting text evidence
+B1	D87	A	learner	تُستخدم في المذياعات الصغيرة. وتُصنع في الغرفة الأخرى.	bm_george	cast	179	learner-part	
+B1	D87	B	m	ملف ورقي؟	am_michael	cast	130	agree	
+B1	D88	A	learner	إذن اقرأ التعليمات. لا بد أن تكون في الصندوق.	bm_george	cast	137	learner-part	
+B1	D88	B	m	تفضل. إنه كتاب صغير بست لغات، وهو لنسخة مختلفة.	am_michael	cast	111	agree	conflicting text evidence
+B1	D89	A	learner	لا تصل إشارة إلى هذه الغرفة. اكتب رقمك على هذه الورقة.	bm_george	cast	140	learner-part	
+B1	D89	B	m	حاسوب محمول قديم. لوحة المفاتيح لا تعمل.	am_michael	cast	113	agree	
+A1	D9	A	learner		af_heart	fallback	169	learner-part	no text evidence
+A1	D9	B	m	تفضل. هل الإفطار مشمول؟	am_michael	fallback	99	agree	
+B1	D90	A	learner	كان العقد قد تغيّر. أرادوا شخصًا ذا خبرة أكبر.	bm_george	cast	177	learner-part	
+B1	D90	B	m	غير محتمل أن تجدها في ذلك الدرج.	am_michael	fallback	121	agree	
+B1	D91	A	learner	سبب انتظاري لغز بالنسبة لي.	bm_george	cast	138	learner-part	conflicting text evidence
+B1	D91	B	m	كنت قد تدربت لأشهر قبل المسابقة.	am_michael	cast	112	agree	
+B1	D92	A	learner	اكتب الخطة. سأقرأها.	af_heart	fallback	176	learner-part	
+B1	D92	B	m	كان الدكان قد فتح قبل أسبوعين عندما أُغلق الطريق.	am_michael	cast	127	agree	
+B1	D93	A	learner	قبل أن تعرف؟	bm_george	cast		learner-part	
+B1	D93	B	m	هي كذلك. ثم اتصل بي المدير.	am_michael	cast		unproven	
+B1	D94	A	learner	هو وصل إلى الاستنتاج نفسه، وأنا كذلك. الأمر من جهتنا.	bm_george	cast	139	learner-part	
+B1	D94	B	m	إذن الحائط من عمل عائلتك.	am_michael	cast	112	agree	
+B1	D95	A	learner	توقفت عند الرابعة. كانت الحبكة بطيئة.	bm_george	cast	179	learner-part	
+B1	D95	B	m	هو كذلك. استنتاجهم قصير: الماء تغير في يونيو.	am_michael	cast	135	agree	
+B2	D96	A	m	بالتأكيد. ماذا تقول رسالتك عن القاعة؟	bm_george	cast	176	AGAINST	conflicting text evidence
+B2	D96	B	m	هل يمكنك توضيح مكان ورشة الكتابة؟	am_michael	cast	113	agree	
+B2	D97	A	m	خذي وقتك. يمكنني التحرّي في الأمر عندما أعرف الرقم.	bm_george	cast	177	AGAINST	conflicting text evidence
+B2	D97	B	m	لا. أثارت الرسالة ريبتي لأن عنوان المرسل كان مختلفًا.	am_michael	cast	111	agree	conflicting text evidence
+B2	D98	A	m	يمكنك استعارته اليوم. ويمكنني طلب شاحن بديل يبقى لك.	af_heart	fallback	177	AGAINST	conflicting text evidence
+B2	D98	B	m	حاسوبي المحمول لا يشحن. هل يمكنك مساعدتي في معرفة السبب؟	am_michael	fallback	112	agree	conflicting text evidence
+B2	D99	A	?	انظري إلى الأعلى: الأثر فوق الحمّام على السقف، وطلاء السقف أحدث من بقي	bm_george	cast	177	unproven	conflicting text evidence
+B2	D99	B	m	هذه الغرفة الرئيسية. كان المبنى في الأصل ورشة، ولهذا السقف مرتفع.	am_michael	cast	111	agree	
+B2	D99	C	?	هذه الغرفة الرئيسية. كان المبنى في الأصل ورشة، ولهذا السقف مرتفع.	af_heart	fallback	182	unproven	conflicting text evidence
