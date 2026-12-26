@@ -273,6 +273,15 @@ def judge_join(did, texts, quiet=False):
         return {'id': did, 'state': 'unjudgeable', 'why': 'no timing table', 'lines': 0,
                 'fails': []}
     data = data_dialogues()
+    held_lines = data.get(did)
+    if held_lines and len(timing['lines']) != len(held_lines):
+        # A join built from a recording run that stopped early holds fewer lines
+        # than the script: every line after the gap plays under the wrong text, and
+        # judging the windows it does have says nothing about that. It is its own
+        # verdict, named, so a short join cannot pass as clean.
+        return {'id': did, 'state': 'incomplete', 'lines': 0, 'fails': [],
+                'why': 'the join has %d segment(s) and the script has %d line(s)'
+                       % (len(timing['lines']), len(held_lines))}
     words = transcribe(path)
     lines = timing['lines']
     starts = [l['start'] for l in lines] + [timing.get('duration') or (words[-1][1] + 1 if words else 0)]
@@ -385,13 +394,16 @@ def main():
         ap.error('give dialogue ids, --unit, --level or --all')
     if a.limit:
         todo = todo[:a.limit]
-    heard = mismatched = unjudgeable = unverified = 0
+    heard = mismatched = unjudgeable = unverified = incomplete = 0
     rows = []
     for did in todo:
         res = judge_join(did, texts, a.quiet)
         if res['state'] == 'unjudgeable':
             unjudgeable += 1
             print('%s: UNJUDGEABLE (%s)' % (did, res['why']))
+        elif res['state'] == 'incomplete':
+            incomplete += 1
+            print('%s: INCOMPLETE (%s)' % (did, res['why']))
         else:
             heard += res['lines']
             faults = [f for f in res['fails'] if (f[5] if len(f) > 5 else 'fault') == 'fault']
@@ -411,8 +423,8 @@ def main():
                 fh.write('dialogue\tstate\tlines\tfaults\tunverified\n')
             for r in rows:
                 fh.write(r + '\n')
-    print('TOTAL: %d join(s), %d line(s) judged, %d fault(s), %d unverified, %d unjudgeable'
-          % (len(todo), heard, mismatched, unverified, unjudgeable))
+    print('TOTAL: %d join(s), %d line(s) judged, %d fault(s), %d unverified, %d unjudgeable, '
+          '%d incomplete' % (len(todo), heard, mismatched, unverified, unjudgeable, incomplete))
     return 1 if mismatched else 0
 
 
