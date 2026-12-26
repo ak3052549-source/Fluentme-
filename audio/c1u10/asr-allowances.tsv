@@ -1,0 +1,3 @@
+unit	clip	expected	heard	phonemes	why
+C1U10	D244-02-B.mp3	Which parts?	Which part?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U10	D244-12-B.mp3	In accordance with the guidance, we checked every fifth form and not every one.	In accordance with the guidance, we checked every fifth form and not everyone.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
