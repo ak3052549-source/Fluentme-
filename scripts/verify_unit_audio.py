@@ -431,8 +431,8 @@ def word_close(expected, heard, allow):
     return prev[-1] <= 1
 
 
-def hear(path):
-    segs, _ = model().transcribe(path, language='en', beam_size=1)
+def hear(path, beam=1):
+    segs, _ = model().transcribe(path, language='en', beam_size=beam)
     return ' '.join(s.text.strip() for s in segs).strip()
 
 
@@ -529,7 +529,7 @@ def word_exceptions():
     return out
 
 
-def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
+def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, with_fails=False):
     """Judge stored transcripts. Transcribing nothing is what makes a long unit
     checkable in pieces: the transcripts are kept, the verdict is recomputed."""
     fails, skipped, allowed, rows, pending = [], 0, [], [], []
@@ -658,12 +658,12 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
             print('  ALLOWED %-26s expected %r heard %r' % (name, want, got))
     if pending:
         print('INCOMPLETE: %d clip(s) have no transcript yet' % len(pending))
-        return 2
+        return (2, [f[0] for f in fails]) if with_fails else 2
     if fails:
         print('FAIL: %d clip(s) do not say what they were generated from' % len(fails))
-        return 1
+        return (1, [f[0] for f in fails]) if with_fails else 1
     print('PASS: every clip transcribes back to its own text')
-    return 0
+    return (0, []) if with_fails else 0
 
 
 def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
@@ -692,7 +692,31 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
             _save_cache(cache_path, cache)
             if not quiet:
                 print('  heard %-26s %r' % (name, entry['heard']))
-    return judge(d, cache, skip, limit, quiet, compare, plant)
+    rc, failed = judge(d, cache, skip, limit, quiet, compare, plant, with_fails=True)
+    # One wider search before a clip is called a fault. The recogniser reads an
+    # uncommon word wrongly on a narrow beam and rightly on a wide one: C2U2's
+    # "cajole" came back "cudgel" at beam 1 and "cajole" at beam 5 on the same
+    # clip, and the fault was in the reading, not in the audio. The bar is not
+    # lowered - the wide reading still has to match the line's phonemes word for
+    # word - and only a clip that has already failed is heard again.
+    if failed:
+        again = []
+        for name in failed:
+            info = dict((n, i) for n, i in _clips(d, skip, limit)).get(name)
+            path = _audio_for(d, name, info) if info else None
+            if not info or not path or not os.path.exists(path):
+                again.append(name)
+                continue
+            entry = cache.setdefault(name, {})
+            entry['heard'] = hear(path, beam=5)
+            entry['src'] = 'wide'
+            entry['text'] = info['text']
+            entry['sha'] = _sha(path)
+            _save_cache(cache_path, cache)
+            if not quiet:
+                print('  re-heard %-24s %r' % (name, entry['heard']))
+        rc, failed = judge(d, cache, skip, limit, quiet, compare, plant, with_fails=True)
+    return rc
 
 
 def _pcm16k(path):
