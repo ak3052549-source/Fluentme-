@@ -173,7 +173,6 @@ for t in \
     ledger_test \
     unit_identity_test \
     unit_goal_language_test \
-    c1_coverage_test \
     prefer_shadda_test \
     arabic_carry_test \
     spelling_ise_test \

@@ -1,199 +1,200 @@
-# Every grammar point by level and unit, with its English Grammar Profile band.
-# A1 is judged point by point, the profile form named in the evidence column.
-# A2 is judged the same way; B1 to C2 are inventoried and not yet banded: TODO_BAND, not a guess.
-# level	unit	id	order	title_en	egp_band	evidence	flag
-A1	A1U?	G1	1	Subject, object and possessive pronouns	A2	PRONOUNS > possessive :: 'MINE' (A2); subject and object pronouns are A1	ABOVE_LEVEL
-A1	A1U?	G2	2	The verb to be: am / is / are	A1	VERBS > types :: LINKING VERB, 'BE'	
-A1	A1U?	G3	3	Articles: a / an / the	A1	DETERMINERS > articles :: WITH NOUNS	
-A1	A1U?	G4	4	this / that / these / those and plurals	A2	DETERMINERS > demonstratives :: 'THESE' (A2); 'THIS' is A1	ABOVE_LEVEL
-A1	A1U?	G5	5	have / has got	A2	VERBS > types :: SEMI-MODAL AUXILIARY VERBS, 'HAVE (GOT) TO' (A2); no A1 entry for have got	ABOVE_LEVEL
-A1	A1U?	G6	6	Present simple	A1	PRESENT > present simple :: AFFIRMATIVE	
-A1	A1U?	G7	7	Present continuous	A1	PRESENT > present continuous :: AFFIRMATIVE	
-A1	A1U?	G8	8	can / can't	A1	MODALITY > can :: AFFIRMATIVE	
-A1	A1U?	G9	9	Prepositions: in / on / at	A1	PREPOSITIONS > prepostions :: SIMPLE	
-A1	U7	G47	10	was / were	A1	PAST > past simple :: AFFIRMATIVE	
-A1	U7	G48	11	very + adjective: and / but	A1	ADJECTIVES > modifying :: WITH 'VERY'; ADJECTIVES > combining :: WITH 'AND'	
-A1	U7	G51	14	because	A1	CONJUNCTIONS > subordinating :: 'BECAUSE'	
-A1	U8	G52	15	Past simple: regular verbs (-ed)	A1	PAST > past simple :: AFFIRMATIVE	
-A1	U8	G53	16	can for permission	A1	MODALITY > can :: AFFIRMATIVE	
-A1	U8	G54	17	Let's + verb	A2	VERBS > patterns_with to and -ing :: 'MAKE', 'LET' + INFINITIVE WITHOUT 'TO' (B1 for let + object; no A1 entry for let's)	ABOVE_LEVEL
-A1	U8	G56	19	will: plans and intentions	A1	FUTURE > future simple :: AFFIRMATIVE 'WILL'	
-A1	U8	G57	20	Present simple vs present continuous	A2	the contrast itself: both forms are A1, the comparison is A2	ABOVE_LEVEL
-A1	U9	G58	21	Past simple: common irregular verbs	A1	PAST > past simple :: AFFIRMATIVE	
-A1	U9	G61	24	something / anything / nothing	A2	PRONOUNS > indefinite :: NEGATIVE + 'ANYTHING' (A2); 'EVERYTHING', SUBJECT is A1	ABOVE_LEVEL
-A1	U1	G10	10	Subject pronouns	A1	PRONOUNS > subject/ object :: (SUBJECT) STATEMENTS	
-A1	U1	G11	11	be: affirmative	A1	VERBS > linking :: 'BE' + COMPLEMENT	
-A1	U1	G12	12	be: negative	A1	CLAUSES > declarative :: NEGATIVE DECLARATIVE WITH 'BE'	
-A1	U1	G13	13	be: yes/no questions	A1	CLAUSES > interrogatives :: AFFIRMATIVE INTERROGATIVE, WITH 'BE'	
-A1	U2	G15	15	Plural nouns: -s and -es	A2	NOUNS > plural :: PLURAL '-ES' (A2); PLURAL '-S' is A1	ABOVE_LEVEL
-A1	U2	G17	17	a / an	A1	DETERMINERS > articles :: WITH NOUNS	
-A1	U2	G18	18	the	A1	DETERMINERS > articles :: WITH NOUNS	
-A1	U2	G19	19	Possessives: my, your, 's	A2	DETERMINERS > possessives :: SINGULAR NOUN +''S (A2); possessive determiners WITH NOUNS are A1	ABOVE_LEVEL
-A1	U2	G20	20	be: wh-questions	A2	QUESTIONS > wh- :: MAIN VERB 'BE' (A2)	ABOVE_LEVEL
-A1	U2	G21	21	Object pronouns	A1	PRONOUNS > subject/ object :: (OBJECT) 'ME', 'YOU', 'HER', 'HIM', 'US', 'THEM'	
-A1	U2	G22	22	have / has (and have got)	A2	as G5: have got has no A1 entry	ABOVE_LEVEL
-A1	U2	G24	24	and / but / or	A1	CONJUNCTIONS > coordinating :: WORD + WORD	
-A1	U3	G25	25	Numbers and measure words	A1	DETERMINERS > quantity :: WITH PLURAL NOUNS	
-A1	U3	G26	26	it as an empty subject	A2	PRONOUNS > subject/ object :: (SUBJECT) EMPTY 'IT' (A2)	ABOVE_LEVEL
-A1	U3	G27	27	Prepositions of time: in / on / at	A1	PREPOSITIONS > prepostions :: SIMPLE	
-A1	U3	G28	28	Adverbs of time and place	A1	ADVERBS > position :: TIME, END POSITION; PLACE, END POSITION	
-A1	U3	G29	29	Adverbs of frequency	A1	ADVERBS > position :: FREQUENCY, MID POSITION	
-A1	U4	G31	31	Present simple: affirmative	A1	PRESENT > present simple :: AFFIRMATIVE	
-A1	U4	G32	32	Present simple: third person -s	A1	PRESENT > present simple :: AFFIRMATIVE	
-A1	U4	G33	33	like / love / hate + -ing: would like	A1	VERBS > patterns_with to and -ing :: 'WOULD LIKE TO'; 'LIKE' + 'TO'-INFINITIVE OR + '-ING'	
-A1	U4	G34	34	can for requests	A1	MODALITY > can :: QUESTION	
-A1	U5	G35	35	Noun + noun compounds	A1	NOUNS > noun phrases :: NOUN + NOUN	
-A1	U5	G36	36	there is / there are	A1	VERBS > there is/are :: 'THERE IS'; 'THERE ARE'	
-A1	U5	G37	37	Imperatives	A1	CLAUSES > imperatives :: AFFIRMATIVE	
-A1	U5	G38	38	Prepositions of place	A1	PREPOSITIONS > prepostions :: SIMPLE	
-A1	U5	G39	39	Present simple: negative	A1	PRESENT > present simple :: NEGATIVE	
-A1	U6	G41	41	Adjectives before a noun and after be	A1	ADJECTIVES > position :: ATTRIBUTIVE (WITH NOUNS); PREDICATIVE, WITH BE	
-A1	U6	G45	45	Present continuous: affirmative	A1	PRESENT > present continuous :: AFFIRMATIVE	
-A2	A2U1	A2G1	62	could for polite requests	A2	MODALITY > could :: QUESTIONS	
-A2	A2U1	A2G2	63	reflexive pronouns	B1	PRONOUNS > reflexive :: SINGULAR, AFTER PREPOSITIONS (B1)	ABOVE_LEVEL
-A2	A2U1	A2G20	81	question words	A2	QUESTIONS > wh- :: WITH AUXILIARY 'DO'	
-A2	A2U1	A2G21	82	present simple: yes/no questions with do and does	A2	QUESTIONS > yes/no :: LEXICAL VERBS WITH 'DO'	
-A2	A2U1	A2G22	83	present continuous: negative	A2	PRESENT > present continuous :: NEGATIVE	
-A2	A2U1	A2G23	84	present continuous: questions and short answers	A2	PRESENT > present continuous :: QUESTIONS	
-A2	A2U1	A2G24	85	present simple: wh-questions	A2	QUESTIONS > wh- :: WITH AUXILIARY 'DO'	
-A2	A2U2	A2G3	64	one and ones instead of repeating the noun	A2	PRONOUNS > substitution :: 'ONE' (A2); 'ONES' is B1	
-A2	A2U2	A2G4	65	too and enough	B1	ADJECTIVES > modifying :: WITH 'ENOUGH' (B1); WITH 'TOO' is A2	ABOVE_LEVEL
-A2	A2U2	A2G25	86	this, that, these and those	A2	DETERMINERS > demonstratives :: 'THESE'; 'THOSE'	
-A2	A2U2	A2G26	87	irregular plurals	A2	NOUNS > plural :: IRREGULAR PLURAL NOUNS	
-A2	A2U2	A2G27	88	some and any	A2	PRONOUNS > quantity :: 'SOME' AND 'ANY'	
-A2	A2U2	A2G28	89	much, many and a lot of	A2	DETERMINERS > quantity :: 'MUCH' / 'MANY' WITH NEGATIVES	
-A2	A2U2	A2G29	90	comparative adjectives	A2	ADJECTIVES > comparatives :: BEFORE NOUNS	
-A2	A2U2	A2G30	91	superlative adjectives	A2	ADJECTIVES > superlatives :: WITH '-EST'	
-A2	A2U3	A2G5	66	should: advice	A2	MODALITY > should :: AFFIRMATIVE	
-A2	A2U3	A2G6	67	to, because and so	A2	CONJUNCTIONS > subordinating :: SIMPLE (A2); 'BECAUSE' alone is A1	
-A2	A2U4	A2G7	68	Present continuous: happening now	A1	PRESENT > present continuous :: AFFIRMATIVE	
-A2	A2U4	A2G8	69	there is and there are	A1	VERBS > there is/are :: 'THERE IS'; 'THERE ARE'	
-A2	A2U5	A2G9	70	countable and uncountable in negatives and questions	A2	DETERMINERS > quantity :: WITH PLURAL AND UNCOUNTABLE NOUNS	
-A2	A2U5	A2G10	71	some and any in offers and requests	A2	PRONOUNS > quantity :: 'SOME' AND 'ANY'	
-A2	A2U6	A2G11	72	prepositions of movement	A2	PREPOSITIONS > prepostions :: COMPLEX (A2); SIMPLE is A1	
-A2	A2U6	A2G12	73	when, before and after	A2	PAST > past simple :: WITH 'WHEN'; CONJUNCTIONS > subordinating :: SIMPLE	
-A2	A2U6	A2G19	80	must and must not	A2	MODALITY > must :: AFFIRMATIVE; NEGATIVE	
-A2	A2U7	A2G13	74	the past continuous	A2	PAST > past continuous :: AFFIRMATIVE	
-A2	A2U7	A2G14	75	past simple against past continuous	A2	PAST > past continuous :: AFFIRMATIVE against PAST > past simple :: AFFIRMATIVE	
-A2	A2U7	A2G17	78	past simple: negative with did not	A2	PAST > past simple :: NEGATIVE; NEGATION > AUXILIARY VERB 'DO', PAST	
-A2	A2U7	A2G18	79	past simple: questions with did	A2	PAST > past simple :: QUESTIONS	
-A2	A2U8	A2G15	76	be going to: plans and intentions	A2	FUTURE > future with be going to :: AFFIRMATIVE	
-A2	A2U8	A2G16	77	present continuous for future arrangements		the profile has no entry for the present continuous for future arrangements; not guessed	TODO_BAND
-B1	B1U1	B1G1	78	the present perfect: what it is and when			TODO_BAND
-B1	B1U1	B1G2	79	for, since, just, already and yet			TODO_BAND
-B1	B1U1	B1G19	96	been to or gone to			TODO_BAND
-B1	B1U2	B1G3	80	used to: past habits			TODO_BAND
-B1	B1U2	B1G4	81	used to or the past simple			TODO_BAND
-B1	B1U3	B1G5	82	gerund or infinitive after a verb			TODO_BAND
-B1	B1U3	B1G6	83	stop doing or stop to do			TODO_BAND
-B1	B1U4	B1G7	84	the present perfect continuous			TODO_BAND
-B1	B1U4	B1G8	85	question tags			TODO_BAND
-B1	B1U4	B1G20	97	the present perfect or the present continuous			TODO_BAND
-B1	B1U5	B1G9	86	relative clauses: who, which and where			TODO_BAND
-B1	B1U5	B1G10	87	the first conditional			TODO_BAND
-B1	B1U6	B1G11	88	adjectives ending in -ed and -ing			TODO_BAND
-B1	B1U6	B1G12	89	so and such			TODO_BAND
-B1	B1U7	B1G13	90	the passive: is made and was built			TODO_BAND
-B1	B1U7	B1G14	91	must, mustn't, have to and don't have to			TODO_BAND
-B1	B1U8	B1G15	92	the second conditional: if with the past, would with the verb			TODO_BAND
-B1	B1U8	B1G16	93	the past perfect: had with the past participle			TODO_BAND
-B1	B1U9	B1G17	94	reported statements: said and told, one step back			TODO_BAND
-B1	B1U9	B1G18	95	reported questions: asked, if and statement order			TODO_BAND
-B2	B2U10	B2G10	107	the what-cleft			TODO_BAND
-B2	B2U11	B2G11	108	provided that			TODO_BAND
-B2	B2U12	B2G12	109	the more … the less			TODO_BAND
-B2	B2U13	B2G13	110	was/were going to			TODO_BAND
-B2	B2U14	B2G14	111	as much as / as many as			TODO_BAND
-B2	B2U15	B2G15	112	have/get + object + past participle			TODO_BAND
-B2	B2U16	B2G16	113	the future continuous			TODO_BAND
-B2	B2U17	B2G17	114	the -ing clause of reason			TODO_BAND
-B2	B2U18	B2G18	115	be supposed to + infinitive			TODO_BAND
-B2	B2U19	B2G19	116	preposition fronting in relative clauses			TODO_BAND
-B2	B2U1	B2G1	98	Making deductions about the past			TODO_BAND
-B2	B2U20	B2G20	117	impersonal passive reporting			TODO_BAND
-B2	B2U21	B2G21	118	emphatic do / does / did			TODO_BAND
-B2	B2U22	B2G22	119	the third conditional			TODO_BAND
-B2	B2U23	B2G23	120	be / get used to + noun or -ing			TODO_BAND
-B2	B2U24	B2G24	121	non-defining relative clauses			TODO_BAND
-B2	B2U25	B2G25	122	the mixed conditional			TODO_BAND
-B2	B2U26	B2G26	123	would rather + bare infinitive			TODO_BAND
-B2	B2U27	B2G27	124	reduced active relative clauses with -ing			TODO_BAND
-B2	B2U28	B2G28	125	as if / as though + past form			TODO_BAND
-B2	B2U29	B2G29	126	needn't have + past participle			TODO_BAND
-B2	B2U2	B2G2	99	Describing something by what happened to it			TODO_BAND
-B2	B2U30	B2G30	127	whereas + clause			TODO_BAND
-B2	B2U31	B2G31	128	so that + modal			TODO_BAND
-B2	B2U32	B2G32	129	wish + past perfect			TODO_BAND
-B2	B2U33	B2G33	130	even if + clause			TODO_BAND
-B2	B2U34	B2G34	131	worth + -ing			TODO_BAND
-B2	B2U35	B2G35	132	quantifier scope: not all + plural, none of			TODO_BAND
-B2	B2U36	B2G36	133	in case + present clause			TODO_BAND
-B2	B2U37	B2G37	134	told + object + not to			TODO_BAND
-B2	B2U38	B2G38	135	need + -ing with passive meaning			TODO_BAND
-B2	B2U39	B2G39	136	Past perfect continuous for activity in progress before a past event			TODO_BAND
-B2	B2U3	B2G3	100	each other and one another			TODO_BAND
-B2	B2U40	B2G40	137	Despite / in spite of + noun or -ing for concession			TODO_BAND
-B2	B2U4	B2G4	101	would for repeated past actions			TODO_BAND
-B2	B2U5	B2G5	102	require that + base verb			TODO_BAND
-B2	B2U6	B2G6	103	will have + past participle with by			TODO_BAND
-B2	B2U7	B2G7	104	whoever + clause			TODO_BAND
-B2	B2U8	B2G8	105	be due to + infinitive			TODO_BAND
-B2	B2U9	B2G9	106	be to + infinitive			TODO_BAND
-C1	C1U10	C1G10	10	Participle clauses of reason and result			TODO_BAND
-C1	C1U11	C1G11	11	Reporting verb patterns			TODO_BAND
-C1	C1U12	C1G12	12	Nominalisation of clauses			TODO_BAND
-C1	C1U13	C1G13	13	Ellipsis and substitution			TODO_BAND
-C1	C1U14	C1G14	14	Approximation and rounding			TODO_BAND
-C1	C1U15	C1G15	15	Distancing with seem and appear			TODO_BAND
-C1	C1U16	C1G16	16	Adjective + that-clause, and it + adjective + to			TODO_BAND
-C1	C1U17	C1G17	17	The impersonal passive in formal writing			TODO_BAND
-C1	C1U18	C1G18	18	The future perfect continuous			TODO_BAND
-C1	C1U19	C1G19	19	Should + inversion in a formal condition			TODO_BAND
-C1	C1U1	C1G1	201	Inversion after a negative adverbial			TODO_BAND
-C1	C1U20	C1G20	20	Past obligation and regret			TODO_BAND
-C1	C1U21	C1G21	21	Inversion after so and such			TODO_BAND
-C1	C1U22	C1G22	22	Relative clauses with whose and of which			TODO_BAND
-C1	C1U23	C1G23	23	Be used to + -ing against used to + infinitive			TODO_BAND
-C1	C1U24	C1G24	24	Rhetorical conditionals			TODO_BAND
-C1	C1U25	C1G25	25	Evaluative it-clauses			TODO_BAND
-C1	C1U26	C1G26	26	is to be + past participle			TODO_BAND
-C1	C1U27	C1G27	27	Verb + object + infinitive against verb + -ing			TODO_BAND
-C1	C1U28	C1G28	28	The get-passive			TODO_BAND
-C1	C1U29	C1G29	29	Articles and generic reference			TODO_BAND
-C1	C1U2	C1G2	2	might well / could arguably			TODO_BAND
-C1	C1U30	C1G30	30	Purpose clauses			TODO_BAND
-C1	C1U31	C1G31	31	Reported speech with backshift and deixis			TODO_BAND
-C1	C1U32	C1G32	32	However + adjective + subject + verb			TODO_BAND
-C1	C1U33	C1G33	33	as if and as though, with the past for an unreal comparison			TODO_BAND
-C1	C1U34	C1G34	34	Future forms for plans			TODO_BAND
-C1	C1U3	C1G3	3	Passive with reporting verbs			TODO_BAND
-C1	C1U4	C1G4	4	It-cleft for emphasis			TODO_BAND
-C1	C1U5	C1G5	5	Conditional inversion			TODO_BAND
-C1	C1U6	C1G6	6	Future in the past			TODO_BAND
-C1	C1U7	C1G7	7	Concession with albeit and however much			TODO_BAND
-C1	C1U8	C1G8	8	Past modals of deduction			TODO_BAND
-C1	C1U9	C1G9	9	The mandative subjunctive after insist, suggest and recommend			TODO_BAND
-C2	C2U10	C2G10	310	Ellipsis of the verb phrase: do so, so doing, such			TODO_BAND
-C2	C2U11	C2G11	311	Restrictive and limiting clauses: in that and insofar as			TODO_BAND
-C2	C2U12	C2G12	312	Cleft variants: All I did was … / What it was, was …			TODO_BAND
-C2	C2U13	C2G13	313	Wh-ever nominal relatives and free relatives			TODO_BAND
-C2	C2U14	C2G14	314	Impersonal constructions			TODO_BAND
-C2	C2U15	C2G15	315	Reported speech without backshift for standing truths			TODO_BAND
-C2	C2U16	C2G16	316	Absolute constructions			TODO_BAND
-C2	C2U17	C2G17	317	Focus particles and their placement			TODO_BAND
-C2	C2U18	C2G18	318	Reduced relatives and appositives in writing			TODO_BAND
-C2	C2U19	C2G19	319	Passive and get-passive with a causative chain			TODO_BAND
-C2	C2U1	C2G1	301	Fronting with inversion beyond the negative adverbials			TODO_BAND
-C2	C2U20	C2G20	320	is to be / are to be against must in rules and contracts			TODO_BAND
-C2	C2U21	C2G21	321	as if / as though with the past subjunctive and perfect forms			TODO_BAND
-C2	C2U22	C2G22	322	Inversion after little / nowhere / seldom and their variants			TODO_BAND
-C2	C2U23	C2G23	323	Result and extent clauses: such that / to the extent that			TODO_BAND
-C2	C2U24	C2G24	324	Nominal and verbal style shifting in the same text			TODO_BAND
-C2	C2U2	C2G2	302	Complex noun phrases with chained pre- and post-modification			TODO_BAND
-C2	C2U3	C2G3	303	Nominalisation across a sentence rather than a clause			TODO_BAND
-C2	C2U4	C2G4	304	Gapping and verbless clauses in coordinated structures			TODO_BAND
-C2	C2U5	C2G5	305	Prepositional verbs with as			TODO_BAND
-C2	C2U6	C2G6	306	Comparative correlatives			TODO_BAND
-C2	C2U7	C2G7	307	Past modal perfect continuous and speculative past			TODO_BAND
-C2	C2U8	C2G8	308	Conditional alternatives: provided that, on condition that, unless and until			TODO_BAND
-C2	C2U9	C2G9	309	Concessive and counterfactual combined: even had he known			TODO_BAND
+# Every grammar point by level and unit, with the level this course places it at.
+# The judgement is the course's own, informed by the published level descriptions; none of
+# that text is retained in this tree. A1 and A2 are judged point by point, B1 to C2 are
+# inventoried and not yet banded: TODO_BAND, not a guess.
+# level	unit	id	order	title_en	course_band
+A1	A1U?	G1	1	Subject, object and possessive pronouns	A2
+A1	A1U?	G2	2	The verb to be: am / is / are	A1
+A1	A1U?	G3	3	Articles: a / an / the	A1
+A1	A1U?	G4	4	this / that / these / those and plurals	A2
+A1	A1U?	G5	5	have / has got	A2
+A1	A1U?	G6	6	Present simple	A1
+A1	A1U?	G7	7	Present continuous	A1
+A1	A1U?	G8	8	can / can't	A1
+A1	A1U?	G9	9	Prepositions: in / on / at	A1
+A1	U7	G47	10	was / were	A1
+A1	U7	G48	11	very + adjective: and / but	A1
+A1	U7	G51	14	because	A1
+A1	U8	G52	15	Past simple: regular verbs (-ed)	A1
+A1	U8	G53	16	can for permission	A1
+A1	U8	G54	17	Let's + verb	A2
+A1	U8	G56	19	will: plans and intentions	A1
+A1	U8	G57	20	Present simple vs present continuous	A2
+A1	U9	G58	21	Past simple: common irregular verbs	A1
+A1	U9	G61	24	something / anything / nothing	A2
+A1	U1	G10	10	Subject pronouns	A1
+A1	U1	G11	11	be: affirmative	A1
+A1	U1	G12	12	be: negative	A1
+A1	U1	G13	13	be: yes/no questions	A1
+A1	U2	G15	15	Plural nouns: -s and -es	A2
+A1	U2	G17	17	a / an	A1
+A1	U2	G18	18	the	A1
+A1	U2	G19	19	Possessives: my, your, 's	A2
+A1	U2	G20	20	be: wh-questions	A2
+A1	U2	G21	21	Object pronouns	A1
+A1	U2	G22	22	have / has (and have got)	A2
+A1	U2	G24	24	and / but / or	A1
+A1	U3	G25	25	Numbers and measure words	A1
+A1	U3	G26	26	it as an empty subject	A2
+A1	U3	G27	27	Prepositions of time: in / on / at	A1
+A1	U3	G28	28	Adverbs of time and place	A1
+A1	U3	G29	29	Adverbs of frequency	A1
+A1	U4	G31	31	Present simple: affirmative	A1
+A1	U4	G32	32	Present simple: third person -s	A1
+A1	U4	G33	33	like / love / hate + -ing: would like	A1
+A1	U4	G34	34	can for requests	A1
+A1	U5	G35	35	Noun + noun compounds	A1
+A1	U5	G36	36	there is / there are	A1
+A1	U5	G37	37	Imperatives	A1
+A1	U5	G38	38	Prepositions of place	A1
+A1	U5	G39	39	Present simple: negative	A1
+A1	U6	G41	41	Adjectives before a noun and after be	A1
+A1	U6	G45	45	Present continuous: affirmative	A1
+A2	A2U1	A2G1	62	could for polite requests	A2
+A2	A2U1	A2G2	63	reflexive pronouns	B1
+A2	A2U1	A2G20	81	question words	A2
+A2	A2U1	A2G21	82	present simple: yes/no questions with do and does	A2
+A2	A2U1	A2G22	83	present continuous: negative	A2
+A2	A2U1	A2G23	84	present continuous: questions and short answers	A2
+A2	A2U1	A2G24	85	present simple: wh-questions	A2
+A2	A2U2	A2G3	64	one and ones instead of repeating the noun	A2
+A2	A2U2	A2G4	65	too and enough	B1
+A2	A2U2	A2G25	86	this, that, these and those	A2
+A2	A2U2	A2G26	87	irregular plurals	A2
+A2	A2U2	A2G27	88	some and any	A2
+A2	A2U2	A2G28	89	much, many and a lot of	A2
+A2	A2U2	A2G29	90	comparative adjectives	A2
+A2	A2U2	A2G30	91	superlative adjectives	A2
+A2	A2U3	A2G5	66	should: advice	A2
+A2	A2U3	A2G6	67	to, because and so	A2
+A2	A2U4	A2G7	68	Present continuous: happening now	A1
+A2	A2U4	A2G8	69	there is and there are	A1
+A2	A2U5	A2G9	70	countable and uncountable in negatives and questions	A2
+A2	A2U5	A2G10	71	some and any in offers and requests	A2
+A2	A2U6	A2G11	72	prepositions of movement	A2
+A2	A2U6	A2G12	73	when, before and after	A2
+A2	A2U6	A2G19	80	must and must not	A2
+A2	A2U7	A2G13	74	the past continuous	A2
+A2	A2U7	A2G14	75	past simple against past continuous	A2
+A2	A2U7	A2G17	78	past simple: negative with did not	A2
+A2	A2U7	A2G18	79	past simple: questions with did	A2
+A2	A2U8	A2G15	76	be going to: plans and intentions	A2
+A2	A2U8	A2G16	77	present continuous for future arrangements	
+B1	B1U1	B1G1	78	the present perfect: what it is and when	
+B1	B1U1	B1G2	79	for, since, just, already and yet	
+B1	B1U1	B1G19	96	been to or gone to	
+B1	B1U2	B1G3	80	used to: past habits	
+B1	B1U2	B1G4	81	used to or the past simple	
+B1	B1U3	B1G5	82	gerund or infinitive after a verb	
+B1	B1U3	B1G6	83	stop doing or stop to do	
+B1	B1U4	B1G7	84	the present perfect continuous	
+B1	B1U4	B1G8	85	question tags	
+B1	B1U4	B1G20	97	the present perfect or the present continuous	
+B1	B1U5	B1G9	86	relative clauses: who, which and where	
+B1	B1U5	B1G10	87	the first conditional	
+B1	B1U6	B1G11	88	adjectives ending in -ed and -ing	
+B1	B1U6	B1G12	89	so and such	
+B1	B1U7	B1G13	90	the passive: is made and was built	
+B1	B1U7	B1G14	91	must, mustn't, have to and don't have to	
+B1	B1U8	B1G15	92	the second conditional: if with the past, would with the verb	
+B1	B1U8	B1G16	93	the past perfect: had with the past participle	
+B1	B1U9	B1G17	94	reported statements: said and told, one step back	
+B1	B1U9	B1G18	95	reported questions: asked, if and statement order	
+B2	B2U10	B2G10	107	the what-cleft	
+B2	B2U11	B2G11	108	provided that	
+B2	B2U12	B2G12	109	the more … the less	
+B2	B2U13	B2G13	110	was/were going to	
+B2	B2U14	B2G14	111	as much as / as many as	
+B2	B2U15	B2G15	112	have/get + object + past participle	
+B2	B2U16	B2G16	113	the future continuous	
+B2	B2U17	B2G17	114	the -ing clause of reason	
+B2	B2U18	B2G18	115	be supposed to + infinitive	
+B2	B2U19	B2G19	116	preposition fronting in relative clauses	
+B2	B2U1	B2G1	98	Making deductions about the past	
+B2	B2U20	B2G20	117	impersonal passive reporting	
+B2	B2U21	B2G21	118	emphatic do / does / did	
+B2	B2U22	B2G22	119	the third conditional	
+B2	B2U23	B2G23	120	be / get used to + noun or -ing	
+B2	B2U24	B2G24	121	non-defining relative clauses	
+B2	B2U25	B2G25	122	the mixed conditional	
+B2	B2U26	B2G26	123	would rather + bare infinitive	
+B2	B2U27	B2G27	124	reduced active relative clauses with -ing	
+B2	B2U28	B2G28	125	as if / as though + past form	
+B2	B2U29	B2G29	126	needn't have + past participle	
+B2	B2U2	B2G2	99	Describing something by what happened to it	
+B2	B2U30	B2G30	127	whereas + clause	
+B2	B2U31	B2G31	128	so that + modal	
+B2	B2U32	B2G32	129	wish + past perfect	
+B2	B2U33	B2G33	130	even if + clause	
+B2	B2U34	B2G34	131	worth + -ing	
+B2	B2U35	B2G35	132	quantifier scope: not all + plural, none of	
+B2	B2U36	B2G36	133	in case + present clause	
+B2	B2U37	B2G37	134	told + object + not to	
+B2	B2U38	B2G38	135	need + -ing with passive meaning	
+B2	B2U39	B2G39	136	Past perfect continuous for activity in progress before a past event	
+B2	B2U3	B2G3	100	each other and one another	
+B2	B2U40	B2G40	137	Despite / in spite of + noun or -ing for concession	
+B2	B2U4	B2G4	101	would for repeated past actions	
+B2	B2U5	B2G5	102	require that + base verb	
+B2	B2U6	B2G6	103	will have + past participle with by	
+B2	B2U7	B2G7	104	whoever + clause	
+B2	B2U8	B2G8	105	be due to + infinitive	
+B2	B2U9	B2G9	106	be to + infinitive	
+C1	C1U10	C1G10	10	Participle clauses of reason and result	
+C1	C1U11	C1G11	11	Reporting verb patterns	
+C1	C1U12	C1G12	12	Nominalisation of clauses	
+C1	C1U13	C1G13	13	Ellipsis and substitution	
+C1	C1U14	C1G14	14	Approximation and rounding	
+C1	C1U15	C1G15	15	Distancing with seem and appear	
+C1	C1U16	C1G16	16	Adjective + that-clause, and it + adjective + to	
+C1	C1U17	C1G17	17	The impersonal passive in formal writing	
+C1	C1U18	C1G18	18	The future perfect continuous	
+C1	C1U19	C1G19	19	Should + inversion in a formal condition	
+C1	C1U1	C1G1	201	Inversion after a negative adverbial	
+C1	C1U20	C1G20	20	Past obligation and regret	
+C1	C1U21	C1G21	21	Inversion after so and such	
+C1	C1U22	C1G22	22	Relative clauses with whose and of which	
+C1	C1U23	C1G23	23	Be used to + -ing against used to + infinitive	
+C1	C1U24	C1G24	24	Rhetorical conditionals	
+C1	C1U25	C1G25	25	Evaluative it-clauses	
+C1	C1U26	C1G26	26	is to be + past participle	
+C1	C1U27	C1G27	27	Verb + object + infinitive against verb + -ing	
+C1	C1U28	C1G28	28	The get-passive	
+C1	C1U29	C1G29	29	Articles and generic reference	
+C1	C1U2	C1G2	2	might well / could arguably	
+C1	C1U30	C1G30	30	Purpose clauses	
+C1	C1U31	C1G31	31	Reported speech with backshift and deixis	
+C1	C1U32	C1G32	32	However + adjective + subject + verb	
+C1	C1U33	C1G33	33	as if and as though, with the past for an unreal comparison	
+C1	C1U34	C1G34	34	Future forms for plans	
+C1	C1U3	C1G3	3	Passive with reporting verbs	
+C1	C1U4	C1G4	4	It-cleft for emphasis	
+C1	C1U5	C1G5	5	Conditional inversion	
+C1	C1U6	C1G6	6	Future in the past	
+C1	C1U7	C1G7	7	Concession with albeit and however much	
+C1	C1U8	C1G8	8	Past modals of deduction	
+C1	C1U9	C1G9	9	The mandative subjunctive after insist, suggest and recommend	
+C2	C2U10	C2G10	310	Ellipsis of the verb phrase: do so, so doing, such	
+C2	C2U11	C2G11	311	Restrictive and limiting clauses: in that and insofar as	
+C2	C2U12	C2G12	312	Cleft variants: All I did was … / What it was, was …	
+C2	C2U13	C2G13	313	Wh-ever nominal relatives and free relatives	
+C2	C2U14	C2G14	314	Impersonal constructions	
+C2	C2U15	C2G15	315	Reported speech without backshift for standing truths	
+C2	C2U16	C2G16	316	Absolute constructions	
+C2	C2U17	C2G17	317	Focus particles and their placement	
+C2	C2U18	C2G18	318	Reduced relatives and appositives in writing	
+C2	C2U19	C2G19	319	Passive and get-passive with a causative chain	
+C2	C2U1	C2G1	301	Fronting with inversion beyond the negative adverbials	
+C2	C2U20	C2G20	320	is to be / are to be against must in rules and contracts	
+C2	C2U21	C2G21	321	as if / as though with the past subjunctive and perfect forms	
+C2	C2U22	C2G22	322	Inversion after little / nowhere / seldom and their variants	
+C2	C2U23	C2G23	323	Result and extent clauses: such that / to the extent that	
+C2	C2U24	C2G24	324	Nominal and verbal style shifting in the same text	
+C2	C2U2	C2G2	302	Complex noun phrases with chained pre- and post-modification	
+C2	C2U3	C2G3	303	Nominalisation across a sentence rather than a clause	
+C2	C2U4	C2G4	304	Gapping and verbless clauses in coordinated structures	
+C2	C2U5	C2G5	305	Prepositional verbs with as	
+C2	C2U6	C2G6	306	Comparative correlatives	
+C2	C2U7	C2G7	307	Past modal perfect continuous and speculative past	
+C2	C2U8	C2G8	308	Conditional alternatives: provided that, on condition that, unless and until	
+C2	C2U9	C2G9	309	Concessive and counterfactual combined: even had he known	

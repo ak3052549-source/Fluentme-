@@ -575,3 +575,9 @@ The fix, in three parts:
 
 A1, A2 and B1 have no exam data of any kind, so their button is gone until the
 product decision on level exams reaches them.
+
+## Retired checks
+
+| check | retired | why |
+|---|---|---|
+| `tests/c1_coverage_test.py` | 26 December 2026 | Its word pool was a publisher's C1 word list held in `docs/sources/oxford-5000-bands.tsv`. That file is out of the tree under the rule that nothing of a publisher's list is kept, and the course has no C1 word plan of its own, so the check measured coverage against something we cannot hold. Pointing it at the course's own C1 cards would be circular - a list checked against itself - which is worse than no check. It is retired rather than re-pointed, and the C1 cards are still covered by every check that reads them as cards. |

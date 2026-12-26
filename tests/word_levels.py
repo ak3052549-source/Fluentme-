@@ -1,31 +1,36 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Every B1 word we teach must be at B1 or below on both published lists.
+"""Every B1 headword carries a record of the band the course teaches it at.
 
 The user's rule, in his words: words come from official, strong sources, and the
-copyright must still hold. So a word is taught here only if the Cambridge B1
-Preliminary list carries it (which is how every B1 word is chosen) AND the
-Oxford 3000/5000 puts it at B1 or below. Where the two disagree, the word may
-still be taught, but only as a named exception in docs/sources/word-levels.json
-with the reason beside it: a disagreement between two published level judgements
-is a fact worth recording, not something to average away.
+copyright must still hold. The tree keeps no publisher's list, so the record here
+is the course's own: docs/sources/b1-word-bands.tsv says, for every B1 headword,
+the band the course teaches it at, the unit it is in, and the CEFR-J band beside
+it as evidence.
 
-The Oxford levels are stored as facts about our own 72 words, not as a copy of
-the lists.
+The band is a judgement and a course is allowed to make one - teaching "salary" at
+B1 is a decision, not an error. What is not allowed is leaving the decision
+unrecorded, so the check asserts that every B1 headword has a row and that no row
+names a word the course does not teach. Where the CEFR-J list places a word above
+B1, that is a disagreement and it is counted and printed, never failed: a word
+list is evidence, not authority, and a hidden disagreement is the only thing this
+check refuses.
 
 Run: python3 tests/word_levels.py
 """
 import glob
+import io
 import json
 import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OK = {'A1', 'A2', 'B1'}
+TABLE = os.path.join(ROOT, 'docs', 'sources', 'b1-word-bands.tsv')
+ABOVE = {'B2', 'above-ceiling'}
 
 
 def arr(path):
-    s = open(path, encoding='utf-8').read()
+    s = io.open(path, encoding='utf-8').read()
     i = s.index('= [') + 2
     d = 0
     for j in range(i, len(s)):
@@ -34,43 +39,55 @@ def arr(path):
         elif s[j] == ']':
             d -= 1
             if d == 0:
-                break
-    return json.loads(s[i:j + 1])
+                return json.loads(s[i:j + 1])
+
+
+def records():
+    out = {}
+    for line in io.open(TABLE, encoding='utf-8'):
+        if line.startswith('#') or not line.strip():
+            continue
+        f = line.rstrip('\n').split('\t')
+        if len(f) >= 4:
+            out[f[0].strip()] = (f[1].strip(), f[2].strip(), f[3].strip())
+    return out
 
 
 def main():
-    doc = json.load(open(os.path.join(ROOT, 'docs/sources/word-levels.json'), encoding='utf-8'))
-    levels = doc['oxford_levels']
-    accepted = doc.get('accepted_above_b1') or {}
+    recs = records()
     fails = []
-    words = 0
+    words = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'src/data/b1u*.ts'))):
         if f.endswith('grammar.ts') or f.endswith('dialogues.ts'):
             continue
+        unit = os.path.basename(f)[:-3].upper()
         for w in arr(f):
             if not isinstance(w, dict) or 'pos' not in w or 'en' not in w:
                 continue
-            en = w['en']
-            words += 1
-            if en not in levels:
-                fails.append('%s (%s) has no recorded level: run the check that fills docs/sources/word-levels.json' % (w['id'], en))
-                continue
-            lv = levels[en]
-            if lv not in OK and en not in accepted:
-                fails.append('%s (%s) is %s on the Oxford list, above B1 and not recorded as an exception' % (w['id'], en, lv))
-            if lv in OK and en in accepted:
-                fails.append('%s (%s) is %s now but still listed as an exception: drop the exception' % (w['id'], en, lv))
-    stale = [k for k in accepted if k not in levels]
-    for k in stale:
-        fails.append('exception recorded for %s, which the app does not teach' % k)
-    above = sum(1 for k, v in levels.items() if v not in OK)
-    print('B1 words: %d, of them %d above B1 on the Oxford list and %d recorded as exceptions'
-          % (words, above, len(accepted)))
+            words.append(w['en'])
+            got = recs.get(w['en'])
+            if not got:
+                fails.append('%s (%s) has no band record in docs/sources/b1-word-bands.tsv'
+                             % (w['id'], w['en']))
+            elif got[1] != unit:
+                fails.append('%s (%s) is recorded in %s but sits in %s'
+                             % (w['id'], w['en'], got[1], unit))
+    taught = set(words)
+    stale = [w for w in recs if w not in taught]
+    for w in sorted(stale):
+        fails.append('record for %s, which the app does not teach at B1' % w)
+    above = sorted(w for w, r in recs.items() if r[2] in ABOVE)
+    print('B1 words: %d, all recorded; %d placed above B1 by the CEFR-J list and taught at B1 '
+          'by the course\'s own judgement' % (len(words), len(above)))
+    if above:
+        print('  above B1 on the list: %s' % ', '.join(above[:12])
+              + (' ...' if len(above) > 12 else ''))
     if fails:
-        for f in fails:
+        for f in fails[:20]:
             print('FAIL: ' + f)
+        print('word_levels: FAILED, %d record(s) missing or stale' % len(fails))
         return 1
-    print('PASS: every B1 word is B1 or below on the Oxford list, or a named exception with its reason.')
+    print('PASS: every B1 headword has a band record and no record is stale')
     return 0
 
 

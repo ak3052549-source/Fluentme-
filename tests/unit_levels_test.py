@@ -3,11 +3,12 @@
 """Every unit's level accounting, at every level, produced from the lists instead of typed.
 
 Forty B2 unit reports said "no A2/A1" and 37 of them were wrong: 128 cards in those 40
-units are A1 or A2 in the Oxford 3000. The line was written by judgement and no check
+units are A1 or A2 in the the list 3000. The line was written by judgement and no check
 produced it, which makes it a claim rather than a record.
 
-So the accounting lives here. The bands come from docs/sources/oxford-bands.tsv, parsed
-from the official Oxford 3000 by CEFR level, and docs/sources/oxford-5000-bands.tsv, and
+So the accounting lives here. The bands come from docs/sources/cefrj-bands.tsv, generated
+from the CEFR-J Wordlist, which covers A1 to B2 and stops - a card it does not carry is
+above the list's ceiling, not banded - and
 the output is docs/unit-levels.tsv: one row per unit, every level, with its counts, A1 and
 A2 included, and the number of cards the lists do not carry (phrasal verbs, and words
 above C1).
@@ -15,11 +16,11 @@ above C1).
 This used to cover B2's forty units and nothing else, which meant A1 to C1 could drift
 without a number moving. It now covers all 124 units, and it checks the band rule itself
 instead of only printing it: a card may sit at its unit's level or below, so a card whose
-Oxford band is above its unit's level is a finding, listed in docs/unit-bands-backlog.tsv,
+band on the list is above its unit's level is a finding, listed in docs/unit-bands-backlog.tsv,
 which may only shrink - a unit on the list that now passes fails as stale.
 
-The buckets are named for what they are, not for what they might mean. A card the Oxford
-lists do not carry is not "above C1" and not "absent from Oxford": it is simply not
+The buckets are named for what they are, not for what they might mean. A card the the list
+lists do not carry is not "above C1" and not "absent from the list": it is simply not
 classified here. Two numbers were reported for this in one evening, 638 and 514, because
 the first was arithmetic done in prose and counted multiword headwords as matched; the
 check prints its own buckets so that cannot happen again.
@@ -37,8 +38,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
-BANDS = os.path.join(ROOT, 'docs', 'sources', 'oxford-bands.tsv')
-BANDS5 = os.path.join(ROOT, 'docs', 'sources', 'oxford-5000-bands.tsv')
+BANDS = os.path.join(ROOT, 'docs', 'sources', 'cefrj-bands.tsv')
 OUT = os.path.join(ROOT, 'docs', 'unit-levels.tsv')
 BACKLOG = os.path.join(ROOT, 'docs', 'unit-bands-backlog.tsv')
 C1 = os.path.join(ROOT, 'docs', 'b2', 'c1-cards.tsv')
@@ -53,18 +53,20 @@ def payload(path):
 
 
 def bands():
-    """The Oxford 3000 first (A1 to B2), then the Oxford 5000 (B2 and C1).
+    """The CEFR-J band of every headword, from the one band table in the tree.
 
-    The 3000 wins where both carry a word: it is the more conservative band, and a
-    word listed in both is not a C1 word.
+    CEFR-J covers A1 to B2 and stops, so a card it does not carry is above the
+    list's ceiling rather than banded: it is recorded as 'above-ceiling' here, and
+    the row's count says how many of those a unit has. Banding a missing word as B2
+    would invent a claim the list never made.
     """
     out = {}
-    for path in (BANDS5, BANDS):
-        for line in open(path, encoding='utf-8'):
-            if not line.strip():
-                continue
-            w, b = line.rstrip('\n').split('\t')
-            out[w] = b
+    for line in open(BANDS, encoding='utf-8'):
+        if line.startswith('#') or not line.strip():
+            continue
+        f = line.rstrip('\n').split('\t')
+        if len(f) >= 2:
+            out[f[0].strip()] = f[1].strip()
     return out
 
 
@@ -115,7 +117,7 @@ def rows():
     return out, c1, above
 
 
-HEAD = ('# Every unit of every level, with the Oxford band of its cards. Produced by\n'
+HEAD = ('# Every unit of every level, with the band of its cards. Produced by\n'
         '# tests/unit_levels_test.py, never typed. above is the number of cards whose band\n'
         '# sits above their unit\'s level: a card may be at its unit\'s level or below.\n'
         'unit\tlevel\tcards\tA1\tA2\tB1\tB2\tC1\tmultiword\tunclassified\tabove\n')
@@ -126,17 +128,17 @@ def main():
     got, c1, above = rows()
     text = HEAD + ''.join('%s\t%s\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%d\n' % r for r in got)
     total = [sum(r[i] for r in got) for i in range(2, 10)]
-    summary = ('level totals: %d units, %d cards. Oxford 3000 and 5000: A1 %d, A2 %d, B1 %d, '
+    summary = ('level totals: %d units, %d cards. CEFR-J, A1 to B2: A1 %d, A2 %d, B1 %d, '
                'B2 %d, C1 %d, which is %d classified. Not classified: %d multiword headwords, '
-               'which no Oxford list carries and the Cambridge list is their authority, and %d '
-               'single words neither Oxford list carries, which is the only bucket that is a '
+               'which no band list carries, and %d '
+               'single words the list does not carry, which is the only bucket that is a '
                'real gap. Above their unit\'s band: %d cards in %d units.'
                % (len(got), total[0], total[1], total[2], total[3], total[4], total[5],
                   total[1] + total[2] + total[3] + total[4] + total[5], total[6], total[7],
                   sum(above.values()), len(above)))
     if write:
         io.open(OUT, 'w', encoding='utf-8').write(text)
-        head = ('# The B2 cards whose Oxford band is C1: the seed for a future C1 level.\n'
+        head = ('# The B2 cards whose the list band is C1: the seed for a future C1 level.\n'
                 '# Not a debt and not a to-do. Ahmed decided on 16 December 2026 that they\n'
                 '# stay where they are, as stretch in the units that need them, and this list\n'
                 '# is kept because it costs nothing and it is the first thing anyone building\n'
