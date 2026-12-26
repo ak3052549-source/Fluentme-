@@ -47,10 +47,21 @@ _MODEL = None
 
 
 def model():
+    """The recogniser. small.en by default; FLUENTME_ASR_MODEL may name another.
+
+    small.en is the model every check here is calibrated on - base.en heard
+    "clarify" as "clarifying" and would have failed a good line. The bulk audio
+    rebuild sets the variable to base.en for its own per-line pass because this
+    box has one core and small.en costs about 100 seconds a join; a mismatch
+    base.en reports is then re-heard with small.en before anyone calls it a fault.
+    The default is untouched, so no check's behaviour changes.
+    """
     global _MODEL
     if _MODEL is None:
+        import os as _os
         from faster_whisper import WhisperModel
-        _MODEL = WhisperModel('small.en', device='cpu', compute_type='int8', download_root=MODEL_DIR)
+        name = _os.environ.get('FLUENTME_ASR_MODEL') or 'small.en'
+        _MODEL = WhisperModel(name, device='cpu', compute_type='int8', download_root=MODEL_DIR)
     return _MODEL
 
 
