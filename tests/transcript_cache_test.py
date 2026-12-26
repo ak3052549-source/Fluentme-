@@ -26,7 +26,9 @@ state = {'clips': [('D1-01-A.mp3', {'slot': 'sentence', 'text': 'The man got awa
          'heard': 'The man got away.'}
 V._clips = lambda d, skip=0, limit=0: state['clips']
 V._audio_for = lambda d, name, info: os.path.join(d, name)
-V.hear = lambda path: state['heard']
+# The verifier re-hears a failing clip at a wider beam, so the patched recogniser
+# has to take the beam it is asked for; the point under test is the cache either way.
+V.hear = lambda path, beam=1: state['heard']
 
 
 def run():
