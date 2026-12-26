@@ -1,3 +1,4 @@
 unit	clip	expected	heard	phonemes	why
-B2U8	D119-11-A.mp3	Write it in the note for next month, with the lighting problem.	Write it in the note for next month with a lighting problem.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
-B2U8	D119-18-B.mp3	We did, and forty came back. Most of them ask for a shorter interval.	We did and 40 came back. Most of them ask for shorter interval.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U8	D117-07-A.mp3	Not outside. The book stall is there, and it blocks the way.	Not outside, the bookstore is there and it blocks the way.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U8	D117-12-B.mp3	Who is briefed on the timing?	who was briefed on the timing.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U8	D117-19-A.mp3	Then we cancel it when the doors open and put a note on the leaflet.	Then we cancel it when the door is open and put a note on the leaflet.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
