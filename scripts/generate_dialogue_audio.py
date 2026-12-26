@@ -15,6 +15,7 @@ Run in the TTS venv:
 """
 import argparse
 import json
+import re
 import os
 import subprocess
 import sys
@@ -117,6 +118,35 @@ def dialogues(ids):
             if not ids or d['id'] in ids:
                 d['_unit'] = unit
                 found.append(d)
+    # A2 keeps its dialogues inside its grammar files, which are not named
+    # *dialogues.ts, so the loop above never sees them. Every data file is read for
+    # dialogue objects by the same raw_decode the join checker uses; a generator
+    # that could not record D45 was the same loader fault that once called 21 of
+    # the app's own joins scriptless.
+    dec = json.JSONDecoder()
+    have = {d['id'] for d in found}
+    for name in sorted(os.listdir(data)):
+        if not name.endswith('.ts'):
+            continue
+        try:
+            s = open(os.path.join(data, name), encoding='utf-8').read()
+        except Exception:
+            continue
+        for m in re.finditer(r'"id"\s*:\s*"(D\d+)"', s):
+            did = m.group(1)
+            if (ids and did not in ids) or did in have:
+                continue
+            brace = s.rfind('{', 0, m.start())
+            if brace < 0:
+                continue
+            try:
+                obj, _ = dec.raw_decode(s[brace:])
+            except ValueError:
+                continue
+            if isinstance(obj, dict) and obj.get('id') == did and obj.get('lines'):
+                obj['_unit'] = name.split('.ts')[0].upper()
+                found.append(obj)
+                have.add(did)
     # A1 keeps its dialogues inside core.ts and says which unit carries which in
     # the pathmap. Without this branch D1 could not be recorded at all, which is
     # how the A1 audio chain turned out to be unbuildable rather than merely old.
