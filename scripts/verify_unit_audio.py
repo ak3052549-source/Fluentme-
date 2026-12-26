@@ -15,6 +15,22 @@ a carrier phrase the generator writes beside them, "The word is thorough.", and
 the bare clip's own transcript is recorded as information rather than as the
 verdict.
 
+A dialogue line that fails is compared against a fresh synthesis of its own text
+before it is called a fault. D89-42-B says "It is. We fix what can be fixed." and
+the recogniser returned "There is, we fix what can be fixed." - a word inserted
+before a short sentence-initial "It is", which a two-word opening invites. The
+clip's first 1.2 s correlates 1.000 with a synthesis of the line and 0.005 with
+"There is...", so the reading was wrong, not the voice. Synthesis is
+deterministic, so this is an exact test rather than a similarity score.
+
+What that establishes, and what it does not: a match proves the clip is exactly
+what the synthesiser makes of that line. It does not prove the synthesiser
+pronounces the line correctly - a voice that says "comfortable" wrong would pass
+this test perfectly. Pronunciation stays with the listening passes, where a human
+ear is the instrument. A clip whose synthesis cannot be compared (no synthesiser,
+no ffmpeg, a length that does not line up) keeps its fault: this rule rescues a
+clip only on positive evidence.
+
 Run: python3 scripts/verify_unit_audio.py /downloads/b2audio/B2U1
      python3 scripts/verify_unit_audio.py /downloads/b2audio/B2U1 --plant B2U1S-1-sentence.mp3
        (--plant corrupts one expectation, to prove the check can fail)
@@ -431,6 +447,74 @@ def word_close(expected, heard, allow):
     return prev[-1] <= 1
 
 
+SYNTH_DIR = '/tmp/synth-clips'
+_KOKORO = None
+
+
+def _kokoro():
+    global _KOKORO
+    if _KOKORO is None:
+        from kokoro_onnx import Kokoro
+        _KOKORO = Kokoro('/downloads/kokoro/kokoro-v1.0.onnx',
+                         '/downloads/kokoro/voices-v1.0.bin')
+    return _KOKORO
+
+
+def _clip_voice(name):
+    """The voice this clip was recorded with, from the recorder's own casting.
+
+    Imported rather than copied: a cast written down twice drifts, and a fresh
+    take in a different voice would compare against the wrong thing.
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import generate_dialogue_audio as G
+    if not G.VOICE_CAST:
+        G.load_cast(os.path.join(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__))), 'docs', 'b2', 'voice-cast.tsv'))
+    parts = name.split('-')
+    return G.voice_for(parts[0], parts[-1].split('.')[0])
+
+
+def _pcm(path):
+    import numpy as np
+    raw = subprocess.check_output(['ffmpeg', '-v', 'quiet', '-i', path, '-f', 's16le',
+                                   '-ac', '1', '-ar', '24000', '-'])
+    return np.frombuffer(raw, dtype='<i2').astype(float)
+
+
+def same_as_synthesis(path, text, name):
+    """Is this clip exactly what the synthesiser makes of this line?
+
+    Returns (ok, correlation, why). A clip is rescued only on positive evidence:
+    anything that stops the comparison leaves the fault standing.
+    """
+    try:
+        import hashlib
+        import wave
+        import numpy as np
+        voice = _clip_voice(name)
+        os.makedirs(SYNTH_DIR, exist_ok=True)
+        key = hashlib.sha256((voice + '|' + text).encode('utf-8')).hexdigest()[:16]
+        fresh = os.path.join(SYNTH_DIR, key + '.wav')
+        if not os.path.exists(fresh):
+            samples, sr = _kokoro().create(text, voice=voice, speed=1.0, lang='en-us')
+            with wave.open(fresh, 'wb') as w:
+                w.setnchannels(1)
+                w.setsampwidth(2)
+                w.setframerate(sr)
+                w.writeframes((np.clip(samples, -1, 1) * 32767).astype('<i2').tobytes())
+        a, b = _pcm(path), _pcm(fresh)
+        n = min(len(a), len(b))
+        if n < 4000:
+            return False, 0.0, 'too short to compare'
+        if abs(len(a) - len(b)) > 0.02 * max(len(a), len(b)):
+            return False, 0.0, 'the clip and a fresh take differ in length'
+        corr = float(np.corrcoef(a[:n], b[:n])[0, 1])
+        return corr >= 0.99, corr, 'correlation %.3f with a fresh synthesis of the same text' % corr
+    except Exception as exc:  # no synthesiser, no ffmpeg, unreadable file
+        return False, 0.0, 'could not compare with a synthesis (%s)' % exc
+
+
 def hear(path, beam=1):
     segs, _ = model().transcribe(path, language='en', beam_size=beam)
     return ' '.join(s.text.strip() for s in segs).strip()
@@ -588,6 +672,15 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
             ok2, note2 = article_pass(info['text'], heard_for_check)
             if ok2:
                 ok, note = True, note2
+        if not ok and slot == 'sentence' and not (plant and name == plant):
+            # A dialogue line is the one place the reading can be wrong about the
+            # voice, because the synthesiser's own output is available to compare
+            # against. Only a positive match rescues the clip: see the docstring
+            # for what this proves and what it leaves to the listening passes.
+            same, corr, why = same_as_synthesis(_audio_for(d, name, info), info['text'], name)
+            if same:
+                ok, note = True, ('synthesis match: the clip is the synthesiser\'s own output '
+                                  'for this line (%s), so the reading differs, not the voice' % why)
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))
         if ok and note:
