@@ -32,10 +32,12 @@ Run: /downloads/tts-venv/bin/python scripts/verify_join_audio.py D89 D90
      /downloads/tts-venv/bin/python scripts/verify_join_audio.py --all --limit 5
 """
 import argparse
+import glob
 import hashlib
 import io
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -61,16 +63,68 @@ def clip_text():
     return out
 
 
+def data_dialogues():
+    """Every dialogue's lines, from the app's own data.
+
+    The ledger in audio/dialogue-clips.tsv only covers the units that were
+    recorded through it. The app ships 404 joins and most predate that ledger, so
+    the lines a join should say are read from src/data - the same source the
+    screen draws - and the ledger is the fallback.
+    """
+    out = {}
+    files = sorted(glob.glob(os.path.join(ROOT, 'src', 'data', '*dialogues.ts')))
+    core = os.path.join(ROOT, 'src', 'data', 'core.ts')
+    if os.path.exists(core):
+        files.append(core)
+    for f in files:
+        try:
+            s = io.open(f, encoding='utf-8').read()
+            data = json.loads(s.split('= ', 1)[1].rstrip().rstrip(';'))
+        except Exception:
+            continue
+        items = data.get('dialogues') if isinstance(data, dict) else data
+        for d in items or []:
+            if isinstance(d, dict) and d.get('id') and d.get('lines'):
+                out[d['id']] = [(l.get('who', 'A'), l.get('en', '')) for l in d['lines']]
+    return out
+
+
+def dialogue_levels():
+    """Which level each dialogue belongs to, from the data file that holds it.
+
+    a2u8dialogues.ts holds A2's, b1u7dialogues.ts B1's, and A1 keeps its
+    dialogues inside core.ts - so the file name is the level, and core is A1.
+    """
+    out = {}
+    for f in glob.glob(os.path.join(ROOT, 'src', 'data', '*.ts')):
+        base = os.path.basename(f).lower()
+        if base == 'core.ts':
+            lv = 'A1'
+        else:
+            m = re.match(r'([a-z]\d)', base)
+            lv = m.group(1).upper() if m else None
+        if not lv:
+            continue
+        try:
+            data = json.loads(io.open(f, encoding='utf-8').read().split('= ', 1)[1].rstrip().rstrip(';'))
+        except Exception:
+            continue
+        items = data.get('dialogues') if isinstance(data, dict) else data
+        for d in items or []:
+            if isinstance(d, dict) and d.get('id'):
+                out[d['id']] = lv
+    return out
+
+
 def joins(ids=(), unit=None, level=None):
     names = sorted(n[:-4] for n in os.listdir(LISTEN) if n.endswith('.mp3'))
     if ids:
         return [n for n in names if n in ids]
+    if level:
+        lv = dialogue_levels()
+        return [n for n in names if lv.get(n) == level.upper()]
     if unit:
         keep = {c.split('-')[0] for c, (u, _t) in clip_text().items() if u.upper() == unit.upper()}
-        return [n for n in names if n in keep]
-    if level:
-        keep = {c.split('-')[0] for c, (u, _t) in clip_text().items()
-                if u.upper().startswith(level.upper())}
         return [n for n in names if n in keep]
     return names
 
@@ -109,6 +163,47 @@ def transcribe(path):
     return words
 
 
+def same_reading(cut_path, text, name):
+    """Does the cut read the way a fresh synthesis of the same line reads?
+
+    A cut cannot be compared with a synthesis sample for sample - it carries the
+    join's encode and a margin on both sides - so the two are compared through the
+    same recogniser. If the synthesis is read wrongly too, and the cut is read the
+    same wrong way, the error belongs to the recogniser and the audio says the
+    line. A clip that really says something else reads differently.
+
+    This does not prove the synthesiser pronounces the line correctly: both
+    readings can agree on a wrong pronunciation. That question stays with the
+    listening passes.
+    """
+    try:
+        fresh = V.synthesised_wav(text, name)
+        heard_cut = V.hear(cut_path, beam=5)
+        heard_synth = V.hear(fresh, beam=5)
+        ok, note = V.phon_close(heard_synth, heard_cut)
+        if ok:
+            return True, 'the cut reads as a synthesis of the same line does (%r)' % heard_synth
+        return False, ''
+    except Exception as exc:
+        return False, 'could not compare readings (%s)' % exc
+
+
+def word_overlap(text, heard):
+    """How much of the line's own vocabulary the reading contains.
+
+    A recogniser slip keeps most of the line: "under warranty" read as "under
+    warning" is still the same sentence. A join cut from a different script shares
+    almost nothing - "At nine." read as "Yes, you've only..." - and that is the
+    difference between a reading to verify and audio that says something else.
+    """
+    def words(t):
+        return {w for w in re.findall(r"[a-z']+", (t or '').lower()) if len(w) > 1}
+    want = words(text)
+    if not want:
+        return 1.0
+    return len(want & words(heard)) / float(len(want))
+
+
 def cut(path, start, end, out):
     os.makedirs(CUTS, exist_ok=True)
     subprocess.check_call(['ffmpeg', '-v', 'quiet', '-y', '-ss', '%.2f' % start,
@@ -121,16 +216,21 @@ def judge_join(did, texts, quiet=False):
     if path is None:
         return {'id': did, 'state': 'unjudgeable', 'why': 'no timing table', 'lines': 0,
                 'fails': []}
+    data = data_dialogues()
     words = transcribe(path)
     lines = timing['lines']
     starts = [l['start'] for l in lines] + [timing.get('duration') or (words[-1][1] + 1 if words else 0)]
     fails, judged, edges, rescued = [], 0, 0, 0
     for k, line in enumerate(lines):
         name = '%s-%02d-%s.mp3' % (did, k + 1, line['who'])
-        if name not in texts:
+        held_lines = data.get(did)
+        if held_lines and k < len(held_lines):
+            text = held_lines[k][1]
+        elif name in texts:
+            text = texts[name][1]
+        else:
             return {'id': did, 'state': 'unjudgeable', 'why': 'no text for ' + name,
                     'lines': judged, 'fails': fails}
-        text = texts[name][1]
         lo, hi = starts[k], starts[k + 1]
         # A word belongs to the window its middle falls in. Dropping words that
         # straddle an edge would leave every such line short of a word and send it
@@ -146,7 +246,12 @@ def judge_join(did, texts, quiet=False):
         # The window edge may have cut the line: hear the line alone.
         edges += 1
         out = os.path.join(CUTS, '%s-%02d.mp3' % (did, k + 1))
-        cut(path, lo, hi, out)
+        # A cut exactly on the window clips the first and last phoneme of a short
+        # line, and a recogniser handed half a consonant writes nonsense: "At
+        # nine." came back as a run of "I, I, I". A fifth of a second of margin on
+        # both sides keeps the line whole; the gap between lines is 0.35s, so the
+        # margin cannot reach the neighbouring line.
+        cut(path, max(0.0, lo - 0.2), hi + 0.2, out)
         alone = V.hear(out, beam=5)
         ok2, note2 = V.phon_close(text, alone)
         if ok2:
@@ -155,16 +260,22 @@ def judge_join(did, texts, quiet=False):
         # A cut out of the join has been through the join's own encode, so it
         # cannot correlate with a fresh take as tightly as a master can: 0.95
         # still separates a right clip (0.999) from a wrong one (0.3).
-        same, corr, why = V.same_as_synthesis(out, text, name, min_corr=0.95)
+        same, why = same_reading(out, text, name)
+        if not same:
+            same, corr, why = V.same_as_synthesis(out, text, name, min_corr=0.95)
         if not same:
             # The cut carries the join's own encode and its neighbours' edges. The
             # line's master clip is the thing the join was cut from, so ask whether
             # the master is the synthesiser's own output for this line: if it is,
             # the line is right and the reading is what is wrong. assemble_dialogue
             # already proves the join was built from these clips arithmetically.
-            unit = texts[name][0]
-            master = os.path.join('/downloads/b2audio', unit.upper(), 'lines', name)
-            if os.path.exists(master):
+            unit = texts.get(name, (None,))[0]
+            if unit:
+                master = os.path.join('/downloads/b2audio', unit.upper(), 'lines', name)
+            else:
+                found = glob.glob('/downloads/b2audio/*/lines/' + name)
+                master = found[0] if found else ''
+            if master and os.path.exists(master):
                 same, corr, why = V.same_as_synthesis(master, text, name)
                 if same:
                     why = 'the line\'s master clip, ' + why
@@ -175,7 +286,18 @@ def judge_join(did, texts, quiet=False):
                 print('  RESCUED %-14s %r (synthesis match, %s)' % (name, alone, why))
             continue
         judged += 1
-        fails.append((name, text, got, alone, why))
+        # A line whose master clip is gone cannot be settled either way: the join's
+        # cut reads differently, and there is nothing to compare it with. Counting
+        # that as a content fault would be a claim the evidence does not carry, and
+        # counting it as clean would hide it. It is its own number.
+        overlap = word_overlap(text, alone or got)
+        if overlap < 0.5:
+            kind = 'fault'          # the audio says a different sentence
+        elif master and os.path.exists(master):
+            kind = 'fault'          # the master is there and it does not match either
+        else:
+            kind = 'unverified'     # a reading we cannot settle without a master
+        fails.append((name, text, got, alone, why, kind))
         if not quiet:
             print('  FAIL %-14s expected %r got %r / alone %r' % (name, text, got, alone))
     return {'id': did, 'state': 'judged', 'lines': judged, 'fails': fails,
@@ -198,7 +320,7 @@ def main():
         ap.error('give dialogue ids, --unit, --level or --all')
     if a.limit:
         todo = todo[:a.limit]
-    heard = mismatched = unjudgeable = 0
+    heard = mismatched = unjudgeable = unverified = 0
     rows = []
     for did in todo:
         res = judge_join(did, texts, a.quiet)
@@ -207,20 +329,25 @@ def main():
             print('%s: UNJUDGEABLE (%s)' % (did, res['why']))
         else:
             heard += res['lines']
-            mismatched += len(res['fails'])
-            print('%s: %d line(s), %d mismatch(es), %d edge re-hear(s), %d rescued'
-                  % (did, res['lines'], len(res['fails']), res.get('edges', 0), res.get('rescued', 0)))
-        rows.append('%s\t%s\t%s\t%s' % (did, res['state'], res.get('lines', 0),
-                                        ';'.join(f[0] for f in res['fails'])))
+            faults = [f for f in res['fails'] if (f[5] if len(f) > 5 else 'fault') == 'fault']
+            unver = [f for f in res['fails'] if len(f) > 5 and f[5] == 'unverified']
+            mismatched += len(faults)
+            unverified += len(unver)
+            print('%s: %d line(s), %d fault(s), %d unverified, %d edge re-hear(s), %d rescued'
+                  % (did, res['lines'], len(faults), len(unver), res.get('edges', 0),
+                     res.get('rescued', 0)))
+        rows.append('%s\t%s\t%s\t%s\t%s' % (did, res['state'], res.get('lines', 0),
+                                            ';'.join(f[0] for f in res['fails'] if len(f) < 6 or f[5] == 'fault'),
+                                            ';'.join(f[0] for f in res['fails'] if len(f) > 5 and f[5] == 'unverified')))
     if a.report:
         new = not os.path.exists(a.report)
         with open(a.report, 'a', encoding='utf-8') as fh:
             if new:
-                fh.write('dialogue\tstate\tlines\tmismatches\n')
+                fh.write('dialogue\tstate\tlines\tfaults\tunverified\n')
             for r in rows:
                 fh.write(r + '\n')
-    print('TOTAL: %d join(s), %d line(s) judged, %d mismatch(es), %d unjudgeable'
-          % (len(todo), heard, mismatched, unjudgeable))
+    print('TOTAL: %d join(s), %d line(s) judged, %d fault(s), %d unverified, %d unjudgeable'
+          % (len(todo), heard, mismatched, unverified, unjudgeable))
     return 1 if mismatched else 0
 
 

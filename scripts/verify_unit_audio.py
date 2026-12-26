@@ -482,6 +482,25 @@ def _pcm(path):
     return np.frombuffer(raw, dtype='<i2').astype(float)
 
 
+def synthesised_wav(text, name):
+    """A fresh take of this text in this clip's voice, cached by text and voice."""
+    import hashlib
+    import wave
+    import numpy as np
+    voice = _clip_voice(name)
+    os.makedirs(SYNTH_DIR, exist_ok=True)
+    key = hashlib.sha256((voice + '|' + text).encode('utf-8')).hexdigest()[:16]
+    fresh = os.path.join(SYNTH_DIR, key + '.wav')
+    if not os.path.exists(fresh):
+        samples, sr = _kokoro().create(text, voice=voice, speed=1.0, lang='en-us')
+        with wave.open(fresh, 'wb') as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(sr)
+            w.writeframes((np.clip(samples, -1, 1) * 32767).astype('<i2').tobytes())
+    return fresh
+
+
 def same_as_synthesis(path, text, name, min_corr=0.99):
     """Is this clip exactly what the synthesiser makes of this line?
 
