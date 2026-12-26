@@ -145,8 +145,48 @@ def _load(did):
     return path, json.load(open(jpath, encoding='utf-8')), jpath
 
 
+CHUNK = 120.0
+
+
 def transcribe(path):
-    """Words with times, cached against the file's bytes."""
+    """Words with times, cached against the file's bytes, in two-minute pieces.
+
+    A five-minute join read in one pass outruns a shell call, and a run killed
+    halfway through loses the whole reading. Read in pieces, each piece is cached
+    as it finishes, so a long join is judged across runs without repeating work.
+    """
+    os.makedirs(CACHE, exist_ok=True)
+    sha = _sha(path)
+    whole = os.path.join(CACHE, sha + '.json')
+    if os.path.exists(whole):
+        return json.load(open(whole, encoding='utf-8'))
+    dur = float(subprocess.check_output(
+        ['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+         '-of', 'default=nw=1:nk=1', path]).strip())
+    words = []
+    pieces = int(dur // CHUNK) + 1
+    for i in range(pieces):
+        key = os.path.join(CACHE, '%s-%02d.json' % (sha, i))
+        if os.path.exists(key):
+            words.extend(json.load(open(key, encoding='utf-8')))
+            continue
+        start = i * CHUNK
+        piece = '/tmp/join-piece-%s-%02d.mp3' % (sha[:8], i)
+        subprocess.check_call(['ffmpeg', '-v', 'quiet', '-y', '-ss', '%.2f' % start,
+                               '-t', '%.2f' % CHUNK, '-i', path, piece])
+        segs, _ = V.model().transcribe(piece, language='en', beam_size=1, word_timestamps=True)
+        part = []
+        for s in segs:
+            for w in (s.words or []):
+                part.append([round(w.start + start, 2), round(w.end + start, 2), w.word.strip()])
+        json.dump(part, open(key, 'w', encoding='utf-8'))
+        os.unlink(piece)
+        words.extend(part)
+    return words
+
+
+def _transcribe_whole(path):
+    """Words with times for a short file, cached against the file's bytes."""
     os.makedirs(CACHE, exist_ok=True)
     key = os.path.join(CACHE, _sha(path) + '.json')
     if os.path.exists(key):
@@ -186,6 +226,22 @@ def same_reading(cut_path, text, name):
         return False, ''
     except Exception as exc:
         return False, 'could not compare readings (%s)' % exc
+
+
+def hear_cut(path):
+    """A cut line's reading, cached against the cut's bytes.
+
+    A join whose lines nearly all fail costs one reading per line, and a run that
+    outruns its shell call would pay for them again. Cached, the second attempt
+    starts where the first stopped.
+    """
+    os.makedirs(CACHE, exist_ok=True)
+    key = os.path.join(CACHE, 'hear-' + _sha(path) + '.json')
+    if os.path.exists(key):
+        return json.load(open(key, encoding='utf-8'))
+    text = V.hear(path, beam=5)
+    json.dump(text, open(key, 'w', encoding='utf-8'))
+    return text
 
 
 def word_overlap(text, heard):
@@ -252,7 +308,7 @@ def judge_join(did, texts, quiet=False):
         # both sides keeps the line whole; the gap between lines is 0.35s, so the
         # margin cannot reach the neighbouring line.
         cut(path, max(0.0, lo - 0.2), hi + 0.2, out)
-        alone = V.hear(out, beam=5)
+        alone = hear_cut(out)
         ok2, note2 = V.phon_close(text, alone)
         if ok2:
             judged += 1
@@ -260,6 +316,15 @@ def judge_join(did, texts, quiet=False):
         # A cut out of the join has been through the join's own encode, so it
         # cannot correlate with a fresh take as tightly as a master can: 0.95
         # still separates a right clip (0.999) from a wrong one (0.3).
+        # Audio that shares almost none of the line's vocabulary is a different
+        # sentence, and no rescue can make it right: skipping the rescue there keeps
+        # a wholesale-stale join cheap to judge instead of paying a synthesis per
+        # line to learn what the words already said.
+        if word_overlap(text, alone or got) < 0.5:
+            judged += 1
+            fails.append((name, text, got, alone, 'the audio says a different sentence',
+                          'fault'))
+            continue
         same, why = same_reading(out, text, name)
         if not same:
             same, corr, why = V.same_as_synthesis(out, text, name, min_corr=0.95)
