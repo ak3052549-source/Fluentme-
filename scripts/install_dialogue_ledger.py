@@ -97,6 +97,35 @@ def ledger_for(unit):
     return (out, skipped), None
 
 
+RECORD = os.path.join(ROOT, 'audio', 'dialogue-clips.tsv')
+
+
+def write_record(written):
+    """The clip-to-line record, inside the repo.
+
+    The ledger lives in the audio tree, which is outside the repo and does not
+    survive a sandbox. A record that only exists there cannot be trusted by anyone
+    but the machine that made it, and the exception table in audio/ needs to prove
+    each row against a clip's own text: so the mapping is written here, from the
+    same data the ledger is built from, and it is generated rather than typed.
+    """
+    rows = {}
+    if os.path.exists(RECORD):
+        for line in io.open(RECORD, encoding='utf-8').read().splitlines()[1:]:
+            if line.strip():
+                unit, clip, text = line.split('\t')
+                rows[(unit, clip)] = text
+    for unit, ledger in written.items():
+        for name, row in ledger.items():
+            rows[(unit, name)] = row['text']
+    out = ['# unit\tclip\ttext', ]
+    for (unit, clip) in sorted(rows):
+        out.append('%s\t%s\t%s' % (unit, clip, rows[(unit, clip)]))
+    os.makedirs(os.path.dirname(RECORD), exist_ok=True)
+    io.open(RECORD, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    print('record: %d clip(s) written to %s' % (len(rows), os.path.relpath(RECORD, ROOT)))
+
+
 def main():
     args = sys.argv[1:]
     if not args:
@@ -108,6 +137,7 @@ def main():
     else:
         units = args
     rc = 0
+    written = {}
     for unit in units:
         got, err = ledger_for(unit)
         if err:
@@ -123,9 +153,11 @@ def main():
         tmp = dest + '.tmp'
         json.dump(ledger, io.open(tmp, 'w', encoding='utf-8'), indent=1, sort_keys=True)
         os.replace(tmp, dest)
+        written[unit] = ledger
         print('%s: %d clip(s) written to installed-sha256.json%s'
               % (unit, len(ledger), ', %d skipped: %s' % (len(skipped), ', '.join(skipped[:3]))
                  if skipped else ''))
+    write_record(written)
     return rc
 
 

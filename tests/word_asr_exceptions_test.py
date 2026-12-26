@@ -34,15 +34,45 @@ def norm(text):
     return re.sub(r'[^a-z0-9]+', '', (text or '').lower())
 
 
+def is_dialogue_clip(unit, clip):
+    """Whether the clip is a dialogue line, from the repo's own record of them."""
+    record = os.path.join(AUDIO, 'dialogue-clips.tsv')
+    if not os.path.exists(record):
+        return False
+    for line in open(record, encoding='utf-8').read().splitlines()[1:]:
+        if not line.strip():
+            continue
+        u, name, _ = line.split('\t')
+        if u == unit and os.path.basename(name) == os.path.basename(clip):
+            return True
+    return False
+
+
 def manifest_text(unit, clip):
+    """The text the clip was made from, from the unit's manifest or the repo record.
+
+    A dialogue unit has no manifest - its audio never went through the word and
+    sentence generator - so its record is audio/dialogue-clips.tsv, generated from
+    the dialogue data by scripts/install_dialogue_ledger.py. Reading only the
+    manifest made a dialogue clip's exception row unprovable, which is not the
+    same as wrong: the guard is that the row names a clip the unit really has and
+    the text that clip was made from, and both records answer that.
+    """
     path = os.path.join(AUDIO, unit.lower(), 'manifest.json')
-    if not os.path.exists(path):
-        return None
-    man = json.load(open(path, encoding='utf-8'))
-    for bucket in ('word_clips', 'sentence_clips'):
-        for entry in man.get(bucket) or []:
-            if os.path.basename(entry.get('file', '')) == clip:
-                return entry.get('text')
+    if os.path.exists(path):
+        man = json.load(open(path, encoding='utf-8'))
+        for bucket in ('word_clips', 'sentence_clips'):
+            for entry in man.get(bucket) or []:
+                if os.path.basename(entry.get('file', '')) == clip:
+                    return entry.get('text')
+    record = os.path.join(AUDIO, 'dialogue-clips.tsv')
+    if os.path.exists(record):
+        for line in open(record, encoding='utf-8').read().splitlines()[1:]:
+            if not line.strip():
+                continue
+            u, name, text = line.split('\t')
+            if u == unit and os.path.basename(name) == os.path.basename(clip):
+                return text
     return None
 
 
@@ -68,7 +98,10 @@ def main():
             if text is None:
                 problems.append('%s: no such clip in %s\'s manifest' % (clip, unit))
                 continue
-            want = norm(text) if clip.endswith('-sentence.mp3') else norm('the word is ' + text)
+            # A dialogue clip is a whole line, so the row quotes the line; a word clip
+            # quotes the carrier the generator writes around the word.
+            spoken = clip.endswith('-sentence.mp3') or is_dialogue_clip(unit, clip)
+            want = norm(text) if spoken else norm('the word is ' + text)
             if norm(expected) != want:
                 problems.append('%s: expected %r but the clip says %r' % (clip, expected, text))
             if not heard.strip():

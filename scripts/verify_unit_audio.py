@@ -708,6 +708,12 @@ def verify_batch(d, size=15, skip=0, limit=0, cache_path=None, cache_only=False,
                  quiet=False, compare=False, plant=None):
     """The same check, transcribed in batches instead of clip by clip.
 
+    For word and sentence clips only. A dialogue unit is a run of short lines and
+    the joins drift: batched, 42 of A2U8's 46 clips were judged against the
+    previous line's text and reported as failures, which anyone reading the count
+    would have taken for a content fault. Transcribe dialogue clips one at a time -
+    about two seconds a clip - and do not optimise that back.
+
     Ten hours of one-at-a-time checking for a level is not affordable, and lowering
     the model to save time would let a bad clip through. So the clips are joined
     with a fixed silence, transcribed in one pass, and split on the boundaries the
