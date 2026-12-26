@@ -1,8 +1,8 @@
 // Unit four of B1: travel and services, with the present perfect continuous and
 // question tags.
 //
-// Where the words come from: the Cambridge B1 Preliminary Vocabulary List
-// (August 2025), cross-checked against the Oxford 3000/5000 level for each word,
+// Where the words come from: this course's own B1 word list
+// checked against this course's own B1 word list for each word,
 // and checked against the A1, A2, B1 U1, B1 U2 and B1 U3 banks. At most two
 // words per root, and no word already taught.
 //
@@ -582,7 +582,7 @@ export const B1U4_UNIT = {
     "title_ar": "السفر والخدمات: have been و question tags",
     "title_en": "Travel and services: present perfect continuous and question tags",
     "goal_ar": "تتحدث عن سفرك وخدمات مدينتك: ماذا تفعل منذ متى، وتؤكد ما تعرفه بسؤال قصير.",
-    "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+    "book_ref": "course word list",
     "vocab_ids": B1U4.map((w) => w.id),
     "sections": [
         { "id": "B1U4S1", "title_ar": "المطار والرحلة", "vocab_ids": B1U4.filter((w) => w.section === 'B1U4S1').map((w) => w.id) },

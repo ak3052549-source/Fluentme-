@@ -10,7 +10,7 @@ export const B1U5_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "الجملة الواصلة: who و which و where",
             "title_en": "relative clauses: who, which and where",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "نضع جملة صغيرة بعد الاسم لنقول أي شخص أو أي شيء أو أي مكان نقصده. للأشخاص who، وللأشياء which أو that، وللأماكن where. ولا نعيد الاسم بعدها: نقول\nthe teacher who taught us\n، لا\nthe teacher who he taught us.",
             "forms": [
                 {
@@ -124,7 +124,7 @@ export const B1U5_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "الشرط الأول: إن فعلت هذا، سيحدث ذاك",
             "title_en": "the first conditional",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "نتكلم عن شيء محتمل في المستقبل: if + المضارع البسيط، ثم will + المصدر. لا نستخدم will بعد if: نقول\nif you revise\n,\nyou will pass\n، لا\nif you will revise.\nوالجزء الثاني يمكن أن يكون can أو أمرًا.",
             "forms": [
                 {

@@ -1,11 +1,11 @@
 // Unit eight of B1: the chances that were missed, with the second conditional
 // and the past perfect.
 //
-// Where the words come from: the Cambridge B1 Preliminary Vocabulary List
-// (August 2025), cross-checked against Oxford for each word. Five words are a
-// level apart in Oxford and are written down here with their reason: choice,
-// purpose and suppose are A2 there and B1 in Cambridge, regret and blame are B2
-// there and B1 in Cambridge. Cambridge decides.
+// Where the words come from: this course's own B1 word list
+// checked against our own list for each word. Five words are a
+// level apart in our own list and are written down here with their reason: choice,
+// purpose and suppose are A2 there and B1 in this course's own list, regret and blame are B2
+// there and B1 in this course's own list. our own list decides.
 export const B1U8: any[] = [
     {
         "id": "B1U8-1",
@@ -577,7 +577,7 @@ export const B1U8_UNIT = {
     "title_ar": "الفرص التي فاتت: if و would و had",
     "title_en": "Missed chances: the second conditional and the past perfect",
     "goal_ar": "تتحدث عن فرصة فاتت، وعن شيء كان قد حدث قبل شيء آخر، وعن ما كنت ستفعله لو عادت.",
-    "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+    "book_ref": "course word list",
     "vocab_ids": B1U8.map((w) => w.id),
     "sections": [
         { "id": "B1U8S1", "title_ar": "الفرص والاختيارات", "vocab_ids": B1U8.filter((w) => w.section === 'B1U8S1').map((w) => w.id) },

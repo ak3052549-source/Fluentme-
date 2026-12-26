@@ -1,8 +1,8 @@
 // Unit seven of B1: the things we use and how they are made, with the passive
 // and the two kinds of obligation.
 //
-// Where the words come from: the Cambridge B1 Preliminary Vocabulary List
-// (August 2025), cross-checked against the Oxford 3000/5000 level for each word,
+// Where the words come from: this course's own B1 word list
+// checked against this course's own B1 word list for each word,
 // and checked against the 1120 words already in the bank. No word here has been
 // taught before, no two share a gloss, and no two share a root.
 //
@@ -555,7 +555,7 @@ export const B1U7_UNIT = {
     "title_ar": "الأشياء التي نستعملها: is made و was built و must و have to",
     "title_en": "Things we use: the passive, must and have to",
     "goal_ar": "تتحدث عن الأشياء والأجهزة: كيف تُصنع، وأين تُصنع، وما يجب عمله وما لا حاجة إليه.",
-    "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+    "book_ref": "course word list",
     "vocab_ids": B1U7.map((w) => w.id),
     "sections": [
         { "id": "B1U7S1", "title_ar": "الأجهزة", "vocab_ids": B1U7.filter((w) => w.section === 'B1U7S1').map((w) => w.id) },

@@ -15,7 +15,7 @@ export const B1U8_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "الشرط الثاني: if مع الماضي و would",
             "title_en": "the second conditional: if with the past, would with the verb",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "نستخدم الشرط الثاني للأشياء غير الواقعية في الحاضر أو المستقبل: If ثم الماضي البسيط، ثم would والفعل.\nIf I had a choice\n,\nI would remain here.\nولا نستخدم will بعد if: لا نقول\nIf I will have a choice.",
             "forms": [
                 {
@@ -122,7 +122,7 @@ export const B1U8_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "الماضي التام: had مع التصريف الثالث",
             "title_en": "the past perfect: had with the past participle",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "نستخدم الماضي التام (had ثم التصريف الثالث) للحدث الذي وقع قبل حدث آخر في الماضي.\nWhen I arrived\n,\nthe meeting had started.\nالبداية وقعت أولًا، ثم الوصول. ولا نقول\nhas started\nفي جملة ماضيها ماضٍ.",
             "forms": [
                 {

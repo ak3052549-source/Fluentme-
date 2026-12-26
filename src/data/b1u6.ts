@@ -1,7 +1,7 @@
 // Unit six of B1: people and feelings, with the two adjective endings and so/such.
 //
-// Where the words come from: the Cambridge B1 Preliminary Vocabulary List
-// (August 2025), cross-checked against the Oxford 3000/5000 level for each word,
+// Where the words come from: this course's own B1 word list
+// checked against this course's own B1 word list for each word,
 // and checked against the A1, A2 and earlier B1 banks. No root family appears
 // twice beyond the pairs the grammar point needs (annoy and annoyed, frightened
 // and frightening), and no word has been taught before.
@@ -587,7 +587,7 @@ export const B1U6_UNIT = {
     "title_ar": "المشاعر والشخصية: frightened و frightening و so و such",
     "title_en": "Feelings and personality: -ed and -ing adjectives, so and such",
     "goal_ar": "تتحدث عن شعورك وعن شخصية من تعرف: ما أزعجك، ومن تشعر معه بالراحة، وكيف تصف الناس.",
-    "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+    "book_ref": "course word list",
     "vocab_ids": B1U6.map((w) => w.id),
     "sections": [
         { "id": "B1U6S1", "title_ar": "كيف تشعر", "vocab_ids": B1U6.filter((w) => w.section === 'B1U6S1').map((w) => w.id) },

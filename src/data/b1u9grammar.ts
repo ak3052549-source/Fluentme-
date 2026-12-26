@@ -18,7 +18,7 @@ export const B1U9_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "الكلام المنقول: said و told والزمن يرجع خطوة",
             "title_en": "reported statements: said and told, one step back",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "لنقل كلام شخص نستخدم said أو told. بعد told نذكر الشخص:\nHe told me.\nوبعد said لا نذكره:\nShe said that the issue was urgent.\nونرجع الزمن خطوة إلى الوراء: am و is تصيران was، و will تصير would، و can تصير could، والماضي البسيط يصير had ثم التصريف الثالث.",
             "forms": [
                 {
@@ -129,7 +129,7 @@ export const B1U9_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "السؤال المنقول: asked و if وترتيب الجملة",
             "title_en": "reported questions: asked, if and statement order",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "لنقل سؤال نستخدم asked. إن كان السؤال بلا أداة استفهام نضع if أو whether:\nHe asked me if the enquiry was urgent.\nوإن كان فيه أداة استفهام نبدأ بها:\nShe asked me when the episode started.\nولا نستخدم do و does و did في السؤال المنقول، ويبقى ترتيب الجملة خبرًا لا سؤالًا.",
             "forms": [
                 {

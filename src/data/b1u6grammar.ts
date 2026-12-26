@@ -10,7 +10,7 @@ export const B1U6_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "الصفة بـ -ed والصفة بـ -ing",
             "title_en": "adjectives ending in -ed and -ing",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "الصفة التي تنتهي بـ -ed تصف من يشعر:\nI was annoyed.\nوالصفة التي تنتهي بـ -ing تصف الشيء الذي جعل الشخص يشعر بذلك:\nThe noise was annoying.\nالشخص يشعر، والشيء يُشعِر. ولا نقول\nI was annoying\nإن أردنا أنفسنا منزعجين، لأنها تعني أننا نُزعج الآخرين.",
             "forms": [
                 {
@@ -117,7 +117,7 @@ export const B1U6_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "so و such: شدة الصفة",
             "title_en": "so and such",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "نستخدم so مع الصفة وحدها:\nThe timetable is so confusing.\nونستخدم such مع الاسم:\nIt was such a confusing timetable.\nفإذا جاء بعد الفراغ اسم مفرد نضع\nsuch a\n، وإذا جاءت صفة وحدها نضع so. ويمكن أن نكمل بـ that:\nHe was so annoyed that he left.",
             "forms": [
                 {

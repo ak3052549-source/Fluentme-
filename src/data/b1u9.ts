@@ -1,12 +1,12 @@
 // Unit nine of B1: what someone said, and what reached you instead of it, with
 // reported statements and reported questions.
 //
-// Where the words come from: the Cambridge B1 Preliminary Vocabulary List
-// (August 2025), cross-checked against Oxford for each word. Eight words are a
-// level apart in Oxford and are written down here with their reason: declare,
-// insist, interrupt, inform, apology, excuse, enquiry and urgent are B2 there
-// and B1 in Cambridge. Reported speech runs on the verbs and nouns of saying,
-// and Oxford's B1 band stops just short of them. Cambridge decides.
+// Where the words come from: this course's own B1 word list
+// checked against our own list for each word. Eight words are a
+// level apart between the two lists and are written down here with their reason:
+// declare, insist, interrupt, inform, apology, excuse, enquiry and urgent are B2
+// in the other list and B1 here. Reported speech runs on the verbs and nouns of saying,
+// and our own B1 band stops just short of them, so our own list decides.
 export const B1U9: any[] = [
     {
         "id": "B1U9-1",
@@ -577,7 +577,7 @@ export const B1U9_UNIT = {
     "title_ar": "ما قاله لي أحد: said و told و asked",
     "title_en": "Reported speech: statements and questions",
     "goal_ar": "تنقل ما قاله شخص آخر بكلماتك أنت، وتسأل عما قيل لك، وتفرّق بين ما قيل لك وما فهمته منه.",
-    "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+    "book_ref": "course word list",
     "vocab_ids": [
         "B1U9-1",
         "B1U9-2",

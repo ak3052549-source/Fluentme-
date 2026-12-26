@@ -1,8 +1,8 @@
 // Unit five of B1: learning and study, with relative clauses and the first
 // conditional.
 //
-// Where the words come from: the Cambridge B1 Preliminary Vocabulary List
-// (August 2025), cross-checked against the Oxford 3000/5000 level for each word,
+// Where the words come from: this course's own B1 word list
+// checked against this course's own B1 word list for each word,
 // and checked against the A1, A2 and earlier B1 banks. No root family appears
 // twice, and no word has been taught before.
 //
@@ -615,7 +615,7 @@ export const B1U5_UNIT = {
     "title_ar": "التعلّم والدراسة: who و which و where و if",
     "title_en": "Learning and study: relative clauses and the first conditional",
     "goal_ar": "تتحدث عن دراستك: المادة التي اخترتها، والمعلّم الذي ساعدك، وما سيحدث إن راجعت.",
-    "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+    "book_ref": "course word list",
     "vocab_ids": B1U5.map((w) => w.id),
     "sections": [
         { "id": "B1U5S1", "title_ar": "في الصف", "vocab_ids": B1U5.filter((w) => w.section === 'B1U5S1').map((w) => w.id) },

@@ -2,7 +2,7 @@
 // on: talking about your own life in the present perfect, what you have done,
 // what you have not done yet, how long, and how it felt.
 //
-// Where the words come from: the Cambridge B1 Preliminary Vocabulary List
+// Where the words come from: this course's own B1 word list
 // (August 2025), headwords only, from its Appendix 2 topic pages for this unit
 // (Personal Feelings, Opinions and Experiences; Time) and its main list for the
 // verbs of achievement. Every one of the thirty-six was checked against the A1
@@ -75,7 +75,7 @@ export const B1U1_UNIT = {
     "title_ar": "المضارع التام: الخبرة",
     "title_en": "The present perfect: experience",
     "goal_ar": "تتحدث عن تجاربك: ما فعلته في حياتك، وما لم تفعله بعد، ومنذ متى، وكيف شعرت.",
-    "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+    "book_ref": "course word list",
     "vocab_ids": B1U1.map((w) => w.id),
     "sections": [
         { "id": "B1U1S1", "title_ar": "الشعور بعد التجربة", "vocab_ids": B1U1.filter((w) => w.section === 'B1U1S1').map((w) => w.id) },

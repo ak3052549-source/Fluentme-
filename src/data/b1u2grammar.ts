@@ -14,7 +14,7 @@ export const B1U2_GRAMMAR: any[] = [
         "family": "",
         "title_ar": "used to: العادات القديمة",
         "title_en": "used to: past habits",
-        "book_ref": "Cambridge B1 Preliminary list, August 2025",
+        "book_ref": "course word list",
         "rule_ar": "used to\n+ المصدر تحكي عن عادة كانت في الماضي وتوقفت. النفي:\ndid not use to.\nالسؤال: Did you use to...؟ ولا تستخدم\nused to\nمع الحاضر: للحال الآن تستخدم المضارع البسيط.",
         "forms": [
             {
@@ -125,7 +125,7 @@ export const B1U2_GRAMMAR: any[] = [
         "family": "",
         "title_ar": "used to أم الماضي البسيط؟",
         "title_en": "used to or the past simple",
-        "book_ref": "Cambridge B1 Preliminary list, August 2025",
+        "book_ref": "course word list",
         "rule_ar": "used to\nللعادة المتكررة في الماضي:\nI used to walk to the factory.\nوالماضي البسيط للحدث الواحد الذي وقع في زمن معروف:\nI moved to a new flat last Friday.\nووجود زمن محدد في الجملة يرجّح الماضي البسيط.",
         "forms": [
             {

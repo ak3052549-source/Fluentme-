@@ -1,7 +1,7 @@
 // B1 U2: العادات والتغيّر. Thirty-six words for the level's second skill:
 // saying how life used to be, and what it is now.
 //
-// Where the words come from: the Cambridge B1 Preliminary Vocabulary List
+// Where the words come from: this course's own B1 word list
 // (August 2025), from its Appendix 2 topic pages (Time, House and Home) and its
 // main list for the verbs of change and the stages of life. Every one of the
 // thirty-six was checked against the A1 bank, the A2 bank and B1 unit one, and
@@ -71,7 +71,7 @@ export const B1U2_UNIT = {
     "title_ar": "used to: العادات والتغيّر",
     "title_en": "used to: habits and change",
     "goal_ar": "تتحدث عن عاداتك القديمة وما تغيّر: كنت أفعل كذا، والآن أفعل كذا.",
-    "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+    "book_ref": "course word list",
     "vocab_ids": B1U2.map((w) => w.id),
     "sections": [
         { "id": "B1U2S1", "title_ar": "عادات وروتين", "vocab_ids": B1U2.filter((w) => w.section === 'B1U2S1').map((w) => w.id) },

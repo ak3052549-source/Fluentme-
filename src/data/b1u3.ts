@@ -1,8 +1,8 @@
 // B1 U3: العمل والفلوس. Thirty-six words for the level's third skill: talking
 // about a job and about money, with the verb patterns that carry both.
 //
-// Where the words come from: the Cambridge B1 Preliminary Vocabulary List
-// (August 2025), cross-checked against the Oxford 3000/5000 level for each word
+// Where the words come from: this course's own B1 word list
+// checked against this course's own B1 word list for each word
 // (tests/word_levels.py), and checked against the A1, A2, B1 U1 and B1 U2 banks.
 // At most two words per root: employ and employee, not four forms of one word.
 export const B1U3: any[] = [
@@ -66,7 +66,7 @@ export const B1U3_UNIT = {
     "title_ar": "العمل والفلوس: gerund و infinitive",
     "title_en": "Work and money: gerund and infinitive",
     "goal_ar": "تتحدث عن عملك وفلوسك: ما تحب فعله، وما تريد أن تفعله، وما تعلّمته.",
-    "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+    "book_ref": "course word list",
     "vocab_ids": B1U3.map((w) => w.id),
     "sections": [
         { "id": "B1U3S1", "title_ar": "أفعال المصدر والـ-ing", "vocab_ids": B1U3.filter((w) => w.section === 'B1U3S1').map((w) => w.id) },

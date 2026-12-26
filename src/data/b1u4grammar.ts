@@ -11,7 +11,7 @@ export const B1U4_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "المضارع التام المستمر",
             "title_en": "the present perfect continuous",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "نتكلم عن شيء بدأ في الماضي وما زال مستمرًا الآن: have أو has + been + الفعل + ing. مع since نذكر نقطة البداية\nsince six\n، ومع for نذكر المدة\nfor two hours\n. الشكل لا يتغير مع الضمائر:\nI have been waiting\n، و\nhe has been working.",
             "forms": [
                 {
@@ -123,7 +123,7 @@ export const B1U4_GRAMMAR: any[] = [
             "family": "",
             "title_ar": "السؤال القصير في آخر الجملة",
             "title_en": "question tags",
-            "book_ref": "Cambridge B1 Preliminary list, August 2025",
+            "book_ref": "course word list",
             "rule_ar": "نضيف سؤالًا قصيرًا في آخر الجملة عندما نكون شبه متأكدين ونريد التأكيد. الجملة المثبتة تأخذ سؤالًا منفيًا:\nThe flight is delayed\n,\nisn't it?\nوالجملة المنفية تأخذ سؤالًا مثبتًا:\nYou haven't lost your baggage\n,\nhave you?\nنعيد نفس الفعل المساعد: is, are, was, were, do, does, did, have, has, can, will.",
             "forms": [
                 {
