@@ -270,6 +270,13 @@ AUDIT = """<script>
         out.fails.push(e.label + ': tapping it opened nothing');
         continue;
       }
+      // A failing step has to carry the screen it actually landed on, not only a
+      // description of it: "nothing on it" cost a morning of guessing at a cause
+      // that was not there. The DOM is kept for the first failure only.
+      if (!out.blank && (inside.screen === 'unknown' || inside.content === 0)) {
+        out.blank = { label: e.label, screen: inside.screen, revs: inside.revs,
+                      html: ((document.getElementById('root') || document.body).innerHTML || '').slice(0, 1200) };
+      }
       // A unit with no grammar point must read as a unit with no grammar, not as one where the
       // list failed to load. A2U4 is the case: its points moved to A1, so its group holds the words
       // button and nothing else. What that must never become is a heading with nothing under it.
@@ -362,13 +369,44 @@ AUDIT = """<script>
     // a row, not the first button. The progress screen is one report with no screen inside it; the
     // "in" step is its depth, and deepen records that there is nothing further to open.
     await deepen('dictionary', 'قاموس', '.fm-dictrow');
-    await deepen('progress', 'تقدّمي');
+    await deepen('progress', 'تقدّمي', null, settingsCheck);
   }
 
     // The dictionary and my progress are opened and backed out by the path walk above, which is not
     // depth. This takes each one a level further: the first control inside the screen is pressed, and
     // what it opens has to draw its own content and then come back to a screen that still does.
-    async function deepen(label, match, innerSel) {
+    // Settings has no screen of its own: it is the about block at the foot of the progress screen,
+    // under a heading that reads "الإعدادات". A learner who scrolls down for it must find the
+    // heading and every line under it drawn, so this asks for them by name instead of trusting that
+    // the report above them rendered. Missing heading and undrawn lines are two different faults:
+    // the first means the block is gone, the second means it is there and invisible.
+    function settingsCheck(label) {
+      try {
+        var head = all('.fm-about .fm-h3').filter(function (h) {
+          return (h.textContent || '').indexOf('الإعدادات') >= 0;
+        })[0];
+        if (!head) { out.fails.push(label + ': the progress screen carries no settings block'); return; }
+        var lines = all('.fm-about p');
+        var shown = lines.filter(function (p) {
+          var b = p.getBoundingClientRect();
+          if (!b.height || !b.width) return false;
+          var cs = window.getComputedStyle(p);
+          if (cs.visibility === 'hidden' || Number(cs.opacity) === 0) return false;
+          return (p.textContent || '').replace(/\\s+/g, '').length > 0;
+        });
+        out.settings = (out.settings || 0) + 1;
+        out.settingslines = Math.max(out.settingslines || 0, shown.length);
+        if (lines.length < 3) {
+          out.fails.push(label + ': settings holds ' + lines.length + ' line(s), and it has three');
+        } else if (shown.length < lines.length) {
+          out.fails.push(label + ': settings drew ' + shown.length + ' of ' + lines.length + ' lines');
+        }
+      } catch (err) {
+        out.fails.push(label + ': the settings check itself threw - ' + err);
+      }
+    }
+
+    async function deepen(label, match, innerSel, after) {
       var tool = all('.fm-tool').filter(function (b) {
         return (b.innerText || '').indexOf(match) >= 0;
       })[0];
@@ -378,6 +416,7 @@ AUDIT = """<script>
       var inside = look();
       out.steps.push({ at: label + ' in', state: inside, where: where() });
       if (inside.content === 0) out.fails.push(label + ': opened with nothing on it - ' + inside.text);
+      if (after) after(label);
       if (innerSel === '.fm-dictrow') {
         // The dictionary lists nothing until something is typed, so depth here means a real lookup:
         // type a word the bank certainly holds, wait for the rows, then open one.
@@ -540,9 +579,10 @@ def main():
             ins = [s for s in got.get('steps', [])
                    if s.get('at', '').endswith(' in') or 'deeper' in s.get('at', '')]
             locked = got.get('locked', 0)
-            print('%s: %d entries, %d opened and walked, %d locked and not walked, %d failures, %d unit heading(s) checked'
+            print('%s: %d entries, %d opened and walked, %d locked and not walked, %d failures, %d unit heading(s) checked, '
+                  '%d settings block(s) checked with %d line(s) drawn'
                   % (lv, len(got.get('entries', [])), len(ins), locked, len(got.get('fails', [])),
-                     got.get('headed', 0)))
+                     got.get('headed', 0), got.get('settings', 0), got.get('settingslines', 0)))
             for s in ins:
                 st = s['state']
                 print('   %-28s %-9s %3d of %3d blocks drawn  %s'
