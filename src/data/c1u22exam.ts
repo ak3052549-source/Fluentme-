@@ -46,24 +46,24 @@ export const C1U22_EXAM = [
         "options": [
             "sovereignty",
             "tenure",
-            "infrastructure"
-        ,
-            "prosecution"],
+            "infrastructure",
+            "prosecution"
+        ],
         "answer": 3,
         "why": "A prosecution is the process of charging someone with a crime."
     },
     {
         "kind": "word",
-        "prompt": "They had to ___ the grant back when the work stopped.",
-        "q": "They had to ___ the grant back when the work stopped.",
+        "en": true,
+        "prompt": "They had to ___ the grant when the work stopped, and return the money.",
         "options": [
-            "measure",
-            "fall",
-            "claw",
-            "vote"
+            "deliver on",
+            "fall short",
+            "claw back",
+            "vote through"
         ],
         "answer": 2,
-        "why": "Claw back means to take back money already given."
+        "why": "Taking money back after the work stopped is clawing it back. Deliver on and vote through both describe giving or approving money rather than recovering it, and fall short takes no object at all."
     },
     {
         "kind": "pattern",
@@ -110,9 +110,9 @@ export const C1U22_EXAM = [
         "options": [
             "In every district.",
             "At the ministry.",
-            "In the provincial hospital."
-        ,
-            "In the two wealthiest streets."],
+            "In the provincial hospital.",
+            "In the two wealthiest streets."
+        ],
         "answer": 3,
         "listenIndex": 2,
         "why": "\"In the two wealthiest streets, and the annex does not say which they were.\""

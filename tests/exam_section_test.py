@@ -103,9 +103,21 @@ def main():
             # phased out for phase out.
             if key in section:
                 return section[key]
+            # A card plus a real inflection, and nothing else. This used to accept any key that
+            # started with a card or any card that started with the key, which let a misspelled
+            # key through - "writed" passed because it starts with write - and a misspelled key is
+            # exactly the error a learner is told they are wrong about. The allowance is the
+            # regular endings on the card and on the last word of a two-word card (phased out for
+            # phase out), plus the irregular past table below.
             for word, sec in section.items():
-                if key.startswith(word) or word.startswith(key):
-                    return sec
+                head, _, tail = word.rpartition(' ')
+                if not head:
+                    if key in (word + 's', word + 'es', word + 'ed', word + 'd', word + 'ing'):
+                        return sec
+                else:
+                    for end in ('s', 'es', 'ed', 'd', 'ing'):
+                        if key == head + ' ' + tail + end:
+                            return sec
             return None
         word_items = [e for e in exam if e.get('kind') == 'word']
         seen = {}

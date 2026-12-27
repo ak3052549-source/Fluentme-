@@ -46,24 +46,24 @@ export const C1U12_EXAM = [
         "options": [
             "accomplish",
             "classify",
-            "coordinate"
-        ,
-            "accommodate"],
+            "coordinate",
+            "accommodate"
+        ],
         "answer": 3,
         "why": "To accommodate is to have room for."
     },
     {
         "kind": "word",
-        "prompt": "The contract does not ___ out who may dispose of the equipment.",
-        "q": "The contract does not ___ out who may dispose of the equipment.",
+        "en": true,
+        "prompt": "The contract does not ___ who may dispose of the equipment.",
         "options": [
-            "opt",
-            "pull",
-            "spell",
+            "opt out",
+            "pull out",
+            "spell out",
             "differ"
         ],
         "answer": 2,
-        "why": "To spell out is to explain in full."
+        "why": "To spell out is to explain in full, which is what a contract does with a rule. Opt out and pull out are about withdrawing, and differ is about being unlike."
     },
     {
         "kind": "grammar",
@@ -85,9 +85,9 @@ export const C1U12_EXAM = [
         "options": [
             "The refuse of the office to answer was recorded twice.",
             "The refusal of the office to answering was recorded twice.",
-            "The office refused to answer was recorded twice."
-        ,
-            "The refusal of the office to answer was recorded twice."],
+            "The office refused to answer was recorded twice.",
+            "The refusal of the office to answer was recorded twice."
+        ],
         "answer": 3,
         "why": "Refuse becomes refusal, and the doer follows with of."
     },
@@ -157,9 +157,9 @@ export const C1U12_EXAM = [
         "options": [
             "The second site.",
             "The participant.",
-            "The chair."
-        ,
-            "The analyst."],
+            "The chair.",
+            "The analyst."
+        ],
         "answer": 3,
         "why": "\"The sponsor's office told the analyst to take two rows out.\"",
         "listenIndex": 2

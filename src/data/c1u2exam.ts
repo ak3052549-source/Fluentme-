@@ -16,16 +16,16 @@ export const C1U2_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "He held off, ___ , until the second letter arrived.",
-        "q": "He held off, ___ , until the second letter arrived.",
+        "en": true,
+        "prompt": "The changes were accepted, ___ minor ones.",
         "options": [
-            "albeit brief",
-            "although briefly",
-            "albeit briefly",
-            "albeit it briefly"
+            "although",
+            "however",
+            "albeit",
+            "therefore"
         ],
         "answer": 2,
-        "why": "Albeit takes an adjective or an adverb, and briefly fits here."
+        "why": "Albeit is the one that can stand before a bare noun phrase with no verb: albeit minor ones. Although and however need a clause, and therefore gives a result rather than a concession."
     },
     {
         "kind": "word",
@@ -47,9 +47,9 @@ export const C1U2_EXAM = [
         "options": [
             "hold off",
             "step back",
-            "tackle"
-        ,
-            "put forward"],
+            "tackle",
+            "put forward"
+        ],
         "answer": 3,
         "why": "Put forward means suggest an idea for others to consider.",
         "asked": true
@@ -88,9 +88,9 @@ export const C1U2_EXAM = [
         "options": [
             "the second figure might well is the wrong one.",
             "the second figure might be well the wrong one.",
-            "the second figure well might be the wrong one."
-        ,
-            "the second figure might well be the wrong one."],
+            "the second figure well might be the wrong one.",
+            "the second figure might well be the wrong one."
+        ],
         "answer": 3,
         "why": "The adverb sits between the modal and the bare verb: might well be."
     },
@@ -156,9 +156,9 @@ export const C1U2_EXAM = [
         "options": [
             "The draft is not finished yet.",
             "The director is away until Thursday morning.",
-            "The supplier has not answered."
-        ,
-            "Acting now would come across as a warning."],
+            "The supplier has not answered.",
+            "Acting now would come across as a warning."
+        ],
         "answer": 3,
         "why": "\"Hold off. An escalation on Monday reads as a threat.\"",
         "listenIndex": 2

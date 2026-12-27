@@ -43,15 +43,15 @@ export const B2U32_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He never doubted her ___: she defended him in rooms he was not in.",
+        "prompt": "He never doubted that she was ___ : she defended him in rooms he was not in.",
         "options": [
-            "Guilt",
-            "Loyalty",
-            "Space",
-            "Sympathy"
+            "guilty",
+            "loyal",
+            "distant",
+            "sympathetic"
         ],
         "answer": 1,
-        "why": "Loyalty is being on their side in the conversation they are not in, and the rooms he was not in are that conversation."
+        "why": "Standing up for someone in the rooms he is not in is being loyal. Guilty is about doing wrong, distant is the opposite of close, and sympathetic is about feeling sorry for someone rather than standing by them."
     },
     {
         "kind": "word",
