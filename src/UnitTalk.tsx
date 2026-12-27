@@ -171,7 +171,19 @@ export function UnitTalk({
                     </button>
                 ))}
                 </div>
-                {checked && <div className="fm-bigcard"><p className="fm-why"><Mixed text={q.why} /></p></div>}
+                {/* A wrong answer must not print the sentence he was meant to hear.
+                    The reason line is a quote of the transcript in English, so it
+                    turned a listening question into a reading question: he could
+                    read it and pass the retry without listening at all. Wrong gets
+                    the clip again and another try; the quote waits until he has it
+                    right, or until the transcript at the end. */}
+                {checked && pick === od.ans && <div className="fm-bigcard"><p className="fm-why"><Mixed text={q.why} /></p></div>}
+                {checked && pick !== od.ans && (
+                    <div className="fm-bigcard">
+                        <p className="fm-why">ليست الإجابة الصحيحة. استمع مرة أخرى ثم جرّب.</p>
+                        <button type="button" className="fm-cta fm-cta-sm" onClick={play}>أعد الاستماع</button>
+                    </div>
+                )}
                 {checked ? (
                     <button
                         type="button"
