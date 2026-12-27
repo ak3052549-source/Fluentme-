@@ -78,7 +78,7 @@ function grammarGroups(q?: string) {
 // every word is spoken in one of its texts, so the list reads as a script: a
 // learner can see which moment each word belongs to instead of meeting it in a
 // column with no place attached.
-export function UnitWords({ unitId, onExit, onDrill, onHeard }: { unitId: string; onExit: () => void; onDrill?: () => void; onHeard?: (id: string) => void }) {
+export function UnitWords({ unitId, onExit, onDrill, onHeard, heard }: { unitId: string; onExit: () => void; onDrill?: () => void; onHeard?: (id: string) => void; heard?: Record<string, 1> }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
     const { state, msg, playWord } = useVoice();
     const broken = useVoiceFailure();
@@ -108,11 +108,25 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard }: { unitId: string
         <div className="fm-screen">
             <Top title={unit.title_ar || 'كلمات الوحدة'} onExit={onExit} />
             <p className="fm-dim fm-small">{fmt(words.length)} كلمة{unit.level === 'B2' ? ' في هذه الوحدة.' : '، مرتبة حسب المشهد الذي تسمع فيه كل كلمة.'} اضغط أي كلمة تسمعها مرتين: ببطء ثم بالسرعة الطبيعية.</p>
+            {/* The row is done when every word has been heard, so the screen has to
+                say how far along he is and mark each word as it registers. Without
+                this the only signal was a tick he could not see until he left. */}
+            {(() => {
+                const heardCount = words.filter((w: any) => heard && heard[w.id]).length;
+                const doneAll = words.length > 0 && heardCount === words.length;
+                return (
+                    <p className={'fm-heardcount' + (doneAll ? ' fm-heardcount-done' : '')}>
+                        {doneAll ? <><Icon name="check" /> تم — كل كلمات الوحدة مسموعة</> :
+                            <>{fmt(heardCount)} من {fmt(words.length)} كلمة — تُسمع كلها لتُكمل هذه الخطوة</>}
+                    </p>
+                );
+            })()}
+            {!onDrill ? null : null}
             {voiceNote ? <p className="fm-dim fm-small fm-voicenote"><Mixed text={voiceNote} /></p> : null}
             {onDrill ? (
                 <div className="fm-bigcard">
                     <p className="fm-dim fm-small">
-                        تدريب صوتي: الكلمة، ثم معناها، ثم جملتها مرتين، بلا توقف. شغّله مرة واحدة واستمع.
+                        تدريب صوتي: الكلمة، ثم معناها، ثم جملتها مرتين، بلا توقف. شغّله مرة واحدة واستمع إلى آخره، وتُحتسب كل كلمات الوحدة.
                     </p>
                     <button type="button" className="fm-cta" onClick={onDrill}>شغّل التدريب الصوتي</button>
                 </div>
@@ -144,7 +158,7 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard }: { unitId: string
                                 type="button"
                                 key={w.id}
                                 data-wid={w.id}
-                                className={'fm-wordrow' + (state === 'speaking' ? ' fm-wordrow-on' : '')}
+                                className={'fm-wordrow' + (state === 'speaking' ? ' fm-wordrow-on' : '') + (heard && heard[w.id] ? ' fm-wordrow-heard' : '')}
                                 onClick={() => { onHeard && onHeard(w.id); playWord(w.id, w.en); }}
                                 aria-label={'اسمع ' + w.en}
                             >

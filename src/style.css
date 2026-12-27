@@ -997,3 +997,9 @@ html[data-theme="dark"] .fm-bankdot { background: #FF8A2B; }
 
 /* What a shut row in a unit list is waiting for. */
 .fm-stepnote { margin-inline-start: auto; font-size: 11.5px; font-weight: 500; }
+
+/* How far along the words row is. A count that moves is the difference between a
+   learner knowing the row is finishable and guessing that it is not. */
+.fm-heardcount { margin: 4px 0 8px; font-size: 13px; color: var(--ink2); font-weight: 600; }
+.fm-heardcount-done { color: var(--sage); }
+.fm-wordrow-heard .fm-en { color: var(--sage); }

@@ -511,7 +511,20 @@ export function App() {
             )}
             {drillUnit && (
                 <AppFrame>
-                    <Drill unitId={drillUnit} onExit={() => setDrillUnit(null)} />
+                    <Drill
+                        unitId={drillUnit}
+                        onExit={() => setDrillUnit(null)}
+                        onDone={() => {
+                            // The training played every word of the unit, so every word
+                            // has been heard: the row is finished by the action he took,
+                            // not by twenty separate taps.
+                            const u: any = (D.units || []).find((x: any) => x.id === drillUnit) || {};
+                            const heard: any = { ...((p as any).heard || {}) };
+                            for (const id of (u.vocab_ids || [])) heard[id] = 1;
+                            commit({ ...p, heard } as any);
+                            setDrillUnit(null);
+                        }}
+                    />
                 </AppFrame>
             )}
             {wordsUnit && (
@@ -519,6 +532,7 @@ export function App() {
                     <UnitWords
                         unitId={wordsUnit}
                         onExit={() => setWordsUnit(null)}
+                        heard={((p as any).heard || {})}
                         onHeard={(id) => {
                             const heard: any = (p as any).heard || {};
                             if (heard[id]) return;

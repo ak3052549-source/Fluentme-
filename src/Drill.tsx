@@ -21,12 +21,15 @@ function pad2(n: number): string {
     return s.length < 2 ? '٠' + s : s;
 }
 
-export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }) {
+export function Drill({ unitId, onExit, onDone }: { unitId: string; onExit: () => void; onDone?: () => void }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
     const drill = DRILL[unitId];
     const entries = drill ? drill.entries : [];
     const words = entries.map((e) => wordById(e.id)).filter(Boolean) as any[];
     const audio = useRef<HTMLAudioElement | null>(null);
+    // The training plays the whole unit in one file, so reaching its end is what
+    // "listened to all of them" means - and it is what completes the words row.
+    const finished = useRef(false);
     const [playing, setPlaying] = useState(false);
     const [t, setT] = useState(0);
     const [started, setStarted] = useState(false);
@@ -153,7 +156,14 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
                     preload="metadata"
                     onPlay={() => setPlaying(true)}
                     onPause={() => setPlaying(false)}
-                    onEnded={() => { setPlaying(false); setT(drill.duration); }}
+                    onEnded={() => {
+                        setPlaying(false);
+                        setT(drill.duration);
+                        if (!finished.current) {
+                            finished.current = true;
+                            if (onDone) onDone();
+                        }
+                    }}
                     onTimeUpdate={(e) => setT((e.target as HTMLAudioElement).currentTime)}
                 />
             </div>
