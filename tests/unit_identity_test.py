@@ -293,8 +293,20 @@ def check_drill(units):
                 break
 
 
+def data_assembly():
+    """index.ts plus the five level modules: since the split of 27 Dec the wiring for a
+    level lives in src/data/level<LV>.ts and index.ts assembles them, so a check that
+    read index.ts alone would say a unit was never registered when it was."""
+    parts = [(DATA / 'index.ts').read_text(encoding='utf-8')]
+    for lv in ('A2', 'B1', 'B2', 'C1', 'C2'):
+        f = DATA / ('level%s.ts' % lv)
+        if f.exists():
+            parts.append(f.read_text(encoding='utf-8'))
+    return ''.join(parts)
+
+
 def check_index(units):
-    text = (DATA / 'index.ts').read_text(encoding='utf-8')
+    text = data_assembly()
     for n in units:
         u = 'B2U%d' % n
         names = [u, u + '_UNIT', u + '_PATTERNS', u + '_GRAMMAR', u + '_DIALOGUES']
@@ -382,7 +394,7 @@ def check_every_level():
     if not duplicate_titles([('A1', 'A1U1', 'التحيات', 'Greetings'),
                              ('A1', 'A1U2', 'التحيات', 'Shopping')]):
         fail('control: two units sharing a name would have passed the uniqueness rule')
-    index = (DATA / 'index.ts').read_text(encoding='utf-8')
+    index = data_assembly()
     for level, unit, n, fname in units:
         text = (DATA / fname).read_text(encoding='utf-8')
         for suffix in ('', '_UNIT', '_PATTERNS', '_GRAMMAR', '_DIALOGUES'):

@@ -229,6 +229,12 @@ def units():
         if stem in ('index', 'core', 'topics', 'returning', 'drill', 'placementReading',
                     'placementItems'):
             continue
+        # The five level modules (levelA2, levelB1, ...) are import tables, not
+        # units: they hold the same lists the one-file index used to hold, and a
+        # unit is still one unit's file. Skipped by name, not by pattern, so a
+        # new unit file can never be skipped by accident.
+        if stem in ('levelA2', 'levelB1', 'levelB2', 'levelC1', 'levelC2'):
+            continue
         if stem.endswith('grammar') or stem.endswith('dialogues') or stem.endswith('exam'):
             continue
         out.append(stem)

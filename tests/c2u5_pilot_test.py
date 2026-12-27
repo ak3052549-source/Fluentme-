@@ -188,7 +188,11 @@ for did in ('D330', 'D331', 'D332'):
         fail('%s timing missing' % did)
 
 # wiring
-index = io.open(DATA / 'index.ts', encoding='utf-8').read()
+# The wiring for a level lives in that level's own module since the split of
+# Dec 27 (src/data/levelC2.ts); index.ts assembles them. Both are read, so the
+# assertion still asks that the unit is wired into the data the app builds.
+index = (io.open(DATA / 'index.ts', encoding='utf-8').read()
+         + io.open(DATA / 'levelC2.ts', encoding='utf-8').read())
 pathmap = io.open(ROOT / 'src/pathmap.ts', encoding='utf-8').read()
 listen = io.open(ROOT / 'src/listening.ts', encoding='utf-8').read()
 for needle, where, name in (('C2U5_UNIT', index, 'index units'),

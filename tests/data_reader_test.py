@@ -16,7 +16,11 @@ from data_reader import read_array, Unreadable  # noqa: E402
 DATA = os.path.join(ROOT, 'src', 'data')
 # Files that are TypeScript code rather than JSON-shaped data: unquoted keys, spreads, function
 # calls. They are named here rather than skipped quietly, so adding a sixth is a decision.
-CODE = {'drill.ts', 'index.ts', 'placementItems.ts', 'placementReading.ts', 'returning.ts'}
+CODE = {'drill.ts', 'index.ts', 'placementItems.ts', 'placementReading.ts', 'returning.ts',
+        # The five level modules are import tables, not data banks: they hold the same
+        # arrays index.ts used to import directly (split 27 Dec), so they are code by
+        # the same test this list already applies to index.ts.
+        'levelA2.ts', 'levelB1.ts', 'levelB2.ts', 'levelC1.ts', 'levelC2.ts'}
 
 
 def main():
