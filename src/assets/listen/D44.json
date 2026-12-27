@@ -1,1 +1,107 @@
-{"id": "D44", "duration": 41.5, "lines": [{"i": 0, "who": "B", "start": 0.0}, {"i": 1, "who": "A", "start": 2.98}, {"i": 2, "who": "B", "start": 5.17}, {"i": 3, "who": "A", "start": 6.95}, {"i": 4, "who": "B", "start": 9.95}, {"i": 5, "who": "A", "start": 11.76}, {"i": 6, "who": "B", "start": 14.3}, {"i": 7, "who": "A", "start": 17.3}, {"i": 8, "who": "B", "start": 18.7}, {"i": 9, "who": "A", "start": 21.23}, {"i": 10, "who": "B", "start": 23.97}, {"i": 11, "who": "A", "start": 26.26}, {"i": 12, "who": "B", "start": 28.38}, {"i": 13, "who": "A", "start": 30.48}, {"i": 14, "who": "B", "start": 34.5}, {"i": 15, "who": "A", "start": 38.59}]}
+{
+  "id": "D44",
+  "duration": 49.36,
+  "lines": [
+    {
+      "i": 0,
+      "who": "B",
+      "start": 0.0
+    },
+    {
+      "i": 1,
+      "who": "A",
+      "start": 2.98
+    },
+    {
+      "i": 2,
+      "who": "B",
+      "start": 5.17
+    },
+    {
+      "i": 3,
+      "who": "A",
+      "start": 6.95
+    },
+    {
+      "i": 4,
+      "who": "B",
+      "start": 9.95
+    },
+    {
+      "i": 5,
+      "who": "A",
+      "start": 11.76
+    },
+    {
+      "i": 6,
+      "who": "B",
+      "start": 14.3
+    },
+    {
+      "i": 7,
+      "who": "A",
+      "start": 17.3
+    },
+    {
+      "i": 8,
+      "who": "B",
+      "start": 18.7
+    },
+    {
+      "i": 9,
+      "who": "A",
+      "start": 21.23
+    },
+    {
+      "i": 10,
+      "who": "B",
+      "start": 23.97
+    },
+    {
+      "i": 11,
+      "who": "A",
+      "start": 26.26
+    },
+    {
+      "i": 12,
+      "who": "B",
+      "start": 28.38
+    },
+    {
+      "i": 13,
+      "who": "A",
+      "start": 30.48
+    },
+    {
+      "i": 14,
+      "who": "B",
+      "start": 34.5
+    },
+    {
+      "i": 15,
+      "who": "A",
+      "start": 38.59
+    },
+    {
+      "i": 16,
+      "who": "A",
+      "start": 41.85
+    },
+    {
+      "i": 17,
+      "who": "B",
+      "start": 43.91
+    },
+    {
+      "i": 18,
+      "who": "A",
+      "start": 46.59
+    }
+  ],
+  "engine": "kokoro",
+  "voices": {
+    "A": "af_heart",
+    "B": "am_michael"
+  },
+  "source_rate": 24000
+}
