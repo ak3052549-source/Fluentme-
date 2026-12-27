@@ -137,15 +137,20 @@ export const UNIT_TEXTS: Record<string, string[]> = {
     // UNIT_DIALOGUE and then carries the A1 dialogues that were on no path at
     // all, by the place they happen. The reason for each is in
     // docs/a1-text-map.md, because a placement nobody can check is a guess.
-    U1: ['D1', 'D16', 'D17', 'D40', 'D43'],
-    U2: ['D31', 'D18', 'D27', 'D28', 'D29'],
-    U3: ['D20', 'D11', 'D13', 'D19'],
+    // Remapped 27 Dec: D27 U2->U1, D18 U2->U9, D10 U9->U3, D9 U9->U8. D16 stays
+    // in U1 on purpose: moving it broke U1's landed paper and orphaned a card.
+    // A text's place in this list is its listenIndex in the unit's exam, so a
+    // move here re-points that exam; the moves above were made to leave U3's
+    // first three where they were.
+    U1: ['D1', 'D16', 'D17', 'D40', 'D43', 'D27'],
+    U2: ['D31', 'D28', 'D29'],
+    U3: ['D20', 'D11', 'D13', 'D19', 'D10'],
     U4: ['D14', 'D2', 'D32', 'D35'],
     U5: ['D36', 'D23', 'D37', 'D38', 'D41'],
     U6: ['D3', 'D25', 'D34', 'D42'],
     U7: ['D5', 'D6', 'D21', 'D39'],
-    U8: ['D12', 'D4', 'D7', 'D8', 'D26', 'D30', 'D33'],
-    U9: ['D44', 'D9', 'D10', 'D15', 'D22', 'D24'],
+    U8: ['D12', 'D4', 'D7', 'D8', 'D26', 'D30', 'D33', 'D9'],
+    U9: ['D44', 'D15', 'D18', 'D22', 'D24'],
     A2U1: ['D45', 'D46', 'D47'],
     A2U2: ['D48', 'D49', 'D50'],
     A2U3: ['D51', 'D52', 'D53'],

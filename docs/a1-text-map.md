@@ -15,13 +15,13 @@ the unit's own dialogue is always tested.
 | U1 | D17 | asking whether someone has a minute | opening a conversation with a person you know |
 | U1 | D40 | asking someone to say it again | the repair line U1 already teaches as a phrase |
 | U1 | D43 | asking at a door whether this is Mr Adel's flat | introducing yourself to a stranger at their door |
-| U2 | D18 | being offered a seat at a visit | the polite formula of a visit to people |
-| U2 | D27 | small talk about the heat | talk with people you know, no business in it |
+| U1 | D27 | small talk about the heat, and rain tomorrow | the greeting that is only a greeting: be, and a wish at the end |
 | U2 | D28 | asking whether someone is free on Friday | arranging with a friend |
 | U2 | D29 | arriving late and apologising | the social side of meeting someone |
 | U3 | D11 | two tickets, and single or return | prices and numbers |
 | U3 | D13 | the price of tomatoes by the kilo | asking what something costs |
 | U3 | D19 | what a month costs, and a student price | a price over time |
+| U3 | D10 | opening a bank account, and coming back tomorrow | money, with a time adverb |
 | U4 | D2 | ordering a coffee | the shortest food order there is |
 | U4 | D32 | whether you need a bag, and how many | buying food and counting it |
 | U4 | D35 | asking for the bill after dinner | the end of a meal |
@@ -41,21 +41,61 @@ the unit's own dialogue is always tested.
 | U8 | D26 | help with a bag, and where are you going | moving through a station |
 | U8 | D30 | registering for an English course | study, which is half of U8 |
 | U8 | D33 | a taxi to the airport, and which terminal | transport |
-| U9 | D9 | a reservation for three nights | a past event told at a counter |
-| U9 | D10 | opening a bank account | a past decision, and the questions it brings |
+| U8 | D9 | a reservation for three nights, and is breakfast included | travel, at the counter where a stay begins |
 | U9 | D15 | a phone that stopped charging yesterday | the past with a time word |
+| U9 | D18 | a job interview: where he worked and for how long | a past that is told, which is what U9 narrates |
 | U9 | D22 | a bag lost on the train | a past event you report |
 | U9 | D24 | sending a parcel, by air or by sea | a completed errand |
 
-Three placements are the weakest and I would move them if Ahmed disagrees: D25
-the haircut sits in U6 because it is a purchase and a description, not because
-U6 is about hair. D9 and D10 sit in U9 because a reservation and an account are
-things already done, which is what U9 narrates. Everything else is where the
-dialogue's own words put it.
+## The remap of 27 December
 
-U8 carries six and U3, U4, U6 and U7 carry three or four. That is the shape of
-the material: the A1 dialogues are heavy on shops, travel and counters, and thin
-on family. I did not move a dialogue to balance a count.
+The first mapping put each text where its words pointed, and it read wrong in
+two places: U2 carried a job interview and a weather chat in a unit about family
+and people, and U9 taught the past simple while carrying three texts with no
+past form in them. Four texts moved, and no text was recorded again.
+
+A fifth move was proposed and dropped the same day: D16 out of U1 and into U2.
+It broke U1's landed paper, whose listen items count through U1's list, and it
+left a U1 card with no script, box or grammar line saying it. Ahmed's call, 27
+December: leave D16 where it is, and let U2 run three listenings rather than
+four, all three on topic - a wedding, inviting a friend out, apologising.
+
+| text | from | to | why it fits there, on topic and on grammar |
+| --- | --- | --- | --- |
+| D27 | U2 | U1 | small talk with a greeting at both ends, built on be |
+| D18 | U2 | U9 | he narrates his last job, so the past is the whole point of it |
+| D10 | U9 | U3 | money and an account, with "bring it tomorrow" using U3's time adverbs |
+| D9 | U9 | U8 | travel, in the present simple U8 compares with the continuous |
+
+Texts besides a unit's own dialogue after the remap: U1 five, U2 two, U3 four,
+U4 three, U5 four, U6 three, U7 three, U8 seven, U9 four. U2 sits one under the
+three-texts rule, by Ahmed's decision and for a reason he gave: three listenings
+all on topic are worth more than four where two do not belong, and U2 is the unit
+every learner meets second. U8 went from six to seven rather than becoming the
+place everything is dumped.
+
+Three things are recorded here rather than smoothed over, because a later reader
+should not think nobody noticed them:
+
+- D9's "هل يمكنني رؤية جواز السفر؟" is U4's Can I pattern, sitting in a U8 unit.
+  The text is still the right one for U8 on topic and on tense; the pattern is
+  the part that is a little ahead of its unit.
+- D27's "أشد من أمس" is a comparative, and U1 teaches be, not comparison. The
+  rest of the text is be and small talk, which is why it stayed in U1.
+- D24 stays in U9 with no past form in it. A1 has only three past-tense scripts
+  to give a past unit (D15, D22, D18) besides U9's own dialogue, so moving D24
+  out would leave the unit with three texts and nothing past left to hand it.
+  U9 now has three past scripts of four. Ahmed's decision, 27 December: accept
+  it and record it, do not commission a recording. A fourth past dialogue is a
+  content decision he owns, not a defect.
+
+A2 and B1 were checked the same way, read only, on 27 December. A2 has no
+off-topic text: each unit is its own dialogue, a natural-speed repeat of that
+same script, and a next-day follow-up that continues the unit, so a unit's
+distinct scripts besides its own dialogue is one. B1 is 0 off topic in 18 with
+two to read (D85 and D86 in B1U6, the unit on feelings and personality). Neither
+level has a map like this one; writing them is owed, and it comes after the 26
+unit papers.
 
 ## Which dialogues a unit's exam asks about
 
