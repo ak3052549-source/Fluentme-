@@ -52,7 +52,14 @@ const at = LEVELS.indexOf(level);
 // seed=full every lesson and unit is done, so the locked entries open and the walk
 // covers the screens instead of the fifth of them a new learner can reach. A green
 // from the second is not a green from the first, so the summary line names the mode.
-const FULL = q.get('seed') === 'full';
+const SEEDMODE = q.get('seed') || '';
+const FULL = SEEDMODE === 'full';
+// Two more learners, both for the gate rule of 27 December: one who has
+// finished the first unit of the level and nothing else, and one who has passed
+// the level paper with the units unfinished. The first must find the second unit
+// open; the second must not find the next level open.
+const UNIT1 = SEEDMODE === 'unit1';
+const PAPER = SEEDMODE === 'paper';
 // The banks load on demand since the startup split, so the seed has to be written after
 // this level's bank is in. Before it lands D holds A1 alone, and a seed built from that
 // marks nothing done, leaves every unit uncollapsed and every unit exam correctly disabled.
@@ -95,9 +102,17 @@ ensureLevel(level).then(() => {
         for (const k of Object.keys(UNIT_DIALOGUE)) ids.add(UNIT_DIALOGUE[k]);
         ids.forEach((d) => { steps['D:' + d] = 1; });
     }
+    if (UNIT1 && firstUnit) {
+        for (const l of lessons) if (l.unitId === firstUnit.id) done[l.id] = { score: 8, total: 8, day: '' };
+        for (const g of ((D.grammar || []) as any[])) if (g.unit === firstUnit.id) steps[g.id] = 1;
+        const t = UNIT_TEXTS[firstUnit.id] || (UNIT_DIALOGUE[firstUnit.id] ? [UNIT_DIALOGUE[firstUnit.id]] : []);
+        for (const d of t) steps['D:' + d] = 1;
+    }
+    const levelsRec: any = {};
+    if (PAPER) levelsRec[level] = { passed: true, day: '', route: 'exam' };
     window.localStorage.setItem('fm3', JSON.stringify({ v: 2, p: {
         xp: 0, streak: 0, lastDay: '', lessons: done, weak: {}, seen: {}, placement: level,
-        days: {}, paid: {}, placed: true, srs: {}, units, steps, start: '',
+        days: {}, paid: {}, placed: true, srs: {}, units, steps, start: '', levels: levelsRec,
     } }));
 }
 const root = createRoot(document.getElementById('root')!);
@@ -114,6 +129,17 @@ AUDIT = """<script>
   var DEPTH = new URLSearchParams(location.search).get('depth') === '1';
   var SEEDED = new URLSearchParams(location.search).get('seed') === 'full';
   var out = { mode: DEPTH ? 'depth' : 'lesson', steps: [], fails: [] };
+  // The gate rule, recorded once the path is drawn: how many circles are locked,
+  // and which levels the bar offers. Measured after the app renders - read at
+  // script start it counts an empty page and reports zero of everything.
+  function gateRecord() {
+    out.path = { units: document.querySelectorAll('[data-unit]').length,
+                 lockedCircles: document.querySelectorAll('.fm-locked').length,
+                 lockText: (document.querySelector('.fm-unitlock') || {}).textContent || '',
+                 bar: Array.prototype.slice.call(document.querySelectorAll('.fm-levelbar button')).map(function (b) {
+                     return { lv: (b.textContent || '').trim().slice(0, 2), locked: !!b.disabled };
+                 }) };
+  }
   function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   function q(sel) { return document.querySelector(sel); }
   function all(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
@@ -205,6 +231,8 @@ AUDIT = """<script>
     return b ? (b.textContent || '').replace(/\\s+/g, ' ').trim().slice(0, 40) : '';
   }
   async function waitHome() {
+    await wait(50);
+    gateRecord();
     var t = 0;
     while (t < 80 && !q('.fm-node') && !q('.fm-lessontop')) { await wait(25); t++; }
     await wait(250);
@@ -650,8 +678,9 @@ def build():
         sys.exit('build failed')
 
 
-def run(level, depth, seeded=False):
-    query = '?level=%s' % level + ('&depth=1' if depth else '') + ('&seed=full' if seeded else '')
+def run(level, depth, seeded=False, seedmode=None):
+    mode = seedmode or ('full' if seeded else '')
+    query = '?level=%s' % level + ('&depth=1' if depth else '') + ('&seed=' + mode if mode else '')
     srv = subprocess.Popen(['python3', '-m', 'http.server', str(PORT)], cwd=os.path.join(WORK, 'dist'),
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.2)
@@ -682,6 +711,11 @@ def main():
     args = [a for a in args if a != '--no-build']
     seeded = '--seeded' in args
     args = [a for a in args if a != '--seeded']
+    seedmode = None
+    for m in ('unit1', 'paper'):
+        if '--' + m in args:
+            seedmode = m
+            args = [a for a in args if a != '--' + m]
     levels = [a.upper() for a in args] or LEVELS
     for lv in levels:
         if lv not in LEVELS:
@@ -690,7 +724,7 @@ def main():
         build()
     fails = []
     for lv in levels:
-        got = run(lv, depth, seeded)
+        got = run(lv, depth, seeded, seedmode)
         fails.extend('%s: %s' % (lv, f) for f in got.get('fails', []))
         if depth:
             ins = [s for s in got.get('steps', [])
@@ -701,6 +735,11 @@ def main():
                   % (lv, 'seeded: full progress' if seeded else 'real learner: day one',
                      len(got.get('entries', [])), len(ins), locked, len(got.get('fails', [])),
                      got.get('headed', 0), got.get('settings', 0), got.get('settingslines', 0)))
+            pth = got.get('path') or {}
+            if pth:
+                print('   gate: %d units on the path, %d circles locked, bar %s'
+                      % (pth.get('units', 0), pth.get('lockedCircles', 0),
+                         ' '.join('%s%s' % (b['lv'], '(locked)' if b['locked'] else '') for b in pth.get('bar', []))))
             deep = got.get('deep') or {}
             for name in ('lesson inside a unit', 'unit exam', 'level paper'):
                 d = deep.get(name)

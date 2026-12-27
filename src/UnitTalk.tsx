@@ -8,20 +8,15 @@ import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
 import { orderOptions } from './optorder';
-import { LISTEN_QUESTIONS, LISTEN_ROLES, LQ } from './listening';
+import { LISTEN_QUESTIONS, roleLabel, LQ } from './listening';
 import { DLG_AUDIO } from './listenAudio';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 import { TitleText } from './unitTitle';
 
 // A dialogue can hold three voices: the timing file carries the speaker code for
 // each line, so the label is looked up per line rather than assumed from an A/B
-// split. In a clinic the doctor and the receptionist are different people.
-function roleOf(dialogueId: string, who: string): string {
-    const r: any = LISTEN_ROLES[dialogueId] || {};
-    if (who === 'A') return r.a ?? 'أنت';
-    const key = String(who || '').toLowerCase();
-    return r[key] ?? r.b ?? 'الشخص الآخر';
-}
+// split. In a clinic the doctor and the receptionist are different people. The
+// lookup itself is roleLabel in listening.ts, shared with the other two screens.
 
 export function UnitTalk({
     dialogueId,
@@ -124,7 +119,7 @@ export function UnitTalk({
                     <div className="fm-lines">
                         {(d.lines || []).map((ln: any, n: number) => (
                             <div key={n} className="fm-line">
-                                <span className="fm-who">{roleOf(d.id, ln.who)}</span>
+                                <span className="fm-who">{roleLabel(d.id, ln.who)}</span>
                                 <div>
                                     <p className="fm-en" dir="ltr">{ln.en}</p>
                                     <p className="fm-dim fm-small"><Mixed text={ln.ar} /></p>

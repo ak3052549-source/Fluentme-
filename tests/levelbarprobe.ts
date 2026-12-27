@@ -1,13 +1,36 @@
-// Reports where the level bar puts the learner for three progress records, so a
-// check can assert that an exam pass opens the next level the same way a closed
-// last unit does. The bar's lock is derived (src/LevelBar.tsx levelState), so the
-// probe asks that function rather than re-deriving the rule here.
+// Reports where the level bar puts the learner for four progress records. The
+// rule (Ahmed, 27 December): the next level opens only when every unit of the
+// current level is finished AND its paper is passed. Passing the paper alone no
+// longer opens it, and neither does finishing the units alone.
+//
+// The bar's lock is derived (src/LevelBar.tsx levelState), so the probe asks that
+// function rather than re-deriving the rule here. "Finished" is the app's own
+// definition (src/finish.ts), so the probe fills a record with the app's own
+// lessons, grammar points and conversation ids instead of guessing at them.
 import { levelState } from '../src/LevelBar';
+import { D } from '../src/data';
+import { buildLessons } from '../src/Lesson';
+import { UNIT_TEXTS, UNIT_DIALOGUE } from '../src/pathmap';
 
+function finishedA1() {
+    const p: any = { levels: {}, units: {}, lessons: {}, steps: {} };
+    const lessons = buildLessons();
+    for (const u of ((D.units || []) as any[])) {
+        if ((u.level || 'A1') !== 'A1') continue;
+        lessons.filter((l: any) => l.unitId === u.id).forEach((l: any) => { p.lessons[l.id] = { score: 8, total: 8, day: '' }; });
+        ((D.grammar || []) as any[]).filter((g: any) => g.unit === u.id).forEach((g: any) => { p.steps[g.id] = 1; });
+        const t = (UNIT_TEXTS as any)[u.id] || ((UNIT_DIALOGUE as any)[u.id] ? [(UNIT_DIALOGUE as any)[u.id]] : []);
+        t.forEach((d: string) => { p.steps['D:' + d] = 1; });
+    }
+    return p;
+}
+
+const done = finishedA1();
 const cases = [
-    { name: 'exam', progress: { levels: { A1: { passed: true, route: 'exam' } }, units: {} } },
-    { name: 'units', progress: { levels: { A1: { passed: true, route: 'units' } }, units: {} } },
-    { name: 'none', progress: { levels: {}, units: {} } },
+    { name: 'paper', progress: { levels: { A1: { passed: true, route: 'exam' } }, units: {}, lessons: {}, steps: {} } },
+    { name: 'units', progress: { ...done, levels: {} } },
+    { name: 'both', progress: { ...done, levels: { A1: { passed: true, route: 'exam' } } } },
+    { name: 'none', progress: { levels: {}, units: {}, lessons: {}, steps: {} } },
 ];
 
 console.log(JSON.stringify(cases.map((c) => {

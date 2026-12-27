@@ -12,13 +12,14 @@
 import { useEffect, useRef } from 'react';
 import { D } from './data';
 import { levelPassed } from './progress';
+import { finishedMap } from './finish';
 import { Icon } from './icons';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 export function levelState(progress: any) {
     const units = ((D.units || []) as any[]).slice();
-    const passed = (id: string) => !!(progress.units && progress.units[id] && progress.units[id].passed);
+    const fin = finishedMap(progress);
     const done: Record<string, boolean> = {};
     const firstUnit: Record<string, string> = {};
     LEVELS.forEach((lv) => {
@@ -27,13 +28,16 @@ export function levelState(progress: any) {
         // is on is the unit he is actually in. A finished level lands on its first unit, because
         // there is nothing left to continue. The point of the bar is that this is one action with
         // no scrolling afterwards.
-        const open = mine.find((u) => !passed(u.id));
+        const open = mine.find((u) => !fin[u.id]);
         firstUnit[lv] = (open || mine[0] || { id: '' }).id;
         // The record, not a second count: a level is done when progress.levels
         // says so, which is written when its last unit closes or its exam is
         // passed. An older save has no levels field, so the units answer once
         // and the app writes the record the next time a unit closes.
-        done[lv] = levelPassed(progress, lv) || (mine.length > 0 && mine.every((u) => passed(u.id)));
+        // Both, not either: every unit of the level finished and its paper
+        // passed. Ahmed, 27 December - passing the paper alone used to open the
+        // next level and that is the loophole he closed.
+        done[lv] = levelPassed(progress, lv) && mine.length > 0 && mine.every((u) => fin[u.id]);
     });
     // The level he tested into is a floor: units below it count as done for the bar, so the level he
     // is on is the one holding his first real unit, not A1 because he has not done A1's lessons.

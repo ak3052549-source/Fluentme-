@@ -10,7 +10,7 @@ import { fmt } from './ar';
 import { Mixed } from './bidi';
 import { wordById } from './types';
 import { DRILL, drillUrl, MARATHONS, marathonUrl } from './data/drill';
-import { LISTEN_ROLES } from './listening';
+import { roleLabel } from './listening';
 import { DLG_AUDIO } from './listenAudio';
 import { TitleText } from './unitTitle';
 
@@ -262,14 +262,17 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
     }
     const word = !inTalk && drillPart ? wordById(drillPart.entries[at] ? drillPart.entries[at].id : '') : null;
     const unitTitle = u ? ((D.units || []).find((x: any) => x.id === u.unit) || {}).title_ar || u.unit : '';
-    const roles: any = talk ? LISTEN_ROLES[talk.dialogue] || {} : {};
     // Which speaker is talking comes from the app's own dialogue, not from the
     // timing file: some timing files carry the line number in `who` instead of
     // the speaker, and a marathon that labelled every line with the first voice
     // was the visible result.
     const dlgSrc = talk ? ((D.dialogues || []).find((d: any) => d.id === talk.dialogue) || {}).lines || [] : [];
     const whoAt = (dlgSrc[at] && dlgSrc[at].who) || (talk && talk.lines[at] ? talk.lines[at].who : '');
-    const speaker = talk && talk.lines[at] ? (whoAt === 'B' ? roles.b || 'B' : roles.a || 'A') : '';
+    // The label comes from roleLabel, the same function the dialogue screen and the
+    // unit conversation use. This line used to choose between two names by hand,
+    // which is right while a dialogue has two speakers and puts the A name on a C
+    // line once it has three - in D99, the agent's name over the couple's words.
+    const speaker = talk && talk.lines[at] ? roleLabel(talk.dialogue, whoAt) : '';
     const dlgTitle = talk ? ((D.dialogues || []).find((d: any) => d.id === talk.dialogue) || {}).title_ar || '' : '';
 
     useEffect(() => {

@@ -2514,7 +2514,7 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D104: { a: 'يوسف', b: 'رنا' },
     D126: { a: 'فريدة', b: 'حسن' },
     D127: { a: 'فريدة', b: 'حسن' },
-    D128: { a: 'فريدة', b: 'حسن', c: 'المدير' },
+    D128: { a: 'فريدة', c: 'المدير' },
     D129: { a: 'منى', b: 'طارق' },
     D130: { b: 'طارق', c: 'موظف البنك' },
     D131: { a: 'نادية', c: 'موظفة البنك' },
@@ -2534,7 +2534,7 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D145: { c: 'المفتش', b: 'عادل' },
     D146: { a: 'هدى', b: 'عادل' },
     D147: { a: 'سمير', b: 'نور' },
-    D148: { c: 'الفنّي', a: 'سمير' },
+    D148: { c: 'الفنّية', a: 'سمير' },
     D149: { a: 'سمير', b: 'نور' },
     D150: { a: 'هالة', b: 'يوسف' },
     D151: { a: 'هالة', c: 'أمين الأرشيف' },
@@ -2778,10 +2778,10 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
-    D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },
+    D125: { a: 'سلمى', c: 'المنظّم' },
     D120: { a: 'نبيل', b: 'رانيا' },
     D121: { a: 'نبيل', b: 'رانيا' },
-    D122: { a: 'نبيل', b: 'رانيا', c: 'المدير' },
+    D122: { a: 'نبيل', c: 'المدير' },
     D117: { a: 'هدى', b: 'كريم' },
     D118: { a: 'هدى', b: 'كريم' },
     D119: { a: 'هدى', b: 'كريم' },
@@ -2801,3 +2801,15 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D91: { a: 'أنت', b: 'صديقتك' },
     D92: { a: 'أنت', b: 'صديقك' },
 };
+// One place that turns a speaker code into a name. Three screens read the role
+// map - the dialogue screen, the unit conversation and the marathon player - and
+// the marathon had its own two-letter version: `whoAt === 'B' ? roles.b : roles.a`,
+// which put the A name on a C line. A letter is looked up by itself, so a gap at
+// b is safe: C reads r.c first, and only falls back to b when it has no name.
+export function roleLabel(dialogueId: string, who: string): string {
+    const r: any = LISTEN_ROLES[dialogueId] || {};
+    if (who === 'A') return r.a ?? 'أنت';
+    const key = String(who || '').toLowerCase();
+    return r[key] ?? r.b ?? 'الشخص الآخر';
+}
+

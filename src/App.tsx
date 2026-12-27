@@ -1,4 +1,5 @@
 import { hasExam, levelHasExam } from './examUnits';
+import { finishedMap } from './finish';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AppFrame } from './shell';
 import { D, ensureLevel, levelLoaded, onLevelLoaded } from './data';
@@ -221,7 +222,9 @@ export function App() {
     const nextIndex = lessons.findIndex((l) => !p.lessons[l.id] && !placedPast(l.unitId));
 
     // The path is a course, so it is gated twice over. A unit's own steps open in
-    // order, and the next unit opens only when this unit's exam is passed. The
+    // order, and the next unit opens only when this unit is finished - its lessons,
+    // its grammar points and its conversations. No exam gates a unit any more, on
+    // any level: Ahmed's rule of 27 December, and the unit exam is practice. The
     // library still opens every point for anyone who wants to look ahead.
     const unitIds: string[] = (D.units || []).map((u: any) => u.id);
     const unitGrammar = (u: string) => (D.grammar || []).filter((g: any) => g.unit === u);
@@ -235,9 +238,10 @@ export function App() {
         return t.length > 0 && t.every((d) => !!p.steps[convKey(d)]);
     };
     const examPassed = (u: string) => !!(p.units[u] && p.units[u].passed);
+    const fin = useMemo(() => finishedMap(p), [p, bankTick]);
     const unitOpen = (u: string) => {
         const n = unitIds.indexOf(u);
-        return n <= 0 || examPassed(unitIds[n - 1]);
+        return n <= 0 || !!fin[unitIds[n - 1]];
     };
     const rev = useReveal<HTMLDivElement>();
 

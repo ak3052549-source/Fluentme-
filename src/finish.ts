@@ -1,0 +1,40 @@
+// What "finished" means, in one place.
+//
+// Ahmed's rule, 27 December: a unit opens when the unit before it is finished -
+// its lessons, its grammar points and its conversations - and no exam gates a
+// unit on any level. A level opens only when the level before it is finished AND
+// its paper is passed. Both, not either: passing the paper alone used to open the
+// next level, and that is the loophole he closed.
+//
+// The three parts are the same completeness test the unit exam button already
+// used, moved here so the path gate, the level bar and the exam button cannot
+// drift apart: lessons done, grammar points done, conversations done.
+import { D } from './data';
+import { buildLessons } from './Lesson';
+import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
+
+export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
+    const ls = lessons || buildLessons();
+    const mine = ls.filter((l: any) => l.unitId === unitId);
+    const lessonsOk = mine.every((l: any) => !!(p.lessons || {})[l.id]);
+    const grammar = ((D.grammar || []) as any[]).filter((g: any) => g.unit === unitId);
+    const grammarOk = grammar.every((g: any) => !!(p.steps || {})[g.id]);
+    const texts = UNIT_TEXTS[unitId] || (UNIT_DIALOGUE[unitId] ? [UNIT_DIALOGUE[unitId]] : []);
+    const convOk = texts.length > 0 && texts.every((d: string) => !!(p.steps || {})['D:' + d]);
+    return lessonsOk && grammarOk && convOk;
+}
+
+// Every unit's answer at once, so a path of two hundred units does not rebuild
+// the lesson list two hundred times.
+export function finishedMap(p: any): Record<string, boolean> {
+    const ls = buildLessons();
+    const out: Record<string, boolean> = {};
+    for (const u of ((D.units || []) as any[])) out[u.id] = unitFinished(p, u.id, ls);
+    return out;
+}
+
+export function levelUnitsFinished(p: any, level: string, fin?: Record<string, boolean>): boolean {
+    const f = fin || finishedMap(p);
+    const mine = ((D.units || []) as any[]).filter((u: any) => (u.level || 'A1') === level);
+    return mine.length > 0 && mine.every((u: any) => f[u.id]);
+}

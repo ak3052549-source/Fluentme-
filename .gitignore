@@ -32,3 +32,4 @@ __pycache__/
 # built probe copies of the app: 619 MB each, rewritten by the walker build
 .levelbarprobe/
 .levelprobe/
+.roleprobe/

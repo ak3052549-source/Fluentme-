@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Passing a level exam must open the next level in the bar.
+"""A level opens only when it is finished AND its paper is passed.
 
-The fault this exists for: the bar put the learner on the level of the first unit
-he had not passed, and an exam pass writes levels.A1 without passing any unit, so
-the result screen said "المستوى التالي مفتوح لك" while A2 and B1 stayed locked.
-Found on production on 23 December 2026, by sitting A1's exam on a live profile.
+Ahmed's rule, 27 December: every unit of the level finished - lessons, grammar
+points, conversations - and the level paper passed, both, before the next level
+opens. It used to be either: an exam pass wrote levels.A1 and opened A2 with A1's
+units untouched, which is the loophole he closed.
 
-The three cases are the ones the rule turns on: an exam pass, a units pass, and
-nothing passed. A2 must be open in the first two and locked in the third, and B1
-must stay locked until A2 is done.
+The four cases are the ones the rule turns on: the paper alone, the units alone,
+both, and nothing. A2 must be locked in the first two and open in the third.
+
+This test replaces one that asserted the opposite - that an exam pass alone opens
+the next level - because that is the rule he changed. It is not an exemption: the
+old test fails on this code and this test fails on the old code.
 """
 import json
 import os
@@ -44,26 +47,29 @@ def main():
     by = {row['name']: row for row in rows}
     A2, B1 = 1, 2
     bad = []
-    for name in ('exam', 'units'):
+    # Locked: the paper alone and the units alone both leave A2 shut.
+    for name in ('paper', 'units', 'none'):
         row = by.get(name)
         if not row:
             bad.append('%s: no row' % name)
             continue
-        if row['currentAt'] < A2:
-            bad.append('%s pass: the bar is still on %s, so A2 is locked' % (name, row['current']))
-        if row['currentAt'] >= B1:
-            bad.append('%s pass: the bar is on %s, so B1 opened without A2' % (name, row['current']))
-    row = by.get('none')
+        if row['currentAt'] != 0:
+            bad.append('%s: the bar moved to %s, so A2 opened without the other half'
+                       % (name, row['current']))
+    # Open: both halves together put him on A2, and B1 stays shut.
+    row = by.get('both')
     if not row:
-        bad.append('none: no row')
-    elif row['currentAt'] != 0:
-        bad.append('nothing passed: the bar is on %s, not A1' % row['current'])
+        bad.append('both: no row')
+    elif row['currentAt'] < A2:
+        bad.append('both: finished and passed, and the bar is still on %s' % row['current'])
+    elif row['currentAt'] >= B1:
+        bad.append('both: the bar is on %s, so B1 opened without A2' % row['current'])
     for b in bad:
         print('FAIL ' + b)
     print('levelbar_test: %d case(s), %d problem(s)' % (len(rows), len(bad)))
     if bad:
         return 1
-    print('PASS: an exam pass opens the next level, and nothing passed opens nothing')
+    print('PASS: a level opens on finished AND passed, and on neither half alone')
     return 0
 
 
