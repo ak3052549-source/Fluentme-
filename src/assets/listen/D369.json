@@ -1,6 +1,6 @@
 {
   "id": "D369",
-  "duration": 118.14,
+  "duration": 112.99,
   "lines": [
     {
       "i": 0,
@@ -10,102 +10,102 @@
     {
       "i": 1,
       "who": "B",
-      "start": 6.16
+      "start": 5.4
     },
     {
       "i": 2,
       "who": "A",
-      "start": 11.66
+      "start": 10.9
     },
     {
       "i": 3,
       "who": "B",
-      "start": 17.92
+      "start": 16.82
     },
     {
       "i": 4,
       "who": "A",
-      "start": 24.93
+      "start": 23.83
     },
     {
       "i": 5,
       "who": "B",
-      "start": 30.65
+      "start": 29.11
     },
     {
       "i": 6,
       "who": "A",
-      "start": 36.63
+      "start": 35.09
     },
     {
       "i": 7,
       "who": "B",
-      "start": 42.1
+      "start": 40.0
     },
     {
       "i": 8,
       "who": "A",
-      "start": 47.91
+      "start": 45.81
     },
     {
       "i": 9,
       "who": "B",
-      "start": 55.2
+      "start": 52.81
     },
     {
       "i": 10,
       "who": "A",
-      "start": 61.06
+      "start": 58.67
     },
     {
       "i": 11,
       "who": "B",
-      "start": 68.11
+      "start": 65.08
     },
     {
       "i": 12,
       "who": "A",
-      "start": 72.86
+      "start": 69.83
     },
     {
       "i": 13,
       "who": "B",
-      "start": 79.0
+      "start": 75.39
     },
     {
       "i": 14,
       "who": "A",
-      "start": 85.12
+      "start": 81.51
     },
     {
       "i": 15,
       "who": "B",
-      "start": 90.85
+      "start": 86.84
     },
     {
       "i": 16,
       "who": "A",
-      "start": 96.54
+      "start": 92.53
     },
     {
       "i": 17,
       "who": "B",
-      "start": 102.1
+      "start": 97.5
     },
     {
       "i": 18,
       "who": "A",
-      "start": 107.76
+      "start": 103.16
     },
     {
       "i": 19,
       "who": "B",
-      "start": 113.47
+      "start": 108.32
     }
   ],
   "engine": "kokoro",
   "voices": {
-    "A": "bm_george",
+    "A": "af_bella",
     "B": "am_michael"
   },
   "source_rate": 24000

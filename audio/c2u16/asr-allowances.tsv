@@ -1,2 +1,5 @@
 unit	clip	expected	heard	phonemes	why
-C2U16	D365-02-B.mp3	Four days for a join nobody will look at.	Four days for a joint nobody will look at.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C2U16	D363-01-A.mp3	The shift sheet has eleven hours on it and the rota has eight.	The shift sheet has 11 hours on it, and the rotor has 8.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C2U16	D363-02-B.mp3	The other three are the part nobody sees. They are called shiftwork and they are not paid.	The other three are the part nobody sees. They are called shift work and they are not paid.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C2U16	D363-09-A.mp3	Four hundred is the rote part. Anybody can count trays.	400 is the road part. Anybody can count trays.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C2U16	D363-13-A.mp3	And the toil? Where is that on the sheet?	and the toil. Where's that on the sheet?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

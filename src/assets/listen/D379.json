@@ -1,6 +1,6 @@
 {
   "id": "D379",
-  "duration": 129.75,
+  "duration": 123.97,
   "lines": [
     {
       "i": 0,
@@ -10,102 +10,102 @@
     {
       "i": 1,
       "who": "B",
-      "start": 6.13
+      "start": 5.49
     },
     {
       "i": 2,
       "who": "A",
-      "start": 11.7
+      "start": 11.06
     },
     {
       "i": 3,
       "who": "B",
-      "start": 18.56
+      "start": 17.51
     },
     {
       "i": 4,
       "who": "A",
-      "start": 23.77
+      "start": 22.72
     },
     {
       "i": 5,
       "who": "B",
-      "start": 29.78
+      "start": 27.98
     },
     {
       "i": 6,
       "who": "A",
-      "start": 35.76
+      "start": 33.96
     },
     {
       "i": 7,
       "who": "B",
-      "start": 42.37
+      "start": 40.1
     },
     {
       "i": 8,
       "who": "A",
-      "start": 48.94
+      "start": 46.67
     },
     {
       "i": 9,
       "who": "B",
-      "start": 57.57
+      "start": 54.72
     },
     {
       "i": 10,
       "who": "A",
-      "start": 62.56
+      "start": 59.71
     },
     {
       "i": 11,
       "who": "B",
-      "start": 67.34
+      "start": 64.04
     },
     {
       "i": 12,
       "who": "A",
-      "start": 74.38
+      "start": 71.08
     },
     {
       "i": 13,
       "who": "B",
-      "start": 81.39
+      "start": 77.66
     },
     {
       "i": 14,
       "who": "A",
-      "start": 88.46
+      "start": 84.73
     },
     {
       "i": 15,
       "who": "B",
-      "start": 97.03
+      "start": 92.43
     },
     {
       "i": 16,
       "who": "A",
-      "start": 105.43
+      "start": 100.83
     },
     {
       "i": 17,
       "who": "B",
-      "start": 112.71
+      "start": 107.72
     },
     {
       "i": 18,
       "who": "A",
-      "start": 117.67
+      "start": 112.68
     },
     {
       "i": 19,
       "who": "B",
-      "start": 124.24
+      "start": 118.46
     }
   ],
   "engine": "kokoro",
   "voices": {
-    "A": "bm_george",
+    "A": "af_bella",
     "B": "am_michael"
   },
   "source_rate": 24000
