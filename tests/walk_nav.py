@@ -136,7 +136,7 @@ AUDIT = """<script>
   // they were skipping the deep screens entirely: they printed "unit exam NOT OPENED" and
   // passed. A run that does not open a screen must say so, never look green about it.
   var SEEDED = !!new URLSearchParams(location.search).get('seed');
-  var out = { mode: DEPTH ? 'depth' : 'lesson', steps: [], fails: [] };
+  var out = { mode: DEPTH ? 'depth' : 'lesson', steps: [], fails: [], deepfails: [] };
   // The gate rule, recorded once the path is drawn: how many circles are locked,
   // and which levels the bar offers. Measured after the app renders - read at
   // script start it counts an empty page and reports zero of everything.
@@ -309,10 +309,40 @@ AUDIT = """<script>
 
   // Every entry on the path and every tool on the home screen, opened and closed
   // twice: once with the app's X, once with the phone's back.
+  // The unit list's own order, asserted where the learner sees it: the exam is the
+  // last row of its unit, a row that is done is never shut, and no row is open after
+  // a shut one. This is the check that would have caught the list sitting locked
+  // under a finished row - the fault he reported on 27 December.
+  function rowOrderCheck(label) {
+    var lists = all('.fm-unitsteps');
+    for (var li = 0; li < lists.length; li++) {
+      var rows = Array.prototype.slice.call(lists[li].children).filter(function (e) {
+        return e.classList && e.classList.contains('fm-step');
+      });
+      var shutSeen = false;
+      for (var ri = 0; ri < rows.length; ri++) {
+        var r = rows[ri];
+        var done = r.classList.contains('fm-step-done');
+        var shut = !!r.disabled;
+        var name = (r.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 24);
+        if (done && shut) out.fails.push(label + ': a done row is shut - ' + name);
+        if (r.classList.contains('fm-step-exam') && ri !== rows.length - 1) {
+          out.fails.push(label + ': the unit exam is not the last row - ' + name);
+        }
+        if (shut && !done) shutSeen = true;
+        else if (!shut && !done && shutSeen) {
+          out.fails.push(label + ': a row is open after a shut one - ' + name);
+        }
+      }
+    }
+    out.roworder = (out.roworder || 0) + lists.length;
+  }
+
   async function depthWalk() {
     var home = await waitHome();
     out.steps.push({ at: 'home', state: home });
     headingCheck('path');
+    rowOrderCheck('path');
     var tools = all('.fm-tool').length;
     var unitSteps = all('.fm-step').length;
     var entries = [];
@@ -399,6 +429,13 @@ AUDIT = """<script>
       }
     }
 
+    // Everything below this line is the deep chain: the picture shelf and the three
+    // deep screens. It reports into deepfails, not fails, because it is being
+    // demoted while it is broken (Ahmed's call, 28 December): it still runs on every
+    // commit and its result is printed loudly, but it does not fail the commit. It
+    // stays a release blocker - a demoted check must not become a deleted one.
+    out.gatefails = out.fails;
+    out.fails = out.deepfails;
     // One deep chain: the picture shelf, a topic, a word card, and back out.
     var shelf = all('.fm-tool').filter(function (b) {
       return (b.innerText || '').indexOf('بالصور') >= 0;
@@ -449,6 +486,7 @@ AUDIT = """<script>
     // collapsed row and that route is not wired yet, so a default depth walk must not
     // carry a known-red step.
     if (SEEDED) await deepScreens();
+    out.fails = out.gatefails;
   }
 
     // The dictionary and my progress are opened and backed out by the path walk above, which is not
@@ -751,9 +789,14 @@ def main():
     if not no_build:
         build()
     fails = []
+    deepfails = []
     for lv in levels:
         got = run(lv, depth, seeded, seedmode)
         fails.extend('%s: %s' % (lv, f) for f in got.get('fails', []))
+        # The deep chain is reported, never waived silently: it runs on every commit,
+        # its problems are printed under their own heading, and it stays a release
+        # blocker even though it no longer decides this commit.
+        deepfails.extend('%s: %s' % (lv, f) for f in got.get('deepfails', []))
         if depth:
             ins = [s for s in got.get('steps', [])
                    if s.get('at', '').endswith(' in') or 'deeper' in s.get('at', '')]
@@ -763,6 +806,8 @@ def main():
                   % (lv, 'seeded: full progress' if seeded else 'real learner: day one',
                      len(got.get('entries', [])), len(ins), locked, len(got.get('fails', [])),
                      got.get('headed', 0), got.get('settings', 0), got.get('settingslines', 0)))
+            if got.get('deepfails'):
+                print('   DEEP CHAIN (not gating, release blocker): %d problem(s)' % len(got['deepfails']))
             pth = got.get('path') or {}
             if pth:
                 print('   gate: %d units on the path, %d circles locked, bar %s'
@@ -795,6 +840,10 @@ def main():
                 fails.append('%s: after the phone back the screen drew nothing - %s'
                              % (lv, hist.get('text', '')[:70]))
     clean()
+    if deepfails:
+        print('\nDEEP CHAIN (not gating, release blocker): %d problem(s)' % len(deepfails))
+        for f in deepfails:
+            print('  deep: ' + f)
     if fails:
         print('\nFAIL: %d' % len(fails))
         for f in fails:

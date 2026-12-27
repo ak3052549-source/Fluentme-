@@ -78,7 +78,7 @@ function grammarGroups(q?: string) {
 // every word is spoken in one of its texts, so the list reads as a script: a
 // learner can see which moment each word belongs to instead of meeting it in a
 // column with no place attached.
-export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit: () => void; onDrill?: () => void }) {
+export function UnitWords({ unitId, onExit, onDrill, onHeard }: { unitId: string; onExit: () => void; onDrill?: () => void; onHeard?: (id: string) => void }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
     const { state, msg, playWord } = useVoice();
     const broken = useVoiceFailure();
@@ -145,7 +145,7 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
                                 key={w.id}
                                 data-wid={w.id}
                                 className={'fm-wordrow' + (state === 'speaking' ? ' fm-wordrow-on' : '')}
-                                onClick={() => playWord(w.id, w.en)}
+                                onClick={() => { onHeard && onHeard(w.id); playWord(w.id, w.en); }}
                                 aria-label={'اسمع ' + w.en}
                             >
                                 <span className={"fm-wordrow-txt" + (w.sense ? " fm-wordrow-detail" : "")}>
@@ -187,7 +187,7 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
                                 key={r.id}
                                 data-wid={w.id}
                                 className={'fm-retrow' + (state === 'speaking' ? ' fm-wordrow-on' : '')}
-                                onClick={() => playWord(w.id, w.en)}
+                                onClick={() => { onHeard && onHeard(w.id); playWord(w.id, w.en); }}
                                 aria-label={'اسمع ' + w.en}
                             >
                                 <span className="fm-wordrow-txt">

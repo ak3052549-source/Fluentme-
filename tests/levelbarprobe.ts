@@ -11,12 +11,15 @@ import { levelState } from '../src/LevelBar';
 import { D } from '../src/data';
 import { buildLessons } from '../src/Lesson';
 import { UNIT_TEXTS, UNIT_DIALOGUE } from '../src/pathmap';
+import { hasExam } from '../src/examUnits';
 
 function finishedA1() {
-    const p: any = { levels: {}, units: {}, lessons: {}, steps: {} };
+    const p: any = { levels: {}, units: {}, lessons: {}, steps: {}, heard: {} };
     const lessons = buildLessons();
     for (const u of ((D.units || []) as any[])) {
         if ((u.level || 'A1') !== 'A1') continue;
+        for (const id of ((u as any).vocab_ids || [])) p.heard[id] = 1;
+        if (hasExam(u.id)) p.units[u.id] = { passed: true, day: '' };
         lessons.filter((l: any) => l.unitId === u.id).forEach((l: any) => { p.lessons[l.id] = { score: 8, total: 8, day: '' }; });
         ((D.grammar || []) as any[]).filter((g: any) => g.unit === u.id).forEach((g: any) => { p.steps[g.id] = 1; });
         const t = (UNIT_TEXTS as any)[u.id] || ((UNIT_DIALOGUE as any)[u.id] ? [(UNIT_DIALOGUE as any)[u.id]] : []);

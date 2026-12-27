@@ -59,12 +59,18 @@ screens = open(os.path.join(ROOT, 'src', 'Screens.tsx'), encoding='utf-8').read(
 i = screens.index('export function UnitWords')
 body = screens[i:screens.index('export function Library')]
 for need, why in [
-    ('onClick={() => playWord(w.id, w.en)}', 'the unit word row is not wired to the player'),
     ('data-wid=', 'a row does not carry the word it plays'),
     ('className={\'fm-wordrow', 'the row is not rendered as a control'),
 ]:
     if need not in body:
         fails.append('Screens.tsx UnitWords: %s (%s)' % (why, need))
+
+# The row's own click must reach the player. A row that also records the word it
+# played may do that first, so the pattern accepts a block as well as a bare call -
+# but the call to playWord with the row's own word has to be there either way.
+if not re.search(r"onClick=\{\(\) => (\{[^{}]*playWord\(w\.id, w\.en\)[^{}]*\}|playWord\(w\.id, w\.en\))\}", body):
+    fails.append('Screens.tsx UnitWords: the unit word row is not wired to the player '
+                 '(onClick -> playWord(w.id, w.en))')
 
 voice = screens[screens.index('function useVoice'):screens.index('function Top(')]
 if 'playWordAudio(' not in voice:

@@ -12,16 +12,24 @@
 import { D } from './data';
 import { buildLessons } from './Lesson';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
+import { hasExam } from './examUnits';
 
 export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
     const ls = lessons || buildLessons();
     const mine = ls.filter((l: any) => l.unitId === unitId);
+    // The unit's words count when every word has been heard once from the words
+    // row; the exam, where a unit has one, is what finishes the unit.
+    const unit: any = ((D.units || []) as any[]).find((x: any) => x.id === unitId) || {};
+    const heard: any = (p.heard || {});
+    const ids: string[] = (unit.vocab_ids || []);
+    const wordsOk = ids.length === 0 || ids.every((id: string) => !!heard[id]);
     const lessonsOk = mine.every((l: any) => !!(p.lessons || {})[l.id]);
     const grammar = ((D.grammar || []) as any[]).filter((g: any) => g.unit === unitId);
     const grammarOk = grammar.every((g: any) => !!(p.steps || {})[g.id]);
     const texts = UNIT_TEXTS[unitId] || (UNIT_DIALOGUE[unitId] ? [UNIT_DIALOGUE[unitId]] : []);
     const convOk = texts.length > 0 && texts.every((d: string) => !!(p.steps || {})['D:' + d]);
-    return lessonsOk && grammarOk && convOk;
+    const examOk = !hasExam(unitId) || !!((p.units || {})[unitId] || {}).passed;
+    return wordsOk && grammarOk && convOk && examOk;
 }
 
 // Every unit's answer at once, so a path of two hundred units does not rebuild

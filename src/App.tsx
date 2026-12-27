@@ -3,6 +3,7 @@ import { finishedMap } from './finish';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AppFrame } from './shell';
 import { D, ensureLevel, levelLoaded, onLevelLoaded } from './data';
+import { wordById } from './types';
 import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
@@ -93,6 +94,22 @@ const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
     { go: 'dictionary', icon: 'book', label: 'قاموس' },
     { go: 'progress', icon: 'progress', label: 'تقدّمي' },
 ];
+
+// A step's title can mix an Arabic label with an English token - "أدوات النكرة: a
+// و an". At phone size the isolated و between two Latin tokens reorders on screen
+// and the token reads backwards. Each Latin run gets its own left-to-right,
+// isolated span, so the Arabic and the English never run together. The words
+// themselves are the unit's own titles, unchanged.
+function StepLabel({ text }: { text: string }) {
+    const parts = String(text || '').split(/([A-Za-z][A-Za-z0-9'\u2019]*)/g);
+    return (
+        <>
+            {parts.map((t, i) => (/^[A-Za-z]/.test(t)
+                ? <span key={i} className="fm-entoken" dir="ltr">{t}</span>
+                : <React.Fragment key={i}>{t}</React.Fragment>))}
+        </>
+    );
+}
 
 export function App() {
     useEffect(() => { askPersistent(); }, []);
@@ -189,9 +206,10 @@ export function App() {
         return out;
     }, [pathLessons]);
     const nextNode = useRef<HTMLDivElement | null>(null);
-    // Leaving a lesson puts him back where he was standing: he was reading a unit
-    // page, so the page he comes back to is that one, at the same place. The
-    // position is taken when the lesson starts and spent by this effect, once.
+    // Leaving a lesson puts him back where he was standing. He was reading a unit
+    // page, so the page he comes back to is that one, at the same place - not the
+    // next step and not the top of the book. The position is taken when the
+    // lesson starts and spent by this effect, once.
     const returnTo = useRef<number | null>(null);
     useEffect(() => {
         const app = document.querySelector('.fm-app') as HTMLElement | null;
@@ -246,7 +264,37 @@ export function App() {
         const t = unitTexts(u);
         return t.length > 0 && t.every((d) => !!p.steps[convKey(d)]);
     };
+    // The unit's words row is done when every word of the unit has been heard once.
+    // "خلصت كلمات الوحدة وسمعتها كلها" is the learner's own test, so it is the app's.
+    // Heard ids as a set, built once per progress change: the path draws every
+    // unit's rows on every render, and a lookup per word through the whole bank
+    // is what makes a list of nine units cost more than the screen it draws.
+    const heardSet = useMemo(() => new Set(Object.keys((p as any).heard || {})), [p]);
+    const wordsDone = (u: string) => {
+        const unit: any = (D.units || []).find((x: any) => x.id === u) || {};
+        const ids: string[] = unit.vocab_ids || [];
+        return ids.length > 0 && ids.every((id: string) => heardSet.has(id));
+    };
     const examPassed = (u: string) => !!(p.units[u] && p.units[u].passed);
+    // Which of a unit's rows are open. The order is the order they are drawn -
+    // words, each grammar point, the review, each listen, the exam - and each row
+    // waits for the one above it. A row he has already done is always open,
+    // because the tick is his work and a done row that refuses to open reads as a
+    // broken list.
+    const stepGate = (u: string) => {
+        const rows: { k: string; done: boolean }[] = [{ k: 'W:' + u, done: wordsDone(u) }];
+        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: !!p.steps[g.id] }));
+        rows.push({ k: 'R:' + u, done: !!p.steps['R:' + u] });
+        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: !!p.steps[convKey(d)] }));
+        if (hasExam(u)) rows.push({ k: 'EXAM', done: examPassed(u) });
+        const open: Record<string, boolean> = {};
+        let above = true;   // the words row is always open: it is the unit's own list
+        rows.forEach((r) => {
+            open[r.k] = r.done || above;
+            above = r.done;
+        });
+        return open;
+    };
     const fin = useMemo(() => finishedMap(p), [p, bankTick]);
     const unitOpen = (u: string) => {
         const n = unitIds.indexOf(u);
@@ -318,9 +366,9 @@ export function App() {
         setScreen('lesson');
     }
 
-    // Back from a lesson: the same page, at the same place. Every exit goes
-    // through here - the X, the phone's back button, and the celebration
-    // screen's button - so no route can drop him somewhere else.
+    // Back from a lesson: the same page, at the same place. Every exit from a
+    // lesson goes through here - the X, the phone's back button, and the button
+    // on the celebration screen - so no route can drop him somewhere else.
     function exitLesson() {
         setScreen('home');
         setLesson(null);
@@ -471,6 +519,11 @@ export function App() {
                     <UnitWords
                         unitId={wordsUnit}
                         onExit={() => setWordsUnit(null)}
+                        onHeard={(id) => {
+                            const heard: any = (p as any).heard || {};
+                            if (heard[id]) return;
+                            commit({ ...p, heard: { ...heard, [id]: 1 } } as any);
+                        }}
                         onDrill={DRILL[wordsUnit] ? () => { setDrillUnit(wordsUnit); setWordsUnit(null); } : undefined}
                     />
                 </AppFrame>
@@ -750,6 +803,10 @@ export function App() {
                         const unlocked = placedPast(l.unitId) || (open && i <= nextIndex) || done;
                         const isNext = open && i === nextIndex;
                         const uId = l.unitId;
+                        // Rows open in the order they are drawn: each one waits for the row
+                        // above it, and a step he has already done is never shut. Ahmed's
+                        // rule, 27 December, after the list sat locked under a finished row.
+                        const gate = stepGate(uId);
                         const lessonsOk = unitLessonsDone(uId);
                         const gOk = lessonsOk && grammarDone(uId);
                         const cOk = gOk && convDone(uId);
@@ -787,8 +844,15 @@ export function App() {
                                             its exam, and nothing about grammar - so the heading must not promise
                                             grammar it does not have. */}
                                         <p className="fm-stepgroup">{unitGrammar(uId).length ? 'قواعد الوحدة' : 'خطوات الوحدة'}</p>
-                                        <button type="button" className="fm-step" onClick={() => setWordsUnit(uId)}>
-                                            <Icon name="library" /> كلمات الوحدة
+                                        {/* A row he has finished must look finished: the words row
+                                            carries the same tick as the rest once every word of
+                                            the unit has been heard. */}
+                                        <button
+                                            type="button"
+                                            className={'fm-step' + (wordsDone(uId) ? ' fm-step-done' : '')}
+                                            onClick={() => setWordsUnit(uId)}
+                                        >
+                                            {wordsDone(uId) ? <Icon name="check" /> : <Icon name="library" />} كلمات الوحدة
                                         </button>
                                         {unitGrammar(uId).map((g: any) => {
                                             const stepDone = !!p.steps[g.id];
@@ -796,8 +860,8 @@ export function App() {
                                                 <button
                                                     key={g.id}
                                                     type="button"
-                                                    className={'fm-step' + (lessonsOk ? '' : ' fm-step-off') + (stepDone ? ' fm-step-done' : '')}
-                                                    disabled={!lessonsOk}
+                                                    className={'fm-step' + (!gate[g.id] ? ' fm-step-off' : '') + (stepDone ? ' fm-step-done' : '')}
+                                                    disabled={!gate[g.id]}
                                                     onClick={() => setGrammarId(g.id)}
                                                 >
                                                     {stepDone ? <Icon name="check" /> : <Icon name="library" />} {g.title_ar}
@@ -809,8 +873,8 @@ export function App() {
                                             return (
                                                 <button
                                                     type="button"
-                                                    className={'fm-step' + (gOk ? '' : ' fm-step-off') + (rDone ? ' fm-step-done' : '')}
-                                                    disabled={!gOk}
+                                                    className={'fm-step' + (!gate['R:' + uId] ? ' fm-step-off' : '') + (rDone ? ' fm-step-done' : '')}
+                                                    disabled={!gate['R:' + uId]}
                                                     onClick={() => setReturnUnit(uId)}
                                                 >
                                                     {rDone ? <Icon name="check" /> : <Icon name="library" />} مراجعة من A1
@@ -824,8 +888,8 @@ export function App() {
                                                 <button
                                                     key={dId}
                                                     type="button"
-                                                    className={'fm-step' + (gOk ? '' : ' fm-step-off') + (tDone ? ' fm-step-done' : '')}
-                                                    disabled={!gOk}
+                                                    className={'fm-step' + (!gate[convKey(dId)] ? ' fm-step-off' : '') + (tDone ? ' fm-step-done' : '')}
+                                                    disabled={!gate[convKey(dId)]}
                                                     onClick={() => { setTalkUnit(uId); setTalkDlg(dId); }}
                                                 >
                                                     {tDone ? <Icon name="check" /> : <Icon name="headphones" />}
@@ -835,8 +899,8 @@ export function App() {
                                         })}
                                         {hasExam(uId) && <button
                                             type="button"
-                                            className={'fm-step fm-step-exam' + (cOk ? '' : ' fm-step-off') + (examPassed(uId) ? ' fm-step-done' : '')}
-                                            disabled={!cOk}
+                                            className={'fm-step fm-step-exam' + (!gate['EXAM'] ? ' fm-step-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
+                                            disabled={!gate['EXAM']}
                                             onClick={() => setExamUnit(uId)}
                                         >
                                             {examPassed(uId) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة

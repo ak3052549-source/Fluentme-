@@ -994,3 +994,6 @@ html[data-theme="dark"] .fm-bankdot { background: #FF8A2B; }
 @media (prefers-reduced-motion: reduce) {
     .fm-bankdot, .fm-lvfetch { animation: none; opacity: .8; }
 }
+
+/* What a shut row in a unit list is waiting for. */
+.fm-stepnote { margin-inline-start: auto; font-size: 11.5px; font-weight: 500; }
