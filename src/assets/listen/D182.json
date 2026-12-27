@@ -1,6 +1,6 @@
 {
   "id": "D182",
-  "duration": 95.25,
+  "duration": 90.47,
   "lines": [
     {
       "i": 0,
@@ -10,112 +10,112 @@
     {
       "i": 1,
       "who": "B",
-      "start": 2.96
+      "start": 2.53
     },
     {
       "i": 2,
       "who": "A",
-      "start": 7.72
+      "start": 7.29
     },
     {
       "i": 3,
       "who": "B",
-      "start": 9.02
+      "start": 8.31
     },
     {
       "i": 4,
       "who": "A",
-      "start": 12.92
+      "start": 12.21
     },
     {
       "i": 5,
       "who": "B",
-      "start": 16.7
+      "start": 15.56
     },
     {
       "i": 6,
       "who": "A",
-      "start": 22.49
+      "start": 21.35
     },
     {
       "i": 7,
       "who": "B",
-      "start": 28.64
+      "start": 26.8
     },
     {
       "i": 8,
       "who": "A",
-      "start": 34.02
+      "start": 32.18
     },
     {
       "i": 9,
       "who": "B",
-      "start": 36.21
+      "start": 33.76
     },
     {
       "i": 10,
       "who": "A",
-      "start": 37.97
+      "start": 35.52
     },
     {
       "i": 11,
       "who": "B",
-      "start": 41.8
+      "start": 38.8
     },
     {
       "i": 12,
       "who": "A",
-      "start": 47.82
+      "start": 44.82
     },
     {
       "i": 13,
       "who": "B",
-      "start": 52.39
+      "start": 49.03
     },
     {
       "i": 14,
       "who": "A",
-      "start": 58.49
+      "start": 55.13
     },
     {
       "i": 15,
       "who": "B",
-      "start": 61.97
+      "start": 58.2
     },
     {
       "i": 16,
       "who": "A",
-      "start": 68.58
+      "start": 64.81
     },
     {
       "i": 17,
       "who": "B",
-      "start": 70.16
+      "start": 66.0
     },
     {
       "i": 18,
       "who": "A",
-      "start": 75.48
+      "start": 71.32
     },
     {
       "i": 19,
       "who": "B",
-      "start": 77.51
+      "start": 73.06
     },
     {
       "i": 20,
       "who": "A",
-      "start": 81.84
+      "start": 77.39
     },
     {
       "i": 21,
       "who": "B",
-      "start": 83.27
+      "start": 78.5
     }
   ],
   "engine": "kokoro",
   "voices": {
-    "A": "bm_george",
+    "A": "af_bella",
     "B": "am_michael"
   },
   "source_rate": 24000

@@ -1,4 +1,2 @@
 unit	clip	expected	heard	phonemes	why
-B2U33	D194-13-A.mp3	By the list, one carton per family, and the list is in order of arrival.	Buy the list one carton per family and the list is in order of arrival.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
-B2U33	D194-15-A.mp3	It is not. It is the only order that nobody argues with at eight in the morning.	It is not. It is the only order that nobody argues with that eight in the morning.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
-B2U33	D194-22-B.mp3	Then I will be there at six forty-five.	then I will be there at 6.45.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U33	D194-22-B.mp3	Then I will be there at six forty-five.	Then I will be there at 6.45.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

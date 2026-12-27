@@ -87,6 +87,15 @@ def main():
         voices = t.get('voices') or {}
         rows = cast.get(did, {})
         heard = pitch(did)
+        # Two speakers on one voice is a fault of its own: D176 was rebuilt with
+        # both parts on af_bella, and every other question passed.
+        by_voice = {}
+        for spk in sorted(voices):
+            by_voice.setdefault(voices[spk], []).append(spk)
+        for v, spks in sorted(by_voice.items()):
+            if len(spks) > 1:
+                findings.append((did, '+'.join(spks), 'two speakers, one voice',
+                                 'both on %s' % v))
         for spk in sorted(voices):
             v = voices[spk]
             row = rows.get(spk)

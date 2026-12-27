@@ -1,2 +1,2 @@
 unit	clip	expected	heard	phonemes	why
-B2U35	D200-11-A.mp3	The sauce is salty and nobody will say it.	The source is salty and nobody will say it.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U35	D200-01-A.mp3	The tablecloth is in the bottom drawer, and it has not been used since April.	The table cloth is in the bottom drawer, and it has not been used since April.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
