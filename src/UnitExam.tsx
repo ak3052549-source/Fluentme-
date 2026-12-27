@@ -22,6 +22,7 @@ import { U3_EXAM } from './data/u3exam';
 import { U4_EXAM } from './data/u4exam';
 import { U5_EXAM } from './data/u5exam';
 import { U6_EXAM } from './data/u6exam';
+import { U8_EXAM } from './data/u8exam';
 import { B2U11_EXAM } from './data/b2u11exam';
 import { B2U12_EXAM } from './data/b2u12exam';
 import { B2U13_EXAM } from './data/b2u13exam';
@@ -216,6 +217,7 @@ export const STORED_EXAMS: Record<string, any[]> = {
     U4: U4_EXAM,
     U5: U5_EXAM,
     U6: U6_EXAM,
+    U8: U8_EXAM,
     B2U10: B2U10_EXAM,
     B2U11: B2U11_EXAM,
     B2U12: B2U12_EXAM,
