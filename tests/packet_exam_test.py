@@ -78,7 +78,14 @@ def main():
         return 1
     for key, path in files:
         level, num = key.split('u', 1)
-        if level == 'c2':
+        # A1's unit keys carry no level prefix (u1, not a1u1), so the split leaves
+        # an empty level rather than 'a1'.
+        if not level:
+            level = 'a1'
+        if level in ('c2', 'a1'):
+            # No formatter exists for these levels yet, so there is no printed
+            # packet to compare the data against. A1 joined on 27 December with its
+            # first unit exam; the printed review follows the same way C2's does.
             deferred.append(key.upper())
             continue
         if level not in builders:
@@ -104,7 +111,7 @@ def main():
         bad.append('%s: no exam files checked for its packet builder' % level.upper())
     print('packet_exam_test: %d/%d exam files and %d exam items checked against B2 and C1 packet output'
           % (sum(checked.values()), len(files), item_count))
-    print('  %d C2 files not packet-checked: no C2 formatter; formatted review follows the C2 content fixes'
+    print('  %d file(s) not packet-checked: no formatter for A1 or C2 yet; formatted review follows'
           % len(deferred))
     for b in bad:
         print('  ' + b)

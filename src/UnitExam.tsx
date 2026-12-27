@@ -16,6 +16,7 @@ import { B2U7_EXAM } from './data/b2u7exam';
 import { B2U8_EXAM } from './data/b2u8exam';
 import { B2U9_EXAM } from './data/b2u9exam';
 import { B2U10_EXAM } from './data/b2u10exam';
+import { U1_EXAM } from './data/u1exam';
 import { B2U11_EXAM } from './data/b2u11exam';
 import { B2U12_EXAM } from './data/b2u12exam';
 import { B2U13_EXAM } from './data/b2u13exam';
@@ -204,6 +205,7 @@ export const STORED_EXAMS: Record<string, any[]> = {
     B2U7: B2U7_EXAM,
     B2U8: B2U8_EXAM,
     B2U9: B2U9_EXAM,
+    U1: U1_EXAM,
     B2U10: B2U10_EXAM,
     B2U11: B2U11_EXAM,
     B2U12: B2U12_EXAM,

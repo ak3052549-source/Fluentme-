@@ -108,6 +108,29 @@ def scan():
     for p in sorted(glob.glob(os.path.join(ROOT, 'src/data/*exam.ts'))):
         unit = os.path.basename(p)[:-len('exam.ts')]
         dp = os.path.join(ROOT, 'src/data/%sdialogues.ts' % unit)
+        a1 = None
+        if not os.path.exists(dp):
+            try:
+                import unit_files as _U
+                a1 = _U.dialogues_for(unit)
+            except Exception:
+                a1 = None
+        if a1:
+            # A1 keeps its dialogues in core.ts; the same quotes are checked against
+            # them, in the order the unit's step list numbers them.
+            texts = [norm(' '.join(l['en'] for l in d['lines'])) for d in a1]
+            for q in load(p):
+                if not isinstance(q, dict):
+                    continue
+                quotes = re.findall(r'"([^"]+)"', q.get('why') or '')
+                if not quotes:
+                    continue
+                checked += 1
+                for quote in quotes:
+                    n = norm(quote)
+                    if not any(n in t or t in n for t in texts):
+                        bad.append((unit, 'listen', 'reason quotes %r, which the unit does not say' % quote[:60]))
+            continue
         if not os.path.exists(dp):
             # A unit with no dialogue file has nothing to quote. A unit that asks a
             # listening question and has no dialogue file is a hole this check used

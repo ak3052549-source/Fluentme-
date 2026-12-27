@@ -3,6 +3,7 @@
 // cannot disagree about which units have one. C1 and C2 were missing from
 // that map until this list existed: their exams were written and never read.
 export const EXAM_UNITS: string[] = [
+    'U1',
     'B2U1', 'B2U2', 'B2U3', 'B2U4', 'B2U5', 'B2U6', 'B2U7', 'B2U8', 'B2U9', 'B2U10', 'B2U11',
     'B2U12', 'B2U13', 'B2U14', 'B2U15', 'B2U16', 'B2U17', 'B2U18', 'B2U19', 'B2U20', 'B2U21',
     'B2U22', 'B2U23', 'B2U24', 'B2U25', 'B2U26', 'B2U27', 'B2U28', 'B2U29', 'B2U30', 'B2U31',

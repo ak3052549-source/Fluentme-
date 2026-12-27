@@ -14,6 +14,7 @@ card in the unit fails here too: the exam can only test what the unit teaches.
 import glob
 import io
 import json
+import math
 import os
 import re
 import sys
@@ -87,10 +88,22 @@ def main():
                 bad.append((unit, 'key %r is not a card in the unit' % key))
                 continue
             seen.setdefault(sec, []).append(key)
-        for sec in sorted({s for s in section.values() if s}):
-            if len(seen.get(sec, [])) != 1:
-                bad.append((unit, '%s has %d word item(s): %s'
-                            % (sec, len(seen.get(sec, [])), ', '.join(seen.get(sec, [])) or 'none')))
+        # The rule: every section is represented, and no section carries more than
+        # its share. "Exactly one per section" is only satisfiable by a paper with
+        # as many word items as the unit has sections, which was true of C1 and of
+        # nothing else - A1 asks six items over two sections. The fault the rule
+        # was written for, a paper drawn from some sections and not others, still
+        # fails: a section with no item is a finding, and a section over its share
+        # is a finding.
+        secs = sorted({s for s in section.values() if s})
+        cap = int(math.ceil(float(len(word_items)) / len(secs))) if secs else 0
+        for sec in secs:
+            n = len(seen.get(sec, []))
+            if n == 0:
+                bad.append((unit, '%s has no word item at all' % sec))
+            elif n > cap:
+                bad.append((unit, '%s has %d word item(s), more than its share of %d: %s'
+                            % (sec, n, cap, ', '.join(seen.get(sec, [])))))
     print('exam_section_test: %d unit(s) checked across every level' % len(units))
     # The allowance is per unit and written down in docs/c1/c1-gate-backlog.md.
     # Units 1 to 12 are the ones the one-per-section pass has not reached yet; a

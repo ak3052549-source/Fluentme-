@@ -144,3 +144,48 @@ def longest_shared_run(a, b):
                     best = cur[j]
         prev = cur
     return best
+
+def a1_dialogues(key):
+    """A1's texts, in the order the unit's step list numbers them.
+
+    A1 keeps its dialogues in src/data/core.ts rather than one file per unit, and
+    its units are U1..U9 with no level prefix. pathmap.ts's UNIT_TEXTS is the
+    order the unit's step list counts through ("استماع ١" is its first entry) and
+    the order an exam's listenIndex counts through, so a check that reads the
+    dialogues in any other order would be checking the wrong clip.
+    """
+    import json
+    core = os.path.join(DATA, 'core.ts')
+    if not os.path.exists(core):
+        return None
+    s = open(core, encoding='utf-8').read()
+    i = s.index('export const CORE')
+    i = s.index('{', i)
+    depth = 0
+    for j in range(i, len(s)):
+        if s[j] == '{':
+            depth += 1
+        elif s[j] == '}':
+            depth -= 1
+            if depth == 0:
+                break
+    data = json.loads(s[i:j + 1])
+    by_id = {x['id']: x for x in data.get('dialogues', [])}
+    pm = open(os.path.join(ROOT, 'src', 'pathmap.ts'), encoding='utf-8').read()
+    m = re.search(r'UNIT_TEXTS[^{]*\{(.*?)\n\}', pm, re.S)
+    if not m:
+        return None
+    row = re.search(r'\b%s:\s*\[([^\]]*)\]' % key.upper(), m.group(1))
+    if not row:
+        return None
+    ids = re.findall(r"'(D\d+)'", row.group(1))
+    return [by_id[x] for x in ids if x in by_id]
+
+
+def dialogues_for(key):
+    """A unit's dialogues, wherever that unit keeps them: a per-unit file where
+    one exists (A2 upward), core.ts for A1."""
+    path = os.path.join(DATA, '%sdialogues.ts' % key)
+    if os.path.exists(path):
+        return load(path)
+    return a1_dialogues(key)

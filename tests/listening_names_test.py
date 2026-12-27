@@ -62,11 +62,11 @@ def main():
     dials = dict(U.paths('dialogues'))
     for unit_key in sorted(exams):
         unit = unit_key.upper()
-        if unit_key not in dials:
+        exam = U.load(exams[unit_key])
+        dlgs = U.dialogues_for(unit_key)
+        if not dlgs:
             fails.append((unit, 'missing data'))
             continue
-        exam = U.load(exams[unit_key])
-        dlgs = U.load(dials[unit_key])
         for i, it in enumerate(exam, 1):
             if it.get('kind') != 'listen':
                 continue
