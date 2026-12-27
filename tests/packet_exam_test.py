@@ -24,6 +24,7 @@ import unit_files
 sys.path.insert(0, os.path.join(unit_files.ROOT, 'scripts'))
 import build_c1_packet as C1  # noqa: E402
 import build_packets as B2  # noqa: E402
+import build_a1_packet as A1  # noqa: E402
 
 
 def printed_b2(lines, key):
@@ -72,7 +73,7 @@ def main():
     checked = {}
     deferred = []
     item_count = 0
-    builders = {'b2': B2.unit_lines, 'c1': C1.unit_lines}
+    builders = {'b2': B2.unit_lines, 'c1': C1.unit_lines, 'a1': A1.unit_lines}
     if not files:
         print('FAIL: no exam files matched; the packet check asserted nothing')
         return 1
@@ -82,10 +83,8 @@ def main():
         # an empty level rather than 'a1'.
         if not level:
             level = 'a1'
-        if level in ('c2', 'a1'):
-            # No formatter exists for these levels yet, so there is no printed
-            # packet to compare the data against. A1 joined on 27 December with its
-            # first unit exam; the printed review follows the same way C2's does.
+        if level == 'c2':
+            # No C2 formatter yet; its formatted review follows the C2 content fixes.
             deferred.append(key.upper())
             continue
         if level not in builders:
@@ -111,7 +110,7 @@ def main():
         bad.append('%s: no exam files checked for its packet builder' % level.upper())
     print('packet_exam_test: %d/%d exam files and %d exam items checked against B2 and C1 packet output'
           % (sum(checked.values()), len(files), item_count))
-    print('  %d file(s) not packet-checked: no formatter for A1 or C2 yet; formatted review follows'
+    print('  %d C2 file(s) not packet-checked: no C2 formatter yet; formatted review follows'
           % len(deferred))
     for b in bad:
         print('  ' + b)
