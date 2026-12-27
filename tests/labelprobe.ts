@@ -20,7 +20,7 @@ for (const f of files) {
 // And the cases the rule turns on, asked directly.
 const cases = [
     { kind: 'word', prompt: 'I ___ in a bank.' },
-    { kind: 'word', prompt: 'Which word means hello?', asked: true },
+    { kind: 'word', prompt: 'Which word means hello?' },
     { kind: 'grammar', prompt: 'Which question is correct?' },
     { kind: 'grammar', prompt: 'She ___ a teacher.' },
     { kind: 'pattern', prompt: 'Which sentence is right?', patternId: 'x' },

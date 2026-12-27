@@ -48,7 +48,7 @@ def main():
         return 1
     bad = []
     cases = data['cases']
-    want = ['أكمل', 'اختر المعنى', 'اختر الصحيح', 'أكمل', 'اختر الجملة الصحيحة', 'ماذا تقول؟', 'اسمع ثم أجب']
+    want = ['أكمل', 'أجب عن السؤال', 'اختر الصحيح', 'أكمل', 'اختر الجملة الصحيحة', 'ماذا تقول؟', 'اسمع ثم أجب']
     for c, w in zip(cases, want):
         if c['kicker'] != w:
             bad.append('case %r gave %r, expected %r' % (c['case'], c['kicker'], w))

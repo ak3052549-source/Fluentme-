@@ -505,7 +505,13 @@ export function examKicker(it: any): string {
     const stem = String((it && (it.prompt || it.q)) || '');
     const blank = /_{2,}/.test(stem);
     const asks = /\?/.test(stem);
-    if (it.kind === 'word') return blank ? 'أكمل' : 'اختر المعنى';
+    if (it.kind === 'word') {
+        if (blank) return 'أكمل';
+        // A word item whose stem asks something and expects a word is not
+        // "choose the meaning"; that label was missing from the mapping on
+        // 27 December and the items it belongs to were counted then.
+        return asks ? 'أجب عن السؤال' : 'اختر المعنى';
+    }
     if (it.kind === 'listen') return 'اسمع ثم أجب';
     if (it.kind === 'pattern') return it.patternId ? 'اختر الجملة الصحيحة' : 'ماذا تقول؟';
     // grammar, and anything else the exams grow later
