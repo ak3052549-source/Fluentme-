@@ -27,6 +27,7 @@ from the files on disk and reads the export name each file actually uses.
 Findings are recorded in docs/exam-reuse-backlog.tsv, which may only shrink.
 """
 import io
+import re
 import json
 import os
 import re
@@ -106,6 +107,7 @@ def main():
         print('exam_reuse_test: FAIL -- no exam file matched, so this check asserted nothing')
         return 1
     known = allowance()
+    reply_quotes = []
     found = {}
     bad = []
     for key, path in files:
@@ -123,8 +125,21 @@ def main():
                     candidates.add(canon(stem.replace('___', o)))
             for o in e.get('options', []):
                 candidates.add(canon(o))
+            # A reply item has to quote the phrase it is a reply to - "Nice to meet
+            # you." is the stimulus, and the answer necessarily repeats it. That is
+            # not the copying fault, which is an item answered by reprinting its own
+            # example. Allowed narrowly (Ahmed, 27 December): only a pattern item,
+            # only when the prompt quotes the phrase, and only when no option is the
+            # quoted phrase itself - the learner must produce the reply, not
+            # recognise the quote. Every such item is counted and printed.
+            quoted = re.findall(r'"([^"]+)"', stem) if e.get('kind') == 'pattern' else []
+            allowed = 0
             for c in candidates:
                 if not c:
+                    continue
+                if quoted and any(canon(q) and (canon(q) in c) and c != canon(q) for q in quoted):
+                    allowed += 1
+                    reply_quotes.append((key.upper(), i))
                     continue
                 if c in src:
                     what = src[c]
@@ -143,6 +158,9 @@ def main():
     for k, i, what, stem in bad:
         if i:
             print('  %s item %d reprints %s: %s' % (k, i, what, stem))
+    if reply_quotes:
+        print('  %d reply item(s) quote the phrase they answer: %s'
+              % (len(reply_quotes), ', '.join('%s item %d' % x for x in reply_quotes)))
     print('exam_reuse_test: %d exam file(s) checked, %d unit(s) with a finding, %d finding(s) (%d in the backlog)'
           % (len(files), len(found), sum(found.values()), sum(min(found.get(k, 0), known.get(k, 0)) for k in known)))
     if bad:

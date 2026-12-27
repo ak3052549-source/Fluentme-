@@ -226,6 +226,7 @@ for t in \
     field_language_test \
     imperative_match_test \
     exam_section_test \
+    exam_label_test \
     plagiarism_test \
     exam_reuse_test \
     packet_exam_test \

@@ -495,6 +495,24 @@ export function buildItems(unitId: string): Item[] {
     return sound;
 }
 
+// What the line above an item says. One function for every level's unit exam,
+// because the label is the learner's only clue to what kind of task this is.
+// Ahmed's rule, 27 December: a gap-fill says fill the gap, a grammar item never
+// says "what do you say" - that is a speaking label and a grammar item is not a
+// speaking task - and a pattern item says "choose the correct sentence" only when
+// it carries a patternId, which is what that label means.
+export function examKicker(it: any): string {
+    const stem = String((it && (it.prompt || it.q)) || '');
+    const blank = /_{2,}/.test(stem);
+    const asks = /\?/.test(stem);
+    if (it.kind === 'word') return blank ? 'أكمل' : 'اختر المعنى';
+    if (it.kind === 'listen') return 'اسمع ثم أجب';
+    if (it.kind === 'pattern') return it.patternId ? 'اختر الجملة الصحيحة' : 'ماذا تقول؟';
+    // grammar, and anything else the exams grow later
+    if (blank) return 'أكمل';
+    return asks ? 'اختر الصحيح' : 'أكمل';
+}
+
 export function UnitExam({
     unitId,
     onExit,
@@ -558,11 +576,7 @@ export function UnitExam({
     }
 
     const it = items[i];
-    const kicker =
-        it.kind === 'word' ? (it.asked ? (/\?/.test(it.prompt) ? 'أجب عن السؤال' : 'أكمل') : 'اختر المعنى') :
-        it.kind === 'listen' ? 'اسمع ثم أجب' :
-        it.kind === 'pattern' ? (it.patternId ? 'اختر الجملة الصحيحة' : 'ماذا تقول؟') :
-        /\?/.test(it.prompt) ? 'ماذا تقول؟' : 'أكمل';
+    const kicker = examKicker(it);
     return (
         <div className="fm-screen fm-fill fm-exam">
             {head}

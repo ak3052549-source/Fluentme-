@@ -110,7 +110,7 @@ export const U1_EXAM = [
         "kind": "pattern",
         "en": true,
         "covers": "U1-12 meet, phrases: Nice to meet you",
-        "prompt": "You meet someone for the first time, and they say hello. Which reply fits?",
+        "prompt": "Someone says \"Nice to meet you.\" Which reply says the same thing back?",
         "options": [
             "I'm fine, thanks.",
             "Nice to meet you too.",
