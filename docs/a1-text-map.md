@@ -56,3 +56,16 @@ dialogue's own words put it.
 U8 carries six and U3, U4, U6 and U7 carry three or four. That is the shape of
 the material: the A1 dialogues are heavy on shops, travel and counters, and thin
 on family. I did not move a dialogue to balance a count.
+
+## Which dialogues a unit's exam asks about
+
+Ahmed's rule, 27 December: a unit's exam asks about the unit's own dialogue plus
+two whose script actually belongs to the unit's topic. It is not the first three
+in the list. The map's order is the order the unit's step list shows, not the
+exam's shortlist, and the first-three rule that stood here until today would have
+forced a question on a script that has nothing to do with the unit.
+
+So a unit with a job interview and a weather chat among its texts can still have a
+sound exam: the exam takes the unit's own dialogue and the two that belong. What
+the first-three rule was protecting - that the unit's own dialogue is always
+tested - is kept by naming it first, which every unit already does.
