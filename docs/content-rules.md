@@ -257,3 +257,27 @@ over its own imperative example.
 `tests/rule_example_test.py` holds the part a machine can: every English sentence a
 rule prints is one the box prints, and no rule prints a line the box marks wrong. The
 rest is the reader's, and a reader goes over every pair of units.
+
+## Writing a unit's exam file: two things that will bite you
+
+**No comment in an exam file may contain an equals sign followed by a space.** The content
+checks find a unit's exam array by the first `= ` in the file and parse everything after it as
+JSON, so a header line like `(1 = D20 the time, 2 = D11 the train ticket)` puts the first one
+inside the comment and `listen_length_test` dies with a `JSONDecodeError` rather than telling you
+what is wrong. Unit 3's paper hit this on 27 December 2026 and unit 2's header carried both the
+equals signs and stale listening numbers from before the A1 remap. Write the placements out in
+words: `place 1 is D20 the time`.
+
+**An exam's `listenIndex` counts through `UNIT_TEXTS` for its unit.** If a listening moves
+between units, every exam that asks about the units it left or joined has to be re-pointed, and
+the prompt text ("In Listening 3, ...") has to move with it. The remap of 27 December changed
+five A1 lists and two papers needed re-pointing.
+
+## The level bar does not switch screens
+
+Worth knowing before you write a check against it. Tapping a level in the bar loads that
+level's bank if it is not in memory and then scrolls the one continuous path to that level's
+units. It does not swap one screen for another, and the highlight stays on the learner's
+placement rather than the level being viewed - so a bar reading B2 while A2's units are on
+screen is correct, not a bug. A check written as "tap A2, then assert the screen is A2's" will
+fail against an app that is working; assert the load and the drawing instead.
