@@ -1824,7 +1824,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D68: [
         { q: "When is the dentist appointment?", options: ["Thursday at noon", "Friday at six", "Monday at nine", "Saturday at five"], answer: 0, why: "\"Yes, on Thursday at noon\"" },
-        { q: "Who will host the wedding?", options: ["his aunt", "his sister", "Omar", "the clinic"], answer: 0, why: "\"My aunt will host it\"" },
+        // "the clinic" sat among three people, so it could be dropped by shape on a
+        // question that asks who. Four people now: the answer still needs the clip.
+        { q: "Who will host the wedding?", options: ["his aunt", "his sister", "Omar", "his cousin"], answer: 0, why: "\"My aunt will host it\"" },
         { q: "What time does the ceremony start?", options: ["five sharp", "six sharp", "nine sharp", "noon"], answer: 0, why: "\"the ceremony begins at five sharp.\"" },
         { q: "Why did he refuse the concert ticket?", options: ["it clashes with the wedding", "it is too expensive", "he is abroad", "the venue is far"], answer: 0, why: "\"I decided to refuse the ticket, because it clashes with the wedding.\"" },
         { q: "Who will get the ticket instead?", options: ["Omar", "his aunt", "his sister", "the dentist"], answer: 0, why: "\"I will leave him a voicemail and offer the ticket to Omar.\"" },
