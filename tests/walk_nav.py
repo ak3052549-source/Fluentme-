@@ -36,6 +36,7 @@ import { App } from './App';
 import './style.css';
 import { D } from './data';
 import { buildLessons } from './Lesson';
+import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 
 // The walk's own script runs outside this module, so the units and points it checks against are
 // handed over here rather than imported twice.
@@ -74,11 +75,25 @@ const FULL = q.get('seed') === 'full';
     }
     for (const l of lessons) {
         const u = ((D.units || []) as any[]).find((x: any) => x.id === l.unitId);
+        if (u && u.id === openUnitId) continue;   // keeps that unit's circles, which is the lesson screen
         if (u && (FULL || LEVELS.indexOf(u.level || 'A1') < at)) done[l.id] = { score: 8, total: 8, day: '' };
+    }
+    // A unit exam is enabled on three things, not one: the unit's lessons, its grammar
+    // points and its conversations. The last two are recorded in p.steps under the
+    // grammar point's own id and 'D:' + the dialogue id (App's grammarDone and convDone),
+    // so a seed that sets only the lessons leaves the exam correctly disabled - which is
+    // what the walk found before it was told to look here.
+    const steps: any = {};
+    if (FULL) {
+        for (const g of ((D.grammar || []) as any[])) steps[g.id] = 1;
+        const ids = new Set<string>();
+        for (const k of Object.keys(UNIT_TEXTS)) for (const d of UNIT_TEXTS[k]) ids.add(d);
+        for (const k of Object.keys(UNIT_DIALOGUE)) ids.add(UNIT_DIALOGUE[k]);
+        ids.forEach((d) => { steps['D:' + d] = 1; });
     }
     window.localStorage.setItem('fm3', JSON.stringify({ v: 2, p: {
         xp: 0, streak: 0, lastDay: '', lessons: done, weak: {}, seen: {}, placement: level,
-        days: {}, paid: {}, placed: true, srs: {}, units, steps: {}, start: '',
+        days: {}, paid: {}, placed: true, srs: {}, units, steps, start: '',
     } }));
 }
 const root = createRoot(document.getElementById('root')!);
@@ -443,11 +458,24 @@ AUDIT = """<script>
                return (b.textContent || '').indexOf('امتحان الوحدة') >= 0 && !b.disabled;
              })[0];
       }
+      // A finished unit draws one row; the row's button expands it back into its step list
+      // (setOpenUnits), which is where its exam lives. So the route is the row, not a
+      // scroll to it.
+      // Not every unit has a unit exam at all - the step only renders when hasExam(unit) is
+      // true - so the walk opens rows until one of them carries an exam step rather than
+      // assuming the first finished unit has one.
       var exam = unitExam();
       if (!exam) {
-        var row = all('.fm-unitrow-btn')[0] || all('[data-unit]')[0];
-        if (row) { row.click(); await wait(800); }
-        exam = unitExam();
+        var rows = all('.fm-unitrow-btn').length;
+        for (var ri = 0; ri < rows && !exam; ri++) {
+          var row = all('.fm-unitrow-btn')[ri];
+          if (!row) continue;
+          row.click();
+          await wait(700);
+          exam = unitExam();
+        }
+        out.deepexam = { rows: rows, steps: all('.fm-step').length, found: !!exam,
+                         list: all('.fm-step').map(function (b) { return (b.textContent || '').trim().slice(0, 14) + '|' + (b.disabled ? 'off' : 'on'); }) };
       }
       await openAndCheck('unit exam', exam);
       // The level paper is a switch in the path's own head, not a tool.

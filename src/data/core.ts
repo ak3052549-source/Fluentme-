@@ -1754,7 +1754,7 @@ export const CORE: any = {
             "unit": "U2",
             "block": "A",
             "family": "G3",
-            "title_ar": "أدوات التنكير: a و an",
+            "title_ar": "أدوات النكرة: a و an",
             "title_en": "a / an",
             "book_ref": "",
             "rule_ar": "a قبل الاسم المفرد الذي يبدأ بصوت ساكن، و an قبل صوت متحرك:\na brother\n، و\nan uncle.",

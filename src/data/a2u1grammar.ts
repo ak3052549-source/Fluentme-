@@ -255,10 +255,10 @@ export const A2U1_GRAMMAR: any[] = [
         "block": "F",
         "family": "G23",
         "from": "A1 U2 G23",
-        "title_ar": "أدوات السؤال",
+        "title_ar": "أدوات الاستفهام",
         "title_en": "question words",
         "book_ref": "",
-        "rule_ar": "أدوات السؤال تبدأ بها الجملة لنسأل عن شيء محدّد:\nWho للم persons، Where للمكان، When للوقت، What للشيء، How للطريقة.\nوبعدها يأتي الفعل المساعد أو فعل be: Where is the entrance? / What does this word mean?",
+        "rule_ar": "أدوات الاستفهام تبدأ بها الجملة لنسأل عن شيء محدّد:\nWho للأشخاص، Where للمكان، When للوقت، What للشيء، How للطريقة.\nوبعدها يأتي الفعل المساعد أو فعل be: Where is the entrance? / What does this word mean?",
         "forms": [
             {
                 "label": "who عن شخص",

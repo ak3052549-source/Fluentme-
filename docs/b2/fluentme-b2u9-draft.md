@@ -35,7 +35,7 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 14. **log** (noun) | a written list of what happened and when | دفتر تسجيل | The delivery log is the only place the times are correct.
    - ar: دفتر تسجيل التسليمات هو المكان الوحيد الذي تصحّ فيه الأوقات.
 
-### Section 3 | ننقل المعرفة
+### Section 3 | التدريب والعمل الجماعي
 15. **shadow** (verb) | follow someone at work to learn the job | يتابع عمل غيره ليتعلّم | You will shadow me for two weeks before you take the calls.
    - ar: ستتابع عملي أسبوعين قبل أن تتولّى المكالمات.
 16. **trainee** (noun) | someone being taught a job | متدرّب | The trainee answers the simple calls from the second week.

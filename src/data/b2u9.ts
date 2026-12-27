@@ -530,7 +530,7 @@ export const B2U9_UNIT = {
         },
         {
             "id": "B2U9S3",
-            "title_ar": "ننقل المعرفة",
+            "title_ar": "التدريب والعمل الجماعي",
             "vocab_ids": [
                 "B2U9-15",
                 "B2U9-16",
