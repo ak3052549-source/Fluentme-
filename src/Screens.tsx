@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { D } from './data';
+import { useAllLevels } from './useAllLevels';
 import { returningLabel } from './returningLevels';
 import { Mixed } from './bidi';
 import { Icon } from './icons';
@@ -210,6 +211,10 @@ export function Library({ onExit, onGrammarAnswer, initialQuery }: { onExit: () 
     const [tab, setTab] = useState<'words' | 'grammar'>(initialQuery ? 'grammar' : 'words');
     const [runId, setRunId] = useState<string | null>(null);
     const { state, msg, play } = useVoice();
+    // Every level's grammar point and every word, which is what the library is for: it asks
+    // for all six banks and draws what has arrived, so a search on A1 answers at once and
+    // the higher levels fill in underneath rather than holding the screen.
+    const { pending: banksPending } = useAllLevels();
     const items = D.library.filter((x: any) => !q || x.en.indexOf(q.toLowerCase()) >= 0 || x.ar.indexOf(q) >= 0);
 
     if (runId) {
@@ -233,6 +238,12 @@ export function Library({ onExit, onGrammarAnswer, initialQuery }: { onExit: () 
                     <button type="button" className="fm-segbtn" onClick={() => setTab('words')}>تعبيرات</button>
                     <button type="button" className="fm-segbtn fm-segbtn-on" onClick={() => setTab('grammar')}>قواعد</button>
                 </div>
+                {banksPending.length > 0 && (
+                    <div className="fm-bankstrip" role="status">
+                        <i className="fm-bankdot" />
+                        <span>جارٍ تحميل بقية المستويات… ({banksPending.join('، ')})</span>
+                    </div>
+                )}
                 {msg && <p className="fm-vmsg">{msg}</p>}
                 <div className="fm-list">
                     {grammarGroups(q).length === 0 && (

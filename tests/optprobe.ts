@@ -1,7 +1,7 @@
 // A probe, not shipped: dump the content the learner sees, as data, so an audit
 // reads every option set, example and order exercise rather than a sample of
 // screens. One JSON object on stdout.
-import { D, VOCAB } from '../src/data';
+import { D, VOCAB } from '../src/data/indexAll';
 import { wordOptions } from '../src/Learn';
 import { buildLessons, buildExercises } from '../src/Lesson';
 import { buildItems } from '../src/UnitExam';

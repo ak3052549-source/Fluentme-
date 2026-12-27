@@ -31,8 +31,8 @@ OUT = '/tmp/kind_build'
 
 NODE = r'''
 const fs = require('fs');
-const base = fs.existsSync(process.argv[1] + '/data/index.js') ? process.argv[1] + '/data' : process.argv[1];
-const D = require(base + '/index.js').D;
+const base = fs.existsSync(process.argv[1] + '/data/indexAll.js') ? process.argv[1] + '/data' : process.argv[1];
+const D = require(base + '/indexAll.js').D;
 const out = [];
 for (const g of D.grammar || []) {
   for (const ex of g.exercises || []) out.push({ id: g.id, unit: g.unit || '', kind: ex.kind || '', text: JSON.stringify(ex) });
@@ -53,7 +53,7 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     tsc = subprocess.run(
-        ['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', OUT,
+        ['npx', 'tsc', 'src/data/indexAll.ts', '--ignoreConfig', '--outDir', OUT,
          '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck', '--esModuleInterop'],
         cwd=ROOT, capture_output=True, text=True)
     if tsc.returncode != 0:

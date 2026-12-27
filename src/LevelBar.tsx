@@ -52,7 +52,7 @@ export function levelState(progress: any) {
     return { current, done, firstUnit, currentAt };
 }
 
-export function LevelBar({ progress, onLevel }: { progress: any; onLevel?: (lv: string) => void }) {
+export function LevelBar({ progress, onLevel, fetching }: { progress: any; onLevel?: (lv: string) => void; fetching?: string | null }) {
     const { current, done, firstUnit, currentAt } = levelState(progress);
     // His place is remembered per level, so going to A2 and coming back to B1 puts him where he was
     // rather than back at B1's first unit. The first visit to a level lands on its open unit.
@@ -111,7 +111,8 @@ export function LevelBar({ progress, onLevel }: { progress: any; onLevel?: (lv: 
                             because the fill says it. A tint alone never says "finished" - it says
                             "a colour", and a locked level with a tint reads as a status it has not
                             earned. */}
-                        {locked ? <Icon name="lock" /> : done[lv] ? <Icon name="check" /> : null}
+                        {fetching === lv ? <i className="fm-lvfetch" />
+                            : locked ? <Icon name="lock" /> : done[lv] ? <Icon name="check" /> : null}
                     </button>
                 );
             })}

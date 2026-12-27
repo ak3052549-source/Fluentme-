@@ -19,9 +19,9 @@ OUT = '/tmp/returning_build'
 NODE = r'''
 // tsc puts the files under data/ or flat depending on the common root it picks.
 const fs = require('fs');
-const base = fs.existsSync(process.argv[1] + '/data/index.js') ? process.argv[1] + '/data' : process.argv[1];
-const D = require(base + '/index.js').D;
-const V = require(base + '/index.js').VOCAB;
+const base = fs.existsSync(process.argv[1] + '/data/indexAll.js') ? process.argv[1] + '/data' : process.argv[1];
+const D = require(base + '/indexAll.js').D;
+const V = require(base + '/indexAll.js').VOCAB;
 const { RETURNING } = require(base + '/returning.js');
 const rlPath = fs.existsSync(base + '/returningLevels.js') ? base + '/returningLevels.js' : process.argv[1] + '/returningLevels.js';
 const { returningLabel } = require(rlPath);
@@ -49,7 +49,7 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     tsc = subprocess.run(
-        ['npx', 'tsc', 'src/data/index.ts', 'src/data/returning.ts', 'src/returningLevels.ts',
+        ['npx', 'tsc', 'src/data/indexAll.ts', 'src/data/returning.ts', 'src/returningLevels.ts',
          '--ignoreConfig', '--outDir', OUT, '--module', 'commonjs', '--target', 'es2020',
          '--skipLibCheck', '--esModuleInterop'],
         cwd=ROOT, capture_output=True, text=True)

@@ -32,7 +32,7 @@ import { B1U9_DIALOGUES } from './b1u9dialogues';
 // B1: the unit list is small enough to load with the path, so it is separate from
 // the bank. The path and the six-level bar need every level's units to draw and to
 // work out the locks; they do not need a word of any level but the one being read.
-export const B1_UNITS: any[] = [B1U1_UNIT, B1U2_UNIT, B1U3_UNIT, B1U4_UNIT, B1U5_UNIT, B1U6_UNIT, B1U7_UNIT, B1U8_UNIT, B1U9_UNIT];
+
 
 export const B1_BANK = {
     grammar: [...B1U1_GRAMMAR, ...B1U2_GRAMMAR, ...B1U3_GRAMMAR, ...B1U4_GRAMMAR, ...B1U5_GRAMMAR, ...B1U6_GRAMMAR, ...B1U7_GRAMMAR, ...B1U8_GRAMMAR, ...B1U9_GRAMMAR],

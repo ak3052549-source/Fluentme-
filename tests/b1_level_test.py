@@ -35,14 +35,14 @@ def compiled():
     """The data modules the app reads, compiled once."""
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
-    r = subprocess.run(['npx', 'tsc', 'src/data/index.ts', 'src/data/returning.ts', 'src/data/drill.ts',
+    r = subprocess.run(['npx', 'tsc', 'src/data/indexAll.ts', 'src/data/returning.ts', 'src/data/drill.ts',
                         '--ignoreConfig', '--outDir', OUT,
                         '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck',
                         '--esModuleInterop'], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
         raise SystemExit('FAIL: the data does not compile\n' + r.stdout + r.stderr)
-    base = OUT + '/data' if os.path.exists(OUT + '/data/index.js') else OUT
-    node = ('const m=require(process.argv[1]+"/index.js");'
+    base = OUT + '/data' if os.path.exists(OUT + '/data/indexAll.js') else OUT
+    node = ('const m=require(process.argv[1]+"/indexAll.js");'
             'console.log(JSON.stringify({vocab:m.VOCAB,units:m.D.units,grammar:m.D.grammar,'
             'phrases:m.D.phrases,dialogues:m.D.dialogues,returning:require(process.argv[1]+"/returning.js").RETURNING,'
             'drill:require(process.argv[1]+"/drill.js").DRILL,marathons:require(process.argv[1]+"/drill.js").MARATHONS}));')

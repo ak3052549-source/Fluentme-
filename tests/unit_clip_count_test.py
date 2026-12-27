@@ -57,8 +57,8 @@ def baseline():
 
 NODE = r'''
 const fs = require('fs');
-const base = fs.existsSync(process.argv[1] + '/data/index.js') ? process.argv[1] + '/data' : process.argv[1];
-const m = require(base + '/index.js');
+const base = fs.existsSync(process.argv[1] + '/data/indexAll.js') ? process.argv[1] + '/data' : process.argv[1];
+const m = require(base + '/indexAll.js');
 const D = m.D;
 console.log(JSON.stringify({
   units: (D.units || []).map((u) => ({ id: u.id, vocab_ids: u.vocab_ids || [] })),
@@ -71,7 +71,7 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     tsc = subprocess.run(
-        ['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', OUT,
+        ['npx', 'tsc', 'src/data/indexAll.ts', '--ignoreConfig', '--outDir', OUT,
          '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck', '--esModuleInterop'],
         cwd=ROOT, capture_output=True, text=True)
     if tsc.returncode != 0:

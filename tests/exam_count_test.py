@@ -87,7 +87,9 @@ def main():
     shutil.rmtree(BUILD, ignore_errors=True)
     for e in ('mp3', 'png', 'jpg', 'svg', 'css'):
         open('/tmp/stub.' + e, 'w').close()
-    subprocess.run(['npx', 'tsc', 'src/UnitExam.tsx', '--ignoreConfig', '--outDir', BUILD,
+    # indexAll is compiled with the screen so the probe can read every level's exams: the
+    # app itself loads one level's bank at a time (27 Dec), and this check is about all of them.
+    subprocess.run(['npx', 'tsc', 'src/UnitExam.tsx', 'src/data/indexAll.ts', '--ignoreConfig', '--outDir', BUILD,
                     '--module', 'commonjs', '--jsx', 'react-jsx', '--target', 'es2020',
                     '--esModuleInterop', '--skipLibCheck'],
                    cwd=ROOT, capture_output=True)

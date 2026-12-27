@@ -31,8 +31,17 @@ OUT = '/tmp/bank_build'
 
 NODE = r'''
 const fs = require('fs');
-const base = fs.existsSync(process.argv[1] + '/data/index.js') ? process.argv[1] + '/data' : process.argv[1];
-const m = require(base + '/index.js');
+const base = fs.existsSync(process.argv[1] + '/data/indexAll.js') ? process.argv[1] + '/data' : process.argv[1];
+const m = require(base + '/indexAll.js');
+// The five level banks are behind a dynamic import since the split of 27 Dec, so a
+// Node check has to assemble them itself. It calls the app's own merge - not a copy
+// of it - so what this test reads is what the app would hold once every level is in.
+for (const lv of ['A2', 'B1', 'B2', 'C1', 'C2']) {
+  const mod = require(base + '/level' + lv + '.js');
+  const bank = mod[lv + '_BANK'];
+  if (!bank) { console.error('level ' + lv + ' arrived without a bank'); process.exit(1); }
+  m.mergeLevelBank(lv, bank);
+}
 const D = m.D;
 console.log(JSON.stringify({
   vocab: (m.VOCAB || []).map((w) => ({ id: w.id, en: w.en, ar: w.ar, pos: w.pos, ex_en: w.ex_en, ex_ar: w.ex_ar })),
@@ -348,7 +357,9 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     tsc = subprocess.run(
-        ['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', OUT,
+        ['npx', 'tsc', 'src/data/indexAll.ts',
+         'src/data/levelA2.ts', 'src/data/levelB1.ts', 'src/data/levelB2.ts',
+         'src/data/levelC1.ts', 'src/data/levelC2.ts', '--ignoreConfig', '--outDir', OUT,
          '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck', '--esModuleInterop'],
         cwd=ROOT, capture_output=True, text=True)
     if tsc.returncode != 0:

@@ -10,6 +10,7 @@
 // word and on the sentence.
 import React, { useState } from 'react';
 import { D } from './data';
+import { useAllLevels } from './useAllLevels';
 import { fmt, glossPlain, wordNoun } from './ar';
 import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE } from './audio';
 import { playWordAudio } from './wordAudio';
@@ -162,6 +163,9 @@ export function Topics({ onExit, seen }: { onExit: () => void; seen?: Record<str
     const [open, setOpen] = useState<string | null>(null);
     const [card, setCard] = useState<Word | null>(null);
     const broken = useVoiceFailure();
+    // The shelf is built from the whole word bank, so it asks for every level's - and draws
+    // the topics that have arrived rather than holding the screen for all six.
+    const { pending: banksPending } = useAllLevels();
     const units = (D.units || []) as Unit[];
     const topics = topicsOf(units);
     const shelf = bankTopics((D.topics || []) as BankTopic[]);
@@ -203,6 +207,12 @@ export function Topics({ onExit, seen }: { onExit: () => void; seen?: Record<str
                 <h2 className="fm-screenh">الكلمات بالصور</h2>
             </div>
             <p className="fm-dim">صورة لكل كلمة، والكلمة والنطق والمعنى في نفس المربع.</p>
+            {banksPending.length > 0 && (
+                <div className="fm-bankstrip" role="status">
+                    <i className="fm-bankdot" />
+                    <span>جارٍ تحميل بقية المستويات… ({banksPending.join('، ')})</span>
+                </div>
+            )}
             {broken ? (
                 <p className="fm-dim fm-small fm-voicenote"><Mixed text={VOICE_MESSAGE[broken]} /></p>
             ) : null}

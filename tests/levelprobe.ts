@@ -1,7 +1,7 @@
 // Builds each level's exam once and reports its shape, so a check can assert the
 // paper a learner would actually sit: 40 items, 15/10/5/10 across the sections,
 // and enough listening items with a clip to be heard.
-import { D } from '../src/data';
+import { D } from '../src/data/indexAll';
 import { buildLevelItems } from '../src/LevelExam';
 import { DLG_AUDIO } from '../src/listenAudio';
 

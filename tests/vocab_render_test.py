@@ -25,13 +25,13 @@ ROOT = os.path.dirname(HERE)
 
 def build():
     out = tempfile.mkdtemp(prefix='vocab-render-')
-    r = subprocess.run(['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', out,
+    r = subprocess.run(['npx', 'tsc', 'src/data/indexAll.ts', '--ignoreConfig', '--outDir', out,
                         '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck',
                         '--esModuleInterop'], cwd=ROOT, capture_output=True, text=True)
-    base = os.path.join(out, 'data') if os.path.exists(os.path.join(out, 'data', 'index.js')) else out
-    if not os.path.exists(os.path.join(base, 'index.js')):
+    base = os.path.join(out, 'data') if os.path.exists(os.path.join(out, 'data', 'indexAll.js')) else out
+    if not os.path.exists(os.path.join(base, 'indexAll.js')):
         raise SystemExit('could not compile the data: ' + r.stderr[-1200:])
-    node = ("const m=require(process.argv[1]+'/index.js');"
+    node = ("const m=require(process.argv[1]+'/indexAll.js');"
             "const units=m.D.units.map(u=>({id:u.id,declared:(u.vocab_ids||[]).length,ids:u.vocab_ids||[]}));"
             "const cards={};"
             "m.D.units.forEach(u=>(u.vocab_ids||[]).forEach(id=>{cards[id]={id:id,unit:u.id};}));"

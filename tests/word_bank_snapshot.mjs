@@ -3,14 +3,16 @@
 import vm from 'node:vm';
 import { rolldown } from 'rolldown';
 
-const bundle = await rolldown({ input: 'src/data/index.ts', platform: 'node' });
+// indexAll, not index: since the banks load on demand (27 Dec) the app holds only the
+// level it is reading, so a snapshot of ./index would be A1 alone. indexAll assembles
+// every level through the app's own merge.
+const bundle = await rolldown({ input: 'src/data/indexAll.ts', platform: 'node' });
 try {
     const { output } = await bundle.generate({ format: 'cjs' });
-    if (output.length !== 1 || output[0].type !== 'chunk') {
-        throw new Error('The word bank should bundle to one module');
-    }
+    const chunk = output.find((o) => o.type === 'chunk');
+    if (!chunk) throw new Error('The word bank produced no chunk');
     const exports = {};
-    vm.runInNewContext(output[0].code, { exports });
+    vm.runInNewContext(chunk.code, { exports });
     const { D, ALIAS } = exports;
     for (const key of ['units', 'vocab', 'topics']) {
         if (!Array.isArray(D[key]) || !D[key].length) {

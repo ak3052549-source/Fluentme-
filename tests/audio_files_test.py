@@ -25,14 +25,14 @@ NODE_PATH = os.path.join(ROOT, 'node_modules')
 
 def units_and_words():
     subprocess.run(['rm', '-rf', BUILD], check=False)
-    subprocess.run(['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', BUILD,
+    subprocess.run(['npx', 'tsc', 'src/data/indexAll.ts', '--ignoreConfig', '--outDir', BUILD,
                     '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck',
                     '--esModuleInterop'], cwd=ROOT, capture_output=True)
-    base = BUILD + '/data' if os.path.exists(BUILD + '/data/index.js') else BUILD
+    base = BUILD + '/data' if os.path.exists(BUILD + '/data/indexAll.js') else BUILD
     # ALIAS is the app's own map from a dropped duplicate id to the one that was
     # kept: the clip for U8-7 is filed under U1-18. A test that ignored it would
     # report two missing files that the app never asks for.
-    node = ("const m=require(process.argv[1]+'/index.js');const D=m.D,ALIAS=m.ALIAS||{};"
+    node = ("const m=require(process.argv[1]+'/indexAll.js');const D=m.D,ALIAS=m.ALIAS||{};"
             "console.log(JSON.stringify({alias:ALIAS,units:(D.units||[]).map(u=>({id:u.id,words:(u.vocab_ids||[])}))}));")
     r = subprocess.run(['node', '-e', node, base], capture_output=True, text=True,
                        env={**os.environ, 'NODE_PATH': NODE_PATH})

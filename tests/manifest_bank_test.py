@@ -67,11 +67,11 @@ def listed():
 
 def bank():
     subprocess.run(['rm', '-rf', BUILD], check=False)
-    subprocess.run(['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', BUILD,
+    subprocess.run(['npx', 'tsc', 'src/data/indexAll.ts', '--ignoreConfig', '--outDir', BUILD,
                     '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck',
                     '--esModuleInterop'], cwd=ROOT, capture_output=True)
-    base = BUILD + '/data' if os.path.exists(BUILD + '/data/index.js') else BUILD
-    node = ("const {VOCAB}=require(process.argv[1]+'/index.js');"
+    base = BUILD + '/data' if os.path.exists(BUILD + '/data/indexAll.js') else BUILD
+    node = ("const {VOCAB}=require(process.argv[1]+'/indexAll.js');"
             "const o={};for(const w of VOCAB){o[w.id]={en:w.en,ar:w.ar,ex:w.ex_en};}"
             "console.log(JSON.stringify(o));")
     r = subprocess.run(['node', '-e', node, base], capture_output=True, text=True,

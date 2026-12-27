@@ -9,7 +9,9 @@ Module._resolveFilename = function (r, p, i, o) {
 };
 ['.mp3', '.png', '.jpg', '.svg', '.css'].forEach(e => { require.extensions[e] = (m, p) => { m.exports = p; }; });
 const U = require(process.env.EXAMBUILD + '/UnitExam.js');
-const Dmod = require(process.env.EXAMBUILD + '/data/index.js');
+// indexAll: since the banks load on demand (27 Dec) ./index holds A1 alone, and an exam
+// check that read it would say the higher levels have no items at all.
+const Dmod = require(process.env.EXAMBUILD + '/data/indexAll.js');
 const D = Dmod.D || Dmod.default || Dmod;
 const RUNS = Number(process.env.EXAM_RUNS || 200);
 // The shape each unit's own exam file declares. A unit with a stored exam is

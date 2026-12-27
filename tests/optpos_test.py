@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = '/tmp/optpos_build'
 
 NODE = r'''
-const D = require(process.argv[1] + '/data/index.js').D;
+const D = require(process.argv[1] + '/data/indexAll.js').D;
 const L = require(process.argv[1] + '/listening.js');
 const { orderOptions } = require(process.argv[1] + '/optorder.js');
 
@@ -68,7 +68,7 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     tsc = subprocess.run(
-        ['npx', 'tsc', 'src/data/index.ts', 'src/listening.ts', 'src/optorder.ts',
+        ['npx', 'tsc', 'src/data/indexAll.ts', 'src/listening.ts', 'src/optorder.ts',
          '--ignoreConfig', '--outDir', OUT, '--module', 'commonjs', '--target', 'es2020',
          '--skipLibCheck', '--esModuleInterop'],
         cwd=ROOT, capture_output=True, text=True)

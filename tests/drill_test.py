@@ -37,14 +37,14 @@ def unit_words():
     out = os.path.join('/tmp', 'drill_test_build')
     subprocess.run(['rm', '-rf', out], check=False)
     tsc = subprocess.run(
-        ['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', out,
+        ['npx', 'tsc', 'src/data/indexAll.ts', '--ignoreConfig', '--outDir', out,
          '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck', '--esModuleInterop'],
         cwd=ROOT, capture_output=True, text=True)
     if tsc.returncode != 0:
         print(tsc.stdout + tsc.stderr)
         raise SystemExit('FAIL: the data module does not compile')
-    base = out + '/data' if os.path.exists(out + '/data/index.js') else out
-    node = ("const {D,VOCAB}=require(process.argv[1]+'/index.js');"
+    base = out + '/data' if os.path.exists(out + '/data/indexAll.js') else out
+    node = ("const {D,VOCAB}=require(process.argv[1]+'/indexAll.js');"
             "const o={};for(const u of D.units.filter(x=>/^(A2|B1|B2)?U\\d+$/.test(x.id))){"
             "o[u.id]=(u.vocab_ids||[]).map(id=>{const w=VOCAB.find(x=>x.id===id);return w?w.id:null}).filter(Boolean);}"
             "console.log(JSON.stringify(o));")

@@ -229,6 +229,13 @@ def units():
         if stem in ('index', 'core', 'topics', 'returning', 'drill', 'placementReading',
                     'placementItems'):
             continue
+        # Since the split of 27 Dec a level is three files that are not units: its unit
+        # list (unitsA2), its bank (levelA2) and the all-levels assembly a check reads
+        # (indexAll). Named one by one, so a new unit file can never be skipped by
+        # accident the way a pattern would allow.
+        if stem in ('levelA2', 'levelB1', 'levelB2', 'levelC1', 'levelC2',
+                    'unitsA2', 'unitsB1', 'unitsB2', 'unitsC1', 'unitsC2', 'indexAll'):
+            continue
         # The five level modules (levelA2, levelB1, ...) are import tables, not
         # units: they hold the same lists the one-file index used to hold, and a
         # unit is still one unit's file. Skipped by name, not by pattern, so a

@@ -23,11 +23,11 @@ BUILD = '/tmp/appendix_build'
 
 def main():
     subprocess.run(['rm', '-rf', BUILD], check=False)
-    subprocess.run(['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', BUILD,
+    subprocess.run(['npx', 'tsc', 'src/data/indexAll.ts', '--ignoreConfig', '--outDir', BUILD,
                     '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck',
                     '--esModuleInterop'], cwd=ROOT, capture_output=True)
-    base = BUILD + '/data' if os.path.exists(BUILD + '/data/index.js') else BUILD
-    node = ("const {D}=require(process.argv[1]+'/index.js');"
+    base = BUILD + '/data' if os.path.exists(BUILD + '/data/indexAll.js') else BUILD
+    node = ("const {D}=require(process.argv[1]+'/indexAll.js');"
             "const g=(D.grammar||[]);"
             "const ref=g.filter(x=>x.reference);"
             "const loose=g.filter(x=>!x.unit);"

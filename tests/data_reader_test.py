@@ -20,7 +20,11 @@ CODE = {'drill.ts', 'index.ts', 'placementItems.ts', 'placementReading.ts', 'ret
         # The five level modules are import tables, not data banks: they hold the same
         # arrays index.ts used to import directly (split 27 Dec), so they are code by
         # the same test this list already applies to index.ts.
-        'levelA2.ts', 'levelB1.ts', 'levelB2.ts', 'levelC1.ts', 'levelC2.ts'}
+        'levelA2.ts', 'levelB1.ts', 'levelB2.ts', 'levelC1.ts', 'levelC2.ts',
+        # And since the banks load on demand, a level is three files: the import table
+        # (levelA2), the unit list (unitsA2) and the all-levels assembly a check reads
+        # (indexAll). Named one by one, so a new unit file cannot be skipped by pattern.
+        'unitsA2.ts', 'unitsB1.ts', 'unitsB2.ts', 'unitsC1.ts', 'unitsC2.ts', 'indexAll.ts'}
 
 
 def main():

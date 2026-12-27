@@ -101,7 +101,7 @@ import { C2U24_AR } from './lang/ar/c2u24';
 // C2: the unit list is small enough to load with the path, so it is separate from
 // the bank. The path and the six-level bar need every level's units to draw and to
 // work out the locks; they do not need a word of any level but the one being read.
-export const C2_UNITS: any[] = [C2U1_UNIT, C2U2_UNIT, C2U3_UNIT, C2U4_UNIT, C2U5_UNIT, C2U6_UNIT, C2U7_UNIT, C2U8_UNIT, C2U9_UNIT, C2U10_UNIT, C2U11_UNIT, C2U12_UNIT, C2U13_UNIT, C2U14_UNIT, C2U15_UNIT, C2U16_UNIT, C2U17_UNIT, C2U18_UNIT, C2U19_UNIT, C2U20_UNIT, C2U21_UNIT, C2U22_UNIT, C2U23_UNIT, C2U24_UNIT];
+
 
 export const C2_BANK = {
     grammar: [...C2U1_GRAMMAR, ...C2U2_GRAMMAR, ...C2U3_GRAMMAR, ...C2U4_GRAMMAR, ...C2U5_GRAMMAR, ...C2U6_GRAMMAR, ...C2U7_GRAMMAR, ...C2U8_GRAMMAR, ...C2U9_GRAMMAR, ...C2U10_GRAMMAR, ...C2U11_GRAMMAR, ...C2U12_GRAMMAR, ...C2U13_GRAMMAR, ...C2U14_GRAMMAR, ...C2U15_GRAMMAR, ...C2U16_GRAMMAR, ...C2U17_GRAMMAR, ...C2U18_GRAMMAR, ...C2U19_GRAMMAR, ...C2U20_GRAMMAR, ...C2U21_GRAMMAR, ...C2U22_GRAMMAR, ...C2U23_GRAMMAR, ...C2U24_GRAMMAR],

@@ -22,7 +22,7 @@ import { A2U8_DIALOGUES } from './a2u8dialogues';
 // A2: the unit list is small enough to load with the path, so it is separate from
 // the bank. The path and the six-level bar need every level's units to draw and to
 // work out the locks; they do not need a word of any level but the one being read.
-export const A2_UNITS: any[] = [A2U1_UNIT, A2U2_UNIT, A2U3_UNIT, A2U4_UNIT, A2U5_UNIT, A2U6_UNIT, A2U7_UNIT, A2U8_UNIT];
+
 
 export const A2_BANK = {
     grammar: [...A2U1_GRAMMAR, ...A2U2_GRAMMAR, ...A2U3_GRAMMAR, ...A2U4_GRAMMAR, ...A2U5_GRAMMAR, ...A2U6_GRAMMAR, ...A2U7_GRAMMAR, ...A2U8_GRAMMAR],

@@ -1,7 +1,7 @@
 import { hasExam, levelHasExam } from './examUnits';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AppFrame } from './shell';
-import { D } from './data';
+import { D, ensureLevel, levelLoaded, onLevelLoaded } from './data';
 import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
@@ -103,6 +103,12 @@ export function App() {
     // level he taps is the level he sees.
     const [shownLevel, setShownLevel] = useState<string | null>(null);
     const [wholeBook, setWholeBook] = useState(false);
+    // A level's words, grammar and dialogues arrive on demand. `bankTick` changes when one
+    // lands, so whatever asked for it re-renders; `fetching` is the level being fetched,
+    // which the bar draws as a fetching state rather than swallowing the tap.
+    const [bankTick, setBankTick] = useState(0);
+    const [fetching, setFetching] = useState<string | null>(null);
+    const [bankFailed, setBankFailed] = useState<string | null>(null);
     // A unit he has finished is one row he can open, not twenty steps he must
     // scroll past to reach the unit he is actually in.
     const [openUnits, setOpenUnits] = useState<Record<string, boolean>>({});
@@ -143,7 +149,10 @@ export function App() {
         return () => clearTimeout(t);
     }, [party]);
 
-    const lessons = useMemo(() => buildLessons(), []);
+    // A lesson's words come from the level's bank, so the list is rebuilt when a bank
+    // lands: without bankTick here, a level whose words arrived after the first render
+    // would keep an empty path - the whole of chunk 3 in one dependency.
+    const lessons = useMemo(() => buildLessons(), [bankTick]);
     const myLevel = levelState(p).current;
     const pathLevel = wholeBook ? null : shownLevel || myLevel;
     const pathLessons = useMemo(() => {
@@ -153,6 +162,22 @@ export function App() {
             return ((u && u.level) || 'A1') === pathLevel;
         });
     }, [lessons, pathLevel]);
+    // The bank of the level being read. A1 is already here; anything else is one chunk,
+    // fetched once, and the strip below says so while it lands.
+    useEffect(() => {
+        const off = onLevelLoaded(() => setBankTick((n) => n + 1));
+        return off;
+    }, []);
+    useEffect(() => {
+        if (!pathLevel || levelLoaded(pathLevel)) return;
+        let live = true;
+        setFetching(pathLevel);
+        setBankFailed(null);
+        ensureLevel(pathLevel)
+            .then(() => { if (live) setFetching(null); })
+            .catch(() => { if (live) { setFetching(null); setBankFailed(pathLevel); } });
+        return () => { live = false; };
+    }, [pathLevel, bankTick]);
     const pathGroups = useMemo(() => {
         const out: { unitId: string; items: Lesson[] }[] = [];
         pathLessons.forEach((l) => {
@@ -532,7 +557,22 @@ export function App() {
     return (
         <AppFrame>
             <div className="fm-app" ref={rev}>
-                <LevelBar progress={p} onLevel={(lv) => { setWholeBook(false); setShownLevel(lv); }} />
+                <LevelBar progress={p} fetching={fetching} onLevel={(lv) => { setWholeBook(false); setShownLevel(lv); }} />
+                {(fetching || bankFailed) && (
+                    <div className={'fm-bankstrip' + (bankFailed ? ' fm-bankstrip-bad' : '')} role="status">
+                        {bankFailed ? (
+                            <>
+                                <span>تعذّر تحميل مستوى {bankFailed}</span>
+                                <button type="button" onClick={() => { setBankFailed(null); setBankTick((n) => n + 1); }}>أعد المحاولة</button>
+                            </>
+                        ) : (
+                            <>
+                                <i className="fm-bankdot" />
+                                <span>جارٍ تحميل مستوى {fetching}…</span>
+                            </>
+                        )}
+                    </div>
+                )}
                 <header className="fm-top" data-rev>
                     <ThemeToggle />
                     <div className="fm-pill"><b>{fmt(p.streak)}</b> <Icon name="flame" /></div>
