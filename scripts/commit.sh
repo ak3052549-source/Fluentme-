@@ -75,6 +75,22 @@ for r in $RANGES; do
     printf '%s\n' "$r" >> "$state"
 done
 
+# The walk, both seeds, on every commit. The deep screens are split across the two seeds and
+# neither can reach all three, so a lesson-path failure shows only in the full seed and an
+# exam-path failure only in the done seed; running one of them by choice would leave half the
+# app unwatched. 27 December 2026, after the walk turned out to have skipped its deep screens
+# in two of its three modes while reporting a pass.
+if ! grep -qx walk "$state"; then
+    bash scripts/gate_walk.sh
+    rc=$?
+    if [ "$rc" -ne 0 ]; then
+        rm -f "$state"
+        echo "commit.sh: the walk exited $rc - nothing committed" >&2
+        exit 1
+    fi
+    printf 'walk\n' >> "$state"
+fi
+
 git commit -F "$msg_file" "$@"
 rc=$?
 rm -f "$state"
