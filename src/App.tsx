@@ -189,12 +189,21 @@ export function App() {
         return out;
     }, [pathLessons]);
     const nextNode = useRef<HTMLDivElement | null>(null);
-    // Opening the app lands on the step he is on, not the top of the book.
+    // Leaving a lesson puts him back where he was standing: he was reading a unit
+    // page, so the page he comes back to is that one, at the same place. The
+    // position is taken when the lesson starts and spent by this effect, once.
+    const returnTo = useRef<number | null>(null);
     useEffect(() => {
+        const app = document.querySelector('.fm-app') as HTMLElement | null;
+        if (!app) return;
+        if (returnTo.current !== null) {
+            app.scrollTop = returnTo.current;
+            returnTo.current = null;
+            return;
+        }
+        // Opening the app lands on the step he is on, not the top of the book.
         const el = nextNode.current;
         if (!el) return;
-        const app = el.closest('.fm-app') as HTMLElement | null;
-        if (!app) return;
         const top = el.getBoundingClientRect().top - app.getBoundingClientRect().top + app.scrollTop;
         app.scrollTop = Math.max(0, Math.round(top - app.clientHeight / 2));
 
@@ -254,7 +263,7 @@ export function App() {
     const backAction = useRef<() => boolean>(() => false);
     backAction.current = () => {
         if (party) { home(); return true; }
-        if (lesson) { home(); return true; }
+        if (lesson) { exitLesson(); return true; }
         if (wordsUnit) { setWordsUnit(null); return true; }
         if (grammarId) { setGrammarId(null); return true; }
         if (examUnit) { setExamUnit(null); return true; }
@@ -302,9 +311,20 @@ export function App() {
     }
 
     function startLesson(l: Lesson) {
+        const app = document.querySelector('.fm-app') as HTMLElement | null;
+        returnTo.current = app ? app.scrollTop : null;
         setLesson(l);
         setParty(null);
         setScreen('lesson');
+    }
+
+    // Back from a lesson: the same page, at the same place. Every exit goes
+    // through here - the X, the phone's back button, and the celebration
+    // screen's button - so no route can drop him somewhere else.
+    function exitLesson() {
+        setScreen('home');
+        setLesson(null);
+        setParty(null);
     }
 
     function home() {
@@ -344,7 +364,7 @@ export function App() {
                             <div className="fm-reward"><b>+{fmt(party.xp)}</b><span><Icon name="gem" /> {pointUnit(party.xp)}</span></div>
                             <div className="fm-reward"><b>{fmt(p.streak)}</b><span><Icon name="flame" /> {streakText(p.streak)}</span></div>
                         </div>
-                        <button type="button" className="fm-cta" onClick={home}>أكمل</button>
+                        <button type="button" className="fm-cta" onClick={exitLesson}>أكمل</button>
                     </div>
                 </AppFrame>
             );
@@ -353,7 +373,7 @@ export function App() {
             <AppFrame>
                 <LessonRun
                     lesson={lesson}
-                    onExit={home}
+                    onExit={exitLesson}
                     onDone={finishLesson}
                     onAnswer={(wordId, ok) => commit(recordAnswer(p, 'word', wordId, ok, today()))}
                 />

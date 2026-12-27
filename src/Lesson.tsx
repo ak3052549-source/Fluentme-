@@ -3,6 +3,7 @@ import { D } from './data';
 import { WORDS, sameShape } from './types';
 import { Icon } from './icons';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
+import { playWordAudio } from './wordAudio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
 import { Bar } from './motion';
 import { fmt, glossPlain } from './ar';
@@ -122,6 +123,22 @@ export function LessonRun({
         });
     }
 
+    // A lesson question about a word plays that word's own recording, the way the
+    // words shelf and the استماع rows do. This question type went through speech
+    // synthesis, which in a browser plays nothing and then tells the learner their
+    // phone has no English voice - a false message about a failure that was ours.
+    // The phone's voice stays as the fallback inside playWordAudio, for a word we
+    // genuinely have no clip for.
+    function playWord(id: string, text: string) {
+        setVmsg('');
+        playWordAudio(id, text, {
+            onState: (s: VoiceState) => {
+                setVstate(s);
+                if (s === 'blocked' || s === 'novoice') setVmsg(VOICE_MESSAGE[s]);
+            },
+        });
+    }
+
     const isCorrect = () => {
         if (ex.kind === 'mcq' || ex.kind === 'listen') return pick === ex.answer;
         if (ex.kind === 'arrange') return norm(built.join(' ')) === norm(ex.answer);
@@ -180,7 +197,7 @@ export function LessonRun({
                 {ex.kind === 'mcq' && (
                     <>
                         <p className="fm-ask">اختر المعنى</p>
-                        <button type="button" className="fm-bigword" onClick={() => play(ex.word.en)}>
+                        <button type="button" className="fm-bigword" onClick={() => playWord(ex.word.id, ex.word.en)}>
                             <Mixed text={ex.askEn ? ex.word.en : ex.word.ar} />
                             {ex.askEn && <span className="fm-spk"><Icon name="speaker" /></span>}
                         </button>
@@ -208,7 +225,7 @@ export function LessonRun({
                         <button type="button" className={'fm-playbtn' + (vstate === 'speaking' ? ' fm-playing' : '')} onClick={() => play(ex.word.en)}>
                             {vstate === 'speaking' ? <Icon name="playing" /> : <Icon name="speaker" />}
                         </button>
-                        <button type="button" className="fm-slow" onClick={() => play(ex.word.en, true)}>أبطأ</button>
+                        <button type="button" className="fm-slow" onClick={() => playWord(ex.word.id, ex.word.en)}>أبطأ</button>
                         <div className="fm-opts">
                             {ex.options.map((o, n) => (
                                 <button

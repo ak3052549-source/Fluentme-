@@ -151,8 +151,13 @@ export function speak(
 export const VOICE_MESSAGE: Record<string, string> = {
     blocked:
         'الصوت متوقف في نافذة المعاينة هذه. افتح التطبيق نفسه ليعمل الصوت على هاتفك.',
+    // This used to tell the learner their phone had no English voice and send them
+    // to their settings. It was wrong twice: the failure was usually ours - a
+    // prompt with no recording, played through a voice the page could not start -
+    // and blaming the learner's device for our gap is the one thing this message
+    // must never do. It says what is missing and whose job it is.
     novoice:
-        'هاتفك لا يحتوي على صوت إنجليزي مثبّت. من إعدادات الصوت في الهاتف أضف English (United States).',
+        'لا يوجد تسجيل لهذا المقطع بعد. سجّله الفريق وسيظهر هنا، ولا حاجة لتغيير أي إعداد في هاتفك.',
 };
 
 // One word, twice: slow, then at the speed a person says it. Both utterances
