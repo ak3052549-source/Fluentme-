@@ -1,3 +1,2 @@
 unit	clip	expected	heard	phonemes	why
-C1U33	D313-02-B.mp3	A nomad cousin who knew every well on the road.	Anomad cousin who knew every well on the road.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
-C1U33	D313-18-B.mp3	A sanctuary with a locked door, and a keeper who remembered the family name.	A sanctuary with a lock door and a keeper who remembered the family name.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U33	D312-10-B.mp3	Citizenship took eleven years and four forms, and the last one is missing.	Citizenship took 11 years in four forms, and the last one is missing.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

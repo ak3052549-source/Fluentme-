@@ -1,2 +1,5 @@
 unit	clip	expected	heard	phonemes	why
-C1U30	D305-14-B.mp3	We did, by buying in bulk from one supplier.	We did by buying and bulk from one supplier.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U30	D304-02-B.mp3	Four people, one customer, and a start-up nobody would lend to.	four people, one customer, and a startup nobody would lend to.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U30	D304-03-A.mp3	What did the set-up cost?	What did the setup cost?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U30	D304-04-B.mp3	About a year of sales, and we paid the set-up in instalments.	about a year of sales, and we paid the setup in installments.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U30	D304-12-B.mp3	It paid for everything else until globalisation moved the factory out.	It paid for everything else until globalization moved the factory out.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
