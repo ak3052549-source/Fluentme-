@@ -1,0 +1,4 @@
+unit	clip	expected	heard	phonemes	why
+C1U31	D308-03-A.mp3	Did the syndrome show up anywhere in the data?	Did the syndromes show up anywhere in the data?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U31	D308-15-A.mp3	Would the finding stand up with a bigger sample?	Would the findings stand up with a bigger sample?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U31	D308-20-B.mp3	They have funding for one more year, and they are spending it on the coating.	They have funding for one more year and they are spending it on the coding.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
