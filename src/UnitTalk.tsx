@@ -162,11 +162,13 @@ export function UnitTalk({
                         type="button"
                         key={n}
                         disabled={checked}
-                        className={'fm-choice fm-ar' + (checked && n === od.ans ? ' fm-ok' : '') + (checked && n === pick && n !== od.ans ? ' fm-no' : '')}
+                        className={'fm-choice fm-ar'
+                            + (checked && pick === od.ans && n === od.ans ? ' fm-ok' : '')
+                            + (checked && n === pick && n !== od.ans ? ' fm-no' : '')}
                         onClick={() => setPick(n)}
                     >
                         <Mixed text={o} />
-                        {checked && n === od.ans && <span className="fm-mark"><Icon name="check" /></span>}
+                        {checked && pick === od.ans && n === od.ans && <span className="fm-mark"><Icon name="check" /></span>}
                         {checked && n === pick && n !== od.ans && <span className="fm-mark"><Icon name="cross" /></span>}
                     </button>
                 ))}
@@ -177,6 +179,9 @@ export function UnitTalk({
                     read it and pass the retry without listening at all. Wrong gets
                     the clip again and another try; the quote waits until he has it
                     right, or until the transcript at the end. */}
+                {/* The green tick and the reason are for a right answer only. Marking
+                    the correct option on a wrong answer taught the answer to a learner
+                    who never listened, which is the whole point of the row. */}
                 {checked && pick === od.ans && <div className="fm-bigcard"><p className="fm-why"><Mixed text={q.why} /></p></div>}
                 {checked && pick !== od.ans && (
                     <div className="fm-bigcard">

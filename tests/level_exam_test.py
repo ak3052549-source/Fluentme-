@@ -80,6 +80,13 @@ def main():
         print('  %s: %d listening item(s) whose clip is not generated yet' % (lv, n))
     for line in bad[:20]:
         print('  ' + line)
+    # A red that cannot name what it saw is worse than no check: this one once
+    # reported "1 problem(s)" with no problem text at all, so the only thing left
+    # to do was re-run it and hope. The shape of every level is printed on a red,
+    # so the next one says which level, which count and which quota disagreed.
+    if bad:
+        print('  shape: ' + json.dumps({lv: {k: v for k, v in row.items() if k != 'missing'} for lv, row in shape.items()}, ensure_ascii=False))
+        print('  missing units: ' + json.dumps({lv: row.get('missing', []) for lv, row in shape.items()}, ensure_ascii=False))
     for lv in authored:
         row = shape[lv]
         print('  %s: %d items over %d units, %d unit(s) not asked about'

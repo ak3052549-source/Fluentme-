@@ -705,7 +705,11 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D1: [
         {
             q: "Where is the man at the conference from?",
-            options: ["Italy", "Spain", "Milan", "the city"],
+            // "the city" was the fourth option and it is not a place you can be
+            // from: it sat beside two countries and a city, so the answer could be
+            // picked by shape. Milan stays, because it is the trap - he works in
+            // Milan and is from Italy.
+            options: ["Italy", "Spain", "Milan", "Greece"],
             answer: 0,
             why: "\"I'm from Italy. My name is Marco.\"",
         },

@@ -26,7 +26,14 @@ for t in "${tests[@]}"; do
   if python3 "tests/$name.py" $args >"/tmp/content-$t.log" 2>&1; then
     printf 'ok   %s\n' "$t"
   else
-    printf 'FAIL %s\n' "$t"; tail -8 "/tmp/content-$t.log"; fail=1
+    printf 'FAIL %s\n' "$t"
+    # The problem first, then the tail. A failing test prints its problems before
+    # its summary lines, and eight lines of summary is enough to push a one-line
+    # problem out of the window entirely - level_exam_test once failed with
+    # "1 problem(s)" and no problem text anywhere in the log, which sent me looking
+    # for a flake that did not exist. The indented lines are the problems.
+    grep -E '^  ' "/tmp/content-$t.log" | head -12
+    tail -8 "/tmp/content-$t.log"; fail=1
   fi
 done
 echo "half $start-$end: $([ $fail -eq 0 ] && echo GREEN || echo FAILED) of ${#tests[@]} tests total"

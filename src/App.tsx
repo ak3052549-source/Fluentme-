@@ -926,11 +926,15 @@ export function App() {
                                         })}
                                         {hasExam(uId) && <button
                                             type="button"
-                                            className={'fm-step fm-step-exam' + (!gate['EXAM'] ? ' fm-step-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
+                                            className={'fm-step fm-step-exam' + (!gate['EXAM'] ? ' fm-step-off fm-step-exam-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
                                             disabled={!gate['EXAM']}
                                             onClick={() => setExamUnit(uId)}
                                         >
                                             {examPassed(uId) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة
+                                            {/* A locked exam must look locked and say what opens it:
+                                                it was drawn in the exam colour at full strength
+                                                while disabled, so it read as a live control. */}
+                                            {!gate['EXAM'] && <span className="fm-stepnote">يُفتح بعد إكمال خطوات الوحدة</span>}
                                         </button>}
                                     </div>
                                 )}

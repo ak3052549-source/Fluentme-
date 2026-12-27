@@ -1003,3 +1003,8 @@ html[data-theme="dark"] .fm-bankdot { background: #FF8A2B; }
 .fm-heardcount { margin: 4px 0 8px; font-size: 13px; color: var(--ink2); font-weight: 600; }
 .fm-heardcount-done { color: var(--sage); }
 .fm-wordrow-heard .fm-en { color: var(--sage); }
+
+/* A locked unit exam is not an exam yet. It keeps its place at the end of the
+   list, but it draws like the other shut rows instead of in the exam colour,
+   which read as a live control that did nothing. */
+.fm-step-exam-off { border-color: var(--line2); color: var(--ink2); font-weight: 600; }
