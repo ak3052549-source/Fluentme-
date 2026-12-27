@@ -44,7 +44,11 @@ def data_shapes():
             # per unit and has no unit id to key it by.
             continue
         text = open(os.path.join(ROOT, 'src', 'data', name), encoding='utf-8').read()
-        arr = json.JSONDecoder().raw_decode(text[text.index('= ') + 2:])[0]
+        # Start at the export assignment, not at the first ' = ' in the file: a
+        # header comment that maps listening numbers ("1 = D31") put the decoder
+        # into the middle of a comment and it failed on nothing at all.
+        m2 = re.search(r'export const \w+\s*=\s*', text)
+        arr = json.JSONDecoder().raw_decode(text[m2.end():])[0]
         by = {}
         for item in arr:
             by[item['kind']] = by.get(item['kind'], 0) + 1
