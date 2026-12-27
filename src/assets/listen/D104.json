@@ -1,6 +1,6 @@
 {
   "id": "D104",
-  "duration": 91.48,
+  "duration": 92.86,
   "lines": [
     {
       "i": 0,
@@ -15,103 +15,103 @@
     {
       "i": 2,
       "who": "A",
-      "start": 8.12
+      "start": 8.32
     },
     {
       "i": 3,
       "who": "B",
-      "start": 13.81
+      "start": 14.01
     },
     {
       "i": 4,
       "who": "A",
-      "start": 17.02
+      "start": 17.35
     },
     {
       "i": 5,
       "who": "B",
-      "start": 23.96
+      "start": 24.29
     },
     {
       "i": 6,
       "who": "A",
-      "start": 27.16
+      "start": 27.76
     },
     {
       "i": 7,
       "who": "B",
-      "start": 31.69
+      "start": 32.29
     },
     {
       "i": 8,
       "who": "A",
-      "start": 34.69
+      "start": 35.36
     },
     {
       "i": 9,
       "who": "B",
-      "start": 39.27
+      "start": 39.94
     },
     {
       "i": 10,
       "who": "A",
-      "start": 44.32
+      "start": 44.97
     },
     {
       "i": 11,
       "who": "B",
-      "start": 49.21
+      "start": 49.86
     },
     {
       "i": 12,
       "who": "A",
-      "start": 54.71
+      "start": 55.41
     },
     {
       "i": 13,
       "who": "B",
-      "start": 56.95
+      "start": 57.65
     },
     {
       "i": 14,
       "who": "A",
-      "start": 61.65
+      "start": 62.62
     },
     {
       "i": 15,
       "who": "B",
-      "start": 65.18
+      "start": 66.15
     },
     {
       "i": 16,
       "who": "A",
-      "start": 69.47
+      "start": 70.58
     },
     {
       "i": 17,
       "who": "B",
-      "start": 74.0
+      "start": 75.11
     },
     {
       "i": 18,
       "who": "A",
-      "start": 79.23
+      "start": 80.63
     },
     {
       "i": 19,
       "who": "B",
-      "start": 83.35
+      "start": 84.75
     },
     {
       "i": 20,
       "who": "A",
-      "start": 87.9
+      "start": 89.28
     }
   ],
   "engine": "kokoro",
   "voices": {
     "A": "bm_george",
-    "B": "af_heart"
+    "B": "af_bella"
   },
   "source_rate": 24000
 }
