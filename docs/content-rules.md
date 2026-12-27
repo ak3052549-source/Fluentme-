@@ -281,3 +281,12 @@ units. It does not swap one screen for another, and the highlight stays on the l
 placement rather than the level being viewed - so a bar reading B2 while A2's units are on
 screen is correct, not a bug. A check written as "tap A2, then assert the screen is A2's" will
 fail against an app that is working; assert the load and the drawing instead.
+
+**An exam file in `src/data` that the build has not been told about makes the count sweep fail.** On
+27 December 2026 this happened twice - unit 5's paper and then unit 9's - and both times the failure
+read like flakiness: `exam_count_test` reported "an exam does not hold thirteen items on every build"
+for ranges that had passed minutes earlier. The cause is that a unit's exam file declares its shape
+while `EXAM_UNITS` and `STORED_EXAMS` decide whether the app uses it, so a file sitting there unwired
+is a unit whose declared shape and built shape disagree. If you need to run checks on a paper that is
+not approved yet, either wire it for the run and take it out again, or do not put it in `src/data`
+while a gate is running. Do not read the message as memory pressure.

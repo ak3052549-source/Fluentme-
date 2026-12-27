@@ -70,7 +70,35 @@ def main():
             continue
         section = {c['en'].strip().lower(): c.get('section') for c in cards}
 
+        # A key may be the irregular past form of a card in this unit. The cards are base forms
+        # and a unit whose section is the irregular past cannot test the thing it teaches
+        # otherwise: on 27 December 2026 unit 9's paper asked for "wrote" and this check refused
+        # it because wrote and write share no prefix. The allowance is bounded three ways: the
+        # base form must be a card in this unit, the past form must be in the table below, and the
+        # section the item lands in is the section of that card - so a past form cannot smuggle an
+        # item into a section its own card does not belong to, and a word that is nobody's past
+        # form is still "not a card in the unit".
+        IRREGULAR_PAST = {
+            'be': 'was', 'become': 'became', 'begin': 'began', 'break': 'broke', 'bring': 'brought',
+            'build': 'built', 'buy': 'bought', 'catch': 'caught', 'choose': 'chose', 'come': 'came',
+            'cost': 'cost', 'cut': 'cut', 'do': 'did', 'drink': 'drank', 'drive': 'drove',
+            'eat': 'ate', 'fall': 'fell', 'feel': 'felt', 'find': 'found', 'fly': 'flew',
+            'forget': 'forgot', 'get': 'got', 'give': 'gave', 'go': 'went', 'grow': 'grew',
+            'have': 'had', 'hear': 'heard', 'hold': 'held', 'keep': 'kept', 'know': 'knew',
+            'leave': 'left', 'lend': 'lent', 'lose': 'lost', 'make': 'made', 'mean': 'meant',
+            'meet': 'met', 'pay': 'paid', 'put': 'put', 'read': 'read', 'ride': 'rode',
+            'ring': 'rang', 'run': 'ran', 'say': 'said', 'see': 'saw', 'sell': 'sold',
+            'send': 'sent', 'sit': 'sat', 'sleep': 'slept', 'speak': 'spoke', 'spend': 'spent',
+            'stand': 'stood', 'steal': 'stole', 'swim': 'swam', 'take': 'took', 'teach': 'taught',
+            'tell': 'told', 'think': 'thought', 'understand': 'understood', 'wake': 'woke',
+            'wear': 'wore', 'win': 'won', 'write': 'wrote',
+        }
+        past_of = {past: base for base, past in IRREGULAR_PAST.items()}
+
         def lookup(key):
+            # The past form of a card in this unit lands in that card's own section.
+            if key not in section and key in past_of and past_of[key] in section:
+                return section[past_of[key]]
             # A key may be an inflected form of its card: bolsters for bolster,
             # phased out for phase out.
             if key in section:
