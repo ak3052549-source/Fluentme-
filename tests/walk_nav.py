@@ -469,8 +469,15 @@ AUDIT = """<script>
           out.fails.push('topic back: the shelf came back blank - ' + list.text);
         }
       }
-      var backHome = q('.fm-x');
-      if (backHome) { backHome.click(); await wait(700); }
+      // Out of the chain means out of it. The picture shelf nests one level deeper
+      // than this chain assumed (the topic opens a card of its own), so one click
+      // left the walk on a screen it thought was the path and reported a failure
+      // that was its own counting. Close until nothing is left to close, capped,
+      // and then ask whether the path is really there.
+      for (var hops = 0; hops < 4 && q('.fm-x'); hops++) {
+        q('.fm-x').click();
+        await wait(600);
+      }
       var home2 = look();
       out.steps.push({ at: 'back home', state: home2 });
       if (home2.screen !== 'home') out.fails.push('shelf: back did not return to the path');
