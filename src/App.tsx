@@ -211,6 +211,10 @@ export function App() {
     // next step and not the top of the book. The position is taken when the
     // lesson starts and spent by this effect, once.
     const returnTo = useRef<number | null>(null);
+    // A step row opens over the path and closes back onto it. Closing it is not a
+    // screen change, so the effect below would not run and the path came back at
+    // the top of the book. This tick is what asks it to run.
+    const [scrollTick, setScrollTick] = useState(0);
     useEffect(() => {
         const app = document.querySelector('.fm-app') as HTMLElement | null;
         if (!app) return;
@@ -225,7 +229,7 @@ export function App() {
         const top = el.getBoundingClientRect().top - app.getBoundingClientRect().top + app.scrollTop;
         app.scrollTop = Math.max(0, Math.round(top - app.clientHeight / 2));
 
-    }, [screen, pathLevel]);
+    }, [screen, pathLevel, scrollTick]);
     const doneCount = lessons.filter((l) => p.lessons[l.id]).length;
     // Landing: a learner placed into B1 opens the path at B1, not at the top of A1. Runs once per
     // mount, after the first paint, because the node has to exist before it can be measured.
@@ -312,7 +316,7 @@ export function App() {
     backAction.current = () => {
         if (party) { home(); return true; }
         if (lesson) { exitLesson(); return true; }
-        if (wordsUnit) { setWordsUnit(null); return true; }
+        if (wordsUnit) { setWordsUnit(null); backToPlace(); return true; }
         if (grammarId) { setGrammarId(null); return true; }
         if (examUnit) { setExamUnit(null); return true; }
         if (talkUnit) { setTalkUnit(null); return true; }
@@ -356,6 +360,15 @@ export function App() {
         }
         commit(np);
         setParty({ correct, total, xp: gained, milestone: np.streak > before && np.streak % 7 === 0 });
+    }
+
+    // Where he was standing when he opened a row, and a way back to it.
+    function rememberPlace() {
+        const app = document.querySelector('.fm-app') as HTMLElement | null;
+        returnTo.current = app ? app.scrollTop : null;
+    }
+    function backToPlace() {
+        setScrollTick((n) => n + 1);
     }
 
     function startLesson(l: Lesson) {
@@ -531,7 +544,7 @@ export function App() {
                 <AppFrame>
                     <UnitWords
                         unitId={wordsUnit}
-                        onExit={() => setWordsUnit(null)}
+                        onExit={() => { setWordsUnit(null); backToPlace(); }}
                         heard={((p as any).heard || {})}
                         onHeard={(id) => {
                             const heard: any = (p as any).heard || {};
@@ -864,7 +877,7 @@ export function App() {
                                         <button
                                             type="button"
                                             className={'fm-step' + (wordsDone(uId) ? ' fm-step-done' : '')}
-                                            onClick={() => setWordsUnit(uId)}
+                                            onClick={() => { rememberPlace(); setWordsUnit(uId); }}
                                         >
                                             {wordsDone(uId) ? <Icon name="check" /> : <Icon name="library" />} كلمات الوحدة
                                         </button>
