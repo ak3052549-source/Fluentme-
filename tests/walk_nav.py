@@ -53,7 +53,12 @@ const at = LEVELS.indexOf(level);
 // covers the screens instead of the fifth of them a new learner can reach. A green
 // from the second is not a green from the first, so the summary line names the mode.
 const SEEDMODE = q.get('seed') || '';
-const FULL = SEEDMODE === 'full';
+const FULL = SEEDMODE === 'full' || SEEDMODE === 'done';
+// 'done' is the second half of the two-run split. 'full' keeps the first unit open with its
+// circles, which is the only seed in which a lesson can be opened; 'done' finishes every unit,
+// so every unit collapses to a row and a row is where a unit exam lives. No single seed can
+// produce both screens: the exam needs every lesson done and a circle needs one undone.
+const ALLDONE = SEEDMODE === 'done';
 // Two more learners, both for the gate rule of 27 December: one who has
 // finished the first unit of the level and nothing else, and one who has passed
 // the level paper with the units unfinished. The first must find the second unit
@@ -76,7 +81,7 @@ ensureLevel(level).then(() => {
     // lesson screen, while every unit after it is finished and can be opened as a row,
     // which is where the unit exam lives.
     const firstUnit = ((D.units || []) as any[]).find((x: any) => (x.level || 'A1') === level);
-    const openUnitId = FULL && firstUnit ? firstUnit.id : null;
+    const openUnitId = FULL && !ALLDONE && firstUnit ? firstUnit.id : null;
     // The unit under test is not passed, so it does not collapse to a row and keeps its
     // circles and its step list on the path; its lessons are done, which is what enables
     // the unit exam. Every other unit is finished and passed.
@@ -127,7 +132,10 @@ root.render(
 AUDIT = """<script>
 (function () {
   var DEPTH = new URLSearchParams(location.search).get('depth') === '1';
-  var SEEDED = new URLSearchParams(location.search).get('seed') === 'full';
+  // Every seeded mode, not only 'full'. The unit1 and paper seeds are seeded runs too, and
+  // they were skipping the deep screens entirely: they printed "unit exam NOT OPENED" and
+  // passed. A run that does not open a screen must say so, never look green about it.
+  var SEEDED = !!new URLSearchParams(location.search).get('seed');
   var out = { mode: DEPTH ? 'depth' : 'lesson', steps: [], fails: [] };
   // The gate rule, recorded once the path is drawn: how many circles are locked,
   // and which levels the bar offers. Measured after the app renders - read at
@@ -452,6 +460,8 @@ AUDIT = """<script>
     // he actually goes into, and where he was bitten on 22 December. Each one is opened,
     // asked to draw its own content, and backed out to a path that still draws.
     async function deepScreens() {
+      // Read here rather than closed over: this block is its own script.
+      var ALLDONE = new URLSearchParams(location.search).get('seed') === 'done';
       out.deep = {};
       out.deepcounts = {
         screen: screenName(),
@@ -461,7 +471,7 @@ AUDIT = """<script>
         pathswitch: all('.fm-pathswitch').length,
         steps: all('.fm-step').length,
       };
-      async function openAndCheck(tag, el) {
+      async function openAndCheck(tag, el, isRight) {
         if (!el) { out.fails.push(tag + ': there was nothing on the path to open it with'); return; }
         var before = look();
         el.click();
@@ -469,6 +479,12 @@ AUDIT = """<script>
         var inside = look();
         out.steps.push({ at: tag + ' in', state: inside, where: where() });
         out.deep[tag] = { screen: inside.screen, content: inside.content, drawn: inside.drawn };
+        // Opening something is not the same as opening the thing that was asked for: a lesson
+        // and a level paper both read as "a screen with blocks", and a click that lands on the
+        // wrong one keeps the count looking right.
+        if (isRight && !isRight(inside)) {
+          out.fails.push(tag + ': opened the wrong screen - ' + inside.text);
+        }
         if (inside.screen === 'home') { out.fails.push(tag + ': tapping it opened nothing'); return; }
         if (inside.content === 0) {
           out.fails.push(tag + ': opened ' + inside.screen + ' with nothing on it - ' + inside.text);
@@ -480,8 +496,16 @@ AUDIT = """<script>
       }
       // A lesson: the circle on the path. With full progress every lesson is done, so the
       // first enabled circle is a real one and not a lock.
-      var circle = all('.fm-circle').filter(function (b) { return !b.disabled; })[0];
-      await openAndCheck('lesson inside a unit', circle);
+      function isLesson(i) { return i.screen === 'lesson'; }
+      function isExam(i) { return i.screen === 'screen' && i.text.indexOf('امتحان المستوى') !== 0; }
+      function isPaper(i) { return i.screen === 'screen' && i.text.indexOf('امتحان المستوى') === 0; }
+      out.deepnote = [];
+      if (ALLDONE) {
+        out.deepnote.push('lesson: not this seed - full progress leaves no enabled circle; the full run walks it');
+      } else {
+        var circle = all('.fm-circle').filter(function (b) { return !b.disabled; })[0];
+        await openAndCheck('lesson inside a unit', circle, isLesson);
+      }
       // The unit exam lives inside a unit row, and with full progress the rows are closed.
       // The unit exam is only enabled where the unit's lessons are done, and a unit whose
       // lessons are all done is collapsed to one row - so the row has to be opened first.
@@ -510,12 +534,16 @@ AUDIT = """<script>
         out.deepexam = { rows: rows, steps: all('.fm-step').length, found: !!exam,
                          list: all('.fm-step').map(function (b) { return (b.textContent || '').trim().slice(0, 14) + '|' + (b.disabled ? 'off' : 'on'); }) };
       }
-      await openAndCheck('unit exam', exam);
+      if (!exam && !ALLDONE) {
+        out.deepnote.push('unit exam: not this seed - no enabled exam step on this level while its only exam is in the unit this seed keeps open; the done run walks it');
+      } else {
+        await openAndCheck('unit exam', exam, isExam);
+      }
       // The level paper is a switch in the path's own head, not a tool.
       var paper = all('.fm-pathswitch').filter(function (b) {
         return (b.textContent || '').indexOf('امتحان المستوى') >= 0;
       })[0];
-      await openAndCheck('level paper', paper);
+      await openAndCheck('level paper', paper, isPaper);
     }
 
     // Settings has no screen of its own: it is the about block at the foot of the progress screen,
@@ -712,7 +740,7 @@ def main():
     seeded = '--seeded' in args
     args = [a for a in args if a != '--seeded']
     seedmode = None
-    for m in ('unit1', 'paper'):
+    for m in ('unit1', 'paper', 'done'):
         if '--' + m in args:
             seedmode = m
             args = [a for a in args if a != '--' + m]
@@ -745,6 +773,10 @@ def main():
                 d = deep.get(name)
                 print('   %-24s %s' % (name, 'opened %s, %d blocks of content' % (d['screen'], d['content'])
                                        if d else 'NOT OPENED'))
+            # A screen a seed cannot reach is said out loud with its reason, never left as a bare
+            # NOT OPENED next to a PASS: that is how the deep screens went uncovered for a week.
+            for note in (got.get('deepnote') or []):
+                print('   not this seed: %s' % note)
             for s in ins:
                 st = s['state']
                 print('   %-28s %-9s %3d of %3d blocks drawn  %s'
