@@ -208,7 +208,7 @@ export const U2: any[] = [
         "id": "U2-19",
         "unit": "U2",
         "en": "how old",
-        "ar": "كم عمر",
+        "ar": "كم عمرك",
         "pos": "عبارة",
         "ex_en": "How old are you?",
         "ex_ar": "كم عمرك؟",

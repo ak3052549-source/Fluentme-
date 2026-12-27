@@ -1412,7 +1412,7 @@ export const CORE: any = {
                 },
                 {
                     "kind": "say",
-                    "prompt_ar": "تقول إنك من مصر.",
+                    "prompt_ar": "تقول إنك من كندا.",
                     "options": [
                         "I am from Canada.",
                         "I is from Canada.",
