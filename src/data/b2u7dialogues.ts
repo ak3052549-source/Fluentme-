@@ -151,7 +151,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Agreed. I will go with them on Friday and show them the two stops.",
-                "ar": "موافق. سأذهب معه الجمعة وأُريه المحطتين."
+                "ar": "موافقة. سأذهب معه الجمعة وأُريه المحطتين."
             },
             {
                 "who": "B",

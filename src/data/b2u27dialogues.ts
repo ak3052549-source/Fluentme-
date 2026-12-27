@@ -246,7 +246,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You were terrified at the audition.",
-                "ar": "كنت مرعوبًا في الاختبار."
+                "ar": "كنت مرعوبة في الاختبار."
             },
             {
                 "who": "B",

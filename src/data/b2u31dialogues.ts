@@ -250,7 +250,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I am quiet because I cannot breathe and count at the same time.",
-                "ar": "أنا هادئ لأنني لا أستطيع التنفس والعدّ في الوقت نفسه."
+                "ar": "أنا هادئة لأنني لا أستطيع التنفس والعدّ في الوقت نفسه."
             },
             {
                 "who": "A",
@@ -340,7 +340,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then I will see you Tuesday, and I will be early.",
-                "ar": "إذن أراك الثلاثاء، وسأكون مبكرًا."
+                "ar": "إذن أراك الثلاثاء، وسأكون مبكرة."
             }
         ]
     }
