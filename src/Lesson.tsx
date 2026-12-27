@@ -222,7 +222,7 @@ export function LessonRun({
                 {ex.kind === 'listen' && (
                     <>
                         <p className="fm-ask">اسمع واختر المعنى</p>
-                        <button type="button" className={'fm-playbtn' + (vstate === 'speaking' ? ' fm-playing' : '')} onClick={() => play(ex.word.en)}>
+                        <button type="button" className={'fm-playbtn' + (vstate === 'speaking' ? ' fm-playing' : '')} onClick={() => playWord(ex.word.id, ex.word.en)}>
                             {vstate === 'speaking' ? <Icon name="playing" /> : <Icon name="speaker" />}
                         </button>
                         <button type="button" className="fm-slow" onClick={() => playWord(ex.word.id, ex.word.en)}>أبطأ</button>
@@ -320,7 +320,7 @@ export function LessonRun({
                     <b>{ok ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
                     <span className="fm-fb-en">{ex.kind === 'arrange' ? ex.answer : ex.kind === 'type' ? ex.word.en : ex.word.en}</span>
                     <span className="fm-fb-ar">{ex.word.ar}</span>
-                    <button type="button" className="fm-spk2" onClick={() => play(ex.word.en)}><Icon name="speaker" /> اسمعها</button>
+                    <button type="button" className="fm-spk2" onClick={() => playWord(ex.word.id, ex.word.en)}><Icon name="speaker" /> اسمعها</button>
                 </div>
             )}
 
