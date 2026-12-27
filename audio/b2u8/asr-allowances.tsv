@@ -1,3 +1,3 @@
 unit	clip	expected	heard	phonemes	why
-B2U8	D119-17-A.mp3	And the feedback forms? Did we hand them out at the door?	and the feedback forms, do we hand them out at the door?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U8	D119-05-A.mp3	Then the chairs go first, and the amplifier last.	Then the chairs go first, and the amplifier lasts.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B2U8	D119-18-B.mp3	We did, and forty came back. Most of them ask for a shorter interval.	We did and 40 came back. Most of them asked for a shorter interval.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
