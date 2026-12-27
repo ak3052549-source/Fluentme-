@@ -8,10 +8,150 @@
     <meta name="theme-color" content="#F3F4F8" />
     <script>try{var t=localStorage.getItem('fm-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
     <link rel="icon" href="./icon-512.png" />
-    <style>html,body{margin:0;background:#F3F4F8}</style>
+    <style>html,body{margin:0;background:#F3F4F8}html[data-theme="dark"],html[data-theme="dark"] body{background:#0B1020}</style>
+    <!-- The opening screen lives here, inline, so it paints with the first byte of
+         the document instead of waiting for the bundle. On a cold load on a phone
+         that is the difference between a white page and the app's own colours. It
+         covers the wait and nothing else: the script below removes it the moment
+         React puts anything into #root, with no timer and no minimum, so a warm
+         load hands over immediately. -->
+    <style>
+      /* The opening screen carries its own type: a logo that swaps face while the page
+         loads is the one detail that makes a careful screen look unfinished, and a cold
+         load is exactly when it would happen. Two faces subset to the glyphs actually
+         used - 1912 bytes of Latin for the wordmark, 3628 of Arabic for the line under it,
+         about 7.4 KB once base64 - so it paints in its real type with no swap. */
+      @font-face { font-family: 'FM Open Latin'; font-style: normal; font-weight: 400 700;
+        font-display: block; src: url(data:font/woff2;base64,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) format('woff2'); }
+      @font-face { font-family: 'FM Open Arabic'; font-style: normal; font-weight: 500;
+        font-display: block; src: url(data:font/woff2;base64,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) format('woff2'); }
+    </style>
+    <style>
+      #fm-open {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: grid;
+        place-items: center;
+        background: #F3F4F8;
+        opacity: 1;
+        transition: opacity .18s ease;
+      }
+      html[data-theme="dark"] #fm-open { background: #0B1020; }
+      /* The lockup sits a little above the optical middle rather than on the
+         geometric one, which is where a title reads as centred, and the track
+         takes the wordmark's own width so the three parts read as one object
+         rather than three stacked things. */
+      #fm-open .fm-open-in {
+        display: grid;
+        justify-items: center;
+        gap: 16px;
+        width: max-content;
+        max-width: 86vw;
+        transform: translateY(-6%);
+        font-family: 'FM Open Latin', 'Readex Pro', system-ui, sans-serif;
+      }
+      /* The dot belongs to the wordmark the way a full stop belongs to a sentence,
+         so it sits on the baseline after the final e - and the lockup carries its
+         own direction, because the page is RTL and the dot would otherwise land on
+         the wrong side of the name. */
+      #fm-open .fm-open-lock {
+        direction: ltr;
+        text-align: center;
+        line-height: 1;
+        white-space: nowrap;
+      }
+      #fm-open .fm-open-mark {
+        font-size: 46px;
+        font-weight: 600;
+        letter-spacing: -.01em;
+        color: #0F172A;
+      }
+      html[data-theme="dark"] #fm-open .fm-open-mark { color: #F1ECE5; }
+      #fm-open .fm-open-dot {
+        display: inline-block;
+        width: .16em;
+        height: .16em;
+        margin-left: .1em;
+        border-radius: 1.5px;
+        background: #3560E0;
+        vertical-align: baseline;
+        transform: translateY(-.03em);
+        animation: fm-open-dot 1.9s ease-in-out infinite;
+      }
+      html[data-theme="dark"] #fm-open .fm-open-dot { background: #FF8A2B; }
+      #fm-open .fm-open-ar {
+        font-family: 'FM Open Arabic', 'Cairo', 'Readex Pro', sans-serif;
+        font-size: 15px;
+        color: #475569;
+        text-align: center;
+        margin-top: -6px;
+      }
+      html[data-theme="dark"] #fm-open .fm-open-ar { color: #A6B1C9; }
+      #fm-open .fm-open-track {
+        position: relative;
+        width: 100%;
+        height: 4px;
+        border-radius: 99px;
+        overflow: hidden;
+        background: #E2E7F1;
+      }
+      html[data-theme="dark"] #fm-open .fm-open-track { background: #1B2440; }
+      #fm-open .fm-open-bar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 46%;
+        height: 100%;
+        border-radius: 99px;
+        background: linear-gradient(90deg, #3560E0, #4B72EA);
+        /* The segment never leaves the track: it starts already overlapping and
+           turns round before it runs off, so the screen always shows a moving
+           colour rather than a grey bar with a gap where the animation happens
+           to be. A still frame of this reads as a loader, not as an empty pill. */
+        animation: fm-open-sweep 1.25s cubic-bezier(.45, .05, .55, .95) infinite alternate;
+      }
+      html[data-theme="dark"] #fm-open .fm-open-bar { background: linear-gradient(90deg, #FF8A2B, #FF9E45); }
+      @keyframes fm-open-sweep {
+        from { transform: translateX(-6%); }
+        to { transform: translateX(126%); }
+      }
+      @keyframes fm-open-dot {
+        0%, 100% { opacity: .55; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #fm-open .fm-open-dot { animation: none; opacity: 1; }
+        #fm-open .fm-open-bar { animation: none; transform: none; width: 100%; opacity: .55; }
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>
+    <div id="fm-open" role="status" aria-label="جارٍ التحميل">
+      <div class="fm-open-in">
+        <div class="fm-open-lock"><span class="fm-open-mark">FluentMe</span><i class="fm-open-dot"></i></div>
+        <div class="fm-open-ar">تعلّم الإنجليزية بالعربية</div>
+        <div class="fm-open-track"><span class="fm-open-bar"></span></div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var el = document.getElementById('fm-open');
+        var root = document.getElementById('root');
+        if (!el || !root) return;
+        function done() {
+          if (!el.parentNode) return;
+          el.style.opacity = '0';
+          setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 200);
+        }
+        if (root.childElementCount) { done(); return; }
+        var mo = new MutationObserver(function () {
+          if (root.childElementCount) { mo.disconnect(); done(); }
+        });
+        mo.observe(root, { childList: true });
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

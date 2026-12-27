@@ -45,18 +45,36 @@ const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const q = new URLSearchParams(location.search);
 const level = q.get('level') || 'A1';
 const at = LEVELS.indexOf(level);
+// Two learners, and the walk has to say which one it is walking. By default it is
+// the day-one learner: the levels below are done and nothing inside this level is,
+// which is the state he is actually in and leaves most of a level locked. With
+// seed=full every lesson and unit is done, so the locked entries open and the walk
+// covers the screens instead of the fifth of them a new learner can reach. A green
+// from the second is not a green from the first, so the summary line names the mode.
+const FULL = q.get('seed') === 'full';
 {
     // A learner reaches B2 with A1 behind him, not by jumping. Seed the levels
     // below as done so the path opens where he would actually be standing.
     const lessons = buildLessons();
     const units: any = {};
     const done: any = {};
+    // A finished unit collapses to one row, and a row carries no lesson circles - so a
+    // seed where everything is done leaves nothing to walk into. The first unit of the
+    // level under test stays half-done on purpose: it keeps its circles, which is the
+    // lesson screen, while every unit after it is finished and can be opened as a row,
+    // which is where the unit exam lives.
+    const firstUnit = ((D.units || []) as any[]).find((x: any) => (x.level || 'A1') === level);
+    const openUnitId = FULL && firstUnit ? firstUnit.id : null;
+    // The unit under test is not passed, so it does not collapse to a row and keeps its
+    // circles and its step list on the path; its lessons are done, which is what enables
+    // the unit exam. Every other unit is finished and passed.
     for (const u of ((D.units || []) as any[])) {
-        if (LEVELS.indexOf(u.level || 'A1') < at) units[u.id] = { passed: true, day: '' };
+        if (u.id === openUnitId) continue;
+        if (FULL || LEVELS.indexOf(u.level || 'A1') < at) units[u.id] = { passed: true, day: '' };
     }
     for (const l of lessons) {
         const u = ((D.units || []) as any[]).find((x: any) => x.id === l.unitId);
-        if (u && LEVELS.indexOf(u.level || 'A1') < at) done[l.id] = { score: 8, total: 8, day: '' };
+        if (u && (FULL || LEVELS.indexOf(u.level || 'A1') < at)) done[l.id] = { score: 8, total: 8, day: '' };
     }
     window.localStorage.setItem('fm3', JSON.stringify({ v: 2, p: {
         xp: 0, streak: 0, lastDay: '', lessons: done, weak: {}, seen: {}, placement: level,
@@ -74,6 +92,7 @@ root.render(
 AUDIT = """<script>
 (function () {
   var DEPTH = new URLSearchParams(location.search).get('depth') === '1';
+  var SEEDED = new URLSearchParams(location.search).get('seed') === 'full';
   var out = { mode: DEPTH ? 'depth' : 'lesson', steps: [], fails: [] };
   function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   function q(sel) { return document.querySelector(sel); }
@@ -370,11 +389,74 @@ AUDIT = """<script>
     // "in" step is its depth, and deepen records that there is nothing further to open.
     await deepen('dictionary', 'قاموس', '.fm-dictrow');
     await deepen('progress', 'تقدّمي', null, settingsCheck);
+    // The deep screens run only in the seeded mode: the unit exam is reached through a
+    // collapsed row and that route is not wired yet, so a default depth walk must not
+    // carry a known-red step.
+    if (SEEDED) await deepScreens();
   }
 
     // The dictionary and my progress are opened and backed out by the path walk above, which is not
     // depth. This takes each one a level further: the first control inside the screen is pressed, and
     // what it opens has to draw its own content and then come back to a screen that still does.
+    // The three screens where a blank would hurt most, and the ones the ten tools never
+    // reach: a lesson inside a unit, that unit's exam, and the level paper. A walk that
+    // only opens the tools is green about the home screen; this is the part of the app
+    // he actually goes into, and where he was bitten on 22 December. Each one is opened,
+    // asked to draw its own content, and backed out to a path that still draws.
+    async function deepScreens() {
+      out.deep = {};
+      out.deepcounts = {
+        screen: screenName(),
+        circles: all('.fm-circle').length,
+        circlesEnabled: all('.fm-circle').filter(function (b) { return !b.disabled; }).length,
+        units: all('[data-unit]').length,
+        pathswitch: all('.fm-pathswitch').length,
+        steps: all('.fm-step').length,
+      };
+      async function openAndCheck(tag, el) {
+        if (!el) { out.fails.push(tag + ': there was nothing on the path to open it with'); return; }
+        var before = look();
+        el.click();
+        await wait(900);
+        var inside = look();
+        out.steps.push({ at: tag + ' in', state: inside, where: where() });
+        out.deep[tag] = { screen: inside.screen, content: inside.content, drawn: inside.drawn };
+        if (inside.screen === 'home') { out.fails.push(tag + ': tapping it opened nothing'); return; }
+        if (inside.content === 0) {
+          out.fails.push(tag + ': opened ' + inside.screen + ' with nothing on it - ' + inside.text);
+        } else if (inside.revs > 0 && inside.drawn === 0) {
+          out.fails.push(tag + ': opened ' + inside.screen + ' with every block invisible - ' + inside.text);
+        }
+        var step = { inside: inside };
+        await homeAgain(tag, before, 'x', step);
+      }
+      // A lesson: the circle on the path. With full progress every lesson is done, so the
+      // first enabled circle is a real one and not a lock.
+      var circle = all('.fm-circle').filter(function (b) { return !b.disabled; })[0];
+      await openAndCheck('lesson inside a unit', circle);
+      // The unit exam lives inside a unit row, and with full progress the rows are closed.
+      // The unit exam is only enabled where the unit's lessons are done, and a unit whose
+      // lessons are all done is collapsed to one row - so the row has to be opened first.
+      function unitExam() {
+        return all('.fm-step-exam').filter(function (b) { return !b.disabled; })[0]
+          || all('.fm-step').filter(function (b) {
+               return (b.textContent || '').indexOf('امتحان الوحدة') >= 0 && !b.disabled;
+             })[0];
+      }
+      var exam = unitExam();
+      if (!exam) {
+        var row = all('.fm-unitrow-btn')[0] || all('[data-unit]')[0];
+        if (row) { row.click(); await wait(800); }
+        exam = unitExam();
+      }
+      await openAndCheck('unit exam', exam);
+      // The level paper is a switch in the path's own head, not a tool.
+      var paper = all('.fm-pathswitch').filter(function (b) {
+        return (b.textContent || '').indexOf('امتحان المستوى') >= 0;
+      })[0];
+      await openAndCheck('level paper', paper);
+    }
+
     // Settings has no screen of its own: it is the about block at the foot of the progress screen,
     // under a heading that reads "الإعدادات". A learner who scrolls down for it must find the
     // heading and every line under it drawn, so this asks for them by name instead of trusting that
@@ -535,8 +617,8 @@ def build():
         sys.exit('build failed')
 
 
-def run(level, depth):
-    query = '?level=%s' % level + ('&depth=1' if depth else '')
+def run(level, depth, seeded=False):
+    query = '?level=%s' % level + ('&depth=1' if depth else '') + ('&seed=full' if seeded else '')
     srv = subprocess.Popen(['python3', '-m', 'http.server', str(PORT)], cwd=os.path.join(WORK, 'dist'),
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.2)
@@ -565,6 +647,8 @@ def main():
     args = [a for a in args if a != '--depth']
     no_build = '--no-build' in args
     args = [a for a in args if a != '--no-build']
+    seeded = '--seeded' in args
+    args = [a for a in args if a != '--seeded']
     levels = [a.upper() for a in args] or LEVELS
     for lv in levels:
         if lv not in LEVELS:
@@ -573,16 +657,22 @@ def main():
         build()
     fails = []
     for lv in levels:
-        got = run(lv, depth)
+        got = run(lv, depth, seeded)
         fails.extend('%s: %s' % (lv, f) for f in got.get('fails', []))
         if depth:
             ins = [s for s in got.get('steps', [])
                    if s.get('at', '').endswith(' in') or 'deeper' in s.get('at', '')]
             locked = got.get('locked', 0)
-            print('%s: %d entries, %d opened and walked, %d locked and not walked, %d failures, %d unit heading(s) checked, '
+            print('%s [%s]: %d entries, %d opened and walked, %d locked and not walked, %d failures, %d unit heading(s) checked, '
                   '%d settings block(s) checked with %d line(s) drawn'
-                  % (lv, len(got.get('entries', [])), len(ins), locked, len(got.get('fails', [])),
+                  % (lv, 'seeded: full progress' if seeded else 'real learner: day one',
+                     len(got.get('entries', [])), len(ins), locked, len(got.get('fails', [])),
                      got.get('headed', 0), got.get('settings', 0), got.get('settingslines', 0)))
+            deep = got.get('deep') or {}
+            for name in ('lesson inside a unit', 'unit exam', 'level paper'):
+                d = deep.get(name)
+                print('   %-24s %s' % (name, 'opened %s, %d blocks of content' % (d['screen'], d['content'])
+                                       if d else 'NOT OPENED'))
             for s in ins:
                 st = s['state']
                 print('   %-28s %-9s %3d of %3d blocks drawn  %s'
@@ -606,7 +696,8 @@ def main():
         for f in fails:
             print('  ' + f)
         sys.exit(1)
-    print('\nPASS: every step walked landed on a screen that draws its own content.')
+    print('\nPASS: every step walked landed on a screen that draws its own content. Mode: %s.'
+          % ('seeded: full progress' if seeded else 'real learner: day one'))
 
 
 if __name__ == '__main__':
