@@ -34,7 +34,7 @@ HARNESS = """import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
 import './style.css';
-import { D } from './data';
+import { D, ensureLevel } from './data';
 import { buildLessons } from './Lesson';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 
@@ -53,6 +53,10 @@ const at = LEVELS.indexOf(level);
 // covers the screens instead of the fifth of them a new learner can reach. A green
 // from the second is not a green from the first, so the summary line names the mode.
 const FULL = q.get('seed') === 'full';
+// The banks load on demand since the startup split, so the seed has to be written after
+// this level's bank is in. Before it lands D holds A1 alone, and a seed built from that
+// marks nothing done, leaves every unit uncollapsed and every unit exam correctly disabled.
+ensureLevel(level).then(() => {
 {
     // A learner reaches B2 with A1 behind him, not by jumping. Seed the levels
     // below as done so the path opens where he would actually be standing.
@@ -102,6 +106,7 @@ root.render(
         <App />
     </React.Suspense>,
 );
+});
 """
 
 AUDIT = """<script>
