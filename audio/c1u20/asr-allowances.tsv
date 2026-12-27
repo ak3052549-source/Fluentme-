@@ -1,0 +1,4 @@
+unit	clip	expected	heard	phonemes	why
+C1U20	D273-04-B.mp3	The newer variant is far more infectious, which is why we moved the date.	The newer variant is far more infectious, which is why we move the date.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U20	D273-13-A.mp3	Cheaper for whom? The second district has thinner healthcare than the first.	Cheaper for whom? The second district has thinner health care than the first.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+C1U20	D273-14-B.mp3	Two nursing posts went in June; by July the ward felt it.	two nursing posts when in June. By July, the ward felt it.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
