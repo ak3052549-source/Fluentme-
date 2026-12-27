@@ -19,10 +19,15 @@ import { A2U7_GRAMMAR, A2U7_DIALOGUES } from './a2u7grammar';
 import { A2U8_GRAMMAR } from './a2u8grammar';
 import { A2U8_DIALOGUES } from './a2u8dialogues';
 
-export const A2_LEVEL = {
-    units: [A2U1_UNIT, A2U2_UNIT, A2U3_UNIT, A2U4_UNIT, A2U5_UNIT, A2U6_UNIT, A2U7_UNIT, A2U8_UNIT],
+// A2: the unit list is small enough to load with the path, so it is separate from
+// the bank. The path and the six-level bar need every level's units to draw and to
+// work out the locks; they do not need a word of any level but the one being read.
+export const A2_UNITS: any[] = [A2U1_UNIT, A2U2_UNIT, A2U3_UNIT, A2U4_UNIT, A2U5_UNIT, A2U6_UNIT, A2U7_UNIT, A2U8_UNIT];
+
+export const A2_BANK = {
     grammar: [...A2U1_GRAMMAR, ...A2U2_GRAMMAR, ...A2U3_GRAMMAR, ...A2U4_GRAMMAR, ...A2U5_GRAMMAR, ...A2U6_GRAMMAR, ...A2U7_GRAMMAR, ...A2U8_GRAMMAR],
     dialogues: [...A2U1_DIALOGUES, ...A2U2_DIALOGUES, ...A2U3_DIALOGUES, ...A2U4_DIALOGUES, ...A2U5_DIALOGUES, ...A2U6_DIALOGUES, ...A2U7_DIALOGUES, ...A2U8_DIALOGUES],
     phrases: [...A2U1_PATTERNS, ...A2U2_PATTERNS, ...A2U3_PATTERNS, ...A2U4_PATTERNS, ...A2U5_PATTERNS, ...A2U6_PATTERNS, ...A2U7_PATTERNS, ...A2U8_PATTERNS],
     vocab: [A2U1, A2U2, A2U3, A2U4, A2U5, A2U6, A2U7, A2U8],
 };
+

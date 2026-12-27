@@ -20,11 +20,11 @@ import { U7 } from './u7';
 import { U8 } from './u8';
 import { U9 } from './u9';
 
-import { A2_LEVEL } from './levelA2';
-import { B1_LEVEL } from './levelB1';
-import { B2_LEVEL } from './levelB2';
-import { C1_LEVEL } from './levelC1';
-import { C2_LEVEL } from './levelC2';
+import { A2_BANK, A2_UNITS } from './levelA2';
+import { B1_BANK, B1_UNITS } from './levelB1';
+import { B2_BANK, B2_UNITS } from './levelB2';
+import { C1_BANK, C1_UNITS } from './levelC1';
+import { C2_BANK, C2_UNITS } from './levelC2';
 
 export const ALIAS: Record<string, string> = {
     "U8-7": "U1-18",
@@ -55,9 +55,13 @@ const UNITS = [
 // The five level modules in course order. One list, so the bank is assembled
 // in the same order the one-file index used and a word that repeats across
 // levels still resolves to the entry that survived.
-export const LEVEL_MODULES: any[] = [A2_LEVEL, B1_LEVEL, B2_LEVEL, C1_LEVEL, C2_LEVEL];
+// The unit lists of every level, eager: the path draws six levels and the bar has to
+// know each level's units to work out its lock. The banks - words, grammar, dialogues,
+// patterns, translations - are the heavy part and are a separate export per level.
+export const LEVEL_UNITS: any[] = [...A2_UNITS, ...B1_UNITS, ...B2_UNITS, ...C1_UNITS, ...C2_UNITS];
+export const LEVEL_MODULES: any[] = [A2_BANK, B1_BANK, B2_BANK, C1_BANK, C2_BANK];
 const ALL_VOCAB_LISTS: any[] = [...UNITS, ...LEVEL_MODULES.flatMap((m) => m.vocab)];
-const ALL_UNITS = LEVEL_MODULES.flatMap((m) => m.units);
+const ALL_UNITS = LEVEL_UNITS;
 const ALL_GRAMMAR = LEVEL_MODULES.flatMap((m) => m.grammar);
 const ALL_DIALOGUES = LEVEL_MODULES.flatMap((m) => m.dialogues);
 const ALL_PHRASES = LEVEL_MODULES.flatMap((m) => m.phrases);
