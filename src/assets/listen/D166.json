@@ -1,6 +1,6 @@
 {
   "id": "D166",
-  "duration": 96.3,
+  "duration": 90.51,
   "lines": [
     {
       "i": 0,
@@ -10,107 +10,107 @@
     {
       "i": 1,
       "who": "B",
-      "start": 3.88
+      "start": 3.36
     },
     {
       "i": 2,
       "who": "A",
-      "start": 5.53
+      "start": 5.01
     },
     {
       "i": 3,
       "who": "B",
-      "start": 10.54
+      "start": 9.58
     },
     {
       "i": 4,
       "who": "A",
-      "start": 11.99
+      "start": 11.03
     },
     {
       "i": 5,
       "who": "B",
-      "start": 15.78
+      "start": 14.28
     },
     {
       "i": 6,
       "who": "A",
-      "start": 18.05
+      "start": 16.55
     },
     {
       "i": 7,
       "who": "B",
-      "start": 24.15
+      "start": 22.25
     },
     {
       "i": 8,
       "who": "A",
-      "start": 27.26
+      "start": 25.36
     },
     {
       "i": 9,
       "who": "B",
-      "start": 33.64
+      "start": 31.08
     },
     {
       "i": 10,
       "who": "A",
-      "start": 35.44
+      "start": 32.88
     },
     {
       "i": 11,
       "who": "B",
-      "start": 39.05
+      "start": 35.9
     },
     {
       "i": 12,
       "who": "A",
-      "start": 41.59
+      "start": 38.44
     },
     {
       "i": 13,
       "who": "B",
-      "start": 48.92
+      "start": 45.24
     },
     {
       "i": 14,
       "who": "A",
-      "start": 51.72
+      "start": 48.04
     },
     {
       "i": 15,
       "who": "B",
-      "start": 56.23
+      "start": 52.19
     },
     {
       "i": 16,
       "who": "A",
-      "start": 61.58
+      "start": 57.54
     },
     {
       "i": 17,
       "who": "B",
-      "start": 75.41
+      "start": 71.03
     },
     {
       "i": 18,
       "who": "A",
-      "start": 79.19
+      "start": 74.81
     },
     {
       "i": 19,
       "who": "B",
-      "start": 85.42
+      "start": 80.32
     },
     {
       "i": 20,
       "who": "A",
-      "start": 87.08
+      "start": 81.98
     }
   ],
   "engine": "kokoro",
   "voices": {
-    "A": "bm_george",
+    "A": "af_bella",
     "B": "am_michael"
   },
   "source_rate": 24000
