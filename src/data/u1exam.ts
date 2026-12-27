@@ -12,7 +12,7 @@ export const U1_EXAM = [
         "kind": "word",
         "en": true,
         "covers": "U1-9 excuse me",
-        "prompt": "___ , is this seat free?",
+        "prompt": "____, is this seat free?",
         "options": [
             "Goodbye",
             "Excuse me",
@@ -110,16 +110,16 @@ export const U1_EXAM = [
         "kind": "pattern",
         "en": true,
         "covers": "U1-12 meet, phrases: Nice to meet you",
-        "prompt": "Someone says they are pleased to meet you. Which reply says the same thing back?",
+        "prompt": "You meet someone for the first time, and they say hello. Which reply fits?",
         "options": [
-            "That is very kind of you.",
+            "I'm fine, thanks.",
             "Nice to meet you too.",
-            "It is on the second floor.",
-            "We will meet at six."
+            "See you later.",
+            "I'm sorry, I don't understand."
         ],
         "answer": 1,
         "target": "nice to meet you",
-        "why": "The reply repeats the phrase and adds too. The others thank someone, give a place, and fix a time."
+        "why": "The reply repeats the meeting phrase and adds too. The others answer how are you, say goodbye, and say you did not understand."
     },
     {
         "kind": "pattern",
