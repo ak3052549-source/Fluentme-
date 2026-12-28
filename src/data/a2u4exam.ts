@@ -156,7 +156,7 @@ export const A2U4_EXAM = [
         "covers": "D54, line 4 (a double, please)",
         "prompt": "In Listening 1, what does the guest ask for?",
         "options": [
-            "A double room for two nights.",
+            "A double room for tonight.",
             "A single room for one night.",
             "A room with a balcony.",
             "A room near the lift."
