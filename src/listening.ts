@@ -9,7 +9,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the policy protect first?", options: ["The ward.", "The clinic.", "The district.", "The pharmacy."], answer: 0, why: '"It protects the ward first, and the ward is where the epidemic landed."' },
     ],
     D274: [
-        { q: "In Listening 2, what was possible in March?", options: ["Testing and nothing more.", "The second clinic.", "A second wave of funding.", "A new ward."], answer: 0, why: '"So what was possible in March was testing and nothing more, and we did neither."' },
+        { q: "In Listening 2, what was possible in March?", options: ["Testing and nothing more.", "The second clinic.", "A second wave of funding.", "A new ward."], answer: 0, why: '"So what was possible in March was testing and nothing more, and we did not do it."' },
     ],
     D275: [
         { q: "In Listening 3, which number does nobody measure?", options: ["Health literacy.", "Obesity.", "Diabetes.", "Occupancy."], answer: 0, why: '"Health literacy is the third, and it is the one nobody measures."' },
@@ -57,7 +57,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, which part of the book is the weakest thread?", options: ["The romance.", "The fire chapter.", "The conclusion.", "The opening."], answer: 0, why: '"A romance, and it is the weakest thread in it. The book keeps its own fantasy: a market that corrects itself with nobody watching."' },
     ],
     D290: [
-        { q: "In Listening 3, what is the review worth doing?", options: ["Reading, not quoting.", "Quoting, not reading.", "Neither reading nor quoting.", "Both, equally."], answer: 0, why: '"Then the review is: worth reading, not worth quoting."' },
+        { q: "In Listening 3, what is the review worth doing?", options: ["Reading, not quoting.", "Quoting, not reading.", "Neither reading nor quoting.", "Both, equally."], answer: 0, why: '"Then our review says: worth reading, not worth quoting."' },
     ],
     D291: [
         { q: "In Listening 1, what decides the reading of the two dates?", options: ["One dot.", "One signature.", "One arrow.", "One clerk."], answer: 0, why: "\"One dot decides it: 1.5 becomes 15, and the price changes with it.\"" },
@@ -84,7 +84,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, where did the families shelter?", options: ["In a cave.", "In a school.", "In a tunnel.", "In a truck."], answer: 0, why: '"Into a cave, for two nights, with the animals."' },
     ],
     D299: [
-        { q: "In Listening 3, what was put off twice?", options: ["The rebuilding.", "The report.", "The aid.", "The meeting."], answer: 0, why: '"So why was the rebuilding put off twice?"' },
+        { q: "In Listening 3, what was the rebuilding short of the first time?", options: ["a signature", "money", "staff", "time"], answer: 0, why: '"For lack of a signature, and then for lack of a meeting."' },
     ],
     D300: [
         { q: "In Listening 1, when did the prosecutor withdraw the charge?", options: ["Before he answered the question.", "After the hearing had ended for the day.", "On the second day of the hearings.", "When the witness finally arrived."], answer: 0, why: '"The prosecutor withdrew the charge before he answered."' },
@@ -150,7 +150,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, who writes the date beside the signature?", options: ["Whoever signs.", "The board.", "The auditor.", "The supplier."], answer: 0, why: '"Whoever signs the page writes the date beside the signature."' },
     ],
     D267: [
-        { q: "In Listening 1, what does the manager say the structural change removes?", options: ["One layer.", "One office.", "One budget.", "One manager."], answer: 0, why: '"The structural change removes one layer, not one office."' },
+        { q: "In Listening 1, what does the manager say the structural change removes?", options: ["One layer.", "One office.", "One budget.", "One manager."], answer: 0, why: '"The head of the second office, and she keeps her own deputy; the change removes one layer, not one office."' },
     ],
     D268: [
         { q: "In Listening 2, where does the manager say the resistance came from?", options: ["The middle.", "The top.", "The board.", "The client."], answer: 0, why: '"Most of the resistance sat in the middle, not at the top, and some of it is fair."' },
@@ -159,10 +159,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the first line say the page carries?", options: ["Three dates.", "One date.", "Two dates.", "Five dates."], answer: 0, why: '"One page, three dates, and no sentence that begins with we are excited."' },
     ],
     D264: [
-        { q: "In Listening 1, what does the record show happened on 9 May?", options: ["A second occurrence.", "A second memo.", "A second payment.", "A second letter."], answer: 0, why: '"Then we have two dates: 4 May, and a second occurrence on 9 May."' },
+        { q: "In Listening 1, what does the record show happened on 9 May?", options: ["A second occurrence.", "A second memo.", "A second payment.", "A second letter."], answer: 0, why: '"Then we have three dates: she wrote on 2 May, notice went on the 6th, and a second occurrence on 9 May."' },
     ],
     D265: [
-        { q: "In Listening 2, which office did the day of silence hit hardest?", options: ["The second office.", "The first office.", "Both offices.", "Neither office."], answer: 0, why: '"The page said nothing for a day while the line was down, which hit the second office severely."' },
+        { q: "In Listening 2, which office did the day of silence hit hardest?", options: ["The second office.", "The first office.", "Both offices.", "Neither office."], answer: 0, why: '"The page said nothing for a day while the line was down, which hit the second desk severely before it closed."' },
     ],
     D266: [
         { q: "In Listening 3, where does the personnel file go?", options: ["To the solicitor.", "Into the letter.", "To the contractor.", "To the customer."], answer: 0, why: '"The personnel file goes to the solicitor and not into the letter."' },
@@ -174,13 +174,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, what failed because nobody knew who owned the file?", options: ["The delegation.", "The review.", "The meeting.", "The proposal."], answer: 0, why: '"Delegation broke down over one question: who owned the file."' },
     ],
     D263: [
-        { q: "In Listening 3, how many sentences does the page have?", options: ["Three.", "One.", "Two.", "Five."], answer: 0, why: '"One page, three sentences, and no adjective without an example beside it."' },
+        { q: "In Listening 3, how many sentences does the page have?", options: ["Three.", "One.", "Two.", "Five."], answer: 0, why: '"One page, three sentences, and no adjective without a meaningful example beside it."' },
     ],
     D258: [
         { q: "In Listening 1, what does the speaker say he wants before the meeting?", options: ["The file.", "The room.", "The minutes.", "The date."], answer: 0, why: '"I want the file before the meeting, not after it."' },
     ],
     D259: [
-        { q: "In Listening 2, what does the speaker say set the whole dispute off?", options: ["A casual remark.", "A missed deadline.", "A written plan.", "A second meeting."], answer: 0, why: '"The minutes have it: a casual word in the corridor set the whole thing off."' },
+        { q: "In Listening 2, what does the speaker say set the whole dispute off?", options: ["A casual remark.", "A missed deadline.", "A written plan.", "A second meeting."], answer: 0, why: '"Here is the line: the minutes record no agreed date, only a casual word in the corridor that set the whole thing off."' },
     ],
     D260: [
         { q: "In Listening 3, what does the speaker say goes in the minutes?", options: ["The date.", "The meaning.", "The apology.", "The proposal."], answer: 0, why: '"The date goes in the minutes and the meaning stays in the room."' },
@@ -201,7 +201,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, what does the editor say the lengthy opening never does?", options: ["Name anybody.", "State the rule.", "Give a date.", "Quote the review."], answer: 0, why: '"A lengthy opening says one thing three times and names nobody."' },
     ],
     D254: [
-        { q: "In Listening 3, what does the panel say one occurrence of a word is not?", options: ["A theme.", "A summary.", "An index.", "A declaration."], answer: 0, why: '"One occurrence of the word is not a theme."' },
+        { q: "In Listening 3, what does the panel say one occurrence of a word is not?", options: ["A theme.", "A summary.", "An index.", "A declaration."], answer: 0, why: "\"One occurrence of the word 'system' is not a theme.\"" },
     ],
     D249: [
         { q: "What did the committee see as the first problem?", options: ["The trial began before the committee met.", "The consent form was much too long to read.", "The samples were kept in a locked room.", "The sponsor wrote the abstract without the committee."], answer: 0, why: "\"The clinical trial started before this committee ever met, and that is the first thing wrong.\"" },
@@ -368,25 +368,25 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, which sentence carries the claim?", options: ["The fourth.", "The third.", "The first.", "The last."], answer: 0, why: '"No, and we should not ignore it either; the fourth sentence is where the claim actually sits."' },
     ],
     D320: [
-        { q: "In Listening 3, what is the detail that changes everything?", options: ["Where the numbers came from.", "Who wrote the summary.", "Which table is longer.", "When the report was printed."], answer: 0, why: '"That is the detail that changes everything, and it is in a footnote."' },
+        { q: "In Listening 3, what is the detail that changes everything?", options: ["Where the numbers came from.", "Who wrote the summary.", "Which table is longer.", "When the report was printed."], answer: 0, why: '"That is the nuance that changes everything, and it is in a footnote."' },
     ],
     D321: [
         { q: "In Listening 1, what had been called a mistake for a month?", options: ["An offence.", "A delay.", "A rumour.", "A warning."], answer: 0, why: '"What happened was an offence, and it was called a mistake for a month."' },
     ],
     D322: [
-        { q: "In Listening 2, what does she want written down?", options: ["The decision.", "The apology itself.", "The name of the team.", "The date of the meeting."], answer: 0, why: '"What I want is for it to be written down, not for you to be sorry."' },
+        { q: "In Listening 2, what does she want written down?", options: ["The decision.", "The apology itself.", "The name of the team.", "The date of the meeting."], answer: 0, why: '"What I want is for it to be written down, not for you to be contrite."' },
     ],
     D323: [
         { q: "In Listening 3, what is the one promise she will let him make?", options: ["To report it the same day.", "To keep quiet about it.", "To leave the team.", "To speak to the committee."], answer: 0, why: '"You can promise to report it the same day, which you did not do."' },
     ],
     D324: [
-        { q: "In Listening 1, what is wrong with the summary?", options: ["It is selective.", "It is too long.", "It quotes the wrong report.", "It has no figures."], answer: 0, why: '"That is a selective summary, and you know it."' },
+        { q: "In Listening 1, what is wrong with the summary?", options: ["It is selective.", "It is too long.", "It quotes the wrong report.", "It has no figures."], answer: 0, why: '"That is an omission presented as a summary, and you know it."' },
     ],
     D325: [
         { q: "In Listening 2, what does she want to write first?", options: ["The line that sums it up.", "The four sentences again.", "The footnote.", "The headline."], answer: 0, why: '"Write that down as your first line, and the rest will follow."' },
     ],
     D326: [
-        { q: "In Listening 3, where does the correction belong?", options: ["Paragraph two.", "In the footnote.", "In the headline.", "In the other paper."], answer: 0, why: '"Then the correction belongs in the second paragraph, not the footnote."' },
+        { q: "In Listening 3, where does the correction belong?", options: ["Paragraph two.", "In the footnote.", "In the headline.", "In the other paper."], answer: 0, why: '"Then the rationale for the correction belongs in the second paragraph, not the footnote."' },
     ],
     D327: [
         { q: "In Listening 1, which option has no risk in it?", options: ["The third.", "The first.", "The second.", "None of them."], answer: 0, why: '"The third is immense in cost and it has no risk in it."' },
@@ -557,7 +557,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, what does the reporter decide the sentence should say?", options: ["The note was not quoted, and the figure was.", "The minister answered the question and the tape has it.", "The second briefing is the story and the note is a red herring.", "Nobody in the room asked the minister about anything at all."], answer: 0, why: '"Then the sentence is: the note was not quoted, and the figure was."' },
     ],
     D383: [
-        { q: "In Listening 3, what does the editor say the piece exposes?", options: ["A note, not a woman.", "A minister, not a department.", "A briefing, not a document.", "A lawyer, not an office."], answer: 0, why: '"It is an exposure of a note, not of a woman, and the first line should say so."' },
+        { q: "In Listening 3, what does the editor say the piece exposes?", options: ["A note, not a woman.", "A minister, not a department.", "A briefing, not a document.", "A lawyer, not an office."], answer: 0, why: '"It is meant to expose a note, not a woman, and the first line should say so."' },
     ],
     D384: [
         { q: "In Listening 1, what does the speaker say everything after his first claim rests on?", options: ["An axiom of the method.", "A figure from the file.", "A question from the room.", "A reading of the slides."], answer: 0, why: '"That claim is an axiom of the method, and everything I say afterwards rests on it."' },

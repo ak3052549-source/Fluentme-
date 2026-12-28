@@ -121,15 +121,15 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what was put off twice?",
+        "prompt": "In Listening 3, what was the rebuilding short of the first time?",
         "options": [
-            "The report.",
-            "The aid.",
-            "The rebuilding.",
-            "The meeting."
+            "a signature",
+            "money",
+            "staff",
+            "time"
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"So why was the rebuilding put off twice?\""
+        "why": "\"For lack of a signature, and then for lack of a meeting.\""
     }
 ];
