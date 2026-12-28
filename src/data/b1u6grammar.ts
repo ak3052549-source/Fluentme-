@@ -75,6 +75,7 @@ export const B1U6_GRAMMAR: any[] = [
                         "film"
                     ],
                     "answer": "The film was frightening.",
+                    "sentenceAr": "كان الفيلم مخيفًا.",
                     "why": "‑ing تصف الفيلم."
                 },
                 {
@@ -184,6 +185,7 @@ export const B1U6_GRAMMAR: any[] = [
                         "timetable"
                     ],
                     "answer": "It was such a confusing timetable.",
+                    "sentenceAr": "كان جدولًا مربكًا إلى هذا الحد.",
                     "why": "such a قبل الاسم."
                 },
                 {

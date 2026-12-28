@@ -86,6 +86,7 @@ export const A2U8_GRAMMAR: any[] = [
                         "my"
                     ],
                     "answer": "I am going to plan my week.",
+                    "sentenceAr": "سأنظّم أسبوعي.",
                     "why": "الفاعل ثم am ثم going to ثم المصدر."
                 },
                 {
@@ -205,6 +206,7 @@ export const A2U8_GRAMMAR: any[] = [
                         "am"
                     ],
                     "answer": "I am meeting the dentist at noon.",
+                    "sentenceAr": "سأقابل طبيب الأسنان ظهرًا.",
                     "why": "الفاعل ثم am ثم الفعل مع ing ثم الموعد."
                 },
                 {
@@ -334,6 +336,7 @@ export const A2U8_GRAMMAR: any[] = [
                         "."
                     ],
                     "answer": "We decided to postpone the meeting.",
+                    "sentenceAr": "قرّرنا تأجيل الاجتماع.",
                     "why": "الفاعل ثم decided ثم to ثم المصدر ثم المفعول."
                 },
                 {

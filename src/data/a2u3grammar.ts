@@ -76,6 +76,7 @@ export const A2U3_GRAMMAR: any[] = [
                         "today"
                     ],
                     "answer": "You should rest today.",
+                    "sentenceAr": "يجب أن ترتاح اليوم.",
                     "why": "should بعد الفاعل ثم المصدر."
                 },
                 {
@@ -197,6 +198,7 @@ export const A2U3_GRAMMAR: any[] = [
                         "see"
                     ],
                     "answer": "I came to see you.",
+                    "sentenceAr": "جئت لأراك.",
                     "why": "to ثم الفعل."
                 },
                 {

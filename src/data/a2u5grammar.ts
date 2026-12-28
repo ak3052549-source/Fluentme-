@@ -82,6 +82,7 @@ export const A2U5_GRAMMAR: any[] = [
                         "want"
                     ],
                     "answer": "I don't want much rice.",
+                    "sentenceAr": "لا أريد الكثير من الأرز.",
                     "why": "النفي ثم الفاعل ثم الفعل ثم much ثم الاسم غير المعدود."
                 },
                 {
@@ -203,6 +204,7 @@ export const A2U5_GRAMMAR: any[] = [
                         "in"
                     ],
                     "answer": "Are there any nuts in the sauce?",
+                    "sentenceAr": "هل في الصلصة أي مكسرات؟",
                     "why": "السؤال يبدأ بـ Are there ثم any ثم الاسم."
                 },
                 {

@@ -98,6 +98,7 @@ export const A2U4_GRAMMAR: any[] = [
                     "?"
                 ],
                 "answer": "Can I have a double room?",
+                "sentenceAr": "هل يمكنني الحصول على غرفة مزدوجة؟",
                 "why": "Can ثم I ثم have ثم الشيء."
             },
             {

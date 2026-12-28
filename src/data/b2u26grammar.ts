@@ -91,6 +91,7 @@ export const B2U26_GRAMMAR = [
                       "."
                   ],
                   "answer": "I stopped working for that company.",
+                  "sentenceAr": "توقفت عن العمل في تلك الشركة.",
                   "why": "الفاعل ثم stopped ثم -ing ثم بقية الجملة."
               },
               {

@@ -400,6 +400,7 @@ export const CORE: any = {
                         "yesterday"
                     ],
                     "answer": "Were you sick yesterday?",
+                    "sentenceAr": "هل كنت مريضًا أمس؟",
                     "why": "السؤال يبدأ بـ Were ثم الفاعل."
                 },
                 {
@@ -527,6 +528,7 @@ export const CORE: any = {
                         "happy"
                     ],
                     "answer": "She is tired but happy.",
+                    "sentenceAr": "هي متعبة لكنها سعيدة.",
                     "why": "الصفة بعد الفعل، و but بين الصفتين."
                 },
                 {
@@ -625,6 +627,7 @@ export const CORE: any = {
                         "I"
                     ],
                     "answer": "I am tired because I work.",
+                    "sentenceAr": "أنا متعب لأنني أعمل.",
                     "why": "النتيجة أولًا ثم because ثم السبب."
                 },
                 {
@@ -739,6 +742,7 @@ export const CORE: any = {
                         "to"
                     ],
                     "answer": "We walked to the station yesterday.",
+                    "sentenceAr": "مشينا إلى المحطة أمس.",
                     "why": "الفعل في الماضي ثم المكان ثم الزمن."
                 },
                 {
@@ -847,6 +851,7 @@ export const CORE: any = {
                         "study"
                     ],
                     "answer": "Let's study together.",
+                    "sentenceAr": "لنذاكر معًا.",
                     "why": "let's ثم الفعل في المصدر."
                 },
                 {
@@ -959,6 +964,7 @@ export const CORE: any = {
                         "you"
                     ],
                     "answer": "Will you come tomorrow?",
+                    "sentenceAr": "هل ستأتي غدًا؟",
                     "why": "السؤال يبدأ بـ Will ثم الفاعل."
                 },
                 {
@@ -1077,6 +1083,7 @@ export const CORE: any = {
                         "am"
                     ],
                     "answer": "I am studying now.",
+                    "sentenceAr": "أنا أذاكر الآن.",
                     "why": "am ثم الفعل + ing ثم now."
                 },
                 {
@@ -1178,6 +1185,7 @@ export const CORE: any = {
                         "a"
                     ],
                     "answer": "I wrote a message yesterday.",
+                    "sentenceAr": "كتبت رسالة أمس.",
                     "why": "الماضي الشاذ ثم المفعول ثم الزمن."
                 },
                 {
@@ -1289,6 +1297,7 @@ export const CORE: any = {
                         "am"
                     ],
                     "answer": "I am a student.",
+                    "sentenceAr": "أنا طالب.",
                     "why": "الضمير أولًا ثم الفعل."
                 },
                 {
@@ -1396,6 +1405,7 @@ export const CORE: any = {
                         "are"
                     ],
                     "answer": "We are friends.",
+                    "sentenceAr": "نحن أصدقاء.",
                     "why": "we تأخذ are."
                 },
                 {
@@ -1500,6 +1510,7 @@ export const CORE: any = {
                         "aren't"
                     ],
                     "answer": "They aren't students.",
+                    "sentenceAr": "هم ليسوا طلابًا.",
                     "why": "they تأخذ aren't."
                 },
                 {
@@ -1609,6 +1620,7 @@ export const CORE: any = {
                         "you"
                     ],
                     "answer": "Are you a student?",
+                    "sentenceAr": "هل أنت طالب؟",
                     "why": "الفعل أولًا ثم الفاعل."
                 },
                 {
@@ -1710,6 +1722,7 @@ export const CORE: any = {
                         "sons"
                     ],
                     "answer": "She has two sons.",
+                    "sentenceAr": "لديها ولدان.",
                     "why": "العدد ثم الاسم في الجمع."
                 },
                 {
@@ -1817,6 +1830,7 @@ export const CORE: any = {
                         "has"
                     ],
                     "answer": "He has an uncle.",
+                    "sentenceAr": "لديه عمّ.",
                     "why": "an قبل uncle."
                 },
                 {
@@ -1922,6 +1936,7 @@ export const CORE: any = {
                         "family"
                     ],
                     "answer": "The family is small.",
+                    "sentenceAr": "العائلة صغيرة.",
                     "why": "the ثم الاسم ثم الفعل."
                 },
                 {
@@ -2031,6 +2046,7 @@ export const CORE: any = {
                         "short"
                     ],
                     "answer": "Her name is short.",
+                    "sentenceAr": "اسمها قصير.",
                     "why": "her قبل الاسم."
                 },
                 {
@@ -2137,6 +2153,7 @@ export const CORE: any = {
                         "I"
                     ],
                     "answer": "I know them.",
+                    "sentenceAr": "أنا أعرفهم.",
                     "why": "الفاعل ثم الفعل ثم المفعول."
                 },
                 {
@@ -2247,6 +2264,7 @@ export const CORE: any = {
                         "have"
                     ],
                     "answer": "I have a brother.",
+                    "sentenceAr": "لديّ أخ.",
                     "why": "I ثم have ثم الاسم."
                 },
                 {
@@ -2370,6 +2388,7 @@ export const CORE: any = {
                         "nice"
                     ],
                     "answer": "The family is small and nice.",
+                    "sentenceAr": "العائلة صغيرة ولطيفة.",
                     "why": "and بين الصفتين."
                 },
                 {
@@ -2468,6 +2487,7 @@ export const CORE: any = {
                         "are"
                     ],
                     "answer": "We are here for three days.",
+                    "sentenceAr": "نحن هنا ثلاثة أيام.",
                     "why": "for ثم العدد ثم الاسم."
                 },
                 {
@@ -2584,6 +2604,7 @@ export const CORE: any = {
                         "meet"
                     ],
                     "answer": "We meet in the morning.",
+                    "sentenceAr": "نتقابل في الصباح.",
                     "why": "in the morning."
                 },
                 {
@@ -2679,6 +2700,7 @@ export const CORE: any = {
                         "am"
                     ],
                     "answer": "I am at home now.",
+                    "sentenceAr": "أنا في البيت الآن.",
                     "why": "المكان ثم الزمن."
                 },
                 {
@@ -2787,6 +2809,7 @@ export const CORE: any = {
                         "am"
                     ],
                     "answer": "I am never late.",
+                    "sentenceAr": "أنا لا أتأخر أبدًا.",
                     "why": "بعد am يأتي never."
                 },
                 {
@@ -2894,6 +2917,7 @@ export const CORE: any = {
                         "like"
                     ],
                     "answer": "I like coffee.",
+                    "sentenceAr": "أنا أحب القهوة.",
                     "why": "I ثم الفعل ثم المفعول."
                 },
                 {
@@ -2995,6 +3019,7 @@ export const CORE: any = {
                         "likes"
                     ],
                     "answer": "She likes coffee.",
+                    "sentenceAr": "هي تحب القهوة.",
                     "why": "she ثم الفعل بـ s."
                 },
                 {
@@ -3107,6 +3132,7 @@ export const CORE: any = {
                         "like"
                     ],
                     "answer": "I would like some water.",
+                    "sentenceAr": "أريد بعض الماء.",
                     "why": "would like ثم الاسم."
                 },
                 {
@@ -3216,6 +3242,7 @@ export const CORE: any = {
                         "I"
                     ],
                     "answer": "Can I have the menu?",
+                    "sentenceAr": "هل يمكنني الحصول على قائمة الطعام؟",
                     "why": "Can ثم I ثم have."
                 },
                 {
@@ -3312,6 +3339,7 @@ export const CORE: any = {
                         "room"
                     ],
                     "answer": "I am in the living room.",
+                    "sentenceAr": "أنا في غرفة المعيشة.",
                     "why": "living room كلمة واحدة."
                 },
                 {
@@ -3424,6 +3452,7 @@ export const CORE: any = {
                         "is"
                     ],
                     "answer": "There is a table.",
+                    "sentenceAr": "هناك طاولة.",
                     "why": "there is ثم الاسم المفرد."
                 },
                 {
@@ -3529,6 +3558,7 @@ export const CORE: any = {
                         "door"
                     ],
                     "answer": "Open the door.",
+                    "sentenceAr": "افتح الباب.",
                     "why": "الفعل ثم المفعول."
                 },
                 {
@@ -3645,6 +3675,7 @@ export const CORE: any = {
                         "window"
                     ],
                     "answer": "The chair is next to the window.",
+                    "sentenceAr": "الكرسي بجوار النافذة.",
                     "why": "next to ثم الاسم."
                 },
                 {
@@ -3738,6 +3769,7 @@ export const CORE: any = {
                         "don't"
                     ],
                     "answer": "They don't like fish.",
+                    "sentenceAr": "هم لا يحبون السمك.",
                     "why": "don't ثم المصدر."
                 },
                 {
@@ -3839,6 +3871,7 @@ export const CORE: any = {
                         "shirt"
                     ],
                     "answer": "The shirt is cheap.",
+                    "sentenceAr": "القميص رخيص.",
                     "why": "الصفة بعد is."
                 },
                 {
@@ -3939,6 +3972,7 @@ export const CORE: any = {
                         "are"
                     ],
                     "answer": "They are waiting.",
+                    "sentenceAr": "هم ينتظرون.",
                     "why": "they تأخذ are."
                 },
                 {
@@ -4066,6 +4100,7 @@ export const CORE: any = {
                         "."
                     ],
                     "answer": "I have been to Alexandria twice.",
+                    "sentenceAr": "زرت الإسكندرية مرتين.",
                     "why": "الفاعل ثم have ثم been ثم to ثم المكان."
                 },
                 {

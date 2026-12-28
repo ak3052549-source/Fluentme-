@@ -85,6 +85,7 @@ export const A2U1_GRAMMAR: any[] = [
                     "Could"
                 ],
                 "answer": "Could you lend me your pen?",
+                "sentenceAr": "هل يمكنك أن تعيرني قلمك؟",
                 "why": "Could ثم you ثم الفعل ثم me ثم الشيء."
             },
             {
@@ -206,6 +207,7 @@ export const A2U1_GRAMMAR: any[] = [
                     "team"
                 ],
                 "answer": "I introduced myself to the team.",
+                "sentenceAr": "قدّمت نفسي إلى الفريق.",
                 "why": "الفعل ثم الضمير الانعكاسي ثم to."
             },
             {
@@ -353,6 +355,7 @@ export const A2U1_GRAMMAR: any[] = [
                     "?"
                 ],
                 "answer": "How do you spell your name?",
+                "sentenceAr": "كيف تكتب اسمك؟",
                 "why": "How ثم do ثم الفاعل ثم الفعل."
             },
             {
@@ -474,6 +477,7 @@ export const A2U1_GRAMMAR: any[] = [
                     "?"
                 ],
                 "answer": "Do you work with the new colleague?",
+                "sentenceAr": "هل تعمل مع الزميل الجديد؟",
                 "why": "Do ثم الفاعل ثم المصدر."
             },
             {
@@ -589,6 +593,7 @@ export const A2U1_GRAMMAR: any[] = [
                     "morning"
                 ],
                 "answer": "We aren't busy this morning.",
+                "sentenceAr": "نحن غير مشغولين هذا الصباح.",
                 "why": "aren't ثم الصفة."
             },
             {
@@ -704,6 +709,7 @@ export const A2U1_GRAMMAR: any[] = [
                     "?"
                 ],
                 "answer": "Is the photocopier working?",
+                "sentenceAr": "هل آلة التصوير تعمل؟",
                 "why": "Is ثم الفاعل ثم الفعل + ing."
             },
             {
@@ -820,6 +826,7 @@ export const A2U1_GRAMMAR: any[] = [
                     "?"
                 ],
                 "answer": "When does the break start?",
+                "sentenceAr": "متى يبدأ الاستراحة؟",
                 "why": "الأداة ثم does ثم الفاعل ثم المصدر."
             },
             {
@@ -928,6 +935,7 @@ export const A2U1_GRAMMAR: any[] = [
                     "."
                 ],
                 "answer": "I gave the form to her.",
+                "sentenceAr": "أعطيتها النموذج.",
                 "why": "الفاعل I ثم الفعل gave ثم الشيء ثم to ثم المفعول her."
             },
             {
@@ -1047,6 +1055,7 @@ export const A2U1_GRAMMAR: any[] = [
                     "meeting"
                 ],
                 "answer": "Where is the meeting?",
+                "sentenceAr": "أين الاجتماع؟",
                 "why": "أداة السؤال ثم be ثم الفاعل."
             },
             {

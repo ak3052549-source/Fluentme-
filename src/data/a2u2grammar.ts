@@ -84,6 +84,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "prefer"
                 ],
                 "answer": "Which one do you prefer?",
+                "sentenceAr": "أيّهما تفضّل؟",
                 "why": "السؤال عن الاختيار: Which one."
             },
             {
@@ -201,6 +202,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "big"
                 ],
                 "answer": "It's not big enough.",
+                "sentenceAr": "إنه ليس كبيرًا بما يكفي.",
                 "why": "not ثم الصفة ثم enough."
             },
             {
@@ -341,6 +343,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "leather"
                 ],
                 "answer": "That belt is leather.",
+                "sentenceAr": "ذلك الحزام من الجلد.",
                 "why": "That ثم الاسم المفرد."
             },
             {
@@ -455,6 +458,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "full"
                 ],
                 "answer": "The shelves are full.",
+                "sentenceAr": "الأرفف ممتلئة.",
                 "why": "The ثم الاسم الجمع ثم are."
             },
             {
@@ -573,6 +577,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "?"
                 ],
                 "answer": "Are there any boots in your size?",
+                "sentenceAr": "هل هناك أحذية بمقاسك؟",
                 "why": "any في السؤال."
             },
             {
@@ -689,6 +694,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "?"
                 ],
                 "answer": "How much is the total?",
+                "sentenceAr": "كم المجموع؟",
                 "why": "much مع غير المعدود."
             },
             {
@@ -805,6 +811,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "one"
                 ],
                 "answer": "This bag is cheaper than that one.",
+                "sentenceAr": "هذه الحقيبة أرخص من تلك.",
                 "why": "الصفة + er ثم than."
             },
             {
@@ -889,6 +896,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "brand"
                 ],
                 "answer": "It is the most expensive brand.",
+                "sentenceAr": "إنها أغلى ماركة.",
                 "why": "الصفة الطويلة تأخذ the most."
             },
             {
@@ -924,6 +932,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "store"
                 ],
                 "answer": "This is the cheapest bag in the store.",
+                "sentenceAr": "هذه أرخص حقيبة في المتجر.",
                 "why": "the + est ثم in + المكان."
             },
             {
@@ -1036,6 +1045,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "?"
                 ],
                 "answer": "Do you have anything cheaper?",
+                "sentenceAr": "هل لديك شيء أرخص؟",
                 "why": "السؤال بـ Do ثم you ثم have ثم anything ثم الصفة."
             },
             {
@@ -1152,6 +1162,7 @@ export const A2U2_GRAMMAR: any[] = [
                     "."
                 ],
                 "answer": "It is made in Italy.",
+                "sentenceAr": "إنه مصنوع في إيطاليا.",
                 "why": "الشيء ثم is ثم made ثم المكان."
             },
             {

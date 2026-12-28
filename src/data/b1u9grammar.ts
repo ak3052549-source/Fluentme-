@@ -97,6 +97,7 @@ export const B1U9_GRAMMAR: any[] = [
                         "finished"
                     ],
                     "answer": "She said that she had finished.",
+                    "sentenceAr": "قالت إنها انتهت.",
                     "why": "said ثم that ثم الجملة، والماضي البسيط صار had ثم التصريف الثالث."
                 },
                 {
@@ -209,6 +210,7 @@ export const B1U9_GRAMMAR: any[] = [
                         "ready"
                     ],
                     "answer": "She asked me if I was ready.",
+                    "sentenceAr": "سألتني إن كنت مستعدًا.",
                     "why": "asked ثم الشخص ثم if ثم الجملة بترتيبها العادي."
                 },
                 {

@@ -82,6 +82,7 @@ export const B1U8_GRAMMAR: any[] = [
                         "you"
                     ],
                     "answer": "If I knew, I would tell you.",
+                    "sentenceAr": "لو كنت أعرف، لكنت أخبرتك.",
                     "why": "الشرط أولًا في الماضي knew، ثم would والفعل."
                 },
                 {
@@ -187,6 +188,7 @@ export const B1U8_GRAMMAR: any[] = [
                         "already"
                     ],
                     "answer": "The train had already left.",
+                    "sentenceAr": "كان القطار قد غادر بالفعل.",
                     "why": "had ثم already ثم التصريف الثالث left."
                 },
                 {
@@ -313,6 +315,7 @@ export const B1U8_GRAMMAR: any[] = [
                         "."
                     ],
                     "answer": "I was going to call you.",
+                    "sentenceAr": "كنت سأتصل بك.",
                     "why": "was ثم going to ثم المصدر."
                 },
                 {

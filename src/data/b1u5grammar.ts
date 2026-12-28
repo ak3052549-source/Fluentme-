@@ -79,6 +79,7 @@ export const B1U5_GRAMMAR: any[] = [
                         "new"
                     ],
                     "answer": "The lecturer who teaches us is new.",
+                    "sentenceAr": "المحاضر الذي يعلّمنا جديد.",
                     "why": "الجملة الواصلة تأتي بعد الاسم مباشرة."
                 },
                 {
@@ -191,6 +192,7 @@ export const B1U5_GRAMMAR: any[] = [
                         "pass"
                     ],
                     "answer": "If you revise, you will pass.",
+                    "sentenceAr": "إذا راجعت، ستنجح.",
                     "why": "if أولًا، ثم المضارع، ثم will."
                 },
                 {

@@ -78,6 +78,7 @@ export const B1U4_GRAMMAR: any[] = [
                         "seven"
                     ],
                     "answer": "I have been waiting since seven.",
+                    "sentenceAr": "أنتظر منذ السابعة.",
                     "why": "الترتيب: الفاعل، ثم have been ، ثم الفعل + ing، ثم since."
                 },
                 {
@@ -191,6 +192,7 @@ export const B1U4_GRAMMAR: any[] = [
                         "you"
                     ],
                     "answer": "You take off at four, don't you?",
+                    "sentenceAr": "أنت تقلع في الرابعة، أليس كذلك؟",
                     "why": "الجملة أولًا، ثم السؤال القصير في آخرها."
                 },
                 {
@@ -305,6 +307,7 @@ export const B1U4_GRAMMAR: any[] = [
                         "waiting"
                     ],
                     "answer": "She is still waiting.",
+                    "sentenceAr": "هي ما زالت تنتظر.",
                     "why": "still بين is والفعل."
                 },
                 {

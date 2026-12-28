@@ -85,6 +85,7 @@ export const A2U7_GRAMMAR: any[] = [
                     "I"
                 ],
                 "answer": "I was cooking when the phone rang.",
+                "sentenceAr": "كنت أطبخ حين رنّ الهاتف.",
                 "why": "الفاعل ثم was ثم الفعل مع ing ثم when والحدث القصير."
             },
             {
@@ -202,6 +203,7 @@ export const A2U7_GRAMMAR: any[] = [
                     "when"
                 ],
                 "answer": "I was asleep when he knocked.",
+                "sentenceAr": "كنت نائمًا حين طرق الباب.",
                 "why": "الحالة الطويلة ثم when ثم الحدث القصير."
             },
             {
@@ -345,6 +347,7 @@ export const A2U7_GRAMMAR: any[] = [
                     "night"
                 ],
                 "answer": "The tap didn't leak last night.",
+                "sentenceAr": "الصنبور لم يسرّب ليلة أمس.",
                 "why": "الفاعل ثم didn't ثم المصدر."
             },
             {
@@ -463,6 +466,7 @@ export const A2U7_GRAMMAR: any[] = [
                     "?"
                 ],
                 "answer": "Did the tap leak last night?",
+                "sentenceAr": "هل سرّب الصنبور ليلة أمس؟",
                 "why": "Did ثم الفاعل ثم المصدر."
             },
             {
@@ -570,6 +574,7 @@ export const A2U7_GRAMMAR: any[] = [
                     "."
                 ],
                 "answer": "I have repaired the switch.",
+                "sentenceAr": "لقد أصلحت المفتاح.",
                 "why": "الفاعل ثم have ثم التصريف الثالث."
             },
             {

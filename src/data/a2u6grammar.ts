@@ -86,6 +86,7 @@ export const A2U6_GRAMMAR: any[] = [
                     "."
                 ],
                 "answer": "Go past the roundabout.",
+                "sentenceAr": "اذهب بعد الدوار.",
                 "why": "الفعل ثم past ثم الشيء الذي تمر به."
             },
             {
@@ -209,6 +210,7 @@ export const A2U6_GRAMMAR: any[] = [
                     "before"
                 ],
                 "answer": "Call me before lunch.",
+                "sentenceAr": "اتصل بي قبل الغداء.",
                 "why": "before ثم الاسم مباشرة."
             },
             {
@@ -361,6 +363,7 @@ export const A2U6_GRAMMAR: any[] = [
                     "tunnel"
                 ],
                 "answer": "You mustn't ride a bicycle in the tunnel.",
+                "sentenceAr": "لا يجوز أن تركب دراجة في النفق.",
                 "why": "الفاعل ثم mustn't ثم المصدر."
             },
             {
@@ -467,6 +470,7 @@ export const A2U6_GRAMMAR: any[] = [
                     "."
                 ],
                 "answer": "It takes twenty minutes.",
+                "sentenceAr": "يستغرق عشرين دقيقة.",
                 "why": "it ثم takes ثم المدة."
             },
             {
@@ -589,6 +593,7 @@ export const A2U6_GRAMMAR: any[] = [
                     "."
                 ],
                 "answer": "You mustn't cross here.",
+                "sentenceAr": "لا يجوز أن تعبر من هنا.",
                 "why": "الفاعل ثم mustn't ثم الفعل ثم المكان."
             },
             {

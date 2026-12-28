@@ -80,6 +80,7 @@ export const B1U2_GRAMMAR: any[] = [
                     "here"
                 ],
                 "answer": "I used to swim here.",
+                "sentenceAr": "كنت أسبح هنا.",
                 "why": "الترتيب: الفاعل + used to + المصدر."
             },
             {
@@ -186,6 +187,7 @@ export const B1U2_GRAMMAR: any[] = [
                     "here"
                 ],
                 "answer": "She used to work here.",
+                "sentenceAr": "كانت تعمل هنا.",
                 "why": "الترتيب: الفاعل + used to + المصدر."
             },
             {

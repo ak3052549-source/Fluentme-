@@ -100,7 +100,34 @@ def paper_points():
     return {lv: set(row.get('pointIds') or []) for lv, row in shape.items()}
 
 
+def order_items_without_a_target_line():
+    """Every ordering exercise must say, in Arabic, which sentence to build.
+
+    The screen shows five English tiles and asks the learner to arrange them. An
+    item with no target line asks for a sentence whose meaning is nowhere on the
+    page - solvable only when one arrangement happens to be the only grammatical
+    one. That was true of all 88 order items in the tree on 28 December.
+    """
+    missing = []
+    for path in sorted(glob.glob(os.path.join(DATA, '*grammar.ts')) + glob.glob(os.path.join(DATA, 'core.ts'))):
+        for g in arr(path):
+            if not isinstance(g, dict):
+                continue
+            for ex in (g.get('exercises') or []):
+                if not isinstance(ex, dict) or ex.get('kind') != 'order':
+                    continue
+                if not str(ex.get('sentenceAr') or '').strip():
+                    missing.append((g.get('unit'), g.get('id'), ex.get('answer')))
+    return missing
+
+
 def main():
+    gaps_order = order_items_without_a_target_line()
+    if gaps_order:
+        for u, gid, en in gaps_order[:10]:
+            print('ORDER NO TARGET  %s %s  %s' % (u, gid, en))
+        print('FAIL: %d ordering item(s) ask for a sentence without saying what it means' % len(gaps_order))
+        return 1
     units = points_by_unit()
     paper = paper_points()
     rows, uncovered, gaps = [], [], {}

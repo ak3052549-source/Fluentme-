@@ -122,18 +122,32 @@ export function GrammarRun({
     // An answer item with no options is a production item: the learner writes the
     // reply with nothing in front of them. It used to be classed as a choice and
     // rendered an empty option list, so the item could not be answered at all.
-    const isFreeAnswer = ex.kind === 'answer' && !(Array.isArray(ex.options) && ex.options.length > 0);
+    // A 'say' item carries an Arabic instruction and the sentences it accepts,
+    // and no options at all: it is a production item like 'answer'. It used to
+    // fall into the choice branch, which drew an empty option list under the
+    // Arabic prompt and left تحقّق disabled - a dead end on unit 9's last row,
+    // where the row could not be finished at all.
+    const hasOptions = Array.isArray(ex.options) && ex.options.length > 0;
+    const isSay = ex.kind === 'say';
+    const isFreeAnswer = ex.kind === 'answer' && !hasOptions;
     const isChoice = (ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say') && !isFreeAnswer;
-    const prompt = ex.kind === 'say' ? ex.prompt_ar : ex.q;
+    const prompt = isSay ? ex.prompt_ar : ex.q;
+    // Last line of defence: an item that reached the choice branch with nothing
+    // to choose between draws a screen nobody can answer. Say so instead.
+    const brokenChoice = isChoice && !hasOptions;
     const tokens: number[] = ex.kind === 'order' ? (orders[i] && orders[i].length ? orders[i] : (ex.tokens || []).map((_: string, n: number) => n)) : (ex.tokens || []).map((_: string, n: number) => n);
     const sentence = built.map((n) => ex.tokens[n]).join(' ');
     const mark = String(ex.answer || '').trim().endsWith('?') ? '?' : '';
     // The stored index is always 0, so the options are ordered from the item's own key.
     const od = isChoice ? orderOptions(pointId + '#' + i, ex.options || [], ex.answer) : { opts: [], ans: -1 };
 
-    const canCheck = checked ? true : isChoice ? picked !== null : (ex.kind === 'fix' || isFreeAnswer) ? typed.trim().length > 0 : ex.kind === 'order' ? built.length === ex.tokens.length : built.length > 0;
+    const canCheck = checked ? true : brokenChoice ? true : isChoice ? picked !== null : (ex.kind === 'fix' || isFreeAnswer) ? typed.trim().length > 0 : ex.kind === 'order' ? built.length === ex.tokens.length : built.length > 0;
 
     function check() {
+        // An item with nothing to choose between is not scored: the button says
+        // skip and moves on, because a screen nobody can answer must not also
+        // trap the learner in the row.
+        if (brokenChoice) { next(); return; }
         let good = false;
         if (isChoice) good = picked === od.ans;
         else if (ex.kind === 'fix') good = (ex.accept || []).some((a: string) => norm(a) === norm(typed));
@@ -214,6 +228,12 @@ export function GrammarRun({
                 ) : ex.kind === 'order' ? (
                     <>
                         <p className="fm-ask fm-ask2">رتّب الكلمات</p>
+                        {/* The sentence the learner is asked to build, in Arabic. Without
+                            it the screen showed five English tiles and no meaning at all,
+                            so the item was solvable only when one arrangement happened to
+                            be the only grammatical one. Every order item carries this in
+                            the data now, and a check holds that. */}
+                        {ex.sentenceAr ? <p className="fm-hint">{ex.sentenceAr}</p> : null}
                         {/* The answer is an English sentence inside an Arabic page, so
                             the row itself carries dir="ltr": the first tile picked
                             lands in the leftmost slot and the sentence reads the way
@@ -255,6 +275,9 @@ export function GrammarRun({
                 ) : (
                     <>
                         <p className="fm-ask fm-en" dir="ltr">{prompt}</p>
+                        {brokenChoice ? (
+                            <p className="fm-clipwarn">هذا السؤال ناقص ولا يمكن الإجابة عنه. تخطَّه للمتابعة.</p>
+                        ) : null}
                         {od.opts.map((o: string, n: number) => (
                             <button
                                 type="button"
