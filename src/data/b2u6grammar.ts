@@ -112,7 +112,7 @@ export const B2U6_GRAMMAR = [
                         "by March the two teams will been sharing one spreadsheet for a year."
                     ],
                     "answer": 0,
-                    "q": "Which sentence is correct?",
+                    "q": "Which sentence uses the future perfect continuous with for?",
                     "why": "A duration up to a future point takes will have been + -ing."
                 },
                 {
@@ -130,7 +130,7 @@ export const B2U6_GRAMMAR = [
                 {
                     "kind": "choice",
                     "options": [
-                        "how long will the client have worked on the review by June?",
+                        "how long will the client has been working on the review by June?",
                         "how long will the client have been working on the review by June?",
                         "how long will the client have been work on the review by June?",
                         "how long the client will have been working on the review by June?"
