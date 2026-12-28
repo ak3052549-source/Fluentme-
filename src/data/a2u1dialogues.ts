@@ -61,7 +61,7 @@ export const A2U1_DIALOGUES = [
         "book_ref": "",
         "lines": [
             { "who": "A", "en": "Good morning. I am early today.", "ar": "صباح الخير. أنا مبكر اليوم." },
-            { "who": "B", "en": "Good. Are you busy this morning?", "ar": "جيد. هل أنت مشغول هذا الصباح؟" },
+            { "who": "B", "en": "Good. Are you busy this morning?", "ar": "جيد. هل أنتِ مشغولة هذا الصباح؟" },
             { "who": "A", "en": "No, I am free until the meeting at ten.", "ar": "لا، أنا متفرّغ حتى الاجتماع في العاشرة." },
             { "who": "B", "en": "Could you send the email to the customer before the meeting?", "ar": "هل يمكنك إرسال البريد إلى العميل قبل الاجتماع؟" },
             { "who": "A", "en": "I sent it yesterday. Did you notice the sign on the door? Do you want a photocopy of the document for the visitor?", "ar": "أرسلته أمس. هل لاحظت اللافتة على الباب؟ هل تريد نسخة من المستند للزائر؟" },

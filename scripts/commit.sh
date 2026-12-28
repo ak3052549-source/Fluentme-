@@ -57,7 +57,7 @@ fi
 printf '%s\n' "$tree" > "$state_dir/current"
 touch "$state"
 
-RANGES="1-5 6-10 11-18 19-19 20-55 56-110 111-165 166-220"
+RANGES="1-5 6-10 11-18 19-19 20-55 56-110 111-165 166-222"
 for r in $RANGES; do
     if grep -qx "$r" "$state"; then
         echo "commit.sh: range $r already green on this tree"

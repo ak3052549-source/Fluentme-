@@ -244,6 +244,7 @@ for t in \
     c2_bands_test \
     audio_ledger_test \
     data_reader_test \
+second_person_table_test
     grammar_exam_coverage_test
 do
     # The exam count sweep is the one test here that compiles and builds: twenty

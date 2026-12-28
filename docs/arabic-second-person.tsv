@@ -1,0 +1,36 @@
+# Second-person forms, masculine and feminine, for the address-by-table check.
+# A curated list, not a morphological guess. Two kinds of pair, and they are not
+# read the same way:
+#
+#   adj  an adjective or participle, where the masculine form can only be a man:
+#        مشغول is a busy man, never a busy woman, so seeing it where the scene puts
+#        a woman is evidence.
+#   verb a verb form. The masculine form of these is ALSO the third person feminine
+#        - تريد is both "you want" and "she wants" - so it proves nothing on its own.
+#        Only the feminine form is read, and only where the addressee is a man.
+#
+# أنت and كنت are absent on purpose: this tree writes both for a man and a woman
+# alike, so neither is evidence either way.
+kind	masc	fem
+adj	مشغول	مشغولة
+adj	مستعد	مستعدة
+adj	متفرّغ	متفرّغة
+adj	متأكد	متأكدة
+adj	متعب	متعبة
+adj	جاهز	جاهزة
+adj	سعيد	سعيدة
+adj	مخطئ	مخطئة
+verb	تريد	تريدين
+verb	تحتاج	تحتاجين
+verb	تستطيع	تستطيعين
+verb	تتأخر	تتأخرين
+verb	تنسى	تنسين
+verb	تجد	تجدين
+verb	تكتب	تكتبين
+verb	تعرف	تعرفين
+verb	تفعل	تفعلين
+verb	تذهب	تذهبين
+verb	تفضل	تفضلين
+verb	تصل	تصلي
+verb	تكون	تكونين
+verb	تسمع	تسمعين
