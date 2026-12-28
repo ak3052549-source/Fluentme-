@@ -1060,7 +1060,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"for three years.\"",
         },
         {
-            q: "What do you speak a little of?",
+            q: "Which language do you speak a little of?",
             options: ["French", "English", "Italian", "Arabic"],
             answer: 0,
             why: "\"A little French.\"",
