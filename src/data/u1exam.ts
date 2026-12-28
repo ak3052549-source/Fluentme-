@@ -146,10 +146,10 @@ export const U1_EXAM = [
             "Italy",
             "Egypt",
             "England",
-            "Milan"
+            "France"
         ],
         "answer": 0,
-        "why": "\"I'm from Italy. My name is Marco.\" Milan is the city he lives in, not the country he is from."
+        "why": "\"I'm from Italy. My name is Marco.\" Milan is the city his company is in; he is from Italy."
     },
     {
         "kind": "listen",
