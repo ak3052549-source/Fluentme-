@@ -53,6 +53,11 @@ export function UnitTalk({
     const [tries, setTries] = useState(0);
     const audio = useRef<HTMLAudioElement | null>(null);
     const [playing, setPlaying] = useState(false);
+    // The lesson's listen row is the screen a learner meets eight times a unit,
+    // and it had the same dead-button fault the exam had: no clip meant no
+    // element, so the press did nothing; a refused play only reset the label.
+    const [clipEnded, setClipEnded] = useState(false);
+    const [clipErr, setClipErr] = useState<string | null>(null);
 
     const head = (
         <div className="fm-screentop">
@@ -62,10 +67,36 @@ export function UnitTalk({
     );
 
     function play() {
+        const src = DLG_AUDIO[dialogueId];
         const a = audio.current;
-        if (!a) return;
-        a.currentTime = 0;
-        a.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+        if (!src || !a) {
+            setClipErr('لا يوجد تسجيل لهذه المحادثة.');
+            return;
+        }
+        setClipErr(null);
+        // A press while the clip runs is a stop, not a restart.
+        if (!a.paused) {
+            a.pause();
+            return;
+        }
+        try {
+            if (clipEnded || a.getAttribute('src') !== src) {
+                a.src = src;
+                a.currentTime = 0;
+            }
+            const started = a.play();
+            if (started && started.catch) {
+                started.catch((err: any) => {
+                    // A second press interrupts the first: that is the learner
+                    // pressing again, not a broken recording.
+                    if (err && err.name === 'AbortError') return;
+                    setPlaying(false);
+                    setClipErr('تعذّر تشغيل التسجيل على هذا الجهاز.');
+                });
+            }
+        } catch {
+            setClipErr('تعذّر تشغيل التسجيل على هذا الجهاز.');
+        }
     }
 
     if (!d || !total) {
@@ -144,13 +175,29 @@ export function UnitTalk({
             <div className="fm-body fm-body-top">
                 <div className="fm-player">
                     <button type="button" className="fm-cta fm-cta-sm" onClick={play}>
-                        {playing ? 'استمع مرة أخرى' : 'استمع'}
+                        {playing ? 'إيقاف مؤقت' : clipEnded ? 'استمع مرة أخرى' : 'استمع'}
                     </button>
                     <p className="fm-plabel">{d.title_ar}</p>
-                    {DLG_AUDIO[dialogueId] && (
-                        <audio ref={audio} src={DLG_AUDIO[dialogueId]} onEnded={() => setPlaying(false)} />
-                    )}
+                    {/* The element is always mounted so the press has something to
+                        talk to: a unit with no recording gets a message instead of
+                        a button that silently does nothing. */}
+                    <audio
+                        ref={audio}
+                        src={DLG_AUDIO[dialogueId] || undefined}
+                        onPlay={() => { setPlaying(true); setClipEnded(false); }}
+                        onPause={() => setPlaying(false)}
+                        onEnded={() => { setPlaying(false); setClipEnded(true); }}
+                        onError={() => {
+                            const a = audio.current;
+                            if (a) a.removeAttribute('src');
+                            setPlaying(false);
+                            setClipErr('تعذّر تحميل التسجيل. تحقّق من الاتصال ثم أعد المحاولة.');
+                        }}
+                    />
                 </div>
+                {/* Below the pill, not inside it: inside, the message squeezed the
+                    dialogue's name to an ellipsis and wrapped to two lines. */}
+                {clipErr && <p className="fm-warn">{clipErr}</p>}
                 {i === 0 && !checked && (
                     <p className="fm-dim fm-small fm-sceneline">{d.scene_ar}</p>
                 )}
