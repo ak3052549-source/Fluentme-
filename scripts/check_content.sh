@@ -24,6 +24,7 @@ fail() { printf 'check_content: %s\n' "$1" >&2; exit 1; }
 # naming the units it read, so eight slices cover the tree with nothing inferred
 # from where a run stopped.
 for t in \
+    option_shape_test \
     id_test \
     card_headword_unique_test \
     bank_test \
@@ -63,7 +64,6 @@ for t in \
     pattern_target_test \
     pattern_discrimination_test \
     listen_length_test \
-    option_shape_test \
     listening_names_test \
     term_consistency_test \
     sense_comment_test \

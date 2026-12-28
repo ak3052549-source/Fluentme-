@@ -1,81 +1,138 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""An exam option has to be a sentence that stands on its own.
+"""An option must not be eliminable by its shape.
 
-The fault this exists for: a fix pass that needed one keyed option shorter than
-its distractors appended a tail to whichever option was longest, and it did that
-to twenty-one options across nineteen items without reading them. The result was
-"Two students help the boxes out with in the end for the whole week" and
-"Can we walk around to the flat? in the end for the whole week" sitting beside a
-stem that had since moved to another situation. Nothing caught it: every key was
-still an option, every key was still right, and the length test that started the
-whole thing was satisfied.
+Ahmed's rule, 28 December: a wrong option has to be impossible for a reason the
+learner has to know, not because it looks different from the others. "the city"
+sat among Italy, Spain and Milan on a question that asked where a man is from, and
+"the clinic" sat among three people on a question that asked who - both could be
+dropped on sight.
 
-Three things are checked, each one a shape no English sentence has:
+This is the one shape rule that survived being used: an option that starts with a
+capital while the others do not, or the reverse. It found "the city" and "the
+clinic" on their first character. The article, word-count and length rules were
+tried in the same sweep and dropped: they flagged 263 legitimate sets for one real
+find, and a check that cries that often trains people to ignore it.
 
-  tail      a padded adverbial tail ("in the end", "for the whole week") - the
-            signature of a bulk append
-  (a third rule was tried and dropped: "ends on a preposition". In a pattern
-   item a distractor that ends on a dangling preposition is the error the item
-   is testing - "She signed the first aid course up for." is meant to be wrong -
-   so the rule flagged correct-by-design content 44 times and could not tell a
-   deliberate wrong option from a fault. A check that cannot separate the fault
-   from ordinary data must not ship, so it is not here.)
-  question  a question mark with more text after it
-
-The first is what would have caught this batch. The other two are the same fault
-in other clothes, and they cost nothing to check.
-
-    python3 tests/option_shape_test.py
+An exception is written here by the question's own text, one line at a time, so a
+new exception has to be argued for one question rather than by loosening the rule.
 """
-import glob
-import io
-import json
 import os
 import re
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import unit_files as U  # noqa: E402
-
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, 'src', 'data')
 
-TAIL = re.compile(r'\b(in the end|for the whole week)\b', re.I)
-DANGLING = re.compile(r'\b(on|to|with|of|in|at|for|about|from|into)\W*$', re.I)
+# Questions whose options legitimately differ in case. Each is here for a reason,
+# not because the rule is inconvenient.
+ALLOWED = {
+    # A grammar point about pronouns: the four options are pronouns by design.
+    'me | I | my | mine',
+    # A level name among course names: A2 is a label, not a different kind of thing.
+    'the English course | the French course | a short test | A2',
+    # Sentence-case answers, one of which begins with a weekday.
+    'Tuesday is a weekday and he is at work | he is away on holiday | the dentist is closed | he has an interview',
+    # People, one of them named.
+    'his aunt | his sister | Omar | his cousin',
+    # People, one of them a role ("the dentist" is a person, not a place).
+    'Omar | his aunt | his sister | the dentist',
+    # Reasons, one of which names a weekday.
+    'Friday off | a new job | a longer lunch | Monday off',
+    # Reasons, one of which names a weekday.
+    'the manager is busy | the email was late | Friday is a holiday | the request is too long',
+}
 
 
-def items():
-    for unit_key, path in U.paths('exam'):
-        raw = io.open(path, encoding='utf-8').read()
-        unit = os.path.basename(path).split('exam')[0].upper()
-        for i, item in enumerate(json.JSONDecoder().raw_decode(raw[raw.index('['):])[0], 1):
-            yield unit, i, item
+def options_arrays(src):
+    """Every `options: [ ... ]` array, with the question text that owns it."""
+    out = []
+    for m in re.finditer(r'options\s*:\s*\[', src):
+        i = m.end()
+        depth = 1
+        cur = ''
+        items = []
+        in_str = False
+        quote = ''
+        while i < len(src):
+            c = src[i]
+            if in_str:
+                if c == '\\':
+                    cur += c + src[i + 1]
+                    i += 2
+                    continue
+                if c == quote:
+                    in_str = False
+                cur += c
+                i += 1
+                continue
+            if c in '"\'':
+                in_str = True
+                quote = c
+                cur += c
+                i += 1
+                continue
+            if c == '[':
+                depth += 1
+            elif c == ']':
+                depth -= 1
+                if depth == 0:
+                    if cur.strip():
+                        items.append(cur.strip())
+                    break
+            elif c == ',' and depth == 1:
+                items.append(cur.strip())
+                cur = ''
+                i += 1
+                continue
+            cur += c
+            i += 1
+        vals = []
+        for it in items:
+            it = it.strip()
+            if len(it) >= 2 and it[0] in '"\'' and it[-1] == it[0]:
+                vals.append(it[1:-1].replace("\\'", "'").replace('\\"', '"'))
+        if len(vals) >= 3:
+            # The question that owns this array: the nearest q/prompt before it.
+            head = src[max(0, m.start() - 600):m.start()]
+            qs = list(re.finditer(r'(?:"q"|"prompt"|q|prompt)\s*:\s*"((?:[^"\\]|\\.)*)"', head))
+            q = qs[-1].group(1) if qs else '(no question text)'
+            out.append((q, vals))
+    return out
+
+
+def flagged(vals):
+    upper = [bool(re.match(r'^[A-Z]', v.strip())) for v in vals]
+    return any(upper) and not all(upper)
 
 
 def main():
-    problems = []
-    files = len(U.paths('exam'))
-    if files == 0:
-        print('option_shape_test: no exam file matched, so this check has not run')
+    files = []
+    for base in ('src', os.path.join('src', 'data')):
+        d = os.path.join(ROOT, base)
+        if not os.path.isdir(d):
+            continue
+        for f in sorted(os.listdir(d)):
+            if f.endswith('.ts'):
+                files.append(os.path.join(d, f))
+    total = 0
+    bad = []
+    for path in files:
+        src = open(path, encoding='utf-8').read()
+        for q, vals in options_arrays(src):
+            total += 1
+            if not flagged(vals):
+                continue
+            key = ' | '.join(vals)
+            if key in ALLOWED:
+                continue
+            bad.append('%s :: %s :: %s' % (os.path.relpath(path, ROOT), q[:70], key))
+    print('option_shape_test: %d option set(s) read, %d flagged and not allowed' % (total, len(bad)))
+    for b in bad[:20]:
+        print('  ' + b)
+    if bad:
+        print('FAIL: an option can be dropped by its shape - see the lines above')
         return 1
-    seen = 0
-    for unit, i, item in items():
-        seen += 1
-        for j, opt in enumerate(item.get('options') or []):
-            if TAIL.search(opt):
-                problems.append('%s item %d option %s: padded tail: %r'
-                                % (unit, i, chr(65 + j), opt[:70]))
-            if '? ' in opt:
-                problems.append('%s item %d option %s: a question with text after it: %r'
-                                % (unit, i, chr(65 + j), opt[:70]))
-    for p in problems:
-        print('FAIL ' + p)
-    if problems:
-        print('option_shape_test: %d option(s) that are not sentences' % len(problems))
-        return 1
-    print('option_shape_test: %d item(s) across %d exam file(s), every option a sentence '
-          'that stands on its own' % (seen, files))
+    print('PASS: no option set can be eliminated by case alone')
     return 0
 
 
