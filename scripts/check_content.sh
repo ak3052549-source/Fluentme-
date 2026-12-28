@@ -259,6 +259,7 @@ TESTS=(
     capitals_test
     choice_distractor_test
     used_to_test
+    gloss_example_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
