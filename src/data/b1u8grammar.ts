@@ -375,10 +375,10 @@ export const B1U8_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the audit was to have closed in May, and it is still open.",
-                        "the audit was to have close in May, and it is still open.",
-                        "the audit was to closed in May, and it is still open.",
-                        "the audit were to have closed in May, and it is still open."
+                        "The audit was to have closed in May, and it is still open.",
+                        "The audit was to have close in May, and it is still open.",
+                        "The audit was to closed in May, and it is still open.",
+                        "The audit were to have closed in May, and it is still open."
                     ],
                     "answer": 0,
                     "why": "The pattern is was to have + past participle, and the singular subject takes was."
@@ -387,10 +387,10 @@ export const B1U8_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the second payment was to have made in June.",
-                        "the second payment was to been made in June.",
-                        "the second payment was to have been made in June.",
-                        "the second payment were to have been made in June."
+                        "The second payment was to have made in June.",
+                        "The second payment was to been made in June.",
+                        "The second payment was to have been made in June.",
+                        "The second payment were to have been made in June."
                     ],
                     "answer": 2,
                     "why": "A payment is what was made, so the pattern needs been: was to have been made."
@@ -399,10 +399,10 @@ export const B1U8_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the report was to have went out on Monday, and it has not.",
-                        "the report was to have gone out on Monday, and it has not.",
-                        "the report were to have gone out on Monday, and it has not.",
-                        "the report was to have going out on Monday, and it has not."
+                        "The report was to have went out on Monday, and it has not.",
+                        "The report was to have gone out on Monday, and it has not.",
+                        "The report were to have gone out on Monday, and it has not.",
+                        "The report was to have going out on Monday, and it has not."
                     ],
                     "answer": 1,
                     "why": "Have takes the participle: to have gone out."
@@ -451,10 +451,10 @@ export const B1U8_GRAMMAR: any[] = [
                 {
                     "kind": "choice",
                     "options": [
-                        "the effort should have been judged before the choice was made.",
-                        "the effort should have being judged before the choice was made.",
-                        "the effort should of been judged before the choice was made.",
-                        "the effort should been judged before the choice was made."
+                        "The effort should have been judged before the choice was made.",
+                        "The effort should have being judged before the choice was made.",
+                        "The effort should of been judged before the choice was made.",
+                        "The effort should been judged before the choice was made."
                     ],
                     "answer": 0,
                     "q": "Which sentence is correct?",
@@ -463,10 +463,10 @@ export const B1U8_GRAMMAR: any[] = [
                 {
                     "kind": "choice",
                     "options": [
-                        "the second effort was to have start in May.",
-                        "the second effort was to started in May.",
-                        "the second effort was to have started in May.",
-                        "the second effort was to have been starting in May."
+                        "The second effort was to have start in May.",
+                        "The second effort was to started in May.",
+                        "The second effort was to have started in May.",
+                        "The second effort was to have been starting in May."
                     ],
                     "answer": 2,
                     "q": "Which sentence is correct?",
@@ -475,10 +475,10 @@ export const B1U8_GRAMMAR: any[] = [
                 {
                     "kind": "choice",
                     "options": [
-                        "the board should promised a date before the purpose was clear.",
-                        "the board should not have promised a date before the purpose was clear.",
-                        "the board should not have promise a date before the purpose was clear.",
-                        "the board should not of promise a date before the purpose was clear."
+                        "The board should promised a date before the purpose was clear.",
+                        "The board should not have promised a date before the purpose was clear.",
+                        "The board should not have promise a date before the purpose was clear.",
+                        "The board should not of promise a date before the purpose was clear."
                     ],
                     "answer": 1,
                     "q": "Which sentence is correct?",

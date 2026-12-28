@@ -56,7 +56,7 @@ export const B2U37_GRAMMAR = [
                         "He told us to not sending the claim without the photographs."
                     ],
                     "answer": 0,
-                    "why": "told takes the person directly, then not to + verb."
+                    "why": "Told takes the person directly, then not to + verb."
                 },
                 {
                     "kind": "choice",
@@ -68,7 +68,7 @@ export const B2U37_GRAMMAR = [
                         "The assessor told the owner to not repairing the roof."
                     ],
                     "answer": 2,
-                    "why": "told + person + not to + verb."
+                    "why": "Told + person + not to + verb."
                 }
             ],
             "quiz_ids": []
@@ -115,10 +115,10 @@ export const B2U37_GRAMMAR = [
                 {
                     "kind": "choice",
                     "options": [
-                        "the builder denied fitting the pipe without a survey.",
-                        "the builder denied to fit the pipe without a survey.",
-                        "the builder denied of fitting the pipe without a survey.",
-                        "the builder denied fit the pipe without a survey."
+                        "The builder denied fitting the pipe without a survey.",
+                        "The builder denied to fit the pipe without a survey.",
+                        "The builder denied of fitting the pipe without a survey.",
+                        "The builder denied fit the pipe without a survey."
                     ],
                     "answer": 0,
                     "q": "Which sentence is correct?",
@@ -127,10 +127,10 @@ export const B2U37_GRAMMAR = [
                 {
                     "kind": "choice",
                     "options": [
-                        "the owner accused the plumber to break the tile in the hall.",
-                        "the owner accused that the plumber broke the tile in the hall.",
-                        "the owner accused the plumber of breaking the tile in the hall.",
-                        "the owner accused of the plumber breaking the tile in the hall."
+                        "The owner accused the plumber to break the tile in the hall.",
+                        "The owner accused that the plumber broke the tile in the hall.",
+                        "The owner accused the plumber of breaking the tile in the hall.",
+                        "The owner accused of the plumber breaking the tile in the hall."
                     ],
                     "answer": 2,
                     "q": "Which sentence is correct?",
@@ -139,10 +139,10 @@ export const B2U37_GRAMMAR = [
                 {
                     "kind": "choice",
                     "options": [
-                        "the intruder admitted to force the shed door.",
-                        "the intruder admitted forcing the shed door.",
-                        "the intruder admitted of forcing the shed door.",
-                        "the intruder admitted force the shed door."
+                        "The intruder admitted to force the shed door.",
+                        "The intruder admitted forcing the shed door.",
+                        "The intruder admitted of forcing the shed door.",
+                        "The intruder admitted force the shed door."
                     ],
                     "answer": 1,
                     "q": "Which sentence is correct?",
@@ -198,10 +198,10 @@ export const B2U37_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "he said the roof had failed twice that winter.",
-                        "he said the roof has failed twice that winter.",
-                        "he said the roof failed twice this winter.",
-                        "he said the roof had failed twice this winter."
+                        "He said the roof had failed twice that winter.",
+                        "He said the roof has failed twice that winter.",
+                        "He said the roof failed twice this winter.",
+                        "He said the roof had failed twice this winter."
                     ],
                     "answer": 0,
                     "why": "Said in the past takes one tense back, and this winter becomes that winter."
@@ -210,10 +210,10 @@ export const B2U37_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "they said they are sending the tiles the next morning.",
-                        "they said they were sending the tiles tomorrow morning.",
-                        "they said they were sending the tiles the next morning.",
-                        "they said they send the tiles the next morning."
+                        "They said they are sending the tiles the next morning.",
+                        "They said they were sending the tiles tomorrow morning.",
+                        "They said they were sending the tiles the next morning.",
+                        "They said they send the tiles the next morning."
                     ],
                     "answer": 2,
                     "why": "Were sending is one step back, and tomorrow becomes the next day."
@@ -222,10 +222,10 @@ export const B2U37_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "she said the boiler is still working, which it was.",
-                        "she said the boiler was still working, which it is.",
-                        "she said the boiler has been still working.",
-                        "she said the boiler would still working."
+                        "She said the boiler is still working, which it was.",
+                        "She said the boiler was still working, which it is.",
+                        "She said the boiler has been still working.",
+                        "She said the boiler would still working."
                     ],
                     "answer": 1,
                     "why": "A report in the past takes was, and the comment on it stays in the present."
@@ -280,10 +280,10 @@ export const B2U37_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "he said the path is closed, and it still is.",
-                        "he said the path was closed, and it still is.",
-                        "he said the path is closed, and it still was.",
-                        "he said the path will be closed, and it still is."
+                        "He said the path is closed, and it still is.",
+                        "He said the path was closed, and it still is.",
+                        "He said the path is closed, and it still was.",
+                        "He said the path will be closed, and it still is."
                     ],
                     "answer": 0,
                     "why": "A report that is still true keeps its present tense."
@@ -292,10 +292,10 @@ export const B2U37_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "she said the inspection start at nine on Monday.",
-                        "she said the inspection started at nine on Monday.",
-                        "she said the inspection starting at nine on Monday.",
-                        "she said the inspection will start at nine on Monday."
+                        "She said the inspection start at nine on Monday.",
+                        "She said the inspection started at nine on Monday.",
+                        "She said the inspection starting at nine on Monday.",
+                        "She said the inspection will start at nine on Monday."
                     ],
                     "answer": 2,
                     "why": "A timetable that still stands is reported in the present."
@@ -304,10 +304,10 @@ export const B2U37_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "he said he did not sign the deed, and he still has not.",
-                        "he said he has not signed the deed, and he still has not.",
-                        "he said he has not sign the deed, and he still has not.",
-                        "he said he had not signed the deed, and he still has not."
+                        "He said he did not sign the deed, and he still has not.",
+                        "He said he has not signed the deed, and he still has not.",
+                        "He said he has not sign the deed, and he still has not.",
+                        "He said he had not signed the deed, and he still has not."
                     ],
                     "answer": 1,
                     "why": "The present perfect stays when its result is still true."

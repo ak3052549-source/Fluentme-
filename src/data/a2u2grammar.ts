@@ -1232,10 +1232,10 @@ export const A2U2_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "\u201cThe window broken in the storm is being repaired.\u201d What does it mean?",
                 "options": [
-                    "someone broke the window and then repaired it.",
-                    "the window that was broken in the storm is being repaired.",
-                    "the window broke the storm.",
-                    "the window will break in the storm."
+                    "Someone broke the window and then repaired it.",
+                    "The window that was broken in the storm is being repaired.",
+                    "The window broke the storm.",
+                    "The window will break in the storm."
                 ],
                 "answer": 1,
                 "why": "Broken in the storm describes the window; the window did not break anything."

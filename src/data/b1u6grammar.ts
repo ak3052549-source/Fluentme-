@@ -253,10 +253,10 @@ export const B1U6_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "we ordered as many chairs as the room holds.",
-                        "we ordered as much chairs as the room holds.",
-                        "we ordered as many chair as the room holds.",
-                        "we ordered as many chairs than the room holds."
+                        "We ordered as many chairs as the room holds.",
+                        "We ordered as much chairs as the room holds.",
+                        "We ordered as many chair as the room holds.",
+                        "We ordered as many chairs than the room holds."
                     ],
                     "answer": 0,
                     "why": "As many as is for countable nouns, and the second as stays."
@@ -265,10 +265,10 @@ export const B1U6_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the fee rose as many as fifteen pounds in a week.",
-                        "the fee rose as much than fifteen pounds in a week.",
-                        "the queue stretched as much as two hundred metres at the gate.",
-                        "the fee rose as much as fifteen pound in a week."
+                        "The fee rose as many as fifteen pounds in a week.",
+                        "The fee rose as much than fifteen pounds in a week.",
+                        "The queue stretched as much as two hundred metres at the gate.",
+                        "The fee rose as much as fifteen pound in a week."
                     ],
                     "answer": 2,
                     "why": "As much as is for amounts and uncountable quantities."
@@ -318,10 +318,10 @@ export const B1U6_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "we are sure that the review will be ready on Monday.",
-                        "we are sure to the review will be ready on Monday.",
-                        "we are sure that the review be ready on Monday.",
-                        "we are sure the review will be ready on Monday it."
+                        "We are sure that the review will be ready on Monday.",
+                        "We are sure to the review will be ready on Monday.",
+                        "We are sure that the review be ready on Monday.",
+                        "We are sure the review will be ready on Monday it."
                     ],
                     "answer": 0,
                     "why": "An adjective of judgement takes that and then a full clause."
@@ -330,25 +330,25 @@ export const B1U6_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "it is useful that write the example beside the expectation.",
-                        "it is useful for write the example beside the expectation.",
-                        "it is useful to write the example beside the expectation.",
-                        "it is useful to writing the example beside the expectation."
+                        "It is useful that write the example beside the expectation.",
+                        "It is useful for write the example beside the expectation.",
+                        "It is useful to write the example beside the expectation.",
+                        "It is useful to writing the example beside the expectation."
                     ],
                     "answer": 2,
-                    "why": "it + adjective + to takes the bare infinitive."
+                    "why": "It + adjective + to takes the bare infinitive."
                 },
                 {
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "it is odd the same hour was recorded twice that.",
-                        "it is odd that the same hour was recorded twice.",
-                        "it is odd to the same hour was recorded twice.",
-                        "it is odd that the same hour be recording twice."
+                        "It is odd the same hour was recorded twice that.",
+                        "It is odd that the same hour was recorded twice.",
+                        "It is odd to the same hour was recorded twice.",
+                        "It is odd that the same hour be recording twice."
                     ],
                     "answer": 1,
-                    "why": "it + adjective + that carries a clause about an event."
+                    "why": "It + adjective + that carries a clause about an event."
                 }
             ],
             "words_used": [
@@ -410,10 +410,10 @@ export const B1U6_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "it is worth checking the figures twice.",
-                        "it is worth to check the figures twice.",
-                        "it is worth check the figures twice.",
-                        "it is worth for checking the figures twice."
+                        "It is worth checking the figures twice.",
+                        "It is worth to check the figures twice.",
+                        "It is worth check the figures twice.",
+                        "It is worth for checking the figures twice."
                     ],
                     "answer": 0,
                     "why": "Worth takes -ing, not to and not the bare infinitive."
@@ -422,10 +422,10 @@ export const B1U6_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "it is sensible blaming the delay on the printer.",
-                        "it is sensible that to blame the delay on the printer.",
-                        "it is sensible to blame the delay on the printer.",
-                        "it is sensible for blame the delay on the printer."
+                        "It is sensible blaming the delay on the printer.",
+                        "It is sensible that to blame the delay on the printer.",
+                        "It is sensible to blame the delay on the printer.",
+                        "It is sensible for blame the delay on the printer."
                     ],
                     "answer": 2,
                     "why": "An evaluative it takes a to-infinitive after the adjective."
@@ -434,10 +434,10 @@ export const B1U6_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "it is not clear that whether the officer ever saw the note.",
-                        "it is not clear whether the officer ever saw the note.",
-                        "it is not clear if that the officer ever saw the note.",
-                        "it is not clear whether did the officer ever see the note."
+                        "It is not clear that whether the officer ever saw the note.",
+                        "It is not clear whether the officer ever saw the note.",
+                        "It is not clear if that the officer ever saw the note.",
+                        "It is not clear whether did the officer ever see the note."
                     ],
                     "answer": 1,
                     "why": "Whether introduces the clause with normal word order, and no second conjunction."
