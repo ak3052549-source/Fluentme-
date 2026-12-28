@@ -105,7 +105,7 @@ public/wordaudio/B1U3G-27-gloss.mp3	عملة معدنية
 public/wordaudio/B1U3G-28-gloss.mp3	قيمة
 public/wordaudio/B1U3G-29-gloss.mp3	سوق
 public/wordaudio/B1U3G-30-gloss.mp3	يعلن
-public/wordaudio/B1U3G-31-gloss.mp3	يرقّي
+public/wordaudio/B1U3G-31-gloss.mp3	يرقّي شخصًا أو يروّج دكانًا
 public/wordaudio/B1U3G-32-gloss.mp3	شركة
 public/wordaudio/B1U3G-33-gloss.mp3	تجارة
 public/wordaudio/B1U3G-34-gloss.mp3	مصمّم
