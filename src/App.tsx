@@ -1,4 +1,5 @@
 import { hasExam, levelHasExam } from './examUnits';
+import { progressLabel } from './progresslabel';
 import { finishedMap } from './finish';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AppFrame } from './shell';
@@ -240,7 +241,11 @@ export function App() {
     // records: the dashboard read "أتممت ٩ دروس" while twelve units were passed,
     // because the A2 path never wrote a lesson record. A counter derived from the
     // thing it counts cannot drift from it.
-    const doneCount = lessons.filter(
+    // Counted over the level on screen, not over every lesson the bank holds: the
+    // header prints this number beside a level name, so both have to be about the
+    // same level. In the whole-book view pathLessons is every lesson, which is the
+    // same answer as before.
+    const doneCount = pathLessons.filter(
         (l) => p.lessons[l.id] || !!(l.unitId && p.units[l.unitId] && p.units[l.unitId].passed)
     ).length;
     // Landing: a learner placed into B1 opens the path at B1, not at the top of A1. Runs once per
@@ -728,7 +733,8 @@ export function App() {
         );
     }
 
-    const pct = Math.round((doneCount / lessons.length) * 100);
+    const label = progressLabel(pathLevel, p.placement, doneCount, pathLessons.length);
+    const pct = label.pct;
     const todayKey = today();
     const doneToday = Object.keys(p.lessons).filter((k) => p.lessons[k].day === todayKey).length;
     const missionPct = Math.min(100, Math.round((doneToday / MISSION_GOAL) * 100));
@@ -767,7 +773,7 @@ export function App() {
                     <div className="fm-pill"><b>{fmt(p.streak)}</b> <Icon name="flame" /></div>
                     <div className="fm-pill"><b>{fmt(p.xp)}</b> <Icon name="gem" /></div>
                     <div className="fm-level">
-                        <span className="fm-leveltxt">{p.placement || 'A1'} · <bdi dir="rtl">{fmt(pct)}٪</bdi></span>
+                        <span className="fm-leveltxt">{label.level} · <bdi dir="rtl">{fmt(pct)}٪</bdi></span>
                         <Bar pct={pct} />
                     </div>
                 </header>

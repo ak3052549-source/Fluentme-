@@ -261,6 +261,7 @@ TESTS=(
     used_to_test
     gloss_example_test
     say_person_test
+    progress_label_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
