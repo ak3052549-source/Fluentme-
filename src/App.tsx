@@ -558,8 +558,15 @@ export function App() {
                             // not by twenty separate taps.
                             const u: any = (D.units || []).find((x: any) => x.id === drillUnit) || {};
                             const heard: any = { ...((p as any).heard || {}) };
-                            for (const id of (u.vocab_ids || [])) heard[id] = 1;
-                            commit({ ...p, heard } as any);
+                            const ids: string[] = (u.vocab_ids || []);
+                            // The listening half of the words row pays its own 100, once,
+                            // the first time the unit's words are all heard. Before this it
+                            // paid nothing at all, so three minutes of listening was worth
+                            // less than a tap - and the quiz half's 100 was the row's whole
+                            // reward.
+                            const firstListen = ids.length > 0 && !ids.every((id) => heard[id]);
+                            for (const id of ids) heard[id] = 1;
+                            commit({ ...p, xp: p.xp + (firstListen ? ROW_XP : 0), heard } as any);
                             setDrillUnit(null);
                         }}
                     />
