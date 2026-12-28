@@ -11,3 +11,12 @@
 
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
+
+# Audio is re-recorded when a sentence changes, so it must not sit in an edge cache
+# for long. /assets/* stays immutable because the build hashes those names; a clip's
+# name never changes, so it revalidates instead.
+/wordaudio/*
+  Cache-Control: public, max-age=300, must-revalidate
+
+/drill/*
+  Cache-Control: public, max-age=300, must-revalidate
