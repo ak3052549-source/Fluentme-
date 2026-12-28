@@ -305,6 +305,30 @@ export function App() {
         });
         return open;
     };
+
+    // When a row closes, the learner goes to the next open row in the same unit -
+    // not home. Home after finishing a row is the app throwing him out of his own
+    // place: he does the work and has to find the unit again to continue. Home is
+    // right only when the unit is finished, or when he closes the row himself.
+    function openNextRow(u: string, afterKey: string) {
+        if (!u) return;
+        const rows: { k: string; done: boolean; open: () => void }[] = [];
+        rows.push({ k: 'W:' + u, done: wordsDone(u), open: () => setWordsUnit(u) });
+        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: !!p.steps[g.id], open: () => setGrammarId(g.id) }));
+        rows.push({ k: 'R:' + u, done: !!p.steps['R:' + u], open: () => setReturnUnit(u) });
+        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: !!p.steps[convKey(d)], open: () => { setTalkUnit(u); setTalkDlg(d); } }));
+        if (hasExam(u)) rows.push({ k: 'EXAM', done: examPassed(u), open: () => setExamUnit(u) });
+        const at = rows.findIndex((r) => r.k === afterKey);
+        const next = rows.slice(at + 1).find((r) => !r.done);
+        if (next) next.open();
+    }
+
+    // The unit a grammar point belongs to, so a finished grammar row can hand the
+    // learner on inside the same unit.
+    function unitOfGrammar(pointId: string): string {
+        const u = (D.units || []).find((x: any) => (x.grammar_ids || []).indexOf(pointId) >= 0);
+        return u ? u.id : '';
+    }
     const fin = useMemo(() => finishedMap(p), [p, bankTick]);
     const unitOpen = (u: string) => {
         const n = unitIds.indexOf(u);
@@ -471,7 +495,9 @@ export function App() {
                             const np = recordAnswer(p, 'grammar', grammarId, ok, today());
                             const first = !(np.steps || {})[grammarId];
                             commit({ ...np, xp: np.xp + (first ? ROW_XP : 0), steps: { ...np.steps, [grammarId]: 1 } });
+                            const gid = grammarId;
                             setGrammarId(null);
+                            openNextRow(unitOfGrammar(gid), gid);
                         }}
                     />
                 </AppFrame>
@@ -486,6 +512,7 @@ export function App() {
                             setReturnUnit(null);
                             if (!u) return;
                             commit({ ...p, steps: { ...p.steps, ['R:' + u]: 1 } });
+                            openNextRow(u, 'R:' + u);
                         }}
                     />
                 </AppFrame>
@@ -567,7 +594,9 @@ export function App() {
                             const firstListen = ids.length > 0 && !ids.every((id) => heard[id]);
                             for (const id of ids) heard[id] = 1;
                             commit({ ...p, xp: p.xp + (firstListen ? ROW_XP : 0), heard } as any);
+                            const du = drillUnit;
                             setDrillUnit(null);
+                            openNextRow(du, 'W:' + du);
                         }}
                     />
                 </AppFrame>
@@ -597,6 +626,7 @@ export function App() {
                             const d = talkDlg;
                             if (!d) return;
                             commit({ ...p, steps: { ...p.steps, [convKey(d)]: 1 } });
+                            openNextRow(talkUnit || '', 'D:' + d);
                         }}
                         onPass={() => {
                             const d = talkDlg;
