@@ -2,7 +2,7 @@
 // from the unit's own words, three grammar items from that unit's grammar
 // points taken from the point exercises themselves, and two pattern items ask
 // which sentence he would say in a given moment. Seven of ten passes the unit.
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { sameEnglish, sameGloss } from './meaning';
 import { D } from './data';
 import { EXAM_UNITS } from './examUnits';
@@ -577,6 +577,34 @@ export function UnitExam({
     const [score, setScore] = useState(0);
     const [done, setDone] = useState(false);
     const total = items.length;
+    // One kept player for the exam's listen button. The old handler built an
+    // Audio inline and dropped it: nothing referenced the element, so the clip
+    // was fetched and the element reported paused with the clock at zero - the
+    // learner pressed استمع and heard nothing. The element is held here and the
+    // source is set before play, with one retry after load.
+    const player = useRef<HTMLAudioElement | null>(null);
+    const playClip = (url?: string) => {
+        if (!url) return;
+        try {
+            if (!player.current) {
+                player.current = new Audio();
+                player.current.preload = 'auto';
+            }
+            const a = player.current;
+            a.src = url;
+            a.currentTime = 0;
+            const started = a.play();
+            if (started && started.catch) {
+                started.catch(() => {
+                    a.load();
+                    const again = a.play();
+                    if (again && again.catch) again.catch(() => {});
+                });
+            }
+        } catch {
+            /* nothing to play it on */
+        }
+    };
 
     const head = (
         <div className="fm-screentop">
@@ -635,7 +663,7 @@ export function UnitExam({
                         <button
                             type="button"
                             className="fm-cta fm-cta-sm fm-examaudio"
-                            onClick={() => { const a = new Audio(DLG_AUDIO[it.audioId as string]); a.play().catch(() => {}); }}
+                            onClick={() => playClip(DLG_AUDIO[it.audioId as string])}
                         >
                             استمع
                         </button>

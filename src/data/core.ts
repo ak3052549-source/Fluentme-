@@ -1783,7 +1783,7 @@ export const CORE: any = {
                         "a",
                         "an",
                         "the",
-                        "—"
+                        "بلا أداة"
                     ],
                     "answer": 0,
                     "why": "brother تبدأ بصوت ساكن: a."
@@ -1795,7 +1795,7 @@ export const CORE: any = {
                         "an",
                         "a",
                         "the",
-                        "—"
+                        "بلا أداة"
                     ],
                     "answer": 0,
                     "why": "uncle تبدأ بصوت متحرك: an."
@@ -1888,7 +1888,7 @@ export const CORE: any = {
                         "The",
                         "A",
                         "An",
-                        "—"
+                        "بلا أداة"
                     ],
                     "answer": 0,
                     "why": "معروف: the."
@@ -1900,7 +1900,7 @@ export const CORE: any = {
                         "The",
                         "A",
                         "An",
-                        "—"
+                        "بلا أداة"
                     ],
                     "answer": 0,
                     "why": "ذُكر قبل ذلك: the."
@@ -1931,7 +1931,7 @@ export const CORE: any = {
                         "The",
                         "A",
                         "An",
-                        "—"
+                        "بلا أداة"
                     ],
                     "answer": 0,
                     "why": "ذُكر قبل ذلك: the."

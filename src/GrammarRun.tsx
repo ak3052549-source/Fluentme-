@@ -183,7 +183,16 @@ export function GrammarRun({
                         />
                         {checked && (
                             <div className="fm-bigcard">
-                                <p className="fm-en fm-exline" dir="ltr">{isFreeAnswer ? ex.answer : ex.accept[0]}</p>
+                                {/* A typed answer is echoed back as typed. The line used to
+                                    print the stored answer, so a learner who wrote
+                                    "Can I have the bill, please?" read back
+                                    "Can I have the bill?" and saw their own sentence with
+                                    words removed. The accepted form is shown beside it only
+                                    when it differs from what they wrote. */}
+                                <p className="fm-en fm-exline" dir="ltr">{isFreeAnswer ? (typed.trim() || ex.answer) : ex.accept[0]}</p>
+                                {isFreeAnswer && norm(typed) !== norm(ex.answer) ? (
+                                    <p className="fm-dim fm-small">وأيضًا مقبول: <span className="fm-en" dir="ltr">{ex.answer}</span></p>
+                                ) : null}
                             </div>
                         )}
                     </>
