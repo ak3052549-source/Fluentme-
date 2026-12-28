@@ -66,8 +66,13 @@ def main():
         bad.append('App still prints the placement as the level name')
     if not re.search(r'const doneCount = pathLessons\.filter', src):
         bad.append('the count is not taken over the level on screen')
+    # The sentence under the header prints the same two numbers, so it has to use
+    # the same denominator: 25 of 49 beside a 51% that was computed out of 54 is
+    # the same defect one line lower.
+    if re.search(r'fmt\(lessons\.length\)', src):
+        bad.append('the sentence under the header counts against every lesson')
 
-    print('cases: %d, source checks: 3' % len(out))
+    print('cases: %d, source checks: 4' % len(out))
     for k, v in out.items():
         print('   %-22s %s' % (k, v))
     if bad:
