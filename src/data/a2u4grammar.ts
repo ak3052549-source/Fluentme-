@@ -103,7 +103,7 @@ export const A2U4_GRAMMAR: any[] = [
             },
             {
                 "kind": "say",
-                "prompt_ar": "تطلب غرفة بسريرين لليلتين.",
+                "prompt_ar": "تطلب غرفة مزدوجة لليلتين. (double room)",
                 "accept": [
                     "Can I have a double room for two nights?",
                     "Could I have a double room for two nights?"

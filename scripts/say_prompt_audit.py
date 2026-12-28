@@ -15,7 +15,36 @@ import re, glob, json
 PAST_AR = ['صُنعت','زرت','لعبت','كنت','سمعت','رنّ','رجعت','اشتريت','ذهبت','كان','كانت','قال','قالت','وصل','وصلت','درست','عملت','أكلت','شربت','نسيت','تذكرت','انتهى','بدأت','بدأ','سافر','سافرت','قابلت','ساعدت','ساعدتك','هربت','وقعت']
 PAST_EN = re.compile(r"\b(was|were|did|didn't|did not|have|has|had|used to|went|saw|heard|made|came|bought|played|visited|said|arrived|rang|returned|cooked|stopped|started|finished|met|helped|forgot|remembered|drank|ate|studied|worked|travelled|traveled)\b|\b\w+ed\b", re.I)
 PRESENT_EN = re.compile(r"\b(is|are|am|do|does|don't|doesn't|can|could|will|going to)\b", re.I)
+# A cue can also disagree with its answers on a detail rather than a tense: the
+# hotel item asked for a room with two beds and accepted only "double room".
+# These are the details worth checking mechanically - a number, a bracketed hint
+# in English, and a small map of the nouns that carry the meaning of a request.
+DIGITS = {'٠':'0','١':'1','٢':'2','٣':'3','٤':'4','٥':'5','٦':'6','٧':'7','٨':'8','٩':'9'}
+WORD_NUM = {'ليلتين':'two', 'ليلة':'night', 'مرتين':'twice', 'مرة':'time', 'ثلاث':'three',
+            'أربع':'four', 'خمس':'five', 'سبع':'seven', 'ثماني':'eight', 'عشرين':'twenty'}
+NOUNS = {'سريرين':'bed', 'سرير':'bed', 'غرفة':'room', 'تذكرة':'ticket', 'طاولة':'table',
+         'كوب':'glass', 'زجاجة':'bottle', 'مفتاح':'key', 'حقيبة':'bag', 'قميص':'shirt',
+         'حذاء':'boots', 'فطور':'breakfast', 'غداء':'lunch', 'عشاء':'dinner'}
+
+def detail_flags(cue, acc):
+    out = []
+    joined = ' '.join(acc).lower()
+    for a, e in DIGITS.items():
+        if a in cue and e not in joined:
+            out.append('digit ' + a)
+    for ar, en in WORD_NUM.items():
+        if ar in cue and en not in joined:
+            out.append(ar + '->' + en)
+    for ar, en in NOUNS.items():
+        if ar in cue and en not in joined:
+            out.append(ar + '->' + en)
+    for m in re.finditer(r'\(([A-Za-z][A-Za-z ]+)\)', cue):
+        if m.group(1).lower() not in joined:
+            out.append('hint ' + m.group(1))
+    return out
+
 flags = []
+detail = []
 for f in sorted(glob.glob('src/data/*grammar.ts')):
     s = open(f).read()
     for m in re.finditer(r'\{\s*\n\s*"kind": "say",\s*\n\s*"prompt_ar": "([^"]+)",\s*\n\s*"accept": \[(.*?)\],', s, re.S):
@@ -28,6 +57,13 @@ for f in sorted(glob.glob('src/data/*grammar.ts')):
             flags.append((f.split('/')[-1], cue, acc))
         elif (not has_past_ar) and acc_past and not acc_pres:
             flags.append((f.split('/')[-1], cue, acc))
-print('say items where the Arabic and the accepted answers may disagree:', len(flags))
+        d = detail_flags(cue, acc)
+        if d:
+            detail.append((f.split('/')[-1], cue, acc, d))
+print('say items where the Arabic and the accepted answers may disagree on tense:', len(flags))
 for f, cue, acc in flags:
     print(' ', f, '|', cue, '|', ' / '.join(acc))
+print()
+print('say items where a detail in the Arabic is missing from every accepted answer:', len(detail))
+for f, cue, acc, d in detail:
+    print(' ', f, '|', cue, '|', ','.join(d), '|', ' / '.join(acc))

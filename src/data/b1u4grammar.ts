@@ -212,6 +212,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "prompt_ar": "تؤكد أن صديقك يقلع في الرابعة، وأنه حجز غرفة مزدوجة.",
                     "accept": [
                         "You take off at four, don't you? You booked a double, didn't you?",
+                    "You take off at four, don't you? You booked a double room, didn't you?",
                         "You take off at four, don't you?"
                     ],
                     "why": "جملة مثبتة ثم سؤال قصير منفي."
