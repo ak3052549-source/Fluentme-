@@ -119,37 +119,54 @@ def main():
             continue
         for i, e in enumerate(exam, 1):
             stem = e.get('prompt') or e.get('q') or ''
-            candidates = set()
+            is_pat = e.get('kind') == 'pattern'
+            pat = {t: lab for t, lab in src.items() if lab.endswith('pattern line')}
+            others = {t: lab for t, lab in src.items() if not lab.endswith('pattern line')}
+            opts = e.get('options', [])
+            key_text = (opts[e['answer']] if (opts and isinstance(e.get('answer'), int)
+                                              and 0 <= e['answer'] < len(opts)) else '')
+            # A pattern item's key has to carry the box's frame. P10's frame is seven
+            # words long - "it is the first time I have" - so every correct answer to a
+            # new situation contains it, and refusing the shared run made that pattern
+            # impossible to examine at all. Narrowed rather than removed (Ahmed, 28
+            # December): only the key is exempt, and only against the pattern box. The
+            # key may not be the box's sentence, the stem may not restate it, and no
+            # distractor may be it; those three still fail. Every other source - cards,
+            # grammar, dialogues - still applies to a pattern item in full.
+            checks = []
             if '___' in stem:
-                for o in e.get('options', []):
-                    candidates.add(canon(stem.replace('___', o)))
-            for o in e.get('options', []):
-                candidates.add(canon(o))
-            # A reply item has to quote the phrase it is a reply to - "Nice to meet
-            # you." is the stimulus, and the answer necessarily repeats it. That is
-            # not the copying fault, which is an item answered by reprinting its own
-            # example. Allowed narrowly (Ahmed, 27 December): only a pattern item,
-            # only when the prompt quotes the phrase, and only when no option is the
-            # quoted phrase itself - the learner must produce the reply, not
-            # recognise the quote. Every such item is counted and printed.
-            quoted = re.findall(r'"([^"]+)"', stem) if e.get('kind') == 'pattern' else []
+                for o in opts:
+                    checks.append((stem.replace('___', o), src))
+            for o in opts:
+                checks.append((o, others if (is_pat and o == key_text) else src))
+            quoted = re.findall(r'"([^"]+)"', stem) if is_pat else []
             allowed = 0
-            for c in candidates:
-                if not c:
-                    continue
-                if quoted and any(canon(q) and (canon(q) in c) and c != canon(q) for q in quoted):
-                    allowed += 1
-                    reply_quotes.append((key.upper(), i))
-                    continue
-                if c in src:
-                    what = src[c]
-                else:
-                    what = next((src[s] for s in src if unit_files.longest_shared_run(c, s) >= RUN), None)
-                if what:
-                    found[key.upper()] = found.get(key.upper(), 0) + 1
-                    if found[key.upper()] > known.get(key.upper(), 0):
-                        bad.append((key.upper(), i, what, stem[:70]))
-                    break
+            hit = None
+            if is_pat and key_text:
+                if canon(key_text) in pat:
+                    hit = '%s pattern line (the key is the box sentence)' % key.upper()
+                elif any(unit_files.longest_shared_run(canon(stem), p) >= RUN for p in pat):
+                    hit = '%s pattern line (the stem restates it)' % key.upper()
+                elif any(canon(o) in pat for o in opts if o != key_text):
+                    hit = '%s pattern line (a distractor is the box sentence)' % key.upper()
+            if hit is None:
+                for c0, pool in checks:
+                    c = canon(c0)
+                    if not c:
+                        continue
+                    if quoted and any(canon(q) and (canon(q) in c) and c != canon(q) for q in quoted):
+                        allowed += 1
+                        reply_quotes.append((key.upper(), i))
+                        continue
+                    what = pool.get(c) or next((pool[t] for t in pool
+                                                if unit_files.longest_shared_run(c, t) >= RUN), None)
+                    if what:
+                        hit = what
+                        break
+            if hit:
+                found[key.upper()] = found.get(key.upper(), 0) + 1
+                if found[key.upper()] > known.get(key.upper(), 0):
+                    bad.append((key.upper(), i, hit, stem[:70]))
     for k in sorted(known):
         if found.get(k, 0) < known[k]:
             print('FAIL stale row %s: %d finding(s) where the backlog records %d -- remove or lower it'
