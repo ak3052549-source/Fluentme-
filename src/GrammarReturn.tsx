@@ -142,7 +142,12 @@ export function GrammarReturn({ unitId, onExit, onDone }: { unitId: string; onEx
                         <p className="fm-dim">
                             {many && first
                                 ? 'راجع «' + first.pointTitle + '»' + (unitTitle ? ' في وحدة ' + unitTitle : '') + ' قبل الامتحان.'
-                                : 'الأساس ثابت. الامتحان هو الخطوة التالية.'}
+                                /* The line used to read "الأساس ثابت. الامتحان هو الخطوة التالية." on a
+                                   three-item review. Two things were wrong with it: it claimed a
+                                   foundation was solid on the strength of three questions, and it named
+                                   the unit exam as next when four listening sections come before it. A
+                                   review end line says what was just done and nothing it cannot know. */
+                                : 'أتممت المراجعة.'}
                         </p>
                         <button type="button" className="fm-cta" onClick={onDone}>تم</button>
                     </div>

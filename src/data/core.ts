@@ -3177,15 +3177,15 @@ export const CORE: any = {
             "exercises": [
                 {
                     "kind": "choice",
-                    "q": "___ I have the menu?",
+                    "q": "___ I have the menu, please?",
                     "options": [
                         "Can",
+                        "I can",
                         "Do",
-                        "Am",
-                        "Is"
+                        "Am"
                     ],
                     "answer": 0,
-                    "why": "الطلب يبدأ بـ Can."
+                    "why": "الطلب يبدأ بـ Can ثم I. و I can ترتيب خبر لا سؤال، و Do سؤال مضارع بسيط لا طلب، و Am لا تأتي مع I في السؤال إلا مع فعل آخر."
                 },
                 {
                     "kind": "choice",
@@ -3231,16 +3231,15 @@ export const CORE: any = {
                     "why": "الجواب المهذب: Yes, of course."
                 },
                 {
-                    "kind": "say",
-                    "prompt_ar": "تطلب قائمة الطعام.",
-                    "options": [
-                        "Can I have the menu?",
-                        "I can have the menu?",
-                        "Can I has the menu?",
-                        "Do I can have the menu?"
+                    "kind": "answer",
+                    "q": "The waiter brings the menu. Ask him politely for the bill.",
+                    "answer": "Can I have the bill?",
+                    "accept": [
+                        "Can I have the bill?",
+                        "Can I have the bill, please?",
+                        "Could I have the bill?"
                     ],
-                    "answer": 0,
-                    "why": "Can ثم I ثم have."
+                    "why": "الطلب المهذب: Can I have ...? والجواب القصير لا يصلح بدلًا من الطلب."
                 }
             ],
             "words_used": [

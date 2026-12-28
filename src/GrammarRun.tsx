@@ -109,7 +109,11 @@ export function GrammarRun({
     }
 
     const ex = items[i];
-    const isChoice = ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say';
+    // An answer item with no options is a production item: the learner writes the
+    // reply with nothing in front of them. It used to be classed as a choice and
+    // rendered an empty option list, so the item could not be answered at all.
+    const isFreeAnswer = ex.kind === 'answer' && !(Array.isArray(ex.options) && ex.options.length > 0);
+    const isChoice = (ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say') && !isFreeAnswer;
     const prompt = ex.kind === 'say' ? ex.prompt_ar : ex.q;
     const tokens: number[] = ex.kind === 'order' ? (orders[i] && orders[i].length ? orders[i] : (ex.tokens || []).map((_: string, n: number) => n)) : (ex.tokens || []).map((_: string, n: number) => n);
     const sentence = built.map((n) => ex.tokens[n]).join(' ');
@@ -117,12 +121,13 @@ export function GrammarRun({
     // The stored index is always 0, so the options are ordered from the item's own key.
     const od = isChoice ? orderOptions(pointId + '#' + i, ex.options || [], ex.answer) : { opts: [], ans: -1 };
 
-    const canCheck = checked ? true : isChoice ? picked !== null : ex.kind === 'fix' ? typed.trim().length > 0 : ex.kind === 'order' ? built.length === ex.tokens.length : built.length > 0;
+    const canCheck = checked ? true : isChoice ? picked !== null : (ex.kind === 'fix' || isFreeAnswer) ? typed.trim().length > 0 : ex.kind === 'order' ? built.length === ex.tokens.length : built.length > 0;
 
     function check() {
         let good = false;
         if (isChoice) good = picked === od.ans;
         else if (ex.kind === 'fix') good = (ex.accept || []).some((a: string) => norm(a) === norm(typed));
+        else if (isFreeAnswer) good = [ex.answer, ...(ex.accept || [])].filter(Boolean).some((a: string) => norm(a) === norm(typed));
         else if (ex.kind === 'order') good = norm(sentence) === norm(ex.answer);
         unlockSound();
         playCue(good ? 'correct' : 'wrong');
@@ -157,14 +162,14 @@ export function GrammarRun({
                     const shown = lessonCounter(i + 1, total);
                     return <p className="fm-ask fm-dim">{fmt(shown.pos)} / {fmt(shown.len)}</p>;
                 })()}
-                {ex.kind === 'fix' ? (
+                {ex.kind === 'fix' || isFreeAnswer ? (
                     <>
-                        <p className="fm-ask fm-ask2">صحّح الجملة</p>
-                        <p className="fm-dim fm-small">الجملة الخطأ</p>
+                        <p className="fm-ask fm-ask2">{isFreeAnswer ? 'اكتب الجواب' : 'صحّح الجملة'}</p>
+                        <p className="fm-dim fm-small">{isFreeAnswer ? 'السؤال' : 'الجملة الخطأ'}</p>
                         <div className="fm-bigcard">
-                            <p className="fm-en fm-exline" dir="ltr">{ex.wrong}</p>
+                            <p className="fm-en fm-exline" dir="ltr">{isFreeAnswer ? ex.q : ex.wrong}</p>
                         </div>
-                        <p className="fm-dim fm-small">تصحيحك</p>
+                        <p className="fm-dim fm-small">{isFreeAnswer ? 'جوابك' : 'تصحيحك'}</p>
                         <input
                             className="fm-input fm-en"
                             dir="ltr"
@@ -174,11 +179,11 @@ export function GrammarRun({
                             value={typed}
                             disabled={checked}
                             onChange={(e) => setTyped(e.target.value)}
-                            placeholder="اكتب الجملة الصحيحة"
+                            placeholder={isFreeAnswer ? 'اكتب الجواب بالإنجليزية' : 'اكتب الجملة الصحيحة'}
                         />
                         {checked && (
                             <div className="fm-bigcard">
-                                <p className="fm-en fm-exline" dir="ltr">{ex.accept[0]}</p>
+                                <p className="fm-en fm-exline" dir="ltr">{isFreeAnswer ? ex.answer : ex.accept[0]}</p>
                             </div>
                         )}
                     </>
