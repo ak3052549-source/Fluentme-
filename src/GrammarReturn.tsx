@@ -181,6 +181,16 @@ export function GrammarReturn({ unitId, onExit, onDone }: { unitId: string; onEx
                         </button>
                     ))}
                 </div>
+                {/* A review item that locks its options and says nothing leaves the
+                    learner to guess whether the silence means right or wrong. Grammar
+                    rows answer on both outcomes; this row answers on both too. */}
+                {checked && (
+                    <div className="fm-bigcard">
+                        <b>{pick === it.answer ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
+                        {pick !== it.answer && it.why ? <p className="fm-why"><Mixed text={it.why} /></p> : null}
+                        {pick !== it.answer ? <p className="fm-dim fm-small">الصحيح: <span className="fm-en" dir="ltr">{it.options[it.answer]}</span></p> : null}
+                    </div>
+                )}
                 {!checked ? (
                     <button
                         type="button"

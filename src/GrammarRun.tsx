@@ -23,6 +23,27 @@ function norm(s: string): string {
         .trim();
 }
 
+// Free production is compared on words, not on typing: case, punctuation,
+// spacing and contractions are the learner's habits, not their grammar. "I've
+// been" and "I have been" are the same answer, and marking one wrong would be
+// the naive error this app keeps out.
+function normAnswer(s: string): string {
+    return String(s || '')
+        .toLowerCase()
+        .replace(/[’‘]/g, "'")
+        .replace(/\bcan't\b/g, 'cannot')
+        .replace(/n't\b/g, ' not')
+        .replace(/'re\b/g, ' are')
+        .replace(/'ve\b/g, ' have')
+        .replace(/'ll\b/g, ' will')
+        .replace(/'m\b/g, ' am')
+        .replace(/'d\b/g, ' would')
+        .replace(/'s\b/g, ' is')
+        .replace(/[^a-z0-9 ]+/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
+
 function shuffle<T>(a: T[]): T[] {
     const out = a.slice();
     for (let i = out.length - 1; i > 0; i -= 1) {
@@ -59,6 +80,10 @@ export function GrammarRun({
     const [built, setBuilt] = useState<number[]>([]);
     const [checked, setChecked] = useState(false);
     const [ok, setOk] = useState(false);
+    // A 'say' item with no options is a production item: the learner writes the
+    // sentence and, when it does not match word for word, marks it himself. The
+    // app cannot judge free production honestly, so it never pretends to.
+    const [sayAsk, setSayAsk] = useState(false);
     const [score, setScore] = useState(0);
     const [finished, setFinished] = useState(false);
     // Every ordering item gets its own shuffled tile order. This used to be built
@@ -129,9 +154,17 @@ export function GrammarRun({
     // where the row could not be finished at all.
     const hasOptions = Array.isArray(ex.options) && ex.options.length > 0;
     const isSay = ex.kind === 'say';
-    const isFreeAnswer = ex.kind === 'answer' && !hasOptions;
+    const isSayProd = isSay && !hasOptions;
+    const isFreeAnswer = (ex.kind === 'answer' && !hasOptions) || isSayProd;
     const isChoice = (ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say') && !isFreeAnswer;
     const prompt = isSay ? ex.prompt_ar : ex.q;
+    const sayAccepted = (isSayProd ? [ex.answer, ...(ex.accept || [])] : []).filter(Boolean) as string[];
+    // A variant list only helps when it says something the learner did not write.
+    // Comparing on the same normalisation the grader uses means a typed answer that
+    // already matched does not come back at him a second time as "also accepted".
+    const extraAccepted: string[] = isFreeAnswer
+        ? ([ex.answer, ...(ex.accept || [])] as string[]).filter((a) => a && normAnswer(a) !== normAnswer(typed))
+        : [];
     // Last line of defence: an item that reached the choice branch with nothing
     // to choose between draws a screen nobody can answer. Say so instead.
     const brokenChoice = isChoice && !hasOptions;
@@ -141,13 +174,22 @@ export function GrammarRun({
     // The stored index is always 0, so the options are ordered from the item's own key.
     const od = isChoice ? orderOptions(pointId + '#' + i, ex.options || [], ex.answer) : { opts: [], ans: -1 };
 
-    const canCheck = checked ? true : brokenChoice ? true : isChoice ? picked !== null : (ex.kind === 'fix' || isFreeAnswer) ? typed.trim().length > 0 : ex.kind === 'order' ? built.length === ex.tokens.length : built.length > 0;
+    const canCheck = checked ? true : brokenChoice ? true : isSayProd ? typed.trim().length > 0 : isChoice ? picked !== null : (ex.kind === 'fix' || isFreeAnswer) ? typed.trim().length > 0 : ex.kind === 'order' ? built.length === ex.tokens.length : built.length > 0;
 
     function check() {
         // An item with nothing to choose between is not scored: the button says
         // skip and moves on, because a screen nobody can answer must not also
         // trap the learner in the row.
         if (brokenChoice) { next(); return; }
+        if (isSayProd) {
+            const wanted = sayAccepted.map(normAnswer);
+            if (wanted.indexOf(normAnswer(typed)) >= 0) {
+                setOk(true); setChecked(true); unlockSound(); return;
+            }
+            // Not a match is not a mistake. Show the model and let him decide.
+            setSayAsk(true);
+            return;
+        }
         let good = false;
         if (isChoice) good = picked === od.ans;
         else if (ex.kind === 'fix') good = (ex.accept || []).some((a: string) => norm(a) === norm(typed));
@@ -188,10 +230,12 @@ export function GrammarRun({
                 })()}
                 {ex.kind === 'fix' || isFreeAnswer ? (
                     <>
-                        <p className="fm-ask fm-ask2">{isFreeAnswer ? 'اكتب الجواب' : 'صحّح الجملة'}</p>
-                        <p className="fm-dim fm-small">{isFreeAnswer ? 'السؤال' : 'الجملة الخطأ'}</p>
+                        <p className="fm-ask fm-ask2">{isSayProd ? 'قلها بالإنجليزية' : isFreeAnswer ? 'اكتب الجواب' : 'صحّح الجملة'}</p>
+                        <p className="fm-dim fm-small">{isSayProd ? 'المطلوب' : isFreeAnswer ? 'السؤال' : 'الجملة الخطأ'}</p>
                         <div className="fm-bigcard">
-                            <p className="fm-en fm-exline" dir="ltr">{isFreeAnswer ? ex.q : ex.wrong}</p>
+                            {isSayProd
+                                ? <p className="fm-dim">{ex.prompt_ar}</p>
+                                : <p className="fm-en fm-exline" dir="ltr">{isFreeAnswer ? ex.q : ex.wrong}</p>}
                         </div>
                         <p className="fm-dim fm-small">{isFreeAnswer ? 'جوابك' : 'تصحيحك'}</p>
                         <input
@@ -205,6 +249,22 @@ export function GrammarRun({
                             onChange={(e) => setTyped(e.target.value)}
                             placeholder={isFreeAnswer ? 'اكتب الجواب بالإنجليزية' : 'اكتب الجملة الصحيحة'}
                         />
+                        {isSayProd && sayAsk && !checked && (
+                            <div className="fm-bigcard">
+                                {/* The app does not decide this one. It shows what the
+                                    sentence should have been and asks the learner to say
+                                    whether he wrote the same thing; a false wrong on a
+                                    correct sentence is worse than an unanswered one. */}
+                                <p className="fm-dim fm-small">الجواب المتوقع</p>
+                                <p className="fm-en fm-exline" dir="ltr">{sayAccepted[0]}</p>
+                                <p className="fm-ask fm-ask2">هل ما كتبته هو نفسه؟</p>
+                                {/* Both outlined, neither primary: a learner who can see the
+                                    model answer must not be nudged by button weight into
+                                    passing himself. */}
+                                <button type="button" className="fm-cta" style={{ background: 'transparent', color: 'var(--clay)', border: '1.5px solid var(--clay)', boxShadow: 'none' }} onClick={() => { setOk(true); setChecked(true); setSayAsk(false); }}>نعم، هذا ما كتبته</button>
+                                <button type="button" className="fm-cta" style={{ background: 'transparent', color: 'var(--clay)', border: '1.5px solid var(--clay)', boxShadow: 'none' }} onClick={() => { setOk(false); setChecked(true); setSayAsk(false); }}>لا، أخطأت</button>
+                            </div>
+                        )}
                         {checked && (
                             <div className="fm-bigcard">
                                 {/* A typed answer is echoed back as typed. The line used to
@@ -214,14 +274,13 @@ export function GrammarRun({
                                     words removed. The accepted form is shown beside it only
                                     when it differs from what they wrote. */}
                                 <p className="fm-en fm-exline" dir="ltr">{isFreeAnswer ? (typed.trim() || ex.answer) : ex.accept[0]}</p>
-                                {isFreeAnswer && norm(typed) !== norm(ex.answer) ? (
-                                    <p className="fm-dim fm-small">وأيضًا مقبول: <span className="fm-en" dir="ltr">{ex.answer}</span></p>
+                                {extraAccepted.length ? (
+                                    <p className="fm-dim fm-small">وأيضًا مقبول: <span className="fm-en" dir="ltr">{extraAccepted.join(' / ')}</span></p>
                                 ) : null}
-                                {/* A correction item showed the accepted sentence and no
-                                    reason, while every choice item showed both. The why is
-                                    in the data for all 32 fix items and all 33 order items;
-                                    it was simply not drawn on this branch. */}
-                                {ex.why ? <p className="fm-why"><Mixed text={ex.why} /></p> : null}
+                                {/* The reason is drawn once, in the settled panel below,
+                                    which every kind shares. It used to be drawn here as
+                                    well, so a correction item printed its explanation
+                                    twice on the same screen. */}
                             </div>
                         )}
                     </>
@@ -303,7 +362,13 @@ export function GrammarRun({
                 {checked ? (
                     <button type="button" className="fm-cta" onClick={next}>{i + 1 >= total ? 'أنهِ النقطة' : 'التالي'}</button>
                 ) : (
-                    <button type="button" className={'fm-cta' + (canCheck ? '' : ' fm-cta-off')} disabled={!canCheck} onClick={check}>تحقّق</button>
+                    <>
+                        {/* While the learner is asked to mark his own sentence, تحقّق
+                            has nothing left to do; the two buttons above are the way on. */}
+                        {!(sayAsk && !checked) && (
+                            <button type="button" className={'fm-cta' + (canCheck ? '' : ' fm-cta-off')} disabled={!canCheck} onClick={check}>تحقّق</button>
+                        )}
+                    </>
                 )}
             </div>
         </div>
