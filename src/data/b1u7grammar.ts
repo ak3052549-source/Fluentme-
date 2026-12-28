@@ -132,10 +132,10 @@ export const B1U7_GRAMMAR = [
                         "The school got closed for three weeks.",
                         "The school got close for three weeks.",
                         "The school got closing for three weeks.",
-                        "The school got shut for three weeks."
+                        "The school got shutted for three weeks."
                     ],
                     "answer": 0,
-                    "why": "Get takes a past participle, and closed is the participle."
+                    "why": "Get takes a past participle, and closed is the participle. Shut is a participle too but its past form is shut, so shutted is not a word."
                 },
                 {
                     "kind": "choice",
