@@ -1161,7 +1161,7 @@ export const A2U2_GRAMMAR: any[] = [
             },
             {
                 "kind": "say",
-                "prompt_ar": "تقول إن هذه الحقيبة صُنعت في إيطاليا.",
+                "prompt_ar": "تقول إن هذه الحقيبة تُصنع في إيطاليا.",
                 "accept": [
                     "This bag is made in Italy.",
                     "The bag is made in Italy."
