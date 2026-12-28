@@ -586,6 +586,11 @@ export function UnitExam({
     // "listen again" once it has actually finished.
     const [clipPlaying, setClipPlaying] = useState(false);
     const [clipEnded, setClipEnded] = useState(false);
+    // Same two tells as the talk row: a bar that moves with the element's clock
+    // and a label that says the clip is still arriving. Without them a learner
+    // cannot tell a playing clip from a loading one from a silent one.
+    const [clipProg, setClipProg] = useState(0);
+    const [clipLoading, setClipLoading] = useState(false);
     const total = items.length;
     // One kept player for the exam's listen button. The old handler built an
     // Audio inline and dropped it: nothing referenced the element, so the clip
@@ -604,9 +609,16 @@ export function UnitExam({
                 player.current = new Audio();
                 player.current.preload = 'auto';
                 const held = player.current;
-                held.onplay = () => { setClipPlaying(true); setClipEnded(false); };
+                held.onplay = () => { setClipPlaying(true); setClipEnded(false); setClipLoading(false); };
+                held.onplaying = () => setClipLoading(false);
+                held.oncanplay = () => setClipLoading(false);
+                held.onwaiting = () => setClipLoading(true);
+                held.ontimeupdate = () => {
+                    const dur = held.duration;
+                    if (dur && isFinite(dur) && dur > 0) setClipProg(Math.min(1, held.currentTime / dur));
+                };
                 held.onpause = () => setClipPlaying(false);
-                held.onended = () => { setClipPlaying(false); setClipEnded(true); };
+                held.onended = () => { setClipPlaying(false); setClipEnded(true); setClipLoading(false); setClipProg(1); };
             }
             const a = player.current;
             // A press while the clip is running is a stop, not a restart.
@@ -619,6 +631,8 @@ export function UnitExam({
                 // resuming a clip that never arrived.
                 a.removeAttribute('src');
                 setClipPlaying(false);
+                setClipLoading(false);
+                setClipProg(0);
                 setClipErr({ at: i, msg: 'تعذّر تحميل التسجيل. تحقّق من الاتصال ثم أعد المحاولة.' });
             };
             // Only a finished clip starts over; a paused one resumes where it
@@ -627,7 +641,9 @@ export function UnitExam({
             if (clipEnded || a.getAttribute('src') !== url) {
                 a.src = url;
                 a.currentTime = 0;
+                setClipProg(0);
             }
+            setClipLoading(true);
             const started = a.play();
             if (started && started.catch) {
                 started.catch((err: any) => {
@@ -640,14 +656,22 @@ export function UnitExam({
                     if (again && again.catch) {
                         again.catch((err2: any) => {
                             if (err2 && err2.name === 'AbortError') return;
+                            setClipLoading(false);
                             setClipErr({ at: i, msg: 'تعذّر تشغيل التسجيل على هذا الجهاز.' });
                         });
                     }
                 });
             }
         } catch {
+            setClipLoading(false);
             setClipErr({ at: i, msg: 'تعذّر تشغيل التسجيل على هذا الجهاز.' });
         }
+        // Same four-second floor as the talk row: a clip that never starts must
+        // not leave the button saying loading.
+        window.setTimeout(() => {
+            const el = player.current;
+            if (el && el.paused) setClipLoading(false);
+        }, 4000);
     };
 
     const head = (
@@ -709,8 +733,20 @@ export function UnitExam({
                             className="fm-cta fm-cta-sm fm-examaudio"
                             onClick={() => playClip(DLG_AUDIO[it.audioId as string])}
                         >
-                            {clipPlaying ? 'إيقاف مؤقت' : clipEnded ? 'استمع مرة أخرى' : 'استمع'}
+                            {clipLoading && !clipPlaying ? 'تحميل…' : clipPlaying ? 'إيقاف مؤقت' : clipEnded ? 'استمع مرة أخرى' : 'استمع'}
                         </button>
+                    )}
+                    {it.audioId && (clipLoading || clipProg > 0) && (
+                        <div
+                            role="progressbar"
+                            aria-label="تقدّم التسجيل"
+                            aria-valuemin={0}
+                            aria-valuemax={100}
+                            aria-valuenow={Math.round(clipProg * 100)}
+                            style={{ height: 3, borderRadius: 2, background: 'rgba(42,79,203,.16)', margin: '6px 0 2px', overflow: 'hidden' }}
+                        >
+                            <div style={{ height: '100%', width: Math.round(clipProg * 100) + '%', background: 'var(--clay)', transition: 'width .25s linear' }} />
+                        </div>
                     )}
                     {clipErr && clipErr.at === i && <p className="fm-clipwarn"><Icon name="mute" /><span>{clipErr.msg}</span></p>}
                     <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>

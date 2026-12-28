@@ -170,7 +170,12 @@ export function GrammarRun({
     const brokenChoice = isChoice && !hasOptions;
     const tokens: number[] = ex.kind === 'order' ? (orders[i] && orders[i].length ? orders[i] : (ex.tokens || []).map((_: string, n: number) => n)) : (ex.tokens || []).map((_: string, n: number) => n);
     const sentence = built.map((n) => ex.tokens[n]).join(' ');
-    const mark = String(ex.answer || '').trim().endsWith('?') ? '?' : '';
+    // The fixed "?" is for a sentence whose answer ends in one but whose tiles do
+    // not carry it. When the tiles already include the mark, printing the fixed
+    // one as well gave every question-mark order item two identical "?" tiles -
+    // noise on the bank, and a learner left wondering which one to use.
+    const tokenHasMark = (ex.tokens || []).some((t: string) => ['?', '؟'].indexOf(String(t).trim()) >= 0);
+    const mark = !tokenHasMark && String(ex.answer || '').trim().endsWith('?') ? '?' : '';
     // The stored index is always 0, so the options are ordered from the item's own key.
     const od = isChoice ? orderOptions(pointId + '#' + i, ex.options || [], ex.answer) : { opts: [], ans: -1 };
 

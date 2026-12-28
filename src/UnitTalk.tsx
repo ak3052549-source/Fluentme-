@@ -61,6 +61,12 @@ export function UnitTalk({
     // and it had the same dead-button fault the exam had: no clip meant no
     // element, so the press did nothing; a refused play only reset the label.
     const [clipEnded, setClipEnded] = useState(false);
+    // A press that produces no sound for a second or two is indistinguishable
+    // from a press that did nothing. The bar says the clip is moving and the
+    // label says it is still arriving, so a learner on a quiet phone can tell
+    // loading from playing from silence.
+    const [prog, setProg] = useState(0);
+    const [loading, setLoading] = useState(false);
     const [clipErr, setClipErr] = useState<string | null>(null);
     // Two different failures, kept apart on purpose: an id that resolves to
     // nothing is missing from the data and can never play, so the row must not
@@ -90,6 +96,7 @@ export function UnitTalk({
             return;
         }
         setClipErr(null);
+        setLoading(true);
         // A press while the clip runs is a stop, not a restart.
         if (!a.paused) {
             a.pause();
@@ -107,12 +114,21 @@ export function UnitTalk({
                     // pressing again, not a broken recording.
                     if (err && err.name === 'AbortError') return;
                     setPlaying(false);
+                    setLoading(false);
                     setClipErr('تعذّر تشغيل التسجيل على هذا الجهاز.');
                 });
             }
         } catch {
+            setLoading(false);
             setClipErr('تعذّر تشغيل التسجيل على هذا الجهاز.');
         }
+        // A play() that resolves and then never starts is a hang the learner
+        // reads as loading. Four seconds is longer than any real start and
+        // short enough that the button goes back to a pressable word.
+        window.setTimeout(() => {
+            const el = audio.current;
+            if (el && el.paused) setLoading(false);
+        }, 4000);
     }
 
     if (!d || !total) {
@@ -191,7 +207,7 @@ export function UnitTalk({
             <div className="fm-body fm-body-top">
                 <div className="fm-player">
                     <button type="button" className="fm-cta fm-cta-sm" onClick={play}>
-                        {playing ? 'إيقاف مؤقت' : clipEnded ? 'استمع مرة أخرى' : 'استمع'}
+                        {loading && !playing ? 'تحميل…' : playing ? 'إيقاف مؤقت' : clipEnded ? 'استمع مرة أخرى' : 'استمع'}
                     </button>
                     <p className="fm-plabel">{d.title_ar}</p>
                     {/* The element is always mounted so the press has something to
@@ -200,17 +216,42 @@ export function UnitTalk({
                     <audio
                         ref={audio}
                         src={DLG_AUDIO[dialogueId] || undefined}
-                        onPlay={() => { setPlaying(true); setClipEnded(false); }}
+                        onPlay={() => { setPlaying(true); setClipEnded(false); setLoading(false); }}
+                        onPlaying={() => setLoading(false)}
+                        onCanPlay={() => setLoading(false)}
+                        onWaiting={() => setLoading(true)}
+                        onTimeUpdate={() => {
+                            const a = audio.current;
+                            if (!a) return;
+                            const dur = a.duration;
+                            if (dur && isFinite(dur) && dur > 0) setProg(Math.min(1, a.currentTime / dur));
+                        }}
                         onPause={() => setPlaying(false)}
-                        onEnded={() => { setPlaying(false); setClipEnded(true); }}
+                        onEnded={() => { setPlaying(false); setClipEnded(true); setLoading(false); setProg(1); }}
                         onError={() => {
                             const a = audio.current;
                             if (a) a.removeAttribute('src');
                             setPlaying(false);
+                            setLoading(false);
+                            setProg(0);
                             setClipErr('تعذّر تحميل التسجيل. تحقّق من الاتصال ثم أعد المحاولة.');
                         }}
                     />
                 </div>
+                {/* The bar tracks the element's own clock, so it moves only when
+                    the clip is actually running. */}
+                {!noClip && (loading || prog > 0) && (
+                    <div
+                        role="progressbar"
+                        aria-label="تقدّم التسجيل"
+                        aria-valuemin={0}
+                        aria-valuemax={100}
+                        aria-valuenow={Math.round(prog * 100)}
+                        style={{ height: 3, borderRadius: 2, background: 'rgba(42,79,203,.16)', margin: '2px 0 6px', overflow: 'hidden' }}
+                    >
+                        <div style={{ height: '100%', width: Math.round(prog * 100) + '%', background: 'var(--clay)', transition: 'width .25s linear' }} />
+                    </div>
+                )}
                 {/* Below the pill, not inside it: inside, the message squeezed the
                     dialogue's name to an ellipsis and wrapped to two lines. */}
                 {noClip
