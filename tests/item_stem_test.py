@@ -14,6 +14,12 @@ paraphrase a person would accept is not something a script can judge - so a
 pass here means "no item is unanswerable in this particular way", not "every
 stem is good".
 
+Both fields count: exam items write the stem as "prompt", grammar rows write it as
+"q". This file read only "prompt" until 29 December, so it never looked at a
+grammar row while reporting a clean tree; the six it could not see are why the
+docstring now names the fields and why the run asserts that what it read plus what
+it found no stem for is the number of option sets in the tree.
+
 Run: python3 tests/item_stem_test.py
 """
 import glob
@@ -23,19 +29,86 @@ import sys
 def words(t):
     return re.findall(r"[a-z']+", t.lower())
 
+# Both fields. Grammar rows write "q" and exam items write "prompt", and until now
+# this file read only "prompt" - so a check named "a stem must be able to pick its
+# own key" never looked at a single grammar row, and reported a clean tree.
+# Twenty-eight items were listed and six more were invisible.
+#
+# The denominator is every option set in the tree, and an item filed as having no
+# stem is re-read: if its own object holds a stem field, the reader failed and the
+# run fails. That is the assertion that would have caught this, and the one that
+# catches the next field a row decides to write its stem in.
+STEM_FIELDS = ('prompt', 'q')
+
+
+def object_ranges(src):
+    """Every brace pair in the file, as start -> end, ignoring braces in strings."""
+    ranges = {}
+    opens = []
+    i = 0
+    in_str = False
+    esc = False
+    while i < len(src):
+        c = src[i]
+        if in_str:
+            if esc:
+                esc = False
+            elif c == '\\':
+                esc = True
+            elif c == '"':
+                in_str = False
+        elif c == '"':
+            in_str = True
+        elif c == '{':
+            opens.append(i)
+        elif c == '}' and opens:
+            ranges[opens.pop()] = i
+        i += 1
+    return ranges
+
+
+def stem_of(block):
+    """The stem field in this object's own text, or None."""
+    best = None
+    for field in STEM_FIELDS:
+        m = re.search(r'"' + field + r'":\s*"((?:[^"\\]|\\.)*)"', block)
+        if m and (best is None or m.start() < best[0]):
+            best = (m.start(), m.group(1))
+    return best[1] if best else None
+
+
 items = []
+orphans = []
+no_stem = 0
+option_sets = 0
 for path in sorted(glob.glob('src/data/*.ts')):
     src = open(path).read()
-    for m in re.finditer(r'"prompt":\s*"((?:[^"\\]|\\.)*)"', src):
-        tail = src[m.end():m.end() + 900]
-        om = re.search(r'"options":\s*\[(.*?)\]', tail, re.S)
-        am = re.search(r'"answer":\s*(\d+)', tail)
-        if not om or not am:
+    ranges = object_ranges(src)
+    starts = sorted(ranges)
+    for m in re.finditer(r'"options":\s*\[(.*?)\]', src, re.S):
+        am = re.search(r'"answer":\s*(\d+)', src[m.end():m.end() + 400])
+        if not am:
             continue
-        opts = re.findall(r'"((?:[^"\\]|\\.)*)"', om.group(1))
-        if len(opts) < 2:
+        option_sets += 1
+        opts = re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(1))
+        if len(opts) < 2 or int(am.group(1)) >= len(opts):
             continue
-        items.append((path.split('/')[-1], m.group(1), opts, int(am.group(1))))
+        # The innermost object holding this options block.
+        owner = None
+        for st in starts:
+            if st < m.start() < ranges[st]:
+                owner = st
+        block = src[owner:ranges[owner] + 1] if owner is not None else src[m.start():m.end()]
+        prompt = stem_of(block)
+        if prompt is None:
+            # A null prompt is inherited from the group above the item, which is
+            # how c2u4exam and c2u7exam write their shared stem. Only a stem with a
+            # string value that this reader failed to read is a fault.
+            if re.search(r'"(?:prompt|q)":\s*"', block):
+                orphans.append(path.split('/')[-1])
+            no_stem += 1
+            continue
+        items.append((path.split('/')[-1], prompt, opts, int(am.group(1))))
 
 flagged = []
 vague_hits = []
@@ -65,7 +138,21 @@ for f, prompt, opts, ans in items:
     vague = re.search(r'\b(one thing|something|a thing|some things|things)\b', prompt, re.I)
     (vague_hits if vague else soft).append((f, prompt, opts[ans], key_word))
 
-print(f'exam items read: {len(items)}')
+# The denominator is every option set in the tree, and the three counts must add
+# up to it. A check that reads 1549 of the items and reports "0 problems" cannot be
+# told apart from a check that read all of them, which is how this file missed six
+# grammar rows and would have missed every one written after them.
+print(f'option sets in the tree: {option_sets}')
+print(f'items read with a stem: {len(items)}')
+print(f'option sets with no stem field (a drill or a bare prompt): {no_stem}')
+if orphans:
+    print(f'FAIL: {len(orphans)} option set(s) have a stem field this reader did not '
+          f'pick up, so the fields it reads are not the fields the tree writes')
+    sys.exit(1)
+if len(items) + no_stem != option_sets:
+    print(f'FAIL: {len(items)} read plus {no_stem} without a stem is not the {option_sets} '
+          f'option sets in the tree, so this reader is not seeing {option_sets - len(items) - no_stem}')
+    sys.exit(1)
 print(f'stems that name nothing and offer a noun to choose: {len(vague_hits)}')
 for f, prompt, key, w in vague_hits:
     print('  ', f, '|', prompt[:60], '| key word:', w, '| key:', key[:44])
