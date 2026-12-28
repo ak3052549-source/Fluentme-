@@ -176,7 +176,14 @@ export function speakWord(
     };
     const word = (text || '').trim();
     if (!word) {
-        onState('novoice');
+        // An empty source is not a missing recording. This used to report
+        // 'novoice', and noteVoice remembers the first failure and shows it on
+        // every word control until something plays - so one control called with
+        // no text put "there is no recording for this clip" on every later
+        // screen, including ordering items that have no audio at all, while the
+        // clips themselves were present and served. Nothing to play is nothing
+        // to say.
+        onState('idle');
         return;
     }
     primeVoices();

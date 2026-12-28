@@ -193,6 +193,11 @@ export function GrammarRun({
                                 {isFreeAnswer && norm(typed) !== norm(ex.answer) ? (
                                     <p className="fm-dim fm-small">وأيضًا مقبول: <span className="fm-en" dir="ltr">{ex.answer}</span></p>
                                 ) : null}
+                                {/* A correction item showed the accepted sentence and no
+                                    reason, while every choice item showed both. The why is
+                                    in the data for all 32 fix items and all 33 order items;
+                                    it was simply not drawn on this branch. */}
+                                {ex.why ? <p className="fm-why"><Mixed text={ex.why} /></p> : null}
                             </div>
                         )}
                     </>
