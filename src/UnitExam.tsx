@@ -576,6 +576,16 @@ export function UnitExam({
     const [checked, setChecked] = useState(false);
     const [score, setScore] = useState(0);
     const [done, setDone] = useState(false);
+    // A pressed استمع that produces no sound has to say so. The button used to
+    // do nothing at all when an item had no source, and swallowed a failed load,
+    // so the learner could not tell a broken clip from a muted phone.
+    const [clipErr, setClipErr] = useState<{ at: number; msg: string } | null>(null);
+    // Whether the clip is running, and whether it has run to the end. A 40-second
+    // listen with no stop leaves a learner who pressed by accident stuck in it,
+    // so the button is a play/pause toggle while the clip runs and only offers
+    // "listen again" once it has actually finished.
+    const [clipPlaying, setClipPlaying] = useState(false);
+    const [clipEnded, setClipEnded] = useState(false);
     const total = items.length;
     // One kept player for the exam's listen button. The old handler built an
     // Audio inline and dropped it: nothing referenced the element, so the clip
@@ -584,25 +594,59 @@ export function UnitExam({
     // source is set before play, with one retry after load.
     const player = useRef<HTMLAudioElement | null>(null);
     const playClip = (url?: string) => {
-        if (!url) return;
+        if (!url) {
+            setClipErr({ at: i, msg: 'لا يوجد تسجيل لهذا السؤال.' });
+            return;
+        }
+        setClipErr(null);
         try {
             if (!player.current) {
                 player.current = new Audio();
                 player.current.preload = 'auto';
+                const held = player.current;
+                held.onplay = () => { setClipPlaying(true); setClipEnded(false); };
+                held.onpause = () => setClipPlaying(false);
+                held.onended = () => { setClipPlaying(false); setClipEnded(true); };
             }
             const a = player.current;
-            a.src = url;
-            a.currentTime = 0;
+            // A press while the clip is running is a stop, not a restart.
+            if (!a.paused) {
+                a.pause();
+                return;
+            }
+            a.onerror = () => {
+                // Drop the source so the next press loads again instead of
+                // resuming a clip that never arrived.
+                a.removeAttribute('src');
+                setClipPlaying(false);
+                setClipErr({ at: i, msg: 'تعذّر تحميل التسجيل. تحقّق من الاتصال ثم أعد المحاولة.' });
+            };
+            // Only a finished clip starts over; a paused one resumes where it
+            // was. A different item's clip is a different source, so it loads
+            // even though the element already held the previous one.
+            if (clipEnded || a.getAttribute('src') !== url) {
+                a.src = url;
+                a.currentTime = 0;
+            }
             const started = a.play();
             if (started && started.catch) {
-                started.catch(() => {
+                started.catch((err: any) => {
+                    // A second press interrupts the first and rejects with
+                    // AbortError; that is the learner pressing again, not a
+                    // broken clip, so it must not raise a warning.
+                    if (err && err.name === 'AbortError') return;
                     a.load();
                     const again = a.play();
-                    if (again && again.catch) again.catch(() => {});
+                    if (again && again.catch) {
+                        again.catch((err2: any) => {
+                            if (err2 && err2.name === 'AbortError') return;
+                            setClipErr({ at: i, msg: 'تعذّر تشغيل التسجيل على هذا الجهاز.' });
+                        });
+                    }
                 });
             }
         } catch {
-            /* nothing to play it on */
+            setClipErr({ at: i, msg: 'تعذّر تشغيل التسجيل على هذا الجهاز.' });
         }
     };
 
@@ -665,9 +709,10 @@ export function UnitExam({
                             className="fm-cta fm-cta-sm fm-examaudio"
                             onClick={() => playClip(DLG_AUDIO[it.audioId as string])}
                         >
-                            استمع
+                            {clipPlaying ? 'إيقاف مؤقت' : clipEnded ? 'استمع مرة أخرى' : 'استمع'}
                         </button>
                     )}
+                    {clipErr && clipErr.at === i && <p className="fm-warn">{clipErr.msg}</p>}
                     <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
                 </div>
                 <div className="fm-answers">
@@ -697,7 +742,9 @@ export function UnitExam({
                         className="fm-cta"
                         onClick={() => {
                             if (i + 1 >= total) { setDone(true); return; }
-                            setI(i + 1); setPick(null); setChecked(false);
+                            setI(i + 1); setPick(null); setChecked(false); setClipErr(null);
+                            setClipPlaying(false); setClipEnded(false);
+                            if (player.current && !player.current.paused) player.current.pause();
                         }}
                     >
                         {i + 1 >= total ? 'أنهِ الامتحان' : 'التالي'}
