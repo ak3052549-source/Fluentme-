@@ -175,9 +175,15 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard, heard }: { unitId:
                                         </>
                                     ) : null}
                                 </span>
-                                <span className={'fm-wrowspk' + (broken ? ' fm-wrowspk-off' : '') + (heard && heard[w.id] ? ' fm-wrowspk-heard' : '')}>
-                                    <Icon name={heard && heard[w.id] ? 'check' : broken ? 'mute' : 'speaker'} />
+                                {/* The speaker stays: a word heard once is still a
+                                    word a learner may want again. The tick sits
+                                    beside it rather than in its place. */}
+                                <span className={'fm-wrowspk' + (broken ? ' fm-wrowspk-off' : '')}>
+                                    <Icon name={broken ? 'mute' : 'speaker'} />
                                 </span>
+                                {heard && heard[w.id] ? (
+                                    <span className="fm-wrowspk fm-wrowspk-heard" aria-label="مسموعة"><Icon name="check" /></span>
+                                ) : null}
                             </button>
                         ))}
                     </div>

@@ -491,6 +491,7 @@ export function App() {
             {grammarId && (
                 <AppFrame>
                     <GrammarRun
+                        key={grammarId}
                         pointId={grammarId}
                         onExit={() => setGrammarId(null)}
                         onFinish={(ok) => {
@@ -507,6 +508,7 @@ export function App() {
             {returnUnit && (
                 <AppFrame>
                     <GrammarReturn
+                        key={returnUnit}
                         unitId={returnUnit}
                         onExit={() => setReturnUnit(null)}
                         onDone={() => {
@@ -546,6 +548,7 @@ export function App() {
             {examUnit && hasExam(examUnit) && (
                 <AppFrame>
                     <UnitExam
+                        key={examUnit}
                         unitId={examUnit}
                         onExit={() => setExamUnit(null)}
                         onScored={(passed, score, total) => {
@@ -579,6 +582,7 @@ export function App() {
             {drillUnit && (
                 <AppFrame>
                     <Drill
+                        key={drillUnit}
                         unitId={drillUnit}
                         onExit={() => setDrillUnit(null)}
                         onDone={() => {
@@ -606,6 +610,7 @@ export function App() {
             {wordsUnit && (
                 <AppFrame>
                     <UnitWords
+                        key={wordsUnit}
                         unitId={wordsUnit}
                         onExit={() => { setWordsUnit(null); backToPlace(); }}
                         heard={((p as any).heard || {})}
@@ -621,6 +626,7 @@ export function App() {
             {talkDlg && (
                 <AppFrame>
                     <UnitTalk
+                        key={talkDlg}
                         dialogueId={talkDlg}
                         unitTitle={(D.units.find((u: any) => u.id === talkUnit) || {}).title_ar || ''}
                         onExit={() => { setTalkUnit(null); setTalkDlg(null); }}
