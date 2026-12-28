@@ -70,7 +70,7 @@ export const A2U6_GRAMMAR: any[] = [
             },
             {
                 "kind": "fix",
-                "wrong": "Walk across the street to the corner.",
+                "wrong": "Walk through the street to the corner.",
                 "accept": [
                     "Walk along the street to the corner."
                 ],
