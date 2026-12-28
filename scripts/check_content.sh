@@ -256,6 +256,8 @@ TESTS=(
     item_stem_test
     fix_item_test
     drill_options_test
+    capitals_test
+    choice_distractor_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.

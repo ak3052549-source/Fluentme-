@@ -409,37 +409,37 @@ export const A2U8_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "we are presenting the plan on Thursday, and the room is booked.",
-                        "we will presenting the plan on Thursday, and the room is booked.",
-                        "we present the plan on Thursday, and the room is booked.",
-                        "we are about to present the plan on Thursday, and the room is booked."
+                        "We are presenting the plan on Thursday, and the room is booked.",
+                        "We will presenting the plan on Thursday, and the room is booked.",
+                        "We are present the plan on Thursday, and the room is booked.",
+                        "We presenting the plan on Thursday, and the room is booked."
                     ],
                     "answer": 0,
-                    "why": "A plan already arranged takes the present continuous."
+                    "why": "A plan already arranged takes the present continuous: are presenting. The other three break the form itself, not the choice of form."
                 },
                 {
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "i think i ask for the later slot after all.",
-                        "i think i am asking for the later slot after all.",
-                        "i think i will ask for the later slot after all.",
-                        "i think i am about asking for the later slot after all."
+                        "I think I ask for the later slot after all.",
+                        "I think I am asking for the later slot after all.",
+                        "I think I will ask for the later slot after all.",
+                        "I think I am about asking for the later slot after all."
                     ],
                     "answer": 2,
-                    "why": "A decision made as you speak takes will."
+                    "why": "A decision made as you speak takes will. Asking and am asking describe the act, and am about asking is not a form English has."
                 },
                 {
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "she will booking the venue in the spring, she has decided.",
-                        "she is going to book the venue in the spring, she has decided.",
-                        "she books the venue in the spring, she has decided.",
-                        "she is booking the venue in the spring, she has decided to."
+                        "She will booking the venue in the spring, she has decided.",
+                        "She is going to book the venue in the spring, she has decided.",
+                        "She going to book the venue in the spring, she has decided.",
+                        "She is going to booking the venue in the spring, she has decided."
                     ],
                     "answer": 1,
-                    "why": "An intention already decided but not arranged takes going to."
+                    "why": "An intention already decided but not arranged takes going to: is going to book. The other three break the form itself."
                 }
             ],
             "words_used": [
