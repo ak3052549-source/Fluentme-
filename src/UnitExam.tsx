@@ -6,6 +6,7 @@ import React, { useState } from 'react';
 import { sameEnglish, sameGloss } from './meaning';
 import { D } from './data';
 import { EXAM_UNITS } from './examUnits';
+import { A2U1_EXAM } from './data/a2u1exam';
 import { B2U1_EXAM } from './data/b2u1exam';
 import { B2U2_EXAM } from './data/b2u2exam';
 import { B2U3_EXAM } from './data/b2u3exam';
@@ -204,6 +205,7 @@ export function pickWordItems(pool: any[], metWords: any[], askedIds: Set<string
 // words instead of the exam the course had written, and the pass was recorded
 // either way. A map cannot be short by accident.
 export const STORED_EXAMS: Record<string, any[]> = {
+    A2U1: A2U1_EXAM,
     B2U1: B2U1_EXAM,
     B2U2: B2U2_EXAM,
     B2U3: B2U3_EXAM,

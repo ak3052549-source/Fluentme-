@@ -137,7 +137,7 @@ public/wordaudio/A2U1G-43-gloss.mp3	يلاحظ
 public/wordaudio/A2U1G-44-gloss.mp3	واضح
 
 ## example sentences (voice Charon), 44
-public/wordaudio/A2U1S-1-sentence.mp3	Are you our new colleague?
+public/wordaudio/A2U1S-1-sentence.mp3	A new colleague asks me about the office on his first day.
 public/wordaudio/A2U1S-2-sentence.mp3	Could I speak to the manager, please?
 public/wordaudio/A2U1S-3-sentence.mp3	My boss is in a meeting now.
 public/wordaudio/A2U1S-4-sentence.mp3	Our team has five people.
@@ -148,7 +148,7 @@ public/wordaudio/A2U1S-8-sentence.mp3	A visitor is waiting at the entrance.
 public/wordaudio/A2U1S-9-sentence.mp3	The customer is waiting for an answer.
 public/wordaudio/A2U1S-10-sentence.mp3	The staff have a meeting every Monday.
 public/wordaudio/A2U1S-11-sentence.mp3	I'm glad to meet you.
-public/wordaudio/A2U1S-12-sentence.mp3	Could you introduce me to the team?
+public/wordaudio/A2U1S-12-sentence.mp3	The manager will introduce every new colleague to the team.
 public/wordaudio/A2U1S-13-sentence.mp3	Sure, no problem at all.
 public/wordaudio/A2U1S-14-sentence.mp3	Could you do me a favour?
 public/wordaudio/A2U1S-15-sentence.mp3	Could you help me with this form?
@@ -158,25 +158,25 @@ public/wordaudio/A2U1S-18-sentence.mp3	Please sign here.
 public/wordaudio/A2U1S-19-sentence.mp3	The printer is not working today.
 public/wordaudio/A2U1S-20-sentence.mp3	I sent you an email this morning.
 public/wordaudio/A2U1S-21-sentence.mp3	Could you repeat that, please?
-public/wordaudio/A2U1S-22-sentence.mp3	Could you speak slowly, please?
-public/wordaudio/A2U1S-23-sentence.mp3	Could I borrow your pen?
+public/wordaudio/A2U1S-22-sentence.mp3	He speaks slowly so everyone can follow him.
+public/wordaudio/A2U1S-23-sentence.mp3	My brother will borrow my umbrella again this winter.
 public/wordaudio/A2U1S-24-sentence.mp3	Could you lend me your phone?
 public/wordaudio/A2U1S-25-sentence.mp3	Could you explain that again?
 public/wordaudio/A2U1S-26-sentence.mp3	I don't understand this word.
 public/wordaudio/A2U1S-27-sentence.mp3	What does this word mean?
-public/wordaudio/A2U1S-28-sentence.mp3	How do you spell your name?
+public/wordaudio/A2U1S-28-sentence.mp3	The teacher will spell my name slowly on the board.
 public/wordaudio/A2U1S-29-sentence.mp3	I can't hear you well.
 public/wordaudio/A2U1S-30-sentence.mp3	Anything else?
-public/wordaudio/A2U1S-31-sentence.mp3	I introduced myself to the staff this morning.
+public/wordaudio/A2U1S-31-sentence.mp3	I taught myself to use the new system.
 public/wordaudio/A2U1S-32-sentence.mp3	Please help yourself to coffee.
 public/wordaudio/A2U1S-33-sentence.mp3	Don't worry about it.
 public/wordaudio/A2U1S-34-sentence.mp3	Sorry, that was my mistake.
-public/wordaudio/A2U1S-35-sentence.mp3	The office is quiet in the morning.
+public/wordaudio/A2U1S-35-sentence.mp3	The street is quiet after nine in the evening.
 public/wordaudio/A2U1S-36-sentence.mp3	The music is too loud.
 public/wordaudio/A2U1S-37-sentence.mp3	I'm busy this morning.
 public/wordaudio/A2U1S-38-sentence.mp3	Are you free after lunch?
 public/wordaudio/A2U1S-39-sentence.mp3	I came early on my first day.
-public/wordaudio/A2U1S-40-sentence.mp3	We have a break at eleven.
+public/wordaudio/A2U1S-40-sentence.mp3	We take a short break every two hours.
 public/wordaudio/A2U1S-41-sentence.mp3	Could I have a photocopy, please?
 public/wordaudio/A2U1S-42-sentence.mp3	Reception is on the ground floor.
 public/wordaudio/A2U1S-43-sentence.mp3	I didn't notice the sign.

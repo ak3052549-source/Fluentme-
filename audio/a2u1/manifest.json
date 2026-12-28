@@ -755,7 +755,7 @@
  "sentence_clips": [
   {
    "file": "public/wordaudio/A2U1S-1-sentence.mp3",
-   "text": "Are you our new colleague?",
+   "text": "A new colleague asks me about the office on his first day.",
    "voice": "Charon"
   },
   {
@@ -810,7 +810,7 @@
   },
   {
    "file": "public/wordaudio/A2U1S-12-sentence.mp3",
-   "text": "Could you introduce me to the team?",
+   "text": "The manager will introduce every new colleague to the team.",
    "voice": "Charon"
   },
   {
@@ -860,12 +860,12 @@
   },
   {
    "file": "public/wordaudio/A2U1S-22-sentence.mp3",
-   "text": "Could you speak slowly, please?",
+   "text": "He speaks slowly so everyone can follow him.",
    "voice": "Charon"
   },
   {
    "file": "public/wordaudio/A2U1S-23-sentence.mp3",
-   "text": "Could I borrow your pen?",
+   "text": "My brother will borrow my umbrella again this winter.",
    "voice": "Charon"
   },
   {
@@ -890,7 +890,7 @@
   },
   {
    "file": "public/wordaudio/A2U1S-28-sentence.mp3",
-   "text": "How do you spell your name?",
+   "text": "The teacher will spell my name slowly on the board.",
    "voice": "Charon"
   },
   {
@@ -905,7 +905,7 @@
   },
   {
    "file": "public/wordaudio/A2U1S-31-sentence.mp3",
-   "text": "I introduced myself to the staff this morning.",
+   "text": "I taught myself to use the new system.",
    "voice": "Charon"
   },
   {
@@ -925,7 +925,7 @@
   },
   {
    "file": "public/wordaudio/A2U1S-35-sentence.mp3",
-   "text": "The office is quiet in the morning.",
+   "text": "The street is quiet after nine in the evening.",
    "voice": "Charon"
   },
   {
@@ -950,7 +950,7 @@
   },
   {
    "file": "public/wordaudio/A2U1S-40-sentence.mp3",
-   "text": "We have a break at eleven.",
+   "text": "We take a short break every two hours.",
    "voice": "Charon"
   },
   {

@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.join(unit_files.ROOT, 'scripts'))
 import build_c1_packet as C1  # noqa: E402
 import build_packets as B2  # noqa: E402
 import build_a1_packet as A1  # noqa: E402
+import build_a2_packet as A2  # noqa: E402
 
 
 def printed_b2(lines, key):
@@ -73,7 +74,8 @@ def main():
     checked = {}
     deferred = []
     item_count = 0
-    builders = {'b2': B2.unit_lines, 'c1': C1.unit_lines, 'a1': A1.unit_lines}
+    builders = {'b2': B2.unit_lines, 'c1': C1.unit_lines, 'a1': A1.unit_lines,
+                'a2': A2.unit_lines}
     if not files:
         print('FAIL: no exam files matched; the packet check asserted nothing')
         return 1
