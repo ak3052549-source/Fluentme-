@@ -15,7 +15,7 @@ start=$1; end=$2
 # next run, so the log is kept per run and the ten newest runs are kept.
 LOGDIR="/tmp/content-logs/$(date +%Y%m%d-%H%M%S)-$$-$start-$end"
 mkdir -p "$LOGDIR" || exit 1
-ls -1dt /tmp/content-logs/*/ 2>/dev/null | tail -n +11 | xargs -r rm -rf
+ls -1dt /tmp/content-logs/*/ 2>/dev/null | tail -n +41 | xargs -r rm -rf
 mapfile -t tests < <(bash scripts/check_content.sh --list)
 # One gate run at a time, same reason as check_content.sh. Taken after the list is
 # read so that reading the list is never blocked.

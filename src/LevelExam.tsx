@@ -185,10 +185,18 @@ export function buildLevelItems(level: string): LevelItem[] {
     // which item of that unit, while the coverage stays the whole level.
     const order = shuffle(units.map((u) => u.id));
     const KINDS: Section[] = ['pattern', 'grammar', 'listen', 'word'];
+    // A unit that can supply only one section goes first. The sections are already
+    // taken scarcest-budget-first, but a unit with a single kind of item can still
+    // lose its only budget to the units that come before it in the shuffle, and then
+    // the paper never asks about it at all: B2U39 and C1U28 did exactly that, on a
+    // paper that still had forty items. The same rule the sections use among
+    // themselves, applied to the units.
+    const width = (id: string) => KINDS.filter((k) => (pools[k][id] || []).length > 0).length;
+    const first = order.slice().sort((a, b) => width(a) - width(b));
     // One pass over every unit: each takes a section it can supply, preferring the
     // scarcest budget first and starting the preference at a different point per
     // unit, so the sections spread instead of the first units taking the patterns.
-    order.forEach((unitId, i) => {
+    first.forEach((unitId, i) => {
         if (used[unitId]) return;
         const pref = KINDS.map((_, n) => KINDS[(n + i) % KINDS.length]);
         for (const k of pref) {
@@ -201,7 +209,8 @@ export function buildLevelItems(level: string): LevelItem[] {
     while (guard < 400) {
         guard += 1;
         let took = false;
-        for (const unitId of order) {
+        // A unit nobody has asked about yet comes before a unit asked twice.
+        for (const unitId of order.slice().sort((a, b) => (used[a] || 0) - (used[b] || 0))) {
             for (const k of KINDS) {
                 if (budget[k] > 0 && take(unitId, k)) { took = true; break; }
             }

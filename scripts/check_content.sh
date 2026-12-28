@@ -284,7 +284,7 @@ fi
 # overwritten file per test is what made the 166-227 failure undiagnosable.
 LOGDIR="/tmp/content-logs/$(date +%Y%m%d-%H%M%S)-$$-all"
 mkdir -p "$LOGDIR" || exit 1
-ls -1dt /tmp/content-logs/*/ 2>/dev/null | tail -n +11 | xargs -r rm -rf
+ls -1dt /tmp/content-logs/*/ 2>/dev/null | tail -n +41 | xargs -r rm -rf
 
 # One gate run at a time. A killed shell call does not always kill the tests it
 # started, so a second run can find the first still going - two runs over the same

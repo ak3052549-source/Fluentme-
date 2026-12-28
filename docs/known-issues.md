@@ -138,3 +138,11 @@ test flake: the same tree really does produce a B2 paper that never asks about o
 of its units. The fix is to make the unit order round-robin so every unit is asked
 about before any unit is asked twice; until then the gate can go red on any run,
 and the red is honest.
+
+**Fixed at 01:32.** Reproduced on the first try once the test printed which units:
+B2U39 and C1U28, both units that can supply only one kind of item, losing their
+one budget to units earlier in the shuffle. The first pass now orders the units
+fewest-sections-first, the same rule the sections already use among themselves,
+and the wrap pass offers an unasked unit before a unit asked twice. Twelve
+consecutive builds after the change ask about every unit; the same test failed on
+the first build before it.
