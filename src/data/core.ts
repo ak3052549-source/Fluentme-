@@ -3043,7 +3043,7 @@ export const CORE: any = {
             "title_ar": "like و would like",
             "title_en": "like / love / hate + -ing: would like",
             "book_ref": "",
-            "rule_ar": "بعد like و love و hate يأتي اسم أو فعل مع ing:\nI like tea\n، و\nI like reading.\nو\nwould like\nللطلب:\nI would like some water.",
+            "rule_ar": "بعد like و love و hate يأتي اسم، أو فعل مع ing، أو to + الفعل:\nI like tea\n، و\nI like reading.\n، و\nI like to read.\nالصيغتان صحيحتان.\nو\nwould like\nللطلب:\nI would like some water.",
             "forms": [
                 {
                     "label": "+ اسم",
@@ -3058,7 +3058,7 @@ export const CORE: any = {
                     "example": "I would like some water."
                 }
             ],
-            "common_mistake_ar": "الفعل بعد like يأخذ ing\nالخطأ|\nI like read\nالصواب|\nI like reading\n",
+            "common_mistake_ar": "الفعل بعد like يأخذ ing أو to + الفعل، ولا يأتي مجردًا\nالخطأ|\nI like read\nالصواب|\nI like reading. / I like to read.\n",
             "example": "I like tea. / I like reading. / I would like some water.",
             "examples": [
                 "I like tea.",
@@ -3084,10 +3084,10 @@ export const CORE: any = {
                     "options": [
                         "reading",
                         "read",
-                        "to read reads"
+                        "reads"
                     ],
                     "answer": 0,
-                    "why": "بعد like الفعل + ing."
+                    "why": "بعد like الفعل مع ing أو to + الفعل: I like reading = I like to read. أما read وحدها فخطأ."
                 },
                 {
                     "kind": "fix",
