@@ -48,7 +48,7 @@ export const C2U12_GRAMMAR = [
             "q": "Which sentence is correct?",
             "options": [
                 "all i did was sign the order, and the office carried it out.",
-                "all i did was to sign the order, and the office carried it out.",
+                "all i did was to signing the order, and the office carried it out.",
                 "all i did was signed the order, and the office carried it out.",
                 "all i did was signing the order, and the office carried it out."
             ],

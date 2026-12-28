@@ -281,7 +281,7 @@ export const B2U37_GRAMMAR = [
                     "q": "Which sentence is correct?",
                     "options": [
                         "He said the path is closed, and it still is.",
-                        "He said the path was closed, and it still is.",
+                        "He said the path closed was, and it still is.",
                         "He said the path is closed, and it still was.",
                         "He said the path will be closed, and it still is."
                     ],
@@ -304,10 +304,10 @@ export const B2U37_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "He said he did not sign the deed, and he still has not.",
+                        "He said he did not signed the deed, and he still has not.",
                         "He said he has not signed the deed, and he still has not.",
                         "He said he has not sign the deed, and he still has not.",
-                        "He said he had not signed the deed, and he still has not."
+                        "He said he not had signed the deed, and he still has not."
                     ],
                     "answer": 1,
                     "why": "The present perfect stays when its result is still true."

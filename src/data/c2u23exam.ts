@@ -71,7 +71,7 @@ export const C2U23_EXAM = [
         "kind": "grammar",
         "prompt": "Which sentence sets a limit on the claim?",
         "options": [
-            "the reading holds to the extent the file is complete.",
+            "the reading holds to the extent that the file complete is.",
             "the reading holds to the extent of the file is complete.",
             "the reading holds to the extent that because the file is complete."
         ,

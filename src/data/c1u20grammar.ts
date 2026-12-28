@@ -116,7 +116,7 @@ export const C1U20_GRAMMAR = [
                     "q": "Which sentence is correct?",
                     "options": [
                         "she must have been reading the file when the meeting began.",
-                        "she must have read the file when the meeting began.",
+                        "she must have been read the file when the meeting began.",
                         "she must been reading the file when the meeting began.",
                         "she must have reading the file when the meeting began."
                     ],

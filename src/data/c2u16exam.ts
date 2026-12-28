@@ -16,7 +16,7 @@ export const C2U16_EXAM = [
       "options": [ "conscientious", "painstaking","undervalued", "industrious"], "answer": 2,
       "why": "Undervalued means paid and regarded below what the work is worth." },
     { "kind": "grammar", "q": "Which sentence is correct?",
-      "options": ["the work done, she counted the trays and left.",
+      "options": ["the work doing, she counted the trays and left.",
                   "the work did, she counted the trays and left.",
                   "the work done and she counted the trays and left.",
                   "the work done, she counted the tray and leave."], "answer": 0,

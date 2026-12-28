@@ -49,7 +49,7 @@ export const C2U21_GRAMMAR = [
                 "options": [
                     "he talks about her as if she were still in the next room.",
                     "he talks about her as if she is still in the next room.",
-                    "he talks about her as if she was still in the next room.",
+                    "he talks about her as if she are still in the next room.",
                     "he talks about her as if she be still in the next room."
                 ],
                 "answer": 0,

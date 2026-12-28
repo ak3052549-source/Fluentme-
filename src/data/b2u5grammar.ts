@@ -42,7 +42,7 @@ export const B2U5_GRAMMAR = [
         "q": "Which sentence is correct?",
         "options": [
           "the rules require that each member attend two meetings a year.",
-          "the rules require that each member attends two meetings a year.",
+          "the rules require that each member will attends two meetings a year.",
           "the rules require that each member attending two meetings a year.",
           "the rules require that each member to attend two meetings a year."
         ],

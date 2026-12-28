@@ -72,7 +72,7 @@ export const C1U9_EXAM = [
         "prompt": "Which sentence is correct?",
         "options": [
             "The panel recommends that the trial begin in March.",
-            "The panel recommends that the trial begins in March.",
+            "The panel recommends that the trial beginning in March.",
             "The panel recommends that the trial to begin in March.",
             "The panel recommends that the trial will begins in March."
         ],
@@ -84,7 +84,7 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "I suggest that the second site is closed.",
+            "I suggest that the second site being closed.",
             "I suggest that the second site to be closed.",
             "I suggest that the second site been closed."
         ,
@@ -97,7 +97,7 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "They insisted that the report remains unpublished.",
+            "They insisted that the report be remaining unpublished.",
             "They insisted that the report remain unpublished.",
             "They insisted the report to remain unpublished.",
             "They insisted that the report remaining unpublished."

@@ -61,7 +61,7 @@ export const C2U23_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence sets the limit of the claim rather than its cause?",
                 "options": [
-                    "the argument holds to the extent the figures are right.",
+                    "the argument holds to the extent that the figures right are.",
                     "the argument holds to the extent of the figures are right.",
                     "the argument holds to the extent that the figures are right.",
                     "the argument holds to the extent that because the figures are right."
