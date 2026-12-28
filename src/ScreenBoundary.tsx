@@ -14,6 +14,35 @@ import React from 'react';
 // it in the app.
 type BoundaryState = { err: any; nonce: number };
 
+// A tab that stays open across a deploy asks for a lazy chunk that the new
+// deploy has replaced, and the old document cannot fetch it: "Failed to fetch
+// dynamically imported module". Offering "حاول مرة أخرى" there is a button that
+// cannot work - the document is still the old one. The only recovery is to
+// reload, which fetches the new document and its chunks.
+export function isChunkError(message: string): boolean {
+    return /Failed to fetch dynamically imported module|Importing a module script failed|error loading dynamically imported module|ChunkLoadError/i.test(
+        message || ''
+    );
+}
+
+const RELOAD_KEY = 'fm.chunkreload';
+const RELOAD_WINDOW_MS = 30000;
+
+// Reload once. The guard is what stops a genuine, repeatable chunk failure from
+// becoming a reload loop: a second failure inside the window means reloading did
+// not help, so the card is shown instead of trying again.
+export function reloadForChunk(): boolean {
+    try {
+        const last = Number(sessionStorage.getItem(RELOAD_KEY) || 0);
+        if (Date.now() - last < RELOAD_WINDOW_MS) return false;
+        sessionStorage.setItem(RELOAD_KEY, String(Date.now()));
+    } catch {
+        /* no session storage: reload anyway, the window guard is best effort */
+    }
+    window.location.reload();
+    return true;
+}
+
 function record(err: any, info: any) {
     try {
         const key = 'fm.err';
@@ -50,24 +79,41 @@ export class ScreenBoundary extends React.Component<{ children: React.ReactNode 
     }
 
     componentDidCatch(err: any, info: any) {
+        const message = String((err && err.message) || err || '');
+        if (isChunkError(message) && reloadForChunk()) {
+            // The page is reloading with the new document; nothing to draw.
+            return;
+        }
         record(err, info);
     }
 
     render() {
         if (this.state.err) {
+            const chunk = isChunkError(String((this.state.err && this.state.err.message) || this.state.err || ''));
             return (
                 <div className="fm-screen fm-fill">
                     <div className="fm-body">
                         <div className="fm-bigcard fm-center">
                             <h2 className="fm-bigh">حدث خطأ</h2>
-                            <p className="fm-dim">تقدّمك محفوظ. جرّب فتح الشاشة مرة أخرى.</p>
-                            <button
-                                type="button"
-                                className="fm-cta"
-                                onClick={() => this.setState({ err: null, nonce: this.state.nonce + 1 })}
-                            >
-                                حاول مرة أخرى
-                            </button>
+                            {chunk ? (
+                                <>
+                                    {/* Reloading did not fix it a moment ago, so a
+                                        button that reloads again would fail the same
+                                        way. Say what to do instead. */}
+                                    <p className="fm-dim">تعذّر تحميل هذه الشاشة. تقدّمك محفوظ. أغلق التطبيق وافتحه من جديد.</p>
+                                </>
+                            ) : (
+                                <>
+                                    <p className="fm-dim">تقدّمك محفوظ. جرّب فتح الشاشة مرة أخرى.</p>
+                                    <button
+                                        type="button"
+                                        className="fm-cta"
+                                        onClick={() => this.setState({ err: null, nonce: this.state.nonce + 1 })}
+                                    >
+                                        حاول مرة أخرى
+                                    </button>
+                                </>
+                            )}
                         </div>
                     </div>
                 </div>
