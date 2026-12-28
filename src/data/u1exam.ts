@@ -104,7 +104,7 @@ export const U1_EXAM = [
             "Is your friend from Italy?"
         ],
         "answer": 3,
-        "why": "A be-question puts is before the subject: Is your friend from Italy? The first breaks G13's rule that be takes no do-support, the second is a statement and not a question at all, and the third uses are with one friend, which breaks G11's table."
+        "why": "A be-question puts is before the subject: Is your friend from Italy? The first breaks the rule that be takes no do-support, the second is a statement and not a question at all, and the third uses are with one friend, where the verb has to be is."
     },
     {
         "kind": "pattern",

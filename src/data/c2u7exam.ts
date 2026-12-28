@@ -45,7 +45,7 @@ export const C2U7_EXAM = [
             "omission"
         ],
         "answer": 3,
-        "why": "The card is C2U3-12, from a rebuilt unit: an omission is a leaving out that the record does not mark."
+        "why": "An omission is something left out that the record does not mark."
     },
     {
         "kind": "word",
@@ -58,7 +58,7 @@ export const C2U7_EXAM = [
             "cogent"
         ],
         "answer": 2,
-        "why": "The card is C2U1-12, from a rebuilt unit: specious reasoning looks valid and is not, which is what two right numbers from different years make."
+        "why": "Specious reasoning looks valid and is not, which is what two right numbers from different years make."
     },
     {
         "kind": "pattern",

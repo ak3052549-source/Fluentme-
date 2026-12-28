@@ -24,7 +24,7 @@ export const C2U5_EXAM = [
             "tenable"
         ],
         "answer": 2,
-        "why": "Ostensible is the reason given, which the text puts forward and has an interest in; the file shows the reason at work. The card is C2U1-6, from a rebuilt unit."
+        "why": "Ostensible is the reason given, which the text puts forward and has an interest in, and which the passage then shows at work."
     },
     {
         "kind": "word",
@@ -50,7 +50,7 @@ export const C2U5_EXAM = [
         ,
             "purports"],
         "answer": 3,
-        "why": "To purport is to claim to be or do something, with the claim left open to testing. The card is C2U3-22, from a rebuilt unit."
+        "why": "To purport is to claim to be or do something, with the claim left open to testing."
     },
     {
         "kind": "word",

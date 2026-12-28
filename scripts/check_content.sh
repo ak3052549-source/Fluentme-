@@ -248,6 +248,7 @@ TESTS=(
     grammar_exam_coverage_test
     lesson_counter_test
     order_card_test
+    learner_text_id_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.

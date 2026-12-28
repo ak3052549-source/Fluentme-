@@ -50,7 +50,7 @@ export const C2U4_EXAM = [
         ,
             "dual"],
         "answer": 3,
-        "why": "The card is C2U4-22, from this unit: dual means having two purposes at once."
+        "why": "Dual means having two purposes at once."
     },
     {
         "kind": "word",
