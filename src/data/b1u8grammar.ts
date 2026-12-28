@@ -207,10 +207,10 @@ export const B1U8_GRAMMAR: any[] = [
                     "kind": "say",
                     "prompt_ar": "قل إن القطار كان قد غادر قبل أن تصل.",
                     "accept": [
-                        "The train had left before I arrived.",
-                        "The train had already left before I arrived."
+                        "The train had left before you arrived.",
+                        "The train had already left before you arrived."
                     ],
-                    "why": "الحدث الأسبق had left ، ثم before I arrived."
+                    "why": "الحدث الأسبق had left ، ثم before you arrived. تصل في العربية للمخاطب، فالجواب you arrived لا I arrived."
                 }
             ],
             "words_used": [
@@ -322,10 +322,10 @@ export const B1U8_GRAMMAR: any[] = [
                     "kind": "say",
                     "prompt_ar": "تقول إنك كنت تنوي الاتصال به لكن الهاتف نفد شحنه.",
                     "accept": [
-                        "I was going to call you, but my phone died.",
-                        "I was going to call you but my phone died."
+                        "I was going to call him, but my phone died.",
+                        "I was going to call him but my phone died."
                     ],
-                    "why": "I was going to call you, but my phone died."
+                    "why": "I was going to call him, but my phone died. به في العربية ضمير غائب، فالجواب him لا you."
                 }
             ],
             "quiz_ids": [],
