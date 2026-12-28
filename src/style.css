@@ -219,7 +219,11 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 .fm-playbtn { width: 96px; height: 96px; border-radius: 50%; border: 3px solid var(--clay-d); background: linear-gradient(160deg, var(--saffron), var(--clay)); color: #fff; font-size: 38px; cursor: pointer; margin: 4px 0 6px; box-shadow: 0 5px 0 var(--clay-d); }
 .fm-playbtn.fm-playing { animation: fmpulse .9s ease-in-out infinite; }
 @keyframes fmpulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.06); } }
-.fm-slow { background: none; border: 1.5px solid var(--line2); border-radius: 999px; padding: 6px 12px; font-size: 12.5px; color: var(--dim2); cursor: pointer; margin-bottom: 14px; font-family: inherit; }
+/* The slow-play control sat between the speaker and the answer stack drawn as a
+   pill of the same family as the options, and a walker read it as an answer twice.
+   It is a control, not an answer: dashed outline, square corners, smaller than the
+   smallest option text, so nothing about it matches a choice. */
+.fm-slow { background: none; border: 1px dashed var(--line2); border-radius: 7px; padding: 3px 8px; font-size: 10.5px; color: var(--dim2); opacity: .9; cursor: pointer; margin-bottom: 18px; font-family: inherit; }
 .fm-hint { font-size: 17px; color: var(--dim2); margin: 2px 0 14px; text-align: center; }
 .fm-built { min-height: 62px; width: 100%; border-bottom: 2px dashed var(--line2); display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 0; margin-bottom: 14px; align-content: flex-start; }
 .fm-bank { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
