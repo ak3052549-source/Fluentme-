@@ -359,14 +359,13 @@ export const A2U1_GRAMMAR: any[] = [
                 "why": "How ثم do ثم الفاعل ثم الفعل."
             },
             {
-                "kind": "answer",
-                "q": "When is the break?",
+                "kind": "say",
+                "prompt_ar": "تسأل زميلك متى تكون الاستراحة.",
                 "accept": [
-                    "At eleven.",
-                    "The break is at eleven.",
-                    "It is at eleven."
+                    "When is the break?",
+                        "When's the break?"
                 ],
-                "why": "الجواب عن الوقت يبدأ بالوقت نفسه."
+                "why": "السؤال عن الوقت بأداة الاستفهام: when ثم is ثم الفاعل."
             }
         ]
     },
@@ -481,13 +480,12 @@ export const A2U1_GRAMMAR: any[] = [
                 "why": "Do ثم الفاعل ثم المصدر."
             },
             {
-                "kind": "answer",
-                "q": "Does the printer work?",
+                "kind": "say",
+                "prompt_ar": "تسأل زميلك إن كانت الطابعة تعمل. الطابعة آلة، والفعل هنا فعل عادي.",
                 "accept": [
-                    "Yes, it does.",
-                    "No, it doesn't."
+                    "Does the printer work?"
                 ],
-                "why": "الجواب القصير: Yes, it does. / No, it doesn't."
+                "why": "مع الفعل العادي: does ثم الفاعل ثم الفعل في المصدر، بلا s."
             }
         ]
     },
@@ -597,13 +595,13 @@ export const A2U1_GRAMMAR: any[] = [
                 "why": "aren't ثم الصفة."
             },
             {
-                "kind": "answer",
-                "q": "Are you waiting for the manager?",
+                "kind": "say",
+                "prompt_ar": "تقول إنك لا تنتظر المدير الآن.",
                 "accept": [
-                    "No, I'm not.",
-                    "No, I am not."
+                    "I am not waiting for the manager.",
+                        "I'm not waiting for the manager."
                 ],
-                "why": "الجواب المنفي: No, I'm not."
+                "why": "النفي في المضارع المستمر: am/is/are ثم not ثم الفعل بـ ing."
             }
         ]
     },
@@ -713,13 +711,12 @@ export const A2U1_GRAMMAR: any[] = [
                 "why": "Is ثم الفاعل ثم الفعل + ing."
             },
             {
-                "kind": "answer",
-                "q": "Is she using the printer?",
+                "kind": "say",
+                "prompt_ar": "تسأل إن كانت هي تستخدم الطابعة الآن.",
                 "accept": [
-                    "Yes, she is.",
-                    "No, she isn't."
+                    "Is she using the printer?"
                 ],
-                "why": "الجواب القصير: Yes, she is. / No, she isn't."
+                "why": "السؤال في المضارع المستمر: is ثم الفاعل ثم الفعل بـ ing."
             }
         ]
     },
@@ -830,14 +827,12 @@ export const A2U1_GRAMMAR: any[] = [
                 "why": "الأداة ثم does ثم الفاعل ثم المصدر."
             },
             {
-                "kind": "answer",
-                "q": "Where do you work?",
+                "kind": "say",
+                "prompt_ar": "تسأل زميلك الجديد أين يعمل.",
                 "accept": [
-                    "At the reception.",
-                    "I work at the reception.",
-                    "In an office."
+                    "Where do you work?"
                 ],
-                "why": "الجواب يذكر المكان."
+                "why": "أداة الاستفهام where ثم do ثم الفاعل ثم الفعل في المصدر."
             }
         ]
     }

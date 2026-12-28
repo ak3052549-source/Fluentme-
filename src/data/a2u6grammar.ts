@@ -367,14 +367,12 @@ export const A2U6_GRAMMAR: any[] = [
                 "why": "الفاعل ثم mustn't ثم المصدر."
             },
             {
-                "kind": "answer",
-                "q": "Must I turn here?",
+                "kind": "say",
+                "prompt_ar": "تسأل إن كان عليك أن تنعطف هنا.",
                 "accept": [
-                    "Yes, you must.",
-                    "No, you needn't.",
-                    "No, you don't have to."
+                    "Must I turn here?"
                 ],
-                "why": "الجواب: Yes, you must. / No, you needn't."
+                "why": "السؤال عن الالتزام: Must ثم الفاعل ثم الفعل في المصدر."
             }
         ]
     },

@@ -347,13 +347,12 @@ export const A2U2_GRAMMAR: any[] = [
                 "why": "That ثم الاسم المفرد."
             },
             {
-                "kind": "answer",
-                "q": "Are these boots leather?",
+                "kind": "say",
+                "prompt_ar": "تسأل عن حذاء (جمع قريب منك) هل هو من الجلد.",
                 "accept": [
-                    "Yes, they are.",
-                    "No, they aren't."
+                    "Are these boots leather?"
                 ],
-                "why": "الجواب القصير: Yes, they are."
+                "why": "these للجمع القريب، والسؤال عنها بـ are."
             }
         ]
     },
@@ -462,13 +461,12 @@ export const A2U2_GRAMMAR: any[] = [
                 "why": "The ثم الاسم الجمع ثم are."
             },
             {
-                "kind": "answer",
-                "q": "Are the shelves full?",
+                "kind": "say",
+                "prompt_ar": "تسأل هل الأرفف ممتلئة. جمع shelf شاذ.",
                 "accept": [
-                    "Yes, they are.",
-                    "No, they aren't."
+                    "Are the shelves full?"
                 ],
-                "why": "الجواب القصير: Yes, they are."
+                "why": "جمع shelf هو shelves، والسؤال بـ are."
             }
         ]
     },
@@ -581,13 +579,12 @@ export const A2U2_GRAMMAR: any[] = [
                 "why": "any في السؤال."
             },
             {
-                "kind": "answer",
-                "q": "Do you have any socks in the sale?",
+                "kind": "say",
+                "prompt_ar": "تسأل البائع إن كان لديه أي جوارب في التخفيضات.",
                 "accept": [
-                    "Yes, we do.",
-                    "No, we don't."
+                    "Do you have any socks in the sale?"
                 ],
-                "why": "الجواب القصير: Yes, we do."
+                "why": "any في السؤال، و do مع الفعل have."
             }
         ]
     },
@@ -698,13 +695,12 @@ export const A2U2_GRAMMAR: any[] = [
                 "why": "much مع غير المعدود."
             },
             {
-                "kind": "answer",
-                "q": "How much does it cost?",
+                "kind": "say",
+                "prompt_ar": "تسأل عن ثمن شيء واحد.",
                 "accept": [
-                    "It costs twenty pounds.",
-                    "Twenty pounds."
+                    "How much does it cost?"
                 ],
-                "why": "الجواب يذكر الثمن."
+                "why": "much للسعر، و does مع الفعل cost."
             }
         ]
     },
@@ -815,13 +811,12 @@ export const A2U2_GRAMMAR: any[] = [
                 "why": "الصفة + er ثم than."
             },
             {
-                "kind": "answer",
-                "q": "Is the leather belt more expensive?",
+                "kind": "say",
+                "prompt_ar": "تسأل هل الحزام الجلدي أغلى من غيره.",
                 "accept": [
-                    "Yes, it is.",
-                    "No, it isn't."
+                    "Is the leather belt more expensive?"
                 ],
-                "why": "الجواب القصير: Yes, it is."
+                "why": "المقارنة: more ثم الصفة، والسؤال بـ is."
             }
         ]
     },
@@ -936,13 +931,12 @@ export const A2U2_GRAMMAR: any[] = [
                 "why": "the + est ثم in + المكان."
             },
             {
-                "kind": "answer",
-                "q": "Is it the most expensive brand?",
+                "kind": "say",
+                "prompt_ar": "تسأل هل هي أغلى ماركة.",
                 "accept": [
-                    "Yes, it is.",
-                    "No, it isn't."
+                    "Is it the most expensive brand?"
                 ],
-                "why": "الجواب القصير: Yes, it is."
+                "why": "التفضيل: the most ثم الصفة، والسؤال بـ is."
             }
         ]
     }

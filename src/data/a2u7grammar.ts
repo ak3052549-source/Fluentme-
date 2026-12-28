@@ -351,13 +351,13 @@ export const A2U7_GRAMMAR: any[] = [
                 "why": "الفاعل ثم didn't ثم المصدر."
             },
             {
-                "kind": "answer",
-                "q": "Did the power come back?",
+                "kind": "say",
+                "prompt_ar": "تقول إن الكهرباء لم ترجع.",
                 "accept": [
-                    "No, it didn't.",
-                    "No, the power didn't come back."
+                    "The power didn't come back.",
+                        "The power did not come back."
                 ],
-                "why": "الجواب القصير المنفي: No, it didn't."
+                "why": "النفي في الماضي: didn't ثم الفعل في المصدر."
             }
         ]
     },
@@ -470,13 +470,12 @@ export const A2U7_GRAMMAR: any[] = [
                 "why": "Did ثم الفاعل ثم المصدر."
             },
             {
-                "kind": "answer",
-                "q": "Did you hear the doorbell during the storm?",
+                "kind": "say",
+                "prompt_ar": "تسأل صديقك إن كان قد سمع جرس الباب أثناء العاصفة.",
                 "accept": [
-                    "Yes, I did.",
-                    "No, I didn't."
+                    "Did you hear the doorbell during the storm?"
                 ],
-                "why": "الجواب القصير: Yes, I did. / No, I didn't."
+                "why": "السؤال في الماضي: Did ثم الفاعل ثم الفعل في المصدر."
             }
         ]
     },
