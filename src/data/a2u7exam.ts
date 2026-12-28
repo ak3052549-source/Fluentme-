@@ -140,7 +140,7 @@ export const A2U7_EXAM = [
         "en": true,
         "covers": "A2U7-27 dream",
         "target": "dream",
-        "prompt": "You slept badly and one thing was in your head all night. What do you say in the morning?",
+        "prompt": "You slept badly because the storm kept you awake. What do you say in the morning?",
         "options": [
             "I dreamt about the storm all night.",
             "I dreamt about the bus all night.",
