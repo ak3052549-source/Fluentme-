@@ -236,7 +236,13 @@ export function App() {
         app.scrollTop = Math.max(0, Math.round(top - app.clientHeight / 2));
 
     }, [screen, pathLevel, scrollTick]);
-    const doneCount = lessons.filter((l) => p.lessons[l.id]).length;
+    // Counted from the units that are passed, not from a parallel map of lesson
+    // records: the dashboard read "أتممت ٩ دروس" while twelve units were passed,
+    // because the A2 path never wrote a lesson record. A counter derived from the
+    // thing it counts cannot drift from it.
+    const doneCount = lessons.filter(
+        (l) => p.lessons[l.id] || !!(l.unitId && p.units[l.unitId] && p.units[l.unitId].passed)
+    ).length;
     // Landing: a learner placed into B1 opens the path at B1, not at the top of A1. Runs once per
     // mount, after the first paint, because the node has to exist before it can be measured.
     useEffect(() => {
@@ -638,10 +644,14 @@ export function App() {
                         }}
                         onPass={() => {
                             const d = talkDlg;
+                            const u = talkUnit || '';
                             setTalkUnit(null);
                             setTalkDlg(null);
                             if (!d) return;
                             commit({ ...p, steps: { ...p.steps, [convKey(d)]: 1 } });
+                            // A finished listen hands on like every other row. This
+                            // was the one row that still went home.
+                            openNextRow(u, 'D:' + d);
                         }}
                     />
                 </AppFrame>
