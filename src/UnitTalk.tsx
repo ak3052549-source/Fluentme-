@@ -2,7 +2,7 @@
 // questions. Opening the page is not finishing it, so the step is done only when
 // two of the three are right. The transcript stays hidden until the questions
 // are answered, the same way the listening screen treats it.
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
@@ -23,11 +23,15 @@ export function UnitTalk({
     unitTitle,
     onExit,
     onPass,
+    onUnavailable,
 }: {
     dialogueId: string;
     unitTitle: string;
     onExit: () => void;
     onPass: () => void;
+    // A recording the data does not have is not a fault the learner can fix by
+    // retrying, so the row marks itself done and stays open to read.
+    onUnavailable: () => void;
 }) {
     const d = (D.dialogues || []).find((x: any) => x.id === dialogueId);
     // The unit's five patterns, shown on the transcript after the questions, so
@@ -58,6 +62,18 @@ export function UnitTalk({
     // element, so the press did nothing; a refused play only reset the label.
     const [clipEnded, setClipEnded] = useState(false);
     const [clipErr, setClipErr] = useState<string | null>(null);
+    // Two different failures, kept apart on purpose: an id that resolves to
+    // nothing is missing from the data and can never play, so the row must not
+    // gate the path; an id that resolves and fails to load is transient, and a
+    // network blip must never hand out a completed row.
+    const noClip = !DLG_AUDIO[dialogueId];
+    const marked = useRef(false);
+    useEffect(() => {
+        if (noClip && !marked.current) {
+            marked.current = true;
+            onUnavailable();
+        }
+    }, [noClip]);
 
     const head = (
         <div className="fm-screentop">
@@ -197,7 +213,9 @@ export function UnitTalk({
                 </div>
                 {/* Below the pill, not inside it: inside, the message squeezed the
                     dialogue's name to an ellipsis and wrapped to two lines. */}
-                {clipErr && <p className="fm-clipwarn"><Icon name="mute" /><span>{clipErr}</span></p>}
+                {noClip
+                    ? <p className="fm-clipwarn"><Icon name="mute" /><span>لا يوجد تسجيل لهذه المحادثة. يمكنك المتابعة.</span></p>
+                    : clipErr && <p className="fm-clipwarn"><Icon name="mute" /><span>{clipErr}</span></p>}
                 {i === 0 && !checked && (
                     <p className="fm-dim fm-small fm-sceneline">{d.scene_ar}</p>
                 )}

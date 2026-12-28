@@ -593,6 +593,11 @@ export function App() {
                         dialogueId={talkDlg}
                         unitTitle={(D.units.find((u: any) => u.id === talkUnit) || {}).title_ar || ''}
                         onExit={() => { setTalkUnit(null); setTalkDlg(null); }}
+                        onUnavailable={() => {
+                            const d = talkDlg;
+                            if (!d) return;
+                            commit({ ...p, steps: { ...p.steps, [convKey(d)]: 1 } });
+                        }}
                         onPass={() => {
                             const d = talkDlg;
                             setTalkUnit(null);
@@ -818,6 +823,7 @@ export function App() {
                     {pathLevel && levelPassed(p, pathLevel) && (
                         <span className="fm-dim">نجحت في هذا المستوى</span>
                     )}
+                    <div className="fm-pathchips">
                     {pathLevel && levelHasExam(pathLevel) && (
                         <button
                             type="button"
@@ -834,6 +840,7 @@ export function App() {
                     >
                         {wholeBook ? 'مستواي فقط' : 'كل الكتاب'}
                     </button>
+                    </div>
                 </div>
                 <div className="fm-path">
                     {pathGroups.map((g) => {
