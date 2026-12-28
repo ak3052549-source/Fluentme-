@@ -72,9 +72,10 @@ export const A2U6_GRAMMAR: any[] = [
                 "kind": "fix",
                 "wrong": "Walk through the street to the corner.",
                 "accept": [
-                    "Walk along the street to the corner."
+                    "Walk along the street to the corner.",
+                    "Walk across the street to the corner."
                 ],
-                "why": "المشي بمحاذاة الشارع حتى الناصية، فنستخدم along."
+                "why": "through تعني من داخل الشيء، فلا نمشي داخل الشارع. along تعني بمحاذاته حتى الناصية، وacross تعني إلى الجهة الأخرى. الاثنتان صحيحتان، والخطأ هو through."
             },
             {
                 "kind": "order",
