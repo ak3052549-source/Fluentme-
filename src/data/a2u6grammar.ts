@@ -370,7 +370,8 @@ export const A2U6_GRAMMAR: any[] = [
                 "kind": "say",
                 "prompt_ar": "تسأل إن كان عليك أن تنعطف هنا.",
                 "accept": [
-                    "Must I turn here?"
+                    "Must I turn here?",
+                    "Do I have to turn here?"
                 ],
                 "why": "السؤال عن الالتزام: Must ثم الفاعل ثم الفعل في المصدر."
             }
@@ -599,7 +600,9 @@ export const A2U6_GRAMMAR: any[] = [
                 "prompt_ar": "تقول إن عليه أن يستقل الحافلة ١٢ وإنه ليس عليه أن يغيّر الخط.",
                 "accept": [
                     "You must take the 12 bus, but you don't have to change.",
-                    "You must take the 12 bus but you don't have to change."
+                    "You must take the 12 bus but you don't have to change.",
+                    "You have to take the 12 bus, but you don't have to change.",
+                    "You have to take the 12 bus but you don't have to change."
                 ],
                 "why": "You must take the 12 bus, but you don't have to change."
             }
