@@ -43,6 +43,16 @@ the size of the job. Fixed faults are not kept here; git has them.
    form, and no word example does either. A unit that adds it later gets the
    direction automatically.
 
+8. **A stem that names something the screen does not show.** B1's level paper,
+   item 33, asks "Which sentence gives the intended purpose of the instruction?"
+   and nothing on the screen is an instruction. The learner has to answer about a
+   thing that is not there. This is the same family as an item whose key cannot be
+   reached from its own screen, and it is harder to see: the missing thing is
+   abstract rather than a noun the stem forgot to supply, so a check that looks for
+   a noun cannot find it. Found by the walker on 28 December, left as a named
+   issue rather than a one-line change because the fix is a rewrite of the item and
+   the value is in recognising the shape next time.
+
 ## Fixed during a review pass, for the record
 
 - **A2 U8 named a returning word its texts never say** (`T22-22 start`, not in
