@@ -57,7 +57,7 @@ fi
 printf '%s\n' "$tree" > "$state_dir/current"
 touch "$state"
 
-RANGES="1-5 6-10 11-18 19-19 20-55 56-110 111-165 166-227"
+RANGES="1-5 6-10 11-18 19-19 20-55 56-110 111-165 166-227 228-232"
 
 # The harness asserts its own coverage before it runs anything. RANGES is written by
 # hand and the test list is not, so the table falls behind: on 28 December it ended at

@@ -251,6 +251,11 @@ TESTS=(
     learner_text_id_test
     lesson_resume_test
     article_plural_test
+    listen_evidence_test
+    say_modal_test
+    item_stem_test
+    fix_item_test
+    drill_options_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
