@@ -227,6 +227,49 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard, heard }: { unitId:
     );
 }
 
+// A grammar point with no exercises used to render one drill question whose
+// options graded on click and then said nothing: no mark, no why, no next step.
+// The answer was recorded and the learner was not told whether it was right, on
+// the screen where he most needs to know which of four sentences was correct.
+// This card gives the drill the same treatment the lesson row gives an item: the
+// key is marked, his wrong pick is marked, and the why is printed underneath.
+function DrillCard({ g, onAnswer }: { g: any; onAnswer: (id: string, ok: boolean) => void }) {
+    const d = drillFor(g.id);
+    const od = d ? orderOptions('drill#' + g.id, d.options || [], d.answer) : null;
+    const [picked, setPicked] = useState<number | null>(null);
+    if (!d || !od) return null;
+    const done = picked !== null;
+    const right = done && picked === od.ans;
+    return (
+        <div className="fm-grammarq">
+            <p className="fm-ask fm-en" dir="ltr"><Mixed text={d.q} /></p>
+            {od.opts.map((o: string, n: number) => (
+                <button
+                    type="button"
+                    key={n}
+                    disabled={done}
+                    className={'fm-choice fm-en' + (done && n === od.ans ? ' fm-ok' : '') + (done && n === picked && n !== od.ans ? ' fm-no' : '') + (picked === n && !done ? ' fm-sel' : '')}
+                    onClick={() => {
+                        if (done) return;
+                        setPicked(n);
+                        onAnswer(g.id, n === od.ans);
+                    }}
+                >
+                    <Mixed text={o} />
+                    {done && n === od.ans && <span className="fm-mark"><Icon name="check" /></span>}
+                    {done && n === picked && n !== od.ans && <span className="fm-mark"><Icon name="cross" /></span>}
+                </button>
+            ))}
+            {done && (
+                <div className="fm-bigcard">
+                    <b>{right ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
+                    <p className="fm-why"><Mixed text={d.why} /></p>
+                </div>
+            )}
+        </div>
+    );
+}
+
 export function Library({ onExit, onGrammarAnswer, initialQuery }: { onExit: () => void; onGrammarAnswer: (id: string, ok: boolean) => void; initialQuery?: string }) {
     const [q, setQ] = useState(initialQuery || '');
     const [tab, setTab] = useState<'words' | 'grammar'>(initialQuery ? 'grammar' : 'words');
@@ -315,25 +358,9 @@ export function Library({ onExit, onGrammarAnswer, initialQuery }: { onExit: () 
                                             <button type="button" className="fm-cta" onClick={() => setRunId(g.id)}>ابدأ التمارين الستة</button>
                                             <p className="fm-dim fm-small">{questionNoun(g.exercises.length)}: اختيار، وتصحيح، وترتيب، وجواب قصير، وما تقوله</p>
                                         </>
-                                    ) : (() => {
-                                        const d = drillFor(g.id);
-                                        const od = d ? orderOptions('drill#' + g.id, d.options || [], d.answer) : null;
-                                        return d && od ? (
-                                            <div className="fm-grammarq">
-                                                <p className="fm-ask fm-en" dir="ltr"><Mixed text={d.q} /></p>
-                                                {od.opts.map((o: string, n: number) => (
-                                                    <button
-                                                        type="button"
-                                                        key={n}
-                                                        className="fm-choice fm-en"
-                                                        onClick={() => onGrammarAnswer(g.id, n === od.ans)}
-                                                    >
-                                                        {o}
-                                                    </button>
-                                                ))}
-                                            </div>
-                                        ) : null;
-                                    })()}
+                                    ) : (
+                                        <DrillCard g={g} onAnswer={onGrammarAnswer} />
+                                    )}
                                 </div>
                             ))}
                         </div>
