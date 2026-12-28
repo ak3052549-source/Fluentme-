@@ -81,6 +81,11 @@ function placePath(prev: Progress, level: string): Progress {
 }
 
 const MISSION_GOAL = 3;
+// A completed row is the work a learner does; a grammar row used to pay nothing,
+// so the only thing in a unit that paid was its easiest row. Row 100, exam 200,
+// once each - a re-pass of a unit already passed pays nothing.
+const ROW_XP = 100;
+const EXAM_XP = 200;
 const MISSION_XP = 50;
 
 const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
@@ -464,7 +469,8 @@ export function App() {
                         onExit={() => setGrammarId(null)}
                         onFinish={(ok) => {
                             const np = recordAnswer(p, 'grammar', grammarId, ok, today());
-                            commit({ ...np, steps: { ...np.steps, [grammarId]: 1 } });
+                            const first = !(np.steps || {})[grammarId];
+                            commit({ ...np, xp: np.xp + (first ? ROW_XP : 0), steps: { ...np.steps, [grammarId]: 1 } });
                             setGrammarId(null);
                         }}
                     />
@@ -519,6 +525,7 @@ export function App() {
                             // saves it. تم below only dismisses.
                             const u = examUnit;
                             if (!passed || !u) return;
+                            const firstPass = !(p.units && p.units[u] && p.units[u].passed);
                             const units = { ...p.units, [u]: { passed: true, day: today() } };
                             // Closing a unit can close its level. The record is
                             // written here, once, so nothing downstream has to
@@ -529,7 +536,7 @@ export function App() {
                             const levels = closed
                                 ? { ...(p.levels || {}), [levelOfUnitId(u)]: { passed: true, day: today(), route: 'units' } }
                                 : p.levels;
-                            commit({ ...p, units, levels });
+                            commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, levels });
                         }}
                         onDone={(passed) => {
                             const u = examUnit;

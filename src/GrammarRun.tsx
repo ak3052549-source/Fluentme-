@@ -231,9 +231,9 @@ export function GrammarRun({
                         {checked && (
                             <div className="fm-bigcard">
                                 <p className="fm-en fm-exline" dir="ltr">{ex.answer}</p>
-                                {/* The sentence alone says what was wanted; the rule says
-                                    why, which is what the other item kinds already print. */}
-                                {ex.why ? <p className="fm-why"><Mixed text={ex.why} /></p> : null}
+                                {/* The why line is printed once, by the shared feedback
+                                    block below; printing it here too made every order item
+                                    show its explanation twice. */}
                             </div>
                         )}
                     </>
