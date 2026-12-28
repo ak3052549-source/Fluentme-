@@ -742,7 +742,7 @@ export function App() {
                     {missionDone && <p className="fm-mission-sub">عد غدًا لمهمة جديدة</p>}
                     <div className="fm-mission-bar"><i style={{ width: missionPct + '%' }} /></div>
                     <div className="fm-mission-foot">
-                        <span className="fm-mission-count">{fmt(doneToday)} من {fmt(MISSION_GOAL)}</span>
+                        <span className="fm-mission-count">{fmt(Math.min(doneToday, MISSION_GOAL))} من {fmt(MISSION_GOAL)}</span>
                         <button type="button" className="fm-mission-btn" onClick={() => nextLesson && startLesson(nextLesson)} disabled={!nextLesson}>
                             {missionDone ? 'تابع التعلّم' : 'لنبدأ'}
                         </button>
