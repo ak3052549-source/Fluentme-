@@ -280,6 +280,20 @@ if [ "${1:-}" = "--list" ]; then
     exit 0
 fi
 
+# One log directory per run, ten newest kept. See gate_half.sh: a single
+# overwritten file per test is what made the 166-227 failure undiagnosable.
+LOGDIR="/tmp/content-logs/$(date +%Y%m%d-%H%M%S)-$$-all"
+mkdir -p "$LOGDIR" || exit 1
+ls -1dt /tmp/content-logs/*/ 2>/dev/null | tail -n +11 | xargs -r rm -rf
+
+# One gate run at a time. A killed shell call does not always kill the tests it
+# started, so a second run can find the first still going - two runs over the same
+# temp directories, which is the shape of the 166-227 failure that could not be
+# reproduced afterwards. The lock waits rather than failing, so a leftover run is
+# waited out instead of reported as a red gate.
+exec 9>/tmp/gate-run.lock
+flock -w 600 9 || { printf 'check_content: another gate run still holds /tmp/gate-run.lock\n' >&2; exit 1; }
+
 for t in "${TESTS[@]}"; do
     # The exam count sweep is the one test here that compiles and builds: twenty
     # builds keep it inside the gate's budget, and the two-hundred-build sweep is
@@ -288,8 +302,9 @@ for t in "${TESTS[@]}"; do
     args=""
     if [ "$t" != "$name" ]; then scope="${t#*@}"; args="--runs 20 --units $scope"; fi
     # shellcheck disable=SC2086
-    python3 "tests/$name.py" $args >"/tmp/content-$t.log" 2>&1 || {
-        tail -20 "/tmp/content-$t.log" >&2
+    python3 "tests/$name.py" $args >"$LOGDIR/$t.log" 2>&1 || {
+        tail -20 "$LOGDIR/$t.log" >&2
+        printf 'log: %s\n' "$LOGDIR/$t.log" >&2
         fail "tests/$name.py ${scope:+--units $scope }failed"
     }
     printf 'check_content: %-20s ok\n' "$t"

@@ -102,3 +102,39 @@ this repo that cannot print its own denominator is not finished.
 ## Audit notes
 
 - **"Reading zero, there are no passages in the app" was wrong.** The check looked at what the app imports, not at what exists. `src/data/placementReading.ts` has held nine passages all along; nothing imports it, so a search for reading content that follows the import graph reports nothing. Search the repo for the file, not only for its users.
+
+## The 166-227 slice failed once and would not do it again
+
+On 29 December at 01:08 the commit gate reported `half 166-227: FAILED`, and the
+commit was refused, which is the right outcome. The slice then passed ten times
+in a row: twice through `scripts/commit.sh`, and eight times running
+`bash scripts/gate_half.sh 166 227` alone, at 01:10, 01:11, 01:18 (four runs) and
+01:20 (four runs). The failing check was never identified.
+
+It could not be identified because `gate_half.sh` and `check_content.sh` wrote one
+log per test at `/tmp/content-<test>.log` and overwrote it on every run, so the
+next run replaced the evidence before anyone could read it. Both scripts now keep
+a log directory per run (`/tmp/content-logs/<stamp>-<pid>-<slice>/`), keep the ten
+newest runs, and print the failing test's log path.
+
+The likeliest mechanism, and the one worth suspecting first if it happens again: a
+shell call is killed at its time limit but the tests it started keep running, so
+the next gate run starts while the first is still going. Two runs then share
+`/tmp` and the build directory. Both scripts now take `/tmp/gate-run.lock` with
+`flock -w 600` for the length of a run, so an overlapping run waits instead of
+colliding. That is a plausible mechanism, not a confirmed cause.
+
+If it recurs: read the run's log directory, and note the exact slice, the time,
+and whether anything else was running.
+
+**Found, at 01:24, on the second failure.** The check that fails is
+`level_exam_test`, on B2: "40 items over 40 units, 1 unit(s) not asked about". The
+level paper is assembled at run time with `Math.random` (`src/LevelExam.tsx`, the
+`shuffle` at line 51, used to order units at line 186), so which units a paper
+asks about changes from build to build. B2 has exactly 40 units and the paper
+draws 40 items, so a draw that gives one unit two items leaves another unasked -
+often enough to fail the check, rarely enough to look like a ghost. This is not a
+test flake: the same tree really does produce a B2 paper that never asks about one
+of its units. The fix is to make the unit order round-robin so every unit is asked
+about before any unit is asked twice; until then the gate can go red on any run,
+and the red is honest.
