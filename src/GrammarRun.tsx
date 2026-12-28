@@ -297,6 +297,10 @@ export function GrammarRun({
                                     "Can I have the bill?" and saw their own sentence with
                                     words removed. The accepted form is shown beside it only
                                     when it differs from what they wrote. */}
+                                {/* The learner's own sentence, labelled. Without the
+                                    label it sat between المطلوب and صحيح and read as the
+                                    expected answer. */}
+                                {isFreeAnswer ? <p className="fm-dim fm-small">جوابك</p> : null}
                                 <p className="fm-en fm-exline" dir="ltr">{isFreeAnswer ? (typed.trim() || ex.answer) : ex.accept[0]}</p>
                                 {extraAccepted.length ? (
                                     <p className="fm-dim fm-small">وأيضًا مقبول: <span className="fm-en" dir="ltr">{extraAccepted.join(' / ')}</span></p>
