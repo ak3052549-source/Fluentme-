@@ -1,0 +1,25 @@
+# First-person descriptions, masculine and feminine, for the speaker-gender check.
+# A curated list, not a morphological guess: سعيد/سعيدة is a pair, while كرسي/كرسية
+# is not a person at all, and a rule that guessed from the ending would cry wolf on
+# every feminine noun in the language. Extend this file when a new adjective appears.
+masculine	feminine
+عطشان	عطشانة
+مستعد	مستعدة
+نباتي	نباتية
+متأكد	متأكدة
+سعيد	سعيدة
+جاهز	جاهزة
+متعب	متعبة
+جائع	جائعة
+آسف	آسفة
+مشغول	مشغولة
+طالب	طالبة
+موظف	موظفة
+مسافر	مسافرة
+نزيل	نزيلة
+ضيف	ضيفة
+مخطئ	مخطئة
+مسؤول	مسؤولة
+مبتدئ	مبتدئة
+متفائل	متفائلة
+متحمس	متحمسة

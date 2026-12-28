@@ -135,6 +135,48 @@ SELF_FEM = re.compile(r'(?:^|\s)(?:أكون|أنا|أبقى|أصبحت|صرت|أ
                       r'|(?:^|[.!؟?:]\s+)كنت\s+\S*ة(?=\s|$|[.,!?":;،؛])')
 
 
+# The mirror of SELF_FEM: a speaker describing himself in the masculine while the
+# scene gives him a woman's part. It was missing until 28 December 2026, and the
+# reason it mattered is that the check's cast table defaults the learner's part to
+# a woman's voice, so a man's "أنا عطشان" was invisible rather than wrong. The forms
+# come from docs/arabic-first-person.tsv, a curated lexicon of person adjectives in
+# both genders; the check reads the Arabic for the first-person marker and takes the
+# word that follows it, so a bare adjective somewhere else in the line is not
+# evidence about the speaker.
+FIRST_PERSON = re.compile(r'(?:^|\s)(?:أكون|أنا|أبقى|أصبحت|صرت|أشعر بأنني|أعرف نفسي)\s+([\u0621-\u064A]+)'
+                          r'(?=\s|$|[.,!?":;،؛])')
+
+
+def first_person_forms():
+    """The masculine and feminine first-person adjectives, from the curated file."""
+    masc, fem = set(), set()
+    path = os.path.join(ROOT, 'docs', 'arabic-first-person.tsv')
+    if not os.path.exists(path):
+        return masc, fem
+    for line in io.open(path, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) >= 2 and parts[0] != 'masculine':
+            masc.add(parts[0].strip())
+            fem.add(parts[1].strip())
+    return masc, fem
+
+
+SELF_MASC_WORDS, SELF_FEM_WORDS = first_person_forms()
+
+
+def first_person_gender(text):
+    """'m' or 'f' when the line describes its speaker, else None."""
+    for m in FIRST_PERSON.finditer(text or ''):
+        w = m.group(1)
+        if w in SELF_FEM_WORDS:
+            return 'f'
+        if w in SELF_MASC_WORDS:
+            return 'm'
+    return None
+
+
 # What this still cannot see, and did not see on 26 December 2026: the feminine
 # imperative of a defective verb (اكتبي، ضعي، قولي، أعيدي، انظري، ابدئي، أضيفي).
 # None of them is in FEM_ADDRESS, so four C1 dialogues carried a feminine command
@@ -284,6 +326,11 @@ def main():
                 if g == 'm' and fem:
                     why = 'addresses %s, who is male in this dialogue, with a feminine form' % other
                 if gender.get(w) == 'm' and SELF_FEM.search(ar):
+                    why = 'describes itself with a feminine predicate, and %s is male in this dialogue' % w
+                fp = first_person_gender(ar)
+                if fp == 'm' and gender.get(w) == 'f':
+                    why = 'describes itself with a masculine predicate, and %s is female in this dialogue' % w
+                if fp == 'f' and gender.get(w) == 'm':
                     why = 'describes itself with a feminine predicate, and %s is male in this dialogue' % w
                 if why:
                     (listed if loc in wl else fails).append((unit, '%s.%d' % (d['id'], i), w, why))
