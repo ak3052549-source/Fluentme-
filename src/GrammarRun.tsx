@@ -159,6 +159,10 @@ export function GrammarRun({
     const isChoice = (ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say') && !isFreeAnswer;
     const prompt = isSay ? ex.prompt_ar : ex.q;
     const sayAccepted = (isSayProd ? [ex.answer, ...(ex.accept || [])] : []).filter(Boolean) as string[];
+    // One test for "is this sentence one of the accepted ones", used by the grader
+    // and by the self-mark alike. They disagreed before: the grader said no while
+    // the screen showed the learner's sentence as the expected one.
+    const sayMatches = (t: string) => sayAccepted.some((a) => normAnswer(a) === normAnswer(t));
     // A variant list only helps when it says something the learner did not write.
     // Comparing on the same normalisation the grader uses means a typed answer that
     // already matched does not come back at him a second time as "also accepted".
@@ -187,9 +191,10 @@ export function GrammarRun({
         // trap the learner in the row.
         if (brokenChoice) { next(); return; }
         if (isSayProd) {
-            const wanted = sayAccepted.map(normAnswer);
-            if (wanted.indexOf(normAnswer(typed)) >= 0) {
-                setOk(true); setChecked(true); unlockSound(); return;
+            if (sayMatches(typed)) {
+                // A correct answer that is not counted is the worst kind of wrong:
+                // the screen says صحيح and the row total ignores it.
+                setOk(true); setChecked(true); setScore(score + 1); unlockSound(); return;
             }
             // Not a match is not a mistake. Show the model and let him decide.
             setSayAsk(true);
@@ -260,13 +265,15 @@ export function GrammarRun({
                                     sentence should have been and asks the learner to say
                                     whether he wrote the same thing; a false wrong on a
                                     correct sentence is worse than an unanswered one. */}
-                                <p className="fm-dim fm-small">الجواب المتوقع</p>
+                                <p className="fm-dim fm-small">جوابك</p>
+                                <p className="fm-en fm-exline" dir="ltr">{typed}</p>
+                                <p className="fm-dim fm-small">قارن جوابك بالجواب المتوقع</p>
                                 <p className="fm-en fm-exline" dir="ltr">{sayAccepted[0]}</p>
-                                <p className="fm-ask fm-ask2">هل ما كتبته هو نفسه؟</p>
+                                <p className="fm-ask fm-ask2">هل ما كتبته هو نفسه؟ القرار قرارك.</p>
                                 {/* Both outlined, neither primary: a learner who can see the
                                     model answer must not be nudged by button weight into
                                     passing himself. */}
-                                <button type="button" className="fm-cta" style={{ background: 'transparent', color: 'var(--clay)', border: '1.5px solid var(--clay)', boxShadow: 'none' }} onClick={() => { setOk(true); setChecked(true); setSayAsk(false); }}>نعم، هذا ما كتبته</button>
+                                <button type="button" className="fm-cta" style={{ background: 'transparent', color: 'var(--clay)', border: '1.5px solid var(--clay)', boxShadow: 'none' }} onClick={() => { setOk(true); setChecked(true); setSayAsk(false); setScore(score + 1); }}>نعم، هذا ما كتبته</button>
                                 <button type="button" className="fm-cta" style={{ background: 'transparent', color: 'var(--clay)', border: '1.5px solid var(--clay)', boxShadow: 'none' }} onClick={() => { setOk(false); setChecked(true); setSayAsk(false); }}>لا، أخطأت</button>
                             </div>
                         )}
