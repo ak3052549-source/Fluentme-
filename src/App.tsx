@@ -827,8 +827,16 @@ export function App() {
                         const i = pathLessons.indexOf(l);
                         const done = !!p.lessons[l.id];
                         const open = unitOpen(l.unitId);
-                        const unlocked = placedPast(l.unitId) || (open && i <= nextIndex) || done;
-                        const isNext = open && i === nextIndex;
+                        // A lesson opens when its unit is open and the lesson before it in
+                        // the same unit is done. This used to be a comparison against the
+                        // first undone lesson in the whole book, so a unit whose
+                        // predecessor was finished still had every lesson locked while an
+                        // earlier unit held one undone - a learner could finish unit 1's
+                        // rows and its exam and find unit 2 shut. The rule is per unit now.
+                        const mine = lessons.filter((x) => x.unitId === l.unitId);
+                        const k = mine.indexOf(l);
+                        const unlocked = placedPast(l.unitId) || done || (open && (k <= 0 || !!p.lessons[mine[k - 1].id]));
+                        const isNext = open && !done && k === mine.findIndex((x) => !p.lessons[x.id]);
                         const uId = l.unitId;
                         // Rows open in the order they are drawn: each one waits for the row
                         // above it, and a step he has already done is never shut. Ahmed's
