@@ -84,6 +84,11 @@ console.log(JSON.stringify(out));
         bad.append('Lesson.tsx counter does not print counter.pos / counter.len')
     if '<Bar pct={counter.pct} />' not in src:
         bad.append('Lesson.tsx bar does not follow the same counter value')
+    gr = io.open(os.path.join(ROOT, 'src', 'GrammarRun.tsx'), encoding='utf-8').read()
+    if 'lessonCounter(i + 1, total)' not in gr:
+        bad.append('GrammarRun.tsx does not draw its counter from lessonCounter')
+    if '{fmt(i + 1)} / {fmt(total)}' in gr:
+        bad.append('GrammarRun.tsx still prints its position and total from two expressions')
     if 'const summary = lessonSummary(correct, total, returned.length)' not in io.open(
             os.path.join(ROOT, 'src', 'App.tsx'), encoding='utf-8').read():
         bad.append('App.tsx does not draw the completion numbers from lessonSummary')

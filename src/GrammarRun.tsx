@@ -3,13 +3,14 @@
 // its words, a short answer, and the one where the learner picks what they
 // would say. The why is what the learner sees when they get it wrong, and the
 // score at the end goes to the same scheduler the words use.
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { playCue, unlockSound } from './sfx';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
 import { orderOptions } from './optorder';
+import { lessonCounter } from './lessonQueue';
 import { TitleText } from './unitTitle';
 
 type Ex = any;
@@ -46,6 +47,12 @@ export function GrammarRun({
     const items: Ex[] = (g && g.exercises) || [];
     const total = items.length;
 
+    // The counter is drawn only after the first paint: the row flashed ١ / ١ while its items
+    // were still arriving, and a counter that shows a wrong total for a frame is the same
+    // fault as one that shows a position past its total. Nothing is better than a wrong
+    // number (Ahmed, 28 December 2026).
+    const [ready, setReady] = useState(false);
+    useEffect(() => { setReady(true); }, []);
     const [i, setI] = useState(0);
     const [picked, setPicked] = useState<number | null>(null);
     const [typed, setTyped] = useState('');
@@ -145,7 +152,10 @@ export function GrammarRun({
                         ))}
                     </div>
                 )}
-                <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(total)}</p>
+                {ready && total > 0 && (() => {
+                    const shown = lessonCounter(i + 1, total);
+                    return <p className="fm-ask fm-dim">{fmt(shown.pos)} / {fmt(shown.len)}</p>;
+                })()}
                 {ex.kind === 'fix' ? (
                     <>
                         <p className="fm-ask fm-ask2">صحّح الجملة</p>
