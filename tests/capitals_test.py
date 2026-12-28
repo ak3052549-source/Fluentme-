@@ -23,7 +23,7 @@ from collections import Counter
 
 # Measured 28 December 2026, after unit 8's row was rewritten. Lower these as the
 # tree is fixed; never raise them.
-BASELINE_SENTENCE = 1424
+BASELINE_SENTENCE = 1369
 BASELINE_PRONOUN = 21
 
 ARABIC = re.compile(r'[\u0600-\u06FF]')

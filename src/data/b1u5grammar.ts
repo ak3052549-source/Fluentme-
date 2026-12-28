@@ -267,10 +267,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence opens with an -ing clause of reason?",
                     "options": [
-                        "having read the report twice, she changed her mind about the vote.",
-                        "she changed her mind about the vote having read the report twice.",
-                        "having read the report twice, her mind changed about the vote.",
-                        "because having read the report twice, she changed her mind."
+                        "Having read the report twice, she changed her mind about the vote.",
+                        "She changed her mind about the vote having read the report twice.",
+                        "Having read the report twice, her mind changed about the vote.",
+                        "Because having read the report twice, she changed her mind."
                     ],
                     "answer": 0,
                     "why": "The -ing clause carries the reason and shares its subject with the main clause."
@@ -279,10 +279,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence keeps one subject in both clauses?",
                     "options": [
-                        "knowing the road was closed, the longer way round was taken by us.",
-                        "knowing the road was closed, it took us the longer way round.",
-                        "knowing the road was closed, we took the longer way round.",
-                        "known the road was closed, we took the longer way round."
+                        "Knowing the road was closed, the longer way round was taken by us.",
+                        "Knowing the road was closed, it took us the longer way round.",
+                        "Knowing the road was closed, we took the longer way round.",
+                        "Known the road was closed, we took the longer way round."
                     ],
                     "answer": 2,
                     "why": "The -ing clause and the main clause must share the same subject: we."
@@ -334,10 +334,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence adds extra information between commas?",
                     "options": [
-                        "the caretaker, who keeps the keys, lives on the ground floor.",
-                        "the caretaker, that keeps the keys, lives on the ground floor.",
-                        "the caretaker, who keeps the keys, he lives on the ground floor.",
-                        "the caretaker, who keeps the keys, were living on the ground floor."
+                        "The caretaker, who keeps the keys, lives on the ground floor.",
+                        "The caretaker, that keeps the keys, lives on the ground floor.",
+                        "The caretaker, who keeps the keys, he lives on the ground floor.",
+                        "The caretaker, who keeps the keys, were living on the ground floor."
                     ],
                     "answer": 0,
                     "why": "Two commas and no that: the clause adds information rather than identifying."
@@ -346,10 +346,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "“The letters, which arrived on Monday, are in the drawer.” What does the clause do?",
                     "options": [
-                        "it tells us which of several letters is meant.",
-                        "it says the letters arrived in the drawer.",
-                        "it adds information about letters already identified.",
-                        "it says somebody else brought the letters."
+                        "It tells us which of several letters is meant.",
+                        "It says the letters arrived in the drawer.",
+                        "It adds information about letters already identified.",
+                        "It says somebody else brought the letters."
                     ],
                     "answer": 2,
                     "why": "A non-defining clause adds information; it does not identify."
@@ -407,7 +407,7 @@ export const B1U5_GRAMMAR: any[] = [
                         "I stand at the front because the back row sees the movement."
                     ],
                     "answer": 0,
-                    "why": "so that takes a modal: can see, not sees."
+                    "why": "So that takes a modal: can see, not sees."
                 },
                 {
                     "kind": "choice",
@@ -419,7 +419,7 @@ export const B1U5_GRAMMAR: any[] = [
                         "He demonstrated twice so that the newcomers could copy it."
                     ],
                     "answer": 2,
-                    "why": "so + adjective + that gives a result; so that + modal gives a purpose."
+                    "why": "So + adjective + that gives a result; so that + modal gives a purpose."
                 }
             ],
             "quiz_ids": [],
@@ -467,10 +467,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the pupil whose grade was raised moved to the top set.",
-                        "the pupil whose its grade was raised moved to the top set.",
-                        "the pupil who's grade was raised moved to the top set.",
-                        "the pupil which grade was raised moved to the top set."
+                        "The pupil whose grade was raised moved to the top set.",
+                        "The pupil whose its grade was raised moved to the top set.",
+                        "The pupil who's grade was raised moved to the top set.",
+                        "The pupil which grade was raised moved to the top set."
                     ],
                     "answer": 0,
                     "why": "Whose replaces the possessive and takes no second possessive after it."
@@ -479,10 +479,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the college has four libraries, of which two of them have no catalogue.",
-                        "the college has four libraries, which of two have no catalogue.",
-                        "the college has four libraries, of which two have no catalogue.",
-                        "the college has four libraries, of that two have no catalogue."
+                        "The college has four libraries, of which two of them have no catalogue.",
+                        "The college has four libraries, which of two have no catalogue.",
+                        "The college has four libraries, of which two have no catalogue.",
+                        "The college has four libraries, of that two have no catalogue."
                     ],
                     "answer": 2,
                     "why": "Of which already means of them, so them cannot be added."
@@ -491,10 +491,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the lecturer whose subject we are revising it answered the same day.",
-                        "the lecturer whose subject we are revising answered the same day.",
-                        "the lecturer whose we are revising subject answered the same day.",
-                        "the lecturer of whose subject we are revising answered the same day."
+                        "The lecturer whose subject we are revising it answered the same day.",
+                        "The lecturer whose subject we are revising answered the same day.",
+                        "The lecturer whose we are revising subject answered the same day.",
+                        "The lecturer of whose subject we are revising answered the same day."
                     ],
                     "answer": 1,
                     "why": "Whose comes before the noun it possesses and the clause carries no second subject."
@@ -507,7 +507,7 @@ export const B1U5_GRAMMAR: any[] = [
                 "subject"
             ],
             "guide_before_practice": true,
-            "pattern": "noun + whose + noun ... / noun, of which + number ...",
+            "pattern": "Noun + whose + noun ... / noun, of which + number ...",
             "pattern_ar": "اسم + whose + اسم، واسم + فاصلة + of which + عدد"
         },
         {
@@ -549,10 +549,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the college opened a second library so that pupils could reach it.",
-                        "the college opened a second library so that pupils can reached it.",
-                        "the college opened a second library for to reach pupils.",
-                        "the college opened a second library so that to reach pupils."
+                        "The college opened a second library so that pupils could reach it.",
+                        "The college opened a second library so that pupils can reached it.",
+                        "The college opened a second library for to reach pupils.",
+                        "The college opened a second library so that to reach pupils."
                     ],
                     "answer": 0,
                     "why": "So that takes a subject and a full verb, and for to is never correct."
@@ -561,10 +561,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "she checked the essay twice for to avoid a mistake.",
-                        "she checked the essay twice so that avoid a mistake.",
-                        "she checked the essay twice to avoid a mistake.",
-                        "she checked the essay twice so as avoid a mistake."
+                        "She checked the essay twice for to avoid a mistake.",
+                        "She checked the essay twice so that avoid a mistake.",
+                        "She checked the essay twice to avoid a mistake.",
+                        "She checked the essay twice so as avoid a mistake."
                     ],
                     "answer": 2,
                     "why": "One subject takes to and the infinitive; so as needs to before the verb."
@@ -573,10 +573,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "we moved the class so as not lose the notes.",
-                        "we moved the class so as not to lose the notes.",
-                        "we moved the class for not to lose the notes.",
-                        "we moved the class so that not lose the notes."
+                        "We moved the class so as not lose the notes.",
+                        "We moved the class so as not to lose the notes.",
+                        "We moved the class for not to lose the notes.",
+                        "We moved the class so that not lose the notes."
                     ],
                     "answer": 1,
                     "why": "The negative purpose is so as not to with the infinitive."
@@ -631,10 +631,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "having checked the grades twice, she found the same error.",
-                        "having checked the grades twice, she find the same error.",
-                        "having check the grades twice, she found the same error.",
-                        "checked the grades twice, having she found the same error."
+                        "Having checked the grades twice, she found the same error.",
+                        "Having checked the grades twice, she find the same error.",
+                        "Having check the grades twice, she found the same error.",
+                        "Checked the grades twice, having she found the same error."
                     ],
                     "answer": 0,
                     "why": "Having + participle names the reason, and the main clause keeps its own tense: she found."
@@ -643,10 +643,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the rule was written in March, left two sites out.",
-                        "the rule was written in March, leaves two sites out.",
-                        "the rule was written in March, leaving two sites out.",
-                        "the rule was written in March, leaving two sites out it."
+                        "The rule was written in March, left two sites out.",
+                        "The rule was written in March, leaves two sites out.",
+                        "The rule was written in March, leaving two sites out.",
+                        "The rule was written in March, leaving two sites out it."
                     ],
                     "answer": 2,
                     "why": "The result is -ing whatever the main clause tense: leaving two sites out."
@@ -655,10 +655,10 @@ export const B1U5_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "writing in June, the guidance reached only one region.",
-                        "written in June, the guidance reached only one region.",
-                        "written in June, the guidance reach only one region.",
-                        "written in June, the guidance was reached only one region."
+                        "Writing in June, the guidance reached only one region.",
+                        "Written in June, the guidance reached only one region.",
+                        "Written in June, the guidance reach only one region.",
+                        "Written in June, the guidance was reached only one region."
                     ],
                     "answer": 1,
                     "why": "The guidance was written, so the clause is passive: written in June."
