@@ -179,14 +179,18 @@ export function GrammarRun({
                             lands in the leftmost slot and the sentence reads the way
                             English reads. Set on the row, not per tile. */}
                         <div className="fm-answerslots" dir="ltr">
-                            {ex.tokens.map((_: string, n: number) => {
-                                const at = built.indexOf(n);
-                                return (
-                                    <span key={n} className={'fm-slot fm-en' + (at >= 0 ? ' fm-slot-on' : '')}>
-                                        {at >= 0 ? ex.tokens[n] : ''}
-                                    </span>
-                                );
-                            })}
+                            {/* The box prints the tiles in the order they were picked, which is
+                                the order the grader compares. It used to print one slot per stored
+                                token and put each tile back in its stored place, so the box always
+                                showed the correct sentence however the learner had arranged it -
+                                and the card then marked a correct arrangement wrong, teaching the
+                                collocation the box already displayed. 28 December 2026. */}
+                            {built.map((n: number) => (
+                                <span key={n} className="fm-slot fm-slot-on fm-en">{ex.tokens[n]}</span>
+                            ))}
+                            {Array.from({ length: Math.max(0, ex.tokens.length - built.length) }).map((_, k) => (
+                                <span key={'e' + k} className="fm-slot fm-en" />
+                            ))}
                             {mark ? <span className="fm-slot fm-slot-fixed fm-en">{mark}</span> : null}
                         </div>
                         <div className="fm-grades" dir="ltr">
