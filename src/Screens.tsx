@@ -114,10 +114,11 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard, heard }: { unitId:
             {(() => {
                 const heardCount = words.filter((w: any) => heard && heard[w.id]).length;
                 const doneAll = words.length > 0 && heardCount === words.length;
+                const left = words.length - heardCount;
                 return (
                     <p className={'fm-heardcount' + (doneAll ? ' fm-heardcount-done' : '')}>
                         {doneAll ? <><Icon name="check" /> تم — كل كلمات الوحدة مسموعة</> :
-                            <>{fmt(heardCount)} من {fmt(words.length)} كلمة — تُسمع كلها لتُكمل هذه الخطوة</>}
+                            <>{fmt(heardCount)} من {fmt(words.length)} كلمة — باقي {fmt(left)} لتُكمل هذه الخطوة</>}
                     </p>
                 );
             })()}
@@ -174,8 +175,8 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard, heard }: { unitId:
                                         </>
                                     ) : null}
                                 </span>
-                                <span className={'fm-wrowspk' + (broken ? ' fm-wrowspk-off' : '')}>
-                                    <Icon name={broken ? 'mute' : 'speaker'} />
+                                <span className={'fm-wrowspk' + (broken ? ' fm-wrowspk-off' : '') + (heard && heard[w.id] ? ' fm-wrowspk-heard' : '')}>
+                                    <Icon name={heard && heard[w.id] ? 'check' : broken ? 'mute' : 'speaker'} />
                                 </span>
                             </button>
                         ))}
@@ -193,7 +194,7 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard, heard }: { unitId:
                     <div className="fm-bigcard fm-wordgroup">
                         <h3 className="fm-h3">{'كلمات من ' + lv + ' تعود في هذه الوحدة'}</h3>
                         <p className="fm-dim fm-small">
-                            {'كلمات درستها في ' + lv + ' وتسمعها مرة أخرى في حوارات هذه الوحدة. اضغط أي كلمة تسمعها من جديد.'}
+                            {'كلمات درستها في ' + lv + ' وتسمعها مرة أخرى في حوارات هذه الوحدة. اضغط أي كلمة تسمعها من جديد. هذه القائمة للسماع فقط — لا تُحتسب في خطوة هذه الوحدة.'}
                         </p>
                         {ret.map(({ r, w }: any) => (
                             <button
