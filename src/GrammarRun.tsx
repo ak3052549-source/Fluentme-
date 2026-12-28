@@ -61,10 +61,11 @@ export function GrammarRun({
     const [ok, setOk] = useState(false);
     const [score, setScore] = useState(0);
     const [finished, setFinished] = useState(false);
-    const [order] = useState<number[]>(() => {
-        const first: Ex = items[0];
-        return first && first.kind === 'order' ? shuffle(first.tokens.map((_: string, n: number) => n)) : [];
-    });
+    // Every ordering item gets its own shuffled tile order. This used to be built
+    // from items[0] alone and reused only when i === 0, so from the second order
+    // item on the tiles were drawn in the answer's own order: the sentence was
+    // handed over already sequenced and the item measured nothing.
+    const [orders] = useState<number[][]>(() => items.map((it: Ex) => (it && it.kind === 'order' ? shuffle(it.tokens.map((_: string, n: number) => n)) : [])));
 
     if (!g || total === 0) {
         return (
@@ -110,7 +111,7 @@ export function GrammarRun({
     const ex = items[i];
     const isChoice = ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say';
     const prompt = ex.kind === 'say' ? ex.prompt_ar : ex.q;
-    const tokens: number[] = i === 0 && ex.kind === 'order' ? order : (ex.tokens || []).map((_: string, n: number) => n);
+    const tokens: number[] = ex.kind === 'order' ? (orders[i] && orders[i].length ? orders[i] : (ex.tokens || []).map((_: string, n: number) => n)) : (ex.tokens || []).map((_: string, n: number) => n);
     const sentence = built.map((n) => ex.tokens[n]).join(' ');
     const mark = String(ex.answer || '').trim().endsWith('?') ? '?' : '';
     // The stored index is always 0, so the options are ordered from the item's own key.
@@ -216,6 +217,9 @@ export function GrammarRun({
                         {checked && (
                             <div className="fm-bigcard">
                                 <p className="fm-en fm-exline" dir="ltr">{ex.answer}</p>
+                                {/* The sentence alone says what was wanted; the rule says
+                                    why, which is what the other item kinds already print. */}
+                                {ex.why ? <p className="fm-why"><Mixed text={ex.why} /></p> : null}
                             </div>
                         )}
                     </>
