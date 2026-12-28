@@ -6,7 +6,7 @@ import { D, ensureLevel, levelLoaded, onLevelLoaded } from './data';
 import { wordById } from './types';
 import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
-import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
+import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar, levelState } from './LevelBar';
 import { UnitList } from './UnitList';
@@ -350,7 +350,9 @@ export function App() {
         const gained = correct * 10 + (correct === total ? 20 : 0);
         const before = p.streak;
         let np = touchDay(p);
-        np = { ...np, xp: np.xp + gained, lessons: { ...np.lessons, [lesson.id]: { score: correct, total, day: np.lastDay } } };
+        const running = { ...(np.lessonsRunning || {}) };
+        delete running[lesson.id];
+        np = { ...np, xp: np.xp + gained, lessonsRunning: running, lessons: { ...np.lessons, [lesson.id]: { score: correct, total, day: np.lastDay } } };
         lesson.words.forEach((id) => {
             np = markWord(np, id, true);
         });
@@ -441,6 +443,8 @@ export function App() {
             <AppFrame>
                 <LessonRun
                     lesson={lesson}
+                    resume={(p.lessonsRunning || {})[lesson.id] || null}
+                    onProgress={(state: RunningLesson) => commit({ ...p, lessonsRunning: { ...(p.lessonsRunning || {}), [lesson.id]: state } })}
                     onExit={exitLesson}
                     onDone={finishLesson}
                     onAnswer={(wordId, ok) => commit(recordAnswer(p, 'word', wordId, ok, today()))}

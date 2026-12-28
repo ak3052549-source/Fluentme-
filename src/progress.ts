@@ -26,13 +26,18 @@ export type Progress = {
     // The day the learner says they started the course, as a local day key.
     // Empty means they have not said, and the app asks rather than guessing.
     start: string;
+    // A lesson row left half-finished, kept so it resumes where it stopped. Holds what the
+    // end-of-lesson summary is computed from - the queue, the position, the items missed,
+    // the first-attempt score, and which items have been asked - because a resumed row that
+    // remembered only the position would print a score that never happened.
+    lessonsRunning: Record<string, { order: number[]; i: number; missed: number[]; right: number; asked: number[] }>;
 };
 
 const KEY = 'fm3';
 // Saved places are versioned: an older object is migrated on read, never
 // discarded, and a newer one is left alone rather than overwritten blindly.
 const STORAGE_VERSION = 2;
-const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {}, levels: {}, start: '' };
+const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {}, levels: {}, start: '', lessonsRunning: {} };
 
 let memory: Progress | null = null;
 let storageOk = true;

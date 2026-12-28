@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { D } from './data';
 import { WORDS, sameShape } from './types';
 import { Icon } from './icons';
@@ -88,16 +88,33 @@ function norm(s: string) {
     return s.toLowerCase().replace(/[.,!?]/g, '').replace(/\s+/g, ' ').trim();
 }
 
+export interface RunningLesson {
+    order: number[];
+    i: number;
+    missed: number[];
+    right: number;
+    asked: number[];
+}
+
 export function LessonRun({
     lesson,
     onExit,
     onDone,
     onAnswer,
+    resume,
+    onProgress,
 }: {
     lesson: Lesson;
     onExit: () => void;
     onDone: (correct: number, total: number, returned: string[]) => void;
     onAnswer?: (wordId: string, ok: boolean) => void;
+    // A row that is left half-finished resumes where it stopped. The level exam already
+    // promises "you can leave at any time and come back to it"; a lesson promised nothing
+    // and threw nineteen answered items away on a stray tap (Ahmed, 28 December 2026).
+    // What is kept is exactly what the summary is computed from: the queue, the position,
+    // the items missed so far, the first-attempt score and which items have been asked.
+    resume?: RunningLesson | null;
+    onProgress?: (state: RunningLesson) => void;
 }) {
     const exs = useMemo(() => buildExercises(lesson), [lesson.id]);
     // Ahmed's rule, 28 December 2026: a lesson completes only when every item has
@@ -105,15 +122,19 @@ export function LessonRun({
     // they are right. So the lesson walks a queue of its own items rather than the
     // list once: a wrong answer appends that item to the queue, and the lesson ends
     // only when the queue runs out with nothing waiting to come back.
-    const [order, setOrder] = useState<number[]>(() => exs.map((_, k) => k));
-    const [missed, setMissed] = useState<number[]>([]);
-    const [asked, setAsked] = useState<Record<number, boolean>>({});
-    const [i, setI] = useState(0);
+    const [order, setOrder] = useState<number[]>(() => (resume && resume.order.length ? resume.order : exs.map((_, k) => k)));
+    const [missed, setMissed] = useState<number[]>(() => (resume && resume.missed) || []);
+    const [asked, setAsked] = useState<Record<number, boolean>>(() => {
+        const out: Record<number, boolean> = {};
+        for (const n of (resume && resume.asked) || []) out[n] = true;
+        return out;
+    });
+    const [i, setI] = useState(() => (resume && resume.i ? resume.i : 0));
     const [pick, setPick] = useState<number | null>(null);
     const [typed, setTyped] = useState('');
     const [built, setBuilt] = useState<string[]>([]);
     const [checked, setChecked] = useState(false);
-    const [right, setRight] = useState(0);
+    const [right, setRight] = useState(() => (resume && resume.right) || 0);
     const [mute, setMute] = useState(isMuted());
     const [vstate, setVstate] = useState<VoiceState>('idle');
     const [vmsg, setVmsg] = useState('');
@@ -122,6 +143,13 @@ export function LessonRun({
     const total = exs.length;          // the lesson's own size, which is what the score is out of
     const steps = order.length;        // what the counter shows: the queue, which can grow
     const counter = lessonCounter(i + 1, steps);
+
+    // Every state change that the summary depends on is written back, so leaving the row
+    // and coming back cannot change what the card says at the end.
+    useEffect(() => {
+        if (!onProgress) return;
+        onProgress({ order, i, missed, right, asked: Object.keys(asked).map(Number) });
+    }, [order, i, missed, right, asked]);
 
     function play(text: string, slow?: boolean) {
         setVmsg('');
