@@ -765,7 +765,7 @@
   },
   {
    "file": "public/wordaudio/A2U2S-3-sentence.mp3",
-   "text": "It's too tight around the shoulders.",
+   "text": "These jeans are too tight for me now.",
    "voice": "Charon"
   },
   {
@@ -780,7 +780,7 @@
   },
   {
    "file": "public/wordaudio/A2U2S-6-sentence.mp3",
-   "text": "Could I try it on?",
+   "text": "You should try the jacket on before you buy it.",
    "voice": "Charon"
   },
   {
@@ -790,7 +790,7 @@
   },
   {
    "file": "public/wordaudio/A2U2S-8-sentence.mp3",
-   "text": "The fitting room is next to the mirror.",
+   "text": "There is a fitting room at the back of the store.",
    "voice": "Charon"
   },
   {
@@ -840,7 +840,7 @@
   },
   {
    "file": "public/wordaudio/A2U2S-18-sentence.mp3",
-   "text": "Can I pay by card?",
+   "text": "I paid by card because I had no cash.",
    "voice": "Charon"
   },
   {
@@ -870,12 +870,12 @@
   },
   {
    "file": "public/wordaudio/A2U2S-24-sentence.mp3",
-   "text": "There is a discount on the second one.",
+   "text": "The shop gives a discount to students.",
    "voice": "Charon"
   },
   {
    "file": "public/wordaudio/A2U2S-25-sentence.mp3",
-   "text": "I left my wallet at home.",
+   "text": "My wallet is in my bag.",
    "voice": "Charon"
   },
   {
@@ -900,7 +900,7 @@
   },
   {
    "file": "public/wordaudio/A2U2S-30-sentence.mp3",
-   "text": "I don't want to spend too much.",
+   "text": "I spend too much money on clothes.",
    "voice": "Charon"
   },
   {
@@ -915,7 +915,7 @@
   },
   {
    "file": "public/wordaudio/A2U2S-33-sentence.mp3",
-   "text": "Can I exchange it for a larger one?",
+   "text": "You can exchange the shirt for a bigger size.",
    "voice": "Charon"
   },
   {
@@ -940,7 +940,7 @@
   },
   {
    "file": "public/wordaudio/A2U2S-38-sentence.mp3",
-   "text": "I can't choose between the two.",
+   "text": "It is hard to choose a colour.",
    "voice": "Charon"
   },
   {
