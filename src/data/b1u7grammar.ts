@@ -51,7 +51,7 @@ export const B1U7_GRAMMAR = [
                         "I prefer rather cycle than drive."
                     ],
                     "answer": 0,
-                    "why": "would rather takes the bare infinitive, and than takes the bare infinitive too."
+                    "why": "Would rather takes the bare infinitive, and than takes the bare infinitive too."
                 },
                 {
                     "kind": "choice",
@@ -63,7 +63,7 @@ export const B1U7_GRAMMAR = [
                         "You would rather bring the bread than I would."
                     ],
                     "answer": 2,
-                    "why": "would rather + subject + past expresses a preference about someone else."
+                    "why": "Would rather + subject + past expresses a preference about someone else."
                 },
                 {
                     "kind": "choice",
@@ -129,10 +129,10 @@ export const B1U7_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the school got closed for three weeks.",
-                        "the school got close for three weeks.",
-                        "the school got closing for three weeks.",
-                        "the school got shut for three weeks."
+                        "The school got closed for three weeks.",
+                        "The school got close for three weeks.",
+                        "The school got closing for three weeks.",
+                        "The school got shut for three weeks."
                     ],
                     "answer": 0,
                     "why": "Get takes a past participle, and closed is the participle."
@@ -141,10 +141,10 @@ export const B1U7_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "two families got move to the same street.",
-                        "two families got moving to the same street.",
-                        "two families got moved to the same street.",
-                        "two families got to moved to the same street."
+                        "Two families got move to the same street.",
+                        "Two families got moving to the same street.",
+                        "Two families got moved to the same street.",
+                        "Two families got to moved to the same street."
                     ],
                     "answer": 2,
                     "why": "The get-passive is get plus the past participle."
@@ -153,10 +153,10 @@ export const B1U7_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the water got test before anyone drank it.",
-                        "the water got tested before anyone drank it.",
-                        "the water got testing before anyone drank it.",
-                        "the water got to test before anyone drank it."
+                        "The water got test before anyone drank it.",
+                        "The water got tested before anyone drank it.",
+                        "The water got testing before anyone drank it.",
+                        "The water got to test before anyone drank it."
                     ],
                     "answer": 1,
                     "why": "Tested is the past participle the get-passive needs."
@@ -212,10 +212,10 @@ export const B1U7_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "we asked the engineer to measure the pipe twice.",
-                        "we asked the engineer measuring the pipe twice.",
-                        "we asked the engineer measure the pipe twice.",
-                        "we asked to the engineer to measure the pipe twice."
+                        "We asked the engineer to measure the pipe twice.",
+                        "We asked the engineer measuring the pipe twice.",
+                        "We asked the engineer measure the pipe twice.",
+                        "We asked to the engineer to measure the pipe twice."
                     ],
                     "answer": 0,
                     "why": "Ask takes an object and then to and the infinitive."
@@ -224,10 +224,10 @@ export const B1U7_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "i suggest to keep the update to one page.",
-                        "i suggest keep the update to one page.",
-                        "i suggest keeping the update to one page.",
-                        "i suggest that keeping the update to one page."
+                        "I suggest to keep the update to one page.",
+                        "I suggest keep the update to one page.",
+                        "I suggest keeping the update to one page.",
+                        "I suggest that keeping the update to one page."
                     ],
                     "answer": 2,
                     "why": "Suggest takes -ing; suggest that needs a full clause with a subject, so suggest that keeping is wrong."
@@ -236,10 +236,10 @@ export const B1U7_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "she avoided to press the button twice.",
-                        "she avoided pressing the button twice.",
-                        "she avoided press the button twice.",
-                        "she avoided that pressing the button twice."
+                        "She avoided to press the button twice.",
+                        "She avoided pressing the button twice.",
+                        "She avoided press the button twice.",
+                        "She avoided that pressing the button twice."
                     ],
                     "answer": 1,
                     "why": "Avoid takes -ing and cannot take a to-infinitive."

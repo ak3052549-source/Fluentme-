@@ -23,8 +23,8 @@ from collections import Counter
 
 # Measured 28 December 2026, after unit 8's row was rewritten. Lower these as the
 # tree is fixed; never raise them.
-BASELINE_SENTENCE = 1269
-BASELINE_PRONOUN = 21
+BASELINE_SENTENCE = 1185
+BASELINE_PRONOUN = 17
 
 ARABIC = re.compile(r'[\u0600-\u06FF]')
 LOWER_I = re.compile(r"(?<![A-Za-z])i(?![A-Za-z'])")

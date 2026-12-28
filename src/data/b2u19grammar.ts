@@ -41,10 +41,10 @@ export const B2U19_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence fronts the preposition correctly?",
                     "options": [
-                        "the colleague with whom I shared the office has left.",
-                        "the colleague with who I shared the office has left.",
-                        "the colleague whom I shared the office with him has left.",
-                        "the colleague with whom I shared the office with has left."
+                        "The colleague with whom I shared the office has left.",
+                        "The colleague with who I shared the office has left.",
+                        "The colleague whom I shared the office with him has left.",
+                        "The colleague with whom I shared the office with has left."
                     ],
                     "answer": 0,
                     "why": "With whom puts the preposition first and does not repeat it at the end."
@@ -53,10 +53,10 @@ export const B2U19_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence fronts the preposition correctly?",
                     "options": [
-                        "the drawer which the keys are kept is locked.",
-                        "the drawer in which the keys are kept in is locked.",
-                        "the drawer in which the keys are kept is locked.",
-                        "the drawer in that the keys are kept is locked."
+                        "The drawer which the keys are kept is locked.",
+                        "The drawer in which the keys are kept in is locked.",
+                        "The drawer in which the keys are kept is locked.",
+                        "The drawer in that the keys are kept is locked."
                     ],
                     "answer": 2,
                     "why": "In which is the formal fronted form, and that cannot follow a preposition."
@@ -112,10 +112,10 @@ export const B2U19_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the recording is seen as a source by the people who use it.",
-                        "the recording is seen as it is a source by the people who use it.",
-                        "the recording is seen a source by the people who use it.",
-                        "the recording seen as a source by the people who use it."
+                        "The recording is seen as a source by the people who use it.",
+                        "The recording is seen as it is a source by the people who use it.",
+                        "The recording is seen a source by the people who use it.",
+                        "The recording seen as a source by the people who use it."
                     ],
                     "answer": 0,
                     "why": "Be seen as takes a noun, and the passive keeps as."
@@ -124,10 +124,10 @@ export const B2U19_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "nobody regards the rumour a description of anything.",
-                        "nobody regards as the rumour a description of anything.",
-                        "nobody regards the rumour as a description of anything.",
-                        "nobody regards the rumour as it describes anything."
+                        "Nobody regards the rumour a description of anything.",
+                        "Nobody regards as the rumour a description of anything.",
+                        "Nobody regards the rumour as a description of anything.",
+                        "Nobody regards the rumour as it describes anything."
                     ],
                     "answer": 2,
                     "why": "Regard takes its object before as, and as takes a noun rather than a clause."
@@ -136,10 +136,10 @@ export const B2U19_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "they describe the archive as a catalogue that never opens it.",
-                        "they describe the archive as a catalogue that never opens.",
-                        "they describe as it the archive a catalogue that never opens.",
-                        "they describe the archive a catalogue that never opens."
+                        "They describe the archive as a catalogue that never opens it.",
+                        "They describe the archive as a catalogue that never opens.",
+                        "They describe as it the archive a catalogue that never opens.",
+                        "They describe the archive a catalogue that never opens."
                     ],
                     "answer": 1,
                     "why": "Describe takes its object directly, then as and the noun that names the category."
@@ -195,10 +195,10 @@ export const B2U19_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the intention behind the note that he sent was to warn them.",
-                        "the intention that behind the note he sent was to warn them.",
-                        "the intention behind the note that he sent it was to warn them.",
-                        "the intention behind the note that he sent was for warn them."
+                        "The intention behind the note that he sent was to warn them.",
+                        "The intention that behind the note he sent was to warn them.",
+                        "The intention behind the note that he sent it was to warn them.",
+                        "The intention behind the note that he sent was for warn them."
                     ],
                     "answer": 0,
                     "why": "The head noun takes its post-modifiers in order, the prepositional phrase first and the relative clause after it, and the relative clause leaves no pronoun behind."
@@ -207,10 +207,10 @@ export const B2U19_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the editor that responsible for the index we published has not been told.",
-                        "the editor responsible for the index we published it has not been told.",
-                        "the editor responsible for the index we published has not been told.",
-                        "the responsible editor for the index we published has not been told."
+                        "The editor that responsible for the index we published has not been told.",
+                        "The editor responsible for the index we published it has not been told.",
+                        "The editor responsible for the index we published has not been told.",
+                        "The responsible editor for the index we published has not been told."
                     ],
                     "answer": 2,
                     "why": "A postposed adjective follows the head noun, and the prepositional phrase after it takes no that and no pronoun."
@@ -219,10 +219,10 @@ export const B2U19_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "she came to apologise behalf of the team, not for herself.",
-                        "she came to apologise on behalf of the team, not for herself.",
-                        "she came to apologise on behalf of the team it, not for herself.",
-                        "she came to apologise on behalf the team, not for herself."
+                        "She came to apologise behalf of the team, not for herself.",
+                        "She came to apologise on behalf of the team, not for herself.",
+                        "She came to apologise on behalf of the team it, not for herself.",
+                        "She came to apologise on behalf the team, not for herself."
                     ],
                     "answer": 1,
                     "why": "On behalf of takes the person or group it stands for, with of and no article missing."

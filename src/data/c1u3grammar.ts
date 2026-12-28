@@ -45,10 +45,10 @@ export const C1U3_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "it is generally agreed that the second site opened late.",
-                        "it is generally agree that the second site opened late.",
-                        "it is generally agreed that the second site open late.",
-                        "it generally is agreed that the second site opened late it."
+                        "It is generally agreed that the second site opened late.",
+                        "It is generally agree that the second site opened late.",
+                        "It is generally agreed that the second site open late.",
+                        "It generally is agreed that the second site opened late it."
                     ],
                     "answer": 0,
                     "why": "The pattern is it is + past participle + that + a full clause: agreed that the site opened."
@@ -57,10 +57,10 @@ export const C1U3_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "it is widely holding that the fault was in the design.",
-                        "it is widely held that the fault were in the design.",
-                        "it is widely held that the fault was in the design.",
-                        "it widely is held that the fault was in the design."
+                        "It is widely holding that the fault was in the design.",
+                        "It is widely held that the fault were in the design.",
+                        "It is widely held that the fault was in the design.",
+                        "It widely is held that the fault was in the design."
                     ],
                     "answer": 2,
                     "why": "Held is the participle the pattern uses, and the clause keeps its own verb: was."
@@ -69,10 +69,10 @@ export const C1U3_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the second report is said to have withdrawn.",
-                        "the second report is said to have been withdrawn.",
-                        "the second report says to have been withdrawn.",
-                        "the second report is said to being withdrawn."
+                        "The second report is said to have withdrawn.",
+                        "The second report is said to have been withdrawn.",
+                        "The second report says to have been withdrawn.",
+                        "The second report is said to being withdrawn."
                     ],
                     "answer": 1,
                     "why": "The passive reporting pattern takes to have been + participle when the report is what was withdrawn."
@@ -127,34 +127,34 @@ export const C1U3_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the panel had the figures checked before publication.",
-                        "the panel had the figures check before publication.",
-                        "the panel had checked the figures before publication.",
-                        "the panel was had the figures checked before publication."
+                        "The panel had the figures checked before publication.",
+                        "The panel had the figures check before publication.",
+                        "The panel had checked the figures before publication.",
+                        "The panel was had the figures checked before publication."
                     ],
                     "answer": 0,
-                    "why": "have takes the object and then the past participle; the person who did it may stay unstated."
+                    "why": "Have takes the object and then the past participle; the person who did it may stay unstated."
                 },
                 {
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the benchmark was got buried in an appendix and nobody asked.",
-                        "the benchmark got bury in an appendix and nobody asked.",
-                        "the benchmark got buried in an appendix and nobody asked.",
-                        "the benchmark got buried by nobody in an appendix asked."
+                        "The benchmark was got buried in an appendix and nobody asked.",
+                        "The benchmark got bury in an appendix and nobody asked.",
+                        "The benchmark got buried in an appendix and nobody asked.",
+                        "The benchmark got buried by nobody in an appendix asked."
                     ],
                     "answer": 2,
-                    "why": "get takes the past participle and no was; it carries that somebody let it happen."
+                    "why": "Get takes the past participle and no was; it carries that somebody let it happen."
                 },
                 {
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the draft got leaked, and the panel had checked the file.",
-                        "the draft got leaked, and the panel had the file checked.",
-                        "the draft was got leaked, and the panel had the file check.",
-                        "the draft got leak, and the panel had the file checked."
+                        "The draft got leaked, and the panel had checked the file.",
+                        "The draft got leaked, and the panel had the file checked.",
+                        "The draft was got leaked, and the panel had the file check.",
+                        "The draft got leak, and the panel had the file checked."
                     ],
                     "answer": 1,
                     "why": "The first step is what happened to the draft; the second is what was arranged for the file."
