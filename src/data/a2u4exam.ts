@@ -27,10 +27,10 @@ export const A2U4_EXAM = [
         "covers": "A2U4-15 towel",
         "prompt": "There are two ___ in the bathroom, but there is no soap.",
         "options": [
-            "towel",
-            "pillow",
-            "blanket",
-            "sheet"
+            "towels",
+            "pillows",
+            "blankets",
+            "sheets"
         ],
         "answer": 0,
         "why": "A towel is the cloth you dry yourself with, and it lives in the bathroom. The pillow, the blanket and the sheet are all on the bed."
