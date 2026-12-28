@@ -53,10 +53,11 @@
 }
 
 :root {
-    /* Arabic in Cairo, Latin in Readex Pro. Both are in the stack for every run:
-       Cairo carries Arabic only, so Latin falls through to Readex and the English
-       the learner reads looks exactly as it did. */
-    --font-ar: 'Cairo', 'Readex Pro', sans-serif;
+    /* Both scripts in Readex Pro. Cairo drew the Arabic waw as a Latin g, and
+       Ahmed asked for the Arabic in Readex and for both scripts to read larger -
+       a screen of English was reading thinner than the Arabic beside it. The
+       sizes below are the step up: see the scale block at the end of :root. */
+    --font-ar: 'Readex Pro', sans-serif;
     --font-en: 'Readex Pro', sans-serif;
 }
 
@@ -1012,6 +1013,34 @@ html[data-theme="dark"] .fm-bankdot { background: #FF8A2B; }
    list, but it draws like the other shut rows instead of in the exam colour,
    which read as a live control that did nothing. */
 .fm-step-exam-off { border-color: var(--line2); color: var(--ink2); font-weight: 600; }
+
+/* Readex Pro for both scripts, one step larger, at Ahmed's ask: the Arabic was
+   approved in Readex, and a screen of English was reading thinner than the
+   Arabic beside it. Sizes are a step up on the classes a learner reads, not a
+   blanket scale, so a fixed-width control keeps its width. */
+body { font-size: 17px; }
+.fm-hello { font-size: 27px; }
+.fm-screenh { font-size: 21px; }
+.fm-bigh { font-size: 26px; }
+.fm-h3 { font-size: 17.5px; }
+.fm-ask { font-size: 16px; }
+.fm-dim { font-size: 15px; }
+.fm-choice { font-size: 17.5px; }
+.fm-prompt .fm-ptext { font-size: 23px; }
+.fm-step { font-size: 14.5px; }
+.fm-unitlabel { font-size: 13px; }
+.fm-en { font-weight: 500; }
+.fm-fb-en { font-size: 17px; }
+.fm-why { font-size: 15.5px; }
+
+/* The bigger Arabic type pushes the level row past the width it had. Let the
+   row grow instead of squeezing the labels back down: each piece keeps its
+   size and drops to the next line when it does not fit. */
+.fm-pathhead { flex-wrap: wrap; row-gap: 8px; }
+.fm-pathhead > * { white-space: nowrap; }
+/* The two switches are one pair: they wrap together to the next line rather
+   than each landing on a line of its own and scattering the block. */
+.fm-pathchips { display: flex; align-items: center; gap: 10px; flex-wrap: nowrap; }
 
 /* A clip that will not play is the app talking about itself, not content. It
    gets its own register - small, coloured, with a mark - so it cannot be read
