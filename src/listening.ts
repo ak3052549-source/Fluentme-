@@ -1738,7 +1738,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D55: [
         { q: "How many nights is the booking for?", options: ["two", "one", "three", "four"], answer: 0, why: "\"Yes, for two nights.\"" },
-        { q: "Where is the guest's luggage?", options: ["in the car", "in the room", "at the desk", "in the garage"], answer: 0, why: "\"is your luggage in the car?\"" },
+        { q: "Where is the lift?", options: ["behind the guest, next to the stairs", "in the room", "on the third floor", "outside the hotel"], answer: 0, why: "\"Behind you, next to the stairs.\"" },
         { q: "What is the view from the room?", options: ["the garden", "the street", "the sea", "the garage"], answer: 0, why: "\"a small balcony with a view of the garden\"" },
         { q: "Where is the password?", options: ["on the card", "on the door", "at the desk", "in the room"], answer: 0, why: "\"the password is on the card\"" },
         { q: "Who is at the hotel until six?", options: ["the manager", "the receptionist", "the guest", "the driver"], answer: 0, why: "\"The manager is here until six.\"" },
