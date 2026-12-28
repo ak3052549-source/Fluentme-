@@ -250,7 +250,11 @@ export function GrammarRun({
                         {/* A sentence the learner writes needs to be readable while they
                             write it. A single-line field cut it off mid-word at the
                             right edge; this one wraps and grows. */}
-                        {!(sayAsk && !checked) && (
+                        {/* Once the answer is submitted the field has nothing left to
+                            do: the settled panel and the comparison card both print the
+                            sentence. It used to come back on the settled screen and the
+                            learner's sentence appeared twice. */}
+                        {!checked && (
                             <>
                                 <p className="fm-dim fm-small">{isFreeAnswer ? 'جوابك' : 'تصحيحك'}</p>
                                 <textarea
