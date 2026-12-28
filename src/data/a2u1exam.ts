@@ -167,16 +167,16 @@ export const A2U1_EXAM = [
         "kind": "listen",
         "en": true,
         "listenIndex": 2,
-        "covers": "D46, line 5 (the form for your first day, sign here)",
-        "prompt": "In Listening 2, what is the first thing the new colleague is given?",
+        "covers": "D46, line 11 (I can lend you mine)",
+        "prompt": "In Listening 2, what does the man lend her?",
         "options": [
-            "An email to send to the customer.",
-            "A form for his first day.",
-            "A photocopy for the visitor at reception.",
-            "A badge to show at the entrance."
+            "His pen.",
+            "His badge.",
+            "A photocopy.",
+            "The form."
         ],
-        "answer": 1,
-        "why": "\"Please sign here\" - the form for his first day comes first. The email and the photocopy come later in the same conversation."
+        "answer": 0,
+        "why": "\"I can lend you mine, but don't lose it\" - he lends her his pen, because she has nothing to write with. The photocopy is something reception makes for her, and the form is the one she already has."
     },
     {
         "kind": "listen",
