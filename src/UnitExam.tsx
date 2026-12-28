@@ -712,7 +712,7 @@ export function UnitExam({
                             {clipPlaying ? 'إيقاف مؤقت' : clipEnded ? 'استمع مرة أخرى' : 'استمع'}
                         </button>
                     )}
-                    {clipErr && clipErr.at === i && <p className="fm-warn">{clipErr.msg}</p>}
+                    {clipErr && clipErr.at === i && <p className="fm-clipwarn"><Icon name="mute" /><span>{clipErr.msg}</span></p>}
                     <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
                 </div>
                 <div className="fm-answers">

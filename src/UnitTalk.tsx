@@ -197,7 +197,7 @@ export function UnitTalk({
                 </div>
                 {/* Below the pill, not inside it: inside, the message squeezed the
                     dialogue's name to an ellipsis and wrapped to two lines. */}
-                {clipErr && <p className="fm-warn">{clipErr}</p>}
+                {clipErr && <p className="fm-clipwarn"><Icon name="mute" /><span>{clipErr}</span></p>}
                 {i === 0 && !checked && (
                     <p className="fm-dim fm-small fm-sceneline">{d.scene_ar}</p>
                 )}

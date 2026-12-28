@@ -1012,3 +1012,20 @@ html[data-theme="dark"] .fm-bankdot { background: #FF8A2B; }
    list, but it draws like the other shut rows instead of in the exam colour,
    which read as a live control that did nothing. */
 .fm-step-exam-off { border-color: var(--line2); color: var(--ink2); font-weight: 600; }
+
+/* A clip that will not play is the app talking about itself, not content. It
+   gets its own register - small, coloured, with a mark - so it cannot be read
+   as the next line of the dialogue or the question below it. */
+.fm-clipwarn {
+    direction: rtl;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #B4553A;
+    margin: 8px 0 2px;
+    text-align: center;
+}
+.fm-clipwarn svg { width: 15px; height: 15px; flex: none; }
