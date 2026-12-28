@@ -513,9 +513,11 @@ export function App() {
                     <UnitExam
                         unitId={examUnit}
                         onExit={() => setExamUnit(null)}
-                        onDone={(passed) => {
+                        onScored={(passed, score, total) => {
+                            // Written when the last item is scored, so the end screen
+                            // is a report of a saved result rather than the thing that
+                            // saves it. تم below only dismisses.
                             const u = examUnit;
-                            setExamUnit(null);
                             if (!passed || !u) return;
                             const units = { ...p.units, [u]: { passed: true, day: today() } };
                             // Closing a unit can close its level. The record is
@@ -528,6 +530,11 @@ export function App() {
                                 ? { ...(p.levels || {}), [levelOfUnitId(u)]: { passed: true, day: today(), route: 'units' } }
                                 : p.levels;
                             commit({ ...p, units, levels });
+                        }}
+                        onDone={(passed) => {
+                            const u = examUnit;
+                            setExamUnit(null);
+                            if (!passed || !u) return;
                             setUnitDone(u);
                         }}
                     />

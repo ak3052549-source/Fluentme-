@@ -557,10 +557,17 @@ export function UnitExam({
     unitId,
     onExit,
     onDone,
+    onScored,
 }: {
     unitId: string;
     onExit: () => void;
     onDone: (passed: boolean, score: number, total: number) => void;
+    // The pass is written the moment the last item's score is final, not when the
+    // end screen's تم is pressed. A learner who reloads or whose phone kills the
+    // tab on the end screen used to lose the pass, the unit and every row it
+    // unlocks, after doing the whole exam. The end screen reports a result that
+    // is already saved.
+    onScored?: (passed: boolean, score: number, total: number) => void;
 }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId);
     const [items] = useState<Item[]>(() => buildItems(unitId));
@@ -679,7 +686,13 @@ export function UnitExam({
                             unlockSound();
                             playCue(pick === it.answer ? 'correct' : 'wrong');
                             setChecked(true);
-                            if (pick === it.answer) setScore(score + 1);
+                            const finalScore = pick === it.answer ? score + 1 : score;
+                            if (pick === it.answer) setScore(finalScore);
+                            // Last item: the score cannot change after this, so the
+                            // result is persisted here and the end screen only shows it.
+                            if (i + 1 >= total && onScored) {
+                                onScored(finalScore >= Math.ceil(total * 0.7), finalScore, total);
+                            }
                         }}
                     >
                         تحقّق
