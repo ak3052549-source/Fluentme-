@@ -38,7 +38,8 @@ import { playCue } from './sfx';
 import { Bar, useReveal } from './motion';
 import { Icon, IconName } from './icons';
 import { GrammarReturn } from './GrammarReturn';
-import { answersText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText } from './ar';
+import { lessonSummary } from './lessonQueue';
+import { answersText, firstTryText, returnedText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText } from './ar';
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics' | 'marathon' | 'dictionary';
 
@@ -150,7 +151,7 @@ export function App() {
         const all = buildLessons();
         return all.find((l) => !seeded().lessons[l.id]) || all[0];
     });
-    const [party, setParty] = useState<{ correct: number; total: number; xp: number; milestone?: boolean } | null>(() =>
+    const [party, setParty] = useState<{ correct: number; total: number; xp: number; milestone?: boolean; returned?: string[] } | null>(() =>
         DEMO === 'celebrate' ? { correct: 8, total: 8, xp: 100 } : null
     );
     const [skipped, setSkipped] = useState(false);
@@ -341,8 +342,11 @@ export function App() {
         save(next);
     }
 
-    function finishLesson(correct: number, total: number) {
+    function finishLesson(correct: number, total: number, returned: string[] = []) {
         if (!lesson) return;
+        // The numbers on the card are the checked ones: a first-attempt score above what
+        // the lesson allows throws here rather than printing.
+        const summary = lessonSummary(correct, total, returned.length);
         const gained = correct * 10 + (correct === total ? 20 : 0);
         const before = p.streak;
         let np = touchDay(p);
@@ -359,7 +363,7 @@ export function App() {
             np = { ...np, xp: np.xp + MISSION_XP, paid };
         }
         commit(np);
-        setParty({ correct, total, xp: gained, milestone: np.streak > before && np.streak % 7 === 0 });
+        setParty({ correct: summary.correct, total: summary.total, xp: gained, returned, milestone: np.streak > before && np.streak % 7 === 0 });
     }
 
     // Where he was standing when he opened a row, and a way back to it.
@@ -420,7 +424,10 @@ export function App() {
                     <div className="fm-celebrate">
                         <div className="fm-confetti"><Icon name="confetti" /></div>
                         <h1 className="fm-celeh">أتممت الدرس!</h1>
-                        <p className="fm-celesub">{answersText(party.correct, party.total)}</p>
+                        <p className="fm-celesub">{firstTryText(party.correct, party.total)}</p>
+                        {party.returned && party.returned.length > 0 && (
+                            <p className="fm-celesub fm-celereturned">{returnedText(party.returned)}</p>
+                        )}
                         <div className="fm-rewards">
                             <div className="fm-reward"><b>+{fmt(party.xp)}</b><span><Icon name="gem" /> {pointUnit(party.xp)}</span></div>
                             <div className="fm-reward"><b>{fmt(p.streak)}</b><span><Icon name="flame" /> {streakText(p.streak)}</span></div>

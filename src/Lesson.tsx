@@ -9,6 +9,7 @@ import { Bar } from './motion';
 import { fmt, glossPlain } from './ar';
 import { sameEnglish, sameGloss } from './meaning';
 import { Mixed } from './bidi';
+import { lessonCounter } from './lessonQueue';
 
 export { buildLessons, legacyLessons, migrateLessons, type Lesson } from './chunk';
 import { buildLessons, type Lesson } from './chunk';
@@ -95,10 +96,18 @@ export function LessonRun({
 }: {
     lesson: Lesson;
     onExit: () => void;
-    onDone: (correct: number, total: number) => void;
+    onDone: (correct: number, total: number, returned: string[]) => void;
     onAnswer?: (wordId: string, ok: boolean) => void;
 }) {
     const exs = useMemo(() => buildExercises(lesson), [lesson.id]);
+    // Ahmed's rule, 28 December 2026: a lesson completes only when every item has
+    // been answered correctly, and the ones he got wrong come back at the end until
+    // they are right. So the lesson walks a queue of its own items rather than the
+    // list once: a wrong answer appends that item to the queue, and the lesson ends
+    // only when the queue runs out with nothing waiting to come back.
+    const [order, setOrder] = useState<number[]>(() => exs.map((_, k) => k));
+    const [missed, setMissed] = useState<number[]>([]);
+    const [asked, setAsked] = useState<Record<number, boolean>>({});
     const [i, setI] = useState(0);
     const [pick, setPick] = useState<number | null>(null);
     const [typed, setTyped] = useState('');
@@ -109,8 +118,10 @@ export function LessonRun({
     const [vstate, setVstate] = useState<VoiceState>('idle');
     const [vmsg, setVmsg] = useState('');
 
-    const ex = exs[i];
-    const total = exs.length;
+    const ex = exs[order[i]];
+    const total = exs.length;          // the lesson's own size, which is what the score is out of
+    const steps = order.length;        // what the counter shows: the queue, which can grow
+    const counter = lessonCounter(i + 1, steps);
 
     function play(text: string, slow?: boolean) {
         setVmsg('');
@@ -153,21 +164,45 @@ export function LessonRun({
         unlockSound();
         setChecked(true);
         const good = isCorrect();
-        if (good) setRight(right + 1);
+        const item = order[i];
+        // The score counts an item right the FIRST time it is asked. The item is marked
+        // asked here whichever way it goes, because a repeat answered correctly is not a
+        // first-attempt success - that mistake printed ٨ من ٨ on a lesson where four items
+        // had come back (28 December 2026).
+        if (!asked[item]) {
+            setAsked({ ...asked, [item]: true });
+            if (good) setRight(right + 1);
+        }
+        if (!good) {
+            if (!missed.includes(item)) setMissed([...missed, item]);
+            // The item goes back on the queue now, not at the end of the pass, so the
+            // counter's total is the real queue at every moment and cannot read finished
+            // while a card is still coming.
+            if (!order.slice(i + 1).includes(item)) setOrder([...order, item]);
+        }
         if (onAnswer && ex.word && ex.word.id) onAnswer(ex.word.id, good);
         playCue(good ? 'correct' : 'wrong');
     }
 
-    function next() {
-        if (i + 1 >= total) {
-            onDone(right, total);
-            return;
-        }
-        setI(i + 1);
+    function clearAnswer() {
         setPick(null);
         setTyped('');
         setBuilt([]);
         setChecked(false);
+    }
+
+    function next() {
+        if (i + 1 < steps) {
+            setI(i + 1);
+            clearAnswer();
+            return;
+        }
+        // The summary names what came back, so a score below the total is explained on
+        // the same screen rather than left as a smaller number.
+        onDone(right, total, missed.map((m) => {
+            const e: any = exs[m];
+            return (e && e.word && e.word.en) || (e && e.prompt) || '';
+        }).filter(Boolean));
     }
 
     const ok = checked && isCorrect();
@@ -176,8 +211,10 @@ export function LessonRun({
         <div className="fm-lesson">
             <div className="fm-lessontop">
                 <button type="button" className="fm-x" onClick={onExit} aria-label="خروج"><Icon name="cross" /></button>
-                <Bar pct={Math.round((i / total) * 100)} />
-                <span className="fm-count">{fmt(i + 1)} / {fmt(total)}</span>
+                {/* One value, both numbers: the position and the total come from the same
+                    queue, so the screen cannot print a position past its own total. */}
+                <Bar pct={counter.pct} />
+                <span className="fm-count">{fmt(counter.pos)} / {fmt(counter.len)}</span>
                 <button
                     type="button"
                     className="fm-mute"
@@ -331,7 +368,7 @@ export function LessonRun({
                     </button>
                 ) : (
                     <button type="button" className="fm-cta" onClick={next}>
-                        {i + 1 >= total ? 'أنهِ الدرس' : 'متابعة'}
+                        {i + 1 >= steps ? 'أنهِ الدرس' : 'متابعة'}
                     </button>
                 )}
             </div>

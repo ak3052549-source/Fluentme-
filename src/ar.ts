@@ -104,6 +104,20 @@ export function missLeftText(n: number): string {
 
 // "6 of 8 correct answers": the noun after "من" follows the total, so it has
 // to agree with the total, not with the score.
+// A finished lesson whose score counts first attempts says so in words, and names the
+// items that came back. Ahmed's rule, 28 December 2026: the lesson completes only when
+// everything is right, so a number below the total is a first-try measure, not a fail -
+// and it reads as a fail if it is printed alone beside a completion.
+export function firstTryText(right: number, total: number): string {
+    return fmt(right) + ' من ' + fmt(total) + ' صح من أول محاولة';
+}
+
+export function returnedText(items: string[]): string {
+    if (!items.length) return '';
+    const one = items.length === 1;
+    return 'عاد إليك ' + (one ? 'سؤال واحد' : fmt(items.length) + ' أسئلة') + ' فأجبته صحيحًا: ' + items.join('، ');
+}
+
 export function answersText(right: number, asked: number): string {
     if (asked === 1) return 'إجابة صحيحة واحدة';
     if (asked === 2) return fmt(right) + ' من إجابتين صحيحتين';

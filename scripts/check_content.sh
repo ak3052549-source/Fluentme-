@@ -246,6 +246,7 @@ TESTS=(
     data_reader_test
     second_person_table_test
     grammar_exam_coverage_test
+    lesson_counter_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
