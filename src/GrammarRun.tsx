@@ -247,18 +247,26 @@ export function GrammarRun({
                                 ? <p className="fm-dim">{ex.prompt_ar}</p>
                                 : <p className="fm-en fm-exline" dir="ltr">{isFreeAnswer ? ex.q : ex.wrong}</p>}
                         </div>
-                        <p className="fm-dim fm-small">{isFreeAnswer ? 'جوابك' : 'تصحيحك'}</p>
-                        <input
-                            className="fm-input fm-en"
-                            dir="ltr"
-                            autoCapitalize="none"
-                            autoCorrect="off"
-                            spellCheck={false}
-                            value={typed}
-                            disabled={checked}
-                            onChange={(e) => setTyped(e.target.value)}
-                            placeholder={isFreeAnswer ? 'اكتب الجواب بالإنجليزية' : 'اكتب الجملة الصحيحة'}
-                        />
+                        {/* A sentence the learner writes needs to be readable while they
+                            write it. A single-line field cut it off mid-word at the
+                            right edge; this one wraps and grows. */}
+                        {!(sayAsk && !checked) && (
+                            <>
+                                <p className="fm-dim fm-small">{isFreeAnswer ? 'جوابك' : 'تصحيحك'}</p>
+                                <textarea
+                                    className="fm-input fm-input-wrap fm-en"
+                                    dir="ltr"
+                                    rows={2}
+                                    autoCapitalize="none"
+                                    autoCorrect="off"
+                                    spellCheck={false}
+                                    value={typed}
+                                    disabled={checked}
+                                    onChange={(e) => setTyped(e.target.value)}
+                                    placeholder={isFreeAnswer ? 'اكتب الجواب بالإنجليزية' : 'اكتب الجملة الصحيحة'}
+                                />
+                            </>
+                        )}
                         {isSayProd && sayAsk && !checked && (
                             <div className="fm-bigcard">
                                 {/* The app does not decide this one. It shows what the

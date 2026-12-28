@@ -232,6 +232,8 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 .fm-chip-bank:disabled { opacity: .35; }
 .fm-input { width: 100%; box-sizing: border-box; border: 2px solid var(--line2); border-radius: 16px; padding: 14px; font-size: 17px; background: var(--card); color: var(--ink2); outline: none; }
 .fm-input:focus { border-color: var(--clay); }
+/* A written sentence wraps and grows instead of running off the right edge. */
+.fm-input-wrap { display: block; min-height: 62px; line-height: 1.5; resize: vertical; font-family: inherit; }
 .fm-vmsg { font-size: 12.5px; color: var(--dim2); background: var(--sunken); border-radius: 14px; padding: 9px 11px; margin: 10px 0 0; line-height: 1.5; }
 .fm-fb { margin-top: 14px; border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
 .fm-fb-ok { background: #ECFDF5; border: 2px solid #A7D3BE; }
