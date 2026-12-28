@@ -326,8 +326,10 @@ export function App() {
     // The unit a grammar point belongs to, so a finished grammar row can hand the
     // learner on inside the same unit.
     function unitOfGrammar(pointId: string): string {
-        const u = (D.units || []).find((x: any) => (x.grammar_ids || []).indexOf(pointId) >= 0);
-        return u ? u.id : '';
+        // A grammar point names its own unit; the unit does not carry a list of
+        // them. Looking for the list found nothing and sent a finished row home.
+        const g = (D.grammar || []).find((x: any) => x.id === pointId);
+        return g ? (g.unit || '') : '';
     }
     const fin = useMemo(() => finishedMap(p), [p, bankTick]);
     const unitOpen = (u: string) => {
