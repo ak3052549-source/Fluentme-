@@ -23,230 +23,248 @@ fail() { printf 'check_content: %s\n' "$1" >&2; exit 1; }
 # summary line is a check that gets skipped. Each slice prints its own summary
 # naming the units it read, so eight slices cover the tree with nothing inferred
 # from where a run stopped.
-for t in \
-    option_shape_test \
-    id_test \
-    card_headword_unique_test \
-    bank_test \
-    gloss_unique_test \
-    example_person_test \
-    optpos_test \
-    exercise_kind_test \
-    two_correct_test \
-    returning_test \
-    reading_test \
-    appendix_test \
-    num_test \
-    word_audio_test \
-    unit_clip_count_test \
-    orphan_clip_test \
-    assemble_dialogue_test \
-    audio_inputs_test \
-    audio_key_spoken_test \
-    word_asr_exceptions_test \
-    card_context_test \
-    card_line_arabic_test \
-    shadda_test \
-    colloquial_test \
-    unit_levels_test \
-    speaker_gender_test \
-    addressee_visible_test \
-    markdown_markup_test \
-    exam_count_test@1-17 \
-    exam_count_test@18-34 \
-    exam_count_test@35-51 \
-    exam_count_test@52-68 \
-    exam_count_test@69-85 \
-    exam_count_test@86-102 \
-    exam_count_test@103-119 \
-    exam_count_test@120-124 \
-    exam_key_spread_test \
-    pattern_target_test \
-    pattern_discrimination_test \
-    listen_length_test \
-    listening_names_test \
-    term_consistency_test \
-    sense_comment_test \
-    sense_selfcontained_test \
-    grammar_shape_test \
-    grammar_rule_example_test \
-    word_item_fresh_test \
-    gloss_collision_test \
-    schema_shape_test \
-    arabic_subject_test \
-    arabic_time_expression_test \
-    arabic_numerals_test \
-    headword_in_dialogue_test \
-    dialogue_arabic_pairing_test \
-    times_rule_test \
-    possessive_rule_test \
-    ledger_integrity_test \
-    transcript_cache_test \
-    dialogue_cache_test \
-    allowance_report_test \
-    spine_accounting_test \
-    dialogue_parity_test \
-    dialogue_id_unique_test \
-    listen_quote_test \
-    exam_quote_test \
-    reason_matches_item_test \
-    c2u1_pilot_test \
-    c2u2_pilot_test \
-    c2u3_pilot_test \
-    c2u4_pilot_test \
-    c2u5_pilot_test \
-    c2u6_pilot_test \
-    c2u7_pilot_test \
-    c2u8_pilot_test \
-    c2u9_pilot_test \
-    c2u10_pilot_test \
-    c2u11_pilot_test \
-    c2u12_pilot_test \
-    c2u13_pilot_test \
-    c2u14_pilot_test \
-    c2u15_pilot_test \
-    c2u16_pilot_test \
-    c2u17_pilot_test \
-    c2u18_pilot_test \
-    c2u19_pilot_test \
-    c2u20_pilot_test \
-    c2u21_pilot_test \
-    c2u22_pilot_test \
-    c2u23_pilot_test \
-    c2u24_pilot_test \
-    b2u1_pilot_test \
-    placement_key_test \
-    placement_test \
-    role_label_test \
-    exam_shuffle_test \
-    audio_files_test \
-    audio_voice_test \
-    audio_provenance_test \
-    pattern_pool_test \
-    stress_gate_test \
-    b2u2_pilot_test \
-    b2u3_pilot_test \
-    b2u4_pilot_test \
-    b2u5_pilot_test \
-    b2u6_pilot_test \
-    b2u7_pilot_test \
-    b2u8_pilot_test \
-    b2u9_pilot_test \
-    b2u10_pilot_test \
-    b2u11_pilot_test \
-    b2u12_pilot_test \
-    b2u13_pilot_test \
-    b2u14_pilot_test \
-    b2u15_pilot_test \
-    b2u16_pilot_test \
-    b2u17_pilot_test \
-    b2u18_pilot_test \
-    b2u19_pilot_test \
-    b2u20_pilot_test \
-    b2u21_pilot_test \
-    b2u22_pilot_test \
-    b2u23_pilot_test \
-    b2u24_pilot_test \
-    b2u25_pilot_test \
-    b2u26_pilot_test \
-    b2u27_pilot_test \
-    b2u28_pilot_test \
-    b2u29_pilot_test \
-    b2u30_pilot_test \
-    b2u31_pilot_test \
-    b2u32_pilot_test \
-    b2u33_pilot_test \
-    b2u34_pilot_test \
-    b2u35_pilot_test \
-    b2u36_pilot_test \
-    b2u37_pilot_test \
-    b2u38_pilot_test \
-    b2u39_pilot_test \
-    b2u40_pilot_test \
-    example_shows_headword_test \
-    option_sets_test \
-    vocab_render_test \
-    resume_test \
-    credit_test \
-    verify_rules_test \
-    asr_exceptions_test \
-    placement_overlap_test \
-    ledger_test \
-    unit_identity_test \
-    unit_goal_language_test \
-    prefer_shadda_test \
-    arabic_carry_test \
-    spelling_ise_test \
-    month_case_test \
-    rule_example_test \
-    c1_sense_shape_test \
-    c1_gloss_crosslevel_test \
-    c1u1_pilot_test \
-    c1u2_pilot_test \
-    c1u3_pilot_test \
-    c1u4_pilot_test \
-    c1u5_pilot_test \
-    c1u6_pilot_test \
-    c1u7_pilot_test \
-    c1u8_pilot_test \
-    c1u9_pilot_test \
-    c1u10_pilot_test \
-    c1u11_pilot_test \
-    c1u12_pilot_test \
-    c1u13_pilot_test \
-    c1u14_pilot_test \
-    c1u15_pilot_test \
-    c1u16_pilot_test \
-    c1u17_pilot_test \
-    c1u18_pilot_test \
-    c1u19_pilot_test \
-    c1u20_pilot_test \
-    c1u21_pilot_test \
-    c1u22_pilot_test \
-    c1u23_pilot_test \
-    c1u24_pilot_test \
-    c1u25_pilot_test \
-    c1u26_pilot_test \
-    c1u27_pilot_test \
-    c1u28_pilot_test \
-    c1u29_pilot_test \
-    c1u30_pilot_test \
-    c1u31_pilot_test \
-    c1u32_pilot_test \
-    c1u33_pilot_test \
-    unit_blocks_test \
-    c1u34_pilot_test \
-    word_stem_blank_test \
-    exam_order_test \
-    dialogue_reuse_test \
-    card_dialogue_echo_test \
-    card_headword_unique_test \
-    arabic_address_test \
-    exercise_reuse_test \
-    field_language_test \
-    imperative_match_test \
-    exam_section_test \
-    exam_label_test \
-    plagiarism_test \
-    exam_reuse_test \
-    packet_exam_test \
-    tool_shape_test \
-    form_duplicate_test \
-    baseline_coverage_test \
-    glob_scope_test \
-    exam_wiring_test \
-    level_exam_test \
-    verb_gloss_test \
-    levelbar_test \
-    pron_note_test \
-    pron_arabic_test \
-    us_vowel_test \
-    c2_bands_test \
-    audio_ledger_test \
-    data_reader_test \
-second_person_table_test
+TESTS=(
+    option_shape_test
+    id_test
+    card_headword_unique_test
+    bank_test
+    gloss_unique_test
+    example_person_test
+    optpos_test
+    exercise_kind_test
+    two_correct_test
+    returning_test
+    reading_test
+    appendix_test
+    num_test
+    word_audio_test
+    unit_clip_count_test
+    orphan_clip_test
+    assemble_dialogue_test
+    audio_inputs_test
+    audio_key_spoken_test
+    word_asr_exceptions_test
+    card_context_test
+    card_line_arabic_test
+    shadda_test
+    colloquial_test
+    unit_levels_test
+    speaker_gender_test
+    addressee_visible_test
+    markdown_markup_test
+    exam_count_test@1-17
+    exam_count_test@18-34
+    exam_count_test@35-51
+    exam_count_test@52-68
+    exam_count_test@69-85
+    exam_count_test@86-102
+    exam_count_test@103-119
+    exam_count_test@120-124
+    exam_key_spread_test
+    pattern_target_test
+    pattern_discrimination_test
+    listen_length_test
+    listening_names_test
+    term_consistency_test
+    sense_comment_test
+    sense_selfcontained_test
+    grammar_shape_test
+    grammar_rule_example_test
+    word_item_fresh_test
+    gloss_collision_test
+    schema_shape_test
+    arabic_subject_test
+    arabic_time_expression_test
+    arabic_numerals_test
+    headword_in_dialogue_test
+    dialogue_arabic_pairing_test
+    times_rule_test
+    possessive_rule_test
+    ledger_integrity_test
+    transcript_cache_test
+    dialogue_cache_test
+    allowance_report_test
+    spine_accounting_test
+    dialogue_parity_test
+    dialogue_id_unique_test
+    listen_quote_test
+    exam_quote_test
+    reason_matches_item_test
+    c2u1_pilot_test
+    c2u2_pilot_test
+    c2u3_pilot_test
+    c2u4_pilot_test
+    c2u5_pilot_test
+    c2u6_pilot_test
+    c2u7_pilot_test
+    c2u8_pilot_test
+    c2u9_pilot_test
+    c2u10_pilot_test
+    c2u11_pilot_test
+    c2u12_pilot_test
+    c2u13_pilot_test
+    c2u14_pilot_test
+    c2u15_pilot_test
+    c2u16_pilot_test
+    c2u17_pilot_test
+    c2u18_pilot_test
+    c2u19_pilot_test
+    c2u20_pilot_test
+    c2u21_pilot_test
+    c2u22_pilot_test
+    c2u23_pilot_test
+    c2u24_pilot_test
+    b2u1_pilot_test
+    placement_key_test
+    placement_test
+    role_label_test
+    exam_shuffle_test
+    audio_files_test
+    audio_voice_test
+    audio_provenance_test
+    pattern_pool_test
+    stress_gate_test
+    b2u2_pilot_test
+    b2u3_pilot_test
+    b2u4_pilot_test
+    b2u5_pilot_test
+    b2u6_pilot_test
+    b2u7_pilot_test
+    b2u8_pilot_test
+    b2u9_pilot_test
+    b2u10_pilot_test
+    b2u11_pilot_test
+    b2u12_pilot_test
+    b2u13_pilot_test
+    b2u14_pilot_test
+    b2u15_pilot_test
+    b2u16_pilot_test
+    b2u17_pilot_test
+    b2u18_pilot_test
+    b2u19_pilot_test
+    b2u20_pilot_test
+    b2u21_pilot_test
+    b2u22_pilot_test
+    b2u23_pilot_test
+    b2u24_pilot_test
+    b2u25_pilot_test
+    b2u26_pilot_test
+    b2u27_pilot_test
+    b2u28_pilot_test
+    b2u29_pilot_test
+    b2u30_pilot_test
+    b2u31_pilot_test
+    b2u32_pilot_test
+    b2u33_pilot_test
+    b2u34_pilot_test
+    b2u35_pilot_test
+    b2u36_pilot_test
+    b2u37_pilot_test
+    b2u38_pilot_test
+    b2u39_pilot_test
+    b2u40_pilot_test
+    example_shows_headword_test
+    option_sets_test
+    vocab_render_test
+    resume_test
+    credit_test
+    verify_rules_test
+    asr_exceptions_test
+    placement_overlap_test
+    ledger_test
+    unit_identity_test
+    unit_goal_language_test
+    prefer_shadda_test
+    arabic_carry_test
+    spelling_ise_test
+    month_case_test
+    rule_example_test
+    c1_sense_shape_test
+    c1_gloss_crosslevel_test
+    c1u1_pilot_test
+    c1u2_pilot_test
+    c1u3_pilot_test
+    c1u4_pilot_test
+    c1u5_pilot_test
+    c1u6_pilot_test
+    c1u7_pilot_test
+    c1u8_pilot_test
+    c1u9_pilot_test
+    c1u10_pilot_test
+    c1u11_pilot_test
+    c1u12_pilot_test
+    c1u13_pilot_test
+    c1u14_pilot_test
+    c1u15_pilot_test
+    c1u16_pilot_test
+    c1u17_pilot_test
+    c1u18_pilot_test
+    c1u19_pilot_test
+    c1u20_pilot_test
+    c1u21_pilot_test
+    c1u22_pilot_test
+    c1u23_pilot_test
+    c1u24_pilot_test
+    c1u25_pilot_test
+    c1u26_pilot_test
+    c1u27_pilot_test
+    c1u28_pilot_test
+    c1u29_pilot_test
+    c1u30_pilot_test
+    c1u31_pilot_test
+    c1u32_pilot_test
+    c1u33_pilot_test
+    unit_blocks_test
+    c1u34_pilot_test
+    word_stem_blank_test
+    exam_order_test
+    dialogue_reuse_test
+    card_dialogue_echo_test
+    card_headword_unique_test
+    arabic_address_test
+    exercise_reuse_test
+    field_language_test
+    imperative_match_test
+    exam_section_test
+    exam_label_test
+    plagiarism_test
+    exam_reuse_test
+    packet_exam_test
+    tool_shape_test
+    form_duplicate_test
+    baseline_coverage_test
+    glob_scope_test
+    exam_wiring_test
+    level_exam_test
+    verb_gloss_test
+    levelbar_test
+    pron_note_test
+    pron_arabic_test
+    us_vowel_test
+    c2_bands_test
+    audio_ledger_test
+    data_reader_test
+    second_person_table_test
     grammar_exam_coverage_test
-do
+)
+
+# The list is one array so that the count cannot drift from what actually runs.
+# commit.sh asks for this count before it commits anything and refuses unless its
+# RANGES cover every index: a gate that silently skips a test is worse than no gate,
+# because it is believed. 28 December 2026, after RANGES ended at 220 while the list
+# had reached 222 and a full commit would have reported green without the new test.
+if [ "${1:-}" = "--count" ]; then
+    printf '%s\n' "${#TESTS[@]}"
+    exit 0
+fi
+# gate_half.sh takes its slice from this same array. It used to re-parse this file
+# with its own little parser, which is one more thing that can drift from the list.
+if [ "${1:-}" = "--list" ]; then
+    printf '%s\n' "${TESTS[@]}"
+    exit 0
+fi
+
+for t in "${TESTS[@]}"; do
     # The exam count sweep is the one test here that compiles and builds: twenty
     # builds keep it inside the gate's budget, and the two-hundred-build sweep is
     # still one flag away when someone wants it.

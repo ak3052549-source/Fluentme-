@@ -58,6 +58,35 @@ printf '%s\n' "$tree" > "$state_dir/current"
 touch "$state"
 
 RANGES="1-5 6-10 11-18 19-19 20-55 56-110 111-165 166-222"
+
+# The harness asserts its own coverage before it runs anything. RANGES is written by
+# hand and the test list is not, so the table falls behind: on 28 December it ended at
+# 220 while the list had reached 222, and a full commit would have reported green
+# without ever running the newest test. That is the fault this gate exists to prevent,
+# one level up, and it is worse there because every future test would be skipped the
+# same way. So: ask check_content.sh how many tests it has, and refuse to commit
+# unless the ranges cover 1..n exactly.
+total="$(bash scripts/check_content.sh --count 2>/dev/null)"
+case "$total" in
+    ''|*[!0-9]*)
+        echo "commit.sh: could not read the test count from check_content.sh - nothing committed" >&2
+        exit 1;;
+esac
+cov="$(printf '%s\n' $RANGES | awk -v n="$total" '
+    { split($0, p, "-"); for (i = p[1]; i <= p[2]; i++) c[i] = 1; if (p[2] > m) m = p[2] }
+    END { miss = ""; for (i = 1; i <= n; i++) if (!(i in c)) miss = miss " " i
+          printf "%s|%d\n", miss, m }')"
+missing="${cov%%|*}"
+covered_to="${cov##*|}"
+if [ -n "$missing" ]; then
+    echo "commit.sh: RANGES does not cover test index(es):$missing - the list has $total tests. Add them to RANGES; nothing committed" >&2
+    exit 1
+fi
+if [ "$covered_to" != "$total" ]; then
+    echo "commit.sh: RANGES covers up to $covered_to but the list has $total tests - the range table is stale, nothing committed" >&2
+    exit 1
+fi
+echo "commit.sh: coverage ok - RANGES cover all $total tests in the list"
 for r in $RANGES; do
     if grep -qx "$r" "$state"; then
         echo "commit.sh: range $r already green on this tree"

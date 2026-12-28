@@ -7,14 +7,8 @@
 set -u
 cd /downloads/fluentme-a1 || exit 1
 start=$1; end=$2
-mapfile -t tests < <(python3 - <<'PY'
-import re
-s=open('scripts/check_content.sh',encoding='utf-8').read()
-block=s[s.find('for t in \\'):s.find('\ndo\n')]
-names=[n.strip().rstrip('\\').strip() for n in block.split('\n')[1:]]
-print('\n'.join(n for n in names if n))
-PY
-)
+# The slice comes from check_content.sh itself, so the list has one home.
+mapfile -t tests < <(bash scripts/check_content.sh --list)
 fail=0
 i=0
 for t in "${tests[@]}"; do
