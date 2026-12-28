@@ -44,6 +44,10 @@ export function UnitTalk({
     const [i, setI] = useState(0);
     const [pick, setPick] = useState<number | null>(null);
     const [checked, setChecked] = useState(false);
+    // A wrong answer used to say "استمع مرة أخرى ثم جرّب" and then lock the item:
+    // the options were disabled and تحقّق was gone. The retry is real now, and a
+    // second attempt never earns the point, so the score still means first attempt.
+    const [retry, setRetry] = useState(false);
     const [score, setScore] = useState(0);
     const [done, setDone] = useState(false);
     const [tries, setTries] = useState(0);
@@ -187,6 +191,7 @@ export function UnitTalk({
                     <div className="fm-bigcard">
                         <p className="fm-why">ليست الإجابة الصحيحة. استمع مرة أخرى ثم جرّب.</p>
                         <button type="button" className="fm-cta fm-cta-sm" onClick={play}>أعد الاستماع</button>
+                        <button type="button" className="fm-cta fm-cta-sm" onClick={() => { setChecked(false); setPick(null); setRetry(true); }}>جرّب مرة أخرى</button>
                     </div>
                 )}
                 {checked ? (
@@ -195,7 +200,7 @@ export function UnitTalk({
                         className="fm-cta"
                         onClick={() => {
                             if (i + 1 >= total) { setDone(true); return; }
-                            setI(i + 1); setPick(null); setChecked(false);
+                            setI(i + 1); setPick(null); setChecked(false); setRetry(false);
                         }}
                     >
                         {i + 1 >= total ? 'أنهِ المحادثة' : 'التالي'}
@@ -207,7 +212,7 @@ export function UnitTalk({
                         disabled={pick === null}
                         onClick={() => {
                             setChecked(true);
-                            if (pick === od.ans) setScore(score + 1);
+                            if (pick === od.ans && !retry) setScore(score + 1);
                         }}
                     >
                         تحقّق

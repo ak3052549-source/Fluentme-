@@ -1540,10 +1540,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"it's made of leather.\"",
         },
         {
-            q: "Which one does the shop assistant say is better?",
-            options: ["the brown one", "the black one", "the cheaper one", "neither"],
+            // The old question asked which one the assistant "says is better" and
+            // offered "the black one" beside "the cheaper one" - the same referent
+            // twice, since the clip makes the black one the cheaper one. A learner
+            // who answered "the black one" was right about the clip and wrong on
+            // the key. The question now asks something the clip settles once.
+            q: "Which one is bigger?",
+            options: ["the brown one", "the black one", "both", "neither"],
             answer: 0,
-            why: "\"I'd take the brown one.\"",
+            why: "\"It's bigger, and it's made of leather.\"",
         },
     ],
     D43: [
