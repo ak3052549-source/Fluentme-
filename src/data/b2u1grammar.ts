@@ -42,10 +42,10 @@ export const B2U1_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the technician must have replaced the cable.",
-          "the technician must has replaced the cable.",
-          "the technician must have replace the cable.",
-          "the technician must replaced the cable."
+          "The technician must have replaced the cable.",
+          "The technician must has replaced the cable.",
+          "The technician must have replace the cable.",
+          "The technician must replaced the cable."
         ],
         "answer": 0,
         "why": "Must have takes the past participle: must have replaced."
@@ -54,10 +54,10 @@ export const B2U1_GRAMMAR = [
         "kind": "choice",
         "q": "“They might have sent it twice.” What does the speaker mean?",
         "options": [
-          "they are sure they sent it twice.",
-          "they definitely did not send it twice.",
-          "it's possible the office sent it twice, but nobody there is sure.",
-          "they will send it twice later."
+          "They are sure they sent it twice.",
+          "They definitely did not send it twice.",
+          "It's possible the office sent it twice, but nobody there is sure.",
+          "They will send it twice later."
         ],
         "answer": 2,
         "why": "Might have + past participle says something was possible, not certain."

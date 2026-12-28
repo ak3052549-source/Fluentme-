@@ -40,10 +40,10 @@ export const C1U2_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the second reading might well change the verdict.",
-                    "the second reading might well changes the verdict.",
-                    "the second reading might changes well the verdict.",
-                    "the second reading well might change the verdict."
+                    "The second reading might well change the verdict.",
+                    "The second reading might well changes the verdict.",
+                    "The second reading might changes well the verdict.",
+                    "The second reading well might change the verdict."
                 ],
                 "answer": 0,
                 "why": "The adverb sits between the modal and the bare verb: might well change."
@@ -52,10 +52,10 @@ export const C1U2_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "a shorter report could arguably is clearer.",
-                    "a shorter report could arguably been clearer.",
-                    "a shorter report could arguably be clearer.",
-                    "a shorter report arguably could to be clearer."
+                    "A shorter report could arguably is clearer.",
+                    "A shorter report could arguably been clearer.",
+                    "A shorter report could arguably be clearer.",
+                    "A shorter report arguably could to be clearer."
                 ],
                 "answer": 2,
                 "why": "Could takes the bare verb, and arguably sits after it: could arguably be."
@@ -64,10 +64,10 @@ export const C1U2_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the panel might well accepts the second option.",
-                    "the panel might well accept the second option.",
-                    "the panel might accepts well the second option.",
-                    "the panel well might accepts the second option."
+                    "The panel might well accepts the second option.",
+                    "The panel might well accept the second option.",
+                    "The panel might accepts well the second option.",
+                    "The panel well might accepts the second option."
                 ],
                 "answer": 1,
                 "why": "Might takes the bare verb and the adverb follows it: might well accept."

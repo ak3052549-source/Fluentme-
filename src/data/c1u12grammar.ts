@@ -41,10 +41,10 @@ export const C1U12_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the analyst's refusal to share the rows delayed the audit.",
-                        "the analyst's refuse to share the rows delayed the audit.",
-                        "the analyst's refusal to sharing the rows delayed the audit.",
-                        "the analyst refused to share the rows delayed the audit."
+                        "The analyst's refusal to share the rows delayed the audit.",
+                        "The analyst's refuse to share the rows delayed the audit.",
+                        "The analyst's refusal to sharing the rows delayed the audit.",
+                        "The analyst refused to share the rows delayed the audit."
                     ],
                     "answer": 0,
                     "why": "The verb becomes a noun, and the doer goes into the possessive: the analyst's refusal to share."
@@ -53,10 +53,10 @@ export const C1U12_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the fail of the second site to report was recorded twice.",
-                        "the failure of the second site to reporting was recorded twice.",
-                        "the failure of the second site to report was recorded twice.",
-                        "the second site failed to report was recorded twice."
+                        "The fail of the second site to report was recorded twice.",
+                        "The failure of the second site to reporting was recorded twice.",
+                        "The failure of the second site to report was recorded twice.",
+                        "The second site failed to report was recorded twice."
                     ],
                     "answer": 2,
                     "why": "Failure is the noun, and the doer can follow in of: the failure of the second site to report."
@@ -65,10 +65,10 @@ export const C1U12_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "their decide to withdraw came after two complaints.",
-                        "their decision to withdraw came after two complaints.",
-                        "their decision to withdrawing came after two complaints.",
-                        "they decided to withdraw came after two complaints."
+                        "Their decide to withdraw came after two complaints.",
+                        "Their decision to withdraw came after two complaints.",
+                        "Their decision to withdrawing came after two complaints.",
+                        "They decided to withdraw came after two complaints."
                     ],
                     "answer": 1,
                     "why": "Decide becomes decision, and the clause it replaces cannot stay in the sentence: their decision to withdraw."
@@ -123,10 +123,10 @@ export const C1U12_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the panel's never having been told is the reason the appeal stands.",
-                        "the panel's never been told is the reason the appeal stands.",
-                        "the panel never having told is the reason the appeal stands.",
-                        "the panel's never having been tell is the reason the appeal stands."
+                        "The panel's never having been told is the reason the appeal stands.",
+                        "The panel's never been told is the reason the appeal stands.",
+                        "The panel never having told is the reason the appeal stands.",
+                        "The panel's never having been tell is the reason the appeal stands."
                     ],
                     "answer": 0,
                     "why": "The possessive takes having been and the past participle, and the whole phrase is the subject."
@@ -135,10 +135,10 @@ export const C1U12_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the absence of any documented explains the missing signature.",
-                        "the absent of any documentation explains the missing signature.",
-                        "the absence of any documentation explains the missing signature.",
-                        "the absence of any documentation explain the missing signature."
+                        "The absence of any documented explains the missing signature.",
+                        "The absent of any documentation explains the missing signature.",
+                        "The absence of any documentation explains the missing signature.",
+                        "The absence of any documentation explain the missing signature."
                     ],
                     "answer": 2,
                     "why": "An abstract noun carries the clause's meaning, and the verb after it agrees with that noun."
@@ -147,10 +147,10 @@ export const C1U12_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the laboratory's failure of adhering cost it the grant.",
-                        "the laboratory's failure to adhere cost it the grant.",
-                        "the laboratory's failing to adhered cost it the grant.",
-                        "the laboratory's failure to adhering cost it the grant."
+                        "The laboratory's failure of adhering cost it the grant.",
+                        "The laboratory's failure to adhere cost it the grant.",
+                        "The laboratory's failing to adhered cost it the grant.",
+                        "The laboratory's failure to adhering cost it the grant."
                     ],
                     "answer": 1,
                     "why": "A noun made from fail takes to and the bare infinitive."

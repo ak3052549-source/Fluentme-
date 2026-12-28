@@ -389,7 +389,7 @@ export const B1U4_GRAMMAR: any[] = [
                         "I had been wait for the motive since chapter three."
                     ],
                     "answer": 0,
-                    "why": "had been + -ing, and since marks where the activity started."
+                    "why": "Had been + -ing, and since marks where the activity started."
                 },
                 {
                     "kind": "choice",
@@ -401,7 +401,7 @@ export const B1U4_GRAMMAR: any[] = [
                         "She had run for two pages before the dog moved."
                     ],
                     "answer": 1,
-                    "why": "for two pages before the event is the duration the past perfect continuous carries."
+                    "why": "For two pages before the event is the duration the past perfect continuous carries."
                 }
             ],
             "quiz_ids": [],

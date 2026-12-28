@@ -47,7 +47,7 @@ export const B2U33_GRAMMAR = [
                     "Because the second hall opened, we needed blankets."
                 ],
                 "answer": 0,
-                "why": "even if + present supposes a case; the outcome stays the same."
+                "why": "Even if + present supposes a case; the outcome stays the same."
             },
             {
                 "kind": "choice",
@@ -59,7 +59,7 @@ export const B2U33_GRAMMAR = [
                     "Unless the queue reaches forty, we will wait."
                 ],
                 "answer": 2,
-                "why": "even though marks a fact that is already true."
+                "why": "Even though marks a fact that is already true."
             }
         ],
         "quiz_ids": []

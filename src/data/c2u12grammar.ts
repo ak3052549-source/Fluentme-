@@ -47,10 +47,10 @@ export const C2U12_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "all i did was sign the order, and the office carried it out.",
-                "all i did was to signing the order, and the office carried it out.",
-                "all i did was signed the order, and the office carried it out.",
-                "all i did was signing the order, and the office carried it out."
+                "All I did was sign the order, and the office carried it out.",
+                "All I did was to signing the order, and the office carried it out.",
+                "All I did was signed the order, and the office carried it out.",
+                "All I did was signing the order, and the office carried it out."
             ],
             "answer": 0,
             "why": "The verb after All I did was is bare: no to, no tense, no -ing."
@@ -59,10 +59,10 @@ export const C2U12_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "what it was, was the date was never written down.",
-                "what it was, was a date nobody had wrote down.",
-                "what it was, was a date nobody had written down.",
-                "what was it, was a date nobody had written down."
+                "What it was, was the date was never written down.",
+                "What it was, was a date nobody had wrote down.",
+                "What it was, was a date nobody had written down.",
+                "What was it, was a date nobody had written down."
             ],
             "answer": 2,
             "why": "What it was, was takes a noun phrase, not a second clause."
@@ -71,10 +71,10 @@ export const C2U12_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "it was the commissioner who he signed, not the council.",
-                "it was the commissioner who signed, not the council.",
-                "it was the commissioner signed who, not the council.",
-                "it was the commissioner who did signed, not the council."
+                "It was the commissioner who he signed, not the council.",
+                "It was the commissioner who signed, not the council.",
+                "It was the commissioner signed who, not the council.",
+                "It was the commissioner who did signed, not the council."
             ],
             "answer": 1,
             "why": "Who is the subject of signed and takes no second subject and no did."

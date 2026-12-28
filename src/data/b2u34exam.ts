@@ -90,7 +90,7 @@ export const B2U34_EXAM = [
         ,
             "It is worth asking the guard before the queue."],
         "answer": 3,
-        "why": "worth + -ing, with no to before the verb."
+        "why": "Worth + -ing, with no to before the verb."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U34_EXAM = [
             "It says the trip cost nothing and the scarf was worth it."
         ],
         "answer": 1,
-        "why": "worth + noun gives a thing's value, and worth it judges an action or an experience."
+        "why": "Worth + noun gives a thing's value, and worth it judges an action or an experience."
     },
     {
         "kind": "pattern",

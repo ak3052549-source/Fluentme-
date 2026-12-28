@@ -57,7 +57,7 @@ export const B2U38_GRAMMAR = [
                         "The bags need unpacked at the cars."
                     ],
                     "answer": 0,
-                    "why": "need + -ing when the thing is acted on."
+                    "why": "Need + -ing when the thing is acted on."
                 },
                 {
                     "kind": "choice",
@@ -69,7 +69,7 @@ export const B2U38_GRAMMAR = [
                         "The coach needs cleaned before six."
                     ],
                     "answer": 1,
-                    "why": "need + -ing for the passive meaning."
+                    "why": "Need + -ing for the passive meaning."
                 }
             ],
             "quiz_ids": []

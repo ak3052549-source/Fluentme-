@@ -69,10 +69,10 @@ export const C2U5_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses in the absence of correctly?",
         "options": [
-            "in the absence of any category, every form refuses it.",
-            "in the absence of it has a name, people describe it.",
-            "in the absence because there is no name, people describe it.",
-            "in absence of any category, every form refuses it."
+            "In the absence of any category, every form refuses it.",
+            "In the absence of it has a name, people describe it.",
+            "In the absence because there is no name, people describe it.",
+            "In absence of any category, every form refuses it."
         ],
         "answer": 0,
         "why": "In the absence of takes a noun and names the condition, not the cause.",
@@ -82,10 +82,10 @@ export const C2U5_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses as distinct from correctly?",
         "options": [
-            "it is a tool, as distinct from it is a toy.",
-            "it is a tool, as distinct of a toy.",
-            "it is a tool, as distinct from a useful toy.",
-            "it is a tool, as distinct from a toy it is useful."
+            "It is a tool, as distinct from it is a toy.",
+            "It is a tool, as distinct of a toy.",
+            "It is a tool, as distinct from a useful toy.",
+            "It is a tool, as distinct from a toy it is useful."
         ],
         "answer": 2,
         "why": "As distinct from takes a noun and separates two things that could be confused.",

@@ -69,10 +69,10 @@ export const C2U18_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses the reduced relative correctly?",
         "options": [
-            "the men farming that land left in 1960.",
-            "the men who farming that land left in 1960.",
-            "the men farmed that land left in 1960.",
-            "the men farming that land, they left in 1960."
+            "The men farming that land left in 1960.",
+            "The men who farming that land left in 1960.",
+            "The men farmed that land left in 1960.",
+            "The men farming that land, they left in 1960."
         ],
         "answer": 0,
         "why": "The clause loses who and was and keeps the -ing form after the noun.",
@@ -82,10 +82,10 @@ export const C2U18_EXAM = [
         "kind": "pattern",
         "q": "Which sentence sets off the renaming phrase with commas on both sides?",
         "options": [
-            "the last worker, a man of ninety keeps the keys.",
-            "the last worker a man of ninety, keeps the keys to the yard.",
-            "the last worker, a man of ninety, keeps the key.",
-            "the last worker, who a man of ninety, keeps the key."
+            "The last worker, a man of ninety keeps the keys.",
+            "The last worker a man of ninety, keeps the keys to the yard.",
+            "The last worker, a man of ninety, keeps the key.",
+            "The last worker, who a man of ninety, keeps the key."
         ],
         "answer": 2,
         "why": "The renaming phrase takes a comma on both sides and no relative pronoun.",

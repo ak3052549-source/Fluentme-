@@ -40,10 +40,10 @@ export const C1U13_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the first draft is clear and the second is not.",
-                        "the first draft is clear and the second is not clear it.",
-                        "the first draft is clear and the second does not.",
-                        "the first draft is clear and the second not is."
+                        "The first draft is clear and the second is not.",
+                        "The first draft is clear and the second is not clear it.",
+                        "The first draft is clear and the second does not.",
+                        "The first draft is clear and the second not is."
                     ],
                     "answer": 0,
                     "why": "Not stands for the whole adjective: the second is not."
@@ -52,10 +52,10 @@ export const C1U13_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the editor keeps one page and so keeps the analyst.",
-                        "the editor keeps one page and so the analyst does keeps.",
-                        "the editor keeps one page and so does the analyst.",
-                        "the editor keeps one page and so does the analyst keeps."
+                        "The editor keeps one page and so keeps the analyst.",
+                        "The editor keeps one page and so the analyst does keeps.",
+                        "The editor keeps one page and so does the analyst.",
+                        "The editor keeps one page and so does the analyst keeps."
                     ],
                     "answer": 2,
                     "why": "So takes the auxiliary before the subject, and the auxiliary carries the first verb's tense: keeps is present, so does the analyst."
@@ -64,10 +64,10 @@ export const C1U13_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the short version is the one that the panel will read it.",
-                        "the short version is the one the panel will read.",
-                        "the short version is one the panel will read the one.",
-                        "the short version is the one which panel will read."
+                        "The short version is the one that the panel will read it.",
+                        "The short version is the one the panel will read.",
+                        "The short version is one the panel will read the one.",
+                        "The short version is the one which panel will read."
                     ],
                     "answer": 1,
                     "why": "One is not a substitute for a noun here; it is the head of its own relative clause, so the clause follows it without a second pronoun: the one the panel will read."
@@ -122,10 +122,10 @@ export const C1U13_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the families farming that land left in the 1960s.",
-                        "the families who farming that land left in the 1960s.",
-                        "the families farmed that land left in the 1960s.",
-                        "the families which farming that land left in the 1960s."
+                        "The families farming that land left in the 1960s.",
+                        "The families who farming that land left in the 1960s.",
+                        "The families farmed that land left in the 1960s.",
+                        "The families which farming that land left in the 1960s."
                     ],
                     "answer": 0,
                     "why": "The clause loses who and was and keeps the -ing form, because its subject is the noun in front of it."
@@ -134,10 +134,10 @@ export const C1U13_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the house was built in 1870 has no roof.",
-                        "the house building in 1870 has no roof.",
-                        "the house built in 1870 has no roof.",
-                        "the house which built in 1870 has no roof."
+                        "The house was built in 1870 has no roof.",
+                        "The house building in 1870 has no roof.",
+                        "The house built in 1870 has no roof.",
+                        "The house which built in 1870 has no roof."
                     ],
                     "answer": 2,
                     "why": "A passive clause reduces to the past participle alone, with no was and no which."
@@ -146,10 +146,10 @@ export const C1U13_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the manor, which a stone house of forty rooms, is empty.",
-                        "the manor, a stone house of forty rooms, is empty.",
-                        "the manor, a stone house of forty rooms, are empty.",
-                        "the manor, a stone house of forty rooms, were empty by 1900."
+                        "The manor, which a stone house of forty rooms, is empty.",
+                        "The manor, a stone house of forty rooms, is empty.",
+                        "The manor, a stone house of forty rooms, are empty.",
+                        "The manor, a stone house of forty rooms, were empty by 1900."
                     ],
                     "answer": 1,
                     "why": "An appositive takes a comma on both sides and no relative pronoun."

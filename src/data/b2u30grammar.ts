@@ -48,7 +48,7 @@ export const B2U30_GRAMMAR = [
                     "The shopkeepers want the road open, whereas the road closed."
                 ],
                 "answer": 0,
-                "why": "whereas joins two full clauses, with a comma before it."
+                "why": "Whereas joins two full clauses, with a comma before it."
             },
             {
                 "kind": "choice",
@@ -60,7 +60,7 @@ export const B2U30_GRAMMAR = [
                     "The scheme costs forty thousand, whereas costs nine."
                 ],
                 "answer": 2,
-                "why": "both halves are complete clauses, and the contrast is between two numbers."
+                "why": "Both halves are complete clauses, and the contrast is between two numbers."
             }
         ],
         "quiz_ids": []

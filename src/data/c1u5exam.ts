@@ -71,10 +71,10 @@ export const C1U5_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "had the goods arrived on time, the contract would have been signed.",
-            "if had the goods arrived on time, the contract would have been signed.",
-            "had the goods arrive on time, the contract would have been signed.",
-            "had the goods arrived on time, the contract will be signed."
+            "Had the goods arrived on time, the contract would have been signed.",
+            "If had the goods arrived on time, the contract would have been signed.",
+            "Had the goods arrive on time, the contract would have been signed.",
+            "Had the goods arrived on time, the contract will be signed."
         ],
         "answer": 0,
         "why": "Had + subject + participle replaces if had, and the result takes would have."
@@ -84,11 +84,11 @@ export const C1U5_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "had we not cut back on travel, the team would met them.",
-            "had not we cut back on travel, the team would have met them.",
-            "if had we not cut back on travel, the team would have met them."
+            "Had we not cut back on travel, the team would met them.",
+            "Had not we cut back on travel, the team would have met them.",
+            "If had we not cut back on travel, the team would have met them."
         ,
-            "had we not cut back on travel, the team would have met them."],
+            "Had we not cut back on travel, the team would have met them."],
         "answer": 3,
         "why": "Not follows had and the subject, and would have takes the participle."
     },
@@ -97,10 +97,10 @@ export const C1U5_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "should the levy changes, the service loses a third of its money.",
-            "should the levy change, the service loses a third of its money.",
-            "should the levy change, the service lose a third of its money.",
-            "if should the levy change, the service loses a third of its money."
+            "Should the levy changes, the service loses a third of its money.",
+            "Should the levy change, the service loses a third of its money.",
+            "Should the levy change, the service lose a third of its money.",
+            "If should the levy change, the service loses a third of its money."
         ],
         "answer": 1,
         "why": "Should takes the bare verb and drops if."

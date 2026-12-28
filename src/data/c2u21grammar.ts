@@ -47,37 +47,37 @@ export const C2U21_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence marks the thing as untrue now?",
                 "options": [
-                    "he talks about her as if she were still in the next room.",
-                    "he talks about her as if she is still in the next room.",
-                    "he talks about her as if she are still in the next room.",
-                    "he talks about her as if she be still in the next room."
+                    "He talks about her as if she were still in the next room.",
+                    "He talks about her as if she is still in the next room.",
+                    "He talks about her as if she are still in the next room.",
+                    "He talks about her as if she be still in the next room."
                 ],
                 "answer": 0,
-                "why": "as if takes the past subjunctive were for something untrue now."
+                "why": "As if takes the past subjunctive were for something untrue now."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence marks the thing as untrue in the past?",
                 "options": [
-                    "she spoke as though he died years before the funeral.",
-                    "she spoke as though he has died years before the funeral.",
-                    "she spoke as though he had died years before the funeral.",
-                    "she spoke as though he had die years before the funeral."
+                    "She spoke as though he died years before the funeral.",
+                    "She spoke as though he has died years before the funeral.",
+                    "She spoke as though he had died years before the funeral.",
+                    "She spoke as though he had die years before the funeral."
                 ],
                 "answer": 2,
-                "why": "as though with had and the past participle marks it as untrue at that past time."
+                "why": "As though with had and the past participle marks it as untrue at that past time."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence keeps the subjunctive form?",
                 "options": [
-                    "she speaks of the ward as though it was a hotel.",
-                    "she speaks of the ward as though it were a hotel.",
-                    "she speaks of the ward as though it is a hotel.",
-                    "she speaks of the ward as though it been a hotel."
+                    "She speaks of the ward as though it was a hotel.",
+                    "She speaks of the ward as though it were a hotel.",
+                    "She speaks of the ward as though it is a hotel.",
+                    "She speaks of the ward as though it been a hotel."
                 ],
                 "answer": 1,
-                "why": "were is the subjunctive for every person when the thing is not true."
+                "why": "Were is the subjunctive for every person when the thing is not true."
             }
         ],
         "quiz_ids": []

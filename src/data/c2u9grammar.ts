@@ -47,10 +47,10 @@ export const C2U9_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "had i been told in march, i would not have rowed back in june.",
-                "if had i been told in march, i would not have rowed back in june.",
-                "had i been told in march, i would not rowed back in june.",
-                "had i would have been told in march, i would not have rowed back in june."
+                "Had I been told in march, I would not have rowed back in june.",
+                "If had I been told in march, I would not have rowed back in june.",
+                "Had I been told in march, I would not rowed back in june.",
+                "Had I would have been told in march, I would not have rowed back in june."
             ],
             "answer": 0,
             "why": "Had carries the condition by itself, and the answer takes would have."
@@ -59,10 +59,10 @@ export const C2U9_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "even had he knows the figure, he would have signed.",
-                "even had he known the figure, he would signed.",
-                "even had he known the figure, he would have signed.",
-                "even he had known the figure, would have signed."
+                "Even had he knows the figure, he would have signed.",
+                "Even had he known the figure, he would signed.",
+                "Even had he known the figure, he would have signed.",
+                "Even he had known the figure, would have signed."
             ],
             "answer": 2,
             "why": "Even had takes the past participle and the answer keeps would have."
@@ -71,10 +71,10 @@ export const C2U9_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "had it not been for the delay, the clause would stand have.",
-                "had it not been for the delay, the clause would have stood.",
-                "if it had not been for the delay, had the clause stood.",
-                "had not it been for the delay, the clause would have stood."
+                "Had it not been for the delay, the clause would stand have.",
+                "Had it not been for the delay, the clause would have stood.",
+                "If it had not been for the delay, had the clause stood.",
+                "Had not it been for the delay, the clause would have stood."
             ],
             "answer": 1,
             "why": "Had it not been for names the cause that did not happen, and not moves after it."

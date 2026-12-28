@@ -47,10 +47,10 @@ export const C2U22_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence puts little first and keeps the auxiliary?",
                 "options": [
-                    "little did he know what the question had already decided.",
-                    "little he knew what the question had already decided.",
-                    "little he did know what the question had already decided.",
-                    "little did he knew what the question had already decided."
+                    "Little did he know what the question had already decided.",
+                    "Little he knew what the question had already decided.",
+                    "Little he did know what the question had already decided.",
+                    "Little did he knew what the question had already decided."
                 ],
                 "answer": 0,
                 "why": "A fronted negative adverb takes the auxiliary before the subject, and the verb stays in its base form."
@@ -59,25 +59,25 @@ export const C2U22_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence inverts after nowhere?",
                 "options": [
-                    "nowhere this is clearer than in the second question.",
-                    "nowhere clearer this is than in the second question.",
-                    "nowhere is this clearer than in the second question.",
-                    "nowhere does this clearer than in the second question."
+                    "Nowhere this is clearer than in the second question.",
+                    "Nowhere clearer this is than in the second question.",
+                    "Nowhere is this clearer than in the second question.",
+                    "Nowhere does this clearer than in the second question."
                 ],
                 "answer": 2,
-                "why": "nowhere at the front takes the verb before the subject, and be is the verb here."
+                "why": "Nowhere at the front takes the verb before the subject, and be is the verb here."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence inverts after seldom?",
                 "options": [
-                    "seldom I have read a note so carefully written to say nothing.",
-                    "seldom have I read a note so carefully written to say nothing.",
-                    "seldom I read a note so carefully written to say nothing.",
-                    "seldom have I readed a note so carefully written to say nothing."
+                    "Seldom I have read a note so carefully written to say nothing.",
+                    "Seldom have I read a note so carefully written to say nothing.",
+                    "Seldom I read a note so carefully written to say nothing.",
+                    "Seldom have I readed a note so carefully written to say nothing."
                 ],
                 "answer": 1,
-                "why": "seldom at the front takes have before I, and the participle stays a participle."
+                "why": "Seldom at the front takes have before I, and the participle stays a participle."
             }
         ],
         "quiz_ids": []

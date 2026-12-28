@@ -40,10 +40,10 @@ export const C1U14_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the repair came in the order of nine thousand.",
-                    "the repair came in the order of nine thousands.",
-                    "the repair came in order of nine thousand.",
-                    "the repair came in the order nine thousand."
+                    "The repair came in the order of nine thousand.",
+                    "The repair came in the order of nine thousands.",
+                    "The repair came in order of nine thousand.",
+                    "The repair came in the order nine thousand."
                 ],
                 "answer": 0,
                 "why": "The phrase is in the order of + number, with the article."
@@ -52,10 +52,10 @@ export const C1U14_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "roughly of a third the sample replied.",
-                    "roughly a third of sample replied the.",
-                    "roughly a third of the sample replied.",
-                    "a third roughly of the sample replied."
+                    "Roughly of a third the sample replied.",
+                    "Roughly a third of sample replied the.",
+                    "Roughly a third of the sample replied.",
+                    "A third roughly of the sample replied."
                 ],
                 "answer": 2,
                 "why": "Roughly stands before the quantity and takes no of of its own."
@@ -64,10 +64,10 @@ export const C1U14_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "some of forty people attended the second session.",
-                    "some forty people attended the second session.",
-                    "some forty of people attended the second session.",
-                    "forty some people attended the second session."
+                    "Some of forty people attended the second session.",
+                    "Some forty people attended the second session.",
+                    "Some forty of people attended the second session.",
+                    "Forty some people attended the second session."
                 ],
                 "answer": 1,
                 "why": "Some comes before the number and takes no of."

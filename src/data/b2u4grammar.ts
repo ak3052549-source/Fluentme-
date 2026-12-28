@@ -41,10 +41,10 @@ export const B2U4_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "my father would walk to work when the car was broken.",
-          "my father would walked to work when the car was broken.",
-          "my father would walking to work when the car was broken.",
-          "my father would to walk to work when the car was broken."
+          "My father would walk to work when the car was broken.",
+          "My father would walked to work when the car was broken.",
+          "My father would walking to work when the car was broken.",
+          "My father would to walk to work when the car was broken."
         ],
         "answer": 0,
         "why": "Would for a repeated past action takes the bare infinitive."
@@ -53,10 +53,10 @@ export const B2U4_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses would correctly for the past?",
         "options": [
-          "we would live in a small flat near the mill.",
-          "we would have a small flat near the mill for six years.",
-          "every winter we would skate on the canal behind the mill.",
-          "we would be born in a small flat near the mill."
+          "We would live in a small flat near the mill.",
+          "We would have a small flat near the mill for six years.",
+          "Every winter we would skate on the canal behind the mill.",
+          "We would be born in a small flat near the mill."
         ],
         "answer": 2,
         "why": "Would describes repeated actions, not states: living somewhere is a state, so it takes the past simple."

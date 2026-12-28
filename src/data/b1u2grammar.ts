@@ -260,10 +260,10 @@ export const B1U2_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "Which sentence is a third conditional?",
                 "options": [
-                    "if the part had arrived, the machine would have run on Monday.",
-                    "if the part arrived, the machine would run on Monday.",
-                    "if the part arrives, the machine will run on Monday.",
-                    "if the part had arrived, the machine would run on Monday."
+                    "If the part had arrived, the machine would have run on Monday.",
+                    "If the part arrived, the machine would run on Monday.",
+                    "If the part arrives, the machine will run on Monday.",
+                    "If the part had arrived, the machine would run on Monday."
                 ],
                 "answer": 0,
                 "why": "Both halves are past: had + past participle, would have + past participle."
@@ -272,10 +272,10 @@ export const B1U2_GRAMMAR: any[] = [
                 "kind": "choice",
                 "q": "“If they had answered the letter, we would have stayed.” Did they answer?",
                 "options": [
-                    "yes, and we stayed.",
-                    "the sentence does not say.",
-                    "no, and we left.",
-                    "they answered but we left anyway."
+                    "Yes, and we stayed.",
+                    "The sentence does not say.",
+                    "No, and we left.",
+                    "They answered but we left anyway."
                 ],
                 "answer": 2,
                 "why": "The third conditional describes a past that did not happen."

@@ -64,10 +64,10 @@ export const C2U7_EXAM = [
         "kind": "pattern",
         "prompt": null,
         "options": [
-            "by his own account the minute was written after the meeting.",
-            "by his own account of the minute was written after the meeting.",
-            "by his account own the minute was written after the meeting.",
-            "by his own account the minute did written after the meeting."
+            "By his own account the minute was written after the meeting.",
+            "By his own account of the minute was written after the meeting.",
+            "By his account own the minute was written after the meeting.",
+            "By his own account the minute did written after the meeting."
         ],
         "answer": 0,
         "why": "By his own account takes a noun phrase and a full clause; the preposition is part of the frame.",
@@ -77,10 +77,10 @@ export const C2U7_EXAM = [
         "kind": "pattern",
         "prompt": null,
         "options": [
-            "from where the clerk sat the second page it was out of sight.",
-            "from where of the clerk sat the second page was out of sight.",
-            "from where the clerk sat the second page was out of sight.",
-            "from where the clerk sitting the second page was out of sight."
+            "From where the clerk sat the second page it was out of sight.",
+            "From where of the clerk sat the second page was out of sight.",
+            "From where the clerk sat the second page was out of sight.",
+            "From where the clerk sitting the second page was out of sight."
         ],
         "answer": 2,
         "why": "From where takes a subject and a verb, then the main clause; no resumptive pronoun.",

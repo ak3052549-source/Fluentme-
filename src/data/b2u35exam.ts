@@ -90,7 +90,7 @@ export const B2U35_EXAM = [
             "Not all the guests eat meat."
         ],
         "answer": 3,
-        "why": "not all + plural noun, and the article stays before the noun."
+        "why": "Not all + plural noun, and the article stays before the noun."
     },
     {
         "kind": "grammar",

@@ -90,7 +90,7 @@ export const B2U33_EXAM = [
         ,
             "Even if every volunteer comes, we cannot take forty tonight."],
         "answer": 3,
-        "why": "even if concedes a case that does not change the outcome."
+        "why": "Even if concedes a case that does not change the outcome."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U33_EXAM = [
             "It explains why the forms were quick that morning."
         ],
         "answer": 1,
-        "why": "even though states a fact that is already true, and the result happened anyway."
+        "why": "Even though states a fact that is already true, and the result happened anyway."
     },
     {
         "kind": "pattern",

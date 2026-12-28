@@ -69,10 +69,10 @@ export const C2U22_EXAM = [
         "kind": "grammar",
         "q": "Which sentence puts little first and keeps the auxiliary?",
         "options": [
-            "little did he know what the question had already decided.",
-            "little he knew what the question had already decided.",
-            "little he did know what the question had already decided.",
-            "little did he knew what the question had already decided."
+            "Little did he know what the question had already decided.",
+            "Little he knew what the question had already decided.",
+            "Little he did know what the question had already decided.",
+            "Little did he knew what the question had already decided."
         ],
         "answer": 0,
         "why": "A fronted negative adverb takes the auxiliary before the subject and the verb stays in its base form."
@@ -81,50 +81,50 @@ export const C2U22_EXAM = [
         "kind": "grammar",
         "q": "Which sentence inverts after nowhere?",
         "options": [
-            "nowhere this is clearer than in the second question.",
-            "nowhere clearer this is than in the second question.",
-            "nowhere does this clearer than in the second question."
+            "Nowhere this is clearer than in the second question.",
+            "Nowhere clearer this is than in the second question.",
+            "Nowhere does this clearer than in the second question."
         ,
-            "nowhere is this clearer than in the second question."],
+            "Nowhere is this clearer than in the second question."],
         "answer": 3,
-        "why": "nowhere at the front takes the verb before the subject, and be is the verb here."
+        "why": "Nowhere at the front takes the verb before the subject, and be is the verb here."
     },
     {
         "kind": "grammar",
         "q": "Which sentence inverts after seldom?",
         "options": [
-            "seldom I have read a note so carefully written to say nothing.",
-            "seldom have I read a note so carefully written to say nothing.",
-            "seldom I read a note so carefully written to say nothing.",
-            "seldom have I readed a note so carefully written to say nothing."
+            "Seldom I have read a note so carefully written to say nothing.",
+            "Seldom have I read a note so carefully written to say nothing.",
+            "Seldom I read a note so carefully written to say nothing.",
+            "Seldom have I readed a note so carefully written to say nothing."
         ],
         "answer": 1,
-        "why": "seldom at the front takes have before I, and the participle stays a participle."
+        "why": "Seldom at the front takes have before I, and the participle stays a participle."
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses the fronted negative correctly?",
         "options": [
-            "rarely does a briefing answer the question it was written for.",
-            "rarely a briefing answers the question it was written for.",
-            "rarely does a briefing answers the question it was written for.",
-            "rarely a briefing does answer the question it was written for."
+            "Rarely does a briefing answer the question it was written for.",
+            "Rarely a briefing answers the question it was written for.",
+            "Rarely does a briefing answers the question it was written for.",
+            "Rarely a briefing does answer the question it was written for."
         ],
         "answer": 0,
-        "why": "rarely at the front takes does before the subject, and the verb stays in its base form.",
+        "why": "Rarely at the front takes does before the subject, and the verb stays in its base form.",
         "target": "rarely does a briefing"
     },
     {
         "kind": "pattern",
         "q": "Which sentence keeps the inversion after little?",
         "options": [
-            "little she suspected that the note was the answer.",
-            "little did she suspected that the note was the answer.",
-            "little did she suspect that the note was the answer.",
-            "little she did suspect that the note was the answer."
+            "Little she suspected that the note was the answer.",
+            "Little did she suspected that the note was the answer.",
+            "Little did she suspect that the note was the answer.",
+            "Little she did suspect that the note was the answer."
         ],
         "answer": 2,
-        "why": "little at the front takes did before the subject, and the verb stays in its base form.",
+        "why": "Little at the front takes did before the subject, and the verb stays in its base form.",
         "target": "little did she suspect"
     },
     {

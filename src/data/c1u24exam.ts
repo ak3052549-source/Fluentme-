@@ -69,10 +69,10 @@ export const C1U24_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "if you look at the raw file, the figure means far less.",
-            "if you will read the sample, the figure means far less.",
-            "if you would read the sample, the figure means far less.",
-            "if you are reading the sample, the figure meant far less."
+            "If you look at the raw file, the figure means far less.",
+            "If you will read the sample, the figure means far less.",
+            "If you would read the sample, the figure means far less.",
+            "If you are reading the sample, the figure meant far less."
         ],
         "answer": 0,
         "why": "A premise the listener accepts takes if + present, with no would in the if-clause."
@@ -81,11 +81,11 @@ export const C1U24_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "if the ministry would publish that table, it also published the month.",
-            "if the ministry will publish that table, it also published the month.",
-            "if the ministry published that table, it also would published the month."
+            "If the ministry would publish that table, it also published the month.",
+            "If the ministry will publish that table, it also published the month.",
+            "If the ministry published that table, it also would published the month."
         ,
-            "if the ministry published that table, it also published the month."],
+            "If the ministry published that table, it also published the month."],
         "answer": 3,
         "why": "Two past forms carry a premise and its result, and would does not go in the if-clause."
     },
@@ -93,10 +93,10 @@ export const C1U24_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "if I would be the auditor, I would ask for the raw file.",
-            "if I were in her chair, I would demand the raw file.",
-            "if I were in her chair, I will ask for the raw file.",
-            "if I am in her chair, I would ask for the raw file."
+            "If I would be the auditor, I would ask for the raw file.",
+            "If I were in her chair, I would demand the raw file.",
+            "If I were in her chair, I will ask for the raw file.",
+            "If I am in her chair, I would ask for the raw file."
         ],
         "answer": 1,
         "why": "A distant premise takes if + past and would in the main clause."

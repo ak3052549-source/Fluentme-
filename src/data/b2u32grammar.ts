@@ -56,7 +56,7 @@ export const B2U32_GRAMMAR = [
                         "I wish the message were shorter."
                     ],
                     "answer": 0,
-                    "why": "wish + past perfect points at an action already done."
+                    "why": "Wish + past perfect points at an action already done."
                 },
                 {
                     "kind": "choice",
@@ -68,7 +68,7 @@ export const B2U32_GRAMMAR = [
                         "I wish we had not waited."
                     ],
                     "answer": 2,
-                    "why": "hope + will is for something that can still happen."
+                    "why": "Hope + will is for something that can still happen."
                 }
             ],
             "quiz_ids": []

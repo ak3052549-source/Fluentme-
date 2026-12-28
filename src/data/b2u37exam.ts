@@ -90,7 +90,7 @@ export const B2U37_EXAM = [
             "The broker told me to not signing before the survey."
         ],
         "answer": 0,
-        "why": "told + person + not to + verb."
+        "why": "Told + person + not to + verb."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U37_EXAM = [
             "She told the builder to not touching the chimney."
         ],
         "answer": 2,
-        "why": "told takes the person directly, then not to + verb."
+        "why": "Told takes the person directly, then not to + verb."
     },
     {
         "kind": "pattern",

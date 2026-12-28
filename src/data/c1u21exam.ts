@@ -69,10 +69,10 @@ export const C1U21_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "so common was the claim that nobody questioned it.",
-            "so common the claim was that nobody questioned it.",
-            "so was common the claim that nobody questioned it.",
-            "so common did the claim that nobody questioned it."
+            "So common was the claim that nobody questioned it.",
+            "So common the claim was that nobody questioned it.",
+            "So was common the claim that nobody questioned it.",
+            "So common did the claim that nobody questioned it."
         ],
         "answer": 0,
         "why": "So + adjective opens the sentence and the auxiliary follows it."
@@ -81,11 +81,11 @@ export const C1U21_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "such the queue was that the shop opened a second till.",
-            "such was queue the that the shop opened a second till.",
-            "such did the queue was that the shop opened a second till."
+            "Such the queue was that the shop opened a second till.",
+            "Such was queue the that the shop opened a second till.",
+            "Such did the queue was that the shop opened a second till."
         ,
-            "such was the queue that the shop opened a second till."],
+            "Such was the queue that the shop opened a second till."],
         "answer": 3,
         "why": "Such + be + noun phrase, with the subject after the verb."
     },
@@ -93,10 +93,10 @@ export const C1U21_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "so little the brand spent that the film looked homemade.",
-            "so little did the brand spend that the film looked homemade.",
-            "so did little the brand spend that the film looked homemade.",
-            "so little did the brand spent that the film looked homemade."
+            "So little the brand spent that the film looked homemade.",
+            "So little did the brand spend that the film looked homemade.",
+            "So did little the brand spend that the film looked homemade.",
+            "So little did the brand spent that the film looked homemade."
         ],
         "answer": 1,
         "why": "After so + little the auxiliary comes before the subject, and the main verb stays in its base form."

@@ -515,7 +515,7 @@ export const C2U9_PATTERNS = [
     {
         "id": "C2U9-P2",
         "unit": "C2U9",
-        "frame": "having said that, ...",
+        "frame": "Having said that, ...",
         "title_ar": "بعد هذا القول: having said that",
         "en": "Having said that, the date is the part I would move.",
         "ar": "بعد هذا القول، التاريخ هو الجزء الذي كنت سأحرّكه.",

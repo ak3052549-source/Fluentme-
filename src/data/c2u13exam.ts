@@ -69,10 +69,10 @@ export const C2U13_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "whoever counted the votes has kept the sheet, and the sheet has the date on it.",
-            "whoever counted the votes have kept the sheet, and the sheet has the date.",
-            "whomever counted the votes has kept the sheet, and the sheet has the date on it.",
-            "whoever counted the votes has kept the sheet, and the sheet it has the date."
+            "Whoever counted the votes has kept the sheet, and the sheet has the date on it.",
+            "Whoever counted the votes have kept the sheet, and the sheet has the date.",
+            "Whomever counted the votes has kept the sheet, and the sheet has the date on it.",
+            "Whoever counted the votes has kept the sheet, and the sheet it has the date."
         ],
         "answer": 0,
         "why": "Whoever is the subject of counted, the clause takes a singular verb, and the case is nominative."
@@ -81,11 +81,11 @@ export const C2U13_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "whatever the ministry says it, the room has one nurse.",
-            "whatever says the ministry, the room has one nurse.",
-            "whatever the ministry saying, the room has one nurse."
+            "Whatever the ministry says it, the room has one nurse.",
+            "Whatever says the ministry, the room has one nurse.",
+            "Whatever the ministry saying, the room has one nurse."
         ,
-            "whatever the ministry says, the room has one nurse."],
+            "Whatever the ministry says, the room has one nurse."],
         "answer": 3,
         "why": "Whatever is the object of says inside a free relative clause, and the clause takes a comma after it."
     },
@@ -93,10 +93,10 @@ export const C2U13_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "whichever way goes the vote, the levy is already collected.",
-            "whichever way the vote goes, the levy is already collected.",
-            "whichever the vote goes way, the levy is already collected.",
-            "whichever way the vote go, the levy is already collected."
+            "Whichever way goes the vote, the levy is already collected.",
+            "Whichever way the vote goes, the levy is already collected.",
+            "Whichever the vote goes way, the levy is already collected.",
+            "Whichever way the vote go, the levy is already collected."
         ],
         "answer": 1,
         "why": "Whichever way takes a finite clause with the verb in the third person singular here."
@@ -105,10 +105,10 @@ export const C2U13_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses no matter how correctly?",
         "options": [
-            "no matter how often the promise is repeated, the clinic is still shut.",
-            "no matter how the promise often repeated, the clinic is still shut.",
-            "no matter how, the promise is repeated, the clinic is still shut.",
-            "no matter how repeated the promise is often, the clinic is still shut."
+            "No matter how often the promise is repeated, the clinic is still shut.",
+            "No matter how the promise often repeated, the clinic is still shut.",
+            "No matter how, the promise is repeated, the clinic is still shut.",
+            "No matter how repeated the promise is often, the clinic is still shut."
         ],
         "answer": 0,
         "why": "No matter how takes an adjective or adverb, then subject and verb; it does not take a bare noun or a misplaced adverb.",
@@ -118,10 +118,10 @@ export const C2U13_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses whichever way correctly?",
         "options": [
-            "whichever way reads the ministry the clause, the date has passed.",
-            "whichever the ministry reads way the clause, the date has passed.",
-            "whichever way the ministry reads the clause, the date has passed.",
-            "whichever way the ministry read the clause it, the date has passed."
+            "Whichever way reads the ministry the clause, the date has passed.",
+            "Whichever the ministry reads way the clause, the date has passed.",
+            "Whichever way the ministry reads the clause, the date has passed.",
+            "Whichever way the ministry read the clause it, the date has passed."
         ],
         "answer": 2,
         "why": "Whichever way takes a full clause, and the concession stands before the main clause.",

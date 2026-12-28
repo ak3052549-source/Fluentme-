@@ -44,10 +44,10 @@ export const B2U15_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "we had the lock changed after the keys went missing.",
-          "we had the lock change after the keys went missing.",
-          "we had changed the lock the keys went missing.",
-          "we had the lock changing after the keys went missing."
+          "We had the lock changed after the keys went missing.",
+          "We had the lock change after the keys went missing.",
+          "We had changed the lock the keys went missing.",
+          "We had the lock changing after the keys went missing."
         ],
         "answer": 0,
         "why": "Have + object + past participle: the lock was changed by somebody else."
@@ -56,10 +56,10 @@ export const B2U15_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence means somebody else did the work?",
         "options": [
-          "she cleaned the windows before the opening.",
-          "she was cleaning the windows before the opening.",
-          "she got the windows cleaned before the opening.",
-          "she has cleaned the windows before the opening."
+          "She cleaned the windows before the opening.",
+          "She was cleaning the windows before the opening.",
+          "She got the windows cleaned before the opening.",
+          "She has cleaned the windows before the opening."
         ],
         "answer": 2,
         "why": "Got + object + past participle puts the work on somebody else."

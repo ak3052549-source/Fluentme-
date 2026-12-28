@@ -69,62 +69,62 @@ export const C2U21_EXAM = [
         "kind": "grammar",
         "q": "Which sentence marks the thing as untrue now?",
         "options": [
-            "he talks about her as if she were still in the next room.",
-            "he talks about her as if she is still in the next room.",
-            "he talks about her as if she are still in the next room.",
-            "he talks about her as if she be still in the next room."
+            "He talks about her as if she were still in the next room.",
+            "He talks about her as if she is still in the next room.",
+            "He talks about her as if she are still in the next room.",
+            "He talks about her as if she be still in the next room."
         ],
         "answer": 0,
-        "why": "as if takes the past subjunctive were for something untrue now."
+        "why": "As if takes the past subjunctive were for something untrue now."
     },
     {
         "kind": "grammar",
         "q": "Which sentence marks the thing as untrue in the past?",
         "options": [
-            "she spoke as though he died years before the funeral.",
-            "she spoke as though he has died years before the funeral.",
-            "she spoke as though he had die years before the funeral."
+            "She spoke as though he died years before the funeral.",
+            "She spoke as though he has died years before the funeral.",
+            "She spoke as though he had die years before the funeral."
         ,
-            "she spoke as though he had died years before the funeral."],
+            "She spoke as though he had died years before the funeral."],
         "answer": 3,
-        "why": "as though with had and the past participle marks it untrue at that past time."
+        "why": "As though with had and the past participle marks it untrue at that past time."
     },
     {
         "kind": "grammar",
         "q": "Which sentence keeps the subjunctive after as though?",
         "options": [
-            "she speaks of the ward as though it was a hotel.",
-            "she speaks of the ward as though it were a hotel.",
-            "she speaks of the ward as though it is a hotel.",
-            "she speaks of the ward as though it been a hotel."
+            "She speaks of the ward as though it was a hotel.",
+            "She speaks of the ward as though it were a hotel.",
+            "She speaks of the ward as though it is a hotel.",
+            "She speaks of the ward as though it been a hotel."
         ],
         "answer": 1,
-        "why": "were is the subjunctive for every person when the thing is not true."
+        "why": "Were is the subjunctive for every person when the thing is not true."
     },
     {
         "kind": "pattern",
         "q": "Which sentence says what a death was like without claiming it was so?",
         "options": [
-            "she spoke as though he had died years before.",
-            "she spoke as though he died years before.",
-            "she spoke as though he has died years before.",
-            "she spoke as though he had die years before."
+            "She spoke as though he had died years before.",
+            "She spoke as though he died years before.",
+            "She spoke as though he has died years before.",
+            "She spoke as though he had die years before."
         ],
         "answer": 0,
-        "why": "as though with had and the past participle marks the thing untrue at that past time.",
+        "why": "As though with had and the past participle marks the thing untrue at that past time.",
         "target": "as though he had died"
     },
     {
         "kind": "pattern",
         "q": "Which sentence uses the past subjunctive after as if?",
         "options": [
-            "he behaves as if the ward was a hotel.",
-            "he behaves as if the ward is a hotel.",
-            "he behaves as if the ward were a hotel.",
-            "he behaves as if the ward been a hotel."
+            "He behaves as if the ward was a hotel.",
+            "He behaves as if the ward is a hotel.",
+            "He behaves as if the ward were a hotel.",
+            "He behaves as if the ward been a hotel."
         ],
         "answer": 2,
-        "why": "were, not was or is, marks the comparison as untrue.",
+        "why": "Were, not was or is, marks the comparison as untrue.",
         "target": "as if the ward were"
     },
     {

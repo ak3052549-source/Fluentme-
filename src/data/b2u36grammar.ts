@@ -56,7 +56,7 @@ export const B2U36_GRAMMAR = [
                         "Leave the keys by the door in case you needed them."
                     ],
                     "answer": 0,
-                    "why": "in case takes the present, and it follows the instruction."
+                    "why": "In case takes the present, and it follows the instruction."
                 },
                 {
                     "kind": "choice",
@@ -68,7 +68,7 @@ export const B2U36_GRAMMAR = [
                         "Keep the stairs clear in case you need them."
                     ],
                     "answer": 3,
-                    "why": "in case + present, and it follows the instruction."
+                    "why": "In case + present, and it follows the instruction."
                 }
             ],
             "quiz_ids": []

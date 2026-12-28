@@ -90,7 +90,7 @@ export const B2U30_EXAM = [
         ,
             "The council wants the car park, whereas the residents want the trees."],
         "answer": 3,
-        "why": "whereas joins two complete clauses, with a comma before it."
+        "why": "Whereas joins two complete clauses, with a comma before it."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U30_EXAM = [
             "The scheme costs forty thousand whereas the alternative costing nine."
         ],
         "answer": 1,
-        "why": "whereas compares two costs, and both halves are full clauses."
+        "why": "Whereas compares two costs, and both halves are full clauses."
     },
     {
         "kind": "pattern",

@@ -64,10 +64,10 @@ export const C2U14_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses there is no denying that correctly?",
         "options": [
-            "there is no denying that the box was short by forty.",
-            "there is no denying the box was short by forty it.",
-            "there is no denying that was the box short by forty.",
-            "there is no denying that the box short by forty."
+            "There is no denying that the box was short by forty.",
+            "There is no denying the box was short by forty it.",
+            "There is no denying that was the box short by forty.",
+            "There is no denying that the box short by forty."
         ],
         "answer": 0,
         "why": "There is no denying that takes a complete clause with its own subject and verb.",
@@ -77,10 +77,10 @@ export const C2U14_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses it falls to correctly?",
         "options": [
-            "it falls to the treasurer to answer for the missing quarter.",
-            "it falls to the treasurer answering for the missing quarter.",
-            "it falls to the treasurer for answer the missing quarter.",
-            "it falls the treasurer to answer for the missing quarter."
+            "It falls to the treasurer to answer for the missing quarter.",
+            "It falls to the treasurer answering for the missing quarter.",
+            "It falls to the treasurer for answer the missing quarter.",
+            "It falls the treasurer to answer for the missing quarter."
         ],
         "answer": 0,
         "why": "It falls to plus the person plus the infinitive, and no other preposition replaces to.",

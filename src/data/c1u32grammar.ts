@@ -45,10 +45,10 @@ export const C1U32_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "however long the interview was, the answer took four words.",
-                    "however long was the interview, the answer took four words.",
-                    "however the interview was long, the answer took four words.",
-                    "however long the interview, the answer took four words."
+                    "However long the interview was, the answer took four words.",
+                    "However long was the interview, the answer took four words.",
+                    "However the interview was long, the answer took four words.",
+                    "However long the interview, the answer took four words."
                 ],
                 "answer": 0,
                 "why": "However takes the adjective, then the subject, then the verb."
@@ -57,10 +57,10 @@ export const C1U32_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "however people complain, the clip stays online.",
-                    "however many people complain it, the clip stays online.",
-                    "however many people complain, the clip stays online.",
-                    "however the people complain, the clip stays online."
+                    "However people complain, the clip stays online.",
+                    "However many people complain it, the clip stays online.",
+                    "However many people complain, the clip stays online.",
+                    "However the people complain, the clip stays online."
                 ],
                 "answer": 2,
                 "why": "However many plus a plural noun and a verb is the concessive form."
@@ -69,10 +69,10 @@ export const C1U32_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "although the fee small, the interview was worth taking.",
-                    "although the fee was small, the interview was worth taking.",
-                    "although small the fee, the interview was worth taking.",
-                    "although the fee was small, but the interview was worth taking."
+                    "Although the fee small, the interview was worth taking.",
+                    "Although the fee was small, the interview was worth taking.",
+                    "Although small the fee, the interview was worth taking.",
+                    "Although the fee was small, but the interview was worth taking."
                 ],
                 "answer": 1,
                 "why": "Although takes a full clause and never pairs with but."

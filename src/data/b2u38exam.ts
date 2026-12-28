@@ -90,7 +90,7 @@ export const B2U38_EXAM = [
         ,
             "The route needs checking before Friday."],
         "answer": 3,
-        "why": "need + -ing for the passive meaning."
+        "why": "Need + -ing for the passive meaning."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U38_EXAM = [
             "The car needs filled before the toll."
         ],
         "answer": 1,
-        "why": "need + -ing when the car is acted on."
+        "why": "Need + -ing when the car is acted on."
     },
     {
         "kind": "pattern",

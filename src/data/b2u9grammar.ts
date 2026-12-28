@@ -40,10 +40,10 @@ export const B2U9_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "you are to hand in the form at the desk.",
-                        "you are to handing in the form at the desk.",
-                        "you are hand in the form at the desk.",
-                        "you are to handed in the form at the desk."
+                        "You are to hand in the form at the desk.",
+                        "You are to handing in the form at the desk.",
+                        "You are hand in the form at the desk.",
+                        "You are to handed in the form at the desk."
                     ],
                     "answer": 0,
                     "why": "Be to takes the bare infinitive: are to hand in."
@@ -52,10 +52,10 @@ export const B2U9_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence uses be to correctly?",
                     "options": [
-                        "the visitors are to waiting in the hall until called.",
-                        "the visitors are waiting to in the hall until called.",
-                        "the visitors are to wait in the hall until called.",
-                        "the visitors are to be waited in the hall until called."
+                        "The visitors are to waiting in the hall until called.",
+                        "The visitors are waiting to in the hall until called.",
+                        "The visitors are to wait in the hall until called.",
+                        "The visitors are to be waited in the hall until called."
                     ],
                     "answer": 2,
                     "why": "Be to + infinitive states an instruction, and the infinitive stays active here."
@@ -111,10 +111,10 @@ export const B2U9_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the deadline is to be met before the work starts.",
-                        "the deadline is to meet before the work starts.",
-                        "the deadline is to being met before the work starts.",
-                        "the deadline is to met before the work starts."
+                        "The deadline is to be met before the work starts.",
+                        "The deadline is to meet before the work starts.",
+                        "The deadline is to being met before the work starts.",
+                        "The deadline is to met before the work starts."
                     ],
                     "answer": 0,
                     "why": "The form is be plus the past participle, and met is the participle."
@@ -123,10 +123,10 @@ export const B2U9_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the log is not to hand over before the meeting.",
-                        "the log is not to be hand over before the meeting.",
-                        "the log is not to be handed over before the meeting.",
-                        "the log not is to be handed over before the meeting."
+                        "The log is not to hand over before the meeting.",
+                        "The log is not to be hand over before the meeting.",
+                        "The log is not to be handed over before the meeting.",
+                        "The log not is to be handed over before the meeting."
                     ],
                     "answer": 2,
                     "why": "Not goes after be, and the verb after be is a past participle."
@@ -135,10 +135,10 @@ export const B2U9_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the record was to signed by both departments.",
-                        "the record was to be signed by both departments.",
-                        "the record was to be sign by both departments.",
-                        "the record were to be signed by both departments."
+                        "The record was to signed by both departments.",
+                        "The record was to be signed by both departments.",
+                        "The record was to be sign by both departments.",
+                        "The record were to be signed by both departments."
                     ],
                     "answer": 1,
                     "why": "A singular subject takes was, and the participle follows be."

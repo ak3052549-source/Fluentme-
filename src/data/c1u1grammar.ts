@@ -47,10 +47,10 @@ export const C1U1_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "not only did the second site refuse the audit, but it also kept the files.",
-                        "not only the second site refused the audit, but it also kept the files.",
-                        "not only did the second site refused the audit, but it also kept the files.",
-                        "not only did the second site refuse the audit, but it kept also the files."
+                        "Not only did the second site refuse the audit, but it also kept the files.",
+                        "Not only the second site refused the audit, but it also kept the files.",
+                        "Not only did the second site refused the audit, but it also kept the files.",
+                        "Not only did the second site refuse the audit, but it kept also the files."
                     ],
                     "answer": 0,
                     "why": "Not only takes the auxiliary before the subject, and the verb stays bare: did the second site refuse."
@@ -59,10 +59,10 @@ export const C1U1_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "rarely a correction changes the first paragraph.",
-                        "rarely does a correction changes the first paragraph.",
-                        "rarely does a correction change the first paragraph.",
-                        "rarely does change a correction the first paragraph."
+                        "Rarely a correction changes the first paragraph.",
+                        "Rarely does a correction changes the first paragraph.",
+                        "Rarely does a correction change the first paragraph.",
+                        "Rarely does change a correction the first paragraph."
                     ],
                     "answer": 2,
                     "why": "A fronted negative adverb inverts: rarely does a correction change."
@@ -71,10 +71,10 @@ export const C1U1_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "at no point the editor named the source.",
-                        "at no point did the editor name the source.",
-                        "at no point did the editor named the source.",
-                        "at no point did name the editor the source."
+                        "At no point the editor named the source.",
+                        "At no point did the editor name the source.",
+                        "At no point did the editor named the source.",
+                        "At no point did name the editor the source."
                     ],
                     "answer": 1,
                     "why": "At no point inverts like the others: did the editor name, with the verb bare."
@@ -130,10 +130,10 @@ export const C1U1_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "up went the objection, and the chair listened.",
-                        "up went it, and the chair listened.",
-                        "up the objection went, and the chair listened.",
-                        "up went the objection, and the chair did listened."
+                        "Up went the objection, and the chair listened.",
+                        "Up went it, and the chair listened.",
+                        "Up the objection went, and the chair listened.",
+                        "Up went the objection, and the chair did listened."
                     ],
                     "answer": 0,
                     "why": "A fronted direction takes the verb before a full noun subject. A pronoun would stay before the verb."
@@ -142,10 +142,10 @@ export const C1U1_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "such the force of the objection was that the panel adjourned.",
-                        "such was the force of the objection the panel adjourned.",
-                        "such was the force of the objection that the panel adjourned.",
-                        "such was the force of the objection that the panel had to adjourned."
+                        "Such the force of the objection was that the panel adjourned.",
+                        "Such was the force of the objection the panel adjourned.",
+                        "Such was the force of the objection that the panel adjourned.",
+                        "Such was the force of the objection that the panel had to adjourned."
                     ],
                     "answer": 2,
                     "why": "Such comes first, then be, then the noun phrase, and that introduces the result."
@@ -154,10 +154,10 @@ export const C1U1_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "so weak the premise was that the argument fell at once.",
-                        "so weak was the premise that the argument fell at once.",
-                        "so was weak the premise that the argument fell at once.",
-                        "so weak was the premise that the argument could not fell."
+                        "So weak the premise was that the argument fell at once.",
+                        "So weak was the premise that the argument fell at once.",
+                        "So was weak the premise that the argument fell at once.",
+                        "So weak was the premise that the argument could not fell."
                     ],
                     "answer": 1,
                     "why": "So + adjective, then be, then the subject, then that and the result."

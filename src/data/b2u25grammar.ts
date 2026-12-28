@@ -52,10 +52,10 @@ export const B2U25_GRAMMAR = [
                 "kind": "choice",
                 "q": "\"If the conductor were here, he would have told us about the coach.\" What does this mean?",
                 "options": [
-                    "the conductor is here, and he told us.",
-                    "the conductor will come and tell us.",
-                    "the conductor is not here, and he did not tell us.",
-                    "the conductor was here and said nothing."
+                    "The conductor is here, and he told us.",
+                    "The conductor will come and tell us.",
+                    "The conductor is not here, and he did not tell us.",
+                    "The conductor was here and said nothing."
                 ],
                 "answer": 2,
                 "why": "Present cause, past result: were here, would have told."

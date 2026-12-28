@@ -40,10 +40,10 @@ export const B2U18_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the lift is supposed to reach the top floor in nine seconds.",
-          "the lift is supposed to reaches the top floor in nine seconds.",
-          "the lift is supposed reaching the top floor in nine seconds.",
-          "the lift supposed to reach the top floor in nine seconds."
+          "The lift is supposed to reach the top floor in nine seconds.",
+          "The lift is supposed to reaches the top floor in nine seconds.",
+          "The lift is supposed reaching the top floor in nine seconds.",
+          "The lift supposed to reach the top floor in nine seconds."
         ],
         "answer": 0,
         "why": "Be supposed to takes the bare infinitive, and be must be present."
@@ -52,10 +52,10 @@ export const B2U18_GRAMMAR = [
         "kind": "choice",
         "q": "“The engineer was supposed to come on Tuesday.” What does this tell us?",
         "options": [
-          "the visit certainly happened on Tuesday.",
-          "the engineer comes every Tuesday.",
-          "the visit was expected, and it probably did not happen.",
-          "the engineer will come next Tuesday."
+          "The visit certainly happened on Tuesday.",
+          "The engineer comes every Tuesday.",
+          "The visit was expected, and it probably did not happen.",
+          "The engineer will come next Tuesday."
         ],
         "answer": 2,
         "why": "Was supposed to in the past usually says the thing did not happen."

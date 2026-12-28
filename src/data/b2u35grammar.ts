@@ -52,7 +52,7 @@ export const B2U35_GRAMMAR = [
                         "Not all the plate were used."
                     ],
                     "answer": 0,
-                    "why": "not all takes a plural noun, and the article stays."
+                    "why": "Not all takes a plural noun, and the article stays."
                 },
                 {
                     "kind": "choice",
@@ -64,7 +64,7 @@ export const B2U35_GRAMMAR = [
                         "None trays were washed."
                     ],
                     "answer": 2,
-                    "why": "none of takes the before its noun."
+                    "why": "None of takes the before its noun."
                 }
             ],
             "quiz_ids": []

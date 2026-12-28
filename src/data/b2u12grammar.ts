@@ -43,10 +43,10 @@ export const B2U12_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the earlier you book, the cheaper the ticket is.",
-          "the earlier you book, the more cheap the ticket is.",
-          "the earlier you book, the cheaper is the ticket it is.",
-          "the early you book, the cheaper the ticket is."
+          "The earlier you book, the cheaper the ticket is.",
+          "The earlier you book, the more cheap the ticket is.",
+          "The earlier you book, the cheaper is the ticket it is.",
+          "The early you book, the cheaper the ticket is."
         ],
         "answer": 0,
         "why": "Both halves take the comparative: the earlier ..., the cheaper ..."
@@ -55,10 +55,10 @@ export const B2U12_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the less we spend in March, the most we can spend in June.",
-          "the little we spend in March, the more we can spend in June.",
-          "the less we spend in March, the more we can spend in June.",
-          "the less we spending in March, the more we can spend in June."
+          "The less we spend in March, the most we can spend in June.",
+          "The little we spend in March, the more we can spend in June.",
+          "The less we spend in March, the more we can spend in June.",
+          "The less we spending in March, the more we can spend in June."
         ],
         "answer": 2,
         "why": "The more ... the less ... uses two comparatives, one in each half."

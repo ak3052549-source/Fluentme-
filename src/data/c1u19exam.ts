@@ -69,10 +69,10 @@ export const C1U19_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "should the board ask for a review, the rule stays in force until it next meets.",
-            "if should the board ask for a review, the rule stays in force until it next meets.",
-            "should the board asks for a review, the rule stays in force until it next meets.",
-            "should ask the board for a review, the rule stays in force until it next meets."
+            "Should the board ask for a review, the rule stays in force until it next meets.",
+            "If should the board ask for a review, the rule stays in force until it next meets.",
+            "Should the board asks for a review, the rule stays in force until it next meets.",
+            "Should ask the board for a review, the rule stays in force until it next meets."
         ],
         "answer": 0,
         "why": "Should + subject + infinitive replaces if in a formal condition."
@@ -81,11 +81,11 @@ export const C1U19_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "had the later audit been seen in April, the order would been reversed.",
-            "if had the later audit been seen in April, the order would have been reversed.",
-            "had been the later audit seen in April, the order would have been reversed."
+            "Had the later audit been seen in April, the order would been reversed.",
+            "If had the later audit been seen in April, the order would have been reversed.",
+            "Had been the later audit seen in April, the order would have been reversed."
         ,
-            "had the later audit been seen in April, the order would have been reversed."],
+            "Had the later audit been seen in April, the order would have been reversed."],
         "answer": 3,
         "why": "Had + subject + past participle carries the unfulfilled past condition."
     },
@@ -93,10 +93,10 @@ export const C1U19_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "if the office does not ask for a review, does the rule stay in force.",
-            "if the office does not ask for a review, the rule stays in force.",
-            "should the office does not ask for a review, the rule stays in force.",
-            "if does not the office ask for a review, the rule stays in force."
+            "If the office does not ask for a review, does the rule stay in force.",
+            "If the office does not ask for a review, the rule stays in force.",
+            "Should the office does not ask for a review, the rule stays in force.",
+            "If does not the office ask for a review, the rule stays in force."
         ],
         "answer": 1,
         "why": "A full negative keeps if rather than inversion."

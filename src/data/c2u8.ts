@@ -442,7 +442,7 @@ export const C2U8_PATTERNS = [
     {
         "id": "C2U8-P1",
         "unit": "C2U8",
-        "frame": "or failing that, ...",
+        "frame": "Or failing that, ...",
         "title_ar": "وإلا فـ: or failing that",
         "en": "Write to the owner first, or failing that, to the agent.",
         "ar": "اكتب إلى المالك أولًا، أو وإلا فإلى الوكيل.",
@@ -473,7 +473,7 @@ export const C2U8_PATTERNS = [
     {
         "id": "C2U8-P2",
         "unit": "C2U8",
-        "frame": "barring that, ...",
+        "frame": "Barring that, ...",
         "title_ar": "إلا إذا حدث ذلك: barring that",
         "en": "Barring that, the term lapses in March.",
         "ar": "barring that تعني: ما عدا ذلك، أو إن لم يحدث ذلك الذي ذكرته. تأتي في أول الجملة بعد ذكر الاحتمال الذي تستثنيه، وتفيد الاستثناء لا السبب، وتصلح للاحتمال وللحادث معًا. ولا يليها اسم مجرّد بغير that في هذا الموضع، ولا تُستعمل بمعنى during أو except for في وصف شيء حاضر أمامك.",

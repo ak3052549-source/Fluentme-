@@ -69,10 +69,10 @@ export const C1U14_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the second estimate came in the order of forty thousand.",
-            "the second estimate came in the order of forty thousands.",
-            "the second estimate came in order of forty thousand.",
-            "the second estimate came in the order forty thousand."
+            "The second estimate came in the order of forty thousand.",
+            "The second estimate came in the order of forty thousands.",
+            "The second estimate came in order of forty thousand.",
+            "The second estimate came in the order forty thousand."
         ],
         "answer": 0,
         "why": "The phrase is in the order of + number, with the article."
@@ -81,11 +81,11 @@ export const C1U14_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "roughly of half the second group answered.",
-            "roughly half of second group answered the.",
-            "half roughly of the second group answered."
+            "Roughly of half the second group answered.",
+            "Roughly half of second group answered the.",
+            "Half roughly of the second group answered."
         ,
-            "roughly half of the second group answered."],
+            "Roughly half of the second group answered."],
         "answer": 3,
         "why": "Roughly stands before the quantity and takes no of of its own."
     },
@@ -93,10 +93,10 @@ export const C1U14_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "some of thirty delegates stayed for the second day.",
-            "some thirty delegates stayed for the second day.",
-            "some thirty of delegates stayed for the second day.",
-            "thirty some delegates stayed for the second day."
+            "Some of thirty delegates stayed for the second day.",
+            "Some thirty delegates stayed for the second day.",
+            "Some thirty of delegates stayed for the second day.",
+            "Thirty some delegates stayed for the second day."
         ],
         "answer": 1,
         "why": "Some comes before the number and takes no of."

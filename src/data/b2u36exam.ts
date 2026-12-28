@@ -90,7 +90,7 @@ export const B2U36_EXAM = [
             "Keep a torch by the door in case the lights went out."
         ],
         "answer": 2,
-        "why": "in case takes the present, and it follows the instruction."
+        "why": "In case takes the present, and it follows the instruction."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U36_EXAM = [
             "Do not use the lift in case a fire there is."
         ],
         "answer": 2,
-        "why": "in case + present, and it follows the instruction."
+        "why": "In case + present, and it follows the instruction."
     },
     {
         "kind": "pattern",

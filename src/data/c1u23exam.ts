@@ -69,10 +69,10 @@ export const C1U23_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "my father used to walk to the mill every morning.",
-            "my father used to walking to the mill every morning.",
-            "my father is used to walk to the mill every morning.",
-            "my father used walk to the mill every morning."
+            "My father used to walk to the mill every morning.",
+            "My father used to walking to the mill every morning.",
+            "My father is used to walk to the mill every morning.",
+            "My father used walk to the mill every morning."
         ],
         "answer": 0,
         "why": "A past habit takes used to + infinitive."
@@ -81,11 +81,11 @@ export const C1U23_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the children are used to share one room.",
-            "the children used to sharing one room.",
-            "the children are used sharing one room."
+            "The children are used to share one room.",
+            "The children used to sharing one room.",
+            "The children are used sharing one room."
         ,
-            "the children are used to sharing one room."],
+            "The children are used to sharing one room."],
         "answer": 3,
         "why": "What is familiar now takes be used to + -ing."
     },
@@ -93,10 +93,10 @@ export const C1U23_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "did she used to wear the headscarf?",
-            "did she use to wear the headscarf?",
-            "was she use to wear the headscarf?",
-            "did she use to wearing the headscarf?"
+            "Did she used to wear the headscarf?",
+            "Did she use to wear the headscarf?",
+            "Was she use to wear the headscarf?",
+            "Did she use to wearing the headscarf?"
         ],
         "answer": 1,
         "why": "After did, used loses its -d and the infinitive follows to."

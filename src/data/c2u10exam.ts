@@ -64,10 +64,10 @@ export const C2U10_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the book keeps the limit, and the summary does so too.",
-            "the book keeps the limit, and the summary does too so.",
-            "the book keeps the limit, and the summary does such too.",
-            "the book keeps the limit, and the summary does so it too."
+            "The book keeps the limit, and the summary does so too.",
+            "The book keeps the limit, and the summary does too so.",
+            "The book keeps the limit, and the summary does such too.",
+            "The book keeps the limit, and the summary does so it too."
         ],
         "answer": 0,
         "why": "Do so replaces the verb phrase without repeating it, and the adverb follows the auxiliary."
@@ -76,10 +76,10 @@ export const C2U10_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the review states the claim, and in so doing it loses the limit it.",
-            "the review states the claim, and in doing so it the limit loses.",
-            "the review states the claim, and in so does loses the limit.",
-            "the review states the claim, and in so doing loses the limit."
+            "The review states the claim, and in so doing it loses the limit it.",
+            "The review states the claim, and in doing so it the limit loses.",
+            "The review states the claim, and in so does loses the limit.",
+            "The review states the claim, and in so doing loses the limit."
         ],
         "answer": 3,
         "why": "In so doing is a fixed participial phrase and needs no second subject."
@@ -88,10 +88,10 @@ export const C2U10_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "such claim cannot be summarised in one line.",
-            "such a claim cannot be summarised in one line.",
-            "a such claim cannot be summarised in one line.",
-            "such a claim cannot summarised in one line."
+            "Such claim cannot be summarised in one line.",
+            "Such a claim cannot be summarised in one line.",
+            "A such claim cannot be summarised in one line.",
+            "Such a claim cannot summarised in one line."
         ],
         "answer": 1,
         "why": "Such takes a before a singular countable noun, and the modal keeps its bare infinitive."
@@ -100,10 +100,10 @@ export const C2U10_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses if so correctly?",
         "options": [
-            "the book may be right about the limit. if so, the claim is smaller than it looks.",
-            "if so the limit, the claim is smaller than it looks and the book may well be right about it.",
-            "if so that you agree, the claim is smaller than it looks and the book is right about it.",
-            "the book may be right about the limit. if so that, the claim is smaller than it looks."
+            "The book may be right about the limit. if so, the claim is smaller than it looks.",
+            "If so the limit, the claim is smaller than it looks and the book may well be right about it.",
+            "If so that you agree, the claim is smaller than it looks and the book is right about it.",
+            "The book may be right about the limit. if so that, the claim is smaller than it looks."
         ],
         "answer": 0,
         "why": "If so stands on its own and points back to the condition just stated.",
@@ -113,10 +113,10 @@ export const C2U10_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses such that correctly?",
         "options": [
-            "the limit is stated such that of no reader can extend the claim.",
-            "the limit is stated such no reader that can extend the claim.",
-            "the limit is stated such that no reader can extend the claim.",
-            "the limit is stated such that no reader. extend the claim."
+            "The limit is stated such that of no reader can extend the claim.",
+            "The limit is stated such no reader that can extend the claim.",
+            "The limit is stated such that no reader can extend the claim.",
+            "The limit is stated such that no reader. extend the claim."
         ],
         "answer": 2,
         "why": "Such that introduces the result clause whole, with its own subject and verb.",

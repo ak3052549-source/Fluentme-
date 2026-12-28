@@ -45,10 +45,10 @@ export const C1U21_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "so loud was the jingle that people remembered it for years.",
-                    "so loud the jingle was that people remembered it for years.",
-                    "so was loud the jingle that people remembered it for years.",
-                    "so loud did the jingle that people remembered it for years."
+                    "So loud was the jingle that people remembered it for years.",
+                    "So loud the jingle was that people remembered it for years.",
+                    "So was loud the jingle that people remembered it for years.",
+                    "So loud did the jingle that people remembered it for years."
                 ],
                 "answer": 0,
                 "why": "So + adjective opens the sentence and the auxiliary follows it."
@@ -57,10 +57,10 @@ export const C1U21_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "such the demand was that the shop ran out before noon.",
-                    "such was demand the that the shop ran out before noon.",
-                    "such was the demand that the shop ran out before noon.",
-                    "such did the demand was that the shop ran out before noon."
+                    "Such the demand was that the shop ran out before noon.",
+                    "Such was demand the that the shop ran out before noon.",
+                    "Such was the demand that the shop ran out before noon.",
+                    "Such did the demand was that the shop ran out before noon."
                 ],
                 "answer": 2,
                 "why": "Such + be + noun phrase, with the subject after the verb."
@@ -69,10 +69,10 @@ export const C1U21_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "so quickly the price fell that nobody trusted the label.",
-                    "so quickly did the price fall that nobody trusted the label.",
-                    "so did quickly the price fall that nobody trusted the label.",
-                    "so quickly did the price fell that nobody trusted the label."
+                    "So quickly the price fell that nobody trusted the label.",
+                    "So quickly did the price fall that nobody trusted the label.",
+                    "So did quickly the price fall that nobody trusted the label.",
+                    "So quickly did the price fell that nobody trusted the label."
                 ],
                 "answer": 1,
                 "why": "After so + adverb the auxiliary comes before the subject, and the main verb stays in its base form."

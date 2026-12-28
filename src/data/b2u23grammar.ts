@@ -40,10 +40,10 @@ export const B2U23_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "he is getting used to answering the phone in English.",
-          "he is getting used to answer the phone in English.",
-          "he is getting used to answered the phone in English.",
-          "he is getting use to answering the phone in English."
+          "He is getting used to answering the phone in English.",
+          "He is getting used to answer the phone in English.",
+          "He is getting used to answered the phone in English.",
+          "He is getting use to answering the phone in English."
         ],
         "answer": 0,
         "why": "Used to is followed by a noun or an -ing form, never the bare infinitive."
@@ -52,10 +52,10 @@ export const B2U23_GRAMMAR = [
         "kind": "choice",
         "q": "“She is used to the night shift.” What does this mean?",
         "options": [
-          "she worked the night shift once.",
-          "she is learning the night shift now.",
-          "the night shift has become normal for her.",
-          "she dislikes the night shift."
+          "She worked the night shift once.",
+          "She is learning the night shift now.",
+          "The night shift has become normal for her.",
+          "She dislikes the night shift."
         ],
         "answer": 2,
         "why": "Be used to describes a state: it is familiar now."

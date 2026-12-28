@@ -81,11 +81,11 @@ export const C1U32_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "however they apologise often, the date stays wrong.",
-            "however often do they apologise, the date stays wrong.",
-            "however often they apologise it, the date stays wrong."
+            "However they apologise often, the date stays wrong.",
+            "However often do they apologise, the date stays wrong.",
+            "However often they apologise it, the date stays wrong."
         ,
-            "however often they apologise, the date stays wrong."],
+            "However often they apologise, the date stays wrong."],
         "answer": 3,
         "why": "However often plus subject and verb is the concessive form."
     },

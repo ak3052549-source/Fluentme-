@@ -69,10 +69,10 @@ export const C2U8_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses or failing that correctly?",
         "options": [
-            "send it by email, or failing that, by post.",
-            "send it by email, or failing that of, by post.",
-            "send it by email, or failing that it reaches by post.",
-            "send it by email, or failing that to post."
+            "Send it by email, or failing that, by post.",
+            "Send it by email, or failing that of, by post.",
+            "Send it by email, or failing that it reaches by post.",
+            "Send it by email, or failing that to post."
         ],
         "answer": 0,
         "why": "Or failing that offers the second route when the first is not taken.",
@@ -82,10 +82,10 @@ export const C2U8_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses barring that correctly?",
         "options": [
-            "the term ends in May, barring that of, in June.",
-            "the term ends in May, barring that the term, in June.",
-            "the term ends in May, barring that, in June.",
-            "the term ends in May, barring that, in June it."
+            "The term ends in May, barring that of, in June.",
+            "The term ends in May, barring that the term, in June.",
+            "The term ends in May, barring that, in June.",
+            "The term ends in May, barring that, in June it."
         ],
         "answer": 2,
         "why": "Barring that stands on its own and names the alternative it opens.",

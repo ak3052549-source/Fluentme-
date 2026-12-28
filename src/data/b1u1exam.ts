@@ -16,7 +16,7 @@
 // December 2026 and reverted: it forgave recorded findings in C2U5, C2U6 and C2U18.
 // P10, the frame that is new at B1, is NOT examined by this paper, and that is a recorded
 // gap rather than an oversight: every sentence that carries the frame shares six words in
-// order with the pattern box's own line ("it is the first time I have ..."), and
+// order with the pattern box's own line ("It is the first time I have ..."), and
 // exam_reuse_test fails an item that does. A variant written as "this is the first time I
 // have flown" still shares "is the first time I have", so it fails too. Restoring P10 needs
 // an item whose options do not borrow the frame, or an exception argued for this frame.

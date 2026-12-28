@@ -46,7 +46,7 @@ export const B2U28_GRAMMAR = [
                     "The visitor speaks as though he will build the wall."
                 ],
                 "answer": 1,
-                "why": "as though + past simple marks an appearance that is not literally true now."
+                "why": "As though + past simple marks an appearance that is not literally true now."
             },
             {
                 "kind": "choice",
@@ -58,7 +58,7 @@ export const B2U28_GRAMMAR = [
                     "The restorer behaved as if he would see the fire."
                 ],
                 "answer": 0,
-                "why": "as if + past perfect points to something earlier than the moment described."
+                "why": "As if + past perfect points to something earlier than the moment described."
             }
         ],
         "quiz_ids": []

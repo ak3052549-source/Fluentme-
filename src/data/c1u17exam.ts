@@ -69,34 +69,34 @@ export const C1U17_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it is reported that the second line was cut in May.",
-            "it is reported the second line was cut in May that.",
-            "it reported that the second line was cut in May.",
-            "it is report that the second line was cut in May."
+            "It is reported that the second line was cut in May.",
+            "It is reported the second line was cut in May that.",
+            "It reported that the second line was cut in May.",
+            "It is report that the second line was cut in May."
         ],
         "answer": 0,
-        "why": "it + be + past participle + that, with the participle in its past form."
+        "why": "It + be + past participle + that, with the participle in its past form."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it was decided that the second letter would not send.",
-            "it decided that the second letter would not be sent.",
-            "it was deciding that the second letter would not be sent."
+            "It was decided that the second letter would not send.",
+            "It decided that the second letter would not be sent.",
+            "It was deciding that the second letter would not be sent."
         ,
-            "it was decided that the second letter would not be sent."],
+            "It was decided that the second letter would not be sent."],
         "answer": 3,
-        "why": "it + be + past participle + that, and the second verb stays passive."
+        "why": "It + be + past participle + that, and the second verb stays passive."
     },
     {
         "kind": "grammar",
         "q": "Which sentence reports what the caller was told, with the tense shifted back?",
         "options": [
-            "the caller told that the parcel had been returned.",
-            "the caller was told that the parcel had been returned.",
-            "the caller was told that the parcel has returned.",
-            "the caller was told that the parcel had been returning."
+            "The caller told that the parcel had been returned.",
+            "The caller was told that the parcel had been returned.",
+            "The caller was told that the parcel has returned.",
+            "The caller was told that the parcel had been returning."
         ],
         "answer": 1,
         "why": "The receiver is the subject, and the report shifts the tense back: 'had been returned'."

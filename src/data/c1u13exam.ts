@@ -69,10 +69,10 @@ export const C1U13_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the first report said so and so did the second.",
-            "the first report said so and so does the second.",
-            "the first report said so and so the second did.",
-            "the first report said so and so did the second said."
+            "The first report said so and so did the second.",
+            "The first report said so and so does the second.",
+            "The first report said so and so the second did.",
+            "The first report said so and so did the second said."
         ],
         "answer": 0,
         "why": "The auxiliary carries the first verb's tense, so a past verb takes did.",
@@ -82,11 +82,11 @@ export const C1U13_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the third section is dense and the fourth does not.",
-            "the third section is dense and the fourth is not dense it.",
-            "the third section is dense and the fourth not."
+            "The third section is dense and the fourth does not.",
+            "The third section is dense and the fourth is not dense it.",
+            "The third section is dense and the fourth not."
         ,
-            "the third section is dense and the fourth is not."],
+            "The third section is dense and the fourth is not."],
         "answer": 3,
         "why": "Not stands for the negated adjective after a positive one.",
         "prompt": "Which sentence is correct?"
@@ -95,10 +95,10 @@ export const C1U13_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the table the panel will read is the one with the graphic it.",
-            "the table the panel will read is the one with the graphic.",
-            "the table the panel will read is one that the graphic one.",
-            "the table the panel will read is the one which graphic."
+            "The table the panel will read is the one with the graphic it.",
+            "The table the panel will read is the one with the graphic.",
+            "The table the panel will read is one that the graphic one.",
+            "The table the panel will read is the one which graphic."
         ],
         "answer": 1,
         "why": "One is the head of its own clause, and the clause takes no second pronoun.",

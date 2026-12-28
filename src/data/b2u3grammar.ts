@@ -42,10 +42,10 @@ export const B2U3_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the two of them text each other every morning.",
-          "the two of them text themselves every morning to each other.",
-          "the two of them text each others every morning.",
-          "the two of them text one another's every morning."
+          "The two of them text each other every morning.",
+          "The two of them text themselves every morning to each other.",
+          "The two of them text each others every morning.",
+          "The two of them text one another's every morning."
         ],
         "answer": 0,
         "why": "Each other is the reciprocal pronoun for two, and it does not take an apostrophe."
@@ -54,10 +54,10 @@ export const B2U3_GRAMMAR = [
         "kind": "choice",
         "q": "“They blamed themselves for the mess.” Who did they blame?",
         "options": [
-          "each person blamed the other one.",
-          "nobody was blamed at all.",
-          "each person blamed himself or herself.",
-          "somebody outside the group."
+          "Each person blamed the other one.",
+          "Nobody was blamed at all.",
+          "Each person blamed himself or herself.",
+          "Somebody outside the group."
         ],
         "answer": 2,
         "why": "Themselves is reflexive: the blame falls on each of them, not across them."

@@ -47,10 +47,10 @@ export const C2U13_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "whatever the leaflet promised was delivered in part.",
-                "whatever promised the leaflet was delivered in part.",
-                "that the leaflet promised was delivered in part.",
-                "whatever the leaflet promised it was delivered in part."
+                "Whatever the leaflet promised was delivered in part.",
+                "Whatever promised the leaflet was delivered in part.",
+                "That the leaflet promised was delivered in part.",
+                "Whatever the leaflet promised it was delivered in part."
             ],
             "answer": 0,
             "why": "Whatever opens a nominal relative that is the subject, and it takes no extra pronoun."
@@ -59,10 +59,10 @@ export const C2U13_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "whoever signed the order he answers for the date in it.",
-                "whoever he signed the order answers for the date in it.",
-                "whoever signed the order answers for the date in it.",
-                "whomever signed the order answers for the date in it."
+                "Whoever signed the order he answers for the date in it.",
+                "Whoever he signed the order answers for the date in it.",
+                "Whoever signed the order answers for the date in it.",
+                "Whomever signed the order answers for the date in it."
             ],
             "answer": 2,
             "why": "Whoever is the subject of signed, so no pronoun repeats it and whomever is wrong here."
@@ -71,10 +71,10 @@ export const C2U13_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "that the ministry delivered was a levy and a leaflet.",
-                "what the ministry delivered was a levy and a leaflet.",
-                "what the ministry delivered it was a levy and a leaflet.",
-                "what did the ministry deliver was a levy and a leaflet."
+                "That the ministry delivered was a levy and a leaflet.",
+                "What the ministry delivered was a levy and a leaflet.",
+                "What the ministry delivered it was a levy and a leaflet.",
+                "What did the ministry deliver was a levy and a leaflet."
             ],
             "answer": 1,
             "why": "What makes a free relative clause that is the subject, with no that and no inversion."

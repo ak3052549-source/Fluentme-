@@ -40,10 +40,10 @@ export const C1U15_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the second file seems to have been lost before the meeting.",
-                    "the second file seems to lose before the meeting.",
-                    "the second file seems have been lost before the meeting.",
-                    "the second file seems to having been lost before the meeting."
+                    "The second file seems to have been lost before the meeting.",
+                    "The second file seems to lose before the meeting.",
+                    "The second file seems have been lost before the meeting.",
+                    "The second file seems to having been lost before the meeting."
                 ],
                 "answer": 0,
                 "why": "A past event that is not asserted takes seem + to have + past participle."
@@ -52,10 +52,10 @@ export const C1U15_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the two sides appear waiting for the same list.",
-                    "the two sides appear to waiting for the same list.",
-                    "the two sides appear to be waiting for the same list.",
-                    "the two sides appear be waiting for the same list."
+                    "The two sides appear waiting for the same list.",
+                    "The two sides appear to waiting for the same list.",
+                    "The two sides appear to be waiting for the same list.",
+                    "The two sides appear be waiting for the same list."
                 ],
                 "answer": 2,
                 "why": "An event still going on takes appear + to be + -ing."
@@ -64,10 +64,10 @@ export const C1U15_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the second manager appears to heard a shorter version.",
-                    "the second manager appears to have heard a shorter version.",
-                    "the second manager appears have heard a shorter version.",
-                    "the second manager appears to hearing a shorter version."
+                    "The second manager appears to heard a shorter version.",
+                    "The second manager appears to have heard a shorter version.",
+                    "The second manager appears have heard a shorter version.",
+                    "The second manager appears to hearing a shorter version."
                 ],
                 "answer": 1,
                 "why": "The perfect infinitive carries the past event without asserting it."

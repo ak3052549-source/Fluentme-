@@ -69,10 +69,10 @@ export const C2U2_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses on behalf of correctly?",
         "options": [
-            "he signed the letter on behalf of the committee.",
-            "he signed the letter on behalf the committee.",
-            "he signed the letter on behalf of that the committee agreed.",
-            "he signed the letter behalf of the committee."
+            "He signed the letter on behalf of the committee.",
+            "He signed the letter on behalf the committee.",
+            "He signed the letter on behalf of that the committee agreed.",
+            "He signed the letter behalf of the committee."
         ],
         "answer": 0,
         "why": "On behalf of takes the person or group it stands for, with of and no clause.",
@@ -82,10 +82,10 @@ export const C2U2_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses to the extent that correctly?",
         "options": [
-            "the report is wrong to the extent of it names the wrong week.",
-            "the report is wrong to the extent that naming the wrong week.",
-            "the report is wrong to the extent that it names the wrong week.",
-            "the report is wrong to the extent because it names the wrong week."
+            "The report is wrong to the extent of it names the wrong week.",
+            "The report is wrong to the extent that naming the wrong week.",
+            "The report is wrong to the extent that it names the wrong week.",
+            "The report is wrong to the extent because it names the wrong week."
         ],
         "answer": 2,
         "why": "To the extent that takes a full clause and limits how far the judgement goes, rather than giving its cause.",

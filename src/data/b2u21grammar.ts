@@ -40,10 +40,10 @@ export const B2U21_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses emphatic did correctly?",
         "options": [
-          "she did warn us about the delay, and nobody listened.",
-          "she did warned us about the delay, and nobody listened.",
-          "she did warning us about the delay, and nobody listened.",
-          "she did to warn us about the delay, and nobody listened."
+          "She did warn us about the delay, and nobody listened.",
+          "She did warned us about the delay, and nobody listened.",
+          "She did warning us about the delay, and nobody listened.",
+          "She did to warn us about the delay, and nobody listened."
         ],
         "answer": 0,
         "why": "Emphatic did takes the bare infinitive in an affirmative clause."
@@ -52,10 +52,10 @@ export const B2U21_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses emphatic do correctly?",
         "options": [
-          "they do checking the meters every quarter.",
-          "they do checked the meters every quarter.",
-          "they do check the meters every quarter.",
-          "they do to check the meters every quarter."
+          "They do checking the meters every quarter.",
+          "They do checked the meters every quarter.",
+          "They do check the meters every quarter.",
+          "They do to check the meters every quarter."
         ],
         "answer": 2,
         "why": "Do in an affirmative clause adds emphasis and takes the bare infinitive."

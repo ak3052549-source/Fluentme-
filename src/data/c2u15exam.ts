@@ -69,10 +69,10 @@ export const C2U15_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses it turns out that correctly?",
         "options": [
-            "it turns out that the quote was never checked.",
-            "it turns out the quote was never checked, it.",
-            "it turns out that, the quote was never checked by anyone.",
-            "it turns that out the quote was never checked."
+            "It turns out that the quote was never checked.",
+            "It turns out the quote was never checked, it.",
+            "It turns out that, the quote was never checked by anyone.",
+            "It turns that out the quote was never checked."
         ],
         "answer": 0,
         "why": "The frame takes a full clause after that, with subject and verb in order.",
@@ -82,14 +82,14 @@ export const C2U15_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses I was wrong to correctly?",
         "options": [
-            "i was wrong to reading the letter as a promise.",
-            "i was wrong that i read the letter as a promise.",
-            "i was wrong to read the letter as a promise.",
-            "i was wrong to read the letter as a promise, it."
+            "I was wrong to reading the letter as a promise.",
+            "I was wrong that I read the letter as a promise.",
+            "I was wrong to read the letter as a promise.",
+            "I was wrong to read the letter as a promise, it."
         ],
         "answer": 2,
         "why": "I was wrong to takes the bare verb, with no that and no -ing.",
-        "target": "i was wrong to"
+        "target": "I was wrong to"
     },
     {
         "kind": "listen",

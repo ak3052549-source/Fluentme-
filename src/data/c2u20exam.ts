@@ -64,26 +64,26 @@ export const C2U20_EXAM = [
         "kind": "pattern",
         "q": "Which sentence keeps the requirement in the form a contract uses?",
         "options": [
-            "the yards are to be inspected once a year.",
-            "the yards are to inspect once a year.",
-            "the yards are to be inspect once a year.",
-            "the yards is to be inspected once a year."
+            "The yards are to be inspected once a year.",
+            "The yards are to inspect once a year.",
+            "The yards are to be inspect once a year.",
+            "The yards is to be inspected once a year."
         ],
         "answer": 0,
-        "why": "are to be takes the past participle, and the plural subject takes are.",
+        "why": "Are to be takes the past participle, and the plural subject takes are.",
         "target": "are to be inspected"
     },
     {
         "kind": "pattern",
         "q": "Which sentence separates the duty from what the text expects?",
         "options": [
-            "the landlord must to repair the roof; the tenant is to report the leak.",
-            "the landlord is to must repair the roof; the tenant must to report the leak.",
-            "the landlord must repair the roof; the tenant is to report the leak.",
-            "the landlord must repairing the roof; the tenant is to reporting the leak."
+            "The landlord must to repair the roof; the tenant is to report the leak.",
+            "The landlord is to must repair the roof; the tenant must to report the leak.",
+            "The landlord must repair the roof; the tenant is to report the leak.",
+            "The landlord must repairing the roof; the tenant is to reporting the leak."
         ],
         "answer": 2,
-        "why": "must takes the bare verb for the named person, and is to takes the bare verb for the expected act.",
+        "why": "Must takes the bare verb for the named person, and is to takes the bare verb for the expected act.",
         "target": "must repair the roof"
     },
     {

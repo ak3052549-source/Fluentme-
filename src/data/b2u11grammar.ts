@@ -40,10 +40,10 @@ export const B2U11_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "we will sign on Friday, provided that the price holds.",
-                        "we will sign on Friday, provided that the price holding.",
-                        "we will sign on Friday, provided the price to hold.",
-                        "we will sign on Friday, provided that holds the price."
+                        "We will sign on Friday, provided that the price holds.",
+                        "We will sign on Friday, provided that the price holding.",
+                        "We will sign on Friday, provided the price to hold.",
+                        "We will sign on Friday, provided that holds the price."
                     ],
                     "answer": 0,
                     "why": "Provided that introduces a condition with a full clause after it."
@@ -52,10 +52,10 @@ export const B2U11_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence keeps the condition?",
                     "options": [
-                        "the order stands provided that the delivery stay in June it does.",
-                        "the order stands provided the delivery staying in June.",
-                        "the order stands provided that the delivery stays in June.",
-                        "the order stands provided that in June the delivery."
+                        "The order stands provided that the delivery stay in June it does.",
+                        "The order stands provided the delivery staying in June.",
+                        "The order stands provided that the delivery stays in June.",
+                        "The order stands provided that in June the delivery."
                     ],
                     "answer": 2,
                     "why": "Provided that needs a subject and a verb after it, in that order."
@@ -111,10 +111,10 @@ export const B2U11_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the contract renews provided that the deposit is paid before April.",
-                        "the contract renews provided that the deposit will be paid before April.",
-                        "the contract renews provided that the deposit is paying before April.",
-                        "the contract renews provided that is paid the deposit before April."
+                        "The contract renews provided that the deposit is paid before April.",
+                        "The contract renews provided that the deposit will be paid before April.",
+                        "The contract renews provided that the deposit is paying before April.",
+                        "The contract renews provided that is paid the deposit before April."
                     ],
                     "answer": 0,
                     "why": "A condition introduced by provided that takes the present, never will."
@@ -123,10 +123,10 @@ export const B2U11_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the penalty does not fall away unless the buyer is not told in writing.",
-                        "the penalty does not fall away unless the buyer will be told in writing.",
-                        "the penalty does not fall away unless the buyer is told in writing.",
-                        "the penalty does not fall away unless the buyer told in writing."
+                        "The penalty does not fall away unless the buyer is not told in writing.",
+                        "The penalty does not fall away unless the buyer will be told in writing.",
+                        "The penalty does not fall away unless the buyer is told in writing.",
+                        "The penalty does not fall away unless the buyer told in writing."
                     ],
                     "answer": 2,
                     "why": "Unless already carries the negative, so the clause after it stays positive."
@@ -135,10 +135,10 @@ export const B2U11_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the agreement stands unless and until the court will set it aside.",
-                        "the agreement stands unless and until the court sets it aside.",
-                        "the agreement stands unless and until the court setting it aside.",
-                        "the agreement stands unless and until of the court sets it aside."
+                        "The agreement stands unless and until the court will set it aside.",
+                        "The agreement stands unless and until the court sets it aside.",
+                        "The agreement stands unless and until the court setting it aside.",
+                        "The agreement stands unless and until of the court sets it aside."
                     ],
                     "answer": 1,
                     "why": "Unless and until takes a full clause in the present and holds the state until it is met."

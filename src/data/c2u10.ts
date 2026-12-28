@@ -498,7 +498,7 @@ export const C2U10_PATTERNS = [
     {
         "id": "C2U10-P1",
         "unit": "C2U10",
-        "frame": "if so, ...",
+        "frame": "If so, ...",
         "title_ar": "وإن كان كذلك: if so",
         "en": "The book may be right about the limit. If so, the claim is smaller than it looks.",
         "ar": "قد يكون الكتاب محقًّا في الحدّ. وإن كان كذلك، فالحجة أصغر مما تبدو.",

@@ -42,10 +42,10 @@ export const C1U4_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it was the analyst who removed the two rows.",
-                    "it was the analyst which removed the two rows.",
-                    "it was removed the analyst the two rows.",
-                    "it were the analyst who removed the two rows."
+                    "It was the analyst who removed the two rows.",
+                    "It was the analyst which removed the two rows.",
+                    "It was removed the analyst the two rows.",
+                    "It were the analyst who removed the two rows."
                 ],
                 "answer": 0,
                 "why": "A person takes who, and the cleft keeps one verb each side: was ... removed."
@@ -54,10 +54,10 @@ export const C1U4_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it is the second signature that the file lacks it.",
-                    "it is the second signature what the file lacks.",
-                    "it is the second signature that the file lacks.",
-                    "it the second signature is that the file lacks."
+                    "It is the second signature that the file lacks it.",
+                    "It is the second signature what the file lacks.",
+                    "It is the second signature that the file lacks.",
+                    "It the second signature is that the file lacks."
                 ],
                 "answer": 2,
                 "why": "It is + the emphasised part + that + the rest, with no pronoun left behind: that the file lacks."
@@ -66,10 +66,10 @@ export const C1U4_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it was in April that the sponsor change the protocol.",
-                    "it was in April that the sponsor changed the protocol.",
-                    "it were in April that the sponsor changed the protocol.",
-                    "it was in April that did the sponsor change the protocol."
+                    "It was in April that the sponsor change the protocol.",
+                    "It was in April that the sponsor changed the protocol.",
+                    "It were in April that the sponsor changed the protocol.",
+                    "It was in April that did the sponsor change the protocol."
                 ],
                 "answer": 1,
                 "why": "The cleft does not add a second auxiliary: that the sponsor changed."
@@ -117,10 +117,10 @@ export const C1U4_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is a what-cleft?",
                 "options": [
-                    "what the last page shows is one date.",
-                    "the room remembers what is one number.",
-                    "what is the room remembers one number.",
-                    "the room what remembers is one number."
+                    "What the last page shows is one date.",
+                    "The room remembers what is one number.",
+                    "What is the room remembers one number.",
+                    "The room what remembers is one number."
                 ],
                 "answer": 0,
                 "why": "A what-cleft starts with the what-clause and puts the focus after is."
@@ -129,10 +129,10 @@ export const C1U4_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "what we need are a second key for the back door.",
-                    "what we need it is a second key for the back door.",
-                    "what we need is a second key for the back door.",
-                    "what do we need is a second key for the back door."
+                    "What we need are a second key for the back door.",
+                    "What we need it is a second key for the back door.",
+                    "What we need is a second key for the back door.",
+                    "What do we need is a second key for the back door."
                 ],
                 "answer": 2,
                 "why": "The what-clause takes a singular verb here, and the focus follows is."

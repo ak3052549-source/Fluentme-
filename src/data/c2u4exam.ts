@@ -69,10 +69,10 @@ export const C2U4_EXAM = [
         "kind": "grammar",
         "prompt": null,
         "options": [
-            "one side wanted the figure, the other the deadline.",
-            "one side wanted the figure, the other wanted the deadline was.",
-            "one side wanted the figure, and the other the deadline wanted.",
-            "one side wanted the figure, the other the deadline did wanted."
+            "One side wanted the figure, the other the deadline.",
+            "One side wanted the figure, the other wanted the deadline was.",
+            "One side wanted the figure, and the other the deadline wanted.",
+            "One side wanted the figure, the other the deadline did wanted."
         ],
         "answer": 0,
         "why": "A gapped clause leaves out the repeated verb and keeps its object."
@@ -81,11 +81,11 @@ export const C2U4_EXAM = [
         "kind": "grammar",
         "prompt": null,
         "options": [
-            "with the price fixed, the only question was the date was.",
-            "with the price fixed, the only question the date was it.",
-            "with the price fixed, the only question is being the date."
+            "With the price fixed, the only question was the date was.",
+            "With the price fixed, the only question the date was it.",
+            "With the price fixed, the only question is being the date."
         ,
-            "with the price fixed, the only question the date."],
+            "With the price fixed, the only question the date."],
         "answer": 3,
         "why": "The verbless clause takes the subject and complement and no verb."
     },
@@ -93,10 +93,10 @@ export const C2U4_EXAM = [
         "kind": "grammar",
         "prompt": null,
         "options": [
-            "they took the cheaper option, and we the shorter term took.",
-            "they took the cheaper option, and we the shorter term.",
-            "they took the cheaper option, and we took the shorter term did.",
-            "they took the cheaper option, and the shorter term we."
+            "They took the cheaper option, and we the shorter term took.",
+            "They took the cheaper option, and we the shorter term.",
+            "They took the cheaper option, and we took the shorter term did.",
+            "They took the cheaper option, and the shorter term we."
         ],
         "answer": 1,
         "why": "The second clause gaps the verb and keeps the object."
@@ -105,10 +105,10 @@ export const C2U4_EXAM = [
         "kind": "pattern",
         "prompt": null,
         "options": [
-            "they kept the date at the expense of the price.",
-            "they kept the date at the expense of they lost the price.",
-            "they kept the date at the expense because the price changed.",
-            "they kept the date at expense of the price."
+            "They kept the date at the expense of the price.",
+            "They kept the date at the expense of they lost the price.",
+            "They kept the date at the expense because the price changed.",
+            "They kept the date at expense of the price."
         ],
         "answer": 0,
         "why": "At the expense of takes a noun phrase, never a clause.",
@@ -118,10 +118,10 @@ export const C2U4_EXAM = [
         "kind": "pattern",
         "prompt": null,
         "options": [
-            "they accepted the condition in return for they got a week.",
-            "they accepted the condition in return of a week.",
-            "they accepted the condition in return for a week.",
-            "they accepted the condition in return to a week."
+            "They accepted the condition in return for they got a week.",
+            "They accepted the condition in return of a week.",
+            "They accepted the condition in return for a week.",
+            "They accepted the condition in return to a week."
         ],
         "answer": 2,
         "why": "In return for takes a noun phrase naming what was given.",

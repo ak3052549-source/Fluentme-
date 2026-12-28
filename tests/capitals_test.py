@@ -21,10 +21,13 @@ import re
 import sys
 from collections import Counter
 
-# Measured 28 December 2026, after unit 8's row was rewritten. Lower these as the
-# tree is fixed; never raise them.
-BASELINE_SENTENCE = 1185
-BASELINE_PRONOUN = 17
+# Set at 1185 and 17 on 28 December 2026, after unit 8's row was rewritten, and
+# taken to zero on 29 December when the whole tree was read: 1080 option strings
+# and 98 explanation strings capitalised, 18 strings with a lower-case i fixed.
+# Never raise these. At zero the check is no longer a ratchet - any string that
+# starts a sentence in lower case fails it.
+BASELINE_SENTENCE = 0
+BASELINE_PRONOUN = 0
 
 ARABIC = re.compile(r'[\u0600-\u06FF]')
 LOWER_I = re.compile(r"(?<![A-Za-z])i(?![A-Za-z'])")

@@ -47,10 +47,10 @@ export const C2U17_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence puts the focus on the company and nothing else?",
                 "options": [
-                    "only the company knew about the lining.",
-                    "the company knew only about the lining.",
-                    "the company only knew about the lining.",
-                    "the company knew about the lining only then."
+                    "Only the company knew about the lining.",
+                    "The company knew only about the lining.",
+                    "The company only knew about the lining.",
+                    "The company knew about the lining only then."
                 ],
                 "answer": 0,
                 "why": "The particle before the subject makes the subject the only one."
@@ -59,10 +59,10 @@ export const C2U17_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "only then the company answered the letter.",
-                    "only then the company did answer the letter.",
-                    "only then did the company answer the letter.",
-                    "only then answered the letter the company."
+                    "Only then the company answered the letter.",
+                    "Only then the company did answer the letter.",
+                    "Only then did the company answer the letter.",
+                    "Only then answered the letter the company."
                 ],
                 "answer": 2,
                 "why": "Only then at the front takes the inverted verb and subject."
@@ -71,10 +71,10 @@ export const C2U17_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence uses merely correctly?",
                 "options": [
-                    "merely two families were paid.",
-                    "the letter merely repeats what the report says.",
-                    "the letter repeats merely what the report says it.",
-                    "merely the letter repeats what the report says."
+                    "Merely two families were paid.",
+                    "The letter merely repeats what the report says.",
+                    "The letter repeats merely what the report says it.",
+                    "Merely the letter repeats what the report says."
                 ],
                 "answer": 1,
                 "why": "Merely scales down the verb here; for a count the word is only."

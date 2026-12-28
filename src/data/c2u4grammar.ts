@@ -47,10 +47,10 @@ export const C2U4_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "one side wanted the figure, the other the deadline.",
-                "one side wanted the figure, the other wanted the deadline was.",
-                "one side wanted the figure, and the other the deadline wanted.",
-                "one side wanted the figure, the other the deadline did wanted."
+                "One side wanted the figure, the other the deadline.",
+                "One side wanted the figure, the other wanted the deadline was.",
+                "One side wanted the figure, and the other the deadline wanted.",
+                "One side wanted the figure, the other the deadline did wanted."
             ],
             "answer": 0,
             "why": "In a coordinated pair the second verb is left out when it is the same verb, and the object stands in its place."
@@ -59,10 +59,10 @@ export const C2U4_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "with the price fixed, the only question was the date was.",
-                "with the price fixed, the only question the date was it.",
-                "with the price fixed, the only question the date.",
-                "with the price fixed, the only question is being the date."
+                "With the price fixed, the only question was the date was.",
+                "With the price fixed, the only question the date was it.",
+                "With the price fixed, the only question the date.",
+                "With the price fixed, the only question is being the date."
             ],
             "answer": 2,
             "why": "A verbless clause completes the sentence, and adding a second verb makes the clause ungrammatical."
@@ -71,10 +71,10 @@ export const C2U4_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "they took the cheaper option, and we the shorter term took.",
-                "they took the cheaper option, and we the shorter term.",
-                "they took the cheaper option, and we took the shorter term did.",
-                "they took the cheaper option, and the shorter term we."
+                "They took the cheaper option, and we the shorter term took.",
+                "They took the cheaper option, and we the shorter term.",
+                "They took the cheaper option, and we took the shorter term did.",
+                "They took the cheaper option, and the shorter term we."
             ],
             "answer": 1,
             "why": "The omitted verb follows the subject that replaces it, and the object keeps its place after that subject."

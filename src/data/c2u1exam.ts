@@ -59,10 +59,10 @@ export const C2U1_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses on the face of it correctly?",
         "options": [
-            "on the face of it, the two accounts agree.",
-            "on the face of it agreeing, the two accounts.",
-            "on the face of it, I checked the file myself and it is right.",
-            "on the face of it convincing."
+            "On the face of it, the two accounts agree.",
+            "On the face of it agreeing, the two accounts.",
+            "On the face of it, I checked the file myself and it is right.",
+            "On the face of it convincing."
         ],
         "answer": 0,
         "why": "On the face of it introduces a provisional judgement and takes a full clause; it cannot be used for something you have verified.",
@@ -72,10 +72,10 @@ export const C2U1_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses for want of correctly?",
         "options": [
-            "the claim failed for want of it could be proved.",
-            "the claim failed for wanting a document.",
-            "the claim failed for want of a single document.",
-            "the claim failed for want of to prove it."
+            "The claim failed for want of it could be proved.",
+            "The claim failed for wanting a document.",
+            "The claim failed for want of a single document.",
+            "The claim failed for want of to prove it."
         ],
         "answer": 2,
         "why": "For want of takes a noun and means because that thing was missing.",

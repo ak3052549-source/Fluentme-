@@ -74,10 +74,10 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "not only did the clerk keep the letter, but she also dated it.",
-            "not only the clerk kept the letter, but she also dated it.",
-            "not only did the clerk kept the letter, but she also dated it.",
-            "not only did the clerk keep the letter, but she dated it also."
+            "Not only did the clerk keep the letter, but she also dated it.",
+            "Not only the clerk kept the letter, but she also dated it.",
+            "Not only did the clerk kept the letter, but she also dated it.",
+            "Not only did the clerk keep the letter, but she dated it also."
         ],
         "answer": 0,
         "why": "Not only takes the auxiliary before the subject and a bare verb, and the second clause takes also after the object.",
@@ -88,11 +88,11 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "at no point the figures were checked against the ledger.",
-            "at no point were the figures check against the ledger.",
-            "at no point did the figures were checked against the ledger."
+            "At no point the figures were checked against the ledger.",
+            "At no point were the figures check against the ledger.",
+            "At no point did the figures were checked against the ledger."
         ,
-            "at no point were the figures checked against the ledger."],
+            "At no point were the figures checked against the ledger."],
         "answer": 3,
         "why": "After at no point the verb be comes before the subject: were the figures checked.",
         "target": "inversion"
@@ -102,10 +102,10 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "at no point the report named the officer who signed.",
-            "at no point did the report name the officer who signed.",
-            "at no point did the report named the officer who signed.",
-            "at no point the report did name the officer who signed."
+            "At no point the report named the officer who signed.",
+            "At no point did the report name the officer who signed.",
+            "At no point did the report named the officer who signed.",
+            "At no point the report did name the officer who signed."
         ],
         "answer": 1,
         "why": "At no point takes an inverted auxiliary and then the bare verb: did the report name.",

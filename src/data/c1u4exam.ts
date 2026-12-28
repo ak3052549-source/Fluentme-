@@ -71,10 +71,10 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it was the auditor who asked for the second survey.",
-            "it was the auditor asked for the second survey.",
-            "it was the auditor who ask for the second survey.",
-            "it were the auditor who asked for the second survey."
+            "It was the auditor who asked for the second survey.",
+            "It was the auditor asked for the second survey.",
+            "It was the auditor who ask for the second survey.",
+            "It were the auditor who asked for the second survey."
         ],
         "answer": 0,
         "why": "A person takes who, and the clause keeps its own tense."
@@ -84,11 +84,11 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it is the dates the panel will remember.",
-            "it is the dates that the panel will remembers.",
-            "it are the dates that the panel will remember."
+            "It is the dates the panel will remember.",
+            "It is the dates that the panel will remembers.",
+            "It are the dates that the panel will remember."
         ,
-            "it is the dates that the panel will remember."],
+            "It is the dates that the panel will remember."],
         "answer": 3,
         "why": "The cleft needs that, and it takes is."
     },
@@ -97,10 +97,10 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it was in June the second team was paid.",
-            "it was in June that the second team was paid.",
-            "it was in June that the second team were paid.",
-            "it was June that the second team was paid in."
+            "It was in June the second team was paid.",
+            "It was in June that the second team was paid.",
+            "It was in June that the second team were paid.",
+            "It was June that the second team was paid in."
         ],
         "answer": 1,
         "why": "The time phrase follows was directly, and that introduces the clause."

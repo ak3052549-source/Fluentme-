@@ -90,7 +90,7 @@ export const B2U27_EXAM = [
             "The actor stood by the door is the understudy."
         ],
         "answer": 2,
-        "why": "who is standing becomes standing: the relative pronoun and the auxiliary both go."
+        "why": "Who is standing becomes standing: the relative pronoun and the auxiliary both go."
     },
     {
         "kind": "grammar",

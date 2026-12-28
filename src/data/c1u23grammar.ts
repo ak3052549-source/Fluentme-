@@ -55,10 +55,10 @@ export const C1U23_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the family used to keep the key in the door.",
-                    "the family used to keeping the key in the door.",
-                    "the family is used to keep the key in the door.",
-                    "the family used keep the key in the door."
+                    "The family used to keep the key in the door.",
+                    "The family used to keeping the key in the door.",
+                    "The family is used to keep the key in the door.",
+                    "The family used keep the key in the door."
                 ],
                 "answer": 0,
                 "why": "A past habit takes used to + infinitive, and nothing goes between used and to."
@@ -67,10 +67,10 @@ export const C1U23_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the neighbours are used to hear the call to prayer at five.",
-                    "the neighbours used to hearing the call to prayer at five.",
-                    "the neighbours are used to hearing the call to prayer at five.",
-                    "the neighbours are used hearing the call to prayer at five."
+                    "The neighbours are used to hear the call to prayer at five.",
+                    "The neighbours used to hearing the call to prayer at five.",
+                    "The neighbours are used to hearing the call to prayer at five.",
+                    "The neighbours are used hearing the call to prayer at five."
                 ],
                 "answer": 2,
                 "why": "What is familiar now takes be used to + -ing."
@@ -79,10 +79,10 @@ export const C1U23_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "did the grandmother used to working with her hands?",
-                    "was the grandmother used to working with her hands?",
-                    "was the grandmother use to working with her hands?",
-                    "the grandmother was used to worked with her hands?"
+                    "Did the grandmother used to working with her hands?",
+                    "Was the grandmother used to working with her hands?",
+                    "Was the grandmother use to working with her hands?",
+                    "The grandmother was used to worked with her hands?"
                 ],
                 "answer": 1,
                 "why": "The question moves be, and the -ing form stays after to."

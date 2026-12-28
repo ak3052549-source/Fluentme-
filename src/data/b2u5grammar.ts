@@ -41,10 +41,10 @@ export const B2U5_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the rules require that each member attend two meetings a year.",
-          "the rules require that each member will attends two meetings a year.",
-          "the rules require that each member attending two meetings a year.",
-          "the rules require that each member to attend two meetings a year."
+          "The rules require that each member attend two meetings a year.",
+          "The rules require that each member will attends two meetings a year.",
+          "The rules require that each member attending two meetings a year.",
+          "The rules require that each member to attend two meetings a year."
         ],
         "answer": 0,
         "why": "Require that takes the base verb: attend, not attends."
@@ -53,10 +53,10 @@ export const B2U5_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct in the negative?",
         "options": [
-          "the faculty requires that a student doesn't submit late work.",
-          "the faculty requires that a student not to submit late work.",
-          "the faculty requires that a student not submit late work.",
-          "the faculty requires that a student not submitting late work."
+          "The faculty requires that a student doesn't submit late work.",
+          "The faculty requires that a student not to submit late work.",
+          "The faculty requires that a student not submit late work.",
+          "The faculty requires that a student not submitting late work."
         ],
         "answer": 2,
         "why": "The subjunctive negative is not + base verb, with no do-support."

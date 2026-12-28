@@ -40,10 +40,10 @@ export const C1U5_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "had the board known the cost, it would have waited.",
-                    "had the board knew the cost, it would have waited.",
-                    "if had the board known the cost, it would have waited.",
-                    "had the board known the cost, it would waited."
+                    "Had the board known the cost, it would have waited.",
+                    "Had the board knew the cost, it would have waited.",
+                    "If had the board known the cost, it would have waited.",
+                    "Had the board known the cost, it would waited."
                 ],
                 "answer": 0,
                 "why": "Had replaces if, takes the participle, and the result keeps would have + participle."
@@ -52,10 +52,10 @@ export const C1U5_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "should the review reopens, the date moves again.",
-                    "if should the review reopen, the date moves again.",
-                    "should the review reopen, the date moves again.",
-                    "should the review reopen, the date move again."
+                    "Should the review reopens, the date moves again.",
+                    "If should the review reopen, the date moves again.",
+                    "Should the review reopen, the date moves again.",
+                    "Should the review reopen, the date move again."
                 ],
                 "answer": 2,
                 "why": "Should + subject + bare verb replaces if the review reopens, and the main clause stays as it is."
@@ -64,10 +64,10 @@ export const C1U5_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "had not we printed the figure, the correction would not exist.",
-                    "had we not printed the figure, the correction would not exist.",
-                    "had we not print the figure, the correction would not exist.",
-                    "had we not printed the figure, the correction would not existed."
+                    "Had not we printed the figure, the correction would not exist.",
+                    "Had we not printed the figure, the correction would not exist.",
+                    "Had we not print the figure, the correction would not exist.",
+                    "Had we not printed the figure, the correction would not existed."
                 ],
                 "answer": 1,
                 "why": "Not follows the subject, the verb stays a participle, and the result takes the bare verb after would not."

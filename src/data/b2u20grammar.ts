@@ -40,10 +40,10 @@ export const B2U20_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence reports the claim in the impersonal passive?",
                     "options": [
-                        "it is said that the lift fails twice a year.",
-                        "it says that the lift fails twice a year.",
-                        "it is saying that the lift fails twice a year.",
-                        "it said that the lift is failing twice a year."
+                        "It is said that the lift fails twice a year.",
+                        "It says that the lift fails twice a year.",
+                        "It is saying that the lift fails twice a year.",
+                        "It said that the lift is failing twice a year."
                     ],
                     "answer": 0,
                     "why": "It is said that is the impersonal passive, with the past participle."
@@ -52,10 +52,10 @@ export const B2U20_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "it believes that the repairs will take a week.",
-                        "it is believing that the repairs will take a week.",
-                        "it is believed that the repairs will take a week.",
-                        "it is believed the repairs taking a week."
+                        "It believes that the repairs will take a week.",
+                        "It is believing that the repairs will take a week.",
+                        "It is believed that the repairs will take a week.",
+                        "It is believed the repairs taking a week."
                     ],
                     "answer": 2,
                     "why": "It is believed that + full clause; the verb stays passive and impersonal."

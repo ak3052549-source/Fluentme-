@@ -50,10 +50,10 @@ export const C1U24_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "if the sample is that small, the number tells us almost nothing.",
-                    "if the sample will be that small, the number tells us almost nothing.",
-                    "if the sample would be that small, the number tells us almost nothing.",
-                    "if the sample is being that small, the number tells us almost nothing."
+                    "If the sample is that small, the number tells us almost nothing.",
+                    "If the sample will be that small, the number tells us almost nothing.",
+                    "If the sample would be that small, the number tells us almost nothing.",
+                    "If the sample is being that small, the number tells us almost nothing."
                 ],
                 "answer": 0,
                 "why": "A premise the listener accepts takes if + present; would in the if-clause is wrong here because it marks a future or a condition, not willingness."
@@ -62,10 +62,10 @@ export const C1U24_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "if I would be the minister, I would publish the second table.",
-                    "if I were the minister, I will publish the second table.",
-                    "if I were the minister, I would publish the second table.",
-                    "if I am the minister, I would publish the second table."
+                    "If I would be the minister, I would publish the second table.",
+                    "If I were the minister, I will publish the second table.",
+                    "If I were the minister, I would publish the second table.",
+                    "If I am the minister, I would publish the second table."
                 ],
                 "answer": 2,
                 "why": "A polite or distant premise takes if + past and would in the main clause."
@@ -74,10 +74,10 @@ export const C1U24_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "if we will accept the first table, the second one contradicts it.",
-                    "if we accept the first table, the second one contradicts it.",
-                    "if we accepted the first table, the second one contradicts it yesterday.",
-                    "if we accept the first table, the second one would contradicted it."
+                    "If we will accept the first table, the second one contradicts it.",
+                    "If we accept the first table, the second one contradicts it.",
+                    "If we accepted the first table, the second one contradicts it yesterday.",
+                    "If we accept the first table, the second one would contradicted it."
                 ],
                 "answer": 1,
                 "why": "Two present forms carry a general result, and the main verb keeps its tense."

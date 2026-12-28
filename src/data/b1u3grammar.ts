@@ -55,10 +55,10 @@ export const B1U3_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the unemployed wait longer for the same answer.",
-                        "the unemployeds wait longer for the same answer.",
-                        "the unemployed waits longer for the same answer.",
-                        "unemployed wait longer for the same answer."
+                        "The unemployed wait longer for the same answer.",
+                        "The unemployeds wait longer for the same answer.",
+                        "The unemployed waits longer for the same answer.",
+                        "Unemployed wait longer for the same answer."
                     ],
                     "answer": 0,
                     "why": "The plus an adjective names a whole group, and the adjective never takes a plural."
@@ -67,10 +67,10 @@ export const B1U3_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "journalist raised the question and journalist lost the case.",
-                        "a journalist raised the question and journalist lost the case.",
-                        "a journalist raised the question and the journalist lost the case.",
-                        "a journalist raised the question and the journalist lost a it."
+                        "Journalist raised the question and journalist lost the case.",
+                        "A journalist raised the question and journalist lost the case.",
+                        "A journalist raised the question and the journalist lost the case.",
+                        "A journalist raised the question and the journalist lost a it."
                     ],
                     "answer": 2,
                     "why": "A introduces the first mention and the the second, when the reader knows which one."
@@ -79,10 +79,10 @@ export const B1U3_GRAMMAR: any[] = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the employees wait months for an answer in that trade.",
-                        "employees wait months for an answer in that trade.",
-                        "an employees wait months for an answer in that trade.",
-                        "employee wait months for an answer in that trade."
+                        "The employees wait months for an answer in that trade.",
+                        "Employees wait months for an answer in that trade.",
+                        "An employees wait months for an answer in that trade.",
+                        "Employee wait months for an answer in that trade."
                     ],
                     "answer": 1,
                     "why": "People in general take a plural with no article."

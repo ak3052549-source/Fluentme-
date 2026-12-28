@@ -40,22 +40,22 @@ export const C1U17_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "it is agreed that the fee will be refunded this week.",
-                    "it is agree that the fee will be refunded this week.",
-                    "it is agreed the fee will be refunded this week that.",
-                    "it agreed that the fee will be refunded this week."
+                    "It is agreed that the fee will be refunded this week.",
+                    "It is agree that the fee will be refunded this week.",
+                    "It is agreed the fee will be refunded this week that.",
+                    "It agreed that the fee will be refunded this week."
                 ],
                 "answer": 0,
-                "why": "it + be + past participle + that carries a statement nobody is named for."
+                "why": "It + be + past participle + that carries a statement nobody is named for."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the second letter sent before the file was closed.",
-                    "the second letter was send before the file was closed.",
-                    "the second letter was sent before the file was closed.",
-                    "the second letter has sent before the file was closed."
+                    "The second letter sent before the file was closed.",
+                    "The second letter was send before the file was closed.",
+                    "The second letter was sent before the file was closed.",
+                    "The second letter has sent before the file was closed."
                 ],
                 "answer": 2,
                 "why": "The passive needs be and the past participle: was sent."
@@ -64,10 +64,10 @@ export const C1U17_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the customer was told that the second line had removed.",
-                    "the customer was told that the second line had been removed.",
-                    "the customer told that the second line had been removed.",
-                    "the customer was told the second line had been removed that."
+                    "The customer was told that the second line had removed.",
+                    "The customer was told that the second line had been removed.",
+                    "The customer told that the second line had been removed.",
+                    "The customer was told the second line had been removed that."
                 ],
                 "answer": 1,
                 "why": "The person who receives the telling is the subject, and the clause stays after that."

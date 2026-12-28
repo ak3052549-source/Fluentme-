@@ -72,10 +72,10 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "it is still widely held that the tender was decided in advance.",
-            "it is still widely hold that the tender was decided in advance.",
-            "it is still widely held that the tender the decision in advance.",
-            "it is still widely held that the tender was deciding in advance."
+            "It is still widely held that the tender was decided in advance.",
+            "It is still widely hold that the tender was decided in advance.",
+            "It is still widely held that the tender the decision in advance.",
+            "It is still widely held that the tender was deciding in advance."
         ],
         "answer": 0,
         "why": "The participle is held, and the clause after that needs a verb of its own."
@@ -85,11 +85,11 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the minutes are now generally agree to have been taken down incorrectly.",
-            "the minutes are now generally agreed to have taken down incorrectly.",
-            "the minutes now generally agreed to have been taken down incorrectly."
+            "The minutes are now generally agree to have been taken down incorrectly.",
+            "The minutes are now generally agreed to have taken down incorrectly.",
+            "The minutes now generally agreed to have been taken down incorrectly."
         ,
-            "the minutes are now generally agreed to have been taken down incorrectly."],
+            "The minutes are now generally agreed to have been taken down incorrectly."],
         "answer": 3,
         "why": "Agreed is the participle, the passive needs have been, and the subject needs are before it."
     },
@@ -98,10 +98,10 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the order is widely held to has been placed twice.",
-            "the order is widely held to have been placed twice.",
-            "the order is widely hold to have been placed twice.",
-            "the order is widely held to have being placed twice."
+            "The order is widely held to has been placed twice.",
+            "The order is widely held to have been placed twice.",
+            "The order is widely hold to have been placed twice.",
+            "The order is widely held to have being placed twice."
         ],
         "answer": 1,
         "why": "Held takes to + perfect infinitive: to have been placed."

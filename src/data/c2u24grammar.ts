@@ -48,37 +48,37 @@ export const C2U24_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence carries the action and its actor in one clause?",
                 "options": [
-                    "on reading the draft again, she cut the second paragraph.",
-                    "on the reading of the draft again, she cut the second paragraph.",
-                    "with reading the draft again, she cut the second paragraph.",
-                    "on read the draft again, she cut the second paragraph."
+                    "On reading the draft again, she cut the second paragraph.",
+                    "On the reading of the draft again, she cut the second paragraph.",
+                    "With reading the draft again, she cut the second paragraph.",
+                    "On read the draft again, she cut the second paragraph."
                 ],
                 "answer": 0,
-                "why": "on + -ing carries the action and its actor together, which is the verbal half of the shift."
+                "why": "On + -ing carries the action and its actor together, which is the verbal half of the shift."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence puts the action in a noun and the actor after by?",
                 "options": [
-                    "the removal of the second clause of the editor shortened the minute.",
-                    "the removing of the second clause by the editor shortened the minute.",
-                    "the removal of the second clause by the editor shortened the minute.",
-                    "the removal the second clause by the editor shortened the minute."
+                    "The removal of the second clause of the editor shortened the minute.",
+                    "The removing of the second clause by the editor shortened the minute.",
+                    "The removal of the second clause by the editor shortened the minute.",
+                    "The removal the second clause by the editor shortened the minute."
                 ],
                 "answer": 2,
-                "why": "the + noun + of carries the action as a noun, and the actor comes after by, not after of."
+                "why": "The + noun + of carries the action as a noun, and the actor comes after by, not after of."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence keeps the actor out of the nominal half?",
                 "options": [
-                    "the rejecting of the proposal came after the second reading.",
-                    "the rejection of the proposal came after the second reading.",
-                    "the rejection of the proposal by came after the second reading.",
-                    "the rejection from the proposal came after the second reading."
+                    "The rejecting of the proposal came after the second reading.",
+                    "The rejection of the proposal came after the second reading.",
+                    "The rejection of the proposal by came after the second reading.",
+                    "The rejection from the proposal came after the second reading."
                 ],
                 "answer": 1,
-                "why": "the nominal half names the action and leaves the actor out; nothing stands where the actor would."
+                "why": "The nominal half names the action and leaves the actor out; nothing stands where the actor would."
             }
         ],
         "quiz_ids": []

@@ -57,7 +57,7 @@ export const B2U34_GRAMMAR = [
                         "The scarf is not worth for a two-hour trip."
                     ],
                     "answer": 2,
-                    "why": "worth + -ing when the value is the value of an action."
+                    "why": "Worth + -ing when the value is the value of an action."
                 },
                 {
                     "kind": "choice",
@@ -69,7 +69,7 @@ export const B2U34_GRAMMAR = [
                         "The purse is worth waiting for."
                     ],
                     "answer": 0,
-                    "why": "worth + noun gives the value of the thing itself."
+                    "why": "Worth + noun gives the value of the thing itself."
                 }
             ],
             "quiz_ids": []

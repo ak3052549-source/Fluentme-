@@ -54,26 +54,26 @@ export const C2U19_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses the get-passive to say somebody let it happen?",
         "options": [
-            "the second failure got hushed up for a year.",
-            "the second failure was got hushed up for a year.",
-            "the second failure got hush up for a year.",
-            "the second failure got hushed up by nobody for a year."
+            "The second failure got hushed up for a year.",
+            "The second failure was got hushed up for a year.",
+            "The second failure got hush up for a year.",
+            "The second failure got hushed up by nobody for a year."
         ],
         "answer": 0,
-        "why": "get + past participle, with no was and no by-phrase, is the form that hints at the letting.",
+        "why": "Get + past participle, with no was and no by-phrase, is the form that hints at the letting.",
         "target": "got hushed up"
     },
     {
         "kind": "pattern",
         "q": "Which sentence says what was arranged rather than what was done?",
         "options": [
-            "the editor had the summary rewrite by a colleague.",
-            "the editor had rewritten the summary by a colleague.",
-            "the editor had the summary rewritten by a colleague.",
-            "the editor was had the summary rewritten by a colleague."
+            "The editor had the summary rewrite by a colleague.",
+            "The editor had rewritten the summary by a colleague.",
+            "The editor had the summary rewritten by a colleague.",
+            "The editor was had the summary rewritten by a colleague."
         ],
         "answer": 2,
-        "why": "have + object + past participle names the arranging, and by names who performed it.",
+        "why": "Have + object + past participle names the arranging, and by names who performed it.",
         "target": "had the summary rewritten"
     },
     {

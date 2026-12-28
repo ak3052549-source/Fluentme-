@@ -147,7 +147,7 @@ export const B1U6: any[] = [
                 "influence"
             ],
             "answer": 0,
-            "why": "attitude takes \"a terrible attitude\", not \"in a terrible attitude\", and the frame says it will pass by lunch, which is what a mood does."
+            "why": "Attitude takes \"a terrible attitude\", not \"in a terrible attitude\", and the frame says it will pass by lunch, which is what a mood does."
         }
     },
     {
@@ -470,7 +470,7 @@ export const B1U6: any[] = [
                 "sensible"
             ],
             "answer": 0,
-            "why": "responsible is a duty a person carries, so it cannot describe a bus. A careless bus does not arrive at seven for ten years."
+            "why": "Responsible is a duty a person carries, so it cannot describe a bus. A careless bus does not arrive at seven for ten years."
         }
     },
     {

@@ -2605,7 +2605,7 @@ export const CORE: any = {
                     ],
                     "answer": "We meet in the morning.",
                     "sentenceAr": "نتقابل في الصباح.",
-                    "why": "in the morning."
+                    "why": "In the morning."
                 },
                 {
                     "kind": "say",
@@ -3031,7 +3031,7 @@ export const CORE: any = {
                         "cooking"
                     ],
                     "answer": 0,
-                    "why": "her mother = she."
+                    "why": "Her mother = she."
                 },
                 {
                     "kind": "say",
@@ -6749,7 +6749,7 @@ export const CORE: any = {
             "when_ar": "عمل متأخر في الليل"
         },
         {
-            "en": "how's it going?",
+            "en": "How's it going?",
             "ar": "كيف الأمور؟",
             "type": "common",
             "ex_en": "How's it going? I haven't seen you for a while.",
@@ -6757,7 +6757,7 @@ export const CORE: any = {
             "when_ar": "تحية ودية غير رسمية"
         },
         {
-            "en": "what's up?",
+            "en": "What's up?",
             "ar": "ما الأخبار؟",
             "type": "common",
             "ex_en": "Hey, what's up?",

@@ -73,10 +73,10 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the review might well delay the March launch.",
-            "the review might well delays the March launch.",
-            "the review might delays the March launch well.",
-            "the review might well to delay the March launch."
+            "The review might well delay the March launch.",
+            "The review might well delays the March launch.",
+            "The review might delays the March launch well.",
+            "The review might well to delay the March launch."
         ],
         "answer": 0,
         "why": "After might the verb takes no -s and no to."
@@ -86,10 +86,10 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the second figure might well is the wrong one.",
-            "the second figure might be well the wrong one.",
-            "the second figure well might be the wrong one.",
-            "the second figure might well be the wrong one."
+            "The second figure might well is the wrong one.",
+            "The second figure might be well the wrong one.",
+            "The second figure well might be the wrong one.",
+            "The second figure might well be the wrong one."
         ],
         "answer": 3,
         "why": "The adverb sits between the modal and the bare verb: might well be."
@@ -99,10 +99,10 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the board might well asks for a second review.",
-            "the board might well ask for a second review.",
-            "the board might asks for a second review well.",
-            "the board might well to ask for a second review."
+            "The board might well asks for a second review.",
+            "The board might well ask for a second review.",
+            "The board might asks for a second review well.",
+            "The board might well to ask for a second review."
         ],
         "answer": 1,
         "why": "The adverb sits after the modal and the verb stays bare."

@@ -47,7 +47,7 @@ export const B2U27_GRAMMAR = [
                     "The woman sung the solo is my sister."
                 ],
                 "answer": 0,
-                "why": "who is singing becomes singing, and nothing else changes."
+                "why": "Who is singing becomes singing, and nothing else changes."
             },
             {
                 "kind": "choice",

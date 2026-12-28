@@ -221,7 +221,7 @@ export const READING: ReadingPassage[] = [
                 q: "Why was the class moved?",
                 options: ["The heating had failed.", "The room was too small.", "The teacher asked.", "The building was sold."],
                 answer: 0,
-                why: "because the heating in the big room had failed.",
+                why: "Because the heating in the big room had failed.",
                 kind: 'text',
             },
             {

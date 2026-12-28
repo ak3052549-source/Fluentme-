@@ -49,7 +49,7 @@ export const C1U20_GRAMMAR = [
                         "She needn't buy the bandage."
                     ],
                     "answer": 0,
-                    "why": "needn't have + past participle: she bought it, and it was not needed."
+                    "why": "Needn't have + past participle: she bought it, and it was not needed."
                 },
                 {
                     "kind": "choice",
@@ -61,7 +61,7 @@ export const C1U20_GRAMMAR = [
                         "I did not take them, and the recovery went badly."
                     ],
                     "answer": 1,
-                    "why": "didn't need to + infinitive: no action, and no necessity."
+                    "why": "Didn't need to + infinitive: no action, and no necessity."
                 }
             ],
             "quiz_ids": [],
@@ -115,10 +115,10 @@ export const C1U20_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "she must have been reading the file when the meeting began.",
-                        "she must have been read the file when the meeting began.",
-                        "she must been reading the file when the meeting began.",
-                        "she must have reading the file when the meeting began."
+                        "She must have been reading the file when the meeting began.",
+                        "She must have been read the file when the meeting began.",
+                        "She must been reading the file when the meeting began.",
+                        "She must have reading the file when the meeting began."
                     ],
                     "answer": 0,
                     "why": "A continuing act in the past takes must have been and the -ing form."
@@ -127,25 +127,25 @@ export const C1U20_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the nurse could not have saw the schedule before it was signed.",
-                        "the nurse could not seen the schedule before it was signed.",
-                        "the nurse could not have seen the schedule before it was signed.",
-                        "the nurse could not have been seen the schedule before it was signed."
+                        "The nurse could not have saw the schedule before it was signed.",
+                        "The nurse could not seen the schedule before it was signed.",
+                        "The nurse could not have seen the schedule before it was signed.",
+                        "The nurse could not have been seen the schedule before it was signed."
                     ],
                     "answer": 2,
-                    "why": "could not have takes the past participle: could not have seen."
+                    "why": "Could not have takes the past participle: could not have seen."
                 },
                 {
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "the pill might have lain in the drawer for a month were it.",
-                        "the pill might have been lying in the drawer for a month.",
-                        "the pill might been lying in the drawer for a month.",
-                        "the pill might have lie in the drawer for a month."
+                        "The pill might have lain in the drawer for a month were it.",
+                        "The pill might have been lying in the drawer for a month.",
+                        "The pill might been lying in the drawer for a month.",
+                        "The pill might have lie in the drawer for a month."
                     ],
                     "answer": 1,
-                    "why": "might have been with the -ing form is the continuing possibility in the past."
+                    "why": "Might have been with the -ing form is the continuing possibility in the past."
                 }
             ],
             "quiz_ids": []

@@ -40,10 +40,10 @@ export const C1U19_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "should the second audit find the same fault, the rule will be reviewed.",
-                    "if should the second audit find the same fault, the rule will be reviewed.",
-                    "should the second audit finds the same fault, the rule will be reviewed.",
-                    "should find the second audit the same fault, the rule will be reviewed."
+                    "Should the second audit find the same fault, the rule will be reviewed.",
+                    "If should the second audit find the same fault, the rule will be reviewed.",
+                    "Should the second audit finds the same fault, the rule will be reviewed.",
+                    "Should find the second audit the same fault, the rule will be reviewed."
                 ],
                 "answer": 0,
                 "why": "Should + subject + infinitive replaces if and keeps the bare infinitive."
@@ -52,10 +52,10 @@ export const C1U19_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "had the board met in March, the rule would been different.",
-                    "if had the board met in March, the rule would have been different.",
-                    "had the board met in March, the rule would have been different.",
-                    "had met the board in March, the rule would have been different."
+                    "Had the board met in March, the rule would been different.",
+                    "If had the board met in March, the rule would have been different.",
+                    "Had the board met in March, the rule would have been different.",
+                    "Had met the board in March, the rule would have been different."
                 ],
                 "answer": 2,
                 "why": "Had + subject + past participle is the third conditional without if."
@@ -64,10 +64,10 @@ export const C1U19_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "if the second office does not need more time, does the rule stand.",
-                    "if the second office does not need more time, the rule stands.",
-                    "should the second office does not need more time, the rule stands.",
-                    "if does not the second office need more time, the rule stands."
+                    "If the second office does not need more time, does the rule stand.",
+                    "If the second office does not need more time, the rule stands.",
+                    "Should the second office does not need more time, the rule stands.",
+                    "If does not the second office need more time, the rule stands."
                 ],
                 "answer": 1,
                 "why": "A full negative keeps if; inversion is for the positive form."

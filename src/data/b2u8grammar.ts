@@ -40,10 +40,10 @@ export const B2U8_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "the train is due to arrive at nine forty.",
-          "the train is due to arriving at nine forty.",
-          "the train is due arrive at nine forty.",
-          "the train is due that it arrives at nine forty."
+          "The train is due to arrive at nine forty.",
+          "The train is due to arriving at nine forty.",
+          "The train is due arrive at nine forty.",
+          "The train is due that it arrives at nine forty."
         ],
         "answer": 0,
         "why": "Be due to takes the infinitive: due to arrive."
@@ -52,10 +52,10 @@ export const B2U8_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses due to correctly?",
         "options": [
-          "the results were due to publish on Monday by them.",
-          "the results were due publishing on Monday.",
-          "the results were due to be published on Monday.",
-          "the results were due to publishing on Monday."
+          "The results were due to publish on Monday by them.",
+          "The results were due publishing on Monday.",
+          "The results were due to be published on Monday.",
+          "The results were due to publishing on Monday."
         ],
         "answer": 2,
         "why": "The passive infinitive is due to be + past participle."

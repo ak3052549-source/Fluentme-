@@ -41,10 +41,10 @@ export const C1U7_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the change was necessary, albeit expensive.",
-                    "the change was necessary, albeit expensive it was.",
-                    "the change was necessary, albeit expense.",
-                    "the change was necessary, albeit it was expensive."
+                    "The change was necessary, albeit expensive.",
+                    "The change was necessary, albeit expensive it was.",
+                    "The change was necessary, albeit expense.",
+                    "The change was necessary, albeit it was expensive."
                 ],
                 "answer": 0,
                 "why": "Albeit takes a bare adjective, adverb or phrase, never a clause: albeit expensive."
@@ -53,10 +53,10 @@ export const C1U7_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "however much the board argues, the date does not moves.",
-                    "however the board argues much, the date does not move.",
-                    "however much the board argues, the date does not move.",
-                    "however much does the board argue, the date does not move."
+                    "However much the board argues, the date does not moves.",
+                    "However the board argues much, the date does not move.",
+                    "However much the board argues, the date does not move.",
+                    "However much does the board argue, the date does not move."
                 ],
                 "answer": 2,
                 "why": "However much + subject + verb, with no inversion and no change to the main clause."
@@ -65,10 +65,10 @@ export const C1U7_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "albeit reluctant the panel accepted, the second option.",
-                    "albeit reluctantly, the panel accepted the second option.",
-                    "albeit reluctantly, the panel did accepted the second option.",
-                    "albeit reluctantness, the panel accepted the second option."
+                    "Albeit reluctant the panel accepted, the second option.",
+                    "Albeit reluctantly, the panel accepted the second option.",
+                    "Albeit reluctantly, the panel did accepted the second option.",
+                    "Albeit reluctantness, the panel accepted the second option."
                 ],
                 "answer": 1,
                 "why": "The adverb is what albeit carries here: albeit reluctantly."

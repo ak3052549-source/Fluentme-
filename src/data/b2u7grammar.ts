@@ -40,10 +40,10 @@ export const B2U7_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "whoever finishes first locks the door.",
-          "whomever finishes first locks the door.",
-          "whoever finishes first they lock the door.",
-          "who finishes first locks the door ever."
+          "Whoever finishes first locks the door.",
+          "Whomever finishes first locks the door.",
+          "Whoever finishes first they lock the door.",
+          "Who finishes first locks the door ever."
         ],
         "answer": 0,
         "why": "Whoever is the subject of its own clause, so it takes whoever, not whomever."
@@ -52,10 +52,10 @@ export const B2U7_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "give the spare key to whomever is on duty.",
-          "give the spare key to whoever they are on duty.",
-          "give the spare key to whoever is on duty.",
-          "give the spare key to whoever on duty."
+          "Give the spare key to whomever is on duty.",
+          "Give the spare key to whoever they are on duty.",
+          "Give the spare key to whoever is on duty.",
+          "Give the spare key to whoever on duty."
         ],
         "answer": 2,
         "why": "Even after a preposition, whoever stays the subject of the clause that follows."

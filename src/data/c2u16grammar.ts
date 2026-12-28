@@ -47,10 +47,10 @@ export const C2U16_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the work done, she counted the trays and left.",
-                    "the work did, she counted the trays and left.",
-                    "the work done and she counted the trays and left.",
-                    "the work done, she counted the tray and leave."
+                    "The work done, she counted the trays and left.",
+                    "The work did, she counted the trays and left.",
+                    "The work done and she counted the trays and left.",
+                    "The work done, she counted the tray and leave."
                 ],
                 "answer": 0,
                 "why": "An absolute construction takes a past participle, then a comma, then the main clause."
@@ -59,10 +59,10 @@ export const C2U16_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the floor sweeping, he turned off the lights.",
-                    "the floor swept and he turned off the lights.",
-                    "the floor swept, he turned off the lights.",
-                    "the floor swept, he turns off the light."
+                    "The floor sweeping, he turned off the lights.",
+                    "The floor swept and he turned off the lights.",
+                    "The floor swept, he turned off the lights.",
+                    "The floor swept, he turns off the light."
                 ],
                 "answer": 2,
                 "why": "The floor is swept by someone else, so the participle is passive and the comma stays."
@@ -71,10 +71,10 @@ export const C2U16_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the hours counting, the pay is still short.",
-                    "the hours counted, the pay is still short.",
-                    "the hours counted and the pay is still short.",
-                    "the hour counted, the pay is still short."
+                    "The hours counting, the pay is still short.",
+                    "The hours counted, the pay is still short.",
+                    "The hours counted and the pay is still short.",
+                    "The hour counted, the pay is still short."
                 ],
                 "answer": 1,
                 "why": "The absolute takes the participle alone, with no finite verb of its own."

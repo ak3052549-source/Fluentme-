@@ -90,7 +90,7 @@ export const B2U28_EXAM = [
         ,
             "He talks as if he owned the bridge."],
         "answer": 3,
-        "why": "as if + past simple marks an appearance that is not true now."
+        "why": "As if + past simple marks an appearance that is not true now."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U28_EXAM = [
             "She behaves as if the museum belonged to her."
         ],
         "answer": 1,
-        "why": "as though + past perfect points further back than the moment of speaking."
+        "why": "As though + past perfect points further back than the moment of speaking."
     },
     {
         "kind": "pattern",

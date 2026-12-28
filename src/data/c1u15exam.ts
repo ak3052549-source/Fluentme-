@@ -69,10 +69,10 @@ export const C1U15_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the second complaint seems to have reached the wrong office.",
-            "the second complaint seems to reach the wrong office last week.",
-            "the second complaint seems have reached the wrong office.",
-            "the second complaint seems to reaching the wrong office."
+            "The second complaint seems to have reached the wrong office.",
+            "The second complaint seems to reach the wrong office last week.",
+            "The second complaint seems have reached the wrong office.",
+            "The second complaint seems to reaching the wrong office."
         ],
         "answer": 0,
         "why": "A past event that is not asserted takes seem + to have + past participle."
@@ -81,11 +81,11 @@ export const C1U15_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "one side appears waiting for an answer nobody will give.",
-            "one side appears to waiting for an answer nobody will give.",
-            "one side appears be waiting for an answer nobody will give."
+            "One side appears waiting for an answer nobody will give.",
+            "One side appears to waiting for an answer nobody will give.",
+            "One side appears be waiting for an answer nobody will give."
         ,
-            "one side appears to be waiting for an answer nobody will give."],
+            "One side appears to be waiting for an answer nobody will give."],
         "answer": 3,
         "why": "An event still going on takes appear + to be + -ing."
     },
@@ -93,10 +93,10 @@ export const C1U15_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "both managers appear to read the same sentence differently last month.",
-            "both managers appear to have read the same sentence differently.",
-            "both managers appear have read the same sentence differently.",
-            "both managers appear to reading the same sentence differently."
+            "Both managers appear to read the same sentence differently last month.",
+            "Both managers appear to have read the same sentence differently.",
+            "Both managers appear have read the same sentence differently.",
+            "Both managers appear to reading the same sentence differently."
         ],
         "answer": 1,
         "why": "The perfect infinitive carries the past event without asserting it."

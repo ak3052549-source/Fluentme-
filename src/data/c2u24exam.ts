@@ -59,23 +59,23 @@ export const C2U24_EXAM = [
         "kind": "grammar",
         "prompt": "Which sentence carries the action and its actor in one clause?",
         "options": [
-            "on finishing the second read, she cut the last page.",
-            "on the finishing of the second read, she cut the last page.",
-            "with finishing the second read, she cut the last page.",
-            "on finish the second read, she cut the last page."
+            "On finishing the second read, she cut the last page.",
+            "On the finishing of the second read, she cut the last page.",
+            "With finishing the second read, she cut the last page.",
+            "On finish the second read, she cut the last page."
         ],
         "answer": 0,
-        "why": "on + -ing carries the action and its actor together, which is the verbal half of the shift."
+        "why": "On + -ing carries the action and its actor together, which is the verbal half of the shift."
     },
     {
         "kind": "grammar",
         "prompt": "Which sentence puts the action in a noun and names the actor after by?",
         "options": [
-            "the cutting of the last page of the editor shortened the piece.",
-            "the cut of the last page by the editor shortened the piece.",
-            "the cutting the last page by the editor shortened the piece."
+            "The cutting of the last page of the editor shortened the piece.",
+            "The cut of the last page by the editor shortened the piece.",
+            "The cutting the last page by the editor shortened the piece."
         ,
-            "the cutting of the last page by the editor shortened the piece."],
+            "The cutting of the last page by the editor shortened the piece."],
         "answer": 3,
         "why": "The action becomes a noun, and the actor follows by rather than of."
     },
@@ -83,10 +83,10 @@ export const C2U24_EXAM = [
         "kind": "grammar",
         "prompt": "Which sentence leaves the actor out of the nominal half?",
         "options": [
-            "the removing of the third clause made the minute shorter.",
-            "the removal of the third clause made the minute shorter.",
-            "the removal from the third clause made the minute shorter.",
-            "the removal of the third clause by made the minute shorter."
+            "The removing of the third clause made the minute shorter.",
+            "The removal of the third clause made the minute shorter.",
+            "The removal from the third clause made the minute shorter.",
+            "The removal of the third clause by made the minute shorter."
         ],
         "answer": 1,
         "why": "The nominal half names the action and leaves nothing where the actor would stand."
@@ -95,26 +95,26 @@ export const C2U24_EXAM = [
         "kind": "pattern",
         "prompt": "Which sentence opens with on + -ing and keeps its actor?",
         "options": [
-            "on reading the draft again, the editor stopped at the second page.",
-            "on the reading of the draft again, the editor stopped at the second page.",
-            "on read the draft again, the editor stopped at the second page.",
-            "on she reading the draft again, the editor stopped at the second page."
+            "On reading the draft again, the editor stopped at the second page.",
+            "On the reading of the draft again, the editor stopped at the second page.",
+            "On read the draft again, the editor stopped at the second page.",
+            "On she reading the draft again, the editor stopped at the second page."
         ],
         "answer": 0,
-        "why": "on + -ing takes the verb and its subject in one clause and no article before it.",
+        "why": "On + -ing takes the verb and its subject in one clause and no article before it.",
         "target": "on reading the draft"
     },
     {
         "kind": "pattern",
         "prompt": "Which sentence uses the + noun + of without a second of?",
         "options": [
-            "the rejection the proposal came after the second reading.",
-            "the rejecting of the proposal came after the second reading.",
-            "the rejection of the proposal came after the second reading.",
-            "the rejection of the proposal by came after the second reading."
+            "The rejection the proposal came after the second reading.",
+            "The rejecting of the proposal came after the second reading.",
+            "The rejection of the proposal came after the second reading.",
+            "The rejection of the proposal by came after the second reading."
         ],
         "answer": 2,
-        "why": "the + noun + of carries the action as a noun, and of is not dropped.",
+        "why": "The + noun + of carries the action as a noun, and of is not dropped.",
         "target": "the rejection of the proposal"
     },
     {

@@ -54,10 +54,10 @@ export const C2U3_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses by the same token correctly?",
         "options": [
-            "by the same token, a summary is a claim, not a service.",
-            "by the same token because the summary leaves the figures out.",
-            "by the same token of the summary leaving the figures out.",
-            "by the same token that the summary leaves the figures out."
+            "By the same token, a summary is a claim, not a service.",
+            "By the same token because the summary leaves the figures out.",
+            "By the same token of the summary leaving the figures out.",
+            "By the same token that the summary leaves the figures out."
         ],
         "answer": 0,
         "why": "By the same token takes a full clause and applies the same judgement to the other side.",
@@ -67,10 +67,10 @@ export const C2U3_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses in so far as correctly?",
         "options": [
-            "the account is accurate in so far as quoting the passage in full.",
-            "the account is accurate in so far as because it quotes the passage.",
-            "the account is accurate in so far as it quotes the passage in full.",
-            "the account is accurate in so far as of the passage it quotes."
+            "The account is accurate in so far as quoting the passage in full.",
+            "The account is accurate in so far as because it quotes the passage.",
+            "The account is accurate in so far as it quotes the passage in full.",
+            "The account is accurate in so far as of the passage it quotes."
         ],
         "answer": 2,
         "why": "In so far as takes a full clause and limits how far the judgement goes.",

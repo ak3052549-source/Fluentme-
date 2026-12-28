@@ -90,7 +90,7 @@ export const B2U40_EXAM = [
         ,
             "Despite the delay, the team kept the date."],
         "answer": 3,
-        "why": "despite takes a noun, never a clause and never of."
+        "why": "Despite takes a noun, never a clause and never of."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U40_EXAM = [
             "In spite of lose two weeks, they finished the review."
         ],
         "answer": 1,
-        "why": "in spite of takes -ing, not a clause."
+        "why": "In spite of takes -ing, not a clause."
     },
     {
         "kind": "pattern",

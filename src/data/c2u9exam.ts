@@ -69,10 +69,10 @@ export const C2U9_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "had the objection come in March, the decision would have been different.",
-            "had the objection came in March, the decision would have been different.",
-            "if had the objection come in March, the decision would have been different.",
-            "had the objection come in March, the decision would be different."
+            "Had the objection come in March, the decision would have been different.",
+            "Had the objection came in March, the decision would have been different.",
+            "If had the objection come in March, the decision would have been different.",
+            "Had the objection come in March, the decision would be different."
         ],
         "answer": 0,
         "why": "Had + subject + past participle opens the counterfactual, and the second half takes would have."
@@ -81,10 +81,10 @@ export const C2U9_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "even she had seen the report, she would have signed the same clause.",
-            "even had she seen the report, she would signed the same clause.",
-            "even had she saw the report, she would have signed the same clause.",
-            "even had she seen the report, she would have signed the same clause."
+            "Even she had seen the report, she would have signed the same clause.",
+            "Even had she seen the report, she would signed the same clause.",
+            "Even had she saw the report, she would have signed the same clause.",
+            "Even had she seen the report, she would have signed the same clause."
         ],
         "answer": 3,
         "why": "Even had keeps the inversion, and the past participle follows had."
@@ -93,10 +93,10 @@ export const C2U9_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "had it not been for the delay, the rota would go out in June.",
-            "had it not been for the delay, the rota would have gone out in June.",
-            "had not it been for the delay, the rota would have gone out in June.",
-            "if it had not been for the delay, the rota would have went out in June."
+            "Had it not been for the delay, the rota would go out in June.",
+            "Had it not been for the delay, the rota would have gone out in June.",
+            "Had not it been for the delay, the rota would have gone out in June.",
+            "If it had not been for the delay, the rota would have went out in June."
         ],
         "answer": 1,
         "why": "The negative inversion is had it not been, and the result clause keeps would have with its participle."
@@ -105,10 +105,10 @@ export const C2U9_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses much as correctly?",
         "options": [
-            "much as I respect the objection, the date has already gone out.",
-            "much as the objection, the date has already gone out.",
-            "much as I respect the objection, so the date has already gone out.",
-            "the date has already gone out, much as I respect the objection it has."
+            "Much as I respect the objection, the date has already gone out.",
+            "Much as the objection, the date has already gone out.",
+            "Much as I respect the objection, so the date has already gone out.",
+            "The date has already gone out, much as I respect the objection it has."
         ],
         "answer": 0,
         "why": "Much as + subject + verb concedes a point inside the same sentence that sets it aside.",
@@ -118,10 +118,10 @@ export const C2U9_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses having said that correctly?",
         "options": [
-            "having said that of the clause, the objection is fair and it stands.",
-            "having said that because, the clause was signed in March and it stands.",
-            "the objection is fair. having said that, the clause was signed in March.",
-            "the objection is fair, having said that it is fair, and it stands here."
+            "Having said that of the clause, the objection is fair and it stands.",
+            "Having said that because, the clause was signed in March and it stands.",
+            "The objection is fair. having said that, the clause was signed in March.",
+            "The objection is fair, having said that it is fair, and it stands here."
         ],
         "answer": 2,
         "why": "Having said that stands at the start of a sentence and turns from the concession to what still holds.",

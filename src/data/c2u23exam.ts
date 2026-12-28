@@ -59,62 +59,62 @@ export const C2U23_EXAM = [
         "kind": "grammar",
         "prompt": "Which sentence states the result the arrangement was made for?",
         "options": [
-            "the list is ordered such that every name can be checked.",
-            "the list is ordered such to check every name in the register.",
-            "the list is ordered such that to check every name in it.",
-            "the list is ordered such every name in the register is checked."
+            "The list is ordered such that every name can be checked.",
+            "The list is ordered such to check every name in the register.",
+            "The list is ordered such that to check every name in it.",
+            "The list is ordered such every name in the register is checked."
         ],
         "answer": 0,
-        "why": "such that takes a full clause and no to: the clause names the result the arrangement was made for."
+        "why": "Such that takes a full clause and no to: the clause names the result the arrangement was made for."
     },
     {
         "kind": "grammar",
         "prompt": "Which sentence sets a limit on the claim?",
         "options": [
-            "the reading holds to the extent that the file complete is.",
-            "the reading holds to the extent of the file is complete.",
-            "the reading holds to the extent that because the file is complete."
+            "The reading holds to the extent that the file complete is.",
+            "The reading holds to the extent of the file is complete.",
+            "The reading holds to the extent that because the file is complete."
         ,
-            "the reading holds to the extent that the file is complete."],
+            "The reading holds to the extent that the file is complete."],
         "answer": 3,
-        "why": "to the extent that takes a full clause and draws the limit of the claim, so neither a bare noun nor because belongs after it."
+        "why": "To the extent that takes a full clause and draws the limit of the claim, so neither a bare noun nor because belongs after it."
     },
     {
         "kind": "grammar",
         "prompt": "Which sentence keeps such that for a result rather than a purpose?",
         "options": [
-            "the figures are recorded such that to repeat them.",
-            "the figures are recorded such that the audit can repeat them.",
-            "the figures are recorded so that the audit can repeat them such.",
-            "the figures are recorded such the audit can repeat them."
+            "The figures are recorded such that to repeat them.",
+            "The figures are recorded such that the audit can repeat them.",
+            "The figures are recorded so that the audit can repeat them such.",
+            "The figures are recorded such the audit can repeat them."
         ],
         "answer": 1,
-        "why": "such that plus a clause states the result of the arrangement; so that would state its purpose."
+        "why": "Such that plus a clause states the result of the arrangement; so that would state its purpose."
     },
     {
         "kind": "pattern",
         "prompt": "Which sentence puts the result after so + adjective?",
         "options": [
-            "the figures were so thin that the claim could not stand.",
-            "the figures were such thin that the claim could not stand.",
-            "the figures were so thin the claim could not stand to.",
-            "the figures were so thin that the claim could not standing."
+            "The figures were so thin that the claim could not stand.",
+            "The figures were such thin that the claim could not stand.",
+            "The figures were so thin the claim could not stand to.",
+            "The figures were so thin that the claim could not standing."
         ],
         "answer": 0,
-        "why": "so + adjective takes a full clause after that, and the clause carries the result.",
+        "why": "So + adjective takes a full clause after that, and the clause carries the result.",
         "target": "so thin that the claim"
     },
     {
         "kind": "pattern",
         "prompt": "Which sentence states the extent an arrangement reached?",
         "options": [
-            "the rule was applied to such extent that nobody could read it.",
-            "the rule was applied to such an extent nobody could read it to.",
-            "the rule was applied to such an extent that nobody could read it.",
-            "the rule was applied to such an extent of nobody could read it."
+            "The rule was applied to such extent that nobody could read it.",
+            "The rule was applied to such an extent nobody could read it to.",
+            "The rule was applied to such an extent that nobody could read it.",
+            "The rule was applied to such an extent of nobody could read it."
         ],
         "answer": 2,
-        "why": "to such an extent that takes a full clause and no article is dropped before extent.",
+        "why": "To such an extent that takes a full clause and no article is dropped before extent.",
         "target": "to such an extent that nobody"
     },
     {

@@ -47,10 +47,10 @@ export const C2U10_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "the book keeps the limit and the summary does so too.",
-                "the book keeps the limit and the summary does so the evidence.",
-                "the book keeps the limit and the summary does so it too.",
-                "the book keeps the limit and the summary does so does."
+                "The book keeps the limit and the summary does so too.",
+                "The book keeps the limit and the summary does so the evidence.",
+                "The book keeps the limit and the summary does so it too.",
+                "The book keeps the limit and the summary does so does."
             ],
             "answer": 0,
             "why": "Do so stands for the verb and its object when the subject changes but the act does not."
@@ -59,10 +59,10 @@ export const C2U10_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "the review states the claim, and in so doing because it loses the limit.",
-                "the review states the claim, and in doing so it the limit is lost.",
-                "the review states the claim, and in so doing loses the limit.",
-                "the review states the claim, and in so doing of loses the limit."
+                "The review states the claim, and in so doing because it loses the limit.",
+                "The review states the claim, and in doing so it the limit is lost.",
+                "The review states the claim, and in so doing loses the limit.",
+                "The review states the claim, and in so doing of loses the limit."
             ],
             "answer": 2,
             "why": "In so doing turns the whole preceding clause into one phrase, with no because and no extra object."
@@ -71,10 +71,10 @@ export const C2U10_GRAMMAR = [
             "kind": "choice",
             "q": "Which sentence is correct?",
             "options": [
-                "such claim cannot be summarised in one line.",
-                "such a claim cannot be summarised in one line.",
-                "a such claim cannot be summarised in one line.",
-                "such a claim cannot summarise in one line."
+                "Such claim cannot be summarised in one line.",
+                "Such a claim cannot be summarised in one line.",
+                "A such claim cannot be summarised in one line.",
+                "Such a claim cannot summarise in one line."
             ],
             "answer": 1,
             "why": "Such takes a before a singular countable noun, and the claim is summarised rather than summarising."

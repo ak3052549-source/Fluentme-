@@ -49,37 +49,37 @@ export const C2U23_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence states the result the arrangement was made for?",
                 "options": [
-                    "the axiom is stated such that every later step can be checked.",
-                    "the axiom is stated such to every later step can be checked.",
-                    "the axiom is stated such that to check every later step.",
-                    "the axiom is stated such that every later step can be checked to."
+                    "The axiom is stated such that every later step can be checked.",
+                    "The axiom is stated such to every later step can be checked.",
+                    "The axiom is stated such that to check every later step.",
+                    "The axiom is stated such that every later step can be checked to."
                 ],
                 "answer": 0,
-                "why": "such that takes a full clause and no to: the clause names the result the arrangement was made for."
+                "why": "Such that takes a full clause and no to: the clause names the result the arrangement was made for."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence sets the limit of the claim rather than its cause?",
                 "options": [
-                    "the argument holds to the extent that the figures right are.",
-                    "the argument holds to the extent of the figures are right.",
-                    "the argument holds to the extent that the figures are right.",
-                    "the argument holds to the extent that because the figures are right."
+                    "The argument holds to the extent that the figures right are.",
+                    "The argument holds to the extent of the figures are right.",
+                    "The argument holds to the extent that the figures are right.",
+                    "The argument holds to the extent that because the figures are right."
                 ],
                 "answer": 2,
-                "why": "to the extent that takes a full clause, and it draws the limit of the claim, so neither because nor a bare noun belongs after it."
+                "why": "To the extent that takes a full clause, and it draws the limit of the claim, so neither because nor a bare noun belongs after it."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence keeps such that for a result and so that out of it?",
                 "options": [
-                    "the list is kept such that to drop no counterexample.",
-                    "the list is kept such that no counterexample is dropped.",
-                    "the list is kept so that no counterexample is dropped such.",
-                    "the list is kept such no counterexample is dropped."
+                    "The list is kept such that to drop no counterexample.",
+                    "The list is kept such that no counterexample is dropped.",
+                    "The list is kept so that no counterexample is dropped such.",
+                    "The list is kept such no counterexample is dropped."
                 ],
                 "answer": 1,
-                "why": "such that plus a clause states the result of the arrangement; so that would state its purpose, and the clause cannot be cut."
+                "why": "Such that plus a clause states the result of the arrangement; so that would state its purpose, and the clause cannot be cut."
             }
         ],
         "quiz_ids": []

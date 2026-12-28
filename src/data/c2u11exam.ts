@@ -69,10 +69,10 @@ export const C2U11_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the two failures are alike in that both began with a date.",
-            "the two failures are alike in that both begin with a date they did.",
-            "the two failures are alike that both began with a date.",
-            "the two failures are alike in both began with a date."
+            "The two failures are alike in that both began with a date.",
+            "The two failures are alike in that both begin with a date they did.",
+            "The two failures are alike that both began with a date.",
+            "The two failures are alike in both began with a date."
         ],
         "answer": 0,
         "why": "In that introduces the clause that limits how the two are alike."
@@ -81,10 +81,10 @@ export const C2U11_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "insofar as the delay was ours, we paid for it we did.",
-            "insofar that the delay was ours, we paid for it.",
-            "insofar as the delay ours, we paid for it.",
-            "insofar as the delay was ours, we paid for it."
+            "Insofar as the delay was ours, we paid for it we did.",
+            "Insofar that the delay was ours, we paid for it.",
+            "Insofar as the delay ours, we paid for it.",
+            "Insofar as the delay was ours, we paid for it."
         ],
         "answer": 3,
         "why": "Insofar as takes a full clause and limits the claim to what it names."
@@ -93,10 +93,10 @@ export const C2U11_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the report is not wrong that it counts, but that it stops.",
-            "the report is not wrong in that it counts, but in that it stops.",
-            "the report is not wrong in it counts, but in it stops.",
-            "the report is not wrong in that it counts, but in that it stops counting it."
+            "The report is not wrong that it counts, but that it stops.",
+            "The report is not wrong in that it counts, but in that it stops.",
+            "The report is not wrong in it counts, but in it stops.",
+            "The report is not wrong in that it counts, but in that it stops counting it."
         ],
         "answer": 1,
         "why": "Each in that introduces its own limiting clause, and both are needed for the contrast."
@@ -105,10 +105,10 @@ export const C2U11_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses the reason being that correctly?",
         "options": [
-            "the date was never fixed, the reason being that two departments kept it.",
-            "the reason being that two departments kept it, the date was never fixed by anyone at all.",
-            "the date was never fixed, the reason being because two departments kept it.",
-            "the date was never fixed, the reason being that two departments kept it and keep it still today."
+            "The date was never fixed, the reason being that two departments kept it.",
+            "The reason being that two departments kept it, the date was never fixed by anyone at all.",
+            "The date was never fixed, the reason being because two departments kept it.",
+            "The date was never fixed, the reason being that two departments kept it and keep it still today."
         ],
         "answer": 0,
         "why": "The reason being that follows the statement and gives the reason for it.",
@@ -118,10 +118,10 @@ export const C2U11_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses as evidenced by correctly?",
         "options": [
-            "as evidenced by the fall in the intake, the mechanism is real, as it is.",
-            "the mechanism is real, as evidenced by the intake fell in March.",
-            "the mechanism is real, as evidenced by the fall in the intake.",
-            "the mechanism is real, as evidenced by the fall in the intake fell in March."
+            "As evidenced by the fall in the intake, the mechanism is real, as it is.",
+            "The mechanism is real, as evidenced by the intake fell in March.",
+            "The mechanism is real, as evidenced by the fall in the intake.",
+            "The mechanism is real, as evidenced by the fall in the intake fell in March."
         ],
         "answer": 2,
         "why": "As evidenced by takes a noun phrase, not a clause.",

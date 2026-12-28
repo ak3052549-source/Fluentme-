@@ -59,10 +59,10 @@ export const C2U12_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "all I did was sign the order, and the office carried it out.",
-            "all I did was signed the order, and the office carried it out.",
-            "all I did it was sign the order, and the office carried it out.",
-            "all I did was sign the order, and the office carried out it."
+            "All I did was sign the order, and the office carried it out.",
+            "All I did was signed the order, and the office carried it out.",
+            "All I did it was sign the order, and the office carried it out.",
+            "All I did was sign the order, and the office carried out it."
         ],
         "answer": 0,
         "why": "All I did was takes the bare infinitive, and the particle stays after the object."
@@ -71,10 +71,10 @@ export const C2U12_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "what it was, it was a date nobody had written down.",
-            "what was it, was a date nobody had written down.",
-            "what it was, was a date nobody had wrote down.",
-            "what it was, was a date nobody had written down."
+            "What it was, it was a date nobody had written down.",
+            "What was it, was a date nobody had written down.",
+            "What it was, was a date nobody had wrote down.",
+            "What it was, was a date nobody had written down."
         ],
         "answer": 3,
         "why": "The cleft repeats what it was and then the thing itself, with the past participle after had."
@@ -83,10 +83,10 @@ export const C2U12_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "it was the commissioner which signed, not the council.",
-            "it was the commissioner who signed, not the council.",
-            "it was the commissioner who signed it was, not the council.",
-            "it was the commissioner signed, not the council."
+            "It was the commissioner which signed, not the council.",
+            "It was the commissioner who signed, not the council.",
+            "It was the commissioner who signed it was, not the council.",
+            "It was the commissioner signed, not the council."
         ],
         "answer": 1,
         "why": "It was ... who takes a full relative clause for a person."
@@ -95,10 +95,10 @@ export const C2U12_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses the one who correctly?",
         "options": [
-            "the councillor is the one who asked, and nobody is the one who answered.",
-            "the councillor is the one who asking, and nobody is the one who answered.",
-            "the councillor is the one who that asked, and nobody is the one who answered it.",
-            "the councillor is the one asked, and nobody is the one who answered."
+            "The councillor is the one who asked, and nobody is the one who answered.",
+            "The councillor is the one who asking, and nobody is the one who answered.",
+            "The councillor is the one who that asked, and nobody is the one who answered it.",
+            "The councillor is the one asked, and nobody is the one who answered."
         ],
         "answer": 0,
         "why": "The one who takes a finite verb, and the who cannot be doubled with that.",
@@ -108,10 +108,10 @@ export const C2U12_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses what it comes down to is correctly?",
         "options": [
-            "what it comes down to is the date was never written down.",
-            "what it comes down to a date nobody wrote down.",
-            "what it comes down to is one signature and two offices.",
-            "what it comes down is to one signature and two offices."
+            "What it comes down to is the date was never written down.",
+            "What it comes down to a date nobody wrote down.",
+            "What it comes down to is one signature and two offices.",
+            "What it comes down is to one signature and two offices."
         ],
         "answer": 2,
         "why": "The frame takes a noun phrase after is, not a clause.",

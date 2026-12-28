@@ -43,10 +43,10 @@ export const B2U16_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is correct?",
         "options": [
-          "at six on Friday we will be loading the van for the market.",
-          "at nine on Thursday we will be test the second group.",
-          "at nine on Thursday we will testing the second group.",
-          "at nine on Thursday we will be tested the second group by us."
+          "At six on Friday we will be loading the van for the market.",
+          "At nine on Thursday we will be test the second group.",
+          "At nine on Thursday we will testing the second group.",
+          "At nine on Thursday we will be tested the second group by us."
         ],
         "answer": 0,
         "why": "The future continuous is will be + -ing."
@@ -55,10 +55,10 @@ export const B2U16_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence uses the future continuous correctly?",
         "options": [
-          "this time tomorrow she will be travelled to the depot.",
-          "this time tomorrow she will travelling to the depot.",
-          "this time tomorrow she will be travelling to the depot.",
-          "this time tomorrow she will be travel to the depot."
+          "This time tomorrow she will be travelled to the depot.",
+          "This time tomorrow she will travelling to the depot.",
+          "This time tomorrow she will be travelling to the depot.",
+          "This time tomorrow she will be travel to the depot."
         ],
         "answer": 2,
         "why": "Will be + -ing describes an action in progress at a future time."

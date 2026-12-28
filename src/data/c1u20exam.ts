@@ -69,37 +69,37 @@ export const C1U20_EXAM = [
             "kind": "grammar",
             "q": "Which sentence is correct?",
             "options": [
-                "the ward needn't have been cleaned twice; nobody used the room.",
-                "the ward needn't have being cleaned twice; nobody used the room.",
-                "the ward needn't of been cleaned twice; nobody used the room.",
-                "the ward needn't been cleaned twice; nobody used the room."
+                "The ward needn't have been cleaned twice; nobody used the room.",
+                "The ward needn't have being cleaned twice; nobody used the room.",
+                "The ward needn't of been cleaned twice; nobody used the room.",
+                "The ward needn't been cleaned twice; nobody used the room."
             ],
             "answer": 0,
-            "why": "needn't have + past participle says the work was done and was not needed, and the passive keeps been."
+            "why": "Needn't have + past participle says the work was done and was not needed, and the passive keeps been."
         },
         {
             "kind": "grammar",
             "q": "Which sentence is correct?",
             "options": [
-                "you needn't have came so early; the scan was running late.",
-                "you didn't need to came so early; the scan was running late.",
-                "you needn't have come so early; the scan was running late.",
-                "you needn't come so early; the scan was running late."
+                "You needn't have came so early; the scan was running late.",
+                "You didn't need to came so early; the scan was running late.",
+                "You needn't have come so early; the scan was running late.",
+                "You needn't come so early; the scan was running late."
             ],
             "answer": 2,
-            "why": "needn't have + past participle marks the thing as done and unnecessary; didn't need to says it was never done."
+            "why": "Needn't have + past participle marks the thing as done and unnecessary; didn't need to says it was never done."
         },
         {
             "kind": "grammar",
             "q": "Which sentence is correct?",
             "options": [
-                "she didn't need to taking the medication after the first week.",
-                "she didn't need to take the medication after the first week.",
-                "she needn't have took the medication after the first week.",
-                "she needn't took the medication after the first week."
+                "She didn't need to taking the medication after the first week.",
+                "She didn't need to take the medication after the first week.",
+                "She needn't have took the medication after the first week.",
+                "She needn't took the medication after the first week."
             ],
             "answer": 1,
-            "why": "didn't need to + base verb says there was no need and nothing was done."
+            "why": "Didn't need to + base verb says there was no need and nothing was done."
         },
         {
             "kind": "pattern",

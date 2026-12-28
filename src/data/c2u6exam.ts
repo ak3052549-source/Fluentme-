@@ -69,10 +69,10 @@ export const C2U6_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses to the tune of correctly?",
         "options": [
-            "the refund came to the tune of eight hundred.",
-            "the refund came to the tune of it reached eight hundred.",
-            "the refund came to the tune because eight hundred.",
-            "the refund came to tune of eight hundred."
+            "The refund came to the tune of eight hundred.",
+            "The refund came to the tune of it reached eight hundred.",
+            "The refund came to the tune because eight hundred.",
+            "The refund came to tune of eight hundred."
         ],
         "answer": 0,
         "why": "To the tune of takes an amount and names how large it was.",
@@ -82,10 +82,10 @@ export const C2U6_EXAM = [
         "kind": "pattern",
         "q": "Which sentence uses in the region of correctly?",
         "options": [
-            "the difference between the two shops is in the region of it reaches eight points.",
-            "the difference between the two shops is in the region because eight points.",
-            "the difference between the two shops is in the region of eight points.",
-            "the difference between the two shops is in region of eight points."
+            "The difference between the two shops is in the region of it reaches eight points.",
+            "The difference between the two shops is in the region because eight points.",
+            "The difference between the two shops is in the region of eight points.",
+            "The difference between the two shops is in region of eight points."
         ],
         "answer": 2,
         "why": "In the region of takes a number and marks it as approximate, not as a target.",

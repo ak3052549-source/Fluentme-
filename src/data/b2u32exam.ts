@@ -90,7 +90,7 @@ export const B2U32_EXAM = [
             "I wish we were better at saying it early, before all this."
         ],
         "answer": 2,
-        "why": "wish + past perfect regrets an action already done."
+        "why": "Wish + past perfect regrets an action already done."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U32_EXAM = [
             "We said it early and it went badly for everyone."
         ],
         "answer": 2,
-        "why": "wish + past simple is about something untrue now, and the regret is about the present."
+        "why": "Wish + past simple is about something untrue now, and the regret is about the present."
     },
     {
         "kind": "pattern",

@@ -58,7 +58,7 @@ export const B2U40_GRAMMAR = [
                         "Despite the budget is small, the schedule changed."
                     ],
                     "answer": 0,
-                    "why": "despite takes a noun and never of."
+                    "why": "Despite takes a noun and never of."
                 },
                 {
                     "kind": "choice",
@@ -70,7 +70,7 @@ export const B2U40_GRAMMAR = [
                         "In spite of lose two weeks, they finished."
                     ],
                     "answer": 1,
-                    "why": "in spite of takes -ing, not a clause."
+                    "why": "In spite of takes -ing, not a clause."
                 }
             ],
             "quiz_ids": []

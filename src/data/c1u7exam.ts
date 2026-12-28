@@ -77,7 +77,7 @@ export const C1U7_EXAM = [
             "The board approved it, albeit conditions."
         ],
         "answer": 0,
-        "why": "albeit takes a phrase, not a clause."
+        "why": "Albeit takes a phrase, not a clause."
     },
     {
         "kind": "grammar",
@@ -90,7 +90,7 @@ export const C1U7_EXAM = [
         ,
             "However much the pressure grows, the date stands."],
         "answer": 3,
-        "why": "however much comes before the subject and the verb keeps its normal form."
+        "why": "However much comes before the subject and the verb keeps its normal form."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const C1U7_EXAM = [
             "Albeit reluctant was, the chair signed the report."
         ],
         "answer": 1,
-        "why": "albeit takes an adverb phrase, not a clause."
+        "why": "Albeit takes an adverb phrase, not a clause."
     },
     {
         "kind": "pattern",

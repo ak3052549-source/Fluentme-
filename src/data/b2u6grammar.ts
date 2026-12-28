@@ -41,10 +41,10 @@ export const B2U6_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "by June she will have written the last chapter.",
-                        "by June she will has written the last chapter.",
-                        "by June she will have wrote the last chapter.",
-                        "by June she will have writing the last chapter."
+                        "By June she will have written the last chapter.",
+                        "By June she will has written the last chapter.",
+                        "By June she will have wrote the last chapter.",
+                        "By June she will have writing the last chapter."
                     ],
                     "answer": 0,
                     "why": "Will have takes the past participle: will have written."
@@ -53,10 +53,10 @@ export const B2U6_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence uses by correctly?",
                     "options": [
-                        "until the end of term we will have read four plays.",
-                        "by the end of term we will read four plays already.",
-                        "by the end of term we will have read four plays.",
-                        "by the end of term we will be read four plays."
+                        "Until the end of term we will have read four plays.",
+                        "By the end of term we will read four plays already.",
+                        "By the end of term we will have read four plays.",
+                        "By the end of term we will be read four plays."
                     ],
                     "answer": 2,
                     "why": "By fixes the deadline for a future perfect action."
@@ -106,10 +106,10 @@ export const B2U6_GRAMMAR = [
                 {
                     "kind": "choice",
                     "options": [
-                        "by March the two teams will have been sharing one spreadsheet for a year.",
-                        "by March the two teams will have shared one spreadsheet for a year.",
-                        "by March the two teams will have been share one spreadsheet for a year.",
-                        "by March the two teams will been sharing one spreadsheet for a year."
+                        "By March the two teams will have been sharing one spreadsheet for a year.",
+                        "By March the two teams will have shared one spreadsheet for a year.",
+                        "By March the two teams will have been share one spreadsheet for a year.",
+                        "By March the two teams will been sharing one spreadsheet for a year."
                     ],
                     "answer": 0,
                     "q": "Which sentence uses the future perfect continuous with for?",
@@ -118,10 +118,10 @@ export const B2U6_GRAMMAR = [
                 {
                     "kind": "choice",
                     "options": [
-                        "by July the consultant will have been closing the review.",
-                        "by July the consultant will has closed the review.",
-                        "by July the consultant will have closed the review.",
-                        "by July the consultant will have close the review."
+                        "By July the consultant will have been closing the review.",
+                        "By July the consultant will has closed the review.",
+                        "By July the consultant will have closed the review.",
+                        "By July the consultant will have close the review."
                     ],
                     "answer": 2,
                     "q": "Which sentence is correct?",
@@ -130,10 +130,10 @@ export const B2U6_GRAMMAR = [
                 {
                     "kind": "choice",
                     "options": [
-                        "how long will the client has been working on the review by June?",
-                        "how long will the client have been working on the review by June?",
-                        "how long will the client have been work on the review by June?",
-                        "how long the client will have been working on the review by June?"
+                        "How long will the client has been working on the review by June?",
+                        "How long will the client have been working on the review by June?",
+                        "How long will the client have been work on the review by June?",
+                        "How long the client will have been working on the review by June?"
                     ],
                     "answer": 1,
                     "q": "Which sentence is correct?",
