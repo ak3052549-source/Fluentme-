@@ -2376,10 +2376,10 @@ export const CORE: any = {
                     "kind": "say",
                     "prompt_ar": "تقول إن أمك وأباك هنا.",
                     "options": [
-                        "My teacher and my friend are here.",
-                        "My teacher and my friend is here.",
-                        "My teacher or my friend are here.",
-                        "My teacher, my friend are here."
+                        "My mother and my father are here.",
+                        "My mother and my father is here.",
+                        "My mother or my father are here.",
+                        "My mother, my father are here."
                     ],
                     "answer": 0,
                     "why": "and ثم are."
