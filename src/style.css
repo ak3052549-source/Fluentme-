@@ -655,7 +655,19 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 /* After the check the review shows two options, not a cut-off list: the right one
    and the one he chose. They are no longer buttons to press, so they read as a
    pair of answers rather than a list he has to scroll. */
-.fm-revchose { color: var(--clay); text-decoration: line-through; }
+/* The wrong answer has to look wrong before it is read. It was the brand blue with
+   a hairline strike through it: at the size this renders, the strike vanished into
+   the Arabic glyphs and the blue said "this is a link", so «اخترت:» was carrying the
+   whole message. Now the row is the error colour, on the error fill, with a border,
+   a cross and a 2px strike - the label still names it, and the shape says it too. */
+.fm-revchose {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--bad); background: var(--bad-soft);
+    border: 1.5px solid var(--bad); border-radius: 10px;
+    padding: 8px 12px; font-weight: 700; text-decoration: none;
+}
+.fm-revx { font-size: 13px; line-height: 1; font-weight: 800; }
+.fm-revchose-t { text-decoration: line-through; text-decoration-thickness: 2px; }
 /* Once the verdict is on the screen the word it asked about gives up its size:
    at 553px the full card and the full word together left the word under the card. */
 .fm-bigword-sm { font-size: 22px; padding: 10px 16px; }

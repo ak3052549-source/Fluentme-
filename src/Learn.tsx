@@ -247,8 +247,13 @@ export function Review({
                 <div className="fm-body">
                 <div className="fm-bigcard fm-center">
                     <div className="fm-big"><Icon name="check" /></div>
-                    <h2 className="fm-bigh">{fmt(ok)} من {fmt(queue.length)}</h2>
-                    <p className="fm-dim">لكل كلمة وقاعدة موعدها القادم بحسب تقييمك.</p>
+                    {/* The number is the score, not a position, and it was framed like
+                        progress: twelve cards with one wrong on purpose ended «١١ من ١٢»
+                        after the last card's header read «١٢ من ١٢». A right number that
+                        looks like a miscount. The number stays; the frame says what it
+                        counts, and the line under it says the review is over. */}
+                    <h2 className="fm-bigh">{fmt(ok)} من {fmt(queue.length)} صحيحة</h2>
+                    <p className="fm-dim">هذه نتيجتك في هذه المراجعة. ولكل كلمة وقاعدة موعدها القادم بحسب تقييمك.</p>
                     <button type="button" className="fm-cta" onClick={() => onDone(ok, queue.length)}>تم</button>
                 </div>
                 </div>
@@ -320,7 +325,12 @@ export function Review({
                         pushed below the fold by a long option list. */}
                     <div className="fm-bigcard fm-revverdict">
                         <b>{pick === answer ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
-                        {pick !== answer && <p className="fm-why fm-revchose">{'اخترت: ' + options[pick]}</p>}
+                        {pick !== answer && (
+                            <p className="fm-why fm-revchose">
+                                <span className="fm-revx" aria-hidden="true">✕</span>
+                                <span className="fm-revchose-t">{'اخترت: ' + options[pick]}</span>
+                            </p>
+                        )}
                         <p className="fm-why">{word ? (pick === answer ? word.ar : 'الصحيح: ' + word.ar) : ''}</p>
                         {word && word.ex_en ? <p className="fm-en fm-revex" dir="ltr">{word.ex_en}</p> : null}
                         {word && word.ex_ar ? <p className="fm-why fm-revexar">{word.ex_ar}</p> : null}

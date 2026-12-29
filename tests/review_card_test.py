@@ -89,6 +89,15 @@ def main():
         open(os.path.join(ROOT, 'src', 'cardids.ts'), 'w', encoding='utf-8').write(before)
         fails.append('src/cardids.ts is stale: run python3 scripts/build_cardids.py')
 
+    # The completion screen's number is the score, so it has to say so. Twelve cards
+    # with one wrong on purpose ended «١١ من ١٢» right after the last card's header
+    # read «١٢ من ١٢»: a correct number that reads as a miscount.
+    learn = read('src/Learn.tsx')
+    if 'صحيحة</h2>' not in learn:
+        fails.append('the completion screen prints the score without saying it is a score')
+    if 'هذه نتيجتك في هذه المراجعة' not in learn:
+        fails.append('the completion screen does not say the review is over')
+
     words = len(re.findall(r'[A-Z0-9]+-\d+', after.split('GRAMMAR_IDS')[0]))
     print('grammar rows read: %d; card ids listed: %d word(s) and %d grammar point(s)'
           % (len(rows), words, len(rows)))
