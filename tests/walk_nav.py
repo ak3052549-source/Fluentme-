@@ -743,15 +743,22 @@ def build():
     # the transition off leaves the end state the learner ends up seeing.
     #
     # The same trap sits in style.css on .fm-body's own children, which carry
-    # `animation: fmrise .3s ... backwards` with 45/90/135ms delays - `backwards`
-    # means the element sits at opacity 0 during its delay. The override below
-    # only names [data-rev], so anything that reads a verdict or a card straight
-    # after a tap, without waiting, can read it as blank while it is perfectly
-    # visible half a second later. Measured on 29 December: the exam's verdict
-    # card read opacity 0 on all thirteen items under virtual time, including the
-    # ones a reader had just read as fine. If you add a reader here, either wait
-    # for the animation or disable .fm-body > * as well - do not conclude the
-    # screen is empty.
+    # `animation: fmrise .3s ... backwards` with 45/90/135ms delays. `fmrise` runs
+    # from `opacity: 0; transform: translateY(10px)`, and `backwards` holds the
+    # element at that start state during its delay, so under virtual time a fresh
+    # element both reads as invisible AND sits ten pixels low.
+    #
+    # Both halves bit measurements on 29 December. The exam's verdict card read
+    # opacity 0 on all thirteen items, including the ones a reader had just read
+    # as fine. And a newly mounted advance button measured 10px lower than it
+    # settles - which looked exactly like the layout shifting under the learner's
+    # thumb, and was not. The override below only names [data-rev], so it fixes
+    # neither for anything else.
+    #
+    # The only safe number is one taken with the animation off: add
+    # `.fm-body > *, .fm-screen > * { animation: none !important; transition: none
+    # !important }` to the probe before measuring geometry, and never conclude
+    # from a blank or shifted element that the screen is empty or moving.
     css = '<style>[data-rev],[data-rev].fm-in,.fm-node[data-rev],.fm-node[data-rev].fm-in' \
           '{transition:none!important;animation:none!important}</style>'
     open(idx, 'w', encoding='utf-8').write(html.replace('</head>', css + AUDIT + '</head>'))
