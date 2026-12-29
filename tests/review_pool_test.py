@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""The review row can draw on the unit it sits in.
+"""The review row cannot draw on the unit it sits in.
 
-The fault this exists for: the pool was the points of the units before this one,
-so unit 7's review reviewed units 1 to 6 and could never ask about the point the
-learner had just finished. It read as unit 6's review again, and no screen said
-why, because the pool is invisible until the row is sat.
+The fault this exists for: the pool was every unit at or before this one, so the row
+labelled «مراجعة» sat under the unit's own grammar rows and re-asked the item answered a
+minute earlier with the options shuffled. The walker met it twice in a row, B2 units 27
+and 28.
+
+This test asserted the opposite until 30 December, for the opposite complaint - that a
+unit could never review the point it had just finished. The parent reversed that: a
+repeat is not a review. The comment is here so the old rule is not restored by accident.
 
 The row shuffles its pool, so one draw proves nothing - the question is whether
 the unit's own points can be drawn at all, which is asked over many draws. That
@@ -40,9 +44,9 @@ def main():
                        cwd=ROOT, env=env, capture_output=True, text=True)
     print(r.stdout.strip())
     if r.returncode != 0:
-        print('FAIL: a review cannot draw on the unit it sits in')
+        print('FAIL: a review drew on the unit it sits in')
         return 1
-    print('PASS: every unit with a point of its own can draw that point into its review.')
+    print('PASS: no review draws a point from the unit it sits in.')
     return 0
 
 

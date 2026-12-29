@@ -85,8 +85,20 @@ def main():
     units, points = tree()
     bad = []
     checked = 0
+    # The review must not draw from the unit the learner is in. It sat under that
+    # unit's own grammar rows and re-asked the item just answered with the options
+    # shuffled - the walker hit it twice in a row on B2 units 27 and 28. A planted
+    # `slice(0, at + 1)` in GrammarReturn.tsx must fail here.
+    src_ret = open(os.path.join(ROOT, 'src', 'GrammarReturn.tsx'), encoding='utf-8').read()
+    code = re.sub(r'//[^\n]*', '', src_ret)
+    m = re.search(r'const finished = new Set\(ids\.slice\(0, ([^)]+)\)\)', code)
+    if not m:
+        bad.append('GrammarReturn.tsx: the review pool is not built from a slice of the unit list')
+    elif m.group(1).strip() != 'at':
+        bad.append('GrammarReturn.tsx: the review pool still counts the current unit (slice 0, %s)'
+                   % m.group(1).strip())
     for i, u in enumerate(units):
-        pool = [k for k, v in points.items() if v in set(units[:i + 1])]
+        pool = [k for k, v in points.items() if v in set(units[:i])]
         if not pool:
             continue
         # Every pair the screen can draw, plus the single-point pool.

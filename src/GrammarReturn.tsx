@@ -49,17 +49,18 @@ function pickPoints(unitId: string): any[] {
     const at = ids.indexOf(unitId);
     const grammar: any[] = (D.grammar || []);
     const early = grammar.filter((g: any) => EARLY.indexOf(g.id) >= 0);
-    // The unit the learner is in counts. The review row comes after that unit's
-    // grammar rows, so a pool of only the units before it reviews what he did
-    // last week and never what he did five minutes ago - which is why unit 7's
-    // review was unit 6's review again.
-    const finished = new Set(ids.slice(0, at + 1));
+    // The unit the learner is in does NOT count. The row is labelled «مراجعة» and it
+    // sat right under the unit's own grammar rows, so drawing from the unit he had
+    // just finished re-asked the item he answered a minute ago with the options
+    // shuffled - repetition, not review, and the walker hit it twice in a row on B2
+    // units 27 and 28. The pool is the units before this one.
+    const finished = new Set(ids.slice(0, at));
     const done = grammar.filter((g: any) => g.unit && finished.has(g.unit) && (g.exercises || []).length);
     // The early units used to review G1 to G9 whatever the unit was, and those
     // nine points belong to no unit at all - so the first three units reviewed
     // points the learner had not been taught, and never their own. The pool is the
-    // points of the units up to and including this one, and G1 to G9 are only the
-    // filler for a unit that has fewer than two of its own.
+    // points of the units before this one, and G1 to G9 are only the filler for a
+    // unit that has fewer than two of its own.
     const pool = done.length >= 2 ? done : early.concat(done);
     if (pool.length >= 2) return shuffle(pool).slice(0, 2);
     const fallback = shuffle(early.concat(done));
