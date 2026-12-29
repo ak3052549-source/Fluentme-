@@ -23,12 +23,12 @@ B1	D79	A	أنت	m	self	147	agree
 B1	D79	B	صاحبة بيت الضيافة	f	label	202	agree
 B1	D80	A	أنت		none	147	undeterminable
 B1	D80	B	عامل الورشة	m	label	118	agree
-B1	D81	A	أنت		none	200	undeterminable
-B1	D81	B	المرشد	m	label	119	agree
-B1	D82	A	أنت		none	200	undeterminable
+B1	D81	A	أنت		none	145	undeterminable
+B1	D81	B	المرشد	m	label	120	agree
+B1	D82	A	أنت		none	147	undeterminable
 B1	D82	B	زميلك	m	label	120	agree
-B1	D83	A	أنت		none	202	undeterminable
-B1	D83	B	صديقك	m	label	118	agree
+B1	D83	A	أنت		none	148	undeterminable
+B1	D83	B	صديقك	m	label	119	agree
 B1	D84	A	أنت		none	204	undeterminable
 B1	D84	B	صديقك	m	self	119	agree
 B1	D85	A	أنت		none	199	undeterminable
