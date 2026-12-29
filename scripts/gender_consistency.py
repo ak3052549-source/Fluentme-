@@ -219,6 +219,25 @@ def read_backlog():
     return out
 
 
+def cast_gender():
+    """The declared gender of each speaker, from the cast file the labels agree with."""
+    out = {}
+    path = 'docs/b2/voice-cast.tsv'
+    try:
+        rows = open(path, encoding='utf-8').read().splitlines()
+    except OSError:
+        return out
+    for row in rows:
+        if not row.strip() or row.startswith('#') or row.startswith('Dialogue'):
+            continue
+        p = row.split('\t')
+        if len(p) < 3:
+            continue
+        voice = p[2]
+        out[(p[0], p[1])] = 'm' if voice.startswith(('am_', 'bm_')) else 'f'
+    return out
+
+
 def main():
     listing = '--list' in sys.argv
     wanted = [a for a in sys.argv[1:] if not a.startswith('--')]
@@ -226,6 +245,7 @@ def main():
     write_backlog = '--write-backlog' in sys.argv
     prs, curated, counts, opening = pairs()
     excs = A.exceptions()
+    cast = cast_gender()
     backlog = read_backlog()
     bad, undeclared, unchecked, checked, not_addressed = [], [], [], 0, 0
     checked_lines = 0
@@ -243,12 +263,19 @@ def main():
             who = line['who']
             other = next(s for s in speakers if s != who)
             ar = line.get('ar') or ''
-            if exc in ('f', 'm'):
-                declared = exc
-            elif scene:
-                declared = scene
-            else:
-                declared = 'f' if other in A.WOMEN else 'm'
+            # The cast decides, because the cast is the one record that has been
+            # made to agree with what the learner reads. Until 29 December this
+            # read an exceptions file, then the scene, then a name list - three
+            # private copies of a decision that lives in docs/b2/voice-cast.tsv,
+            # and the name list alone reported 101 correct feminine lines as
+            # faults because it had no row for the person being addressed.
+            # The exceptions and the scene stay as evidence in the report: they
+            # decide nothing.
+            row = cast.get((d['id'], other))
+            if row is None:
+                undeclared.append((unit, d['id'], other, i))
+                continue
+            declared = row
             if scene is None and exc is None and not other in A.WOMEN \
                     and other not in ('A', 'B', 'C'):
                 undeclared.append((unit, d['id'], other, i))
