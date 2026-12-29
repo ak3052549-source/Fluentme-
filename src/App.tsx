@@ -1037,7 +1037,7 @@ export function App() {
                                                     disabled={!gate['R:' + uId]}
                                                     onClick={() => setReturnUnit(uId)}
                                                 >
-                                                    {rDone ? <Icon name="check" /> : <Icon name="library" />} مراجعة من A1
+                                                    {rDone ? <Icon name="check" /> : <Icon name="library" />} مراجعة
                                                 </button>
                                             );
                                         })()}

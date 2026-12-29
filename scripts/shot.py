@@ -49,6 +49,38 @@ PRESETS = {
              }, 600);
            })()"""),
     'home': (store({}), '(function(){ done(); })()'),
+    # B2U15's review row, opened: the unit the label fault was found on.
+    'review-b2u15': (
+        ('(function(){var srs={};'
+         "localStorage.setItem('fm3',JSON.stringify({v:2,p:{xp:0,streak:0,lastDay:'',"
+         "lessons:{},weak:{},seen:{},placement:'B2',days:{},paid:{},placed:true,srs:srs,"
+         "units:{'B2U15':{byPlacement:true}},steps:{'R:B2U15':1},start:'',levels:{}}}));})();"),
+        """(function(){
+             var node=document.querySelector('[data-unit="B2U15"] .fm-unitsteps');
+             if(!node) return done();
+             var b=[].slice.call(node.querySelectorAll('button')).filter(function(x){
+               return (x.textContent||'').indexOf('مراجعة')>=0 && !x.disabled; })[0];
+             if(!b) return done();
+             b.click();
+             setTimeout(done, 1200);
+           })()"""),
+    # B2U8's review row, opened. The row is only drawn under the unit's last lesson,
+    # so the walk finds the node by data-unit rather than scrolling a long path.
+    'review-b2': (
+        ('(function(){var srs={};'
+         "localStorage.setItem('fm3',JSON.stringify({v:2,p:{xp:0,streak:0,lastDay:'',"
+         "lessons:{},weak:{},seen:{},placement:'B2',days:{},paid:{},placed:true,srs:srs,"
+         "units:{'B2U8':{byPlacement:true}},steps:{'R:B2U8':1},start:'',levels:{}}}));})();"),
+        """(function(){
+             var node=document.querySelector('[data-unit="B2U8"] .fm-unitsteps');
+
+             if(!node) return done();
+             var b=[].slice.call(node.querySelectorAll('button')).filter(function(x){
+               return (x.textContent||'').indexOf('مراجعة')>=0 && !x.disabled; })[0];
+             if(!b) return done();
+             b.click();
+             setTimeout(done, 1200);
+           })()"""),
 }
 
 CSS = ('<style>.fm-body > *, .fm-screen > *, [data-rev] { animation: none !important;'
@@ -61,7 +93,7 @@ DRIVER = """
       if(n++>200) return fn(); setTimeout(poll,100); })(); }
   function done(){ var p=document.createElement('pre'); p.id='shot-done'; document.body.appendChild(p); }
   window.__done = done;
-  ready(function(){ setTimeout(function(){ try{ DRIVE }catch(e){ done(); } }, 400); });
+  ready(function(){ setTimeout(function(){ try{ DRIVE }catch(e){ done(); } }, 2500); });
 })();
 """
 
@@ -72,9 +104,16 @@ def main():
     ap.add_argument('--out', required=True)
     ap.add_argument('--size', default='430,900')
     ap.add_argument('--budget', type=int, default=30000)
+    ap.add_argument('--seed', type=int, default=0,
+                    help='fix Math.random so a shuffled pick is repeatable')
+    ap.add_argument('--dump', action='store_true',
+                    help='print the DOM instead of trusting the picture for a string')
     args = ap.parse_args()
 
     seed, drive = PRESETS[args.preset]
+    if args.seed:
+        seed = ('(function(){var s=%d;Math.random=function(){'
+                's=(s*1103515245+12345)%%2147483648;return s/2147483648;};})();' % args.seed) + seed
     shutil.rmtree(WORK, ignore_errors=True)
     os.makedirs(WORK)
     src = os.path.join(ROOT, 'dist')
@@ -91,12 +130,17 @@ def main():
     srv = subprocess.Popen(['python3', '-m', 'http.server', str(PORT)], cwd=WORK,
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.0)
+    shot_flag = '--dump-dom' if args.dump else '--screenshot=' + args.out
     try:
-        subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--hide-scrollbars',
-                        '--window-size=' + args.size, '--virtual-time-budget=%d' % args.budget,
-                        '--user-data-dir=/tmp/shotprofile',
-                        '--screenshot=' + args.out, 'http://localhost:%d/' % PORT],
-                       capture_output=True, text=True, timeout=180)
+        r = subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--hide-scrollbars',
+                            '--window-size=' + args.size, '--virtual-time-budget=%d' % args.budget,
+                            '--user-data-dir=/tmp/shotprofile', shot_flag,
+                            'http://localhost:%d/' % PORT],
+                           capture_output=True, text=True, timeout=180)
+        if args.dump:
+            import re as _re
+            h = _re.search(r'<h2 class="fm-screenh">(.*?)</h2>', r.stdout, _re.S)
+            print('shot: header %r' % (h.group(1) if h else None))
     finally:
         srv.terminate()
     size = os.path.getsize(args.out) if os.path.exists(args.out) else 0

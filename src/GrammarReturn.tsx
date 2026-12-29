@@ -13,6 +13,7 @@ import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
+import { reviewLabel } from './reviewLabel';
 
 type Item = {
     pointId: string;
@@ -119,7 +120,9 @@ export function GrammarReturn({ unitId, onExit, onDone }: { unitId: string; onEx
     const head = (
         <div className="fm-screentop">
             <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
-            <h2 className="fm-screenh">مراجعة من A1</h2>
+            {/* The level and unit are the ones the drawn points actually come from.
+                A fixed «مراجعة من A1» was true only while the pool was still all A1. */}
+            <h2 className="fm-screenh">{reviewLabel(items.map((it) => it.pointUnit))}</h2>
         </div>
     );
 
