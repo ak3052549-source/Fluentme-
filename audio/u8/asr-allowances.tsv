@@ -1,0 +1,6 @@
+unit	clip	expected	heard	phonemes	why
+U8	D4-03-A.mp3	Is it far?	Is it fall?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+U8	D4-10-A.mp3	Can I go by car?	Can I go by cause?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+U8	D9-01-A.mp3	Good afternoon. I have a reservation for three nights.	Good Afternoons. I have a reservation for three nights.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+U8	D30-09-A.mp3	Miss Hana. She is a good teacher, and we learn fast.	Miss Harner, she is a good teacher and we learn fast.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+U8	D30-11-A.mp3	Yes. I wrote my name last night, but not the date.	Yesl. I wrote my name last night, but not the date.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
