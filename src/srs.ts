@@ -53,9 +53,17 @@ export function gradeCard(card: Card | undefined, g: Grade, today: string): Card
 
 export function dueList(p: Progress, today: string): string[] {
     const srs = p.srs || {};
+    const left = (p as any).left || {};
     return Object.keys(srs)
         .filter((k) => srs[k].due <= today)
-        .sort((a, b) => (srs[a].due < srs[b].due ? -1 : srs[a].due > srs[b].due ? 1 : 0));
+        // Due date first, then whether the card was already opened and left
+        // unanswered: an exited card goes behind the ones not yet seen today.
+        // Without that, closing a rule card you did not mean to open left it at
+        // the head of the queue for ever and locked the words out of the review.
+        .sort((a, b) => {
+            if (srs[a].due !== srs[b].due) return srs[a].due < srs[b].due ? -1 : 1;
+            return (left[a] || 0) - (left[b] || 0);
+        });
 }
 
 export function dueCount(p: Progress, today: string): number {

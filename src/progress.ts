@@ -1,6 +1,8 @@
 // Progress store. localStorage throws inside sandboxed frames, so it falls
 // back to memory and the app still works for the session.
 
+import { pruneSchedule } from './cardkeys';
+
 export type Progress = {
     xp: number;
     streak: number;
@@ -8,6 +10,9 @@ export type Progress = {
     lessons: Record<string, { score: number; total: number; day: string }>;
     weak: Record<string, number>;
     seen: Record<string, number>;
+    // When a review card was opened and left unanswered, so it sorts behind the
+    // cards not yet seen today. Not a grade: the schedule is untouched.
+    left: Record<string, number>;
     placement: string;
     days: Record<string, number>;
     paid: Record<string, number>;
@@ -37,7 +42,7 @@ const KEY = 'fm3';
 // Saved places are versioned: an older object is migrated on read, never
 // discarded, and a newer one is left alone rather than overwritten blindly.
 const STORAGE_VERSION = 2;
-const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {}, levels: {}, start: '', lessonsRunning: {} };
+const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, left: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {}, levels: {}, start: '', lessonsRunning: {} };
 
 let memory: Progress | null = null;
 let storageOk = true;
@@ -73,6 +78,8 @@ export function load(): Progress {
                 const parsed = JSON.parse(raw);
                 const obj = parsed && parsed.v === STORAGE_VERSION && parsed.p ? parsed.p : parsed;
                 next = { ...blank, ...obj };
+                next.srs = pruneSchedule(next.srs || {});
+                next.left = next.left || {};
                 memoryStamp = Number(window.localStorage.getItem(KEY + '.at')) || 0;
                 memory = next;
                 return next;
@@ -82,6 +89,8 @@ export function load(): Progress {
         }
         memoryStamp = Number(window.localStorage.getItem(KEY + '.at')) || 0;
         next = raw ? { ...blank, ...JSON.parse(raw) } : { ...blank };
+        next.srs = pruneSchedule(next.srs || {});
+        next.left = next.left || {};
     } catch (e) {
         storageOk = false;
         next = { ...blank };
@@ -234,6 +243,7 @@ function mergePlace(stored: Progress, from: Progress): Progress {
         days: stored.days,
         weak: stored.weak,
         seen: stored.seen,
+        left: (stored as any).left || {},
         paid: stored.paid
     };
 }

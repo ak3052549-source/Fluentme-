@@ -9,6 +9,7 @@ import { orderOptions } from './optorder';
 import { avoidGlosses, sameGloss } from './meaning';
 import { playCue, unlockSound } from './sfx';
 import { dueList, Grade, splitKey } from './srs';
+import { resolvesCard } from './cardkeys';
 import { SOUND_GROUPS, Pair } from './sounds';
 import { LISTEN_QUESTIONS, roleLabel } from './listening';
 
@@ -95,11 +96,13 @@ const GRADES: { g: Grade; label: string; cls: string }[] = [
 export function Review({
     p,
     onExit,
+    onLeft,
     onGrade,
     onDone,
 }: {
     p: Progress;
     onExit: () => void;
+    onLeft?: (key: string) => void;
     onGrade: (key: string, g: Grade) => void;
     onDone: (ok: number, total: number) => void;
 }) {
@@ -111,6 +114,19 @@ export function Review({
 
     const card = i < queue.length ? queue[i] : null;
     const parts = card ? splitKey(card) : null;
+    // A card with nothing to ask skips itself and the next takes its place. The
+    // schedule is pruned when it loads, but a key can die while the screen is
+    // open, and a prune that runs once does not catch that.
+    useEffect(() => {
+        if (card && !resolvesCard(card)) setI((n) => n + 1);
+    }, [card]);
+    // Leaving the screen with a card open stamps it, so it sorts behind the cards
+    // not yet seen today instead of staying at the head of the queue. It is not a
+    // grade: the schedule keeps its interval, only the order moves.
+    const leave = () => {
+        if (card) onLeft?.(card);
+        onExit();
+    };
     const word = parts && parts.kind === 'word' ? wordById(parts.id) : null;
     const gram = parts && parts.kind === 'grammar' ? D.grammar.find((x: any) => x.id === parts.id) : null;
     const opts = useMemo(() => (word ? wordOptions(word) : null), [card]);
@@ -118,7 +134,7 @@ export function Review({
     if (!queue.length) {
         return (
             <div className="fm-screen fm-fill">
-                <Top title="مراجعة اليوم" onExit={onExit} />
+                <Top title="مراجعة اليوم" onExit={leave} />
                 <div className="fm-body">
                 <div className="fm-bigcard fm-center">
                     <div className="fm-big"><Icon name="sun" /></div>
@@ -135,7 +151,10 @@ export function Review({
         return (
             <GrammarRun
                 pointId={gram.id}
-                onExit={() => setI(i + 1)}
+                onExit={() => {
+                    onLeft?.(card as string);
+                    setI(i + 1);
+                }}
                 onFinish={(good, score, total) => {
                     onGrade(card as string, good ? 'good' : 'again');
                     setOk(ok + (good ? 1 : 0));
@@ -148,7 +167,7 @@ export function Review({
     if (!card) {
         return (
             <div className="fm-screen fm-fill">
-                <Top title="مراجعة اليوم" onExit={onExit} />
+                <Top title="مراجعة اليوم" onExit={leave} />
                 <div className="fm-body">
                 <div className="fm-bigcard fm-center">
                     <div className="fm-big"><Icon name="check" /></div>
@@ -166,7 +185,7 @@ export function Review({
 
     return (
         <div className={'fm-screen fm-fill fm-reviewscreen' + (pick !== null ? ' fm-reviewscreen-answered' : '')}>
-            <Top title="مراجعة اليوم" onExit={onExit} />
+            <Top title="مراجعة اليوم" onExit={leave} />
             <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round(((i + 1) / Math.max(1, queue.length)) * 100) + '%' }} /></div>
             <div className="fm-body">
             {msg && <p className="fm-vmsg">{msg}</p>}

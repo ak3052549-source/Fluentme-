@@ -740,6 +740,7 @@ export function App() {
                     <Review
                         p={p}
                         onExit={home}
+                        onLeft={(key) => commit({ ...p, left: { ...(p.left || {}), [key]: Date.now() } })}
                         onGrade={(key, g) => commit(recordGrade(p, key, g, today()))}
                         onDone={(ok, total) => {
                             commit({ ...touchDay(p), xp: p.xp + ok * 5 });
