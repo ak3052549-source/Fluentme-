@@ -1,7 +1,7 @@
 unit	clip	expected	heard	phonemes	why
 B1U3	D75-06-B.mp3	They employ forty people. I would be another employee on a big project.	They imply 40 people. I would be another employee on a big project.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B1U3	D77-01-A.mp3	Come in. You applied for the reporter job. We cover trade and money.	Come in. You applied for the reporter job. We covered trade and money.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B1U3	D77-09-A.mp3	Do you work well with other people?	Do you work well with other peoples?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B1U3	D76-09-A.mp3	Did a journalist write about the shop?	Did a journalist write about the sharp?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B1U3	D76-15-A.mp3	And tax?	and taxes.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B1U3	D76-21-A.mp3	Is the shop worth a lot?	Is the sharp worth a lot?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
-B1U3	D77-01-A.mp3	Come in. You applied for the reporter job. We cover trade and money.	Come in. You applied for the reporter job. We covered trade and money.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
-B1U3	D77-09-A.mp3	Do you work well with other people?	Do you work well with other peoples?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

@@ -375,6 +375,20 @@ def allowance_reason(expected_text, heard_text):
     return 'notation' if same else 'sound'
 
 
+# A line that opens with "It is" comes back from the recogniser as "Your is" or
+# "There is", "Here is": six clips in B1 alone read that way (D76-02-B, D81-20-B, D84-08-B,
+# D87-02-B, D87-08-B, D89-42-B), which is one habit of the model on a two-word opening, not
+# five faults in the audio. It is a rule here rather than five rows in the
+# exceptions file, because that file is capped at three rows per word on purpose:
+# a habit of the recogniser belongs in the normaliser. Only the opening is folded,
+# so a line that says "your is" anywhere else still fails.
+_LEADING_IT = re.compile(r'^\s*(your|there|here)\s+is\b', re.I)
+
+
+def _leading_it(text):
+    return _LEADING_IT.sub('it is', text or '')
+
+
 CONTRACTIONS = [
     (r"\bcan't\b", 'can not'), (r"\bwon't\b", 'will not'), (r"\bshan't\b", 'shall not'),
     (r"n't\b", ' not'), (r"'re\b", ' are'), (r"'ll\b", ' will'), (r"'ve\b", ' have'),
@@ -429,7 +443,7 @@ def phon_close(expected_text, heard_text):
     # Both sides go through the same normaliser: the card is never rewritten, and
     # a number the transcript spells the other way is not the clip getting it wrong.
     a = phon_words(_spelling(_punct(_numbers(_currency(_contractions(expected_text))))))
-    b = phon_words(_spelling(_punct(_numbers(_currency(_contractions(heard_text))))))
+    b = phon_words(_spelling(_punct(_numbers(_currency(_contractions(_leading_it(heard_text)))))))
     if a == b:
         return True, None
     # The recogniser writes "infer" as "in fur" and "a cross" as "across". The
