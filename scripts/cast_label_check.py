@@ -34,7 +34,8 @@ CAST = 'docs/b2/voice-cast.tsv'
 # المتعلّمة, and the rest of the role nouns.
 WOMEN = set(C.FEM_NAMES) | {'هنا', 'هناء', 'أمينة', 'منى', 'هالة', 'سلمى', 'فريدة',
                             'رانيا', 'مريم', 'نور', 'نادية', 'سارة', 'ليلى', 'هدى',
-                            'سميرة', 'أمل', 'هند', 'رنا', 'داليا', 'دينا', 'أسماء', 'سماح'}
+                            'سميرة', 'أمل', 'هند', 'رنا', 'داليا', 'دينا', 'أسماء', 'سماح',
+                            'يارا', 'لبنى', 'راندا'}
 # Feminine nouns that carry no ة: a sister, a mother, a daughter. «أخت» was read as a
 # man because the rule was "ends in ة or is a known woman's name", and the one label in
 # the tree that is a feminine noun of this shape - D378's أخت - stayed on a male voice

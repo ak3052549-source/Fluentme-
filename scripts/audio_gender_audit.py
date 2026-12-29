@@ -39,6 +39,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tests'))
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 
 import speaker_gender_test as G  # noqa: E402
+import cast_label_check as CL
 import unit_files as U  # noqa: E402
 
 LISTEN = os.path.join(ROOT, 'src', 'assets', 'listen')
@@ -105,6 +106,30 @@ def roles_wide():
     return out
 
 
+def label_gender(label):
+    """A label's gender, or None when the label settles nothing.
+
+    The role map is keyed 'A'/'B' and the dialogue lines say 'a'/'b', so every lookup
+    here was a case miss: eight B2 speakers whose dialogues name them (D138 B داليا,
+    D201 A داليا, ...) came out with an empty label, `from` reading none, and were
+    skipped rather than checked. A name is a label - it is what the learner reads on
+    screen - so a name we know the gender of decides the row.
+
+    Returns None rather than 'm' for a label it cannot read: a missing name must not
+    pass as a man.
+    """
+    label = (label or '').strip()
+    if not label or label == 'أنت':
+        return None
+    g = G.label_gender(label)
+    if g in ('f', 'm'):
+        return g
+    head = label.split()[0]
+    if label in CL.WOMEN or head in CL.WOMEN or head in CL.FEM_WORDS or head.endswith('ة'):
+        return 'f'
+    return None
+
+
 def expected_gender(d, spk, roles):
     """(gender, source) from the text: self-description first, then the label."""
     lines = [l for l in d['lines'] if l.get('who') == spk]
@@ -112,8 +137,8 @@ def expected_gender(d, spk, roles):
         g = G.first_person_gender(l.get('ar', ''))
         if g:
             return g, 'self'
-    label = (roles.get(d['id']) or {}).get(spk)
-    g = G.label_gender(label) if label else None
+    label = (roles.get(d['id']) or {}).get(spk.upper())
+    g = label_gender(label) if label else None
     if g:
         return g, 'label'
     return None, 'none'
@@ -174,7 +199,7 @@ def main():
                         segs.append(seg)
                 f = f0(np.concatenate(segs)) if segs else None
                 exp, src = expected_gender(d, spk, roles)
-                label = (roles.get(did) or {}).get(spk, '')
+                label = (roles.get(did) or {}).get(spk.upper(), '')
                 if exp is None or f is None:
                     verdict = 'undeterminable' if exp is None else 'unmeasured'
                 else:
