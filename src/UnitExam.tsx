@@ -137,6 +137,7 @@ import { WORDS, sameShape, metBefore } from './types';
 import { UNIT_TEXTS, UNIT_DIALOGUE } from './pathmap';
 import { playCue, unlockSound } from './sfx';
 import { DLG_AUDIO } from './listenAudio';
+import { startClip } from './playclip';
 import { LISTEN_QUESTIONS } from './listening';
 import { TitleText } from './unitTitle';
 
@@ -654,30 +655,15 @@ export function UnitExam({
             // Only a finished clip starts over; a paused one resumes where it
             // was. A different item's clip is a different source, so it loads
             // even though the element already held the previous one.
-            if (clipEnded || a.getAttribute('src') !== url) {
-                a.src = url;
-                a.currentTime = 0;
-                setClipProg(0);
-            }
+            if (clipEnded || a.getAttribute('src') !== url) setClipProg(0);
             setClipLoading(true);
-            const started = a.play();
-            if (started && started.catch) {
-                started.catch((err: any) => {
-                    // A second press interrupts the first and rejects with
-                    // AbortError; that is the learner pressing again, not a
-                    // broken clip, so it must not raise a warning.
-                    if (err && err.name === 'AbortError') return;
-                    a.load();
-                    const again = a.play();
-                    if (again && again.catch) {
-                        again.catch((err2: any) => {
-                            if (err2 && err2.name === 'AbortError') return;
-                            setClipLoading(false);
-                            setClipErr({ at: i, msg: 'تعذّر تشغيل التسجيل على هذا الجهاز.' });
-                        });
-                    }
-                });
-            }
+            // The load starts on the press and the play waits for the element to
+            // be able to play. Calling play() straight after setting src rejected
+            // while the clip was still fetching, and the first press was silent.
+            startClip(a, url, (msg) => {
+                setClipLoading(false);
+                setClipErr({ at: i, msg });
+            });
         } catch {
             setClipLoading(false);
             setClipErr({ at: i, msg: 'تعذّر تشغيل التسجيل على هذا الجهاز.' });
