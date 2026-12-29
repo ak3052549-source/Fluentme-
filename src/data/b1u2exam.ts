@@ -58,7 +58,7 @@ export const B1U2_EXAM = [
         "kind": "word",
         "en": true,
         "covers": "B1U2-23 save (against B1U2-24 waste)",
-        "prompt": "She ___ fifty pounds a month so that she can buy a car next year.",
+        "prompt": "I ___ fifty pounds a month so that I can buy a car next year.",
         "options": [
             "save",
             "waste",
