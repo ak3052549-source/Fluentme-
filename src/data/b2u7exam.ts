@@ -136,7 +136,7 @@ export const B2U7_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the man want a shorter leaflet?",
+        "prompt": "In Listening 1, why does the woman want a shorter leaflet?",
         "options": [
             "The printer is not working and the council has the only one.",
             "People close the door when they hear the word charity.",
@@ -164,7 +164,7 @@ export const B2U7_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why does the man refuse the photograph?",
+        "prompt": "In Listening 3, why does the woman refuse the photograph?",
         "options": [
             "The light is bad in the hall.",
             "The family did not give consent.",

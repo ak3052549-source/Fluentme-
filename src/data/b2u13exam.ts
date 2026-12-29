@@ -166,7 +166,7 @@ export const B2U13_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the man say about the promotion?",
+        "prompt": "In Listening 3, what does the woman say about the promotion?",
         "options": [
             "It brought eleven people in and paid for itself.",
             "The free coffee earns less than the sandwich.",

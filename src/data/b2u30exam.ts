@@ -164,7 +164,7 @@ export const B2U30_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what is the man's objection to the motion?",
+        "prompt": "In Listening 3, what is the woman's objection to the motion?",
         "options": [
             "The money is not enough.",
             "The district does not need a facility.",
