@@ -40,6 +40,7 @@ TESTS=(
     word_audio_test
     listen_clip_test
     review_pool_test
+    unit_census_test
     unit_clip_count_test
     orphan_clip_test
     assemble_dialogue_test

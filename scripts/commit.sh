@@ -57,7 +57,11 @@ fi
 printf '%s\n' "$tree" > "$state_dir/current"
 touch "$state"
 
-RANGES="1-5 6-10 11-18 19-19 20-55 56-110 111-165 166-227 228-240"
+# Slices of at most ten tests. A fifty-five test slice stopped fitting inside one
+# shell call on 29 December, once the box was at its storage cap and the build-heavy tests
+# cost a minute each; a slice that cannot finish gets skipped, and a record assembled from
+# two smaller runs is not a record of the slice. More rows, each one true.
+RANGES="1-10 11-20 21-30 31-40 41-50 51-60 61-70 71-80 81-90 91-100 101-110 111-120 121-130 131-140 141-150 151-160 161-170 171-180 181-190 191-200 201-210 211-220 221-230 231-240 241-241"
 
 # The harness asserts its own coverage before it runs anything. RANGES is written by
 # hand and the test list is not, so the table falls behind: on 28 December it ended at
@@ -109,16 +113,24 @@ done
 # exam-path failure only in the done seed; running one of them by choice would leave half the
 # app unwatched. 27 December 2026, after the walk turned out to have skipped its deep screens
 # in two of its three modes while reporting a pass.
-if ! grep -qx walk "$state"; then
-    bash scripts/gate_walk.sh
+# Three steps, not one. The whole walk outgrew a single shell call, and a gate that cannot
+# finish inside one gets skipped - which is the fault this file exists to prevent. The build is
+# done once and both seeds walk the same copy, and each step is recorded so an interrupted
+# commit resumes at the step it stopped on.
+for step in walk-full walk-build walk-done; do
+    if grep -qx "$step" "$state"; then
+        echo "commit.sh: $step already green on this tree"
+        continue
+    fi
+    bash scripts/gate_walk.sh "${step#walk-}"
     rc=$?
     if [ "$rc" -ne 0 ]; then
         rm -f "$state"
-        echo "commit.sh: the walk exited $rc - nothing committed" >&2
+        echo "commit.sh: $step exited $rc - nothing committed" >&2
         exit 1
     fi
-    printf 'walk\n' >> "$state"
-fi
+    printf '%s\n' "$step" >> "$state"
+done
 
 git commit -F "$msg_file" "$@"
 rc=$?

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The seeded walk, both seeds, for every commit.
+# The seeded walk, both seeds, for every commit - in three steps.
 #
 # The deep screens are split across two seeds and neither seed can reach all three: a lesson
 # circle is walkable only while a lesson is undone, and a unit exam is enabled only when every
@@ -10,22 +10,32 @@
 #
 # 27 December 2026: until today the walk ran its deep screens only in the 'full' seed and the
 # other seeds printed NOT OPENED and passed, so this was not being checked at all.
+#
+# 29 December 2026: the walk is three steps, not one - build, then the full seed, then the done
+# seed - because the whole thing outgrew one shell call and a gate that cannot finish gets
+# skipped. commit.sh records each step against the tree, so an interrupted commit resumes at the
+# step it stopped on. Each seed builds its own copy: the walker clears its work directory when a
+# run finishes, so a build shared between two seeds is gone by the time the second one starts
+# (found the hard way at 10:39, when walk-done failed on a missing dist).
+#
+#   bash scripts/gate_walk.sh build|full|done|all
 set -u
 cd "$(dirname "$0")/.." || exit 1
+step="${1:-all}"
 rc=0
-echo 'walk: full seed (lesson and level paper)'
-python3 tests/walk_nav.py --depth --seeded A1 || rc=1
-if [ "$rc" -ne 0 ]; then
-    echo 'gate_walk.sh: the full seed failed' >&2
-    exit 1
+if [ "$step" = build ] || [ "$step" = all ]; then
+    echo 'walk: building the copy for the done seed'
+    python3 tests/walk_nav.py --depth --build-only || { echo 'gate_walk.sh: the build failed' >&2; exit 1; }
 fi
-echo 'walk: done seed (unit exam and level paper)'
-# No --no-build: the walker clears its work directory when it finishes, so the second run
-# builds its own copy rather than reading a dist that is no longer there.
-python3 tests/walk_nav.py --depth --seeded --done A1 || rc=1
-if [ "$rc" -ne 0 ]; then
-    echo 'gate_walk.sh: the done seed failed' >&2
-    exit 1
+if [ "$step" = full ] || [ "$step" = all ]; then
+    echo 'walk: full seed (lesson and level paper)'
+    python3 tests/walk_nav.py --depth --seeded A1 || rc=1
+    [ "$rc" -ne 0 ] && { echo 'gate_walk.sh: the full seed failed' >&2; exit 1; }
 fi
-echo 'walk: both seeds walked their screens'
+if [ "$step" = done ] || [ "$step" = all ]; then
+    echo 'walk: done seed (unit exam and level paper)'
+    python3 tests/walk_nav.py --depth --seeded --done --no-build A1 || rc=1
+    [ "$rc" -ne 0 ] && { echo 'gate_walk.sh: the done seed failed' >&2; exit 1; }
+fi
+[ "$step" = all ] && echo 'walk: both seeds walked their screens'
 exit 0

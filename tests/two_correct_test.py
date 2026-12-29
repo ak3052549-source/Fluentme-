@@ -143,14 +143,60 @@ def family_of(o, families):
     return None
 
 
+CACHE = '/tmp/optprobe-cache'
+
+
+def tree_hash():
+    """The staged tree, or the working tree when nothing is staged."""
+    for args in (['git', 'write-tree'], ['git', 'stash', 'create']):
+        r = subprocess.run(args, cwd=ROOT, capture_output=True, text=True)
+        if r.returncode == 0 and r.stdout.strip():
+            return r.stdout.strip()
+    return ''
+
+
 def build_probe():
-    if os.path.isdir(PROBE):
-        shutil.rmtree(PROBE)
-    r = subprocess.run(['npx', 'vite', 'build', '--bypass-lock', '--ssr', 'tests/optprobe.ts', '--outDir', '.optprobe',
-                        '--logLevel', 'error'], cwd=ROOT, capture_output=True, text=True)
-    if r.returncode != 0:
-        raise SystemExit('FAIL: the probe did not build\n' + r.stdout + r.stderr)
-    r = subprocess.run(['node', os.path.join(PROBE, 'optprobe.js')], cwd=ROOT, capture_output=True, text=True)
+    """Build the probe once per tree, and say which path was taken.
+
+    The build is a vite bundle of 1334 modules: thirty seconds this morning, and
+    by half past ten it no longer finished inside the shell call the gate gives a
+    slice, so the gate stopped being able to record a green and the commit stopped
+    behind it. The probe's source is in the tree, so the tree hash keys it - a
+    different tree cannot hit the cache. The output says "built" or "reused
+    <hash>" on every run, because a cache nobody can see is indistinguishable
+    from a test nobody ran.
+    """
+    h = tree_hash()
+    cache = os.path.join(CACHE, h) if h else ''
+    probe = os.path.join(cache, 'optprobe.js') if h else ''
+    if probe and os.path.exists(probe):
+        print('probe: reused %s' % h[:12])
+    else:
+        if os.path.isdir(PROBE):
+            shutil.rmtree(PROBE)
+        r = subprocess.run(['npx', 'vite', 'build', '--bypass-lock', '--ssr', 'tests/optprobe.ts',
+                            '--outDir', '.optprobe', '--logLevel', 'error'],
+                           cwd=ROOT, capture_output=True, text=True)
+        if r.returncode != 0:
+            raise SystemExit('FAIL: the probe did not build\n' + r.stdout + r.stderr)
+        print('probe: built %s' % (h[:12] if h else '(no tree hash)'))
+        if h:
+            os.makedirs(cache, exist_ok=True)
+            for name in os.listdir(PROBE):
+                src = os.path.join(PROBE, name)
+                dst = os.path.join(cache, name)
+                if os.path.isdir(src):
+                    shutil.copytree(src, dst, dirs_exist_ok=True)
+                else:
+                    shutil.copy2(src, dst)
+            # A server-side bundle leaves react external, so the cache needs the
+            # repo's node_modules reachable from its own directory - the same
+            # symlink the walk makes for its copy.
+            link = os.path.join(cache, 'node_modules')
+            if not os.path.exists(link):
+                os.symlink(os.path.join(ROOT, 'node_modules'), link)
+            probe = os.path.join(cache, 'optprobe.js')
+    r = subprocess.run(['node', probe or os.path.join(PROBE, 'optprobe.js')], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
         raise SystemExit('FAIL: the probe did not run\n' + r.stderr)
     return json.loads(r.stdout)

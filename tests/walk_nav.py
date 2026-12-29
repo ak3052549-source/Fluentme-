@@ -782,6 +782,12 @@ def main():
     args = [a for a in args if a != '--depth']
     no_build = '--no-build' in args
     args = [a for a in args if a != '--no-build']
+    # The build and each seed are separate steps so that every one of them fits
+    # inside one shell call and can be recorded against the tree, the way the
+    # content ranges already are. Built once, walked twice: the second seed used
+    # to rebuild a copy of the repo it already had.
+    build_only = '--build-only' in args
+    args = [a for a in args if a != '--build-only']
     seeded = '--seeded' in args
     args = [a for a in args if a != '--seeded']
     seedmode = None
@@ -793,6 +799,9 @@ def main():
     for lv in levels:
         if lv not in LEVELS:
             sys.exit('unknown level %r; one of %s' % (lv, ', '.join(LEVELS)))
+    if build_only:
+        build()
+        return
     if not no_build:
         build()
     fails = []
