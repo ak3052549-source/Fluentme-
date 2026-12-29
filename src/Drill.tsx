@@ -21,7 +21,7 @@ function pad2(n: number): string {
     return s.length < 2 ? '٠' + s : s;
 }
 
-export function Drill({ unitId, onExit, onDone }: { unitId: string; onExit: () => void; onDone?: () => void }) {
+export function Drill({ unitId, onExit, onDone, onWord }: { unitId: string; onExit: () => void; onDone?: () => void; onWord?: (id: string) => void }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
     const drill = DRILL[unitId];
     const entries = drill ? drill.entries : [];
@@ -61,6 +61,15 @@ export function Drill({ unitId, onExit, onDone }: { unitId: string; onExit: () =
             }
         }
     }, [at, word]);
+
+    // Each entry is credited as it is reached, not when the file ends. An entry's
+    // start is already in the drill's own timing, and `at` is the entry the clock
+    // is inside, so this is the same word the screen is showing.
+    useEffect(() => {
+        if (!started) return;
+        const e = entries[at];
+        if (e && onWord) onWord(e.id);
+    }, [at, started]);
 
     function seekTo(i: number) {
         const a = audio.current;

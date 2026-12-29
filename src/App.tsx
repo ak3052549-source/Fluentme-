@@ -291,6 +291,27 @@ export function App() {
     // unit's rows on every render, and a lookup per word through the whole bank
     // is what makes a list of nine units cost more than the screen it draws.
     const heardSet = useMemo(() => new Set(Object.keys((p as any).heard || {})), [p]);
+    // The words row credits each word as it is heard, not all of them when the
+    // drill ends. A learner interrupted at word thirty-five of thirty-six had
+    // heard thirty-five words and had none of them recorded, because the only
+    // write was the one at the end. The ref is written synchronously: commit()
+    // sets state, so a burst of words arrives before the next render and would
+    // otherwise each be merged into the same stale copy.
+    const heardRef = useRef<any>(null);
+    heardRef.current = (p as any).heard || {};
+    const creditHeard = (u: string, ids: string[]) => {
+        const unit: any = (D.units || []).find((x: any) => x.id === u) || {};
+        const all: string[] = unit.vocab_ids || [];
+        const before: any = heardRef.current || {};
+        const wasComplete = all.length > 0 && all.every((id: string) => before[id]);
+        const heard: any = { ...before };
+        let changed = false;
+        for (const id of ids) if (!heard[id]) { heard[id] = 1; changed = true; }
+        if (!changed) return;
+        heardRef.current = heard;
+        const complete = all.length > 0 && all.every((id: string) => heard[id]);
+        commit({ ...p, xp: p.xp + (complete && !wasComplete ? ROW_XP : 0), heard } as any);
+    };
     const wordsDone = (u: string) => {
         const unit: any = (D.units || []).find((x: any) => x.id === u) || {};
         const ids: string[] = unit.vocab_ids || [];
@@ -595,22 +616,19 @@ export function App() {
                     <Drill
                         key={drillUnit}
                         unitId={drillUnit}
+                        onWord={(id) => creditHeard(drillUnit, [id])}
                         onExit={() => setDrillUnit(null)}
                         onDone={() => {
                             // The training played every word of the unit, so every word
                             // has been heard: the row is finished by the action he took,
                             // not by twenty separate taps.
+                            // The drill credits each word as it plays, so this is the
+                            // sweep for anything the player never announced - the last
+                            // entry when the file ends on it, a word reached by seeking.
+                            // It credits only what is still uncredited, and pays the
+                            // row's 100 the moment the unit's words are all heard.
                             const u: any = (D.units || []).find((x: any) => x.id === drillUnit) || {};
-                            const heard: any = { ...((p as any).heard || {}) };
-                            const ids: string[] = (u.vocab_ids || []);
-                            // The listening half of the words row pays its own 100, once,
-                            // the first time the unit's words are all heard. Before this it
-                            // paid nothing at all, so three minutes of listening was worth
-                            // less than a tap - and the quiz half's 100 was the row's whole
-                            // reward.
-                            const firstListen = ids.length > 0 && !ids.every((id) => heard[id]);
-                            for (const id of ids) heard[id] = 1;
-                            commit({ ...p, xp: p.xp + (firstListen ? ROW_XP : 0), heard } as any);
+                            creditHeard(drillUnit, (u.vocab_ids || []) as string[]);
                             const du = drillUnit;
                             setDrillUnit(null);
                             openNextRow(du, 'W:' + du);
