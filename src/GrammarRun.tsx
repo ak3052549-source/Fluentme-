@@ -223,7 +223,7 @@ export function GrammarRun({
     }
 
     return (
-        <div className="fm-screen">
+        <div className="fm-screen fm-run">
             {head}
             <div className="fm-body">
                 {i === 0 && g.guide_before_practice && (
@@ -381,23 +381,25 @@ export function GrammarRun({
                     </>
                 )}
 
+            </div>
+            <div className="fm-run-foot">
                 {checked && (
                     <div className="fm-bigcard">
                         <b>{ok ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
                         <p className="fm-why"><Mixed text={ex.why} /></p>
                     </div>
                 )}
-                {checked ? (
-                    <button type="button" className="fm-cta" onClick={next}>{i + 1 >= total ? 'أنهِ النقطة' : 'التالي'}</button>
-                ) : (
-                    <>
-                        {/* While the learner is asked to mark his own sentence, تحقّق
-                            has nothing left to do; the two buttons above are the way on. */}
-                        {!(sayAsk && !checked) && (
-                            <button type="button" className={'fm-cta' + (canCheck ? '' : ' fm-cta-off')} disabled={!canCheck} onClick={check}>تحقّق</button>
-                        )}
-                    </>
-                )}
+            {checked ? (
+                <button type="button" className="fm-cta" onClick={next}>{i + 1 >= total ? 'أنهِ النقطة' : 'التالي'}</button>
+            ) : (
+                <>
+                    {/* While the learner is asked to mark his own sentence, تحقّق
+                        has nothing left to do; the two buttons above are the way on. */}
+                    {!(sayAsk && !checked) && (
+                        <button type="button" className={'fm-cta' + (canCheck ? '' : ' fm-cta-off')} disabled={!canCheck} onClick={check}>تحقّق</button>
+                    )}
+                </>
+            )}
             </div>
         </div>
     );

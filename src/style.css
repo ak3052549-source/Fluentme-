@@ -741,6 +741,14 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 .fm-exam > .fm-body > .fm-answers.fm-answers-checked { min-height: 40px; }
 .fm-exam > .fm-body > .fm-bigcard { flex: 0 0 auto; margin-bottom: 10px; }
 .fm-exam > .fm-cta { position: absolute; left: 0; right: 0; bottom: 0; }
+
+/* The grammar row gets the same treatment as the exam, for the same reason: its
+   check button moved 135px down the screen when the verdict appeared, so a thumb
+   that tapped twice landed somewhere else. Its content scrolls inside the body;
+   the button sits against the screen's own bottom and does not move. */
+.fm-run { position: relative; height: min(calc(100dvh - 48px), 852px); max-height: min(calc(100dvh - 48px), 852px); overflow: hidden; display: flex; flex-direction: column; }
+.fm-run > .fm-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.fm-run > .fm-run-foot { flex: 0 0 auto; }
 /* 3. The short rule under a question was decoration nobody could identify: it
    looked like a progress indicator that was not doing its job. The prompt is
    already separated by the kicker and the spacing. */
