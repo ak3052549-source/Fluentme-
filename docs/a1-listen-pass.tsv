@@ -1,0 +1,11 @@
+unit	clip	title	own_cards	verdict	reason
+U1	D27	Small talk about the weather	0	keep	greeting someone you know in the street is U1's own situation; the words it uses are heat and rain, which belong to U9, so no greeting card can appear in it
+U2	D28	Inviting a friend out	0	keep	arranging with a friend is U2's social half; U2's cards are family words and an invitation uses none of them
+U2	D29	Apologising for being late	0	keep	the social side of meeting someone, the same half of U2 as D28; its words are late, sorry and time
+U4	D32	At the supermarket checkout	0	keep	buying food and paying is U4's situation; U4's cards are food names and the checkout is numbers and bags
+U5	D23	Talking to a landlord about renting a flat	0	keep	renting a home is U5's situation; U5's cards are the objects inside the home and this clip is the conversation around them
+U7	D6	At the pharmacy	0	keep	buying medicine is U7's situation; the clip is a cough and a syrup, the cards are medicine and pharmacy
+U7	D21	Making an appointment on the phone	0	keep	booking at a clinic is U7's situation; the cards are body parts and the clip is the booking
+U7	D25	At the barber	0	keep	placed in U7 by Ahmed's ruling of 27 December. No A1 unit teaches hair, cut, trim or beard, so this clip can share a card with no unit at all: the gap is cards, not placement
+U8	D8	Passport control	0	keep	travel is U8's situation; the cards are the words at a counter and this clip is the counter
+U8	D9	Hotel check-in	0	keep	travel again, the same situation as D8; the cards are transport and directions

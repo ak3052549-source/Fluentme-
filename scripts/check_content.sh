@@ -257,6 +257,7 @@ TESTS=(
     article_plural_test
     listen_evidence_test
     say_modal_test
+    listen_place_test
     item_stem_test
     fix_item_test
     drill_options_test
