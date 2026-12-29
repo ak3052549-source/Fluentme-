@@ -35,6 +35,11 @@ CAST = 'docs/b2/voice-cast.tsv'
 WOMEN = set(C.FEM_NAMES) | {'هنا', 'هناء', 'أمينة', 'منى', 'هالة', 'سلمى', 'فريدة',
                             'رانيا', 'مريم', 'نور', 'نادية', 'سارة', 'ليلى', 'هدى',
                             'سميرة', 'أمل', 'هند', 'رنا', 'داليا', 'دينا', 'أسماء', 'سماح'}
+# Feminine nouns that carry no ة: a sister, a mother, a daughter. «أخت» was read as a
+# man because the rule was "ends in ة or is a known woman's name", and the one label in
+# the tree that is a feminine noun of this shape - D378's أخت - stayed on a male voice
+# and measured 141 Hz.
+FEM_WORDS = {'أخت', 'أم', 'بنت', 'والدة', 'جدة', 'فتاة', 'عروس', 'حماة', 'سيدة', 'آنسة'}
 LEARNER = 'أنت'
 
 
@@ -65,7 +70,7 @@ def label_gender(label):
     # made the clerk a man.
     words = label.split()
     head = words[0] if words else label
-    if label in WOMEN or head in WOMEN or head.endswith('ة'):
+    if label in WOMEN or head in WOMEN or head in FEM_WORDS or head.endswith('ة'):
         return 'f'
     return 'm'
 
