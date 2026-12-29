@@ -99,7 +99,8 @@ def norm(s):
     # British and American spellings of the same word are the same word: the clip
     # says "centre" as written and the recogniser writes "center".
     for a, b in (('centre', 'center'), ('metre', 'meter'), ('theatre', 'theater'),
-                 ('litre', 'liter'), ('fibre', 'fiber'), ('calibre', 'caliber')):
+                 ('litre', 'liter'), ('fibre', 'fiber'), ('calibre', 'caliber'),
+                 ('enquiry', 'inquiry'), ('enquiries', 'inquiries')):
         t = t.replace(a, b)
     return t
 
@@ -277,6 +278,9 @@ def _spelling(text):
     text = re.sub(r'\b(kilo|centi|milli)?meters?\b', lambda m: (m.group(1) or '') + 'metre' + ('s' if m.group(0).endswith('s') else ''), text or '')
     text = re.sub(r'\b(kilo|centi|milli)?liters?\b', lambda m: (m.group(1) or '') + 'litre' + ('s' if m.group(0).endswith('s') else ''), text)
     text = re.sub(r'\bcenters?\b', lambda m: 'centre' + ('s' if m.group(0).endswith('s') else ''), text)
+    # enquiry/inquiry is the same pair: the card writes the British form and the
+    # recogniser the American one, so it is folded on both sides rather than counted.
+    text = re.sub(r'\benquir(y|ies)\b', lambda m: 'inquir' + m.group(1), text)
     return text
 
 
