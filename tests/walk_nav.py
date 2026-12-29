@@ -741,6 +741,17 @@ def build():
     # freezes transitions at their start: every block reads as opacity 0 and a
     # healthy screen looks exactly like the blank one this check hunts. Turning
     # the transition off leaves the end state the learner ends up seeing.
+    #
+    # The same trap sits in style.css on .fm-body's own children, which carry
+    # `animation: fmrise .3s ... backwards` with 45/90/135ms delays - `backwards`
+    # means the element sits at opacity 0 during its delay. The override below
+    # only names [data-rev], so anything that reads a verdict or a card straight
+    # after a tap, without waiting, can read it as blank while it is perfectly
+    # visible half a second later. Measured on 29 December: the exam's verdict
+    # card read opacity 0 on all thirteen items under virtual time, including the
+    # ones a reader had just read as fine. If you add a reader here, either wait
+    # for the animation or disable .fm-body > * as well - do not conclude the
+    # screen is empty.
     css = '<style>[data-rev],[data-rev].fm-in,.fm-node[data-rev],.fm-node[data-rev].fm-in' \
           '{transition:none!important;animation:none!important}</style>'
     open(idx, 'w', encoding='utf-8').write(html.replace('</head>', css + AUDIT + '</head>'))

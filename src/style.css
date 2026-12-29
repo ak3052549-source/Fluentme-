@@ -726,6 +726,18 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
    tall body left about 110px of nothing under the title, which reads as a screen
    that failed to load its top half. */
 .fm-exam > .fm-body { justify-content: flex-start; padding-top: 4px; }
+/* 4. The verdict and the button that advances stay on the screen. On a phone the
+   four sentence-length options of a "choose the correct sentence" item pushed the
+   verdict card past the bottom edge and التالي off the screen entirely, so a
+   learner answered, saw nothing, and had to scroll to find out whether he was
+   right - and the button he would tap had moved 147px from where it was. The
+   answers block now gives up the space and scrolls inside itself, so nothing
+   below it moves when the verdict appears. */
+.fm-exam.fm-fill { max-height: min(calc(100dvh - 48px), 852px); overflow: hidden; }
+.fm-exam > .fm-body { min-height: 0; overflow: hidden; position: relative; padding-bottom: 74px; }
+.fm-exam > .fm-body > .fm-answers { flex: 1 1 auto; min-height: 84px; overflow-y: auto; overscroll-behavior: contain; }
+.fm-exam > .fm-body > .fm-bigcard { flex: 0 0 auto; margin-bottom: 10px; }
+.fm-exam > .fm-body > .fm-cta { position: absolute; left: 0; right: 0; bottom: 0; }
 /* 3. The short rule under a question was decoration nobody could identify: it
    looked like a progress indicator that was not doing its job. The prompt is
    already separated by the kicker and the spacing. */
