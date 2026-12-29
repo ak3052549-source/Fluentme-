@@ -73,7 +73,7 @@ B2	D129	B	طارق	m	label	120	agree
 B2	D130	B	طارق	m	label	122	agree
 B2	D130	C	موظف البنك	m	label	117	agree
 B2	D131	A	نادية	f	label	200	agree
-B2	D131	C	موظفة البنك	f	label	117	disagree
+B2	D131	C	موظفة البنك	f	label	118	disagree
 B2	D132	A	صامي	m	label	143	agree
 B2	D132	B	نور	f	label	200	agree
 B2	D133	A	صامي	m	label	143	agree
@@ -88,7 +88,7 @@ B2	D137	A	هالة	f	label	199	agree
 B2	D137	B	باسم	m	label	120	agree
 B2	D138	A	كريم	m	label	144	agree
 B2	D138	B	داليا		none	202	undeterminable
-B2	D139	A	كريم	m	label	197	disagree
+B2	D139	A	كريم	m	label	120	agree
 B2	D139	C	المفتش	m	label	122	agree
 B2	D140	A	كريم	m	label	145	agree
 B2	D140	B	داليا		none	202	undeterminable
@@ -119,7 +119,7 @@ B2	D152	B	يوسف	m	label	118	agree
 B2	D153	A	مريم	f	label	200	agree
 B2	D153	B	طارق	m	label	118	agree
 B2	D154	A	مريم	f	label	202	agree
-B2	D154	C	المحرّر	m	label	202	disagree
+B2	D154	C	المحرّر	m	label	120	agree
 B2	D155	A	مريم	f	label	195	agree
 B2	D155	B	طارق	m	label	117	agree
 B2	D156	A	المحاوِر	m	label	143	agree
@@ -132,9 +132,9 @@ B2	D159	A	العامل	m	label	143	agree
 B2	D159	B	المدير	m	label	117	agree
 B2	D160	A	العامل	m	label	143	agree
 B2	D160	B	الممثّل	m	label	119	agree
-B2	D161	A	رئيس الجلسة	m	label	198	disagree
+B2	D161	A	رئيس الجلسة	m	label	202	disagree
 B2	D161	B	المحامي	m	label	120	agree
-B2	D161	C	الممثّل	m	label	204	disagree
+B2	D161	C	الممثّل	m	label	121	agree
 B2	D162	A	هنا		none	195	undeterminable
 B2	D162	B	المشرف	m	label	119	agree
 B2	D163	A	هنا		none	202	undeterminable
@@ -153,12 +153,12 @@ B2	D169	A	رامي	m	label	146	agree
 B2	D169	B	سلمى	f	label	202	agree
 B2	D170	A	رامي	m	label	145	agree
 B2	D170	B	الموظّفة	f	label	199	agree
-B2	D171	A	هناء	f	label	202	agree
-B2	D171	B	مريم	f	label	117	disagree
+B2	D171	A	هناء	f	label	204	agree
+B2	D171	B	مريم	f	label	202	agree
 B2	D172	A	هناء	f	label	206	agree
 B2	D172	B	طارق	m	label	121	agree
-B2	D173	A	رامي	m	label	144	agree
-B2	D173	B	هناء	f	label	119	disagree
+B2	D173	A	رامي	m	label	145	agree
+B2	D173	B	هناء	f	label	200	agree
 B2	D174	A	نادية	f	label	200	agree
 B2	D174	B	طارق	m	label	119	agree
 B2	D175	A	سلمى	f	label	199	agree
