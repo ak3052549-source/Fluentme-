@@ -182,24 +182,42 @@ export function Review({
                 </button>
             )}
 
-            {options.map((o, n) => (
-                <button
-                    type="button"
-                    key={n}
-                    disabled={pick !== null}
-                    className={'fm-choice fm-ar' + (pick !== null && n === answer ? ' fm-ok' : '') + (pick !== null && n === pick && n !== answer ? ' fm-no' : '')}
-                    onClick={() => {
-                        unlockSound();
-                        playCue(n === answer ? 'correct' : 'wrong');
-                        setPick(n);
-                        if (n === answer) setOk(ok + 1);
-                    }}
-                >
-                    {o}
-                    {pick !== null && n === answer && <span className="fm-mark"><Icon name="check" /></span>}
-                    {pick !== null && n === pick && n !== answer && <span className="fm-mark"><Icon name="cross" /></span>}
-                </button>
-            ))}
+            {/* Before the answer this is a list of four to choose from. After it,
+                there is nothing left to choose: the two that matter are the one he
+                picked and the one that was right, and they are shown as a pair. The
+                list used to stay, scroll inside the body and be cut off at the
+                verdict card's edge, so the learner saw one option out of four and
+                the screen read as broken rather than tight. */}
+            {pick === null ? (
+                options.map((o, n) => (
+                    <button
+                        type="button"
+                        key={n}
+                        className="fm-choice fm-ar"
+                        onClick={() => {
+                            unlockSound();
+                            playCue(n === answer ? 'correct' : 'wrong');
+                            setPick(n);
+                            if (n === answer) setOk(ok + 1);
+                        }}
+                    >
+                        {o}
+                    </button>
+                ))
+            ) : (
+                <div className="fm-revpair">
+                    <button type="button" className="fm-choice fm-ar fm-ok" disabled>
+                        {options[answer]}
+                        <span className="fm-mark"><Icon name="check" /></span>
+                    </button>
+                    {pick !== answer && (
+                        <button type="button" className="fm-choice fm-ar fm-no" disabled>
+                            {options[pick]}
+                            <span className="fm-mark"><Icon name="cross" /></span>
+                        </button>
+                    )}
+                </div>
+            )}
 
             </div>
             {pick !== null && (
