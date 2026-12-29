@@ -11,12 +11,12 @@ B1	D73	A	أنت		none	151	undeterminable
 B1	D73	B	صاحب الحكاية	m	label	119	agree
 B1	D74	A	أنت		none	149	undeterminable
 B1	D74	B	الجار	m	label	119	agree
-B1	D75	A	أنت		none	201	undeterminable
+B1	D75	A	أنت		none	151	undeterminable
 B1	D75	B	صديقك	m	label	120	agree
-B1	D76	A	أنت		none	204	undeterminable
+B1	D76	A	أنت		none	147	undeterminable
 B1	D76	B	صاحب الدكان	m	label	119	agree
-B1	D77	A	أنت		none	199	undeterminable
-B1	D77	B	المسؤول في المكتب	m	self	120	agree
+B1	D77	A	أنت		none	147	undeterminable
+B1	D77	B	المسؤول في المكتب	m	self	119	agree
 B1	D78	A	أنت		none	200	undeterminable
 B1	D78	B	صديقك	m	label	122	agree
 B1	D79	A	أنت	m	self	200	disagree
