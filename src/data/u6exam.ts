@@ -107,18 +107,18 @@ export const U6_EXAM = [
         "kind": "listen",
         "en": true,
         "listenIndex": 2,
-        "prompt": "In Listening 2, how does the customer want his hair cut?",
-        "options": ["Short all over, and short on top", "Short on the sides only", "Long on the sides and the top", "Not cut at all, just washed"],
+        "prompt": "In Listening 2, what does the customer want?",
+        "options": ["His money back", "Another size", "A different colour", "A new receipt"],
         "answer": 1,
-        "why": "\"Short on the sides, please. Not too short on top.\""
+        "why": "\"Do you want your money back, or another size?\" and the answer \"Another size, please. Do you have it in large?\""
     },
     {
         "kind": "listen",
         "en": true,
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the customer want?",
-        "options": ["His money back", "Another size", "A different colour", "A new receipt"],
+        "prompt": "In Listening 3, what does the shop assistant say about the brown one?",
+        "options": ["It is cheaper and smaller.", "It is bigger and made of leather.", "It is the same price as the black one.", "It is the only one left in the shop."],
         "answer": 1,
-        "why": "\"Do you want your money back, or another size?\" and the answer \"Another size, please.\""
+        "why": "\"It's bigger, and it's made of leather.\" The black one is the cheaper of the two, and the assistant says the brown one costs more, not the same."
     }
 ];
