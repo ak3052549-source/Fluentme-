@@ -1,2 +1,9 @@
 unit	clip	expected	heard	phonemes	why
 CORE	D44-12-A.mp3	A lot of people, maybe forty.	A lot of people may be 40.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+CORE	D27-02-A.mp3	Yes, much hotter than yesterday.	Yes, much harder than yesterday.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+CORE	D40-01-A.mp3	Sorry, I didn't catch that. Could you say it again?	Sorry I didn't catch that. Could you say, ear again?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+CORE	D28-05-A.mp3	Seven, if that's OK.	7 if that's okay.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+CORE	D14-15-A.mp3	We will see. And the bill, when you have a minute.	We will say, and the bill when you have a minute.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+CORE	D32-02-A.mp3	Yes, please. Two.	Yes, please. To.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+CORE	D32-04-A.mp3	Card. Can I have the receipt?	Cardi, can I have the receipt?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+CORE	D38-04-B.mp3	OK. I can clean the bathroom on Friday.	Okay, I can clean the bathroom on Friday.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

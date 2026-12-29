@@ -211,14 +211,27 @@ FEM_NAMES = {'مريم', 'هند', 'سلمى', 'ليلى', 'نور', 'رنا', '
 
 
 def roles():
-    """The role label for each speaker: dialogue -> speaker -> label."""
+    """The role label for each speaker: dialogue -> speaker -> label.
+
+    Read by key, not by the exact shape of the row. The pattern this replaced
+    matched only `D1: { a: '...', b: '...' }`, so every row written with the extra
+    r/d keys the app also carries (`D51: { a: ..., b: ..., r: ..., d: ... }`)
+    parsed as no label at all, and the check fell back to the letter's default
+    voice for those dialogues - the very thing it was rebuilt to stop doing. It
+    read most of the map and reported clean, which is the fault this project
+    keeps meeting.
+    """
     path = os.path.join(ROOT, 'src', 'listening.ts')
     if not os.path.exists(path):
         return {}
     s = io.open(path, encoding='utf-8').read()
     out = {}
-    for d, a, b in re.findall(r"(D\d+): \{ a: '([^']*)', b: '([^']*)' \}", s):
-        out[d] = {'A': a, 'B': b}
+    for m in re.finditer(r"(D\d+): \{([^}]*)\}", s):
+        row = {}
+        for k, v in re.findall(r"([a-z]): '([^']*)'", m.group(2)):
+            row[k.upper()] = v
+        if row:
+            out[m.group(1)] = row
     return out
 
 

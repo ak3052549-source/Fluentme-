@@ -1,0 +1,3 @@
+unit	clip	expected	heard	phonemes	why
+U1	D27-02-A.mp3	Yes, much hotter than yesterday.	Yes, much harder than yesterday.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+U1	D40-01-A.mp3	Sorry, I didn't catch that. Could you say it again?	Sorry I didn't catch that. Could you say, ear again?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

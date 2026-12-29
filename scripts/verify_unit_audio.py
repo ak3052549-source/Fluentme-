@@ -236,9 +236,17 @@ def _punct(text):
 
 def _numbers(text):
     """"""
-    # A currency sign is notation: the line says "three thousand two hundred" and
-    # the transcript writes "$3,200".
-    text = re.sub(r'[$\u00a3\u20ac]\s*(?=\d)', '', text or '')
+    # A currency sign is notation, and it carries the unit the line says out loud:
+    # the line says "thirty dollars" and the transcript writes "$30". Stripping the
+    # sign left "thirty" against "thirty dollars" and failed the line on a word the
+    # speaker had plainly said - six A1 lines in one unit - so the sign is expanded
+    # to its currency word instead of being dropped.
+    # "$9.30" is "nine dollars thirty": the dollars then the cents as a bare
+    # number, which is how the line says it and how the spelling step reads it.
+    text = re.sub(r'\$\s*(\d[\d,]*)\.(\d{2})\b', r'\1 dollars \2', text or '')
+    text = re.sub(r'\$\s*(\d[\d,]*)', r'\1 dollars', text)
+    text = re.sub(r'\u00a3\s*(\d[\d,]*)', r'\1 pounds', text)
+    text = re.sub(r'\u20ac\s*(\d[\d,]*)', r'\1 euros', text)
     # A percent sign is notation: the line says "five per cent" and the transcript
     # writes "5%". Expanded before the digits are spelled, so the two agree.
     text = re.sub(r'\s*%', ' per cent', text)
@@ -282,7 +290,9 @@ def _times(text):
     """
     def repl(m):
         return _spell(int(m.group(1))) + ' ' + _spell(int(m.group(2)))
-    text = re.sub(r'\b(\d{1,2})[.:](\d{2})\b', repl, text or '')
+    # A price is not a time: "$9.30" must reach the currency rule as digits,
+    # not be spelled into "nine thirty" here and leave the sign orphaned.
+    text = re.sub(r'(?<!\$)(?<!\$\s)\b(\d{1,2})[.:](\d{2})\b', repl, text or '')
     # A time written without a separator ("at 715") is the same notation with the
     # point dropped. Only after "at" is a four-digit run a time rather than a
     # number, so the rule stays where it can be checked.
@@ -365,6 +375,44 @@ def allowance_reason(expected_text, heard_text):
     return 'notation' if same else 'sound'
 
 
+CONTRACTIONS = [
+    (r"\bcan't\b", 'can not'), (r"\bwon't\b", 'will not'), (r"\bshan't\b", 'shall not'),
+    (r"n't\b", ' not'), (r"'re\b", ' are'), (r"'ll\b", ' will'), (r"'ve\b", ' have'),
+    (r"'d\b", ' would'), (r"'m\b", ' am'), (r"'s\b", ' is'),
+]
+
+
+def _contractions(text):
+    """A contraction and its expansion are the same words.
+
+    The recogniser writes "they are" where the line says "they're", and "do not"
+    where it says "don't". Both sides are folded to the expansion, so the pair is a
+    rule rather than an allowance - and a wrong word still fails, because only the
+    contraction is folded.
+    """
+    text = (text or '').lower()
+    for pat, rep in CONTRACTIONS:
+        text = re.sub(pat, rep, text)
+    return text
+
+
+def _currency(text):
+    """A price written as a symbol, as the words the line says.
+
+    The recogniser writes "$9.30" where the line says "nine dollars thirty", and
+    "$30" where it says "thirty dollars". Stripping the sign left the number alone
+    and the line failed on the unit word the speaker had plainly said; spelling the
+    decimals as a time left "$nine thirty". So the sign is expanded to its unit
+    before anything else reads the text: dollars then the cents, which is the order
+    the line speaks them in.
+    """
+    text = re.sub(r'\$\s*(\d[\d,]*)[.·](\d{2})\b', r'\1 dollars \2', text or '')
+    text = re.sub(r'\$\s*(\d[\d,]*)', r'\1 dollars', text)
+    text = re.sub(r'\u00a3\s*(\d[\d,]*)', r'\1 pounds', text)
+    text = re.sub(r'\u20ac\s*(\d[\d,]*)', r'\1 euros', text)
+    return text
+
+
 def phon_close(expected_text, heard_text):
     """Exact phonemes pass. Otherwise one word may differ, by two phonemes or less.
 
@@ -380,8 +428,8 @@ def phon_close(expected_text, heard_text):
     # the recogniser inserted is not a word the clip got wrong.
     # Both sides go through the same normaliser: the card is never rewritten, and
     # a number the transcript spells the other way is not the clip getting it wrong.
-    a = phon_words(_spelling(_punct(_numbers(expected_text))))
-    b = phon_words(_spelling(_punct(_numbers(heard_text))))
+    a = phon_words(_spelling(_punct(_numbers(_currency(_contractions(expected_text))))))
+    b = phon_words(_spelling(_punct(_numbers(_currency(_contractions(heard_text))))))
     if a == b:
         return True, None
     # The recogniser writes "infer" as "in fur" and "a cross" as "across". The

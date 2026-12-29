@@ -23,3 +23,12 @@ B1U8	D92.32	B	addresses A, who is female, with a masculine form
 B1U8	D92.45	A	addresses B, who is male, with a feminine form
 C2U13	D354.14	B	addresses A, who is female, with a masculine form
 C2U21	D378.14	B	addresses A, who is female, with a masculine form
+B2U9	D122.9	C	addresses A, who is male, with a feminine form
+B2U9	D122.21	C	addresses A, who is male, with a feminine form
+B2U11	D128.22	A	addresses C, who is male, with a feminine form
+B2U12	D130.18	B	addresses C, who is male, with a feminine form
+B2U13	D133.3	C	addresses A, who is male, with a feminine form
+B2U15	D139.1	C	addresses A, who is male, with a feminine form
+B2U15	D139.5	C	addresses A, who is male, with a feminine form
+B2U15	D139.11	C	addresses A, who is male, with a feminine form
+B2U18	D148.3	C	addresses A, who is male, with a feminine form

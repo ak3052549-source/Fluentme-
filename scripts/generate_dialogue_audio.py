@@ -298,7 +298,10 @@ def main():
                     entry['heard'] = V.hear(path)
                     entry['src'] = 'single'
                     V._save_cache(cache_path, cache)
-                ok, note = V.phon_close(line['en'], V._numbers(V._times(entry['heard'])))
+                # phon_close normalises both sides itself. Normalising the transcript
+                # first ran the price/time rules twice, and "$9.30" reached them as
+                # "$nine point three zero" - a notation the rules no longer recognise.
+                ok, note = V.phon_close(line['en'], entry['heard'])
                 if not ok:
                     # The same narrow rule the word clips use: a transcript that is
                     # MISSING an article the line has is the recogniser's habit. A

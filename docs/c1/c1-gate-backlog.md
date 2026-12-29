@@ -203,3 +203,12 @@ unit's record for the pass.
 C1U32, 2026-12-18. Every check green, the three scripts read line by line against the criterion with
 no line failing it, the grammar box's wrong options wrong in the form itself, and no exam item keying
 on a card or an exercise. Nothing was changed, so this entry is the unit's record for the pass.
+
+## B2U2: one address finding, allowed 1 on 29 December 2026
+
+D99 line 10 addresses a man with «انظري» instead of «انظر» («انظري إلى الأعلى: الأثر فوق
+الحمّام على السقف...»). It surfaced when speaker_gender_test's role map began reading the
+label rows written with the r/d keys: before that widening, D99's labels were invisible and
+the check fell back to the letter's default voice, so the line read as addressed to a woman.
+It is a real fault and it is on the list to fix, not to keep: the allowance is 1 and the row
+goes when the line is corrected.

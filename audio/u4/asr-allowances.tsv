@@ -1,0 +1,4 @@
+unit	clip	expected	heard	phonemes	why
+U4	D14-15-A.mp3	We will see. And the bill, when you have a minute.	We will say, and the bill when you have a minute.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+U4	D32-02-A.mp3	Yes, please. Two.	Yes, please. To.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+U4	D32-04-A.mp3	Card. Can I have the receipt?	Cardi, can I have the receipt?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

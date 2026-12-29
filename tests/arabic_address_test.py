@@ -240,7 +240,7 @@ def main():
     # no allowance at all, so every unit written from 20 onward is enforced from
     # its first commit.
     ALLOWANCE = {'B1U4': 3, 'B1U5': 8, 'B1U6': 4, 'B1U7': 3, 'B1U8': 1, 'B1U9': 1,
-                 'B2U5': 1, 'B2U9': 1}
+                 'B2U5': 1, 'B2U9': 1, 'B2U2': 1}
     counts = {}
     for unit, did, i, why, text in bad:
         counts[unit] = counts.get(unit, 0) + 1
