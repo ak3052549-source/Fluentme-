@@ -112,6 +112,13 @@ def main():
         bad.append('Learn.tsx never loads the level the card needs')
     if 'جارٍ تحميل البطاقة' not in src:
         bad.append('there is no loading screen: a slow load would look like an empty card')
+    # The word layout reads its options off a memo that has to follow the word, not
+    # only the card: a card whose level loads first has word null at mount, and a
+    # memo keyed on the card alone kept the null and threw reading .list.
+    if 'word && opts ? opts.list' not in src:
+        bad.append('the word layout reads .list off a list that may not exist yet')
+    if 'word && word.id]' not in src:
+        bad.append('the distractor list is not keyed on the word, so it goes stale when a level loads')
     if 'تعذّر تحميل البطاقة' not in src or 'حاول مرة أخرى' not in src:
         bad.append('a failed load has no message and no retry')
     for b in bad:

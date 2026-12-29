@@ -167,7 +167,12 @@ export function Review({
     };
     const word = parts && parts.kind === 'word' ? wordById(parts.id) : null;
     const gram = parts && parts.kind === 'grammar' ? D.grammar.find((x: any) => x.id === parts.id) : null;
-    const opts = useMemo(() => (word ? wordOptions(word) : null), [card]);
+    // The distractor list follows the word, not only the card. When a card's level
+    // has to be loaded first, the card mounts with word null and the word arrives a
+    // render later; a memo keyed on the card alone then kept its null and the word
+    // layout read .list off it - "Cannot read properties of null (reading 'list')",
+    // the screen boundary's «حدث خطأ». The card's id is what the list depends on.
+    const opts = useMemo(() => (word ? wordOptions(word) : null), [card, word && word.id]);
 
     if (!queue.length) {
         return (
@@ -251,7 +256,7 @@ export function Review({
         );
     }
 
-    const options = word ? opts!.list : [];
+    const options = word && opts ? opts.list : [];
     const answer = word ? opts!.answer : 0;
 
     return (
