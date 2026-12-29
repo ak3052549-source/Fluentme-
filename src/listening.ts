@@ -235,7 +235,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D243: [
         { q: "In Listening 1, how much of the reply can be checked?", options: ["One.", "Two.", "Three.", "None."], answer: 0, why: "\"So the reply carries one checkable claim, and the rhetoric gets one paragraph.\"" },
-        { q: "Who will speak to the guidance that never came?", options: ["Two clerks.", "The chair.", "The reviewer.", "The office."], answer: 0, why: "\"The minutes prove the date, and one clerk will testify to the guidance that never reached the clerks.\"" },
+        { q: "Who will speak to the guidance that never came?", options: ["One clerk.", "The chair.", "The reviewer.", "The office."], answer: 0, why: "\"The minutes prove the date, and one clerk will testify to the guidance that never reached the clerks.\"" },
         { q: "What should the first paragraph be?", options: ["The cost.", "The delay.", "The error.", "The claim."], answer: 0, why: "\"Then be diplomatic in the first paragraph and blunt in the third.\"" },
     ],
     D244: [
