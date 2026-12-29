@@ -137,7 +137,7 @@ export const B2U29_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the man say the swelling is not?",
+        "prompt": "In Listening 1, what does the woman say the swelling is not?",
         "options": [
             "The bruise.",
             "The measure.",

@@ -164,7 +164,7 @@ export const B2U27_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the man say about standing out?",
+        "prompt": "In Listening 3, what does the woman say about standing out?",
         "options": [
             "It is never the one who decided to.",
             "It is always the loudest actor.",

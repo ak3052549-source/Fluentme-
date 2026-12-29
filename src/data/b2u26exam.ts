@@ -136,12 +136,12 @@ export const B2U26_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the man say about the bowls that are not straight?",
+        "prompt": "In Listening 1, what does the woman say about the bowls that are not straight?",
         "options": [
-            "He keeps them, and a collector would keep neither.",
-            "He gives them to the society at the end of the year.",
+            "She keeps them, and a collector would keep neither.",
+            "She gives them to the society at the end of the year.",
             "The kiln broke them in the second firing of the week.",
-            "He has no cupboard left in the workshop for them."
+            "She has no cupboard left in the workshop for them."
         ],
         "answer": 0,
         "why": "\"The straight ones are in the cupboard. These are the ones I keep, and a collector would keep neither.\"",

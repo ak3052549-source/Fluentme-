@@ -136,12 +136,12 @@ export const B2U32_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what did the man actually tell the group?",
+        "prompt": "In Listening 1, what did the woman actually tell the group?",
         "options": [
-            "That the woman had got the job.",
-            "That the woman had an interview.",
-            "That the woman had told her mother.",
-            "That the woman wanted space."
+            "That the man had got the job.",
+            "That the man had an interview.",
+            "That the man had told his mother.",
+            "That the man wanted space."
         ],
         "answer": 1,
         "why": "\"I told them you had an interview. Not that you got it.\"",

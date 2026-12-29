@@ -138,7 +138,7 @@ export const B2U13_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the man want this location?",
+        "prompt": "In Listening 1, why does the woman want this location?",
         "options": [
             "Because the bus stops there.",
             "Because the rent is four thousand.",

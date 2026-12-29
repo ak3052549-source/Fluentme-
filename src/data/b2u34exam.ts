@@ -164,7 +164,7 @@ export const B2U34_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the man say the hole in the scarf is?",
+        "prompt": "In Listening 3, what does the woman say the hole in the scarf is?",
         "options": [
             "The reason it cannot be claimed.",
             "A mistake in the description.",
