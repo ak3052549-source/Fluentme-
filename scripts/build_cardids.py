@@ -19,8 +19,21 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 
 
+def level_of_file(name):
+    """The level a data file belongs to.
+
+    A2 to C2 name themselves. Everything else is A1: core.ts is the core the app
+    ships with, u1-u9 and t05-t29 are its units and texts. The review queue spans
+    every level a learner has studied, and the screen can only draw a card whose
+    bank is loaded, so each id has to carry the level whose bank it needs.
+    """
+    m = re.match(r'(a2|b1|b2|c1|c2)', name)
+    return m.group(1).upper() if m else 'A1'
+
+
 def main():
     words, grammar = set(), set()
+    level = {}
     for path in sorted(glob.glob(os.path.join(DATA, '*.ts'))):
         s = open(path, encoding='utf-8').read()
         if 'export const' not in s:
@@ -34,10 +47,13 @@ def main():
             if isinstance(n, dict):
                 i = n.get('id')
                 if isinstance(i, str):
+                    lv = level_of_file(os.path.basename(path))
                     if re.fullmatch(r'[A-Z0-9]+-\d+', i):
                         words.add(i)
+                        level.setdefault(i, lv)
                     elif re.fullmatch(r'[A-Z0-9]*G\d+', i):
                         grammar.add(i)
+                        level.setdefault(i, lv)
                 for v in n.values():
                     walk(v)
             elif isinstance(n, list):
@@ -52,7 +68,15 @@ def main():
         fh.write('// only the level the learner has loaded.\n')
         fh.write("export const WORD_IDS = new Set(`%s`.split(' '));\n" % ' '.join(sorted(words)))
         fh.write("export const GRAMMAR_IDS = new Set(`%s`.split(' '));\n" % ' '.join(sorted(grammar)))
-    print('wrote %s: %d word ids, %d grammar ids' % (out, len(words), len(grammar)))
+        # The level each id needs loaded before its card can be drawn. A card from
+        # a level that is not loaded used to render «قاعدة:» with nothing after it:
+        # the id list said the card was alive, so nothing skipped it, and D held no
+        # content for it. The level is read from the file the id was found in.
+        fh.write('\n')
+        fh.write('// The level whose bank must be loaded before a card can be drawn.\n')
+        fh.write('export const LEVEL_OF: Record<string, string> = JSON.parse(`%s`);\n'
+                 % json.dumps(level, sort_keys=True, separators=(',', ':')))
+    print('wrote %s: %d word ids, %d grammar ids, %d levels' % (out, len(words), len(grammar), len(level)))
 
 
 if __name__ == '__main__':

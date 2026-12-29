@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Mixed } from './bidi';
-import { D } from './data';
+import { D, ensureLevel, levelLoaded } from './data';
 import { Icon } from './icons';
 import { answersText, fmt, missCardText, missLeftText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
@@ -9,7 +9,7 @@ import { orderOptions } from './optorder';
 import { avoidGlosses, sameGloss } from './meaning';
 import { playCue, unlockSound } from './sfx';
 import { dueList, Grade, splitKey } from './srs';
-import { resolvesCard } from './cardkeys';
+import { levelOfCard, resolvesCard } from './cardkeys';
 import { SOUND_GROUPS, Pair } from './sounds';
 import { LISTEN_QUESTIONS, roleLabel } from './listening';
 
@@ -120,6 +120,44 @@ export function Review({
     useEffect(() => {
         if (card && !resolvesCard(card)) setI((n) => n + 1);
     }, [card]);
+    // A card from a level whose bank has not arrived has nothing to draw: the
+    // content lives in that level's bank, and D holds only the core plus the banks
+    // that have landed. Before this, the card fell through to the word layout with
+    // no word, printed «قاعدة:» with no title and drew no option - the empty card
+    // seen three times on a real device. Skipping it is not the answer: the schedule
+    // says the card is due, and a skip drops a real review. The bank is loaded and
+    // the card waits, with a screen that says so rather than a blank one.
+    const needLevel = card ? levelOfCard(card) : null;
+    const [waiting, setWaiting] = useState<string | null>(null);
+    const [loadFailed, setLoadFailed] = useState(false);
+    const [, setArrived] = useState(0);
+    const [retry, setRetry] = useState(0);
+    useEffect(() => {
+        if (!card || !needLevel || levelLoaded(needLevel)) {
+            setWaiting(null);
+            setLoadFailed(false);
+            return;
+        }
+        let live = true;
+        setWaiting(needLevel);
+        setLoadFailed(false);
+        ensureLevel(needLevel)
+            .then(() => {
+                if (!live) return;
+                setWaiting(null);
+                // The merge filled D; this re-renders so the card can be read from it.
+                setArrived((n) => n + 1);
+            })
+            .catch(() => {
+                if (!live) return;
+                setWaiting(null);
+                setLoadFailed(true);
+            });
+        return () => {
+            live = false;
+        };
+    }, [card, needLevel, retry]);
+
     // Leaving the screen with a card open stamps it, so it sorts behind the cards
     // not yet seen today instead of staying at the head of the queue. It is not a
     // grade: the schedule keeps its interval, only the order moves.
@@ -141,6 +179,39 @@ export function Review({
                     <h2 className="fm-bigh">لا شيء بانتظارك</h2>
                     <p className="fm-dim">أكمل درسًا، وعند حلول موعد المراجعة ستجد الكلمات والقواعد هنا.</p>
                     <button type="button" className="fm-cta" onClick={onExit}>حسنًا</button>
+                </div>
+                </div>
+            </div>
+        );
+    }
+
+    // A failed load is a phone on a bad connection, not an exotic case: the card
+    // says so and offers a retry, and the X still leaves the review.
+    if (loadFailed) {
+        return (
+            <div className="fm-screen fm-fill">
+                <Top title="مراجعة اليوم" onExit={leave} />
+                <div className="fm-body">
+                <div className="fm-bigcard fm-center">
+                    <div className="fm-big"><Icon name="cross" /></div>
+                    <h2 className="fm-bigh">تعذّر تحميل البطاقة</h2>
+                    <p className="fm-dim">هذه البطاقة من مستوى لم يُحمَّل بعد. تحقّق من الاتصال ثم أعد المحاولة.</p>
+                    <button type="button" className="fm-cta" onClick={() => setRetry((n) => n + 1)}>حاول مرة أخرى</button>
+                </div>
+                </div>
+            </div>
+        );
+    }
+
+    if (waiting) {
+        return (
+            <div className="fm-screen fm-fill">
+                <Top title="مراجعة اليوم" onExit={leave} />
+                <div className="fm-body">
+                <div className="fm-bigcard fm-center">
+                    <div className="fm-big"><Icon name="review" /></div>
+                    <h2 className="fm-bigh">جارٍ تحميل البطاقة</h2>
+                    <p className="fm-dim">هذه البطاقة من مستوى آخر، ويُحمَّل الآن.</p>
                 </div>
                 </div>
             </div>
