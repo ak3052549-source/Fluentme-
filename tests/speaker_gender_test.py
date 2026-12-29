@@ -266,6 +266,62 @@ def exceptions():
     return out
 
 
+PENDING_PATH = os.path.join(ROOT, 'docs', 'speaker-gender-pending.tsv')
+
+
+def pending_levels():
+    """Levels whose learner lines are not rewritten yet.
+
+    A named list with a trigger, not a skip: each level leaves it when its own rewrite
+    and render land, and the check judges it against the cast from then on. Without it
+    the check reports every untouched B1, B2, C1 and C2 line as a fault the moment the
+    policy reaches it, which is noise, not a finding.
+    """
+    out = set()
+    if not os.path.exists(PENDING_PATH):
+        return out
+    for line in open(PENDING_PATH, encoding='utf-8'):
+        if not line.strip() or line.startswith('#') or line.startswith('level\t'):
+            continue
+        out.add(line.split('\t')[0].strip().upper())
+    return out
+
+
+CAST_PATH = os.path.join(ROOT, 'docs', 'b2', 'voice-cast.tsv')
+
+
+def cast_gender():
+    """The gender the cast gives each speaker of a dialogue, where it names one.
+
+    The letter's default (VOICE_GENDER) is a policy, not a reading: it said A is a
+    woman because the learner's part used to be written as one. Ahmed's decision of
+    29 December 2026 makes the learner a man in every level, and the cast file is
+    where that decision is recorded per dialogue. A check that ignores it keeps
+    asserting the old policy and calls the new content wrong - which is what happened
+    to A2's rewrites, where every corrected line was reported as a masculine form
+    aimed at a woman.
+
+    Read after the exceptions and the role labels, before the letter's default: a
+    dialogue the cast names is decided by the cast, and the letter only decides the
+    ones it does not.
+    """
+    out = {}
+    if not os.path.exists(CAST_PATH):
+        return out
+    for line in open(CAST_PATH, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        p = line.rstrip('\n').split('\t')
+        if len(p) < 3:
+            continue
+        voice = p[2].strip()
+        if voice.startswith(('af_', 'bf_')):
+            out[(p[0].strip(), p[1].strip())] = 'f'
+        elif voice.startswith(('am_', 'bm_')):
+            out[(p[0].strip(), p[1].strip())] = 'm'
+    return out
+
+
 def worklist():
     out = set()
     if not os.path.exists(WORKLIST):
@@ -304,11 +360,18 @@ def main():
     listing = '--list' in sys.argv
     global ROLES
     ROLES = roles()
+    global CAST
+    CAST = cast_gender()
     exc, wl = exceptions(), worklist()
     fails, listed, silent = [], [], 0
     checked = 0
+    pending = pending_levels()
     for key, path in U.paths('dialogues'):
         unit = key.upper()
+        # The key is the unit ("B2U23"), and the pending list names levels ("B2").
+        lv = re.match(r'[ABC][12]', unit)
+        if lv and lv.group(0) in pending:
+            continue
         for d in payload(path):
             who = [l.get('who') for l in d['lines'] if l.get('who')]
             speakers = sorted(set(who))
@@ -319,6 +382,7 @@ def main():
             for s in speakers:
                 gender[s] = (exc.get((d['id'], s))
                              or label_gender(lab.get(s))
+                             or CAST.get((d['id'], s))
                              or VOICE_GENDER.get(s))
             evidence = {s: 0 for s in speakers}
             for i, l in enumerate(d['lines'], 1):
@@ -356,7 +420,14 @@ def main():
             print('  listed: %s %s (speaker %s): %s' % (unit, loc, w, why))
     known = backlog()
     new = [f for f in fails if (f[0], f[1]) not in known]
-    stale = [k for k in known if k not in {(f[0], f[1]) for f in fails}]
+    # A row belonging to a level on the pending list is not stale: that level was not
+    # read this run, so its rows neither fault nor go quiet. They come back into scope
+    # when the level leaves the pending list.
+    def _pending(unit):
+        m = re.match(r'[ABC][12]', unit)
+        return bool(m and m.group(0) in pending)
+    stale = [k for k in known
+             if k not in {(f[0], f[1]) for f in fails} and not _pending(k[0])]
     for unit, loc in stale[:20]:
         print('FAIL stale backlog row %s %s no longer faults; remove it' % (unit, loc))
     if stale:

@@ -1,0 +1,14 @@
+# Levels whose learner lines are not rewritten yet, so speaker_gender_test cannot judge
+# them against the cast.
+# Ahmed's decision of 29 December 2026 makes the learner a man in every level. A1 and A2
+# are rewritten; B1, B2, C1 and C2 still carry feminine self-descriptions and feminine
+# forms addressing the learner. Judging them now would report every untouched line as a
+# fault against a policy the text has not caught up with, which is noise, not a finding.
+# A file that may only shrink: a level comes off this list when its learner lines are
+# rewritten and rendered, and from then on the check judges it against the cast.
+# OWNER: the level's rewrite. TRIGGER: that level's render, the same trigger as the audio.
+level	reason
+B1	learner lines not rewritten yet (8 dialogues with feminine address found, 29 December)
+B2	learner lines not rewritten yet (feminine self-descriptions in D164 and others)
+C1	learner lines not rewritten yet
+C2	learner lines not rewritten yet

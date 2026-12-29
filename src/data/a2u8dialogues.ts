@@ -10,7 +10,7 @@ export const A2U8_DIALOGUES = [
         "book_ref": "",
         "lines": [
             { "who": "A", "en": "Hello. Is that the dentist's? I need an appointment, if there is one this week.", "ar": "أهلًا. هذه عيادة طبيب الأسنان؟ أحتاج موعدًا، إن وُجد هذا الأسبوع." },
-            { "who": "B", "en": "Of course. Are you free on Tuesday?", "ar": "بالتأكيد. هل أنتِ متفرّغة الثلاثاء؟" },
+            { "who": "B", "en": "Of course. Are you free on Tuesday?", "ar": "بالتأكيد. هل أنت متفرّغ الثلاثاء؟" },
             { "who": "A", "en": "I am at work on Tuesday, because it is a weekday. Could you find me a slot after six?", "ar": "أنا في العمل الثلاثاء، لأنه يوم عمل. هل تجد لي موعدًا بعد السادسة؟" },
             { "who": "B", "en": "Yes, at six sharp. Shall I write it down for you?", "ar": "نعم، في السادسة بالضبط. هل أكتبه لك؟" },
             { "who": "A", "en": "Please do. Can I book the same day next week?", "ar": "من فضلك. هل يمكنني الحجز في اليوم نفسه الأسبوع القادم؟" },
@@ -33,7 +33,7 @@ export const A2U8_DIALOGUES = [
             { "who": "A", "en": "Hello, it is about next week. I want to arrange two things.", "ar": "أهلًا، الأمر بخصوص الأسبوع القادم. أريد أن أرتّب أمرين." },
             { "who": "B", "en": "Go ahead. My calendar is open in front of me.", "ar": "تفضّل. تقويمي مفتوح أمامي." },
             { "who": "A", "en": "First, the dentist. I need an appointment, and I would like a slot in the morning if you have one.", "ar": "أولًا، طبيب الأسنان. أحتاج موعدًا، وأريد موعدًا متاحًا في الصباح إن كان عندك." },
-            { "who": "B", "en": "Tuesday is full. There is a free slot at noon on Thursday, though. Is that a weekday you can spare?", "ar": "الثلاثاء مكتمل. لكن هناك موعد متاح عند الظهر يوم الخميس. هل هذا يوم عمل تستطيعين أن تتيحيه؟" },
+            { "who": "B", "en": "Tuesday is full. There is a free slot at noon on Thursday, though. Is that a weekday you can spare?", "ar": "الثلاثاء مكتمل. لكن هناك موعد متاح عند الظهر يوم الخميس. هل هذا يوم عمل تستطيع أن تتيحه؟" },
             { "who": "A", "en": "Thursday is fine. Please book it and send me a reminder, because I always forget.", "ar": "الخميس مناسب. من فضلك احجزه وأرسل لي تذكيرًا، لأني أنسى دائمًا." },
             { "who": "B", "en": "Done. I will leave you a voicemail as a reminder, and answer your message today.", "ar": "تم. سأترك لك رسالة صوتية كتذكير، وأردّ على رسالتك اليوم." },
             { "who": "A", "en": "Thank you. Second, my sister's wedding is on the Saturday after next, and my aunt will host it.", "ar": "شكرًا. ثانيًا، زفاف أختي في السبت بعد القادم، وخالتي ستستضيفه." },

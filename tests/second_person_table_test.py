@@ -64,10 +64,15 @@ def cast_of(dialogue, roles):
         return {}, None
     lab = roles.get(dialogue['id'], {})
     exc, _ = G.exceptions(), None
+    # The cast file is where Ahmed's decision (the learner is a man in every level)
+    # is recorded per dialogue, so it decides before the letter's default. Without it
+    # this check called every corrected A2 line a masculine form aimed at a woman.
+    cast = G.cast_gender()
     gender = {}
     for s in speakers:
         gender[s] = (exc.get((dialogue['id'], s))
                      or G.label_gender(lab.get(s))
+                     or cast.get((dialogue['id'], s))
                      or G.VOICE_GENDER.get(s))
     return gender, speakers
 

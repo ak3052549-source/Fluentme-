@@ -8,7 +8,7 @@ export const A2U7_DIALOGUES = [
         "scene_ar": "في المساء. تطبخ وحدك في البيت حين يرن الهاتف، فيحكي لك جارك عن تسريب.",
         "book_ref": "",
         "lines": [
-            { "who": "B", "en": "You look tired. What happened?", "ar": "تبدو متعبة. ماذا حدث؟" },
+            { "who": "B", "en": "You look tired. What happened?", "ar": "أنت متعب اليوم. ماذا حدث؟" },
             { "who": "A", "en": "I was alone at home and cooking when the phone rang.", "ar": "كنت وحدي في البيت وأطبخ حين رن الهاتف." },
             { "who": "B", "en": "Who was it?", "ar": "من كان؟" },
             { "who": "A", "en": "My neighbour. She was shouting, and the noise was terrible.", "ar": "جاري. كانت تصيح، والضوضاء كانت فظيعة." },
@@ -18,8 +18,8 @@ export const A2U7_DIALOGUES = [
             { "who": "A", "en": "I switched off the electricity and put a bowl under the leak, because I spilled some water on the floor.", "ar": "أطفأت الكهرباء ووضعت وعاءً تحت التسريب، لأني سكبت بعض الماء على الأرض." },
             { "who": "B", "en": "And then?", "ar": "ثم ماذا؟" },
             { "who": "A", "en": "I lit a candle, and I was careful not to burn my hand. I called a repair man, and he came at midnight. I was almost asleep when he knocked.", "ar": "أشعلت شمعة، وكنت حريصة ألا أحرق يدي. اتصلت برجل إصلاح، وجاء في منتصف الليل. كنت على وشك النوم حين قرع الباب." },
-            { "who": "B", "en": "You were lucky he came.", "ar": "كنتِ محظوظة لأنه جاء." },
-            { "who": "A", "en": "Yes. Now the floor is dry, and I am tired.", "ar": "نعم. الآن الأرض جافة، وأنا متعبة." }
+            { "who": "B", "en": "You were lucky he came.", "ar": "كنت محظوظًا لأنه جاء." },
+            { "who": "A", "en": "Yes. Now the floor is dry, and I am tired.", "ar": "نعم. الآن الأرض جافة، وأنا متعب." }
         ]
     },
     {
@@ -29,7 +29,7 @@ export const A2U7_DIALOGUES = [
         "scene_ar": "نفس المساء ونفس المكالمة، بسرعة الكلام العادية، وفيه انقطاع الكهرباء والعاصفة ووصول رجل الإصلاح.",
         "book_ref": "",
         "lines": [
-            { "who": "B", "en": "You look tired this morning. What happened last night?", "ar": "تبدو متعبة هذا الصباح. ماذا حدث ليلة أمس؟" },
+            { "who": "B", "en": "You look tired this morning. What happened last night?", "ar": "أنت متعب هذا الصباح. ماذا حدث ليلة أمس؟" },
             { "who": "A", "en": "I was cooking dinner while the radio was on. Then the phone rang, and after that everything happened at once.", "ar": "كنت أطبخ العشاء بينما المذياع يعمل. ثم رن الهاتف، وبعد ذلك حدث كل شيء في وقت واحد." },
             { "who": "B", "en": "Who was on the phone?", "ar": "من كان على الهاتف؟" },
             { "who": "A", "en": "My neighbour from the flat above. She was shouting over the noise of the water.", "ar": "جاري من الشقة العليا. كانت تصيح فوق ضوضاء الماء." },
@@ -45,7 +45,7 @@ export const A2U7_DIALOGUES = [
             { "who": "A", "en": "The repair man. He was almost an hour late, and he came at midnight.", "ar": "رجل الإصلاح. كان متأخرًا نحو ساعة، وجاء في منتصف الليل." },
             { "who": "B", "en": "Did he repair the leak?", "ar": "هل أصلح التسريب؟" },
             { "who": "A", "en": "Yes, he did. He worked for a whole hour, and now the tap is dry. My daughter was crying about the water, and I was afraid she would burn her hand on the candle.", "ar": "نعم. عمل ساعة كاملة، والآن الصنبور جاف. كانت ابنتي تبكي بسبب الماء، وكنت خائفة أن تحرق يدها بالشمعة." },
-            { "who": "B", "en": "You were lucky he came.", "ar": "كنتِ محظوظة لأنه جاء." },
+            { "who": "B", "en": "You were lucky he came.", "ar": "كنت محظوظًا لأنه جاء." },
             { "who": "A", "en": "I was nearly asleep on the chair when he finished, and then I was awake until two. I dreamt about water all night.", "ar": "كنت على وشك النوم على الكرسي حين انتهى، ثم بقيت مستيقظة حتى الثانية. حلمت بالماء طوال الليل." },
             { "who": "B", "en": "And the storm? The wind was very strong, and the children were laughing outside.", "ar": "والعاصفة؟ كانت الريح قوية جدًا، وكان الأطفال يضحكون في الخارج." },
             { "who": "A", "en": "I know. I locked the door, my umbrella is broken, and I walked alone to work this morning instead of taking the bus, because I did not catch it. The storm finished an hour ago.", "ar": "أعرف. أقفلت الباب، ومظلتي مكسورة، ومشيت وحدي إلى العمل هذا الصباح بدلًا من أن آخذ الأتوبيس، لأني لم ألحق به. انتهت العاصفة قبل ساعة." }

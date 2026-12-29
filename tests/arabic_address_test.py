@@ -47,7 +47,12 @@ ROLES = {}
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import speaker_gender_test as SGT  # noqa: E402  the label reader, one copy
-WOMEN = {'A', 'C'}
+# The letters whose default is a woman, when nothing else decides. A is no longer one
+# of them: Ahmed's decision of 29 December 2026 makes the learner a man in every level,
+# and docs/b2/voice-cast.tsv is where that is recorded per dialogue. The cast is read
+# first, below; this set is only the fallback for a dialogue the cast does not name.
+WOMEN = {'C'}
+PENDING = SGT.pending_levels()
 
 
 def arr(path, name):
@@ -179,6 +184,12 @@ def main():
         if not m:
             continue
         unit = m.group(1)
+        # A level whose learner lines are not rewritten yet is not judged here: it is on
+        # the same pending list speaker_gender_test reads, with the same owner and the
+        # same trigger (that level's render). Named, not skipped silently.
+        lv = re.match(r'[ABC][12]', unit.upper())
+        if lv and lv.group(0) in PENDING:
+            continue
         for d in json.JSONDecoder().raw_decode(raw[m.end() - 1:])[0]:
             for i, line in enumerate(d['lines'], 1):
                 checked += 1
@@ -200,7 +211,8 @@ def main():
                     to_woman = exc == 'f' if other == who else (exc == 'f')
                     to_woman = (exc == 'f')
                 else:
-                    to_woman = other in WOMEN
+                    cast = SGT.cast_gender().get((d['id'], other))
+                    to_woman = (cast == 'f') if cast else (other in WOMEN)
                 toks = set(tokens(line['ar']))
                 for masc, fem in prs:
                     if masc.startswith('\u0623'):

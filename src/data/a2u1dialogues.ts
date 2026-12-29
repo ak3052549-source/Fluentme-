@@ -21,7 +21,7 @@ export const A2U1_DIALOGUES = [
             { "who": "A", "en": "I understand. Could you introduce me to the team later?", "ar": "فهمت. هل يمكنك أن تعرّفني على الفريق لاحقًا؟" },
             { "who": "B", "en": "Of course. The entrance is behind you, and reception is on the first floor.", "ar": "طبعًا. المدخل خلفك، والاستقبال في الطابق الأول." },
             { "who": "A", "en": "Thank you. Could you speak slowly, please? I want to understand everything.", "ar": "شكرًا. هل يمكنك أن تتحدث ببطء من فضلك؟ أريد أن أفهم كل شيء." },
-            { "who": "B", "en": "Sure. Come with me and I will show you the office.", "ar": "بالتأكيد. تعالي معي وسأريك المكتب." }
+            { "who": "B", "en": "Sure. Come with me and I will show you the office.", "ar": "بالتأكيد. تعال معي وسأريك المكتب." }
         ]
     },
     {
@@ -39,18 +39,18 @@ export const A2U1_DIALOGUES = [
             { "who": "A", "en": "Good. I introduced myself to the staff at reception, but I didn't hear your name.", "ar": "جيد. عرّفت نفسي على الطاقم في الاستقبال، لكني لم أسمع اسمك." },
             { "who": "B", "en": "Omar. O-m-a-r. It's on the door too, if you forget.", "ar": "عمر. ع-م-ا-ر. وهو على الباب أيضًا إن نسيتِ." },
             { "who": "A", "en": "Got it. And how do you spell the manager's name? I want it right on the form.", "ar": "فهمت. وكيف تتهجّى اسم المدير؟ أريده صحيحًا في النموذج." },
-            { "who": "B", "en": "Here, I'll write it for you. Put your signature at the bottom, leave the document at reception and ask for a photocopy; they'll make one for you.", "ar": "تفضّلي، سأكتبه لك. ضعي توقيعك في الأسفل، واتركي المستند في الاستقبال، واطلبي نسخة مصوّرة؛ سيصنعون لك واحدة."},
+            { "who": "B", "en": "Here, I'll write it for you. Put your signature at the bottom, leave the document at reception and ask for a photocopy; they'll make one for you.", "ar": "تفضّل، سأكتبه لك. ضع توقيعك في الأسفل، واترك المستند في الاستقبال، واطلب نسخة مصوّرة؛ سيصنعون لك واحدة."},
             { "who": "A", "en": "Could I borrow a pen? I have nothing to write with.", "ar": "هل يمكنني استعارة قلم؟ لا شيء معي أكتب به." },
             { "who": "B", "en": "Sure. I can lend you mine, but don't lose it.", "ar": "بالتأكيد. أستطيع أن أعيرك قلمي، لكن لا تفقديه." },
             { "who": "A", "en": "Sorry - this word is new to me. What does it mean?", "ar": "عذرًا، هذه الكلمة جديدة عليّ. ماذا تعني؟" },
             { "who": "B", "en": "Which one? ... Ah, that's the day you start. I'll explain the rest, so everything is clear. Anything else?", "ar": "أي كلمة؟ ... آه، تعني اليوم الذي تبدأين فيه. سأشرح الباقي، فيكون كل شيء واضحًا. هل هناك شيء آخر؟" },
             { "who": "A", "en": "I can't hear you over the printer, it's loud. Could you repeat that slowly?", "ar": "لا أسمعك بسبب الطابعة، صوتها مرتفع. هل يمكنك أن تعيد ذلك ببطء؟" },
-            { "who": "B", "en": "Yes. Come this way, it's quieter in the team room. Did you notice the sign at the entrance?", "ar": "نعم. تعالي من هنا، المكان أهدأ في غرفة الفريق. هل لاحظتِ اللافتة عند المدخل؟" },
+            { "who": "B", "en": "Yes. Come this way, it's quieter in the team room. Did you notice the sign at the entrance?", "ar": "نعم. تعال من هنا، المكان أهدأ في غرفة الفريق. هل لاحظت اللافتة عند المدخل؟" },
             { "who": "A", "en": "No. Was that a mistake?", "ar": "لا. هل كان ذلك خطأ؟" },
             { "who": "B", "en": "Not yours. The old one is still up, and I'll take it down.", "ar": "ليس خطأك. القديمة ما زالت هناك، وسأنزلها." },
             { "who": "A", "en": "Are you free at eleven? I'd like to ask you a favour about the customer's email. He's waiting for an answer, and I want to send it this afternoon.", "ar": "هل أنت متفرّغ في الحادية عشرة؟ أريد أن أطلب منك معروفًا عن بريد العميل. إنه ينتظر جوابًا، وأريد إرساله بعد الظهر."},
-            { "who": "B", "en": "I am. We have a break then, and the morning is busy: the visitor from yesterday is coming at twelve. Help yourself to coffee.", "ar": "نعم. لدينا استراحة حينها، والصباح مشغول: الزائر من الأمس يأتي في الثانية عشرة. تفضّلي بقهوة." },
-            { "who": "A", "en": "Thank you. I'm glad I asked.", "ar": "شكرًا. أنا مسرورة لأني سألت." }
+            { "who": "B", "en": "I am. We have a break then, and the morning is busy: the visitor from yesterday is coming at twelve. Help yourself to coffee.", "ar": "نعم. لدينا استراحة حينها، والصباح مشغول: الزائر من الأمس يأتي في الثانية عشرة. تفضّل بقهوة." },
+            { "who": "A", "en": "Thank you. I'm glad I asked.", "ar": "شكرًا. أنا مسرور لأني سألت." }
         ]
     },
     {
@@ -61,7 +61,7 @@ export const A2U1_DIALOGUES = [
         "book_ref": "",
         "lines": [
             { "who": "A", "en": "Good morning. I am early today.", "ar": "صباح الخير. أنا مبكر اليوم." },
-            { "who": "B", "en": "Good. Are you busy this morning?", "ar": "جيد. هل أنتِ مشغولة هذا الصباح؟" },
+            { "who": "B", "en": "Good. Are you busy this morning?", "ar": "جيد. هل أنت مشغول هذا الصباح؟" },
             { "who": "A", "en": "No, I am free until the meeting at ten.", "ar": "لا، أنا متفرّغ حتى الاجتماع في العاشرة." },
             { "who": "B", "en": "Could you send the email to the customer before the meeting?", "ar": "هل يمكنك إرسال البريد إلى العميل قبل الاجتماع؟" },
             { "who": "A", "en": "I sent it yesterday. Did you notice the sign on the door? Do you want a photocopy of the document for the visitor?", "ar": "أرسلته أمس. هل لاحظت اللافتة على الباب؟ هل تريد نسخة من المستند للزائر؟" },
