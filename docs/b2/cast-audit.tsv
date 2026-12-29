@@ -5,7 +5,7 @@ D100	A	bm_george	m	142	ok
 D100	B	am_michael	m	117	ok
 D101	A	bm_george	m	144	ok
 D101	B	am_michael	m	118	ok
-D102	A	bm_george	m	197	recast
+D102	A	bm_george	m	143	ok
 D102	B	am_michael	m	118	ok
 D103	A	af_bella	f	200	ok
 D103	B	am_michael	m	120	ok
@@ -21,7 +21,7 @@ D109	A	bm_george	m	143	ok
 D109	B	am_michael	m	119	ok
 D11	A	af_heart	f	206	ok
 D11	B	am_michael	m	125	ok
-D110	A	bm_george	m	197	recast
+D110	A	bm_george	m	142	ok
 D111	A	af_bella	f	202	ok
 D111	B	am_michael	m	120	ok
 D112	A	bm_george	m	146	ok
@@ -46,11 +46,11 @@ D121	A	bm_george	m	143	ok
 D121	B	af_bella	f	200	ok
 D122	A	bm_george	m	199	recast
 D124	B	am_michael	m	119	ok
-D125	A	bm_george	m	199	recast
-D126	A	bm_george	m	195	recast
+D125	A	bm_george	m	148	ok
+D126	A	bm_george	m	141	ok
 D126	B	am_michael	m	118	ok
-D128	A	bm_george	m	197	recast
-D128	C	am_michael	m	200	recast
+D128	A	bm_george	m	142	ok
+D128	C	am_michael	m	119	ok
 D129	A	af_bella	f	202	ok
 D129	B	am_michael	m	120	ok
 D13	A	af_heart	f	199	ok
