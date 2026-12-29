@@ -29,11 +29,11 @@ B1	D82	A	أنت		none	147	undeterminable
 B1	D82	B	زميلك	m	label	120	agree
 B1	D83	A	أنت		none	148	undeterminable
 B1	D83	B	صديقك	m	label	119	agree
-B1	D84	A	أنت		none	204	undeterminable
-B1	D84	B	صديقك	m	self	119	agree
-B1	D85	A	أنت		none	199	undeterminable
+B1	D84	A	أنت		none	149	undeterminable
+B1	D84	B	صديقك	m	self	118	agree
+B1	D85	A	أنت		none	147	undeterminable
 B1	D85	B	صديقك	m	label	119	agree
-B1	D86	A	أنت		none	199	undeterminable
+B1	D86	A	أنت		none	148	undeterminable
 B1	D86	B	زميلك	m	label	120	agree
 B1	D87	A	أنت		none	204	undeterminable
 B1	D87	B	المرشد في المصنع	m	label	119	agree
