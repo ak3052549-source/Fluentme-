@@ -49,6 +49,14 @@ PRESETS = {
              }, 600);
            })()"""),
     'home': (store({}), '(function(){ done(); })()'),
+    # The home screen a learner on a slow connection sees before B2's bank lands:
+    # no percentage, a skeleton path. Needs --slow-ms so the chunk really is in flight.
+    'home-loading': (
+        ('(function(){var srs={};'
+         "localStorage.setItem('fm3',JSON.stringify({v:2,p:{xp:0,streak:0,lastDay:'',"
+         "lessons:{},weak:{},seen:{},placement:'B2',days:{},paid:{},placed:true,srs:srs,"
+         "units:{},steps:{},start:'',levels:{}}}));})();"),
+        '(function(){ done(); })()'),
     # B2U15's review row, opened: the unit the label fault was found on.
     'review-b2u15': (
         ('(function(){var srs={};'
@@ -98,6 +106,31 @@ DRIVER = """
 """
 
 
+SLOW_SERVER = r'''
+import os, sys, time, http.server, socketserver
+port = int(os.environ["SHOT_PORT"])
+delay_ms = DELAY_MS
+match = MATCH
+
+class H(http.server.SimpleHTTPRequestHandler):
+    def do_GET(self):
+        if match in self.path:
+            sys.stderr.write("shot: holding %s for %d ms\n" % (self.path, delay_ms))
+            time.sleep(delay_ms / 1000.0)
+        return super().do_GET()
+    def log_message(self, *a):
+        pass
+
+socketserver.TCPServer.allow_reuse_address = True
+with socketserver.ThreadingTCPServer(("127.0.0.1", port), H) as httpd:
+    httpd.serve_forever()
+'''
+
+
+def _slow_handler(delay_ms, match):
+    return SLOW_SERVER.replace('DELAY_MS', str(delay_ms)).replace('MATCH', repr(match))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--preset', required=True, choices=sorted(PRESETS))
@@ -106,6 +139,10 @@ def main():
     ap.add_argument('--budget', type=int, default=30000)
     ap.add_argument('--seed', type=int, default=0,
                     help='fix Math.random so a shuffled pick is repeatable')
+    ap.add_argument('--slow-ms', type=int, default=0,
+                    help='delay matching requests by this many ms, to shoot a loading state')
+    ap.add_argument('--slow-match', default='level',
+                    help='substring of the request path to delay (default: the level chunks)')
     ap.add_argument('--dump', action='store_true',
                     help='print the DOM instead of trusting the picture for a string')
     args = ap.parse_args()
@@ -127,8 +164,16 @@ def main():
     html = html.replace('</head>', inject + '</head>', 1)
     open(idx, 'w', encoding='utf-8').write(html)
 
-    srv = subprocess.Popen(['python3', '-m', 'http.server', str(PORT)], cwd=WORK,
-                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    if args.slow_ms:
+        # A slow connection cannot be faked from inside the page: the level chunk is a
+        # real request, so hold it at the server and shoot while it is still out there.
+        handler = _slow_handler(args.slow_ms, args.slow_match)
+        srv = subprocess.Popen(['python3', '-c', handler], cwd=WORK,
+                               stdout=open('/tmp/slow.out','w'), stderr=open('/tmp/slow.out','w'),
+                               env=dict(os.environ, SHOT_PORT=str(PORT)))
+    else:
+        srv = subprocess.Popen(['python3', '-m', 'http.server', str(PORT)], cwd=WORK,
+                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.0)
     shot_flag = '--dump-dom' if args.dump else '--screenshot=' + args.out
     try:

@@ -805,8 +805,19 @@ export function App() {
                     <div className="fm-pill"><b>{fmt(p.streak)}</b> <Icon name="flame" /></div>
                     <div className="fm-pill"><b>{fmt(p.xp)}</b> <Icon name="gem" /></div>
                     <div className="fm-level">
-                        <span className="fm-leveltxt">{label.level} · <bdi dir="rtl">{fmt(pct)}٪</bdi></span>
-                        <Bar pct={pct} />
+                        {/* A percentage is the most confident thing on the screen and it
+                            is the one thing the app cannot know while a level's bank is
+                            still on its way: the strip above already says it is loading,
+                            and «B2 · ٠٪» beside it reads as lost work. So the level name
+                            stays and the figure waits until there is a figure. */}
+                        {fetching ? (
+                            <span className="fm-leveltxt fm-leveltxt-wait">{label.level}</span>
+                        ) : (
+                            <>
+                                <span className="fm-leveltxt">{label.level} · <bdi dir="rtl">{fmt(pct)}٪</bdi></span>
+                                <Bar pct={pct} />
+                            </>
+                        )}
                     </div>
                 </header>
 
@@ -929,6 +940,20 @@ export function App() {
                     </div>
                 </div>
                 <div className="fm-path">
+                    {/* While a level's bank is still loading the path is not empty, it is
+                        unknown. An empty list that fills in reads as "there is nothing
+                        here"; six grey rows read as "it is on its way", which is what is
+                        true. */}
+                    {fetching && !pathGroups.length && (
+                        <div className="fm-skel" aria-hidden="true">
+                            {[0, 1, 2, 3, 4, 5].map((k) => (
+                                <div key={k} className="fm-skelrow" style={{ '--d': k * 60 + 'ms' } as any}>
+                                    <span className="fm-skelcircle" />
+                                    <span className="fm-skelbar" />
+                                </div>
+                            ))}
+                        </div>
+                    )}
                     {pathGroups.map((g) => {
                         const unitDone = g.items.every((l) => !!p.lessons[l.id]);
                         if (unitDone && !openUnits[g.unitId]) {
