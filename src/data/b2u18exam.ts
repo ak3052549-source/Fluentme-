@@ -136,12 +136,12 @@ export const B2U18_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the man tell the woman not to open up the back?",
+        "prompt": "In Listening 1, why does the woman tell the man not to open up the back?",
         "options": [
             "The repair costs more than a new machine.",
-            "The guarantee ends the moment she does.",
+            "The guarantee ends the moment he does.",
             "The part takes four days to arrive.",
-            "The plug was loose and she mended it herself."
+            "The plug was loose and he mended it himself."
         ],
         "answer": 1,
         "why": "\"Then do not open the back of this one, because the guarantee goes the moment you do.\"",
