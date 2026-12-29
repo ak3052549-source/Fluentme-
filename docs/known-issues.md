@@ -161,3 +161,20 @@ This is a limitation, not a fault to fix now. Two things would change it, and bo
 are product changes rather than repairs: a `pointId` on each stored exam item, so
 coverage can be measured and gaps filled, or drawing a unit's exam from a pool
 instead of a fixed array. Neither has been asked for.
+
+## A killed gate leaves vite's command lock behind (29 December)
+
+`scripts/commit.sh` was killed by a run limit three times in a row during the walk phase.
+Every later attempt failed with `build failed` / `the full seed failed` while `npm run build`
+in the repo succeeded in nine seconds. The cause is not the build: a killed `vite build`
+leaves `node_modules/.vite/lock` behind, and the next build inside the walk refuses to
+start while another command holds it. The trace names `scanCommandLocks` and
+`createCommandLock`.
+
+Before believing a walk build failure on a tree that builds clean, check:
+
+    ls node_modules/.vite/lock          # a directory, not a file
+    rm -rf node_modules/.vite/lock
+
+The zombies a killed run leaves (`ps -eo cmd | grep '[v]ite'` shows them as `<defunct>`)
+hold nothing; deleting the lock directory is enough.
