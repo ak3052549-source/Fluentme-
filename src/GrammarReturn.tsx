@@ -48,7 +48,11 @@ function pickPoints(unitId: string): any[] {
     const at = ids.indexOf(unitId);
     const grammar: any[] = (D.grammar || []);
     const early = grammar.filter((g: any) => EARLY.indexOf(g.id) >= 0);
-    const finished = new Set(ids.slice(0, at));
+    // The unit the learner is in counts. The review row comes after that unit's
+    // grammar rows, so a pool of only the units before it reviews what he did
+    // last week and never what he did five minutes ago - which is why unit 7's
+    // review was unit 6's review again.
+    const finished = new Set(ids.slice(0, at + 1));
     const done = grammar.filter((g: any) => g.unit && finished.has(g.unit) && (g.exercises || []).length);
     const pool = at <= 2 ? early : done;
     if (pool.length >= 2) return shuffle(pool).slice(0, 2);

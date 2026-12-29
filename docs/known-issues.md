@@ -146,3 +146,18 @@ fewest-sections-first, the same rule the sections already use among themselves,
 and the wrap pass offers an unasked unit before a unit asked twice. Twelve
 consecutive builds after the change ask about every unit; the same test failed on
 the first build before it.
+
+## A unit exam is the same paper every time
+
+`buildItems` returns the stored exam for every unit in `EXAM_UNITS`, and the only
+thing that changes between two attempts is the order of the options. So a learner
+who retakes a unit exam sees the same items, and a grammar row or a recording the
+paper does not ask about is never asked about, however many attempts are made.
+
+The level paper is the opposite: it is assembled per build, which is how B2U39 and
+C1U28 went unasked until the paper's unit order was fixed.
+
+This is a limitation, not a fault to fix now. Two things would change it, and both
+are product changes rather than repairs: a `pointId` on each stored exam item, so
+coverage can be measured and gaps filled, or drawing a unit's exam from a pool
+instead of a fixed array. Neither has been asked for.
