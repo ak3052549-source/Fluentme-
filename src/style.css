@@ -634,7 +634,21 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
    three hundred pixels of nothing between them, which reads as a rendering gap.
    Answered, the body takes its own height, the card follows the word, and the
    space that is left falls below the grade row. */
+/* At 553px the word, the card, the question and the grade row came to 556px in
+   a 553px screen and the buttons were cut in half - and they are the only way
+   forward. Answered, the screen gives up its slack so the row is whole, and it
+   scrolls if a long example still overflows instead of hiding the grade row. */
+.fm-reviewscreen-answered { overflow-y: auto; }
 .fm-reviewscreen-answered > .fm-body { flex: 0 0 auto; }
+.fm-reviewscreen-answered .fm-ask2 { margin: 8px 0 2px; }
+/* The screen's own box at a 553px viewport is 537px tall, so the word's 20px
+   margin and the card's 16px padding were 15px more than the grade row had.
+   Answered, the gap between the word and the card and the card's padding give
+   the row its height back; the card still follows the word. */
+.fm-reviewscreen-answered .fm-bigword { margin-bottom: 12px; }
+.fm-reviewscreen-answered .fm-revverdict { padding: 12px; }
+.fm-reviewscreen-answered .fm-revverdict .fm-why { margin: 6px 0; }
+.fm-reviewscreen-answered .fm-grades { margin-bottom: 0; }
 .fm-revverdict { margin-bottom: 10px; }
 .fm-revverdict .fm-revex { margin: 6px 0 0; }
 .fm-revverdict .fm-revexar { margin: 2px 0 0; color: var(--ink2); }
