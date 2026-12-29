@@ -13,6 +13,7 @@ import { D } from './data';
 import { buildLessons } from './Lesson';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 import { hasExam } from './examUnits';
+import { levelPassed } from './progress';
 
 export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
     const ls = lessons || buildLessons();
@@ -28,7 +29,14 @@ export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
     const grammarOk = grammar.every((g: any) => !!(p.steps || {})[g.id]);
     const texts = UNIT_TEXTS[unitId] || (UNIT_DIALOGUE[unitId] ? [UNIT_DIALOGUE[unitId]] : []);
     const convOk = texts.length > 0 && texts.every((d: string) => !!(p.steps || {})['D:' + d]);
-    const examOk = !hasExam(unitId) || !!((p.units || {})[unitId] || {}).passed;
+    // A unit exam that was authored after the learner finished the unit must not
+    // un-finish it. B1 unit 9 had no paper until 29 December; adding one re-opened
+    // B1 for a learner who had already passed the level and locked B2 behind it,
+    // with four finished B2 units in the store. Once a level's record says passed,
+    // the record is the authority for the exams inside it - the unit's own work
+    // (words, lessons, grammar, conversations) still has to be there.
+    const level = String((((D.units || []) as any[]).find((x: any) => x.id === unitId) || {}).level || 'A1');
+    const examOk = !hasExam(unitId) || !!((p.units || {})[unitId] || {}).passed || levelPassed(p, level);
     return wordsOk && grammarOk && convOk && examOk;
 }
 

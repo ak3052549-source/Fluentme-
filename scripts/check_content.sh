@@ -241,6 +241,7 @@ TESTS=(
     level_exam_test
     verb_gloss_test
     levelbar_test
+    retro_exam_test
     pron_note_test
     pron_arabic_test
     us_vowel_test
