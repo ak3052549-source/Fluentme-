@@ -1,3 +1,4 @@
 unit	clip	expected	heard	phonemes	why
 B1U4	D78-05-A.mp3	Which gate?	Witchgate	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B1U4	D78-18-B.mp3	Good. And your destination is Faro. Where are you staying?	Good and your destination is Pharaoh. Where are you staying?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B1U4	D79-07-A.mp3	Campsite? I booked accommodation, not a tent.	Campside. I booked accommodation, not a tent.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

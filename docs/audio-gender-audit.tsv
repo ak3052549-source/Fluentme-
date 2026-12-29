@@ -17,12 +17,12 @@ B1	D76	A	أنت		none	147	undeterminable
 B1	D76	B	صاحب الدكان	m	label	119	agree
 B1	D77	A	أنت		none	147	undeterminable
 B1	D77	B	المسؤول في المكتب	m	self	119	agree
-B1	D78	A	أنت		none	200	undeterminable
-B1	D78	B	صديقك	m	label	122	agree
-B1	D79	A	أنت	m	self	200	disagree
+B1	D78	A	أنت		none	145	undeterminable
+B1	D78	B	صديقك	m	label	119	agree
+B1	D79	A	أنت	m	self	147	agree
 B1	D79	B	صاحبة بيت الضيافة	f	label	202	agree
-B1	D80	A	أنت		none	199	undeterminable
-B1	D80	B	عامل الورشة	m	label	119	agree
+B1	D80	A	أنت		none	147	undeterminable
+B1	D80	B	عامل الورشة	m	label	118	agree
 B1	D81	A	أنت		none	200	undeterminable
 B1	D81	B	المرشد	m	label	119	agree
 B1	D82	A	أنت		none	200	undeterminable

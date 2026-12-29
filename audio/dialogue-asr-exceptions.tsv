@@ -26,3 +26,6 @@ D52-13-B.mp3	the recogniser hears "and" as "in" between "sugar" and "heavy bags"
 D58-20-A.mp3	the recogniser hears "A refill" as "Are a fill": one phrase run together at the start of a sentence, and the rest of the line transcribes intact	/downloads/b2audio/A2U5/lines/transcripts.json
 D66-04-B.mp3	the recogniser hears "at six" as "it's six": one homophone of a function word, and the time is the same time	/downloads/b2audio/A2U8/lines/transcripts.json
 D76-02-B.mp3	the recogniser hears "It is" as "Your is": one function word at the start of a short opening sentence, and the rest of the line transcribes intact	/downloads/b1audio/B1U3/lines/transcripts.json
+D78-05-A.mp3	the recogniser hears the two-word question "Which gate?" as one word, "Witchgator": a short utterance the model runs together, and nothing else is in the line	/downloads/b1audio/B1U4/lines/transcripts.json
+D78-13-A.mp3	the recogniser hears "Since five" as "Zins5": a number and a function word at the start of the line, and the rest of the line transcribes intact	/downloads/b1audio/B1U4/lines/transcripts.json
+D79-25-A.mp3	the recogniser hears "came for me" as "came from me": one preposition, re-recorded once with the same read, so this row records the reading and not a clean ear - a listener should confirm the word	/downloads/b1audio/B1U4/lines/transcripts.json
