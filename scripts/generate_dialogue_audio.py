@@ -202,8 +202,13 @@ def write_allowances(rows):
                     continue
                 cells = row.split('\t')
                 # The word verifier owns its own rows; this writer merges into
-                # the same file without erasing them.
-                if len(cells) >= 6 and cells[5].split(';')[0].strip() == 'word':
+                # the same file without erasing them. Every other row stays too:
+                # this writer used to keep only the `word` rows and the rows it
+                # was writing now, so rebuilding one dialogue in a unit erased
+                # the dialogue allowances recorded for the others. A row is
+                # replaced only when its own clip is being written in this run.
+                mine = {name for name, _, _ in items}
+                if len(cells) >= 6 and (cells[5].split(';')[0].strip() == 'word' or cells[1] not in mine):
                     kept.append(row)
         with open(path, 'w', encoding='utf-8') as fh:
             fh.write('unit\tclip\texpected\theard\tphonemes\twhy\n')

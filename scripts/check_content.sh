@@ -258,6 +258,7 @@ TESTS=(
     listen_evidence_test
     say_modal_test
     listen_place_test
+    allowance_merge_test
     item_stem_test
     fix_item_test
     drill_options_test
