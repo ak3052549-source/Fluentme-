@@ -204,6 +204,18 @@ export function Review({
             </div>
             {pick !== null && (
                 <div className="fm-footarea">
+                    {/* The verdict the exam and the grammar row already give: the word's
+                        meaning, its own example sentence and that sentence's Arabic.
+                        Nothing is written here that the word does not already carry -
+                        every word in the bank has all three, so this is derived, never
+                        invented. It sits in the foot with the grade row so it cannot be
+                        pushed below the fold by a long option list. */}
+                    <div className="fm-bigcard fm-revverdict">
+                        <b>{pick === answer ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
+                        <p className="fm-why">{word ? (pick === answer ? word.ar : 'الصحيح: ' + word.ar) : ''}</p>
+                        {word && word.ex_en ? <p className="fm-en fm-revex" dir="ltr">{word.ex_en}</p> : null}
+                        {word && word.ex_ar ? <p className="fm-why fm-revexar">{word.ex_ar}</p> : null}
+                    </div>
                     <p className="fm-ask fm-ask2">ما مدى سهولة الدرس؟</p>
                     <div className="fm-grades">
                         {GRADES.map((x) => (

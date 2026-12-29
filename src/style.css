@@ -623,6 +623,15 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 /* A review item sits under its counter, not floating in the middle of the screen.
    Scoped to the review so the exam and the conversation stay centred. */
 .fm-reviewscreen > .fm-body { justify-content: flex-start; padding-top: 8px; }
+/* The review keeps its verdict and its grade row on the screen: the body gives up
+   the room and scrolls inside itself, the foot holds its place. Same rule as the
+   exam and the grammar row, so a long option list cannot push the verdict away. */
+.fm-reviewscreen { height: min(calc(100dvh - 48px), 852px); max-height: min(calc(100dvh - 48px), 852px); display: flex; flex-direction: column; overflow: hidden; }
+.fm-reviewscreen > .fm-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.fm-reviewscreen > .fm-footarea { flex: 0 0 auto; }
+.fm-revverdict { margin-bottom: 10px; }
+.fm-revverdict .fm-revex { margin: 6px 0 0; }
+.fm-revverdict .fm-revexar { margin: 2px 0 0; color: var(--ink2); }
 
 /* A start card sits in the middle of its screen, not at the top of an empty one. */
 .fm-body-mid { display: flex; flex-direction: column; justify-content: center; min-height: 60vh; }
