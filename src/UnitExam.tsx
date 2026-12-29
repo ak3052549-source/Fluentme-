@@ -767,7 +767,7 @@ export function UnitExam({
                     {clipErr && clipErr.at === i && <p className="fm-clipwarn"><Icon name="mute" /><span>{clipErr.msg}</span></p>}
                     <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
                 </div>
-                <div className="fm-answers">
+                <div className={'fm-answers' + (checked ? ' fm-answers-checked' : '')}>
                 {it.options.map((o, n) => (
                     <button
                         type="button"
@@ -788,44 +788,44 @@ export function UnitExam({
                         <p className="fm-why"><Mixed text={it.why} /></p>
                     </div>
                 )}
-                {checked ? (
-                    <button
-                        type="button"
-                        className="fm-cta"
-                        onClick={() => {
-                            if (i + 1 >= total) { setDone(true); return; }
-                            setI(i + 1); setPick(null); setChecked(false); setClipErr(null);
-                            setClipPlaying(false); setClipEnded(false);
-                            if (player.current && !player.current.paused) player.current.pause();
-                        }}
-                    >
-                        {i + 1 >= total ? 'أنهِ الامتحان' : 'التالي'}
-                    </button>
-                ) : (
-                    <button
-                        type="button"
-                        className={'fm-cta' + (pick === null ? ' fm-cta-off' : '')}
-                        disabled={pick === null}
-                        onClick={() => {
-                            // The same two tones as the lesson: a learner should
-                            // not have to learn four different ways of being told
-                            // they were right.
-                            unlockSound();
-                            playCue(pick === it.answer ? 'correct' : 'wrong');
-                            setChecked(true);
-                            const finalScore = pick === it.answer ? score + 1 : score;
-                            if (pick === it.answer) setScore(finalScore);
-                            // Last item: the score cannot change after this, so the
-                            // result is persisted here and the end screen only shows it.
-                            if (i + 1 >= total && onScored) {
-                                onScored(finalScore >= Math.ceil(total * 0.7), finalScore, total);
-                            }
-                        }}
-                    >
-                        تحقّق
-                    </button>
-                )}
             </div>
+            {checked ? (
+                <button
+                    type="button"
+                    className="fm-cta"
+                    onClick={() => {
+                        if (i + 1 >= total) { setDone(true); return; }
+                        setI(i + 1); setPick(null); setChecked(false); setClipErr(null);
+                        setClipPlaying(false); setClipEnded(false);
+                        if (player.current && !player.current.paused) player.current.pause();
+                    }}
+                >
+                    {i + 1 >= total ? 'أنهِ الامتحان' : 'التالي'}
+                </button>
+            ) : (
+                <button
+                    type="button"
+                    className={'fm-cta' + (pick === null ? ' fm-cta-off' : '')}
+                    disabled={pick === null}
+                    onClick={() => {
+                        // The same two tones as the lesson: a learner should
+                        // not have to learn four different ways of being told
+                        // they were right.
+                        unlockSound();
+                        playCue(pick === it.answer ? 'correct' : 'wrong');
+                        setChecked(true);
+                        const finalScore = pick === it.answer ? score + 1 : score;
+                        if (pick === it.answer) setScore(finalScore);
+                        // Last item: the score cannot change after this, so the
+                        // result is persisted here and the end screen only shows it.
+                        if (i + 1 >= total && onScored) {
+                            onScored(finalScore >= Math.ceil(total * 0.7), finalScore, total);
+                        }
+                    }}
+                >
+                    تحقّق
+                </button>
+            )}
         </div>
     );
 }

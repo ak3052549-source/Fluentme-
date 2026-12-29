@@ -733,11 +733,14 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
    right - and the button he would tap had moved 147px from where it was. The
    answers block now gives up the space and scrolls inside itself, so nothing
    below it moves when the verdict appears. */
-.fm-exam.fm-fill { max-height: min(calc(100dvh - 48px), 852px); overflow: hidden; }
+.fm-exam.fm-fill { position: relative; height: min(calc(100dvh - 48px), 852px); max-height: min(calc(100dvh - 48px), 852px); overflow: hidden; }
 .fm-exam > .fm-body { min-height: 0; overflow: hidden; position: relative; padding-bottom: 74px; }
 .fm-exam > .fm-body > .fm-answers { flex: 1 1 auto; min-height: 84px; overflow-y: auto; overscroll-behavior: contain; }
+/* Once the answer is checked the options give up their room to the verdict: the
+   learner has already chosen, and the card must not be pushed under the button. */
+.fm-exam > .fm-body > .fm-answers.fm-answers-checked { min-height: 40px; }
 .fm-exam > .fm-body > .fm-bigcard { flex: 0 0 auto; margin-bottom: 10px; }
-.fm-exam > .fm-body > .fm-cta { position: absolute; left: 0; right: 0; bottom: 0; }
+.fm-exam > .fm-cta { position: absolute; left: 0; right: 0; bottom: 0; }
 /* 3. The short rule under a question was decoration nobody could identify: it
    looked like a progress indicator that was not doing its job. The prompt is
    already separated by the kicker and the spacing. */
