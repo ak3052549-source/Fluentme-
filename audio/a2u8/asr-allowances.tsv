@@ -1,0 +1,3 @@
+unit	clip	expected	heard	phonemes	why
+A2U8	D66-01-A.mp3	Hello. Is that the dentist's? I need an appointment, if there is one this week.	Hello, is that the dentist? I need an appointment if there is one this week.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+A2U8	D66-03-A.mp3	I am at work on Tuesday, because it is a weekday. Could you find me a slot after six?	I am at work on Tuesday because it is a weekday. Could you find me a slard after six?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

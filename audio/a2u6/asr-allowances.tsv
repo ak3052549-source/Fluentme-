@@ -1,0 +1,5 @@
+unit	clip	expected	heard	phonemes	why
+A2U6	D60-02-B.mp3	Yes. Go straight along this street, then turn left at the traffic lights.	Yes, go straight along the street, then turn left at the traffic lights.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+A2U6	D61-10-B.mp3	On the other side, past the roundabout. The route number is twelve, and the bus goes through the centre.	On the other side, pass the roundabout. The route number is 12, and the bus goes through the center.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+A2U6	D61-17-A.mp3	Tomorrow I want to go to the port. It is a long trip, so is there a ferry?	Tomorrow, I want to go to the ports. It is a long trip, so is there a ferry?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+A2U6	D62-07-A.mp3	And the motorway, is it far?	and the motorway is at far.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

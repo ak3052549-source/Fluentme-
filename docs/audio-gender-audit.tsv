@@ -1,89 +1,49 @@
 level	dialogue	speaker	label	expected	from	measured_hz	verdict
-A1	D1	A	أنت		none	150	undeterminable
-A1	D1	B	الشخص في المؤتمر	m	label	117	agree
-A1	D2	A	أنت		none	152	undeterminable
-A1	D2	B	النادل	m	label	122	agree
-A1	D3	A	أنت		none	149	undeterminable
-A1	D3	B	البائع	m	label	119	agree
-A1	D4	A	أنت		none	149	undeterminable
-A1	D4	B	رجل في الشارع	m	label	118	agree
-A1	D5	A	أنت		none	151	undeterminable
-A1	D5	B	الطبيب	m	label	123	agree
-A1	D6	A	أنت		none	152	undeterminable
-A1	D6	B	الصيدلي	m	label	119	agree
-A1	D7	A	أنت		none	149	undeterminable
-A1	D7	B	موظف التسجيل	m	label	125	agree
-A1	D8	A	أنت		none	152	undeterminable
-A1	D8	B	ضابط الجوازات	m	label	123	agree
-A1	D9	A	أنت		none	150	undeterminable
-A1	D9	B	موظف الاستقبال	m	label	122	agree
-A1	D10	A	أنت		none	149	undeterminable
-A1	D10	B	موظف البنك	m	label	119	agree
-A1	D11	A	أنت		none	149	undeterminable
-A1	D11	B	موظف التذاكر	m	label	123	agree
-A1	D12	A	أنت		none	150	undeterminable
-A1	D12	B	السائق	m	label	120	agree
-A1	D13	A	أنت		none	149	undeterminable
-A1	D13	B	البائع	m	label	125	agree
-A1	D14	A	أنت		none	148	undeterminable
-A1	D14	B	النادل	m	label	120	agree
-A1	D15	A	أنت		none	146	undeterminable
-A1	D15	B	الفني	m	label	120	agree
-A1	D16	A	أنت		none	147	undeterminable
-A1	D16	B	الجار	m	label	118	agree
-A1	D17	A	أنت		none	147	undeterminable
-A1	D17	B	زميلك	m	label	127	agree
-A1	D18	A	أنت		none	147	undeterminable
-A1	D18	B	من يجري المقابلة	m	label	120	agree
-A1	D19	A	أنت		none	147	undeterminable
-A1	D19	B	الموظف على المكتب	m	label	123	agree
-A1	D20	A	أنت		none	148	undeterminable
-A1	D20	B	الشخص الذي سألته	m	label	119	agree
-A1	D21	A	أنت		none	145	undeterminable
-A1	D21	B	موظف الاستقبال	m	label	123	agree
-A1	D22	A	أنت		none	146	undeterminable
-A1	D22	B	الموظف	m	label	119	agree
-A1	D23	A	أنت		none	150	undeterminable
-A1	D23	B	صاحب الشقة	m	label	120	agree
-A1	D24	A	أنت		none	149	undeterminable
-A1	D24	B	موظف البريد	m	label	120	agree
-A1	D25	A	أنت		none	148	undeterminable
-A1	D25	B	الحلاق	m	label	124	agree
-A1	D26	A	أنت		none	152	undeterminable
-A1	D26	B	الرجل الذي ساعدك	m	label	121	agree
-A1	D27	A	أنت		none	151	undeterminable
-A1	D27	B	الشخص الآخر	m	label	121	agree
-A1	D28	A	أنت		none	149	undeterminable
-A1	D28	B	صديقك	m	label	124	agree
-A1	D29	A	أنت		none	147	undeterminable
-A1	D29	B	صديقك	m	label	125	agree
-A1	D30	A	أنت		none	150	undeterminable
-A1	D30	B	موظف الاستقبال	m	label	122	agree
-A1	D31	A	أنت		none	149	undeterminable
-A1	D31	B	صاحب الحفل	m	label	119	agree
-A1	D32	A	أنت		none	148	undeterminable
-A1	D32	B	البائع	m	label	120	agree
-A1	D33	A	أنت		none	151	undeterminable
-A1	D33	B	السائق	m	label	122	agree
-A1	D34	A	أنت		none	150	undeterminable
-A1	D34	B	البائع	m	label	120	agree
-A1	D35	A	أنت		none	146	undeterminable
-A1	D35	B	صديقك	m	label	127	agree
-A1	D36	A	أنت		none	149	undeterminable
-A1	D36	B	الشخص الآخر	m	label	118	agree
-A1	D37	A	أنت		none	149	undeterminable
-A1	D37	B	الشخص الآخر	m	label	124	agree
-A1	D38	A	أنت		none	146	undeterminable
-A1	D38	B	صاحب الشقة	m	label	119	agree
-A1	D39	A	أنت		none	147	undeterminable
-A1	D39	B	الشخص الآخر	m	label	124	agree
-A1	D40	A	أنت		none	148	undeterminable
-A1	D40	B	الشخص الآخر	m	label	121	agree
-A1	D41	A	أنت		none	148	undeterminable
-A1	D41	B	صديقك	m	label	120	agree
-A1	D42	A	أنت		none	145	undeterminable
-A1	D42	B	البائع	m	label	116	agree
-A1	D43	A	أنت		none	147	undeterminable
-A1	D43	B	الزائر	m	label	120	agree
-A1	D44	A	أنت		none	148	undeterminable
-A1	D44	B	صديقك	m	label	121	agree
+A2	D45	A	أنت		none	151	undeterminable
+A2	D45	B	عمر، زميلك الجديد	m	label	119	agree
+A2	D46	A	أنت		none	146	undeterminable
+A2	D46	B	عمر، زميلك الجديد	m	label	120	agree
+A2	D47	A	أنت		none	146	undeterminable
+A2	D47	B	عمر، زميلك الجديد	m	label	119	agree
+A2	D48	A	أنت		none	150	undeterminable
+A2	D48	B	الموظف في المتجر	m	label	119	agree
+A2	D49	A	أنت		none	146	undeterminable
+A2	D49	B	الموظف في المتجر	m	label	118	agree
+A2	D50	A	أنت		none	147	undeterminable
+A2	D50	B	الموظف في الإرجاع	m	label	117	agree
+A2	D51	A	أنت		none	151	undeterminable
+A2	D51	B	موظف الاستقبال	m	label	124	agree
+A2	D52	A	أنت		none	148	undeterminable
+A2	D52	B	موظف الاستقبال	m	label	120	agree
+A2	D53	A	أنت		none	148	undeterminable
+A2	D53	B	الطبيب	m	label	118	agree
+A2	D54	A	أنت		none	147	undeterminable
+A2	D54	B	موظف الاستقبال	m	self	120	agree
+A2	D55	A	أنت		none	144	undeterminable
+A2	D55	B	موظف الاستقبال	m	self	118	agree
+A2	D56	A	أنت		none	145	undeterminable
+A2	D56	B	موظف الاستقبال	m	self	118	agree
+A2	D57	A	أنت		none	146	undeterminable
+A2	D57	B	النادل	m	label	117	agree
+A2	D58	A	أنت	m	self	147	agree
+A2	D58	B	النادل	m	label	119	agree
+A2	D59	A	أنت	m	self	148	agree
+A2	D59	B	النادل	m	label	118	agree
+A2	D60	A	أنت		none	149	undeterminable
+A2	D60	B	رجل في الشارع	m	label	119	agree
+A2	D61	A	أنت		none	148	undeterminable
+A2	D61	B	رجل في الشارع	m	label	119	agree
+A2	D62	A	أنت		none	146	undeterminable
+A2	D62	B	الموظف في الميناء	m	label	117	agree
+A2	D63	A	أنت		none	144	undeterminable
+A2	D63	B	صديقك	m	label	121	agree
+A2	D64	A	أنت		none	143	undeterminable
+A2	D64	B	صديقك	m	label	121	agree
+A2	D65	A	أنت		none	152	undeterminable
+A2	D65	B	جارك	m	label	119	agree
+A2	D66	A	أنت		none	147	undeterminable
+A2	D66	B	موظف الاستقبال في العيادة	m	label	122	agree
+A2	D67	A	أنت		none	143	undeterminable
+A2	D67	B	مساعدك	m	label	119	agree
+A2	D68	A	أنت		none	144	undeterminable
+A2	D68	B	صديقك	m	label	118	agree

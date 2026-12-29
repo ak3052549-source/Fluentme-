@@ -1,0 +1,3 @@
+unit	clip	expected	heard	phonemes	why
+A2U2	D48-09-B.mp3	On the shelf, next to the belts.	on the shelf next to the belt.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+A2U2	D50-06-B.mp3	That one is cotton. We only sell the wool ones in this store, and they are better quality. The leather jackets are near the door.	That one is cotton. We only sell the wool ones in the store, and they are better quality. The leather jackets are near the door.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
