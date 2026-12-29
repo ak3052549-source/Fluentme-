@@ -1,0 +1,5 @@
+unit	clip	expected	heard	phonemes	why
+B1U8	D90-02-B.mp3	I do. I had already packed my bags when they called.	I do. I had already packed my bags when they cold.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B1U8	D91-45-A.mp3	Read them. They are essential.	Raid them. They are essential.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B1U8	D92-14-B.mp3	If you opened again, would you choose the same street?	If you open again, would you choose the same street?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B1U8	D92-43-A.mp3	A sign costs money too.	Assign costs money too.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

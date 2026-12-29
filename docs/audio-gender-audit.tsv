@@ -41,12 +41,12 @@ B1	D88	A	أنت		none	147	undeterminable
 B1	D88	B	زميلك في الشقة	m	label	119	agree
 B1	D89	A	أنت		none	149	undeterminable
 B1	D89	B	متطوع في المقهى	m	label	120	agree
-B1	D90	A	أنت		none	200	undeterminable
+B1	D90	A	أنت		none	147	undeterminable
 B1	D90	B	صديقك	m	label	119	agree
-B1	D91	A	أنت		none	202	undeterminable
+B1	D91	A	أنت		none	148	undeterminable
 B1	D91	B	صديقتك	m	label	120	agree
-B1	D92	A	أنت		none	200	undeterminable
-B1	D92	B	صديقك	m	label	119	agree
+B1	D92	A	أنت		none	147	undeterminable
+B1	D92	B	صديقك	m	label	120	agree
 B1	D93	A	أنت		none	195	undeterminable
 B1	D93	B	صديقتك	m	label	120	agree
 B1	D94	A	أنت		none	208	undeterminable

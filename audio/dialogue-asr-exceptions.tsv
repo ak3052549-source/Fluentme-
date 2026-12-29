@@ -31,3 +31,4 @@ D79-25-A.mp3	the recogniser hears "came for me" as "came from me": one prepositi
 D82-10-B.mp3	the recogniser hears "two lectures" as "to lectures": one number read as a homophone mid-sentence, and the rest of the line transcribes intact	/downloads/b1audio/B1U5/lines/transcripts.json
 D83-11-A.mp3	the recogniser hears "your spelling" as "you're spelling": the two are homophones, and the rest of the line transcribes intact	/downloads/b1audio/B1U5/lines/transcripts.json
 D88-27-A.mp3	the recogniser hears "And a kettle" as "and the cattle": two function words and one noun of the same sound, and nothing else is in the line	/downloads/b1audio/B1U7/lines/transcripts.json
+D84-34-B.mp3	the recogniser repeats the line back to itself - "I will. Thanks. I will. I will. Thanks!" - on a 1.97 s clip holding three words; the model loops on short audio, and the same loop came back on a second take	/downloads/b1audio/B1U6/lines/transcripts.json

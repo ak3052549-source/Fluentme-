@@ -385,7 +385,13 @@ def allowance_reason(expected_text, heard_text):
 _LEADING_IT = re.compile(r'^\s*(your|there|here)\s+is\b', re.I)
 
 
-def _leading_it(text):
+def _leading_it(text, expected=''):
+    # Only when the line itself opens with "It is". A line that really says
+    # "There is no age limit" must keep its own words: folding it would make the
+    # transcript disagree with the line, which is what the first version of this
+    # rule did to D91-15-A and D91-16-B.
+    if not re.match(r'^\s*it\s+is\b', expected or '', re.I):
+        return text or ''
     return _LEADING_IT.sub('it is', text or '')
 
 
@@ -443,7 +449,7 @@ def phon_close(expected_text, heard_text):
     # Both sides go through the same normaliser: the card is never rewritten, and
     # a number the transcript spells the other way is not the clip getting it wrong.
     a = phon_words(_spelling(_punct(_numbers(_currency(_contractions(expected_text))))))
-    b = phon_words(_spelling(_punct(_numbers(_currency(_contractions(_leading_it(heard_text)))))))
+    b = phon_words(_spelling(_punct(_numbers(_currency(_contractions(_leading_it(heard_text, expected_text)))))))
     if a == b:
         return True, None
     # The recogniser writes "infer" as "in fur" and "a cross" as "across". The

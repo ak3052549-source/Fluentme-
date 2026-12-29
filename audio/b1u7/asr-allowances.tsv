@@ -1,7 +1,7 @@
 unit	clip	expected	heard	phonemes	why
 B1U7	D89-22-B.mp3	Bikes, radios, lamps. The bikes wait outside on a chain.	bikes, radios, lamps. The bikes wade outside on a chain.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
-B1U7	D87-01-A.mp3	Is this the production hall?	Is this the production hole?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
-B1U7	D87-50-B.mp3	Paint. It is mixed in the next room and poured into these tins.	Paint it. It is mixed in the next room and poured into these tins.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B1U7	D88-02-B.mp3	Was it expensive?	was inexpensive.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B1U7	D88-06-B.mp3	Is the plug in properly?	is the plug improperly.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B1U7	D87-01-A.mp3	Is this the production hall?	Is this the production hole?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B1U7	D87-50-B.mp3	Paint. It is mixed in the next room and poured into these tins.	Paint it. It is mixed in the next room and poured into these tins.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B1U7	D89-13-A.mp3	Is that where old phones go too?	Is that where old phones go to?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
