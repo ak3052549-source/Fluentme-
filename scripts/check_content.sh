@@ -264,6 +264,7 @@ TESTS=(
     review_card_test
     item_stem_test
     fix_item_test
+    fix_prompt_test
     drill_options_test
     capitals_test
     choice_distractor_test

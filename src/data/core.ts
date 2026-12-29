@@ -1248,7 +1248,7 @@ export const CORE: any = {
                     "example": "we / you / they"
                 }
             ],
-            "common_mistake_ar": "الصديق شخص، والضمير المناسب له هو he\nالخطأ|\nIt is my friend\nالصواب|\nHe is my friend\n",
+            "common_mistake_ar": "الأخ شخص، والضمير المناسب له هو he\nالخطأ|\nIt is my brother\nالصواب|\nHe is my brother\n",
             "example": "I am a student. / She is my friend. / They are students.",
             "examples": [
                 "I am a student.",
@@ -1282,9 +1282,9 @@ export const CORE: any = {
                 },
                 {
                     "kind": "fix",
-                    "wrong": "It is my friend.",
+                    "wrong": "It is my brother.",
                     "accept": [
-                        "He is my friend."
+                        "He is my brother."
                     ],
                     "why": "للشخص he لا it."
                 },
@@ -3544,6 +3544,7 @@ export const CORE: any = {
                 },
                 {
                     "kind": "fix",
+                    "prompt_ar": "حوّل هذه الجملة إلى أمر: You close the door.",
                     "wrong": "You close the door.",
                     "accept": [
                         "Close the door."

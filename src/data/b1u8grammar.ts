@@ -297,9 +297,11 @@ export const B1U8_GRAMMAR: any[] = [
                 },
                 {
                     "kind": "fix",
+                    "prompt_ar": "كنت تنوي الاتصال به، لكنك لم تتصل. قل ذلك بـ was going to.",
                     "wrong": "I was going to call you, and I called.",
                     "accept": [
-                        "I was going to call you, but I didn't."
+                        "I was going to call you, but I didn't.",
+                        "I was going to call you but I didn't."
                     ],
                     "why": "was going to تعني أن الخطة لم تتم."
                 },

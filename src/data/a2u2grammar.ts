@@ -187,9 +187,11 @@ export const A2U2_GRAMMAR: any[] = [
             },
             {
                 "kind": "fix",
+                "prompt_ar": "تقول للبائع إن السعر أكثر من اللازم بالنسبة لك.",
                 "wrong": "It's very expensive for me.",
                 "accept": [
-                    "It's too expensive for me."
+                    "It's too expensive for me.",
+                    "It is too expensive for me."
                 ],
                 "why": "الشكوى من السعر تكون بـ too لا very."
             },

@@ -691,6 +691,7 @@ export const A2U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "fix",
+                "prompt_ar": "صديقك سألك: Are you waiting for the manager? أجب بجواب قصير مثبت.",
                 "wrong": "Yes, I'm waiting.",
                 "accept": [
                     "Yes, I am."

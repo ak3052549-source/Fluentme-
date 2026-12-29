@@ -157,6 +157,12 @@ export function GrammarRun({
     const isSayProd = isSay && !hasOptions;
     const isFreeAnswer = (ex.kind === 'answer' && !hasOptions) || isSayProd;
     const isChoice = (ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say') && !isFreeAnswer;
+    // A correction item usually says nothing about what it wants: «صحّح الجملة» over a
+    // sentence that is already grammatical asks the learner to find a fault that is not
+    // there, and a sentence with two possible repairs gets one of them marked wrong.
+    // Four items carry prompt_ar, which states the task instead of naming an error. An
+    // item without it renders exactly as before.
+    const fixPrompt = ex.kind === 'fix' && ex.prompt_ar ? ex.prompt_ar : null;
     const prompt = isSay ? ex.prompt_ar : ex.q;
     const sayAccepted = (isSayProd ? [ex.answer, ...(ex.accept || [])] : []).filter(Boolean) as string[];
     // One test for "is this sentence one of the accepted ones", used by the grader
@@ -240,8 +246,8 @@ export function GrammarRun({
                 })()}
                 {ex.kind === 'fix' || isFreeAnswer ? (
                     <>
-                        <p className="fm-ask fm-ask2">{isSayProd ? 'قلها بالإنجليزية' : isFreeAnswer ? 'اكتب الجواب' : 'صحّح الجملة'}</p>
-                        <p className="fm-dim fm-small">{isSayProd ? 'المطلوب' : isFreeAnswer ? 'السؤال' : 'الجملة الخطأ'}</p>
+                        <p className="fm-ask fm-ask2">{fixPrompt ? fixPrompt : isSayProd ? 'قلها بالإنجليزية' : isFreeAnswer ? 'اكتب الجواب' : 'صحّح الجملة'}</p>
+                        <p className="fm-dim fm-small">{fixPrompt ? 'المطلوب' : isSayProd ? 'المطلوب' : isFreeAnswer ? 'السؤال' : 'الجملة الخطأ'}</p>
                         <div className="fm-bigcard">
                             {isSayProd
                                 ? <p className="fm-dim">{ex.prompt_ar}</p>
