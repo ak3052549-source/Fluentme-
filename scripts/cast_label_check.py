@@ -54,7 +54,18 @@ def label_gender(label):
         return '?'
     if label == LEARNER:
         return 'learner'
-    if label in WOMEN or label.endswith('ة'):
+    # A role label carries its gender in any of its words, not only the last one:
+    # «موظفة البنك» is the woman clerk and ends in a masculine-looking word. The
+    # first version read only the last word, called her a man, and left her cast
+    # row on am_michael while the label said otherwise - which is how D131 C came
+    # out of a recast still measuring 118 Hz.
+    # The gender sits on the head noun, which is the first word: «موظفة البنك» is a
+    # woman clerk, «رئيس الجلسة» is a man chairing a session even though «الجلسة»
+    # ends in ة. Reading every word made the chair a woman; reading only the last
+    # made the clerk a man.
+    words = label.split()
+    head = words[0] if words else label
+    if label in WOMEN or head in WOMEN or head.endswith('ة'):
         return 'f'
     return 'm'
 

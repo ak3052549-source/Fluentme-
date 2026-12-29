@@ -73,7 +73,7 @@ B2	D129	B	طارق	m	label	120	agree
 B2	D130	B	طارق	m	label	122	agree
 B2	D130	C	موظف البنك	m	label	117	agree
 B2	D131	A	نادية	f	label	200	agree
-B2	D131	C	موظفة البنك	f	label	118	disagree
+B2	D131	C	موظفة البنك	f	label	202	agree
 B2	D132	A	صامي	m	label	143	agree
 B2	D132	B	نور	f	label	200	agree
 B2	D133	A	صامي	m	label	143	agree
@@ -132,7 +132,7 @@ B2	D159	A	العامل	m	label	143	agree
 B2	D159	B	المدير	m	label	117	agree
 B2	D160	A	العامل	m	label	143	agree
 B2	D160	B	الممثّل	m	label	119	agree
-B2	D161	A	رئيس الجلسة	m	label	202	disagree
+B2	D161	A	رئيس الجلسة	m	label	117	agree
 B2	D161	B	المحامي	m	label	120	agree
 B2	D161	C	الممثّل	m	label	121	agree
 B2	D162	A	هنا		none	195	undeterminable
@@ -169,28 +169,28 @@ B2	D177	A	مريم	f	label	200	agree
 B2	D177	B	سلمى	f	label	195	agree
 B2	D178	A	رامي	m	label	142	agree
 B2	D178	B	طارق	m	label	121	agree
-B2	D179	A	نادية	f	label	199	agree
-B2	D179	B	هناء	f	label	117	disagree
+B2	D179	A	نادية	f	label	198	agree
+B2	D179	B	هناء	f	label	200	agree
 B2	D180	A	رامي	m	label	150	agree
 B2	D180	B	سلمى	f	label	200	agree
 B2	D181	A	نادية	f	label	202	agree
 B2	D181	B	طارق	m	label	117	agree
-B2	D182	A	مريم	f	label	208	agree
-B2	D182	B	هناء	f	label	120	disagree
+B2	D182	A	مريم	f	label	200	agree
+B2	D182	B	هناء	f	label	202	agree
 B2	D183	A	هناء	f	label	200	agree
 B2	D183	B	طارق	m	label	119	agree
 B2	D184	A	نادية	f	label	206	agree
 B2	D184	B	سلمى	f	label	199	agree
 B2	D185	A	رامي	m	label	147	agree
 B2	D185	B	مريم	f	label	202	agree
-B2	D186	A	مريم	f	label	200	agree
-B2	D186	B	هناء	f	label	119	disagree
+B2	D186	A	مريم	f	label	192	agree
+B2	D186	B	هناء	f	label	204	agree
 B2	D187	A	رامي	m	label	142	agree
 B2	D187	B	طارق	m	label	118	agree
 B2	D188	A	نادية	f	label	202	agree
 B2	D188	B	سلمى	f	label	200	agree
 B2	D189	A	هناء	f	label	199	agree
-B2	D189	B	مريم	f	label	118	disagree
+B2	D189	B	مريم	f	label	204	agree
 B2	D190	A	طارق	m	label	142	agree
 B2	D190	B	رامي	m	label	122	agree
 B2	D191	A	نادية	f	label	200	agree
@@ -199,10 +199,10 @@ B2	D192	A	سلمى	f	label	199	agree
 B2	D192	B	رامي	m	label	120	agree
 B2	D193	A	نادية	f	label	193	agree
 B2	D193	B	طارق	m	label	117	agree
-B2	D194	A	مريم	f	label	202	agree
-B2	D194	B	هناء	f	label	121	disagree
+B2	D194	A	مريم	f	label	185	agree
+B2	D194	B	هناء	f	label	204	agree
 B2	D195	A	رامي	m	label	145	agree
-B2	D195	B	هناء	f	label	117	disagree
+B2	D195	B	هناء	f	label	200	agree
 B2	D196	A	نادية	f	label	202	agree
 B2	D196	B	طارق	m	label	116	agree
 B2	D197	A	سلمى	f	label	204	agree
