@@ -92,6 +92,30 @@ def save_sources(out, src):
     os.replace(tmp, path)
 
 
+def synth(k, text, voice):
+    """Render a line, one sentence at a time.
+
+    kokoro drops the tail of some multi-sentence inputs: D55-13-B's two sentences
+    came back as 6.46 s of the first one on every re-render, while the second
+    sentence on its own rendered 3.20 s and transcribed in full. Splitting on the
+    sentence ends and joining the takes with a short pause keeps the whole line.
+    The line check still decides whether what came out says what the text says, so
+    a split that reads worse than the whole fails rather than shipping.
+    """
+    import numpy as np
+    parts = [p for p in re.split(r'(?<=[.!?])\s+', text.strip()) if p.strip()]
+    if len(parts) <= 1:
+        return k.create(text, voice=voice, speed=1.0, lang='en-us')
+    chunks = []
+    sr = 24000
+    for part in parts:
+        samples, sr = k.create(part, voice=voice, speed=1.0, lang='en-us')
+        chunks.append(np.asarray(samples, dtype='float32'))
+        chunks.append(np.zeros(int(0.22 * sr), dtype='float32'))
+    print('  SPLIT %r into %d sentences' % (text[:40], len(parts)))
+    return np.concatenate(chunks[:-1]), sr
+
+
 def needs_record(out, name, text, src):
     """True unless this exact text is the one that produced the clip on disk."""
     if not os.path.exists(os.path.join(out, name)):
@@ -246,8 +270,7 @@ def main():
             path = os.path.join(a.out, name)
             if needs_record(a.out, name, line['en'], src):
                 wav = path.replace('.mp3', '.wav')
-                samples, sr = k.create(line['en'], voice=voice_for(d['id'], line['who']),
-                                       speed=1.0, lang='en-us')
+                samples, sr = synth(k, line['en'], voice_for(d['id'], line['who']))
                 import wave
                 import numpy as np
                 pcm = (np.clip(np.asarray(samples), -1, 1) * 32767).astype('<i2')

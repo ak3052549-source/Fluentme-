@@ -1,6 +1,9 @@
 // Three dialogues for B2U9: the handover, the briefing, and the succession.
 // Nabil is A, Rania is B and the manager is C in all three, so one person keeps
 // one voice across the unit.
+// D122 says "my replacement" where the draft named Rania: kokoro cannot say
+// that name in any position the recogniser hears back, so it is written here and
+// not spoken. Any future line that needs it spoken should drop it as this one does.
 export const B2U9_DIALOGUES = [
     {
         "id": "D120",
@@ -239,8 +242,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The plan is written. Rania takes over on the first, and I step down from the rota a week before.",
-                "ar": "الخطة مكتوبة. رانيا تتولّى في الأول، وأتنحّى عن إدارة الجدول قبلها بأسبوع."
+                "en": "The plan is written. My replacement takes over on the first, and I step down from the rota a week before.",
+                "ar": "الخطة مكتوبة. بديلي يتولّى في الأول، وأتنحّى عن إدارة الجدول قبلها بأسبوع."
             },
             {
                 "who": "C",
