@@ -629,6 +629,12 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 .fm-reviewscreen { height: min(calc(100dvh - 48px), 852px); max-height: min(calc(100dvh - 48px), 852px); display: flex; flex-direction: column; overflow: hidden; }
 .fm-reviewscreen > .fm-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .fm-reviewscreen > .fm-footarea { flex: 0 0 auto; }
+/* Once the answer is checked the body holds only the word, so it must not keep
+   stretching to fill the screen: the card followed the word at the foot and left
+   three hundred pixels of nothing between them, which reads as a rendering gap.
+   Answered, the body takes its own height, the card follows the word, and the
+   space that is left falls below the grade row. */
+.fm-reviewscreen-answered > .fm-body { flex: 0 0 auto; }
 .fm-revverdict { margin-bottom: 10px; }
 .fm-revverdict .fm-revex { margin: 6px 0 0; }
 .fm-revverdict .fm-revexar { margin: 2px 0 0; color: var(--ink2); }

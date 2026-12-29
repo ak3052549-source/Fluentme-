@@ -165,7 +165,7 @@ export function Review({
     const answer = word ? opts!.answer : 0;
 
     return (
-        <div className="fm-screen fm-fill fm-reviewscreen">
+        <div className={'fm-screen fm-fill fm-reviewscreen' + (pick !== null ? ' fm-reviewscreen-answered' : '')}>
             <Top title="مراجعة اليوم" onExit={onExit} />
             <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round(((i + 1) / Math.max(1, queue.length)) * 100) + '%' }} /></div>
             <div className="fm-body">
@@ -176,7 +176,7 @@ export function Review({
                 under it. */}
             {pick === null && (
                 <>
-                    <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(queue.length)}</p>
+                    <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(queue.length)}</p>
                     <p className="fm-ask">
                         {word ? 'ما معنى هذه الكلمة؟' : 'قاعدة: ' + (gram ? gram.title_ar : '')}
                     </p>
