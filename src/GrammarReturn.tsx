@@ -54,7 +54,12 @@ function pickPoints(unitId: string): any[] {
     // review was unit 6's review again.
     const finished = new Set(ids.slice(0, at + 1));
     const done = grammar.filter((g: any) => g.unit && finished.has(g.unit) && (g.exercises || []).length);
-    const pool = at <= 2 ? early : done;
+    // The early units used to review G1 to G9 whatever the unit was, and those
+    // nine points belong to no unit at all - so the first three units reviewed
+    // points the learner had not been taught, and never their own. The pool is the
+    // points of the units up to and including this one, and G1 to G9 are only the
+    // filler for a unit that has fewer than two of its own.
+    const pool = done.length >= 2 ? done : early.concat(done);
     if (pool.length >= 2) return shuffle(pool).slice(0, 2);
     const fallback = shuffle(early.concat(done));
     return fallback.slice(0, Math.min(2, fallback.length));
@@ -74,7 +79,9 @@ function candidates(point: any): any[] {
     return exs.concat(quiz);
 }
 
-function buildItems(unitId: string): Item[] {
+// Exported so the review's pool can be asserted: which points a review draws
+// from is not visible on any screen until the learner has already sat it.
+export function buildItems(unitId: string): Item[] {
     const points = pickPoints(unitId);
     const items: Item[] = [];
     // Two items from the first point and one from the second, so a learner who
