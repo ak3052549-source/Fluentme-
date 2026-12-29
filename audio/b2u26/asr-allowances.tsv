@@ -1,2 +1,4 @@
 unit	clip	expected	heard	phonemes	why
 B2U26	D173-13-A.mp3	You would rather walk round the market with your money than sit at home.	you would rather walk around the market with your money than sit at home.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U26	D172-08-B.mp3	Watching is participation. The club counts it.	Watching his participation, the club counts it.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U26	D172-12-B.mp3	It is a weekend and eleven months of practice, and the enthusiast who practises alone wins it.	It is a weekend, an 11 months of practice, and the enthusiast who practices alone wins it.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
