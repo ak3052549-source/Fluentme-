@@ -110,13 +110,13 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "Two neighbours give their Saturdays to a food bank. Which sentence says this?",
         "options": [
-            "Two neighbours help out on Saturdays.",
-            "Two neighbours help out the food bank.",
-            "Two neighbours help out to the food bank.",
-            "Two neighbours help the food bank out with."
+            "Two neighbours help the food bank out with the packing.",
+            "Two neighbours help the food bank out for the packing.",
+            "Two neighbours help out to the food bank with the packing.",
+            "Two neighbours help the food bank with out the packing."
         ],
         "answer": 0,
-        "why": "Help out takes with before the work you share.",
+        "why": "Help out puts the person before out and the shared work after with: help the food bank out with the packing. For and to are the wrong words before the work, and out cannot sit between help and with.",
         "target": "help out"
     },
     {

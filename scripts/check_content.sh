@@ -260,6 +260,7 @@ TESTS=(
     listen_place_test
     allowance_merge_test
     dialogue_split_test
+    exam_option_tail_test
     item_stem_test
     fix_item_test
     drill_options_test
