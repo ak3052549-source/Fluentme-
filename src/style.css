@@ -635,8 +635,10 @@ html[data-theme="dark"] .fm-choice.fm-sel::after { color: #C9D8FF; }
 /* After the check the review shows two options, not a cut-off list: the right one
    and the one he chose. They are no longer buttons to press, so they read as a
    pair of answers rather than a list he has to scroll. */
-.fm-revpair { display: flex; flex-direction: column; gap: 8px; }
-.fm-revpair .fm-choice { opacity: 1; }
+.fm-revchose { color: var(--clay); text-decoration: line-through; }
+/* Once the verdict is on the screen the word it asked about gives up its size:
+   at 553px the full card and the full word together left the word under the card. */
+.fm-bigword-sm { font-size: 22px; padding: 10px 16px; }
 
 /* A start card sits in the middle of its screen, not at the top of an empty one. */
 .fm-body-mid { display: flex; flex-direction: column; justify-content: center; min-height: 60vh; }

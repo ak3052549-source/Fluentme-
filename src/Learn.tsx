@@ -170,13 +170,21 @@ export function Review({
             <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round(((i + 1) / Math.max(1, queue.length)) * 100) + '%' }} /></div>
             <div className="fm-body">
             {msg && <p className="fm-vmsg">{msg}</p>}
-            <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(queue.length)}</p>
-            <p className="fm-ask">
-                {word ? 'ما معنى هذه الكلمة؟' : 'قاعدة: ' + (gram ? gram.title_ar : '')}
-            </p>
+            {/* The counter and the question are what he reads before answering. Once
+                the verdict is up they are answered context, and at 553px they were
+                the difference between the word fitting above the card and sitting
+                under it. */}
+            {pick === null && (
+                <>
+                    <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(queue.length)}</p>
+                    <p className="fm-ask">
+                        {word ? 'ما معنى هذه الكلمة؟' : 'قاعدة: ' + (gram ? gram.title_ar : '')}
+                    </p>
+                </>
+            )}
 
             {word && (
-                <button type="button" className="fm-bigword" onClick={() => play(word.en)}>
+                <button type="button" className={'fm-bigword' + (pick !== null ? ' fm-bigword-sm' : '')} onClick={() => play(word.en)}>
                     {word.en}
                     <span className="fm-spk"><Icon name="speaker" /></span>
                 </button>
@@ -204,20 +212,7 @@ export function Review({
                         {o}
                     </button>
                 ))
-            ) : (
-                <div className="fm-revpair">
-                    <button type="button" className="fm-choice fm-ar fm-ok" disabled>
-                        {options[answer]}
-                        <span className="fm-mark"><Icon name="check" /></span>
-                    </button>
-                    {pick !== answer && (
-                        <button type="button" className="fm-choice fm-ar fm-no" disabled>
-                            {options[pick]}
-                            <span className="fm-mark"><Icon name="cross" /></span>
-                        </button>
-                    )}
-                </div>
-            )}
+            ) : null}
 
             </div>
             {pick !== null && (
@@ -230,6 +225,7 @@ export function Review({
                         pushed below the fold by a long option list. */}
                     <div className="fm-bigcard fm-revverdict">
                         <b>{pick === answer ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
+                        {pick !== answer && <p className="fm-why fm-revchose">{'اخترت: ' + options[pick]}</p>}
                         <p className="fm-why">{word ? (pick === answer ? word.ar : 'الصحيح: ' + word.ar) : ''}</p>
                         {word && word.ex_en ? <p className="fm-en fm-revex" dir="ltr">{word.ex_en}</p> : null}
                         {word && word.ex_ar ? <p className="fm-why fm-revexar">{word.ex_ar}</p> : null}

@@ -130,6 +130,14 @@ for step in walk-full walk-build walk-done; do
         exit 1
     fi
     printf '%s\n' "$step" >> "$state"
+    # The full seed ends by clearing the walker's work directory, so a build that
+    # was recorded before it is a build that no longer exists. Keeping its marker
+    # made an interrupted commit resume at walk-done with no dist to walk and fail
+    # on a missing directory - a step recorded green on work that had been deleted.
+    if [ "$step" = walk-full ]; then
+        grep -v -e '^walk-build$' -e '^walk-done$' "$state" > "$state.tmp" || true
+        mv "$state.tmp" "$state"
+    fi
 done
 
 git commit -F "$msg_file" "$@"
