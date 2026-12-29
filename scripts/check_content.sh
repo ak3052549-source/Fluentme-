@@ -263,6 +263,7 @@ TESTS=(
     exam_option_tail_test
     review_card_test
     review_card_level_test
+    row_handoff_test
     item_stem_test
     fix_item_test
     fix_prompt_test

@@ -342,14 +342,20 @@ export function App() {
     // not home. Home after finishing a row is the app throwing him out of his own
     // place: he does the work and has to find the unit again to continue. Home is
     // right only when the unit is finished, or when he closes the row himself.
-    function openNextRow(u: string, afterKey: string) {
+    // `now` is the progress the caller just committed. Without it every `done` below
+    // is read from the render's own `p`, which does not yet hold the row that was just
+    // finished - so the row it was told to skip past still looks undone and the screen
+    // reopens the thing the learner just completed. On 29 December a walker pressed
+    // «تم» on B2U15's review, the card stayed up, and the listens stayed grey until a
+    // second pass: the handler had written the flag and then reopened the review.
+    function openNextRow(u: string, afterKey: string, now: Progress = p) {
         if (!u) return;
         const rows: { k: string; done: boolean; open: () => void }[] = [];
         rows.push({ k: 'W:' + u, done: wordsDone(u), open: () => setWordsUnit(u) });
-        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: !!p.steps[g.id], open: () => setGrammarId(g.id) }));
-        rows.push({ k: 'R:' + u, done: !!p.steps['R:' + u], open: () => setReturnUnit(u) });
-        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: !!p.steps[convKey(d)], open: () => { setTalkUnit(u); setTalkDlg(d); } }));
-        if (hasExam(u)) rows.push({ k: 'EXAM', done: examPassed(u), open: () => setExamUnit(u) });
+        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: !!now.steps[g.id], open: () => setGrammarId(g.id) }));
+        rows.push({ k: 'R:' + u, done: !!now.steps['R:' + u], open: () => setReturnUnit(u) });
+        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: !!now.steps[convKey(d)], open: () => { setTalkUnit(u); setTalkDlg(d); } }));
+        if (hasExam(u)) rows.push({ k: 'EXAM', done: !!(now.units[u] && now.units[u].passed), open: () => setExamUnit(u) });
         const at = rows.findIndex((r) => r.k === afterKey);
         const next = rows.slice(at + 1).find((r) => !r.done);
         if (next) next.open();
@@ -529,10 +535,11 @@ export function App() {
                         onFinish={(ok) => {
                             const np = recordAnswer(p, 'grammar', grammarId, ok, today());
                             const first = !(np.steps || {})[grammarId];
-                            commit({ ...np, xp: np.xp + (first ? ROW_XP : 0), steps: { ...np.steps, [grammarId]: 1 } });
+                            const next = { ...np, xp: np.xp + (first ? ROW_XP : 0), steps: { ...np.steps, [grammarId]: 1 } };
+                            commit(next);
                             const gid = grammarId;
                             setGrammarId(null);
-                            openNextRow(unitOfGrammar(gid), gid);
+                            openNextRow(unitOfGrammar(gid), gid, next);
                         }}
                     />
                 </AppFrame>
@@ -547,8 +554,9 @@ export function App() {
                             const u = returnUnit;
                             setReturnUnit(null);
                             if (!u) return;
-                            commit({ ...p, steps: { ...p.steps, ['R:' + u]: 1 } });
-                            openNextRow(u, 'R:' + u);
+                            const next = { ...p, steps: { ...p.steps, ['R:' + u]: 1 } };
+                            commit(next);
+                            openNextRow(u, 'R:' + u, next);
                         }}
                     />
                 </AppFrame>
@@ -631,7 +639,10 @@ export function App() {
                             creditHeard(drillUnit, (u.vocab_ids || []) as string[]);
                             const du = drillUnit;
                             setDrillUnit(null);
-                            openNextRow(du, 'W:' + du);
+                            // wordsDone reads the heard set, which the credit above has
+                            // already updated; the progress is passed for the same reason
+                            // as everywhere else.
+                            openNextRow(du, 'W:' + du, p);
                         }}
                     />
                 </AppFrame>
@@ -662,8 +673,9 @@ export function App() {
                         onUnavailable={() => {
                             const d = talkDlg;
                             if (!d) return;
-                            commit({ ...p, steps: { ...p.steps, [convKey(d)]: 1 } });
-                            openNextRow(talkUnit || '', 'D:' + d);
+                            const next = { ...p, steps: { ...p.steps, [convKey(d)]: 1 } };
+                            commit(next);
+                            openNextRow(talkUnit || '', 'D:' + d, next);
                         }}
                         onPass={() => {
                             const d = talkDlg;
@@ -671,10 +683,11 @@ export function App() {
                             setTalkUnit(null);
                             setTalkDlg(null);
                             if (!d) return;
-                            commit({ ...p, steps: { ...p.steps, [convKey(d)]: 1 } });
+                            const next = { ...p, steps: { ...p.steps, [convKey(d)]: 1 } };
+                            commit(next);
                             // A finished listen hands on like every other row. This
                             // was the one row that still went home.
-                            openNextRow(u, 'D:' + d);
+                            openNextRow(u, 'D:' + d, next);
                         }}
                     />
                 </AppFrame>
