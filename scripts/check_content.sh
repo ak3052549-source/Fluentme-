@@ -38,6 +38,7 @@ TESTS=(
     appendix_test
     num_test
     word_audio_test
+    listen_clip_test
     unit_clip_count_test
     orphan_clip_test
     assemble_dialogue_test
