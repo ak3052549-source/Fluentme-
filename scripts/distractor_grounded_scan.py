@@ -43,19 +43,21 @@ def content_stems(text):
 
 
 def lines_by_dialogue():
+    """Dialogue id -> [(who, line)], every dialogue the tree holds.
+
+    Both spellings of a dialogue array are read (see key_grounded_scan._arrays): the 345
+    *dialogues.ts files and src/data/core.ts's 44, which this scan used to skip without saying
+    so. The speaker is kept because a distractor carried by the OTHER speaker's line is the
+    intended trap of a two-voice item, not a fault - B1 U1 asks what the second speaker's
+    result was and its distractor is the first speaker's result.
+    """
     out = {}
-    for path in glob.glob(os.path.join(K.DATA, '*dialogues.ts')):
+    for path in sorted(glob.glob(os.path.join(K.DATA, '*.ts'))):
         text = io.open(path, encoding='utf-8').read()
-        m = re.search(r'=\s*(\[[\s\S]*\])\s*;?\s*$', text)
-        if not m:
-            continue
-        try:
-            arr = json.loads(m.group(1))
-        except ValueError:
-            continue
-        for d in arr:
-            if d.get('id') and d.get('lines'):
-                out[d['id']] = [l.get('en') or '' for l in d['lines']]
+        for arr in K._arrays(text):
+            for d in arr:
+                if isinstance(d, dict) and d.get('id') and d.get('lines'):
+                    out[d['id']] = [(l.get('who') or '', l.get('en') or '') for l in d['lines']]
     return out
 
 
@@ -65,6 +67,7 @@ def main():
     by_unit = K.unit_dialogues()
     read = 0
     unresolved = 0
+    other_voice = 0
     flagged = []
     for where, q, options, ans, did, ref in list(K.rows()) + list(K.exams()):
         read += 1
@@ -75,6 +78,11 @@ def main():
         if not did or did not in lines:
             unresolved += 1
             continue
+        # Who says the key, if anyone: a line carrying every word of the key. A distractor said by
+        # the other voice is the trap of the item, not a fault, so it is only reported when the
+        # line that carries it is the same speaker's line as the key's.
+        key_stems = content_stems(options[ans])
+        key_speakers = {who for who, line in lines[did] if key_stems and key_stems <= content_stems(line)}
         for i, opt in enumerate(options):
             if i == ans:
                 continue
@@ -82,7 +90,7 @@ def main():
             if not want:
                 continue
             asked = content_stems(q)
-            for line in lines[did]:
+            for who, line in lines[did]:
                 carried = content_stems(line)
                 if not (want <= carried):
                     continue
@@ -91,6 +99,9 @@ def main():
                 hit = len(asked & carried)
                 if asked and hit * 2 < len(asked):
                     continue
+                if key_speakers and who not in key_speakers:
+                    other_voice += 1
+                    break
                 flagged.append((where, q, options[ans], opt, line))
                 break
     if listing:
@@ -101,7 +112,72 @@ def main():
           'own words are carried by a single line of the clip. A row here is a question for a '
           'reader: the clip may support the distractor, or the line may merely name the same thing.'
           % (read, read - unresolved, len(flagged)))
+    print('distractor_grounded_scan: %d more were dropped because the line that carries the '
+          'distractor is the OTHER speaker\'s - that is the trap of a two-voice item, not a fault. '
+          'A distractor whose own line is the same speaker\'s as the key\'s is what is left.' % other_voice)
+    if '--plant' in sys.argv:
+        plant(lines)
     return 1 if flagged else 0
+
+
+def plant(lines):
+    """Two cases the same-speaker rule must get right, run through the same code as the scan.
+
+    A2 U4's "Where is the man at the conference from?" is the fault this scan exists for: one
+    speaker says "I'm from Italy" and, three lines later, "my job is with a company in Milan", so
+    the clip names both options in one voice. B1 U1's "What was the second speaker's result?" is
+    the opposite case: the key is B's "I failed" and the distractor is A's "I passed", which is the
+    trap of the item.
+
+    Printing the gate that decides each one is the point. The same-speaker rule keeps A2 U4 and
+    drops B1 U1; the asked-overlap gate then drops A2 U4 anyway, and this says so rather than
+    leaving a reader to believe the scan sees the fault it was built for.
+    """
+    cases = [
+        ('A2U4 fault', 'man at the conference from', 'D1'),
+        ('B1U1 trap', "second speaker's result", None),
+    ]
+    for label, needle, did_want in cases:
+        found = False
+        for where, q, options, ans, did, ref in list(K.rows()) + list(K.exams()):
+            if needle not in q:
+                continue
+            if not did:
+                continue
+            if did not in lines:
+                continue
+            found = True
+            key = options[ans]
+            kst = content_stems(key)
+            ks = {w for w, l in lines[did] if kst and kst <= content_stems(l)}
+            asked = content_stems(q)
+            for i, opt in enumerate(options):
+                if i == ans:
+                    continue
+                want = content_stems(opt)
+                if not want:
+                    continue
+                for who, l in lines[did]:
+                    c = content_stems(l)
+                    if not (want <= c):
+                        continue
+                    if ks and who not in ks:
+                        print('  plant %s: DROPPED, the carrying line is %s\'s and the key is %s\'s'
+                              % (label, who or '?', ','.join(sorted(ks)) or 'not in the clip'))
+                        break
+                    hit = len(asked & c)
+                    if asked and hit * 2 < len(asked):
+                        print('  plant %s: DROPPED by the asked-overlap gate, %d of %d question '
+                              'words in the carrying line' % (label, hit, len(asked)))
+                        break
+                    print('  plant %s: REPORTED, «%s» beside «%s» | %s' % (label, key, opt, l[:60]))
+                    break
+                else:
+                    continue
+                break
+            break
+        if not found:
+            print('  plant %s: NOT FOUND in the tree' % label)
 
 
 if __name__ == '__main__':

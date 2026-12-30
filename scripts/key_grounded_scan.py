@@ -66,20 +66,46 @@ def stems(x):
     return out
 
 
-def dialogues():
-    out = {}
-    for path in glob.glob(os.path.join(DATA, '*dialogues.ts')):
-        text = io.open(path, encoding='utf-8').read()
-        m = re.search(r'=\s*(\[[\s\S]*\])\s*;?\s*$', text)
-        if not m:
-            continue
+def _arrays(text):
+    """Every dialogue array in one file, whatever shape it is written in.
+
+    Two shapes exist: a module that exports the array (`= [ ... ]`), which is every
+    *dialogues.ts, and a module that holds it under a key (`"dialogues": [ ... ]`), which is
+    src/data/core.ts with D1 to D44. Reading only the first shape left 44 dialogues - and every
+    listen item that names one of them - outside the instrument, silently, which is the failure
+    this file's header is about. Both shapes are read now.
+    """
+    out = []
+    for m in re.finditer(r'=\s*\[|"dialogues"\s*:\s*\[', text):
+        start = text.index('[', m.start())
+        depth = 0
+        j = start
+        while j < len(text):
+            c = text[j]
+            if c == '[':
+                depth += 1
+            elif c == ']':
+                depth -= 1
+                if depth == 0:
+                    break
+            j += 1
         try:
-            arr = json.loads(m.group(1))
+            arr = json.loads(text[start:j + 1])
         except ValueError:
             continue
-        for d in arr:
-            if d.get('id') and d.get('lines'):
-                out[d['id']] = ' '.join((l.get('en') or '') for l in d['lines'])
+        if isinstance(arr, list):
+            out.append(arr)
+    return out
+
+
+def dialogues():
+    out = {}
+    for path in sorted(glob.glob(os.path.join(DATA, '*.ts'))):
+        text = io.open(path, encoding='utf-8').read()
+        for arr in _arrays(text):
+            for d in arr:
+                if isinstance(d, dict) and d.get('id') and d.get('lines'):
+                    out[d['id']] = ' '.join((l.get('en') or '') for l in d['lines'])
     return out
 
 
@@ -126,7 +152,10 @@ def rows():
                 depth -= 1
             j += 1
         block = text[m.end():j - 1]
-        for it in re.finditer(r'\{ q: "([^"]+)", options: \[(.*?)\], answer: (\d+), why: (\"[^\"]*\"|\'[^\']*\')', block, re.S):
+        for it in re.finditer(
+                r'\{\s*(?://[^\n]*\n\s*)*q:\s*"([^"]+)"\s*,\s*(?://[^\n]*\n\s*)*'
+                r'options:\s*\[(.*?)\]\s*,\s*(?://[^\n]*\n\s*)*answer:\s*(\d+)\s*,\s*'
+                r'(?://[^\n]*\n\s*)*why:\s*(\"[^\"]*\"|\'[^\']*\')', block, re.S):
             opts = [a or b for a, b in re.findall(r'"([^"]*)"|\'([^\']*)\'', it.group(2))]
             if opts and int(it.group(3)) < len(opts):
                 yield ('listening.ts', it.group(1), opts, int(it.group(3)), did, None)
