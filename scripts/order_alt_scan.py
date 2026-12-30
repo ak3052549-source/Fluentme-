@@ -52,12 +52,35 @@ def norm(s):
 
 
 def entries():
+    """Every word entry in the tree, from the array each data file exports.
+
+    The array is found by bracket matching, not by a pattern. It used to be
+    r'\[\s*\{[\s\S]*?\}\s*\]', which stops at the first '}]' it meets - and once an entry carries
+    a nested array of its own (ex_en_alt), that is inside the first entry, so the scan silently read
+    a fraction of the file and reported a smaller tree as if it were the whole one. Caught on 30
+    December by noticing the entry count fall from 4612 to 4319 while the data had gained, not lost,
+    entries.
+    """
     for path in sorted(glob.glob(os.path.join(DATA, '*.ts'))):
         text = io.open(path, encoding='utf-8').read()
-        for arr in re.findall(r'\[\s*\{[\s\S]*?\}\s*\]', text):
+        for m in re.finditer(r'=\s*\[', text):
+            start = text.index('[', m.start())
+            depth = 0
+            j = start
+            while j < len(text):
+                c = text[j]
+                if c == '[':
+                    depth += 1
+                elif c == ']':
+                    depth -= 1
+                    if depth == 0:
+                        break
+                j += 1
             try:
-                got = json.loads(arr)
+                got = json.loads(text[start:j + 1])
             except ValueError:
+                continue
+            if not isinstance(got, list):
                 continue
             for e in got:
                 if isinstance(e, dict) and e.get('ex_en') and e.get('id'):

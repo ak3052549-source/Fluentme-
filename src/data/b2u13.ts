@@ -117,7 +117,7 @@ export const B2U13 = [
         "en": "revenue",
         "pos": "اسم",
         "sense": "the money taken before costs",
-        "ex_en": "Revenue is not profit, and the bank statement shows only the first.",
+        "ex_en": "Revenue is not profit, and the bank statement shows only the first.", "ex_en_alt": ["Revenue is not profit, and the bank statement only shows the first."],
         "ex_ar": "الإيراد ليس ربحًا، وكشف البنك يُظهر الأول فقط.",
         "section": "B2U13S2",
         "src": "open-profile-selection"
@@ -194,7 +194,7 @@ export const B2U13 = [
         "en": "outlet",
         "pos": "اسم",
         "sense": "a place where a business sells",
-        "ex_en": "The second outlet is smaller and sells only the two best lines.",
+        "ex_en": "The second outlet is smaller and sells only the two best lines.", "ex_en_alt": ["The second outlet is smaller and only sells the two best lines."],
         "ex_ar": "منفذ البيع الثاني أصغر ويبيع أفضل صنفين فقط.",
         "section": "B2U13S3",
         "src": "open-profile-selection"

@@ -227,7 +227,7 @@ export const B2U17 = [
         "en": "cultivate",
         "pos": "فعل",
         "sense": "prepare and use land for crops",
-        "ex_en": "They cultivate only the low half now, where the moisture stays.",
+        "ex_en": "They cultivate only the low half now, where the moisture stays.", "ex_en_alt": ["They only cultivate the low half now, where the moisture stays."],
         "ex_ar": "يزرعون النصف المنخفض فقط الآن، حيث تبقى الرطوبة.",
         "section": "B2U17S3",
         "src": "open-profile-selection"

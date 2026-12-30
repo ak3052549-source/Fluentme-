@@ -79,12 +79,12 @@ export const B2U16 = [
         "src": "open-profile-selection"
     },
     {
-        "id": "B2U16-8",
+            "id": "B2U16-8",
         "unit": "B2U16",
         "en": "crash",
         "pos": "اسم",
         "sense": "a sudden failure of a program",
-        "ex_en": "The crash happens only on the older phones, and only in the morning.",
+        "ex_en": "The crash happens only on the older phones, and only in the morning.", "ex_en_alt": ["The crash only happens on the older phones, and only in the morning.", "The crash happens on only the older phones, and only in the morning."], "ex_en_alt_src": "read and approved on 30 December 2026, not generated: the second form is unusual and correct",
         "ex_ar": "الانهيار يحدث فقط على الهواتف الأقدم، وفقط في الصباح.",
         "section": "B2U16S2",
         "src": "open-profile-selection"

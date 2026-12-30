@@ -46,6 +46,7 @@ TESTS=(
     assemble_dialogue_test
     arrange_alt_test
     count_noun_test
+    order_declared_test
     audio_inputs_test
     audio_key_spoken_test
     word_asr_exceptions_test

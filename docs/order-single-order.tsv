@@ -1,0 +1,171 @@
+# Word entries carrying a free-position adverb with only one neutral order.
+#
+# Read on 30 December 2026, all 169 entries and all 627 generated placements, against the
+# standard: a second order goes in only if it is grammatical, means the same thing and reads
+# naturally without emphasis. Nine entries had one and are in the data now. These 158 have no
+# other order, because the whitelisted word is an adjective inside the noun phrase ("the only
+# place", "still water", "a just rule"), part of a fixed phrase ("even if", "only when", "while
+# still"), or sits in a contrast the move would break ("not only on the night").
+#
+# tests/order_declared_test.py fails the build when an entry carries a free adverb and is
+# neither in this file nor carrying ex_en_alt. The value is not the answer - it is that a
+# person had to give one.
+# unit	id	sentence
+A2U5	A2U5-9	I asked for still water, not sparkling.
+A2U6	A2U6-21	The distance is short, only two blocks.
+A2U7	A2U7-25	I was almost asleep on the chair.
+A2U7	A2U7-6	The work was almost finished at six.
+A2U7	A2U7-7	The old man nearly falls on the stairs.
+B1U1	B1U1-20	I have just realised what happened.
+B1U2	B1U2-8	I usually get up at six.
+B1U6	B1U6-13	He is cheerful every morning, even on Monday.
+B1U6	B1U6-18	Be honest with me, even if it's bad news.
+B2U1	B2U1-24	Is my ticket still valid if I take the later train?
+B2U10	B2U10-8	Four bullets on a slide are already too many.
+B2U11	B2U11-20	Their withdrawal came after we had already told our own team.
+B2U12	B2U12-19	The economy of cooking at home is not only about money.
+B2U13	B2U13-1	The entrepreneur behind the shop is thirty-one and still works nights.
+B2U13	B2U13-26	The logo is one line, so it still reads on a small bag.
+B2U13	B2U13-32	The cash flow is the reason a busy shop can still fail.
+B2U13	B2U13-8	We expand to the second room only when the first one is full every day.
+B2U14	B2U14-23	The distributor delivers on Tuesdays, and only on Tuesdays.
+B2U14	B2U14-5	They slashed the price of the second item, which brought people in for one day only.
+B2U15	B2U15-29	They upgrade the motor for the export order only.
+B2U16	B2U16-21	We restore from the copy at midnight, and we lose the morning only.
+B2U17	B2U17-2	The rainfall this year is a third of the average, and the average was already low.
+B2U17	B2U17-36	The soil builds up moisture again only if nothing is planted for a season.
+B2U19	B2U19-15	The footnote is where the claim is actually supported, and nobody reads it.
+B2U19	B2U19-17	The recording is the evidence, and the transcript is only a help.
+B2U19	B2U19-29	The manual is authoritative because the ministry wrote it, and it is still wrong about the third step.
+B2U19	B2U19-35	Seek out the original, even when the summary is easier to read.
+B2U2	B2U2-18	Broadband is already connected, but the account is in the owner's name.
+B2U2	B2U2-5	The building was originally a workshop, and the windows are still high.
+B2U20	B2U20-13	The unofficial number is higher, and the unofficial number is usually right.
+B2U20	B2U20-27	It is undoubtedly the most quoted line, and the only one nobody said.
+B2U20	B2U20-5	The broadcaster corrected it on air, which almost nobody does.
+B2U21	B2U21-28	Admittedly the letter is late, and it is still the only letter.
+B2U21	B2U21-33	She pointed out that the figure had already been corrected.
+B2U22	B2U22-16	Dismissing the representative first is illegal, and it is also the oldest trick.
+B2U22	B2U22-5	The post was made redundant, and the work is still being done.
+B2U23	B2U23-11	Punctuality is the only thing the rota measures, which is why nobody measures the rest.
+B2U23	B2U23-31	By the fourth night everyone is exhausted and the rota still says four.
+B2U23	B2U23-6	He qualifies in June, but the rota already has him working alone in May.
+B2U24	B2U24-31	A companion ticket is free, and the form for it is online only.
+B2U25	B2U25-17	The crossing is stormy from November, and the boat still sails.
+B2U25	B2U25-9	The alternative is a coach at six, and it is already full.
+B2U26	B2U26-11	Photography is the only hobby where the equipment costs more than the trip.
+B2U28	B2U28-10	They rebuilt the gate from the stones that were still in the field.
+B2U28	B2U28-28	The site is a car park now, and the sign is the only stone left.
+B2U28	B2U28-31	The tower is the only part the fire did not take.
+B2U28	B2U28-4	A relic is only a relic because the world around it is missing.
+B2U29	B2U29-27	A joint that has been still for six weeks forgets what it is for.
+B2U29	B2U29-31	The ankle turned on a flat pavement, which is how it usually happens.
+B2U29	B2U29-4	The bruise was the only proof that anything had happened.
+B2U30	B2U30-23	The litter is the only item on the agenda that everyone agrees about.
+B2U31	B2U31-1	Fitness is the only industry that sells you the thing you already own.
+B2U31	B2U31-11	The level is written on the door, and the door is the only honest advertisement.
+B2U31	B2U31-26	The sweat is not the measure of the session, and it is the only thing people remember.
+B2U31	B2U31-28	The target is four sessions a week, and three is the number people actually reach.
+B2U31	B2U31-29	The beginner class is the only one where the back row is the best place.
+B2U31	B2U31-7	Yoga is the only class where the quiet minute is part of the exercise.
+B2U32	B2U32-10	Sincerity is the only part of an apology that cannot be written for you.
+B2U32	B2U32-25	Leave them their dignity and you can still be friends in a month.
+B2U32	B2U32-29	"I am just being honest" is how a nasty sentence gets permission.
+B2U32	B2U32-7	Calling someone selfish is usually the shortest way to end the conversation.
+B2U33	B2U33-22	Every minor needs an adult named on the form, and the adult is sometimes in another city.
+B2U35	B2U35-19	Mash the potatoes while they are still hot.
+B2U35	B2U35-21	A stew is the only dish that forgives a late guest.
+B2U35	B2U35-25	It was tasty enough that the second helping was already gone.
+B2U35	B2U35-27	The milk was sour and the tea was already poured.
+B2U38	B2U38-24	The last mile is the tiring one and it is also the quietest.
+B2U38	B2U38-5	The forecast for Saturday has changed twice already.
+B2U39	B2U39-16	The coward is the only person in the book who says what the others are afraid of.
+B2U39	B2U39-18	Her persistence is the only reason the middle of the book is readable.
+B2U39	B2U39-23	The terror in that chapter comes from a door that is already open.
+B2U4	B2U4-16	The trophy from that summer is still on my parents' shelf.
+B2U4	B2U4-20	I still have a scar from falling off my bike.
+B2U40	B2U40-30	The aim was one city in June, and it still is.
+B2U40	B2U40-31	The team did not resist the smaller plan, only the shorter date.
+B2U5	B2U5-22	The induction morning is compulsory, even for part-time students.
+B2U6	B2U6-32	The spreadsheet is the only place the dates are correct.
+B2U9	B2U9-11	You can delegate the call to him and still decide.
+B2U9	B2U9-14	The delivery log is the only place the times are correct.
+B2U9	B2U9-20	The handover worked because the teamwork was already there.
+B2U9	B2U9-30	His retirement is in June, and the post is already advertised.
+C1U1	C1U1-29	The only criterion was whether the claim could be checked.
+C1U1	C1U1-7	The method is not dishonest, only flawed.
+C1U10	C1U10-6	The answer was diplomatic and still clear.
+C1U11	C1U11-29	The story was about unity and quoted only one faction.
+C1U11	C1U11-4	The commentary was clear and was still opinion.
+C1U11	C1U11-7	The shareholder also owns the second channel.
+C1U13	C1U13-35	Leave out the story and the rule still stands on its own.
+C1U14	C1U14-30	The figures add up only if the second month is counted twice.
+C1U15	C1U15-29	A bold proposal from the mediator is sometimes the one both sides accept.
+C1U16	C1U16-32	Flag the missed deadline up now, while it can still be fixed.
+C1U16	C1U16-4	The change was subtle and only the numbers showed it.
+C1U19	C1U19-31	Whoever signs must also write the date.
+C1U2	C1U2-33	I cannot give you certainty, only a date I can hold.
+C1U21	C1U21-12	The merchant answers to the regulator only when someone complains.
+C1U21	C1U21-13	In this marketplace the cheaper product usually wins the shelf.
+C1U22	C1U22-13	Federal money arrived and the provincial plan had already changed.
+C1U22	C1U22-28	The infrastructure money went to the road that was already funded.
+C1U22	C1U22-5	A democracy is judged between elections, not only on the night.
+C1U23	C1U23-14	The tribe still decides who may marry whom.
+C1U23	C1U23-18	Cutting the ribbon was symbolic; the road was already open.
+C1U24	C1U24-31	A just rule is easier to defend than a popular one.
+C1U25	C1U25-3	The novel depicts a village that is already disappearing.
+C1U26	C1U26-17	They can prosecute a breach only if the clause names a court.
+C1U27	C1U27-12	The monthly gathering is the only hour the whole team shares.
+C1U27	C1U27-28	The old equipment went at auction for almost nothing.
+C1U27	C1U27-31	The balloon from the launch party is still tied to a chair.
+C1U31	C1U31-3	The equation works only if the sample is random.
+C1U31	C1U31-31	The kidney figures were the only ones that repeated.
+C1U32	C1U32-12	The interview is infamous and still on the site.
+C1U34	C1U34-33	The only precious thing he kept was the first payslip.
+C1U34	C1U34-4	The triumph was real and it was also one afternoon.
+C1U4	C1U4-28	Nobody is claiming a conspiracy, only a decision taken quietly.
+C1U5	C1U5-14	The second hire is a partial offset against the first contract, but only in year two.
+C1U7	C1U7-15	The only beneficiary was the department that never came to the meetings.
+C1U7	C1U7-27	A referendum would settle it, and would also reopen it.
+C1U9	C1U9-4	The condition is applicable to the second site only.
+C2U10	C2U10-12	A summary should conserve the limit even when it drops the order.
+C2U10	C2U10-21	Pare the paragraph down and the claim is still there.
+C2U10	C2U10-22	The summation comes to more than the parts the book actually argued.
+C2U11	C2U11-19	The only ray in the report is the second table.
+C2U11	C2U11-30	The leak precipitated a decision that was already coming in the spring.
+C2U12	C2U12-17	He did it by the book and the result was still wrong.
+C2U13	C2U13-30	The trajectory was already downward when the promise was made.
+C2U13	C2U13-4	The rebel was the only person in the room who had read the manifesto.
+C2U14	C2U14-25	The fraudulent invoice was the only one with no delivery note.
+C2U14	C2U14-32	His gratuity was the only money in the account that was his.
+C2U17	C2U17-1	The sufferer still lives beside the yard.
+C2U18	C2U18-32	The wording is archaic and still legally binding.
+C2U18	C2U18-6	A commoner could own the land and still not sit with them.
+C2U19	C2U19-2	The hall still carries the name of its benefactor over the door.
+C2U2	C2U2-11	Patience, he said, is a virtue only when it is not fear.
+C2U2	C2U2-18	He would not come clean until the file was already open.
+C2U2	C2U2-24	The omission was inadvertent, and it still cost her the week.
+C2U20	C2U20-30	The inspectorate reports to the council and can only report.
+C2U20	C2U20-8	The agreement is binding even though no officer has ever asked.
+C2U22	C2U22-13	What she said was beside the point and it was also true.
+C2U22	C2U22-4	A loaded question can only be answered by refusing it.
+C2U23	C2U23-23	The reading is tenable only if the earlier chapter is set aside.
+C2U23	C2U23-27	Only one of the five claims is verifiable from the record.
+C2U23	C2U23-5	That the two notes were written by one hand is still a conjecture.
+C2U23	C2U23-7	The syllogism is sound and still says nothing about the case in hand.
+C2U23	C2U23-8	The inference is hers, not the report's; the report only prints the figures.
+C2U3	C2U3-13	The juxtaposition of the two sentences is the only evidence offered.
+C2U3	C2U3-7	There is an undertone of threat in a sentence that only asks a question.
+C2U4	C2U4-32	If the builder does not come back, my only recourse is the small-claims court.
+C2U4	C2U4-4	The change is bilateral: both of us have to sign it, not just you.
+C2U6	C2U6-10	The evidence is varied and the number is still one number.
+C2U7	C2U7-1	The inquiry could not ascertain when the file was moved, only that it was.
+C2U7	C2U7-15	In the cold light of day the two accounts agree on almost nothing.
+C2U7	C2U7-21	He could not call up the face, only the coat.
+C2U7	C2U7-34	The renumbering was subterfuge, and the original numbers are still in the index.
+C2U8	C2U8-29	The renewal date loomed and the wording was still open.
+C2U9	C2U9-24	The two conditions collide and only one of them can stand.
+C2U9	C2U9-29	In hindsight the delay was the only thing that saved it.
+T24	T24-25	I have only one brother.
+T28	T28-34	I sometimes study at night.
+T29	T29-10	I also want some tea.

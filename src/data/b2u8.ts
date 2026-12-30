@@ -370,7 +370,7 @@ export const B2U8 = [
         "en": "go ahead",
         "pos": "فعل مركب",
         "sense": "happen as planned",
-        "ex_en": "The outdoor part goes ahead only if the rain stops.",
+        "ex_en": "The outdoor part goes ahead only if the rain stops.", "ex_en_alt": ["The outdoor part only goes ahead if the rain stops."],
         "ex_ar": "يمضي الجزء الخارجي كما هو مخطط فقط إن توقّف المطر.",
         "section": "B2U8S5",
         "src": "open-profile-selection"

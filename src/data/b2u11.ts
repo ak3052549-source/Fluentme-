@@ -293,7 +293,7 @@ export const B2U11 = [
         "en": "worthwhile",
         "pos": "صفة",
         "sense": "worth the time or money",
-        "ex_en": "The second meeting was worthwhile, even though it moved only one term.",
+        "ex_en": "The second meeting was worthwhile, even though it moved only one term.", "ex_en_alt": ["The second meeting was worthwhile, even though it only moved one term."],
         "ex_ar": "كان الاجتماع الثاني يستحق العناء، مع أنه حرّك بندًا واحدًا.",
         "section": "B2U11S4",
         "src": "open-profile-selection"

@@ -331,7 +331,7 @@ export const C1U29 = [
         "ar": "عشبة",
         "pos": "اسم",
         "sense": "a plant used for food or medicine",
-        "ex_en": "The herb grows only on that slope and nowhere else.",
+        "ex_en": "The herb grows only on that slope and nowhere else.", "ex_en_alt": ["The herb only grows on that slope and nowhere else.", "The herb grows on only that slope and nowhere else."],
         "ex_ar": "تنمو العشبة على ذلك المنحدر وحده.",
         "section": "C1U29S4",
         "src": "c1-pool-selection"
