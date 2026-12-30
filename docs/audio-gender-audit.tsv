@@ -243,3 +243,147 @@ B2	D214	A	رانيا	f	label	195	agree
 B2	D214	B	فادي	m	label	119	agree
 B2	D215	A	رانيا	f	label	199	agree
 B2	D215	B	فادي	m	label	119	agree
+C2	D318	A	محرّرة	f	label	197	agree
+C2	D318	B	محرّر ثانٍ	m	label	119	agree
+C2	D319	A	محرّرة	f	label	199	agree
+C2	D319	B	محرّر ثانٍ	m	label	117	agree
+C2	D320	A	محرّرة	f	label	203	agree
+C2	D320	B	محرّر ثانٍ	m	label	119	agree
+C2	D321	A	محرّرة	f	label	197	agree
+C2	D321	B	محرّر أول	m	label	117	agree
+C2	D322	A	مدير	m	label	145	agree
+C2	D322	B	موظفة	f	label	200	agree
+C2	D323	A	مديرة	f	label	199	agree
+C2	D323	B	موظف	m	label	117	agree
+C2	D324	A	محرّرة	f	label	195	agree
+C2	D324	B	باحث	m	label	120	agree
+C2	D325	A	محرّرة	f	label	195	agree
+C2	D325	B	مدير تحرير	m	label	117	agree
+C2	D326	A	محرّرة أولى	f	label	195	agree
+C2	D326	B	كاتب	m	label	120	agree
+C2	D327	A	مديرة	f	label	195	agree
+C2	D327	B	مورّد	m	label	119	agree
+C2	D328	A	مشترية	f	label	199	agree
+C2	D328	B	بائع	m	label	117	agree
+C2	D329	A	محامية	f	label	196	agree
+C2	D329	B	مدير مالي	m	label	117	agree
+C2	D330	A	موظفة إعلام	f	label	197	agree
+C2	D330	B	باحث	m	label	115	agree
+C2	D331	A	باحثة	f	label	199	agree
+C2	D331	B	أمين مجلس	m	label	119	agree
+C2	D332	A	مديرة	f	label	197	agree
+C2	D332	B	مسؤول امتثال	m	label	117	agree
+C2	D333	A	محلّلة بيانات	f	label	196	agree
+C2	D333	B	المدير	m	label	119	agree
+C2	D334	A	محرّرة	f	label	195	agree
+C2	D334	B	مدير تحرير	m	label	119	agree
+C2	D335	A	باحثة	f	label	199	agree
+C2	D335	B	مدير	m	label	119	agree
+C2	D336	A	محقّق	m	label	144	agree
+C2	D336	B	أمين سجل	m	label	117	agree
+C2	D337	A	محقّق	m	label	145	agree
+C2	D337	B	سكرتير لجنة	m	label	117	agree
+C2	D338	A	محقّقة	f	label	195	agree
+C2	D338	B	سكرتير مجلس	m	label	115	agree
+C2	D339	A	عضوة لجنة سكان	f	label	195	agree
+C2	D339	B	حارس القاعة	m	label	117	agree
+C2	D340	A	مستأجر	m	label	143	agree
+C2	D340	B	وكيل المالك	m	label	117	agree
+C2	D341	A	مشترية	f	label	195	agree
+C2	D341	B	مورّد	m	label	116	agree
+C2	D342	A	موظّفة	f	label	198	agree
+C2	D342	B	مدير	m	label	118	agree
+C2	D343	A	مراجعة	f	label	197	agree
+C2	D343	B	كاتب القرار	m	label	119	agree
+C2	D344	A	موظّفة	f	label	199	agree
+C2	D344	B	مدير	m	label	117	agree
+C2	D345	A	كاتبة	f	label	195	agree
+C2	D345	B	قارئ	m	label	119	agree
+C2	D346	A	طالبة	f	label	192	agree
+C2	D346	B	مشرف	m	label	119	agree
+C2	D347	A	محرّرة	f	label	199	agree
+C2	D347	B	مراجع	m	label	116	agree
+C2	D348	A	مهندسة	f	label	199	agree
+C2	D348	B	مدير	m	label	117	agree
+C2	D349	A	مهندسة	f	label	193	agree
+C2	D349	B	فنّي	m	label	115	agree
+C2	D350	A	مراجعة	f	label	199	agree
+C2	D350	B	كاتب	m	label	118	agree
+C2	D351	A	عضو مجلس بلدي	m	label	142	agree
+C2	D351	B	موظّف	m	label	117	agree
+C2	D352	A	موظّفة	f	label	200	agree
+C2	D352	B	عامل	m	label	117	agree
+C2	D353	A	مراجعة	f	label	197	agree
+C2	D353	B	كاتب تقرير	m	label	118	agree
+C2	D354	A	باحثة	f	label	199	agree
+C2	D354	B	المتحدث باسم الحزب	m	label	120	agree
+C2	D355	A	ناخبة	f	label	197	agree
+C2	D355	B	المرشّح	m	label	119	agree
+C2	D356	A	محرّرة	f	label	201	agree
+C2	D356	B	كاتب	m	label	117	agree
+C2	D357	A	مدقق	m	label	142	agree
+C2	D357	B	رئيس الغرفة	m	label	119	agree
+C2	D358	A	أمين الصندوق	m	label	141	agree
+C2	D358	B	عضو	m	label	118	agree
+C2	D359	A	كاتبة الرسالة	f	label	200	agree
+C2	D359	B	من سيوقّعها		none	119	undeterminable
+C2	D360	A	محرر	m	label	144	agree
+C2	D360	B	كاتب	m	label	118	agree
+C2	D361	A	وزير	m	label	146	agree
+C2	D361	B	مراسلة	f	label	200	agree
+C2	D362	A	رئيس الغرفة	m	label	145	agree
+C2	D362	B	عضو	m	label	119	agree
+C2	D363	A	مشرفة	f	label	199	agree
+C2	D363	B	مدقق	m	label	118	agree
+C2	D364	A	بواب ليلي	m	label	144	agree
+C2	D364	B	موظف جديد	m	label	119	agree
+C2	D365	A	صانع	m	label	142	agree
+C2	D365	B	مشترٍ	m	label	119	agree
+C2	D366	A	مفتش	m	label	142	agree
+C2	D366	B	محامي الشركة	m	label	118	agree
+C2	D367	A	صاحبة البئر	f	label	199	agree
+C2	D367	B	مالك الساحة	m	label	120	agree
+C2	D368	A	مقدمة المطالبة	f	label	199	agree
+C2	D368	B	موظف الحالة	m	label	118	agree
+C2	D369	A	ابنة العم	f	label	199	agree
+C2	D369	B	ابن العم	m	label	117	agree
+C2	D370	A	أمينة الأرشيف	f	label	195	agree
+C2	D370	B	عامل الأرض	m	label	115	agree
+C2	D371	A	رئيسة جمعية التراث	f	label	195	agree
+C2	D371	B	موظف المجلس	m	label	117	agree
+C2	D372	A	صحفية	f	label	195	agree
+C2	D372	B	رئيس التحرير	m	label	119	agree
+C2	D373	A	باحثة	f	label	200	agree
+C2	D373	B	موظف المموّل	m	label	117	agree
+C2	D374	A	مراجعة	f	label	192	agree
+C2	D374	B	رئيس تحرير المجلة	m	label	117	agree
+C2	D375	A	محامية المجلس	f	label	195	agree
+C2	D375	B	مفتش	m	label	117	agree
+C2	D376	A	مستأجرة	f	label	199	agree
+C2	D376	B	وكيل المالك	m	label	118	agree
+C2	D377	A	كاتبة اللجنة	f	label	192	agree
+C2	D377	B	ناشط	m	label	119	agree
+C2	D378	A	أخت	f	label	200	agree
+C2	D378	B	أخوها		none	117	undeterminable
+C2	D379	A	جارته	f	label	200	agree
+C2	D379	B	رجل ماتت زوجته	m	label	119	agree
+C2	D380	A	ممرضة	f	label	200	agree
+C2	D380	B	ابن المريض	m	label	118	agree
+C2	D381	A	مذيعة	f	label	200	agree
+C2	D381	B	مستشار الوزيرة	m	label	118	agree
+C2	D382	A	صحفية	f	label	200	agree
+C2	D382	B	صحفي	m	label	119	agree
+C2	D383	A	رئيسة التحرير	f	label	193	agree
+C2	D383	B	صحفي	m	label	117	agree
+C2	D384	A	رئيسة الجلسة	f	label	199	agree
+C2	D384	B	المتحدّثة	f	label	195	agree
+C2	D385	A	باحثة	f	label	193	agree
+C2	D385	B	باحث	m	label	117	agree
+C2	D386	A	كاتبة	f	label	192	agree
+C2	D386	B	محرّر	m	label	117	agree
+C2	D387	A	كاتبة	f	label	195	agree
+C2	D387	B	محرّر	m	label	119	agree
+C2	D388	A	باحثة	f	label	193	agree
+C2	D388	B	باحث	m	label	117	agree
+C2	D389	A	متعلمة	f	label	200	agree
+C2	D389	B	معلمة	f	label	197	agree

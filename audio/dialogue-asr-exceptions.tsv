@@ -39,3 +39,4 @@ D148-12-A.mp3	the recogniser compresses "every time I start it" to "every time I
 D173-09-A.mp3	the recogniser spells the name "Mariam's" as "Merriam's" and splits "handicraft" into "hand to craft": a proper name and one compound, and the rest of the line is intact	/downloads/b2audio/B2U27/lines/transcripts.json
 D194-20-B.mp3	the recogniser writes the two-word question "Why seven?" as "Y7": a short utterance read as a letter and a digit, and nothing else is in the line	/downloads/b2audio/B2U33/lines/transcripts.json
 D138-03-A.mp3	the recogniser writes the two-word question "Worse how?" as "Where's how?": a short utterance, and nothing else in the line is wrong	/downloads/b2audio/B2U15/lines/transcripts.json
+D209-17-A.mp3	the recogniser hears "Then next time" as "the next time": one word at the start of the line, and nothing else in it is wrong	/downloads/b2audio/B2U38/lines/transcripts.json

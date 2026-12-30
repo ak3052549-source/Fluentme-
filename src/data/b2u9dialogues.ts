@@ -95,7 +95,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is what I would do. Write it down and send it to management today.",
-                "ar": "هذا ما كنت سأفعله. اكتبه وأرسله إلى الإدارة اليوم."
+                "ar": "هذا ما كنت سأفعله. اكتبيه وأرسليه إلى الإدارة اليوم."
             },
             {
                 "who": "B",
@@ -278,7 +278,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Put the limit in writing.",
-                "ar": "ضعي الحدّ كتابةً."
+                "ar": "ضع الحدّ كتابةً."
             },
             {
                 "who": "A",

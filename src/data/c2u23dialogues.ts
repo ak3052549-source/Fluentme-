@@ -35,7 +35,7 @@ export const C2U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The supposition is only there so that the corollary can be seen; drop it and the second half says nothing.",
-                "ar": "الافتراض ليس إلا ليبان ما يلزم عنه؛ احذفه فيصير النصف الثاني بلا معنى."
+                "ar": "الافتراض ليس إلا ليبان ما يلزم عنه؛ احذفيه فيصير النصف الثاني بلا معنى."
             },
             {
                 "who": "A",
