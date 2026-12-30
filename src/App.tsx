@@ -9,6 +9,7 @@ import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
 import { savedPlace, watchStorage } from './progress';
+import { migrateClosedUnits } from './finish';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar, levelState } from './LevelBar';
 import { UnitList } from './UnitList';
@@ -121,7 +122,7 @@ function StepLabel({ text }: { text: string }) {
 
 export function App() {
     useEffect(() => { askPersistent(); }, []);
-    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : migrateLessons(seedFromUrl() || load())));
+    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : migrateClosedUnits(migrateLessons(seedFromUrl() || load()))));
     const [saveFail, setSaveFail] = useState(false);
     const seedView = seedScreen();
     const [screen, setScreen] = useState<Screen>(() => (DEMO === 'celebrate' ? 'lesson' : ((seedView.screen as Screen) || 'home')));

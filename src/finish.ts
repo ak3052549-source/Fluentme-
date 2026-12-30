@@ -37,7 +37,52 @@ export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
     // (words, lessons, grammar, conversations) still has to be there.
     const level = String((((D.units || []) as any[]).find((x: any) => x.id === unitId) || {}).level || 'A1');
     const examOk = !hasExam(unitId) || !!((p.units || {})[unitId] || {}).passed || levelPassed(p, level);
+    // lessonsOk was computed here from 28 December to 30 December and never used: 3f634c7d replaced
+    // `return lessonsOk && grammarOk && convOk` with the line below and left the variable behind,
+    // reading like part of the rule. A unit therefore closed on words, grammar, conversations and
+    // exam whatever its lessons said - C1 U1 to U5 in the walker's store read «تم» with no lesson
+    // record at all - and the «ابدأ» marker, which reads lesson records only, stayed on the first
+    // unplayed lesson of a unit the app had already called finished.
+    return lessonsOk && wordsOk && grammarOk && convOk && examOk;
+}
+
+// The rule as it stood while lessonsOk was dropped, kept only so a learner who was already told a
+// unit was finished is not told otherwise. Nothing new is ever closed by this.
+export function unitFinishedLoose(p: any, unitId: string): boolean {
+    const unit: any = ((D.units || []) as any[]).find((x: any) => x.id === unitId) || {};
+    const heard: any = (p.heard || {});
+    const ids: string[] = (unit.vocab_ids || []);
+    const wordsOk = ids.length === 0 || ids.every((id: string) => !!heard[id]);
+    const grammar = ((D.grammar || []) as any[]).filter((g: any) => g.unit === unitId);
+    const grammarOk = grammar.every((g: any) => !!(p.steps || {})[g.id]);
+    const texts = UNIT_TEXTS[unitId] || (UNIT_DIALOGUE[unitId] ? [UNIT_DIALOGUE[unitId]] : []);
+    const convOk = texts.length > 0 && texts.every((d: string) => !!(p.steps || {})['D:' + d]);
+    const level = String((((D.units || []) as any[]).find((x: any) => x.id === unitId) || {}).level || 'A1');
+    const examOk = !hasExam(unitId) || !!((p.units || {})[unitId] || {}).passed || levelPassed(p, level);
     return wordsOk && grammarOk && convOk && examOk;
+}
+
+// The migration that keeps the promise the old rule made. A unit closed under it gets its lesson
+// records written once, marked `carried` the way migrateLessons marks a carried lesson, so the learner
+// keeps the unit they were told they had and the new rule has something to read. Writing the records
+// is the only honest way to do this: the alternative, re-opening the unit, takes back a completion the
+// app already announced.
+export function migrateClosedUnits<T extends { lessons: Record<string, any> }>(p: T): T {
+    const ls = buildLessons();
+    const add: Record<string, any> = {};
+    for (const u of ((D.units || []) as any[])) {
+        const mine = ls.filter((l: any) => l.unitId === u.id);
+        if (!mine.length) continue;
+        if (mine.every((l: any) => !!(p.lessons || {})[l.id])) continue;
+        if (!unitFinishedLoose(p, u.id)) continue;
+        for (const l of mine) {
+            if (!(p.lessons || {})[l.id]) {
+                add[l.id] = { score: 8, total: 8, day: (p as any).lastDay || '', carried: true };
+            }
+        }
+    }
+    if (Object.keys(add).length === 0) return p;
+    return { ...p, lessons: { ...(p.lessons || {}), ...add } };
 }
 
 // Every unit's answer at once, so a path of two hundred units does not rebuild
