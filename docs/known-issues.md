@@ -247,8 +247,16 @@ records, not its three dialogues.
 
 So the item's tag was not the problem and the grammar scan was looking in the wrong place. What is
 missing is a per-unit presentation index - what a unit presents and where - joined against what its
-exam tests, whatever the item is tagged. Until that exists, an exam can test a construction the
-learner was never shown and every count in the tree reads clean.
+exam tests, whatever the item is tagged.
+
+CORRECTION, 30 December, after building that index. The sentence above - «Nothing in the unit
+presents that construction» - is wrong. C1U6 carries two phrases, and they are exactly the two
+constructions its pattern items ask about: «The plan allows for one delay and not two.» (allow for)
+and «A letter in March would have headed off the whole problem.» (head off). What the unit does not
+carry is a grammar row, so it shows the construction in a phrase and never explains where the object
+goes. The exam asks the learner to choose between two placements of a pattern he has met as a
+sentence and never as a rule. That is a presentation-depth fault, not a missing construction, and
+`scripts/presentation_scan.py` counts the latter and not the former.
 
 ## A locked unit's rows used to open
 

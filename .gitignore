@@ -24,6 +24,7 @@ __pycache__/
 # probe builds
 .optprobe/
 .gfprobe/
+.pprobe/
 .examprobe/
 .lprobe/
 
