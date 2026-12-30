@@ -103,6 +103,20 @@ const roles = loadRoles();
 const allNames = new Set();
 for (const row of Object.values(roles)) for (const v of Object.values(row)) if (v && v.split(' ').length === 1) allNames.add(v);
 
+// Who says the line the reveal quotes.
+function saysWho(did, why) {
+  const quotes = [...String(why || '').matchAll(/"([^"]{6,})"/g)].map((m) => m[1]);
+  const out = new Set();
+  for (const q of quotes) {
+    const nq = norm(q);
+    for (const l of (lines[did] || [])) {
+      if (norm(l.en || '').includes(nq)) out.add(l.who);
+    }
+  }
+  return [...out];
+}
+
+
 function resolveDialogue(rec) {
   if (rec.did) return rec.did;
   const quotes = [...String(rec.it.why || '').matchAll(/"([^"]{10,})"/g)].map((x) => x[1]);
@@ -173,8 +187,15 @@ for (const rec of items) {
       if (learner) continue;
       if (!speakers.some((s) => (n.ar || []).some((a) => bare(s.label).includes(bare(a))))) missing.push(n.word);
     } else {
-      const sexes = speakers.map((s) => (s.label === 'أنت' ? 'm' : s.gender));
-      if (!sexes.includes(n.gender)) missing.push(n.word);
+      // The question is not whether a man is in the clip - it is whether the person the
+      // stem names is the one whose line the key rests on. B2U34 item 11 asked what «the
+      // man» calls the form over D195, where رامي is a man and does speak: the keyed line
+      // is هناء's, so «the man» named the wrong person and the old test passed it.
+      const quoted = saysWho(did, rec.it.why || '');
+      const sexes = quoted.length
+        ? quoted.map((w) => (row[w] === 'أنت' ? 'm' : ((cast[did] || {})[w] || '?')))
+        : speakers.map((s) => (s.label === 'أنت' ? 'm' : s.gender));
+      if (!sexes.includes(n.gender)) missing.push(n.word + (quoted.length ? ' (key line spoken by ' + quoted.join(',') + ')' : ''));
     }
   }
   if (missing.length) flagged.push({ did, where: rec.where, n: rec.n, stem, named: named.map((x) => x.word), missing, speakers });

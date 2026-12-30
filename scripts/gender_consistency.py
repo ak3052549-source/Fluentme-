@@ -98,12 +98,47 @@ def derived_pairs(counts, opening):
     وضّحي do.
     """
     out = []
+    # A feminine imperative can arrive with a conjunction in front of it and an object
+    # clitic behind it: D195's «وصفيها» is و + صفي + ها. Reading only the bare token missed
+    # both, which is why هناء telling رامي «صفيها، وصفي الظرف» was invisible to this check
+    # while five plainer lines were caught.
+    CLITICS = ('ها', 'هم', 'ه')
+    # A token that opens a clause is the strongest evidence a form is an imperative, and
+    # the clitic form opens one too: «صفيها،» starts D195's line. Collect the openings'
+    # cores so the check does not insist the bare stem itself start a clause.
+    opening_cores = set()
+    for tok in opening:
+        c = tok
+        for pre in PREFIXES:
+            if c.startswith(pre) and len(c) > len(pre) + 2:
+                c = c[len(pre):]
+                break
+        for cl in CLITICS:
+            if c.endswith(cl) and len(c) > len(cl) + 2:
+                c = c[:-len(cl)]
+                break
+        opening_cores.add(c)
     for tok in counts:
-        if not tok.endswith('\u064a') or len(tok) < 4:
+        core = tok
+        for pre in PREFIXES:
+            if core.startswith(pre) and len(core) > len(pre) + 2:
+                core = core[len(pre):]
+                break
+        for cl in CLITICS:
+            if core.endswith(cl) and len(core) > len(cl) + 2:
+                core = core[:-len(cl)]
+                break
+        # Three letters is a real imperative: «صفي» is صف + ي, and the length guard of four
+        # was what kept D195's «صفيها، وصفي الظرف» out of the table entirely.
+        if not core.endswith('\u064a') or len(core) < 3:
             continue
-        stem = tok[:-1]
-        if stem in counts and opening[stem]:
-            out.append((stem, tok))
+        stem = core[:-1]
+        # The feminine form itself has to open a clause somewhere. Allowing the bare stem
+        # to stand in for that made every possessive in the tree a pair - «بيتي» beside
+        # «بيت» - and turned 1091 correct lines into faults. An imperative opens a line;
+        # a possessive does not.
+        if stem in counts and core in opening_cores:
+            out.append((stem, core))
     return out
 
 
@@ -117,6 +152,11 @@ def pairs():
             seen.add(pair)
             out.append(pair)
     return out, curated, counts, opening
+
+
+# Pairs whose masculine form is also an everyday noun. صف is the imperative "line up"
+# (D195) and also the noun "row" (D194:21, D307:12); only the feminine side is evidence.
+NOUN_HOMOGRAPH = {('\u0635\u0641', '\u0635\u0641\u064a')}
 
 
 def evidence(ar, prs):
@@ -133,7 +173,7 @@ def evidence(ar, prs):
         for masc, fem in prs:
             if tok == fem:
                 found.add('f')
-            elif tok == masc:
+            elif tok == masc and (masc, fem) not in NOUN_HOMOGRAPH:
                 # A masculine imperative that begins with hamza (أرسل, أعد) is the
                 # same letters as the first person perfect, so it is not evidence.
                 # The address test excludes it for the same reason.
@@ -332,6 +372,9 @@ def main():
             self_g = cast.get((d['id'], who))
             for m, f in self_adjective_faults(ar, self_g):
                 bad.append((unit, d['id'], i, self_g, m + '/' + f, ar[:70]))
+            # The corpus-derived pairs decide too. They were collected and then never
+            # consulted - evidence() was handed the curated table alone - so a form the
+            # tree itself shows (صفي in «صفيها، وصفي الظرف») could not produce a verdict.
             ev = evidence(ar, curated)
             if ev and ev != declared:
                 bad.append((unit, d['id'], i, declared, ev, ar[:70]))

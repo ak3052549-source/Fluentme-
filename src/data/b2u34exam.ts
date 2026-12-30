@@ -136,7 +136,7 @@ export const B2U34_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the man call the form?",
+        "prompt": "In Listening 1, what is the form called?",
         "options": [
             "The exception, not the rule.",
             "The burden, not the loss.",
