@@ -6,9 +6,15 @@
 // or before this one - and the walker met it twice in a row on B2 units 27 and 28, an
 // item answered a minute earlier coming back with its options shuffled.
 //
-// This file used to assert the opposite, on the opposite complaint: that unit 7's review
-// could never ask about the point it had just finished. The parent reversed that on
-// 30 December, with the reason that repetition is not review. Do not restore it.
+// Two complaints sit behind this file and the fallback is what settles both.
+//   29 December: unit 7's review could never ask about the point it had just finished,
+//                because the pool was only the units before it.
+//   30 December: the row re-asked the item just answered, with the options shuffled,
+//                because the pool included the unit being walked.
+// The rule now: older material whenever there is any, and the unit's own points only when
+// there is nothing before it - which is A1's first unit and nothing else. So this asserts
+// both halves: no unit with an earlier point draws its own, and a unit with no earlier
+// point still draws something.
 const g = require(process.env.REVIEWBUILD + '/GrammarReturn.js');
 const { D } = require(process.env.REVIEWBUILD + '/data/index.js');
 
@@ -31,6 +37,26 @@ for (const unit of units) {
         bad += 1;
         console.log('POOL ' + unit + ' draws its own point in ' + withOwn + ' of ' + draws + ' draws');
     }
+}
+// The other half: a unit with nothing before it must still draw, and only from itself.
+for (const unit of emptyPool) {
+    const own = new Set((D.grammar || []).filter((x) => x.unit === unit && (x.exercises || []).length).map((x) => x.id));
+    let drew = 0;
+    let stray = 0;
+    for (let i = 0; i < draws; i += 1) {
+        const items = g.buildItems(unit);
+        if (items.length) drew += 1;
+        if (items.some((it) => it.pointUnit !== unit)) stray += 1;
+    }
+    if (!drew) {
+        bad += 1;
+        console.log('FALLBACK ' + unit + ' has no earlier point and draws nothing in ' + draws + ' draws');
+    }
+    if (stray) {
+        bad += 1;
+        console.log('FALLBACK ' + unit + ' has no earlier point and drew ' + stray + ' point(s) from elsewhere');
+    }
+    if (own.size) console.log('FALLBACK ' + unit + ' draws its own ' + own.size + ' point(s) in ' + drew + ' of ' + draws + ' draws');
 }
 console.log('units with an earlier pool: ' + checked + ', draws each: ' + draws);
 console.log('units that draw their own point: ' + bad);

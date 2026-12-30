@@ -61,9 +61,13 @@ function pickPoints(unitId: string): any[] {
     // points the learner had not been taught, and never their own. The pool is the
     // points of the units before this one, and G1 to G9 are only the filler for a
     // unit that has fewer than two of its own.
-    const pool = done.length >= 2 ? done : early.concat(done);
+    // The unit's own points are the fallback, not the rule. A review brings back older
+    // material whenever there is any; only a unit with nothing before it - A1's first -
+    // draws on itself, because there it is the only truthful thing the row can do.
+    const own = grammar.filter((g: any) => g.unit === unitId && (g.exercises || []).length);
+    const pool = done.length >= 2 ? done : done.concat(own);
     if (pool.length >= 2) return shuffle(pool).slice(0, 2);
-    const fallback = shuffle(early.concat(done));
+    const fallback = shuffle(done.concat(own, early));
     return fallback.slice(0, Math.min(2, fallback.length));
 }
 
@@ -123,7 +127,7 @@ export function GrammarReturn({ unitId, onExit, onDone }: { unitId: string; onEx
             <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
             {/* The level and unit are the ones the drawn points actually come from.
                 A fixed «مراجعة من A1» was true only while the pool was still all A1. */}
-            <h2 className="fm-screenh">{reviewLabel(items.map((it) => it.pointUnit))}</h2>
+            <h2 className="fm-screenh">{reviewLabel(items.map((it) => it.pointUnit), unitId)}</h2>
         </div>
     );
 

@@ -30,13 +30,19 @@ function num(n: number): string {
 }
 
 // The units the review actually draws from, as the screen can see them.
-export function reviewLabel(units: string[]): string {
+//
+// `current` is the unit the row sits in. When everything drawn is that unit - the first
+// unit of the course, which has nothing before it - the label must not name a unit, because
+// «الوحدة ١» under a unit's own rows reads as an earlier unit coming back. It says the
+// level and stops.
+export function reviewLabel(units: string[], current?: string): string {
     const clean = units.filter(Boolean);
     if (!clean.length) return 'مراجعة';
     const levels = Array.from(new Set(clean.map(levelOfUnit)));
     if (levels.length > 1) return 'مراجعة من ' + levels.join(' و');
     const level = levels[0];
-    const sameUnit = new Set(clean).size === 1 && unitNumber(clean[0]) > 0;
+    const allOwn = !!current && clean.every((u) => u === current);
+    const sameUnit = !allOwn && new Set(clean).size === 1 && unitNumber(clean[0]) > 0;
     return sameUnit ? 'مراجعة من ' + level + ' · الوحدة ' + num(unitNumber(clean[0]))
                     : 'مراجعة من ' + level;
 }

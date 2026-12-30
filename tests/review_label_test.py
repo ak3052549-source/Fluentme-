@@ -30,7 +30,20 @@ def level_of(unit):
     return m.group(0) if m else 'A1'
 
 
-def label(units):
+_ARABIC_NUM = ['', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩', '١٠',
+               '١١', '١٢', '١٣', '١٤', '١٥', '١٦', '١٧', '١٨', '١٩', '٢٠']
+
+
+def _unit_number(unit):
+    m = re.search(r'U(\d+)$', unit or '')
+    return int(m.group(1)) if m else 0
+
+
+def _num(n):
+    return _ARABIC_NUM[n] if 0 < n < len(_ARABIC_NUM) else str(n)
+
+
+def label(units, current=None):
     """Mirror of reviewLabel() in src/reviewLabel.ts."""
     clean = [u for u in units if u]
     if not clean:
@@ -38,6 +51,12 @@ def label(units):
     levels = sorted(set(level_of(u) for u in clean))
     if len(levels) > 1:
         return 'مراجعة من ' + ' و'.join(levels)
+    # A unit drawing on itself (A1's first, which has nothing before it) must not name a
+    # unit: «الوحدة ١» under a unit's own rows reads as an earlier unit coming back.
+    if current and all(u == current for u in clean):
+        return 'مراجعة من ' + levels[0]
+    if len(set(clean)) == 1 and _unit_number(clean[0]):
+        return 'مراجعة من ' + levels[0] + ' · الوحدة ' + _num(_unit_number(clean[0]))
     return 'مراجعة من ' + levels[0]
 
 
@@ -118,6 +137,11 @@ def main():
     planted_points = ['B2G3', 'B2G4']
     if all(level_of(points[k]) in planted_text for k in planted_points):
         bad.append('the planted fixed «مراجعة من A1» was not caught for B2 points')
+    # The one unit that draws on itself must not name a unit.
+    if label(['U1', 'U1'], 'U1') != 'مراجعة من A1':
+        bad.append('A1 U1 draws its own points but its label names a unit: %r' % label(['U1', 'U1'], 'U1'))
+    if label(['B2U6', 'B2U6'], 'B2U28') != 'مراجعة من B2 · الوحدة ٦':
+        bad.append('a unit reviewing an earlier unit no longer names it')
     # The rule itself must be computed from the points, not typed as a fixed level.
     rl = open(os.path.join(ROOT, 'src', 'reviewLabel.ts'), encoding='utf-8').read()
     code = re.sub(r'//[^\n]*', '', rl)
@@ -130,7 +154,7 @@ def main():
     src_ret = open(os.path.join(ROOT, 'src', 'GrammarReturn.tsx'), encoding='utf-8').read()
     if '} مراجعة\n' not in src_app and 'مراجعة\n' not in src_app:
         bad.append('the unit row still carries a level in its label')
-    if 'reviewLabel(items.map((it) => it.pointUnit))' not in src_ret:
+    if 'reviewLabel(items.map((it) => it.pointUnit), unitId)' not in src_ret:
         bad.append('the review screen does not label from the points it drew')
     for b in bad[:12]:
         print('FAIL ' + b)
