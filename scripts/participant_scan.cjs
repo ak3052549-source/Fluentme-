@@ -89,7 +89,9 @@ for (const row of fs.readFileSync('docs/b2/voice-cast.tsv', 'utf8').split('\n'))
   const [d, who, voice] = row.split('\t');
   if (!d || !who || !voice) continue;
   cast[d] = cast[d] || {};
-  cast[d][who] = /^am_/.test(voice) ? 'm' : /^af_/.test(voice) ? 'f' : '?';
+  // bm_/bf_ are the British voices, and reading only am_/af_ left كريم and رامي with no
+  // gender at all, so two items that name a man passed unexamined.
+  cast[d][who] = /^(am_|bm_)/.test(voice) ? 'm' : /^(af_|bf_)/.test(voice) ? 'f' : '?';
 }
 
 // Arabic labels are written with and without the shadda and the short vowels
@@ -117,7 +119,11 @@ const items = loadListening().concat(loadExams());
 const flagged = [];
 let withParticipant = 0;
 for (const rec of items) {
+  // The options are read as well as the stem. B2U32's exam item 11 asked «what did the woman
+  // actually tell the group?» over a clip with two women - the stem was fine - and every
+  // option said «the man». The scan read the stem only and passed it.
   const stem = rec.it.q || rec.it.prompt || '';
+  const optText = (rec.it.options || []).map((o) => String(o || '')).join(' | ');
   const named = [];
   const g = stem.match(/\bthe (man|woman)\b/i);
   if (g) named.push({ kind: 'gender', word: g[0], gender: g[1].toLowerCase() === 'man' ? 'm' : 'f' });
@@ -138,6 +144,13 @@ for (const rec of items) {
   };
   for (const [word, ar] of Object.entries(ROLE_WORDS)) {
     if (new RegExp('\\b' + word + 's?\\b', 'i').test(stem) && frames(word)) named.push({ kind: 'role', word, ar });
+  }
+  for (const [word, ar] of Object.entries(ROLE_WORDS)) {
+    if (new RegExp('\\b' + word + 's?\\b', 'i').test(optText)) named.push({ kind: 'role', word, ar, from: 'option' });
+  }
+  {
+    const gm = optText.match(/\bthe (man|woman)\b/i);
+    if (gm) named.push({ kind: 'gender', word: gm[0], gender: gm[1].toLowerCase() === 'man' ? 'm' : 'f', from: 'option' });
   }
   for (const nm of allNames) {
     if (new RegExp('(^|[^\\p{L}])' + nm + '([^\\p{L}]|$)', 'u').test(stem) && frames(nm)) named.push({ kind: 'name', word: nm });

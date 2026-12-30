@@ -219,6 +219,44 @@ def read_backlog():
     return out
 
 
+# A speaker's own adjectives must agree with the speaker, not with the person addressed.
+# B2U32 had طارق saying «آسفة أنك شعرت بذلك» twice and سلمى saying «فخور بك»: the addressed
+# forms were all right, which is what this check used to look at, and nothing was reading
+# what a speaker says about himself. The pairs are masculine/feminine spellings of the same
+# word; only the ones that differ by ة are listed, because those are the ones a checker can
+# see without guessing.
+SELF_PAIRS = [
+    ('آسف', 'آسفة'), ('فخور', 'فخورة'), ('منزعج', 'منزعجة'), ('متأكد', 'متأكدة'),
+    ('سعيد', 'سعيدة'), ('متعب', 'متعبة'), ('مستعد', 'مستعدة'), ('محرج', 'محرجة'),
+    ('قلق', 'قلقة'), ('غاضب', 'غاضبة'), ('مرتاح', 'مرتاحة'), ('مندهش', 'مندهشة'),
+    ('مقتنع', 'مقتنعة'), ('مضطر', 'مضطرة'), ('مشغول', 'مشغولة'), ('مسؤول', 'مسؤولة'),
+]
+
+
+SECOND_PERSON = ('إنك', 'انك', 'أنك', 'تكون', 'تكوني', 'أنت', 'انت', 'عليك', 'لك ', 'كنت')
+
+
+def self_adjective_faults(ar, gender):
+    """(masculine, feminine) pairs a speaker used against his own gender.
+
+    Only a form that describes the speaker counts. «لا أن تقول إنك آسف» and «أن تكوني
+    منزعجة» are about the person addressed, and reading them as self-description is how a
+    checker reports correct Arabic as a fault - the mistake this file was written about.
+    """
+    if not gender:
+        return []
+    out = []
+    for m, f in SELF_PAIRS:
+        want, other = (f, m) if gender == 'm' else (m, f)
+        for mm in re.finditer(r'(?<![\u0621-\u064A])' + want + r'(?![\u0621-\u064A])', ar):
+            before = ar[max(0, mm.start() - 12):mm.start()]
+            if any(w in before for w in SECOND_PERSON):
+                continue
+            out.append((m, f))
+            break
+    return out
+
+
 def cast_gender():
     """The declared gender of each speaker, from the cast file the labels agree with."""
     out = {}
@@ -280,6 +318,11 @@ def main():
                     and other not in ('A', 'B', 'C'):
                 undeclared.append((unit, d['id'], other, i))
                 continue
+            # What the speaker says about himself, against his own gender. This is the
+            # surface the transcript exposes and the addressee check never looked at.
+            self_g = cast.get((d['id'], who))
+            for m, f in self_adjective_faults(ar, self_g):
+                bad.append((unit, d['id'], i, self_g, m + '/' + f, ar[:70]))
             ev = evidence(ar, curated)
             if ev and ev != declared:
                 bad.append((unit, d['id'], i, declared, ev, ar[:70]))
