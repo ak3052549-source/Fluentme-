@@ -454,3 +454,36 @@ What it cannot: near-synonymy. A scan would need an Arabic synonym resource, or 
 the `sense` field, and the tree holds neither. The feasible version is a heuristic the reader
 adjudicates - flag every vocabulary item whose distractor is a word whose `sense` shares two or more
 content words with the key's `sense` - and that has not been built yet.
+
+## The 25 generated grammar copies are a priced gap, not a fix to make
+
+balanceGrammar() fills a grammar slot with a point's own exercise, and the grammar row shows every
+exercise of the point (GrammarRun.tsx:68), so the learner has answered them all before the exam
+exists. Choosing a different exercise changes which practised sentence comes back, not whether one
+does - the generated-reuse count would stay at 25 while looking fixed.
+
+Closing it properly means a typed production item, and the exam screen cannot render one:
+UnitExam.tsx:846 draws `it.options.map(...)` and nothing else, so a 'say' exercise (Arabic prompt,
+accepted sentences, no options) has nothing to draw. The grammar row does have the marking path -
+GrammarRun.tsx:167-171, `sayMatches` over `normAnswer` - and the exam does not.
+
+So the 25 stay in docs/generated-reuse-backlog.tsv, which may only shrink, and the note here exists
+so nobody "fixes" them by switching to another option-bearing kind. Adding an input, a submit, a
+grade and a matching path to the one screen that decides whether a unit opens is a feature, and a
+risk, for a gain that is small: the learner is asked the sentence again, not taught something wrong.
+
+## The review draws uniformly from every earlier unit, so a C1 review is mostly A1
+
+GrammarReturn.tsx:47-73: the pool is every grammar point of every unit before this one, and the draw
+is `shuffle(pool).slice(0, 2)` - uniform across the whole tree. The tree is mostly A1, A2 and B1, so
+an advanced learner's review is mostly beginner material. Measured across the 123 units that have an
+earlier pool:
+
+  98 units where BOTH drawn points are expected to come from a level two or more below
+  107 units where at least one is
+  mean expected far points per review: 1.14 of 2
+  C1 units: 63-74% of the pool is two or more levels below; C2 units: 80-86%
+
+The rule that the review draws only from units before the current one is right and stays. What is
+missing is a weight: the current level and the nearest units should dominate, with lower levels as
+the fallback rather than the bulk.
