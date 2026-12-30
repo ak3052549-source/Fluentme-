@@ -4,7 +4,7 @@ import { finishedMap } from './finish';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AppFrame } from './shell';
 import { D, ensureLevel, levelLoaded, onLevelLoaded } from './data';
-import { wordById } from './types';
+
 import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
@@ -42,7 +42,7 @@ import { Bar, useReveal } from './motion';
 import { Icon, IconName } from './icons';
 import { GrammarReturn } from './GrammarReturn';
 import { lessonSummary } from './lessonQueue';
-import { answersText, firstTryText, returnedText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText, stepsLeftText } from './ar';
+import {firstTryText, returnedText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText, stepsLeftText} from './ar';
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics' | 'marathon' | 'dictionary';
 
@@ -124,6 +124,10 @@ export function App() {
     useEffect(() => { askPersistent(); }, []);
     const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : migrateClosedUnits(migrateLessons(seedFromUrl() || load()))));
     const [saveFail, setSaveFail] = useState(false);
+    // The newest progress this tab holds, readable from a callback that was bound once (a level's
+    // bank landing) and would otherwise close over the value it had at mount.
+    const latestP = useRef(p);
+    latestP.current = p;
     const seedView = seedScreen();
     const [screen, setScreen] = useState<Screen>(() => (DEMO === 'celebrate' ? 'lesson' : ((seedView.screen as Screen) || 'home')));
     // The path is one level at a time. A learner inside A1 sees A1's units and
@@ -196,7 +200,17 @@ export function App() {
     // The bank of the level being read. A1 is already here; anything else is one chunk,
     // fetched once, and the strip below says so while it lands.
     useEffect(() => {
-        const off = onLevelLoaded(() => setBankTick((n) => n + 1));
+        const off = onLevelLoaded(() => {
+            setBankTick((n) => n + 1);
+            // A bank that lands brings units the first render could not see. The migration that
+            // carries units closed under the old rule ran once, at mount, when only A1's bank was
+            // here - so a level passed by its paper had no lesson records written for it and the
+            // bar fell back to A1 with every level above it locked. Run it again each time a bank
+            // lands, and write the result only when it added something.
+            const prev = latestP.current;
+            const carried = migrateClosedUnits(prev);
+            if (carried !== prev) commit(carried);
+        });
         return off;
     }, []);
     useEffect(() => {

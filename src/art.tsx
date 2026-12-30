@@ -2,7 +2,7 @@
 // emoji, no stock art, no generator. The palette is the app's own cream, clay
 // and muted green, with a soft gradient on each surface and a light highlight so
 // the objects read as shaded rather than flat.
-import React from 'react';
+
 import { ALIAS } from './data';
 
 export function ArtDefs() {

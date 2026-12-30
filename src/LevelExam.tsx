@@ -6,7 +6,7 @@
 // unit's work done). The items come from the units' own authored exams, drawn
 // so every unit of the level is represented, and the sections follow what the
 // level gives: words, grammar, patterns, listening.
-import React, { useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';

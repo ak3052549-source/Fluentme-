@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { D } from './data';
 import { WORDS, sameShape } from './types';
 import { Icon } from './icons';

@@ -1,8 +1,8 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Mixed } from './bidi';
 import { D, ensureLevel, levelLoaded } from './data';
 import { Icon } from './icons';
-import { answersText, fmt, missCardText, missLeftText } from './ar';
+import {fmt, missCardText, missLeftText} from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, today } from './progress';
 import { orderOptions } from './optorder';

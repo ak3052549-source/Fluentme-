@@ -294,14 +294,17 @@ def check_drill(units):
 
 
 def data_assembly():
-    """index.ts plus the five level modules: since the split of 27 Dec the wiring for a
-    level lives in src/data/level<LV>.ts and index.ts assembles them, so a check that
-    read index.ts alone would say a unit was never registered when it was."""
+    """index.ts plus the five levels' unit lists and banks. The split of 27 Dec put a level's
+    wiring in src/data/level<LV>.ts and index.ts assembled them; 2cdf8fe1 then moved each
+    level's unit list to units<LV>.ts, because the path needs every unit id on the first byte
+    while the bank is a chunk. A check that read index.ts alone - or index.ts and the bank
+    alone - would say a unit was never registered when it was."""
     parts = [(DATA / 'index.ts').read_text(encoding='utf-8')]
     for lv in ('A2', 'B1', 'B2', 'C1', 'C2'):
-        f = DATA / ('level%s.ts' % lv)
-        if f.exists():
-            parts.append(f.read_text(encoding='utf-8'))
+        for stem in ('units%s.ts', 'level%s.ts'):
+            f = DATA / (stem % lv)
+            if f.exists():
+                parts.append(f.read_text(encoding='utf-8'))
     return ''.join(parts)
 
 

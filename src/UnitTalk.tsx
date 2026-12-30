@@ -2,7 +2,7 @@
 // questions. Opening the page is not finishing it, so the step is done only when
 // two of the three are right. The transcript stays hidden until the questions
 // are answered, the same way the listening screen treats it.
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';

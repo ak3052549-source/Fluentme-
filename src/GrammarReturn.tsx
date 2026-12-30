@@ -8,7 +8,7 @@
 //
 // It shows one line of reminder naming the point, not the box again. He met the
 // point in A1; the whole box a second time is re-teaching under a new name.
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';

@@ -15,8 +15,15 @@ Two things are pinned here, and they pull in opposite directions on purpose:
 It runs the real module against the real data (the C1 bank merged in), so the counts are the tree's
 own. Proved to bite by restoring the old return: the first assertion fails and names the unit.
 
+The third: a LEVEL whose record says passed but whose units have no lesson records. That one cost the
+walker the whole path - the bar counts a level done only when its record says passed and every unit of
+it is finished, so A1..B2 passed with A1's lessons half recorded put the bar back on A1 and drew a
+padlock on A2..C2. The migration carries those units too.
+
 What it cannot see: a unit closed by a path that writes neither lesson records nor any of the four
-signals - that unit is simply not finished, which is correct but silent, and no screen says why.
+signals - that unit is simply not finished, which is correct but silent, and no screen says why. And a
+level whose units are not in the loaded bank at all: nothing can carry a lesson record for a unit the
+app cannot see, so the bar stays where the migration left it until that bank loads.
 """
 import json
 import os
@@ -33,6 +40,7 @@ import { C1_BANK } from %(bank)s;
 import { unitFinished, unitFinishedLoose, migrateClosedUnits } from %(finish)s;
 import { buildLessons } from %(chunk)s;
 import { UNIT_TEXTS, UNIT_DIALOGUE } from %(pathmap)s;
+import { levelState } from %(levelbar)s;
 mergeLevelBank('C1', C1_BANK);
 const u = 'C1U1';
 const unit = D.units.find((x) => x.id === u);
@@ -46,7 +54,40 @@ const ls = buildLessons().filter((l) => l.unitId === u);
 const mig = migrateClosedUnits(p);
 const played = { ...p, lessons: {} };
 ls.forEach((l) => { played.lessons[l.id] = { score: 8, total: 8, day: '2026-12-30' }; });
+// Two stores. The first is a level passed by its paper with nothing else under it: the loose rule
+// cannot close its units, so only the level clause can carry them. The second is the walker's own
+// shape - A1 fully done but only some of its lessons recorded - and the bar's answer on it.
+const paper = { lessons: {}, heard: {}, steps: {}, units: {},
+  levels: { A1: { passed: true, route: 'paper', day: '2026-12-20' } }, xp: 0, streak: 0, lastDay: '2026-12-30' };
+const a1ids = new Set(D.units.filter((x) => (x.level || 'A1') === 'A1').map((x) => x.id));
+const a1ls = buildLessons().filter((l) => a1ids.has(l.unitId));
+const paperMig = migrateClosedUnits(paper);
+const paperCarried = Object.values(paperMig.lessons || {}).filter((r) => r.carried === true).length;
+const a1u = {}; const a1h = {}; const a1s = {};
+D.units.filter((x) => (x.level || 'A1') === 'A1').forEach((x) => {
+  (x.vocab_ids || []).forEach((id) => { a1h[id] = true; });
+  D.grammar.filter((g) => g.unit === x.id).forEach((g) => { a1s[g.id] = true; });
+  (UNIT_TEXTS[x.id] || (UNIT_DIALOGUE[x.id] ? [UNIT_DIALOGUE[x.id]] : [])).forEach((d) => { a1s['D:' + d] = true; });
+  a1u[x.id] = { passed: true };
+});
+const kept = {};
+a1ls.slice(0, 10).forEach((l) => { kept[l.id] = { score: 8, total: 8, day: '2026-12-28' }; });
+const walker = { lessons: kept, heard: a1h, steps: a1s, units: a1u,
+  levels: { A1: { passed: true }, A2: { passed: true }, B1: { passed: true }, B2: { passed: true } },
+  xp: 0, streak: 0, lastDay: '2026-12-30', placement: '', placed: false };
+const barBefore = levelState(walker);
+const walkerFixed = migrateClosedUnits(walker);
+const barAfter = levelState(walkerFixed);
 process.stdout.write(JSON.stringify({
+  a1Lessons: a1ls.length,
+  a1Recorded: Object.keys(kept).length,
+  paperLessons: a1ls.length,
+  paperCarried: paperCarried,
+  paperLoose: unitFinishedLoose(paper, (a1ls[0] || {}).unitId || ''),
+  barBeforeCurrent: barBefore.current,
+  barBeforeDoneA1: barBefore.done.A1,
+  barAfterCurrent: barAfter.current,
+  barAfterDoneA1: barAfter.done.A1,
   lessons: ls.length,
   finishedNew: unitFinished(p, u),
   finishedLoose: unitFinishedLoose(p, u),
@@ -61,7 +102,7 @@ process.stdout.write(JSON.stringify({
 def main():
     files = {
         'data': 'src/data/index.ts', 'bank': 'src/data/levelC1.ts', 'finish': 'src/finish.ts',
-        'chunk': 'src/chunk.ts', 'pathmap': 'src/pathmap.ts',
+        'chunk': 'src/chunk.ts', 'pathmap': 'src/pathmap.ts', 'levelbar': 'src/LevelBar.tsx',
     }
     probe = PROBE % {k: json.dumps(os.path.join(ROOT, v)) for k, v in files.items()}
     open(SCRIPT, 'w', encoding='utf-8').write(probe)
@@ -93,13 +134,34 @@ def main():
     if got['finishedAfterMigration'] is not True:
         fails.append('the unit is not finished after the migration, so a learner was told they had it '
                      'and the app now disagrees')
+    # The level clause. Nothing under this level closes by the loose rule, so if records appear they
+    # came from the level's own record - and without the clause this count is zero.
+    if got['paperLoose'] is not False:
+        fails.append('the paper fixture closes its unit under the loose rule, so the level clause is '
+                     'not what is being measured')
+    if got['paperCarried'] != got['paperLessons']:
+        fails.append('a level whose record says passed carried %d of its %d lesson records - the '
+                     'learner was told they had the level and their units now say otherwise'
+                     % (got['paperCarried'], got['paperLessons']))
+    # The bar half: the walker's shape, A1 fully done with ten of its lessons recorded.
+    if got['barBeforeDoneA1'] is not False or got['barBeforeCurrent'] != 'A1':
+        fails.append('the walker fixture no longer reproduces the lock-out (bar said %s, A1 done=%s), '
+                     'so the assertion below proves nothing'
+                     % (got['barBeforeCurrent'], got['barBeforeDoneA1']))
+    if got['barAfterDoneA1'] is not True:
+        fails.append('a level whose units were all done is still not done after the migration')
+    if got['barAfterCurrent'] != 'A2':
+        fails.append('the bar still sits on %s after the migration, so a learner who passed A1..B2 is '
+                     'locked out of every level above A1' % got['barAfterCurrent'])
     if fails:
         print('unit_finish_test: %d problem(s)' % len(fails))
         for f in fails:
             print('  ' + f)
         return 1
-    print('unit_finish_test: %d lessons - not finished without them, finished with them, and a unit the '
-          'old rule closed is carried, not re-opened' % got['lessons'])
+    print('unit_finish_test: %d lessons - not finished without them, finished with them, a unit the old '
+          'rule closed is carried, and a passed level whose units have no records (%d of %d recorded) '
+          'is carried too - the bar sits on %s, not on the level it fell back to'
+          % (got['lessons'], got['a1Recorded'], got['a1Lessons'], got['barAfterCurrent']))
     return 0
 
 

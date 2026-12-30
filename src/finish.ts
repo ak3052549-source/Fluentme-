@@ -74,7 +74,13 @@ export function migrateClosedUnits<T extends { lessons: Record<string, any> }>(p
         const mine = ls.filter((l: any) => l.unitId === u.id);
         if (!mine.length) continue;
         if (mine.every((l: any) => !!(p.lessons || {})[l.id])) continue;
-        if (!unitFinishedLoose(p, u.id)) continue;
+        // A unit the old rule closed, or any unit inside a level whose record says passed. The
+        // second clause is not tidiness: the level bar counts a level done only when its record says
+        // passed AND every unit of it is finished, so a passed level whose units have no lesson
+        // records collapsed the whole bar onto A1 with every other level locked - the walker hit it
+        // within minutes of the rule changing, on a store where A1..B2 were passed and A1's lessons
+        // were only partly recorded. A passed level is a promise the app already made.
+        if (!unitFinishedLoose(p, u.id) && !levelPassed(p as any, String(u.level || 'A1'))) continue;
         for (const l of mine) {
             if (!(p.lessons || {})[l.id]) {
                 add[l.id] = { score: 8, total: 8, day: (p as any).lastDay || '', carried: true };

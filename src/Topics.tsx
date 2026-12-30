@@ -8,11 +8,11 @@
 // repeats the picture large, the word, the meaning, the part of speech and the
 // example sentence the bank already carries for every word, with audio on the
 // word and on the sentence.
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { D } from './data';
 import { useAllLevels } from './useAllLevels';
-import { fmt, glossPlain, wordNoun } from './ar';
-import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE } from './audio';
+import {glossPlain, wordNoun} from './ar';
+import {speak, useVoiceFailure, VOICE_MESSAGE} from './audio';
 import { playWordAudio } from './wordAudio';
 import { Mixed } from './bidi';
 import { Icon } from './icons';
@@ -57,7 +57,6 @@ function topicsOf(units: Unit[]): Topic[] {
         return { id: u.id, title: u.title_ar, words: ws, sections: secs };
     });
 }
-
 
 function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: boolean }) {
     const drawn = hasArt(w.id);

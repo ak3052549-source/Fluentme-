@@ -188,6 +188,7 @@ for did in ('D345', 'D346', 'D347'):
 # Dec 27 (src/data/levelC2.ts); index.ts assembles them. Both are read, so the
 # assertion still asks that the unit is wired into the data the app builds.
 index = (io.open(DATA / 'index.ts', encoding='utf-8').read()
+         + io.open(DATA / 'unitsC2.ts', encoding='utf-8').read()
          + io.open(DATA / 'levelC2.ts', encoding='utf-8').read())
 pathmap = io.open(ROOT / 'src/pathmap.ts', encoding='utf-8').read()
 listen = io.open(ROOT / 'src/listening.ts', encoding='utf-8').read()

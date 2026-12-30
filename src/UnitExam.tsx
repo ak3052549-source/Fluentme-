@@ -2,7 +2,7 @@
 // from the unit's own words, three grammar items from that unit's grammar
 // points taken from the point exercises themselves, and two pattern items ask
 // which sentence he would say in a given moment. Seven of ten passes the unit.
-import React, { useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import { sameEnglish, sameGloss } from './meaning';
 import { D } from './data';
 import { EXAM_UNITS } from './examUnits';
@@ -399,7 +399,6 @@ export function pickedGrammarPointIds(unitId: string): string[] {
     }
     return got;
 }
-
 
 // A unit exam must not spend two grammar items on one point while another of the unit's points
 // goes untested. C1 unit 3's three grammar items were all reported passive with a verb of saying

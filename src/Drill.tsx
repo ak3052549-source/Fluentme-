@@ -3,7 +3,7 @@
 // again. The learner presses play and can put the phone down: nothing here
 // needs the screen awake, and the screen follows the track by itself so a
 // glance shows which word is being said.
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';

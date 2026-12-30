@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { D } from './data';
 import { useAllLevels } from './useAllLevels';
 import { returningLabel } from './returningLevels';
@@ -8,7 +8,7 @@ import { wordById } from './types';
 import { orderOptions } from './optorder';
 import { RETURNING } from './data/returning';
 import { fmt, pointUnit, questionNoun, streakText, wordNoun } from './ar';
-import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE, VoiceState } from './audio';
+import {speak, useVoiceFailure, VOICE_MESSAGE, VoiceState} from './audio';
 import { playWordAudio } from './wordAudio';
 import { Progress, weakList } from './progress';
 import { GrammarRun } from './GrammarRun';
@@ -45,7 +45,6 @@ function Top({ title, onExit }: { title: string; onExit: () => void }) {
     );
 }
 
-
 // The grammar list follows the course, not the order the points were written:
 // the nine family cards first, then each unit's points under the unit's name.
 function grammarGroups(q?: string) {
@@ -72,7 +71,6 @@ function grammarGroups(q?: string) {
     if (loose.length) groups.push({ id: 'base', title: 'ملحق القواعد', points: loose, appendix: true });
     return groups;
 }
-
 
 // The unit's words, grouped by the text that says them. The unit is built so
 // every word is spoken in one of its texts, so the list reads as a script: a

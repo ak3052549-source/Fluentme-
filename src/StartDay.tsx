@@ -8,7 +8,7 @@
 // whatever order the phone's locale happens to use and can put the month first.
 // Digits follow the interface: Arabic-Indic in the Arabic interface, Latin when
 // the interface is English, and both are accepted on the way in.
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { fmt } from './ar';
 import { Icon } from './icons';
 import { dayNumber, parseDMY, startLabel, todayKey } from './daycount';

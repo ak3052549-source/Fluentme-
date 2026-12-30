@@ -3,7 +3,7 @@
 // bank (src/data/placementItems.ts) and the app's own reading passages, never
 // retyped here. The machinery is in placementTest.ts; this file is the screen.
 
-import React, { useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { BANDS, PlacementItem, SKILL_LABEL } from './data/placementItems';

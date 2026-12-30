@@ -191,7 +191,11 @@ for did in ('D333', 'D334', 'D335'):
 # The wiring for a level lives in that level's own module since the split of
 # Dec 27 (src/data/levelC2.ts); index.ts assembles them. Both are read, so the
 # assertion still asks that the unit is wired into the data the app builds.
+# The unit list moved to unitsC2.ts when the level banks went on demand (2cdf8fe1): the path must
+# have every unit id on the first byte, so the units are eager and the bank is a chunk. Read the
+# module that holds the unit now, not only the two it used to be in.
 index = (io.open(DATA / 'index.ts', encoding='utf-8').read()
+         + io.open(DATA / 'unitsC2.ts', encoding='utf-8').read()
          + io.open(DATA / 'levelC2.ts', encoding='utf-8').read())
 pathmap = io.open(ROOT / 'src/pathmap.ts', encoding='utf-8').read()
 listen = io.open(ROOT / 'src/listening.ts', encoding='utf-8').read()

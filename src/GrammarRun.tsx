@@ -3,7 +3,7 @@
 // its words, a short answer, and the one where the learner picks what they
 // would say. The why is what the learner sees when they get it wrong, and the
 // score at the end goes to the same scheduler the words use.
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { playCue, unlockSound } from './sfx';
