@@ -1,0 +1,18 @@
+# Verdicts the panel-term check flagged, read against the panel, and found correct.
+# The panels are Arabic-first and this check reads a fixed term list, so a verdict naming the
+# same structure in English is reported when the panel names it in Arabic. Each row below was
+# read: the verdict says the same thing the panel says.
+# file	item	reason
+b1u5grammar.ts	1	the panel names can/could/will/would; the verdict calls them modals
+b1u5grammar.ts	2	same row and same reason
+b2u28grammar.ts	1	the panel says الماضي البسيط; the verdict says past simple
+b2u28grammar.ts	2	the panel's second clause names the past perfect for an earlier moment; the verdict says it in English
+b2u37grammar.ts	2	the panel is about reported speech and says النقل; the verdict says "is reported"
+b2u37grammar.ts	3	the panel says المضارع التام stays; the verdict says present perfect
+b2u8grammar.ts	2	the panel says be due to + المصدر; the verdict describes the passive form of it
+c1u19grammar.ts	2	the panel teaches Should + subject as the formal condition; the verdict explains the same shape as the third conditional
+c1u24grammar.ts	1	the panel's pattern line names If + present / If + past, would; the verdict names the future marker as the wrong one
+c1u3grammar.ts	3	the panel says it is + التصريف الثالث + that; the verdict calls that the passive reporting pattern
+c1u9grammar.ts	1	the panel teaches the base verb after recommend; the verdict adds that a passive subjunctive is be + participle
+c2u16grammar.ts	2	the panel says اسم مفعول; the verdict says the participle is passive
+c2u22grammar.ts	3	the panel teaches the inversion with an auxiliary; the verdict names the participle that follows have

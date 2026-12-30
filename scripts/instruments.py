@@ -45,6 +45,8 @@ INSTRUMENTS = [
      'it cannot say which of the two keys is right; it only reports that they differ'),
     ('gender_swap_scan', 'candidate', ['python3', 'scripts/gender_swap_scan.py'],
      'a swap that also changes a noun is not seen, and a pair is a count, not a fault'),
+    ('verdict_panel_scan', 'candidate', ['python3', 'scripts/verdict_panel_scan.py'],
+     'it reads a fixed term list against an Arabic-first panel, so a verdict naming the same structure in English is reported; it cannot see a verdict that contradicts the panel in the panel\'s own words'),
     ('level_paper_scan', 'fault', ['python3', 'scripts/level_paper_scan.py'],
      'it reads an item\'s unit id, so it cannot judge whether the item is a good question, and it cannot run the papers B2, C1 and C2 build at run time'),
     ('lesson_duplicate', 'fault', ['python3', 'tests/lesson_duplicate_test.py'],
