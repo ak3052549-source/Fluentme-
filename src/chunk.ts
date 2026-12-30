@@ -42,6 +42,7 @@ export function unitsWithWords(): Set<string> {
 // they had not, for the same lesson. The starts below are counted from the units' own authored word
 // lists - which are in the eager unit lists, so no bank has to be loaded to know them - and each
 // lesson takes start + its index in its unit.
+const LESSON_COUNT: Map<string, number> = new Map();
 const LESSON_START: Map<string, number> = (() => {
     const out = new Map<string, number>();
     let at = 0;
@@ -61,10 +62,18 @@ const LESSON_START: Map<string, number> = (() => {
             ? sections.flatMap((sec: any) => (sec.vocab_ids.length <= SECTION_CAP ? [sec.vocab_ids] : chunks(sec.vocab_ids)))
             : chunks(ids);
         count = parts.filter((x: any) => x.length >= 4).length;
+        LESSON_COUNT.set(u.id, count);
         at += count;
     }
     return out;
 })();
+
+// How many lessons a unit has when its whole word list is here. A unit whose bank has not landed
+// builds fewer - or, through the fallback chunking, differently shaped - lessons, and a record written
+// for one of those is an id the catalogue does not have. The carry asks this before it writes.
+export function authoredLessonCount(unitId: string): number {
+    return LESSON_COUNT.get(unitId) || 0;
+}
 
 function lessonNumber(unitId: string, k: number): number {
     return (LESSON_START.get(unitId) || 1) + k;
@@ -160,5 +169,14 @@ export function migrateLessons<T extends { lessons: Record<string, any> }>(p: T)
         }
     });
     return { ...p, lessons };
+}
+
+// The catalogue, not the record count: a record whose id is not a lesson in the book is not a lesson
+// done. The store can hold ids from an older chunking and from a bank that was only half loaded when
+// they were written, and counting them inflated this figure - one store held 366 records against a
+// course of 170 lessons, and the screen read «٣٦٦ من ١٧٠».
+export function lessonsDone(p: any, lessons: any[]): number {
+    const live = new Set((lessons || []).map((l: any) => l.id));
+    return Object.keys((p && p.lessons) || {}).filter((id) => live.has(id)).length;
 }
 

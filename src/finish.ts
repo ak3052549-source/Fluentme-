@@ -11,6 +11,7 @@
 // drift apart: lessons done, grammar points done, conversations done.
 import { D } from './data';
 import { buildLessons } from './Lesson';
+import { authoredLessonCount } from './chunk';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 import { hasExam } from './examUnits';
 import { levelPassed } from './progress';
@@ -88,6 +89,11 @@ export function migrateClosedUnits<T extends { lessons: Record<string, any> }>(p
     for (const u of ((D.units || []) as any[])) {
         const mine = ls.filter((l: any) => l.unitId === u.id);
         if (!mine.length) continue;
+        // A unit whose words are not all here builds a different set of lessons than the catalogue
+        // has - fewer of them, or the same count split differently - so a record written from it is an
+        // id nothing else knows. Writing nothing is honest; writing a wrong id is a record the rest of
+        // the app trusts, and it is how a store of 170 lessons grew 366 records.
+        if (mine.length !== authoredLessonCount(u.id)) continue;
         if (mine.every((l: any) => !!(p.lessons || {})[l.id])) continue;
         // A unit the old rule closed, or any unit inside a level whose record says passed. The
         // second clause is not tidiness: the level bar counts a level done only when its record says

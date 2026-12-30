@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { D } from './data';
+import { lessonsDone } from './chunk';
 import { useAllLevels } from './useAllLevels';
 import { returningLabel } from './returningLevels';
 import { Mixed } from './bidi';
@@ -492,7 +493,7 @@ export function ExamScreen({ onExit }: { onExit: () => void }) {
 }
 
 export function ProgressScreen({ p, onExit, lessons }: { p: Progress; onExit: () => void; lessons: any[] }) {
-    const done = Object.keys(p.lessons).length;
+    const done = lessonsDone(p, lessons);
     return (
         <div className="fm-screen">
             <Top title="تقدّمي" onExit={onExit} />

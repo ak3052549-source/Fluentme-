@@ -116,6 +116,7 @@ export const C1U23 = [
     "pos": "اسم",
     "sense": "the ideas most people accept",
     "ex_en": "What was fringe in 1990 is mainstream in the school now.",
+    "ex_en_alt": ["What was fringe in 1990 is now mainstream in the school."],
     "ex_ar": "ما كان هامشيًا في 1990 صار التيار السائد في المدرسة الآن.",
     "section": "C1U23S2",
     "src": "c1-pool-selection"
