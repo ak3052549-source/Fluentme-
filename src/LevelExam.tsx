@@ -329,10 +329,15 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
                                         as the item's place inside that section. */}
                                     <p className="fm-dim">{SECTION_AR[it.kind]} · سؤال {fmt(k + 1)}</p>
                                     <p className="fm-ptext" dir={it.en ? 'ltr' : undefined}>{it.prompt}</p>
+                                    {/* The label is Arabic and the answer is English, so the label
+                                        keeps its own direction and the answer takes the direction of
+                                        its first strong character. Without that the colon lands on
+                                        the far side of the English and «إجابتك:» reads backwards. */}
                                     <p className="fm-dim">
-                                        إجابتك: {picked === null ? 'لم تجب' : it.options[picked]}
+                                        <span dir="rtl">إجابتك:</span>{' '}
+                                        <span dir="auto">{picked === null ? 'لم تجب' : it.options[picked]}</span>
                                     </p>
-                                    <p className="fm-good">الصحيح: {it.options[it.answer]}</p>
+                                    <p className="fm-good"><span dir="rtl">الصحيح:</span>{' '}<span dir="auto">{it.options[it.answer]}</span></p>
                                     {/* dir=auto, not a forced ltr: an explanation is usually
                                         an English sentence, and in the page's right-to-left flow
                                         its full stop renders at the left edge and reads as a typo.
