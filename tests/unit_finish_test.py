@@ -49,10 +49,14 @@ const steps = {};
 D.grammar.filter((g) => g.unit === u).forEach((g) => { steps[g.id] = true; });
 const texts = UNIT_TEXTS[u] || (UNIT_DIALOGUE[u] ? [UNIT_DIALOGUE[u]] : []);
 texts.forEach((d) => { steps['D:' + d] = true; });
-const p = { lessons: {}, heard, steps, units: { [u]: { passed: true } }, levels: {}, xp: 0, streak: 0, lastDay: '2026-12-30' };
+const p = { lessons: {}, heard, steps, units: {}, levels: {}, xp: 0, streak: 0, lastDay: '2026-12-30' };
+// The same store once the unit's exam has been passed: the record says the unit is behind the learner,
+// and it stays behind them even if the step records it was earned on are lost - which is what the
+// merge wipe did to unit 22, shutting unit 23 behind work the learner had done.
+const passedRecord = { ...p, units: { [u]: { passed: true, day: '2026-12-30' } } };
 const ls = buildLessons().filter((l) => l.unitId === u);
-const mig = migrateClosedUnits(p);
-const played = { ...p, lessons: {} };
+const mig = migrateClosedUnits(passedRecord);
+const played = { ...passedRecord, lessons: {} };
 ls.forEach((l) => { played.lessons[l.id] = { score: 8, total: 8, day: '2026-12-30' }; });
 // Two stores. The first is a level passed by its paper with nothing else under it: the loose rule
 // cannot close its units, so only the level clause can carry them. The second is the walker's own
@@ -90,7 +94,8 @@ process.stdout.write(JSON.stringify({
   barAfterDoneA1: barAfter.done.A1,
   lessons: ls.length,
   finishedNew: unitFinished(p, u),
-  finishedLoose: unitFinishedLoose(p, u),
+  finishedByRecord: unitFinished(passedRecord, u),
+  finishedLoose: unitFinishedLoose(passedRecord, u),
   migrated: Object.keys(mig.lessons || {}).length,
   finishedAfterMigration: unitFinished(mig, u),
   allCarried: Object.values(mig.lessons || {}).every((r) => r.carried === true),
@@ -124,6 +129,9 @@ def main():
     if got['finishedNew'] is not False:
         fails.append('a unit with its words, grammar, conversations and exam done but no lesson played '
                      'is reported FINISHED - the lessons are not in the rule')
+    if got['finishedByRecord'] is not True:
+        fails.append('a unit whose exam is recorded as passed is not finished, so losing its step '
+                     'records shuts the next unit behind work the learner did')
     if got['finishedWhenPlayed'] is not True:
         fails.append('the unit is not finished after its %d lessons are played' % got['lessons'])
     if got['migrated'] != got['lessons']:

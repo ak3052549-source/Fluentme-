@@ -16,6 +16,12 @@ import { hasExam } from './examUnits';
 import { levelPassed } from './progress';
 
 export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
+    // A unit whose record says passed is finished, whatever its rows now read. The record is written
+    // by the unit exam, and the exam does not open until the rows are done, so it is a promise the app
+    // made honestly; for records written before the merge wipe took their step records, it is a
+    // promise the app already made and cannot unmake. Without this a learner who sat unit 22's exam
+    // at ten of ten is told to redo its words drill, review and listens before unit 23 opens.
+    if ((((p || {}).units || {})[unitId] || {}).passed) return true;
     const ls = lessons || buildLessons();
     const mine = ls.filter((l: any) => l.unitId === unitId);
     // The unit's words count when every word has been heard once from the words

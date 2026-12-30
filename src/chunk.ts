@@ -28,6 +28,48 @@ export function unitsWithWords(): Set<string> {
     return out;
 }
 
+// A lesson's number is a function of the lesson, never of what has loaded.
+//
+// It used to be a running counter over the units whose words were in the bank, so the number a
+// lesson carried changed the moment another level's bank landed: unit 23 of C1 read «درس ٣٩٢»
+// because three levels had arrived since the first render, and the same lesson read ١٣٣ on a
+// device where they had not. The number is now the level's fixed position, plus the unit's index
+// within its own level, plus the lesson's index within its unit - all of which are in the unit
+// lists, which are eager, so no bank has to be loaded to know them.
+// The number a lesson carries is fixed by the book, not by what has loaded. It used to be a running
+// counter over the units whose words were in the bank, so it changed the moment another level's bank
+// landed: C1 unit 23 read «درس ٣٩٢» on a device where three levels had arrived and ١٣٣ on one where
+// they had not, for the same lesson. The starts below are counted from the units' own authored word
+// lists - which are in the eager unit lists, so no bank has to be loaded to know them - and each
+// lesson takes start + its index in its unit.
+const LESSON_START: Map<string, number> = (() => {
+    const out = new Map<string, number>();
+    let at = 0;
+    for (const u of ((D.units || []) as any[])) {
+        out.set(u.id, at + 1);
+        const ids: string[] = u.vocab_ids || [];
+        const sections: any[] = (u.sections || []).map((sec: any) => ({ vocab_ids: sec.vocab_ids || [] }))
+            .filter((sec: any) => sec.vocab_ids.length >= 4);
+        let count = 0;
+        if (sections.length > 0 && sections.reduce((a: number, sec: any) => a + sec.vocab_ids.length, 0) === ids.length) {
+            sections.forEach((sec: any) => { count += sec.vocab_ids.length <= SECTION_CAP ? 1 : chunks(sec.vocab_ids).length; });
+        } else {
+            count = chunks(ids).length;
+        }
+        // a stretch under four words is not a lesson, the same rule buildLessons applies
+        const parts = sections.length > 0 && sections.reduce((a: number, sec: any) => a + sec.vocab_ids.length, 0) === ids.length
+            ? sections.flatMap((sec: any) => (sec.vocab_ids.length <= SECTION_CAP ? [sec.vocab_ids] : chunks(sec.vocab_ids)))
+            : chunks(ids);
+        count = parts.filter((x: any) => x.length >= 4).length;
+        at += count;
+    }
+    return out;
+})();
+
+function lessonNumber(unitId: string, k: number): number {
+    return (LESSON_START.get(unitId) || 1) + k;
+}
+
 export function buildLessons(): Lesson[] {
     const out: Lesson[] = [];
     let n = 0;
@@ -57,9 +99,20 @@ export function buildLessons(): Lesson[] {
         parts.forEach((slice, k) => {
             if (slice.length < 4) return;
             n += 1;
-            out.push({ id: u.id + '-L' + (k + 1), unitId: u.id, title: u.title_ar, words: slice, n });
+            out.push({ id: u.id + '-L' + (k + 1), unitId: u.id, title: u.title_ar, words: slice, n: 0 });
         });
     });
+    // Numbered last, over the list in book order: a unit that builds one more lesson than its authored
+    // word list promised - an aliased word resolving into an extra stretch - must not be handed a
+    // number its neighbour already has, so each number is at least one past the one before it.
+    const seen = new Map<string, number>();
+    let prev = 0;
+    for (const l of out) {
+        const k = seen.get(l.unitId) || 0;
+        seen.set(l.unitId, k + 1);
+        l.n = Math.max((LESSON_START.get(l.unitId) || 1) + k, prev + 1);
+        prev = l.n;
+    }
     return out;
 }
 

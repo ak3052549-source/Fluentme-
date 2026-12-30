@@ -38,3 +38,11 @@ __pycache__/
 .roleprobe/
 .labelprobe/
 .retroexamprobe/
+
+# probe and preview copies built by the checks - never in the repo
+.gcprobe/
+.pprobe/
+.oprobe/
+.syn/
+.rpprobe/
+.levelbarprobe/
