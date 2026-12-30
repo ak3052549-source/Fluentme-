@@ -1191,3 +1191,20 @@ body { font-size: 17px; }
 @media (prefers-reduced-motion: reduce) {
     .fm-skelrow { animation: none; }
 }
+
+/* A save the browser refused. Fixed to the viewport, above every screen, because
+   this is the one message that must not wait for a screen the learner may never
+   open: the work he is doing is not being written down. */
+.fm-savefail {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 2147483000;
+    background: #8E2F1C;
+    color: #FFFBF1;
+    padding: 10px 14px 12px;
+    font-size: 13.5px;
+    line-height: 1.55;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+.fm-savefail b { display: block; font-size: 14.5px; margin-bottom: 3px; }

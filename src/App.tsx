@@ -121,6 +121,7 @@ function StepLabel({ text }: { text: string }) {
 export function App() {
     useEffect(() => { askPersistent(); }, []);
     const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : migrateLessons(seedFromUrl() || load())));
+    const [saveFail, setSaveFail] = useState(false);
     const seedView = seedScreen();
     const [screen, setScreen] = useState<Screen>(() => (DEMO === 'celebrate' ? 'lesson' : ((seedView.screen as Screen) || 'home')));
     // The path is one level at a time. A learner inside A1 sees A1's units and
@@ -421,7 +422,10 @@ export function App() {
     function commit(next: Progress) {
         writePlace(next);
         setP(next);
-        save(next);
+        // The banner is set from the write's own answer, not from a guess about
+        // storage: if the browser refused the save, the learner is told now, while
+        // the work is still on screen, and told what to do about it.
+        setSaveFail(!save(next));
     }
 
     function finishLesson(correct: number, total: number, returned: string[] = []) {
@@ -735,15 +739,26 @@ export function App() {
         </>
     );
 
+    // The one message that must not wait for a screen: the work in front of the
+    // learner is not being written down. Fixed to the viewport by .fm-savefail, so
+    // it rides over whatever screen is open, including the overlays.
+    const saveBanner = saveFail ? (
+        <div className="fm-savefail" role="alert">
+            <b>تعذّر حفظ تقدّمك على هذا الجهاز.</b>
+            لا تُغلق الصفحة الآن. افتح التطبيق في نافذة كاملة أو حرّر مساحة على الجهاز، وسيُحفظ كل ما تعمله بعد ذلك.
+        </div>
+    ) : null;
+
     // A grammar point, a conversation or a unit exam opens over whatever screen
     // the learner came from, so it replaces the screen rather than sitting below it.
     if (grammarId || examUnit || levelExam || talkUnit || wordsUnit || drillUnit || unitDone || returnUnit) {
-        return <AppFrame>{overlays}</AppFrame>;
+        return <AppFrame>{saveBanner}{overlays}</AppFrame>;
     }
 
     if (screen !== 'home') {
         return (
             <AppFrame>
+                {saveBanner}
                 {overlays}
                 {screen === 'library' && (
                     <Library
@@ -803,6 +818,7 @@ export function App() {
 
     return (
         <AppFrame>
+            {saveBanner}
             <div className="fm-app" ref={rev}>
                 <LevelBar progress={p} fetching={fetching} onLevel={(lv) => { setWholeBook(false); setShownLevel(lv); }} />
                 {(fetching || bankFailed) && (

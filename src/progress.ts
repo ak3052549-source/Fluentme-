@@ -101,15 +101,29 @@ export function load(): Progress {
 
 let memoryStamp = 0;
 
-export function save(p: Progress) {
+// A save that fails must say so. It used to be swallowed: storageOk went false, the
+// app carried on from memory, and the only sign was a line on the progress screen
+// nobody opens. A learner could do a week of work and be told nothing until the tab
+// closed. save() now reports whether the write landed, and the app puts a banner on
+// every screen while it does not.
+let lastSaveOk = true;
+
+export function save(p: Progress): boolean {
     memory = p;
     memoryStamp = Date.now();
     try {
         window.localStorage.setItem(KEY, JSON.stringify({ v: STORAGE_VERSION, p }));
         window.localStorage.setItem(KEY + '.at', String(memoryStamp));
+        lastSaveOk = true;
     } catch (e) {
         storageOk = false;
+        lastSaveOk = false;
     }
+    return lastSaveOk;
+}
+
+export function saveOk(): boolean {
+    return lastSaveOk;
 }
 
 // Ask once for storage that is not evicted under pressure. A refusal is not a
