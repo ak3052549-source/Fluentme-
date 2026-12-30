@@ -229,11 +229,12 @@ SELF_PAIRS = [
     ('آسف', 'آسفة'), ('فخور', 'فخورة'), ('منزعج', 'منزعجة'), ('متأكد', 'متأكدة'),
     ('سعيد', 'سعيدة'), ('متعب', 'متعبة'), ('مستعد', 'مستعدة'), ('محرج', 'محرجة'),
     ('قلق', 'قلقة'), ('غاضب', 'غاضبة'), ('مرتاح', 'مرتاحة'), ('مندهش', 'مندهشة'),
-    ('مقتنع', 'مقتنعة'), ('مضطر', 'مضطرة'), ('مشغول', 'مشغولة'), ('مسؤول', 'مسؤولة'),
+    ('مقتنع', 'مقتنعة'), ('مضطر', 'مضطرة'), ('مشغول', 'مشغولة'),
 ]
 
 
-SECOND_PERSON = ('إنك', 'انك', 'أنك', 'تكون', 'تكوني', 'أنت', 'انت', 'عليك', 'لك ', 'كنت')
+SECOND_PERSON = ('إنك', 'انك', 'أنك', 'تكون', 'تكوني', 'أنت', 'انت', 'عليك', 'لك ')
+FIRST_PERSON = ('أنا', 'انا', 'أكون', 'اكون', 'لست', 'أصبحت', 'صرت')
 
 
 def self_adjective_faults(ar, gender):
@@ -249,8 +250,16 @@ def self_adjective_faults(ar, gender):
     for m, f in SELF_PAIRS:
         want, other = (f, m) if gender == 'm' else (m, f)
         for mm in re.finditer(r'(?<![\u0621-\u064A])' + want + r'(?![\u0621-\u064A])', ar):
-            before = ar[max(0, mm.start() - 12):mm.start()]
+            before = ar[max(0, mm.start() - 18):mm.start()]
             if any(w in before for w in SECOND_PERSON):
+                continue
+            # The adjective has to be about the speaker. «أراد أن يرى المتجر مشغولًا»,
+            # «ليلة سعيدة», «الخط مشغول» and «مسؤول مجهول الاسم» all carry a gendered form
+            # that belongs to a noun in the sentence, and reading those as self-description
+            # is the same mistake as reading «إنك آسف» as one: nine of the thirteen the
+            # first version reported were that. A first-person marker, or the line opening
+            # with it, is what makes it about him.
+            if mm.start() > 0 and not any(w in before for w in FIRST_PERSON):
                 continue
             out.append((m, f))
             break

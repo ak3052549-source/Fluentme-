@@ -22,7 +22,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am not sure. I work full time and I have a diploma from another country.",
-                "ar": "لست متأكدة. أعمل بدوام كامل ولديّ دبلوم من بلد آخر."
+                "ar": "لست متأكد. أعمل بدوام كامل ولديّ دبلوم من بلد آخر."
             },
             {
                 "who": "B",

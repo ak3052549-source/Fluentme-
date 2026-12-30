@@ -319,7 +319,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We did not, and I am glad. Frankly, I expected a quarrel.",
-                "ar": "لم نتخاصم، وأنا سعيدة. بصراحة، توقّعت مشاجرة."
+                "ar": "لم نتخاصم، وأنا سعيد. بصراحة، توقّعت مشاجرة."
             },
             {
                 "who": "B",
