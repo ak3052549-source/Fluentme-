@@ -333,11 +333,15 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
                                         keeps its own direction and the answer takes the direction of
                                         its first strong character. Without that the colon lands on
                                         the far side of the English and «إجابتك:» reads backwards. */}
-                                    <p className="fm-dim">
-                                        <span dir="rtl">إجابتك:</span>{' '}
-                                        <span dir="auto">{picked === null ? 'لم تجب' : it.options[picked]}</span>
+                                    {/* bdi, not dir="auto" on a span: an isolated run is placed
+                                        as one unit after the label in the page's right-to-left flow,
+                                        so the label stays on the right with its colon and the English
+                                        answer sits to its left. With dir="auto" alone the answer took
+                                        the line and pushed the label to the far end. */}
+                                    <p className="fm-dim" dir="rtl">
+                                        إجابتك: <bdi>{picked === null ? 'لم تجب' : it.options[picked]}</bdi>
                                     </p>
-                                    <p className="fm-good"><span dir="rtl">الصحيح:</span>{' '}<span dir="auto">{it.options[it.answer]}</span></p>
+                                    <p className="fm-good" dir="rtl">الصحيح: <bdi>{it.options[it.answer]}</bdi></p>
                                     {/* dir=auto, not a forced ltr: an explanation is usually
                                         an English sentence, and in the page's right-to-left flow
                                         its full stop renders at the left edge and reads as a typo.
