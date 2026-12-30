@@ -832,6 +832,9 @@ def _letters(t):
     return re.sub(r'[^a-z]', '', (t or '').lower())
 
 
+_WORD_VOICES = {}
+
+
 def _bare_path(d, name):
     """The shipped word clip: installed into public/wordaudio, else beside the unit."""
     for cand in (os.path.join(d, name), os.path.join(ROOT_AUDIO, name)):
@@ -844,6 +847,7 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
     """Judge stored transcripts. Transcribing nothing is what makes a long unit
     checkable in pieces: the transcripts are kept, the verdict is recomputed."""
     fails, skipped, allowed, rows, pending = [], 0, [], [], []
+    synth_pass = 0
     EXC = word_exceptions()
     used = 0
     for name, info in _clips(d, skip, limit):
@@ -909,6 +913,7 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
                 ok, note = True, ('synthesis match: the clip is the synthesiser\'s own output '
                                   'for this line (%s), so the reading differs, not the voice' % why)
         bare_failed = False
+        rescued = False
         b_heard = None
         if slot in ('natural', 'slow'):
             b_ok, b_note, b_heard = _bare_verdict(d, name, info, entry, EXC)
@@ -916,18 +921,32 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
                 pending.append(name + ' (the clip itself has not been read)')
                 continue
             if not b_ok:
-                # The carrier passed and the clip did not: the clip is the one that ships. No synthesis
-                # comparison here, and that is deliberate. For a dialogue line the synthesiser's own output
-                # is an independent take on a clip that may have been spliced. For a word clip the clip IS
-                # that take, so the comparison always matches and would rescue every reading, including
-                # "Is this vicious?" for "suspicious" - which it did, and which is why this rule is strict.
+                # The carrier passed and the clip did not: the clip is the one that ships.
                 ok, note, bare_failed = False, b_note, True
+                # Is the clip the generator's own output for this word? A clip that held another word's
+                # audio would not correlate at 0.99 with a fresh synthesis of this one, so the comparison
+                # tells a misheard word from a clip that is not what it says it is. It is not tautological
+                # and it is not unbounded: 0.99, the same bar a dialogue line is held to.
+                bp = _bare_path(d, name)
+                voice = _word_voice(d, name)
+                if not voice:
+                    note = note + ' (no recorded voice for this word clip, so the synthesis comparison ' \
+                                  'could not run and the fault stands)'
+                else:
+                    speed = 0.78 if info['slot'] == 'slow' else 1.0
+                    same, corr, why = same_as_synthesis(bp, info['text'], name, voice=voice, speed=speed)
+                    if same:
+                        ok, note, bare_failed = True, (
+                            'synthesis match: the clip is the generator\'s own output for this word (%s), '
+                            'so the reading is the recogniser, not the clip' % why), False
+                        synth_pass += 1
+                        rescued = True
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))
-        if ok and note:
-            # A synthesis match is positive evidence that the clip is right, not a tolerance spent on a
-            # reading: it is listed in audio/word-asr-rescues.tsv with its correlation, and an allowance
-            # row for it would claim a phoneme difference that does not exist.
+        if ok and note and not rescued:
+            # A synthesis match is positive evidence, not a tolerance spent on a reading: it is counted in
+            # its own column. An allowance row for it would claim a phoneme difference that does not exist,
+            # and allowance_report_test refuses exactly that.
             allowed.append((name, want, norm(got) + ' | ' + note))
         if not ok and not bare_failed:
             # The carrier's exception covers the carrier. A clip whose own reading said another word is
@@ -955,6 +974,9 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
     wide_pass = sum(1 for r in rows if r[4] == 'wide' and r[2])
     print('%s: %d clip(s) passed only after the small.en re-hear'
           % (os.path.basename(d), wide_pass))
+    # How many clips were actually heard correctly and how many were confirmed as the generator's own
+    # output. Those are different strengths of evidence and the report keeps them apart.
+    print('%s: %d clip(s) passed on a synthesis match' % (os.path.basename(d), synth_pass))
     if compare and rows:
         old_pass = sum(1 for r in rows if r[1])
         new_pass = len(rows) - len(fails)

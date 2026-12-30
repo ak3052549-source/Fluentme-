@@ -85,7 +85,7 @@ def main():
     todo = [a.unit] if a.unit else [u for u in units() if u not in have or have[u][1] != key(u)]
     if not os.path.exists(REPORT):
         io.open(REPORT, 'w', encoding='utf-8').write(
-            '# unit\tclips\tmismatches\tallowance\tnumbers\treheard\tinput key\tthe words that came back wrong\n')
+            '# unit\tclips\tmismatches\tallowance\tnumbers\treheard\tsynth\tinput key\tthe words that came back wrong\n')
     # The control, before any number is printed: the same ten clips judged one at a time and in a batch.
     # One at a time is the ground truth the script's own docstring trusts. If the two disagree, the batch
     # path is what is wrong and no failure count from it counts for anything - so the run stops instead of
@@ -210,7 +210,7 @@ def main():
                             '--cache-only', '--cache', cache],
                            capture_output=True, text=True)
         out = r.stdout
-        clips = mism = allow = nums = reheard = 0
+        clips = mism = allow = nums = reheard = synth = 0
         wrong = []
         for line in out.splitlines():
             s = line.strip()
@@ -224,6 +224,11 @@ def main():
             elif 'passed only after the small.en re-hear' in s:
                 try:
                     reheard = int(s.split(':')[1].split()[0])
+                except Exception:
+                    pass
+            elif 'passed on a synthesis match' in s:
+                try:
+                    synth = int(s.split(':')[1].split()[0])
                 except Exception:
                     pass
             elif s.startswith('allowance used on '):
@@ -240,8 +245,8 @@ def main():
                 wrong.append(s[5:].strip())
         total = total_clips(d)
         partial = 'PARTIAL ' if total and clips < total else ''
-        row = '%s\t%d\t%d\t%d\t%d\t%d\t%s\t%s%s\n' % (
-            unit, clips, mism, allow, nums, reheard, key(unit), partial, ' ; '.join(wrong[:12]))
+        row = '%s\t%d\t%d\t%d\t%d\t%d\t%d\t%s\t%s%s\n' % (
+            unit, clips, mism, allow, nums, reheard, synth, key(unit), partial, ' ; '.join(wrong[:12]))
         # One row per unit, replaced rather than appended: an earlier run of this script appended a
         # row per attempt, so a unit that was still transcribing left duplicates that read as passes.
         lines = []
@@ -252,9 +257,9 @@ def main():
             fh.write('\n'.join(lines) + '\n' + row)
         ran += 1
         took = time.time() - t0
-        print('%s: %d of %s clips judged, %d mismatches, %d allowed, %d re-heard pass(es), %d number(s)%s  '
+        print('%s: %d of %s clips judged, %d mismatches, %d allowed, %d re-heard pass(es), %d synth pass(es), %d number(s)%s  '
               '[%.0fs, %.2fs/clip]'
-              % (unit, clips, total or '?', mism, allow, reheard, nums, ' PARTIAL' if partial else '',
+              % (unit, clips, total or '?', mism, allow, reheard, synth, nums, ' PARTIAL' if partial else '',
                  took, took / max(1, clips)), flush=True)
     print('units left: %d' % max(0, len(todo) - ran))
 
