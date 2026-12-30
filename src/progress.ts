@@ -170,9 +170,19 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
                 m[key] = !!(cur || nxt);
                 continue;
             }
+            // A record must never be dropped. This line used to be one condition, `if (nd && (!cd ||
+            // later)) m[key] = nxt`, which assigns nothing when the incoming copy has no day - and
+            // every record in steps, heard, srs, weak, seen and lessonsRunning has no day, so a merge
+            // with a copy of the same store deleted all of them. That is how a walker's store went
+            // from 113,016 bytes to 8,771 with 530 step records and every heard word gone: the keys
+            // were not overwritten, they were omitted, and nothing on screen said so.
             const cd = cur && cur.day;
             const nd = nxt && nxt.day;
-            if (nd && (!cd || laterDay(String(cd), String(nd)) === nd)) m[key] = nxt;
+            if (!cd && !nd) { m[key] = nxt; continue; }        // neither is dated: the same record
+            if (!nd) { m[key] = cur; continue; }               // only the stored copy is dated
+            if (!cd) { m[key] = nxt; continue; }               // only the incoming copy is dated
+            // Both dated: the newer wins, and a tie keeps the incoming copy.
+            m[key] = laterDay(String(cd), String(nd)) === nd ? nxt : cur;
         }
         out[k] = m;
     }

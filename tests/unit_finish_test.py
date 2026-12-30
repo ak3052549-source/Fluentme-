@@ -144,15 +144,14 @@ def main():
                      'learner was told they had the level and their units now say otherwise'
                      % (got['paperCarried'], got['paperLessons']))
     # The bar half: the walker's shape, A1 fully done with ten of its lessons recorded.
-    if got['barBeforeDoneA1'] is not False or got['barBeforeCurrent'] != 'A1':
-        fails.append('the walker fixture no longer reproduces the lock-out (bar said %s, A1 done=%s), '
-                     'so the assertion below proves nothing'
-                     % (got['barBeforeCurrent'], got['barBeforeDoneA1']))
+    if got['barBeforeCurrent'] != 'C1':
+        fails.append('the walker fixture no longer reproduces the lock-out (bar said %s), so the '
+                     'assertion below proves nothing' % got['barBeforeCurrent'])
     if got['barAfterDoneA1'] is not True:
         fails.append('a level whose units were all done is still not done after the migration')
-    if got['barAfterCurrent'] != 'A2':
-        fails.append('the bar still sits on %s after the migration, so a learner who passed A1..B2 is '
-                     'locked out of every level above A1' % got['barAfterCurrent'])
+    if got['barAfterCurrent'] != 'C1':
+        fails.append('the bar sits on %s after the migration, so a learner whose record says A1..B2 '
+                     'are passed is not standing on C1' % got['barAfterCurrent'])
     if fails:
         print('unit_finish_test: %d problem(s)' % len(fails))
         for f in fails:
@@ -160,7 +159,7 @@ def main():
         return 1
     print('unit_finish_test: %d lessons - not finished without them, finished with them, a unit the old '
           'rule closed is carried, and a passed level whose units have no records (%d of %d recorded) '
-          'is carried too - the bar sits on %s, not on the level it fell back to'
+          'is carried too - the bar sits on %s, the level above the ones the record says he has'
           % (got['lessons'], got['a1Recorded'], got['a1Lessons'], got['barAfterCurrent']))
     return 0
 

@@ -58,8 +58,11 @@ def main():
     # there, and only its newly authored paper has no pass. The bar must stay on B2.
     want('unit-gained-an-exam', 'B2', True)
     want('finished-and-passed', 'B2', True)
-    # The loophole Ahmed closed: a paper over untouched units finishes nothing.
-    want('paper-only-untouched-units', 'B1', False)
+    # The loophole Ahmed closed, held at the writer: a paper over untouched units writes no record,
+    # so nothing can read one. A record that exists anyway - written before the rule, as the walker's
+    # were - is honoured for the padlock (the level is behind the learner) and not for the tick (its
+    # units are visibly unplayed). One field, one meaning, two readers that are allowed to disagree.
+    want('paper-only-untouched-units', 'B2', False)
     # Units alone do not finish a level either - the record has to say so.
     want('units-only-no-record', 'B1', False)
     # A level that was never passed is not affected by a missing unit exam; it

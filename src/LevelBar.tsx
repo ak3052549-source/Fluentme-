@@ -50,7 +50,12 @@ export function levelState(progress: any) {
     // last unit closing) and its own units. This used to be the first unit not
     // passed, which meant an exam pass wrote levels.A1 and moved nothing: the
     // result screen said the next level was open and the bar kept it locked.
-    let currentAt = LEVELS.findIndex((lv, i) => i >= Math.max(floor, 0) && !done[lv]);
+    // The padlock asks one question, and it is not the tick's: has this level's record been written?
+    // A record is only written when the level's units were finished and its paper passed, so it means
+    // "this level is behind you" - and a learner who holds records from before that rule existed keeps
+    // the promise the app made them. The tick keeps asking the units, because a tick over units that
+    // are visibly unplayed is a lie a learner can see.
+    let currentAt = LEVELS.findIndex((lv, i) => i >= Math.max(floor, 0) && !levelPassed(progress, lv));
     if (currentAt < 0) currentAt = LEVELS.length - 1;
     const current = LEVELS[currentAt];
     return { current, done, firstUnit, currentAt };

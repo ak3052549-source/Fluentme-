@@ -9,7 +9,7 @@ import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
 import { savedPlace, watchStorage } from './progress';
-import { migrateClosedUnits } from './finish';
+import { migrateClosedUnits, examPassLevels } from './finish';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar, levelState } from './LevelBar';
 import { UnitList } from './UnitList';
@@ -213,6 +213,23 @@ export function App() {
         });
         return off;
     }, []);
+    // The carry that runs in the initialiser changes the object in memory and nothing else: the
+    // mount path never saved, so a learner whose units were carried saw no record in storage and
+    // the next load started from the uncarried copy again. That is why the deployed build wrote
+    // nothing at all. This runs the carry against the loaded progress and writes the result.
+    //
+    // A passed level whose words have not arrived cannot be carried - a lesson record needs the
+    // unit's lessons, and a lesson needs its words. So for a level the record says is passed and
+    // whose bank is not here, ask for the bank; the effect above re-runs the carry when it lands.
+    // A learner with nothing passed fetches nothing.
+    useEffect(() => {
+        const prev = latestP.current;
+        const carried = migrateClosedUnits(prev);
+        if (carried !== prev) { commit(carried); return; }
+        for (const lv of LEVEL_ORDER) {
+            if (levelPassed(prev, lv) && !levelLoaded(lv)) ensureLevel(lv).catch(() => undefined);
+        }
+    }, [bankTick]);
     useEffect(() => {
         if (!pathLevel || levelLoaded(pathLevel)) return;
         let live = true;
@@ -640,9 +657,14 @@ export function App() {
                             const lv = levelExam;
                             setLevelExam(null);
                             if (!passed || !lv) return;
-                            // The one record the gate reads. A level exam pass is
-                            // the 'exam' route; nothing else is written here.
-                            commit({ ...p, levels: { ...(p.levels || {}), [lv]: { passed: true, day: today(), route: 'exam' } } });
+                            // The one record the gate reads. A level exam pass is the 'exam' route;
+                            // nothing else is written here. The record means the level is behind the
+                            // learner - its units finished and its paper passed - so a paper passed
+                            // with units still open writes nothing and the learner stays where Ahmed's
+                            // rule puts them. The check lives here, once, instead of in every reader.
+                            const levels = examPassLevels(p, lv, today());
+                            if (!levels) return;
+                            commit({ ...p, levels });
                         }}
                     />
                 </AppFrame>

@@ -12,6 +12,7 @@ import { D } from '../src/data';
 import { buildLessons } from '../src/Lesson';
 import { UNIT_TEXTS, UNIT_DIALOGUE } from '../src/pathmap';
 import { hasExam } from '../src/examUnits';
+import { examPassLevels } from '../src/finish';
 
 function finishedA1() {
     const p: any = { levels: {}, units: {}, lessons: {}, steps: {}, heard: {} };
@@ -29,14 +30,24 @@ function finishedA1() {
 }
 
 const done = finishedA1();
+// The rule now lives at the writer, so the probe asks what a pass writes and then what the bar does
+// with the record it wrote. A record written before the rule existed is the fourth case: honoured by
+// the padlock, not by the tick.
+const paper = { levels: {}, units: {}, lessons: {}, steps: {}, heard: {} };
+const unitsOnly = { ...done, levels: {} };
+const both = { ...done, levels: {} };
+const legacy = { levels: { A1: { passed: true, route: 'exam' } }, units: {}, lessons: {}, steps: {}, heard: {} };
 const cases = [
-    { name: 'paper', progress: { levels: { A1: { passed: true, route: 'exam' } }, units: {}, lessons: {}, steps: {} } },
-    { name: 'units', progress: { ...done, levels: {} } },
-    { name: 'both', progress: { ...done, levels: { A1: { passed: true, route: 'exam' } } } },
-    { name: 'none', progress: { levels: {}, units: {}, lessons: {}, steps: {} } },
+    { name: 'paper', progress: paper, paperPassed: true },
+    { name: 'units', progress: unitsOnly, paperPassed: false },
+    { name: 'both', progress: both, paperPassed: true },
+    { name: 'legacy', progress: legacy, paperPassed: true },
+    { name: 'none', progress: { levels: {}, units: {}, lessons: {}, steps: {}, heard: {} }, paperPassed: false },
 ];
 
 console.log(JSON.stringify(cases.map((c) => {
-    const s = levelState(c.progress as any);
-    return { name: c.name, current: s.current, currentAt: s.currentAt };
+    const written = c.paperPassed ? examPassLevels(c.progress as any, 'A1', '2026-12-30') : null;
+    const withRecord = written ? { ...(c.progress as any), levels: written } : (c.progress as any);
+    const s = levelState(withRecord as any);
+    return { name: c.name, wrote: !!written, current: s.current, currentAt: s.currentAt, tick: !!s.done.A1 };
 })));

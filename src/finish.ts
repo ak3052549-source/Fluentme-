@@ -62,6 +62,15 @@ export function unitFinishedLoose(p: any, unitId: string): boolean {
     return wordsOk && grammarOk && convOk && examOk;
 }
 
+// What a level exam pass writes. The record means "this level is behind the learner": its units
+// finished and its paper passed. A paper passed over untouched units writes nothing at all, so no
+// reader can be handed a pass the work did not earn - Ahmed's 27 December rule, decided here once.
+// Returns null when nothing should be written.
+export function examPassLevels(p: any, level: string, day: string): Record<string, any> | null {
+    if (!levelUnitsFinished(p, level)) return null;
+    return { ...(p.levels || {}), [level]: { passed: true, day, route: 'exam' } };
+}
+
 // The migration that keeps the promise the old rule made. A unit closed under it gets its lesson
 // records written once, marked `carried` the way migrateLessons marks a carried lesson, so the learner
 // keeps the unit they were told they had and the new rule has something to read. Writing the records
@@ -100,6 +109,10 @@ export function finishedMap(p: any): Record<string, boolean> {
     return out;
 }
 
+// The level exam asks this before it writes levels[lv].passed, so the record means "the units are
+// finished and the paper is passed" - Ahmed's 27 December rule held at the writer, once, instead of
+// re-derived by every reader. A unit whose lessons are not in the loaded bank passes the lesson
+// clause vacuously, which is deliberate: the paper is taken on a level whose bank is here.
 export function levelUnitsFinished(p: any, level: string, fin?: Record<string, boolean>): boolean {
     const f = fin || finishedMap(p);
     const mine = ((D.units || []) as any[]).filter((u: any) => (u.level || 'A1') === level);

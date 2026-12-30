@@ -47,6 +47,7 @@ TESTS=(
     arrange_alt_test
     count_noun_test
     order_declared_test
+    merge_noday_test
     two_tab_test
     unit_finish_test
     audio_inputs_test
