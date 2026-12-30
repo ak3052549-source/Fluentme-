@@ -12,7 +12,12 @@ echo "== check_content"
 bash scripts/check_content.sh
 
 echo "== tsc"
-npx tsc --noEmit
+# --noUnusedLocals is on because this codebase's signature bug is a value that is computed and never
+# read: finish.ts computed lessonsOk and did not use it, so units closed without their lessons; App.tsx
+# computed cOk for the conversation row and no row read it; UnitExam filtered a "fair" distractor pool
+# nothing then used. Each one read like part of a rule that was not there. The flag turns that class
+# into a build failure. It was 148 errors when the cleanup started on 30 December and none now.
+npx tsc --noEmit --noUnusedLocals
 
 echo "== build"
 npx vite build > /tmp/gate-build.log 2>&1 || { tail -20 /tmp/gate-build.log; exit 1; }

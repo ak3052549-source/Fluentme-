@@ -95,7 +95,6 @@ function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: 
 
 function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
     const drawn = hasArt(w.id);
-    const broken = useVoiceFailure();
     return (
         <div className="fm-wcoverlay" role="dialog" aria-modal="true" aria-label={w.ar}>
             <button type="button" className="fm-wcback" onClick={onClose} aria-label="إغلاق" />

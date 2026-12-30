@@ -418,7 +418,6 @@ function balanceGrammar(unitId: string, items: Item[]): Item[] {
     const live = points.filter((g: any) => (g.exercises || []).some(usable));
     if (live.length < 2) return items;
     const covered = new Set<string>();
-    const spare: any[] = [];
     for (const g of live) {
         if ((items as any[]).some((it) => it.kind === 'grammar' && it.pointId === g.id)) covered.add(g.id);
     }
@@ -483,7 +482,6 @@ export function buildItems(unitId: string): Item[] {
     // distractors is a word this exam cannot ask fairly, so the five come from
     // the words that can. U1 has no earlier unit, so it keeps the old fallback.
     const metWords = metBefore(unitId);
-    const fair = pool.filter((w: any) => sameShape(pool, w, 3, metWords).length >= 3);
     // A word may carry its own question (`ask`). Some differences cannot be
     // asked as "choose the meaning" - the subject against the topic, the
     // professor against the lecturer - because both answers are defensible in

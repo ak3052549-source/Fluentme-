@@ -48,14 +48,6 @@ type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 
 
 const LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
-// The level a unit belongs to, taken from the unit list first and from the id
-// prefix second, so a level can never be guessed wrong from an id alone.
-function levelOfUnitId(id: string): string {
-    const u = ((D.units || []) as any[]).find((x) => x.id === id);
-    if (u && u.level) return u.level;
-    const m = /^([A-C][12])U/.exec(id);
-    return m ? m[1] : '';
-}
 
 // A placement result has to open the path, not just label it. The path derives the level from the
 // first unit that is not passed, so the units below the level he tested into are recorded as passed
@@ -104,21 +96,6 @@ const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
     { go: 'progress', icon: 'progress', label: 'تقدّمي' },
 ];
 
-// A step's title can mix an Arabic label with an English token - "أدوات النكرة: a
-// و an". At phone size the isolated و between two Latin tokens reorders on screen
-// and the token reads backwards. Each Latin run gets its own left-to-right,
-// isolated span, so the Arabic and the English never run together. The words
-// themselves are the unit's own titles, unchanged.
-function StepLabel({ text }: { text: string }) {
-    const parts = String(text || '').split(/([A-Za-z][A-Za-z0-9'\u2019]*)/g);
-    return (
-        <>
-            {parts.map((t, i) => (/^[A-Za-z]/.test(t)
-                ? <span key={i} className="fm-entoken" dir="ltr">{t}</span>
-                : <React.Fragment key={i}>{t}</React.Fragment>))}
-        </>
-    );
-}
 
 export function App() {
     useEffect(() => { askPersistent(); }, []);
@@ -324,15 +301,8 @@ export function App() {
     // library still opens every point for anyone who wants to look ahead.
     const unitIds: string[] = (D.units || []).map((u: any) => u.id);
     const unitGrammar = (u: string) => (D.grammar || []).filter((g: any) => g.unit === u);
-    const unitLessonsDone = (u: string) => lessons.filter((l) => l.unitId === u).every((l) => !!p.lessons[l.id]);
-    const grammarDone = (u: string) => unitGrammar(u).every((g: any) => !!p.steps[g.id]);
     const unitTexts = (u: string) => UNIT_TEXTS[u] || (UNIT_DIALOGUE[u] ? [UNIT_DIALOGUE[u]] : []);
     const convKey = (d: string) => 'D:' + d;
-    // A unit is done with its listening when every one of its texts is answered.
-    const convDone = (u: string) => {
-        const t = unitTexts(u);
-        return t.length > 0 && t.every((d) => !!p.steps[convKey(d)]);
-    };
     // The unit's words row is done when every word of the unit has been heard once.
     // "خلصت كلمات الوحدة وسمعتها كلها" is the learner's own test, so it is the app's.
     // Heard ids as a set, built once per progress change: the path draws every
@@ -1264,9 +1234,6 @@ export function App() {
                         // Rows open in the order they are drawn: each one waits for the row
                         // above it, and a step he has already done is never shut. Ahmed's
                         // rule, 27 December, after the list sat locked under a finished row.
-                        const lessonsOk = unitLessonsDone(uId);
-                        const gOk = lessonsOk && grammarDone(uId);
-                        const cOk = gOk && convDone(uId);
                         const unit = D.units.find((u: any) => u.id === l.unitId);
                         const first = i === 0 || pathLessons[i - 1].unitId !== l.unitId;
                         const last = i === pathLessons.length - 1 || pathLessons[i + 1].unitId !== l.unitId;

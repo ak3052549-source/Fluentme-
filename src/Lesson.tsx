@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { D } from './data';
 import { WORDS, sameShape } from './types';
 import { Icon } from './icons';
-import { speak, VOICE_MESSAGE, VoiceState } from './audio';
+import { VOICE_MESSAGE, VoiceState } from './audio';
 import { playWordAudio } from './wordAudio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
 import { Bar } from './motion';
@@ -157,17 +157,6 @@ export function LessonRun({
         if (!onProgress) return;
         onProgress({ order, i, missed, right, asked: Object.keys(asked).map(Number) });
     }, [order, i, missed, right, asked]);
-
-    function play(text: string, slow?: boolean) {
-        setVmsg('');
-        speak(text, {
-            rate: slow ? 0.6 : 0.9,
-            onState: (s) => {
-                setVstate(s);
-                if (s === 'blocked' || s === 'novoice') setVmsg(VOICE_MESSAGE[s]);
-            },
-        });
-    }
 
     // A lesson question about a word plays that word's own recording, the way the
     // words shelf and the استماع rows do. This question type went through speech

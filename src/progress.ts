@@ -280,7 +280,6 @@ export function persists(): boolean {
 // the content host blocks them at the response level. An address fragment is
 // not storage: it is part of the URL, so a reload, a bookmark or a shared link
 // carries the place anywhere. Every commit rewrites it silently.
-const FRAG = 'p';
 const FRAG_VERSION = 1;
 
 function b64e(str: string): string {

@@ -66,8 +66,6 @@ export function ArtDefs() {
     );
 }
 
-const SHADOW = '<ellipse cx="48" cy="78" rx="27" ry="5" fill="url(#fm-shadow)"/>';
-
 const ART: Record<string, string> = {
     // bread
     'U4-1':

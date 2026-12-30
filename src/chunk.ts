@@ -75,9 +75,6 @@ export function authoredLessonCount(unitId: string): number {
     return LESSON_COUNT.get(unitId) || 0;
 }
 
-function lessonNumber(unitId: string, k: number): number {
-    return (LESSON_START.get(unitId) || 1) + k;
-}
 
 export function buildLessons(): Lesson[] {
     const out: Lesson[] = [];

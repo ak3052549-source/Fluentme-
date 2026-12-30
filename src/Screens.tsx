@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import { D } from './data';
 import { lessonsDone } from './chunk';
 import { useAllLevels } from './useAllLevels';
