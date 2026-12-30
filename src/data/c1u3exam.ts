@@ -47,9 +47,9 @@ export const C1U3_EXAM = [
         "options": [
             "assumption",
             "shortage",
-            "circulation"
-        ,
-            "indication"],
+            "circulation",
+            "indication"
+        ],
         "answer": 3,
         "why": "An indication is a sign that something is true."
     },
@@ -69,6 +69,7 @@ export const C1U3_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G3",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
@@ -82,19 +83,21 @@ export const C1U3_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G3",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
             "The minutes are now generally agree to have been taken down incorrectly.",
             "The minutes are now generally agreed to have taken down incorrectly.",
-            "The minutes now generally agreed to have been taken down incorrectly."
-        ,
-            "The minutes are now generally agreed to have been taken down incorrectly."],
+            "The minutes now generally agreed to have been taken down incorrectly.",
+            "The minutes are now generally agreed to have been taken down incorrectly."
+        ],
         "answer": 3,
         "why": "Agreed is the participle, the passive needs have been, and the subject needs are before it."
     },
     {
         "kind": "grammar",
+        "pointId": "C1G3",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
@@ -155,9 +158,9 @@ export const C1U3_EXAM = [
         "options": [
             "The numbers changed after March.",
             "The panel never read the objection.",
-            "The budget was never approved."
-        ,
-            "The cost is small enough to carry."],
+            "The budget was never approved.",
+            "The cost is small enough to carry."
+        ],
         "answer": 3,
         "why": "\"It would, but the overspend is small enough to carry.\"",
         "listenIndex": 2

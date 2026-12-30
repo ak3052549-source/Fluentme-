@@ -11,7 +11,12 @@ export const B1U8_EXAM = [
         "en": true,
         "covers": "B1U8-1 ambition",
         "prompt": "Her ___ is to run her own company before she is thirty.",
-        "options": ["purpose", "ambition", "pleasure", "choice"],
+        "options": [
+            "purpose",
+            "ambition",
+            "pleasure",
+            "choice"
+        ],
         "answer": 1,
         "why": "An ambition is something you want to achieve. A purpose is the reason for doing one thing, pleasure is enjoyment, and a choice is what you pick."
     },
@@ -20,7 +25,12 @@ export const B1U8_EXAM = [
         "en": true,
         "covers": "B1U8-5 effort",
         "prompt": "He made a real ___ to finish the report on time.",
-        "options": ["effort", "lack", "regret", "blame"],
+        "options": [
+            "effort",
+            "lack",
+            "regret",
+            "blame"
+        ],
         "answer": 0,
         "why": "To make an effort is to try hard. A lack is something missing, regret is being sorry about the past, and blame is saying who is at fault."
     },
@@ -29,7 +39,12 @@ export const B1U8_EXAM = [
         "en": true,
         "covers": "B1U8-16 remain",
         "prompt": "Only two tickets ___ for Friday, so buy yours today.",
-        "options": ["attract", "suffer", "remain", "judge"],
+        "options": [
+            "attract",
+            "suffer",
+            "remain",
+            "judge"
+        ],
         "answer": 2,
         "why": "Remain is to be left over, which is what two tickets are. Attract is to pull people towards something, suffer is to feel pain, and judge is to form an opinion."
     },
@@ -38,7 +53,12 @@ export const B1U8_EXAM = [
         "en": true,
         "covers": "B1U8-19 edge",
         "prompt": "Do not stand too near the ___ of the path; the drop is steep.",
-        "options": ["sight", "truth", "talent", "edge"],
+        "options": [
+            "sight",
+            "truth",
+            "talent",
+            "edge"
+        ],
         "answer": 3,
         "why": "The edge is the outer line of something, which is where a drop begins. Sight is what you can see, truth is what is true, and talent is a natural ability."
     },
@@ -47,12 +67,18 @@ export const B1U8_EXAM = [
         "en": true,
         "covers": "B1U8-33 talent",
         "prompt": "She plays the piano beautifully. She has real ___.",
-        "options": ["mystery", "talent", "trick", "limit"],
+        "options": [
+            "mystery",
+            "talent",
+            "trick",
+            "limit"
+        ],
         "answer": 1,
         "why": "Talent is a natural ability, which is what playing beautifully shows. A mystery is something unexplained, a trick is a clever act, and a limit is the point where something stops."
     },
     {
         "kind": "grammar",
+        "pointId": "B1G15",
         "en": true,
         "covers": "B1G15 the second conditional",
         "prompt": "Which sentence is correct?",
@@ -67,6 +93,7 @@ export const B1U8_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G16",
         "en": true,
         "covers": "B1G16 the past perfect",
         "prompt": "Which sentence is correct?",
@@ -81,6 +108,7 @@ export const B1U8_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G21",
         "en": true,
         "covers": "B1G21 was going to",
         "prompt": "Which sentence is correct?",

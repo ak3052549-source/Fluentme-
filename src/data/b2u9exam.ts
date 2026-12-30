@@ -47,9 +47,9 @@ export const B2U9_EXAM = [
         "options": [
             "trainer",
             "deputy",
-            "relief"
-        ,
-            "trainee"],
+            "relief",
+            "trainee"
+        ],
         "answer": 3,
         "why": "A trainee is being taught the job."
     },
@@ -81,19 +81,21 @@ export const B2U9_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B2G9",
         "en": true,
         "prompt": "Which sentence gives a formal instruction?",
         "options": [
             "You are handing over the keys before you leave.",
             "You are to handing over the keys before you leave.",
-            "You hand over to the keys before you leave."
-        ,
-            "You are to hand over the keys before you leave."],
+            "You hand over to the keys before you leave.",
+            "You are to hand over the keys before you leave."
+        ],
         "answer": 3,
         "why": "Be to + the bare infinitive is the formal instruction form."
     },
     {
         "kind": "grammar",
+        "pointId": "B2G48",
         "en": true,
         "prompt": "“Staff are not to change the rota without approval.” What does this mean?",
         "options": [
@@ -154,9 +156,9 @@ export const B2U9_EXAM = [
         "options": [
             "It is too long for the briefing.",
             "It repeats the first agenda item.",
-            "It is written in the wrong language."
-        ,
-            "It sounds like a threat in that room."],
+            "It is written in the wrong language.",
+            "It sounds like a threat in that room."
+        ],
         "answer": 3,
         "why": "\"Be careful with that sentence. It sounds like a threat in this room.\"",
         "listenIndex": 2

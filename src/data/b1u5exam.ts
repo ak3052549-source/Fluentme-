@@ -79,6 +79,7 @@ export const B1U5_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G10",
         "en": true,
         "covers": "B1G10 the first conditional",
         "prompt": "Which sentence is correct?",
@@ -93,6 +94,7 @@ export const B1U5_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G25",
         "en": true,
         "covers": "B1G25 the non-defining relative clause",
         "prompt": "Which sentence is correct?",
@@ -107,6 +109,7 @@ export const B1U5_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G27",
         "en": true,
         "covers": "B1G37 the purpose clause",
         "prompt": "Which sentence is correct?",

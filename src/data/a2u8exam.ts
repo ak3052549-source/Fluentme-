@@ -80,6 +80,7 @@ export const A2U8_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "A2G15",
         "en": true,
         "covers": "A2G15 going to",
         "prompt": "Which sentence is correct?",
@@ -94,6 +95,7 @@ export const A2U8_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "A2G15",
         "en": true,
         "covers": "A2G16 present continuous for arrangements",
         "prompt": "Which sentence is correct?",
@@ -108,6 +110,7 @@ export const A2U8_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "A2G39",
         "en": true,
         "covers": "A2G39 the verb after a verb",
         "prompt": "Which sentence is correct?",

@@ -45,9 +45,9 @@ export const C1U13_EXAM = [
         "options": [
             "defies",
             "applauds",
-            "surpasses"
-        ,
-            "bolsters"],
+            "surpasses",
+            "bolsters"
+        ],
         "answer": 3,
         "why": "Bolster means make stronger, which is what the first quotation does.",
         "q": "The second quotation ___ the argument, while the third destroys it."
@@ -67,6 +67,7 @@ export const C1U13_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G13",
         "q": "Which sentence is correct?",
         "options": [
             "The first report said so and so did the second.",
@@ -80,19 +81,21 @@ export const C1U13_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G13",
         "q": "Which sentence is correct?",
         "options": [
             "The third section is dense and the fourth does not.",
             "The third section is dense and the fourth is not dense it.",
-            "The third section is dense and the fourth not."
-        ,
-            "The third section is dense and the fourth is not."],
+            "The third section is dense and the fourth not.",
+            "The third section is dense and the fourth is not."
+        ],
         "answer": 3,
         "why": "Not stands for the negated adjective after a positive one.",
         "prompt": "Which sentence is correct?"
     },
     {
         "kind": "grammar",
+        "pointId": "C1G13",
         "q": "Which sentence is correct?",
         "options": [
             "The table the panel will read is the one with the graphic it.",
@@ -152,9 +155,9 @@ export const C1U13_EXAM = [
         "options": [
             "State the rule.",
             "Give a date.",
-            "Quote the review."
-        ,
-            "Name anybody."],
+            "Quote the review.",
+            "Name anybody."
+        ],
         "answer": 3,
         "listenIndex": 2,
         "why": "\"A lengthy opening says one thing three times and names nobody.\"",

@@ -47,9 +47,9 @@ export const C1U4_EXAM = [
         "options": [
             "dismissal",
             "fraud",
-            "suffering"
-        ,
-            "disclosure"],
+            "suffering",
+            "disclosure"
+        ],
         "answer": 3,
         "why": "A disclosure is the act of making something known."
     },
@@ -68,6 +68,7 @@ export const C1U4_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G4",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
@@ -81,19 +82,21 @@ export const C1U4_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G4",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
             "It is the dates the panel will remember.",
             "It is the dates that the panel will remembers.",
-            "It are the dates that the panel will remember."
-        ,
-            "It is the dates that the panel will remember."],
+            "It are the dates that the panel will remember.",
+            "It is the dates that the panel will remember."
+        ],
         "answer": 3,
         "why": "The cleft needs that, and it takes is."
     },
     {
         "kind": "grammar",
+        "pointId": "C1G4",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
@@ -154,9 +157,9 @@ export const C1U4_EXAM = [
         "options": [
             "Fraud in forty invoices.",
             "A delay of eleven days.",
-            "A missing second survey."
-        ,
-            "Corruption in two contracts."],
+            "A missing second survey.",
+            "Corruption in two contracts."
+        ],
         "answer": 3,
         "why": "\"Two contracts in the audit carried corruption, and the rest of it is clean.\"",
         "listenIndex": 2

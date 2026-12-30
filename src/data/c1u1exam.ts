@@ -48,9 +48,9 @@ export const C1U1_EXAM = [
         "options": [
             "invoked",
             "grasped",
-            "undermined"
-        ,
-            "probed"],
+            "undermined",
+            "probed"
+        ],
         "answer": 3,
         "why": "To probe something is to investigate it closely.",
         "asked": true
@@ -71,6 +71,7 @@ export const C1U1_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G1",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
@@ -85,20 +86,22 @@ export const C1U1_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G1",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
             "At no point the figures were checked against the ledger.",
             "At no point were the figures check against the ledger.",
-            "At no point did the figures were checked against the ledger."
-        ,
-            "At no point were the figures checked against the ledger."],
+            "At no point did the figures were checked against the ledger.",
+            "At no point were the figures checked against the ledger."
+        ],
         "answer": 3,
         "why": "After at no point the verb be comes before the subject: were the figures checked.",
         "target": "inversion"
     },
     {
         "kind": "grammar",
+        "pointId": "C1G1",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
@@ -160,9 +163,9 @@ export const C1U1_EXAM = [
         "options": [
             "The auditor would not confirm the figure in writing.",
             "The council asked for the figure to be taken out.",
-            "The reporter could not say where the figure came from."
-        ,
-            "The number takes in far more than the one project."],
+            "The reporter could not say where the figure came from.",
+            "The number takes in far more than the one project."
+        ],
         "answer": 3,
         "why": "\"So the figure covers three years and four projects, not the one in the headline.\"",
         "listenIndex": 2

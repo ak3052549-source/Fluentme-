@@ -374,6 +374,61 @@ export function pickedGrammarPointIds(unitId: string): string[] {
     return got;
 }
 
+
+// A unit exam must not spend two grammar items on one point while another of the unit's points
+// goes untested. C1 unit 3's three grammar items were all reported passive with a verb of saying
+// and the unit's second point - reported passive with get and the causative chain - was never
+// asked; C1 unit 4 did the same with the it-cleft, and unit 2 with might well. Stored exams are
+// authored lists and nothing recomputed them, so the rule lives here: the first grammar item
+// stands, and any further grammar item that repeats a point already covered is replaced by one
+// drawn from an uncovered point of the same unit.
+//
+// What it cannot do: it needs each stored grammar item to name its point, and it cannot tell
+// whether the replacement is a good question - the point's own exercises are the source, so a
+// point whose exercises are weak contributes a weak item. It leaves a unit with one usable point
+// alone, because there is nothing to spread across.
+function balanceGrammar(unitId: string, items: Item[]): Item[] {
+    const points = (D.grammar || []).filter((g: any) => g.unit === unitId && g.exercises);
+    const usable = (ex: any) => ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say';
+    const live = points.filter((g: any) => (g.exercises || []).some(usable));
+    if (live.length < 2) return items;
+    const covered = new Set<string>();
+    const spare: any[] = [];
+    for (const g of live) {
+        if ((items as any[]).some((it) => it.kind === 'grammar' && it.pointId === g.id)) covered.add(g.id);
+    }
+    if (covered.size >= 2) return items;
+    // Every grammar item names the same point. Keep the first, and replace each further one in
+    // place with an item from a point this exam never asks: in place, because the exam's order is
+    // the exam (words, grammar, patterns, listens), and a substituted item appended at the end
+    // would be asked after the listening.
+    const open = live.filter((g: any) => !covered.has(g.id));
+    const out: Item[] = [];
+    let keptFirst = false;
+    for (const it of items) {
+        if (it.kind !== 'grammar') { out.push(it); continue; }
+        if (!keptFirst) { keptFirst = true; covered.add((it as any).pointId); out.push(it); continue; }
+        const g: any = open.shift();
+        const ex = g ? (g.exercises || []).filter(usable)[0] : null;
+        if (!g || !ex) { out.push(it); continue; }
+        const opts = Array.isArray(ex.options) ? (shuffle(ex.options.slice()) as string[]) : ex.options;
+        const ans = Array.isArray(ex.options) && typeof ex.answer === 'number'
+            ? opts.indexOf(ex.options[ex.answer])
+            : ex.answer;
+        out.push({
+            kind: 'grammar',
+            pointId: g.id,
+            prompt: ex.kind === 'say' ? ex.prompt_ar : ex.q,
+            promptAr: g.title_ar,
+            en: ex.kind !== 'say',
+            options: opts,
+            answer: ans,
+            why: ex.why,
+        } as Item);
+    }
+    return out;
+}
+
 export function buildItems(unitId: string): Item[] {
     // A stored exam names its listening item by position in the unit's own
     // dialogue list, never by id: an id copied from another unit's file is a
@@ -393,7 +448,7 @@ export function buildItems(unitId: string): Item[] {
     // the options, then move the answer index with its option.
     const stored = STORED_EXAMS[unitId];
     if (stored) {
-        return stored.map(resolveStored);
+        return balanceGrammar(unitId, stored.map(resolveStored));
     }
     const unitWords = WORDS.filter((w: any) => w.unit === unitId);
     const pool = unitWords.filter((w: any) => w.en && w.ar);

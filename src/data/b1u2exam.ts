@@ -84,6 +84,7 @@ export const B1U2_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G3",
         "en": true,
         "covers": "B1G3 used to for an old habit",
         "prompt": "She ___ like coffee when she was young, and she still does not.",
@@ -98,6 +99,7 @@ export const B1U2_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G3",
         "en": true,
         "covers": "B1G4 used to against the past simple",
         "prompt": "There ___ two mills in this village until the river changed course.",
@@ -112,6 +114,7 @@ export const B1U2_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G4",
         "en": true,
         "covers": "B1G24 the third conditional",
         "prompt": "If I ___ harder, I would have passed the exam.",

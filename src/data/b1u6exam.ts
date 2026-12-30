@@ -79,6 +79,7 @@ export const B1U6_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G22",
         "en": true,
         "covers": "B1G22 as many as",
         "prompt": "Which sentence is correct?",
@@ -93,6 +94,7 @@ export const B1U6_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G31",
         "en": true,
         "covers": "B1G31 adjective + that + clause",
         "prompt": "Which sentence is correct?",
@@ -107,6 +109,7 @@ export const B1U6_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G34",
         "en": true,
         "covers": "B1G34 the evaluative it sentence",
         "prompt": "Which sentence is correct?",

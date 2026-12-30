@@ -81,6 +81,7 @@ export const B2U37_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B2G37",
         "en": true,
         "prompt": "Which sentence reports the instruction correctly?",
         "options": [
@@ -94,6 +95,7 @@ export const B2U37_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B2G37",
         "en": true,
         "prompt": "Which sentence is correct about the builder?",
         "options": [

@@ -46,9 +46,9 @@ export const B2U6_EXAM = [
         "options": [
             "get through",
             "keep up",
-            "put off"
-        ,
-            "catch up"],
+            "put off",
+            "catch up"
+        ],
         "answer": 3,
         "why": "Catch up is reaching the point you should be at."
     },
@@ -80,19 +80,21 @@ export const B2U6_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B2G6",
         "en": true,
         "prompt": "Which sentence says the work will be finished before a future date?",
         "options": [
             "By Friday I finish the three reports.",
             "By Friday I have finished the three reports.",
-            "By Friday I will be finish the three reports."
-        ,
-            "By Friday I will have finished the three reports."],
+            "By Friday I will be finish the three reports.",
+            "By Friday I will have finished the three reports."
+        ],
         "answer": 3,
         "why": "Will have + past participle puts the finishing before the deadline."
     },
     {
         "kind": "grammar",
+        "pointId": "B2G6",
         "en": true,
         "prompt": "“She will not have replied by Monday.” What does this mean?",
         "options": [
@@ -153,9 +155,9 @@ export const B2U6_EXAM = [
         "options": [
             "He wants a longer holiday before the figures arrive.",
             "The client changed the format of the report at short notice.",
-            "He has no consultant free to check the margin this week."
-        ,
-            "The figures have not arrived and a margin is not a promise."],
+            "He has no consultant free to check the margin this week.",
+            "The figures have not arrived and a margin is not a promise."
+        ],
         "answer": 3,
         "why": "\"Because a margin is not a promise.\"",
         "listenIndex": 2

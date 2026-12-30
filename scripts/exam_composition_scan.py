@@ -96,10 +96,13 @@ def main():
         for u, n, p, distinct, unmapped in rows:
             print('  %s: %d grammar item(s), %d point(s) usable, drawn from %s, %d unmapped'
                   % (u, n, p, ', '.join(distinct) or 'none', unmapped))
-    print('exam_composition_scan: %d unit exam(s) whose grammar items come from fewer than two of '
-          'the unit\'s points. It maps an item to a point by the sentences in its options, so an '
-          'item rewritten away from its exercise is unmapped and counted as such, not guessed.'
-          % len(rows))
+    print('exam_composition_scan: %d unit exam(s) whose authored grammar items come from fewer '
+          'than two of the unit\'s points. It reads the authored files, not the exam the app builds: '
+          'balanceGrammar() in UnitExam.tsx substitutes an item from an uncovered point at build '
+          'time, so a unit listed here may still be balanced when it is sat. What the row means is '
+          'that the authored exam alone would not be. It maps an item to a point by its own '
+          'sentences, so an item rewritten away from its exercise is unmapped and counted as such, '
+          'not guessed.' % len(rows))
     return 1 if rows else 0
 
 

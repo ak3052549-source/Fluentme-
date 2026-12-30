@@ -47,9 +47,9 @@ export const B2U11_EXAM = [
         "options": [
             "agreement",
             "limitation",
-            "withdrawal"
-        ,
-            "concession"],
+            "withdrawal",
+            "concession"
+        ],
         "answer": 3,
         "why": "A concession is something given up to reach agreement."
     },
@@ -81,19 +81,21 @@ export const B2U11_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B2G11",
         "en": true,
         "prompt": "Which sentence states a condition you accept?",
         "options": [
             "We accept the price, provided delivery staying in June.",
             "We accept the price, provided that delivery stay in June.",
-            "We accept the price, provided to delivery in June."
-        ,
-            "We accept the price, provided that delivery stays in June."],
+            "We accept the price, provided to delivery in June.",
+            "We accept the price, provided that delivery stays in June."
+        ],
         "answer": 3,
         "why": "Provided that is followed by a subject and a full verb."
     },
     {
         "kind": "grammar",
+        "pointId": "B2G50",
         "en": true,
         "prompt": "“Provided that the deposit is paid, the work starts on Monday.” What does this mean?",
         "options": [
@@ -154,9 +156,9 @@ export const B2U11_EXAM = [
         "options": [
             "A larger deposit.",
             "A higher penalty.",
-            "A shorter warranty."
-        ,
-            "A lower deposit."],
+            "A shorter warranty.",
+            "A lower deposit."
+        ],
         "answer": 3,
         "why": "\"Then do not move the date. Move the deposit instead.\" then \"Lower the deposit from twenty to ten per cent?\"",
         "listenIndex": 2

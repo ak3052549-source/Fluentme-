@@ -47,9 +47,9 @@ export const B2U19_EXAM = [
         "options": [
             "accurate",
             "quotable",
-            "primary"
-        ,
-            "unreliable"],
+            "primary",
+            "unreliable"
+        ],
         "answer": 3,
         "why": "Unreliable means it cannot be trusted to be right."
     },
@@ -81,14 +81,15 @@ export const B2U19_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B2G19",
         "en": true,
         "prompt": "Which sentence fronts the preposition correctly?",
         "options": [
             "The journal which the study appeared on it is not indexed.",
             "The journal on which the study appeared on is not indexed.",
-            "The journal which on the study appeared is not indexed."
-        ,
-            "The journal on which the study appeared is not indexed."],
+            "The journal which on the study appeared is not indexed.",
+            "The journal on which the study appeared is not indexed."
+        ],
         "answer": 3,
         "why": "The preposition moves to the front and the pronoun is not repeated."
     },
@@ -154,9 +155,9 @@ export const B2U19_EXAM = [
         "options": [
             "The box is arranged by year and not by month.",
             "The letters from March are missing from the box.",
-            "The catalogue only lists whole years, not months."
-        ,
-            "Decisions are discussed before they are taken."],
+            "The catalogue only lists whole years, not months.",
+            "Decisions are discussed before they are taken."
+        ],
         "answer": 3,
         "why": "\"Because decisions are discussed before they are taken.\"",
         "listenIndex": 2

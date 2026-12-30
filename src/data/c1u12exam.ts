@@ -67,6 +67,7 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G12",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
@@ -80,6 +81,7 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G12",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
@@ -93,6 +95,7 @@ export const C1U12_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "C1G12",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [

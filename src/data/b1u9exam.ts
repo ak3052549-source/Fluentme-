@@ -20,7 +20,12 @@ export const B1U9_EXAM = [
         "en": true,
         "covers": "B1U9-1 declare",
         "prompt": "The company ___ in writing that no jobs would be lost, and then closed two departments.",
-        "options": ["interrupted", "excused", "declared", "enquired"],
+        "options": [
+            "interrupted",
+            "excused",
+            "declared",
+            "enquired"
+        ],
         "answer": 2,
         "why": "To declare is to say something firmly and openly. To interrupt is to cut in, to excuse is to forgive or to give a reason, and to enquire is to ask."
     },
@@ -29,7 +34,12 @@ export const B1U9_EXAM = [
         "en": true,
         "covers": "B1U9-5 apology",
         "prompt": "The letter was an ___ for the delay, and it arrived a week after the parcel.",
-        "options": ["apology", "enquiry", "excuse", "opinion"],
+        "options": [
+            "apology",
+            "enquiry",
+            "excuse",
+            "opinion"
+        ],
         "answer": 0,
         "why": "An apology says sorry for something done. An enquiry asks for information, an excuse is a reason given to avoid blame, and an opinion is what you think."
     },
@@ -38,7 +48,12 @@ export const B1U9_EXAM = [
         "en": true,
         "covers": "B1U9-14 conclusion",
         "prompt": "After three meetings they reached the same ___, and nobody argued with it.",
-        "options": ["connection", "conclusion", "headline", "channel"],
+        "options": [
+            "connection",
+            "conclusion",
+            "headline",
+            "channel"
+        ],
         "answer": 1,
         "why": "A conclusion is what you decide after thinking it through. A connection is a link, a headline is the line above a news story, and a channel is a television station."
     },
@@ -47,7 +62,12 @@ export const B1U9_EXAM = [
         "en": true,
         "covers": "B1U9-28 episode",
         "prompt": "The third ___ of the series ends with the interview nobody wanted to give.",
-        "options": ["episode", "channel", "headline", "connection"],
+        "options": [
+            "episode",
+            "channel",
+            "headline",
+            "connection"
+        ],
         "answer": 0,
         "why": "An episode is one part of a series. A channel is a television station, a headline is the line above a news story, and a connection is a link between things."
     },
@@ -56,12 +76,18 @@ export const B1U9_EXAM = [
         "en": true,
         "covers": "B1U9-27 headline",
         "prompt": "The ___ above the story said the shop was closing, and half the street believed it.",
-        "options": ["conclusion", "channel", "headline", "episode"],
+        "options": [
+            "conclusion",
+            "channel",
+            "headline",
+            "episode"
+        ],
         "answer": 2,
         "why": "A headline is the line printed above a news story. A conclusion is what you decide at the end, a channel is a station, and an episode is one part of a series."
     },
     {
         "kind": "grammar",
+        "pointId": "B1G17",
         "en": true,
         "covers": "B1G17 reported statements: said and told, one step back",
         "prompt": "Which sentence is correct?",
@@ -76,6 +102,7 @@ export const B1U9_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G17",
         "en": true,
         "covers": "B1G17 reported statements: said and told, one step back",
         "prompt": "Which sentence is correct?",
@@ -90,6 +117,7 @@ export const B1U9_EXAM = [
     },
     {
         "kind": "grammar",
+        "pointId": "B1G18",
         "en": true,
         "covers": "B1G18 reported questions: asked, if and statement order",
         "prompt": "Which sentence is correct?",
