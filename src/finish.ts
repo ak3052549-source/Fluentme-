@@ -9,7 +9,7 @@
 // The three parts are the same completeness test the unit exam button already
 // used, moved here so the path gate, the level bar and the exam button cannot
 // drift apart: lessons done, grammar points done, conversations done.
-import { D } from './data';
+import { D, ALIAS } from './data';
 import { buildLessons } from './Lesson';
 import { authoredLessonCount } from './chunk';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
@@ -93,6 +93,13 @@ export function migrateClosedUnits<T extends { lessons: Record<string, any> }>(p
         // has - fewer of them, or the same count split differently - so a record written from it is an
         // id nothing else knows. Writing nothing is honest; writing a wrong id is a record the rest of
         // the app trusts, and it is how a store of 170 lessons grew 366 records.
+        //
+        // The count alone does not catch it: removing three words from a unit of thirty-five left the
+        // count at five and only moved a word between stretches, and the ids it wrote were still the
+        // catalogue's. What decides is whether every word the unit names is in the bank, so that is
+        // what is asked.
+        const exists = new Set(((D.vocab || []) as any[]).map((w: any) => w.id));
+        if (((u.vocab_ids || []) as string[]).some((id: string) => !exists.has(id) && !(ALIAS as any)[id])) continue;
         if (mine.length !== authoredLessonCount(u.id)) continue;
         if (mine.every((l: any) => !!(p.lessons || {})[l.id])) continue;
         // A unit the old rule closed, or any unit inside a level whose record says passed. The

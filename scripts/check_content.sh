@@ -47,6 +47,8 @@ TESTS=(
     arrange_alt_test
     count_noun_test
     order_declared_test
+    carry_partial_bank_test
+    exam_pool_test
     lesson_number_test
     order_float_test
     progress_count_test
