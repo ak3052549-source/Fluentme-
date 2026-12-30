@@ -396,7 +396,7 @@ export const B2U31_PATTERNS = [
         "title_ar": "يتباطأ",
         "en": "Slow down at the turn so that nobody slips.",
         "ar": "تباطأ عند المنعطف حتى لا ينزلق أحد.",
-        "when_ar": "نستخدم slow down حين تقلّ السرعة نفسها. وإذا أردنا الحديث عن شيء نُبطئه نقول slow it down أو slow down the music، أي أن الفعل ينقلب إلى متعدٍّ مع مفعول.",
+        "when_ar": "نستخدم slow down حين تقلّ السرعة نفسها. وإذا أردنا الحديث عن شيء نُبطئه فالمفعول الاسمي يجوز على الجانبين: slow the music down أو slow down the music. وأما الضمير فلا يقع إلا بين الفعل والحرف: slow it down، ولا نقول slow down it.",
         "examples": [
             {
                 "en": "Slow down at the turn so that nobody slips.",
@@ -411,9 +411,9 @@ export const B2U31_PATTERNS = [
                 "ok": true
             },
             {
-                "en": "Slow down the music so that nobody slips.",
+                "en": "Slow down it so that nobody slips.",
                 "ok": false,
-                "why_ar": "مع المفعول نقول slow the music down: الفعل ينفصل عن الحرف"
+                "why_ar": "الضمير لا يأتي بعد الحرف: نقول slow it down، ولا نقول slow down it"
             },
             {
                 "en": "Slow down to the turn so that nobody slips.",

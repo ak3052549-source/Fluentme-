@@ -2322,7 +2322,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D188: [
         { q: "In Listening 3, how much longer is the circuit than last week?", options: ["Two more minutes.", "Four more minutes.", "The same.", "Ten more minutes."], answer: 0, why: "\"Two more minutes, so that the endurance has somewhere to go.\"" },
-        { q: "In Listening 3, what does the instructor say two sessions a week is?", options: ["A failure.", "A Tuesday.", "The target.", "A modification."], answer: 1, why: "\"Two is not a failure. It is still two more than last month.\"" },
+        { q: "In Listening 3, what does the instructor say two sessions a week is?", options: ["A failure.", "Not a failure.", "The target.", "A modification."], answer: 1, why: "\"Two is not a failure. It is still two more than last month.\"" },
         { q: "In Listening 3, when is the core work done?", options: ["At the start.", "Between stations.", "At the end, when everybody wants to leave.", "Only in week one."], answer: 2, why: "\"Two minutes at the end, then five to cool down, when everybody wants to leave\"" },
     ],
     D183: [

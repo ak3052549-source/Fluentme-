@@ -136,7 +136,7 @@ export function Drill({ unitId, onExit, onDone, onWord }: { unitId: string; onEx
 
                 <div className="fm-scenecard">
                     <p className="fm-dim fm-small">
-                        الكلمة بالإنجليزية، ثم معناها بالعربية، ثم الجملة مرتين، وبينهما وقت للترديد.
+                        الكلمة بالإنجليزية، ثم جملتها مرتين، وبينهما وقت للترديد.
                         يمكنك إطفاء الشاشة والتسجيل يكمل.
                     </p>
                 </div>

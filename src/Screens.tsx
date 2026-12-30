@@ -127,7 +127,7 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard, heard }: { unitId:
             {onDrill ? (
                 <div className="fm-bigcard">
                     <p className="fm-dim fm-small">
-                        تدريب صوتي: الكلمة، ثم معناها، ثم جملتها مرتين، بلا توقف. شغّله مرة واحدة واستمع إلى آخره، وتُحتسب كل كلمات الوحدة.
+                        تدريب صوتي: الكلمة، ثم جملتها مرتين، بلا توقف. شغّله مرة واحدة واستمع إلى آخره، وتُحتسب كل كلمات الوحدة.
                     </p>
                     <button type="button" className="fm-cta" onClick={onDrill}>شغّل التدريب الصوتي</button>
                 </div>
