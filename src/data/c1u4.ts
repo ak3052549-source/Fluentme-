@@ -81,6 +81,9 @@ export const C1U4 = [
         "pos": "فعل",
         "sense": "make known information that was hidden",
         "ex_en": "The council disclosed the payments on the last day allowed.",
+        "ex_en_alt": [
+            "The council disclosed the payments on the last allowed day."
+        ],
         "ex_ar": "كشف المجلس الدفعات في آخر يوم مسموح.",
         "section": "C1U4S1",
         "src": "c1-pool-selection"

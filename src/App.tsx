@@ -271,6 +271,10 @@ export function App() {
     // placement test had marked, so a learner on C1 with A1 half-finished was sent back to an A1
     // lesson - the button ignored the level on screen entirely. It searches the level being
     // viewed now, and a level with nothing left falls through to the next one that has.
+    // Restored: this was deleted with the old nextLesson rule and the path still asks it which
+    // units a placement test skipped. A returning learner's dashboard threw ReferenceError on
+    // every load from the moment that shipped, and the retry re-rendered into the same throw.
+    const placedPast = (u: string) => !!(p.units && p.units[u] && (p.units[u] as any).byPlacement);
     const levelLessons = pathLevel ? pathLessons : lessons;
     const firstUndone = (list: any[]) => list.find((l: any) => !p.lessons[l.id]);
     const nextLesson = firstUndone(levelLessons)

@@ -17,7 +17,7 @@ import { buildLessons, type Lesson } from './chunk';
 type Ex =
     | { kind: 'mcq'; word: any; options: string[]; answer: number; askEn: boolean }
     | { kind: 'listen'; word: any; options: string[]; answer: number }
-    | { kind: 'arrange'; word: any; tokens: string[]; answer: string; sentenceAr: string }
+    | { kind: 'arrange'; word: any; tokens: string[]; answer: string; accept: string[]; sentenceAr: string }
     | { kind: 'type'; word: any };
 
 function shuffle<T>(a: T[], seed: number): T[] {
@@ -69,7 +69,7 @@ export function buildExercises(lesson: Lesson): Ex[] {
         const right = askEn ? glossPlain(w.ar) : w.en;
         return { kind, word: w, options: o, answer: o.indexOf(right), askEn } as Ex;
     };
-    const arr = (w: any): Ex => ({ kind: 'arrange', word: w, tokens: shuffle(tokens(w.ex_en), seed + w.en.length), answer: w.ex_en, sentenceAr: w.ex_ar });
+    const arr = (w: any): Ex => ({ kind: 'arrange', word: w, tokens: shuffle(tokens(w.ex_en), seed + w.en.length), answer: w.ex_en, accept: Array.isArray(w.ex_en_alt) ? w.ex_en_alt : [], sentenceAr: w.ex_ar });
 
     // One item per word, and never the same word twice. pick() used to wrap with
     // `i % words.length`, so a lesson of seven words asked its first word at item 1
@@ -186,7 +186,14 @@ export function LessonRun({
 
     const isCorrect = () => {
         if (ex.kind === 'mcq' || ex.kind === 'listen') return pick === ex.answer;
-        if (ex.kind === 'arrange') return norm(built.join(' ')) === norm(ex.answer);
+        if (ex.kind === 'arrange') {
+            // A sentence can have more than one grammatical order of the same chips. "on the last
+            // day allowed" and "on the last allowed day" are the same sentence, and the grader
+            // used to take only the authored one - a learner who wrote correct English was marked
+            // wrong. An item may name the other orders it accepts; nothing else is accepted.
+            const said = norm(built.join(' '));
+            return [ex.answer, ...(ex.accept || [])].some((a) => norm(a) === said);
+        }
         return norm(typed) === norm(ex.word.en);
     };
 
