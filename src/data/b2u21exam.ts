@@ -150,7 +150,7 @@ export const B2U21_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does the minister concede?",
+        "prompt": "In Listening 2, what does the deputy concede?",
         "options": [
             "That the letter decided the matter on its own.",
             "That he wrote and signed the letter himself.",

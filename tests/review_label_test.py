@@ -140,6 +140,9 @@ def main():
     # The one unit that draws on itself must not name a unit.
     if label(['U1', 'U1'], 'U1') != 'مراجعة من A1':
         bad.append('A1 U1 draws its own points but its label names a unit: %r' % label(['U1', 'U1'], 'U1'))
+    # Two points from one unit are named once, not twice.
+    if label(['B2U6', 'B2U6', 'B2U6'], 'B2U28') != 'مراجعة من B2 · الوحدة ٦':
+        bad.append('a repeated source unit is named more than once: %r' % label(['B2U6', 'B2U6', 'B2U6'], 'B2U28'))
     if label(['B2U6', 'B2U6'], 'B2U28') != 'مراجعة من B2 · الوحدة ٦':
         bad.append('a unit reviewing an earlier unit no longer names it')
     # The rule itself must be computed from the points, not typed as a fixed level.

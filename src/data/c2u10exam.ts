@@ -125,7 +125,7 @@ export const C2U10_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the editor want stated in one sentence?",
+        "prompt": "In Listening 1, what does the writer want stated in one sentence?",
         "options": [
             "What the book cost.",
             "What the book claims.",

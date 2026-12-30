@@ -58,6 +58,26 @@ for (const unit of emptyPool) {
     }
     if (own.size) console.log('FALLBACK ' + unit + ' draws its own ' + own.size + ' point(s) in ' + drew + ' of ' + draws + ' draws');
 }
+// The row is three items by design: two from the first point drawn and one from the
+// second (buildItems' plan is [p0, p0, p1]). It can be shorter only when a drawn point
+// has no unused question left - a point with one exercise, or two points that share a
+// question, since buildItems drops a repeat by its text. The walker saw a two-item row on
+// B2 unit 30 on 30 December and this is the check that says whether that can happen.
+let shortRows = 0;
+const shortWhere = {};
+for (const unit of units) {
+    for (let i = 0; i < draws; i += 1) {
+        const n = g.buildItems(unit).length;
+        if (n < 3) { shortRows += 1; shortWhere[unit] = (shortWhere[unit] || 0) + 1; }
+    }
+}
+if (shortRows) {
+    bad += 1;
+    console.log('SHORT ' + shortRows + ' of ' + (units.length * draws) + ' draws came out under three items: '
+        + JSON.stringify(shortWhere).slice(0, 200));
+} else {
+    console.log('every one of ' + (units.length * draws) + ' draws came out three items');
+}
 console.log('units with an earlier pool: ' + checked + ', draws each: ' + draws);
 console.log('units that draw their own point: ' + bad);
 console.log('units with no earlier pool (A1 U1 only): ' + emptyPool.join(', '));
