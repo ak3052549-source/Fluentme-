@@ -48,6 +48,7 @@ TESTS=(
     count_noun_test
     order_declared_test
     carry_partial_bank_test
+    clip_orphan_test
     exam_pool_test
     lesson_number_test
     order_float_test
