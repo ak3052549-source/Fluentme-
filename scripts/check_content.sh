@@ -241,6 +241,7 @@ TESTS=(
     level_exam_test
     verb_gloss_test
     levelbar_test
+    reload_keeps_work_test
     retro_exam_test
     save_fail_test
     pron_note_test

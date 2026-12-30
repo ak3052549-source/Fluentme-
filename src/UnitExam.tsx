@@ -160,10 +160,36 @@ type Item = {
     asked?: boolean;
 };
 
+// The exam's order is stable per unit. It used to be shuffled with Math.random, so a learner
+// who reloaded mid-exam would have been asked a different question at the same position - and
+// two learners comparing an exam would not have been sitting the same one. The seed is the unit
+// id: the same unit always deals the same order, and different units still differ.
+//
+// This changes the order every existing learner has seen for every unit. That is intended and
+// recorded in docs/known-issues.md so it is not later mistaken for a regression.
+function seedFrom(text: string): () => number {
+    let h = 2166136261;
+    for (let i = 0; i < text.length; i += 1) {
+        h ^= text.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+    }
+    return () => {
+        h += 0x6d2b79f5;
+        let t = h;
+        t = Math.imul(t ^ (t >>> 15), t | 1);
+        t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+}
+
+// The source buildItems deals from. Set once per build; buildItems is synchronous, so no two
+// exams can be mid-deal at the same time.
+let deal: () => number = Math.random;
+
 function shuffle<T>(a: T[]): T[] {
     const out = a.slice();
     for (let i = out.length - 1; i > 0; i -= 1) {
-        const j = Math.floor(Math.random() * (i + 1));
+        const j = Math.floor(deal() * (i + 1));
         const t = out[i];
         out[i] = out[j];
         out[j] = t;
@@ -430,6 +456,7 @@ function balanceGrammar(unitId: string, items: Item[]): Item[] {
 }
 
 export function buildItems(unitId: string): Item[] {
+    deal = seedFrom(unitId);
     // A stored exam names its listening item by position in the unit's own
     // dialogue list, never by id: an id copied from another unit's file is a
     // wrong recording that no count would notice, and a position cannot be
@@ -630,9 +657,16 @@ export function UnitExam({
     onExit,
     onDone,
     onScored,
+    resume,
+    onStep,
 }: {
     unitId: string;
     onExit: () => void;
+    // Where the learner left off, if he left off anywhere. The item order is stable per unit,
+    // so a saved position is a saved question; without this a reload mid-exam sent him back to
+    // the home screen with the work gone - a nuisance at thirteen items, half an hour at forty.
+    resume?: { i: number; score: number };
+    onStep?: (i: number, score: number) => void;
     onDone: (passed: boolean, score: number, total: number) => void;
     // The pass is written the moment the last item's score is final, not when the
     // end screen's تم is pressed. A learner who reloads or whose phone kills the
@@ -643,10 +677,10 @@ export function UnitExam({
 }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId);
     const [items] = useState<Item[]>(() => buildItems(unitId));
-    const [i, setI] = useState(0);
+    const [i, setI] = useState(() => Math.max(0, Math.min(resume?.i ?? 0, items.length - 1)));
     const [pick, setPick] = useState<number | null>(null);
     const [checked, setChecked] = useState(false);
-    const [score, setScore] = useState(0);
+    const [score, setScore] = useState(() => resume?.score ?? 0);
     const [done, setDone] = useState(false);
     // A pressed استمع that produces no sound has to say so. The button used to
     // do nothing at all when an item had no source, and swallowed a failed load,
@@ -857,6 +891,9 @@ export function UnitExam({
                         setChecked(true);
                         const finalScore = pick === it.answer ? score + 1 : score;
                         if (pick === it.answer) setScore(finalScore);
+                        // The position is written with the score, so a reload between two items
+                        // resumes at the next unanswered one rather than re-asking this one.
+                        if (onStep) onStep(i + 1, finalScore);
                         // Last item: the score cannot change after this, so the
                         // result is persisted here and the end screen only shows it.
                         if (i + 1 >= total && onScored) {

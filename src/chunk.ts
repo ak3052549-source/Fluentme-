@@ -14,6 +14,20 @@ function chunks(ids: string[]): string[][] {
     return out;
 }
 
+// Which units' words are actually in the bank right now. A level's vocabulary is fetched on
+// demand, so at boot only the learner's own level is loaded and every other unit has no words.
+// Anything that decides a record is stale has to ask this first: a reload before a level's bank
+// arrives made buildLessons() produce no lessons for that level, migrateLessons() called every
+// stored record for it stale, and the count fell by the five nodes the learner had just finished.
+export function unitsWithWords(): Set<string> {
+    const exists = new Set(((D.vocab || []) as any[]).map((w: any) => w.id));
+    const out = new Set<string>();
+    D.units.forEach((u: any) => {
+        if ((u.vocab_ids || []).some((id: string) => exists.has(id) || (ALIAS as any)[id])) out.add(u.id);
+    });
+    return out;
+}
+
 export function buildLessons(): Lesson[] {
     const out: Lesson[] = [];
     let n = 0;
@@ -72,7 +86,11 @@ export function legacyLessons(): Lesson[] {
 export function migrateLessons<T extends { lessons: Record<string, any> }>(p: T): T {
     const now = buildLessons();
     const live = new Set(now.map((l) => l.id));
-    const stale = Object.keys(p.lessons || {}).filter((id) => !live.has(id));
+    // A record for a unit whose words have not loaded yet is not stale, it is unreadable: keep it
+    // and leave the question for a session that has the bank.
+    const loaded = unitsWithWords();
+    const unitOf = (id: string) => String(id).split('-L')[0];
+    const stale = Object.keys(p.lessons || {}).filter((id) => !live.has(id) && loaded.has(unitOf(id)));
     if (stale.length === 0) return p;
     const old = legacyLessons();
     const done = new Set<string>();
@@ -80,7 +98,9 @@ export function migrateLessons<T extends { lessons: Record<string, any> }>(p: T)
         if (p.lessons[l.id]) l.words.forEach((w) => done.add(w));
     });
     const lessons: Record<string, any> = {};
-    Object.keys(p.lessons).forEach((id) => { if (live.has(id)) lessons[id] = p.lessons[id]; });
+    Object.keys(p.lessons).forEach((id) => {
+        if (live.has(id) || !loaded.has(unitOf(id))) lessons[id] = p.lessons[id];
+    });
     now.forEach((l) => {
         if (!lessons[l.id] && l.words.length > 0 && l.words.every((w) => done.has(w))) {
             lessons[l.id] = { score: 8, total: 8, day: p.lessons[l.id]?.day || '' , carried: true };

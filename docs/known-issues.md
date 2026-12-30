@@ -218,3 +218,20 @@ unresolved rather than skipped. It runs in `scripts/instruments.py` as a candida
 The rule for anyone writing a listen item: the quote must resolve to a line the learner hears,
 and the key must be answerable from that clip alone. If the question no longer fits the
 dialogue, rewrite the question; do not keep a good question against a clip that has moved.
+
+## The exam's order changed on 30 December, on purpose
+
+`buildItems` shuffled with `Math.random`, so every load dealt a different order. It is seeded
+from the unit id now, which is what makes a saved exam position mean a saved question, and what
+lets two learners comparing an exam sit the same one. The visible effect is that every unit's
+exam order is different from the one learners saw before this date, once. It is not a regression
+and re-seeding it to get the old order back is not possible: that order was never recorded.
+
+## A lesson record is not stale because its level has not loaded yet
+
+A level's vocabulary is fetched on demand, so at boot only the learner's own level is in the bank.
+`migrateLessons()` decided staleness against the lessons `buildLessons()` could build *at that
+moment*, so on a reload every record for an unloaded level looked stale, and the next save wrote
+the loss down: C1 unit 5's five finished nodes vanished from the count while their rows still read
+done. `unitsWithWords()` now answers which units are readable, and a record for any other unit is
+kept untouched.

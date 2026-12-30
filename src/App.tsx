@@ -614,6 +614,14 @@ export function App() {
                     <UnitExam
                         key={examUnit}
                         unitId={examUnit}
+                        resume={(p.exams || {})[examUnit]}
+                        onStep={(at, sc) => {
+                            // Written on every checked item, so a reload resumes at the next
+                            // question instead of the beginning. The day is kept so a stale
+                            // position from an old session is visible rather than silent.
+                            const exams = { ...(p.exams || {}), [examUnit]: { i: at, score: sc, day: today() } };
+                            commit({ ...p, exams });
+                        }}
                         onExit={() => setExamUnit(null)}
                         onScored={(passed, score, total) => {
                             // Written when the last item is scored, so the end screen
@@ -632,7 +640,11 @@ export function App() {
                             const levels = closed
                                 ? { ...(p.levels || {}), [levelOfUnitId(u)]: { passed: true, day: today(), route: 'units' } }
                                 : p.levels;
-                            commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, levels });
+                            // The exam is scored, so the half-finished record goes: a stale
+                            // position would resume a finished exam at its last item.
+                            const exams = { ...(p.exams || {}) };
+                            delete exams[u];
+                            commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, levels, exams });
                         }}
                         onDone={(passed) => {
                             const u = examUnit;
