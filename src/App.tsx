@@ -852,6 +852,21 @@ export function App() {
         return n;
     };
 
+    // Which row the exam is waiting for, by name. A gated exam row used to say only «يُفتح بعد
+    // إكمال خطوات الوحدة», which tells a learner nothing about which step is missing and told the
+    // walker nothing either: on 30 December a walker reported C1 unit 12's exam as unopenable
+    // while every row looked done, and the screen could not say which one it thought was not.
+    const waitingFor = (uId: string): string => {
+        if (!wordsDone(uId)) return 'كلمات الوحدة';
+        for (const g of unitGrammar(uId)) if (!p.steps[g.id]) return g.title_ar || 'قواعد الوحدة';
+        if (!p.steps['R:' + uId]) return 'مراجعة';
+        const texts = unitTexts(uId);
+        for (let k = 0; k < texts.length; k += 1) {
+            if (!p.steps[convKey(texts[k])]) return texts.length > 1 ? 'استماع ' + fmt(k + 1) : 'المحادثة';
+        }
+        return '';
+    };
+
     // A unit's step rows, drawn in one place. They used to be drawn only under the unit's LAST
     // lesson circle, so a unit whose lessons were all done had no step rows at all: it collapsed
     // to a header, and its review, its listens and its exam had no door on the path. The block is
@@ -939,14 +954,18 @@ export function App() {
                                             className={'fm-step fm-step-exam' + (!gate['EXAM'] || shut(examPassed(uId)) ? ' fm-step-off fm-step-exam-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
                                             data-row="exam"
                                             data-unit={uId}
+                                            data-waiting={gate['EXAM'] ? '' : waitingFor(uId)}
                                             disabled={!gate['EXAM'] || shut(examPassed(uId))}
                                             onClick={() => setExamUnit(uId)}
                                         >
                                             {examPassed(uId) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة
                                             {/* A locked exam must look locked and say what opens it:
                                                 it was drawn in the exam colour at full strength
-                                                while disabled, so it read as a live control. */}
-                                            {!gate['EXAM'] && <span className="fm-stepnote">يُفتح بعد إكمال خطوات الوحدة</span>}
+                                                while disabled, so it read as a live control. It now
+                                                names the row it is waiting for, because «بعد إكمال
+                                                خطوات الوحدة» left the learner - and the walker -
+                                                guessing which step the app thought was missing. */}
+                                            {!gate['EXAM'] && <span className="fm-stepnote">يُفتح بعد: {waitingFor(uId) || 'خطوات الوحدة'}</span>}
                                         </button>}
                                     </div>
         );
