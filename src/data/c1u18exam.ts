@@ -80,7 +80,7 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "pattern",
-        "q": "The old terms moved into the new contract for a year. Which sentence says this?",
+        "q": "The old terms moved into the new contract for six months. Which sentence says this?",
         "options": [
             "They carried over them for six months.",
             "They carried the old terms over it for six months.",
