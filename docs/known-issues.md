@@ -350,9 +350,16 @@ phrases and no grammar row at all - B2 10, C1 16, C2 12. C1U6 is not an outlier;
 a third of the book above B1. Each of those units shows a construction inside a phrase, asks the
 learner to choose between two orders of it, and never states the rule that decides.
 
-These are the same 38 empty-grammar units that were taken off the queue on 30 December, so the
-finding does not reopen that decision: it says what the cost of it is. A one-line rule in each
-grammar row would close the C1U6 shape; nothing else in the tree would have to move.
+These are the same 38 empty-grammar units Ahmed ruled on twice: on 24 December, when the grammar
+moves left 43 of 125 units without a grammar screen and he took that over the alternative, and again
+on 30 December, when he was asked directly whether every unit should carry grammar and said leave
+them as they are and carry on.
+
+So this is a DELIBERATE GAP, and it is written down so nobody "fixes" it. The 38 - B2 10, C1 16, C2
+12 - present a construction inside a phrase and test it by choosing between two orders of it, without
+ever stating the rule. One line in each grammar row would close it, and nothing else in the tree
+would have to move, if he ever changes his mind. A known and priced gap is worth more than a silent
+one.
 
 ## The particle rule, after reading all 43
 
@@ -391,3 +398,23 @@ move at all («considerably larger», «purely emotional», «newly created», �
 words that are adjectives («elderly audience»). The discriminator needed is whether the adverb
 modifies the VERB, and that needs a verb tag on participles, which the bank does not reliably give:
 it tags «left» as a direction, not a verb.
+
+## The presentation index, with numbers that hold
+
+1519 exam items, joined to what each unit presents:
+
+  word      689 items - 4 whose word no unit teaches, 16 whose word belongs to ANOTHER unit
+            (C2U5's exam asks «ostensible» and «accumulation», both C2U1's, and «purports», which is
+            in no unit at all)
+  grammar   210 items - 0 testing a point their unit does not have, and 148 carrying NO point id at
+            all, so nothing can join them to a presentation. Unmapped is not mismatched and the
+            scan says which.
+  pattern   248 items - 33 whose keyed sentence shares no two-word run with anything the unit says,
+            all but two of them full sentences; 9 more borrow another unit's phrase, which the
+            builder is allowed to do.
+  listen    372 items - 0 whose recording is not the unit's own.
+
+Two rules had to be fixed before those numbers meant anything. The full stop-word list ate «did you»
+and «see the», which are the words two sentences about the same moment share, and reported 49
+pattern gaps where there are 33. And the word check now names the unit a borrowed word belongs to
+rather than lumping it with a word no unit teaches.

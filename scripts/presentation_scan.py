@@ -42,8 +42,14 @@ def norm(s):
     return re.sub(r'[^a-z ]+', ' ', str(s or '').lower()).split()
 
 
+LIGHT = set('''a an the of to in on at for with by from and or but'''.split())
+
+
 def bigrams(s):
-    w = [x for x in norm(s) if x not in STOP and len(x) > 1]
+    # The full stop list ate «did you» and «see the», which are exactly the words two sentences
+    # about the same moment share, so 49 pattern items looked like they shared nothing with their
+    # unit. Only articles and prepositions are dropped now.
+    w = [x for x in norm(s) if x not in LIGHT and len(x) > 1]
     return set(zip(w, w[1:]))
 
 
@@ -55,6 +61,15 @@ def main():
                     for u in d['units'] for i, p in enumerate(u['phrases'])]
 
     counts = {'word': 0, 'grammar': 0, 'pattern': 0, 'listen': 0}
+    unmapped = []
+    borrowed_words = []
+    # every unit's words, stemmed once, so a word tested by the wrong unit can be named
+    word_owner = {}
+    for ou, ou_unit in units.items():
+        st = set()
+        for w in ou_unit['words']:
+            st |= stems(str(w['en']).lower())
+        word_owner[ou] = st
     bad = {'word': [], 'grammar': [], 'pattern': [], 'listen': []}
     borrowed = []
     for uid, u in units.items():
@@ -83,9 +98,20 @@ def main():
                 # for «towel») is presented: the tree's stemmer decides, so this scan and the
                 # key-grounded scan agree about what counts as the same word.
                 if not (stems(str(it['key'])) & word_stems):
-                    bad['word'].append((uid, it))
+                    owner = sorted({ou for ou, ow in word_owner.items()
+                                    if stems(str(it['key'])) & ow})
+                    if owner:
+                        borrowed_words.append((uid, it, owner[0]))
+                    else:
+                        bad['word'].append((uid, it))
             elif k == 'grammar':
-                if it['pointId'] not in gids:
+                if not it['pointId']:
+                    # An item with no point id cannot be joined to anything: it is unmapped, not
+                    # mismatched. 148 of the 210 grammar items in the tree are like this, and
+                    # saying so is the difference between "the unit does not present it" and
+                    # "nothing in the item says what it tests".
+                    unmapped.append((uid, it))
+                elif it['pointId'] not in gids:
                     bad['grammar'].append((uid, it))
             elif k == 'pattern':
                 g = bigrams(it['key'])
@@ -104,6 +130,9 @@ def main():
     for k in ('word', 'grammar', 'pattern', 'listen'):
         print('  %-8s items whose target the unit does not present: %d' % (k, len(bad[k])))
     print('  pattern items whose sentence comes from ANOTHER unit\'s phrase: %d' % len(borrowed))
+    print('  grammar items carrying NO point id (cannot be joined to any presentation): %d' % len(unmapped))
+    print('  word items whose word belongs to ANOTHER unit: %d%s' % (
+        len(borrowed_words), (' (' + ', '.join(sorted({b[2] for b in borrowed_words}))[:80] + ')') if borrowed_words else ''))
     print('')
     for k in ('word', 'grammar', 'pattern', 'listen'):
         for uid, it in bad[k]:
