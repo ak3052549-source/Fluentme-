@@ -159,7 +159,7 @@ def pairs():
 NOUN_HOMOGRAPH = {('\u0635\u0641', '\u0635\u0641\u064a')}
 
 
-def evidence(ar, prs):
+def evidence(ar, prs, counts=None):
     """Gender evidence carried by one line: 'm', 'f', or None."""
     found = set()
     for tok in A.tokens(ar):
@@ -188,6 +188,33 @@ def evidence(ar, prs):
                             tok[len(form):] in ('ه', 'ها', 'هم', 'هما', 'ك', 'كم',
                                                 'ني', 'ه', 'وها', 'يها'):
                         found.add(kind)
+        # A bare imperative that carries its object: «ضاعفها», «اقبل». Unvocalised, the
+        # masculine imperative and the third-person perfect are the same letters, so the
+        # form alone says nothing - but the tree's own pair does: «اقبل» is ا + قبل, and
+        # «قبلي» appears elsewhere in the corpus, which is the feminine of the same verb.
+        # The addressee of D198 was invisible for want of this rule.
+        for pre in ('',) + tuple(PREFIXES):
+            core = tok[len(pre):] if pre and tok.startswith(pre) else tok
+            if core is tok and pre:
+                continue
+            # Bare alef only. أ is the first-person imperfect (أكتب «I write», أقول «I say»),
+            # and reading it as the imperative is what turned 114 correct lines into faults.
+            if core[:1] == '\u0627' and len(core) >= 4:
+                body = core[1:]
+                for cl in ('ها', 'هم', 'هما', 'ني', 'كم', 'ه', 'ك'):
+                    if not body.endswith(cl):
+                        continue
+                    # A one-letter clitic is only a clitic when the stem stays three letters:
+                    # «اسمه» is اسم + ه and «فاعله» is فاعل + ه, while «اترك» is the verb اترك
+                    # and stripping its ك left «تر», which is not a verb at all.
+                    if len(cl) == 1 and len(body) < 4:
+                        continue
+                    if len(body) > len(cl) + 1:
+                        body = body[:-len(cl)]
+                        break
+                if counts and body + '\u064a' in counts:
+                    found.add('m')
+                    break
         if FEM_SUFFIX.search(tok):
             found.add('f')
         elif MASC_SUFFIX.search(tok):
@@ -375,7 +402,7 @@ def main():
             # The corpus-derived pairs decide too. They were collected and then never
             # consulted - evidence() was handed the curated table alone - so a form the
             # tree itself shows (صفي in «صفيها، وصفي الظرف») could not produce a verdict.
-            ev = evidence(ar, curated)
+            ev = evidence(ar, curated, counts)
             if ev and ev != declared:
                 bad.append((unit, d['id'], i, declared, ev, ar[:70]))
             if not ev and addresses(ar, prs, counts):

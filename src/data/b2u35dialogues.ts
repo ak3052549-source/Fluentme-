@@ -36,7 +36,7 @@ export const B2U35_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Double it and accept that something will be insufficient.",
-                "ar": "ضاعفها واقبل أن شيئًا سيكون غير كافٍ."
+                "ar": "ضاعفيها واقبلي أن شيئًا سيكون غير كافٍ."
             },
             {
                 "who": "A",
