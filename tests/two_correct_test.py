@@ -31,6 +31,7 @@ import os
 import re
 import shutil
 import subprocess
+import time
 import sys
 import unicodedata
 
@@ -155,6 +156,30 @@ def tree_hash():
     return ''
 
 
+PRUNE_KEEP_SECONDS = 20 * 60
+
+
+def prune_cache(current):
+    """Keep the current tree's directory and anything being written right now."""
+    if not os.path.isdir(CACHE):
+        return
+    now = time.time()
+    removed = 0
+    for name in os.listdir(CACHE):
+        path = os.path.join(CACHE, name)
+        if not os.path.isdir(path) or name == current:
+            continue
+        try:
+            if now - os.path.getmtime(path) < PRUNE_KEEP_SECONDS:
+                continue
+        except OSError:
+            continue
+        shutil.rmtree(path, ignore_errors=True)
+        removed += 1
+    if removed:
+        print('probe: pruned %d stale cache director%s' % (removed, 'y' if removed == 1 else 'ies'))
+
+
 def build_probe():
     """Build the probe once per tree, and say which path was taken.
 
@@ -165,8 +190,16 @@ def build_probe():
     different tree cannot hit the cache. The output says "built" or "reused
     <hash>" on every run, because a cache nobody can see is indistinguishable
     from a test nobody ran.
+
+    The cache is pruned on every build: the current tree's directory and
+    anything touched in the last twenty minutes stay, everything else goes. A
+    keyed cache that is never pruned is the fault it was built to prevent, one
+    level up - it was 57 directories and 35 GB on 30 December, 621 MB per
+    commit, with nothing ever removed. The twenty minutes is the guard for a
+    second probe copying into its own directory while this one prunes.
     """
     h = tree_hash()
+    prune_cache(h)
     cache = os.path.join(CACHE, h) if h else ''
     probe = os.path.join(cache, 'optprobe.js') if h else ''
     if probe and os.path.exists(probe):
