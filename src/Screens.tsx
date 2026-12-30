@@ -7,7 +7,7 @@ import { Icon } from './icons';
 import { wordById } from './types';
 import { orderOptions } from './optorder';
 import { RETURNING } from './data/returning';
-import { fmt, pointUnit, questionNoun, streakText } from './ar';
+import { fmt, pointUnit, questionNoun, streakText, wordNoun } from './ar';
 import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE, VoiceState } from './audio';
 import { playWordAudio } from './wordAudio';
 import { Progress, weakList } from './progress';
@@ -107,7 +107,7 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard, heard }: { unitId:
     return (
         <div className="fm-screen">
             <Top title={unit.title_ar || 'كلمات الوحدة'} onExit={onExit} />
-            <p className="fm-dim fm-small">{fmt(words.length)} كلمة{unit.level === 'B2' ? ' في هذه الوحدة.' : '، مرتبة حسب المشهد الذي تسمع فيه كل كلمة.'} اضغط أي كلمة تسمعها مرتين: ببطء ثم بالسرعة الطبيعية.</p>
+            <p className="fm-dim fm-small">{wordNoun(words.length)}{unit.level === 'B2' ? ' في هذه الوحدة.' : '، مرتبة حسب المشهد الذي تسمع فيه كل كلمة.'} اضغط أي كلمة تسمعها مرتين: ببطء ثم بالسرعة الطبيعية.</p>
             {/* The row is done when every word has been heard, so the screen has to
                 say how far along he is and mark each word as it registers. Without
                 this the only signal was a tick he could not see until he left. */}
@@ -118,7 +118,7 @@ export function UnitWords({ unitId, onExit, onDrill, onHeard, heard }: { unitId:
                 return (
                     <p className={'fm-heardcount' + (doneAll ? ' fm-heardcount-done' : '')}>
                         {doneAll ? <><Icon name="check" /> تم — كل كلمات الوحدة مسموعة</> :
-                            <>{fmt(heardCount)} من {fmt(words.length)} كلمة — باقي {fmt(left)} لتُكمل هذه الخطوة</>}
+                            <>{fmt(heardCount)} من {wordNoun(words.length)} — باقي {fmt(left)} لتُكمل هذه الخطوة</>}
                     </p>
                 );
             })()}

@@ -45,6 +45,7 @@ TESTS=(
     orphan_clip_test
     assemble_dialogue_test
     arrange_alt_test
+    count_noun_test
     audio_inputs_test
     audio_key_spoken_test
     word_asr_exceptions_test

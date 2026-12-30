@@ -48,7 +48,7 @@ export function streakText(n: number): string {
     if (n === 1) return 'يوم واحد متتابع';
     if (n === 2) return 'يومان متتابعان';
     if (n <= 10) return fmt(n) + ' أيام متتابعة';
-    return fmt(n) + ' يوم متتابع';
+    return fmt(n) + ' يومًا متتابعًا';
 }
 
 export function lessonsLeftText(n: number): string {
@@ -127,28 +127,36 @@ export function answersText(right: number, asked: number): string {
 
 // A count and its noun have to agree for every count, not just the one that
 // happens to be on screen: 1 and 2 have their own words, 3 to 10 take the
-// plural, 11 to 99 take the singular accusative, and 100 and above the
-// singular. These three are the nouns the interface counts with.
-function counted(n: number, one: string, two: string, few: string, many: string, acc: string, accOne?: string, accTwo?: string): string {
+// plural, and 11 and above take the singular accusative.
+//
+// There used to be a third branch for 100 and above that returned the bare
+// singular, so the dashboard read «أتممت ١٠٠ درس من ١٧٠» - the ending dropped
+// exactly where the count got big enough to be worth reading. Classical Arabic
+// does give 100 the genitive singular and 104 the plural again (the noun follows
+// «أربعة»), but that needs the number parsed into its parts, a grammar engine
+// behind every count in the interface and a new edge case at every boundary.
+// One rule is correct for 11-99 and accepted modern usage above it, and it is
+// what the app printed at 95 before the 100 branch existed. Decision of 30
+// December 2026: one rule, no third form.
+function counted(n: number, one: string, two: string, few: string, acc: string, accOne?: string, accTwo?: string): string {
     if (n === 1) return accOne || one;
     if (n === 2) return accTwo || two;
     if (n <= 10) return fmt(n) + ' ' + few;
-    if (n <= 99) return fmt(n) + ' ' + acc;
-    return fmt(n) + ' ' + many;
+    return fmt(n) + ' ' + acc;
 }
 
 export function lessonNoun(n: number): string {
-    return counted(n, 'درس واحد', 'درسان', 'دروس', 'درس', 'درسًا');
+    return counted(n, 'درس واحد', 'درسان', 'دروس', 'درسًا');
 }
 
 // In object position ("I finished one lesson") 1 and 2 take the accusative:
 // درسًا واحدًا, درسين.
 export function lessonNounAcc(n: number): string {
-    return counted(n, 'درس واحد', 'درسان', 'دروس', 'درس', 'درسًا', 'درسًا واحدًا', 'درسين');
+    return counted(n, 'درس واحد', 'درسان', 'دروس', 'درسًا', 'درسًا واحدًا', 'درسين');
 }
 
 export function questionNoun(n: number): string {
-    return counted(n, 'سؤال واحد', 'سؤالان', 'أسئلة', 'سؤال', 'سؤالًا');
+    return counted(n, 'سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالًا');
 }
 
 // When the number is already on screen beside the noun, only the noun is
