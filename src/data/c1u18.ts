@@ -284,6 +284,7 @@ export const C1U18 = [
         "pos": "صفة",
         "sense": "relating to how an organisation is arranged",
         "ex_en": "The organizational chart changes in one place only.",
+        "ex_en_alt": ["The organizational chart changes only in one place."],
         "ex_ar": "الهيكل التنظيمي يتغيّر في موضع واحد فقط.",
         "section": "C1U18S4",
         "src": "c1-pool-selection"

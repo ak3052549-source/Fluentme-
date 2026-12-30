@@ -74,6 +74,7 @@ export const B2U34 = [
         "pos": "ظرف",
         "sense": "after a long wait, and not never",
         "ex_en": "Eventually the system found it in a room with no windows.",
+        "ex_en_alt": ["The system eventually found it in a room with no windows."],
         "ex_ar": "في النهاية وجده النظام في غرفة بلا نوافذ.",
         "section": "B2U34S1",
         "src": "open-profile-selection"

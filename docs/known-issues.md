@@ -305,3 +305,40 @@ A tag is not invisible: `pos` is rendered on the word card (Dictionary, Screens,
 picks the distractor pool (types.ts, Learn.tsx). Retagging a word to silence a check would have
 changed what the learner reads and which words come up as wrong options - which is why the three
 items were rewritten instead.
+
+## A word-order item that accepts one correct order and rejects another
+
+C1 unit 11's lesson 2, item 3 asks for «One faction in the party briefs one paper only». A learner
+built «One faction in the party briefs only one paper.» and was marked wrong. Both are correct
+English and mean the same thing. An accepted-alternatives list only covers the items someone
+remembered to give one to, so the class has to be found rather than waited for:
+`scripts/order_alternatives_scan.py` reads all 1153 word-order items in the tree and flags the ones
+carrying a chip English lets float.
+
+Counted before fixing: 13 candidates under the rules that can be trusted - a quantifier as the last
+word (2), an adverb opening the sentence (8), an adverb closing it (3). Reading them, about half
+take a second order cleanly and five are sentence adverbs («Admittedly», «Alternatively»,
+«Fortunately», «Presumably», «Roughly») whose move changes the register more than the meaning.
+Five items now name their alternative in `ex_en_alt`, which is the shape the builder already reads:
+A2U7 («Suddenly the lights went off» / «The lights went off suddenly»), B2U34, C1U11, C1U18, C2U14.
+Naming beats rewriting: a rewrite removes the evidence that another order was correct, an
+alternative keeps the lesson.
+
+A false rejection teaches a learner that correct English was wrong, which is the one thing a
+language app must never do - and it costs more than the mark: the wrong answer adds a retry item, so
+the counter moves and the score card reads «٦ من ٧ صح من أول محاولة» for a row where he made no
+mistake.
+
+**The class is generated, not authored.** 1065 of the 1153 items come from the lesson builder, which
+turns a word record's `ex_en` into chips. To name a second order by itself the builder would have to
+know, for every chip, its part of speech AND which positions English allows for that part of speech
+in that sentence - a quantifier's scope, a sentence adverb's mobility, a phrasal verb's
+separability. It has none of that, and the word bank's `pos` is a single tag for a word that often
+has two uses. So the honest limit is: the builder cannot get this right, and a human reads the
+generated set. The scan is what makes that reading finite.
+
+**Left as a reading list, not a queue:** 43 further candidates come from a particle rule (verb +
+particle + determiner, the «wrote off the debt» / «wrote the debt off» shape). After two
+tightenings it still cannot tell a phrasal verb whose particle moves from a prepositional verb whose
+particle does not («fall out over the rota», «back down on the penalty»). Those 43 are read before
+anything is decided about them.

@@ -6,7 +6,8 @@
 export const A2U7: any[] = [
     { "id": "A2U7-1", "unit": "A2U7", "en": "while", "ar": "بينما", "pos": "حرف ربط", "ex_en": "I was cooking while the radio was on.", "ex_ar": "كنت أطبخ بينما المذياع يعمل.", "text": "D64", "group": "ماذا كنت تفعل", "src": "added", "section": "A2U7S1" },
     { "id": "A2U7-2", "unit": "A2U7", "en": "during", "ar": "خلال", "pos": "حرف جر", "ex_en": "I slept during the storm.", "ex_ar": "نمت خلال العاصفة.", "text": "D64", "group": "ماذا كنت تفعل", "src": "added", "section": "A2U7S1" },
-    { "id": "A2U7-3", "unit": "A2U7", "en": "suddenly", "ar": "فجأة", "pos": "ظرف", "ex_en": "Suddenly the lights went off.", "ex_ar": "فجأة انطفأت الأنوار.", "text": "D64", "group": "ماذا كنت تفعل", "src": "added", "section": "A2U7S1" },
+    { "id": "A2U7-3", "unit": "A2U7", "en": "suddenly", "ar": "فجأة", "pos": "ظرف", "ex_en": "Suddenly the lights went off.",
+        "ex_en_alt": ["The lights went off suddenly."], "ex_ar": "فجأة انطفأت الأنوار.", "text": "D64", "group": "ماذا كنت تفعل", "src": "added", "section": "A2U7S1" },
     { "id": "A2U7-4", "unit": "A2U7", "en": "happen", "ar": "يحدث", "pos": "فعل", "ex_en": "Accidents happen when you are in a hurry.", "ex_ar": "تحدث الحوادث حين تكون في عجلة.", "text": "D64", "group": "ماذا كنت تفعل", "src": "added", "section": "A2U7S1" },
     { "id": "A2U7-5", "unit": "A2U7", "en": "ago", "ar": "قبل", "pos": "ظرف", "ex_en": "We moved here two years ago.", "ex_ar": "انتقلنا إلى هنا قبل عامين.", "text": "D64", "group": "ماذا كنت تفعل", "src": "added", "section": "A2U7S1" },
     { "id": "A2U7-6", "unit": "A2U7", "en": "almost", "ar": "تقريبًا", "pos": "ظرف", "ex_en": "The work was almost finished at six.", "ex_ar": "كان العمل تقريبًا منتهيًا في السادسة.", "text": "D64", "group": "ماذا كنت تفعل", "src": "added", "section": "A2U7S1" },

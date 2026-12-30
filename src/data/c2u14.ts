@@ -80,6 +80,7 @@ export const C2U14 = [
         "pos": "تعبير",
         "sense": "recorded in the accounts, so that it can be checked",
         "ex_en": "The van is on the books, and that is why nobody could sell it quietly.",
+        "ex_en_alt": ["The van is on the books, and that is why nobody could quietly sell it."],
         "ex_ar": "الشاحنة في الدفاتر رسميًا، ولهذا لم يستطع أحد بيعها بهدوء.",
         "section": "C2U14S1",
         "src": "c2-editorial"

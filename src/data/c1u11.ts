@@ -116,6 +116,7 @@ export const C1U11 = [
         "pos": "اسم",
         "sense": "a group inside a larger one",
         "ex_en": "One faction in the party briefs one paper only.",
+        "ex_en_alt": ["One faction in the party briefs only one paper."],
         "ex_ar": "فصيل واحد في الحزب يزوّد صحيفة واحدة فقط بالمعلومات.",
         "section": "C1U11S2",
         "src": "c1-pool-selection"
