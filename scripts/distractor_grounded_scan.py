@@ -3,9 +3,17 @@
 """Is a wrong option also supported by the clip?
 
 The key tests answer half of "exactly one true option". A key whose words are in the clip and
-whose quote is a line of it can still sit beside a distractor the clip also supports - the A2U4
-shape, where the clip named both Italy and Milan and a question about where he is from had two
-defensible answers. Nothing in the tree tested the wrong options at all.
+whose quote is a line of it can still sit beside a distractor the clip also supports. Nothing in the
+tree tested the wrong options at all.
+
+What reading the rows says, 30 December 2026. This scan was built on the A2 U4 shape, where one
+speaker says "I'm from Italy" and "my job is with a company in Milan" and the question asks where he
+is from. Reading the tree's own comment beside that item: "Milan stays, because it is the trap - he
+works in Milan and is from Italy." The founding example is a designed discrimination, not a defect,
+and the asked-overlap gate below drops it anyway, which --plant prints. Of the first 102 rows read by
+hand, one led to a real fix (D349, keyed to «The cause column.» while its own explanation says
+"Both."), so the precision is around one in forty and every row is a question, never a verdict.
+Over 1286 items the scan reports 95 rows and drops 21 more as the other speaker's line.
 
 The rule: a distractor is reported when one single line of the clip carries every content word
 the distractor is made of. A line, not the whole clip - a whole-clip test flagged 2306 rows,

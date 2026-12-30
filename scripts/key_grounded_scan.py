@@ -187,6 +187,7 @@ def main():
     by_unit = unit_dialogues()
     read = 0
     unresolved = 0
+    short_key = 0
     flagged = []
     unquoted = []
     quote = whys()
@@ -203,6 +204,11 @@ def main():
         if w and len(norm(w)) > 18 and norm(w) not in norm(dlg[did]):
             unquoted.append((where, q, w, did))
         key = options[ans]
+        # A key shorter than three letters has no stem to compare - «no», «an ID» - and used to be
+        # reported as a key the clip never says, which it cannot know. Counted, not flagged.
+        if not stems(key):
+            short_key += 1
+            continue
         if stems(key) & stems(dlg[did]):
             continue
         flagged.append((where, q, key, did))
@@ -218,9 +224,10 @@ def main():
           'That one is a fault, not a paraphrase: the app shows the learner a sentence the audio '
           'never says.' % len(unquoted))
     print('key_grounded_scan: %d listen item(s) read, %d resolved to their clip, %d could not be '
-          'resolved, %d with a key the clip never says. Paraphrase is normal, so a row here is a '
-          'candidate: read it against the dialogue before calling it a fault.'
-          % (read, read - unresolved, unresolved, len(flagged)))
+          'resolved, %d whose key is too short to compare («no», «an ID»), %d with a key the clip '
+          'never says. Paraphrase is normal, so a row here is a candidate: read it against the '
+          'dialogue before calling it a fault.'
+          % (read, read - unresolved, unresolved, short_key, len(flagged)))
     return 1 if (flagged or unquoted) else 0
 
 

@@ -447,6 +447,29 @@ The generator was the instruction of 30 December - stop three exam items testing
 is a fault of that instruction's implementation, not of the authoring. A composition rule that fills
 a slot with whatever the point has to hand will always reach for the exercise the learner just did.
 
+## The distractor scan is a reading list, and its founding example is a trap
+
+distractor_grounded_scan reports a wrong option when one line of the clip carries every content word
+of it. Over the 1286 listen items the tree now exposes - the earlier version read 1139, missing the
+148 items written across several lines and src/data/core.ts's 44 dialogues - it reports 95 rows and
+drops 21 more because the carrying line belongs to the other speaker, which is the trap of a
+two-voice item rather than a fault.
+
+What it is worth: the first 102 rows were read by hand and one led to a real fix, D349, keyed to «The
+cause column.» while its own reveal quote says "Both." That is one in forty. Most of the rest are the
+line naming the distractor in order to deny it ("the council decides now, not the tribe") or to
+assign it to something else ("the first casualty was the schedule, and the second was trust").
+
+Its founding example is not a fault either. The header used to give A2 U4 - one speaker says he is
+from Italy and works in Milan, and the item asks where he is from - as two defensible answers. The
+comment beside that item in src/listening.ts says Milan is there on purpose: "Milan stays, because it
+is the trap." The asked-overlap gate drops the row anyway, and --plant prints both that and the B1 U1
+trap it now drops for the right reason.
+
+So: a report, never a gate. The class it wants to catch - a distractor the clip really does support -
+needs a comparison of meaning between the option and the line, and the tree cannot make one. The
+honest entry is that sentence, not a weaker rule pretending to cover it.
+
 ## An item can disagree with its own explanation, and three rules failed to see it
 
 D349's listen item asked which column a standard goes in and was keyed to «The cause column.», while
