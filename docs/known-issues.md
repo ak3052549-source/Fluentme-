@@ -418,3 +418,21 @@ Two rules had to be fixed before those numbers meant anything. The full stop-wor
 and «see the», which are the words two sentences about the same moment share, and reported 49
 pattern gaps where there are 33. And the word check now names the unit a borrowed word belongs to
 rather than lumping it with a word no unit teaches.
+
+## The reuse check was blind to the items the builder makes
+
+C1 unit 12's exam item 7 asked «Which sentence is correct?» with C1G37's own practice sentence as the
+key and its three distractors beside it. No stored exam file contains that item: balanceGrammar()
+(src/UnitExam.tsx) replaces a repeated grammar item with a point's own exercise - prompt, options,
+answer and why - at run time, so the item exists only in the built exam. exam_reuse_test compares the
+STORED files against the unit's practice and passed, 188 findings all in its backlog.
+
+Widened to the built items: 62 grammar items in built exams carry a point id, and 25 of them are a
+practice exercise copied whole, in 17 units. All 25 sit on points that offer two to four usable
+exercises, so every one of them could have been avoided by choosing a different exercise; none is a
+copy because the point had nothing else. The 25 are recorded in docs/generated-reuse-backlog.tsv,
+which may only shrink, the same rule the stored-file check uses.
+
+The generator was the instruction of 30 December - stop three exam items testing one point - so this
+is a fault of that instruction's implementation, not of the authoring. A composition rule that fills
+a slot with whatever the point has to hand will always reach for the exercise the learner just did.

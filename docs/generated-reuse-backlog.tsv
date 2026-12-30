@@ -1,0 +1,21 @@
+# Grammar items in BUILT exams that are a practice exercise copied whole by balanceGrammar().
+# Found on 30 December 2026 when the reuse check was widened from the stored exam files to the
+# items the builder produces. Same rule as exam-reuse-backlog.tsv: this may only shrink.
+# unit	count
+A2U1	2
+A2U2	2
+A2U3	2
+A2U5	2
+A2U6	2
+A2U7	2
+B1U4	2
+B1U7	2
+B2U19	1
+B2U37	1
+B2U6	1
+C1U1	1
+C1U12	1
+C1U13	1
+C1U20	1
+C1U3	1
+C1U4	1

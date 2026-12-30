@@ -246,6 +246,7 @@ TESTS=(
     locked_unit_test
     done_unit_test
     gapfill_pos_test
+    generated_reuse_test
     reload_keeps_work_test
     retro_exam_test
     tsc_clean_test
