@@ -338,10 +338,15 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
                                         so the label stays on the right with its colon and the English
                                         answer sits to its left. With dir="auto" alone the answer took
                                         the line and pushed the label to the far end. */}
-                                    <p className="fm-dim" dir="rtl">
-                                        إجابتك: <bdi>{picked === null ? 'لم تجب' : it.options[picked]}</bdi>
-                                    </p>
-                                    <p className="fm-good" dir="rtl">الصحيح: <bdi>{it.options[it.answer]}</bdi></p>
+                                    {/* The label sits on its own line and the answer under it. bdi
+                                        keeps the bidi right, but a mixed line still splits an
+                                        English answer around an Arabic label, and the learner
+                                        should never have to change direction mid-sentence to read
+                                        one answer. */}
+                                    <p className="fm-dim">{'إجابتك:'}</p>
+                                    <p className="fm-ptext" dir="auto">{picked === null ? 'لم تجب' : it.options[picked]}</p>
+                                    <p className="fm-good">{'الصحيح:'}</p>
+                                    <p className="fm-ptext" dir="auto">{it.options[it.answer]}</p>
                                     {/* dir=auto, not a forced ltr: an explanation is usually
                                         an English sentence, and in the page's right-to-left flow
                                         its full stop renders at the left edge and reads as a typo.

@@ -217,7 +217,7 @@ export function GrammarReturn({ unitId, onExit, onDone, onComplete }: { unitId: 
                     <div className="fm-bigcard">
                         <b>{pick === it.answer ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
                         {pick !== it.answer && it.why ? <p className="fm-why"><Mixed text={it.why} /></p> : null}
-                        {pick !== it.answer ? <p className="fm-dim fm-small" dir="rtl">الصحيح: <bdi className="fm-en">{it.options[it.answer]}</bdi></p> : null}
+                        {pick !== it.answer ? <><p className="fm-dim fm-small">{'الصحيح:'}</p><p className="fm-en" dir="ltr">{it.options[it.answer]}</p></> : null}
                     </div>
                 )}
                 {!checked ? (
