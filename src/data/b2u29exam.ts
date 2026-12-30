@@ -165,7 +165,7 @@ export const B2U29_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the man tell the woman to do about the four kilometres?",
+        "prompt": "In Listening 3, what does the clinician tell the patient to do about the four kilometres?",
         "options": [
             "Run them twice a week and no further.",
             "Run five kilometres instead of four.",

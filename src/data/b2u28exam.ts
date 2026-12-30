@@ -150,7 +150,7 @@ export const B2U28_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the woman refuse to polish the frame?",
+        "prompt": "In Listening 2, why is the frame not to be polished?",
         "options": [
             "The polish is too expensive for the museum's budget this year.",
             "The board has forbidden any work until the audit is finished.",

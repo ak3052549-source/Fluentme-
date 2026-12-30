@@ -1,0 +1,174 @@
+// Every listening and exam listen item whose stem names a participant, checked against
+// the speakers the dialogue actually has.
+//
+// Four B2 units in a row had an item naming someone the clip does not contain: B2U18 item
+// 11 reversed Samir and Nour, B2U27's exam named «the man» over two women, B2U28's review
+// asked about a person the clip does not have, and B2U29's item 13 asked what «the man»
+// tells «the woman» over a clip whose speakers are مريم and هناء, both women. The old scan
+// (item_speaker_scan.cjs) only understood «the man» / «the woman»; this one also reads role
+// nouns and names, and it does not decide - it lists who the item names and who the clip
+// has, so the judgement is made against the transcript rather than by a regex.
+//
+//   node scripts/participant_scan.cjs            # JSON
+//   node scripts/participant_scan.cjs --quiet    # counts only
+const fs = require('fs');
+const path = require('path');
+
+const ROLE_WORDS = {
+  manager: ['مدير', 'مديرة', 'مسؤول', 'مسؤولة'], customer: ['عميل', 'زبون', 'زبونة'],
+  editor: ['محرّر', 'محررة', 'التحرير'], chair: ['رئيس', 'رئيسة', 'مدير', 'مديرة'], inspector: ['مفتش', 'مفتشة'],
+  neighbour: ['جار', 'جارة'], director: ['مخرج', 'مدير'], guest: ['ضيف', 'ضيفة'],
+  reviewer: ['مراجع', 'مراجعة'], agent: ['وكيل', 'مندوب'], instructor: ['مدرّب', 'معلّم', 'أستاذ'],
+  clerk: ['موظف', 'موظفة'], minister: ['وزير', 'وزيرة'], adviser: ['مستشار', 'مستشارة'],
+  teacher: ['معلّم', 'معلّمة', 'أستاذ', 'أستاذة'], student: ['طالب', 'طالبة', 'متعلّم', 'متعلّمة'],
+  shopkeeper: ['بائع', 'صاحب'], doctor: ['طبيب', 'طبيبة'], clinician: ['طبيب', 'طبيبة', 'معالج', 'معالجة'],
+  nurse: ['ممرض', 'ممرضة'], patient: ['مريض', 'مريضة'],
+  secretary: ['سكرتير', 'سكرتيرة'], driver: ['سائق'], waiter: ['نادل'], guide: ['مرشد'],
+  interviewer: ['محاوِر', 'صحفي'], presenter: ['مقدّم'], host: ['مضيف'],
+};
+
+function loadListening() {
+  const s = fs.readFileSync('src/listening.ts', 'utf8');
+  const st = s.indexOf('export const LISTEN_QUESTIONS');
+  const eq = s.indexOf('= {', st);
+  let d = 0, e = -1;
+  for (let i = eq + 2; i < s.length; i++) {
+    if (s[i] === '{') d++;
+    else if (s[i] === '}') { d--; if (!d) { e = i + 1; break; } }
+  }
+  const LQ = eval('(' + s.slice(eq + 2, e) + ')');
+  const out = [];
+  for (const [did, list] of Object.entries(LQ)) list.forEach((it, i) => out.push({ did, n: i + 1, it, where: 'listening' }));
+  return out;
+}
+
+function loadExams() {
+  const out = [];
+  for (const f of fs.readdirSync('src/data')) {
+    if (!f.endsWith('exam.ts')) continue;
+    const t = fs.readFileSync(path.join('src/data', f), 'utf8');
+    const m = t.match(/=\s*(\[[\s\S]*\])\s*;?\s*$/);
+    if (!m) continue;
+    let a; try { a = JSON.parse(m[1]); } catch (e) { continue; }
+    a.forEach((it, i) => { if (it && it.kind === 'listen') out.push({ did: null, n: i + 1, it, where: f }); });
+  }
+  return out;
+}
+
+// dialogue -> { A: 'مريم', B: 'هناء' } from the role map the app shows.
+function loadRoles() {
+  const s = fs.readFileSync('src/listening.ts', 'utf8');
+  const out = {};
+  for (const m of s.matchAll(/(D\d+): \{([^}]*)\}/g)) {
+    const row = {};
+    for (const kv of m[2].matchAll(/([a-z]): '([^']*)'/g)) row[kv[1].toUpperCase()] = kv[2];
+    if (Object.keys(row).length) out[m[1]] = row;
+  }
+  return out;
+}
+
+const lines = {};
+for (const f of fs.readdirSync('src/data')) {
+  if (!f.endsWith('dialogues.ts')) continue;
+  const t = fs.readFileSync(path.join('src/data', f), 'utf8');
+  const m = t.match(/=\s*(\[[\s\S]*\])\s*;?\s*$/);
+  if (!m) continue;
+  let a; try { a = JSON.parse(m[1]); } catch (e) { continue; }
+  for (const d of a) if (d && d.id && d.lines) lines[d.id] = d.lines;
+}
+try {
+  const c = fs.readFileSync('src/data/core.ts', 'utf8');
+  const j = c.slice(c.indexOf('{'));
+  const core = JSON.parse(j.slice(0, j.lastIndexOf('}') + 1));
+  for (const d of (core.dialogues || [])) if (d && d.id && d.lines) lines[d.id] = d.lines;
+} catch (e) {}
+
+const cast = {};
+for (const row of fs.readFileSync('docs/b2/voice-cast.tsv', 'utf8').split('\n')) {
+  if (!row || row.startsWith('#') || row.startsWith('Dialogue')) continue;
+  const [d, who, voice] = row.split('\t');
+  if (!d || !who || !voice) continue;
+  cast[d] = cast[d] || {};
+  cast[d][who] = /^am_/.test(voice) ? 'm' : /^af_/.test(voice) ? 'f' : '?';
+}
+
+// Arabic labels are written with and without the shadda and the short vowels
+// (معلمة / معلّمة, محرر / محرّر), so a role match strips them first.
+const bare = (x) => String(x || '').replace(/[\u064B-\u0652\u0670]/g, '');
+
+const norm = (x) => x.toLowerCase().replace(/[’']/g, "'").replace(/[.,;:!?"«»]/g, '').replace(/\s+/g, ' ').trim();
+const roles = loadRoles();
+const allNames = new Set();
+for (const row of Object.values(roles)) for (const v of Object.values(row)) if (v && v.split(' ').length === 1) allNames.add(v);
+
+function resolveDialogue(rec) {
+  if (rec.did) return rec.did;
+  const quotes = [...String(rec.it.why || '').matchAll(/"([^"]{10,})"/g)].map((x) => x[1]);
+  for (const [d, ls] of Object.entries(lines)) {
+    for (const q of quotes) {
+      const nq = norm(q);
+      if ((ls || []).some((l) => norm(l.en || '').includes(nq))) return d;
+    }
+  }
+  return null;
+}
+
+const items = loadListening().concat(loadExams());
+const flagged = [];
+let withParticipant = 0;
+for (const rec of items) {
+  const stem = rec.it.q || rec.it.prompt || '';
+  const named = [];
+  const g = stem.match(/\bthe (man|woman)\b/i);
+  if (g) named.push({ kind: 'gender', word: g[0], gender: g[1].toLowerCase() === 'man' ? 'm' : 'f' });
+  // A role or name counts only when the stem makes it the person who speaks: «what does
+  // the editor say», «why does the manager want». Otherwise «the letter from the funeral
+  // director» reads as a participant and floods the list with people who are being talked
+  // about rather than talking.
+  const FRAME = /\b(does|do|did|is|are|was|were|will|would|can|could|should|says|said|tells|told|asks|asked|wants|wanted|thinks|thought|means|meant|insists|agrees|refuses)\b/i;
+  const frames = (w) => {
+    const i = stem.toLowerCase().indexOf(w.toLowerCase());
+    if (i < 0) return false;
+    // «the letter from the funeral director», «agree for the guest»: talked about, not
+    // talking. A participant is the person the stem's question is addressed to.
+    const before = stem.slice(Math.max(0, i - 14), i).toLowerCase();
+    if (/\b(from|about|of|for|to|with|by|on|at|in)\s+the\s+$/.test(before)) return false;
+    const around = stem.slice(Math.max(0, i - 60), Math.min(stem.length, i + w.length + 40));
+    return FRAME.test(around);
+  };
+  for (const [word, ar] of Object.entries(ROLE_WORDS)) {
+    if (new RegExp('\\b' + word + 's?\\b', 'i').test(stem) && frames(word)) named.push({ kind: 'role', word, ar });
+  }
+  for (const nm of allNames) {
+    if (new RegExp('(^|[^\\p{L}])' + nm + '([^\\p{L}]|$)', 'u').test(stem) && frames(nm)) named.push({ kind: 'name', word: nm });
+  }
+  if (!named.length) continue;
+  withParticipant += 1;
+  const did = resolveDialogue(rec);
+  const row = roles[did] || {};
+  const speakers = Object.entries(row).map(([who, label]) => ({ who, label, gender: (cast[did] || {})[who] || '?' }));
+  // «أنت» is the learner. In A1 and A2 he plays a part the label does not name - the
+  // customer, the caller, the patient - so a stem naming that part is naming him, and the
+  // learner's own voice is one man.
+  const learner = speakers.some((s) => s.label === 'أنت');
+  // Which of the named participants is actually in the clip?
+  const missing = [];
+  for (const n of named) {
+    if (n.kind === 'name') {
+      if (!speakers.some((s) => s.label === n.word)) missing.push(n.word);
+    } else if (n.kind === 'role') {
+      if (learner) continue;
+      if (!speakers.some((s) => (n.ar || []).some((a) => bare(s.label).includes(bare(a))))) missing.push(n.word);
+    } else {
+      const sexes = speakers.map((s) => (s.label === 'أنت' ? 'm' : s.gender));
+      if (!sexes.includes(n.gender)) missing.push(n.word);
+    }
+  }
+  if (missing.length) flagged.push({ did, where: rec.where, n: rec.n, stem, named: named.map((x) => x.word), missing, speakers });
+}
+const out = { items: items.length, participantStems: withParticipant, flagged: flagged.length, rows: flagged };
+if (process.argv.includes('--quiet')) {
+  console.log(JSON.stringify({ items: out.items, participantStems: out.participantStems, flagged: out.flagged }, null, 1));
+} else {
+  console.log(JSON.stringify(out, null, 1));
+}
