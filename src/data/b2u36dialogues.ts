@@ -330,7 +330,7 @@ export const B2U36_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Tell them the alarm worked, the stairs worked and the guard stepped up.",
-                "ar": "قل لهم إن الإنذار عمل والسلالم عملت والحارس تحمّل المسؤولية."
+                "ar": "قولي لهم إن الإنذار عمل والسلالم عملت والحارس تحمّل المسؤولية."
             },
             {
                 "who": "B",

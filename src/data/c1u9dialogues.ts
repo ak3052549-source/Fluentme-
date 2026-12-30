@@ -129,7 +129,7 @@ export const C1U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then draw the distinction for them: a delay and a failure are not the same.",
-                "ar": "فارسم لهم الفرق: التأخير والفشل ليسا شيئًا واحدًا."
+                "ar": "فارسمي لهم الفرق: التأخير والفشل ليسا شيئًا واحدًا."
             },
             {
                 "who": "B",

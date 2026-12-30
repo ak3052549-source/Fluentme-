@@ -39,6 +39,18 @@ rest. A line that addresses somebody the tree never declares a gender for is
 reported separately as undeclared. Silence is never treated as agreement, and a
 gap in the material is never reported as a gap in the check.
 
+What this check may not conclude, written down after two storms of false faults in one
+night. It reported 101 correct feminine lines as faults when it read the addressee's gender
+from a name list instead of the cast, and 114 correct lines when it read a bare أ as a
+masculine imperative (أ is the first-person imperfect: أكتب "I write", أقول "I say"). Both
+were the same mistake: a shape that looks like an address was treated as one.
+
+So: a bare أ is never evidence; a clitic is only stripped when the stem stays three letters;
+a masculine form is never evidence when the same letters are an everyday noun (صف "row");
+and a line whose English carries no second person is not an address however imperative its
+Arabic looks. Lines that were read and found correct go in docs/gender-cleared.tsv with the
+reason, so the next reader sees the judgement, not a silent pass.
+
 Run: python3 scripts/gender_consistency.py [--list] [--write-backlog]
 """
 import collections
@@ -212,7 +224,9 @@ def evidence(ar, prs, counts=None):
                     if len(body) > len(cl) + 1:
                         body = body[:-len(cl)]
                         break
-                if counts and body + '\u064a' in counts:
+                # Three letters left after the clitic is a root; fewer is «اسمها» -> «سم»,
+                # which is how a noun's possessive became a masculine imperative.
+                if counts and len(body) >= 3 and body + '\u064a' in counts:
                     found.add('m')
                     break
         if FEM_SUFFIX.search(tok):
@@ -271,6 +285,32 @@ def indicative_flips(lines):
             elif not tok.endswith(('\u0648\u0646', '\u0627\u0646', '\u0646')):
                 masc.setdefault(tok, []).append((i, tok))
     return sorted(set(fem) & set(masc))
+
+
+CLEARED = os.path.join(ROOT, 'docs', 'gender-cleared.tsv')
+
+
+def read_cleared():
+    """Lines read by hand and found correct, with the reason.
+
+    Every one of these was reported by the check and read against the English: the
+    line addresses nobody (the flag came from a noun that looks like an imperative),
+    or the second-person form is correct for the addressee and the flag came from a
+    ـك that unvocalised Arabic cannot tell apart. Reading a row is the only way off
+    this list; silence is not.
+    """
+    out = set()
+    try:
+        rows = io.open(CLEARED, encoding='utf-8').read().splitlines()
+    except OSError:
+        return out
+    for row in rows:
+        if not row.strip() or row.startswith('#'):
+            continue
+        c = row.split('\t')
+        if len(c) >= 2:
+            out.add((c[0].strip(), c[1].strip()))
+    return out
 
 
 def read_backlog():
@@ -361,6 +401,7 @@ def main():
     excs = A.exceptions()
     cast = cast_gender()
     backlog = read_backlog()
+    cleared = read_cleared()
     bad, undeclared, unchecked, checked, not_addressed = [], [], [], 0, 0
     checked_lines = 0
     for unit, d in dialogues():
@@ -397,6 +438,8 @@ def main():
             # What the speaker says about himself, against his own gender. This is the
             # surface the transcript exposes and the addressee check never looked at.
             self_g = cast.get((d['id'], who))
+            if (d['id'], str(i)) in cleared:
+                continue
             for m, f in self_adjective_faults(ar, self_g):
                 bad.append((unit, d['id'], i, self_g, m + '/' + f, ar[:70]))
             # The corpus-derived pairs decide too. They were collected and then never

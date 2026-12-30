@@ -1,0 +1,8 @@
+# Lines the address check reported, read against the English, and found correct.
+# dialogue	line	reason
+D125	21	no address at all: "I will summarise it in four lines and send it out tonight"
+D175	18	no address at all: "The beat is mine to count?"
+D191	12	no address at all: "Then I will write them and send them in the morning"
+D283	9	no address at all: the flag came from «الأم», which is ا + م + ل and not an imperative
+D374	20	correct for a woman: «وقّعيها» is the feminine imperative; the flag came from «واسمك», whose ـك is unvocalised
+D327	10	no address at all: "I will write that in one line and send it tonight"

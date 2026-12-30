@@ -338,7 +338,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Send it to me before Friday, and I will take it to the board on Monday.",
-                "ar": "أرسليه إليّ قبل الجمعة، وسأأخذه إلى مجلس الإدارة الاثنين."
+                "ar": "أرسله إليّ قبل الجمعة، وسأأخذه إلى مجلس الإدارة الاثنين."
             },
             {
                 "who": "A",

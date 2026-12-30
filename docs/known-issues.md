@@ -178,3 +178,18 @@ Before believing a walk build failure on a tree that builds clean, check:
 
 The zombies a killed run leaves (`ps -eo cmd | grep '[v]ite'` shows them as `<defunct>`)
 hold nothing; deleting the lock directory is enough.
+
+## The dialogue audio is recorded from the English line, not the Arabic
+
+`scripts/generate_dialogue_audio.py` reads the `en` field of each dialogue line and records
+that. `sources.json` beside the clips records the exact text that made each clip, and for a
+dialogue line it is the English sentence: D198 line 6 records "Double it and accept that
+something will be insufficient" for a clip whose Arabic is «ضاعفيها واقبلي…».
+
+So an Arabic-only edit moves no audio at all. Editing the Arabic and re-running the recorder
+produces a clip byte-identical to the one already deployed, which reads as "the recast did
+nothing" until you look at `sources.json`. A re-record is needed only when the English line
+changes, or when the voice changes (the cast file).
+
+Two nights of fixes assumed the opposite. Check `sources.json` before recording anything:
+if the English is unchanged, the Arabic edit is a text fix and the audio is already right.

@@ -151,7 +151,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Leave a silence after the question; it buys more than an answer does. Try one next time.",
-                "ar": "اترك صمتًا بعد السؤال، فهو يشتري أكثر مما يشتريه جواب. جرّبه في المرة القادمة."
+                "ar": "اتركي صمتًا بعد السؤال، فهو يشتري أكثر مما يشتريه جواب. جرّبيه في المرة القادمة."
             },
             {
                 "who": "A",

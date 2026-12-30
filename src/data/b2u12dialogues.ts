@@ -206,7 +206,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Send it. And stop the card until I see the statement.",
-                "ar": "أرسليه. وأوقفه البطاقة حتى أرى الكشف."
+                "ar": "أرسله. وأوقف البطاقة حتى أرى الكشف."
             },
             {
                 "who": "C",

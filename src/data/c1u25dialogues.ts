@@ -214,7 +214,7 @@ export const C1U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Go back for the lyric passages and skip the rest; the third chapter is where the argument is, and there is wisdom in it.",
-                "ar": "ارجع إلى المقاطع الغنائية واترك الباقي؛ الحجة في الفصل الثالث، وفيه حكمة."
+                "ar": "ارجعي إلى المقاطع الغنائية واتركي الباقي؛ الحجة في الفصل الثالث، وفيه حكمة."
             }
         ]
     },
