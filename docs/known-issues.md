@@ -488,11 +488,14 @@ each: 0 units where both points come from two or more levels down, 0 where at le
 C1 and C2 far-shares are 0.000 - every level has enough points one level below to fill its reviews,
 so the far tiers are never reached.
 
-What is still wrong is the SIZE. 54 units get a one-item review, 20 get two and 50 get three, where
-the plan is three (two items from the first point, one from the second). The cause is thin
-candidates, not the pool: buildItems takes p0 twice and p1 once and dedupes by question text, so a
-unit whose nearest point offers a single usable exercise yields a single item. candidates() was
-widened from 'choice' alone to 'choice' and 'answer' (both carry options this screen marks the same
-way) and it did not move the count, which says the thinning is in the points' exercise lists rather
-than in the kinds the screen accepts. The fix is to draw a third point when a point is thin, and that
-is not done.
+The SIZE was wrong too, and the cause was not thin content. 54 units drew a one-item review, 20 drew
+two and 50 drew three, where the plan is three. The pool was not short: buildItems deduped its items
+by QUESTION TEXT, and most grammar exercises are titled «Which sentence is correct?» - so the second
+exercise of a point counted as a duplicate of the first and was dropped. C1 unit 12's review held one
+item while its point held three.
+
+The dedupe is now on the options, not the prompt, and the plan walks on to a third point when a
+point is thin. Measured over all 124 units with 300 draws each: every unit draws exactly three items
+(mean 3.00, histogram {3: 124}), and the far share stays 0.000 - the nearest ground still fills every
+review. A unit that genuinely has nothing else to draw keeps a short row; a padded duplicate would be
+worse, and there are none left to pad.

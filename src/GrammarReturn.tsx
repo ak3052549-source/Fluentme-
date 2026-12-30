@@ -85,16 +85,16 @@ function pickPoints(unitId: string): any[] {
     const atOf = (g: any) => Math.abs(at - ids.indexOf(g.unit));
     const ranked = done.slice().sort((a: any, b: any) => (rank(a) - rank(b)) || (atOf(a) - atOf(b)));
     const near = ranked.filter((g: any) => rank(g) <= 1);
-    const pool = near.length >= 2 ? near : (done.length >= 2 ? ranked : ranked.concat(own));
+    const pool = near.length >= 3 ? near : (done.length >= 3 ? ranked : ranked.concat(own));
     if (pool.length >= 2) {
         // Two points from the nearest tier the pool can fill, the closest units first. The shuffle
         // stays so two visits to the same review are not the same two points.
         const tier = pool.filter((g: any) => rank(g) === rank(pool[0]));
         const rest = pool.filter((g: any) => rank(g) !== rank(pool[0]));
-        return (tier.length >= 2 ? shuffle(tier).slice(0, 2) : tier.concat(shuffle(rest).slice(0, 2 - tier.length)));
+        return (tier.length >= 3 ? shuffle(tier).slice(0, 3) : tier.concat(shuffle(rest).slice(0, 3 - tier.length)));
     }
     const fallback = shuffle(done.concat(own, early));
-    return fallback.slice(0, Math.min(2, fallback.length));
+    return fallback.slice(0, Math.min(3, fallback.length));
 }
 
 // G1 to G9 carry no exercises of their own: their items are the quiz questions
@@ -119,16 +119,25 @@ function candidates(point: any): any[] {
 export function buildItems(unitId: string): Item[] {
     const points = pickPoints(unitId);
     const items: Item[] = [];
-    // Two items from the first point and one from the second, so a learner who
-    // is weak on one point sees it more than once.
-    const plan = [points[0], points[0], points[1]];
+    // Three items: two from the first point and one from the second, so a learner who is weak on one
+    // point sees it more than once. A point with only one usable question used to leave the row at
+    // one or two items; the plan now walks on to a third point to fill it, and the dedupe by
+    // question text means a third draw can never repeat a question the row already holds. A unit
+    // with nothing else to draw keeps the short row - a padded duplicate is worse than an honest
+    // one-item review.
     const used = new Set<string>();
+    const plan: any[] = [points[0], points[0], points[1], points[2], points[2]];
     for (const pt of plan) {
+        if (items.length >= 3) break;
         if (!pt) continue;
-        const choices = candidates(pt).filter((e: any) => !used.has(e.q));
+        // Dedupe on the OPTIONS, not on the prompt: most grammar exercises are titled «Which sentence
+        // is correct?», so keying the dedupe on the question text threw away every second exercise of
+        // a point and left C1 unit 12's review with one item although its point held three.
+        const key = (e: any) => (e.options || []).map((o: any) => String(o).toLowerCase()).sort().join('|');
+        const choices = candidates(pt).filter((e: any) => !used.has(key(e)));
         const ex = choices.length ? shuffle(choices)[0] : undefined;
         if (!ex) continue;
-        used.add(ex.q);
+        used.add(key(ex));
         const od = orderOptions(pt.id + '#' + ex.q, ex.options || [], ex.answer);
         items.push({
             pointId: pt.id,
