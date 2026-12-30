@@ -71,7 +71,23 @@ def label_gender(label):
     # made the clerk a man.
     words = label.split()
     head = words[0] if words else label
-    if label in WOMEN or head in WOMEN or head in FEM_WORDS or head.endswith('ة'):
+    # A feminine noun keeps its ة under a possessive pronoun: «جارته» is his neighbour, a
+    # woman, and reading the last letter alone called her a man - so D379's neighbour was
+    # cast to am_michael, her three lines of correct feminine Arabic were reported as
+    # faults, and the clip was a man's voice. Strip the pronoun before looking for the ة.
+    # A feminine noun writes its ة as ت before a possessive: «جارته» is جارة + ه, his
+    # neighbour, a woman. So ـته and ـتها are feminine endings, and that is what D379's
+    # neighbour needed: without it she was cast to am_michael and her three correct
+    # feminine lines read as faults.
+    if head.endswith(('تها', 'ته')):
+        return 'f'
+    bare_head = head
+    for suffix in ('ها', 'هم'):
+        if bare_head.endswith(suffix) and len(bare_head) > len(suffix) + 1:
+            bare_head = bare_head[:-len(suffix)]
+            break
+    if label in WOMEN or head in WOMEN or head in FEM_WORDS or head.endswith('ة') \
+            or bare_head.endswith('ة') or bare_head in FEM_WORDS:
         return 'f'
     return 'm'
 
