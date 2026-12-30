@@ -48,6 +48,7 @@ TESTS=(
     count_noun_test
     order_declared_test
     lesson_number_test
+    order_float_test
     progress_count_test
     merge_noday_test
     two_tab_test

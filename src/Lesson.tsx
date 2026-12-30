@@ -6,6 +6,7 @@ import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { playWordAudio } from './wordAudio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
 import { Bar } from './motion';
+import { acceptedOrders } from './order';
 import { fmt, glossPlain } from './ar';
 import { sameEnglish, sameGloss } from './meaning';
 import { Mixed } from './bidi';
@@ -69,7 +70,7 @@ export function buildExercises(lesson: Lesson): Ex[] {
         const right = askEn ? glossPlain(w.ar) : w.en;
         return { kind, word: w, options: o, answer: o.indexOf(right), askEn } as Ex;
     };
-    const arr = (w: any): Ex => ({ kind: 'arrange', word: w, tokens: shuffle(tokens(w.ex_en), seed + w.en.length), answer: w.ex_en, accept: Array.isArray(w.ex_en_alt) ? w.ex_en_alt : [], sentenceAr: w.ex_ar });
+    const arr = (w: any): Ex => ({ kind: 'arrange', word: w, tokens: shuffle(tokens(w.ex_en), seed + w.en.length), answer: w.ex_en, accept: acceptedOrders(w), sentenceAr: w.ex_ar });
 
     // One item per word, and never the same word twice. pick() used to wrap with
     // `i % words.length`, so a lesson of seven words asked its first word at item 1
