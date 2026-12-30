@@ -545,6 +545,13 @@ The walker reads a screen and presses by position. `تحقق` and `التالي`
 On 30 December that produced a false report of a teaching fault in the word-order row, and
 the app was right. A probe must read the screen, then press, never the other way round.
 
+The same shape bit the boot guard: an `onerror` attribute on the module script does not
+survive the build - rolldown rewrites that tag and drops it - so a guard written that way
+would exist in source and never run. Only grepping the built `dist/index.html` showed it.
+The guard that works is a capture-phase `error` listener on window, proved by blocking the
+bundle request and reading the card: it appears at once, and a learner with a working
+connection sees no card at all.
+
 The conversation row withholds its answer on a miss on purpose: printing the transcript
 quote turns a listening question into a reading question, and a learner could pass the
 retry without listening. Every other row reveals. Do not "fix" that into consistency.

@@ -150,8 +150,48 @@
           if (root.childElementCount) { mo.disconnect(); done(); }
         });
         mo.observe(root, { childList: true });
+
+        // The bundle can fail to arrive and then nothing in React can help, because
+        // nothing in React is running: a first request for a freshly deployed asset
+        // returns 502, and the page sat on this splash forever - readyState "complete",
+        // #root empty, no error, no retry. Watched for two minutes on 30 December, and a
+        // reload fixed it with the learner's progress intact. So the failure is handled
+        // here, before React, by the only code that is certain to be there.
+        var failed = false;
+        window.__fmBootFail = function () {
+          if (failed || root.childElementCount) return;
+          failed = true;
+          if (mo) mo.disconnect();
+          el.setAttribute('role', 'alert');
+          el.innerHTML =
+            '<div style="display:grid;justify-items:center;gap:14px;max-width:86vw;text-align:center;' +
+            'font-family:Readex Pro,Cairo,system-ui,sans-serif">' +
+            '<div style="font-size:19px;font-weight:600;color:#0F172A" dir="rtl">تعذّر تحميل التطبيق</div>' +
+            '<div style="font-size:14px;line-height:1.7;color:#475569" dir="rtl">' +
+            'يبدو أن الاتصال انقطع أثناء التحميل. تقدّمك محفوظ.' +
+            '</div>' +
+            '<button type="button" id="fm-retry" style="margin-top:4px;border:0;border-radius:12px;' +
+            'padding:12px 26px;font:inherit;font-size:15px;font-weight:600;color:#fff;background:#3560E0;' +
+            'cursor:pointer" dir="rtl">حاول تاني</button>' +
+            '</div>';
+          var b = document.getElementById('fm-retry');
+          if (b) b.addEventListener('click', function () { window.location.reload(); });
+        };
+        // The onerror attribute on the module tag does not survive the build - rolldown rewrites
+        // that tag and drops the attribute, checked in dist/index.html - so the failure is caught
+        // in the capture phase instead, which sees a resource error for the script element.
+        window.addEventListener('error', function (e) {
+          var t = e && e.target;
+          if (t && t.tagName === 'SCRIPT') window.__fmBootFail();
+        }, true);
+        // A slow connection is not a failure: eight seconds is longer than this app has
+        // ever taken to paint, and the message is a message, not a loop - one clear card
+        // and a button, never an automatic retry that flickers under the learner.
+        setTimeout(function () {
+          if (!root.childElementCount) window.__fmBootFail();
+        }, 8000);
       })();
     </script>
-    <script type="module" src="/src/main.tsx"></script>
+    <script type="module" src="/src/main.tsx" onerror="window.__fmBootFail && window.__fmBootFail()"></script>
   </body>
 </html>
