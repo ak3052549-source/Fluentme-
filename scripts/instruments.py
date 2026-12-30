@@ -37,6 +37,8 @@ INSTRUMENTS = [
      'it cannot judge whether the key is the right answer, only whether it matches the verdict and is a sentence'),
     ('key_grounded_scan', 'candidate', ['python3', 'scripts/key_grounded_scan.py'],
      'the quote test proves the reveal line is in the clip and cannot judge whether it answers the question; the key-word test is a candidate, so a paraphrase is reported until a reader clears it'),
+    ('exam_composition_scan', 'candidate', ['python3', 'scripts/exam_composition_scan.py'],
+     'it maps a grammar item to a point by the sentences in its options, so an item rewritten away from its exercise is unmapped and reported as unmapped rather than assigned'),
     ('distractor_grounded_scan', 'candidate', ['python3', 'scripts/distractor_grounded_scan.py'],
      'it reports a distractor the answering line names, not one the line supports: a negated mention counts, and a synonym is missed'),
     ('key_reveal_scan', 'candidate', ['node', 'scripts/key_reveal_scan.cjs'],
