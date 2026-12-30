@@ -1,0 +1,12 @@
+# Rows the participant scan flagged, read against the clip, the cast and the on-screen label,
+# and found correct. dialogue	item	reason
+D131	1	the label reads «موظفة البنك» and she is the one advising on savings: the person is right, "adviser" describes her
+D131	2	same dialogue and same person as item 1
+D131	3	same dialogue and same person as item 1
+D131	13	same dialogue: the customer is Nadia, who is addressed by name in the stem
+D187	1	the label is رامي and he runs the session: he asks about the shoulder and gives the modification, so "the instructor" is the person the scene shows
+D187	2	same dialogue and same person as item 1
+D187	12	same dialogue and same person as item 1
+D188	2	same dialogue and same person as item 1
+D188	13	same dialogue and same person as item 1
+D182	13	the label is مريم and she gives the diagnosis and the exercise: "the clinician" is the person the scene shows

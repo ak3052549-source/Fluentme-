@@ -18,9 +18,9 @@ const ROLE_WORDS = {
   manager: ['مدير', 'مديرة', 'مسؤول', 'مسؤولة'], customer: ['عميل', 'زبون', 'زبونة'],
   editor: ['محرّر', 'محررة', 'التحرير'], chair: ['رئيس', 'رئيسة', 'مدير', 'مديرة'], inspector: ['مفتش', 'مفتشة'],
   neighbour: ['جار', 'جارة'], director: ['مخرج', 'مدير'], guest: ['ضيف', 'ضيفة'],
-  reviewer: ['مراجع', 'مراجعة'], agent: ['وكيل', 'مندوب'], instructor: ['مدرّب', 'معلّم', 'أستاذ'],
-  clerk: ['موظف', 'موظفة'], minister: ['وزير', 'وزيرة'], adviser: ['مستشار', 'مستشارة'],
-  teacher: ['معلّم', 'معلّمة', 'أستاذ', 'أستاذة'], student: ['طالب', 'طالبة', 'متعلّم', 'متعلّمة'],
+  reviewer: ['مراجع', 'مراجعة'], agent: ['وكيل', 'مندوب', 'وسيط', 'وسيطة'], instructor: ['مدرّب', 'معلّم', 'أستاذ'],
+  clerk: ['موظف', 'موظفة', 'كاتب', 'كاتبة'], minister: ['وزير', 'وزيرة'], adviser: ['مستشار', 'مستشارة'],
+  teacher: ['معلّم', 'معلّمة', 'أستاذ', 'أستاذة', 'مدرّس', 'مدرّسة'], student: ['طالب', 'طالبة', 'متعلّم', 'متعلّمة', 'تلميذ', 'تلميذة'],
   shopkeeper: ['بائع', 'صاحب'], doctor: ['طبيب', 'طبيبة'], clinician: ['طبيب', 'طبيبة', 'معالج', 'معالجة'],
   nurse: ['ممرض', 'ممرضة'], patient: ['مريض', 'مريضة'],
   secretary: ['سكرتير', 'سكرتيرة'], driver: ['سائق'], waiter: ['نادل'], guide: ['مرشد'],
@@ -68,19 +68,22 @@ function loadRoles() {
 }
 
 const lines = {};
+// The scene line is on screen with the clip, and it names who is who: D215's label is رانيا
+// and فادي while the scene says مدير, so the director is established without being labelled.
+const scenes = {};
 for (const f of fs.readdirSync('src/data')) {
   if (!f.endsWith('dialogues.ts')) continue;
   const t = fs.readFileSync(path.join('src/data', f), 'utf8');
   const m = t.match(/=\s*(\[[\s\S]*\])\s*;?\s*$/);
   if (!m) continue;
   let a; try { a = JSON.parse(m[1]); } catch (e) { continue; }
-  for (const d of a) if (d && d.id && d.lines) lines[d.id] = d.lines;
+  for (const d of a) if (d && d.id && d.lines) { lines[d.id] = d.lines; if (d.scene_ar) scenes[d.id] = d.scene_ar; }
 }
 try {
   const c = fs.readFileSync('src/data/core.ts', 'utf8');
   const j = c.slice(c.indexOf('{'));
   const core = JSON.parse(j.slice(0, j.lastIndexOf('}') + 1));
-  for (const d of (core.dialogues || [])) if (d && d.id && d.lines) lines[d.id] = d.lines;
+  for (const d of (core.dialogues || [])) if (d && d.id && d.lines) { lines[d.id] = d.lines; if (d.scene_ar) scenes[d.id] = d.scene_ar; }
 } catch (e) {}
 
 const cast = {};
@@ -128,6 +131,16 @@ function resolveDialogue(rec) {
   }
   return null;
 }
+
+// Rows read by hand and found correct, with the reason, so a judgement is never a silent pass.
+const cleared = new Set();
+try {
+  for (const row of require('fs').readFileSync('docs/participant-cleared.tsv', 'utf8').split('\n')) {
+    if (!row.trim() || row.startsWith('#')) continue;
+    const c = row.split('\t');
+    if (c.length >= 2) cleared.add(c[0].trim() + ':' + c[1].trim());
+  }
+} catch (e) { /* no cleared list yet */ }
 
 const items = loadListening().concat(loadExams());
 const flagged = [];
@@ -180,12 +193,30 @@ for (const rec of items) {
   const learner = speakers.some((s) => s.label === 'أنت');
   // Which of the named participants is actually in the clip?
   const missing = [];
+  // An option that names somebody the clip does not have is a distractor, and distractors are
+  // allowed: "The theatre that hosted it" is a wrong answer, not a fault. What is not allowed is
+  // every option naming the same person the clip never mentions - that was B2U32 item 11, where
+  // the stem was fine and all four options said "the man" over a clip with two women. So an
+  // option-sourced name counts only when every option carries it.
+  const optNames = named.filter((n) => n.from === 'option');
+  const optAll = optNames.length > 0 && (rec.it.options || []).every((o) => {
+    const t = String(o || '');
+    return optNames.some((n) => new RegExp('\\b' + n.word + 's?\\b', 'i').test(t));
+  });
   for (const n of named) {
+    if (n.from === 'option' && !optAll) continue;
     if (n.kind === 'name') {
       if (!speakers.some((s) => s.label === n.word)) missing.push(n.word);
     } else if (n.kind === 'role') {
       if (learner) continue;
-      if (!speakers.some((s) => (n.ar || []).some((a) => bare(s.label).includes(bare(a))))) missing.push(n.word);
+      const scene = bare(scenes[did] || '');
+      // The clip itself may name the role without labelling it: D216's chair is "the chair's
+      // admission" at line 12, D115's driver is "the van driver" at line 1, and D107's nurse
+      // says "A nurse" at line 8. A stem that names a person the clip mentions is sound.
+      const said = ((lines[did] || []).map((l) => String(l.en || '')).join(' ')).toLowerCase();
+      if (new RegExp('\\b' + n.word.toLowerCase() + 's?\\b').test(said)) continue;
+      if (!speakers.some((s) => (n.ar || []).some((a) => bare(s.label).includes(bare(a)))) &&
+          !(n.ar || []).some((a) => a && scene.includes(bare(a)))) missing.push(n.word);
     } else {
       // The question is not whether a man is in the clip - it is whether the person the
       // stem names is the one whose line the key rests on. B2U34 item 11 asked what «the
@@ -213,7 +244,7 @@ for (const rec of items) {
       if (!sexes.includes(n.gender)) missing.push(n.word + (quoted.length ? ' (key line spoken by ' + quoted.join(',') + ')' : ''));
     }
   }
-  if (missing.length) flagged.push({ did, where: rec.where, n: rec.n, stem, named: named.map((x) => x.word), missing, speakers });
+  if (missing.length && !cleared.has(did + ':' + rec.n)) flagged.push({ did, where: rec.where, n: rec.n, stem, named: named.map((x) => x.word), missing, speakers });
 }
 const out = { items: items.length, participantStems: withParticipant, flagged: flagged.length, rows: flagged };
 if (process.argv.includes('--quiet')) {

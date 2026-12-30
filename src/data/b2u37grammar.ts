@@ -292,12 +292,12 @@ export const B2U37_GRAMMAR = [
                     "kind": "choice",
                     "q": "Which sentence is correct?",
                     "options": [
-                        "She said the inspection start at nine on Monday.",
-                        "She said the inspection started at nine on Monday.",
-                        "She said the inspection starting at nine on Monday.",
-                        "She said the inspection will start at nine on Monday."
+                        "She said the inspection starts at eight on Thursday.",
+                        "She said the inspection started at eight on Thursday.",
+                        "She said the inspection start at eight on Thursday.",
+                        "She said the inspection will start at eight on Thursday."
                     ],
-                    "answer": 2,
+                    "answer": 0,
                     "why": "A timetable that still stands is reported in the present."
                 },
                 {
