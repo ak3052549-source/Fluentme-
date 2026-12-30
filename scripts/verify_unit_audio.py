@@ -780,21 +780,22 @@ def _bare_verdict(d, name, info, entry, EXC):
     heard = entry.get('bare')
     if heard is None or entry.get('bare_sha') != _sha(_bare_path(d, name)):
         return None, 'no reading of the clip itself: nothing here judges what the learner hears', None
-    check = _spelling(_numbers(_times(heard)))
-    if ' ' in info['text'].strip():
-        check = check.replace('-', ' ')
-    else:
-        check = _compound_text(check)
-    ok, note = phon_close(info['text'], check)
-    if ok:
-        return True, note, heard
+    # Strict, and not the phoneme comparison. phon_close allows a split, a join and one phoneme of slack,
+    # which is a reasonable tolerance for a line where the surrounding words anchor the alignment. On a
+    # single word it absorbed another word: B2U1-10-natural's own reading is "Is this vicious?" and
+    # "suspicious" passed it. A bare reading is right when it is the word, after folding case and
+    # punctuation, and wrong otherwise. One allowance, and it is the article the recogniser puts in front
+    # of a slow onset ("A consistent."): a leading a/an/the is set aside and said out loud. Every other
+    # extra word is a fault, because it is a word the clip does not say.
+    want, got = _letters(info['text']), _letters(heard)
+    if got == want:
+        return True, None, heard
+    if re.sub(r'^(?:a|an|the)(?=[a-z])', '', got) == want:
+        return True, 'leading article set aside: the clip reads %r' % heard, heard
     exc = EXC.get(name)
     if exc and norm(exc[1]) == norm(info['text']) and norm(exc[2]) == norm(heard):
         return True, 'recorded exception (%s): %s' % (exc[3], exc[4]), heard
     return False, 'the clip itself says %r, not %r' % (heard, info['text']), heard
-
-
-_WORD_VOICES = {}
 
 
 def _word_voice(d, name):
@@ -822,20 +823,13 @@ def _word_voice(d, name):
     return _WORD_VOICES[unit].get(name)
 
 
-def _log_rescue(unit, name, word, heard, sha, why):
-    """Every clip the synthesis rule saves, as a list to read rather than a counter.
+def _letters(t):
+    """A transcript reduced to its letters: case, punctuation, spaces and hyphens folded away.
 
-    A handful of rescues across unrelated words is the recogniser. A cluster - the same leading syllable
-    or onset shape, several clips, one speaker or one word class - is the synthesiser making that sound,
-    which means the learner hears it too and the rule would hide a real fault once per affected word.
+    A bare word is compared on its letters alone, so "Suspicious." and "suspicious" are the same reading
+    and "semi final" is the compound "semi-final".
     """
-    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                        'audio', 'word-asr-rescues.tsv')
-    new = not os.path.exists(path)
-    with open(path, 'a', encoding='utf-8') as fh:
-        if new:
-            fh.write('# unit\tclip\tword\treading rescued\tsha256\twhy\n')
-        fh.write('%s\t%s\t%s\t%s\t%s\t%s\n' % (unit, name, word, heard, sha, why))
+    return re.sub(r'[^a-z]', '', (t or '').lower())
 
 
 def _bare_path(d, name):
@@ -915,7 +909,6 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
                 ok, note = True, ('synthesis match: the clip is the synthesiser\'s own output '
                                   'for this line (%s), so the reading differs, not the voice' % why)
         bare_failed = False
-        rescued = False
         b_heard = None
         if slot in ('natural', 'slow'):
             b_ok, b_note, b_heard = _bare_verdict(d, name, info, entry, EXC)
@@ -923,32 +916,15 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
                 pending.append(name + ' (the clip itself has not been read)')
                 continue
             if not b_ok:
-                # The carrier passed and the clip did not: the clip is the one that ships.
+                # The carrier passed and the clip did not: the clip is the one that ships. No synthesis
+                # comparison here, and that is deliberate. For a dialogue line the synthesiser's own output
+                # is an independent take on a clip that may have been spliced. For a word clip the clip IS
+                # that take, so the comparison always matches and would rescue every reading, including
+                # "Is this vicious?" for "suspicious" - which it did, and which is why this rule is strict.
                 ok, note, bare_failed = False, b_note, True
-                # Positive evidence only, the rule the dialogue lines already use: if the clip is the
-                # synthesiser's own output for this word, the reading is wrong, not the voice. A clip that
-                # carries a real extra sound is not the synthesis of the word, and keeps its fault.
-                bp = _bare_path(d, name)
-                voice = _word_voice(d, name)
-                if not voice:
-                    note = note + ' (no recorded voice for this word clip, so the synthesis comparison ' \
-                                  'could not run and the fault stands)'
-                else:
-                    # The generator's own speeds: 1.0 natural, 0.78 slow (generate_unit_audio.py's
-                    # --slow default). At 1.0 a slow clip differs in length from the fresh take, so the
-                    # comparison could not run on any slow clip and every one of them kept its fault.
-                    speed = 0.78 if info['slot'] == 'slow' else 1.0
-                    same, corr, why = same_as_synthesis(bp, info['text'], name, voice=voice, speed=speed)
-                    if same:
-                        ok, note, bare_failed = True, (
-                            'synthesis match: the clip is the synthesiser\'s own output for this word (%s), '
-                            'so the reading differs, not the voice' % why), False
-                        rescued = True
-                        _log_rescue(os.path.basename(d).upper(), name, info['text'], b_heard,
-                                    _sha(bp), why)
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))
-        if ok and note and not rescued:
+        if ok and note:
             # A synthesis match is positive evidence that the clip is right, not a tolerance spent on a
             # reading: it is listed in audio/word-asr-rescues.tsv with its correlation, and an allowance
             # row for it would claim a phoneme difference that does not exist.
@@ -973,6 +949,12 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
     print('%s: checked %d clips, skipped %d, mismatches %d%s'
           % (os.path.basename(d), len(rows), skipped, len(fails),
              '' if not pending else ', %d not transcribed yet' % len(pending)))
+    # Three numbers, not one: a clip that passed only after the small.en re-hear is not the same as one
+    # that passed its first read, and a clip that failed both reads is the only one that is a candidate
+    # for a real fault. The count of re-heard passes is also the measure of what a cheaper first read costs.
+    wide_pass = sum(1 for r in rows if r[4] == 'wide' and r[2])
+    print('%s: %d clip(s) passed only after the small.en re-hear'
+          % (os.path.basename(d), wide_pass))
     if compare and rows:
         old_pass = sum(1 for r in rows if r[1])
         new_pass = len(rows) - len(fails)

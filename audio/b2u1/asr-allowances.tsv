@@ -1,2 +1,5 @@
 unit	clip	expected	heard	phonemes	why
+B2U1	B2U1-20-natural.mp3	thewordissetback	thewordissetback	word split or stress only, 0 phoneme(s): 'sˈɛtbæk' vs 'sˈɛt bˈæk'	word; notation; the recogniser, not the voice
+B2U1	B2U1-20-slow.mp3	thewordissetback	thewordissetback	word split or stress only, 0 phoneme(s): 'sˈɛtbæk' vs 'sˈɛt bˈæk'	word; notation; the recogniser, not the voice
+B2U1	B2U1S-28-sentence.mp3	couldyouchecktheroomsavailabilityforfridayafternoon	couldyouchecktheroomsavailabilityforfridayafternoon	words 5-6 joined: 'ɹˈuːm' + 'ɪz' vs 'ɹˈuːmz', 1 phoneme(s)	word; notation; the recogniser, not the voice
 B2U1	D97-21-A.mp3	All right. I thought I might have overlooked a separate charge.	Alright, I thought I might have overlooked a separate charge.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
