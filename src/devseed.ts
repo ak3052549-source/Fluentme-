@@ -11,7 +11,10 @@ import { Progress, dayKey, today } from './progress';
 import { buildLessons } from './Lesson';
 import { D } from './data';
 
-const SEED_ON = false;
+// True in a development build, false in the source that ships. It was a bare `false`,
+// which meant ?seed= silently did nothing anywhere - and a seed that does nothing is how
+// the failure screens stopped being looked at. A dev build can seed; a shipped one cannot.
+const SEED_ON = (import.meta as any).env ? (import.meta as any).env.DEV === true : false;
 // The preview runs the app inside a frame whose URL cannot carry a query, so a
 // throwaway build names the state here instead.
 const SEED_STATE: SeedState | null = null;

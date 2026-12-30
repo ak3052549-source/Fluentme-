@@ -4,7 +4,7 @@ export const B2U27_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The tenth show is as tight as the first because of ___.",
+        "prompt": "Doing the same thing again until the tenth show is as tight as the first is ___.",
         "options": [
             "Repetition",
             "Tension",
@@ -12,7 +12,7 @@ export const B2U27_EXAM = [
             "Scenery"
         ],
         "answer": 0,
-        "why": "Repetition is doing it again until the tenth time is the same as the first, which is what the sentence names."
+        "why": "Repetition is doing it again until the tenth time is the same as the first - the sentence now names that sense instead of leaving it to be inferred."
     },
     {
         "kind": "word",

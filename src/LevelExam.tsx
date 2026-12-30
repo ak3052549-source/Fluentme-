@@ -310,6 +310,15 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
                             );
                         })}
                     </div>
+                    {wrong.length === 0 && (
+                        <div className="fm-bigcard">
+                            {/* Four section scores and nothing else reads as if nothing
+                                happened. One line is enough: the learner who got everything
+                                right has nothing to look through, and a card would be a
+                                list of nothing. */}
+                            <p className="fm-dim">لم تخطئ في أي سؤال.</p>
+                        </div>
+                    )}
                     {wrong.length > 0 && (
                         <div className="fm-bigcard">
                             <h3 className="fm-bigh">ما أخطأت فيه</h3>
