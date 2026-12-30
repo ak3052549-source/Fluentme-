@@ -114,11 +114,105 @@ let memoryStamp = 0;
 // every screen while it does not.
 let lastSaveOk = true;
 
+// A place written by another tab must not be overwritten by this one's older picture.
+//
+// The store is one object and save() used to write the whole of it from the copy this tab had
+// loaded, so with two tabs open the older one won its next write and silently replaced everything
+// the other had done. Both writes succeed, so no banner appears: the walker lost twenty lesson
+// records it had played and been paid for on 30 December, and no save ever failed.
+//
+// Two rules, and they are different on purpose:
+//
+//  - Records that only accumulate are UNIONED. A lesson, a unit, a step, a heard word, an SRS
+//    entry, a day's pay, a level - none of them can be taken back by another tab, so the union of
+//    two copies is always right and neither tab can lose the other's work.
+//  - Counters take the MAX, not the sum. xp and streak are not sets: summing them pays twice for
+//    work one tab inherited from the other, and no base is stored to tell you which. Max can lose
+//    a little xp when two tabs each earned some, which is the trade: a learner who loses twenty
+//    points is annoyed, a learner whose xp doubles has a corrupted account. Do not "fix" this into
+//    a sum.
+//
+// The merge is idempotent and order-independent: merging the same two copies twice, or in the
+// other order, gives the same store.
+const UNIONED = ['lessons', 'units', 'steps', 'heard', 'seen', 'weak', 'srs', 'days', 'paid', 'levels',
+    'exams', 'left', 'lessonsRunning'] as const;
+
+function laterDay(a?: string, b?: string): string {
+    if (!a) return b || '';
+    if (!b) return a;
+    const da = Date.parse(a);
+    const db = Date.parse(b);
+    if (Number.isNaN(da) || Number.isNaN(db)) return String(a) >= String(b) ? a : b;
+    return db > da ? b : a;
+}
+
+export function mergeProgress(a: Progress, b: Progress): Progress {
+    const out: any = { ...blank, ...a };
+    for (const k of UNIONED) {
+        const left: any = (a as any)[k] || {};
+        const right: any = (b as any)[k] || {};
+        // Keys are written in sorted order so two merges of the same copies produce byte-identical
+        // stores: the test compares the whole object, and a store that shuffles its keys on every
+        // save would also rewrite the file for nothing.
+        const m: any = {};
+        for (const key of Array.from(new Set([...Object.keys(left), ...Object.keys(right)])).sort()) {
+            const cur = left[key];
+            const nxt = right[key];
+            if (cur === undefined) {
+                m[key] = nxt;
+                continue;
+            }
+            if (nxt === undefined) {
+                m[key] = cur;
+                continue;
+            }
+            if (typeof cur === 'boolean' || typeof nxt === 'boolean') {
+                m[key] = !!(cur || nxt);
+                continue;
+            }
+            const cd = cur && cur.day;
+            const nd = nxt && nxt.day;
+            if (nd && (!cd || laterDay(String(cd), String(nd)) === nd)) m[key] = nxt;
+        }
+        out[k] = m;
+    }
+    out.xp = Math.max(Number(a.xp) || 0, Number(b.xp) || 0);
+    out.streak = Math.max(Number(a.streak) || 0, Number(b.streak) || 0);
+    out.placed = !!(a.placed || b.placed);
+    out.placement = a.placement || b.placement || '';
+    out.start = a.start || b.start || '';
+    out.lastDay = laterDay(a.lastDay, b.lastDay);
+    return out as Progress;
+}
+
+function readStored(): Progress | null {
+    try {
+        const raw = window.localStorage.getItem(KEY);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        const obj = parsed && parsed.v === STORAGE_VERSION && parsed.p ? parsed.p : parsed;
+        return { ...blank, ...obj };
+    } catch {
+        return null;
+    }
+}
+
+let lastWrite: Progress | null = null;
+
+// What was actually written: the merge of this tab's copy and whatever was in storage. The caller
+// adopts it, so the tab's own state is the merged one rather than the copy it started from.
+export function savedPlace(): Progress | null {
+    return lastWrite;
+}
+
 export function save(p: Progress): boolean {
-    memory = p;
+    const onDisk = readStored();
+    const merged = onDisk ? mergeProgress(onDisk, p) : p;
+    memory = merged;
+    lastWrite = merged;
     memoryStamp = Date.now();
     try {
-        window.localStorage.setItem(KEY, JSON.stringify({ v: STORAGE_VERSION, p }));
+        window.localStorage.setItem(KEY, JSON.stringify({ v: STORAGE_VERSION, p: merged }));
         window.localStorage.setItem(KEY + '.at', String(memoryStamp));
         lastSaveOk = true;
     } catch (e) {
@@ -126,6 +220,27 @@ export function save(p: Progress): boolean {
         lastSaveOk = false;
     }
     return lastSaveOk;
+}
+
+// Another tab wrote. Adopt the union, and do not write back from here: a listener that writes on
+// every event turns two tabs into a ping-pong of saves.
+export function watchStorage(onMerged: (p: Progress) => void): () => void {
+    const handler = (e: StorageEvent) => {
+        if (e.key !== KEY || !e.newValue) return;
+        try {
+            const parsed = JSON.parse(e.newValue);
+            const incoming = parsed && parsed.v === STORAGE_VERSION && parsed.p ? parsed.p : parsed;
+            const base = memory || lastWrite || { ...blank };
+            const merged = mergeProgress(base, { ...blank, ...incoming });
+            memory = merged;
+            lastWrite = merged;
+            onMerged(merged);
+        } catch {
+            /* an unreadable write from another tab is not this tab's to fix */
+        }
+    };
+    window.addEventListener('storage', handler as any);
+    return () => window.removeEventListener('storage', handler as any);
 }
 
 export function saveOk(): boolean {

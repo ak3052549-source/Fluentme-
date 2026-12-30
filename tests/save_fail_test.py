@@ -37,7 +37,13 @@ def main():
     if 'export function saveOk' not in progress:
         fails.append('progress.ts: nothing exposes the last save result')
 
-    if 'setSaveFail(!save(next))' not in app:
+    # commit() must take the banner from the write's own answer. It used to be a single expression,
+    # setSaveFail(!save(next)); it now saves into a local so the merged place can be adopted, so the
+    # check reads the shape rather than the exact string: a save(next) in commit(), and a
+    # setSaveFail(!...) beside it. A string match would fail the day the call is split for any
+    # reason, which is what happened on 30 December when the merge landed.
+    commit = app.split('function commit(', 1)[1].split('function ', 1)[0] if 'function commit(' in app else ''
+    if 'save(next)' not in commit or 'setSaveFail(!' not in commit:
         fails.append('App.tsx: commit() does not set the banner from the write result')
     n = len(re.findall(r'\{saveBanner\}', app))
     if n < 3:

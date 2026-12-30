@@ -8,6 +8,7 @@ import { wordById } from './types';
 import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
+import { savedPlace, watchStorage } from './progress';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar, levelState } from './LevelBar';
 import { UnitList } from './UnitList';
@@ -402,6 +403,10 @@ export function App() {
         const n = unitIds.indexOf(u);
         return n <= 0 || !!fin[unitIds[n - 1]];
     };
+    // A second tab writing is not a reason to overwrite it: the storage event hands this tab the
+    // union and this tab adopts it without writing back.
+    useEffect(() => watchStorage((np) => setP(np)), []);
+
     const rev = useReveal<HTMLDivElement>();
 
     // A phone's back button must walk out of the app, not out of the browser.
@@ -435,11 +440,15 @@ export function App() {
 
     function commit(next: Progress) {
         writePlace(next);
-        setP(next);
+        // save() merges with whatever another tab has written, so the tab adopts the merged place
+        // rather than the copy it started from - otherwise this tab keeps its stale picture in
+        // memory and overwrites the other tab's work on its next write.
+        const landed = save(next);
+        setP(savedPlace() || next);
         // The banner is set from the write's own answer, not from a guess about
         // storage: if the browser refused the save, the learner is told now, while
         // the work is still on screen, and told what to do about it.
-        setSaveFail(!save(next));
+        setSaveFail(!landed);
     }
 
     function finishLesson(correct: number, total: number, returned: string[] = []) {

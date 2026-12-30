@@ -30,6 +30,12 @@ export function Drill({ unitId, onExit, onDone, onWord, autoPlay }: { unitId: st
     // The training plays the whole unit in one file, so reaching its end is what
     // "listened to all of them" means - and it is what completes the words row.
     const finished = useRef(false);
+    // The row has no completion beat of its own: the audio ends, onDone fires, and App credits the
+    // words and closes the screen, so the last word went straight into the grammar row with nothing
+    // saying the six and a half minutes counted. Five units in a row read that way to the walker
+    // (C1 U12 to U16) and it is the row a learner spends the most time in. The card is the same
+    // beat the grammar row gives (GrammarRun.tsx): what was done, in one line, and a «تم» to leave.
+    const [ended, setEnded] = useState(false);
     const [playing, setPlaying] = useState(false);
     const [t, setT] = useState(0);
     const [started, setStarted] = useState(false);
@@ -124,6 +130,28 @@ export function Drill({ unitId, onExit, onDone, onWord, autoPlay }: { unitId: st
     const pct = drill.duration > 0 ? Math.min(100, Math.round((t / drill.duration) * 100)) : 0;
     const mmss = (s: number) => fmt(Math.floor(s / 60)) + ':' + pad2(Math.floor(s % 60));
 
+    if (ended) {
+        return (
+            <div className="fm-screen fm-fill">
+                <div className="fm-screentop">
+                    <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
+                    <div className="fm-screentop-txt">
+                        <p className="fm-kicker">تدريب الكلمات</p>
+                        <h2 className="fm-screenh"><TitleText text={unit.title_ar || unitId} /></h2>
+                    </div>
+                </div>
+                <div className="fm-body">
+                    <div className="fm-bigcard fm-center">
+                        <div className="fm-big" style={{ color: 'var(--sage)' }}><Icon name="star" /></div>
+                        <h2 className="fm-bigh">{fmt(words.length)} كلمة</h2>
+                        <p className="fm-dim">النقطة تمّت. ستعود الكلمات في المراجعة.</p>
+                        <button type="button" className="fm-cta" onClick={() => { if (onDone) onDone(); else onExit(); }}>تم</button>
+                    </div>
+                </div>
+            </div>
+        );
+    }
+
     return (
         <div className="fm-screen fm-fill">
             <div className="fm-screentop">
@@ -184,7 +212,7 @@ export function Drill({ unitId, onExit, onDone, onWord, autoPlay }: { unitId: st
                         setT(drill.duration);
                         if (!finished.current) {
                             finished.current = true;
-                            if (onDone) onDone();
+                            setEnded(true);
                         }
                     }}
                     onTimeUpdate={(e) => setT((e.target as HTMLAudioElement).currentTime)}
