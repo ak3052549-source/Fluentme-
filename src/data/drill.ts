@@ -2952,7 +2952,7 @@ export const DRILL: Record<string, DrillUnit> = {
         ],
     },
     C1U10: {
-        duration: 362.05,
+        duration: 362.87,
         entries: [
             { i: 1, id: "C1U10-1", start: 0.0 },
             { i: 2, id: "C1U10-2", start: 10.99 },
@@ -2987,8 +2987,8 @@ export const DRILL: Record<string, DrillUnit> = {
             { i: 31, id: "C1U10-31", start: 313.32 },
             { i: 32, id: "C1U10-32", start: 323.38 },
             { i: 33, id: "C1U10-33", start: 333.0 },
-            { i: 34, id: "C1U10-34", start: 343.93 },
-            { i: 35, id: "C1U10-35", start: 353.25 },
+            { i: 34, id: "C1U10-34", start: 344.75 },
+            { i: 35, id: "C1U10-35", start: 354.07 },
         ],
     },
     C1U11: {

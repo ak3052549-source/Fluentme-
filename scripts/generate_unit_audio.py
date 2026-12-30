@@ -60,12 +60,21 @@ def english_pos(pos):
 
 
 def bank_words(unit):
+    # Every level's bank, not just the ones index.ts imports eagerly. A level's words arrive as a chunk
+    # at runtime, so compiling index.ts alone holds A1 and whatever else is eager - and the run then
+    # reports "0 clips for 0 words" and exits 0, which reads like success. indexAll.ts merges every bank
+    # at import time and exists for exactly this: a check must not pass on A1 alone.
+    entry = 'src/data/indexAll.ts' if os.path.exists(os.path.join(ROOT, 'src/data/indexAll.ts')) else 'src/data/index.ts'
+    stem = 'indexAll' if entry.endswith('indexAll.ts') else 'index'
     subprocess.run(['rm', '-rf', DATA], check=False)
-    subprocess.run(['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', DATA,
+    subprocess.run(['npx', 'tsc', entry, '--ignoreConfig', '--outDir', DATA,
                     '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck',
                     '--esModuleInterop'], cwd=ROOT, capture_output=True)
-    base = DATA + '/data' if os.path.exists(DATA + '/data/index.js') else DATA
-    node = ("const {D,VOCAB}=require(process.argv[1]+'/index.js');"
+    # tsc puts the module beside its imports when there is no rootDir: DATA/<stem>.js or DATA/data/<stem>.js.
+    base = DATA + '/data' if os.path.exists(os.path.join(DATA, 'data', stem + '.js')) else DATA
+    if not os.path.exists(os.path.join(base, stem + '.js')):
+        raise SystemExit('could not find %s.js under %s - the bank did not compile' % (stem, base))
+    node = ("const {D,VOCAB}=require(process.argv[1]+'/%s.js');" % stem +
             "const u=D.units.find(x=>x.id===process.argv[2]);"
             "const ws=(u.vocab_ids||[]).map(i=>VOCAB.find(x=>x.id===i)).filter(Boolean);"
             "console.log(JSON.stringify(ws.map(w=>({id:w.id,en:w.en,ar:w.ar,ex:w.ex_en,pos:w.pos}))));")

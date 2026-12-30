@@ -12,6 +12,11 @@ export const NEAR_SYNONYM_PAIRS: string[][] = [
     // C1U28, found by walking unit 28 lesson 1 item 5 on 30 December: «اختر المعنى قاتل» offered
     // lethal, deadly, poor and blue and keyed deadly.
     ['deadly', 'lethal'],
+    // Unit 28's exam item 3, found by walking on 30 December: «The storm was ___» answered devastating
+    // against key destructive, and both fit. WordNet does not put these in one synset - devastating is
+    // «making light of» as well as «causing destruction» - so the generated list does not hold them and
+    // this one is by hand.
+    ['devastating', 'destructive'],
 ];
 
 const INDEX = new Map<string, Set<string>>();
