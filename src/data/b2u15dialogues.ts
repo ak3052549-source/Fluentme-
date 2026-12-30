@@ -91,7 +91,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Build in a second seal on the next model. For this one, put in a rubber strip.",
-                "ar": "ابنِ حشوة ثانية في النموذج القادم. ولهذا النموذج، ضع شريطًا مطاطيًا."
+                "ar": "ابني حشوة ثانية في النموذج القادم. ولهذا النموذج، ضعي شريطًا مطاطيًا."
             },
             {
                 "who": "B",
@@ -101,7 +101,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Page three of the manual is wrong, and the manual is four pages. Write the strip in.",
-                "ar": "الصفحة الثالثة من الدليل خطأ، والدليل أربع صفحات. اكتب الشريط فيها."
+                "ar": "الصفحة الثالثة من الدليل خطأ، والدليل أربع صفحات. اكتبي الشريط فيها."
             },
             {
                 "who": "B",
