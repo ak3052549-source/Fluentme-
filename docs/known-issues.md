@@ -235,3 +235,23 @@ moment*, so on a reload every record for an unloaded level looked stale, and the
 the loss down: C1 unit 5's five finished nodes vanished from the count while their rows still read
 done. `unitsWithWords()` now answers which units are readable, and a record for any other unit is
 kept untouched.
+
+## A unit that teaches no grammar can still be tested on a construction it never presents
+
+C1 unit 6 has no grammar row at all - `src/data/c1u6grammar.ts` exists and holds nothing - and its
+exam is the stored file: five word items, two pattern items, three listen items, ten in all. The
+two pattern items (6 and 7) ask about phrasal-verb object placement: «The schedule expects two
+extra nights and has room for them» and «A letter in March would have prevented the problem».
+Nothing in the unit presents that construction: not the grammar file, not the unit's 43 word
+records, not its three dialogues.
+
+So the item's tag was not the problem and the grammar scan was looking in the wrong place. What is
+missing is a per-unit presentation index - what a unit presents and where - joined against what its
+exam tests, whatever the item is tagged. Until that exists, an exam can test a construction the
+learner was never shown and every count in the tree reads clean.
+
+## A locked unit's rows used to open
+
+The «كلمات الوحدة» row had no gate at all and the grammar rows started open, because stepGate
+begins with `above = true`. Only the lesson circles were properly shut. Every step row now carries
+the unit gate: disabled while the unit is not open, unless that row is already done.

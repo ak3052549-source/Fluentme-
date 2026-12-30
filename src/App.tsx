@@ -1047,6 +1047,13 @@ export function App() {
                         // above it, and a step he has already done is never shut. Ahmed's
                         // rule, 27 December, after the list sat locked under a finished row.
                         const gate = stepGate(uId);
+                        // A unit that is not open is shut at every row, not only at its lesson
+                        // circles. The words row had no gate at all and the grammar rows started
+                        // open because stepGate begins with `above = true`, so a learner could
+                        // walk into a locked unit and work its word list and its first grammar
+                        // point. A row already done stays open, because the tick is his work.
+                        const unitShut = !unitOpen(uId);
+                        const shut = (done: boolean) => unitShut && !done;
                         const lessonsOk = unitLessonsDone(uId);
                         const gOk = lessonsOk && grammarDone(uId);
                         const cOk = gOk && convDone(uId);
@@ -1089,9 +1096,10 @@ export function App() {
                                             the unit has been heard. */}
                                         <button
                                             type="button"
-                                            className={'fm-step' + (wordsDone(uId) ? ' fm-step-done' : '')}
+                                            className={'fm-step' + (wordsDone(uId) ? ' fm-step-done' : '') + (shut(wordsDone(uId)) ? ' fm-step-off' : '')}
                                             data-row="words"
                                             data-unit={uId}
+                                            disabled={shut(wordsDone(uId))}
                                             onClick={() => { rememberPlace(); setWordsUnit(uId); }}
                                         >
                                             {wordsDone(uId) ? <Icon name="check" /> : <Icon name="library" />} كلمات الوحدة
@@ -1102,10 +1110,10 @@ export function App() {
                                                 <button
                                                     key={g.id}
                                                     type="button"
-                                                    className={'fm-step' + (!gate[g.id] ? ' fm-step-off' : '') + (stepDone ? ' fm-step-done' : '')}
+                                                    className={'fm-step' + (!gate[g.id] || shut(stepDone) ? ' fm-step-off' : '') + (stepDone ? ' fm-step-done' : '')}
                                                     data-row={g.id}
                                                     data-unit={uId}
-                                                    disabled={!gate[g.id]}
+                                                    disabled={!gate[g.id] || shut(stepDone)}
                                                     onClick={() => setGrammarId(g.id)}
                                                 >
                                                     {stepDone ? <Icon name="check" /> : <Icon name="library" />} {g.title_ar}
@@ -1117,10 +1125,10 @@ export function App() {
                                             return (
                                                 <button
                                                     type="button"
-                                                    className={'fm-step' + (!gate['R:' + uId] ? ' fm-step-off' : '') + (rDone ? ' fm-step-done' : '')}
+                                                    className={'fm-step' + (!gate['R:' + uId] || shut(rDone) ? ' fm-step-off' : '') + (rDone ? ' fm-step-done' : '')}
                                                     data-row={'review'}
                                                     data-unit={uId}
-                                                    disabled={!gate['R:' + uId]}
+                                                    disabled={!gate['R:' + uId] || shut(rDone)}
                                                     onClick={() => setReturnUnit(uId)}
                                                 >
                                                     {rDone ? <Icon name="check" /> : <Icon name="library" />} مراجعة
@@ -1134,10 +1142,10 @@ export function App() {
                                                 <button
                                                     key={dId}
                                                     type="button"
-                                                    className={'fm-step' + (!gate[convKey(dId)] ? ' fm-step-off' : '') + (tDone ? ' fm-step-done' : '')}
+                                                    className={'fm-step' + (!gate[convKey(dId)] || shut(tDone) ? ' fm-step-off' : '') + (tDone ? ' fm-step-done' : '')}
                                                     data-row={convKey(dId)}
                                                     data-unit={uId}
-                                                    disabled={!gate[convKey(dId)]}
+                                                    disabled={!gate[convKey(dId)] || shut(tDone)}
                                                     onClick={() => { setTalkUnit(uId); setTalkDlg(dId); }}
                                                 >
                                                     {tDone ? <Icon name="check" /> : <Icon name="headphones" />}
@@ -1147,10 +1155,10 @@ export function App() {
                                         })}
                                         {hasExam(uId) && <button
                                             type="button"
-                                            className={'fm-step fm-step-exam' + (!gate['EXAM'] ? ' fm-step-off fm-step-exam-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
+                                            className={'fm-step fm-step-exam' + (!gate['EXAM'] || shut(examPassed(uId)) ? ' fm-step-off fm-step-exam-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
                                             data-row="exam"
                                             data-unit={uId}
-                                            disabled={!gate['EXAM']}
+                                            disabled={!gate['EXAM'] || shut(examPassed(uId))}
                                             onClick={() => setExamUnit(uId)}
                                         >
                                             {examPassed(uId) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة
