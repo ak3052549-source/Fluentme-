@@ -738,6 +738,48 @@ def word_exceptions():
     return out
 
 
+def _bare_verdict(d, name, info, entry, EXC):
+    """Does the shipped clip say its own word?
+
+    For a word clip the verdict in this file used to come from the carrier wav - "the word is X" - which
+    is a sibling file in the generation workspace and not the file the learner hears. A clip whose carrier
+    said the right word and whose own audio said another one passed every check here. So the bare reading
+    decides now, and the carrier stays the second opinion it always was.
+
+    Allowed: the word itself, after the same spelling and number folding the carrier gets, and a row in
+    the exceptions table, which declares a homophone or one merge or split of adjacent words and carries
+    its own reason. Nothing else: a different word is the fault this check exists for. A reading that
+    fails here is re-heard on a wide beam by verify(), on the clip itself rather than on its carrier,
+    before anyone calls it a fault.
+
+    Returns (ok, note, heard) where ok is None when the clip has not been read on its own - that is a
+    missing reading, not a failure, and the next transcribing pass fills it.
+    """
+    heard = entry.get('bare')
+    if heard is None or entry.get('bare_sha') != _sha(_bare_path(d, name)):
+        return None, 'no reading of the clip itself: nothing here judges what the learner hears', None
+    check = _spelling(_numbers(_times(heard)))
+    if ' ' in info['text'].strip():
+        check = check.replace('-', ' ')
+    else:
+        check = _compound_text(check)
+    ok, note = phon_close(info['text'], check)
+    if ok:
+        return True, note, heard
+    exc = EXC.get(name)
+    if exc and norm(exc[1]) == norm(info['text']) and norm(exc[2]) == norm(heard):
+        return True, 'recorded exception (%s): %s' % (exc[3], exc[4]), heard
+    return False, 'the clip itself says %r, not %r' % (heard, info['text']), heard
+
+
+def _bare_path(d, name):
+    """The shipped word clip: installed into public/wordaudio, else beside the unit."""
+    for cand in (os.path.join(d, name), os.path.join(ROOT_AUDIO, name)):
+        if os.path.exists(cand):
+            return cand
+    return os.path.join(d, name)
+
+
 def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, with_fails=False):
     """Judge stored transcripts. Transcribing nothing is what makes a long unit
     checkable in pieces: the transcripts are kept, the verdict is recomputed."""
@@ -806,17 +848,33 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
             if same:
                 ok, note = True, ('synthesis match: the clip is the synthesiser\'s own output '
                                   'for this line (%s), so the reading differs, not the voice' % why)
+        bare_failed = False
+        b_heard = None
+        if slot in ('natural', 'slow'):
+            b_ok, b_note, b_heard = _bare_verdict(d, name, info, entry, EXC)
+            if b_ok is None:
+                pending.append(name + ' (the clip itself has not been read)')
+                continue
+            if not b_ok:
+                # The carrier passed and the clip did not: the clip is the one that ships.
+                ok, note, bare_failed = False, b_note, True
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))
         if ok and note:
             allowed.append((name, want, norm(got) + ' | ' + note))
-        if not ok:
+        if not ok and not bare_failed:
+            # The carrier's exception covers the carrier. A clip whose own reading said another word is
+            # not rescued here: _bare_verdict already gave the exceptions table its chance on that reading.
             exc = EXC.get(name)
             if exc and norm(exc[1]) == want and norm(exc[2]) == norm(got):
                 ok, note = True, 'recorded exception (%s): %s' % (exc[3], exc[4])
                 rows[-1] = (rows[-1][0], rows[-1][1], True, note, rows[-1][4])
         if not ok:
-            fails.append((name, want, got))
+            # A word clip can fail on a carrier that reads perfectly, because what failed was the clip
+            # itself. The failure line says which reading was wrong; without it the line showed a right
+            # carrier transcript beside a failure and read as a broken comparison.
+            fails.append((name, want, got + ('' if not bare_failed
+                                             else ' | the clip itself says %r' % (b_heard,))))
         elif not quiet:
             print('  %-26s %r' % (name, got))
     used = sum(1 for n, _ in [(r[0], 1) for r in rows] if n in EXC)
@@ -911,6 +969,7 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
                     bare = os.path.join(ROOT_AUDIO, name)
                 if os.path.exists(bare):
                     entry['bare'] = hear(bare)
+                    entry['bare_sha'] = _sha(bare)
             _save_cache(cache_path, cache)
             if not quiet:
                 print('  heard %-26s %r' % (name, entry['heard']))
@@ -934,6 +993,13 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
             entry['src'] = 'wide'
             entry['text'] = info['text']
             entry['sha'] = _sha(path)
+            if info['slot'] in ('natural', 'slow'):
+                # A word clip fails on its own reading as often as on its carrier's, and re-hearing the
+                # carrier would leave the failing reading exactly where it was.
+                bp = _bare_path(d, name)
+                if os.path.exists(bp):
+                    entry['bare'] = hear(bp, beam=5)
+                    entry['bare_sha'] = _sha(bp)
             _save_cache(cache_path, cache)
             if not quiet:
                 print('  re-heard %-24s %r' % (name, entry['heard']))
