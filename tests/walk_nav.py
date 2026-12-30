@@ -237,6 +237,9 @@ AUDIT = """<script>
       revs: revs.length,
       drawn: drawn.length,
       text: (document.body.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 70),
+      // The whole visible screen, for the one question a screen name cannot answer: did this row
+      // land anywhere, or on the screen the row before it already showed?
+      sig: (document.body.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 400),
     };
   }
   function where() {
@@ -361,6 +364,7 @@ AUDIT = """<script>
     }
     out.entries = entries.map(function (e) { return e.label; });
 
+    var lastSig = '';
     for (var k = 0; k < entries.length; k++) {
       var e = entries[k];
       var before = look();
@@ -380,6 +384,14 @@ AUDIT = """<script>
         out.fails.push(e.label + ': tapping it opened nothing');
         continue;
       }
+      // A row that lands on the screen the previous row landed on did nothing, and the walk
+      // counted it as walked because it only asked whether the screen was non-empty. Two rows
+      // can share a screen name honestly - every listen opens the same kind of screen - so the
+      // comparison is the whole visible text, and it is only made against the row just walked.
+      if (lastSig && inside.sig === lastSig) {
+        out.fails.push(e.label + ': landed on the same screen as the entry before it (' + inside.screen + ') - it did nothing');
+      }
+      lastSig = inside.sig;
       // A failing step has to carry the screen it actually landed on, not only a
       // description of it: "nothing on it" cost a morning of guessing at a cause
       // that was not there. The DOM is kept for the first failure only.
