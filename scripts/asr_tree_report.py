@@ -88,7 +88,8 @@ def main():
     # reporting. This exists because a batched pass reported 82 failures on C2U6 whose samples looked like
     # a recogniser dropping a leading «the», and there was no way to tell a real fault from a broken
     # harness without asking the same question twice, two different ways.
-    if not a.no_control:
+    cfg_name = os.environ.get('FLUENTME_ASR_MODEL') or 'small.en'
+    if not a.no_control and cfg_name == 'small.en':
         unit0 = todo[0] if todo else (units() or [None])[0]
         if unit0:
             d0 = os.path.join(ROOT, 'audio', unit0.lower())
@@ -141,6 +142,51 @@ def main():
                     print('control: the batch path disagrees with the one-at-a-time path, so any failure '
                           'count from it is the harness and not the audio - refusing to report a rate')
                     return 2
+    # A configuration change is gated the same way a path change is: the same ten clips, judged under the
+    # configured model and under small.en, and any clip whose verdict differs stops the run. A model that
+    # agrees on ten known-good clips is a claim about those ten, and it is the most the control can say.
+    if not a.no_control and cfg_name != 'small.en':
+        unit0 = todo[0] if todo else (units() or [None])[0]
+        if unit0:
+            d0 = os.path.join(ROOT, 'audio', unit0.lower())
+            cfg = os.path.join('/tmp', 'control-config.json')
+            base = os.path.join('/tmp', 'control-small.json')
+            for f in (cfg, base):
+                if os.path.exists(f):
+                    os.remove(f)
+            out_cfg = subprocess.run(['/downloads/tts-venv/bin/python', VERIFY, d0, '--quiet', '--limit', '10',
+                                      '--cache', cfg], capture_output=True, text=True)
+            env = dict(os.environ)
+            env['FLUENTME_ASR_MODEL'] = 'small.en'
+            out_base = subprocess.run(['/downloads/tts-venv/bin/python', VERIFY, d0, '--quiet', '--limit', '10',
+                                       '--cache', base], capture_output=True, text=True, env=env)
+
+            def failed(out):
+                return set(l.split()[1] for l in out.stdout.splitlines()
+                           if l.strip().startswith('FAIL ') and len(l.split()) > 1)
+
+            def readings(path):
+                try:
+                    return dict((k, (' '.join(str((v or {}).get('heard') or '').lower().split()),
+                                     ' '.join(str((v or {}).get('bare') or '').lower().split())))
+                                for k, v in json.load(io.open(path, encoding='utf-8')).items())
+                except Exception:
+                    return {}
+            rc_cfg, rc_base = readings(cfg), readings(base)
+            differ = sorted(k for k in rc_cfg if k in rc_base and rc_cfg[k] != rc_base[k])
+            fc, fb = failed(out_cfg), failed(out_base)
+            print('control: %d clips judged under %s and under small.en; %d reading(s) differ, '
+                  '%d verdict(s) differ' % (len(rc_base), cfg_name, len(differ), len(fc ^ fb)))
+            for k in differ[:6]:
+                print('  %s: %s %r | small.en %r' % (k, cfg_name, rc_cfg[k], rc_base[k]))
+            if not rc_base:
+                print('control: the small.en ground truth judged nothing - refusing to report a rate')
+                return 2
+            if fc != fb:
+                print('control: %s and small.en disagree on the verdict of %s - the configuration is not '
+                      'calibrated and no count from it counts'
+                      % (cfg_name, ', '.join(sorted(fc ^ fb)[:5])))
+                return 2
     ran = 0
     for unit in todo:
         if time.time() > deadline:

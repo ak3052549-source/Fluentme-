@@ -38,6 +38,7 @@ Run: python3 scripts/verify_unit_audio.py /downloads/b2audio/B2U1
 import argparse
 import json
 import os
+import os as _os
 import re
 import subprocess
 import sys
@@ -63,6 +64,25 @@ def model():
         name = _os.environ.get('FLUENTME_ASR_MODEL') or 'small.en'
         _MODEL = WhisperModel(name, device='cpu', compute_type='int8', download_root=MODEL_DIR)
     return _MODEL
+
+
+_MODEL_WIDE = None
+
+
+def model_wide():
+    """The recogniser that re-hears a clip its first read failed on.
+
+    small.en always, whatever FLUENTME_ASR_MODEL names: a configuration change moves the first read, never
+    the second opinion, or the check would be graded by the thing it is checking. When the first read is
+    already small.en this is that same model and nothing is loaded twice.
+    """
+    global _MODEL_WIDE
+    if (_os.environ.get('FLUENTME_ASR_MODEL') or 'small.en') == 'small.en':
+        return model()
+    if _MODEL_WIDE is None:
+        from faster_whisper import WhisperModel
+        _MODEL_WIDE = WhisperModel('small.en', device='cpu', compute_type='int8', download_root=MODEL_DIR)
+    return _MODEL_WIDE
 
 
 _NUM = {0: 'zero', 1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six',
@@ -619,8 +639,8 @@ def same_as_synthesis(path, text, name, min_corr=0.99, voice=None, speed=1.0):
         return False, 0.0, 'could not compare with a synthesis (%s)' % exc
 
 
-def hear(path, beam=1):
-    segs, _ = model().transcribe(path, language='en', beam_size=beam)
+def hear(path, beam=1, m=None):
+    segs, _ = (m or model()).transcribe(path, language='en', beam_size=beam)
     return ' '.join(s.text.strip() for s in segs).strip()
 
 
@@ -895,6 +915,7 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
                 ok, note = True, ('synthesis match: the clip is the synthesiser\'s own output '
                                   'for this line (%s), so the reading differs, not the voice' % why)
         bare_failed = False
+        rescued = False
         b_heard = None
         if slot in ('natural', 'slow'):
             b_ok, b_note, b_heard = _bare_verdict(d, name, info, entry, EXC)
@@ -922,11 +943,15 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
                         ok, note, bare_failed = True, (
                             'synthesis match: the clip is the synthesiser\'s own output for this word (%s), '
                             'so the reading differs, not the voice' % why), False
+                        rescued = True
                         _log_rescue(os.path.basename(d).upper(), name, info['text'], b_heard,
                                     _sha(bp), why)
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))
-        if ok and note:
+        if ok and note and not rescued:
+            # A synthesis match is positive evidence that the clip is right, not a tolerance spent on a
+            # reading: it is listed in audio/word-asr-rescues.tsv with its correlation, and an allowance
+            # row for it would claim a phoneme difference that does not exist.
             allowed.append((name, want, norm(got) + ' | ' + note))
         if not ok and not bare_failed:
             # The carrier's exception covers the carrier. A clip whose own reading said another word is
@@ -980,9 +1005,13 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
                 continue
             cells = row.split('\t')
             why = cells[5] if len(cells) > 5 else ''
-            if len(cells) >= 6 and not why.split(';')[0].strip() == 'word':
-                kept.append(row)
-            elif len(cells) >= 4 and cells[3] != 'word':
+            if len(cells) >= 6:
+                # This writer's own rows. The fallback below is for the older four-column shape, and
+                # written as a bare elif it also caught six-column rows this branch had just rejected -
+                # so a stale word allowance was carried over every time the file was rewritten.
+                if why.split(';')[0].strip() != 'word':
+                    kept.append(row)
+            elif len(cells) == 4 and cells[3] != 'word':
                 kept.append(row)
     with open(path, 'w', encoding='utf-8') as fh:
         fh.write('unit\tclip\texpected\theard\tphonemes\twhy\n')
@@ -1055,7 +1084,7 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
                 again.append(name)
                 continue
             entry = cache.setdefault(name, {})
-            entry['heard'] = hear(path, beam=5)
+            entry['heard'] = hear(path, beam=5, m=model_wide())
             entry['src'] = 'wide'
             entry['text'] = info['text']
             entry['sha'] = _sha(path)
@@ -1064,7 +1093,7 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
                 # carrier would leave the failing reading exactly where it was.
                 bp = _bare_path(d, name)
                 if os.path.exists(bp):
-                    entry['bare'] = hear(bp, beam=5)
+                    entry['bare'] = hear(bp, beam=5, m=model_wide())
                     entry['bare_sha'] = _sha(bp)
             _save_cache(cache_path, cache)
             if not quiet:
