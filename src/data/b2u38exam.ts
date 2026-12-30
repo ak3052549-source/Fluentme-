@@ -157,7 +157,7 @@ export const B2U38_EXAM = [
             "Nobody, he arrives alone."
         ,
             "The man."],
-        "answer": 3,
+        "answer": 0,
         "why": "\"I will fetch him, and we lose fifteen minutes.\"",
         "listenIndex": 2
     },
