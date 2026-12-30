@@ -284,6 +284,7 @@ export const C1U12 = [
         "pos": "ظرف",
         "sense": "by mistake",
         "ex_en": "Two names were accidentally left in the file.",
+        "ex_en_alt": ["Two names were left in the file accidentally."],
         "ex_ar": "بقي اسمان في الملف عن غير قصد.",
         "section": "C1U12S4",
         "src": "c1-pool-selection"

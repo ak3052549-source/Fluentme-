@@ -73,6 +73,13 @@ def main():
         # «The lights went off suddenly».
         if len(low) >= 4 and low[0].endswith('ly') and low[0] not in NOT_ADVERB and len(low[0]) > 3:
             why.append('adverb-first:%s' % low[0])
+        # An adverb in the MIDDLE of the clause can close it: «Two names were accidentally left in
+        # the file» and «Two names were left in the file accidentally». C1 unit 12's item 3 is the
+        # case, and the Arabic prompt «بقي اسمان في الملف عن غير قصد» models the END order, so the
+        # learner who read the prompt was marked wrong for following it.
+        for i, t2 in enumerate(low):
+            if 0 < i < len(low) - 1 and t2.endswith('ly') and t2 not in NOT_ADVERB and t2 not in QUANT and len(t2) > 3:
+                why.append('adverb-mid:%s' % t2)
         # An adverb between the object and nothing else - «briefs one paper carefully» - can also
         # stand before the verb: «carefully briefs one paper».
         if len(low) >= 4 and low[-1].endswith('ly') and low[-1] not in NOT_ADVERB and low[-1] not in QUANT and len(low[-1]) > 3:

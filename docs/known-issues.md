@@ -370,3 +370,24 @@ That 7 is a floor, not a count of the class: the rule needs the bank to tag the 
 particle as a verb, and an inflected form the bank does not hold («switches», «ironed», «clawed»)
 fails that test. So the class is larger than 7 and this rule is not the instrument that will count
 it - it is the instrument that proves the shape exists.
+
+## Where the Arabic models an order the app rejects
+
+C1 unit 12's lesson 4, item 3: «بقي اسمان في الملف عن غير قصد». The accepted English was «Two names
+were accidentally left in the file.»; a learner built «Two names were left in the file
+accidentally.» and was marked wrong. The Arabic puts the adverbial at the end, so the learner who
+read the prompt and followed it was punished for reading carefully. That is worse than a coin flip:
+a coin flip is not the app's fault.
+
+The item now accepts both orders. The rule was widened with it: an adverb of manner or a time
+adverbial can close an English clause as naturally as it can sit inside it, and the Arabic prompt
+will often model the closing position.
+
+The widened rule is not yet trustworthy, and this is why: of 29 items it flags, about six are real -
+«patiently explained it» / «explained it patiently», «accidentally left» / «left accidentally»,
+«readily agreed» / «agreed readily», «continually changed» / «changed continually», «answered
+repeatedly» / «asked repeatedly». The rest are adverbs that modify the word beside them and cannot
+move at all («considerably larger», «purely emotional», «newly created», «utterly faithful»), or -ly
+words that are adjectives («elderly audience»). The discriminator needed is whether the adverb
+modifies the VERB, and that needs a verb tag on participles, which the bank does not reliably give:
+it tags «left» as a direction, not a verb.
