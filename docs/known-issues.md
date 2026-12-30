@@ -428,14 +428,54 @@ answer and why - at run time, so the item exists only in the built exam. exam_re
 STORED files against the unit's practice and passed, 188 findings all in its backlog.
 
 Widened to the built items: 62 grammar items in built exams carry a point id, and 25 of them are a
-practice exercise copied whole, in 17 units. All 25 sit on points that offer two to four usable
-exercises, so every one of them could have been avoided by choosing a different exercise; none is a
-copy because the point had nothing else. The 25 are recorded in docs/generated-reuse-backlog.tsv,
+practice exercise copied whole, in 17 units. The 25 are recorded in docs/generated-reuse-backlog.tsv,
 which may only shrink, the same rule the stored-file check uses.
+
+This paragraph used to say all 25 "could have been avoided by choosing a different exercise". That was
+wrong, and the wrong reading matters: the grammar row shows every exercise of a point (GrammarRun.tsx:68),
+so the learner has answered them all before the exam exists. Choosing another exercise changes which
+practised sentence comes back, not whether one does, and the count would stay at 25 while looking fixed.
+
+Closing it properly means a typed production item, and the exam screen cannot draw one: UnitExam.tsx:846
+draws `it.options.map(...)` and nothing else, so a 'say' exercise has nothing to render. The row that
+marks typed answers is GrammarRun.tsx (sayMatches over normAnswer), and the exam is not that row.
+Decided 30 December: all 25 stay in the backlog under the may-only-shrink rule, and no typed-answer path
+is added to the unit exam. The note stays here so nobody "fixes" the 25 by switching to another
+option-bearing exercise.
 
 The generator was the instruction of 30 December - stop three exam items testing one point - so this
 is a fault of that instruction's implementation, not of the authoring. A composition rule that fills
 a slot with whatever the point has to hand will always reach for the exercise the learner just did.
+
+## The review's draw, and why 54 units got a one-item review
+
+GrammarReturn.tsx used to pool every grammar point of every unit before the current one and draw two at
+random - uniform across the whole tree, which is mostly A1, A2 and B1. Measured over the 123 units that
+had an earlier pool: 98 units where BOTH drawn points were expected to come from a level two or more
+below their own, 107 where at least one was, mean 1.14 of 2; C1 units drew 63-74% of their review from
+two or more levels down and C2 units 80-86%. A C1 learner being asked «there is / there are» is not
+reviewing anything.
+
+The pool is now ranked: the unit's own level first, then one level below, and two or more only when the
+nearer tiers cannot fill the plan. Within a tier the nearest units come first, and the draw never takes
+the current unit or anything after it. Re-measured over the same units with 300 draws each: 0 units where
+both points come from two or more levels down, 0 where at least one does, and the C1 and C2 far-shares are
+0.000 - every level has enough points one level below, so the far tiers are never reached.
+
+The SIZE was wrong too, and the cause was not thin content. 54 units drew a one-item review, 20 drew two
+and 50 drew three, where the plan is three. The pool was not short: buildItems deduped its items by
+QUESTION TEXT, and most grammar exercises are titled «Which sentence is correct?» - so the second exercise
+of a point counted as a duplicate of the first and was dropped. C1 unit 12's review held one item while its
+point held three.
+
+The dedupe is now on the options, not the prompt. The plan also draws FIVE points for three items, so a
+point that yields one usable exercise cannot leave the row short; the current unit stays the fallback only
+for A1's first, which has nothing before it. Measured over all 124 units with 300 draws each: every unit
+draws exactly three items (mean 3.00, histogram {3: 124}), and the far share stays 0.000. The gate has run
+review_pool_test since 27 December and it failed the first version of the five-slot change - the pool fell
+back to the unit's own points when only two earlier points existed - which is why the fallback is stated
+once and tested rather than assumed. A unit that genuinely has one point with usable exercises keeps a
+short row: that is a content gap to name, not to pad.
 
 ## A vocabulary item can offer a synonym of its own key as a distractor
 
