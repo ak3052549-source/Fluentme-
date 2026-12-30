@@ -44,7 +44,6 @@ export function buildExercises(lesson: Lesson): Ex[] {
     const words = lesson.words.map((id) => D.vocab.find((w: any) => w.id === id));
     const pool = D.vocab.filter((w: any) => w.unit === lesson.unitId && lesson.words.indexOf(w.id) < 0);
     const seed = lesson.n * 137 + 7;
-    const pick = (i: number) => words[i % words.length];
     // A learner choosing between four answers should not be reading a
     // parenthetical, so the options carry the plain gloss and the two options
     // are told apart by the word itself. The prompt and the feedback keep the
@@ -72,16 +71,23 @@ export function buildExercises(lesson: Lesson): Ex[] {
     };
     const arr = (w: any): Ex => ({ kind: 'arrange', word: w, tokens: shuffle(tokens(w.ex_en), seed + w.en.length), answer: w.ex_en, sentenceAr: w.ex_ar });
 
-    return [
-        mk(pick(0), true, 'mcq'),
-        mk(pick(1), true, 'listen'),
-        arr(pick(2)),
-        { kind: 'type', word: pick(3) },
-        mk(pick(4), false, 'mcq'),
-        mk(pick(5), true, 'listen'),
-        arr(pick(6)),
-        mk(pick(7), true, 'mcq'),
+    // One item per word, and never the same word twice. pick() used to wrap with
+    // `i % words.length`, so a lesson of seven words asked its first word at item 1
+    // and again at item 8 - same prompt, same four options, same answer - and the
+    // last item was free for anyone who remembered the first. The plan below stops
+    // at the word count instead of wrapping, so a short lesson is short rather than
+    // repeated.
+    const plan: Array<(w: any) => Ex> = [
+        (w) => mk(w, true, 'mcq'),
+        (w) => mk(w, true, 'listen'),
+        (w) => arr(w),
+        (w) => ({ kind: 'type', word: w }) as Ex,
+        (w) => mk(w, false, 'mcq'),
+        (w) => mk(w, true, 'listen'),
+        (w) => arr(w),
+        (w) => mk(w, true, 'mcq'),
     ];
+    return words.slice(0, Math.min(plan.length, words.length)).map((w: any, i: number) => plan[i](w));
 }
 
 function norm(s: string) {
