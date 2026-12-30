@@ -18,7 +18,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the film sell first?", options: ["A feeling.", "A price.", "A warranty.", "A date."], answer: 0, why: '"It sells a feeling first: the imagery is all sunlight and a family at a table."' },
     ],
     D277: [
-        { q: "In Listening 2, what did the campaign do with what we count?", options: ["It manipulated it.", "It published it.", "It deleted it.", "It audited it."], answer: 0, why: '"It manipulates what we count, so a click becomes a customer in the deck."' },
+        { q: "In Listening 2, what does she say the film is?", options: ["A set of true things in a chosen order.", "A lie from beginning to end.", "An honest advertisement.", "A news report."], answer: 0, why: '"So the film is not a lie. It is a set of true things in a chosen order."' },
     ],
     D278: [
         { q: "In Listening 3, where does the speaker look for the wording?", options: ["The regulator's register.", "The shop's website.", "The newspaper's archive.", "The brand's own page."], answer: 0, why: '"Third, I go to the regulator\'s register and search the wording."' },
@@ -398,7 +398,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, how does she want the letter to ask for the call record?", options: ["With no strings attached.", "With a deadline.", "With a lawyer's name on it.", "With a copy to the bank."], answer: 0, why: '"Then I will ask for the call record in the same letter, with no strings attached."' },
     ],
     D330: [
-        { q: "In Listening 1, what does the speaker say the thing does?", options: ["It waits.", "It moves.", "It opens.", "It counts."], answer: 0, why: '"I have looked. It waits, and that is all it does."' },
+        { q: "In Listening 1, what does the body actually do?", options: ["It approves the fees it exists to check.", "It checks the fees it approves.", "It advises and never decides.", "It publishes the annual report."], answer: 0, why: '"It approves the fees it was set up to check."' },
     ],
     D331: [
         { q: "In Listening 2, what does B say a mannerism is?", options: ["How a body is recognised.", "A habit that explains nothing.", "A pretence in the third paragraph.", "A facet the brochure prints."], answer: 0, why: '"A mannerism is how a body is recognised, so it belongs in one."' },
@@ -407,7 +407,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what is wrong with the name they agreed?", options: ["It leaves out what it does.", "It is too long.", "It is in the wrong language.", "It costs too much."], answer: 0, why: '"So the name adds up to a description nobody has checked."' },
     ],
     D333: [
-        { q: "In Listening 1, what is missing from the headline figure?", options: ["Its unit.", "Its source.", "Its date.", "Its author."], answer: 0, why: '"It measures the drop in one unit, and you have not named the unit."' },
+        { q: "In Listening 1, what did he leave out of the page?", options: ["The variance.", "The average.", "The survey.", "The prices."], answer: 0, why: '"The variance is wide, and I left it out because it is hard to read."' },
     ],
     D334: [
         { q: "In Listening 2, what does she say the whole objection is?", options: ["The line was drawn, not found in the data.", "The figure is wrong.", "The month is missing.", "The shops were closed."], answer: 0, why: '"A line you drew is not a line the data drew. That is the whole objection."' },
@@ -416,13 +416,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does she want instead of the listing?", options: ["The ranking.", "The appendix.", "The receipts.", "The accounts."], answer: 0, why: '"The listing is forty pages long and the ranking is three lines. I want the ranking."' },
     ],
     D336: [
-        { q: "In Listening 1, what could he not make out?", options: ["A face.", "A coat.", "A door.", "A car."], answer: 0, why: '"The light was wrong and I could not make out a face."' },
+        { q: "In Listening 1, what could he not make out?", options: ["The handwriting.", "The stamp.", "The date.", "The signature."], answer: 0, why: '"There is one more page, and I could not make out the handwriting."' },
     ],
     D337: [
-        { q: "In Listening 2, what is not visible at that distance?", options: ["The coat.", "The step.", "The sign.", "The wall."], answer: 0, why: '"None of that is visible to the naked eye at that distance."' },
+        { q: "In Listening 2, what does she call the table's neatness?", options: ["Artifice.", "Evidence.", "A summary.", "A correction."], answer: 0, why: '"The table\'s neatness is artifice. Three of its columns come from different years."' },
     ],
     D338: [
-        { q: "In Listening 3, what did the memory turn out to be?", options: ["A photograph.", "A dream.", "A letter.", "A drawing."], answer: 0, why: '"A photograph. My brother\'s photograph, from the year before."' },
+        { q: "In Listening 3, what does the account have instead of a second source?", options: ["Verisimilitude.", "A witness.", "A receipt.", "A recording."], answer: 0, why: '"The account has verisimilitude and not a second source."' },
     ],
     D339: [
         { q: "In Listening 1, what is missing from the booking form?", options: ["A quorum.", "A deposit.", "A date.", "A signature."], answer: 0, why: '"There is a prerequisite missing here: a quorum of five before any decision."' },
@@ -434,16 +434,16 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what will the supplier write as a date?", options: ["The delivery deadline.", "The processing time.", "The payment date.", "The order date."], answer: 0, why: '"Then I will write it as a date, and the date will rule where the wording used to."' },
     ],
     D342: [
-        { q: "In Listening 1, what does the manager call the figure?", options: ["Random.", "Checked twice.", "Too low.", "Out of date."], answer: 0, why: '"The number was random. It was one month out of eighteen."' },
+        { q: "In Listening 1, what will he give ground on?", options: ["The weekend shift.", "The June agreement.", "The rota itself.", "The budget."], answer: 0, why: '"The weekend shift. It goes back to the old pattern, and I will say why."' },
     ],
     D343: [
-        { q: "In Listening 2, why does the objection go into the file?", options: ["It leaves one side unrecorded.", "Because the objection was strong.", "Because the board asked for it.", "Because it changes the decision."], answer: 0, why: '"Strong or not, it goes in. A record without the objection is a record of one side."' },
+        { q: "In Listening 2, what is wrong with the saving?", options: ["It rests on a sample that was not random.", "It is too small.", "It was never published.", "It was measured last year."], answer: 0, why: '"The saving. It rests on a sample that was not random."' },
     ],
     D344: [
-        { q: "In Listening 3, which clause does she agree to scrap?", options: ["The shorter one.", "The longer one.", "The one she wrote.", "The one the vote removed."], answer: 0, why: '"Then I scrap the shorter one and I take the blame for it."' },
+        { q: "In Listening 3, which of the three lines will he drop?", options: ["The first one.", "The second one.", "The third one.", "None of them."], answer: 0, why: '"That is a real answer, and a disturbing one. I will drop the first line."' },
     ],
     D345: [
-        { q: "In Listening 1, where does the reader want the claim to go?", options: ["In the first line.", "In the last chapter.", "In the appendix.", "In the citation."], answer: 0, why: '"Start with it. Put the claim in the first line and the order will look after itself."' },
+        { q: "In Listening 1, what is the review missing?", options: ["What the book claims.", "The book's title.", "The author's name.", "The publication date."], answer: 0, why: '"The review is four hundred words and it does not say what the book claims."' },
     ],
     D346: [
         { q: "In Listening 2, what does the reader say the link is?", options: ["The claim.", "The evidence.", "The label.", "The preface."], answer: 0, why: '"Then the link is the claim and the county is the evidence."' },
