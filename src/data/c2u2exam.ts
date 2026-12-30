@@ -114,7 +114,7 @@ export const C2U2_EXAM = [
             "The date of the meeting."
         ,
             "The decision."],
-        "answer": 3,
+        "answer": 0,
         "why": "\"What I want is for it to be written down, not for you to be contrite.\""
     },
     {

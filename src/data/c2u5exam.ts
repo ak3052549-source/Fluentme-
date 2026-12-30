@@ -96,12 +96,12 @@ export const C2U5_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the speaker say the body does?",
         "options": [
-            "It moves.",
-            "It waits.",
-            "It opens.",
-            "It counts."
+            "It signs off the charges it was created to supervise.",
+            "It audits the office that sets those charges.",
+            "It publishes a report and decides nothing at all.",
+            "It waits for the ministry before doing anything."
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "\"So the description amounts to this: a body that approves what it exists to check.\""
     },
     {
@@ -113,7 +113,7 @@ export const C2U5_EXAM = [
             "A queue.",
             "A promise."
         ,
-            "A service."],
+            "A secretariat."],
         "answer": 3,
         "why": "\"The office, and it comes across as a secretariat.\""
     },
