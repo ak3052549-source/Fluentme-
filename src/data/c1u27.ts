@@ -332,6 +332,7 @@ export const C1U27 = [
         "pos": "اسم",
         "sense": "a sale to the highest bidder",
         "ex_en": "The old equipment went at auction for almost nothing.",
+        "ex_en_alt": ["The old equipment went for almost nothing at auction."],
         "ex_ar": "بيعت المعدات القديمة في مزاد بلا شيء تقريبًا.",
         "section": "C1U27S4",
         "src": "c1-pool-selection"
