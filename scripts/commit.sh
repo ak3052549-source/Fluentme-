@@ -117,7 +117,7 @@ done
 # finish inside one gets skipped - which is the fault this file exists to prevent. The build is
 # done once and both seeds walk the same copy, and each step is recorded so an interrupted
 # commit resumes at the step it stopped on.
-for step in walk-full walk-build walk-done; do
+for step in walk-full walk-build walk-done walk-day1; do
     if grep -qx "$step" "$state"; then
         echo "commit.sh: $step already green on this tree"
         continue

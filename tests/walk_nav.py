@@ -142,6 +142,11 @@ AUDIT = """<script>
   // script start it counts an empty page and reports zero of everything.
   function gateRecord() {
     out.path = { units: document.querySelectorAll('[data-unit]').length,
+                 // A crashed app draws its error screen and no path at all, and the walk used to
+                 // call that a pass: on 30 December every returning learner's dashboard threw a
+                 // ReferenceError, the walk found zero entries on the path and printed PASS. An
+                 // empty path is the loudest failure there is, not an absence of evidence.
+                 crash: /حدث خطأ/.test(document.body.innerText || ''),
                  lockedCircles: document.querySelectorAll('.fm-locked').length,
                  lockText: (document.querySelector('.fm-unitlock') || {}).textContent || '',
                  bar: Array.prototype.slice.call(document.querySelectorAll('.fm-levelbar button')).map(function (b) {
@@ -831,6 +836,18 @@ def main():
         # its problems are printed under their own heading, and it stays a release
         # blocker even though it no longer decides this commit.
         deepfails.extend('%s: %s' % (lv, f) for f in got.get('deepfails', []))
+        # A screen that drew nothing is a failure, not a seed that found nothing to do. The walk
+        # reported PASS on a crashed app because every count it printed was zero and zero was
+        # never checked against what the level actually holds.
+        pth0 = got.get('path') or {}
+        if pth0.get('crash'):
+            fails.append('%s: the app drew its error screen (حدث خطأ) - the path never rendered' % lv)
+        if not got.get('entries'):
+            fails.append('%s: the path drew no entry at all - an empty screen is not a pass' % lv)
+        if depth and not pth0.get('units'):
+            fails.append('%s: no unit on the path' % lv)
+        if depth and not (pth0.get('bar') or []):
+            fails.append('%s: the level bar drew no level' % lv)
         if depth:
             ins = [s for s in got.get('steps', [])
                    if s.get('at', '').endswith(' in') or 'deeper' in s.get('at', '')]

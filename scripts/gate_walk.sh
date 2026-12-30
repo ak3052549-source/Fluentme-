@@ -37,5 +37,15 @@ if [ "$step" = done ] || [ "$step" = all ]; then
     python3 tests/walk_nav.py --depth --seeded --done --no-build A1 || rc=1
     [ "$rc" -ne 0 ] && { echo 'gate_walk.sh: the done seed failed' >&2; exit 1; }
 fi
-[ "$step" = all ] && echo 'walk: both seeds walked their screens'
+if [ "$step" = day1 ] || [ "$step" = all ]; then
+    # The third seed: the returning learner the app actually meets on a Tuesday, placed at his
+    # level with nothing done inside it, so every unit after the first is closed and the path is
+    # mostly locked rows. The gate ran only the two seeded walks - everything done, or everything
+    # done but the first unit - and both of those are states a learner reaches after months. On
+    # 30 December a dashboard crashed for every returning learner because a name went missing from
+    # the lesson map, and neither seeded walk was in that state. This one is.
+    echo 'walk: day-one seed (a returning learner whose unit group is closed)'
+    python3 tests/walk_nav.py --depth A1 || { echo 'gate_walk.sh: the day-one seed failed' >&2; exit 1; }
+fi
+[ "$step" = all ] && echo 'walk: every seed walked its screens'
 exit 0
