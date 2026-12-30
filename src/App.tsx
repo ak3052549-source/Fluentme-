@@ -267,8 +267,15 @@ export function App() {
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
-    const placedPast = (u: string) => !!(p.units && p.units[u] && (p.units[u] as any).byPlacement);
-    const nextIndex = lessons.findIndex((l) => !p.lessons[l.id] && !placedPast(l.unitId));
+    // Where «تابع التعلّم» goes. It used to search the whole course and skip only the units a
+    // placement test had marked, so a learner on C1 with A1 half-finished was sent back to an A1
+    // lesson - the button ignored the level on screen entirely. It searches the level being
+    // viewed now, and a level with nothing left falls through to the next one that has.
+    const levelLessons = pathLevel ? pathLessons : lessons;
+    const firstUndone = (list: any[]) => list.find((l: any) => !p.lessons[l.id]);
+    const nextLesson = firstUndone(levelLessons)
+        || (pathLevel ? firstUndone(lessons.filter((l: any) => !levelLessons.includes(l))) : undefined)
+        || null;
 
     // The path is a course, so it is gated twice over. A unit's own steps open in
     // order, and the next unit opens only when this unit is finished - its lessons,
@@ -818,7 +825,6 @@ export function App() {
     const doneToday = Object.keys(p.lessons).filter((k) => p.lessons[k].day === todayKey).length;
     const missionPct = Math.min(100, Math.round((doneToday / MISSION_GOAL) * 100));
     const missionDone = doneToday >= MISSION_GOAL;
-    const nextLesson = lessons[nextIndex];
     const dueN = dueCount(p, todayKey);
     const dueS = dueSplit(p, todayKey);
     const week = [6, 5, 4, 3, 2, 1, 0].map((back) => {

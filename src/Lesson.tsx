@@ -239,6 +239,15 @@ export function LessonRun({
         }).filter(Boolean));
     }
 
+    // Where this lesson sits, printed under the counter. The screen used to show only "1 / 8":
+    // a learner moved to another level could not tell where he had landed.
+    const where = (() => {
+        const all = buildLessons();
+        const mine = all.filter((l) => l.unitId === lesson.unitId);
+        const at = mine.findIndex((l) => l.id === lesson.id);
+        return { level: String(lesson.unitId).replace(/U\d+$/, ''), n: at + 1, of: mine.length };
+    })();
+
     const ok = checked && isCorrect();
 
     return (
@@ -263,6 +272,7 @@ export function LessonRun({
                     {mute ? <Icon name="mute" /> : <Icon name="speaker" />}
                 </button>
             </div>
+            <p className="fm-lessonwhere">{where.level} · {lesson.title} · الدرس {fmt(where.n)} من {fmt(where.of)}</p>
 
             <div className="fm-stage" key={i}>
                 {ex.kind === 'mcq' && (

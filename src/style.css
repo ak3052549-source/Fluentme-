@@ -1208,3 +1208,7 @@ body { font-size: 17px; }
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
 }
 .fm-savefail b { display: block; font-size: 14.5px; margin-bottom: 3px; }
+
+/* Which level, unit and lesson the learner is in. The counter alone said "1 / 8" and a
+   learner moved between levels could not tell where he had landed. */
+.fm-lessonwhere { margin: -4px 0 10px; font-size: 12.5px; opacity: 0.75; text-align: center; }
