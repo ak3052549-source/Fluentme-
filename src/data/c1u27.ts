@@ -7,7 +7,7 @@ export const C1U27 = [
         "ar": "يمكّن",
         "pos": "فعل",
         "sense": "give someone the authority to act",
-        "ex_en": "We empower the team to decide, and then we ask what they decided.",
+        "ex_en": "We empower the team to decide, and then we ask what they decided.", "ex_en_alt": ["We empower the team to decide, and we then ask what they decided."],
         "ex_ar": "نمكّن الفريق من أن يقرر، ثم نسأله عما قرر.",
         "section": "C1U27S1",
         "src": "c1-pool-selection"

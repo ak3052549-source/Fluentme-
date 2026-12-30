@@ -41,9 +41,15 @@ DATA = os.path.join(ROOT, 'src', 'data')
 MOVABLE = {
     'only', 'also', 'even', 'just', 'still', 'already', 'almost', 'nearly', 'probably', 'perhaps',
     'usually', 'sometimes', 'actually', 'simply', 'finally', 'mainly', 'mostly', 'especially',
+    # Time adverbs, added 30 December after C1U23 lesson 2 item 7 marked «...is now mainstream in the
+    # school» wrong against a key that read «...is mainstream in the school now». Both are correct and
+    # the class was never scanned for them. They are the noisiest members of the list: «now» is often
+    # a plain time adverb at the end, «then» is often half of «then again», and many of the moves this
+    # finds will be nonsense. They are here to be read, not to be accepted.
+    'now', 'then', 'today', 'tomorrow', 'yesterday', 'soon', 'later', 'recently',
 }
 # Left out on purpose, measured on 30 December: too, again, really, quite, often, always, never,
-# soon, ever. They look movable and are not - "too loud", "again this winter" - and including them
+# ever. They look movable and are not - "too loud", "again this winter" - and including them
 # multiplied the list by five with candidates no reader would keep.
 
 

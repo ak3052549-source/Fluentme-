@@ -344,7 +344,7 @@ export const C1U18 = [
         "ar": "تعاقب",
         "pos": "اسم",
         "sense": "the process of one person following another",
-        "ex_en": "Succession is planned now so June is boring.",
+        "ex_en": "Succession is planned now so June is boring.", "ex_en_alt": ["Succession is now planned so June is boring."],
         "ex_ar": "التعاقب مخطّط له الآن ليكون يونيو هادئًا.",
         "section": "C1U18S5",
         "src": "c1-pool-selection"

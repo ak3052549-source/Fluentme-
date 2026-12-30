@@ -117,7 +117,7 @@ export const B2U32 = [
         "en": "guilt",
         "pos": "اسم",
         "sense": "what you feel when you know you were wrong",
-        "ex_en": "Guilt is useful for a day and then it becomes an excuse.",
+        "ex_en": "Guilt is useful for a day and then it becomes an excuse.", "ex_en_alt": ["Guilt is useful for a day and it then becomes an excuse."],
         "ex_ar": "الشعور بالذنب مفيد ليوم واحد ثم يصبح عذرًا.",
         "section": "B2U32S2",
         "src": "open-profile-selection"

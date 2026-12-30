@@ -163,7 +163,7 @@ export const C1U31 = [
         "ar": "يعزل",
         "pos": "فعل",
         "sense": "separate one thing from the rest",
-        "ex_en": "They isolated the gene and then could not repeat it.",
+        "ex_en": "They isolated the gene and then could not repeat it.", "ex_en_alt": ["They isolated the gene and could not then repeat it.", "They isolated the gene and could then not repeat it."],
         "ex_ar": "عزلوا الجين ثم لم يستطيعوا تكرار ذلك.",
         "section": "C1U31S2",
         "src": "c1-pool-selection"

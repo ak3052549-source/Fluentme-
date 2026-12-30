@@ -73,7 +73,7 @@ export const B2U6 = [
         "en": "load",
         "pos": "فعل",
         "sense": "put data into a system",
-        "ex_en": "Load the numbers first, then the charts update themselves.",
+        "ex_en": "Load the numbers first, then the charts update themselves.", "ex_en_alt": ["Load the numbers first, the charts then update themselves."],
         "ex_ar": "حمّل الأرقام أولًا، ثم تُحدَّث الرسوم البيانية من تلقاء نفسها.",
         "section": "B2U6S1",
         "src": "open-profile-selection"

@@ -43,6 +43,24 @@ APPROVED = {
     'B2U17-21': ['They only cultivate the low half now, where the moisture stays.'],
     'C1U29-28': ['The herb only grows on that slope and nowhere else.',
                  'The herb grows on only that slope and nowhere else.'],
+    # The time adverbs, read on 30 December after C1U23 lesson 2 item 7 marked «...is now mainstream
+    # in the school» wrong. Twelve of the 192 placements the wider list produced were genuine, in
+    # these eleven entries; the other 180 were nonsense or a different sentence, and those entries are
+    # on the single-order list. «then» before the verb is fine; «then» before «is» or «was» reads like
+    # a different construction, and splitting «and then» so the connector lands before the conjunction
+    # is broken English, which is most of what the scan produced.
+    'C1U18-29': ['Succession is now planned so June is boring.'],
+    'B2U21-26': ['The room was tense for a minute and the questions then got easier.'],
+    'B2U27-25': ['Her hands tremble until the first sentence, they then stop.'],
+    'B2U28-2': ['The exhibition runs until March and the objects then go back into the dark.'],
+    'B2U29-24': ['The knee is stiff for twenty minutes every morning, and it is then fine.'],
+    'B2U32-11': ['Guilt is useful for a day and it then becomes an excuse.'],
+    'B2U33-8': ['A refuge is a building until you need one, and it is then a word you use carefully.'],
+    'B2U4-9': ['They teased me about my glasses, and it then stopped.'],
+    'B2U6-7': ['Load the numbers first, the charts then update themselves.'],
+    'C1U27-1': ['We empower the team to decide, and we then ask what they decided.'],
+    'C1U31-14': ['They isolated the gene and could not then repeat it.',
+                 'They isolated the gene and could then not repeat it.'],
 }
 
 

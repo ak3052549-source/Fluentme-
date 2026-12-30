@@ -95,7 +95,7 @@ export const B2U4 = [
         "en": "tease",
         "pos": "فعل",
         "sense": "laugh at someone in a playful or unkind way",
-        "ex_en": "They teased me about my glasses, and then it stopped.",
+        "ex_en": "They teased me about my glasses, and then it stopped.", "ex_en_alt": ["They teased me about my glasses, and it then stopped."],
         "ex_ar": "سخروا من نظارتي، ثم توقّفوا.",
         "section": "B2U4S2",
         "src": "open-profile-selection"

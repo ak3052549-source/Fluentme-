@@ -271,7 +271,7 @@ export const B2U27 = [
         "en": "tremble",
         "pos": "فعل",
         "sense": "to shake without deciding to",
-        "ex_en": "Her hands tremble until the first sentence, then they stop.",
+        "ex_en": "Her hands tremble until the first sentence, then they stop.", "ex_en_alt": ["Her hands tremble until the first sentence, they then stop."],
         "ex_ar": "ترتجف يداها حتى الجملة الأولى، ثم تتوقّفان.",
         "section": "B2U27S4",
         "src": "open-profile-selection"

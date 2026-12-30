@@ -260,7 +260,7 @@ export const B2U29 = [
         "en": "stiff",
         "pos": "صفة",
         "sense": "unable to move freely, usually in the morning",
-        "ex_en": "The knee is stiff for twenty minutes every morning, and then it is fine.",
+        "ex_en": "The knee is stiff for twenty minutes every morning, and then it is fine.", "ex_en_alt": ["The knee is stiff for twenty minutes every morning, and it is then fine."],
         "ex_ar": "الركبة متيبّسة عشرين دقيقة كل صباح، ثم تكون بخير.",
         "section": "B2U29S4",
         "src": "open-profile-selection"

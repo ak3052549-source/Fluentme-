@@ -282,7 +282,7 @@ export const B2U21 = [
         "en": "tense",
         "pos": "صفة",
         "sense": "tight, with something about to break",
-        "ex_en": "The room was tense for a minute and then the questions got easier.",
+        "ex_en": "The room was tense for a minute and then the questions got easier.", "ex_en_alt": ["The room was tense for a minute and the questions then got easier."],
         "ex_ar": "كانت الغرفة متوتّرة دقيقة ثم صارت الأسئلة أسهل.",
         "section": "B2U21S4",
         "src": "open-profile-selection"

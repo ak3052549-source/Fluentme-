@@ -18,7 +18,7 @@ export const B2U28 = [
         "en": "exhibition",
         "pos": "اسم",
         "sense": "the show a museum puts on for a season",
-        "ex_en": "The exhibition runs until March and then the objects go back into the dark.",
+        "ex_en": "The exhibition runs until March and then the objects go back into the dark.", "ex_en_alt": ["The exhibition runs until March and the objects then go back into the dark."],
         "ex_ar": "المعرض مستمر حتى مارس ثم تعود القطع إلى الظلام.",
         "section": "B2U28S1",
         "src": "open-profile-selection"
