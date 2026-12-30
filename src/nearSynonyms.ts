@@ -1,0 +1,34 @@
+// Word pairs the option builder must never put in one item.
+//
+// The builder already refuses a distractor whose Arabic gloss equals the key's (sameGloss), which covers
+// «someone / somebody» and «cut back / scale back» - the same gloss written twice. It cannot cover two
+// different glosses that mean one thing: C1U28-5 «deadly» carries «قاتل» and C1U28-30 «lethal» carries
+// «فتّاك», and an item asking «which word means قاتل» with lethal among the options marks a right answer
+// wrong. That is the class synonym_distractor_scan.py says it cannot see, and no comparison over the
+// tree's own fields finds it, so the pairs are listed here by hand, once each, after a person read them.
+//
+// This list closes only the cases someone has found. It is not a synonym resource.
+export const NEAR_SYNONYM_PAIRS: string[][] = [
+    // C1U28, found by walking unit 28 lesson 1 item 5 on 30 December: «اختر المعنى قاتل» offered
+    // lethal, deadly, poor and blue and keyed deadly.
+    ['deadly', 'lethal'],
+];
+
+const INDEX = new Map<string, Set<string>>();
+for (const [a, b] of NEAR_SYNONYM_PAIRS) {
+    const ka = a.toLowerCase(), kb = b.toLowerCase();
+    if (!INDEX.has(ka)) INDEX.set(ka, new Set());
+    if (!INDEX.has(kb)) INDEX.set(kb, new Set());
+    INDEX.get(ka)!.add(kb);
+    INDEX.get(kb)!.add(ka);
+}
+
+// May `cand` stand beside `key` as a wrong option?
+export function distractorAllowed(key: string, cand: string): boolean {
+    const k = String(key || '').toLowerCase().trim();
+    const c = String(cand || '').toLowerCase().trim();
+    if (!k || !c) return false;      // nothing to compare: refuse rather than pair a blank with a word
+    if (k === c) return false;       // a word is never its own distractor
+    const near = INDEX.get(k);
+    return !(near && near.has(c));
+}

@@ -7,6 +7,7 @@ import { playWordAudio } from './wordAudio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
 import { Bar } from './motion';
 import { acceptedOrders } from './order';
+import { distractorAllowed } from './nearSynonyms';
 import { fmt, glossPlain } from './ar';
 import { sameEnglish, sameGloss } from './meaning';
 import { Mixed } from './bidi';
@@ -57,7 +58,11 @@ export function buildExercises(lesson: Lesson): Ex[] {
             .filter((x: any) => (askEn ? glossPlain(x.ar) : x.en) !== right)
             // a distractor that means the same as the answer marks a right
             // answer wrong, whichever side of the language it sits on
-            .filter((x: any) => (askEn ? !sameGloss(glossPlain(x.ar), right) : !sameEnglish(x.en, right)));
+            .filter((x: any) => (askEn ? !sameGloss(glossPlain(x.ar), right) : !sameEnglish(x.en, right)))
+            // Two different glosses can still mean one thing: «deadly» is قاتل and «lethal» is فتّاك, and
+            // an item asking which word means قاتل cannot offer both. The pairs are listed by hand in
+            // src/nearSynonyms.ts, because no comparison over the tree's own fields finds them.
+            .filter((x: any) => distractorAllowed(w.en, x.en));
         const list = [right];
         for (let k = 0; k < others.length && list.length < 4; k++) {
             const v = askEn ? glossPlain(others[k].ar) : others[k].en;
