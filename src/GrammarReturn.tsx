@@ -8,7 +8,7 @@
 //
 // It shows one line of reminder naming the point, not the box again. He met the
 // point in A1; the whole box a second time is re-teaching under a new name.
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
@@ -114,13 +114,23 @@ export function buildItems(unitId: string): Item[] {
     return items;
 }
 
-export function GrammarReturn({ unitId, onExit, onDone }: { unitId: string; onExit: () => void; onDone: () => void }) {
+export function GrammarReturn({ unitId, onExit, onDone, onComplete }: { unitId: string; onExit: () => void; onDone: () => void; onComplete?: () => void }) {
     const [items] = useState<Item[]>(() => buildItems(unitId));
     const [i, setI] = useState(0);
     const [pick, setPick] = useState<number | null>(null);
     const [checked, setChecked] = useState(false);
     const [wrong, setWrong] = useState<string[]>([]);
     const [done, setDone] = useState(false);
+    // The row is recorded when the summary appears, not when «تم» is pressed. The summary
+    // says «أتممت المراجعة» - a learner who reads that and backs out has finished the work
+    // and was leaving the row unrecorded, with the listens behind it still locked. «تم»
+    // now only closes the screen and hands on.
+    const recorded = useRef(false);
+    useEffect(() => {
+        if (!done || recorded.current) return;
+        recorded.current = true;
+        if (onComplete) onComplete();
+    }, [done, onComplete]);
 
     const head = (
         <div className="fm-screentop">

@@ -550,6 +550,13 @@ export function App() {
                         key={returnUnit}
                         unitId={returnUnit}
                         onExit={() => setReturnUnit(null)}
+                        onComplete={() => {
+                            // Record the row the moment the summary appears, so backing out
+                            // of a finished review cannot leave it unrecorded.
+                            const u = returnUnit;
+                            if (!u) return;
+                            commit({ ...p, steps: { ...p.steps, ['R:' + u]: 1 } });
+                        }}
                         onDone={() => {
                             const u = returnUnit;
                             setReturnUnit(null);

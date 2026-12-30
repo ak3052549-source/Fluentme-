@@ -121,17 +121,17 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am sorry you felt that way.",
-                "ar": "آسفة أنك شعرت بذلك."
+                "ar": "آسف أنك شعرت بذلك."
             },
             {
                 "who": "B",
                 "en": "Stop. That is not an apology, that is a report about my feelings.",
-                "ar": "توقّفي. هذا ليس اعتذارًا، هذا تقرير عن مشاعري."
+                "ar": "توقّف. هذا ليس اعتذارًا، هذا تقرير عن مشاعري."
             },
             {
                 "who": "A",
                 "en": "Fine. I am sorry I said it in front of them.",
-                "ar": "حسنًا. آسفة أنني قلتها أمامهم."
+                "ar": "حسنًا. آسف أنني قلتها أمامهم."
             },
             {
                 "who": "B",
@@ -186,7 +186,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I want you to say it to them in a way that leaves me my dignity.",
-                "ar": "أريدك أن تقوليها لهم بطريقة تترك لي كرامتي."
+                "ar": "أريدك أن تقولها لهم بطريقة تترك لي كرامتي."
             },
             {
                 "who": "A",
@@ -260,7 +260,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I tell it because I am proud of you.",
-                "ar": "أخبر بها لأنني فخور بك."
+                "ar": "أخبر بها لأنني فخورة بك."
             },
             {
                 "who": "A",

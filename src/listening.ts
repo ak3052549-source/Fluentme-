@@ -506,7 +506,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the maker say the difference is?", options: ["Four days.", "Four years.", "Ten thousand cuts.", "One invoice line."], answer: 0, why: '"Meticulous. There is a difference, and the difference is four days."' },
     ],
     D366: [
-        { q: "In Listening 1, what does the inspector say the runoff did?", options: ["It carried the lime into the channel in one week.", "It dried the well in August and nobody noticed.", "It covered the second page and the survey.", "It dated the survey to June, not to March."], answer: 0, why: '"The runoff dates it, and the families were affected disproportionately."' },
+        { q: "In Listening 1, what does the inspector say the runoff did?", options: ["It carried the lime into the channel in one week.", "It dried the well in August and nobody noticed.", "It covered the second page and the survey.", "It dated the survey to June, not to March."], answer: 3, why: '"The runoff dates it, and the families were affected disproportionately."' },
     ],
     D367: [
         { q: "In Listening 2, what does the owner say he paid for?", options: ["A yard, not a well below it.", "A well, not a yard.", "The survey, not the drilling.", "The lining, not the permit."], answer: 0, why: '"I paid for a yard, not for a well below it."' },
@@ -697,7 +697,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What did the neighbour say after he told him the truth?", options: ["that it did not change anything", "that he was angry", "that he wanted the money back", "that he would move out"], answer: 0, why: "\"Then he said it did not change anything.\"" },
     ],
     D95: [
-        { q: "What did the two samples prove?", options: ["that the factory was the cause", "that the water was clean", "that the river had moved", "that the fish had gone"], answer: 0, why: "\"Two samples, one upstream and one down.\"" },
+        { q: "What did the two samples prove?", options: ["that the factory was the cause", "that the water was clean", "that the river had moved", "that the fish had gone"], answer: 0, why: "\"Did they prove the factory was the cause?\" \"They did. Two samples, one upstream and one downstream.\"" },
         { q: "Why was the fisherman uncomfortable?", options: ["he was unable to sell his boat", "he had lost his nets", "he did not want to be filmed", "he had sold his boat already"], answer: 0, why: "\"He said he was unable to sell his boat.\"" },
         { q: "What did his cousin say about the street?", options: ["that it was private, so nobody would film it", "that it was too noisy", "that it was famous", "that it was empty"], answer: 0, why: "\"He said the street was private, so nobody would film it.\"" },
     ],

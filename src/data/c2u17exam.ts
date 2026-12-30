@@ -36,7 +36,7 @@ export const C2U17_EXAM = [
                   "Even so landed the cost on the families."], "answer": 2,
       "why": "Even so takes a comma and a full clause.", "target": "even so" },
     { "kind": "listen", "listenIndex": 1, "prompt": "In Listening 1, what does the inspector say the runoff did?",
-      "options": [ "It dried the well in August and nobody noticed.","It carried the lime into the channel in one week.", "It covered the second page and the survey.", "It dated the survey to June, not to March."], "answer": 1,
+      "options": [ "It dried the well in August and nobody noticed.","It carried the lime into the channel in one week.", "It covered the second page and the survey.", "It dated the survey to June, not to March."], "answer": 3,
       "why": "\"The runoff dates it, and the families were affected disproportionately.\"" },
     { "kind": "listen", "listenIndex": 2, "prompt": "In Listening 2, what does the owner say he paid for?",
       "options": [ "A well, not a yard.", "The survey, not the drilling.", "The lining, not the permit.","A yard, not a well below it."], "answer": 3,
