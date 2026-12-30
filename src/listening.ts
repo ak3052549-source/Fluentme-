@@ -129,7 +129,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, where did the family end up?", options: ["Downtown, above a shop.", "In the old village.", "In a cabin outside town.", "Near the sanctuary."], answer: 0, why: '"Downtown, above a shop, and they missed the quiet more than the space."' },
     ],
     D314: [
-        { q: "In Listening 3, who finished the archive request?", options: ["Her mother.", "Her cousin.", "The keeper.", "The archive clerk."], answer: 0, why: '"My mother followed through for six years and got the last page in 2001."' },
+        { q: "In Listening 3, who finished the archive request?", options: ["Her mother.", "Her cousin.", "The keeper.", "The archive clerk."], answer: 3, why: '"A clerk in the second office, and she kept the receipt for the fee."' },
     ],
     D315: [
         { q: "In Listening 1, who settled the championship?", options: ["A referee, in the last minute.", "The crowd, by a show of hands.", "The sponsor, in writing.", "Nobody at all; it was shared."], answer: 0, why: '"A championship that a referee decided in the last minute."' },
@@ -389,13 +389,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, where does the correction belong?", options: ["Paragraph two.", "In the footnote.", "In the headline.", "In the other paper."], answer: 0, why: '"Then the rationale for the correction belongs in the second paragraph, not the footnote."' },
     ],
     D327: [
-        { q: "In Listening 1, which option has no risk in it?", options: ["The third.", "The first.", "The second.", "None of them."], answer: 0, why: '"The third is immense in cost and it has no risk in it."' },
+        { q: "In Listening 1, what does she need from the landlord?", options: ["An undertaking about the boiler.", "A lower rent.", "A new flat.", "A longer lease."], answer: 0, why: '"What I need is the landlord\'s undertaking about the boiler."' },
     ],
     D328: [
-        { q: "In Listening 2, what does she call the so-called concession?", options: ["No concession at all.", "A generous offer.", "A tactical retreat.", "The bottom line."], answer: 0, why: '"Then it is no concession, and the trade off is not one."' },
+        { q: "In Listening 2, what does she ask him for?", options: ["The deposit back and the difference on the second quote.", "An apology in writing.", "The tiles replaced.", "A new builder."], answer: 0, why: '"The deposit back, and the difference between his quote and the second builder\'s."' },
     ],
     D329: [
-        { q: "In Listening 3, what should he offer them with the week?", options: ["No strings attached.", "A shorter term.", "A higher figure.", "A written guarantee."], answer: 0, why: '"Do that, and offer them the week with no strings attached."' },
+        { q: "In Listening 3, how does she want the letter to ask for the call record?", options: ["With no strings attached.", "With a deadline.", "With a lawyer's name on it.", "With a copy to the bank."], answer: 0, why: '"Then I will ask for the call record in the same letter, with no strings attached."' },
     ],
     D330: [
         { q: "In Listening 1, what does the speaker say the thing does?", options: ["It waits.", "It moves.", "It opens.", "It counts."], answer: 0, why: '"I have looked. It waits, and that is all it does."' },
@@ -404,16 +404,16 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, what does B say a mannerism is?", options: ["How a body is recognised.", "A habit that explains nothing.", "A pretence in the third paragraph.", "A facet the brochure prints."], answer: 0, why: '"A mannerism is how a body is recognised, so it belongs in one."' },
     ],
     D332: [
-        { q: "In Listening 3, what is wrong with the name they agreed?", options: ["It leaves out what it does.", "It is too long.", "It is in the wrong language.", "It costs too much."], answer: 0, why: '"The name describes the tip of the iceberg and leaves out what it does."' },
+        { q: "In Listening 3, what is wrong with the name they agreed?", options: ["It leaves out what it does.", "It is too long.", "It is in the wrong language.", "It costs too much."], answer: 0, why: '"So the name adds up to a description nobody has checked."' },
     ],
     D333: [
         { q: "In Listening 1, what is missing from the headline figure?", options: ["Its unit.", "Its source.", "Its date.", "Its author."], answer: 0, why: '"It measures the drop in one unit, and you have not named the unit."' },
     ],
     D334: [
-        { q: "In Listening 2, what did he leave out?", options: ["Two months.", "Two figures.", "Two interviews.", "Two pages."], answer: 0, why: '"I left out the two months that did not fit the trend."' },
+        { q: "In Listening 2, what does she say the whole objection is?", options: ["The line was drawn, not found in the data.", "The figure is wrong.", "The month is missing.", "The shops were closed."], answer: 0, why: '"A line you drew is not a line the data drew. That is the whole objection."' },
     ],
     D335: [
-        { q: "In Listening 3, what does she want listed?", options: ["Every case.", "Every figure.", "Every interview.", "Every month."], answer: 0, why: '"A listing of every case, and the sheer number will not save it."' },
+        { q: "In Listening 3, what does she want instead of the listing?", options: ["The ranking.", "The appendix.", "The receipts.", "The accounts."], answer: 0, why: '"The listing is forty pages long and the ranking is three lines. I want the ranking."' },
     ],
     D336: [
         { q: "In Listening 1, what could he not make out?", options: ["A face.", "A coat.", "A door.", "A car."], answer: 0, why: '"The light was wrong and I could not make out a face."' },
