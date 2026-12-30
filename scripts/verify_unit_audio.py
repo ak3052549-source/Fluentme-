@@ -644,7 +644,14 @@ def _fresh(entry, path, text):
 
 def _load_cache(path):
     if path and os.path.exists(path):
-        return json.load(open(path, encoding='utf-8'))
+        d = json.load(open(path, encoding='utf-8'))
+        # A cache is a map of clip name to what was heard. Anything else - a list left by another tool,
+        # a half-written file - is not a cache, and returning it made the batch pass die with
+        # "'list' object has no attribute 'get'" while the report around it printed "0 of 122 clips
+        # judged, 87 mismatches", which reads like a fault in the audio. Start again instead.
+        if not isinstance(d, dict):
+            return {}
+        return d
     return {}
 
 
@@ -677,12 +684,28 @@ def _clips(d, skip=0, limit=0):
 
 
 def _audio_for(d, name, info):
-    """The file whose transcript is the verdict: the carrier for a bare word."""
+    """The file whose transcript is the verdict: the carrier for a bare word.
+
+    The repo's audio/<unit>/ directory holds the install record; the clips it names are installed into
+    public/wordaudio and src/assets/listen, and the carrier wavs stay in the generation workspace under
+    /downloads/b2audio/<UNIT>/. A path that exists only in one of those places used to come back missing,
+    and a missing carrier is judged as "a bare word cannot be judged" - a failure report about the
+    audio that was really a failure to find the file.
+    """
     if info['slot'] in ('natural', 'slow'):
-        return os.path.join(d, '-'.join(name.split('-')[:-1]) + '.carrier.wav')
+        base = '-'.join(name.split('-')[:-1])
+        for cand in (os.path.join(d, base + '.carrier.wav'),
+                     os.path.join('/downloads/b2audio', os.path.basename(d).upper(), base + '.carrier.wav')):
+            if os.path.exists(cand):
+                return cand
+        return os.path.join(d, base + '.carrier.wav')
+    for cand in (os.path.join(d, name), os.path.join(ROOT_AUDIO, name)):
+        if os.path.exists(cand):
+            return cand
     return os.path.join(d, name)
 
 
+ROOT_AUDIO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'public', 'wordaudio')
 WORD_EXC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                             'audio', 'word-asr-exceptions.tsv')
 # Two shapes only, and they are the two a recogniser invents rather than hears: a
@@ -883,7 +906,11 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
             entry['heard'] = hear(path)
             entry['src'] = 'single'
             if info['slot'] in ('natural', 'slow'):
-                entry['bare'] = hear(os.path.join(d, name))
+                bare = os.path.join(d, name)
+                if not os.path.exists(bare):
+                    bare = os.path.join(ROOT_AUDIO, name)
+                if os.path.exists(bare):
+                    entry['bare'] = hear(bare)
             _save_cache(cache_path, cache)
             if not quiet:
                 print('  heard %-26s %r' % (name, entry['heard']))
@@ -958,14 +985,18 @@ def verify_batch(d, size=15, skip=0, limit=0, cache_path=None, cache_only=False,
         gap = np.zeros(int(16000 * 1.0), dtype='<i2')
         for start in range(0, len(todo), size):
             chunk = todo[start:start + size]
-            pieces, spans, pos = [gap], [], 0
+            # The span arithmetic, which is where this was wrong: the gap before a clip was counted twice,
+            # once when the clip was appended and again when the next one was measured, so every clip's
+            # span started one gap further along than its audio did. A ten-clip batch drifted by ten
+            # seconds, which read as a recogniser truncating words and carrying its neighbour's - the
+            # control caught it as nine of ten clips disagreeing between the two paths.
+            pieces, spans, pos = [gap], [], len(gap)
             for name, path in chunk:
                 pcm = _pcm16k(path)
                 if len(pcm) == 0:
                     continue
-                pieces.append(pcm)
-                pos += len(gap)
                 spans.append((name, pos, pos + len(pcm)))
+                pieces.append(pcm)
                 pos += len(pcm)
                 pieces.append(gap)
                 pos += len(gap)
@@ -976,7 +1007,11 @@ def verify_batch(d, size=15, skip=0, limit=0, cache_path=None, cache_only=False,
                 w.setsampwidth(2)
                 w.setframerate(16000)
                 w.writeframes(joined.tobytes())
-            segs, _ = model().transcribe(tmp, language='en', beam_size=1, word_timestamps=True)
+            # Beam 5, not 1. At beam 1 the batched reading drops the leading «the» of the carrier phrase -
+            # «the word is clarify» comes back «word is clarify» - and the control caught it as four of ten
+            # clips disagreeing with the one-at-a-time path. The single path already re-hears a failing clip
+            # on a wide beam for the same reason; the batch starts there.
+            segs, _ = model().transcribe(tmp, language='en', beam_size=5, word_timestamps=True)
             said = [(w.start * 16000, w.end * 16000, w.word)
                     for sg in segs for w in (sg.words or [])]
             for name, a, b in spans:
