@@ -193,3 +193,28 @@ changes, or when the voice changes (the cast file).
 
 Two nights of fixes assumed the opposite. Check `sources.json` before recording anything:
 if the English is unchanged, the Arabic edit is a text fix and the audio is already right.
+
+## A listen item's reveal quote has to be a line of the clip it plays
+
+Found and closed on 30 December. Thirty-five listen items showed the learner a reveal quote -
+the line the app prints after an answer - that is not a line of the dialogue the item plays.
+The quote had been written for a version of the dialogue that is not in the tree: D333's said
+"the drop in one unit" where the clip says "average spend per visit", D336's said "could not
+make out a face" where the clip says "the handwriting", D355 asked what a tsunami took in a
+clip about a clinic promise.
+
+The class is not the quote alone. Twelve of the thirty-five had a question the clip cannot
+answer at all, and one had a wrong key: D314 asked who finished the archive request, the clip
+answers "a clerk in the second office", and the key said "Her mother", which belongs to the
+previous question.
+
+Why nothing caught it: every earlier check read the item, or the dialogue, and never compared
+the two. `scripts/key_grounded_scan.py` now resolves each listen item to its clip by name - a
+row by the dialogue id it sits under in `src/listening.ts`, an exam item by its listenIndex,
+the same rule `LevelExam.tsx` uses - and asks whether the reveal quote is a line of that clip.
+All 1139 items are read; 57 level-paper items cannot be resolved that way and are printed as
+unresolved rather than skipped. It runs in `scripts/instruments.py` as a candidate.
+
+The rule for anyone writing a listen item: the quote must resolve to a line the learner hears,
+and the key must be answerable from that clip alone. If the question no longer fits the
+dialogue, rewrite the question; do not keep a good question against a clip that has moved.

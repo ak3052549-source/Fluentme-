@@ -42,12 +42,28 @@ STOP = set('''the and that with from this have will not for was were has had you
 def stems(x):
     """Words a key and a line can share, and what it costs to miss one.
 
-    Four characters, not five: five missed uphold/upheld and vote/voting and reported them
-    as keys the clip never says. Digits count as words - "since 2019" against "I started in
-    2019" was a candidate until they did - and the stop list is short on purpose, because
-    a stop list that swallows "one" turns "One." into a key with no words at all.
+    Three characters after a suffix strip, not five-letter prefixes. Five missed
+    uphold/upheld and vote/voting and reported good items as keys the clip never says; four
+    missed them too. Stripping ing/ed/es/s/ly/d and taking three characters catches both
+    pairs. Digits count as words - "since 2019" against "I started in 2019" was a candidate
+    until they did - and "one" is not a stop word, because it is the answer to several items.
+
+    What this costs: three characters is loose, so count/counter and claim/clam share a
+    stem and a clip that says the neighbouring word clears a key it should not. That is the
+    price of not teaching the next reader to ignore this check, and the quote test above is
+    the one that finds real faults.
     """
-    return {w[:4] for w in re.findall(r"[a-z]{3,}|[0-9]{4}", (x or '').lower()) if w not in STOP}
+    out = set()
+    for w in re.findall(r"[a-z]{3,}|[0-9]{4}", (x or '').lower()):
+        if w in STOP:
+            continue
+        if len(w) >= 4:
+            for suf in ('ing', 'ed', 'es', 's', 'ly', 'd'):
+                if w.endswith(suf) and len(w) - len(suf) >= 3:
+                    w = w[:-len(suf)]
+                    break
+        out.add(w[:3])
+    return out
 
 
 def dialogues():

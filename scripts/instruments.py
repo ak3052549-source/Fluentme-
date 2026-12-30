@@ -36,7 +36,7 @@ INSTRUMENTS = [
     ('grammar_key_scan', 'fault', ['python3', 'scripts/grammar_key_scan.py'],
      'it cannot judge whether the key is the right answer, only whether it matches the verdict and is a sentence'),
     ('key_grounded_scan', 'candidate', ['python3', 'scripts/key_grounded_scan.py'],
-     'it asks whether the key words appear anywhere in the clip, so a paraphrase passes and a topic drift is what it finds'),
+     'the quote test proves the reveal line is in the clip and cannot judge whether it answers the question; the key-word test is a candidate, so a paraphrase is reported until a reader clears it'),
     ('key_reveal_scan', 'candidate', ['node', 'scripts/key_reveal_scan.cjs'],
      'it reads the quoted line only, so an answer carried by the line before it looks unsupported'),
     ('participant_scan', 'candidate', ['node', 'scripts/participant_scan.cjs', '--quiet'],
