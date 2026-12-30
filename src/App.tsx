@@ -1035,6 +1035,8 @@ export function App() {
                                         <button
                                             type="button"
                                             className={'fm-step' + (wordsDone(uId) ? ' fm-step-done' : '')}
+                                            data-row="words"
+                                            data-unit={uId}
                                             onClick={() => { rememberPlace(); setWordsUnit(uId); }}
                                         >
                                             {wordsDone(uId) ? <Icon name="check" /> : <Icon name="library" />} كلمات الوحدة
@@ -1046,6 +1048,8 @@ export function App() {
                                                     key={g.id}
                                                     type="button"
                                                     className={'fm-step' + (!gate[g.id] ? ' fm-step-off' : '') + (stepDone ? ' fm-step-done' : '')}
+                                                    data-row={g.id}
+                                                    data-unit={uId}
                                                     disabled={!gate[g.id]}
                                                     onClick={() => setGrammarId(g.id)}
                                                 >
@@ -1059,6 +1063,8 @@ export function App() {
                                                 <button
                                                     type="button"
                                                     className={'fm-step' + (!gate['R:' + uId] ? ' fm-step-off' : '') + (rDone ? ' fm-step-done' : '')}
+                                                    data-row={'review'}
+                                                    data-unit={uId}
                                                     disabled={!gate['R:' + uId]}
                                                     onClick={() => setReturnUnit(uId)}
                                                 >
@@ -1074,6 +1080,8 @@ export function App() {
                                                     key={dId}
                                                     type="button"
                                                     className={'fm-step' + (!gate[convKey(dId)] ? ' fm-step-off' : '') + (tDone ? ' fm-step-done' : '')}
+                                                    data-row={convKey(dId)}
+                                                    data-unit={uId}
                                                     disabled={!gate[convKey(dId)]}
                                                     onClick={() => { setTalkUnit(uId); setTalkDlg(dId); }}
                                                 >
@@ -1085,6 +1093,8 @@ export function App() {
                                         {hasExam(uId) && <button
                                             type="button"
                                             className={'fm-step fm-step-exam' + (!gate['EXAM'] ? ' fm-step-off fm-step-exam-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
+                                            data-row="exam"
+                                            data-unit={uId}
                                             disabled={!gate['EXAM']}
                                             onClick={() => setExamUnit(uId)}
                                         >
