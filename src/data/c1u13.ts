@@ -284,6 +284,7 @@ export const C1U13 = [
         "pos": "صفة",
         "sense": "relating to literature",
         "ex_en": "The literary example is the one the summary drops first.",
+        "ex_en_alt": ["The literary example is the first one the summary drops."],
         "ex_ar": "المثال الأدبي هو أول ما يُسقطه الملخّص.",
         "section": "C1U13S4",
         "src": "c1-pool-selection"

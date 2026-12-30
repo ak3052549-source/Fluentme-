@@ -436,3 +436,21 @@ which may only shrink, the same rule the stored-file check uses.
 The generator was the instruction of 30 December - stop three exam items testing one point - so this
 is a fault of that instruction's implementation, not of the authoring. A composition rule that fills
 a slot with whatever the point has to hand will always reach for the exercise the learner just did.
+
+## A vocabulary item can offer a synonym of its own key as a distractor
+
+«اختر المعنى likewise» offered «أيضًا / كذلك / أكثر / حرفيًا» and keyed «كذلك». Likewise means "also,
+in addition" as well as "in the same way", and «أيضًا» is the ordinary Arabic for "also" - so two of
+the four options are correct and nothing in the prompt separates them. A learner who knows the word
+can still lose the item, and a wrong answer adds a retry, so the score card then reads as if he had
+made a mistake.
+
+What the tree can answer by itself: every word record carries an English `sense` and an Arabic gloss,
+so exact collisions are computable. Of 2022 word records, 7 senses are shared by two or more words
+(14 records) and 21 Arabic glosses are shared by two or more. The likewise case is neither: «كذلك» and
+«أيضًا» are different glosses with the same meaning, which no count over the tree can see.
+
+What it cannot: near-synonymy. A scan would need an Arabic synonym resource, or an English one over
+the `sense` field, and the tree holds neither. The feasible version is a heuristic the reader
+adjudicates - flag every vocabulary item whose distractor is a word whose `sense` shares two or more
+content words with the key's `sense` - and that has not been built yet.
