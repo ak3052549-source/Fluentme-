@@ -584,7 +584,7 @@ def synthesised_wav(text, name):
     return fresh
 
 
-def same_as_synthesis(path, text, name, min_corr=0.99):
+def same_as_synthesis(path, text, name, min_corr=0.99, voice=None, speed=1.0):
     """Is this clip exactly what the synthesiser makes of this line?
 
     Returns (ok, correlation, why). A clip is rescued only on positive evidence:
@@ -594,12 +594,14 @@ def same_as_synthesis(path, text, name, min_corr=0.99):
         import hashlib
         import wave
         import numpy as np
-        voice = _clip_voice(name)
+        voice = voice or _clip_voice(name)
         os.makedirs(SYNTH_DIR, exist_ok=True)
-        key = hashlib.sha256((voice + '|' + text).encode('utf-8')).hexdigest()[:16]
+        # The speed is part of the key: a slow clip and a natural clip of the same word are different
+        # audio, and one key served both.
+        key = hashlib.sha256(('%s|%s|%s' % (voice, text, speed)).encode('utf-8')).hexdigest()[:16]
         fresh = os.path.join(SYNTH_DIR, key + '.wav')
         if not os.path.exists(fresh):
-            samples, sr = _kokoro().create(text, voice=voice, speed=1.0, lang='en-us')
+            samples, sr = _kokoro().create(text, voice=voice, speed=speed, lang='en-us')
             with wave.open(fresh, 'wb') as w:
                 w.setnchannels(1)
                 w.setsampwidth(2)
@@ -772,6 +774,50 @@ def _bare_verdict(d, name, info, entry, EXC):
     return False, 'the clip itself says %r, not %r' % (heard, info['text']), heard
 
 
+_WORD_VOICES = {}
+
+
+def _word_voice(d, name):
+    """The voice a word clip was recorded with, from the generator's own manifest.
+
+    docs/b2/voice-cast.tsv is the dialogue cast. _clip_voice read the last dash-field of a word clip's
+    name as a speaker, so it asked for the voice of "slow", the lookup raised, and the comparison
+    reported "could not compare" on every word clip - a fault asserted by a check that never ran.
+    A manifest that is not there returns None and the clip keeps its fault: nothing is rescued on a guess.
+    """
+    unit = os.path.basename(d)
+    if unit not in _WORD_VOICES:
+        voices = {}
+        for cand in (os.path.join(d, 'manifest.json'),
+                     os.path.join('/downloads/b2audio', unit.upper(), 'manifest.json')):
+            if os.path.exists(cand):
+                try:
+                    for row in json.load(open(cand, encoding='utf-8')).get('word_clips') or []:
+                        if row.get('file') and row.get('voice'):
+                            voices[os.path.basename(row['file'])] = row['voice']
+                except ValueError:
+                    pass
+                break
+        _WORD_VOICES[unit] = voices
+    return _WORD_VOICES[unit].get(name)
+
+
+def _log_rescue(unit, name, word, heard, sha, why):
+    """Every clip the synthesis rule saves, as a list to read rather than a counter.
+
+    A handful of rescues across unrelated words is the recogniser. A cluster - the same leading syllable
+    or onset shape, several clips, one speaker or one word class - is the synthesiser making that sound,
+    which means the learner hears it too and the rule would hide a real fault once per affected word.
+    """
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        'audio', 'word-asr-rescues.tsv')
+    new = not os.path.exists(path)
+    with open(path, 'a', encoding='utf-8') as fh:
+        if new:
+            fh.write('# unit\tclip\tword\treading rescued\tsha256\twhy\n')
+        fh.write('%s\t%s\t%s\t%s\t%s\t%s\n' % (unit, name, word, heard, sha, why))
+
+
 def _bare_path(d, name):
     """The shipped word clip: installed into public/wordaudio, else beside the unit."""
     for cand in (os.path.join(d, name), os.path.join(ROOT_AUDIO, name)):
@@ -858,6 +904,26 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
             if not b_ok:
                 # The carrier passed and the clip did not: the clip is the one that ships.
                 ok, note, bare_failed = False, b_note, True
+                # Positive evidence only, the rule the dialogue lines already use: if the clip is the
+                # synthesiser's own output for this word, the reading is wrong, not the voice. A clip that
+                # carries a real extra sound is not the synthesis of the word, and keeps its fault.
+                bp = _bare_path(d, name)
+                voice = _word_voice(d, name)
+                if not voice:
+                    note = note + ' (no recorded voice for this word clip, so the synthesis comparison ' \
+                                  'could not run and the fault stands)'
+                else:
+                    # The generator's own speeds: 1.0 natural, 0.78 slow (generate_unit_audio.py's
+                    # --slow default). At 1.0 a slow clip differs in length from the fresh take, so the
+                    # comparison could not run on any slow clip and every one of them kept its fault.
+                    speed = 0.78 if info['slot'] == 'slow' else 1.0
+                    same, corr, why = same_as_synthesis(bp, info['text'], name, voice=voice, speed=speed)
+                    if same:
+                        ok, note, bare_failed = True, (
+                            'synthesis match: the clip is the synthesiser\'s own output for this word (%s), '
+                            'so the reading differs, not the voice' % why), False
+                        _log_rescue(os.path.basename(d).upper(), name, info['text'], b_heard,
+                                    _sha(bp), why)
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))
         if ok and note:
