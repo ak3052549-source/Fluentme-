@@ -164,7 +164,7 @@ export const B2U26_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the woman say the man would rather do than sit at home?",
+        "prompt": "In Listening 3, what does the man say the woman would rather do than sit at home?",
         "options": [
             "Walk round the market.",
             "Sleep in until nine.",

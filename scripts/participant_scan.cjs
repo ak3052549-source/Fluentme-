@@ -191,6 +191,21 @@ for (const rec of items) {
       // stem names is the one whose line the key rests on. B2U34 item 11 asked what «the
       // man» calls the form over D195, where رامي is a man and does speak: the keyed line
       // is هناء's, so «the man» named the wrong person and the old test passed it.
+      // Only a stem that puts the words in that person's mouth can be checked against the
+      // speaker of the keyed line. «what does the woman say» must rest on her line; «why does
+      // the woman accept the meeting» rests on whichever line gives the reason, and «what
+      // does the director ask the woman to do» rests on the director's line, not hers.
+      // An option's «the man» is a distractor and never decides who the question is about.
+      if (n.from === 'option') continue;
+      // The person the key line must belong to is the subject of the question - the one named
+      // right after «does» - not every person the stem mentions. «what does the director ask
+      // the woman to do» rests on his line, and «why does the woman write the man's street»
+      // rests on his reason; neither makes the woman the speaker.
+      const subj = stem.match(/\b(?:does|do|did)\s+(the\s+(?:man|woman|[a-z]+))\b/i);
+      const at = stem.indexOf(n.word);
+      const SPEECH = /\b(say|says|said|tell|tells|told|ask|asks|asked|mention|mentions|described?|explain|explains|claims?|insists?|agrees?|refuses?|warns?|call|calls|called|name|names|named|mean|means|meant)\b/i;
+      if (!subj || subj[1].toLowerCase().replace(/\s+/g, ' ') !== n.word.toLowerCase().replace(/\s+/g, ' ')) continue;
+      if (at < 0 || !SPEECH.test(stem.slice(at + n.word.length, at + n.word.length + 40))) continue;
       const quoted = saysWho(did, rec.it.why || '');
       const sexes = quoted.length
         ? quoted.map((w) => (row[w] === 'أنت' ? 'm' : ((cast[did] || {})[w] || '?')))

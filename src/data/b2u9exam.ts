@@ -150,7 +150,7 @@ export const B2U9_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the woman tell the man to be careful with one sentence?",
+        "prompt": "In Listening 2, why does the man tell the woman to be careful with one sentence?",
         "options": [
             "It is too long for the briefing.",
             "It repeats the first agenda item.",
