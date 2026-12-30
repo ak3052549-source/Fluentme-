@@ -275,6 +275,8 @@ TESTS=(
     say_person_test
     progress_label_test
     review_label_test
+    lesson_duplicate_test
+    instruments_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
