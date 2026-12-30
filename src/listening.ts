@@ -455,7 +455,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does he say the report never shows?", options: ["The pathway.", "The date.", "The cost.", "The name."], answer: 0, why: '"The report names a cause and never shows the pathway."' },
     ],
     D349: [
-        { q: "In Listening 2, which column does the standard go in?", options: ["The cause column.", "The condition column.", "Both columns at once.", "Neither column."], answer: 0, why: '"Both. A standard that assumes half the load is a cause."' },
+        { q: "In Listening 2, which column does the standard go in?", options: ["The cause column.", "The condition column.", "Both columns at once.", "Neither column."], answer: 2, why: '"Both. A standard that assumes half the load is a cause."' },
     ],
     D350: [
         { q: "In Listening 3, what can he prove?", options: ["Seasonal, not systemic.", "Systemic, not seasonal.", "Both at once.", "Neither of them."], answer: 0, why: '"I can prove seasonal. I cannot prove systemic."' },

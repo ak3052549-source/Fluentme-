@@ -447,6 +447,33 @@ The generator was the instruction of 30 December - stop three exam items testing
 is a fault of that instruction's implementation, not of the authoring. A composition rule that fills
 a slot with whatever the point has to hand will always reach for the exercise the learner just did.
 
+## An item can disagree with its own explanation, and three rules failed to see it
+
+D349's listen item asked which column a standard goes in and was keyed to «The cause column.», while
+its own reveal quote - the line the app shows after an answer - reads "Both. A standard that assumes
+half the load is a cause." The clip says "Both." and the quote repeats it; the key was neither. Found
+on 30 December while reading the distractor scan's rows, not by any check. Fixed: the item is keyed to
+"Both columns at once." (option 2).
+
+The clip test passed it. key_grounded_scan asks whether the key's words are somewhere in the dialogue
+and whether the quote is a line of it - both true here, because the word 'cause' is in the sentence.
+Nothing compared the key to the reason given for it.
+
+Three rules were tried on all 1139 listen items and none of them is worth landing:
+
+  - "the reveal quote leaves out a word of the key" reports 652 items, and it names D349 only because
+    it names a third of the tree. Paraphrase is normal and is most of those rows.
+  - "the quote carries a different option whole" reports 2, both good items, and does NOT report D349:
+    the quote never says "column", so no option is carried whole.
+  - "the key is missing a stem that names another option" reports 232, because three-letter stems make
+    office/off and one/one collide across options.
+
+And the one thing all three share: they report D349 the same way with the fault and with the fix,
+because the fix's key («Both columns at once.») is also a key whose words the quote never says. An
+instrument that cannot tell the fault from its repair is not an instrument. Seeing this class needs a
+comparison of meaning between the key and the quote, which the tree cannot do - the same wall the
+likewise distractor hit.
+
 ## The review's draw, and why 54 units got a one-item review
 
 GrammarReturn.tsx used to pool every grammar point of every unit before the current one and draw two at
