@@ -244,6 +244,7 @@ TESTS=(
     levelbar_test
     reload_keeps_work_test
     retro_exam_test
+    tsc_clean_test
     save_fail_test
     pron_note_test
     pron_arabic_test

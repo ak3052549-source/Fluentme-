@@ -90,7 +90,7 @@ export function GrammarRun({
     // from items[0] alone and reused only when i === 0, so from the second order
     // item on the tiles were drawn in the answer's own order: the sentence was
     // handed over already sequenced and the item measured nothing.
-    const [orders] = useState<number[][]>(() => items.map((it: Ex) => {
+    const [orders] = useState<number[][]>(() => items.map((it: Ex): number[] => {
         if (!it || it.kind !== 'order') return [];
         const base = it.tokens.map((_: string, n: number) => n);
         const mixed = shuffle(base.slice());
@@ -99,7 +99,7 @@ export function GrammarRun({
         // learner the answer and tests nothing. Rotate by one when that happens,
         // so the tiles are never in the order the sentence is written in.
         if (mixed.length > 1 && mixed.every((v, i) => v === base[i])) mixed.push(mixed.shift() as number);
-        return mixed;
+        return mixed as number[];
     }));
 
     if (!g || total === 0) {

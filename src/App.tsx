@@ -642,20 +642,17 @@ export function App() {
                             if (!passed || !u) return;
                             const firstPass = !(p.units && p.units[u] && p.units[u].passed);
                             const units = { ...p.units, [u]: { passed: true, day: today() } };
-                            // Closing a unit can close its level. The record is
-                            // written here, once, so nothing downstream has to
-                            // count the level's units again.
-                            const mine = ((D.units || []) as any[]).filter(
-                                (x) => (x.level || 'A1') === (levelOfUnitId(u) || 'A1'));
-                            const closed = mine.length > 0 && mine.every((x) => units[x.id] && units[x.id].passed);
-                            const levels = closed
-                                ? { ...(p.levels || {}), [levelOfUnitId(u)]: { passed: true, day: today(), route: 'units' } }
-                                : p.levels;
+                            // Closing a unit no longer closes its level. Ahmed's rule, in his own
+                            // words: finish the last unit, sit the unit exam, then sit the level
+                            // paper, and both have to pass. The level pass is written by the paper
+                            // and by nothing else - this write used to hand out the level the
+                            // moment the last unit's exam was scored, which skipped the paper
+                            // entirely and left the level bar ahead of the work.
                             // The exam is scored, so the half-finished record goes: a stale
                             // position would resume a finished exam at its last item.
                             const exams = { ...(p.exams || {}) };
                             delete exams[u];
-                            commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, levels, exams });
+                            commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, exams });
                         }}
                         onDone={(passed) => {
                             const u = examUnit;
