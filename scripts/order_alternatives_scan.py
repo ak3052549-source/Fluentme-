@@ -37,7 +37,11 @@ FREQ = set('''always never usually often sometimes rarely seldom hardly ever'''.
 NOT_ADVERB = set('''only early family friendly likely lonely lovely daily weekly monthly yearly
 silly ugly holy italy reply supply apply multiply july april june january february march may august
 september october november december assembly monopoly anomaly'''.split())
-PARTICLES = set('''up off out down away back over through around along'''.split())
+# «over», «through», «around» and «along» are mostly prepositions a verb selects («presides over
+# the meeting», «came through the surgery») and their object cannot move; leaving them in this
+# set made the rule flag a dozen correct items as if they were separable. The six below are
+# the particles that genuinely swing past a noun object.
+PARTICLES = set('''up off out down away back'''.split())
 PRONOUNS = set('''it them him her me us you'''.split())
 
 
@@ -81,7 +85,11 @@ def main():
         for i, t2 in enumerate(low):
             if t2 not in PARTICLES:
                 continue
-            after_det = i + 1 < len(low) and low[i + 1] in det
+            # The word before the particle has to be the VERB: in «cut twenty minutes off the
+            # delivery» the particle already follows its object and there is a second object
+            # after it, so no second order exists.
+            verb = i > 0 and (pos.get(low[i - 1], set()) & {'فعل', 'فعل مركب', 'فعل مساعد'})
+            after_det = verb and i + 1 < len(low) and low[i + 1] in det
             # Only the form this scan can be sure about: verb + particle + determiner, where
             # «wrote off the debt» and «wrote the debt off» are both English. A sentence that
             # merely ends in «off» or «up» is usually an intransitive verb («the lights went off»)

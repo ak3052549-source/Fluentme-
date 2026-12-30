@@ -342,3 +342,31 @@ particle + determiner, the «wrote off the debt» / «wrote the debt off» shape
 tightenings it still cannot tell a phrasal verb whose particle moves from a prepositional verb whose
 particle does not («fall out over the rota», «back down on the penalty»). Those 43 are read before
 anything is decided about them.
+
+## The C1U6 shape is common: 38 units present the phrase and never state the rule
+
+Built from the presentation index: 124 units have pattern items in their exam, and 38 of them have
+phrases and no grammar row at all - B2 10, C1 16, C2 12. C1U6 is not an outlier; it is the shape of
+a third of the book above B1. Each of those units shows a construction inside a phrase, asks the
+learner to choose between two orders of it, and never states the rule that decides.
+
+These are the same 38 empty-grammar units that were taken off the queue on 30 December, so the
+finding does not reopen that decision: it says what the cost of it is. A one-line rule in each
+grammar row would close the C1U6 shape; nothing else in the tree would have to move.
+
+## The particle rule, after reading all 43
+
+The 43 particle candidates were read. About a dozen were prepositions a verb selects - «presides over
+the meeting», «came through the surgery», «work through the sequence», «fall out over the rota» -
+whose object cannot move at all, and the rule was catching them because over, through, around and
+along were in the particle list. A further group already had its object before the particle with a
+second object after it («cut twenty minutes off the delivery»). Both are now excluded: the particle
+list is up, off, out, down, away, back, and the word before the particle has to be tagged as a verb.
+What is left is 7 items, and all 7 are genuine: «Make up the list» / «Make the list up», «Weigh up
+the two accounts», «Leave out the story», «Chase up the answer», «play down a delay», «give up the
+second launch», «live down the week».
+
+That 7 is a floor, not a count of the class: the rule needs the bank to tag the word before the
+particle as a verb, and an inflected form the bank does not hold («switches», «ironed», «clawed»)
+fails that test. So the class is larger than 7 and this rule is not the instrument that will count
+it - it is the instrument that proves the shape exists.
