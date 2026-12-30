@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Is the keyed answer anywhere in the clip, or only in the item's own head?
+"""Is the keyed answer anywhere in the clip the item asks about?
 
-key_reveal_scan asks whether the quoted line supports the key. That is too narrow in one
-direction and too wide in the other: a listening item's answer often sits in the line before
-the quoted one, and the quote alone can share no word with the key while the item is sound.
-C1U10's «What should the first paragraph be?» keyed «The cost.» is the other shape - the
-dialogue never mentions cost at all, and the quoted line is about tone.
+Every listen item names its clip, and this check resolves that name and asks one question:
+does any line of that dialogue carry the key's own words? A key whose words appear nowhere
+in the clip is either attached to the wrong dialogue or answering a different question.
 
-So this check reads the whole dialogue the item belongs to and asks one question: does any
-line carry the key's own words? A key whose words appear nowhere in the clip is either
-attached to the wrong dialogue or answering a different question. A key that appears is not
-proven right - paraphrase is normal and this check cannot judge meaning - so it reports the
-unmatched keys as candidates and says so.
+Resolution is by name, not by the reveal quote. The first version found the dialogue by
+matching the quoted line, which worked for 533 of the 1140 items and silently left the rest
+unread - an instrument that reports on the half it can reach. Now a row item takes the
+dialogue id it sits under in src/listening.ts, and an exam item takes its unit's dialogue by
+its listenIndex, so every item resolves or is reported as unresolved.
+
+What it cannot do: judge meaning. Paraphrase is normal - «He will be dismissed» against «his
+dismissal will come» shares no stem and is right - so a row here is a candidate to read, not
+a fault.
 
 Run: python3 scripts/key_grounded_scan.py [--list]
 """
@@ -48,22 +50,49 @@ def dialogues():
             continue
         for d in arr:
             if d.get('id') and d.get('lines'):
-                out[d['id']] = d['lines']
+                out[d['id']] = ' '.join((l.get('en') or '') for l in d['lines'])
     return out
 
 
-def items():
-    """Every listening item with a question, a key and a reveal quote."""
-    path = os.path.join(ROOT, 'src', 'listening.ts')
-    text = io.open(path, encoding='utf-8').read()
-    for m in re.finditer(r"\{ q: \"([^\"]+)\", options: \[(.*?)\], answer: (\d+), why: (\"[^\"]*\"|'[^']*') \}", text, re.S):
-        q, opts, ans, why = m.group(1), m.group(2), int(m.group(3)), m.group(4)
-        options = re.findall(r'"([^"]*)"|\'([^\']*)\'', opts)
-        options = [a or b for a, b in options]
-        if not options or ans >= len(options):
+def unit_dialogues():
+    """Each unit's dialogues in the order the unit plays them."""
+    out = {}
+    for path in glob.glob(os.path.join(DATA, '*dialogues.ts')):
+        unit = os.path.basename(path)[:-len('dialogues.ts')].upper()
+        text = io.open(path, encoding='utf-8').read()
+        m = re.search(r'=\s*(\[[\s\S]*\])\s*;?\s*$', text)
+        if not m:
             continue
-        yield 'listening.ts', q, options, ans, why.strip('"\'')
+        try:
+            arr = json.loads(m.group(1))
+        except ValueError:
+            continue
+        out[unit] = [d['id'] for d in arr if d.get('id')]
+    return out
+
+
+def rows():
+    text = io.open(os.path.join(ROOT, 'src', 'listening.ts'), encoding='utf-8').read()
+    for m in re.finditer(r'(D\d+)\s*:\s*\[', text):
+        did = m.group(1)
+        j = m.end()
+        depth = 1
+        while j < len(text) and depth:
+            if text[j] == '[':
+                depth += 1
+            elif text[j] == ']':
+                depth -= 1
+            j += 1
+        block = text[m.end():j - 1]
+        for it in re.finditer(r'\{ q: "([^"]+)", options: \[(.*?)\], answer: (\d+), why: (\"[^\"]*\"|\'[^\']*\')', block, re.S):
+            opts = [a or b for a, b in re.findall(r'"([^"]*)"|\'([^\']*)\'', it.group(2))]
+            if opts and int(it.group(3)) < len(opts):
+                yield ('listening.ts', it.group(1), opts, int(it.group(3)), did, None)
+
+
+def exams():
     for path in sorted(glob.glob(os.path.join(DATA, '*exam.ts'))):
+        unit = os.path.basename(path)[:-len('exam.ts')].upper()
         text = io.open(path, encoding='utf-8').read()
         m = re.search(r'=\s*(\[[\s\S]*\])\s*;?\s*$', text)
         if not m:
@@ -73,44 +102,42 @@ def items():
         except ValueError:
             continue
         for it in arr:
-            if it.get('kind') == 'listen' and it.get('prompt') and it.get('options'):
-                key = it.get('options')[it.get('answer', 0)] if isinstance(it.get('answer'), int) else None
-                if key:
-                    yield os.path.basename(path), it['prompt'], it['options'], it['answer'], it.get('why') or ''
+            if it.get('kind') == 'listen' and it.get('options') and isinstance(it.get('answer'), int):
+                if it['answer'] < len(it['options']):
+                    idx = it.get('listenIndex')
+                    m2 = re.search(r'listening\s*(\d)', it.get('prompt') or '', re.I)
+                    n = idx if isinstance(idx, int) else (int(m2.group(1)) if m2 else None)
+                    yield (os.path.basename(path), it.get('prompt') or '', it['options'], it['answer'], None, (unit, n))
 
 
 def main():
     listing = '--list' in sys.argv
     dlg = dialogues()
-    by_norm = {}
-    for did, lines in dlg.items():
-        by_norm[did] = ' '.join((l.get('en') or '') for l in lines)
-    flagged = 0
+    by_unit = unit_dialogues()
     read = 0
-    for where, q, options, ans, why in items():
+    unresolved = 0
+    flagged = []
+    for where, q, options, ans, did, unit_ref in list(rows()) + list(exams()):
         read += 1
-        key = options[ans]
-        quotes = re.findall(r'"([^"]{8,})"', why)
-        # Which dialogue does this item belong to? The quoted line decides.
-        did = None
-        for d, text in by_norm.items():
-            low = text.lower()
-            if quotes and all(x.lower().strip(' .,') in low for x in quotes):
-                did = d
-                break
         if not did:
+            unit, n = unit_ref
+            ids = by_unit.get(unit) or []
+            did = ids[n - 1] if n and 0 < n <= len(ids) else None
+        if not did or did not in dlg:
+            unresolved += 1
             continue
-        body = by_norm[did]
-        if stems(key) & stems(body):
+        key = options[ans]
+        if stems(key) & stems(dlg[did]):
             continue
-        flagged += 1
-        if listing:
-            print('  %s: %s' % (where, q))
+        flagged.append((where, q, key, did))
+    if listing:
+        for where, q, key, did in flagged:
+            print('  %s: %s' % (where, q[:80]))
             print('      key «%s» shares no word with %s, which never says it' % (key, did))
-            print('      reveal: %s' % why[:110])
-    print('key_grounded_scan: %d item(s) read, %d with a key the clip never says. Paraphrase '
-          'is normal, so a row here is a candidate: read it against the whole dialogue before '
-          'calling it a fault.' % (read, flagged))
+    print('key_grounded_scan: %d listen item(s) read, %d resolved to their clip, %d could not be '
+          'resolved, %d with a key the clip never says. Paraphrase is normal, so a row here is a '
+          'candidate: read it against the dialogue before calling it a fault.'
+          % (read, read - unresolved, unresolved, len(flagged)))
     return 1 if flagged else 0
 
 
