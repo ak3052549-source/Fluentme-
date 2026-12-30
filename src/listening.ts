@@ -446,46 +446,46 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what is the review missing?", options: ["What the book claims.", "The book's title.", "The author's name.", "The publication date."], answer: 0, why: '"The review is four hundred words and it does not say what the book claims."' },
     ],
     D346: [
-        { q: "In Listening 2, what does the reader say the link is?", options: ["The claim.", "The evidence.", "The label.", "The preface."], answer: 0, why: '"Then the link is the claim and the county is the evidence."' },
+        { q: "In Listening 2, what does he say to do with the archive's wording?", options: ["Conserve its terms and paraphrase the rest.", "Paraphrase all of it.", "Quote it word for word.", "Leave the wording out."], answer: 0, why: '"Conserve the terms the archive uses and paraphrase the rest."' },
     ],
     D347: [
-        { q: "In Listening 3, what does the editor say the cover is?", options: ["An outfit.", "The book.", "The limit.", "The evidence."], answer: 0, why: '"The cover is an outfit. The book is the monster inside it."' },
+        { q: "In Listening 3, where does the trouble start?", options: ["The prologue claims both fields.", "The last chapter adds a claim.", "The index is incomplete.", "The title is too broad."], answer: 0, why: '"The prologue claims both fields, which is where the trouble starts."' },
     ],
     D348: [
-        { q: "In Listening 1, what does the engineer ask the manager to write?", options: ["The pathway, step by step.", "The date of the delay.", "The name of the customer.", "The cost of the stoppage."], answer: 0, why: '"Then write the pathway, step by step, or the sentence will give rise to a second report."' },
+        { q: "In Listening 1, what does he say the report never shows?", options: ["The pathway.", "The date.", "The cost.", "The name."], answer: 0, why: '"The report names a cause and never shows the pathway."' },
     ],
     D349: [
-        { q: "In Listening 2, what does the technician say the mechanism was?", options: ["People not knowing whose job it was.", "The wrong relay, and nothing else besides.", "The pandemic, and nothing else at all.", "The railway, which ran late that week."], answer: 0, why: '"Seven of people not knowing whose job it was. That is the mechanism, and no injection of money would have changed it."' },
+        { q: "In Listening 2, which column does the standard go in?", options: ["The cause column.", "The condition column.", "Both columns at once.", "Neither column."], answer: 0, why: '"Both. A standard that assumes half the load is a cause."' },
     ],
     D350: [
-        { q: "In Listening 3, where does the reviewer want the limit put?", options: ["Second, not last.", "Last, as a conclusion.", "In the title.", "In the first footnote."], answer: 0, why: '"That is the best sentence in the essay and the only ray in it. Put it second, not last."' },
+        { q: "In Listening 3, what can he prove?", options: ["Seasonal, not systemic.", "Systemic, not seasonal.", "Both at once.", "Neither of them."], answer: 0, why: '"I can prove seasonal. I cannot prove systemic."' },
     ],
     D351: [
-        { q: "In Listening 1, what does the officer say happens in practice?", options: ["The commissioner decides and the council is told.", "The council decides and the commissioner is told.", "The constituency decides.", "Nobody decides at all."], answer: 0, why: '"On paper it does. In practice the commissioner decides and the council is told."' },
+        { q: "In Listening 1, who decided the closure?", options: ["The council.", "The ministry.", "The commissioner.", "The constituency."], answer: 0, why: '"So the ministry announced, the council decided, and the commissioner signed."' },
     ],
     D352: [
-        { q: "In Listening 2, what did the caller give?", options: ["The wording and the date, and no name.", "A name, a date, and the wording as well.", "A name, and nothing but a name.", "Nothing at all, in the end."], answer: 0, why: '"A call from the civic building, and the caller gave no name."' },
+        { q: "In Listening 2, who told him to mobilise the crew?", options: ["A civilian in his office.", "An officer.", "The council.", "The parish."], answer: 0, why: '"A civilian, and she said the parish office had agreed."' },
     ],
     D353: [
-        { q: "In Listening 3, what does the reviewer want kept out of the report?", options: ["The robbery, the offender and the jail term.", "The miner and the two dates in his file.", "The embassy letter about the parish office.", "The sensor log from the door on the Tuesday."], answer: 0, why: '"Keep them out. A report with three stories has none."' },
+        { q: "In Listening 3, who decides between the two replacement sites?", options: ["The constituency meeting.", "The council.", "The commissioner.", "The secretariat."], answer: 0, why: '"It will nominate two in June, and the constituency meeting decides between them."' },
     ],
     D354: [
-        { q: "In Listening 1, what does the spokesperson say the levy bought?", options: ["Two nurses.", "A clinic and a road.", "A bridge and a road.", "A leaflet and a poster."], answer: 0, why: '"It bought two nurses, and two nurses are a clinic in a village."' },
+        { q: "In Listening 1, what does he say the deliverable is?", options: ["A room with one nurse.", "A clinic with two nurses.", "A road and a bridge.", "A leaflet and a poster."], answer: 0, why: '"The deliverable is a room with one nurse, and the trajectory is flat."' },
     ],
     D355: [
-        { q: "In Listening 2, what did the tsunami take?", options: ["The bridge, in April.", "The road, in June.", "The clinic, in March.", "The queue, in October."], answer: 0, why: '"The tsunami took the bridge in April, before the bombing."' },
+        { q: "In Listening 2, what does the congressional office say happened to the money?", options: ["It went to the levy.", "It went to the clinic.", "It went to the ministry.", "It was never allocated."], answer: 0, why: '"The congressional office says the money went to the levy instead."' },
     ],
     D356: [
-        { q: "In Listening 3, what does the editor say the date is?", options: ["The subject, with the slave as the witness.", "The decoration on the poster.", "The second line of the piece.", "The witness, with the slave as the subject."], answer: 0, why: '"Then the date is the subject and the slave is the witness. Write it that way."' },
+        { q: "In Listening 3, what does he call the speech?", options: ["Demagogic.", "Careful.", "Technical.", "Apologetic."], answer: 0, why: '"Demagogic. He named an enemy eleven times and the clinic once."' },
     ],
     D357: [
-        { q: "In Listening 1, what does the auditor say left the yard in March?", options: ["A ton of copper.", "A ledger and a seal.", "A carriage and a van.", "A buffer and a fund."], answer: 0, why: '"A ton of copper left the yard in March, and a trillion in grants left the bank."' },
+        { q: "In Listening 1, what did the auditor find among the disbursements?", options: ["Four payments with one signature.", "Three hundred payments with no signature.", "Two payments with three signatures.", "No disbursements above a thousand."], answer: 0, why: '"Every disbursement above a thousand has two signatures, and four have one."' },
     ],
     D358: [
-        { q: "In Listening 2, who has the key to the drawer?", options: ["The chair.", "The auditor.", "The member.", "The aide."], answer: 0, why: '"I cannot open it. The chair has the key."' },
+        { q: "In Listening 2, how much was the box short?", options: ["Forty.", "Four hundred.", "Fourteen.", "Nothing."], answer: 0, why: '"The number was right and the box was short by forty, which is not the same thing."' },
     ],
     D359: [
-        { q: "In Listening 3, what does the signer want added to the letter?", options: ["The date the fund closed.", "The name of the aide.", "The amount of the grant.", "The number of the office."], answer: 0, why: '"Add it. The date is the only thing nobody can argue with."' },
+        { q: "In Listening 3, what is the kickback?", options: ["Ten per cent to whoever approved the contract.", "Five per cent to the supplier.", "Ten per cent to the charity.", "A flat fee for each invoice."], answer: 0, why: '"To whoever approved the contract. That is bribery by another name."' },
     ],
     D360: [
         { q: "In Listening 1, what does the editor say the tape shows?", options: ["That the minister read a sentence.", "That the minister wrote the sentence.", "That the tape was never played.", "That the draft was already printed."], answer: 0, why: '"The first draft says the minister made clear, and the tape says he read a sentence."' },
@@ -515,7 +515,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the caseworker say the scheme pays?", options: ["Claims, not hardships.", "Hardships, not claims.", "Wells and crops alike.", "Water carried in by families."], answer: 0, why: '"The scheme pays claims, not hardships."' },
     ],
     D369: [
-        { q: "In Listening 1, what does the paper say happened when the estate was sold?", options: ["The tenantry was counted as one holding.", "The tenantry was paid for the roof and the clock.", "The tenantry kept the school and the living in the hall.", "The tenantry was written down name by name in the ledger."], answer: 0, why: '"It says the tenantry was counted as one holding when the estate was sold."' },
+        { q: "In Listening 1, what does the paper say happened when the estate was sold?", options: ["The tenantry was counted as one holding.", "The tenantry was paid for the roof and the clock.", "The tenantry kept the school and the living in the hall.", "The tenantry was written down name by name in the ledger."], answer: 0, why: '"You have read the second page, then: the tenantry went with the estate, counted as one holding."' },
     ],
     D370: [
         { q: "In Listening 2, what does the worker say about the custom?", options: ["It faded away rather than being abolished.", "It was abolished by the council in 1961 and written down.", "It was sold with the furniture and the clock in the hall.", "It was done away with by the family before he was born."], answer: 0, why: '"Then write it, and write that the custom faded away rather than that it was abolished."' },
