@@ -604,7 +604,10 @@ def synthesised_wav(text, name):
     return fresh
 
 
-def same_as_synthesis(path, text, name, min_corr=0.99, voice=None, speed=1.0):
+LAST_COMPARE = {}
+
+
+def same_as_synthesis(path, text, name, min_corr=0.99, voice=None, speed=1.0, phonemes=None):
     """Is this clip exactly what the synthesiser makes of this line?
 
     Returns (ok, correlation, why). A clip is rescued only on positive evidence:
@@ -618,16 +621,30 @@ def same_as_synthesis(path, text, name, min_corr=0.99, voice=None, speed=1.0):
         os.makedirs(SYNTH_DIR, exist_ok=True)
         # The speed is part of the key: a slow clip and a natural clip of the same word are different
         # audio, and one key served both.
-        key = hashlib.sha256(('%s|%s|%s' % (voice, text, speed)).encode('utf-8')).hexdigest()[:16]
+        key = hashlib.sha256(('%s|%s|%s|%s' % (voice, text, speed, phonemes or '')).encode('utf-8')).hexdigest()[:16]
         fresh = os.path.join(SYNTH_DIR, key + '.wav')
         if not os.path.exists(fresh):
-            samples, sr = _kokoro().create(text, voice=voice, speed=speed, lang='en-us')
+            if phonemes:
+                # A word clip is synthesised from the generator's own phoneme string, not from the word:
+                # generate_unit_audio calls create(phonemes, is_phonemes=True). Synthesising the text
+                # instead phonemises it again, and for words where kokoro's default differs from the
+                # stored string the two are different audio - which is how B2U1-13 "infer" came back at
+                # correlation 0.000 against a clip that matches its own phonemes at 0.999.
+                samples, sr = _kokoro().create(phonemes, voice=voice, speed=speed, lang='en-us',
+                                               is_phonemes=True)
+            else:
+                samples, sr = _kokoro().create(text, voice=voice, speed=speed, lang='en-us')
             with wave.open(fresh, 'wb') as w:
                 w.setnchannels(1)
                 w.setsampwidth(2)
                 w.setframerate(sr)
                 w.writeframes((np.clip(samples, -1, 1) * 32767).astype('<i2').tobytes())
         a, b = _pcm(path), _pcm(fresh)
+        # The lengths of the two takes, for the sweep's own column: a clip from another engine is the wrong
+        # length for its own phonemes, and a ratio stands out where a pass or fail would not. The judge does
+        # not read this; nothing here decides a verdict.
+        LAST_COMPARE.clear()
+        LAST_COMPARE.update({'clip': len(a), 'fresh': len(b)})
         n = min(len(a), len(b))
         if n < 4000:
             return False, 0.0, 'too short to compare'
@@ -813,9 +830,11 @@ def _word_voice(d, name):
                      os.path.join('/downloads/b2audio', unit.upper(), 'manifest.json')):
             if os.path.exists(cand):
                 try:
-                    for row in json.load(open(cand, encoding='utf-8')).get('word_clips') or []:
-                        if row.get('file') and row.get('voice'):
-                            voices[os.path.basename(row['file'])] = row['voice']
+                    man = json.load(open(cand, encoding='utf-8'))
+                    for key in ('word_clips', 'sentence_clips', 'gloss_clips'):
+                        for row in man.get(key) or []:
+                            if row.get('file') and row.get('voice'):
+                                voices[os.path.basename(row['file'])] = row['voice']
                 except ValueError:
                     pass
                 break
@@ -833,6 +852,61 @@ def _letters(t):
 
 
 _WORD_VOICES = {}
+
+
+def _clip_voice_from_manifest(d, name):
+    """The voice of a non-word clip, from the generator's manifest.
+
+    The manifest lists word clips, gloss clips and sentence clips, each with its voice. _clip_voice reads
+    the last dash-field of a name as a speaker, which is right for a dialogue clip (D97-21-A) and wrong
+    for a sentence clip (C2U2S-1-sentence.mp3), where it asked for the voice of "sentence".
+    """
+    unit = os.path.basename(d)
+    if unit not in _WORD_VOICES:
+        _word_voice(d, '')  # fills the cache for this unit
+    voices = _WORD_VOICES.get(unit) or {}
+    if name in voices:
+        return voices[name]
+    for cand in (os.path.join(d, 'manifest.json'),
+                 os.path.join('/downloads/b2audio', unit.upper(), 'manifest.json')):
+        if os.path.exists(cand):
+            try:
+                man = json.load(open(cand, encoding='utf-8'))
+            except ValueError:
+                return None
+            for key in ('sentence_clips', 'gloss_clips', 'word_clips'):
+                for row in man.get(key) or []:
+                    if os.path.basename(row.get('file') or '') == name and row.get('voice'):
+                        return row['voice']
+    return None
+
+
+_WORD_PHONEMES = {}
+
+
+def _word_phonemes(d, name):
+    """The phoneme string a word clip was synthesised from, from the generator's manifest.
+
+    The ledger records the text and the slot, not the phonemes; the manifest records all three. Without
+    this the sweep synthesised the word's text instead of its phonemes, which is different audio wherever
+    kokoro's default phonemisation differs from the stored string - B2U1-13 "infer" came back at 0.000
+    against a clip that matches its own phonemes at 0.999.
+    """
+    unit = os.path.basename(d)
+    if unit not in _WORD_PHONEMES:
+        ph = {}
+        for cand in (os.path.join(d, 'manifest.json'),
+                     os.path.join('/downloads/b2audio', unit.upper(), 'manifest.json')):
+            if os.path.exists(cand):
+                try:
+                    for row in json.load(open(cand, encoding='utf-8')).get('word_clips') or []:
+                        if row.get('file') and row.get('phonemes'):
+                            ph[os.path.basename(row['file'])] = row['phonemes']
+                except ValueError:
+                    pass
+                break
+        _WORD_PHONEMES[unit] = ph
+    return _WORD_PHONEMES[unit].get(name)
 
 
 def _bare_path(d, name):
