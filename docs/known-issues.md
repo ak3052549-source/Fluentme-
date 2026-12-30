@@ -450,52 +450,13 @@ so exact collisions are computable. Of 2022 word records, 7 senses are shared by
 (14 records) and 21 Arabic glosses are shared by two or more. The likewise case is neither: «كذلك» and
 «أيضًا» are different glosses with the same meaning, which no count over the tree can see.
 
-What it cannot: near-synonymy. A scan would need an Arabic synonym resource, or an English one over
-the `sense` field, and the tree holds neither. The feasible version is a heuristic the reader
-adjudicates - flag every vocabulary item whose distractor is a word whose `sense` shares two or more
-content words with the key's `sense` - and that has not been built yet.
+What it cannot: near-synonymy. `scripts/synonym_distractor_scan.py` is now the closest the tree can
+come - it names every vocabulary item whose distractor is a word whose English `sense` shares two or
+more content words with the key's sense. That is 31 items of 4612, and it is a READING LIST, not a
+gate line: some are genuine near-synonyms («shut down» / «turn off», «praise» / «tribute») and some
+are not («accuracy» / «credibility», «anxious» / «confident»), and every line has to be read.
 
-## The 25 generated grammar copies are a priced gap, not a fix to make
-
-balanceGrammar() fills a grammar slot with a point's own exercise, and the grammar row shows every
-exercise of the point (GrammarRun.tsx:68), so the learner has answered them all before the exam
-exists. Choosing a different exercise changes which practised sentence comes back, not whether one
-does - the generated-reuse count would stay at 25 while looking fixed.
-
-Closing it properly means a typed production item, and the exam screen cannot render one:
-UnitExam.tsx:846 draws `it.options.map(...)` and nothing else, so a 'say' exercise (Arabic prompt,
-accepted sentences, no options) has nothing to draw. The grammar row does have the marking path -
-GrammarRun.tsx:167-171, `sayMatches` over `normAnswer` - and the exam does not.
-
-So the 25 stay in docs/generated-reuse-backlog.tsv, which may only shrink, and the note here exists
-so nobody "fixes" them by switching to another option-bearing kind. Adding an input, a submit, a
-grade and a matching path to the one screen that decides whether a unit opens is a feature, and a
-risk, for a gain that is small: the learner is asked the sentence again, not taught something wrong.
-
-## The review now draws from the nearest ground, and 54 units still get a one-item review
-
-GrammarReturn.tsx:47-73 used to pool every grammar point of every unit before the current one and
-draw two at random - uniform across the whole tree, which is mostly A1, A2 and B1. Measured over the
-123 units that had an earlier pool: 98 units where BOTH drawn points were expected to come from a
-level two or more below their own, 107 where at least one was, mean 1.14 of 2; C1 units drew 63-74%
-of their review from two or more levels down and C2 units 80-86%. A C1 learner being asked «there is
-/ there are» is not reviewing anything.
-
-The pool is now ranked: the unit's own level first, then one level below, and two or more only when
-the nearer tiers cannot fill two points. Within a tier the nearest units come first, and the draw
-never takes the current unit or anything after it. Re-measured over the same units with 300 draws
-each: 0 units where both points come from two or more levels down, 0 where at least one does, and the
-C1 and C2 far-shares are 0.000 - every level has enough points one level below to fill its reviews,
-so the far tiers are never reached.
-
-The SIZE was wrong too, and the cause was not thin content. 54 units drew a one-item review, 20 drew
-two and 50 drew three, where the plan is three. The pool was not short: buildItems deduped its items
-by QUESTION TEXT, and most grammar exercises are titled «Which sentence is correct?» - so the second
-exercise of a point counted as a duplicate of the first and was dropped. C1 unit 12's review held one
-item while its point held three.
-
-The dedupe is now on the options, not the prompt, and the plan walks on to a third point when a
-point is thin. Measured over all 124 units with 300 draws each: every unit draws exactly three items
-(mean 3.00, histogram {3: 124}), and the far share stays 0.000 - the nearest ground still fills every
-review. A unit that genuinely has nothing else to draw keeps a short row; a padded duplicate would be
-worse, and there are none left to pad.
+It cannot see the likewise case at all, and that is the honest limit: «كذلك» and «أيضًا» are different
+glosses for the same meaning, and no comparison over the tree's own data finds two different strings
+that mean one thing. Catching that class needs an Arabic synonym resource the tree does not hold. The
+same shape as the word-order tag problem: the data holds one tag where the language holds two.
