@@ -318,7 +318,13 @@ export function UnitTalk({
                         disabled={pick === null}
                         onClick={() => {
                             setChecked(true);
-                            if (pick === od.ans && !retry) setScore(score + 1);
+                            // A right answer counts whether it came first or after «جرّب مرة
+                            // أخرى». The `!retry` guard here meant a learner who missed once could
+                            // never pass: on a one-question listen the score stayed 0, the end
+                            // card said «٠ من ١» and the only way out was to leave the row and
+                            // start it again. The check button renders only while the item is
+                            // unchecked, so there is no double count to guard against.
+                            if (pick === od.ans) setScore(score + 1);
                         }}
                     >
                         تحقّق

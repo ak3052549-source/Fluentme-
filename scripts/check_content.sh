@@ -242,6 +242,7 @@ TESTS=(
     level_exam_test
     verb_gloss_test
     levelbar_test
+    listen_retry_test
     reload_keeps_work_test
     retro_exam_test
     tsc_clean_test
