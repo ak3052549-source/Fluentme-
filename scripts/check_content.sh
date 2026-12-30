@@ -50,6 +50,7 @@ TESTS=(
     carry_partial_bank_test
     clip_orphan_test
     near_synonym_test
+    synonym_pair_test
     exam_pool_test
     lesson_number_test
     order_float_test

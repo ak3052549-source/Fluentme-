@@ -8,6 +8,8 @@
 // tree's own fields finds it, so the pairs are listed here by hand, once each, after a person read them.
 //
 // This list closes only the cases someone has found. It is not a synonym resource.
+import { areSynonyms } from './synonymPairs';
+
 export const NEAR_SYNONYM_PAIRS: string[][] = [
     // C1U28, found by walking unit 28 lesson 1 item 5 on 30 December: «اختر المعنى قاتل» offered
     // lethal, deadly, poor and blue and keyed deadly.
@@ -35,5 +37,9 @@ export function distractorAllowed(key: string, cand: string): boolean {
     if (!k || !c) return false;      // nothing to compare: refuse rather than pair a blank with a word
     if (k === c) return false;       // a word is never its own distractor
     const near = INDEX.get(k);
-    return !(near && near.has(c));
+    if (near && near.has(c)) return false;
+    // The generated list is the strict class - two words WordNet puts in one synset, matched on part of
+    // speech. It misses the near-synonyms a learner meets (devastating/destructive are not one synset),
+    // which is why the hand list above still exists. Neither is complete.
+    return !areSynonyms(k, c);
 }

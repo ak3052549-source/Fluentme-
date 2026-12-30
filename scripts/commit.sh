@@ -61,7 +61,7 @@ touch "$state"
 # shell call on 29 December, once the box was at its storage cap and the build-heavy tests
 # cost a minute each; a slice that cannot finish gets skipped, and a record assembled from
 # two smaller runs is not a record of the slice. More rows, each one true.
-RANGES="1-10 11-20 21-30 31-40 41-50 51-60 61-70 71-80 81-90 91-100 101-110 111-120 121-130 131-140 141-150 151-160 161-170 171-180 181-190 191-200 201-210 211-220 221-230 231-240 241-274"
+RANGES="1-10 11-20 21-30 31-40 41-50 51-60 61-70 71-80 81-90 91-100 101-110 111-120 121-130 131-140 141-150 151-160 161-170 171-180 181-190 191-200 201-210 211-220 221-230 231-240 241-275"
 
 # The harness asserts its own coverage before it runs anything. RANGES is written by
 # hand and the test list is not, so the table falls behind: on 28 December it ended at

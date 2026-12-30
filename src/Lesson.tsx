@@ -1,15 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { D } from './data';
-import { WORDS, sameShape } from './types';
 import { Icon } from './icons';
 import { VOICE_MESSAGE, VoiceState } from './audio';
 import { playWordAudio } from './wordAudio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
 import { Bar } from './motion';
 import { acceptedOrders } from './order';
-import { distractorAllowed } from './nearSynonyms';
+import { buildOptions } from './options';
+import { shuffle } from './shuffle';
 import { fmt, glossPlain } from './ar';
-import { sameEnglish, sameGloss } from './meaning';
 import { Mixed } from './bidi';
 import { lessonCounter } from './lessonQueue';
 
@@ -22,18 +21,6 @@ type Ex =
     | { kind: 'arrange'; word: any; tokens: string[]; answer: string; accept: string[]; sentenceAr: string }
     | { kind: 'type'; word: any };
 
-function shuffle<T>(a: T[], seed: number): T[] {
-    const arr = a.slice();
-    let s = seed;
-    for (let i = arr.length - 1; i > 0; i--) {
-        s = (s * 9301 + 49297) % 233280;
-        const j = Math.floor((s / 233280) * (i + 1));
-        const t = arr[i];
-        arr[i] = arr[j];
-        arr[j] = t;
-    }
-    return arr;
-}
 
 function tokens(s: string): string[] {
     // Words only. Punctuation used to arrive as its own chip, which made a word-order exercise
@@ -50,26 +37,8 @@ export function buildExercises(lesson: Lesson): Ex[] {
     // parenthetical, so the options carry the plain gloss and the two options
     // are told apart by the word itself. The prompt and the feedback keep the
     // whole gloss, because that is where the word is being studied.
-    const opts = (w: any, askEn: boolean) => {
-        const right = askEn ? glossPlain(w.ar) : w.en;
-        // Same shape first: three verbs and one noun beside each other lets a
-        // learner answer by grammar shape without knowing the word.
-        const others = shuffle(sameShape(pool, w, 8, WORDS), seed + w.id.length)
-            .filter((x: any) => (askEn ? glossPlain(x.ar) : x.en) !== right)
-            // a distractor that means the same as the answer marks a right
-            // answer wrong, whichever side of the language it sits on
-            .filter((x: any) => (askEn ? !sameGloss(glossPlain(x.ar), right) : !sameEnglish(x.en, right)))
-            // Two different glosses can still mean one thing: «deadly» is قاتل and «lethal» is فتّاك, and
-            // an item asking which word means قاتل cannot offer both. The pairs are listed by hand in
-            // src/nearSynonyms.ts, because no comparison over the tree's own fields finds them.
-            .filter((x: any) => distractorAllowed(w.en, x.en));
-        const list = [right];
-        for (let k = 0; k < others.length && list.length < 4; k++) {
-            const v = askEn ? glossPlain(others[k].ar) : others[k].en;
-            if (list.indexOf(v) < 0) list.push(v);
-        }
-        return shuffle(list, seed + list.length);
-    };
+    const opts = (w: any, askEn: boolean) => buildOptions(pool, w, askEn, seed);
+
     const mk = (w: any, askEn: boolean, kind: 'mcq' | 'listen'): Ex => {
         const o = opts(w, askEn);
         const right = askEn ? glossPlain(w.ar) : w.en;
