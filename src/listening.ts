@@ -374,7 +374,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what had been called a mistake for a month?", options: ["An offence.", "A delay.", "A rumour.", "A warning."], answer: 0, why: '"What happened was an offence, and it was called a mistake for a month."' },
     ],
     D322: [
-        { q: "In Listening 2, what does she want written down?", options: ["The decision.", "The apology itself.", "The name of the team.", "The date of the meeting."], answer: 0, why: '"What I want is for it to be written down, not for you to be contrite."' },
+        { q: "In Listening 2, what does she want written down?", options: ["The decision.", "The apology itself.", "The name of the team.", "The date of the meeting."], answer: 1, why: '"What I want is for it to be written down, not for you to be contrite."' },
     ],
     D323: [
         { q: "In Listening 3, what is the one promise she will let him make?", options: ["To report it the same day.", "To keep quiet about it.", "To leave the team.", "To speak to the committee."], answer: 0, why: '"You can promise to report it the same day, which you did not do."' },
@@ -401,7 +401,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the speaker say the thing does?", options: ["It waits.", "It moves.", "It opens.", "It counts."], answer: 0, why: '"I have looked. It waits, and that is all it does."' },
     ],
     D331: [
-        { q: "In Listening 2, what does the description come across as?", options: ["A service.", "A tool.", "A queue.", "A promise."], answer: 0, why: '"It comes across as a service, as it were, and it is not one."' },
+        { q: "In Listening 2, what does B say a mannerism is?", options: ["How a body is recognised.", "A habit that explains nothing.", "A pretence in the third paragraph.", "A facet the brochure prints."], answer: 0, why: '"A mannerism is how a body is recognised, so it belongs in one."' },
     ],
     D332: [
         { q: "In Listening 3, what is wrong with the name they agreed?", options: ["It leaves out what it does.", "It is too long.", "It is in the wrong language.", "It costs too much."], answer: 0, why: '"The name describes the tip of the iceberg and leaves out what it does."' },

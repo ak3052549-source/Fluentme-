@@ -170,9 +170,9 @@ export const B2U31_EXAM = [
             "A failure, twice over.",
             "The target for the month.",
             "Two more than last month.",
-            "A modification of the plan."
+            "Not a failure."
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "\"Two is not a failure. It is still two more than last month.\"",
         "listenIndex": 3
     }

@@ -107,15 +107,15 @@ export const C2U5_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the description come across as?",
+        "prompt": "In Listening 2, what does B say a mannerism is?",
         "options": [
-            "A tool.",
-            "A queue.",
-            "A promise."
-        ,
-            "A secretariat."],
-        "answer": 3,
-        "why": "\"The office, and it comes across as a secretariat.\""
+            "How a body is recognised.",
+            "A habit that explains nothing.",
+            "A pretence in the third paragraph.",
+            "A facet the brochure prints."
+        ],
+        "answer": 0,
+        "why": "\"A mannerism is how a body is recognised, so it belongs in one.\""
     },
     {
         "kind": "listen",
