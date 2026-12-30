@@ -277,3 +277,23 @@ for a noun, not a builder that does it everywhere.
 
 The scan cannot see a slot whose requirement comes from further away than the neighbouring words,
 and it cannot tell a typo from a builder fault; it says so in its own header.
+
+## What the gap-fill scan actually told us
+
+One item, not a builder bug. 994 gap-fill items in the tree, 248 slots the scan can judge from the
+words on either side, and exactly one item whose key could not stand in its blank: C1 unit 7's
+item 1. Four more were flagged first and each turned out to be the exam asking for a part of
+speech the unit never teaches, not the word bank being wrong - U8's «left» (unit teaches «Turn
+left», item asked for the noun), B2U17's «yield» (verb taught, noun asked), B2U31's «warm up»
+(verb taught, noun asked). Those three items are rewritten to the sense the unit presents, the
+way C1U7's was. C1U23's «mainstream» is the one genuine tag error: its gloss is «التيار السائد», a
+noun phrase, and its tag said adjective; the tag now says noun.
+
+So this was a typo a learner found, invisible to every machine check until now: nothing in the
+gate read a blank and the word on either side of it. `tests/gapfill_pos_test.py` now does, on
+every commit, with no list of accepted faults.
+
+A tag is not invisible: `pos` is rendered on the word card (Dictionary, Screens, Topics) and it
+picks the distractor pool (types.ts, Learn.tsx). Retagging a word to silence a check would have
+changed what the learner reads and which words come up as wrong options - which is why the three
+items were rewritten instead.

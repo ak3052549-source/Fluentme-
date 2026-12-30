@@ -32,10 +32,10 @@ export const U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The station is on the ___ of the street, and the school is on the right.",
+        "prompt": "Turn ___ after the bridge, and the station is on your right.",
         "options": ["near", "far", "left", "street"],
         "answer": 2,
-        "why": "The opposite side of the street from the right is the left. Near and far are about distance rather than side, and street is the thing itself."
+        "why": "Turn left means go to the left-hand side. Near and far are about distance rather than side, and street is the thing itself."
     },
     {
         "kind": "word",

@@ -96,7 +96,7 @@ export const B2U17_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was down by a third: less rain, fewer sacks of barley.",
+        "prompt": "Less rain this year, and the fields ___ a third less than last year.",
         "options": [
             "soil",
             "canal",
@@ -104,7 +104,7 @@ export const B2U17_EXAM = [
             "ration"
         ],
         "answer": 2,
-        "why": "The yield is how much the land produced."
+        "why": "To yield is to produce a crop: the fields yield less when the rain is short."
     },
     {
         "kind": "pattern",

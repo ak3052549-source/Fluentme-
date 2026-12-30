@@ -74,6 +74,11 @@ def requirement(prompt, pos):
     after_raw = after.lstrip()
     punct = bool(after_raw) and after_raw[0] in '.,:;?!'
     next_stops = (not nxt) or punct or nxt in stop
+    # «the bereaved were taken to a side room»: after «the», an adjective can BE the noun, and a
+    # plural verb after the blank is what tells the two apart from «the decisive of a second
+    # delay». A plural verb means no judgement.
+    if nxt in ('were', 'are', 'have', 'do', 'can', 'will', 'had'):
+        return '', prev
     if prev in DET or prev in NUM:
         # «the ___ of» and «the ___ was» want a noun; «the ___ cost» wants an adjective.
         return ('noun', prev) if next_stops else ('', prev)

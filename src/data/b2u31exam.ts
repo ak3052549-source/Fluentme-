@@ -96,7 +96,7 @@ export const B2U31_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ at the start of the class is five minutes of easy movement.",
+        "prompt": "We ___ for five minutes before any of the heavy work.",
         "options": [
             "circuit",
             "endurance",
@@ -104,7 +104,7 @@ export const B2U31_EXAM = [
             "grip"
         ],
         "answer": 2,
-        "why": "A warm up is the easy movement before the work."
+        "why": "To warm up is to do the easy movement before the work."
     },
     {
         "kind": "pattern",

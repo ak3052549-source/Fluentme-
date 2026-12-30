@@ -113,7 +113,7 @@ export const C1U23 = [
     "unit": "C1U23",
     "en": "mainstream",
     "ar": "التيار السائد",
-    "pos": "صفة",
+    "pos": "اسم",
     "sense": "the ideas most people accept",
     "ex_en": "What was fringe in 1990 is mainstream in the school now.",
     "ex_ar": "ما كان هامشيًا في 1990 صار التيار السائد في المدرسة الآن.",
