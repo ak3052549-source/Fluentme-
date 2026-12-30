@@ -12,6 +12,12 @@ unread - an instrument that reports on the half it can reach. Now a row item tak
 dialogue id it sits under in src/listening.ts, and an exam item takes its unit's dialogue by
 its listenIndex, so every item resolves or is reported as unresolved.
 
+It also asks a second question of the same items: is the item's own reveal quote - the line the
+app shows after an answer - a line of the clip it plays? A quote that sits in no dialogue at
+all was written for a clip that does not exist in the tree, and where it states a different
+fact the key is suspect too. That test is the one that found the real faults; the key-word
+test found mostly paraphrase.
+
 What it cannot do: judge meaning. Paraphrase is normal - «He will be dismissed» against «his
 dismissal will come» shares no stem and is right - so a row here is a candidate to read, not
 a fault.
@@ -27,14 +33,21 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
-STOP = set('''the and that with from this have will not for was were has had you your they them
-his her its but one who what when where does did are our about into out off over then than
-there their been being all any can could would should may might must more most some such
-only also just after before when while'''.split())
+STOP = set('''the and that with from this have will not for was were has had you your they them his her its but who what when where does did are our about into out off over then than there their been being all any can could would should may might must more most some such only also just after before when while'''.split())
+# 'one' is not a stop word: it is the answer to several items and a stop list that eats
+# it turns the key into nothing to match.
+
 
 
 def stems(x):
-    return {w[:5] for w in re.findall(r"[a-z]{3,}", (x or '').lower()) if w not in STOP}
+    """Words a key and a line can share, and what it costs to miss one.
+
+    Four characters, not five: five missed uphold/upheld and vote/voting and reported them
+    as keys the clip never says. Digits count as words - "since 2019" against "I started in
+    2019" was a candidate until they did - and the stop list is short on purpose, because
+    a stop list that swallows "one" turns "One." into a key with no words at all.
+    """
+    return {w[:4] for w in re.findall(r"[a-z]{3,}|[0-9]{4}", (x or '').lower()) if w not in STOP}
 
 
 def dialogues():
@@ -69,6 +82,19 @@ def unit_dialogues():
             continue
         out[unit] = [d['id'] for d in arr if d.get('id')]
     return out
+
+
+def whys():
+    """Question text -> the reveal quote, straight out of src/listening.ts."""
+    text = io.open(os.path.join(ROOT, 'src', 'listening.ts'), encoding='utf-8').read()
+    out = {}
+    for m in re.finditer(r'\{ q: "([^"]+)", options: \[.*?\], answer: (\d+), why: (\"[^\"]*\"|\'[^\']*\')', text, re.S):
+        out[m.group(1)] = m.group(3).strip('"\'')
+    return out
+
+
+def norm(x):
+    return re.sub(r'[^a-z0-9 ]', '', (x or '').lower()).strip()
 
 
 def rows():
@@ -117,6 +143,8 @@ def main():
     read = 0
     unresolved = 0
     flagged = []
+    unquoted = []
+    quote = whys()
     for where, q, options, ans, did, unit_ref in list(rows()) + list(exams()):
         read += 1
         if not did:
@@ -126,6 +154,9 @@ def main():
         if not did or did not in dlg:
             unresolved += 1
             continue
+        w = quote.get(q)
+        if w and len(norm(w)) > 18 and norm(w) not in norm(dlg[did]):
+            unquoted.append((where, q, w, did))
         key = options[ans]
         if stems(key) & stems(dlg[did]):
             continue
@@ -134,11 +165,18 @@ def main():
         for where, q, key, did in flagged:
             print('  %s: %s' % (where, q[:80]))
             print('      key «%s» shares no word with %s, which never says it' % (key, did))
+    if listing:
+        for where, q, w, did in unquoted:
+            print('  %s: %s' % (where, q[:80]))
+            print('      reveal quote «%s» is not a line of %s' % (w[:70], did))
+    print('key_grounded_scan: %d item(s) whose reveal quote is not a line of the clip they play. '
+          'That one is a fault, not a paraphrase: the app shows the learner a sentence the audio '
+          'never says.' % len(unquoted))
     print('key_grounded_scan: %d listen item(s) read, %d resolved to their clip, %d could not be '
           'resolved, %d with a key the clip never says. Paraphrase is normal, so a row here is a '
           'candidate: read it against the dialogue before calling it a fault.'
           % (read, read - unresolved, unresolved, len(flagged)))
-    return 1 if flagged else 0
+    return 1 if (flagged or unquoted) else 0
 
 
 if __name__ == '__main__':
