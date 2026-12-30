@@ -154,8 +154,19 @@ body { background: var(--ds-page, #F3F4F8); }
 .fm-pathh { font-size: 13px; font-weight: 700; color: var(--dim2); }
 .fm-pathswitch { border: 1.5px solid var(--line2); background: var(--card); color: var(--dim2); border-radius: 999px; padding: 6px 12px; font-family: inherit; font-size: 12px; cursor: pointer; }
 .fm-pathswitch-on { background: var(--saffron-s); border-color: var(--clay); color: var(--clay-d); font-weight: 700; }
-.fm-unitrow { width: 100%; display: flex; justify-content: center; margin-bottom: 10px; }
-.fm-unitrow-btn { box-sizing: border-box; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--sunken); border: 1.5px solid var(--line2); border-radius: 16px; padding: 12px 14px; font-family: inherit; color: var(--ink2); cursor: pointer; }
+.fm-unitrow { width: 100%; display: flex; flex-direction: column; align-items: center; margin-bottom: 10px; }
+/* The header, the step rows and the circles stack: the row was a flex ROW, and a finished
+   unit that opened put its circles beside its header instead of under it. */
+.fm-unitrow > * { width: 100%; }
+.fm-unitrow-btn { box-sizing: border-box; width: 100%; display: grid; grid-template-columns: 1fr auto 16px; align-items: center; gap: 4px 10px; background: var(--sunken); border: 1.5px solid var(--line2); border-radius: 16px; padding: 12px 14px; font-family: inherit; color: var(--ink2); cursor: pointer; text-align: start; }
+/* A finished unit is not a summary: the header has to look like a door. The chevron turns down
+   when the unit is open, and the count of what is left sits beside it. */
+.fm-unitrow-main { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; }
+.fm-unitrow-what { font-size: 11.5px; color: var(--dim2); white-space: nowrap; }
+.fm-unitrow-chev { width: 16px; height: 16px; color: var(--dim2); transform: rotate(90deg); transition: transform .18s ease; }
+.fm-unitrow-chev-open { transform: rotate(0deg); }
+.fm-unitrow-btn-open { background: var(--card); }
+.fm-unitcircles { display: flex; flex-direction: column; align-items: center; margin-top: 2px; }
 .fm-unitrow-t { font-size: 13.5px; font-weight: 600; text-align: start; }
 .fm-unitrow-c { font-size: 12px; color: var(--dim2); display: inline-flex; align-items: center; gap: 4px; }
 html[data-theme="dark"] .fm-unitrow-btn { background: #1B2440; border-color: #2C3757; color: #E6ECFA; }

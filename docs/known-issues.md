@@ -255,3 +255,25 @@ learner was never shown and every count in the tree reads clean.
 The «كلمات الوحدة» row had no gate at all and the grammar rows started open, because stepGate
 begins with `above = true`. Only the lesson circles were properly shut. Every step row now carries
 the unit gate: disabled while the unit is not open, unless that row is already done.
+
+## A gap-fill item whose key cannot stand in its own blank
+
+C1 unit 7's exam item 1 read «Nobody has priced the ___ of a second delay, and the board has not
+asked» and keyed «decisive», so the app marked the learner wrong and then showed him its own key
+turning the sentence into «Nobody has priced the decisive of a second delay». The blank follows
+«the» and is followed by «of», where only a noun stands; all four options - interim, balanced,
+decisive, hostile - are adjectives, so no answer was winnable. The item now reads «The ruling was
+___: the board settled the matter in one meeting and left no room to appeal», where all four fit
+grammatically and only «decisive» fits the sense the `why` line gives.
+
+`scripts/gapfill_pos_scan.py` reads every gap-fill item in the tree - 994 of them: 706 stored exam
+items, 260 grammar exercises, 28 quiz items - and asks whether the keyed word can stand in the
+blank, from the words on either side and the word bank's own `pos` field. It reports 255 slots it
+can judge, 5 keyed words its tags reject, and 1 where no option fits. Four of the five are correct
+English whose bank tag is incomplete - «on the left of the street», «the yield was down», «the
+warm-up at the start», «to the mainstream», «the bereaved were taken» - so the tree holds one
+defect of this class, not forty: this was a rewrite that put an adjective into a sentence written
+for a noun, not a builder that does it everywhere.
+
+The scan cannot see a slot whose requirement comes from further away than the neighbouring words,
+and it cannot tell a typo from a builder fault; it says so in its own header.

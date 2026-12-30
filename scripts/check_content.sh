@@ -244,6 +244,7 @@ TESTS=(
     levelbar_test
     listen_retry_test
     locked_unit_test
+    done_unit_test
     reload_keeps_work_test
     retro_exam_test
     tsc_clean_test

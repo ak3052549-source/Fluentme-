@@ -170,3 +170,15 @@ export function glossPlain(s: string): string {
         .replace(/\s{2,}/g, ' ')
         .trim();
 }
+
+// What is left in a unit whose lessons are all done. The header of a finished unit shows this
+// line: without it the header read as a summary of a closed unit, and a learner who had just
+// finished its five lessons had no way to know its review, its listens and its exam were still
+// waiting. Arabic counts in four forms, and a wrong one reads as a machine talking.
+export function stepsLeftText(n: number): string {
+    if (n <= 0) return 'كل الخطوات تمّت';
+    if (n === 1) return 'خطوة واحدة فاضلة';
+    if (n === 2) return 'خطوتان فاضلتان';
+    if (n <= 10) return fmt(n) + ' خطوات فاضلة';
+    return fmt(n) + ' خطوة فاضلة';
+}

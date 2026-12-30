@@ -40,7 +40,7 @@ import { Bar, useReveal } from './motion';
 import { Icon, IconName } from './icons';
 import { GrammarReturn } from './GrammarReturn';
 import { lessonSummary } from './lessonQueue';
-import { answersText, firstTryText, returnedText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText } from './ar';
+import { answersText, firstTryText, returnedText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText, stepsLeftText } from './ar';
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics' | 'marathon' | 'dictionary';
 
@@ -835,6 +835,118 @@ export function App() {
         return { key, label: weekLetter(d.getDay()), on: ((p.days || {})[key] || 0) > 0, today: back === 0 };
     });
 
+    // How many of a unit's step rows are still undone. The header of a finished unit shows
+    // this count, so the unit says out loud that its five lessons are not all there is to it.
+    const stepsLeft = (uId: string) => {
+        let n = 0;
+        if (!wordsDone(uId)) n++;
+        for (const g of unitGrammar(uId)) if (!p.steps[g.id]) n++;
+        if (!p.steps['R:' + uId]) n++;
+        for (const d of unitTexts(uId)) if (!p.steps[convKey(d)]) n++;
+        if (hasExam(uId) && !examPassed(uId)) n++;
+        return n;
+    };
+
+    // A unit's step rows, drawn in one place. They used to be drawn only under the unit's LAST
+    // lesson circle, so a unit whose lessons were all done had no step rows at all: it collapsed
+    // to a header, and its review, its listens and its exam had no door on the path. The block is
+    // lifted out of the circle map so the same rows serve the last circle and the expanded header
+    // - one copy, so the two can never disagree about what a unit contains.
+    const unitSteps = (uId: string) => {
+        const gate = stepGate(uId);
+        // A unit that is not open is shut at every row, not only at its lesson
+        // circles. The words row had no gate at all and the grammar rows started
+        // open because stepGate begins with `above = true`, so a learner could
+        // walk into a locked unit and work its word list and its first grammar
+        // point. A row already done stays open, because the tick is his work.
+        const unitShut = !unitOpen(uId);
+        const shut = (done: boolean) => unitShut && !done;
+        return (
+                                    <div className="fm-unitsteps">
+                                        {/* A unit whose points all moved away keeps its words, its dialogue and
+                                            its exam, and nothing about grammar - so the heading must not promise
+                                            grammar it does not have. */}
+                                        <p className="fm-stepgroup">{unitGrammar(uId).length ? 'قواعد الوحدة' : 'خطوات الوحدة'}</p>
+                                        {/* A row he has finished must look finished: the words row
+                                            carries the same tick as the rest once every word of
+                                            the unit has been heard. */}
+                                        <button
+                                            type="button"
+                                            className={'fm-step' + (wordsDone(uId) ? ' fm-step-done' : '') + (shut(wordsDone(uId)) ? ' fm-step-off' : '')}
+                                            data-row="words"
+                                            data-unit={uId}
+                                            disabled={shut(wordsDone(uId))}
+                                            onClick={() => { rememberPlace(); setWordsUnit(uId); }}
+                                        >
+                                            {wordsDone(uId) ? <Icon name="check" /> : <Icon name="library" />} كلمات الوحدة
+                                        </button>
+                                        {unitGrammar(uId).map((g: any) => {
+                                            const stepDone = !!p.steps[g.id];
+                                            return (
+                                                <button
+                                                    key={g.id}
+                                                    type="button"
+                                                    className={'fm-step' + (!gate[g.id] || shut(stepDone) ? ' fm-step-off' : '') + (stepDone ? ' fm-step-done' : '')}
+                                                    data-row={g.id}
+                                                    data-unit={uId}
+                                                    disabled={!gate[g.id] || shut(stepDone)}
+                                                    onClick={() => setGrammarId(g.id)}
+                                                >
+                                                    {stepDone ? <Icon name="check" /> : <Icon name="library" />} {g.title_ar}
+                                                </button>
+                                            );
+                                        })}
+                                        {(() => {
+                                            const rDone = !!p.steps['R:' + uId];
+                                            return (
+                                                <button
+                                                    type="button"
+                                                    className={'fm-step' + (!gate['R:' + uId] || shut(rDone) ? ' fm-step-off' : '') + (rDone ? ' fm-step-done' : '')}
+                                                    data-row={'review'}
+                                                    data-unit={uId}
+                                                    disabled={!gate['R:' + uId] || shut(rDone)}
+                                                    onClick={() => setReturnUnit(uId)}
+                                                >
+                                                    {rDone ? <Icon name="check" /> : <Icon name="library" />} مراجعة
+                                                </button>
+                                            );
+                                        })()}
+                                        {unitTexts(uId).map((dId, tIdx) => {
+                                            const tDone = !!p.steps[convKey(dId)];
+                                            const many = unitTexts(uId).length > 1;
+                                            return (
+                                                <button
+                                                    key={dId}
+                                                    type="button"
+                                                    className={'fm-step' + (!gate[convKey(dId)] || shut(tDone) ? ' fm-step-off' : '') + (tDone ? ' fm-step-done' : '')}
+                                                    data-row={convKey(dId)}
+                                                    data-unit={uId}
+                                                    disabled={!gate[convKey(dId)] || shut(tDone)}
+                                                    onClick={() => { setTalkUnit(uId); setTalkDlg(dId); }}
+                                                >
+                                                    {tDone ? <Icon name="check" /> : <Icon name="headphones" />}
+                                                    {many ? ' استماع ' + fmt(tIdx + 1) : ' المحادثة'}
+                                                </button>
+                                            );
+                                        })}
+                                        {hasExam(uId) && <button
+                                            type="button"
+                                            className={'fm-step fm-step-exam' + (!gate['EXAM'] || shut(examPassed(uId)) ? ' fm-step-off fm-step-exam-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
+                                            data-row="exam"
+                                            data-unit={uId}
+                                            disabled={!gate['EXAM'] || shut(examPassed(uId))}
+                                            onClick={() => setExamUnit(uId)}
+                                        >
+                                            {examPassed(uId) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة
+                                            {/* A locked exam must look locked and say what opens it:
+                                                it was drawn in the exam colour at full strength
+                                                while disabled, so it read as a live control. */}
+                                            {!gate['EXAM'] && <span className="fm-stepnote">يُفتح بعد إكمال خطوات الوحدة</span>}
+                                        </button>}
+                                    </div>
+        );
+    };
+
     return (
         <AppFrame>
             {saveBanner}
@@ -1011,20 +1123,56 @@ export function App() {
                     )}
                     {pathGroups.map((g) => {
                         const unitDone = g.items.every((l) => !!p.lessons[l.id]);
-                        if (unitDone && !openUnits[g.unitId]) {
+                        if (unitDone) {
                             const u = (D.units || []).find((x: any) => x.id === g.unitId) as any;
+                            const opened = !!openUnits[g.unitId];
+                            // A finished unit is not a summary. It used to draw as a header with a
+                            // tick and nothing else, so its review, its listens and its exam sat
+                            // behind a header that did not look like a control: a learner who had
+                            // just finished the unit's five lessons had no way to know there was
+                            // more, and the rows left were the ones that mattered. The header now
+                            // carries a chevron and a count of what is left, and opening it puts
+                            // the step rows first, directly under the unit's name, with the
+                            // finished lesson circles below them: a learner who wants to redo a
+                            // lesson keeps that door, and the rows cannot be mistaken for the next
+                            // unit's.
                             return (
                                 <div key={'done-' + g.unitId} className="fm-unitrow" data-unit={g.unitId} data-rev>
                                     <button
                                         type="button"
-                                        className="fm-unitrow-btn"
-                                        onClick={() => setOpenUnits({ ...openUnits, [g.unitId]: true })}
+                                        className={'fm-unitrow-btn' + (opened ? ' fm-unitrow-btn-open' : '')}
+                                        aria-expanded={opened}
+                                        onClick={() => setOpenUnits({ ...openUnits, [g.unitId]: !opened })}
                                     >
-                                        <span className="fm-unitrow-t">{(u && u.title_ar) || g.unitId}</span>
-                                        <span className="fm-unitrow-c">
-                                            <Icon name="check" /> {lessonNoun(g.items.length)} · تم
+                                        <span className="fm-unitrow-main">
+                                            <span className="fm-unitrow-t">{(u && u.title_ar) || g.unitId}</span>
+                                            <span className="fm-unitrow-c">
+                                                <Icon name="check" /> {lessonNoun(g.items.length)} · تم
+                                            </span>
                                         </span>
+                                        <span className="fm-unitrow-what">{stepsLeftText(stepsLeft(g.unitId))}</span>
+                                        <Icon name="chevron" className={'fm-unitrow-chev' + (opened ? ' fm-unitrow-chev-open' : '')} />
                                     </button>
+                                    {opened && (
+                                        <>
+                                            {unitSteps(g.unitId)}
+                                            <div className="fm-unitcircles" data-unit={g.unitId}>
+                                                {g.items.map((l, k) => (
+                                                    <div key={l.id} className={'fm-node fm-node-' + (k % 4)} data-unit={l.unitId}>
+                                                        <button
+                                                            type="button"
+                                                            className="fm-circle fm-done"
+                                                            onClick={() => startLesson(l)}
+                                                            aria-label={l.title + ' ' + lessonNoun(1) + ' ' + fmt(l.n)}
+                                                        >
+                                                            <Icon name="star" />
+                                                        </button>
+                                                        <div className="fm-nodelabel">تم</div>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </>
+                                    )}
                                 </div>
                             );
                         }
@@ -1046,14 +1194,6 @@ export function App() {
                         // Rows open in the order they are drawn: each one waits for the row
                         // above it, and a step he has already done is never shut. Ahmed's
                         // rule, 27 December, after the list sat locked under a finished row.
-                        const gate = stepGate(uId);
-                        // A unit that is not open is shut at every row, not only at its lesson
-                        // circles. The words row had no gate at all and the grammar rows started
-                        // open because stepGate begins with `above = true`, so a learner could
-                        // walk into a locked unit and work its word list and its first grammar
-                        // point. A row already done stays open, because the tick is his work.
-                        const unitShut = !unitOpen(uId);
-                        const shut = (done: boolean) => unitShut && !done;
                         const lessonsOk = unitLessonsDone(uId);
                         const gOk = lessonsOk && grammarDone(uId);
                         const cOk = gOk && convDone(uId);
@@ -1085,90 +1225,8 @@ export function App() {
                                     {done ? <Icon name="star" /> : unlocked ? fmt(l.n) : <Icon name="lock" />}
                                 </button>
                                 <div className="fm-nodelabel">{done ? 'تم' : isNext ? 'ابدأ' : 'درس ' + fmt(l.n)}</div>
-                                {last && (
-                                    <div className="fm-unitsteps">
-                                        {/* A unit whose points all moved away keeps its words, its dialogue and
-                                            its exam, and nothing about grammar - so the heading must not promise
-                                            grammar it does not have. */}
-                                        <p className="fm-stepgroup">{unitGrammar(uId).length ? 'قواعد الوحدة' : 'خطوات الوحدة'}</p>
-                                        {/* A row he has finished must look finished: the words row
-                                            carries the same tick as the rest once every word of
-                                            the unit has been heard. */}
-                                        <button
-                                            type="button"
-                                            className={'fm-step' + (wordsDone(uId) ? ' fm-step-done' : '') + (shut(wordsDone(uId)) ? ' fm-step-off' : '')}
-                                            data-row="words"
-                                            data-unit={uId}
-                                            disabled={shut(wordsDone(uId))}
-                                            onClick={() => { rememberPlace(); setWordsUnit(uId); }}
-                                        >
-                                            {wordsDone(uId) ? <Icon name="check" /> : <Icon name="library" />} كلمات الوحدة
-                                        </button>
-                                        {unitGrammar(uId).map((g: any) => {
-                                            const stepDone = !!p.steps[g.id];
-                                            return (
-                                                <button
-                                                    key={g.id}
-                                                    type="button"
-                                                    className={'fm-step' + (!gate[g.id] || shut(stepDone) ? ' fm-step-off' : '') + (stepDone ? ' fm-step-done' : '')}
-                                                    data-row={g.id}
-                                                    data-unit={uId}
-                                                    disabled={!gate[g.id] || shut(stepDone)}
-                                                    onClick={() => setGrammarId(g.id)}
-                                                >
-                                                    {stepDone ? <Icon name="check" /> : <Icon name="library" />} {g.title_ar}
-                                                </button>
-                                            );
-                                        })}
-                                        {(() => {
-                                            const rDone = !!p.steps['R:' + uId];
-                                            return (
-                                                <button
-                                                    type="button"
-                                                    className={'fm-step' + (!gate['R:' + uId] || shut(rDone) ? ' fm-step-off' : '') + (rDone ? ' fm-step-done' : '')}
-                                                    data-row={'review'}
-                                                    data-unit={uId}
-                                                    disabled={!gate['R:' + uId] || shut(rDone)}
-                                                    onClick={() => setReturnUnit(uId)}
-                                                >
-                                                    {rDone ? <Icon name="check" /> : <Icon name="library" />} مراجعة
-                                                </button>
-                                            );
-                                        })()}
-                                        {unitTexts(uId).map((dId, tIdx) => {
-                                            const tDone = !!p.steps[convKey(dId)];
-                                            const many = unitTexts(uId).length > 1;
-                                            return (
-                                                <button
-                                                    key={dId}
-                                                    type="button"
-                                                    className={'fm-step' + (!gate[convKey(dId)] || shut(tDone) ? ' fm-step-off' : '') + (tDone ? ' fm-step-done' : '')}
-                                                    data-row={convKey(dId)}
-                                                    data-unit={uId}
-                                                    disabled={!gate[convKey(dId)] || shut(tDone)}
-                                                    onClick={() => { setTalkUnit(uId); setTalkDlg(dId); }}
-                                                >
-                                                    {tDone ? <Icon name="check" /> : <Icon name="headphones" />}
-                                                    {many ? ' استماع ' + fmt(tIdx + 1) : ' المحادثة'}
-                                                </button>
-                                            );
-                                        })}
-                                        {hasExam(uId) && <button
-                                            type="button"
-                                            className={'fm-step fm-step-exam' + (!gate['EXAM'] || shut(examPassed(uId)) ? ' fm-step-off fm-step-exam-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
-                                            data-row="exam"
-                                            data-unit={uId}
-                                            disabled={!gate['EXAM'] || shut(examPassed(uId))}
-                                            onClick={() => setExamUnit(uId)}
-                                        >
-                                            {examPassed(uId) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة
-                                            {/* A locked exam must look locked and say what opens it:
-                                                it was drawn in the exam colour at full strength
-                                                while disabled, so it read as a live control. */}
-                                            {!gate['EXAM'] && <span className="fm-stepnote">يُفتح بعد إكمال خطوات الوحدة</span>}
-                                        </button>}
-                                    </div>
-                                )}
+                                {last && unitSteps(uId)}
+
                             </div>
                         );
                         });

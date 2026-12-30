@@ -3,7 +3,7 @@ export const C1U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Nobody has priced the ___ of a second delay, and the board has not asked.",
+        "prompt": "The ruling was ___: the board settled the matter in one meeting and left no room to appeal.",
         "options": [
             "decisive",
             "balanced",
