@@ -312,6 +312,19 @@ export function App() {
         const complete = all.length > 0 && all.every((id: string) => heard[id]);
         commit({ ...p, xp: p.xp + (complete && !wasComplete ? ROW_XP : 0), heard } as any);
     };
+    // The listening screen's own answers are held in its state, so the step it
+    // completes has to be written here, through the same ref the words row uses:
+    // commit() sets state, and a burst of writes would otherwise each merge into
+    // the same stale copy.
+    const stepsRef = useRef<any>(null);
+    stepsRef.current = p.steps || {};
+    const creditListen = (d: string) => {
+        const steps: any = { ...(stepsRef.current || {}) };
+        if (steps['D:' + d]) return;
+        steps['D:' + d] = 1;
+        stepsRef.current = steps;
+        commit({ ...p, steps });
+    };
     const wordsDone = (u: string) => {
         const unit: any = (D.units || []).find((x: any) => x.id === u) || {};
         const ids: string[] = unit.vocab_ids || [];
@@ -739,7 +752,7 @@ export function App() {
                         onGrammarAnswer={(id, ok) => commit(recordAnswer(p, 'grammar', id, ok, today()))}
                     />
                 )}
-                {screen === 'listening' && <Listening onExit={home} />}
+                {screen === 'listening' && <Listening onExit={home} onCredit={creditListen} />}
                 {screen === 'marathon' && <Marathon onExit={home} level={seedView.marathon || 'A1'} />}
                 {screen === 'exam' && <ExamScreen onExit={home} />}
                 {screen === 'sounds' && <Sounds onExit={home} />}

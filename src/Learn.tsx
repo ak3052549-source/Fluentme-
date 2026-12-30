@@ -484,7 +484,7 @@ function ReviewMark() {
     );
 }
 
-export function Listening({ onExit }: { onExit: () => void }) {
+export function Listening({ onExit, onCredit }: { onExit: () => void; onCredit?: (d: string) => void }) {
     const [open, setOpen] = useState<string | null>(null);
     const [showScript, setShowScript] = useState(false);
     const [lineIdx, setLineIdx] = useState(-1);
@@ -788,10 +788,20 @@ export function Listening({ onExit }: { onExit: () => void }) {
                                 disabled={locked}
                                 className={'fm-choice fm-en' + (locked && n === od.ans ? ' fm-ok' : '') + (locked && n === chosen && n !== od.ans ? ' fm-no' : '')}
                                 onClick={() => {
-                                    setPick({ ...pick, [qi]: n });
+                                    const next = { ...pick, [qi]: n };
+                                    setPick(next);
                                     if (n !== od.ans) {
                                         addMiss(dlg.id, qi);
                                         setMisses(loadMisses());
+                                    }
+                                    // This screen kept its answers in state and wrote
+                                    // nothing, so a learner who did his listening here
+                                    // lost it on the next reload: the row stayed grey
+                                    // and the unit exam locked behind it. A dialogue
+                                    // answered right through credits the same step the
+                                    // unit path writes, so both routes agree.
+                                    if (dlg.id && qs.length > 0 && qs.every((x: any, k: number) => next[k] === x.answer)) {
+                                        onCredit?.(dlg.id);
                                     }
                                 }}
                             >
