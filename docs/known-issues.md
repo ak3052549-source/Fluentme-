@@ -472,18 +472,27 @@ so nobody "fixes" them by switching to another option-bearing kind. Adding an in
 grade and a matching path to the one screen that decides whether a unit opens is a feature, and a
 risk, for a gain that is small: the learner is asked the sentence again, not taught something wrong.
 
-## The review draws uniformly from every earlier unit, so a C1 review is mostly A1
+## The review now draws from the nearest ground, and 54 units still get a one-item review
 
-GrammarReturn.tsx:47-73: the pool is every grammar point of every unit before this one, and the draw
-is `shuffle(pool).slice(0, 2)` - uniform across the whole tree. The tree is mostly A1, A2 and B1, so
-an advanced learner's review is mostly beginner material. Measured across the 123 units that have an
-earlier pool:
+GrammarReturn.tsx:47-73 used to pool every grammar point of every unit before the current one and
+draw two at random - uniform across the whole tree, which is mostly A1, A2 and B1. Measured over the
+123 units that had an earlier pool: 98 units where BOTH drawn points were expected to come from a
+level two or more below their own, 107 where at least one was, mean 1.14 of 2; C1 units drew 63-74%
+of their review from two or more levels down and C2 units 80-86%. A C1 learner being asked «there is
+/ there are» is not reviewing anything.
 
-  98 units where BOTH drawn points are expected to come from a level two or more below
-  107 units where at least one is
-  mean expected far points per review: 1.14 of 2
-  C1 units: 63-74% of the pool is two or more levels below; C2 units: 80-86%
+The pool is now ranked: the unit's own level first, then one level below, and two or more only when
+the nearer tiers cannot fill two points. Within a tier the nearest units come first, and the draw
+never takes the current unit or anything after it. Re-measured over the same units with 300 draws
+each: 0 units where both points come from two or more levels down, 0 where at least one does, and the
+C1 and C2 far-shares are 0.000 - every level has enough points one level below to fill its reviews,
+so the far tiers are never reached.
 
-The rule that the review draws only from units before the current one is right and stays. What is
-missing is a weight: the current level and the nearest units should dominate, with lower levels as
-the fallback rather than the bulk.
+What is still wrong is the SIZE. 54 units get a one-item review, 20 get two and 50 get three, where
+the plan is three (two items from the first point, one from the second). The cause is thin
+candidates, not the pool: buildItems takes p0 twice and p1 once and dedupes by question text, so a
+unit whose nearest point offers a single usable exercise yields a single item. candidates() was
+widened from 'choice' alone to 'choice' and 'answer' (both carry options this screen marks the same
+way) and it did not move the count, which says the thinning is in the points' exercise lists rather
+than in the kinds the screen accepts. The fix is to draw a third point when a point is thin, and that
+is not done.

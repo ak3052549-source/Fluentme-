@@ -65,8 +65,34 @@ function pickPoints(unitId: string): any[] {
     // material whenever there is any; only a unit with nothing before it - A1's first -
     // draws on itself, because there it is the only truthful thing the row can do.
     const own = grammar.filter((g: any) => g.unit === unitId && (g.exercises || []).length);
-    const pool = done.length >= 2 ? done : done.concat(own);
-    if (pool.length >= 2) return shuffle(pool).slice(0, 2);
+    // The pool was every earlier unit, drawn uniformly, and the tree is mostly A1, A2 and B1 - so a
+    // C1 review was 63-74% likely to be two or more levels down and a C2 review 80-86%. A C1 learner
+    // being asked «there is / there are» is not reviewing anything. The pool is now the nearest
+    // ground first: the unit's own level, then one level below, and two or more only when the nearer
+    // tiers cannot fill two points. Within a tier the nearest units come first, so a C1 unit reviews
+    // C1 and then B2, not the beginning of the book.
+    const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    const levelOf = (uid: string) => {
+        const u = (D.units || []).find((x: any) => x.id === uid) || {};
+        return String(u.level || 'A1');
+    };
+    const mine = LEVELS.indexOf(levelOf(unitId));
+    const rank = (g: any) => {
+        const lv = LEVELS.indexOf(levelOf(g.unit));
+        const drop = mine < 0 || lv < 0 ? 0 : mine - lv;
+        return drop <= 0 ? 0 : drop === 1 ? 1 : 2;
+    };
+    const atOf = (g: any) => Math.abs(at - ids.indexOf(g.unit));
+    const ranked = done.slice().sort((a: any, b: any) => (rank(a) - rank(b)) || (atOf(a) - atOf(b)));
+    const near = ranked.filter((g: any) => rank(g) <= 1);
+    const pool = near.length >= 2 ? near : (done.length >= 2 ? ranked : ranked.concat(own));
+    if (pool.length >= 2) {
+        // Two points from the nearest tier the pool can fill, the closest units first. The shuffle
+        // stays so two visits to the same review are not the same two points.
+        const tier = pool.filter((g: any) => rank(g) === rank(pool[0]));
+        const rest = pool.filter((g: any) => rank(g) !== rank(pool[0]));
+        return (tier.length >= 2 ? shuffle(tier).slice(0, 2) : tier.concat(shuffle(rest).slice(0, 2 - tier.length)));
+    }
     const fallback = shuffle(done.concat(own, early));
     return fallback.slice(0, Math.min(2, fallback.length));
 }
@@ -74,8 +100,11 @@ function pickPoints(unitId: string): any[] {
 // G1 to G9 carry no exercises of their own: their items are the quiz questions
 // the point already has, which is what the library tests him on.
 function candidates(point: any): any[] {
+    // A review row shrank to one item when the earlier points offered no 'choice' exercise, because
+    // only 'choice' was counted. This screen marks 'answer' like a choice and 'say' as a typed
+    // sentence (sayAccepted / sayMatches below), so both are usable and the row can hold three.
     const exs = (point.exercises || [])
-        .filter((e: any) => e.kind === 'choice' && e.options && e.options.length >= 3)
+        .filter((e: any) => (e.kind === 'choice' || e.kind === 'answer') && e.options && e.options.length >= 3)
         .map((e: any) => ({ q: e.q, options: e.options, answer: e.answer, why: e.why || '' }));
     const quiz = ((point.quiz_ids || []) as string[])
         .map((id: string) => ((D as any).quiz || []).find((x: any) => x.id === id))
