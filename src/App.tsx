@@ -145,6 +145,9 @@ export function App() {
     const [talkUnit, setTalkUnit] = useState<string | null>(seedView.talkUnit || null);
     const [wordsUnit, setWordsUnit] = useState<string | null>(seedView.wordsUnit || null);
     const [drillUnit, setDrillUnit] = useState<string | null>(seedView.drillUnit || null);
+    // The drill was opened by the words row's «شغّل التدريب الصوتي» button, so it starts playing.
+    // A drill restored from a seed view does not: that would be audio starting on its own.
+    const [drillAuto, setDrillAuto] = useState(false);
     const [returnUnit, setReturnUnit] = useState<string | null>(seedView.returnUnit || null);
     const [talkDlg, setTalkDlg] = useState<string | null>(
         seedView.talkUnit ? (UNIT_TEXTS[seedView.talkUnit] || [UNIT_DIALOGUE[seedView.talkUnit]])[0] : null
@@ -668,8 +671,9 @@ export function App() {
                     <Drill
                         key={drillUnit}
                         unitId={drillUnit}
+                        autoPlay={drillAuto}
                         onWord={(id) => creditHeard(drillUnit, [id])}
-                        onExit={() => setDrillUnit(null)}
+                        onExit={() => { setDrillAuto(false); setDrillUnit(null); }}
                         onDone={() => {
                             // The training played every word of the unit, so every word
                             // has been heard: the row is finished by the action he took,
@@ -682,6 +686,7 @@ export function App() {
                             const u: any = (D.units || []).find((x: any) => x.id === drillUnit) || {};
                             creditHeard(drillUnit, (u.vocab_ids || []) as string[]);
                             const du = drillUnit;
+                            setDrillAuto(false);
                             setDrillUnit(null);
                             // wordsDone reads the heard set, which the credit above has
                             // already updated; the progress is passed for the same reason
@@ -703,7 +708,7 @@ export function App() {
                             if (heard[id]) return;
                             commit({ ...p, heard: { ...heard, [id]: 1 } } as any);
                         }}
-                        onDrill={DRILL[wordsUnit] ? () => { setDrillUnit(wordsUnit); setWordsUnit(null); } : undefined}
+                        onDrill={DRILL[wordsUnit] ? () => { setDrillAuto(true); setDrillUnit(wordsUnit); setWordsUnit(null); } : undefined}
                     />
                 </AppFrame>
             )}

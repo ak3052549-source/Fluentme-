@@ -21,7 +21,7 @@ function pad2(n: number): string {
     return s.length < 2 ? '٠' + s : s;
 }
 
-export function Drill({ unitId, onExit, onDone, onWord }: { unitId: string; onExit: () => void; onDone?: () => void; onWord?: (id: string) => void }) {
+export function Drill({ unitId, onExit, onDone, onWord, autoPlay }: { unitId: string; onExit: () => void; onDone?: () => void; onWord?: (id: string) => void; autoPlay?: boolean }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
     const drill = DRILL[unitId];
     const entries = drill ? drill.entries : [];
@@ -78,6 +78,20 @@ export function Drill({ unitId, onExit, onDone, onWord }: { unitId: string; onEx
         a.currentTime = entries[k].start;
         setT(entries[k].start);
     }
+
+    // The button on the words row says «شغّل التدريب الصوتي» - play the drill - and it used to
+    // only open this view, so a learner pressed play, saw the player loaded and paused at 0:00,
+    // and had nothing telling them to press again. When that button opened the view, the track
+    // starts by itself; the player's own button still pauses and resumes. A browser that refuses
+    // the start (no gesture left on the page) leaves exactly the screen it used to show.
+    useEffect(() => {
+        if (!autoPlay) return;
+        const a = audio.current;
+        if (!a) return;
+        setStarted(true);
+        const p = a.play();
+        if (p && p.catch) p.catch(() => { /* the learner presses play; the view is already open */ });
+    }, [autoPlay]);
 
     function toggle() {
         const a = audio.current;
