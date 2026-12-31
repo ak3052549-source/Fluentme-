@@ -26,6 +26,21 @@ Two tiers are printed and only the first is the rule:
          of this tier is the frame, not the question. It is printed so a reworded copy can
          be seen, not to be counted as reuse.
 
+The bar a rewritten item has to clear, settled 31 December and not to be re-argued:
+
+  Same clip, different fact. The new question asks about something the clip says that the
+  lesson's question does not ask about. If the clip supports only one question worth asking,
+  the item is left as it is and the reason is written down - a forced second question is
+  worse than a repeated one.
+
+  Not a paraphrase of the lesson's question. "What does the speaker say the review must
+  mention?" becoming "What must the review mention, according to the speaker?" is the same
+  question in other words; this scan would pass it and the learner would meet the same item
+  twice.
+
+  And it still passes the key-fact rule: no invented month, number, name, actor, place or
+  cause, and exactly one true option.
+
 What this cannot conclude: it reads LISTEN_QUESTIONS in src/listening.ts only. A question
 reused from a unit's practice page, from another level, or from a row that was deleted is
 invisible here. It also cannot tell a deliberate second question about the same clip from

@@ -142,15 +142,15 @@ export const B2U1_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, where will the workshop take place?",
+        "prompt": "In Listening 1, why did the workshop move to a different room?",
         "options": [
-            "Room 12",
-            "Room 20",
-            "Room 21",
-            "Room 22"
+            "The booking was made for the wrong week.",
+            "The tutor asked for a room nearer the lift.",
+            "It was too small for the group.",
+            "The back entrance was closed that morning."
         ],
         "answer": 2,
-        "why": "\"Room 21 is free and your tutor is already there.\"",
+        "why": "\"The old room only seats twelve people.\"",
         "listenIndex": 1
     },
     {
@@ -170,15 +170,15 @@ export const B2U1_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what shows that the customer's laptop can still charge?",
+        "prompt": "In Listening 3, how long may the customer keep the spare charger?",
         "options": [
-            "The customer says the battery was replaced under the guarantee last year.",
-            "The technician tests it with a spare charger and the light comes on.",
-            "The technician says the laptop must stay in the shop for a week of tests.",
-            "The customer remembers the same fault being fixed in the same shop before."
+            "Until the replacement arrives.",
+            "Until the shop closes today.",
+            "For a week while it is ordered.",
+            "Until tomorrow afternoon."
         ],
         "answer": 1,
-        "why": "\"Let me try this spare charger.\" ... \"The light just came on.\"",
+        "why": "\"You can borrow it for today ... you'll need to bring it back before we close.\"",
         "listenIndex": 3
     }
 ];

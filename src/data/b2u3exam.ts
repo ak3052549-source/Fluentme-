@@ -141,15 +141,15 @@ export const B2U3_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what do the three housemates agree about the kitchen?",
+        "prompt": "In Listening 1, what do they agree about music in the flat?",
         "options": [
-            "One person will clean the whole kitchen every day and cook at the weekend.",
-            "They will take turns, with one cooking, one cleaning and one resting.",
-            "They will pay somebody to clean it and split the cost between the three.",
-            "They will stop cooking and order food on the nights when nobody is free."
+            "It may play until eleven, then headphones.",
+            "It may play until midnight on Fridays.",
+            "It is allowed only at the weekend.",
+            "It is never allowed in the kitchen."
         ],
-        "answer": 1,
-        "why": "\"What if we alternate: one cooks, one cleans, one rests?\"",
+        "answer": 0,
+        "why": "\"I can tolerate music until eleven ... After that, headphones.\"",
         "listenIndex": 1
     },
     {

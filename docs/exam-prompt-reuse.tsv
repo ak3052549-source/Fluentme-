@@ -2,12 +2,6 @@
 # the same dialogue. Written by scripts/prompt_reuse_scan.py. The rule is the
 # parent's: the same question in the same unit is reuse, whatever the options say.
 # unit	item	dialogue	prompt
-B2U1	11	D96	In Listening 1, where will the workshop take place?
-B2U1	13	D98	In Listening 3, what shows that the customer's laptop can still charge?
-B2U2	11	D99	In Listening 1, what does the agent say about the mark on the ceiling?
-B2U2	12	D100	In Listening 2, why does the agent want photos of the crack and the scratch?
-B2U2	13	D101	In Listening 3, why will the owner replace the microwave instead of repairing it?
-B2U3	11	D102	In Listening 1, what do the three housemates agree about the kitchen?
 B2U4	11	D105	In Listening 1, why did the father line the sisters up every August?
 B2U8	11	D117	In Listening 1, what happens if the catering is late?
 B2U11	13	D128	In Listening 3, what does the manager say about the appendix?

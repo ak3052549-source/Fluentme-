@@ -145,43 +145,43 @@ export const B2U2_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the agent say about the mark on the ceiling?",
+        "prompt": "In Listening 1, how long must the tenancy run at least?",
         "options": [
-            "It is new and still wet.",
-            "It came from an old leak that was repaired.",
-            "It was caused by the last tenant's microwave.",
-            "It is paint left from when the building was a workshop."
+            "A year.",
+            "Three months.",
+            "As long as the tenant likes.",
+            "Six months."
         ],
-        "answer": 1,
-        "why": "\"That is from an old leak in the flat above. It was repaired and the ceiling was repainted.\"",
+        "answer": 3,
+        "why": "\"No pets, and no tenancies under six months.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the agent want photos of the crack and the scratch?",
+        "prompt": "In Listening 2, what does the agent say needs the owner's agreement in writing?",
         "options": [
-            "To send them to the owner with a complaint about the state of the flat.",
-            "To record the condition so the tenant is not charged for damage he did not cause.",
-            "To prove that the flat was empty for the whole month before the tenant moved in.",
-            "To show the landlord that the lease should be cancelled before the move."
+            "Putting up small shelves in the hall.",
+            "Drilling into the wall.",
+            "Keeping the previous tenant's router.",
+            "Signing the paper copy of the lease."
         ],
         "answer": 1,
-        "why": "\"Include it. Anything damaged before today is on the owner, not on you.\"",
+        "why": "\"Drilling into the wall needs the owner's agreement in writing.\"",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why will the owner replace the microwave instead of repairing it?",
+        "prompt": "In Listening 3, how much notice must the tenant give before moving out early?",
         "options": [
-            "The door is loose and a repair cannot be guaranteed.",
-            "It uses more electricity than the lease allows.",
-            "The lease says the tenant pays for every repair.",
-            "The plumber has already ordered the wrong part for it."
+            "One month.",
+            "Six weeks.",
+            "Two months.",
+            "No notice is needed."
         ],
-        "answer": 0,
-        "why": "\"Leave it and I will replace it. I would rather not have a repair I cannot guarantee.\"",
+        "answer": 2,
+        "why": "\"If you decide to move out early, tell me two months before.\"",
         "listenIndex": 3
     }
 ];
