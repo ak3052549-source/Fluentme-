@@ -841,8 +841,6 @@ export function App() {
         );
     }
 
-    const label = progressLabel(pathLevel, p.placement, doneCount, pathLessons.length);
-    const pct = label.pct;
     const todayKey = today();
     const doneToday = Object.keys(p.lessons).filter((k) => p.lessons[k].day === todayKey).length;
     const missionPct = Math.min(100, Math.round((doneToday / MISSION_GOAL) * 100));
@@ -867,6 +865,16 @@ export function App() {
         if (hasExam(uId) && !examPassed(uId)) n++;
         return n;
     };
+
+    // The percentage counts units closed, not lessons done. Both denominators are right in themselves, and
+    // that was the fault: a learner could reach 100 per cent of a level's lessons with every unit exam
+    // unpassed and be told he had finished a level he had not. A unit is closed when nothing is left in it -
+    // no exam step for the levels that have no exams, so the rule holds across levels. The lesson count
+    // keeps its own labelled line below.
+    const levelUnitIds = Array.from(new Set(pathLessons.map((l) => l.unitId)));
+    const unitsClosed = levelUnitIds.filter((u) => stepsLeft(u) === 0).length;
+    const label = progressLabel(pathLevel, p.placement, unitsClosed, levelUnitIds.length);
+    const pct = label.pct;
 
     // Which row the exam is waiting for, by name. A gated exam row used to say only «يُفتح بعد
     // إكمال خطوات الوحدة», which tells a learner nothing about which step is missing and told the
@@ -1191,6 +1199,11 @@ export function App() {
                                             </span>
                                         </span>
                                         <span className="fm-unitrow-what">{stepsLeftText(stepsLeft(g.unitId))}</span>
+                                        {/* The count was the only sign the row opened, and it reads as a label: the
+                                            walker pressed the back control instead and left the card, then reported
+                                            the unit as unable to show its rows. A finished unit that still has rows
+                                            left now says so in words. */}
+                                        <span className="fm-unitrow-open">{opened ? 'إخفاء' : 'عرض الخطوات'}</span>
                                         <Icon name="chevron" className={'fm-unitrow-chev' + (opened ? ' fm-unitrow-chev-open' : '')} />
                                     </button>
                                     {opened && (

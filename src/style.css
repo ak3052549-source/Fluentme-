@@ -163,6 +163,7 @@ body { background: var(--ds-page, #F3F4F8); }
    when the unit is open, and the count of what is left sits beside it. */
 .fm-unitrow-main { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; }
 .fm-unitrow-what { font-size: 11.5px; color: var(--dim2); white-space: nowrap; }
+.fm-unitrow-open { font-size: 11.5px; color: var(--accent, #2563EB); white-space: nowrap; font-weight: 600; }
 .fm-unitrow-chev { width: 16px; height: 16px; color: var(--dim2); transform: rotate(90deg); transition: transform .18s ease; }
 .fm-unitrow-chev-open { transform: rotate(0deg); }
 .fm-unitrow-btn-open { background: var(--card); }
