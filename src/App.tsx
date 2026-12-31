@@ -128,6 +128,10 @@ export function App() {
     const [examUnit, setExamUnit] = useState<string | null>(seedView.examUnit || null);
     const [levelExam, setLevelExam] = useState<string | null>(seedView.levelExam || null);
     const [unitDone, setUnitDone] = useState<string | null>(null);
+    // Whether the sitting now on screen is the one that closed its unit. A practice round on a unit
+    // already passed ends on «أتممت وحدة…» and «فتحت وحدة…» today, which is a celebration of work that
+    // happened days ago and a promise of a unit that did not open. 31 December, Ahmed's reading.
+    const examClosedUnit = useRef(false);
     const [talkUnit, setTalkUnit] = useState<string | null>(seedView.talkUnit || null);
     const [wordsUnit, setWordsUnit] = useState<string | null>(seedView.wordsUnit || null);
     const [drillUnit, setDrillUnit] = useState<string | null>(seedView.drillUnit || null);
@@ -759,6 +763,7 @@ export function App() {
                                 return;
                             }
                             const firstPass = !(p.units && p.units[u] && p.units[u].passed);
+                            examClosedUnit.current = firstPass;
                             const units = { ...p.units, [u]: { passed: true, day: today() } };
                             // Closing a unit no longer closes its level. Ahmed's rule, in his own
                             // words: finish the last unit, sit the unit exam, then sit the level
@@ -779,7 +784,9 @@ export function App() {
                         onDone={(passed) => {
                             const u = examUnit;
                             setExamUnit(null);
-                            if (!passed || !u) return;
+                            // A pass on a unit that was already passed is a practice round: the unit did
+                            // not close here, so there is nothing to announce and no unit opened.
+                            if (!passed || !u || !examClosedUnit.current) return;
                             setUnitDone(u);
                         }}
                     />

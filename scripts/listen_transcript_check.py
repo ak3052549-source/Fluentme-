@@ -13,7 +13,12 @@ contain this", and the two are not the same claim.
 The transcript is the recogniser's, cached under docs/asr-listen/, generated and not committed. The
 script is the dialogue the clip was synthesised from, read from the unit's *_dialogues.ts.
 
-What it cannot conclude: it compares words, not meaning. A line whose words come back in a different
+What it cannot conclude: it reads the clip against the script and, on the keyed option, against the
+reveal quote. It never compares a distractor with the clip, so a wrong option the clip also supports is
+invisible here - the shape the 28 December reading was looking for. A green run is not a clean bill on
+two defensible answers; that needs a reading, and docs/known-issues.md records what the reading found.
+
+It also compares words, not meaning. A line whose words come back in a different
 order, or with a word split across a segment, can be flagged although the clip says it. A flagged
 line is a question to put to the clip, not a finding about the audio - and a clip the pass has not
 transcribed is reported as untranscribed, never as clean.

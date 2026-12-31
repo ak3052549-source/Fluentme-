@@ -106,6 +106,11 @@ def main():
         fails.append('App.tsx: a failed sitting is not treated as finished, so its position survives')
     if 'v: SITTING_VERSION' not in app:
         fails.append('App.tsx: the positions it writes carry no version, so the next build resumes them')
+    # A practice pass must not end on the celebration card: the unit closed days ago and no unit opened.
+    if 'examClosedUnit.current' not in app:
+        fails.append('App.tsx: a practice pass still celebrates closing a unit it did not close')
+    if '!examClosedUnit.current' not in app:
+        fails.append('App.tsx: the celebration card does not ask whether this sitting closed the unit')
     if 'SITTING_VERSION' not in unit and 'sittingStart' not in unit:
         fails.append('UnitExam.tsx: the sitting start does not come from src/examSitting.ts')
     # A practice round has to say whether it reached the pass mark; saying only that the unit stays

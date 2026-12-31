@@ -129,41 +129,41 @@ export const C1U24_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does he accept about the sample?",
+        "prompt": "In Listening 1, what do they decide to leave untouched?",
         "options": [
-            "That it was chosen at random by a computer.",
-            "That the ministry's office chose it.",
-            "That it was far too large to check.",
-            "That it was never actually taken."
+            "The starting point they already share.",
+            "His settled view of trade.",
+            "The numbers his own staff supplied.",
+            "The limit set on the argument."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"He accepts that the sample was chosen by the ministry's own office.\""
+        "why": "\"Good. That is our first premise, and we do not touch it.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what is missing from the data?",
+        "prompt": "In Listening 2, who raised the issue in his own department?",
         "options": [
-            "One district.",
-            "One table.",
-            "One source."
-        ,
-            "One month."],
-        "answer": 3,
-        "listenIndex": 2,
-        "why": "\"Which brings us to the puzzle: one month of data is simply absent.\""
-    },
-    {
-        "kind": "listen",
-        "prompt": "In Listening 3, where was the strongest number?",
-        "options": [
-            "In the summary.",
-            "In the meeting.",
-            "In the appendix.",
-            "In the seminar."
+            "The doubter himself.",
+            "A junior colleague.",
+            "The person chairing the meeting.",
+            "Nobody on his own team."
         ],
-        "answer": 2,
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"He also raised consciousness of the issue in his own department.\""
+    },
+    {
+        "kind": "listen",
+        "prompt": "In Listening 3, what did the story about the family do?",
+        "options": [
+            "Stirred feeling, settled nothing.",
+            "Answered every objection.",
+            "Made the report shorter.",
+            "Named the source of the data."
+        ],
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"The irony is that our strongest number was in the appendix.\""
+        "why": "\"It was moving and it proved nothing.\""
     }
 ];
