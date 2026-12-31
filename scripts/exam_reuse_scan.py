@@ -17,7 +17,11 @@ question again is only a defect if the exam is meant to measure something the ro
 cannot see a paraphrase - an item rewritten from a row is invisible here, and so is a two-correct-
 answer pair like unit 23's axiom/conjecture, which no string comparison finds.
 
-Run: python3 scripts/exam_reuse_scan.py [--list]
+Run: python3 scripts/exam_reuse_scan.py [--list] [--items]
+
+--list prints one line per unit that has a reuse, --items names the item number and, for a listening
+row, the dialogue it was copied from. A count nobody can trace to a row is a count the next person
+has to re-derive.
 """
 import glob
 import io
@@ -138,6 +142,7 @@ def main():
     exams = [p for p in sorted(glob.glob(os.path.join(DATA, '*exam.ts')))
              if 'levelexam' not in os.path.basename(p)]
     rows = []
+    row_hits = {}
     total = {'items': 0, 'listen': 0, 'grammar': 0, 'box': 0, 'repeat': 0}
     per_level = {}
     for path in exams:
@@ -146,9 +151,10 @@ def main():
         if not items:
             continue
         seen = {}
+        hits = []
         c = {'items': len(items), 'listen': 0, 'grammar': 0, 'box': 0, 'repeat': 0}
         near = []
-        for it in items:
+        for idx, it in enumerate(items, 1):
             q = norm(it.get('prompt') or it.get('q') or '')
             k = q + '#' + opt_key(it)
             if k in seen:
@@ -166,13 +172,16 @@ def main():
             near.append((it, os_))
             if q and q in listen_q and listen_q[q][1] == opt_key(it):
                 c['listen'] += 1
+                hits.append((idx, 'listen', listen_q[q][0]))
                 continue
             if it.get('kind') == 'grammar' and opt_key(it) in row_items.get(unit, set()):
                 c['grammar'] += 1
+                hits.append((idx, 'grammar', ''))
                 continue
             opts = [norm(o) for o in (it.get('options') or [])]
             if any(o in box_examples.get(unit, set()) for o in opts):
                 c['box'] += 1
+                hits.append((idx, 'box', ''))
         for k in ('items', 'listen', 'grammar', 'box', 'repeat'):
             total[k] += c[k]
         lv = unit[:2] if unit[:2] in ('A1', 'A2', 'B1', 'B2', 'C1', 'C2') else 'A1'
@@ -181,6 +190,7 @@ def main():
         for k in ('listen', 'grammar', 'box', 'repeat'):
             pl[k] += c[k]
         rows.append((unit, c))
+        row_hits[unit] = hits
 
     print('exam_reuse_scan: %d unit exam(s), %d items' % (len(rows), total['items']))
     print('  listening rows asked again verbatim: %d' % total['listen'])
@@ -198,10 +208,14 @@ def main():
                   % (lv, pl['units'], pl['listen'], pl['grammar'], pl['box'], pl['repeat']))
     if listing:
         print()
+        want_items = '--items' in sys.argv
         for unit, c in hit:
             print('  %-6s %2d of %2d items | listen %d  grammar %d  box %d  repeat %d'
                   % (unit, c['listen'] + c['grammar'] + c['box'], c['items'],
                      c['listen'], c['grammar'], c['box'], c['repeat']))
+            if want_items:
+                for idx, kind, did in row_hits.get(unit, []):
+                    print('      item %-2d %-7s %s' % (idx, kind, did))
     print()
     # The level papers. A1, A2 and B1 are authored files; C1 and C2 are assembled at run time from each
     # unit's stored exam pools (LevelExam.tsx, buildLevelItems), so their reuse is the units' reuse one

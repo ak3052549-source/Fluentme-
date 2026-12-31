@@ -103,11 +103,34 @@ def loose(w):
         if rest in _NUM:
             out.append(_NUM[rest])
         return [x for x in out if x]
-    w = w.replace('z', 's')
-    # A doubled consonant before -ing/-ed/-er is a spelling choice: backpedalling against backpedaling.
     import re as _re
+    w = w.replace('z', 's')
+    # -ence and -ense are two spellings of one word: the script writes "pretence" and the recogniser
+    # "pretense". Aligned on both sides, like the z below, so neither spelling is a finding.
+    w = _re.sub(r'ense$', 'ence', w)
+    # A doubled consonant before -ing/-ed/-er is a spelling choice: backpedalling against backpedaling.
     w = _re.sub(r'([bcdfglmnprst])\1(ing|ed|er|al)$', r'\1\2', w)
-    return [w]
+    # A plural is not a different word. D320 says "where either number came from" and an option that
+    # keys "where the numbers came from" was reported as naming something the clip does not contain -
+    # the fourth time tonight a check compared characters where it meant words. Both forms go in, and
+    # the caller accepts either.
+    out = [w]
+    if len(w) > 3 and w.endswith('es'):
+        out.append(w[:-2])
+    if len(w) > 2 and w.endswith('s') and not w.endswith('ss'):
+        out.append(w[:-1])
+    # An inflection is not a different word either: "starting" against "start", "created" against
+    # "create", "printed" against "print". Stripped to a stem so the comparison is about the word
+    # and not its ending. Both sides go through this, so the stems meet.
+    for suf in ('ing', 'ed'):
+        if len(w) > len(suf) + 2 and w.endswith(suf):
+            stem = w[:-len(suf)]
+            out.append(stem)
+            if len(stem) > 2 and stem[-1] == stem[-2]:
+                out.append(stem[:-1])
+            if stem.endswith('e'):
+                out.append(stem[:-1])
+    return out
 
 
 def content(s):
@@ -219,10 +242,11 @@ def main():
                 cw = content(ln)
                 if not cw:
                     continue
-                lw = []
-                for w in cw:
-                    lw.extend(loose(w))
-                share = sum(1 for w in lw if w in heard) / float(len(lw) or 1)
+                # Counted per word, not per variant: loose() returns several spellings of one word, and
+                # dividing by their number let a word the clip carries pull the line below the line. The
+                # share is over the line's content words.
+                hit = sum(1 for w in cw if any(x in heard for x in loose(w)))
+                share = hit / float(len(cw) or 1)
                 if share < 0.8:
                     missing.append((ln, share))
             keyed = (it.get('options') or [''])[int(it.get('answer') or 0)]
@@ -233,11 +257,15 @@ def main():
                 heard_all.update(loose(w))
             key_words = []
             for w in content(keyed):
+                # A three-letter word is mostly grammar: "no", "now", "off", "them" - flagged here they
+                # cost a read each and say nothing about whether the clip supports the option.
+                if len(w) < 4 and not w.isdigit():
+                    continue
                 lw = loose(w)
                 if not any(x in heard_all for x in lw):
                     key_words.append(w)
             if key_words:
-                print('  KEYED OPTION NOT IN THE CLIP: %s | missing: %s' % (keyed, ', '.join(key_words)))
+                print('  KEY WORDS THE CLIP DOES NOT SAY: %s | missing: %s' % (keyed, ', '.join(key_words)))
                 ungrounded.append((unit, n, did, keyed, key_words))
             print('%s item %d (%s, %s%s)' % (unit, n, did, name, ', cached' if cached else ''))
             print('  keyed option: %s' % keyed)
@@ -261,7 +289,10 @@ def main():
         sum(c['transcribed'] for c in cov.values()), sum(c['not'] for c in cov.values())))
     print()
     print('items with a script line the transcript does not carry: %d' % len(flagged))
-    print('keyed options naming something the clip does not contain: %d' % len(ungrounded))
+    print('keyed options with content words the clip does not say: %d' % len(ungrounded))
+    if ungrounded:
+        print('  a paraphrase and an unfounded option look the same here - each one is a question to put'
+              ' to the clip, not a finding')
     if untranscribed:
         print('not transcribed, so nothing is claimed about them: %d' % len(untranscribed))
         for u, n, did, why in untranscribed[:20]:

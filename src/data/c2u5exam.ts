@@ -107,27 +107,27 @@ export const C2U5_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does B say a mannerism is?",
+        "prompt": "In Listening 2, what should be done with the claim of independence in paragraph three?",
         "options": [
-            "How a body is recognised.",
-            "A habit that explains nothing.",
-            "A pretence in the third paragraph.",
-            "A facet the brochure prints."
+            "Call it a pretence.",
+            "Leave the paragraph as it stands.",
+            "Have the funder approve the wording.",
+            "Move it down to the schedule."
         ],
         "answer": 0,
-        "why": "\"A mannerism is how a body is recognised, so it belongs in one.\""
+        "why": "\"Call it a pretence and the reader will know what to do with it.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what is wrong with the name they agreed?",
+        "prompt": "In Listening 3, why does the speaker accept a month of correspondence?",
         "options": [
-            "It is too long.",
-            "It is in the wrong language.",
-            "It leaves out what it does.",
-            "It costs too much."
+            "It will still be true a year from now.",
+            "The meeting notes already record the change.",
+            "The funder has asked for the correction.",
+            "The schedule can be rewritten before it goes out."
         ],
-        "answer": 2,
-        "why": "\"Then the description is the tip of the iceberg and the schedule is under it.\""
+        "answer": 0,
+        "why": "\"It will cost a month, and it will still be true in a year.\""
     }
 ];

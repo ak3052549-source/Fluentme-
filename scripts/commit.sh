@@ -47,6 +47,30 @@ if git diff --cached --quiet; then
     exit 2
 fi
 
+# Every staged path has to be named in the message. Twice a slice from an earlier run was still staged
+# when the next slice was staged, and it rode along under a message that did not mention it - the second
+# time a report said the typed-row fixes had landed when they had not. The message is written before the
+# staged list is read, so the check has to live here: print what is staged, and refuse to commit a path
+# the message does not name. A rule that depends on remembering the staged list is a rule that fails on
+# the day it matters.
+staged="$(git diff --cached --name-only)"
+unnamed=""
+while IFS= read -r f; do
+    [ -n "$f" ] || continue
+    if ! grep -qF -- "$f" "$msg_file" && ! grep -qF -- "$(basename "$f")" "$msg_file"; then
+        unnamed="$unnamed $f"
+    fi
+done <<EOF_STAGED
+$staged
+EOF_STAGED
+if [ -n "$unnamed" ]; then
+    echo "commit.sh: staged and not named in the message:$unnamed" >&2
+    echo "commit.sh: name every staged path in the message, or unstage it - nothing committed" >&2
+    exit 2
+fi
+echo "commit.sh: staged, and every path is named in the message:"
+printf '%s\n' "$staged" | sed 's/^/  /'
+
 tree="$(git write-tree)" || exit 1
 state_dir="/tmp/commit-gate"
 mkdir -p "$state_dir"

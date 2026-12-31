@@ -94,40 +94,40 @@ export const C2U15_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the editor say the tape shows?",
+        "prompt": "In Listening 1, what does the editor say the minister actually did?",
         "options": [
-            "That the minister wrote the sentence.",
-            "That the minister read a sentence.",
-            "That the tape was never played.",
-            "That the draft was already printed."
+            "Read it, then climb down from it.",
+            "Wrote the sentence himself and denied it.",
+            "Printed a retraction in the paper.",
+            "Refused to speak to the paper at all."
         ],
-        "answer": 1,
-        "why": "\"The first draft says the minister made clear, and the tape says he read a sentence.\""
+        "answer": 0,
+        "why": "\"What he did was read a sentence, climb down from it, and walk it back.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the minister say he did when the office asked?",
+        "prompt": "In Listening 2, what does the minister say he will do on Monday?",
         "options": [
-            "He repudiated the contract.",
-            "He prevaricated for a week.",
-            "He walked it back over three days."
-        ,
-            "He acquiesced."],
-        "answer": 3,
-        "why": "\"Because the office asked me to, and I acquiesced.\""
+            "Say it in the chamber.",
+            "Resign from the office before lunch.",
+            "Write a statement for the papers.",
+            "Ask the chair to withdraw the minutes."
+        ],
+        "answer": 0,
+        "why": "\"I will say it in the chamber on Monday, and the minutes will record it.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the member say the correction must record?",
+        "prompt": "In Listening 3, what does the member say the clerk got wrong?",
         "options": [
-            "That the clerk was absent.",
-            "That the vote was unanimous.",
-            "That the tenacity was his.",
-            "That the next meeting is in March."
+            "The vote was not unanimous.",
+            "The meeting was held in the wrong room.",
+            "The letters were never sent to the office.",
+            "The correction was promised in March."
         ],
-        "answer": 2,
-        "why": "\"It must also say that the tenacity was mine, not the office's.\""
+        "answer": 0,
+        "why": "\"The minutes say the vote was unanimous, it was not.\""
     }
 ];
