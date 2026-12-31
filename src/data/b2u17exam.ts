@@ -151,15 +151,15 @@ export const B2U17_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does the inspector write down first?",
+        "prompt": "In Listening 2, what does the inspector say is missing from the drawing?",
         "options": [
-            "A tank that is not clean.",
-            "A meter missing from the wall.",
-            "A reading off the wrong dial."
-        ,
-            "No access to the meter room."],
-        "answer": 3,
-        "why": "\"The meter room has been locked since March.\" then \"I write it down as no access\".",
+            "The tank on the roof.",
+            "The meter room door.",
+            "The panels on the roof.",
+            "The pump's energy bill."
+        ],
+        "answer": 2,
+        "why": "\"I will note that the solar panels on the roof are not on the drawing.\"",
         "listenIndex": 2
     },
     {

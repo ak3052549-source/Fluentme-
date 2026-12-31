@@ -164,15 +164,15 @@ export const B2U18_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why is the visit not really scheduled?",
+        "prompt": "In Listening 3, what does the speaker say the second letter should contain?",
         "options": [
-            "The engineer is on holiday until the end of the week.",
-            "The part has not arrived from the supplier yet.",
-            "No date was given and no confirmation came.",
-            "The shop cancelled it and never called him back."
+            "A formal complaint to the engineer.",
+            "An apology for the first letter.",
+            "A request for a new machine.",
+            "The dates, not the feelings."
         ],
-        "answer": 2,
-        "why": "\"She did not say, and no confirmation came.\"",
+        "answer": 3,
+        "why": "\"Write the dates, not the feelings. Four calls, four dates, one appointment that did not happen.\"",
         "listenIndex": 3
     }
 ];

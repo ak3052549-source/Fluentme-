@@ -136,29 +136,29 @@ export const B2U15_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the lid come off?",
+        "prompt": "In Listening 1, what does the standard require of the lid?",
         "options": [
-            "The glue is old and it gives way in the heat.",
-            "The weight of the full box pulls it.",
-            "The bolts are too long and they lift the lid.",
-            "The rubber strip is missing from the rim."
+            "It must be sealed with glue before the test.",
+            "It has to stay closed when the box is full.",
+            "It must open with one hand from the side.",
+            "It must pass a drop test on the corner."
         ],
         "answer": 1,
-        "why": "\"It comes off when the box is full. The weight pulls the lid.\"",
+        "why": "\"The standard says the lid must hold with the box full.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does the inspector require before the next unit goes out?",
+        "prompt": "In Listening 2, what does the steel gear cost, and how long does it last?",
         "options": [
-            "A new mould before the next unit ships.",
-            "A second seal fitted on every unit.",
-            "A week of tests on the motor first."
-        ,
-            "A corrected manual before the next unit."],
-        "answer": 3,
-        "why": "\"Then write it in the manual before the next unit goes out.\"",
+            "It doubles the cost and lasts four times longer.",
+            "It costs the same and lasts longer.",
+            "It costs four times and lasts twice as long.",
+            "It costs less and lasts a season."
+        ],
+        "answer": 0,
+        "why": "\"Steel costs twice and holds four times. That is in the trial notes.\"",
         "listenIndex": 2
     },
     {
