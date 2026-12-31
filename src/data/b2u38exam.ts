@@ -138,8 +138,8 @@ export const B2U38_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why do they take the road without the toll?",
         "options": [
-            "Because the queue is twenty minutes.",
             "Because the toll costs four pounds.",
+            "Because the queue is twenty minutes.",
             "Because the toll road is closed for repairs.",
             "Because the coach cannot stop on that road."
         ],

@@ -158,7 +158,7 @@ export const B2U22_EXAM = [
             "He wrote the list himself and signed it that night.",
             "He is not a member at all, and never was."
         ,
-            "He is a union member and he also decides who goes."],
+            "He is a member and he sits in both rooms."],
         "answer": 3,
         "why": "\"The manager, and the manager is a member, which is the problem.\"",
         "listenIndex": 2

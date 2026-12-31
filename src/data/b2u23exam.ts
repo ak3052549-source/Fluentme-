@@ -156,7 +156,7 @@ export const B2U23_EXAM = [
             "The supervisor refused to sign the Friday shift.",
             "The rota changed overnight and nobody told her."
         ,
-            "Monday is quiet, and quiet is where you learn."],
+            "Monday is quiet, and the improvement shows there."],
         "answer": 3,
         "why": "\"Monday is quiet and Friday is not, and quiet days are where the improvement shows.\"",
         "listenIndex": 2

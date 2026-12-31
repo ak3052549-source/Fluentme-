@@ -169,7 +169,7 @@ export const B2U13_EXAM = [
         "prompt": "In Listening 3, what does the woman say about the promotion?",
         "options": [
             "It brought eleven people in and paid for itself.",
-            "The free coffee earns less than the sandwich.",
+            "The coffee it gives away costs more than the sandwich.",
             "It should run for another month before it is judged.",
             "The customers ask for it by name and come back for it."
         ],
