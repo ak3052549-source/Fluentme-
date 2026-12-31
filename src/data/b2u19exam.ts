@@ -168,7 +168,7 @@ export const B2U19_EXAM = [
         "prompt": "In Listening 3, by how much has the figure moved?",
         "options": [
             "Ten per cent, in the other direction.",
-            "Two points, in the same direction.",
+            "By two per cent, and moving the same way.",
             "Two points, in the other direction.",
             "It has not moved at all."
         ],

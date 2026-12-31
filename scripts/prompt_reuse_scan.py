@@ -41,6 +41,13 @@ The bar a rewritten item has to clear, settled 31 December and not to be re-argu
   And it still passes the key-fact rule: no invented month, number, name, actor, place or
   cause, and exactly one true option.
 
+  And a rewording may change the words but never the unit, the number, the direction, the
+  tense or the subject. B2U19's rewrite of item 13 first keyed "Two points, in the same
+  direction" against a clip that says "Two per cent" - a point and a per cent diverge as soon
+  as the figure is a percentage of something, and a poll figure is exactly where the two are
+  told apart. The way out of a key that reprints the dialogue is a rewording that keeps the
+  fact, not one that changes it: "By two per cent, and moving the same way."
+
   And a distractor must be false in the clip, not merely less precise than the key. B2U1's
   first rewrite of item 11 offered "To the lift" against "It points to the stairs behind me.
   The lift is there too." - the lift is in the clip, tied to the same place, so a listener
