@@ -157,13 +157,13 @@ export const A2U7_EXAM = [
         "covers": "D63, line 3 (water coming into my kitchen)",
         "prompt": "In Listening 1, where was the water coming from?",
         "options": [
-            "From the flat above.",
-            "From the bathroom.",
+            "From the neighbour's flat.",
+            "From the bathroom upstairs.",
             "From the street.",
             "From the roof."
         ],
         "answer": 0,
-        "why": "The neighbour had a leak under her tap, and the water came into the speaker's kitchen from there - the flat above. Nothing is said about the street or the roof."
+        "why": "The neighbour had a leak under her tap, and the water came into the speaker's kitchen from it. Nothing is said about the street or the roof."
     },
     {
         "kind": "listen",
