@@ -62,7 +62,7 @@ export const C2U7_EXAM = [
     },
     {
         "kind": "pattern",
-        "prompt": null,
+        "prompt": "Which sentence keeps by his own account in the right place?",
         "options": [
             "By his own account the minute was written after the meeting.",
             "By his own account of the minute was written after the meeting.",
@@ -75,7 +75,7 @@ export const C2U7_EXAM = [
     },
     {
         "kind": "pattern",
-        "prompt": null,
+        "prompt": "Which sentence uses from where to open the clause?",
         "options": [
             "From where the clerk sat the second page it was out of sight.",
             "From where of the clerk sat the second page was out of sight.",

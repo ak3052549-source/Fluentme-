@@ -67,7 +67,7 @@ export const C2U4_EXAM = [
     },
     {
         "kind": "grammar",
-        "prompt": null,
+        "prompt": "Which sentence leaves the second verb out and keeps its object?",
         "options": [
             "One side wanted the figure, the other the deadline.",
             "One side wanted the figure, the other wanted the deadline was.",
@@ -79,7 +79,7 @@ export const C2U4_EXAM = [
     },
     {
         "kind": "grammar",
-        "prompt": null,
+        "prompt": "Which sentence ends without a verb and still reads?",
         "options": [
             "With the price fixed, the only question was the date was.",
             "With the price fixed, the only question the date was it.",
@@ -91,7 +91,7 @@ export const C2U4_EXAM = [
     },
     {
         "kind": "grammar",
-        "prompt": null,
+        "prompt": "Which sentence leaves out the second verb after a new subject?",
         "options": [
             "They took the cheaper option, and we the shorter term took.",
             "They took the cheaper option, and we the shorter term.",
@@ -103,7 +103,7 @@ export const C2U4_EXAM = [
     },
     {
         "kind": "pattern",
-        "prompt": null,
+        "prompt": "Which sentence keeps at the expense of intact?",
         "options": [
             "They kept the date at the expense of the price.",
             "They kept the date at the expense of they lost the price.",
@@ -116,7 +116,7 @@ export const C2U4_EXAM = [
     },
     {
         "kind": "pattern",
-        "prompt": null,
+        "prompt": "Which sentence keeps in return for intact?",
         "options": [
             "They accepted the condition in return for they got a week.",
             "They accepted the condition in return of a week.",
