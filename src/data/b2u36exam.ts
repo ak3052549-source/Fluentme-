@@ -150,15 +150,15 @@ export const B2U36_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what did the guard do before he called?",
+        "prompt": "In Listening 2, which floor does the ladder reach?",
         "options": [
-            "He opened the basement door first.",
-            "He took the ladder from the yard.",
-            "He cut off the gas at the meter.",
-            "He counted the flats on the way out."
+            "The third.",
+            "The second.",
+            "The first.",
+            "The top floor."
         ],
-        "answer": 2,
-        "why": "\"The guard cut it off at the meter before he called.\"",
+        "answer": 1,
+        "why": "\"The ladder reaches the second floor, and the third is reached by the stairs.\"",
         "listenIndex": 2
     },
     {

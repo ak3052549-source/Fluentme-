@@ -138,15 +138,15 @@ export const B2U37_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why is the second quote not cheaper?",
+        "prompt": "In Listening 1, how many of the four quotes refuse to cover the shed?",
         "options": [
-            "Because it covers more work.",
-            "Because the first quote was out of date.",
-            "Because the first quote was wrong.",
-            "Because the bank refused it."
+            "One.",
+            "Three.",
+            "None of them.",
+            "Two."
         ],
-        "answer": 0,
-        "why": "The first will decorate two rooms and the second will decorate the hall as well.",
+        "answer": 3,
+        "why": "\"A comparison of four quotes, and two of them refuse to cover the shed.\"",
         "listenIndex": 1
     },
     {

@@ -2191,7 +2191,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does Salma confess?", options: ["That she took the wrong bag home.", "That she lost the glove.", "That she lied about the hole.", "That she works in the shop."], answer: 0, why: "\"I confess I also took the wrong bag home.\"" },
     ],
     D207: [
-        { q: "In Listening 1, why do they take the road without the toll?", options: ["Because the toll queue is twenty minutes.", "Because the toll is closed.", "Because the coach cannot stop there.", "Because the brochure says so."], answer: 0, why: "\"Four pounds for the toll, and twenty minutes queuing for it.\"" },
+        { q: "In Listening 1, why do they take the road without the toll?", options: ["Because the toll costs four pounds.", "Because the toll is closed.", "Because the coach cannot stop there.", "Because the brochure says so."], answer: 0, why: "\"Four pounds for the toll, and twenty minutes queuing for it.\"" },
         { q: "In Listening 1, what does the forecast give at two?", options: ["Rain.", "Sun.", "Wind.", "Fog."], answer: 0, why: "\"The forecast gives rain at two and sun at four.\"" },
         { q: "In Listening 1, when do they go out?", options: ["At six.", "At nine.", "At four.", "At seven."], answer: 0, why: "\"Then we go out at six and we are at the lake by nine.\"" },
     ],

@@ -136,43 +136,43 @@ export const B2U38_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why do they take the road without the toll?",
+        "prompt": "In Listening 1, how many cars do they take?",
         "options": [
-            "Because the toll costs four pounds.",
-            "Because the queue is twenty minutes.",
-            "Because the toll road is closed for repairs.",
-            "Because the coach cannot stop on that road."
+            "Two.",
+            "Three.",
+            "One.",
+            "Four."
         ],
         "answer": 0,
-        "why": "\"Then we take the road without the toll and lose the twenty minutes there.\"",
+        "why": "\"We carpool from the station, so there are two cars and not three.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, who has to fetch the missing person?",
+        "prompt": "In Listening 2, how many of them have no water?",
         "options": [
-            "The woman.",
-            "The driver of the second car.",
-            "Nobody, he arrives alone."
-        ,
-            "The man."],
-        "answer": 0,
-        "why": "\"I will fetch him, and we lose fifteen minutes.\"",
+            "Two.",
+            "Four.",
+            "Six.",
+            "All of them."
+        ],
+        "answer": 2,
+        "why": "\"Two people have water and six have none.\"",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what did the pond cost them?",
+        "prompt": "In Listening 3, where did he slip?",
         "options": [
-            "Two hours, a flask, and the last of the daylight.",
-            "Nothing, they walked past it.",
-            "An hour, and it gave them the best photograph.",
-            "A mile of the trail."
+            "At the fence by the cliff.",
+            "Where the plank was wet.",
+            "On the stepping stones.",
+            "At the gate."
         ],
-        "answer": 2,
-        "why": "\"We lost an hour at the pond and came away with the best photograph of the day.\"",
+        "answer": 1,
+        "why": "\"He slipped where the plank was wet, and the flask went over the rail.\"",
         "listenIndex": 3
     }
 ];
