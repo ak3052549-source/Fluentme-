@@ -168,7 +168,7 @@ export const B2U9_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, when does the replacement take over?",
         "options": [
-            "At the start of next month.",
+            "On the first.",
             "A week ahead of the changeover.",
             "At the end of the quarter.",
             "Nobody has been named."

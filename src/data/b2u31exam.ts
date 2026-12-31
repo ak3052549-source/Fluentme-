@@ -153,7 +153,7 @@ export const B2U31_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, when does the instructor want the learner to come back?",
         "options": [
-            "Later in the same week.",
+            "On Thursday.",
             "The following month.",
             "Once the pain has gone.",
             "He is not asked to return."

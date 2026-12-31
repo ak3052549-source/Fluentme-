@@ -18,7 +18,10 @@ vocabulary, so it flags every paraphrase - a keyed option that says the same thi
 reported, and that is not a fault. It cannot tell a paraphrase from an invention, because to a word
 comparison the two look identical. What it can settle is a stated fact: a number, a month, a name, an
 actor, a place or a cause that the keyed option carries and the clip does not. A flag is a question to put
-to the clip, not a finding. 31 December: the C1 pass reported 53 keyed options and the reading found nine
+to the clip, not a finding. The test to apply to a flag, settled 31 December: does the option make the
+learner supply a fact he did not hear? An addition that asks him to guess - which month "the first" is, what
+day it is being said on - is a fault. A rewording that asks him to recognise the same fact - "earns" for
+"income", "three quarters" for thirty of forty - is the question working, and is left alone. 31 December: the C1 pass reported 53 keyed options and the reading found nine
 that stated something the clip did not - two numbers, one count, six additions of detail - and forty-four
 that were the same fact in other words.
 
