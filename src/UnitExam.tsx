@@ -3,6 +3,7 @@
 // points taken from the point exercises themselves, and two pattern items ask
 // which sentence he would say in a given moment. Seven of ten passes the unit.
 import { useRef, useState } from 'react';
+import { passCount } from './passmark';
 import { sameEnglish, sameGloss } from './meaning';
 import { D } from './data';
 import { EXAM_UNITS } from './examUnits';
@@ -776,7 +777,7 @@ export function UnitExam({
     );
 
     if (done) {
-        const passed = score >= Math.ceil(total * 0.7);
+        const passed = score >= passCount(total);
         return (
             <div className="fm-screen fm-fill">
                 {head}
@@ -894,7 +895,7 @@ export function UnitExam({
                         // Last item: the score cannot change after this, so the
                         // result is persisted here and the end screen only shows it.
                         if (i + 1 >= total && onScored) {
-                            onScored(finalScore >= Math.ceil(total * 0.7), finalScore, total);
+                            onScored(finalScore >= passCount(total), finalScore, total);
                         }
                     }}
                 >

@@ -39,7 +39,8 @@ export type LevelItem = {
 // per unit, patterns are the sentence-shape work, and listening is a tenth of
 // the paper because it is a tenth of the work.
 export const QUOTA: Record<Section, number> = { word: 15, grammar: 10, pattern: 5, listen: 10 };
-export const PASS_RATE = 0.8;
+// The pass mark lives in src/passmark.ts, with the unit exam's, so the two cannot disagree.
+import { PASS_RATE, passCount } from './passmark';
 
 export const SECTION_AR: Record<Section, string> = {
     word: 'الكلمات',
@@ -223,7 +224,7 @@ export function buildLevelItems(level: string): LevelItem[] {
 
 export function levelExamAvailable(level: string): boolean {
     const items = buildLevelItems(level);
-    return items.length >= Math.round(40 * PASS_RATE);
+    return items.length >= passCount(40);
 }
 
 type Props = {
@@ -245,7 +246,7 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
         items.map((it, k) => (failSeed ? (it.answer + 1) % it.options.length : null)));
     const [done, setDone] = useState(!!failSeed);
     const total = items.length;
-    const pass = Math.ceil(total * PASS_RATE);
+    const pass = passCount(total);
 
     const head = (
         <div className="fm-screentop">

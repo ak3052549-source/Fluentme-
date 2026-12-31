@@ -28,6 +28,7 @@ TESTS=(
     progress_record_test
     seed_absent_test
     merge_keeps_closures_test
+    pass_mark_test
     press_continue
     option_shape_test
     id_test
