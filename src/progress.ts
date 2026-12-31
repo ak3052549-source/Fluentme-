@@ -36,6 +36,11 @@ export type Progress = {
     // the first-attempt score, and which items have been asked - because a resumed row that
     // remembered only the position would print a score that never happened.
     lessonsRunning: Record<string, { order: number[]; i: number; missed: number[]; right: number; asked: number[] }>;
+    // A unit is closed once, and both numbers read this record: the card's tick and the level
+    // percentage. `rows` is the set of row keys the unit had the day it closed - a row in that list
+    // is done whatever the store says about it (the repair), and a row outside it is new work that
+    // is offered and does not reopen the unit. docs/progress-record.md.
+    closed: Record<string, { day: string; rows: Record<string, number> }>;
     // An exam left half-finished: where the learner had got to and what he had scored. The item
     // order is stable per unit - UnitExam seeds its deal from the unit id - so a saved position
     // means the same question on the next load. Cleared when the exam is scored.
@@ -46,7 +51,7 @@ const KEY = 'fm3';
 // Saved places are versioned: an older object is migrated on read, never
 // discarded, and a newer one is left alone rather than overwritten blindly.
 const STORAGE_VERSION = 2;
-const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, left: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {}, levels: {}, start: '', lessonsRunning: {}, exams: {} };
+const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, left: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {}, levels: {}, start: '', lessonsRunning: {}, exams: {}, closed: {} };
 
 let memory: Progress | null = null;
 let storageOk = true;

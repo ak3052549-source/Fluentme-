@@ -41,8 +41,15 @@ def main():
 
     if 'exams: Record<string, { i: number; score: number; day: string }>' not in progress:
         fails.append('progress.ts: no field for an exam in progress')
-    if 'exams: {} };' not in progress:
+    # The blank record, read as a set of fields rather than as a sentence. This was anchored to
+    # 'exams: {} };' - the end of the literal - and adding a field after it failed the check for a
+    # reason that had nothing to do with exams. A fresh record has an exams map; that is the fact.
+    blank = progress[progress.find('const blank: Progress = {'):]
+    blank = blank[:blank.find('};') + 2]
+    if 'exams: {}' not in blank:
         fails.append('progress.ts: a fresh record has no exams map')
+    if 'closed: {}' not in blank:
+        fails.append('progress.ts: a fresh record has no closure record')
     if progress.count('next.exams = next.exams || {};') != 2:
         fails.append('progress.ts: an old snapshot is not given an exams map on load')
 

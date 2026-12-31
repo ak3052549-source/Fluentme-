@@ -240,11 +240,21 @@ def main():
         print('  %s: %d items authored | listen %d  grammar %d  box %d  = %d of %d reused'
               % (level, len(items), c['listen'], c['grammar'], c['box'],
                  c['listen'] + c['grammar'] + c['box'], len(items)))
+    # This line used to say "every listening item in this level is a row asked again" for both C1 and C2.
+    # That was true when it was written and it stopped being true for C2 when its 41 were rewritten - the
+    # scan went on asserting it while the count above said 0, which is the fault this file exists to
+    # report in other people's work. The sentence is derived from the count now.
     for level in ('C1', 'C2'):
         q = 10
-        print('  %s: no authored paper - assembled at run time from the units\' stored exam pools; its %d '
-              'listening items come from listening items, and every listening item in this level is a row '
-              'asked again' % (level, q))
+        n_listen = (per_level.get(level) or {}).get('listen', 0)
+        if n_listen:
+            tail = ('its %d listening items come from listening items, and %d listening row(s) in this '
+                    'level are asked again' % (q, n_listen))
+        else:
+            tail = ('its %d listening items come from listening items, and no listening item in this level '
+                    'is a row asked again' % q)
+        print('  %s: no authored paper - assembled at run time from the units\' stored exam pools; %s'
+              % (level, tail))
     print()
     print('this counts verbatim reuse only; a paraphrase, and a distractor that also fits, are invisible here')
 

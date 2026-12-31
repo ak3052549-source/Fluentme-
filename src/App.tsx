@@ -10,7 +10,8 @@ import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
 import { savedPlace, watchStorage } from './progress';
-import { migrateClosedUnits, examPassLevels } from './finish';
+import { migrateClosedUnits, examPassLevels, recordClosures } from './finish';
+import { isClosed, newRowKeys } from './closed';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar, levelState } from './LevelBar';
 import { UnitList } from './UnitList';
@@ -100,7 +101,7 @@ const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
 
 export function App() {
     useEffect(() => { askPersistent(); }, []);
-    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : migrateClosedUnits(migrateLessons(seedFromUrl() || load()))));
+    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : recordClosures(migrateClosedUnits(migrateLessons(seedFromUrl() || load())))));
     const [saveFail, setSaveFail] = useState(false);
     // The newest progress this tab holds, readable from a callback that was bound once (a level's
     // bank landing) and would otherwise close over the value it had at mount.
@@ -186,7 +187,7 @@ export function App() {
             // bar fell back to A1 with every level above it locked. Run it again each time a bank
             // lands, and write the result only when it added something.
             const prev = latestP.current;
-            const carried = migrateClosedUnits(prev);
+            const carried = recordClosures(migrateClosedUnits(prev));
             if (carried !== prev) commit(carried);
         });
         return off;
@@ -202,7 +203,7 @@ export function App() {
     // A learner with nothing passed fetches nothing.
     useEffect(() => {
         const prev = latestP.current;
-        const carried = migrateClosedUnits(prev);
+        const carried = recordClosures(migrateClosedUnits(prev));
         if (carried !== prev) { commit(carried); return; }
         for (const lv of LEVEL_ORDER) {
             if (levelPassed(prev, lv) && !levelLoaded(lv)) ensureLevel(lv).catch(() => undefined);
@@ -494,6 +495,10 @@ export function App() {
     }, []);
 
     function commit(next: Progress) {
+        // A unit that closes on this write is recorded here, once, so the tick and the percentage
+        // read the same fact from the next render on. The record is written by the write that closes
+        // the unit, not derived later by whoever looks.
+        next = recordClosures(next);
         writePlace(next);
         // save() merges with whatever another tab has written, so the tab adopts the merged place
         // rather than the copy it started from - otherwise this tab keeps its stale picture in
@@ -916,6 +921,10 @@ export function App() {
     // How many of a unit's step rows are still undone. The header of a finished unit shows
     // this count, so the unit says out loud that its five lessons are not all there is to it.
     const stepsLeft = (uId: string) => {
+        // Closed is closed. A row the unit did not have the day it closed is new, not outstanding,
+        // and a row it did have is done whatever the store says - which is the repair the walker's
+        // stores needed. See docs/progress-record.md.
+        if (isClosed(p.closed, uId)) return 0;
         let n = 0;
         if (!wordsDone(uId)) n++;
         for (const g of unitGrammar(uId)) if (!p.steps[g.id]) n++;
@@ -931,7 +940,7 @@ export function App() {
     // no exam step for the levels that have no exams, so the rule holds across levels. The lesson count
     // keeps its own labelled line below.
     const levelUnitIds = Array.from(new Set(pathLessons.map((l) => l.unitId)));
-    const unitsClosed = levelUnitIds.filter((u) => stepsLeft(u) === 0).length;
+    const unitsClosed = levelUnitIds.filter((u) => isClosed(p.closed, u)).length;
     const label = progressLabel(pathLevel, p.placement, unitsClosed, levelUnitIds.length);
     const pct = label.pct;
 

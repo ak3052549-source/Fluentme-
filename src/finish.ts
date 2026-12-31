@@ -15,6 +15,7 @@ import { authoredLessonCount } from './chunk';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 import { hasExam } from './examUnits';
 import { levelPassed } from './progress';
+import { closureFor, rowKeys } from './closed';
 
 export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
     // A unit whose record says passed is finished, whatever its rows now read. The record is written
@@ -51,6 +52,39 @@ export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
     // record at all - and the «ابدأ» marker, which reads lesson records only, stayed on the first
     // unplayed lesson of a unit the app had already called finished.
     return lessonsOk && wordsOk && grammarOk && convOk && examOk;
+}
+
+// The closure record, written once, by the only path that can close a unit. See
+// docs/progress-record.md: a unit that is finished under the current rule and has no record gets one,
+// holding the day and the row keys it closed with. Idempotent (a unit with a record is skipped) and
+// conservative (only a unit unitFinished already calls finished is closed here, so the repair can
+// never close a unit the learner has not finished).
+export function recordClosures<T extends { closed?: any; lastDay?: string }>(p: T): T {
+    const rec: any = (p as any).closed || {};
+    let closed: any = null;
+    const ls = buildLessons();
+    for (const u of ((D.units || []) as any[])) {
+        if (rec[u.id]) continue;
+        if (!unitFinished(p as any, u.id, ls)) continue;
+        const grammar = ((D.grammar || []) as any[]).filter((g: any) => g.unit === u.id).map((g: any) => g.id);
+        const texts = UNIT_TEXTS[u.id] || (UNIT_DIALOGUE[u.id] ? [UNIT_DIALOGUE[u.id]] : []);
+        const keys = rowKeys(u.id, grammar, texts, hasExam(u.id));
+        if (!closed) closed = { ...rec };
+        const one = closureFor(closed, u.id, dayOf(p as any), keys);
+        if (one) closed[u.id] = one;
+    }
+    if (!closed) return p;
+    return { ...p, closed } as T;
+}
+
+// The local day, in the same shape the store's day keys use. The record's day is informational - the
+// row list is what decides new work - so a clock that disagrees with the learner's timezone costs
+// nothing but a label.
+function dayOf(p: any): string {
+    if (p && typeof p.lastDay === 'string' && p.lastDay) return p.lastDay;
+    const d = new Date();
+    const two = (n: number) => (n < 10 ? '0' + n : String(n));
+    return d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate());
 }
 
 // The rule as it stood while lessonsOk was dropped, kept only so a learner who was already told a
