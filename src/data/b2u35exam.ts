@@ -164,15 +164,15 @@ export const B2U35_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what was decided about the rest of the food?",
+        "prompt": "In Listening 3, what is wrong with the sauce?",
         "options": [
-            "It goes in the recycling with the boxes.",
-            "Half to each of the two of them.",
-            "It stays in the boxes for the next event.",
-            "It goes to the neighbours on the same day."
+            "It is too sour.",
+            "It is too sweet.",
+            "It is too hot.",
+            "It is too salty."
         ],
-        "answer": 1,
-        "why": "\"The disposal of the rest was decided this morning: half to you, half to me.\"",
+        "answer": 3,
+        "why": "\"The sauce is salty and nobody will say it.\"",
         "listenIndex": 3
     }
 ];

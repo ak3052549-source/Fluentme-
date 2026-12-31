@@ -2,9 +2,6 @@
 # the same dialogue. Written by scripts/prompt_reuse_scan.py. The rule is the
 # parent's: the same question in the same unit is reuse, whatever the options say.
 # unit	item	dialogue	prompt
-B2U28	11	D177	In Listening 1, why does the label call the piece “the bridge”?
-B2U31	13	D188	In Listening 3, what does the instructor say two sessions a week is?
-B2U35	13	D200	In Listening 3, what was decided about the rest of the food?
 B2U36	12	D202	In Listening 2, what did the guard do before he called?
 B2U37	11	D204	In Listening 1, why is the second quote not cheaper?
 B2U38	11	D207	In Listening 1, why do they take the road without the toll?

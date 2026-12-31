@@ -165,15 +165,15 @@ export const B2U31_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the instructor say two sessions a week is?",
+        "prompt": "In Listening 3, where does the instructor say to take the pulse?",
         "options": [
-            "A failure, twice over.",
-            "The target for the month.",
-            "Two more than last month.",
-            "Not a failure."
+            "At the wrist.",
+            "At the throat.",
+            "Behind the knee.",
+            "At the chest."
         ],
-        "answer": 3,
-        "why": "\"Two is not a failure. It is still two more than last month.\"",
+        "answer": 0,
+        "why": "\"Take it at the wrist, not the throat, so that the neck is left alone.\"",
         "listenIndex": 3
     }
 ];

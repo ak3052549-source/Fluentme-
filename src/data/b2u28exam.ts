@@ -136,15 +136,15 @@ export const B2U28_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the label call the piece “the bridge”?",
+        "prompt": "In Listening 1, when was the piece repaired?",
         "options": [
-            "Because the piece is the whole bridge in the display case.",
-            "Because the last curator wrote it and nobody defended a rewrite.",
-            "Because the city ordered the label for the opening of the hall.",
-            "Because the stone dates back to the bridge in the old plan."
+            "In 1750, by the first hand.",
+            "In the eighteenth century.",
+            "In 1950, by the third hand.",
+            "It has never been repaired."
         ],
-        "answer": 1,
-        "why": "\"The last curator wrote it and nobody has defended a rewrite.\"",
+        "answer": 2,
+        "why": "\"Three hands. The third one repaired it in 1950 and signed nothing.\"",
         "listenIndex": 1
     },
     {
