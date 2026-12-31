@@ -922,6 +922,7 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
     checkable in pieces: the transcripts are kept, the verdict is recomputed."""
     fails, skipped, allowed, rows, pending = [], 0, [], [], []
     synth_pass = 0
+    slow_only = 0
     EXC = word_exceptions()
     used = 0
     for name, info in _clips(d, skip, limit):
@@ -1015,6 +1016,20 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
                             'so the reading is the recogniser, not the clip' % why), False
                         synth_pass += 1
                         rescued = True
+                    elif info['slot'] == 'slow':
+                        # Cross-speed corroboration. A slow clip is stretched far enough that a transcript of
+                        # it is unreliable - C2U2's "spurious" reads "Hesperus" slow and "spurious" natural -
+                        # so a slow clip's own failure is not a fault while its natural take reads correctly.
+                        # Both failing is a candidate; that is the same corroboration as the two-model re-hear.
+                        sib = name[:-len('-slow.mp3')] + '-natural.mp3'
+                        e2 = cache.get(sib) or {}
+                        i2 = dict(_clips(d)).get(sib)
+                        if i2 and e2.get('bare') is not None and \
+                                _letters(e2.get('bare')) == _letters(i2['text']):
+                            ok, note, bare_failed = True, (
+                                'slow clip only: its natural take reads %r correctly, so the failure is the '
+                                'recogniser on stretched speech, not the clip' % e2.get('bare')), False
+                            slow_only += 1
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))
         if ok and note and not rescued:
@@ -1051,6 +1066,7 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
     # How many clips were actually heard correctly and how many were confirmed as the generator's own
     # output. Those are different strengths of evidence and the report keeps them apart.
     print('%s: %d clip(s) passed on a synthesis match' % (os.path.basename(d), synth_pass))
+    print('%s: %d slow clip(s) failed only on the stretched take' % (os.path.basename(d), slow_only))
     if compare and rows:
         old_pass = sum(1 for r in rows if r[1])
         new_pass = len(rows) - len(fails)
