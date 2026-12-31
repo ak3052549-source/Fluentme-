@@ -374,7 +374,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what had been called a mistake for a month?", options: ["An offence.", "A delay.", "A rumour.", "A warning."], answer: 0, why: '"What happened was an offence, and it was called a mistake for a month."' },
     ],
     D322: [
-        { q: "In Listening 2, what does she want written down?", options: ["The decision.", "The apology itself.", "The name of the team.", "The date of the meeting."], answer: 1, why: '"What I want is for it to be written down, not for you to be contrite."' },
+        { q: "In Listening 2, what does she call the note that came with it?", options: ["Callous.", "Helpful.", "Late.", "Formal."], answer: 0, why: '"the note that came with it was callous."' },
     ],
     D323: [
         { q: "In Listening 3, what is the one promise she will let him make?", options: ["To report it the same day.", "To keep quiet about it.", "To leave the team.", "To speak to the committee."], answer: 0, why: '"You can promise to report it the same day, which you did not do."' },
@@ -2007,7 +2007,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D134: [
         { q: "How many customers bought in the first morning?", options: ["Four.", "Eleven.", "Seven.", "One."], answer: 0, why: "\"Eleven, and four of them bought.\"" },
-        { q: "Why does Nour want to end the promotion?", options: ["The free coffee costs more than the sandwich earns.", "Nobody comes in.", "The coffee is finished.", "The advert is too expensive."], answer: 0, why: "\"The free coffee costs more than the sandwich.\"" },
+        { q: "Why does Nour want to end the promotion?", options: ["The free coffee costs more than the sandwich.", "Nobody comes in.", "The coffee is finished.", "The advert is too expensive."], answer: 0, why: "\"The free coffee costs more than the sandwich.\"" },
         { q: "What did the landlord come for at ten?", options: ["The second month's rent.", "To buy a sandwich.", "To change the sign.", "To meet the inspector."], answer: 0, why: "\"The landlord came at ten and asked for the second month.\"" },
     ],
     D135: [
@@ -2136,7 +2136,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does the manager say the process was?", options: ["Legal.", "Illegal.", "Confidential.", "Not his decision."], answer: 0, why: "\"The process was legal.\"" },
     ],
     D160: [
-        { q: "In Listening 2, why does the representative say the manager is the problem?", options: ["He is a union member and he also decides who goes.", "He refused to attend the meeting.", "He wrote the list himself.", "He is not a member at all."], answer: 0, why: "\"the manager is a member, which is the problem.\"" },
+        { q: "In Listening 2, why does the representative say the manager is the problem?", options: ["He is a union member and he sits in both rooms.", "He refused to attend the meeting.", "He wrote the list himself.", "He is not a member at all."], answer: 0, why: "\"the manager is a member, which is the problem.\"" },
         { q: "When does the representative say they fight back?", options: ["When the list is refused.", "On Monday, whatever happens.", "After the hearing.", "When the wage claim is ready."], answer: 0, why: "\"We fight back when the list is refused, not before.\"" },
         { q: "What does the representative say is stronger than the list?", options: ["The refusal itself.", "The strike.", "The wage claim.", "The settlement."], answer: 0, why: "\"the refusal becomes the case, and the case is stronger than the list.\"" },
     ],
@@ -2203,7 +2203,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D209: [
         { q: "In Listening 3, where does the path stop?", options: ["At the pond.", "At the cliff.", "At the bridge.", "At the gate."], answer: 1, why: "\"The fence stops short of the cliff, and the path goes right up to it.\"" },
         { q: "In Listening 3, where do they cross the stream?", options: ["At the stones.", "At the bridge.", "At the gate.", "They do not cross it."], answer: 1, why: "\"Then we cross at the bridge and not at the stones.\"" },
-        { q: "In Listening 3, what did the pond cost them?", options: ["An hour and the best photograph.", "Two hours and a flask.", "Nothing, they walked past it.", "A mile of the trail."], answer: 0, why: "\"We lost an hour at the pond and came away with the best photograph of the day.\"" },
+        { q: "In Listening 3, what did the pond cost them?", options: ["An hour.", "Two hours and a flask.", "Nothing, they walked past it.", "A mile of the trail."], answer: 0, why: "\"We lost an hour at the pond and came away with the best photograph of the day.\"" },
     ],
     D210: [
         { q: "In Listening 1, why does Salma let the meeting on the ferry pass?", options: ["Because one coincidence is allowed in a novel.", "Because the ferry is in the first chapter.", "Because the narrator arranges it.", "Because the critic praises it."], answer: 0, why: "\"One coincidence is allowed, and the second costs the writer the reader.\"" },
