@@ -39,7 +39,7 @@ def main():
     if '!loaded.has(unitOf(id))' not in chunk:
         fails.append('chunk.ts: a record for an unloaded unit is not kept')
 
-    if 'exams: Record<string, { i: number; score: number; day: string }>' not in progress:
+    if 'exams: Record<string, { i: number; score: number; day: string; v?: number }>' not in progress:
         fails.append('progress.ts: no field for an exam in progress')
     # The blank record, read as a set of fields rather than as a sentence. This was anchored to
     # 'exams: {} };' - the end of the literal - and adding a field after it failed the check for a
@@ -58,7 +58,9 @@ def main():
     # The position is written on every checked item except the last: there is nothing left to resume
     # there, and a position written at the end is one the save's union keeps after the scoring deletes
     # it - which is how a re-sit came back at «١٣ / ١٣» and scored «١٤ من ١٣». 31 December.
-    if 'if (onStep && i + 1 < total) onStep(i + 1, finalScore);' not in exam:
+    # 31 December: the checkpoint is written after every answered item now, the last one included, so a
+    # finished sitting never leaves a position one answer behind the score on the screen.
+    if 'if (onStep) onStep(i + 1, finalScore);' not in exam:
         fails.append('UnitExam.tsx: the position is not written when an item is checked')
     if 'deal = seedFrom(unitId);' not in exam:
         fails.append('UnitExam.tsx: the deal is not seeded by the unit, so a position means nothing')
@@ -70,8 +72,8 @@ def main():
     # instead, which the union can keep and which src/examSitting.ts reads as "start at item one".
     if 'delete exams[u];' in app:
         fails.append('App.tsx: a finished exam deletes its position, which the save unions back')
-    if '[u]: { i: 0, score: 0, day: today() }' not in app:
-        fails.append('App.tsx: a finished exam leaves its position behind')
+    if app.count('[u]: { i: 0, score: 0, day: today(), v: SITTING_VERSION }') < 2:
+        fails.append('App.tsx: a finished exam leaves its position behind, on a pass and on a fail')
 
     for f in fails:
         print('  ' + f)

@@ -923,7 +923,13 @@ export function UnitExam({
                         // written there is one the save's union keeps even after the scoring deletes
                         // it - which is how a re-sit came back at the last item with a score carried
                         // over from the sitting before.
-                        if (onStep && i + 1 < total) onStep(i + 1, finalScore);
+                        // Every answered item is checkpointed, the last one included. It used to stop
+                        // at the last-but-one, so a sitting that finished left a position one answer
+                        // behind: the walker's C2U21 record said twelve and nine while the screen said
+                        // ten of thirteen. The record written here is refused on open anyway, because
+                        // its position is the paper's total - and the scoring below replaces it with a
+                        // zeroed one.
+                        if (onStep) onStep(i + 1, finalScore);
                         // Last item: the score cannot change after this, so the
                         // result is persisted here and the end screen only shows it.
                         if (i + 1 >= total && onScored) {

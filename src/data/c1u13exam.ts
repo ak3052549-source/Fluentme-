@@ -151,30 +151,30 @@ export const C1U13_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what does the editor say the lengthy opening never does?",
+        "prompt": "In Listening 2, what does the editor call the wrong trade?",
         "options": [
-            "State the rule.",
-            "Give a date.",
-            "Quote the review.",
-            "Name anybody."
+            "Dropping the parallel case for the anecdote.",
+            "Cutting the table and keeping the figure.",
+            "Naming the source and cutting the line.",
+            "Shortening the opening and keeping the list."
         ],
-        "answer": 3,
+        "answer": 0,
         "listenIndex": 2,
-        "why": "\"A lengthy opening says one thing three times and names nobody.\"",
-        "q": "In Listening 2, what does the editor say the lengthy opening never does?"
+        "why": "\"You drop the parallel case and keep the anecdote, which is the wrong trade.\"",
+        "q": "In Listening 2, what does the editor call the wrong trade?"
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what does the panel say one occurrence of a word is not?",
+        "prompt": "In Listening 3, what does the second quotation do to the claim?",
         "options": [
-            "A summary.",
-            "An index.",
-            "A theme.",
-            "A declaration."
+            "It undoes it.",
+            "It repeats it.",
+            "It dates it.",
+            "It shortens it."
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"One occurrence of the word 'system' is not a theme.\"",
-        "q": "In Listening 3, what does the panel say one occurrence of a word is not?"
+        "why": "\"The first quotation bolsters the claim, the second undoes it.\"",
+        "q": "In Listening 3, what does the second quotation do to the claim?"
     }
 ];

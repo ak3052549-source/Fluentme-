@@ -44,7 +44,7 @@ export type Progress = {
     // An exam left half-finished: where the learner had got to and what he had scored. The item
     // order is stable per unit - UnitExam seeds its deal from the unit id - so a saved position
     // means the same question on the next load. Cleared when the exam is scored.
-    exams: Record<string, { i: number; score: number; day: string }>;
+    exams: Record<string, { i: number; score: number; day: string; v?: number }>;
 };
 
 const KEY = 'fm3';

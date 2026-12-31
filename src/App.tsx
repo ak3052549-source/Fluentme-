@@ -10,6 +10,7 @@ import { DRILL } from './data/drill';
 import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
 import { savedPlace, watchStorage } from './progress';
+import { SITTING_VERSION } from './examSitting';
 import { migrateClosedUnits, examPassLevels, recordClosures } from './finish';
 import { isClosed, newRowKeys, rowDone, rowKeys } from './closed';
 import { ThemeToggle } from './ThemeToggle';
@@ -739,7 +740,7 @@ export function App() {
                             // Written on every checked item, so a reload resumes at the next
                             // question instead of the beginning. The day is kept so a stale
                             // position from an old session is visible rather than silent.
-                            const exams = { ...(p.exams || {}), [examUnit]: { i: at, score: sc, day: today() } };
+                            const exams = { ...(p.exams || {}), [examUnit]: { i: at, score: sc, day: today(), v: SITTING_VERSION } };
                             commit({ ...p, exams });
                         }}
                         onExit={() => setExamUnit(null)}
@@ -748,7 +749,15 @@ export function App() {
                             // is a report of a saved result rather than the thing that
                             // saves it. تم below only dismisses.
                             const u = examUnit;
-                            if (!passed || !u) return;
+                            if (!u) return;
+                            // A sitting that has been scored is finished whether or not it passed. The write
+                            // below used to happen only on a pass, so a failed sitting kept the position from
+                            // its last-but-one item - the walker's C2U21 record, twelve and nine - and the
+                            // next open resumed it. A finished sitting leaves no position at all.
+                            if (!passed) {
+                                commit({ ...p, exams: { ...(p.exams || {}), [u]: { i: 0, score: 0, day: today(), v: SITTING_VERSION } } });
+                                return;
+                            }
                             const firstPass = !(p.units && p.units[u] && p.units[u].passed);
                             const units = { ...p.units, [u]: { passed: true, day: today() } };
                             // Closing a unit no longer closes its level. Ahmed's rule, in his own
@@ -764,7 +773,7 @@ export function App() {
                             // walker saw on the second open of C2U21, after the first fix. A zeroed record
                             // is a fact the union can keep: the next sitting starts at item one with
                             // nothing scored, and src/examSitting.ts reads it as such.
-                            const exams = { ...(p.exams || {}), [u]: { i: 0, score: 0, day: today() } };
+                            const exams = { ...(p.exams || {}), [u]: { i: 0, score: 0, day: today(), v: SITTING_VERSION } };
                             commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, exams });
                         }}
                         onDone={(passed) => {

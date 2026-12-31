@@ -6,13 +6,25 @@
 // save's union put the record back after the scoring deleted it, so the next sitting carried a score from
 // the one before.
 //
-// The rule here: a position may only be resumed when it could belong to this paper - a score no larger
-// than the paper's own total, and a position inside it. Anything else is not a position, it is a stale
-// record, and the sitting starts at item one with nothing scored. tests/exam_resit_test.py drives it.
-export type Sitting = { i: number; score: number };
+// The rule here: a position may only be resumed when it was written by this build and could belong to this
+// paper - a score no larger than the paper's own total, and a position inside it. Anything else is not a
+// position, it is a stale record, and the sitting starts at item one with nothing scored.
+// tests/exam_resit_test.py drives it.
+export type Sitting = { i: number; score: number; v?: number; day?: string };
+
+// The version a record must carry to be resumed. Records written before 31 December carry none: that build
+// wrote a position on every item and deleted the record at the end, and the save's union put the position
+// back - so in its store a finished sitting and an interrupted one look the same, and both say "position
+// twelve, nine scored". The walker opened C2U21's practice exam on the new build and landed at item thirteen
+// with nine already scored, off a record its own build had left behind. A version is what tells the two
+// apart, and a record without it is refused rather than trusted.
+export const SITTING_VERSION = 2;
 
 export function sittingStart(resume: Sitting | undefined | null, total: number): Sitting {
     if (!resume || !(total > 0)) return { i: 0, score: 0 };
+    // A record this build did not write is not a position. The cost is a sitting interrupted before this
+    // build shipped starts over; the alternative is resuming a finished sitting, which is what happened.
+    if (Number(resume.v) !== SITTING_VERSION) return { i: 0, score: 0 };
     const i = Number(resume.i);
     const score = Number(resume.score);
     if (!Number.isFinite(i) || !Number.isFinite(score)) return { i: 0, score: 0 };

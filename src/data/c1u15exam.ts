@@ -129,41 +129,44 @@ export const C1U15_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the speaker say he wants before the meeting?",
+        "prompt": "In Listening 1, what does each of the two teams want?",
         "options": [
-            "The room.",
-            "The file.",
-            "The minutes.",
-            "The date."
+            "One wants time, and the other wants money.",
+            "Both want the same thing, said twice.",
+            "One wants a new manager, the other a date.",
+            "Neither of them has asked for anything."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"I want the file before the meeting, not after it.\""
+        "why": "\"Our plea is time rather than money, and theirs is money.\"",
+        "q": "In Listening 1, what does each of the two teams want?"
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what does the speaker say set the whole dispute off?",
+        "prompt": "In Listening 2, what does the speaker say the two teams work from?",
         "options": [
-            "A missed deadline.",
-            "A written plan.",
-            "A second meeting."
-        ,
-            "A casual remark."],
-        "answer": 3,
-        "listenIndex": 2,
-        "why": "\"Here is the line: the minutes record no agreed date, only a casual word in the corridor.\""
-    },
-    {
-        "kind": "listen",
-        "prompt": "In Listening 3, what does the speaker say goes in the minutes?",
-        "options": [
-            "The meaning.",
-            "The apology.",
-            "The date.",
-            "The proposal."
+            "A different mindset about risk.",
+            "The same schedule, read differently.",
+            "A shared reading of the facts.",
+            "The minutes of the last meeting."
         ],
-        "answer": 2,
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"We work from a different mindset about risk, and the schedule is only the surface.\"",
+        "q": "In Listening 2, what does the speaker say the two teams work from?"
+    },
+    {
+        "kind": "listen",
+        "prompt": "In Listening 3, what does the speaker say the argument has evolved into?",
+        "options": [
+            "A question of respect.",
+            "A dispute about the schedule.",
+            "A matter of money.",
+            "A question of who presides."
+        ],
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"The date goes in the minutes and the meaning stays in the room.\""
+        "why": "\"What began as a date has evolved into a question of respect.\"",
+        "q": "In Listening 3, what does the speaker say the argument has evolved into?"
     }
 ];
