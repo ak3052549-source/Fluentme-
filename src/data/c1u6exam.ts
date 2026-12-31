@@ -122,15 +122,15 @@ export const C1U6_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what is the short-term cost?",
+        "prompt": "In Listening 3, which part of the operation does the review cover most closely?",
         "options": [
-            "Twenty thousand, and a week without an answer from them.",
-            "Forty thousand, and a suspension of the second licence.",
-            "Forty thousand, and a week without an answer from them.",
-            "Two signatures, and a week without an answer from them."
+            "The third week of the reconstruction.",
+            "The second of the two lines.",
+            "The drivers' hours alone.",
+            "The March date."
         ],
-        "answer": 2,
+        "answer": 1,
         "listenIndex": 3,
-        "why": "\"Forty thousand and a week of silence from the regulator.\""
+        "why": "\"The two lines, primarily the second, and the drivers' hours.\""
     }
 ];

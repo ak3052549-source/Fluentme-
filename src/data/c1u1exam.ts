@@ -145,15 +145,15 @@ export const C1U1_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why do the two notes disagree about the decision?",
+        "prompt": "In Listening 1, what did the chair not do, though he could have?",
         "options": [
-            "One note was written from memory a week after the meeting.",
-            "One note recorded what was expected, not what was said.",
-            "The two notes were taken at two different meetings.",
-            "The chair asked for the notes to be written up again."
+            "Postpone the vote to April.",
+            "Rewrite the budget himself.",
+            "Invoke the auditor.",
+            "Ask both note-takers to leave."
         ],
-        "answer": 1,
-        "why": "\"One of us wrote down what they expected rather than what was said.\"",
+        "answer": 2,
+        "why": "\"He did not invoke the auditor, though he could have.\"",
         "listenIndex": 1
     },
     {

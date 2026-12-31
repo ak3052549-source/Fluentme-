@@ -152,15 +152,15 @@ export const C1U2_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the reviewer say to hold off?",
+        "prompt": "In Listening 2, what did the supplier lose over two dates?",
         "options": [
-            "The draft is not finished yet.",
-            "The director is away until Thursday morning.",
-            "The supplier has not answered.",
-            "Acting now would come across as a warning."
+            "The second licence and the drivers' hours.",
+            "Nothing; the supplier kept both.",
+            "The file and the covering note.",
+            "The order and the account."
         ],
         "answer": 3,
-        "why": "\"Hold off. An escalation on Monday reads as a threat.\"",
+        "why": "\"That supplier lost the order, and consequently the account, over two dates.\"",
         "listenIndex": 2
     },
     {
