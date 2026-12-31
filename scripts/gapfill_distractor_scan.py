@@ -135,6 +135,13 @@ def main():
     # Every card headword's sense, so two words can be compared on what the tree says they mean.
     senses = {}
     words_bank = set()
+    # A card's own example sentence, so a multi-word option can be tied to the card it came from:
+    # "found out" is the card "find out", and no suffix rule reaches that. The tree writes the
+    # inflected form in the example, so the example is the index.
+    example_index = []
+    # A multi-word headword, keyed by its particle and the lemma of its first word: "look up" meets
+    # the option "looked up" without needing the example to contain it.
+    phrase_bank = set()
     skipped = []
     for path in glob.glob(os.path.join(DATA, '*.ts')):
         base = os.path.basename(path)
@@ -154,6 +161,18 @@ def main():
                     words_bank.add(str(c['en']).lower().strip())
                     if c.get('sense'):
                         senses.setdefault(str(c['en']).lower().strip(), c['sense'])
+                    ex = ' '.join(str(c.get(k) or '') for k in ('ex_en', 'example', 'frame', 'en'))
+                    for x in (c.get('examples') or []):
+                        if isinstance(x, dict):
+                            ex += ' ' + str(x.get('en') or '')
+                        elif isinstance(x, str):
+                            ex += ' ' + x
+                    example_index.append((str(c['en']).lower().strip(), ' '.join(norm(ex))))
+                    hw = ' '.join(str(c['en']).lower().split())
+                    if ' ' in hw:
+                        head, rest = hw.split(' ', 1)
+                        for h in lemma(head):
+                            phrase_bank.add((h, rest))
     # A1's cards are not in a unit file: they are in core.ts, under "words". Leaving it out made every
     # A1 option look undefined and put two levels of the tree outside the sense comparison.
     core = os.path.join(DATA, 'core.ts')
@@ -191,6 +210,18 @@ def main():
             except ValueError as e:
                 sys.stderr.write('gapfill_distractor_scan: cannot read core.ts words - %s\n' % e)
                 raise SystemExit(2)
+    # Proven before it counts, on a phrase item whose answer is known: B2U19 item 6's option "looked up"
+    # is the card "look up", and no suffix rule reaches it. If the phrase bank cannot resolve that, the
+    # 62 items it calls unread are the reader's fault and not the tree's.
+    probe = None
+    for head, rest in phrase_bank:
+        if head == 'look' and rest == 'up':
+            probe = (head, rest)
+    if probe is None:
+        sys.stderr.write('gapfill_distractor_scan: the phrase bank does not resolve "look up", which B2U19 '
+                         'item 6 is built on - refusing to report\n')
+        raise SystemExit(2)
+
     exams = [p for p in sorted(glob.glob(os.path.join(DATA, '*exam.ts')))
              if 'levelexam' not in os.path.basename(p)]
     rows, unread, read_items = [], [], 0
@@ -205,8 +236,22 @@ def main():
             read_items += 1
             opts = it.get('options') or []
             key = opts[int(it.get('answer') or 0)] if opts else ''
-            missing = [o for o in opts if str(o).lower().strip() not in words_bank
-                       and not any(str(o).lower().strip() in words_bank for o in lemma(o))]
+            def defined(o):
+                w = ' '.join(str(o).lower().split())
+                if w in words_bank or any(x in words_bank for x in lemma(o)):
+                    return True
+                # A phrase card: the option appears in the example of a card whose headword is its
+                # base form. "found out" in "We only found out who wrote the letter".
+                if any(w in text for _h, text in example_index):
+                    return True
+                parts = w.split(' ', 1)
+                if len(parts) == 2:
+                    for h in lemma(parts[0]):
+                        if (h, parts[1]) in phrase_bank:
+                            return True
+                return False
+
+            missing = [o for o in opts if not defined(o)]
             if missing:
                 unread.append((unit, n, prompt, key, missing))
             for o in opts:
