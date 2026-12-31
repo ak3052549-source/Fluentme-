@@ -164,6 +164,7 @@ export const B2U10_EXAM = [
         "listenIndex": 2
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 3, how many people answered the questionnaire?",
         "options": [

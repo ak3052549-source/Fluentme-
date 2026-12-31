@@ -148,6 +148,7 @@ export const B2U40_EXAM = [
         "listenIndex": 1
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 2, what did one adjustment save?",
         "options": [
@@ -161,6 +162,7 @@ export const B2U40_EXAM = [
         "why": "\"One adjustment, moving the testing before the build, saved us three weeks.\""
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 3, what has to be signed before the work restarts?",
         "options": [

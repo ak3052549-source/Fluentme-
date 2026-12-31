@@ -148,6 +148,7 @@ export const B2U8_EXAM = [
         "listenIndex": 1
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 2, where is the second copy of the register put?",
         "options": [

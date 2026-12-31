@@ -139,32 +139,35 @@ export const B2U5_EXAM = [
         "target": "sign in"
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 1, what does the reduced fee depend on?",
         "options": [
-            "How much the student earns.",
             "The student's age.",
+            "How much the student earns.",
             "The course chosen.",
             "Where the student was born."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 1,
         "why": "\"Then the reduced fee depends on your income.\""
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 2, what must the student have ready at the desk?",
         "options": [
-            "A personal reference code.",
             "A printed timetable.",
             "Where the session is held.",
+            "A personal reference code.",
             "A passport photograph."
         ],
-        "answer": 0,
+        "answer": 2,
         "listenIndex": 2,
         "why": "\"At that desk, and please have your profile number ready.\""
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 3, what can a student who works nights do?",
         "options": [

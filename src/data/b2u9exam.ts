@@ -136,6 +136,7 @@ export const B2U9_EXAM = [
         "target": "hand over"
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 1, who does the rule about the codes come from?",
         "options": [
@@ -163,6 +164,7 @@ export const B2U9_EXAM = [
         "listenIndex": 2
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 3, when does the replacement take over?",
         "options": [

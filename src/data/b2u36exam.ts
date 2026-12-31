@@ -162,6 +162,7 @@ export const B2U36_EXAM = [
         "listenIndex": 2
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 3, how long did the operator keep the line open?",
         "options": [

@@ -150,6 +150,7 @@ export const B2U24_EXAM = [
         "listenIndex": 1
     },
     {
+        "en": true,
         "kind": "listen",
         "prompt": "In Listening 2, how many stairs are at the side of the stage?",
         "options": [
