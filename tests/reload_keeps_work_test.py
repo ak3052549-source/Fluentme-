@@ -55,7 +55,10 @@ def main():
 
     if 'resume?: { i: number; score: number }' not in exam:
         fails.append('UnitExam.tsx: the exam cannot be given a position')
-    if 'if (onStep) onStep(i + 1, finalScore);' not in exam:
+    # The position is written on every checked item except the last: there is nothing left to resume
+    # there, and a position written at the end is one the save's union keeps after the scoring deletes
+    # it - which is how a re-sit came back at «١٣ / ١٣» and scored «١٤ من ١٣». 31 December.
+    if 'if (onStep && i + 1 < total) onStep(i + 1, finalScore);' not in exam:
         fails.append('UnitExam.tsx: the position is not written when an item is checked')
     if 'deal = seedFrom(unitId);' not in exam:
         fails.append('UnitExam.tsx: the deal is not seeded by the unit, so a position means nothing')

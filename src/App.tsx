@@ -732,6 +732,7 @@ export function App() {
                     <UnitExam
                         key={examUnit}
                         unitId={examUnit}
+                        practice={!!(p.units && p.units[examUnit] && p.units[examUnit].passed)}
                         resume={(p.exams || {})[examUnit]}
                         onStep={(at, sc) => {
                             // Written on every checked item, so a reload resumes at the next

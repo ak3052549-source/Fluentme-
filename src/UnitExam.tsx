@@ -3,6 +3,7 @@
 // points taken from the point exercises themselves, and two pattern items ask
 // which sentence he would say in a given moment. Seven of ten passes the unit.
 import { useRef, useState } from 'react';
+import { sittingStart } from './examSitting';
 import { passCount } from './passmark';
 import { sameEnglish, sameGloss } from './meaning';
 import { D } from './data';
@@ -657,8 +658,14 @@ export function UnitExam({
     onScored,
     resume,
     onStep,
+    practice,
 }: {
     unitId: string;
+    // A unit this learner has already passed. The row stays open - a done row that refuses to open
+    // reads as a broken list - so the second sitting is practice, it says so, and it cannot touch the
+    // record that closed the unit. Ahmed, 31 December, asked which of the two it is: this is the
+    // answer, and it is on the screen.
+    practice?: boolean;
     onExit: () => void;
     // Where the learner left off, if he left off anywhere. The item order is stable per unit,
     // so a saved position is a saved question; without this a reload mid-exam sent him back to
@@ -675,10 +682,19 @@ export function UnitExam({
 }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId);
     const [items] = useState<Item[]>(() => buildItems(unitId));
-    const [i, setI] = useState(() => Math.max(0, Math.min(resume?.i ?? 0, items.length - 1)));
+    // A sitting starts a fresh paper. A saved position is resumed only when it could belong to this
+    // paper: the score cannot be larger than the paper's own total, and the position cannot be past
+    // its last item. 31 December: a passed unit's exam resumed at «١٣ / ١٣» and a re-sit's result read
+    // «١٤ من ١٣», because the last item's position was written on the click that also scored the paper,
+    // and the save's union put the record back after the scoring deleted it. A position that cannot
+    // belong to this paper is not a position; it is dropped and the sitting starts at item one.
+    // A position that cannot belong to this paper is not a position. src/examSitting.ts decides, so the
+    // rule has one home and a test can drive it.
+    const start = sittingStart(resume, items.length);
+    const [i, setI] = useState(() => start.i);
     const [pick, setPick] = useState<number | null>(null);
     const [checked, setChecked] = useState(false);
-    const [score, setScore] = useState(() => resume?.score ?? 0);
+    const [score, setScore] = useState(() => start.score);
     const [done, setDone] = useState(false);
     // A pressed استمع that produces no sound has to say so. The button used to
     // do nothing at all when an item had no source, and swallowed a failed load,
@@ -770,7 +786,7 @@ export function UnitExam({
                 already the longest header in the app, and "امتحان" in front of it
                 pushed the name past the edge on a narrow phone. */}
             <div className="fm-screentop-txt">
-                <p className="fm-kicker">امتحان الوحدة</p>
+                <p className="fm-kicker">{practice ? 'تدريب على امتحان الوحدة' : 'امتحان الوحدة'}</p>
                 <h2 className="fm-screenh"><TitleText text={unit ? unit.title_ar : ''} /></h2>
             </div>
         </div>
@@ -785,7 +801,9 @@ export function UnitExam({
                     <div className="fm-bigcard fm-center">
                         <div className="fm-big" style={{ color: passed ? 'var(--sage)' : 'var(--clay)' }}><Icon name={passed ? 'star' : 'compass'} /></div>
                         <h2 className="fm-bigh">{fmt(score)} من {fmt(total)}</h2>
-                        <p className="fm-dim">{passed ? 'أتممت الوحدة.' : 'الوحدة تحتاج جولة أخرى. راجع كلماتها وقواعدها ثم أعد الامتحان.'}</p>
+                        <p className="fm-dim">{practice
+                            ? (passed ? 'الوحدة تبقى مكتملة، وهذا تدريب.' : 'الوحدة تبقى مكتملة. هذه الجولة للتدريب.')
+                            : (passed ? 'أتممت الوحدة.' : 'الوحدة تحتاج جولة أخرى. راجع كلماتها وقواعدها ثم أعد الامتحان.')}</p>
                         <button type="button" className="fm-cta" onClick={() => onDone(passed, score, total)}>تم</button>
                     </div>
                 </div>
@@ -891,7 +909,11 @@ export function UnitExam({
                         if (pick === it.answer) setScore(finalScore);
                         // The position is written with the score, so a reload between two items
                         // resumes at the next unanswered one rather than re-asking this one.
-                        if (onStep) onStep(i + 1, finalScore);
+                        // Not on the last item: there is nothing left to resume, and a position
+                        // written there is one the save's union keeps even after the scoring deletes
+                        // it - which is how a re-sit came back at the last item with a score carried
+                        // over from the sitting before.
+                        if (onStep && i + 1 < total) onStep(i + 1, finalScore);
                         // Last item: the score cannot change after this, so the
                         // result is persisted here and the end screen only shows it.
                         if (i + 1 >= total && onScored) {
