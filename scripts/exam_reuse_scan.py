@@ -203,6 +203,35 @@ def main():
                   % (unit, c['listen'] + c['grammar'] + c['box'], c['items'],
                      c['listen'], c['grammar'], c['box'], c['repeat']))
     print()
+    # The level papers. A1, A2 and B1 are authored files; C1 and C2 are assembled at run time from each
+    # unit's stored exam pools (LevelExam.tsx, buildLevelItems), so their reuse is the units' reuse one
+    # level down - and their ten listening items are necessarily drawn from listening items.
+    print()
+    print('the level papers:')
+    for path in sorted(glob.glob(os.path.join(DATA, '*levelexam.ts'))):
+        level = re.sub(r'levelexam\.ts$', '', os.path.basename(path)).upper()
+        items = [it for it in load_array(path) if isinstance(it, dict)]
+        c = {'listen': 0, 'grammar': 0, 'box': 0}
+        for it in items:
+            unit = str(it.get('unit') or '').upper()
+            q = norm(it.get('prompt') or it.get('q') or '')
+            if q and q in listen_q and listen_q[q][1] == opt_key(it):
+                c['listen'] += 1
+                continue
+            if it.get('kind') == 'grammar' and opt_key(it) in row_items.get(unit, set()):
+                c['grammar'] += 1
+                continue
+            if any(norm(o) in box_examples.get(unit, set()) for o in (it.get('options') or [])):
+                c['box'] += 1
+        print('  %s: %d items authored | listen %d  grammar %d  box %d  = %d of %d reused'
+              % (level, len(items), c['listen'], c['grammar'], c['box'],
+                 c['listen'] + c['grammar'] + c['box'], len(items)))
+    for level in ('C1', 'C2'):
+        q = 10
+        print('  %s: no authored paper - assembled at run time from the units\' stored exam pools; its %d '
+              'listening items come from listening items, and every listening item in this level is a row '
+              'asked again' % (level, q))
+    print()
     print('this counts verbatim reuse only; a paraphrase, and a distractor that also fits, are invisible here')
 
 
