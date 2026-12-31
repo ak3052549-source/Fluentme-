@@ -136,15 +136,15 @@ export const B2U23_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what is the error in the rota?",
+        "prompt": "In Listening 1, when was the rota rearranged?",
         "options": [
-            "Two people are on the same shift on Friday night and Monday.",
-            "One name appears twice on Friday and one not at all on Monday.",
-            "The senior person was left off the rota entirely for a week.",
-            "Friday and Monday are swapped on the printed rota on the wall."
+            "On Friday.",
+            "On Monday.",
+            "On Thursday.",
+            "On Sunday."
         ],
-        "answer": 1,
-        "why": "\"One name is on Friday twice, and one is missing from Monday altogether.\"",
+        "answer": 3,
+        "why": "\"The sheet was rearranged on Sunday.\"",
         "listenIndex": 1
     },
     {

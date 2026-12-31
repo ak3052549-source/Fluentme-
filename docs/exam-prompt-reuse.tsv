@@ -2,10 +2,6 @@
 # the same dialogue. Written by scripts/prompt_reuse_scan.py. The rule is the
 # parent's: the same question in the same unit is reuse, whatever the options say.
 # unit	item	dialogue	prompt
-B2U23	11	D162	In Listening 1, what is the error in the rota?
-B2U25	11	D168	In Listening 1, why is the connection lost?
-B2U25	12	D169	In Listening 2, why is the sign stale?
-B2U25	13	D170	In Listening 3, why did the vouchers run out?
 B2U28	11	D177	In Listening 1, why does the label call the piece “the bridge”?
 B2U31	13	D188	In Listening 3, what does the instructor say two sessions a week is?
 B2U35	13	D200	In Listening 3, what was decided about the rest of the food?

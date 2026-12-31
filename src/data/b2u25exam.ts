@@ -136,43 +136,43 @@ export const B2U25_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why is the connection lost?",
+        "prompt": "In Listening 1, when is the next train?",
         "options": [
-            "The train is on time and the connection is running late.",
-            "The nine o'clock leaves from a platform that is closed.",
-            "The conductor took the wrong ticket at the barrier.",
-            "The coach leaves from the front of the station."
+            "At eleven.",
+            "At nine.",
+            "At half past ten.",
+            "There is no next train today."
         ],
-        "answer": 1,
-        "why": "\"The nine o'clock departs from four, and four is closed.\"",
+        "answer": 0,
+        "why": "\"The connection is gone and the next one is at eleven.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why is the sign stale?",
+        "prompt": "In Listening 2, how much time does the diversion add?",
         "options": [
-            "The sign was stolen overnight and nobody put it back.",
-            "The diversion was cancelled at the last minute by the council.",
-            "The crossroads moved to the other side of the junction."
-        ,
-            "The works ran over by two hours and nobody changed it."],
-        "answer": 3,
-        "why": "\"The works ran over by two hours, which is why the sign is stale.\"",
+            "Ten minutes, and one photograph.",
+            "Two hours, at the bridge.",
+            "Forty minutes, and into rush hour.",
+            "Nothing; the road is open."
+        ],
+        "answer": 2,
+        "why": "\"Then the diversion adds how long?\" ... \"Forty minutes, and it runs into rush hour.\"",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why did the vouchers run out?",
+        "prompt": "In Listening 3, what does stormy mean for the crossing?",
         "options": [
-            "The desk gave them to the wrong queue at the port.",
-            "The boat took more passengers than usual that morning.",
-            "The company did not anticipate a storm this size.",
-            "The vouchers expired at noon under the company's rule."
+            "The crossing is cancelled.",
+            "Two hours instead of one.",
+            "One hour instead of two.",
+            "Three hours, with a delay at the port."
         ],
-        "answer": 2,
-        "why": "\"The company did not anticipate the storm.\"",
+        "answer": 1,
+        "why": "\"What does stormy mean here?\" ... \"It means two hours instead of one.\"",
         "listenIndex": 3
     }
 ];
