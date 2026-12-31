@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Exam items that ask the question the lesson already asked about the same clip.
+
+The fault this exists for: C1 unit 16's exam item 8 has the prompt "In Listening 1, what
+does the speaker say the review must mention?", and src/listening.ts carries the same
+question, word for word, for the same dialogue (D261). The learner answers it in the
+lesson, then answers it again in the exam, with the options lightly reworded. The walker
+found the pair; tests/exam_reuse_test.py reads zero across every exam, because that check
+compares an item's stem and options against the unit's practice SENTENCES - card examples,
+grammar exercises, dialogue lines - and a question in LISTEN_QUESTIONS is none of those.
+The two questions are both prompts, and nothing compared prompts.
+
+The rule, in the parent's words: an exam listening item whose prompt is the same question
+as a row's prompt in the same unit is reuse, whatever the options say and whichever clip
+plays. "The same question" is compared canonically - case, punctuation and spacing folded
+- because a question is either the same question or it is not.
+
+Two tiers are printed and only the first is the rule:
+
+  exact  the prompts are the same after canon(). These are the findings.
+
+  near   six or more consecutive words shared with a row's prompt. This tier is NOISY by
+         construction: every listening prompt in the tree opens with the same frame,
+         "In Listening 1, what does the ...", so the frame alone clears six words and most
+         of this tier is the frame, not the question. It is printed so a reworded copy can
+         be seen, not to be counted as reuse.
+
+What this cannot conclude: it reads LISTEN_QUESTIONS in src/listening.ts only. A question
+reused from a unit's practice page, from another level, or from a row that was deleted is
+invisible here. It also cannot tell a deliberate second question about the same clip from
+a copied one - a teacher may want the same fact tested twice, and this check will call that
+reuse. And it says nothing about the options: two items can ask the same question with
+different answers and this check still fires, which is the point of the rule.
+
+    python3 scripts/prompt_reuse_scan.py
+    python3 scripts/prompt_reuse_scan.py --tsv docs/exam-prompt-reuse.tsv
+"""
+import io
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+sys.path.insert(0, os.path.join(ROOT, 'tests'))
+from listen_transcript_check import dialogues_by_unit  # noqa: E402
+import unit_files  # noqa: E402
+
+LISTENING = os.path.join(ROOT, 'src', 'listening.ts')
+RUN = 6
+
+
+def canon(s):
+    s = (s or '').lower().replace('\u2019', "'")
+    s = re.sub(r'[^a-z0-9\u0600-\u06ff ]+', ' ', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def rows_by_unit():
+    text = io.open(LISTENING, encoding='utf-8').read()
+    body = text[text.index('LISTEN_QUESTIONS'):text.index('LISTEN_ROLES')]
+    unit_of = {}
+    for unit, ds in dialogues_by_unit().items():
+        for d in ds:
+            unit_of[d.get('id')] = unit
+    out = {}
+    current = None
+    for line in body.split('\n'):
+        m = re.match(r'\s{4}(D\d+):\s*\[', line)
+        if m:
+            current = m.group(1)
+        m2 = re.search(r'\{\s*q:\s*"((?:[^"\\]|\\.)*)"', line)
+        if m2 and current:
+            unit = unit_of.get(current)
+            if unit:
+                out.setdefault(unit, []).append((m2.group(1), current))
+    return out
+
+
+def main():
+    tsv = None
+    if '--tsv' in sys.argv:
+        tsv = sys.argv[sys.argv.index('--tsv') + 1]
+    pool = rows_by_unit()
+    exact, near = [], []
+    for key, path in unit_files.paths('exam'):
+        if 'levelexam' in os.path.basename(path):
+            continue
+        exam = unit_files.load(path) if os.path.exists(path) else []
+        rows = pool.get(key.upper()) or []
+        if not rows:
+            continue
+        for i, e in enumerate(exam, 1):
+            if not isinstance(e, dict):
+                continue
+            p = canon(e.get('prompt') or e.get('q') or '')
+            if not p:
+                continue
+            for q, did in rows:
+                cq = canon(q)
+                if p == cq:
+                    exact.append((key.upper(), i, did, e.get('prompt')))
+                    break
+                if unit_files.longest_shared_run(p, cq) >= RUN:
+                    near.append((key.upper(), i, did, e.get('prompt')))
+                    break
+    print('prompt_reuse_scan: %d item(s) ask the lesson\'s own question about the same clip'
+          % len(exact))
+    by_level = {}
+    for unit, i, did, _ in exact:
+        by_level[unit[:2]] = by_level.get(unit[:2], 0) + 1
+    print('  by level: %s' % ', '.join('%s %d' % (k, by_level[k]) for k in sorted(by_level)))
+    for unit, i, did, prompt in exact:
+        print('  %s item %d  %s  %s' % (unit, i, did, prompt))
+    print('  near tier (shared frame, not counted): %d' % len(near))
+    if tsv:
+        with io.open(tsv, 'w', encoding='utf-8') as fh:
+            fh.write('# Exam items whose prompt is the question src/listening.ts already asks about\n'
+                     '# the same dialogue. Written by scripts/prompt_reuse_scan.py. The rule is the\n'
+                     '# parent\'s: the same question in the same unit is reuse, whatever the options say.\n'
+                     '# unit\titem\tdialogue\tprompt\n')
+            for unit, i, did, prompt in exact:
+                fh.write('%s\t%d\t%s\t%s\n' % (unit, i, did, prompt))
+        print('  written to %s' % tsv)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

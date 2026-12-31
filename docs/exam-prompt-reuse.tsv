@@ -1,0 +1,48 @@
+# Exam items whose prompt is the question src/listening.ts already asks about
+# the same dialogue. Written by scripts/prompt_reuse_scan.py. The rule is the
+# parent's: the same question in the same unit is reuse, whatever the options say.
+# unit	item	dialogue	prompt
+B2U1	11	D96	In Listening 1, where will the workshop take place?
+B2U1	13	D98	In Listening 3, what shows that the customer's laptop can still charge?
+B2U2	11	D99	In Listening 1, what does the agent say about the mark on the ceiling?
+B2U2	12	D100	In Listening 2, why does the agent want photos of the crack and the scratch?
+B2U2	13	D101	In Listening 3, why will the owner replace the microwave instead of repairing it?
+B2U3	11	D102	In Listening 1, what do the three housemates agree about the kitchen?
+B2U4	11	D105	In Listening 1, why did the father line the sisters up every August?
+B2U8	11	D117	In Listening 1, what happens if the catering is late?
+B2U11	13	D128	In Listening 3, what does the manager say about the appendix?
+B2U15	11	D138	In Listening 1, why does the lid come off?
+B2U15	12	D139	In Listening 2, what does the inspector require before the next unit goes out?
+B2U17	12	D145	In Listening 2, what does the inspector write down first?
+B2U18	13	D149	In Listening 3, why is the visit not really scheduled?
+B2U19	13	D152	In Listening 3, why can the editorial not be the source for the figure?
+B2U21	11	D156	In Listening 1, what does the interviewer catch the minister doing?
+B2U21	12	D157	In Listening 2, what does the deputy concede?
+B2U21	13	D158	In Listening 3, what would end the story, according to the correspondent?
+B2U23	11	D162	In Listening 1, what is the error in the rota?
+B2U25	11	D168	In Listening 1, why is the connection lost?
+B2U25	12	D169	In Listening 2, why is the sign stale?
+B2U25	13	D170	In Listening 3, why did the vouchers run out?
+B2U28	11	D177	In Listening 1, why does the label call the piece “the bridge”?
+B2U31	13	D188	In Listening 3, what does the instructor say two sessions a week is?
+B2U35	13	D200	In Listening 3, what was decided about the rest of the food?
+B2U36	12	D202	In Listening 2, what did the guard do before he called?
+B2U37	11	D204	In Listening 1, why is the second quote not cheaper?
+B2U38	11	D207	In Listening 1, why do they take the road without the toll?
+B2U38	12	D208	In Listening 2, who has to fetch the missing person?
+B2U38	13	D209	In Listening 3, what did the pond cost them?
+B2U40	11	D213	In Listening 1, what is the obstacle the review names?
+B2U40	13	D215	In Listening 3, what has to be signed before the work restarts?
+C1U1	11	D216	In Listening 1, why do the two notes disagree about the decision?
+C1U2	12	D220	In Listening 2, why does the reviewer say to hold off?
+C1U6	10	D233	In Listening 3, what is the short-term cost?
+C1U12	12	D250	In Listening 2, who was told to remove two rows?
+C1U14	11	D255	In Listening 1, what does the editor say a ratio beside a total does?
+C1U16	8	D261	In Listening 1, what does the speaker say the review must mention?
+C1U19	12	D271	In Listening 2, what is the only condition that reopens the decision?
+C1U22	10	D281	In Listening 3, which figure can be trusted?
+C1U23	13	D284	In Listening 3, what did the mosque keep?
+C1U29	8	D300	In Listening 1, when did the prosecutor withdraw the charge?
+C1U32	11	D309	In Listening 1, who wants paying for the clip?
+C1U32	12	D310	In Listening 2, what repeated the wrong street name?
+C2U17	11	D366	In Listening 1, what does the inspector say the runoff did?
