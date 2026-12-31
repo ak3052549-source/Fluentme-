@@ -71,7 +71,7 @@ export const C2U12_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "What it was, it was a date nobody had written down.",
+            "What it was it, was a date nobody had written down.",
             "What was it, was a date nobody had written down.",
             "What it was, was a date nobody had wrote down.",
             "What it was, was a date nobody had written down."

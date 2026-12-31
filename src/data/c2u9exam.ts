@@ -72,7 +72,7 @@ export const C2U9_EXAM = [
             "Had the objection come in March, the decision would have been different.",
             "Had the objection came in March, the decision would have been different.",
             "If had the objection come in March, the decision would have been different.",
-            "Had the objection come in March, the decision would be different."
+            "Had the objection come in March, the decision will be different."
         ],
         "answer": 0,
         "why": "Had + subject + past participle opens the counterfactual, and the second half takes would have."
@@ -93,7 +93,7 @@ export const C2U9_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "Had it not been for the delay, the rota would go out in June.",
+            "Had it not been for the delay, the rota would have go out in June.",
             "Had it not been for the delay, the rota would have gone out in June.",
             "Had not it been for the delay, the rota would have gone out in June.",
             "If it had not been for the delay, the rota would have went out in June."

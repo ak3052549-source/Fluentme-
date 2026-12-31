@@ -19,7 +19,7 @@ export const C2U16_EXAM = [
       "options": ["The work doing, she counted the trays and left.",
                   "The work did, she counted the trays and left.",
                   "The work done and she counted the trays and left.",
-                  "The work done, she counted the tray and leave."], "answer": 0,
+                  "The work done, she counted the trays and left."], "answer": 3,
       "why": "An absolute construction takes a past participle, then a comma, then the main clause." },
     { "kind": "grammar", "q": "Which sentence is correct?",
       "options": [
@@ -31,7 +31,7 @@ export const C2U16_EXAM = [
       "options": [
                   "The hours counting, the pay is still short.","The hours counted, the pay is still short.",
                   "The hours counted and the pay is still short.",
-                  "The hour counted, the pay is still short."], "answer": 1,
+                  "The hours have counted, the pay is still short."], "answer": 1,
       "why": "The absolute takes the participle alone, with no finite verb of its own." },
     { "kind": "pattern", "q": "Which sentence uses that being so correctly?",
       "options": ["That being so, the shift sheet is the only record we have.",

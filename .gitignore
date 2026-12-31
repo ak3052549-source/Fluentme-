@@ -46,3 +46,6 @@ __pycache__/
 .syn/
 .rpprobe/
 .levelbarprobe/
+
+# The sweep writes this as it runs; a deploy must never have to move it.
+docs/synth-sweep.tsv
