@@ -129,16 +129,16 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the editor say a ratio beside a total does?",
+        "prompt": "In Listening 1, what sits above the median?",
         "options": [
-            "It makes a big gap look small.",
-            "It makes a small gap look big.",
-            "It hides the sample size.",
-            "It doubles the total."
+            "The sample size.",
+            "The fourth region.",
+            "The average.",
+            "The second column."
         ],
-        "answer": 1,
+        "answer": 2,
         "listenIndex": 1,
-        "why": "\"A ratio beside a total makes a small difference look large.\""
+        "why": "\"The average sits above the median, and that gap is the story.\""
     },
     {
         "kind": "listen",

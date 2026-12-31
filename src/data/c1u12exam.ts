@@ -156,15 +156,15 @@ export const C1U12_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, who was told to remove two rows?",
+        "prompt": "In Listening 2, why were there two consent forms?",
         "options": [
-            "The second site.",
-            "The participant.",
-            "The chair.",
-            "The analyst."
+            "The committee asked for a second version.",
+            "The two sites never coordinated them.",
+            "The participants lost the first one.",
+            "The sponsor rewrote the form in June."
         ],
-        "answer": 3,
-        "why": "\"The sponsor's office told the analyst to take two rows out.\"",
+        "answer": 1,
+        "why": "\"The consent forms were never coordinated across the two sites, so there were two of them.\"",
         "listenIndex": 2
     },
     {

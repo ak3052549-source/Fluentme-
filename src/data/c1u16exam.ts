@@ -95,16 +95,16 @@ export const C1U16_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the speaker say the review must mention?",
+        "prompt": "In Listening 1, how many of the four reports name him as a contributor?",
         "options": [
-            "The second meeting that was cut from the calendar.",
-            "That client sensitivity is part of the job.",
-            "The wording that the review uses for the second team.",
-            "The three dates the speaker has for the behaviour."
+            "One of them.",
+            "Three of them.",
+            "All four.",
+            "Two of them."
         ],
-        "answer": 1,
+        "answer": 3,
         "listenIndex": 1,
-        "why": "\"Client sensitivity is part of this job and the review must say so.\""
+        "why": "\"Two of the four reports carry his name as a contributor.\""
     },
     {
         "kind": "listen",
