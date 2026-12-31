@@ -132,41 +132,41 @@ export const C1U20_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the policy protect first?",
+        "prompt": "In Listening 1, who ends up carrying the cost?",
         "options": [
-            "The clinic.",
-            "The ward.",
-            "The district.",
-            "The pharmacy."
+            "People who are never told.",
+            "The two outer areas.",
+            "The drug side alone.",
+            "The staff on the floor."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"It protects the ward first, and the ward is where the epidemic landed.\""
+        "why": "\"The taxpayer pays, and nobody sends them the bill in writing.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what was possible in March?",
+        "prompt": "In Listening 2, what did fundraising fail to cover?",
         "options": [
-            "The second clinic.",
-            "A second wave of funding.",
-            "A new ward.",
-            "Testing and nothing more."
+            "Staff pay after the building.",
+            "The newer building entirely.",
+            "The printed handouts.",
+            "The screening schedule."
         ],
-        "answer": 3,
+        "answer": 0,
         "listenIndex": 2,
-        "why": "\"So what was possible in March was testing and nothing more, and we did not do it.\""
+        "why": "\"Fundraising covered the second clinic and stopped there, so it cannot pay for staff.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, which number does nobody measure?",
+        "prompt": "In Listening 3, what does the page say would stop the money?",
         "options": [
-            "Obesity.",
-            "Diabetes.",
-            "Health literacy.",
-            "Occupancy."
+            "Another surge of cases.",
+            "A number that does not fall.",
+            "A change at the front desk.",
+            "A shorter waiting list."
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"Health literacy is the third, and it is the one nobody measures.\""
+        "why": "\"And it carries the condition: a third wave, or the money stops.\""
     }
 ];
