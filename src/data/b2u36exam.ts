@@ -163,16 +163,15 @@ export const B2U36_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 3, what is the first job?",
+        "prompt": "In Listening 3, how long did the operator keep the line open?",
         "options": [
-            "The door.",
-            "The paint.",
-            "The alarm.",
-            "The debris."
+            "Just under a quarter of an hour.",
+            "A couple of minutes, no more.",
+            "Half an hour, or slightly longer.",
+            "Nobody kept it open at all."
         ],
-        "answer": 3,
-        "why": "\"So the first job is the debris and the second job is the door.\"",
-        "listenIndex": 3
+        "answer": 0,
+        "listenIndex": 3,
+        "why": "\"The operator kept the line open for eleven minutes and that is why nobody ran.\""
     }
 ];

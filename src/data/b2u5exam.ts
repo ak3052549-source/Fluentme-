@@ -140,44 +140,41 @@ export const B2U5_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 1, what do the regulations require of every applicant?",
+        "prompt": "In Listening 1, what does the reduced fee depend on?",
         "options": [
-            "That every applicant pays in four instalments.",
-            "That every applicant submit two documents.",
-            "That every applicant bring a recommendation.",
-            "That every applicant take the preliminary test."
+            "How much the student earns.",
+            "The student's age.",
+            "The course chosen.",
+            "Where the student was born."
         ],
-        "answer": 1,
-        "why": "\"They say the office requires that every applicant submit two documents.\"",
-        "listenIndex": 1
+        "answer": 0,
+        "listenIndex": 1,
+        "why": "\"Then the reduced fee depends on your income.\""
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 2, what decides the student's level?",
+        "prompt": "In Listening 2, what must the student have ready at the desk?",
         "options": [
-            "The interview with the tutor.",
-            "The preliminary test.",
-            "The number of years spent at school.",
-            "The green form."
+            "A personal reference code.",
+            "A printed timetable.",
+            "Where the session is held.",
+            "A passport photograph."
         ],
-        "answer": 1,
-        "why": "\"The preliminary test decides, not the interview.\"",
-        "listenIndex": 2
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"At that desk, and please have your profile number ready.\""
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 3, what happens if attendance falls below eighty per cent?",
+        "prompt": "In Listening 3, what can a student who works nights do?",
         "options": [
-            "The student pays a fine.",
-            "The student receives a warning letter.",
-            "The student does not receive certification.",
-            "The student moves to the Saturday group."
+            "Attend a weekend class instead.",
+            "Miss those weeks entirely, with no notice.",
+            "Pay a smaller fee for the whole course.",
+            "Ask to join a later course instead."
         ],
-        "answer": 2,
-        "why": "\"You do not receive certification.\"",
-        "listenIndex": 3
+        "answer": 0,
+        "listenIndex": 3,
+        "why": "\"You can join the Saturday group for those two weeks.\""
     }
 ];

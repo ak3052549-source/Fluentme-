@@ -151,17 +151,16 @@ export const B2U24_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 2, why does the aisle have to be cleared?",
+        "prompt": "In Listening 2, how many stairs are at the side of the stage?",
         "options": [
-            "The aisle is too narrow for the seats.",
-            "The performers need it for the stage.",
-            "The audience walks through it at the interval."
-        ,
-            "Two chairs for the sponsors are standing in it."],
-        "answer": 3,
-        "why": "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\"",
-        "listenIndex": 2
+            "Just over ten of them.",
+            "Four, with a ramp beside.",
+            "None; there is a lift.",
+            "Two, one on each side."
+        ],
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"Eleven stairs at the side and no ramp, so a performer in a chair cannot get up there at all.\""
     },
     {
         "kind": "listen",

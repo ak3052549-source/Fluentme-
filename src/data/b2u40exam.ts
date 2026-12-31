@@ -149,30 +149,28 @@ export const B2U40_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 2, what does the team give up?",
+        "prompt": "In Listening 2, what did one adjustment save?",
         "options": [
-            "The first launch.",
-            "The extension.",
-            "The June date."
-        ,
-            "The second launch."],
-        "answer": 3,
-        "why": "\"The second launch is what we give up; the first one stays.\"",
-        "listenIndex": 2
+            "Almost a month of work.",
+            "Two days at most.",
+            "Nothing measurable.",
+            "A whole quarter."
+        ],
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"One adjustment, moving the testing before the build, saved us three weeks.\""
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 3, what does the director ask after endorsing the plan?",
+        "prompt": "In Listening 3, what has to be signed before the work restarts?",
         "options": [
-            "Who wrote it.",
-            "Who pays for it.",
-            "Who executes it.",
-            "Who reviews it again."
+            "The bill for the work so far.",
+            "The outline of the new goal.",
+            "The review of the first change.",
+            "Nothing; work restarts at once."
         ],
-        "answer": 2,
-        "why": "\"He endorses it and he asks who executes it.\"",
-        "listenIndex": 3
+        "answer": 0,
+        "listenIndex": 3,
+        "why": "\"The invoice has to be signed before the work restarts.\""
     }
 ];

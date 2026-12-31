@@ -165,16 +165,15 @@ export const B2U10_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 3, what did the questionnaires say convinced people?",
+        "prompt": "In Listening 3, how many people answered the questionnaire?",
         "options": [
-            "The numbers.",
-            "The diagram.",
-            "The story.",
-            "The signposts."
+            "Three quarters of the people who were asked.",
+            "Every single one of them replied in time.",
+            "Fewer than half of the people replied.",
+            "Nobody replied to it at all, in the end."
         ],
-        "answer": 2,
-        "why": "\"The numbers informed; the story convinced.\"",
-        "listenIndex": 3
+        "answer": 0,
+        "listenIndex": 3,
+        "why": "\"We sent the questionnaire to forty people and thirty answered.\""
     }
 ];

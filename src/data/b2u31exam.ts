@@ -150,17 +150,16 @@ export const B2U31_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 2, what does the instructor say about the grip?",
+        "prompt": "In Listening 2, when does the instructor want Tarek to come back?",
         "options": [
-            "It is stronger than the arm.",
-            "It should be as tight as possible.",
-            "It does not matter on the second station."
-        ,
-            "It fails before the arm does."],
-        "answer": 3,
-        "why": "\"The grip fails before the arm does.\"",
-        "listenIndex": 2
+            "Later in the same week.",
+            "The following month.",
+            "Once the pain has gone.",
+            "He is not asked to return."
+        ],
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"I would rather you came back on Thursday.\""
     },
     {
         "kind": "listen",

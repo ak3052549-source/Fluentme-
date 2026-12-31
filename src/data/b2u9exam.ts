@@ -137,17 +137,16 @@ export const B2U9_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 1, where are the codes to be kept?",
+        "prompt": "In Listening 1, who does the rule about the codes come from?",
         "options": [
-            "In the log.",
-            "In the safe.",
-            "On the noticeboard.",
-            "With the deputy."
+            "The office that runs the building.",
+            "The previous holder of the post.",
+            "The manager at the depot.",
+            "Nobody; it is only a habit."
         ],
-        "answer": 1,
-        "why": "\"You are to keep the codes in the safe, not in the log.\"",
-        "listenIndex": 1
+        "answer": 0,
+        "listenIndex": 1,
+        "why": "\"That is the rule, and it comes from administration, not from the log.\""
     },
     {
         "kind": "listen",
@@ -165,16 +164,15 @@ export const B2U9_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 3, what was the reason the post failed before?",
+        "prompt": "In Listening 3, when does the replacement take over?",
         "options": [
-            "The pay was too low for the work.",
-            "The department had no budget for cover.",
-            "It carried responsibility without authority.",
-            "The managers reached retirement together."
+            "At the start of next month.",
+            "A week ahead of the changeover.",
+            "At the end of the quarter.",
+            "Nobody has been named."
         ],
-        "answer": 2,
-        "why": "\"The post had the responsibility without the authority.\"",
-        "listenIndex": 3
+        "answer": 0,
+        "listenIndex": 3,
+        "why": "\"My replacement takes over on the first, and I step down from the rota a week before.\""
     }
 ];

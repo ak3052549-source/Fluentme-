@@ -149,17 +149,16 @@ export const B2U8_EXAM = [
     },
     {
         "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 2, why is the aisle cleared?",
+        "prompt": "In Listening 2, where is the second copy of the register put?",
         "options": [
-            "The boxes are too heavy to move later.",
-            "The supervisor asked for it at six.",
-            "The screen is in the way."
-        ,
-            "A wheelchair is coming at seven."],
-        "answer": 3,
-        "why": "\"A wheelchair is coming at seven, and the boxes are in the aisle.\"",
-        "listenIndex": 2
+            "By the north entrance, at the side of the hall.",
+            "On the front row of seats kept for the guests.",
+            "At the table where the speakers are sitting.",
+            "It is not moved anywhere in the room at all."
+        ],
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"There are two copies. Put the second one at the north door.\""
     },
     {
         "kind": "listen",
