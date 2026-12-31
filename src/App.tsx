@@ -1,4 +1,5 @@
 import { hasExam, levelHasExam } from './examUnits';
+import { canOpenLesson, nextContinueTarget, type ContinueTarget } from './continueTarget';
 import { progressLabel } from './progresslabel';
 import { finishedMap } from './finish';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
@@ -303,27 +304,17 @@ export function App() {
     // There is no fallback to the flat next-lesson list: startLesson refuses a unit that is not open,
     // so that path now either lands nowhere or does nothing, and a button that does nothing when
     // pressed is worse than the bug it replaced.
-    type ContinueTarget = { kind: 'row' | 'exam' | 'paper' | 'unit' | 'none'; id: string };
-    const continueTarget = (): ContinueTarget => {
-        const all: any[] = (D.units || []) as any[];
-        const inLevel = all.filter((u: any) => (u.level || 'A1') === (pathLevel || 'A1'));
-        const list = inLevel.length ? inLevel : all;
-        const open = list.filter((x: any) => unitOpen(x.id));
-        const u = open.find((x: any) => !fin[x.id]);
-        if (u) {
-            const left = unitRows(u.id).find((r) => !r.done);
-            if (left) return { kind: 'row', id: u.id };
-            if (hasExam(u.id) && !examPassed(u.id)) return { kind: 'exam', id: u.id };
-        }
-        const lv = (u && u.level) || pathLevel || (list[0] && list[0].level) || 'A1';
-        if (levelHasExam(lv) && !((p as any).levels && (p as any).levels[lv] && (p as any).levels[lv].passed)) {
-            return { kind: 'paper', id: lv };
-        }
-        const from = u ? all.indexOf(u) : -1;
-        const after = all.slice(from + 1).find((x: any) => unitOpen(x.id) && !fin[x.id]);
-        if (after) return { kind: 'unit', id: after.id };
-        return { kind: 'none', id: '' };
-    };
+    const continueTarget = (): ContinueTarget => nextContinueTarget({
+        units: (D.units || []) as any[],
+        pathLevel: pathLevel || null,
+        openUnit: (id: string) => unitOpen(id),
+        unitFinished: (id: string) => !!fin[id],
+        hasRowLeft: (id: string) => unitRows(id).some((r) => !r.done),
+        hasExam: (id: string) => hasExam(id),
+        examPassed: (id: string) => examPassed(id),
+        levelHasExam: (lv: string) => levelHasExam(lv),
+        levelPassed: (lv: string) => !!((p as any).levels && (p as any).levels[lv] && (p as any).levels[lv].passed),
+    });
     const goContinue = (t: ContinueTarget) => {
         if (t.kind === 'row') openFirstUndoneRow(t.id);
         else if (t.kind === 'exam') setExamUnit(t.id);
@@ -556,7 +547,7 @@ export function App() {
         // on 27 December: it opened unit 22 lesson 1 while unit 21 had seven rows outstanding and
         // unit 22 did not appear as available. A wrong link is a nuisance; a route that ignores the
         // gate is a hole, so the refusal belongs in the route and not in the caller.
-        if (l.unitId && !unitOpen(l.unitId)) return;
+        if (!canOpenLesson(l.unitId, unitOpen)) return;
         const app = document.querySelector('.fm-app') as HTMLElement | null;
         returnTo.current = app ? app.scrollTop : null;
         setLesson(l);

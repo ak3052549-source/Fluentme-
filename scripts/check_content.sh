@@ -24,6 +24,8 @@ fail() { printf 'check_content: %s\n' "$1" >&2; exit 1; }
 # naming the units it read, so eight slices cover the tree with nothing inferred
 # from where a run stopped.
 TESTS=(
+    continue_target_test
+    press_continue
     option_shape_test
     id_test
     card_headword_unique_test
