@@ -96,16 +96,16 @@ export const C1U6_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the plan put the probability at?",
+        "prompt": "In Listening 1, what does the speaker say the difficulty was?",
         "options": [
-            "One in three.",
-            "One in five.",
-            "One in eight.",
-            "One in twenty."
+            "The counting.",
+            "The odds.",
+            "The second payment.",
+            "The last report."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"One in five, and potentially worse if the second payment slips.\""
+        "why": "\"The odds were never the difficulty; the counting was.\""
     },
     {
         "kind": "listen",

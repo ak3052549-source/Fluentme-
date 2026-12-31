@@ -65,7 +65,12 @@ def main():
 
     if 'resume={(p.exams || {})[examUnit]}' not in app:
         fails.append('App.tsx: the exam is not given its saved position')
-    if 'delete exams[u];' not in app:
+    # 31 December: a finished exam no longer deletes its record. save() unions the exams map, so a deleted
+    # key came back from the stored copy and the next sitting resumed at the last item. It zeroes the record
+    # instead, which the union can keep and which src/examSitting.ts reads as "start at item one".
+    if 'delete exams[u];' in app:
+        fails.append('App.tsx: a finished exam deletes its position, which the save unions back')
+    if '[u]: { i: 0, score: 0, day: today() }' not in app:
         fails.append('App.tsx: a finished exam leaves its position behind')
 
     for f in fails:

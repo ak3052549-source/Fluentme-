@@ -139,43 +139,43 @@ export const C1U4_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does accountability mean here?",
+        "prompt": "In Listening 1, what does the speaker want said about the file?",
         "options": [
-            "The department, not the name.",
-            "The name, not the department.",
-            "A statement to the newspaper.",
-            "A review with no date."
+            "The drawer, and who had the key.",
+            "That nobody tried to conceal it.",
+            "That the inspection was missed twice.",
+            "That the panel will blame us for the delay."
         ],
-        "answer": 1,
-        "why": "\"And accountability means the name is on the page, not the department.\"",
+        "answer": 0,
+        "why": "\"That is worse. Say the drawer, and say who had the key.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what did the audit find?",
+        "prompt": "In Listening 2, what does the speaker say a single letter would have done?",
         "options": [
-            "Fraud in forty invoices.",
-            "A delay of eleven days.",
-            "A missing second survey.",
-            "Corruption in two contracts."
+            "Explained the delay.",
+            "Saved the second contract.",
+            "Prevented the second payment.",
+            "Ended the panel's questions."
         ],
-        "answer": 3,
-        "why": "\"Two contracts in the audit carried corruption, and the rest of it is clean.\"",
+        "answer": 0,
+        "why": "\"A single letter would have explained the delay, and they covered it up instead.\"",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what will happen before the finding is published?",
+        "prompt": "In Listening 3, what does the speaker say a pledge without a date is?",
         "options": [
-            "The panel will meet.",
-            "The letter will go out.",
-            "He will be dismissed.",
-            "The team will be paid."
+            "Just a sentence.",
+            "A trick of the letter.",
+            "An apology without dates.",
+            "A promise the panel ignores."
         ],
-        "answer": 2,
-        "why": "\"And his dismissal will come before the finding is published.\"",
+        "answer": 0,
+        "why": "\"Without a date, a pledge is just a sentence.\"",
         "listenIndex": 3
     }
 ];

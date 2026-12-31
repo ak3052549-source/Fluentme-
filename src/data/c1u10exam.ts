@@ -98,15 +98,15 @@ export const C1U10_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the speaker say the reply carries?",
+        "prompt": "In Listening 1, what does the speaker want sent to the clerk first?",
         "options": [
-            "Two checkable claims.",
-            "One checkable claim.",
-            "Three checkable claims.",
-            "No checkable claim."
+            "A letter of appreciation.",
+            "A copy of the minutes.",
+            "The first draft of the reply.",
+            "A note on the tone of the meeting."
         ],
-        "answer": 1,
-        "why": "\"So the reply carries one checkable claim, and the rhetoric gets one paragraph.\"",
+        "answer": 0,
+        "why": "\"I want to send the clerk a letter of appreciation before we publish anything.\"",
         "listenIndex": 1
     },
     {

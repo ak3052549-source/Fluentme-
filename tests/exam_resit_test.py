@@ -12,8 +12,9 @@ src/examSitting.ts decides what a saved position may claim. What this asserts:
   - a negative or unreadable value is not resumed;
   - a paper with no items starts at zero rather than dividing by nothing.
 
-What it cannot conclude: that the screen says the second sitting is practice. That is one prop and one
-line of text, and it is asserted as wiring below, not as a rendered screen.
+What it cannot conclude: that the screen says the second sitting is practice, or what a practice round's
+verdict reads. Those are a prop and two lines of text, asserted as wiring below, not as rendered screens.
+Nor does it click through a build: the two-sitting sequence below is the store's own sequence, run here.
 
 Run: python3 tests/exam_resit_test.py
 """
@@ -47,6 +48,26 @@ eq('no record starts at the beginning', sittingStart(undefined, 13), { i: 0, sco
 eq('a paper with no items starts at zero', sittingStart({ i: 0, score: 0 }, 0), { i: 0, score: 0 });
 eq('a negative score is not resumed', sittingStart({ i: 2, score: -1 }, 13), { i: 0, score: 0 });
 eq('an unreadable value is not resumed', sittingStart({ i: NaN, score: 2 }, 13), { i: 0, score: 0 });
+// A finished sitting stores a zeroed record, not a missing one, because save() unions the exam map and a
+// deleted key comes back from the stored copy. Two sittings back to back, through the same sequence the
+// screen performs: item writes, then the scoring write, then the union the next load does.
+{
+    const stored = {};
+    const save = (exams) => { for (const k of Object.keys(exams)) stored[k] = exams[k]; };
+    const sit = (unit, total) => {
+        const start = sittingStart(stored[unit], total);
+        // every item but the last writes a position; the last one scores and zeroes the record
+        let last = start;
+        for (let i = start.i; i < total - 1; i++) { last = { i: i + 1, score: i + 1 }; save({ [unit]: last }); }
+        save({ [unit]: { i: 0, score: 0, day: '2026-12-31' } });
+        return { start, at: last };
+    };
+    const first = sit('C2U16', 13);
+    const second = sit('C2U16', 13);
+    eq('first sitting starts at item one', first.start, { i: 0, score: 0 });
+    eq('first sitting reached the last item', first.at, { i: 12, score: 12 });
+    eq('second sitting starts at item one too', second.start, { i: 0, score: 0 });
+}
 console.log(fails === 0 ? 'PASS: a sitting starts at item one unless its saved position can belong to the paper'
                         : 'FAIL: ' + fails + ' assertion(s)');
 process.exit(fails === 0 ? 0 : 1);
@@ -65,6 +86,16 @@ def main():
         fails.append('UnitExam.tsx: a second sitting is not labelled as practice')
     if 'practice={!!(p.units && p.units[examUnit]' not in app:
         fails.append('App.tsx: the exam is not told whether the unit is already passed')
+    # The second fix: scoring zeroes the record instead of deleting it, because save() unions the exam map
+    # and a deleted key comes back from the stored copy. Deleting was the whole of the first fix.
+    if 'delete exams[u]' in app:
+        fails.append('App.tsx: scoring still deletes the exam record, which the save unions back')
+    if '[u]: { i: 0, score: 0, day: today() }' not in app:
+        fails.append('App.tsx: scoring does not leave a zeroed record behind')
+    # A practice round has to say whether it reached the pass mark; saying only that the unit stays
+    # complete answers a question nobody asked.
+    if 'passCount(total)' not in unit:
+        fails.append('UnitExam.tsx: a practice round does not report the pass mark it did or did not reach')
     out = tempfile.mkdtemp(prefix='sitting-')
     try:
         r = subprocess.run(['npx', 'tsc', SRC, '--ignoreConfig', '--module', 'esnext', '--target',

@@ -140,29 +140,29 @@ export const C1U3_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, how far did the first milestone slip?",
+        "prompt": "In Listening 1, who designated the reviewer?",
         "options": [
-            "By two quarters.",
-            "By three weeks.",
-            "By one month.",
-            "It did not slip."
+            "The board.",
+            "The panel.",
+            "The director himself.",
+            "The finance officer."
         ],
-        "answer": 1,
-        "why": "\"The first milestone was the signed contract, and it slipped by three weeks.\"",
+        "answer": 0,
+        "why": "\"Yes: the board designated one director, and name him.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why was the objection rejected?",
+        "prompt": "In Listening 2, what does transparency mean in this case?",
         "options": [
-            "The numbers changed after March.",
-            "The panel never read the objection.",
-            "The budget was never approved.",
-            "The cost is small enough to carry."
+            "Printing the objection they turned down.",
+            "Holding the meeting in public.",
+            "Publishing the minutes of the panel.",
+            "Naming the officer who objected."
         ],
-        "answer": 3,
-        "why": "\"It would, but the overspend is small enough to carry.\"",
+        "answer": 0,
+        "why": "\"Then print it too, since transparency means showing the objection we turned down.\"",
         "listenIndex": 2
     },
     {

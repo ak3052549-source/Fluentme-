@@ -149,28 +149,28 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, in which year does the second hire pay for itself?",
+        "prompt": "In Listening 2, what breaks first if they cut back on travel?",
         "options": [
-            "Year one.",
-            "Both years.",
-            "Neither year."
-        ,
-            "Year two."],
-        "answer": 3,
+            "It meets nobody for two quarters.",
+            "The training budget disappears at once.",
+            "The service deteriorates in the first quarter.",
+            "The contract is cancelled in the spring."
+        ],
+        "answer": 0,
         "listenIndex": 2,
-        "why": "\"Only in year two, which means the saving is imaginary when we need it.\""
+        "why": "\"The second team meets nobody for two quarters, and the contract goes quiet.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what does he say about Tuesday?",
+        "prompt": "In Listening 3, what does the speaker say the workforce already knows?",
         "options": [
-            "That is when the review starts.",
-            "That is when the numbers arrive.",
-            "That is when people stop reading.",
-            "That is when the board signs."
+            "That a third are on temporary contracts.",
+            "That the review starts in April.",
+            "That the gap is four hundred thousand.",
+            "That the freeze was his signature."
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"Bring both figures on Monday. Tuesday is when people stop reading.\""
+        "why": "\"They do. A third of them are on temporary contracts, and the notices went out before our meeting.\""
     }
 ];

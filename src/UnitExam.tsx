@@ -659,6 +659,7 @@ export function UnitExam({
     resume,
     onStep,
     practice,
+    resultSeed,
 }: {
     unitId: string;
     // A unit this learner has already passed. The row stays open - a done row that refuses to open
@@ -666,6 +667,10 @@ export function UnitExam({
     // record that closed the unit. Ahmed, 31 December, asked which of the two it is: this is the
     // answer, and it is on the screen.
     practice?: boolean;
+    // The dev seed's hook: open straight on the result screen at this score, so a first sitting's result
+    // can be photographed without thirteen clicks. Absent in production, where src/devseed is replaced by
+    // a stub and nothing ever passes it.
+    resultSeed?: number;
     onExit: () => void;
     // Where the learner left off, if he left off anywhere. The item order is stable per unit,
     // so a saved position is a saved question; without this a reload mid-exam sent him back to
@@ -694,8 +699,8 @@ export function UnitExam({
     const [i, setI] = useState(() => start.i);
     const [pick, setPick] = useState<number | null>(null);
     const [checked, setChecked] = useState(false);
-    const [score, setScore] = useState(() => start.score);
-    const [done, setDone] = useState(false);
+    const [score, setScore] = useState(() => (typeof resultSeed === 'number' ? resultSeed : start.score));
+    const [done, setDone] = useState(typeof resultSeed === 'number');
     // A pressed استمع that produces no sound has to say so. The button used to
     // do nothing at all when an item had no source, and swallowed a failed load,
     // so the learner could not tell a broken clip from a muted phone.
@@ -801,8 +806,13 @@ export function UnitExam({
                     <div className="fm-bigcard fm-center">
                         <div className="fm-big" style={{ color: passed ? 'var(--sage)' : 'var(--clay)' }}><Icon name={passed ? 'star' : 'compass'} /></div>
                         <h2 className="fm-bigh">{fmt(score)} من {fmt(total)}</h2>
+                        {/* A learner practising is asking one question - am I ready - and the screen used
+                            to refuse it, reporting only that the unit stays complete. The rule is about what
+                            closes a unit, not about what he is allowed to know. Ahmed, 31 December. */}
                         <p className="fm-dim">{practice
-                            ? (passed ? 'الوحدة تبقى مكتملة، وهذا تدريب.' : 'الوحدة تبقى مكتملة. هذه الجولة للتدريب.')
+                            ? (passed
+                                ? 'هذه الجولة بلغت حد النجاح. الوحدة تبقى مكتملة.'
+                                : 'هذه الجولة لم تبلغ ' + fmt(passCount(total)) + ' من ' + fmt(total) + '. الوحدة تبقى مكتملة.')
                             : (passed ? 'أتممت الوحدة.' : 'الوحدة تحتاج جولة أخرى. راجع كلماتها وقواعدها ثم أعد الامتحان.')}</p>
                         <button type="button" className="fm-cta" onClick={() => onDone(passed, score, total)}>تم</button>
                     </div>

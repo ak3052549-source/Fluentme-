@@ -138,15 +138,15 @@ export const C1U2_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the objection say was never run?",
+        "prompt": "In Listening 1, what does the speaker say would mitigate most of the cost?",
         "options": [
-            "Two of the four payments.",
-            "Two of the four checks.",
-            "The second review.",
-            "The launch date."
+            "Two more days.",
+            "A second review in June.",
+            "Keeping the second team.",
+            "A smaller launch."
         ],
-        "answer": 1,
-        "why": "\"And it is substantial, since two of the four checks never ran.\"",
+        "answer": 0,
+        "why": "\"Two more days would mitigate most of it.\"",
         "listenIndex": 1
     },
     {

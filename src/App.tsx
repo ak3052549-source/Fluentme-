@@ -733,6 +733,7 @@ export function App() {
                         key={examUnit}
                         unitId={examUnit}
                         practice={!!(p.units && p.units[examUnit] && p.units[examUnit].passed)}
+                        resultSeed={(seedView as any).examResult}
                         resume={(p.exams || {})[examUnit]}
                         onStep={(at, sc) => {
                             // Written on every checked item, so a reload resumes at the next
@@ -756,10 +757,14 @@ export function App() {
                             // and by nothing else - this write used to hand out the level the
                             // moment the last unit's exam was scored, which skipped the paper
                             // entirely and left the level bar ahead of the work.
-                            // The exam is scored, so the half-finished record goes: a stale
-                            // position would resume a finished exam at its last item.
-                            const exams = { ...(p.exams || {}) };
-                            delete exams[u];
+                            // The exam is scored, so the record is zeroed rather than deleted. Deleting it
+                            // does not work: save() unions the exams map, so the position written on the
+                            // previous item comes back from the stored copy the moment this commit lands,
+                            // and the next sitting resumes at the last item - which is exactly what the
+                            // walker saw on the second open of C2U21, after the first fix. A zeroed record
+                            // is a fact the union can keep: the next sitting starts at item one with
+                            // nothing scored, and src/examSitting.ts reads it as such.
+                            const exams = { ...(p.exams || {}), [u]: { i: 0, score: 0, day: today() } };
                             commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, exams });
                         }}
                         onDone={(passed) => {

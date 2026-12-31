@@ -98,17 +98,16 @@ export const C1U11_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the editor say about the spin?",
+        "prompt": "In Listening 1, what does the editor say the page does not say about itself?",
         "options": [
-            "It sat in the paragraph, and the headline was careful.",
-            "It sat in the headline, and the paragraph was careful.",
-            "It sat in the archive, and the filing was careful.",
-            "It sat in the filing, and the archive was careful."
+            "That it is opinion.",
+            "Who paid for the page.",
+            "That the claim is anonymous.",
+            "Which paper printed it."
         ],
-        "answer": 1,
-        "why": "\"The spin sat in the headline while the paragraph was careful.\"",
-        "listenIndex": 1,
-        "q": "In Listening 1, what does the editor say about the spin?"
+        "answer": 0,
+        "why": "\"The page you are reading carries a columnist's name, and nothing on the page says opinion.\"",
+        "listenIndex": 1
     },
     {
         "kind": "listen",
