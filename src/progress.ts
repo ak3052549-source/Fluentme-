@@ -139,8 +139,35 @@ let lastSaveOk = true;
 //
 // The merge is idempotent and order-independent: merging the same two copies twice, or in the
 // other order, gives the same store.
+// `closed` belongs here and its absence was a live fault on 31 December: a key outside this list is
+// taken from the stored copy alone, so the first save after the closure records were computed in
+// memory wrote them away - and the level percentage, which reads nothing but those records, went to
+// 0 per cent on every level while the lesson counts and the ticks stayed. A record that only
+// accumulates has to be unioned, and the closure is such a record: it is written once and never
+// taken back.
 const UNIONED = ['lessons', 'units', 'steps', 'heard', 'seen', 'weak', 'srs', 'days', 'paid', 'levels',
-    'exams', 'left', 'lessonsRunning'] as const;
+    'exams', 'left', 'lessonsRunning', 'closed'] as const;
+
+// Every key the merge knows how to combine. A key outside this set is one the merge would take from one
+// side of a disagreement without saying anything - which is exactly how `closed` was lost on 31 December
+// and the percentages went to zero. So an unknown key is reported: a test throws, a build warns once per
+// key. Ahmed, 31 December: "when something cannot do what it was asked, it must say so."
+const MERGE_KEYS = new Set<string>([...UNIONED, 'xp', 'streak', 'lastDay', 'placed', 'placement', 'start']);
+const reportedUnknown = new Set<string>();
+
+function unknownMergeKey(k: string) {
+    if ((globalThis as any).__FM_STRICT_MERGE) {
+        throw new Error('mergeProgress: unknown key "' + k + '" - the merge does not know how to combine it');
+    }
+    if (reportedUnknown.has(k)) return;
+    reportedUnknown.add(k);
+    try {
+        // eslint-disable-next-line no-console
+        console.warn('mergeProgress: unknown key "' + k + '" - taken from one side of the merge, not combined');
+    } catch {
+        /* a console that refuses the warning is not a reason to fail a save */
+    }
+}
 
 function laterDay(a?: string, b?: string): string {
     if (!a) return b || '';
@@ -197,6 +224,10 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
     out.placement = a.placement || b.placement || '';
     out.start = a.start || b.start || '';
     out.lastDay = laterDay(a.lastDay, b.lastDay);
+    // Said out loud rather than discovered as a wrong number on a screen.
+    for (const k of Array.from(new Set([...Object.keys(a as any), ...Object.keys(b as any)]))) {
+        if (!MERGE_KEYS.has(k)) unknownMergeKey(k);
+    }
     return out as Progress;
 }
 
