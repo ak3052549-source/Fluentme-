@@ -174,6 +174,7 @@ def main():
     exams = [p for p in sorted(glob.glob(os.path.join(DATA, '*exam.ts')))
              if 'levelexam' not in os.path.basename(p)]
     cov = {}
+    ungrounded = []
     flagged = []
     untranscribed = []
     for path in exams:
@@ -225,6 +226,19 @@ def main():
                 if share < 0.8:
                     missing.append((ln, share))
             keyed = (it.get('options') or [''])[int(it.get('answer') or 0)]
+            # The D366 check: every content word in the keyed option has to be in the clip. An option
+            # that names something the transcript does not contain is unfounded, whatever the script says.
+            heard_all = set()
+            for w in words(text):
+                heard_all.update(loose(w))
+            key_words = []
+            for w in content(keyed):
+                lw = loose(w)
+                if not any(x in heard_all for x in lw):
+                    key_words.append(w)
+            if key_words:
+                print('  KEYED OPTION NOT IN THE CLIP: %s | missing: %s' % (keyed, ', '.join(key_words)))
+                ungrounded.append((unit, n, did, keyed, key_words))
             print('%s item %d (%s, %s%s)' % (unit, n, did, name, ', cached' if cached else ''))
             print('  keyed option: %s' % keyed)
             if missing:
@@ -247,6 +261,7 @@ def main():
         sum(c['transcribed'] for c in cov.values()), sum(c['not'] for c in cov.values())))
     print()
     print('items with a script line the transcript does not carry: %d' % len(flagged))
+    print('keyed options naming something the clip does not contain: %d' % len(ungrounded))
     if untranscribed:
         print('not transcribed, so nothing is claimed about them: %d' % len(untranscribed))
         for u, n, did, why in untranscribed[:20]:

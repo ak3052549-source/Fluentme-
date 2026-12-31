@@ -936,7 +936,7 @@ export const A2U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "say",
-                "prompt_ar": "تقول إن مديرك اتصل بك وأنك أرسلت له بريدًا.",
+                "prompt_ar": "قل إن مديري اتصل بي وأنني أرسلت له بريدًا.",
                 "accept": [
                     "My manager called me and I sent him an email.",
                     "My manager called me, so I sent him an email."

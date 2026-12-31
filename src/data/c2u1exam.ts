@@ -84,28 +84,28 @@ export const C2U1_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what is the sole quotation taken from?",
+        "prompt": "In Listening 1, how does the speaker describe the accumulation of sources?",
         "options": [
-            "The first study.",
-            "The third study.",
-            "The summary.",
-            "A footnote."
+            "Ostensible rather than real.",
+            "Thorough and checkable.",
+            "Balanced across three studies.",
+            "Recent and independent."
         ],
-        "answer": 1,
-        "why": "\"She cites three studies, and the sole quotation is from the third.\""
+        "answer": 0,
+        "why": "\"Which means the accumulation of sources is ostensible, rather than real.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, which sentence carries the claim?",
+        "prompt": "In Listening 2, what does the fourth sentence say that the third does not?",
         "options": [
-            "The third.",
-            "The first.",
-            "The last."
-        ,
-            "The fourth."],
-        "answer": 3,
-        "why": "\"No, and we should not ignore it either; the fourth sentence is where the claim actually sits.\""
+            "Who is responsible.",
+            "What happened.",
+            "When it happened.",
+            "How much it cost."
+        ],
+        "answer": 0,
+        "why": "\"The third says what happened. The fourth says who is responsible.\""
     },
     {
         "kind": "listen",

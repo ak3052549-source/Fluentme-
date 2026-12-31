@@ -102,7 +102,7 @@ export const B1U9_GRAMMAR: any[] = [
                 },
                 {
                     "kind": "say",
-                    "prompt_ar": "قل إن المدير قال إنه سيتصل بك غدًا.",
+                    "prompt_ar": "قل إن المدير قال إنه سيتصل بي غدًا.",
                     "accept": [
                         "The manager said he would call me tomorrow.",
                         "The manager said that he would call me tomorrow.",
@@ -215,7 +215,7 @@ export const B1U9_GRAMMAR: any[] = [
                 },
                 {
                     "kind": "say",
-                    "prompt_ar": "قل إنها سألتك إن كنت تستطيع المجيء.",
+                    "prompt_ar": "قل إنها سألتني إن كنت أستطيع المجيء.",
                     "accept": [
                         "She asked me if I could come.",
                         "She asked me whether I could come."

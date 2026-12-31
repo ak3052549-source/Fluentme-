@@ -79,40 +79,40 @@ export const C2U3_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what is wrong with the summary?",
+        "prompt": "In Listening 1, what does the summary hide?",
         "options": [
-            "It is too long.",
-            "It is selective.",
-            "It quotes the wrong report.",
-            "It has no figures."
+            "The absence of any review.",
+            "The name of the author.",
+            "The date of the report.",
+            "The length of the preamble."
         ],
-        "answer": 1,
-        "why": "\"That is an omission presented as a summary, and you know it.\""
+        "answer": 0,
+        "why": "\"The absence of any review is the content, and the summary hides it.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does she want to write first?",
+        "prompt": "In Listening 2, where does the speaker say the numbers change?",
         "options": [
-            "The four sentences again.",
-            "The footnote.",
-            "The headline."
-        ,
-            "The line that sums it up."],
-        "answer": 3,
-        "why": "\"Write that down as your first line, and the rest will follow.\""
+            "In the fine print.",
+            "In the first sentence.",
+            "In the summary.",
+            "In the headline."
+        ],
+        "answer": 0,
+        "why": "\"The fine print is where the numbers change, isn't it? It is.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, where does the correction belong?",
+        "prompt": "In Listening 3, where does the rationale for the correction belong?",
         "options": [
-            "In the footnote.",
-            "In the headline.",
-            "Paragraph two.",
-            "In the other paper."
+            "The second paragraph.",
+            "The footnote at the end of the page.",
+            "The headline above the first column.",
+            "The other paper that printed it too."
         ],
-        "answer": 2,
-        "why": "\"Then the rationale for the correction belongs in the second paragraph, not the footnote.\""
+        "answer": 0,
+        "why": "\"I would have you write the correction where the claim is... the rationale for the correction belongs in the second paragraph, not the footnote.\""
     }
 ];

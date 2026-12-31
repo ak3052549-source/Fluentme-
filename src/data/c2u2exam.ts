@@ -94,40 +94,40 @@ export const C2U2_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what had been called a mistake for a month?",
+        "prompt": "In Listening 1, what did the report leave out?",
         "options": [
-            "A delay.",
-            "An offence.",
-            "A rumour.",
-            "A warning."
+            "The assault and the harassment before it.",
+            "The date of the meeting that was called.",
+            "The name of the committee that sat on it.",
+            "The camera in the corridor outside."
         ],
-        "answer": 1,
-        "why": "\"What happened was an offence, and it was called a mistake for a month.\""
+        "answer": 0,
+        "why": "\"The report describes an assault in the corridor, and it names no one... He also left out the harassment that came before it, three times.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does she want written down?",
+        "prompt": "In Listening 2, who else will hear the apology?",
         "options": [
-            "The apology itself.",
-            "The name of the team.",
-            "The date of the meeting."
-        ,
-            "The decision."],
+            "The two people who left.",
+            "The whole team at the Thursday meeting.",
+            "The committee that is hearing the case.",
+            "Nobody else at all, he asks."
+        ],
         "answer": 0,
-        "why": "\"What I want is for it to be written down, not for you to be contrite.\""
+        "why": "\"the apology goes to the two people who left as well. They will hear it from me on Thursday in the same words.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what is the one promise she will let him make?",
+        "prompt": "In Listening 3, how long does the file stay open?",
         "options": [
-            "To keep quiet about it.",
-            "To leave the team.",
-            "To report it the same day.",
-            "To speak to the committee."
+            "Until the summer.",
+            "Until Monday.",
+            "Until the apology is made.",
+            "Until the committee meets."
         ],
-        "answer": 2,
-        "why": "\"You can promise to report it the same day, which you did not do.\""
+        "answer": 0,
+        "why": "\"it is the reason the file stays open until the summer.\""
     }
 ];
