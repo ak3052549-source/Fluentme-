@@ -26,7 +26,10 @@ Two rules, and only these:
 What this cannot conclude: an item with an audioId is not checked against its
 prompt's number, because the app plays the audioId and never reads the index -
 that item may still be a question about the wrong clip, and only reading the
-clip will show it. An item whose prompt names no listening text is skipped, and
+clip will show it. And the wider limit, which is the one to remember: this check
+resolves the clip the same way the app does, so it proves the data agrees with
+the app's lookup rule. It cannot prove the app plays the clip the prompt names.
+That needs the request the running page makes, captured from outside the data. An item whose prompt names no listening text is skipped, and
 so is the question of whether the clip the index points at is the clip the
 question is really about: two items can agree on their number and both be wrong.
 A green run says the numbers agree with the app's lookup, nothing more.

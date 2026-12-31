@@ -550,3 +550,21 @@ It cannot see the likewise case at all, and that is the honest limit: «كذلك
 glosses for the same meaning, and no comparison over the tree's own data finds two different strings
 that mean one thing. Catching that class needs an Arabic synonym resource the tree does not hold. The
 same shape as the word-order tag problem: the data holds one tag where the language holds two.
+## A listening item can play a clip other than the one its prompt names
+
+C1 unit 16's second and third listening items carried `listenIndex` 1 and 2 while
+their prompts asked about Listening 2 and Listening 3. The app plays
+`texts[listenIndex - 1]` (src/UnitExam.tsx), so both played the wrong clip: the
+learner heard the first dialogue and was asked about the second, then heard the
+second and was asked about the third. The keys and the reasons were right - they
+belong to the clips the prompts name - which is why nothing else caught it.
+
+`tests/listen_index_test.py` is the gate: it reads every listen item whose prompt
+names its listening text and fails when the number and the index disagree.
+
+What that gate cannot do, and it is the whole point of this entry: it resolves the
+clip the way the app resolves it, so it proves the data agrees with the app's
+lookup rule. It cannot prove the app plays the clip the prompt names - an item with
+an `audioId` is not checked at all, and two items can agree on their number and
+both still be about the wrong clip. Proving playback needs the request the app
+actually makes, captured from the running page, not the data read against itself.
