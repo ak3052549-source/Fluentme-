@@ -2,10 +2,6 @@
 # the same dialogue. Written by scripts/prompt_reuse_scan.py. The rule is the
 # parent's: the same question in the same unit is reuse, whatever the options say.
 # unit	item	dialogue	prompt
-B2U19	13	D152	In Listening 3, why can the editorial not be the source for the figure?
-B2U21	11	D156	In Listening 1, what does the interviewer catch the minister doing?
-B2U21	12	D157	In Listening 2, what does the deputy concede?
-B2U21	13	D158	In Listening 3, what would end the story, according to the correspondent?
 B2U23	11	D162	In Listening 1, what is the error in the rota?
 B2U25	11	D168	In Listening 1, why is the connection lost?
 B2U25	12	D169	In Listening 2, why is the sign stale?

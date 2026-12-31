@@ -165,15 +165,15 @@ export const B2U19_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why can the editorial not be the source for the figure?",
+        "prompt": "In Listening 3, by how much has the figure moved?",
         "options": [
-            "The editorial is too old to be used for anything.",
-            "The editorial quotes no numbers at all in the piece.",
-            "An editorial is an opinion, not a source for a figure.",
-            "The editor refused permission to quote the piece."
+            "Ten per cent, in the other direction.",
+            "Two points, in the same direction.",
+            "Two points, in the other direction.",
+            "It has not moved at all."
         ],
-        "answer": 2,
-        "why": "\"An editorial is an opinion. It is not a source for a figure.\"",
+        "answer": 1,
+        "why": "\"Two per cent, in the same direction.\"",
         "listenIndex": 3
     }
 ];

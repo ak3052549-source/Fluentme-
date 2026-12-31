@@ -136,43 +136,43 @@ export const B2U21_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the interviewer catch the minister doing?",
+        "prompt": "In Listening 1, how far apart does the interviewer say the two dates are?",
         "options": [
-            "Refusing to answer the question at all.",
-            "Giving a second date after giving a first.",
-            "Reading the answer from the letter.",
-            "Blaming the interviewer for the delay."
+            "Four days.",
+            "Two days.",
+            "One week.",
+            "They are the same day."
         ],
-        "answer": 1,
-        "why": "\"That is the second date you have given.\" then \"We knew on Wednesday.\"",
+        "answer": 0,
+        "why": "\"They are four days apart, and that is the argument I am making.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does the deputy concede?",
+        "prompt": "In Listening 2, how long has the correspondent worked on the file?",
         "options": [
-            "That the letter decided the matter on its own.",
-            "That he wrote and signed the letter himself.",
-            "That no letter exists at all in the file."
-        ,
-            "That there was one letter, dated the ninth."],
-        "answer": 3,
-        "why": "\"I concede the ninth.\" and \"Then the answer is one.\"",
+            "Four years.",
+            "Nine months.",
+            "Nine years.",
+            "He took the file on last month."
+        ],
+        "answer": 2,
+        "why": "\"Nine years on this file as its correspondent, and I have the letter.\"",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what would end the story, according to the correspondent?",
+        "prompt": "In Listening 3, for how long has the date been wrong?",
         "options": [
-            "A written apology from the ministry, printed.",
-            "A second correction printed in the same paper.",
-            "One date, on the record, from the minister.",
-            "Nothing at all; the story is over already."
+            "For the whole nine days.",
+            "For two days.",
+            "The date has never been wrong.",
+            "Eight of the nine days."
         ],
-        "answer": 2,
-        "why": "\"One date, on the record, from the minister.\"",
+        "answer": 3,
+        "why": "\"The story has been going for nine days.\" ... \"the date has been wrong for eight of them.\"",
         "listenIndex": 3
     }
 ];
