@@ -289,6 +289,14 @@ AUDIT = """<script>
   async function lessonWalk() {
     var home = await waitHome();
     out.steps.push({ at: 'home', state: home });
+    // The plain walk never recorded what it saw, and the report asserts that the path drew an entry:
+    // so this walk failed that assertion on every level while drawing 39 blocks. An assertion reading a
+    // field its own path does not fill is not a check, it is a permanent failure that trains a reader
+    // to ignore the line. Recorded here, and it still fails when the path really offers nothing.
+    var circles = all('.fm-circle');
+    out.entries = circles.map(function (b, i) {
+      return 'lesson ' + ((b.getAttribute('aria-label') || '').slice(0, 40) || ('#' + i));
+    });
     var start = all('.fm-circle').filter(function (b) { return !b.disabled; })[0];
     if (!start) { out.fails.push('the path offered no lesson to open'); return; }
     out.opened = (start.getAttribute('aria-label') || '').slice(0, 80);

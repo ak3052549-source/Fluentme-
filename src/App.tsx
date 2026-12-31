@@ -293,6 +293,43 @@ export function App() {
     const nextLesson = firstUndone(levelLessons)
         || (pathLevel ? firstUndone(lessons.filter((l: any) => !levelLessons.includes(l))) : undefined)
         || null;
+    // The dashboard button's order, made explicit on 31 December, because the old path read the
+    // level's flat lesson list - which knows nothing about units or gating - and opened the next
+    // unit's first lesson while the learner's own unit had seven rows outstanding.
+    //
+    //   1 the current unit's first outstanding row   2 its unit exam   3 the level paper
+    //   4 the next unit, only if it is open          5 nothing left, and the screen says so
+    //
+    // There is no fallback to the flat next-lesson list: startLesson refuses a unit that is not open,
+    // so that path now either lands nowhere or does nothing, and a button that does nothing when
+    // pressed is worse than the bug it replaced.
+    type ContinueTarget = { kind: 'row' | 'exam' | 'paper' | 'unit' | 'none'; id: string };
+    const continueTarget = (): ContinueTarget => {
+        const all: any[] = (D.units || []) as any[];
+        const inLevel = all.filter((u: any) => (u.level || 'A1') === (pathLevel || 'A1'));
+        const list = inLevel.length ? inLevel : all;
+        const open = list.filter((x: any) => unitOpen(x.id));
+        const u = open.find((x: any) => !fin[x.id]);
+        if (u) {
+            const left = unitRows(u.id).find((r) => !r.done);
+            if (left) return { kind: 'row', id: u.id };
+            if (hasExam(u.id) && !examPassed(u.id)) return { kind: 'exam', id: u.id };
+        }
+        const lv = (u && u.level) || pathLevel || (list[0] && list[0].level) || 'A1';
+        if (levelHasExam(lv) && !((p as any).levels && (p as any).levels[lv] && (p as any).levels[lv].passed)) {
+            return { kind: 'paper', id: lv };
+        }
+        const from = u ? all.indexOf(u) : -1;
+        const after = all.slice(from + 1).find((x: any) => unitOpen(x.id) && !fin[x.id]);
+        if (after) return { kind: 'unit', id: after.id };
+        return { kind: 'none', id: '' };
+    };
+    const goContinue = (t: ContinueTarget) => {
+        if (t.kind === 'row') openFirstUndoneRow(t.id);
+        else if (t.kind === 'exam') setExamUnit(t.id);
+        else if (t.kind === 'paper') setLevelExam(t.id);
+        else if (t.kind === 'unit') openFirstUndoneRow(t.id);
+    };
 
     // The path is a course, so it is gated twice over. A unit's own steps open in
     // order, and the next unit opens only when this unit is finished - its lessons,
@@ -392,6 +429,27 @@ export function App() {
         if (next) next.open();
     }
 
+    // A unit's rows, in the order the path draws them, each with the way to open it. One list, so the
+    // path, openNextRow and the dashboard button cannot disagree about what a unit still has left.
+    function unitRows(u: string, now: Progress = p) {
+        const rows: { k: string; done: boolean; open: () => void }[] = [];
+        rows.push({ k: 'W:' + u, done: wordsDone(u), open: () => setWordsUnit(u) });
+        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: !!now.steps[g.id], open: () => setGrammarId(g.id) }));
+        rows.push({ k: 'R:' + u, done: !!now.steps['R:' + u], open: () => setReturnUnit(u) });
+        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: !!now.steps[convKey(d)], open: () => { setTalkUnit(u); setTalkDlg(d); } }));
+        if (hasExam(u)) rows.push({ k: 'EXAM', done: !!(now.units[u] && now.units[u].passed), open: () => setExamUnit(u) });
+        return rows;
+    }
+
+    // The unit's first row that is not done, opened. Returns false when the unit has nothing left.
+    function openFirstUndoneRow(u: string, now: Progress = p) {
+        if (!u) return false;
+        const next = unitRows(u, now).find((r) => !r.done);
+        if (!next) return false;
+        next.open();
+        return true;
+    }
+
     // The unit a grammar point belongs to, so a finished grammar row can hand the
     // learner on inside the same unit.
     function unitOfGrammar(pointId: string): string {
@@ -405,6 +463,10 @@ export function App() {
         const n = unitIds.indexOf(u);
         return n <= 0 || !!fin[unitIds[n - 1]];
     };
+    // After unitOpen, not before it: this is a const arrow, and calling it above the line that
+    // declares unitOpen threw on every render - the path drew nothing at all, which the walk caught
+    // as "the level bar drew no level".
+    const contTarget = continueTarget();
     // A second tab writing is not a reason to overwrite it: the storage event hands this tab the
     // union and this tab adopts it without writing back.
     useEffect(() => watchStorage((np) => setP(np)), []);
@@ -489,6 +551,12 @@ export function App() {
     }
 
     function startLesson(l: Lesson) {
+        // A unit that is not open refuses here, whatever called. The path and the dashboard button
+        // both come through this line, and on 31 December the button was a way past the gate he set
+        // on 27 December: it opened unit 22 lesson 1 while unit 21 had seven rows outstanding and
+        // unit 22 did not appear as available. A wrong link is a nuisance; a route that ignores the
+        // gate is a hole, so the refusal belongs in the route and not in the caller.
+        if (l.unitId && !unitOpen(l.unitId)) return;
         const app = document.querySelector('.fm-app') as HTMLElement | null;
         returnTo.current = app ? app.scrollTop : null;
         setLesson(l);
@@ -1081,9 +1149,14 @@ export function App() {
                     <div className="fm-mission-bar"><i style={{ width: missionPct + '%' }} /></div>
                     <div className="fm-mission-foot">
                         <span className="fm-mission-count">{fmt(Math.min(doneToday, MISSION_GOAL))} من {fmt(MISSION_GOAL)}</span>
-                        <button type="button" className="fm-mission-btn" onClick={() => nextLesson && startLesson(nextLesson)} disabled={!nextLesson}>
-                            {missionDone ? 'تابع التعلّم' : 'لنبدأ'}
+                        <button type="button" className="fm-mission-btn" onClick={() => goContinue(contTarget)} disabled={contTarget.kind === 'none'}>
+                            {contTarget.kind === 'none' ? 'لا شيء متبقٍ' : missionDone ? 'تابع التعلّم' : 'لنبدأ'}
                         </button>
+                        {contTarget.kind === 'none' && (
+                            <p className="fm-mission-sub" data-continue-none="1">
+                                أتممت كل ما هو مفتوح الآن. الوحدة التالية تُفتح عندما تُتمّ هذه.
+                            </p>
+                        )}
                     </div>
                 </section>
 
