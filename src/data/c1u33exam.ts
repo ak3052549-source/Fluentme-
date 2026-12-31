@@ -70,26 +70,41 @@ export const C1U33_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, who wrote to the archive?",
-        "options": [ "A neighbour, in 2001.","A descendant, in 1994.", "The keeper of the sanctuary.", "A cousin from the city."],
-        "answer": 1,
+        "prompt": "In Listening 1, what will the family not sell?",
+        "options": [
+            "The old house, at any price.",
+            "The land surrounding it.",
+            "A page from the archive.",
+            "Nothing; they sold it all."
+        ],
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"A descendant, in 1994, and one page came back.\""
+        "why": "\"One house, which the family calls ancestral and will not sell.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, where did the family end up?",
-        "options": [ "In the old village.", "In a cabin outside town.", "Near the sanctuary.","Downtown, above a shop."],
-        "answer": 3,
+        "prompt": "In Listening 2, how long did one branch wait for an answer?",
+        "options": [
+            "Three quarters of a year.",
+            "A few weeks at most.",
+            "A stretch of seven hundred days.",
+            "They never asked at all."
+        ],
+        "answer": 0,
         "listenIndex": 2,
-        "why": "\"Downtown, above a shop, and they missed the quiet more than the space.\""
+        "why": "\"One branch asked for asylum at an airport desk and waited nine months.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, who finished the archive request?",
-        "options": [ "Her cousin.", "The keeper.","Her mother.", "The archive clerk."],
-        "answer": 2,
+        "prompt": "In Listening 3, what replaced the street for the youngest?",
+        "options": [
+            "Games played over a connection.",
+            "Letters sent by post.",
+            "Family gatherings in person.",
+            "Nothing; they do not meet."
+        ],
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"My mother made one promise, to follow through, and kept it for six years.\""
+        "why": "\"Online, since gaming replaced the street two years ago.\""
     }
 ];

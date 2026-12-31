@@ -93,41 +93,41 @@ export const C1U34_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, who settled the championship?",
+        "prompt": "In Listening 1, where did the career start?",
         "options": [
-            "The crowd, by a show of hands.",
-            "A referee, in the last minute.",
-            "The sponsor, in writing.",
-            "Nobody at all; it was shared."
+            "Behind the scenes in a store room.",
+            "At the head of a large company.",
+            "Travelling with the sales team.",
+            "In a bank, at a desk."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"A championship that a referee decided in the last minute.\""
+        "why": "\"In a stockroom, and she says she still thinks in shelves.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what ended the season?",
+        "prompt": "In Listening 2, how did she fight the departures?",
         "options": [
-            "A contract dispute.",
-            "A transfer.",
-            "A retirement speech."
-        ,
-            "A stroke."],
-        "answer": 3,
-        "listenIndex": 2,
-        "why": "\"A stroke took the season and the contract in one month.\""
-    },
-    {
-        "kind": "listen",
-        "prompt": "In Listening 3, what arrived in March?",
-        "options": [
-            "The contract.",
-            "The pension.",
-            "The bonus.",
-            "The first payslip."
+            "By laying out a larger parking area.",
+            "By cutting every price in the list.",
+            "By hiring many more people.",
+            "She did not fight them at all."
         ],
-        "answer": 2,
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"She combated them with a bigger car park, and it did not work.\""
+    },
+    {
+        "kind": "listen",
+        "prompt": "In Listening 3, how many people were in it with her?",
+        "options": [
+            "A group of four, all told.",
+            "Two, in a small office.",
+            "A dozen, in an arena.",
+            "Nobody else at all."
+        ],
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"The bonus came in March, after the hours were worked in January.\""
+        "why": "\"Four people, in an arena that turned out to be a room with six chairs.\""
     }
 ];

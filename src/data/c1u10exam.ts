@@ -112,15 +112,15 @@ export const C1U10_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what did the office take the review to be?",
+        "prompt": "In Listening 2, what would an outside observer have spotted?",
         "options": [
-            "A favour.",
-            "A correction.",
-            "A record."
-        ,
-            "An attack."],
-        "answer": 3,
-        "why": "\"The office perceived the whole review as an attack, so a concession will read as weakness.\"",
+            "The omission, as early as April.",
+            "The cost, once it was published.",
+            "Nothing; the review was clean.",
+            "The paperwork, in May."
+        ],
+        "answer": 0,
+        "why": "\"An observer from outside would have spotted the gap back in April.\"",
         "listenIndex": 2
     },
     {

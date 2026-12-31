@@ -112,15 +112,15 @@ export const C1U11_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what is the norm in that newsroom?",
+        "prompt": "In Listening 2, what does the brief tell the writer about?",
         "options": [
-            "One source.",
-            "No sources.",
-            "A filing."
-        ,
-            "Two sources."],
-        "answer": 3,
-        "why": "\"The norm in this building is two sources, and you had one.\"",
+            "A group inside it, not the whole party.",
+            "The party's full membership, in detail.",
+            "The paper's own editor and owner.",
+            "Nothing at all, as it happens."
+        ],
+        "answer": 0,
+        "why": "\"So the brief tells me about that faction, and nothing about the party.\"",
         "listenIndex": 2
     },
     {
