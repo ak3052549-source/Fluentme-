@@ -108,6 +108,7 @@ TESTS=(
     transcript_cache_test
     dialogue_cache_test
     allowance_report_test
+    listen_index_test
     spine_accounting_test
     dialogue_parity_test
     dialogue_id_unique_test

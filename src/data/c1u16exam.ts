@@ -116,7 +116,7 @@ export const C1U16_EXAM = [
             "It was handed to another team."
         ],
         "answer": 0,
-        "listenIndex": 1,
+        "listenIndex": 2,
         "why": "\"The audit closed a week early, and willingness is what did it.\""
     },
     {
@@ -129,7 +129,7 @@ export const C1U16_EXAM = [
             "In both months equally."
         ],
         "answer": 0,
-        "listenIndex": 2,
+        "listenIndex": 3,
         "why": "\"Productivity improved in June and not in July; side by side the contrast is stark.\""
     }
 ];
