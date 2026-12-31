@@ -84,40 +84,40 @@ export const C2U20_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the inspector say the power is?",
+        "prompt": "In Listening 1, what happened to the decree of 1961?",
         "options": [
-            "Dead, because the committee stopped meeting in 1998.",
-            "In force and held by nobody.",
-            "Void, because the decree was never printed anywhere.",
-            "Unenforceable, because it names no officer at all."
+            "It was signed but never published.",
+            "It was published but never signed.",
+            "It was withdrawn by the committee in 1998.",
+            "It was printed and then recalled from the archive."
         ],
-        "answer": 1,
-        "why": "\"So the power is in force and nobody holds it.\""
+        "answer": 0,
+        "why": "\"Never promulgated. It was signed, assent was given, and the text was never printed anywhere.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the agent say the contract is?",
+        "prompt": "In Listening 2, what does the tenant say he signed when he took the flat?",
         "options": [
-            "Dormant until the council wakes it with an inspection.",
-            "Void because the tenant signed a waiver of the survey.",
-            "Unenforceable because it names no officer of the council."
-        ,
-            "Binding whether or not it is applied."],
-        "answer": 3,
-        "why": "\"The contract is binding whether or not it is applied.\""
+            "A waiver of the survey.",
+            "A notice about the roof repair.",
+            "A copy of the bylaw for the yard.",
+            "A register entry for the council."
+        ],
+        "answer": 0,
+        "why": "\"I signed a waiver of the survey when I took the flat, and I did not know what I was signing.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the campaigner ask the clerk to record?",
+        "prompt": "In Listening 3, what does the clerk say she cannot put in the minutes?",
         "options": [
-            "That the injunction stopped the works in the valley.",
-            "That the committee took no decision on the report.",
-            "That the bylaw is in force and unenforced.",
-            "That the decree of 1961 was never promulgated anywhere."
+            "What was never said in the room.",
+            "The note from the council's lawyer.",
+            "The report of the inspection.",
+            "The number of yards in the valley."
         ],
-        "answer": 2,
-        "why": "\"I am asking it to record that the bylaw is in force and unenforced, in those words, in the minutes.\""
+        "answer": 0,
+        "why": "\"I can put the note in. I cannot put in what the committee did not say.\""
     }
 ];

@@ -79,40 +79,40 @@ export const C2U19_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the funder's letter ask for?",
+        "prompt": "In Listening 1, what does the editor say the endowment pays for?",
         "options": [
-            "To choose the sample and the survey that goes with it.",
-            "To see the draft before it is printed.",
-            "To replace the editor and the lawyer on the story.",
-            "To publish the numbers without the second paragraph."
+            "Two of the paper's colleagues.",
+            "The survey and the sample it chose.",
+            "The lawyer's fees for the year.",
+            "The printing of the second paragraph."
         ],
-        "answer": 1,
-        "why": "\"The funder's letter arrived this morning, and it asks to see the draft before it goes to press.\""
+        "answer": 0,
+        "why": "\"An endowment is money held so that its income pays, and his income pays two of your colleagues; that is patronage with a receipt.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the officer offer if the sentence comes out?",
+        "prompt": "In Listening 2, what does the author say he can show about the numbers?",
         "options": [
-            "The report is published with the question and the sentence.",
-            "The board is told who wrote the minute and when.",
-            "The contract is rewritten by the foundation's lawyer."
-        ,
-            "The subvention is renewed in March."],
-        "answer": 3,
-        "why": "\"Take the sentence out and the rest stands, and the subvention is renewed in March.\""
+            "The date on the file.",
+            "The minute of the board meeting.",
+            "The timetable they used last time.",
+            "The contract with the funder."
+        ],
+        "answer": 0,
+        "why": "\"The position is that the numbers were precooked. I can show you the date on the file.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the reviewer say the chart does?",
+        "prompt": "In Listening 3, what does the reviewer say the axis does?",
         "options": [
-            "It hides the missing year behind a footnote and a table.",
-            "It shows the second failure as not material to the trial.",
-            "It bends the fall by starting the axis late.",
-            "It gives the author's second funder the last word."
+            "It starts at ninety.",
+            "It stops at the second failure.",
+            "It hides the missing year entirely.",
+            "It follows the funder's own table."
         ],
-        "answer": 2,
-        "why": "\"The reason is that the chart distorts the fall, and the distortion is not an accident.\""
+        "answer": 0,
+        "why": "\"Then the finding is that the axis starts at ninety, and the fall looks like a third of what it is.\""
     }
 ];

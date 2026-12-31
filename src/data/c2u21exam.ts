@@ -130,40 +130,40 @@ export const C2U21_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the letter from the funeral director settle?",
+        "prompt": "In Listening 1, what have the family not agreed on for the stone?",
         "options": [
-            "The obituary has the right year in it.",
-            "The interment is at eleven.",
-            "The epitaph is agreed and cut into the stone.",
-            "The condolence from the ward has been answered."
+            "The four words of the epitaph.",
+            "The date to cut into the bench.",
+            "Who should pay for the plate.",
+            "Whether the stone should be granite."
         ],
-        "answer": 1,
-        "why": "\"The letter from the funeral director says the interment is at eleven and the cremation was already paid for.\""
+        "answer": 0,
+        "why": "\"The epitaph is four words and we have agreed on none of them.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the widower ask of the street?",
+        "prompt": "In Listening 2, what does the widower say the garden is?",
         "options": [
-            "To bring food and to stay for the whole of the interment.",
-            "To read the obituary and correct the year in it.",
-            "To leave him alone until the remembrance in March."
-        ,
-            "To come on Friday and make no speeches."],
-        "answer": 3,
-        "why": "\"Friday, after eleven, and no speeches, and tell them the interment is family only.\""
+            "Where he can put the day.",
+            "The last thing she planted for him.",
+            "A place the street comes to on Friday.",
+            "The only part of the house he still cleans."
+        ],
+        "answer": 0,
+        "why": "\"The garden is where I can put the day. She kept it, and I am keeping it, and that is the whole of my mourning.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the nurse say the coroner's request means?",
+        "prompt": "In Listening 3, what does the nurse say the hospice keeps for seven years?",
         "options": [
-            "That the ward has withheld the notes from the family.",
-            "That the death will be treated as one that could have been prevented.",
-            "That the cause is not settled, not that anyone is accused.",
-            "That the funeral cannot take place until the file is signed."
+            "The notes.",
+            "The condolence cards.",
+            "The record of the visits.",
+            "The names of the night shift."
         ],
-        "answer": 2,
-        "why": "\"The coroner asks for the notes in every case where the cause is not settled, and not only where people perish in the water.\""
+        "answer": 0,
+        "why": "\"The hospice keeps the notes for seven years, and you can ask for them, and you should.\""
     }
 ];

@@ -45,13 +45,13 @@ export const C2U16_EXAM = [
                   "The work done and she counted the trays and left.","The work done, she counted the trays and left early.",
                   "The work being done, she counted the trays and left."], "answer": 2,
       "why": "The absolute puts a past participle before the clause that follows it.", "target": "the work done" },
-    { "kind": "listen", "listenIndex": 1, "prompt": "In Listening 1, what does the supervisor say the other three hours are?",
-      "options": [ "The part the rota pays for.","The part nobody sees.", "The part the auditor removed.", "The part the hall closes for."], "answer": 1,
-      "why": "\"The other three are the part nobody sees. They are called shiftwork and they are not paid.\"" },
-    { "kind": "listen", "listenIndex": 2, "prompt": "In Listening 2, what does the porter say the stamina is?",
-      "options": [ "A virtue, not a habit.", "A skill he was taught.", "A wage he was promised.","A habit, not a virtue."], "answer": 3,
-      "why": "\"The stamina is not a virtue, it is a habit.\"" },
-    { "kind": "listen", "listenIndex": 3, "prompt": "In Listening 3, what does the maker say the difference is?",
-      "options": [ "Four years.", "Ten thousand cuts.","Four days.", "One invoice line."], "answer": 2,
-      "why": "\"Meticulous. There is a difference, and the difference is four days.\"" }
+    { "kind": "listen", "listenIndex": 1, "prompt": "In Listening 1, what does the supervisor say the sheet understates?",
+      "options": [ "A third of the work, and half the wage.", "The hours by half, and the wage by a third.", "The trays by a third, and the shifts by half.", "The rate by half, and the piecework by a third."], "answer": 0,
+      "why": "\"The sheet understates it by a third, and the wage by half.\"" },
+    { "kind": "listen", "listenIndex": 2, "prompt": "In Listening 2, what does the porter say about the repetitive motion?",
+      "options": [ "It hurts less as you get the knack.", "It stops after the first year on the floor.", "It is the reason the shift ends early.", "It is checked by the supervisor each night."], "answer": 0,
+      "why": "\"It does not stop. You get the knack and it hurts less.\"" },
+    { "kind": "listen", "listenIndex": 3, "prompt": "In Listening 3, what does the invoice's second line say?",
+      "options": [ "That the work was painstaking.", "That the join took four years to make.", "That the price covered the materials.", "That the buyer had read the whole invoice."], "answer": 0,
+      "why": "\"The second line says the work was painstaking.\"" }
 ];

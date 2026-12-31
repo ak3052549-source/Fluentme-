@@ -38,10 +38,10 @@ export const C2U17_EXAM = [
     { "kind": "listen", "listenIndex": 1, "prompt": "In Listening 1, what does the inspector say the runoff did?",
       "options": [ "It dried the well in August and nobody noticed.","It carried the lime into the channel in one week.", "It covered the second page and the survey.", "It dates the contamination and names no season."], "answer": 3,
       "why": "\"You cannot date it to a season\" and then \"the runoff dates it\": the runoff is what dates the contamination, and the speaker refuses to put it in a season. The survey is in the file with the dates, and June is when the grievance was filed - neither is what the runoff did." },
-    { "kind": "listen", "listenIndex": 2, "prompt": "In Listening 2, what does the owner say he paid for?",
-      "options": [ "A well, not a yard.", "The survey, not the drilling.", "The lining, not the permit.","A yard, not a well below it."], "answer": 3,
-      "why": "\"I paid for a yard, not for a well below it.\"" },
-    { "kind": "listen", "listenIndex": 3, "prompt": "In Listening 3, what does the caseworker say the scheme pays?",
-      "options": [ "Hardships, not claims.", "Wells and crops alike.","Claims, not hardships.", "Water carried in by families."], "answer": 2,
-      "why": "\"The scheme pays claims, not hardships.\"" }
+    { "kind": "listen", "listenIndex": 2, "prompt": "In Listening 2, what does the owner say happened in August?",
+      "options": [ "His well ran dry.", "The yard above it was sold.", "The contractor was dismissed.", "The lining was finally fitted."], "answer": 0,
+      "why": "\"My well ran dry in August, and the yard above it is yours.\"" },
+    { "kind": "listen", "listenIndex": 3, "prompt": "In Listening 3, what does the caseworker say the form has no box for?",
+      "options": [ "A well.", "The dates of the loss.", "The cost of the water.", "The name of the family."], "answer": 0,
+      "why": "\"A well is not a crop. The form has no box for it.\"" }
 ];

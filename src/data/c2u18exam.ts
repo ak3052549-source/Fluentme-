@@ -94,40 +94,40 @@ export const C2U18_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the paper say happened when the estate was sold?",
+        "prompt": "In Listening 1, what does the speaker say they ask for first?",
         "options": [
-            "The tenantry was paid for the roof and the clock.",
-            "The tenantry was counted as one holding.",
-            "The tenantry kept the school and the living in the hall.",
-            "The tenantry was written down name by name in the ledger."
+            "The ledger.",
+            "The clock in the hall.",
+            "The agent's particulars.",
+            "A copy of the second page."
         ],
-        "answer": 1,
-        "why": "\"the tenantry went with the estate, counted as one holding\""
+        "answer": 0,
+        "why": "\"Then we ask for the ledger first and the clock second, and you do not sign today.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the worker say about the custom?",
+        "prompt": "In Listening 2, what does the worker say his name in the record comes to?",
         "options": [
-            "It was abolished by the council in 1961 and written down.",
-            "It was sold with the furniture and the clock in the hall.",
-            "It was done away with by the family before he was born."
-        ,
-            "It faded away rather than being abolished."],
-        "answer": 3,
-        "why": "\"Then write it, and write that the custom faded away rather than that it was abolished.\""
+            "Once, in 1974.",
+            "Twice, a season apart.",
+            "In the other register.",
+            "Not at all, under any year."
+        ],
+        "answer": 0,
+        "why": "\"You worked that land for forty years, and the record has your name once, in 1974.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the chair want said about the fair?",
+        "prompt": "In Listening 3, what does the speaker want put on the ninth page as a vestige?",
         "options": [
-            "That it is obsolete as a fair and valuable as a site for the council.",
-            "That it was abolished by the society in 1958 and never reopened.",
-            "That it stopped in 1961 and nobody wrote why.",
-            "That it is a thing of the past and the council should leave it out."
+            "The key his grandmother kept.",
+            "The fair and the year it stopped.",
+            "The minutes of the defunct society.",
+            "The roof, as the remnant of the manor."
         ],
-        "answer": 2,
-        "why": "\"The fair is not obsolete. It stopped in 1961 and nobody wrote why.\""
+        "answer": 0,
+        "why": "\"A key is what is left when the rank is gone. Put it on the ninth page as a vestige of the household.\""
     }
 ];
