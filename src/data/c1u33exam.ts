@@ -14,9 +14,9 @@ export const C1U33_EXAM = [
         "kind": "word",
         "prompt": "Every relative who could come came; the ___ arrived from four countries.",
         "q": "Every relative who could come came; the ___ arrived from four countries.",
-        "options": [ "clan", "tribe","kin", "offspring"],
+        "options": ["dialect", "homeland", "kin", "citizenship"],
         "answer": 2,
-        "why": "Kin are your relatives."
+        "why": "Kin are your relatives, and the sentence is about relatives arriving. A dialect is a form of a language, a homeland is a country, and citizenship is a legal state: none of them arrives anywhere."
     },
     {
         "kind": "word",

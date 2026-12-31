@@ -17,14 +17,9 @@ export const C2U12_EXAM = [
         "kind": "word",
         "en": true,
         "prompt": "The ___ was read out on the radio and nobody had been asked for a view.",
-        "options": [
-            "decree",
-            "ordinance",
-            "edict",
-            "docket"
-        ],
+        "options": ["constituency", "ordinance", "edict", "docket"],
         "answer": 2,
-        "why": "An edict is announced by whoever holds the power, and consultation is not part of it."
+        "why": "An edict is announced by whoever holds the power, and consultation is not part of it. A constituency is the area a member answers to, so it is never read out; an ordinance is a rule a local body makes for its own ground; a docket is the list of cases waiting."
     },
     {
         "kind": "word",

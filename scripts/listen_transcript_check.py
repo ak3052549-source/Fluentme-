@@ -75,7 +75,39 @@ def load_array(path, key=None):
 
 
 def words(s):
-    return [w for w in re.sub(r'[^a-z0-9 ]', ' ', str(s or '').lower()).split()]
+    t = str(s or '').lower()
+    t = t.replace('%', ' percent ').replace('per cent', ' percent ')
+    return [w for w in re.sub(r'[^a-z0-9 ]', ' ', t).split()]
+
+
+_NUM = {0: 'zero', 1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven',
+        8: 'eight', 9: 'nine', 10: 'ten', 11: 'eleven', 12: 'twelve', 13: 'thirteen', 14: 'fourteen',
+        15: 'fifteen', 16: 'sixteen', 17: 'seventeen', 18: 'eighteen', 19: 'nineteen', 20: 'twenty',
+        30: 'thirty', 40: 'forty', 50: 'fifty', 60: 'sixty', 70: 'seventy', 80: 'eighty', 90: 'ninety',
+        100: 'hundred', 1000: 'thousand'}
+
+
+def loose(w):
+    """A word as both sides might spell it: the recogniser writes 400 where the script writes "four
+    hundred", and mobilizes where the script writes mobilises. Comparing the written forms flagged four
+    clips in C2 whose every line is in the audio - the flags were the comparison, not the clip."""
+    if w.isdigit():
+        n = int(w)
+        if n in _NUM:
+            return [_NUM[n]]
+        out, rest = [], n
+        for unit, name in ((1000, 'thousand'), (100, 'hundred')):
+            if rest >= unit:
+                q, rest = divmod(rest, unit)
+                out += (_NUM.get(q, []) if isinstance(_NUM.get(q), list) else [_NUM.get(q, '')]) + [name]
+        if rest in _NUM:
+            out.append(_NUM[rest])
+        return [x for x in out if x]
+    w = w.replace('z', 's')
+    # A doubled consonant before -ing/-ed/-er is a spelling choice: backpedalling against backpedaling.
+    import re as _re
+    w = _re.sub(r'([bcdfglmnprst])\1(ing|ed|er|al)$', r'\1\2', w)
+    return [w]
 
 
 def content(s):
@@ -178,13 +210,18 @@ def main():
             # The dialogue's lines: find the dialogue object once.
             dlg = next((d for d in (texts.get(unit) or []) if d.get('id') == did), None)
             lines = [l.get('en', '') for l in (dlg or {}).get('lines', []) if isinstance(l, dict)]
-            heard = set(words(text))
+            heard = set()
+            for w in words(text):
+                heard.update(loose(w))
             missing = []
             for ln in lines:
                 cw = content(ln)
                 if not cw:
                     continue
-                share = sum(1 for w in cw if w in heard) / float(len(cw))
+                lw = []
+                for w in cw:
+                    lw.extend(loose(w))
+                share = sum(1 for w in lw if w in heard) / float(len(lw) or 1)
                 if share < 0.8:
                     missing.append((ln, share))
             keyed = (it.get('options') or [''])[int(it.get('answer') or 0)]

@@ -34,14 +34,9 @@ export const B1U9_EXAM = [
         "en": true,
         "covers": "B1U9-5 apology",
         "prompt": "The letter was an ___ for the delay, and it arrived a week after the parcel.",
-        "options": [
-            "apology",
-            "enquiry",
-            "excuse",
-            "opinion"
-        ],
+        "options": ["apology", "enquiry", "conclusion", "opinion"],
         "answer": 0,
-        "why": "An apology says sorry for something done. An enquiry asks for information, an excuse is a reason given to avoid blame, and an opinion is what you think."
+        "why": "An apology says sorry for something done. An enquiry asks for information, a conclusion is what you decide at the end, and an opinion is what you think."
     },
     {
         "kind": "word",

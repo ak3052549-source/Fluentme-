@@ -51,14 +51,9 @@ export const C2U20_EXAM = [
         "kind": "word",
         "en": true,
         "prompt": "By two metres the extension ___ the limit set in the permit.",
-        "options": [
-            "contravenes",
-            "flouts",
-            "infringes",
-            "nullifies"
-        ],
+        "options": ["promulgates", "waives", "infringes", "nullifies"],
         "answer": 2,
-        "why": "To infringe is to go past a limit set for you, and a wall goes past a limit."
+        "why": "To infringe is to go past a limit set for you, and a wall goes past a limit. To promulgate is to publish a rule so that it exists, and to waive is to give up a right you hold: a wall does neither. Nullifying makes a provision of no effect, which is an act of whoever holds it."
     },
     {
         "kind": "pattern",
