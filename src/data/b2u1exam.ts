@@ -142,15 +142,15 @@ export const B2U1_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why did the workshop move to a different room?",
+        "prompt": "In Listening 1, where does the arrow next to Room 21 point?",
         "options": [
-            "The booking was made for the wrong week.",
-            "The tutor asked for a room nearer the lift.",
-            "It was too small for the group.",
-            "The back entrance was closed that morning."
+            "To the car park",
+            "To the back entrance",
+            "To the stairs behind him",
+            "To the front door"
         ],
         "answer": 2,
-        "why": "\"The old room only seats twelve people.\"",
+        "why": "\"It points to the stairs behind me. The lift is there too.\"",
         "listenIndex": 1
     },
     {

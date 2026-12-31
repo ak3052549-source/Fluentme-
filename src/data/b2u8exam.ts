@@ -136,15 +136,15 @@ export const B2U8_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what happens if the catering is late?",
+        "prompt": "In Listening 1, where does the book stall move to?",
         "options": [
-            "The evening is cancelled and the tickets are refunded.",
-            "They go ahead with the second session and eat afterwards.",
-            "The interval is cancelled and the food is served then.",
-            "The catering is sent back and the second session is cut."
+            "Outside the north door, where the queue is.",
+            "Into the front rows.",
+            "To the small table at the door.",
+            "Into the back room, next to the food."
         ],
-        "answer": 1,
-        "why": "\"If the catering is late, we go ahead with the second session and eat after.\"",
+        "answer": 3,
+        "why": "\"Move the stall to the back room, beside the refreshments.\"",
         "listenIndex": 1
     },
     {

@@ -141,15 +141,15 @@ export const B2U4_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why did the father line the sisters up every August?",
+        "prompt": "In Listening 1, how long did the speaker think before deciding to teach maths?",
         "options": [
-            "To measure their height against the wall every August morning.",
-            "To photograph them on the same wall for their birthdays.",
-            "To give them the trophy from the semi-final they had lost.",
-            "To practise the school play with them before the new term."
+            "A few days.",
+            "About a year.",
+            "Two years.",
+            "He decided on impulse."
         ],
         "answer": 1,
-        "why": "\"That was the summer Dad photographed us on every birthday, against the same wall.\"",
+        "why": "\"After a long think. I pondered it for a year.\"",
         "listenIndex": 1
     },
     {

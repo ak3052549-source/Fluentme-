@@ -41,6 +41,13 @@ The bar a rewritten item has to clear, settled 31 December and not to be re-argu
   And it still passes the key-fact rule: no invented month, number, name, actor, place or
   cause, and exactly one true option.
 
+  And a distractor must be false in the clip, not merely less precise than the key. B2U1's
+  first rewrite of item 11 offered "To the lift" against "It points to the stairs behind me.
+  The lift is there too." - the lift is in the clip, tied to the same place, so a listener
+  who picked it described something the audio supports and was marked wrong for it. This
+  recurs every time a distractor is drawn from the key's own sentence: take a place the clip
+  never ties to the answer, or a direction it contradicts.
+
 What this cannot conclude: it reads LISTEN_QUESTIONS in src/listening.ts only. A question
 reused from a unit's practice page, from another level, or from a row that was deleted is
 invisible here. It also cannot tell a deliberate second question about the same clip from

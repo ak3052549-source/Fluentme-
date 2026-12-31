@@ -166,15 +166,15 @@ export const B2U11_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the manager say about the appendix?",
+        "prompt": "In Listening 3, what did they give up to keep the date?",
         "options": [
-            "The appendix is the best part of the offer as it stands.",
-            "The appendix should be removed and signed again.",
-            "An appendix is not a term and must go in the body.",
-            "The appendix replaces the warranty for one year."
+            "The fifteen-day payment date.",
+            "The one-year warranty on parts.",
+            "A penalty of one per cent a week.",
+            "The ten per cent deposit."
         ],
         "answer": 2,
-        "why": "\"An appendix is not a term. Put it in the body or it will be forgotten.\"",
+        "why": "\"The penalty. It stays at one per cent a week.\"",
         "listenIndex": 3
     }
 ];
