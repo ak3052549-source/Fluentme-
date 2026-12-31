@@ -147,6 +147,11 @@
         }
         if (root.childElementCount) { done(); return; }
         var mo = new MutationObserver(function () {
+          // The card below is a failure message, and it must not outlive the failure. The app can be
+          // slow and still arrive: on 31 December the card sat over a working screen three times, once
+          // long enough for a tap aimed at an option to land on its retry and reload the app. So the
+          // observer keeps watching after the card is shown, and the first child in #root takes the
+          // card down. A card that is not there cannot be tapped through.
           if (root.childElementCount) { mo.disconnect(); done(); }
         });
         mo.observe(root, { childList: true });
@@ -159,9 +164,10 @@
         // here, before React, by the only code that is certain to be there.
         var failed = false;
         window.__fmBootFail = function () {
+          // Nothing to say if the app is already on screen, or if it arrives while the card is up -
+          // the observer above takes the card down in that case.
           if (failed || root.childElementCount) return;
           failed = true;
-          if (mo) mo.disconnect();
           el.setAttribute('role', 'alert');
           el.innerHTML =
             '<div style="display:grid;justify-items:center;gap:14px;max-width:86vw;text-align:center;' +
