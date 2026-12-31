@@ -136,15 +136,15 @@ export const B2U40_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what is the obstacle the review names?",
+        "prompt": "In Listening 1, what is the first decision?",
         "options": [
-            "The third week of the quarter is late.",
-            "The second payment that is not coming.",
-            "The invoice nobody signed in March.",
-            "The second launch of the quarter."
+            "To postpone the reset to Monday.",
+            "To sign the invoice today.",
+            "To count the delay in days.",
+            "To end the review early."
         ],
-        "answer": 1,
-        "why": "\"The obstacle is the second payment and it is not coming.\"",
+        "answer": 2,
+        "why": "\"The first decision is to quantify the delay in days.\"",
         "listenIndex": 1
     },
     {
@@ -164,15 +164,15 @@ export const B2U40_EXAM = [
     {
         "en": true,
         "kind": "listen",
-        "prompt": "In Listening 3, what has to be signed before the work restarts?",
+        "prompt": "In Listening 3, how do they measure now?",
         "options": [
-            "The bill for the work so far.",
-            "The outline of the new goal.",
-            "The review of the first change.",
-            "Nothing; work restarts at once."
+            "In percentages, not days.",
+            "In days, not percentages.",
+            "In weeks, not days.",
+            "They no longer measure."
         ],
-        "answer": 0,
+        "answer": 1,
         "listenIndex": 3,
-        "why": "\"The invoice has to be signed before the work restarts.\""
+        "why": "\"So we measure days now, not percentages.\""
     }
 ];
