@@ -120,40 +120,40 @@ export const C2U24_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the editor say the last page has?",
+        "prompt": "In Listening 1, what does the writer say he took out?",
         "options": [
-            "The clearest claim and the longest sentence.",
-            "The best cadence and the least argument.",
-            "The plainest diction and the most ornament.",
-            "The shortest paragraph and the weakest cadence."
+            "The adjectives and half of every pair.",
+            "The second clause of every sentence.",
+            "The ornament and the middle section.",
+            "The claim and the sentence that carries it."
         ],
-        "answer": 1,
-        "why": "\"The last page has the best cadence in it, and the least argument.\""
+        "answer": 0,
+        "why": "\"I took out the adjectives and the second half of every pair.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the speaker say the nominalisation does?",
+        "prompt": "In Listening 2, what does the speaker say the jargon does?",
         "options": [
-            "It keeps the reader outside the argument from the first line.",
-            "It makes the register sound like a decision of the department.",
-            "It turns the colloquialism into jargon the reader can follow."
-        ,
-            "It names the rejection and nobody rejected anything."],
-        "answer": 3,
-        "why": "\"That is the nominalisation doing its work: the rejection, and nobody rejected anything.\""
+            "It keeps the reader outside.",
+            "It makes the argument sound decided.",
+            "It teaches the reader the register.",
+            "It names the readership the level assumed."
+        ],
+        "answer": 0,
+        "why": "\"The jargon is worse, because it is quick and it keeps the reader outside.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the teacher say about the ellipsis?",
+        "prompt": "In Listening 3, what does the reader say about the word 'this'?",
         "options": [
-            "It is allowed whenever the reader is patient.",
-            "It is a hole rather than a reference.",
-            "It is doing too much work, and one word fixes it.",
-            "It is the one fault a second reader always catches."
+            "It points at nothing.",
+            "It repeats the claim above it.",
+            "It names the list that follows.",
+            "It hides the verb in the clause."
         ],
-        "answer": 2,
-        "why": "\"Then the ellipsis is doing too much work, and the fix is one word rather than a page.\""
+        "answer": 0,
+        "why": "\"Here, where the third paragraph starts with 'this' and I cannot find what it points to.\""
     }
 ];

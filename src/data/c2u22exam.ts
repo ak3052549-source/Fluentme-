@@ -130,40 +130,40 @@ export const C2U22_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the adviser say the written answer does?",
+        "prompt": "In Listening 1, what does the adviser say the tacit arrangement is?",
         "options": [
-            "It names the civil servant who wrote the note in the morning.",
-            "It answers a question nobody asked.",
-            "It gives the figure the minister used at the second briefing.",
-            "It agrees that the first briefing should be discussed in public."
+            "Nobody discusses the first briefing.",
+            "The note is never quoted in the paper.",
+            "The figure is released on the same day.",
+            "The minister answers in writing only."
         ],
-        "answer": 1,
-        "why": "\"Read the answer and you will see it answers a question nobody asked.\""
+        "answer": 0,
+        "why": "\"The tacit arrangement with the department is that the first briefing is not discussed.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the reporter decide the sentence should say?",
+        "prompt": "In Listening 2, what does the reporter say she can check?",
         "options": [
-            "The minister answered the question and the tape has it.",
-            "The second briefing is the story and the note is a red herring.",
-            "Nobody in the room asked the minister about anything at all."
-        ,
-            "The note was not quoted, and the figure was."],
-        "answer": 3,
-        "why": "\"Then the sentence is: the note was not quoted, and the figure was.\""
+            "The time on the note and the minute.",
+            "The figure the minister used at the briefing.",
+            "The date the editor ran the first story.",
+            "The name of the civil servant who wrote it."
+        ],
+        "answer": 0,
+        "why": "\"I can check it. The note has a time on it and the move has a minute.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the editor say the piece exposes?",
+        "prompt": "In Listening 3, where does the editor want the two undercutting sentences?",
         "options": [
-            "A minister, not a department.",
-            "A briefing, not a document.",
-            "A note, not a woman.",
-            "A lawyer, not an office."
+            "In the third paragraph.",
+            "In the first line of the piece.",
+            "In the letter to the office.",
+            "In the reply they never got."
         ],
-        "answer": 2,
-        "why": "\"It is meant to expose a note, not a woman, and the first line should say so.\""
+        "answer": 0,
+        "why": "\"Then quote it, and put the two sentences that undercut the minister's account in the third paragraph.\""
     }
 ];

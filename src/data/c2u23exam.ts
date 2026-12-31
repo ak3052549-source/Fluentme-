@@ -120,40 +120,40 @@ export const C2U23_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the speaker say everything after his first claim rests on?",
+        "prompt": "In Listening 1, what does the speaker say the abstract is?",
         "options": [
-            "A figure from the file.",
-            "An axiom of the method.",
-            "A question from the room.",
-            "A reading of the slides."
+            "A conjecture, not a finding.",
+            "A postulate with four steps after it.",
+            "A syllogism with two premises.",
+            "A table anyone can check."
         ],
-        "answer": 1,
-        "why": "\"That claim is an axiom of the method, and everything I say afterwards rests on it.\""
+        "answer": 0,
+        "why": "\"The abstract is a conjecture dressed as a finding, and the difference is the entailment you did not spell out.\""
     },
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what did the third trial produce?",
+        "prompt": "In Listening 2, what does the speaker say the first version was?",
         "options": [
-            "A second version.",
-            "A longer abstract.",
-            "A narrower objection."
-        ,
-            "A counterexample."],
-        "answer": 3,
-        "why": "\"Until a counterexample turns up, and one turned up in the third trial.\""
+            "Speculative, and he knew it.",
+            "Falsified by the third trial.",
+            "Sound but not rigorous.",
+            "Provisional and unfalsifiable."
+        ],
+        "answer": 0,
+        "why": "\"So the first version was speculative, and you knew it when you sent it.\""
     },
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the editor say a cost must have?",
+        "prompt": "In Listening 3, where does the speaker say the burden of proof is?",
         "options": [
-            "A figure attached to it.",
-            "A year spent on it.",
-            "A payer named beside it.",
-            "A reader who checks it."
+            "On the one who says the old reading is wrong.",
+            "On the reader who checks the figures.",
+            "On the review that raised the objection.",
+            "On the department that paid for the survey."
         ],
-        "answer": 2,
-        "why": "\"And name who pays it, because a cost with no payer is a rhetorical gesture.\""
+        "answer": 0,
+        "why": "\"The burden of proof is on me, since I am the one saying the old reading is wrong.\""
     }
 ];

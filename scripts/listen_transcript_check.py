@@ -109,7 +109,9 @@ def loose(w):
     # "pretense". Aligned on both sides, like the z below, so neither spelling is a finding.
     w = _re.sub(r'ense$', 'ence', w)
     # A doubled consonant before -ing/-ed/-er is a spelling choice: backpedalling against backpedaling.
-    w = _re.sub(r'([bcdfglmnprst])\1(ing|ed|er|al)$', r'\1\2', w)
+    # s is not in the class: "discussed" lost its ss here and became "discus", which then never met
+    # "discusses". A doubled s is the word, not a spelling choice.
+    w = _re.sub(r'([bcdfglmnprt])\1(ing|ed|er|al)$', r'\1\2', w)
     # A plural is not a different word. D320 says "where either number came from" and an option that
     # keys "where the numbers came from" was reported as naming something the clip does not contain -
     # the fourth time tonight a check compared characters where it meant words. Both forms go in, and
