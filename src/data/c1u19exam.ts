@@ -129,16 +129,16 @@ export const C1U19_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what did the board do with the rule in March?",
+        "prompt": "In Listening 1, when did the board devise the rule?",
         "options": [
-            "Dissolved it.",
-            "Enacted it.",
-            "Reviewed it.",
-            "Suspended it."
+            "Following a second review.",
+            "Before any review at all.",
+            "During the first audit.",
+            "At the March meeting."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"The board enacted it in March and wrote it down the same week.\""
+        "why": "\"We devised it after the second audit, not before it.\""
     },
     {
         "kind": "listen",
@@ -155,15 +155,15 @@ export const C1U19_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, who writes the date beside the signature?",
+        "prompt": "In Listening 3, what does the rule cost?",
         "options": [
-            "The board.",
-            "The auditor.",
-            "Whoever signs.",
-            "The supplier."
+            "Four weeks for each case.",
+            "A fortnight annually, saved.",
+            "Nothing measurable at all.",
+            "A month once a year."
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"Whoever signs the page writes the date beside the signature.\""
+        "why": "\"The cost is a month on every case, and we do not hide it.\""
     }
 ];

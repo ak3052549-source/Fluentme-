@@ -155,15 +155,15 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what happens to the method?",
+        "prompt": "In Listening 3, what does the demonstration actually cover?",
         "options": [
-            "It moves to a footnote.",
-            "It goes into the appendix.",
-            "It goes into one paragraph.",
-            "It is left out of the reply."
+            "One month, though shown as a year.",
+            "A full twelve months of figures.",
+            "Two quarters of the year.",
+            "A single week in the spring."
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"Then re-add the column now, and elaborate on the method in one paragraph.\""
+        "why": "\"The demonstration covers a single month, March, and is presented as a year.\""
     }
 ];

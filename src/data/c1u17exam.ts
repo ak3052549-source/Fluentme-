@@ -129,16 +129,16 @@ export const C1U17_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the record show happened on 9 May?",
+        "prompt": "In Listening 1, what does the speaker say decides when he left?",
         "options": [
-            "A second memo.",
-            "A second occurrence.",
-            "A second payment.",
-            "A second letter."
+            "The staff record, rather than the letter.",
+            "The memo written on the seventh of May.",
+            "The contractor's own written account.",
+            "Nobody, since the file was never found."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"Then we have three dates: she wrote on 2 May, notice went on the 6th, and a second occurrence on 9 May.\""
+        "why": "\"Then the personnel file is the record that decides when he left.\""
     },
     {
         "kind": "listen",
@@ -156,15 +156,15 @@ export const C1U17_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, where does the personnel file go?",
+        "prompt": "In Listening 3, what is refunded, and when?",
         "options": [
-            "Into the letter.",
-            "To the contractor.",
-            "To the solicitor.",
-            "To the customer."
+            "The charge, within the week.",
+            "The deposit, next month.",
+            "Nothing is refunded at all.",
+            "The whole contract price."
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"The personnel file goes to the solicitor and not into the letter.\""
+        "why": "\"The fee is refunded this week, and that closes one question.\""
     }
 ];

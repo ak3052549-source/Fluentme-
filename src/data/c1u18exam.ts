@@ -119,15 +119,15 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what does the first line say the page carries?",
+        "prompt": "In Listening 3, how long does the integration run?",
         "options": [
-            "One date.",
-            "Two dates.",
-            "Three dates.",
-            "Five dates."
+            "Through the year, in stages.",
+            "The first of June only.",
+            "Later, with the older office.",
+            "It has no end date."
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"One page, three dates, and no sentence that begins with we are excited.\""
+        "why": "\"So the page says the merger is 1 June and the integration is progressive, running to December.\""
     }
 ];
