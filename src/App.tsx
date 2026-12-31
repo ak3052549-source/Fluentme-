@@ -11,7 +11,7 @@ import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
 import { savedPlace, watchStorage } from './progress';
 import { migrateClosedUnits, examPassLevels, recordClosures } from './finish';
-import { isClosed, newRowKeys } from './closed';
+import { isClosed, newRowKeys, rowDone, rowKeys } from './closed';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar, levelState } from './LevelBar';
 import { UnitList } from './UnitList';
@@ -375,7 +375,7 @@ export function App() {
     const wordsDone = (u: string) => {
         const unit: any = (D.units || []).find((x: any) => x.id === u) || {};
         const ids: string[] = unit.vocab_ids || [];
-        return ids.length > 0 && ids.every((id: string) => heardSet.has(id));
+        return rowIsDone(u, 'W:' + u, ids.length > 0 && ids.every((id: string) => heardSet.has(id)));
     };
     const examPassed = (u: string) => !!(p.units[u] && p.units[u].passed);
     // Which of a unit's rows are open. The order is the order they are drawn -
@@ -385,10 +385,10 @@ export function App() {
     // broken list.
     const stepGate = (u: string) => {
         const rows: { k: string; done: boolean }[] = [{ k: 'W:' + u, done: wordsDone(u) }];
-        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: !!p.steps[g.id] }));
-        rows.push({ k: 'R:' + u, done: !!p.steps['R:' + u] });
-        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: !!p.steps[convKey(d)] }));
-        if (hasExam(u)) rows.push({ k: 'EXAM', done: examPassed(u) });
+        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: rowIsDone(u, g.id, !!p.steps[g.id]) }));
+        rows.push({ k: 'R:' + u, done: rowIsDone(u, 'R:' + u, !!p.steps['R:' + u]) });
+        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: rowIsDone(u, convKey(d), !!p.steps[convKey(d)]) }));
+        if (hasExam(u)) rows.push({ k: 'EXAM', done: rowIsDone(u, 'EXAM', examPassed(u)) });
         const open: Record<string, boolean> = {};
         let above = true;   // the words row is always open: it is the unit's own list
         rows.forEach((r) => {
@@ -412,10 +412,10 @@ export function App() {
         if (!u) return;
         const rows: { k: string; done: boolean; open: () => void }[] = [];
         rows.push({ k: 'W:' + u, done: wordsDone(u), open: () => setWordsUnit(u) });
-        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: !!now.steps[g.id], open: () => setGrammarId(g.id) }));
-        rows.push({ k: 'R:' + u, done: !!now.steps['R:' + u], open: () => setReturnUnit(u) });
-        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: !!now.steps[convKey(d)], open: () => { setTalkUnit(u); setTalkDlg(d); } }));
-        if (hasExam(u)) rows.push({ k: 'EXAM', done: !!(now.units[u] && now.units[u].passed), open: () => setExamUnit(u) });
+        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: rowDone(now.closed, u, g.id, !!now.steps[g.id]), open: () => setGrammarId(g.id) }));
+        rows.push({ k: 'R:' + u, done: rowDone(now.closed, u, 'R:' + u, !!now.steps['R:' + u]), open: () => setReturnUnit(u) });
+        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: rowDone(now.closed, u, convKey(d), !!now.steps[convKey(d)]), open: () => { setTalkUnit(u); setTalkDlg(d); } }));
+        if (hasExam(u)) rows.push({ k: 'EXAM', done: rowDone(now.closed, u, 'EXAM', !!(now.units[u] && now.units[u].passed)), open: () => setExamUnit(u) });
         const at = rows.findIndex((r) => r.k === afterKey);
         const next = rows.slice(at + 1).find((r) => !r.done);
         if (next) next.open();
@@ -426,12 +426,26 @@ export function App() {
     function unitRows(u: string, now: Progress = p) {
         const rows: { k: string; done: boolean; open: () => void }[] = [];
         rows.push({ k: 'W:' + u, done: wordsDone(u), open: () => setWordsUnit(u) });
-        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: !!now.steps[g.id], open: () => setGrammarId(g.id) }));
-        rows.push({ k: 'R:' + u, done: !!now.steps['R:' + u], open: () => setReturnUnit(u) });
-        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: !!now.steps[convKey(d)], open: () => { setTalkUnit(u); setTalkDlg(d); } }));
-        if (hasExam(u)) rows.push({ k: 'EXAM', done: !!(now.units[u] && now.units[u].passed), open: () => setExamUnit(u) });
+        unitGrammar(u).forEach((g: any) => rows.push({ k: g.id, done: rowDone(now.closed, u, g.id, !!now.steps[g.id]), open: () => setGrammarId(g.id) }));
+        rows.push({ k: 'R:' + u, done: rowDone(now.closed, u, 'R:' + u, !!now.steps['R:' + u]), open: () => setReturnUnit(u) });
+        unitTexts(u).forEach((d: string) => rows.push({ k: 'D:' + d, done: rowDone(now.closed, u, convKey(d), !!now.steps[convKey(d)]), open: () => { setTalkUnit(u); setTalkDlg(d); } }));
+        if (hasExam(u)) rows.push({ k: 'EXAM', done: rowDone(now.closed, u, 'EXAM', !!(now.units[u] && now.units[u].passed)), open: () => setExamUnit(u) });
         return rows;
     }
+
+    // Is this row done? The closure record first: a row named in the record the day the unit closed is
+    // done whatever the store says about it, which is what closes a unit the walker's stores repaired
+    // from a surviving passed record. Every row drawn, gated, counted or opened reads this one answer -
+    // the header and the rows under it cannot disagree, because they are not two answers.
+    const rowIsDone = (u: string, key: string, storeDone: boolean) => rowDone(p.closed, u, key, storeDone);
+
+    // The row keys a unit has today, in path order - the same list src/closed.ts records when the unit
+    // closes. One builder, so the record and the card name the same rows.
+    const unitRowKeys = (u: string) => rowKeys(u, unitGrammar(u).map((g: any) => g.id), unitTexts(u), hasExam(u));
+
+    // The rows a closed unit gained after it closed. Offered, not imposed: they are not outstanding,
+    // they do not gate the next unit, and the unit does not reopen for them. docs/progress-record.md.
+    const newRows = (u: string) => newRowKeys(p.closed, u, unitRowKeys(u));
 
     // The unit's first row that is not done, opened. Returns false when the unit has nothing left.
     function openFirstUndoneRow(u: string, now: Progress = p) {
@@ -440,6 +454,16 @@ export function App() {
         if (!next) return false;
         next.open();
         return true;
+    }
+
+    // A new row, opened from the dashboard: the unit's card is opened first, so the row is met inside
+    // the unit it belongs to rather than as a loose screen with no explanation.
+    function openNewRow(it: { u: string; k: string }) {
+        if (!it || !it.u) return;
+        rememberPlace();
+        setOpenUnits({ ...openUnits, [it.u]: true });
+        const row = unitRows(it.u).find((r) => r.k === it.k);
+        if (row) row.open();
     }
 
     // The unit a grammar point belongs to, so a finished grammar row can hand the
@@ -927,10 +951,10 @@ export function App() {
         if (isClosed(p.closed, uId)) return 0;
         let n = 0;
         if (!wordsDone(uId)) n++;
-        for (const g of unitGrammar(uId)) if (!p.steps[g.id]) n++;
-        if (!p.steps['R:' + uId]) n++;
-        for (const d of unitTexts(uId)) if (!p.steps[convKey(d)]) n++;
-        if (hasExam(uId) && !examPassed(uId)) n++;
+        for (const g of unitGrammar(uId)) if (!rowIsDone(uId, g.id, !!p.steps[g.id])) n++;
+        if (!rowIsDone(uId, 'R:' + uId, !!p.steps['R:' + uId])) n++;
+        for (const d of unitTexts(uId)) if (!rowIsDone(uId, convKey(d), !!p.steps[convKey(d)])) n++;
+        if (hasExam(uId) && !rowIsDone(uId, 'EXAM', examPassed(uId))) n++;
         return n;
     };
 
@@ -941,6 +965,10 @@ export function App() {
     // keeps its own labelled line below.
     const levelUnitIds = Array.from(new Set(pathLessons.map((l) => l.unitId)));
     const unitsClosed = levelUnitIds.filter((u) => isClosed(p.closed, u)).length;
+    // The new work on units he has already finished, in path order. It is offered where he already
+    // looks - the dashboard, under the mission button - because a marker inside a card he has no
+    // reason to open is a marker he never meets.
+    const newWork = levelUnitIds.flatMap((u) => newRows(u).map((k) => ({ u, k })));
     const label = progressLabel(pathLevel, p.placement, unitsClosed, levelUnitIds.length);
     const pct = label.pct;
 
@@ -966,6 +994,10 @@ export function App() {
     // - one copy, so the two can never disagree about what a unit contains.
     const unitSteps = (uId: string) => {
         const gate = stepGate(uId);
+        // A row the unit did not have the day it closed, marked where he meets it. The record keeps
+        // the closure day, so the card can say when the work he has was finished - the day a row
+        // arrived is not stored, and a date the store cannot know is not printed.
+        const fresh = new Set(newRows(uId));
         // A unit that is not open is shut at every row, not only at its lesson
         // circles. The words row had no gate at all and the grammar rows started
         // open because stepGate begins with `above = true`, so a learner could
@@ -973,6 +1005,7 @@ export function App() {
         // point. A row already done stays open, because the tick is his work.
         const unitShut = !unitOpen(uId);
         const shut = (done: boolean) => unitShut && !done;
+        const doneHere = (k: string, storeDone: boolean) => rowDone(p.closed, uId, k, storeDone);
         return (
                                     <div className="fm-unitsteps">
                                         {/* A unit whose points all moved away keeps its words, its dialogue and
@@ -991,9 +1024,10 @@ export function App() {
                                             onClick={() => { rememberPlace(); setWordsUnit(uId); }}
                                         >
                                             {wordsDone(uId) ? <Icon name="check" /> : <Icon name="library" />} كلمات الوحدة
+                                            {fresh.has('W:' + uId) && <span className="fm-newtag">جديد</span>}
                                         </button>
                                         {unitGrammar(uId).map((g: any) => {
-                                            const stepDone = !!p.steps[g.id];
+                                            const stepDone = doneHere(g.id, !!p.steps[g.id]);
                                             return (
                                                 <button
                                                     key={g.id}
@@ -1005,11 +1039,12 @@ export function App() {
                                                     onClick={() => setGrammarId(g.id)}
                                                 >
                                                     {stepDone ? <Icon name="check" /> : <Icon name="library" />} {g.title_ar}
+                                                    {fresh.has(g.id) && <span className="fm-newtag">جديد</span>}
                                                 </button>
                                             );
                                         })}
                                         {(() => {
-                                            const rDone = !!p.steps['R:' + uId];
+                                            const rDone = doneHere('R:' + uId, !!p.steps['R:' + uId]);
                                             return (
                                                 <button
                                                     type="button"
@@ -1020,11 +1055,12 @@ export function App() {
                                                     onClick={() => setReturnUnit(uId)}
                                                 >
                                                     {rDone ? <Icon name="check" /> : <Icon name="library" />} مراجعة
+                                                    {fresh.has('R:' + uId) && <span className="fm-newtag">جديد</span>}
                                                 </button>
                                             );
                                         })()}
                                         {unitTexts(uId).map((dId, tIdx) => {
-                                            const tDone = !!p.steps[convKey(dId)];
+                                            const tDone = doneHere(convKey(dId), !!p.steps[convKey(dId)]);
                                             const many = unitTexts(uId).length > 1;
                                             return (
                                                 <button
@@ -1038,19 +1074,21 @@ export function App() {
                                                 >
                                                     {tDone ? <Icon name="check" /> : <Icon name="headphones" />}
                                                     {many ? ' استماع ' + fmt(tIdx + 1) : ' المحادثة'}
+                                                    {fresh.has(convKey(dId)) && <span className="fm-newtag">جديد</span>}
                                                 </button>
                                             );
                                         })}
                                         {hasExam(uId) && <button
                                             type="button"
-                                            className={'fm-step fm-step-exam' + (!gate['EXAM'] || shut(examPassed(uId)) ? ' fm-step-off fm-step-exam-off' : '') + (examPassed(uId) ? ' fm-step-done' : '')}
+                                            className={'fm-step fm-step-exam' + (!gate['EXAM'] || shut(doneHere('EXAM', examPassed(uId))) ? ' fm-step-off fm-step-exam-off' : '') + (doneHere('EXAM', examPassed(uId)) ? ' fm-step-done' : '')}
                                             data-row="exam"
                                             data-unit={uId}
                                             data-waiting={gate['EXAM'] ? '' : waitingFor(uId)}
-                                            disabled={!gate['EXAM'] || shut(examPassed(uId))}
+                                            disabled={!gate['EXAM'] || shut(doneHere('EXAM', examPassed(uId)))}
                                             onClick={() => setExamUnit(uId)}
                                         >
-                                            {examPassed(uId) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة
+                                            {doneHere('EXAM', examPassed(uId)) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة
+                                            {fresh.has('EXAM') && <span className="fm-newtag">جديد</span>}
                                             {/* A locked exam must look locked and say what opens it:
                                                 it was drawn in the exam colour at full strength
                                                 while disabled, so it read as a live control. It now
@@ -1159,6 +1197,17 @@ export function App() {
                         )}
                     </div>
                 </section>
+
+                {newWork.length > 0 && (
+                    <div className="fm-newline" data-new-work={newWork.length}>
+                        <span className="fm-newline-t">
+                            في وحدات أتممتها عمل جديد: {fmt(newWork.length)}
+                        </span>
+                        <button type="button" className="fm-newline-btn" onClick={() => openNewRow(newWork[0])}>
+                            افتحه
+                        </button>
+                    </div>
+                )}
 
                 <h2 className="fm-navh">أقسام التطبيق</h2>
                 <div className="fm-tools">
@@ -1271,7 +1320,11 @@ export function App() {
                                                 <Icon name="check" /> {lessonNoun(g.items.length)} · تم
                                             </span>
                                         </span>
-                                        <span className="fm-unitrow-what">{stepsLeftText(stepsLeft(g.unitId))}</span>
+                                        <span className="fm-unitrow-what">{(() => {
+                                            const fresh = newRows(g.unitId).length;
+                                            if (fresh > 0) return 'عمل جديد: ' + fmt(fresh);
+                                            return stepsLeftText(stepsLeft(g.unitId));
+                                        })()}</span>
                                         {/* The count was the only sign the row opened, and it reads as a label: the
                                             walker pressed the back control instead and left the card, then reported
                                             the unit as unable to show its rows. A finished unit that still has rows

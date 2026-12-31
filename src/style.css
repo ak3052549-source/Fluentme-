@@ -1224,3 +1224,12 @@ body { font-size: 17px; }
 /* Which level, unit and lesson the learner is in. The counter alone said "1 / 8" and a
    learner moved between levels could not tell where he had landed. */
 .fm-lessonwhere { margin: -4px 0 10px; font-size: 12.5px; opacity: 0.75; text-align: center; }
+
+/* New work on a unit the learner has already finished. The record says the unit is closed, so the work
+   is offered rather than imposed: the marker is quiet, and the line under the mission button is the one
+   place he is guaranteed to meet it. docs/progress-record.md. */
+.fm-newtag { display: inline-block; margin-inline-start: 8px; padding: 1px 7px; border-radius: 999px; background: var(--clay, #C2643C); color: #FFFFFF; font-size: 11px; font-weight: 700; line-height: 18px; }
+.fm-newline { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 10px 0 0; padding: 11px 14px; border-radius: 14px; background: #FFF7F0; border: 1px solid #F0D9C6; }
+.fm-newline-t { font-size: 13px; font-weight: 600; color: var(--clay-d, #7A3A1E); }
+.fm-newline-btn { border: 0; border-radius: 999px; background: var(--clay, #C2643C); color: #FFFFFF; font-family: inherit; font-weight: 700; font-size: 13px; padding: 8px 16px; cursor: pointer; }
+.fm-newline-btn:active { transform: scale(.97); }

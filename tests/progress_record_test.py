@@ -15,9 +15,11 @@ src/closed.ts holds the record as pure functions; this asserts them. What it set
   5  a closed unit has nothing outstanding, so the card and the percentage agree
   6  an open unit still counts its undone rows
 
-What this cannot conclude: that App.tsx writes the record on every commit and that the percentage
-reads it. Those are one line each in App.tsx, and a test over a pure module cannot see them. What it
-does settle is the record's behaviour, which is where the two numbers used to disagree.
+The module's behaviour is asserted above. The wiring is read as text in wiring(): that a commit
+records the closure it causes, that the card count and the level percentage read the record, that a
+repaired closure is dated the day the exam passed, and that the dashboard offers the new work and marks
+the row. What a text read cannot conclude: that the screen looks right, that the line fits on a phone,
+or that the marker lands on the row it names. Those are a walker's questions.
 
 Run: python3 tests/progress_record_test.py
 """
@@ -82,6 +84,32 @@ process.exit(fails === 0 ? 0 : 1);
 """
 
 
+def wiring():
+    """The four lines the module cannot see: the write, the two readers, and the surface."""
+    app = open(os.path.join(ROOT, 'src', 'App.tsx'), encoding='utf-8').read()
+    fin = open(os.path.join(ROOT, 'src', 'finish.ts'), encoding='utf-8').read()
+    fails = []
+    if 'next = recordClosures(next);' not in app:
+        fails.append('App.tsx: a commit does not record the closure it causes')
+    if 'if (isClosed(p.closed, uId)) return 0;' not in app:
+        fails.append('App.tsx: the card count still derives closure instead of reading the record')
+    if 'levelUnitIds.filter((u) => isClosed(p.closed, u))' not in app:
+        fails.append('App.tsx: the level percentage still counts units by their step records')
+    if 'passed.day' not in fin:
+        fails.append('finish.ts: a closure repaired from a passed record is not dated the day it passed')
+    # The surface: a record nobody can see is half a feature. The line under the mission button is
+    # where the learner is told, and the marker is on the row he opens from it.
+    if 'في وحدات أتممتها عمل جديد' not in app:
+        fails.append('App.tsx: nothing on the dashboard offers the new work')
+    if 'openNewRow(newWork[0])' not in app:
+        fails.append('App.tsx: the new-work line has no way into the first new row')
+    if 'fm-newtag' not in app:
+        fails.append('App.tsx: a new row is not marked where the learner meets it')
+    for f in fails:
+        print('FAIL ' + f)
+    return fails
+
+
 def main():
     out = tempfile.mkdtemp(prefix='pr-')
     try:
@@ -100,6 +128,10 @@ def main():
         if d.returncode != 0:
             print(d.stderr[-2000:])
             sys.exit(1)
+        fails = wiring()
+        if fails:
+            sys.exit(1)
+        print('PASS: and the app writes the record, reads it for both numbers, and offers the new work')
     finally:
         shutil.rmtree(out, ignore_errors=True)
 

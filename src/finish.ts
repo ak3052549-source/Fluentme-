@@ -70,17 +70,21 @@ export function recordClosures<T extends { closed?: any; lastDay?: string }>(p: 
         const texts = UNIT_TEXTS[u.id] || (UNIT_DIALOGUE[u.id] ? [UNIT_DIALOGUE[u.id]] : []);
         const keys = rowKeys(u.id, grammar, texts, hasExam(u.id));
         if (!closed) closed = { ...rec };
-        const one = closureFor(closed, u.id, dayOf(p as any), keys);
+        const one = closureFor(closed, u.id, dayOf(p as any, u.id), keys);
         if (one) closed[u.id] = one;
     }
     if (!closed) return p;
     return { ...p, closed } as T;
 }
 
-// The local day, in the same shape the store's day keys use. The record's day is informational - the
-// row list is what decides new work - so a clock that disagrees with the learner's timezone costs
-// nothing but a label.
-function dayOf(p: any): string {
+// The day a unit is recorded as closed. The passed record's own day first, because that is when the
+// learner actually finished it: a unit repaired from a surviving passed record is dated the day the exam
+// was passed, not the day the store was repaired, and a row added tomorrow is new against a closure that
+// really happened on that day. Ahmed asked for this on 31 December, and he is right - a record that says
+// "closed on the 29th" is worth more than one that says "closed when we repaired the store".
+function dayOf(p: any, unitId: string): string {
+    const passed: any = ((p || {}).units || {})[unitId] || {};
+    if (typeof passed.day === 'string' && passed.day) return passed.day;
     if (p && typeof p.lastDay === 'string' && p.lastDay) return p.lastDay;
     const d = new Date();
     const two = (n: number) => (n < 10 ? '0' + n : String(n));
