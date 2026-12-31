@@ -11,7 +11,7 @@
 // drift apart: lessons done, grammar points done, conversations done.
 import { D, ALIAS } from './data';
 import { buildLessons } from './Lesson';
-import { authoredLessonCount } from './chunk';
+import { authoredLessonCount, unitsWithWords } from './chunk';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 import { hasExam } from './examUnits';
 import { levelPassed } from './progress';
@@ -61,17 +61,41 @@ export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
 // never close a unit the learner has not finished).
 export function recordClosures<T extends { closed?: any; lastDay?: string }>(p: T): T {
     const rec: any = (p as any).closed || {};
+    const loaded = unitsWithWords();
     let closed: any = null;
     const ls = buildLessons();
     for (const u of ((D.units || []) as any[])) {
-        if (rec[u.id]) continue;
+        // A record is the rows the unit had the day it closed, so it may only be written when the
+        // unit's own rows can be seen. A level's bank is fetched on demand, and before it lands
+        // D.grammar has no points for that level - so a record written then freezes a row list with
+        // the grammar rows missing, and every one of them reads as new work the next time the bank
+        // is there. That is exactly what the walker's store showed on 31 December: twelve units
+        // closed with «عمل جديد: ١» on each, every one of them a grammar row that had been in the
+        // unit all along. A unit whose words are not here waits for its record.
+        if (!loaded.has(u.id)) continue;
+        const old = rec[u.id];
+        if (old && old.loaded) continue;
+        if (old && !old.loaded) {
+            // A record written by the build that shipped before this guard: it may be missing rows
+            // the unit already had. Rewritten once, with the day it already carries, because the day
+            // is the fact that mattered. Nothing in the tree adds a row at run time yet, so there is
+            // no genuine new row for this to swallow.
+            const grammar = ((D.grammar || []) as any[]).filter((g: any) => g.unit === u.id).map((g: any) => g.id);
+            const texts = UNIT_TEXTS[u.id] || (UNIT_DIALOGUE[u.id] ? [UNIT_DIALOGUE[u.id]] : []);
+            const keys = rowKeys(u.id, grammar, texts, hasExam(u.id));
+            const rows: Record<string, number> = {};
+            for (const k of keys) rows[k] = 1;
+            if (!closed) closed = { ...rec };
+            closed[u.id] = { day: old.day || dayOf(p as any, u.id), rows, loaded: true };
+            continue;
+        }
         if (!unitFinished(p as any, u.id, ls)) continue;
         const grammar = ((D.grammar || []) as any[]).filter((g: any) => g.unit === u.id).map((g: any) => g.id);
         const texts = UNIT_TEXTS[u.id] || (UNIT_DIALOGUE[u.id] ? [UNIT_DIALOGUE[u.id]] : []);
         const keys = rowKeys(u.id, grammar, texts, hasExam(u.id));
         if (!closed) closed = { ...rec };
         const one = closureFor(closed, u.id, dayOf(p as any, u.id), keys);
-        if (one) closed[u.id] = one;
+        if (one) closed[u.id] = { ...one, loaded: true };
     }
     if (!closed) return p;
     return { ...p, closed } as T;

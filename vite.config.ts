@@ -23,8 +23,14 @@ function preloadFirstFace(): Plugin {
     };
 }
 
-export default defineConfig({
+// The dev seed is a dev-server thing only. It is not enough for its flag to be false in a production
+// build: the seed's strings would still be in the bundle, and a string can be turned on by anyone who can
+// edit the store. The import itself is replaced, so the code and the banner are simply not shipped.
+const SEEDLESS = [{ find: './devseed', replacement: './devseed.stub.ts' }];
+
+export default defineConfig(({ command }) => ({
     base: './',
     plugins: [react(), preloadFirstFace()],
+    resolve: command === 'build' ? { alias: SEEDLESS } : {},
     build: { target: 'es2020', assetsInlineLimit: 0 },
-});
+}));

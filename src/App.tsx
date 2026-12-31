@@ -1172,7 +1172,15 @@ export function App() {
 
                 <h1 className="fm-hello" data-rev style={{ '--d': '280ms' } as any}>لنتعلّم الإنجليزية</h1>
                 <p className="fm-hellosub" data-rev style={{ '--d': '320ms' } as any}>
-                    {doneCount === 0 ? 'ثلاثة دروس اليوم، كل درس ثمانية أسئلة. ابدأ بالأول.' : `أتممت ${lessonNounAcc(doneCount)} من ${fmt(pathLessons.length)}. تابع من حيث توقفت.`}
+                    {/* Two lines about one state, disagreeing: with nothing left open the mission button
+                        was disabled and said «لا شيء متبقٍ» while this line above it told the learner to
+                        continue from where he stopped. The line read first is the one that has to be
+                        right, so it says the same thing the control does. Ahmed, 31 December. */}
+                    {doneCount === 0
+                        ? 'ثلاثة دروس اليوم، كل درس ثمانية أسئلة. ابدأ بالأول.'
+                        : contTarget.kind === 'none'
+                            ? `أتممت ${lessonNounAcc(doneCount)} من ${fmt(pathLessons.length)}. لا شيء متبقٍ.`
+                            : `أتممت ${lessonNounAcc(doneCount)} من ${fmt(pathLessons.length)}. تابع من حيث توقفت.`}
                 </p>
 
                 <StartDay start={p.start || ''} onSet={(d) => commit({ ...p, start: d })} />

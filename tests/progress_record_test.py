@@ -95,6 +95,10 @@ def wiring():
         fails.append('App.tsx: the card count still derives closure instead of reading the record')
     if 'levelUnitIds.filter((u) => isClosed(p.closed, u))' not in app:
         fails.append('App.tsx: the level percentage still counts units by their step records')
+    if 'if (!loaded.has(u.id)) continue;' not in fin:
+        fails.append('finish.ts: a record is written for a unit whose rows cannot be seen yet')
+    if 'old && !old.loaded' not in fin:
+        fails.append('finish.ts: a record written before the guard is not repaired')
     if 'passed.day' not in fin:
         fails.append('finish.ts: a closure repaired from a passed record is not dated the day it passed')
     # The surface: a record nobody can see is half a feature. The line under the mission button is

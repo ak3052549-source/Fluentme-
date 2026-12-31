@@ -26,6 +26,7 @@ fail() { printf 'check_content: %s\n' "$1" >&2; exit 1; }
 TESTS=(
     continue_target_test
     progress_record_test
+    seed_absent_test
     press_continue
     option_shape_test
     id_test

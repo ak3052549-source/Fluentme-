@@ -10,6 +10,7 @@
 import { Progress, dayKey, today } from './progress';
 import { buildLessons } from './Lesson';
 import { D } from './data';
+import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 
 // True in a development build, false in the source that ships. It was a bare `false`,
 // which meant ?seed= silently did nothing anywhere - and a seed that does nothing is how
@@ -172,6 +173,35 @@ export function seedFromUrl(): Progress | null {
     const first = units[0];
     // A level exam being sat, and its fail screen: the two screens a learner
     // judges the exam by. Placed at B2 so the path is on the level being tested.
+    // A unit closed with one row that arrived after it: the state the «جديد» surface exists for. The
+    // record names the rows the unit had the day it closed, and the review is left out of it, so the
+    // review is new work on a unit the learner has already finished - offered, not imposed.
+    if (state === 'newWork') {
+        // Twelve rows newer than their units' closures, which is the count the walker's store showed on
+        // 31 December: one row out of each of the level's units first, so every card carries a marker,
+        // then a second row out of the first units until the total is twelve.
+        const a1 = units.filter((u) => ((D.units || []).find((x: any) => x.id === u) || {}).level === 'A1');
+        let omitted = 0;
+        const closed: Record<string, { day: string; rows: Record<string, number> }> = {};
+        for (const u of a1) {
+            finishUnit(p, u);
+            const keys: string[] = ['W:' + u];
+            const grammar = (D.grammar || []).filter((g: any) => g.unit === u).map((g: any) => g.id);
+            grammar.forEach((g: string) => keys.push(g));
+            keys.push('R:' + u);
+            const texts = UNIT_TEXTS[u] || (UNIT_DIALOGUE[u] ? [UNIT_DIALOGUE[u]] : []);
+            texts.forEach((d: string) => keys.push('D:' + d));
+            keys.push('EXAM');
+            const skip = new Set<string>();
+            if (omitted < 12) { skip.add('R:' + u); omitted++; }
+            if (omitted < 12 && grammar.length) { skip.add(grammar[0]); omitted++; }
+            const rows: Record<string, number> = {};
+            for (const k of keys) if (!skip.has(k)) rows[k] = 1;
+            closed[u] = { day: '2026-12-20', rows };
+        }
+        p.closed = closed;
+        return p;
+    }
     if (state === 'levelExamB2' || state === 'levelExamFailB2') {
         p.placement = 'B2';
         p.placed = true;
