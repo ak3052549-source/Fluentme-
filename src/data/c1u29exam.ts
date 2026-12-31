@@ -106,28 +106,28 @@ export const C1U29_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, who has the rest of the files?",
+        "prompt": "In Listening 2, when did a parliamentary committee ask to see the files?",
         "options": [
-            "A magistrate.",
-            "A committee clerk.",
-            "The ministry."
-        ,
-            "A senator."],
-        "answer": 3,
+            "Early in the spring parliamentary session.",
+            "At the very end of that same calendar year.",
+            "Shortly after the order had been signed.",
+            "Never; nobody ever asked to see them."
+        ],
+        "answer": 0,
         "listenIndex": 2,
-        "why": "\"Some. The rest are with a senator who has not read them.\""
+        "why": "\"In March a parliamentary committee asked to see the files.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what can the state seize?",
+        "prompt": "In Listening 3, what happened to the judge who signed the order?",
         "options": [
-            "The records.",
-            "The court.",
-            "The building.",
-            "The files."
+            "He stepped aside while it was examined.",
+            "He was promoted shortly afterwards.",
+            "He retired at the end of that year.",
+            "He was never named in public."
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"The building, yes. The records belong to the court.\""
+        "why": "\"The judge had to stand down while the complaint was examined.\""
     }
 ];

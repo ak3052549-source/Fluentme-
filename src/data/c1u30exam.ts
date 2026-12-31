@@ -93,41 +93,41 @@ export const C1U30_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, where did the proceeds go?",
+        "prompt": "In Listening 1, how many records does each transaction leave?",
         "options": [
-            "To the bank.",
-            "To the pension fund.",
-            "To the owners.",
-            "To the warehouse."
+            "A pair, one on each side.",
+            "A single entry only.",
+            "Three, one per party.",
+            "None at all."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"We sold the old line in June, and the proceeds paid off the pension gap.\""
+        "why": "\"With the transaction list, because every one of them leaves two records.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, how long did the debt last?",
+        "prompt": "In Listening 2, what did the set-up cost?",
         "options": [
-            "Two years.",
-            "Five years.",
-            "One quarter."
-        ,
-            "Ten years."],
-        "answer": 3,
-        "listenIndex": 2,
-        "why": "\"The boom gave us two good years, and the debt gave us ten.\""
-    },
-    {
-        "kind": "listen",
-        "prompt": "In Listening 3, what did streaming make worthless?",
-        "options": [
-            "The franchise fee paid in March.",
-            "The cargo waiting at the port.",
-            "The discs sitting in the warehouse.",
-            "The genetic patent from abroad."
+            "Roughly twelve months of sales.",
+            "Two full years of profit.",
+            "A single month's takings.",
+            "Nothing; it was all donated."
         ],
-        "answer": 2,
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"About a year of sales, and we paid the set-up in instalments.\""
+    },
+    {
+        "kind": "listen",
+        "prompt": "In Listening 3, who noticed the flavour change first?",
+        "options": [
+            "The regular buyers, within days.",
+            "The people who sold it to us, at once.",
+            "The staff behind the counter.",
+            "Nobody noticed at all."
+        ],
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"Streaming emptied the disc warehouse in a season.\""
+        "why": "\"The subscribers, in about a week.\""
     }
 ];

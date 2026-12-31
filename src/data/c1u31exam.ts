@@ -93,27 +93,27 @@ export const C1U31_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what was the measurement made with?",
+        "prompt": "In Listening 1, how long is the theoretical part?",
         "options": [
-            "A machine built for the study.",
-            "A kit you can buy.",
-            "A borrowed instrument.",
-            "A hospital scanner."
+            "Only a couple of pages.",
+            "A single short paragraph.",
+            "Ten pages, with figures.",
+            "It is not written down."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"They measured gravity with a kit you can buy.\""
+        "why": "\"That the force is constant. The theoretical part is three pages.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, how did the samples travel?",
+        "prompt": "In Listening 2, how many samples did not arrive?",
         "options": [
-            "By road.",
-            "By sea.",
-            "They never travelled."
-        ,
-            "By jet."],
-        "answer": 3,
+            "A pair of them went missing.",
+            "None; the batch was complete.",
+            "Half the batch was lost.",
+            "Three, according to the notes."
+        ],
+        "answer": 0,
         "listenIndex": 2,
         "why": "\"By jet, and two of them did not arrive.\""
     },
