@@ -95,7 +95,7 @@ export const C1U31_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how long is the theoretical part?",
         "options": [
-            "Only a couple of pages.",
+            "Three pages in all.",
             "A single short paragraph.",
             "Ten pages, with figures.",
             "It is not written down."

@@ -95,7 +95,7 @@ export const C1U34_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, where did the career start?",
         "options": [
-            "Behind the scenes in a store room.",
+            "In a stockroom.",
             "At the head of a large company.",
             "Travelling with the sales team.",
             "In a bank, at a desk."

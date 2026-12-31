@@ -72,7 +72,7 @@ export const C1U33_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what will the family not sell?",
         "options": [
-            "The old house, at any price.",
+            "The old house.",
             "The land surrounding it.",
             "A page from the archive.",
             "Nothing; they sold it all."

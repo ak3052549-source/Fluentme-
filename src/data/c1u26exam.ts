@@ -95,10 +95,10 @@ export const C1U26_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how many readings does the speaker count in the end?",
         "options": [
-            "Three, and most are theirs.",
-            "Two, one for each side.",
-            "Four, one per clause.",
-            "None that agree."
+            "Three, and most of them are ours.",
+            "Two of the three, one for each side.",
+            "Four, one for every clause in turn.",
+            "None that anyone would accept."
         ],
         "answer": 0,
         "listenIndex": 1,

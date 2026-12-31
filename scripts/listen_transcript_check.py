@@ -13,8 +13,16 @@ contain this", and the two are not the same claim.
 The transcript is the recogniser's, cached under docs/asr-listen/, generated and not committed. The
 script is the dialogue the clip was synthesised from, read from the unit's *_dialogues.ts.
 
-What it cannot conclude: it reads the clip against the script and, on the keyed option, against the
-reveal quote. It never compares a distractor with the clip, so a wrong option the clip also supports is
+What it cannot conclude, and this is the sentence to read before acting on a flag: it compares
+vocabulary, so it flags every paraphrase - a keyed option that says the same thing in other words is
+reported, and that is not a fault. It cannot tell a paraphrase from an invention, because to a word
+comparison the two look identical. What it can settle is a stated fact: a number, a month, a name, an
+actor, a place or a cause that the keyed option carries and the clip does not. A flag is a question to put
+to the clip, not a finding. 31 December: the C1 pass reported 53 keyed options and the reading found nine
+that stated something the clip did not - two numbers, one count, six additions of detail - and forty-four
+that were the same fact in other words.
+
+It also reads the clip against the script and, on the keyed option, against the reveal quote. It never compares a distractor with the clip, so a wrong option the clip also supports is
 invisible here - the shape the 28 December reading was looking for. A green run is not a clean bill on
 two defensible answers; that needs a reading, and docs/known-issues.md records what the reading found.
 

@@ -95,10 +95,10 @@ export const C1U30_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how many records does each transaction leave?",
         "options": [
-            "A pair, one on each side.",
-            "A single entry only.",
-            "Three, one per party.",
-            "None at all."
+            "Two records, one for each side of it.",
+            "A single entry, with no copy kept.",
+            "Three, one for every party involved.",
+            "None at all, in this accounting."
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -121,7 +121,7 @@ export const C1U30_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, who noticed the flavour change first?",
         "options": [
-            "The regular buyers, within days.",
+            "The paying readers, in about a week.",
             "The people who sold it to us, at once.",
             "The staff behind the counter.",
             "Nobody noticed at all."

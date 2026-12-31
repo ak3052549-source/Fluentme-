@@ -148,7 +148,7 @@ export const C1U32_EXAM = [
             "The interview given in March.",
             "The letter from the lawyer."
         ,
-            "The trailer for the next part."],
+            "The trailer."],
         "answer": 3,
         "listenIndex": 2,
         "why": "\"No, and the trailer repeats the same mistake.\""
@@ -159,7 +159,7 @@ export const C1U32_EXAM = [
         "options": [
             "A printed apology.",
             "A second interview.",
-            "A share of the advertising.",
+            "A share.",
             "The name of the source."
         ],
         "answer": 2,
