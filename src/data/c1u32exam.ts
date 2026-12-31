@@ -129,29 +129,29 @@ export const C1U32_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, who wants paying for the clip?",
+        "prompt": "In Listening 1, how long did her debut last?",
         "options": [
-            "The theatre that hosted it.",
-            "The person who filmed it.",
-            "The paper that printed it.",
-            "A security recording."
+            "Four minutes.",
+            "Two hours.",
+            "Nine weeks.",
+            "One evening."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"The footage is from a phone in row three, and its owner wants paying.\""
+        "why": "\"Her debut lasted four minutes, and there was no camera in the room.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what repeated the wrong street name?",
+        "prompt": "In Listening 2, how long did the serial run?",
         "options": [
-            "The correction printed on Sunday.",
-            "The interview given in March.",
-            "The letter from the lawyer."
-        ,
-            "The trailer."],
-        "answer": 3,
+            "Two weeks.",
+            "Nine weeks.",
+            "One month.",
+            "A year."
+        ],
+        "answer": 1,
         "listenIndex": 2,
-        "why": "\"No, and the trailer repeats the same mistake.\""
+        "why": "\"The serial went out in parts over nine weeks, and the last part explains nothing.\""
     },
     {
         "kind": "listen",

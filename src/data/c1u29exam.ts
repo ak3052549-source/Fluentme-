@@ -93,16 +93,16 @@ export const C1U29_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, when did the prosecutor withdraw the charge?",
+        "prompt": "In Listening 1, when does the defence say the addiction began?",
         "options": [
-            "After the hearing had ended for the day.",
-            "Before he answered the question.",
-            "On the second day of the hearings.",
-            "When the hearing had already ended."
+            "Before the injury.",
+            "While he was in custody.",
+            "After the injury.",
+            "After the acid was tested."
         ],
-        "answer": 1,
+        "answer": 2,
         "listenIndex": 1,
-        "why": "\"The prosecutor withdrew the charge before he answered.\""
+        "why": "\"The addiction, which the defence says began after the injury.\""
     },
     {
         "kind": "listen",
