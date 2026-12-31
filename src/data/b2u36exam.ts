@@ -166,7 +166,7 @@ export const B2U36_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, how long did the operator keep the line open?",
         "options": [
-            "Just under a quarter of an hour.",
+            "Under a quarter of an hour.",
             "A couple of minutes, no more.",
             "Half an hour, or slightly longer.",
             "Nobody kept it open at all."

@@ -140,7 +140,7 @@ export const B2U9_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, who does the rule about the codes come from?",
         "options": [
-            "The office that runs the building.",
+            "The administration.",
             "The previous holder of the post.",
             "The manager at the depot.",
             "Nobody; it is only a habit."

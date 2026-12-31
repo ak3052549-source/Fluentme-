@@ -152,7 +152,7 @@ export const B2U8_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, where is the second copy of the register put?",
         "options": [
-            "By the north entrance, at the side of the hall.",
+            "At the north door.",
             "On the front row of seats kept for the guests.",
             "At the table where the speakers are sitting.",
             "It is not moved anywhere in the room at all."
