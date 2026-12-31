@@ -119,15 +119,15 @@ export const C1U22_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, which figure can be trusted?",
+        "prompt": "In Listening 3, where did the stimulus stop?",
         "options": [
-            "The ministry's own table.",
-            "The governor's figure.",
-            "A figure measured outside.",
-            "The one in the title."
+            "At the workshops.",
+            "At the ministry.",
+            "At the treasury.",
+            "At the branch."
         ],
-        "answer": 2,
+        "answer": 3,
         "listenIndex": 3,
-        "why": "\"The one an outside body measured, and there is exactly one.\""
+        "why": "\"The stimulus went to the banks and stopped at the branch, so the workshops never saw it.\""
     }
 ];

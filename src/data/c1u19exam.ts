@@ -142,16 +142,16 @@ export const C1U19_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what is the only condition that reopens the decision?",
+        "prompt": "In Listening 2, what does the speaker say about an appeal after this stage?",
         "options": [
-            "A second supplier on the same terms.",
-            "A new board and a new chair.",
-            "A longer suspension of the rule."
-        ,
-            "Another audit turning up the same fault."],
-        "answer": 3,
+            "It goes to the board.",
+            "It is heard by the second office.",
+            "There is none after this stage.",
+            "It must be filed within a month."
+        ],
+        "answer": 2,
         "listenIndex": 2,
-        "why": "\"The condition is one line: a second audit finding the same fault.\""
+        "why": "\"There is no appeal after this stage because it is terminal.\""
     },
     {
         "kind": "listen",

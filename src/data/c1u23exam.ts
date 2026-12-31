@@ -155,15 +155,15 @@ export const C1U23_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what did the mosque keep?",
+        "prompt": "In Listening 3, what carried the recipe through?",
         "options": [
-            "Its loudspeaker.",
-            "Its roof.",
-            "Its courtyard.",
-            "Its name."
+            "A book kept behind glass.",
+            "The voice, not a book.",
+            "A rented hall.",
+            "The newspaper photograph."
         ],
-        "answer": 2,
+        "answer": 1,
         "listenIndex": 3,
-        "why": "\"The mosque held on to its courtyard, and the loudspeaker went up into the minaret.\""
+        "why": "\"The recipe survived because it was passed down by voice, not by book.\""
     }
 ];
