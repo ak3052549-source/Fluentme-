@@ -129,16 +129,16 @@ export const C1U23_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, where was worship held?",
+        "prompt": "In Listening 1, what decided when the year began?",
         "options": [
-            "In the mosque.",
-            "In the courtyard.",
-            "In the school.",
-            "In the hall."
+            "The gathering in of the crop.",
+            "The printed almanac of the town.",
+            "The elders, sitting together.",
+            "The first heavy rainfall."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"Worship was in the courtyard, and the whole street could hear it.\""
+        "why": "\"The harvest decided that, not the calendar.\""
     },
     {
         "kind": "listen",

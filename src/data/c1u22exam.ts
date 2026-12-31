@@ -93,29 +93,29 @@ export const C1U22_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, how many targets did the presidency publish?",
+        "prompt": "In Listening 1, when did the legislation for two targets arrive?",
         "options": [
-            "Two.",
-            "Nine.",
-            "Three.",
-            "Five."
+            "Two years afterwards, not before.",
+            "The same month, promptly.",
+            "Four years afterwards, at last.",
+            "It never arrived at all."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"The presidency published nine targets in its first month.\""
+        "why": "\"Nine targets, and the legislation for two of them arrived two years later.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, where was the poll taken?",
+        "prompt": "In Listening 2, what does the methodology get?",
         "options": [
-            "In every district.",
-            "At the ministry.",
-            "In the provincial hospital.",
-            "In the two wealthiest streets."
+            "A brief note at the bottom.",
+            "A whole page of detail.",
+            "Nothing at all.",
+            "A named author."
         ],
-        "answer": 3,
+        "answer": 0,
         "listenIndex": 2,
-        "why": "\"In the two wealthiest streets, and the annex does not say which they were.\""
+        "why": "\"Their methodology gets a footnote; the sample gets nothing.\""
     },
     {
         "kind": "listen",

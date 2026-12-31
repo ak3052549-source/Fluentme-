@@ -129,16 +129,16 @@ export const C1U21_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the film sell first?",
+        "prompt": "In Listening 1, what does the leaflet boast?",
         "options": [
-            "A price.",
-            "A feeling.",
-            "A warranty.",
-            "A date."
+            "A single finding, from a tiny trial.",
+            "Three findings, from two trials.",
+            "No evidence at all.",
+            "A regulator's approval."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"It sells a feeling first: the imagery is all sunlight and a family at a table.\""
+        "why": "\"Then the leaflet boasts one result, and one small study produced it.\""
     },
     {
         "kind": "listen",
@@ -155,15 +155,15 @@ export const C1U21_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, where does the speaker look for the wording?",
+        "prompt": "In Listening 3, what tells you who owns the name?",
         "options": [
-            "The shop's website.",
-            "The newspaper's archive.",
-            "The regulator's register.",
-            "The brand's own page."
+            "The registration mark.",
+            "The public records office.",
+            "The shop's own label.",
+            "The printed price."
         ],
-        "answer": 2,
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"Third, I go to the regulator's register and search the wording.\""
+        "why": "\"And the trademark tells you who owns the name, not who checked the claim.\""
     }
 ];

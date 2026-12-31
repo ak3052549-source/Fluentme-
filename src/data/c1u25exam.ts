@@ -93,29 +93,29 @@ export const C1U25_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the book show disappearing?",
+        "prompt": "In Listening 1, how is the book built?",
         "options": [
-            "A village.",
-            "A trade.",
-            "A family.",
-            "A language."
+            "Four parts, one for each quarter of the year.",
+            "Two equal halves, split across the year.",
+            "Twelve short chapters, one per month.",
+            "One long unbroken chapter with no divisions."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"It shows a trade disappearing, and it refuses to mourn it.\""
+        "why": "\"The composition is simple: four chapters, four seasons, one voice.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, which part of the book is the weakest thread?",
+        "prompt": "In Listening 2, what is wrong with the opening?",
         "options": [
-            "The fire chapter.",
-            "The conclusion.",
-            "The opening."
-        ,
-            "The romance."],
-        "answer": 3,
+            "It feels rushed at the start.",
+            "It is far too long.",
+            "It repeats the ending.",
+            "It names too many people."
+        ],
+        "answer": 0,
         "listenIndex": 2,
-        "why": "\"A romance, and it is the weakest thread in it. The book keeps its own fantasy: a market that corrects itself with nobody watching.\""
+        "why": "\"The opening is crude: two pages of scene-setting written in a hurry.\""
     },
     {
         "kind": "listen",
