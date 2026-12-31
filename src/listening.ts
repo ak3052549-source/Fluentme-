@@ -1703,7 +1703,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D50: [
         { q: "What do you want to return?", options: ["a jacket", "a shirt", "a coat", "a belt"], answer: 0, why: "\"I'd like to return this jacket.\"" },
-        { q: "What do you have with you?", options: ["the receipt", "the warranty", "the label", "the basket"], answer: 0, why: "\"Do you have the receipt?\"" },
+        { q: "What do you have with you?", options: ["the receipt", "the warranty", "the label", "the basket"], answer: 0, why: "The shop asks \"Do you have the receipt?\" and the customer answers \"Yes, here it is.\"" },
         { q: "What do you want instead of a refund?", options: ["an exchange", "your money back", "a discount", "a new receipt"], answer: 0, why: "\"Can I exchange it for a larger one?\"" },
         { q: "What are the wool ones like?", options: ["better quality", "cheaper", "smaller", "on offer"], answer: 0, why: "\"they are better quality\"" },
         { q: "Why can't you choose?", options: ["there are two brands", "there are no sizes", "the store is closed", "the queue is long"], answer: 0, why: "\"I can't choose between the two brands.\"" },
@@ -1734,7 +1734,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Which room does the guest want?", options: ["a double", "a single", "two singles", "a family room"], answer: 0, why: "\"A double, please.\"" },
         { q: "Is a room free tonight?", options: ["yes, one room", "no, the hotel is full", "only tomorrow", "only next week"], answer: 0, why: "\"Yes, one room is free.\"" },
         { q: "Where is the lift?", options: ["behind him, next to the stairs", "in front of the desk", "in the room", "outside the hotel"], answer: 0, why: "\"Behind you, next to the stairs.\"" },
-        { q: "What is in the room?", options: ["towels, soap, a pillow, a blanket and a sheet", "only towels", "nothing", "a television"], answer: 0, why: "\"Are there towels and soap in the room?\"" },
+        { q: "What is in the room?", options: ["towels, soap, a pillow, a blanket and a sheet", "only towels", "nothing", "a television"], answer: 0, why: "The receptionist answers \"Yes, and a pillow, a blanket and a clean sheet.\"" },
     ],
     D55: [
         { q: "How many nights is the booking for?", options: ["two", "one", "three", "four"], answer: 0, why: "\"Yes, for two nights.\"" },
@@ -1977,7 +1977,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D92: [
         { q: "How long had the shop been open?", options: ["two weeks", "two months", "four months", "a year"], answer: 0, why: "\"The shop had been open for two weeks when the road closed.\"" },
         { q: "Why could customers not reach it?", options: ["the road was closed", "the door was locked", "the stock was gone", "the rent was high"], answer: 0, why: "\"The path to the door was blocked.\"" },
-        { q: "What was the bigger difficulty?", options: ["the money", "the rent", "the road", "the brother"], answer: 0, why: "\"The rent was the smaller difficulty.\"" },
+        { q: "What was the bigger difficulty?", options: ["the money", "the rent", "the road", "the brother"], answer: 0, why: "\"We had ordered stock for three months.\" and \"The rent was the smaller difficulty.\"" },
         { q: "What does he intend to do?", options: ["pay the debt and start smaller", "open on the corner", "sell the garage", "borrow from the bank"], answer: 0, why: "\"To pay the debt and start again smaller.\"" },
     ],
     D129: [
