@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Every listen item, against the transcript of the clip it plays.
+
+C2 unit 17's first listen item asked what the runoff did and keyed the option "It dated the survey
+to June, not to March." The clip does not contain March. A reader found it by ear, and a transcript
+the reader took by hand missed the line that shows it - "You cannot date it to a season" - so for an
+hour the app was blamed for a fault of the transcript. This prints, for each listen item, the
+transcript it used beside the shipped script, and names every script line the transcript does not
+carry. That is the difference between "the audio does not say this" and "my transcript does not
+contain this", and the two are not the same claim.
+
+The transcript is the recogniser's, cached under docs/asr-listen/, generated and not committed. The
+script is the dialogue the clip was synthesised from, read from the unit's *_dialogues.ts.
+
+What it cannot conclude: it compares words, not meaning. A line whose words come back in a different
+order, or with a word split across a segment, can be flagged although the clip says it. A flagged
+line is a question to put to the clip, not a finding about the audio - and a clip the pass has not
+transcribed is reported as untranscribed, never as clean.
+
+Run:
+  python3 scripts/listen_transcript_check.py --unit c2u17
+  python3 scripts/listen_transcript_check.py --level C2 --minutes 20
+"""
+import glob
+import io
+import json
+import os
+import re
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'src', 'data')
+LISTEN = os.path.join(ROOT, 'src', 'assets', 'listen')
+CACHE = os.path.join(ROOT, 'docs', 'asr-listen')
+LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+STOP = {'the', 'a', 'an', 'and', 'or', 'of', 'to', 'in', 'on', 'at', 'is', 'are', 'was', 'were',
+        'it', 'its', 'that', 'this', 'be', 'been', 'as', 'for', 'with', 'by', 'not', 'we', 'you',
+        'i', 'he', 'she', 'they', 'my', 'your', 'his', 'her', 'their', 'but', 'so', 'if', 'do',
+        'does', 'did', 'has', 'have', 'had', 'will', 'would', 'can', 'could', 'there', 'from'}
+
+
+def load_array(path, key=None):
+    text = io.open(path, encoding='utf-8').read()
+    pat = (key + r'[^=]*=\s*\[') if key else r'=\s*\['
+    m = re.search(pat, text)
+    if not m:
+        return []
+    i = text.index('[', m.start())
+    depth, j, in_s, esc = 0, i, False, False
+    while j < len(text):
+        c = text[j]
+        if in_s:
+            if esc:
+                esc = False
+            elif c == '\\':
+                esc = True
+            elif c == '"':
+                in_s = False
+        else:
+            if c == '"':
+                in_s = True
+            elif c == '[':
+                depth += 1
+            elif c == ']':
+                depth -= 1
+                if depth == 0:
+                    break
+        j += 1
+    try:
+        return json.loads(text[i:j + 1])
+    except ValueError:
+        return []
+
+
+def words(s):
+    return [w for w in re.sub(r'[^a-z0-9 ]', ' ', str(s or '').lower()).split()]
+
+
+def content(s):
+    return [w for w in words(s) if w not in STOP and len(w) > 1]
+
+
+def dialogues_by_unit():
+    out = {}
+    for path in sorted(glob.glob(os.path.join(DATA, '*dialogues.ts'))):
+        unit = re.sub(r'dialogues\.ts$', '', os.path.basename(path)).upper()
+        for d in load_array(path):
+            if isinstance(d, dict) and d.get('id'):
+                out.setdefault(unit, []).append(d)
+    return out
+
+
+_MODEL = None
+
+
+def model():
+    global _MODEL
+    if _MODEL is None:
+        from faster_whisper import WhisperModel
+        name = os.environ.get('FLUENTME_ASR_MODEL') or 'base.en'
+        _MODEL = WhisperModel(name, device='cpu', compute_type='int8',
+                              download_root='/downloads/asr-models')
+    return _MODEL
+
+
+def transcript(dialogue_id):
+    """The recogniser's reading of the clip, cached. Returns (text, model name, was_cached)."""
+    os.makedirs(CACHE, exist_ok=True)
+    path = os.path.join(CACHE, dialogue_id + '.json')
+    name = os.environ.get('FLUENTME_ASR_MODEL') or 'base.en'
+    if os.path.exists(path):
+        try:
+            d = json.load(io.open(path, encoding='utf-8'))
+            if d.get('model') == name and d.get('text'):
+                return d['text'], name, True
+        except ValueError:
+            pass
+    clip = os.path.join(LISTEN, dialogue_id + '.mp3')
+    if not os.path.exists(clip):
+        return None, name, False
+    segs, _ = model().transcribe(clip, language='en', beam_size=5)
+    text = ' '.join(s.text for s in segs).strip()
+    io.open(path, 'w', encoding='utf-8').write(json.dumps({'model': name, 'text': text}, ensure_ascii=False))
+    return text, name, False
+
+
+def main():
+    unit_filter = None
+    level_filter = None
+    minutes = None
+    for i, a in enumerate(sys.argv[1:]):
+        if a == '--unit' and i + 2 <= len(sys.argv) - 1:
+            unit_filter = sys.argv[i + 2].upper()
+        if a == '--level' and i + 2 <= len(sys.argv) - 1:
+            level_filter = sys.argv[i + 2].upper()
+        if a == '--minutes' and i + 2 <= len(sys.argv) - 1:
+            minutes = float(sys.argv[i + 2])
+    deadline = time.time() + minutes * 60 if minutes else None
+    texts = dialogues_by_unit()
+    exams = [p for p in sorted(glob.glob(os.path.join(DATA, '*exam.ts')))
+             if 'levelexam' not in os.path.basename(p)]
+    cov = {}
+    flagged = []
+    untranscribed = []
+    for path in exams:
+        unit = re.sub(r'exam\.ts$', '', os.path.basename(path)).upper()
+        level = unit[:2] if unit[:2] in LEVELS else 'A1'
+        if unit_filter and unit != unit_filter:
+            continue
+        if level_filter and level != level_filter:
+            continue
+        items = [it for it in load_array(path) if isinstance(it, dict) and it.get('kind') == 'listen']
+        for n, it in enumerate(load_array(path), 1):
+            if not isinstance(it, dict) or it.get('kind') != 'listen':
+                continue
+            idx = it.get('listenIndex')
+            did = it.get('audioId') or (texts.get(unit) or [None] * idx)[(idx or 1) - 1]
+            did = did.get('id') if isinstance(did, dict) else did
+            if not did:
+                continue
+            c = cov.setdefault(level, {'items': 0, 'transcribed': 0, 'not': 0, 'clips': set()})
+            c['items'] += 1
+            c['clips'].add(did)
+            if deadline and time.time() > deadline:
+                c['not'] += 1
+                untranscribed.append((unit, n, did, 'run time ran out before this clip'))
+                continue
+            text, name, cached = transcript(did)
+            if text is None:
+                c['not'] += 1
+                untranscribed.append((unit, n, did, 'no clip file at src/assets/listen/%s.mp3' % did))
+                continue
+            c['transcribed'] += 1
+            script = ' '.join(l.get('en', '') for l in (texts.get(unit) or []) if isinstance(l, dict)
+                              and l.get('id') == did for l in [l])
+            # The dialogue's lines: find the dialogue object once.
+            dlg = next((d for d in (texts.get(unit) or []) if d.get('id') == did), None)
+            lines = [l.get('en', '') for l in (dlg or {}).get('lines', []) if isinstance(l, dict)]
+            heard = set(words(text))
+            missing = []
+            for ln in lines:
+                cw = content(ln)
+                if not cw:
+                    continue
+                share = sum(1 for w in cw if w in heard) / float(len(cw))
+                if share < 0.8:
+                    missing.append((ln, share))
+            keyed = (it.get('options') or [''])[int(it.get('answer') or 0)]
+            print('%s item %d (%s, %s%s)' % (unit, n, did, name, ', cached' if cached else ''))
+            print('  keyed option: %s' % keyed)
+            if missing:
+                print('  script lines the transcript does not carry: %d of %d' % (len(missing), len(lines)))
+                for ln, share in missing:
+                    print('    %.0f%% of its words: %s' % (share * 100, ln))
+                flagged.append((unit, n, did, len(missing), len(lines), missing))
+            else:
+                print('  every script line is in the transcript (%d lines)' % len(lines))
+            print('  transcript: %s' % text[:400])
+            print()
+    print('--- coverage')
+    for level in LEVELS:
+        c = cov.get(level)
+        if not c:
+            continue
+        print('  %s: %d listen item(s) over %d clip(s); %d transcribed, %d not'
+              % (level, c['items'], len(c['clips']), c['transcribed'], c['not']))
+    print('  clips transcribed: %d; clips not transcribed: %d' % (
+        sum(c['transcribed'] for c in cov.values()), sum(c['not'] for c in cov.values())))
+    print()
+    print('items with a script line the transcript does not carry: %d' % len(flagged))
+    if untranscribed:
+        print('not transcribed, so nothing is claimed about them: %d' % len(untranscribed))
+        for u, n, did, why in untranscribed[:20]:
+            print('  %s item %d (%s): %s' % (u, n, did, why))
+    if untranscribed:
+        print('refusing a verdict on these: a clip that was not transcribed is not a clean clip')
+    else:
+        print('every listen item in scope was transcribed')
+
+
+if __name__ == '__main__':
+    main()

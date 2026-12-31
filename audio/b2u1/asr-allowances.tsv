@@ -1,4 +1,0 @@
-unit	clip	expected	heard	phonemes	why
-B2U1	B2U1-20-natural.mp3	thewordissetback	thewordissetback	word split or stress only, 0 phoneme(s): 'sˈɛtbæk' vs 'sˈɛt bˈæk'	word; notation; the recogniser, not the voice
-B2U1	B2U1-20-slow.mp3	thewordissetback	thewordissetback	word split or stress only, 0 phoneme(s): 'sˈɛtbæk' vs 'sˈɛt bˈæk'	word; notation; the recogniser, not the voice
-B2U1	B2U1S-28-sentence.mp3	couldyouchecktheroomsavailabilityforfridayafternoon	couldyouchecktheroomsavailabilityforfridayafternoon	words 5-6 joined: 'ɹˈuːm' + 'ɪz' vs 'ɹˈuːmz', 1 phoneme(s)	word; notation; the recogniser, not the voice
