@@ -60,8 +60,19 @@ def main():
     ap.add_argument('--minutes', type=float, default=2.0)
     ap.add_argument('--unit')
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--from-ledger', action='store_true',
+                    help='compare against the ledger text instead of the authored cards (do not)')
     a = ap.parse_args()
     deadline = time.time() + a.minutes * 60
+    # What each clip should say comes from the authored cards, not from the ledger: a ledger row can hold
+    # the right sha256 beside the wrong sentence (C2U6S-1 did), and every comparison made against it was a
+    # comparison with a sentence the app does not use.
+    src = {}
+    if not a.from_ledger:
+        try:
+            src = json.load(io.open(os.path.join(ROOT, 'docs', 'audio-source-texts.json'), encoding='utf-8'))
+        except ValueError:
+            raise SystemExit('docs/audio-source-texts.json is unreadable - run scripts/audio_source_texts.py')
     have = done()
     # done() keys by the first column, which is the unit in upper case; units() lists directories in lower
     # case. Comparing them directly meant every unit looked unfinished and the sweep re-compared the same
@@ -94,7 +105,8 @@ def main():
                 break
             if name in already:
                 continue
-            text = info['text']
+            want = (src.get(unit.upper()) or {}).get(name) or (src.get('_dialogues') or {}).get(name)
+            text = want if want is not None else info['text']
             path = V._bare_path(d, name) if info['slot'] in ('natural', 'slow') else V._audio_for(d, name, info)
             if not os.path.exists(path):
                 un += 1
@@ -108,12 +120,28 @@ def main():
             if not voice:
                 un += 1
                 row = (name, text, 'uncompared', 0.0, 'no recorded voice for this clip', 0.0)
+            elif want is not None and info['text'] != want:
+                # The card says one thing and the clip was generated from another. Its phonemes are for the
+                # older line too, so synthesising them proves nothing: the clip is stale whatever it sounds
+                # like. This is the C2U6 case, and the ledger's text field is what used to hide it.
+                row = (name, text, 'DIFFERS', 0.0,
+                       'the card says %r, the clip was generated from %r' % (want, info['text']), 0.0)
+                bad.append(name)
             else:
                 phon = V._word_phonemes(d, name) if info['slot'] in ('natural', 'slow') else None
                 ok, corr, why = V.same_as_synthesis(path, text, name, voice=voice, speed=speed, phonemes=phon)
                 lc = V.LAST_COMPARE
                 ratio = (lc.get('clip', 0) / float(lc.get('fresh') or 1)) if lc.get('fresh') else 0.0
-                if not ok and info['slot'] not in ('natural', 'slow') and abs(ratio - 1.0) < 0.03:
+                if info['slot'] not in ('natural', 'slow'):
+                    # A sentence or dialogue clip is not judged by this comparison at all. The generator
+                    # pads and trims them, so a fresh take is a few per cent shorter and the sample-by-
+                    # sample correlation collapses: eight clips flagged at 0.000 and length ratios of
+                    # 0.95-0.97 read their card sentence exactly when transcribed. Sentences are judged by
+                    # the ASR pass, which reads them; this sweep covers word clips.
+                    un += 1
+                    row = (name, text, 'uncompared', corr, 'sentence clip: the comparison does not survive '
+                           "the generator's padding, so the ASR pass judges it", ratio)
+                elif not ok and abs(ratio - 1.0) < 0.03:
                     # A sentence clip carries the generator's own lead-in and tail, so a fresh take is a
                     # few tens of milliseconds shorter and the correlation does not survive it: B2U10S-1 is
                     # 64 ms longer than a fresh take and correlates at 0.13 while saying the same words.
