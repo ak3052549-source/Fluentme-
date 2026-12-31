@@ -96,7 +96,7 @@ export const C2U2_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what did the report leave out?",
         "options": [
-            "The assault and the harassment before it.",
+            "The name, and the earlier harassment.",
             "The date of the meeting that was called.",
             "The name of the committee that sat on it.",
             "The camera in the corridor outside."
