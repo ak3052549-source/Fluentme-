@@ -108,28 +108,28 @@ export const C1U16_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what failed because nobody knew who owned the file?",
+        "prompt": "In Listening 2, what did the audit do?",
         "options": [
-            "The review.",
-            "The meeting.",
-            "The proposal."
-        ,
-            "The delegation."],
-        "answer": 3,
-        "listenIndex": 2,
-        "why": "\"Delegation broke down over one question: who owned the file.\""
+            "It finished ahead of schedule.",
+            "It ran a month late.",
+            "It was never completed.",
+            "It was handed to another team."
+        ],
+        "answer": 0,
+        "listenIndex": 1,
+        "why": "\"The audit closed a week early, and willingness is what did it.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, how many sentences does the page have?",
+        "prompt": "In Listening 3, when did productivity improve?",
         "options": [
-            "One.",
-            "Two.",
-            "Three.",
-            "Five."
+            "During June, and not July.",
+            "In July, after a slow June.",
+            "It never improved at all.",
+            "In both months equally."
         ],
-        "answer": 2,
-        "listenIndex": 3,
-        "why": "\"One page, three sentences, and no adjective without a meaningful example beside it.\""
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"Productivity improved in June and not in July; side by side the contrast is stark.\""
     }
 ];

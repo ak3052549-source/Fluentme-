@@ -95,41 +95,41 @@ export const C1U28_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what did the blast do?",
+        "prompt": "In Listening 1, how many cars did the blast hit?",
         "options": [
-            "It broke the back door.",
-            "It took the roof off.",
-            "It crushed a car.",
-            "It shattered the glass."
+            "Just one, of the two there.",
+            "Both of them, badly.",
+            "None at all that day.",
+            "Three, all parked nearby."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"The blast took the roof off and left the walls.\""
+        "why": "\"It crushed one car and missed another.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, where did the families shelter?",
+        "prompt": "In Listening 2, which did more damage, the wind or the water?",
         "options": [
-            "In a school.",
-            "In a tunnel.",
-            "In a truck."
-        ,
-            "In a cave."],
-        "answer": 3,
+            "Flooding, and not the gale.",
+            "The wind, by a wide margin.",
+            "Neither; the ground gave way.",
+            "Both equally, in one night."
+        ],
+        "answer": 0,
         "listenIndex": 2,
-        "why": "\"Into a cave, for two nights, with the animals.\""
+        "why": "\"The water. The wildfire came first, but the water did the damage.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what was the rebuilding short of the first time?",
+        "prompt": "In Listening 3, why was the aid held back?",
         "options": [
-            "a signature",
-            "money",
-            "staff",
-            "time"
+            "An unnamed rule no one would change.",
+            "A document nobody could produce.",
+            "A meeting that never happened.",
+            "A shortfall in the budget."
         ],
         "answer": 0,
         "listenIndex": 3,
-        "why": "\"For lack of a signature, and then for lack of a meeting.\""
+        "why": "\"Because of a rule nobody could name and nobody would change.\""
     }
 ];

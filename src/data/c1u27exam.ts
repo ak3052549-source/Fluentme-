@@ -93,41 +93,39 @@ export const C1U27_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what do new joiners enrol in?",
+        "prompt": "In Listening 1, who decides the big things?",
         "options": [
-            "One long course.",
-            "Two short courses.",
-            "A weekly call.",
-            "A written exam."
-        ],
-        "answer": 1,
+            "The person running the team.",
+            "A form signed by the manager.",
+            "The newest joiner on the team.",
+            "The joiners, all together."],
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"New joiners enrol in two short courses in their first month.\""
+        "why": "\"The big ones come to me, with a note of encouragement attached.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, how many loops are open?",
+        "prompt": "In Listening 2, how many loops need people from outside?",
         "options": [
-            "Four.",
-            "Two.",
-            "None."
-        ,
-            "Nine."],
-        "answer": 3,
+            "Four of the nine.",
+            "Two, before Friday.",
+            "All nine of them.",
+            "None; they are internal."
+        ],
+        "answer": 0,
         "listenIndex": 2,
         "why": "\"Nine in all. And four of them need people brought in from outside.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what is the brake on the team?",
+        "prompt": "In Listening 3, when will the team hear from the speaker?",
         "options": [
-            "A meeting nobody attends.",
-            "A file nobody owns.",
-            "A question nobody answers.",
-            "A call nobody chairs."
-        ],
-        "answer": 2,
+            "By early evening, whatever happens.",
+            "Only when there is real news.",
+            "After the Monday meeting ends.",
+            "At the end of the working week."],
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"The brake on this team is a question nobody answers.\""
+        "why": "\"You will hear from me by six, even if I have nothing.\""
     }
 ];

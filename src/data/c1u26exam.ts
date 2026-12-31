@@ -93,41 +93,40 @@ export const C1U26_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what decides the reading of the two dates?",
+        "prompt": "In Listening 1, how many readings does the speaker count in the end?",
         "options": [
-            "One signature.",
-            "One dot.",
-            "One arrow.",
-            "One clerk."
+            "Three, and most are theirs.",
+            "Two, one for each side.",
+            "Four, one per clause.",
+            "None that agree."
         ],
-        "answer": 1,
+        "answer": 0,
         "listenIndex": 1,
-        "why": "\"One dot decides it: 1.5 becomes 15, and the price changes with it.\""
+        "why": "\"So we have three readings, and two of them are ours.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what did a single comma do?",
+        "prompt": "In Listening 2, how many days of rent does the strange result give?",
         "options": [
-            "It added a second annex.",
-            "It changed the delivery date.",
-            "It removed a signature."
-        ,
-            "It corrupted the whole paragraph."],
-        "answer": 3,
-        "listenIndex": 2,
-        "why": "\"Yes, and one comma corrupted the whole paragraph that the arrow points to.\""
-    },
-    {
-        "kind": "listen",
-        "prompt": "In Listening 3, what was the second casualty?",
-        "options": [
-            "The schedule.",
-            "The deposit.",
-            "Trust.",
-            "The annex."
+            "Four, and nobody stays.",
+            "A full month of rent.",
+            "Two days, unpaid.",
+            "Nothing at all."
         ],
-        "answer": 2,
+        "answer": 0,
+        "listenIndex": 2,
+        "why": "\"Which gives a bizarre result: four days of rent for nobody.\""
+    },
+    {
+        "kind": "listen",
+        "prompt": "In Listening 3, who is left to turn the figures into dollars?",
+        "options": [
+            "The last person to read it.",
+            "The accountant, alone and late.",
+            "The dealer who signed first.",
+            "Nobody, it is already done."],
+        "answer": 0,
         "listenIndex": 3,
-        "why": "\"The first casualty was the schedule, and the second was trust.\""
+        "why": "\"As a commodity, and the advice as a service; the conversion into dollars was left to whoever reads last.\""
     }
 ];
