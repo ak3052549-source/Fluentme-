@@ -1634,25 +1634,25 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             q: "What does Omar ask him to do on the form?",
             options: ["sign it", "read it to the team", "send it by email", "photocopy it"],
             answer: 0,
-            why: "\"Please sign here and write your signature there.\"",
+            why: "\"Put your signature at the bottom, leave the document at reception and ask for a photocopy.\"",
         },
         {
             q: "What does Omar lend him?",
             options: ["a folder", "a pen", "a form", "a badge"],
-            answer: 0,
-            why: "\"I can lend you a folder for the document.\"",
+            answer: 1,
+            why: "\"I can lend you mine, but don't lose it.\"",
         },
         {
             q: "Who is waiting for an answer?",
-            options: ["the visitor from yesterday", "the manager", "the boss", "the staff at reception"],
-            answer: 0,
-            why: "\"The visitor from yesterday is waiting for an answer too.\"",
+            options: ["the visitor from yesterday", "the customer", "the manager", "the boss"],
+            answer: 1,
+            why: "\"He's waiting for an answer, and I want to send it this afternoon.\"",
         },
         {
             q: "Where did he not notice the sign?",
             options: ["at the entrance", "at reception", "in the office", "next to the printer"],
             answer: 0,
-            why: "\"I did not notice the sign at the entrance.\"",
+            why: "\"Did you notice the sign at the entrance?\" \"No.\"",
         }
     ],
     D47: [
