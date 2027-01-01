@@ -1993,7 +1993,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D131: [
         { q: "What does the adviser ask Nadia to do first?", options: ["Keep every receipt for one month.", "Open the account with five hundred.", "Close the pot at home.", "Bring her sister to the bank."], answer: 0, why: "\"Then the first step is not saving, it is seeing. Keep every receipt for one month.\"" },
         { q: "How much does the adviser suggest she set aside each month?", options: ["Five hundred.", "Two hundred.", "One thousand.", "Eleven thousand."], answer: 0, why: "\"Five hundred a month, and the fund stays closed for the first year.\"" },
-        { q: "What does the adviser say about the pot at home?", options: ["It does not grow and it is easy to open.", "It is safer than a bank.", "It is the best place for savings.", "It grows faster than an account."], answer: 0, why: "\"A pot at home is a start, but it does not grow\"" },
+        { q: "What does the adviser say about the pot at home?", options: ["It does not grow.", "It is safer than a bank.", "It is the best place for savings.", "It grows faster than an account."], answer: 0, why: "\"A pot at home is a start, but it does not grow\"" },
     ],
     D132: [
         { q: "In Listening 1, why do people walk into the shop, according to Nour?", options: ["Because the bus stops there.", "Because the sign is good.", "Because the prices are low.", "Because the shop is new."], answer: 0, why: "\"They walk in because the bus stops there, not because of the shop.\"" },
