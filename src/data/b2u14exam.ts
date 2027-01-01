@@ -138,15 +138,15 @@ export const B2U14_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the man offer to keep the old price?",
+        "prompt": "In Listening 1, how long will he store the pallet?",
         "options": [
-            "Two pallets, but at a higher price.",
-            "Two pallets, and only two.",
-            "Three pallets at today's price.",
-            "A discount on the small jar."
+            "Two months.",
+            "One month.",
+            "Six months.",
+            "A year."
         ],
-        "answer": 1,
-        "why": "\"I can hold the old price on two pallets, and only on two.\"",
+        "answer": 0,
+        "why": "\"Then the price is today's, and the storage is mine for two months.\"",
         "listenIndex": 1
     },
     {
@@ -166,15 +166,15 @@ export const B2U14_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, where does the woman want the discount instead?",
+        "prompt": "In Listening 3, when will the manufacturer send another offer?",
         "options": [
-            "On the second jar.",
-            "On the frozen section.",
-            "On the pallet.",
-            "On the transport."
+            "In the spring.",
+            "In the autumn.",
+            "Tonight.",
+            "Next month."
         ],
-        "answer": 2,
-        "why": "\"I want the discount on the pallet, not on the jar.\"",
+        "answer": 0,
+        "why": "\"the manufacturer will send another offer in the spring, after the export season.\" Tonight is when she ends the current offer.",
         "listenIndex": 3
     }
 ];

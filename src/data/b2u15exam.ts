@@ -164,15 +164,15 @@ export const B2U15_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why does the man accept the steel gear?",
+        "prompt": "In Listening 3, how long does the mould take?",
         "options": [
-            "The buyer asked for steel on the second order.",
-            "Steel is lighter and the motor works less hard.",
-            "A returned unit costs more than the gear does.",
-            "The plastic gear is out of stock until March."
+            "A week.",
+            "A month.",
+            "Two days.",
+            "A year."
         ],
-        "answer": 2,
-        "why": "\"And a unit that comes back costs us eighty. Two of them and we lose.\"",
+        "answer": 0,
+        "why": "\"The mould takes a week and costs what the first order pays.\"",
         "listenIndex": 3
     }
 ];

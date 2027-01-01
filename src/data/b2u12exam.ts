@@ -136,15 +136,15 @@ export const B2U12_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why is the amount left smaller than last month?",
+        "prompt": "In Listening 1, by how much did the electricity bill go up?",
         "options": [
-            "They spent more on food this month.",
-            "The salary came late in the month.",
-            "The electricity bill went up.",
-            "The rent was raised in April."
+            "Forty pounds.",
+            "Four hundred pounds.",
+            "Three hundred pounds.",
+            "Four thousand two hundred."
         ],
-        "answer": 2,
-        "why": "\"Less because the electricity went up, not because we spent more.\"",
+        "answer": 0,
+        "why": "\"The increase was forty pounds, and the water came with it.\" Three hundred is the taxi, and four thousand two hundred is what is left.",
         "listenIndex": 1
     },
     {
@@ -164,15 +164,15 @@ export const B2U12_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the adviser ask the customer to do first?",
+        "prompt": "In Listening 3, how long does the fund stay closed?",
         "options": [
-            "Open the account and pay five hundred.",
-            "Close the pot at home.",
-            "Bring her sister to the bank.",
-            "Keep every receipt for one month."
+            "Two months.",
+            "One year.",
+            "One month.",
+            "Five years."
         ],
-        "answer": 3,
-        "why": "\"Then the first step is not saving, it is seeing. Keep every receipt for one month.\"",
+        "answer": 1,
+        "why": "\"Five hundred a month, and the fund stays closed for the first year.\" Two months is when she says she would stop, and one month is the receipts.",
         "listenIndex": 3
     }
 ];

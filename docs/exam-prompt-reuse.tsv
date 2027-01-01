@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-B1U8	13	D92	D92	0.886	0.85-1	why/why	yes	In Listening 3, why could customers not reach the shop?	Why could customers not reach it?
-B2U12	11	D129	D129	1.000	exact	why/why	yes	In Listening 1, why is the amount left smaller than last month?	Why is the amount left smaller than last month?
-B2U12	13	D131	D131	0.892	0.85-1	what/what	yes	In Listening 3, what does the adviser ask the customer to do first?	What does the adviser ask Nadia to do first?
-B2U14	11	D135	D135	1.000	exact	what/what	yes	In Listening 1, what does the man offer to keep the old price?	What does Bassem offer to keep the old price?
-B2U14	13	D137	D137	0.925	0.85-1	where/where	yes	In Listening 3, where does the woman want the discount instead?	In Listening 3, where does Hala want the discount instead?
-B2U15	13	D140	D140	0.899	0.85-1	why/why	yes	In Listening 3, why does the man accept the steel gear?	In Listening 3, why does Dalia accept the steel gear?
 B2U16	11	D141	D141	1.000	exact	why/why	yes	In Listening 1, why can the release still go on Thursday?	Why can the release still go on Thursday?
 B2U16	12	D142	D142	1.000	exact	what/what	yes	In Listening 2, what causes the slow response time?	What causes the slow response time?
 B2U16	13	D143	D143	0.837	0.75-0.85	what/what	yes	In Listening 3, what does the woman ask for?	What does Nadia ask for?

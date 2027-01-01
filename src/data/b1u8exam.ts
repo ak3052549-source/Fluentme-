@@ -186,14 +186,14 @@ export const B1U8_EXAM = [
         "en": true,
         "listenIndex": 3,
         "covers": "D92, line 5 (the path to the door was blocked)",
-        "prompt": "In Listening 3, why could customers not reach the shop?",
+        "prompt": "In Listening 3, where is the unsold stock now?",
         "options": [
-            "The stock arrived three months late.",
-            "The way in was blocked.",
-            "The shop had no staff.",
-            "The door was locked."
+            "In his garage.",
+            "In the shop.",
+            "At his brother's.",
+            "With the supplier."
         ],
-        "answer": 1,
-        "why": "\"They could not. The path to the door was blocked.\" The road closing is when the trouble started, and the stock had been ordered for three months rather than missing."
+        "answer": 0,
+        "why": "\"Some of it remains in my garage.\" The shop is where it used to be sold, and the brother is only named as a partner."
     }
 ];
