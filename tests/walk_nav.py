@@ -53,12 +53,12 @@ const at = LEVELS.indexOf(level);
 // covers the screens instead of the fifth of them a new learner can reach. A green
 // from the second is not a green from the first, so the summary line names the mode.
 const SEEDMODE = q.get('seed') || '';
-const FULL = SEEDMODE === 'full' || SEEDMODE === 'done';
+const FULL = SEEDMODE === 'full' || SEEDMODE === 'done' || SEEDMODE === 'none' || SEEDMODE === 'mission';
 // 'done' is the second half of the two-run split. 'full' keeps the first unit open with its
 // circles, which is the only seed in which a lesson can be opened; 'done' finishes every unit,
 // so every unit collapses to a row and a row is where a unit exam lives. No single seed can
 // produce both screens: the exam needs every lesson done and a circle needs one undone.
-const ALLDONE = SEEDMODE === 'done';
+const ALLDONE = SEEDMODE === 'done' || SEEDMODE === 'none';
 // Two more learners, both for the gate rule of 27 December: one who has
 // finished the first unit of the level and nothing else, and one who has passed
 // the level paper with the units unfinished. The first must find the second unit
@@ -115,6 +115,20 @@ ensureLevel(level).then(() => {
     }
     const levelsRec: any = {};
     if (PAPER) levelsRec[level] = { passed: true, day: '', route: 'exam' };
+    // Two states press_continue needs and no earlier seed could produce. 'mission' is a learner who
+    // has finished today's three lessons, which is the only way the button says «تابع التعلّم»; the
+    // seed writes every lesson with an empty day, so it never counted as today's work. 'none' is a
+    // learner with every unit done and the level paper passed, where the button has nothing left to
+    // open and must say so. Both are the app's own records, stamped, not a second copy of a rule.
+    if (SEEDMODE === 'mission') {
+        const d = new Date();
+        const t = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+        Object.keys(done).slice(0, 3).forEach((k) => { done[k].day = t; });
+    }
+    if (SEEDMODE === 'none') {
+        levelsRec[level] = { passed: true, day: '', route: 'exam',
+                             paper: { passed: true, day: '', score: 20, total: 20 } };
+    }
     window.localStorage.setItem('fm3', JSON.stringify({ v: 2, p: {
         xp: 0, streak: 0, lastDay: '', lessons: done, weak: {}, seen: {}, placement: level,
         days: {}, paid: {}, placed: true, srs: {}, units, steps, start: '', levels: levelsRec,
