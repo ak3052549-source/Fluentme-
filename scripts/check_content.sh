@@ -310,6 +310,7 @@ TESTS=(
     exam_stem_test
     boot_card_test
     dictionary_load_failure_test
+    cast_note_voice_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
