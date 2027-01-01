@@ -160,19 +160,18 @@ export const B2U8_EXAM = [
         "answer": 0,
         "listenIndex": 2,
         "why": "\"There are two copies. Put the second one at the north door.\""
-    },
-    {
+    },    {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the woman decide about the questions and the thanks?",
+        "prompt": "In Listening 3, what goes into the note for next month?",
         "options": [
-            "She cuts both the thanks and the questions entirely.",
-            "She cuts the thanks and keeps the questions as they are.",
-            "She keeps the thanks and cuts the questions to two.",
-            "She moves both to the interval and shortens them."
+            "The number of feedback forms that came back to the door.",
+            "The loose cable under the stage and the lighting problem.",
+            "The two volunteers who said they would help out again.",
+            "The amplifier that was left on the stage at the end."
         ],
-        "answer": 2,
-        "why": "\"The thanks stay, the questions go down to two.\"",
+        "answer": 1,
+        "why": "\"Write it in the note for next month, with the lighting problem.\"",
         "listenIndex": 3
     }
 ];

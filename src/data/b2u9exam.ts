@@ -148,19 +148,18 @@ export const B2U9_EXAM = [
         "answer": 0,
         "listenIndex": 1,
         "why": "\"That is the rule, and it comes from administration, not from the log.\""
-    },
-    {
+    },    {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the man tell the woman to be careful with one sentence?",
+        "prompt": "In Listening 2, what does he decide to say instead of that sentence?",
         "options": [
-            "It is too long for the briefing.",
-            "It repeats the first agenda item.",
-            "It is written in the wrong language.",
-            "It sounds like a threat in that room."
+            "That the rota changes from Monday with the title.",
+            "That the deputy will hold the rota while he is on leave.",
+            "That the trainees will shadow the rota for two weeks.",
+            "That he will not change the rota without asking first."
         ],
         "answer": 3,
-        "why": "\"Be careful with that sentence. It sounds like a threat in this room.\"",
+        "why": "\"I will not change the rota without asking each of you first.\"",
         "listenIndex": 2
     },
     {

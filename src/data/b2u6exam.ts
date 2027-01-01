@@ -133,47 +133,44 @@ export const B2U6_EXAM = [
         "answer": 2,
         "why": "Keep up takes with before what you are keeping pace with.",
         "target": "keep up"
-    },
-    {
+    },    {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the woman say is the real barrier?",
+        "prompt": "In Listening 1, what does the review need before the invoices go out?",
         "options": [
-            "The number of invoices that arrive before the weekend.",
-            "The supervision that is taking the man's mornings.",
-            "The client's calls at the end of every working day.",
-            "The open-plan desk that gives him no quiet hour."
+            "A second reviewer for the client calls.",
+            "Someone to cover while he supervises.",
+            "A longer deadline from the client.",
+            "Ten invoices cleared every morning."
         ],
         "answer": 1,
-        "why": "\"That is the barrier, not the invoices. Supervision is taking your mornings.\"",
+        "why": "\"I do, but there is no backup for me while I supervise the new starters.\"",
         "listenIndex": 1
-    },
-    {
+    },    {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the man refuse to promise Friday?",
+        "prompt": "In Listening 2, what will loading the new format cost?",
         "options": [
-            "He wants a longer holiday before the figures arrive.",
-            "The client changed the format of the report at short notice.",
-            "He has no consultant free to check the margin this week.",
-            "The figures have not arrived and a margin is not a promise."
-        ],
-        "answer": 3,
-        "why": "\"Because a margin is not a promise.\"",
-        "listenIndex": 2
-    },
-    {
-        "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 3, what does the man say the problem was with the new starters?",
-        "options": [
-            "They need more training in writing before the next release.",
-            "They are leaving the company for a better paid job in March.",
-            "He gave them five hours of supervision a day when one was enough.",
-            "They changed the spreadsheet format without telling him first."
+            "One hour, once the format is agreed.",
+            "Two days, because both formats are loaded.",
+            "Half a day that was not planned.",
+            "Nothing, because the consultant will convert them."
         ],
         "answer": 2,
-        "why": "\"One hour of supervision a day is enough, and I gave them five.\"",
+        "why": "\"Then loading them will take half a day that I have not planned.\"",
+        "listenIndex": 2
+    },    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what did the client's feedback save him?",
+        "options": [
+            "Two days on the data clean, because the format changed.",
+            "An hour of supervision every morning, as before.",
+            "Nothing, because the format changed again at short notice.",
+            "One day, because the outline became the template."
+        ],
+        "answer": 3,
+        "why": "\"Her feedback on the outline saved me a day, and the outline is now the template.\"",
         "listenIndex": 3
     }
 ];
