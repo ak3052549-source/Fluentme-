@@ -150,15 +150,14 @@ export const B2U29_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, how does the man tell sore from damaged?",
+        "prompt": "In Listening 2, by how much has the mobility improved?",
         "options": [
-            "Sore stays for a week after the run, and damaged leaves within a single day.",
-            "Sore sits in the joint and the tendon; damaged is deep in the muscle and stays.",
-            "Sore comes with a bruise and a swelling; damaged comes with neither of them."
-        ,
-            "Sore arrives the next day and leaves in two; damaged arrives at once and stays."],
-        "answer": 3,
-        "why": "\"Sore arrives the next day and leaves in two. What is damaged arrives at once and stays.\"",
+            "From forty to sixty degrees.",
+            "From sixty to forty degrees.",
+            "From twenty to forty degrees.",
+            "From sixty to eighty degrees."
+        ],        "answer": 0,
+        "why": "\"Yours went from forty degrees to sixty.\"",
         "listenIndex": 2
     },
     {

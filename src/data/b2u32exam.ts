@@ -150,29 +150,27 @@ export const B2U32_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the man reject the first apology?",
+        "prompt": "In Listening 2, how many attempts did the apology take?",
         "options": [
-            "It is a report about his feelings, not an apology.",
-            "It is too late to count as an apology at all.",
-            "It does not mention the drawings he lost.",
-            "It is said in front of the whole room, not to him."
-        ],
-        "answer": 0,
-        "why": "\"That is not an apology, that is a report about my feelings.\"",
+            "Four.",
+            "Two.",
+            "Three.",
+            "One."
+        ],        "answer": 2,
+        "why": "\"Now it is sincere. It took you three attempts.\"",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what is the third thing the woman asks for?",
+        "prompt": "In Listening 3, when does she read the late messages?",
         "options": [
-            "That the other speaker stops telling her news.",
-            "That the other speaker stops sending messages after eleven.",
-            "That space comes with a date.",
-            "That the other speaker apologises for the gossip."
-        ],
-        "answer": 2,
-        "why": "\"When I ask for space, it is not leaving. I will give you a date.\"",
+            "At three.",
+            "At eleven.",
+            "In the morning.",
+            "At midnight."
+        ],        "answer": 0,
+        "why": "\"I read them at three, and then I am awake.\" Eleven is when they are sent.",
         "listenIndex": 3
     }
 ];

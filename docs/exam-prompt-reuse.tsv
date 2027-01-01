@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-B2U29	12	D181	D181	0.901	0.85-1	how/how	yes	In Listening 2, how does the man tell sore from damaged?	In Listening 2, how does Tarek tell sore from damaged?
-B2U30	13	D185	D185	0.895	0.85-1	what/what	yes	In Listening 3, what is the woman's objection to the motion?	In Listening 3, what is Mariam's objection to the motion?
-B2U31	11	D186	D186	0.886	0.85-1	why/why	yes	In Listening 1, why does the instructor say the warm-up comes first?	In Listening 1, why does the warm-up come first?
-B2U32	12	D190	D190	1.000	exact	why/why	yes	In Listening 2, why does the man reject the first apology?	In Listening 2, why does Rami reject the first apology?
-B2U32	13	D191	D191	0.904	0.85-1	what/what	yes	In Listening 3, what is the third thing the woman asks for?	In Listening 3, what is the third thing Nadia asks for?
-B2U33	11	D192	D192	0.843	0.75-0.85	why/why	yes	In Listening 1, why does the woman write the man's street instead of his identity number?	In Listening 1, why does Salma write the street instead of an identity number?
 B2U33	12	D193	D193	0.811	0.75-0.85	what/what	yes	In Listening 2, what does the woman say about the pipes?	In Listening 2, what does Nadia say about the frozen pipes?
 B2U34	12	D196	D196	0.870	0.85-1	how/how	yes	In Listening 2, how long does the kennel keep a dog?	In Listening 2, how long does the pound keep a dog?
 B2U35	12	D199	D199	0.833	0.75-0.85	what/what	yes	In Listening 2, what does the woman say the parsley is?	In Listening 2, what does Hoda say parsley is?
@@ -30,7 +24,7 @@ C1U18	9	D268	D268	0.791	0.75-0.85	where/where	yes	In Listening 2, where does the
 C1U2	13	D221	D221	1.000	exact	what/what	yes	In Listening 3, what does the chair say the board should be given instead of certainty?	What does the chair say the board should be given instead of certainty?
 C1U3	12	D223	D223	0.902	0.85-1	what/what	yes	In Listening 2, what does transparency mean in this case?	What does transparency mean in this report?
 C1U32	13	D311	D311	0.857	0.85-1	what/what	yes	In Listening 3, what did the paper finally give her?	In Listening 3, what did the paper finally agree to?
-C1U5	11	D228	D228	0.923	0.85-1	which/which	yes	In Listening 1, which cost does the speaker call dominant?	In Listening 1, which cost does she call dominant?
+C1U5	11	D228	D228	0.938	0.85-1	which/which	yes	In Listening 1, which cost does the speaker call dominant?	In Listening 1, which cost does he call dominant?
 C1U7	11	D234	D234	0.918	0.85-1	what/what	yes	In Listening 1, what does the decision cost her?	In Listening 1, what does the decision cost the manager?
 C1U7	13	D236	D236	0.844	0.75-0.85	when/when	yes	In Listening 3, when will the review go to the board?	When will it go to the board?
 C1U8	9	D238	D238	1.000	exact	what/what	yes	In Listening 2, what could not have been known?	What could not have been known?

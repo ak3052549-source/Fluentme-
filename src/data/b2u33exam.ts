@@ -136,15 +136,14 @@ export const B2U33_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the woman write the man's street instead of his identity number?",
+        "prompt": "In Listening 1, how old are the two children?",
         "options": [
-            "Because he forgot the number in the rush.",
-            "Because the papers burned with the flat.",
-            "Because the translator is late again today.",
-            "Because he is not on the shelter list yet."
-        ],
-        "answer": 1,
-        "why": "\"I have no identity papers. They are in the flat.\" and the flat burned.",
+            "Nine and four.",
+            "Six and four.",
+            "Nine and two.",
+            "Eleven and four."
+        ],        "answer": 0,
+        "why": "\"The boy is nine and the girl is four.\"",
         "listenIndex": 1
     },
     {

@@ -164,15 +164,14 @@ export const B2U30_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what is the woman's objection to the motion?",
+        "prompt": "In Listening 3, what was the playground built with?",
         "options": [
-            "The money is not enough.",
-            "The district does not need a facility.",
-            "It does not name what the facility is.",
-            "The clerk costs too much."
-        ],
-        "answer": 2,
-        "why": "\"This one says the district gets a facility. It does not say which.\"",
+            "The library money.",
+            "The council's reserve.",
+            "The pool's budget.",
+            "A private donation."
+        ],        "answer": 0,
+        "why": "\"The playground was built with the library money.\"",
         "listenIndex": 3
     }
 ];
