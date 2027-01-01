@@ -26,16 +26,27 @@ type Row = { e: DictEntry; key: string };
 // download a dictionary to see his next lesson.
 function useEntries() {
     const [entries, setEntries] = useState<DictEntry[] | null>(null);
+    // The chunk is 14 MB and it is fetched when this screen opens. Without a catch, a dropped
+    // connection or a rotated chunk name left «جارٍ تحميل القاموس…» on screen for ever - a
+    // permanent loading line, which is the worst failure state in the app because it looks like
+    // patience. A failure is now a failure, and it offers the one thing that can fix it.
+    const [failed, setFailed] = useState(false);
+    const [attempt, setAttempt] = useState(0);
     useEffect(() => {
         let live = true;
-        import('./dict/entries').then((m) => {
-            if (live) setEntries(m.ENTRIES);
-        });
+        setFailed(false);
+        import('./dict/entries')
+            .then((m) => {
+                if (live) setEntries(m.ENTRIES);
+            })
+            .catch(() => {
+                if (live) setFailed(true);
+            });
         return () => {
             live = false;
         };
-    }, []);
-    return entries;
+    }, [attempt]);
+    return { entries, failed, retry: () => setAttempt((n) => n + 1) };
 }
 
 // The family index is generated from the source's own derived and related terms, so it is its own
@@ -121,7 +132,7 @@ const POS_AR: Record<string, string> = {
 export function Dictionary({ onExit }: { onExit: () => void }) {
     const [q, setQ] = useState('');
     const [about, setAbout] = useState(false);
-    const entries = useEntries();
+    const { entries, failed: entriesFailed, retry: retryEntries } = useEntries();
     const families = useFamilies();
     const forms = useForms();
     const idx = useIndex(entries);
@@ -310,7 +321,14 @@ export function Dictionary({ onExit }: { onExit: () => void }) {
                     dir="auto"
                 />
                 {!entries ? (
-                    <p className="fm-dim fm-small fm-dicthint">جارٍ تحميل القاموس…</p>
+                    entriesFailed ? (
+                        <div className="fm-dim fm-small fm-dicthint">
+                            <p>تعذّر تحميل القاموس. قد تكون نسخة التطبيق تغيّرت وأنت على الشاشة.</p>
+                            <button type="button" className="fm-cta fm-cta-sm" onClick={retryEntries}>أعد المحاولة</button>
+                        </div>
+                    ) : (
+                        <p className="fm-dim fm-small fm-dicthint">جارٍ تحميل القاموس…</p>
+                    )
                 ) : query.length === 0 ? (
                     <p className="fm-dim fm-small fm-dicthint">اكتب كلمة واحدة. الإنجليزية تجد العربية، والعربية تجد الإنجليزية.</p>
                 ) : hits.exact.length === 0 && nearOnly.length === 0 && family.rows.length === 0 && formOf.rows.length === 0 ? (
