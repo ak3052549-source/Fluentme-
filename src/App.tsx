@@ -716,19 +716,32 @@ export function App() {
                             },
                         }).currentAt > LEVEL_ORDER.indexOf(levelExam)}
                         onExit={() => setLevelExam(null)}
-                        onDone={(passed: boolean, score: number, total: number) => {
+                        resume={(((p.exams || {}) as any)['level:' + levelExam] || null) as any}
+                        onStep={(at: number, sc: number, answers: (number | null)[]) => {
+                            // Written on every pick, so a reload in the middle of the paper resumes
+                            // at the next item with the answers behind it, and the last pick - the one
+                            // that scores the paper - no longer depends on «تم» being tapped.
+                            const exams = { ...(p.exams || {}), ['level:' + levelExam]: { i: at, score: sc, answers, day: today(), v: SITTING_VERSION } };
+                            commit({ ...p, exams });
+                        }}
+                        onScored={(passed: boolean, score: number, total: number) => {
                             const lv = levelExam;
-                            setLevelExam(null);
-                            if (!passed || !lv) return;
+                            if (!lv) return;
+                            // A scored paper is finished whether it passed or not, so it leaves no
+                            // position: the record is zeroed rather than deleted, because save() unions
+                            // the exams map and a deleted record comes back from the stored copy.
+                            const exams = { ...(p.exams || {}), ['level:' + lv]: { i: 0, score: 0, answers: [], day: today(), v: SITTING_VERSION } };
+                            if (!passed) { commit({ ...p, exams }); return; }
                             // The one record the gate reads. A level exam pass is the 'exam' route;
                             // nothing else is written here. The record means the level is behind the
                             // learner - its units finished and its paper passed - so a paper passed
                             // with units still open writes nothing and the learner stays where Ahmed's
                             // rule puts them. The check lives here, once, instead of in every reader.
                             const levels = examPassLevels(p, lv, today());
-                            if (!levels) return;
-                            commit({ ...p, levels });
+                            if (!levels) { commit({ ...p, exams }); return; }
+                            commit({ ...p, levels, exams });
                         }}
+                        onDone={() => setLevelExam(null)}
                     />
                 </AppFrame>
             )}

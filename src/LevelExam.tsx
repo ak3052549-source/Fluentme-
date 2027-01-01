@@ -41,6 +41,7 @@ export type LevelItem = {
 export const QUOTA: Record<Section, number> = { word: 15, grammar: 10, pattern: 5, listen: 10 };
 // The pass mark lives in src/passmark.ts, with the unit exam's, so the two cannot disagree.
 import { PASS_RATE, passCount } from './passmark';
+import { SITTING_VERSION } from './examSitting';
 
 export const SECTION_AR: Record<Section, string> = {
     word: 'الكلمات',
@@ -237,13 +238,42 @@ type Props = {
     // Whether the level after this one is open once this pass is recorded. The
     // pass screen may only promise the next level when the bar really opens it.
     nextOpen?: boolean;
+    // The paper's own position, written on every pick. The unit exam has kept one since
+    // 31 December and the paper did not, so a reload in the middle of forty items threw
+    // every answer away, and a pass was written only by «تم» - the X on the same screen
+    // left it unsaved. A record here carries the answers themselves, because this paper
+    // recomputes its score from them: a position with no answers would resume at item
+    // twenty with a score that belongs to nothing.
+    resume?: LevelSitting | null;
+    onStep?: (at: number, score: number, answers: (number | null)[]) => void;
+    onScored?: (passed: boolean, score: number, total: number) => void;
 };
 
-export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) {
+export type LevelSitting = { i: number; score: number; answers: (number | null)[]; v?: number; day?: string };
+
+// What a saved paper may claim. Same rule as the unit exam's sittingStart: a record this
+// build did not write, or one that could not belong to this paper, is not a position.
+function sittingOf(resume: LevelSitting | null | undefined, total: number): { i: number; answers: (number | null)[] } {
+    const fresh = { i: 0, answers: new Array(total).fill(null) as (number | null)[] };
+    if (!resume || !(total > 0)) return fresh;
+    if (Number(resume.v) !== SITTING_VERSION) return fresh;
+    const i = Number(resume.i);
+    if (!Number.isFinite(i) || i < 0 || i >= total) return fresh;
+    const ans = Array.isArray(resume.answers) ? resume.answers : null;
+    if (!ans || ans.length !== total) return fresh;
+    const score = Number(resume.score);
+    if (!Number.isFinite(score) || score < 0 || score > i) return fresh;
+    return { i: Math.floor(i), answers: ans.map((a) => (typeof a === 'number' ? a : null)) };
+}
+
+export function LevelExam({ level, onExit, onDone, failSeed, nextOpen, resume, onStep, onScored }: Props) {
     const [items, setItems] = useState<LevelItem[]>(() => buildLevelItems(level));
-    const [i, setI] = useState(0);
-    const [answers, setAnswers] = useState<(number | null)[]>(() =>
-        items.map((it, k) => (failSeed ? (it.answer + 1) % it.options.length : null)));
+    const [i, setI] = useState(() => (failSeed ? 0 : sittingOf(resume, buildLevelItems(level).length).i));
+    const [answers, setAnswers] = useState<(number | null)[]>(() => {
+        const built = buildLevelItems(level);
+        if (failSeed) return built.map((it) => (it.answer + 1) % it.options.length);
+        return sittingOf(resume, built.length).answers;
+    });
     const [done, setDone] = useState(!!failSeed);
     const total = items.length;
     const pass = passCount(total);
@@ -260,8 +290,15 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
         const next = answers.slice();
         next[i] = k;
         setAnswers(next);
-        if (i + 1 >= total) setDone(true);
-        else setI(i + 1);
+        const sc = items.reduce((n, it, x) => n + (next[x] === it.answer ? 1 : 0), 0);
+        // The position is written with the answers, so a reload between two items resumes at
+        // the next one with the score it had. On the last item the paper is scored here, and
+        // the record is then zeroed by the caller: a finished sitting leaves no position.
+        if (onStep) onStep(i + 1, sc, next);
+        if (i + 1 >= total) {
+            setDone(true);
+            if (onScored) onScored(sc >= pass, sc, total);
+        } else setI(i + 1);
     }
 
     if (!total) {
@@ -370,6 +407,7 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen }: Props) 
                             setAnswers(fresh.map(() => null));
                             setI(0);
                             setDone(false);
+                            if (onStep) onStep(0, 0, fresh.map(() => null));
                         }}>أعد الامتحان</button>
                     )}
                 </div>
