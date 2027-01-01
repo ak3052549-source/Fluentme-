@@ -137,15 +137,14 @@ export const B2U39_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the woman accept the meeting on the ferry?",
+        "prompt": "In Listening 1, what does the conflict start over?",
         "options": [
-            "Because the ferry is in the first chapter.",
-            "Because the narrator arranges it.",
-            "Because one coincidence is allowed in a novel.",
-            "Because the critic praises it."
-        ],
-        "answer": 2,
-        "why": "\"One coincidence is allowed, and the second costs the writer the reader.\"",
+            "A letter.",
+            "The inheritance.",
+            "A borrowed ladder.",
+            "The ferry ticket."
+        ],        "answer": 2,
+        "why": "\"The conflict starts over a borrowed ladder and ends over the inheritance.\" The inheritance is where it ends.",
         "listenIndex": 1
     },
     {
@@ -165,15 +164,14 @@ export const B2U39_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what is the motive in the end?",
+        "prompt": "In Listening 3, how many copies did it sell?",
         "options": [
-            "Revenge, not fear.",
-            "Fear, not revenge.",
-            "Money, and the borrowed chair.",
-            "Destiny, as the first scene says."
-        ],
-        "answer": 1,
-        "why": "\"The motive was never revenge; it was fear.\"",
+            "Four hundred.",
+            "Four thousand.",
+            "Forty.",
+            "Six."
+        ],        "answer": 0,
+        "why": "\"It sold four hundred copies and was called a masterpiece in its twentieth year.\" Six is how many pages the ending takes.",
         "listenIndex": 3
     }
 ];

@@ -150,16 +150,15 @@ export const B2U40_EXAM = [
     {
         "en": true,
         "kind": "listen",
-        "prompt": "In Listening 2, what did one adjustment save?",
+        "prompt": "In Listening 2, how many people are on the team?",
         "options": [
-            "Almost a month of work.",
-            "Two days at most.",
-            "Nothing measurable.",
-            "A whole quarter."
-        ],
-        "answer": 0,
+            "Six.",
+            "Sixteen.",
+            "Ten.",
+            "Four."
+        ],        "answer": 0,
         "listenIndex": 2,
-        "why": "\"One adjustment, moving the testing before the build, saved us three weeks.\""
+        "why": "\"Six people is lean, and when it goes wrong there is nobody else to point at.\""
     },
     {
         "en": true,

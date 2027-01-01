@@ -169,15 +169,14 @@ export const B2U4_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what did the nurse want to be at fifteen?",
+        "prompt": "In Listening 3, what does the first speaker do now?",
         "options": [
-            "A nurse at the hospital.",
-            "A teacher at his school.",
-            "A photographer.",
-            "A pilot for a small airline."
-        ],
-        "answer": 2,
-        "why": "\"My aspiration at fifteen was to be a photographer.\"",
+            "He fixes computers.",
+            "He flies aeroplanes.",
+            "He teaches chemistry.",
+            "He runs a bakery."
+        ],        "answer": 0,
+        "why": "\"And now you do something with computers, I heard.\" \"I fix them.\" The aeroplanes were the drawings, not the job.",
         "listenIndex": 3
     }
 ];

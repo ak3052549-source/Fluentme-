@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-B2U39	11	D210	D210	0.813	0.75-0.85	why/why	yes	In Listening 1, why does the woman accept the meeting on the ferry?	In Listening 1, why does Salma let the meeting on the ferry pass?
-B2U39	13	D212	D212	0.949	0.85-1	what/what	yes	In Listening 3, what is the motive in the end?	In Listening 3, what was the motive in the end?
-B2U4	13	D107	D107	0.912	0.85-1	what/what	yes	In Listening 3, what did the nurse want to be at fifteen?	In Listening 3, what did Nour want to be at fifteen?
-B2U40	12	D214	D214	0.912	0.85-1	what/what	yes	In Listening 2, what did one adjustment save?	In Listening 2, what does one adjustment save?
-C1U10	10	D245	D245	1.000	exact	what/what	yes	In Listening 3, what is the aim of the reply?	What is the aim of the reply?
-C1U11	10	D248	D248	0.807	0.75-0.85	what/what	yes	In Listening 3, what was done to the finding?	In Listening 3, what did the editor do to the finding?
 C1U12	11	D249	D249	1.000	exact	what/what	yes	In Listening 1, what did the committee see as the first problem?	What did the committee see as the first problem?
 C1U13	11	D252	D252	1.000	exact	what/what	yes	In Listening 1, what does the writer say about the second table?	In Listening 1, what does the editor say about the second table?
 C1U14	12	D256	D256	0.810	0.75-0.85	-/what	yes	In which month does the speaker say the table begins?	In Listening 2, what does the researcher say the table begins in?

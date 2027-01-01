@@ -126,15 +126,14 @@ export const C1U11_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what was done to the finding?",
+        "prompt": "In Listening 3, how long did the second source take to find?",
         "options": [
-            "Cut the headline and kept the finding.",
-            "Named the source in the second line.",
-            "Watered it down and kept the headline.",
-            "Printed the filing with the section."
-        ],
-        "answer": 2,
-        "why": "\"The finding was watered down by the editor, and the headline stayed.\"",
+            "Three weeks.",
+            "Three days.",
+            "One week.",
+            "Two months."
+        ],        "answer": 0,
+        "why": "\"The pursuit of the second source cost three weeks and changed the story twice.\"",
         "listenIndex": 3
     }
 ];

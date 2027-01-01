@@ -126,15 +126,14 @@ export const C1U10_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what is the aim of the reply?",
+        "prompt": "In Listening 3, what does the rule prohibit before June?",
         "options": [
-            "That the complaint is withdrawn.",
-            "That the clerk is moved.",
-            "That the record is right.",
-            "That the review is published."
-        ],
-        "answer": 2,
-        "why": "\"The aim is that the record is right.\"",
+            "Paying twice.",
+            "Publishing the tables.",
+            "Correcting a figure.",
+            "Crediting the clerk."
+        ],        "answer": 0,
+        "why": "\"The rule prohibits paying twice before June, and that is the whole constraint.\"",
         "listenIndex": 3
     }
 ];
