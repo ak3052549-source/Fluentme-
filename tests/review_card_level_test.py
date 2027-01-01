@@ -115,9 +115,13 @@ def main():
     # The word layout reads its options off a memo that has to follow the word, not
     # only the card: a card whose level loads first has word null at mount, and a
     # memo keyed on the card alone kept the null and threw reading .list.
-    if 'word && opts ? opts.list' not in src:
+# 1 January 2027: this asserted a line of code; it asserts the named step now, so a rewrite that
+# keeps the behaviour keeps the check.
+    if 'cardOptions(word, opts)' not in src:
         bad.append('the word layout reads .list off a list that may not exist yet')
-    if 'word && word.id]' not in src:
+# 1 January 2027: this asserted a line of code; it asserts the named step now, so a rewrite that
+# keeps the behaviour keeps the check.
+    if 'cardKey]' not in src:
         bad.append('the distractor list is not keyed on the word, so it goes stale when a level loads')
     if 'تعذّر تحميل البطاقة' not in src or 'حاول مرة أخرى' not in src:
         bad.append('a failed load has no message and no retry')

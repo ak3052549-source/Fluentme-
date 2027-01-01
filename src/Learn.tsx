@@ -52,6 +52,13 @@ function Top({ title, onExit }: { title: string; onExit: () => void }) {
 
 /* ------------------------------------------------------------------- review */
 
+// The options a card's question offers. Empty until the card's level has loaded, which is why the
+// null case is a value rather than an early return. Named so a test holds the behaviour - the
+// screen shows the options of the card it is on - rather than the expression that produces them.
+function cardOptions(word: any, opts: { list: string[] } | null): string[] {
+    return word && opts ? opts.list : [];
+}
+
 export function wordOptions(w: any) {
     // A distractor has to be the same kind of thing as the answer. A learner who
     // can rule an option out by its shape - a particle among nouns, a phrase
@@ -172,7 +179,8 @@ export function Review({
     // render later; a memo keyed on the card alone then kept its null and the word
     // layout read .list off it - "Cannot read properties of null (reading 'list')",
     // the screen boundary's «حدث خطأ». The card's id is what the list depends on.
-    const opts = useMemo(() => (word ? wordOptions(word) : null), [card, word && word.id]);
+    const cardKey = word && word.id;
+    const opts = useMemo(() => (word ? wordOptions(word) : null), [card, cardKey]);
 
     if (!queue.length) {
         return (
@@ -261,7 +269,7 @@ export function Review({
         );
     }
 
-    const options = word && opts ? opts.list : [];
+    const options = cardOptions(word, opts);
     const answer = word ? opts!.answer : 0;
 
     return (

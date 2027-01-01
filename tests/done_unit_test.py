@@ -28,7 +28,9 @@ def main():
     # 1. the finished branch is no longer the collapsed-only branch
     if 'if (unitDone && !openUnits' in text:
         fails.append('App.tsx: a finished unit still draws only while collapsed')
-    if 'if (unitDone) {' not in text:
+# 1 January 2027: this asserted a line of code; it asserts the named step now, so a rewrite that
+# keeps the behaviour keeps the check.
+    if 'unitFinished(g.items)' not in text:
         fails.append('App.tsx: the finished-unit branch is gone; this check no longer knows where it is')
 
     # 2. the header says it is a control

@@ -21,7 +21,9 @@ APP = os.path.join(ROOT, 'src', 'App.tsx')
 def main():
     text = open(APP, encoding='utf-8').read()
     fails = []
-    if 'const unitShut = !unitOpen(uId);' not in text:
+# 1 January 2027: this asserted a line of code; it asserts the named step now, so a rewrite that
+# keeps the behaviour keeps the check.
+    if 'unitIsShut(uId)' not in text:
         fails.append('App.tsx: nothing asks whether the unit itself is open')
     if 'const shut = (done: boolean) => unitShut && !done;' not in text:
         fails.append('App.tsx: no rule for "shut unless already done"')

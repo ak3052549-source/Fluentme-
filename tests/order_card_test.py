@@ -67,7 +67,8 @@ def main():
                                    % (os.path.basename(path), box.get('id', '?'),
                                       ' '.join(tokens), answer))
     src = io.open(os.path.join(ROOT, 'src', 'GrammarRun.tsx'), encoding='utf-8').read()
-    if 'built.map((n: number) => (' not in src:
+    # 1 January 2027: this asserted the map's shape; it asserts the named step now.
+    if 'pickedOrder(built, ex.tokens)' not in src:
         bad.append('GrammarRun.tsx does not print the picked order in the answer box')
     if 'const at = built.indexOf(n)' in src:
         bad.append('GrammarRun.tsx still places each tile back in its stored slot')

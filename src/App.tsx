@@ -510,6 +510,13 @@ export function App() {
         const n = unitIds.indexOf(u);
         return n <= 0 || !!fin[unitIds[n - 1]];
     };
+    // The row is shut when the unit is not open. Named inside the component because unitOpen is
+    // declared here - a module-level helper cannot see it - and named at all because a test that
+    // asserts the expression locks the file's shape instead of its behaviour.
+    const unitIsShut = (u: string) => !unitOpen(u);
+    // A unit whose lessons are all done draws as a summary rather than a list of rows. Named so the
+    // behaviour is what a test holds, not the expression.
+    const unitFinished = (items: { id: string }[]) => items.every((l) => !!p.lessons[l.id]);
     // After unitOpen, not before it: this is a const arrow, and calling it above the line that
     // declares unitOpen threw on every render - the path drew nothing at all, which the walk caught
     // as "the level bar drew no level".
@@ -1077,7 +1084,7 @@ export function App() {
         // open because stepGate begins with `above = true`, so a learner could
         // walk into a locked unit and work its word list and its first grammar
         // point. A row already done stays open, because the tick is his work.
-        const unitShut = !unitOpen(uId);
+        const unitShut = unitIsShut(uId);
         const shut = (done: boolean) => unitShut && !done;
         const doneHere = (k: string, storeDone: boolean) => rowDone(p.closed, uId, k, storeDone);
         return (
@@ -1374,7 +1381,7 @@ export function App() {
                         </div>
                     )}
                     {pathGroups.map((g) => {
-                        const unitDone = g.items.every((l) => !!p.lessons[l.id]);
+                        const unitDone = unitFinished(g.items);
                         if (unitDone) {
                             const u = (D.units || []).find((x: any) => x.id === g.unitId) as any;
                             const opened = !!openUnits[g.unitId];

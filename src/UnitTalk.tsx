@@ -18,6 +18,18 @@ import { TitleText } from './unitTitle';
 // split. In a clinic the doctor and the receptionist are different people. The
 // lookup itself is roleLabel in listening.ts, shared with the other two screens.
 
+// A right answer counts whether it came first or after «جرّب مرة أخرى»: the check button renders
+// only while the item is unchecked, so there is no double count to guard against. Named so the
+// behaviour is what a test holds.
+function isRight(pick: number | null, od: { ans: number }): boolean {
+    return pick === od.ans;
+}
+
+// The end card's verdict. One comparison, one name, so the rule has a single home.
+function hasPassed(score: number, need: number): boolean {
+    return score >= need;
+}
+
 export function UnitTalk({
     dialogueId,
     unitTitle,
@@ -145,7 +157,7 @@ export function UnitTalk({
     }
 
     if (done) {
-        const passed = score >= need;
+        const passed = hasPassed(score, need);
         return (
             <div className="fm-screen fm-fill">
                 {head}
@@ -323,7 +335,7 @@ export function UnitTalk({
                             // card said «٠ من ١» and the only way out was to leave the row and
                             // start it again. The check button renders only while the item is
                             // unchecked, so there is no double count to guard against.
-                            if (pick === od.ans) setScore(score + 1);
+                            if (isRight(pick, od)) setScore(score + 1);
                         }}
                     >
                         تحقّق

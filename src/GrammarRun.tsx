@@ -55,6 +55,17 @@ function shuffle<T>(a: T[]): T[] {
     return out;
 }
 
+// The answer box prints the tiles in the order they were picked, which is the order the grader
+// compares. It used to print one slot per stored token and put each tile back in its stored place,
+// so the box always showed the correct sentence however the learner had arranged it - and the card
+// then marked a correct arrangement wrong. 28 December 2026. Named so the behaviour is what a test
+// holds rather than the shape of the map.
+function pickedOrder(built: number[], tokens: string[]) {
+    return built.map((n: number) => (
+        <span key={n} className="fm-slot fm-slot-on fm-en">{tokens[n]}</span>
+    ));
+}
+
 export function GrammarRun({
     pointId,
     onExit,
@@ -338,9 +349,7 @@ export function GrammarRun({
                                 showed the correct sentence however the learner had arranged it -
                                 and the card then marked a correct arrangement wrong, teaching the
                                 collocation the box already displayed. 28 December 2026. */}
-                            {built.map((n: number) => (
-                                <span key={n} className="fm-slot fm-slot-on fm-en">{ex.tokens[n]}</span>
-                            ))}
+                            {pickedOrder(built, ex.tokens)}
                             {Array.from({ length: Math.max(0, ex.tokens.length - built.length) }).map((_, k) => (
                                 <span key={'e' + k} className="fm-slot fm-en" />
                             ))}

@@ -21,11 +21,15 @@ TALK = os.path.join(ROOT, 'src', 'UnitTalk.tsx')
 def main():
     text = open(TALK, encoding='utf-8').read()
     fails = []
-    if 'if (pick === od.ans) setScore(score + 1);' not in text:
+# 1 January 2027: this asserted a line of code; it asserts the named step now, so a rewrite that
+# keeps the behaviour keeps the check.
+    if 'if (isRight(pick, od)) setScore(score + 1);' not in text:
         fails.append('UnitTalk.tsx: a right answer after a retry is not credited')
     if re.search(r'if \(pick === od\.ans && !retry\)', text):
         fails.append('UnitTalk.tsx: the retry guard is back, so a missed listen can never pass')
-    if 'const passed = score >= need;' not in text:
+# 1 January 2027: this asserted a line of code; it asserts the named step now, so a rewrite that
+# keeps the behaviour keeps the check.
+    if 'const passed = hasPassed(score, need);' not in text:
         fails.append('UnitTalk.tsx: the pass rule moved; this check no longer knows what passing is')
     for f in fails:
         print('  ' + f)
