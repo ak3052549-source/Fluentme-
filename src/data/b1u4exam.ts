@@ -184,14 +184,14 @@ export const B1U4_EXAM = [
         "en": true,
         "listenIndex": 3,
         "covers": "D80, line 10 (the brakes)",
-        "prompt": "In Listening 3, what is wrong with the car?",
+        "prompt": "In Listening 3, how much is the delivery fee?",
         "options": [
-            "The engine.",
-            "The envelope.",
-            "The brakes.",
-            "The licence."
+            "Ten euros.",
+            "Five euros.",
+            "Twenty pounds.",
+            "Nothing."
         ],
-        "answer": 2,
-        "why": "\"The brakes. We have to replace two parts.\" The envelope is what the parcel came in, and the engine and the licence are not named as the fault."
+        "answer": 0,
+        "why": "\"Ten euros. You can pay by card, can't you?\" Five is the hour the branch closes."
     }
 ];

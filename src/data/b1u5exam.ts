@@ -172,15 +172,15 @@ export const B1U5_EXAM = [
         "en": true,
         "listenIndex": 2,
         "covers": "D82, line 3 (the room was too hot)",
-        "prompt": "In Listening 2, why could the speaker not concentrate?",
+        "prompt": "In Listening 2, which subject does the speaker say is hardest?",
         "options": [
-            "The room was hot.",
-            "The lecturer spoke quietly.",
-            "The seat was far from the front.",
-            "The notebook was full."
+            "Biology.",
+            "Chemistry.",
+            "History.",
+            "Geography."
         ],
         "answer": 0,
-        "why": "\"I couldn't concentrate. The room was too hot.\" The lecturer is said to speak fast rather than quietly, the seat is offered as a remedy, and the notebook is where the words go."
+        "why": "\"Biology, for most people. The vocabulary alone is a language.\" Chemistry is what he takes next year, and the other two are what a classmate does."
     },
     {
         "kind": "listen",

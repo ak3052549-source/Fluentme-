@@ -68,6 +68,23 @@ The bar a rewritten item has to clear, settled 31 December and not to be re-argu
   tense or the subject. B2U19's rewrite of item 13 first keyed "Two points, in the same
   direction" against a clip that says "Two per cent".
 
+Two rules for whoever picks the new fact, both learned the hard way on 1 January and both of
+which a person working by hand gets wrong every time:
+
+  Read the rows before you read the clip.  A fact the clip supports is not a fact the unit
+  leaves free. In batch four, five of six first attempts chose a fact from the clip alone and
+  every one of them was a fact a row already asks - one item asked what she switched off where
+  the row asks "What did he switch off?", and another reproduced a row's sentence word for
+  word. Print every row for the clip first and choose from what the rows leave:
+
+      python3 /tmp/rows.py D61 D63        # every row for those clips, via rows_by_clip()
+
+  The frame has to move with the fact.  A different fact in the same frame still collides:
+  "how long is the trip to the centre?" scores 0.853 against the row "how long is the trip to
+  the island?". Changing the noun is not enough - the interrogative shape has to change too,
+  which is why that item now asks where the bicycle shop is rather than how long the trip
+  takes. This is the half the scan can see and a person cannot.
+
   And a distractor must be false in the clip, not merely less precise than the key.
 
 The second instrument here is independent of the app's own resolution: for each listening

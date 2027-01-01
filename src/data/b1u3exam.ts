@@ -173,15 +173,15 @@ export const B1U3_EXAM = [
         "en": true,
         "listenIndex": 2,
         "covers": "D76, line 8 (I keep advertising online)",
-        "prompt": "In Listening 2, how does the shopkeeper advertise?",
+        "prompt": "In Listening 2, how long has the employee worked there?",
         "options": [
-            "In a newspaper.",
-            "Online.",
-            "On the radio.",
-            "By word of mouth."
+            "Two years.",
+            "Three years.",
+            "One year.",
+            "Ten years."
         ],
-        "answer": 1,
-        "why": "\"I keep advertising online. It costs very little.\" The journalist is mentioned separately, as a person who wrote about the shop, and nothing in the text mentions a radio or word of mouth."
+        "answer": 0,
+        "why": "\"One employee. She has worked here for two years.\" Three years is when he opened the shop."
     },
     {
         "kind": "listen",

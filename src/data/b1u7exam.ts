@@ -148,9 +148,9 @@ export const B1U7_EXAM = [
         "en": true,
         "listenIndex": 3,
         "covers": "D89, line 3 (the keyboard doesn't work)",
-        "prompt": "In Listening 3, what is wrong with the laptop?",
-        "options": ["The screen is broken.", "The software is old.", "The keyboard does not work.", "The battery is missing."],
-        "answer": 2,
-        "why": "\"The keyboard doesn't work.\" The software is said to be fine, and the screen and the battery are not mentioned."
+        "prompt": "In Listening 3, when are the tables cleaned?",
+        "options": ["At four.", "At five.", "At six.", "At noon."],
+        "answer": 0,
+        "why": "\"The tables are cleaned at four, and the tools are put back in the boxes.\""
     }
 ];

@@ -162,15 +162,15 @@ export const B1U2_EXAM = [
         "en": true,
         "listenIndex": 1,
         "covers": "D72, line 2 (my alarm rang at five)",
-        "prompt": "In Listening 1, what did the neighbour's alarm do every morning?",
+        "prompt": "In Listening 1, what did the second speaker earn before he retired?",
         "options": [
-            "It rang at five.",
-            "It rang at seven.",
-            "It did not ring at all.",
-            "It rang only on Sundays."
+            "A small salary.",
+            "A large salary.",
+            "Nothing at all.",
+            "A pension."
         ],
         "answer": 0,
-        "why": "\"My alarm rang at five every morning.\" The other three times are not in the text, and nothing in it says the alarm stayed silent."
+        "why": "\"I earned a small salary before I retired.\""
     },
     {
         "kind": "listen",
@@ -192,14 +192,14 @@ export const B1U2_EXAM = [
         "en": true,
         "listenIndex": 3,
         "covers": "D74, line 14 (I moved here for work)",
-        "prompt": "In Listening 3, why did the second speaker move to the city?",
+        "prompt": "In Listening 3, which animal does he rarely see?",
         "options": [
-            "For the schools.",
-            "To be near family.",
-            "For work.",
-            "Because the village was noisy."
+            "A dog.",
+            "A cat.",
+            "A bird.",
+            "A horse."
         ],
-        "answer": 2,
-        "why": "\"But I moved here for work.\" The schools and the family are not mentioned, and the village is described as calm and quiet, not noisy."
+        "answer": 0,
+        "why": "\"Do they allow dogs in your building?\" \"No. I rarely see a dog here.\""
     }
 ];
