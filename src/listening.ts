@@ -275,7 +275,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D239: [
         { q: "In Listening 3, what did the reform change?", options: ["The form, and not the rule.", "The rule, and not the form.", "The guidance only.", "The recruitment."], answer: 0, why: "\"The reform rewrote the form and never touched the rule.\"" },
-        { q: "When did the evaluation reach them?", options: ["A year after the policy ended.", "A month after it started.", "In the same quarter.", "Never."], answer: 0, why: "\"It reached us a year late; by then a considerable number of forms had gone missing.\"" },
+        { q: "When did the evaluation reach them?", options: ["A year late.", "A month after it started.", "In the same quarter.", "Never."], answer: 0, why: "\"It reached us a year late; by then a considerable number of forms had gone missing.\"" },
         { q: "What could not be prevented?", options: ["The market closing in the same month.", "The fault in design.", "The fault in delivery.", "The missing amendment."], answer: 0, why: "\"Those we can fix. The market closing in the same month we cannot.\"" },
     ],
     D234: [
@@ -334,7 +334,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D223: [
         { q: "In Listening 2, why was the objection rejected?", options: ["The cost is small enough to carry.", "The numbers changed after March.", "The panel never read the objection.", "The budget was never approved."], answer: 0, why: "\"It would, but the overspend is small enough to carry.\"" },
         { q: "What does transparency mean in this report?", options: ["The rejected objection is printed too.", "The report is one page long.", "The panel signs every page.", "The numbers are left out."], answer: 0, why: "\"Then print it too, since transparency means showing the objection we turned down.\"" },
-        { q: "What did the subsequent review find?", options: ["The same gap in two other files.", "A larger budget than planned.", "No gaps at all.", "That the panel was wrong."], answer: 0, why: "\"A subsequent check found the same gap twice more.\"" },
+        { q: "What did the subsequent check find?", options: ["The same gap twice more.", "A larger budget than planned.", "No gaps at all.", "That the panel was wrong."], answer: 0, why: "\"A subsequent check found the same gap twice more.\"" },
     ],
     D224: [
         { q: "In Listening 3, what is completion measured by?", options: ["The second signature.", "The launch date.", "The July report.", "The first milestone."], answer: 0, why: "\"What counts as completion here is the second signature, not the day we launch.\"" },
