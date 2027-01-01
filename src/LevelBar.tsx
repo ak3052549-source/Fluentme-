@@ -11,8 +11,7 @@
 // after that is locked. Switching levels moves the path, it does not change progress.
 import { useEffect, useRef } from 'react';
 import { D } from './data';
-import { levelPassed } from './progress';
-import { finishedMap } from './finish';
+import { finishedMap, levelPassed } from './finish';
 import { Icon } from './icons';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -37,7 +36,13 @@ export function levelState(progress: any) {
         // Both, not either: every unit of the level finished and its paper
         // passed. Ahmed, 27 December - passing the paper alone used to open the
         // next level and that is the loophole he closed.
-        done[lv] = levelPassed(progress, lv) && mine.length > 0 && mine.every((u) => fin[u.id]);
+        // levelPassed is the derived rule now, and the tick still asks the units on top of it. That
+        // is not a second derivation of the same question: the rule answers "is this level behind
+        // him", which is what the padlock needs, and the tick answers "did he do the work", which a
+        // record from before the rule cannot tell us. A tick over units a learner can see unplayed is
+        // a lie he can check - levelbar_test's legacy case is exactly that learner, and it failed
+        // when this line trusted the rule alone.
+        done[lv] = levelPassed(progress, lv) && mine.every((u) => fin[u.id]);
     });
     // The level he tested into is a floor: units below it count as done for the bar, so the level he
     // is on is the one holding his first real unit, not A1 because he has not done A1's lessons.

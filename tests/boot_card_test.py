@@ -17,8 +17,8 @@ What this asserts, reading index.html:
   - the card is a full-screen opaque layer, so a tap cannot reach live content beneath it;
   - the retry is the only control on it, and it reloads.
 
-What it cannot conclude: that the browser behaves this way. It reads the source, and the walk is what
-proves the screen.
+What it cannot conclude: that the browser behaves this way. It reads the source; tests/boot_guard_test.py
+is what proves the screen, in a real browser process.
 
 Run: python3 tests/boot_card_test.py
 """
@@ -35,11 +35,13 @@ def main():
     html = io.open(PAGE, encoding='utf-8').read()
     fails = []
 
-    m = re.search(r'window\.__fmBootFail\s*=\s*function\s*\(\)\s*\{(.*?)\n        \};', html, re.S)
+    # The guard takes a reason and a URL since 1 January, so the pattern reads its parameter list
+    # rather than requiring it to be empty. What the checks below assert is unchanged.
+    m = re.search(r'window\.__fmBootFail\s*=\s*function\s*\(([^)]*)\)\s*\{(.*?)\n        \};', html, re.S)
     if not m:
         print('FAIL: index.html has no __fmBootFail to read')
         return 1
-    body = m.group(1)
+    body = m.group(2)
 
     if 'root.childElementCount' not in body:
         fails.append('the card is shown without checking that #root is empty')

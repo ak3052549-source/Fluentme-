@@ -311,6 +311,8 @@ TESTS=(
     boot_card_test
     dictionary_load_failure_test
     cast_note_voice_test
+    level_rule_test
+    boot_guard_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.

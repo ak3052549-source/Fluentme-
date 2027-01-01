@@ -14,7 +14,8 @@ import { buildLessons } from './Lesson';
 import { authoredLessonCount, unitsWithWords } from './chunk';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 import { hasExam } from './examUnits';
-import { levelPassed } from './progress';
+import { paperPassed } from './progress';
+import { levelIsBehind } from './levelRule';
 import { closureFor, rowKeys } from './closed';
 
 export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
@@ -44,7 +45,7 @@ export function unitFinished(p: any, unitId: string, lessons?: any[]): boolean {
     // the record is the authority for the exams inside it - the unit's own work
     // (words, lessons, grammar, conversations) still has to be there.
     const level = String((((D.units || []) as any[]).find((x: any) => x.id === unitId) || {}).level || 'A1');
-    const examOk = !hasExam(unitId) || !!((p.units || {})[unitId] || {}).passed || levelPassed(p, level);
+    const examOk = !hasExam(unitId) || !!((p.units || {})[unitId] || {}).passed || levelRecordPassed(p, level);
     // lessonsOk was computed here from 28 December to 30 December and never used: 3f634c7d replaced
     // `return lessonsOk && grammarOk && convOk` with the line below and left the variable behind,
     // reading like part of the rule. A unit therefore closed on words, grammar, conversations and
@@ -127,7 +128,7 @@ export function unitFinishedLoose(p: any, unitId: string): boolean {
     const texts = UNIT_TEXTS[unitId] || (UNIT_DIALOGUE[unitId] ? [UNIT_DIALOGUE[unitId]] : []);
     const convOk = texts.length > 0 && texts.every((d: string) => !!(p.steps || {})['D:' + d]);
     const level = String((((D.units || []) as any[]).find((x: any) => x.id === unitId) || {}).level || 'A1');
-    const examOk = !hasExam(unitId) || !!((p.units || {})[unitId] || {}).passed || levelPassed(p, level);
+    const examOk = !hasExam(unitId) || !!((p.units || {})[unitId] || {}).passed || levelRecordPassed(p, level);
     return wordsOk && grammarOk && convOk && examOk;
 }
 
@@ -150,22 +151,6 @@ export function examPassLevels(p: any, level: string, day: string,
         return levels;
     }
     return { ...levels, [level]: { passed: true, day, route: 'exam' } };
-}
-
-// A paper passed before its units were finished is held in levels[lv].paper. This promotes it
-// to the level pass the first time the level's units are all closed, so the work done for the
-// paper is not asked for twice. Returns null when nothing changed, so a caller can skip a write.
-export function promotePaperPasses(p: any, day: string): Record<string, any> | null {
-    const levels = { ...(p.levels || {}) };
-    let changed = false;
-    for (const lv of Object.keys(levels)) {
-        const rec = levels[lv] || {};
-        if (rec.paper && rec.paper.passed && !rec.passed && levelUnitsFinished(p, lv)) {
-            levels[lv] = { ...rec, passed: true, day, route: 'exam' };
-            changed = true;
-        }
-    }
-    return changed ? levels : null;
 }
 
 // How many of a level's units are still open. The paper's result screen says this rather than
@@ -206,7 +191,7 @@ export function migrateClosedUnits<T extends { lessons: Record<string, any> }>(p
         // records collapsed the whole bar onto A1 with every other level locked - the walker hit it
         // within minutes of the rule changing, on a store where A1..B2 were passed and A1's lessons
         // were only partly recorded. A passed level is a promise the app already made.
-        if (!unitFinishedLoose(p, u.id) && !levelPassed(p as any, String(u.level || 'A1'))) continue;
+        if (!unitFinishedLoose(p, u.id) && !levelRecordPassed(p, String(u.level || 'A1'))) continue;
         for (const l of mine) {
             if (!(p.lessons || {})[l.id]) {
                 add[l.id] = { score: 8, total: 8, day: (p as any).lastDay || '', carried: true };
@@ -234,4 +219,28 @@ export function levelUnitsFinished(p: any, level: string, fin?: Record<string, b
     const f = fin || finishedMap(p);
     const mine = ((D.units || []) as any[]).filter((u: any) => (u.level || 'A1') === level);
     return mine.length > 0 && mine.every((u: any) => f[u.id]);
+}
+
+// What the record itself says, with nothing derived: the stored pass, a held paper, or a
+// placement. This is the answer the unit check is allowed to ask for, and it is separate from
+// levelPassed for one reason: levelPassed derives through the units, and the unit check is inside
+// that derivation. Asking levelPassed from inside unitFinished made it call itself -
+// levelPassed -> levelUnitsFinished -> finishedMap -> unitFinished -> levelPassed - and the built
+// app died on the first render with "Maximum call stack size exceeded", caught by ScreenBoundary.
+// Five cold loads out of five on 1 January, while the deployed build was clean because the derived
+// rule was not in it yet. The clause's meaning has not changed: "once a level's record says passed,
+// the record is the authority for the exams inside it" is about the record, not the derivation.
+export function levelRecordPassed(p: any, level: string): boolean {
+    const rec = ((p && p.levels) || {})[level] || {};
+    return !!(rec.passed || (rec.paper && rec.paper.passed)) || rec.route === 'placement';
+}
+
+// Is this level behind the learner? The one question the app asks, answered in one place: the
+// paper was passed (or the learner was placed past it) and its units are finished. It is derived
+// rather than stored, because a stored promotion has to be written on every path that can close a
+// unit and one of them will be forgotten - which is what happened on 1 January.
+export function levelPassed(p: any, level: string): boolean {
+    const rec = ((p && p.levels) || {})[level] || {};
+    return levelIsBehind(!!rec.passed, !!(rec.paper && rec.paper.passed),
+                         levelUnitsFinished(p, level), rec.route === 'placement');
 }

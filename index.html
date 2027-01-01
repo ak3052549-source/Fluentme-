@@ -163,11 +163,34 @@
         // reload fixed it with the learner's progress intact. So the failure is handled
         // here, before React, by the only code that is certain to be there.
         var failed = false;
-        window.__fmBootFail = function () {
+        // Why the splash is still up, if it is. The card used to say «انقطع الاتصال» whether the
+        // bundle had 502'd or the clock had simply run out, so nobody could tell the two apart
+        // afterwards and the console carried nothing: the walker's two cold-start failures on
+        // 31 December and 1 January had an empty fm.err for exactly this reason. Every branch now
+        // records its reason and its URL on the window and in the console.
+        window.__fmBootReason = null;
+        function note(text) {
+          var n = document.getElementById('fm-open-note');
+          if (!n) {
+            n = document.createElement('div');
+            n.id = 'fm-open-note';
+            n.setAttribute('dir', 'rtl');
+            n.style.cssText = 'margin-top:16px;font-size:13px;line-height:1.7;color:#64748B;' +
+              'font-family:Readex Pro,Cairo,system-ui,sans-serif;max-width:78vw;text-align:center';
+            var box = el.querySelector('.fm-open-in') || el;
+            box.appendChild(n);
+          }
+          n.textContent = text;
+        }
+        window.__fmBootFail = function (why, url) {
           // Nothing to say if the app is already on screen, or if it arrives while the card is up -
           // the observer above takes the card down in that case.
           if (failed || root.childElementCount) return;
           failed = true;
+          window.__fmBootReason = { why: why || 'unknown', url: url || '', at: new Date().toISOString() };
+          try {
+            console.error('[boot] ' + window.__fmBootReason.why + ' ' + window.__fmBootReason.url);
+          } catch (e) { /* a console that throws must not take the card with it */ }
           el.setAttribute('role', 'alert');
           el.innerHTML =
             '<div style="display:grid;justify-items:center;gap:14px;max-width:86vw;text-align:center;' +
@@ -183,21 +206,36 @@
           var b = document.getElementById('fm-retry');
           if (b) b.addEventListener('click', function () { window.location.reload(); });
         };
-        // The onerror attribute on the module tag does not survive the build - rolldown rewrites
-        // that tag and drops the attribute, checked in dist/index.html - so the failure is caught
-        // in the capture phase instead, which sees a resource error for the script element.
+
+        // A module that fails to load - the 502 on a freshly deployed asset, a 404, a blocked
+        // request - reports here, and this listener is the only thing that sees it: the bundler
+        // rewrites the <script> tag in the built page and the onerror attribute does not survive.
         window.addEventListener('error', function (e) {
           var t = e && e.target;
-          if (t && t.tagName === 'SCRIPT') window.__fmBootFail();
+          if (t && t.tagName === 'SCRIPT') window.__fmBootFail('script-error', t.src || '');
         }, true);
-        // A slow connection is not a failure: eight seconds is longer than this app has
-        // ever taken to paint, and the message is a message, not a loop - one clear card
-        // and a button, never an automatic retry that flickers under the learner.
+
+        // Eight seconds: still loading, and say so. It is not a failure and there is no button.
+        // A cold start pulls two and a half megabytes with nothing cached; on a weak mobile line
+        // that is a minute of ordinary downloading, and the old card told that learner the app had
+        // broken and offered him a reload - which throws away the load that was working.
         setTimeout(function () {
-          if (!root.childElementCount) window.__fmBootFail();
+          if (failed || root.childElementCount) return;
+          window.__fmBootReason = { why: 'slow', url: '', at: new Date().toISOString() };
+          try { console.warn('[boot] slow'); } catch (e) { /* console may be unavailable */ }
+          note('الشبكة بطيئة، ولسه بنحمّل. أول فتح بياخد وقت أطول.');
         }, 8000);
+
+        // A minute is the ceiling, and it is measured rather than picked: 2.53 MB at about
+        // 400 kbit/s - a weak 3G line, which is what a bad connection here looks like - is
+        // 51 seconds. Past that the load is not slow, it is stuck, and only then is there a
+        // failure card to press.
+        setTimeout(function () {
+          if (failed || root.childElementCount) return;
+          window.__fmBootFail('timeout');
+        }, 60000);
       })();
     </script>
-    <script type="module" src="/src/main.tsx" onerror="window.__fmBootFail && window.__fmBootFail()"></script>
+    <script type="module" src="/src/main.tsx" onerror="window.__fmBootFail && window.__fmBootFail('module-error', this.src)"></script>
   </body>
 </html>

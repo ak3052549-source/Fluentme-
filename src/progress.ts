@@ -58,7 +58,11 @@ let storageOk = true;
 
 // Has the learner got this level? One place, so the bar, the gate and any
 // screen that asks all get the same answer.
-export function levelPassed(progress: Progress | null | undefined, level: string): boolean {
+// What the record says, and nothing more: this level's paper was passed. It is NOT the question
+// "is this level behind the learner" - that needs the units too, and it lives in src/levelRule.ts,
+// reached through finish.ts's levelPassed(). The name says which one it is so that a call site
+// cannot pick the wrong one by habit. 1 January 2027.
+export function paperPassed(progress: Progress | null | undefined, level: string): boolean {
     if (!progress || !progress.levels) return false;
     const row = progress.levels[level];
     return !!(row && row.passed);

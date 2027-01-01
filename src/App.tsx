@@ -11,7 +11,7 @@ import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
 import { savedPlace, watchStorage } from './progress';
 import { SITTING_VERSION } from './examSitting';
-import { migrateClosedUnits, examPassLevels, recordClosures, levelUnitsFinished, levelUnitsMissing, promotePaperPasses } from './finish';
+import { migrateClosedUnits, examPassLevels, recordClosures, levelUnitsFinished, levelUnitsMissing, levelPassed } from './finish';
 import { isClosed, newRowKeys, rowDone, rowKeys } from './closed';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar, levelState } from './LevelBar';
@@ -30,9 +30,10 @@ function recordOnWrite(next: Progress): Progress {
 // here rather than repeated at each, and a path that forgets it cannot exist. Returns the same
 // object when nothing changed, so a caller can compare identity before writing.
 function settle(p: Progress): Progress {
-    const carried = recordClosures(migrateClosedUnits(p));
-    const promoted = promotePaperPasses(carried, today());
-    return promoted ? { ...carried, levels: promoted } : carried;
+    // No promotion write any more. "Is this level behind the learner" is derived in src/levelRule.ts
+    // from the paper and the units, so a held paper needs nothing done to it when the last unit
+    // closes - and a path that closes a unit cannot forget to do it.
+    return recordClosures(migrateClosedUnits(p));
 }
 import { UnitList } from './UnitList';
 import { Dictionary } from './Dictionary';
@@ -55,7 +56,6 @@ const UnitTalk = React.lazy(() => import('./UnitTalk').then((m) => ({ default: m
 const Drill = React.lazy(() => import('./Drill').then((m) => ({ default: m.Drill })));
 const Marathon = React.lazy(() => import('./Drill').then((m) => ({ default: m.Marathon })));
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
-import { levelPassed } from './progress';
 import { loadNewest as load, save, writePlace, askPersistent, touchDay, markWord, Progress, persists, today, dayKey, pendingPlace, applyPendingPlace, dropPendingPlace } from './progress';
 import { DEMO, seeded } from './demo';
 import { seedFromUrl, seedScreen } from './devseed';
@@ -345,7 +345,9 @@ export function App() {
         hasExam: (id: string) => hasExam(id),
         examPassed: (id: string) => examPassed(id),
         levelHasExam: (lv: string) => levelHasExam(lv),
-        levelPassed: (lv: string) => !!((p as any).levels && (p as any).levels[lv] && (p as any).levels[lv].passed),
+        // The derived rule, not a fourth copy of the old one. This inline version asked only whether
+        // the record said passed, so the router and the bar could answer the same question differently.
+        levelPassed: (lv: string) => levelPassed(p, lv),
     });
     const goContinue = (t: ContinueTarget) => {
         if (t.kind === 'row') openFirstUndoneRow(t.id);
@@ -771,7 +773,15 @@ export function App() {
                             // position: the record is zeroed rather than deleted, because save() unions
                             // the exams map and a deleted record comes back from the stored copy.
                             const exams = { ...(p.exams || {}), ['level:' + lv]: { i: 0, score: 0, answers: [], day: today(), v: SITTING_VERSION } };
-                            if (!passed) { commit({ ...p, exams }); return; }
+                            if (!passed) {
+                                // A failed paper leaves a record of its own: the learner should be able
+                                // to see that a re-sit is waiting rather than remembering the result
+                                // screen. It is levels[lv].paper with passed:false, which the derived
+                                // rule ignores - a failed paper opens nothing.
+                                const levels = { ...(p.levels || {}), [lv]: { ...((p.levels || {})[lv] || {}), paper: { passed: false, day: today(), score, total } } };
+                                commit({ ...p, levels, exams });
+                                return;
+                            }
                             // The one record the gate reads. A level exam pass is the 'exam' route;
                             // nothing else is written here. The record means the level is behind the
                             // learner - its units finished and its paper passed - so a paper passed
@@ -836,9 +846,7 @@ export function App() {
                             // was passed before the units were done, its record has been waiting in
                             // levels[lv].paper; this is where it becomes the level pass, so the
                             // learner is not asked to sit the same paper twice for work they did.
-                            const promoted = promotePaperPasses({ ...p, units }, today());
-                            commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, exams,
-                                     ...(promoted ? { levels: promoted } : {}) });
+                            commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, exams });
                         }}
                         onDone={(passed) => {
                             const u = examUnit;
