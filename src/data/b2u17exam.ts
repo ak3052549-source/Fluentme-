@@ -165,15 +165,15 @@ export const B2U17_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why does the woman put the lining in the same paper as the restriction?",
+        "prompt": "In Listening 3, how much bigger is the greenhouse's yield than the field's?",
         "options": [
-            "The lining is cheaper than the restriction and easier to pass alone.",
-            "The council asked for one paper to save a second vote and a delay.",
-            "One vote carries both, and the restriction carries the lining through.",
-            "The inspector requires it, and he signs the paper in the same week."
+            "Three times.",
+            "Two times.",
+            "Ten times.",
+            "Half as much."
         ],
-        "answer": 2,
-        "why": "\"One paper, one vote, and the restriction will carry the lining with it.\"",
+        "answer": 0,
+        "why": "\"The greenhouse pays for itself in one season, and the yield is three times the field.\"",
         "listenIndex": 3
     }
 ];

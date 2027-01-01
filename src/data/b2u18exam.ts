@@ -136,15 +136,15 @@ export const B2U18_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the woman tell the man not to open up the back?",
+        "prompt": "In Listening 1, what is the usual reason the water does not drain?",
         "options": [
-            "The repair costs more than a new machine.",
-            "The guarantee ends the moment he does.",
-            "The part takes four days to arrive.",
-            "The plug was loose and he mended it himself."
+            "A jam in the filter.",
+            "A belt that has worn smooth.",
+            "A plug that worked loose.",
+            "A seal the owner damaged."
         ],
-        "answer": 1,
-        "why": "\"Then do not open the back of this one, because the guarantee goes the moment you do.\"",
+        "answer": 0,
+        "why": "\"the water is not draining, and a jam in the filter is the usual reason.\" The belt stops the drum, the plug was the kettle, and the seal is what a guarantee covers.",
         "listenIndex": 1
     },
     {

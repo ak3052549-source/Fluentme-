@@ -136,43 +136,43 @@ export const B2U16_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why can the release still go on Thursday?",
+        "prompt": "In Listening 1, how long does the approval take?",
         "options": [
-            "The critical fault was fixed overnight by the team.",
-            "They roll out to a small group first and monitor.",
-            "The old phones are not supported in this release.",
-            "The approval came early from the security team."
+            "A week.",
+            "Two days.",
+            "A month.",
+            "An hour."
         ],
-        "answer": 1,
-        "why": "\"It can go, if we roll out to ten per cent first.\"",
+        "answer": 0,
+        "why": "\"Two lines, and it needs approval, which takes a week.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what causes the slow response time?",
+        "prompt": "In Listening 2, what did the response time rise to?",
         "options": [
-            "The migration running twice.",
-            "The database being too small.",
-            "Too many users at once."
-        ,
-            "The office network dropping."],
-        "answer": 3,
-        "why": "\"The network is the problem: the office connection dropped twice.\"",
+            "Four hundred milliseconds.",
+            "Two hundred milliseconds.",
+            "Six hundred milliseconds.",
+            "One hundred milliseconds."
+        ],
+        "answer": 0,
+        "why": "\"From two hundred milliseconds to four hundred.\" Two hundred is where it started, not where it rose to.",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the woman ask for?",
+        "prompt": "In Listening 3, how many faults get a permanent fix?",
         "options": [
-            "A new browser that works on the old phones.",
-            "The release to be withdrawn until Monday.",
-            "A second way to send the file, by message.",
-            "More people on the support line at night."
+            "Two.",
+            "Three.",
+            "One.",
+            "None."
         ],
-        "answer": 2,
-        "why": "\"A second way to send the file, a download link sent by message, for the old phones.\"",
+        "answer": 0,
+        "why": "\"Two get a permanent fix in the next release, and one stays open.\"",
         "listenIndex": 3
     }
 ];

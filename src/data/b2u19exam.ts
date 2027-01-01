@@ -137,15 +137,15 @@ export const B2U19_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why are the page numbers in the woman's notes wrong?",
+        "prompt": "In Listening 1, by how many pages are her notes out?",
         "options": [
-            "The book was reprinted with new page numbers in the spring.",
-            "The catalogue lists the second edition and the shelf has the first.",
-            "The librarian moved the book to another floor of the building.",
-            "She copied them from a summary instead of from the book itself."
+            "Six.",
+            "Four.",
+            "Two.",
+            "Ten."
         ],
-        "answer": 1,
-        "why": "\"The second, and the shelf has the first.\" The catalogue lists one edition and the shelf holds another, so the page numbers move.",
+        "answer": 0,
+        "why": "\"They are wrong by six pages, which is not nothing.\" Four is the hour the librarian is back.",
         "listenIndex": 1
     },
     {

@@ -581,3 +581,29 @@ product decision on level exams reaches them.
 | check | retired | why |
 |---|---|---|
 | `tests/c1_coverage_test.py` | 26 December 2026 | Its word pool was a publisher's C1 word list held in `docs/sources/oxford-5000-bands.tsv`. That file is out of the tree under the rule that nothing of a publisher's list is kept, and the course has no C1 word plan of its own, so the check measured coverage against something we cannot hold. Pointing it at the course's own C1 cards would be circular - a list checked against itself - which is worse than no check. It is retired rather than re-pointed, and the C1 cards are still covered by every check that reads them as cards. |
+
+## A guard that can pass on an empty set must assert its own denominator
+
+Written 1 January 2027, after a patcher's item-count guard compared zero with zero and let an exam
+item be deleted.
+
+The guard counted item boundaries with a regex for `\n{\n`. The file it was editing indents its items
+by four spaces, so the regex matched nothing, before and after: `0 == 0` passed, the item went, and
+the loss was found at the gate by `b2u16_pilot_test`'s `len(exam) == 13` rather than at the edit.
+
+The same species as the tokeniser that split on diacritics and the reuse scan that compared strings
+after folding nothing: the instrument returned a number, and the number meant nothing. Three rules
+come out of it, and they apply to every check and every edit script in this repo:
+
+1. **Assert the denominator.** A count that can be zero because the thing was not found is not a
+   count. `assert len(items) == 13` before the edit, not `assert after == before`. If the guard cannot
+   say how many it expected, it cannot say whether the edit was safe.
+2. **Find a block's end by its own terminator, not by layout.** An options array in these files may
+   end `],` on a line of its own or on the last option's line. The end is the first line ending in
+   `],` after the opening, whatever its indentation - one function, used everywhere, rather than a
+   rule to remember.
+3. **Re-load and re-count after every single edit.** Not once at the end of a batch: the edit that
+   breaks the file is the one that has to fail.
+
+And for undo: `git checkout -- <file>` restores from the index, so it brings back a staged change;
+`git checkout HEAD -- <file>` is what undoes one. Learned the expensive way on the same file.

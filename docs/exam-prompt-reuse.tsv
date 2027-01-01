@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-B2U16	11	D141	D141	1.000	exact	why/why	yes	In Listening 1, why can the release still go on Thursday?	Why can the release still go on Thursday?
-B2U16	12	D142	D142	1.000	exact	what/what	yes	In Listening 2, what causes the slow response time?	What causes the slow response time?
-B2U16	13	D143	D143	0.837	0.75-0.85	what/what	yes	In Listening 3, what does the woman ask for?	What does Nadia ask for?
-B2U17	13	D146	D146	0.953	0.85-1	why/why	yes	In Listening 3, why does the woman put the lining in the same paper as the restriction?	In Listening 3, why does Hoda put the lining in the same paper as the restriction?
-B2U18	11	D147	D147	0.857	0.85-1	why/why	yes	In Listening 1, why does the woman tell the man not to open up the back?	In Listening 1, why does Nour tell Samir not to open up the back?
-B2U19	11	D150	D150	0.933	0.85-1	why/why	yes	In Listening 1, why are the page numbers in the woman's notes wrong?	In Listening 1, why are the page numbers in Hala's notes wrong?
 B2U19	12	D151	D151	1.000	exact	why/why	yes	In Listening 2, why does the archivist say to start a year earlier?	Why does the archivist say to start a year earlier?
 B2U20	11	D153	D153	0.897	0.85-1	why/why	yes	In Listening 1, why does the woman refuse the word thousands?	In Listening 1, why does Mariam refuse the word \"thousands\"?
 B2U21	13	D158	D158	0.761	0.75-0.85	-/how	yes	In Listening 3, for how long has the date been wrong?	How long has the story been running?
