@@ -151,15 +151,14 @@ export const B2U19_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the archivist say to start a year earlier?",
+        "prompt": "In Listening 2, how many letters are in the box?",
         "options": [
-            "The box is arranged by year and not by month.",
-            "The letters from March are missing from the box.",
-            "The catalogue only lists whole years, not months.",
-            "Decisions are discussed before they are taken."
-        ],
-        "answer": 3,
-        "why": "\"Because decisions are discussed before they are taken.\"",
+            "Four hundred.",
+            "A thousand.",
+            "Forty.",
+            "Eleven."
+        ],        "answer": 0,
+        "why": "\"One box, four hundred letters, no catalogue beyond a list of years.\"",
         "listenIndex": 2
     },
     {

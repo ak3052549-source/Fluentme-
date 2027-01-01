@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-B2U19	12	D151	D151	1.000	exact	why/why	yes	In Listening 2, why does the archivist say to start a year earlier?	Why does the archivist say to start a year earlier?
-B2U20	11	D153	D153	0.897	0.85-1	why/why	yes	In Listening 1, why does the woman refuse the word thousands?	In Listening 1, why does Mariam refuse the word \"thousands\"?
-B2U21	13	D158	D158	0.761	0.75-0.85	-/how	yes	In Listening 3, for how long has the date been wrong?	How long has the story been running?
-B2U22	13	D161	D161	0.900	0.85-1	what/what	yes	In Listening 3, what does the chair ask the company to produce?	In Listening 3, what does the chair order the company to produce?
-B2U23	12	D163	D163	0.930	0.85-1	why/why	yes	In Listening 2, why does the woman move the learner from Friday to Monday?	In Listening 2, why does Hana move the learner from Friday to Monday?
-B2U23	13	D164	D164	0.936	0.85-1	what/what	yes	In Listening 3, what does the woman ask for before accepting the post?	In Listening 3, what does Hana ask for before accepting the post?
 B2U24	11	D165	D165	0.923	0.85-1	what/what	yes	In Listening 1, what does the woman ask for this week and this year?	In Listening 1, what does Nadia ask for this week and this year?
 B2U24	13	D167	D167	0.926	0.85-1	what/what	yes	In Listening 3, what does the woman ask to be written on the new sign?	In Listening 3, what does Nadia ask to be written on the new sign?
 B2U27	11	D174	D174	0.753	0.75-0.85	what/what	yes	In Listening 1, what does the director ask the woman to do at the entrance?	In Listening 1, what is the director's note about the entrance?

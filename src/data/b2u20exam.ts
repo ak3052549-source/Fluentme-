@@ -136,15 +136,14 @@ export const B2U20_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the woman refuse the word thousands?",
+        "prompt": "In Listening 1, how long is the clip the media desk sent?",
         "options": [
-            "The ministry refuses to comment on any number at all today.",
-            "The reporter counted four hundred at the gate and she trusts him.",
-            "The crowd was smaller than forty when she arrived at the gate.",
-            "The editor has banned the word from the paper for a month now."
-        ],
-        "answer": 1,
-        "why": "The headline says thousands, and the story says four hundred. Then she says four hundred and says who counted.",
+            "Eleven seconds.",
+            "Two hours.",
+            "Two minutes.",
+            "Forty seconds."
+        ],        "answer": 0,
+        "why": "\"The clip is eleven seconds of a two-hour morning, and it was on every broadcast by nine.\"",
         "listenIndex": 1
     },
     {

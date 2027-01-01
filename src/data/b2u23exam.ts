@@ -150,29 +150,27 @@ export const B2U23_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the woman move the learner from Friday to Monday?",
+        "prompt": "In Listening 2, how long before the work feels normal?",
         "options": [
-            "Friday is the learner's day off in the rota.",
-            "The supervisor refused to sign the Friday shift.",
-            "The rota changed overnight and nobody told her."
-        ,
-            "Monday is quiet, and the improvement shows there."],
-        "answer": 3,
-        "why": "\"Monday is quiet and Friday is not, and quiet days are where the improvement shows.\"",
+            "Four months.",
+            "Three weeks.",
+            "One week.",
+            "A month."
+        ],        "answer": 0,
+        "why": "\"Four months. Nobody tells you that in the first week.\" Three weeks is the hours, not the work.",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the woman ask for before accepting the post?",
+        "prompt": "In Listening 3, what would she be doing instead of working on the floor?",
         "options": [
-            "A higher salary and a title to match the work.",
-            "Fewer meetings in the first month of the post.",
-            "The first month's responsibilities written down.",
-            "The rota changed before she starts in the post."
-        ],
-        "answer": 2,
-        "why": "\"I want it, and I want the first month written down.\"",
+            "Sitting in meetings.",
+            "Covering two full weeks.",
+            "Training the learner.",
+            "Writing the rota."
+        ],        "answer": 0,
+        "why": "\"I would be sitting in meetings instead of on the floor.\" The two full weeks are what she already covers.",
         "listenIndex": 3
     }
 ];

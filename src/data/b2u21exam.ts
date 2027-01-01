@@ -164,15 +164,14 @@ export const B2U21_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, for how long has the date been wrong?",
+        "prompt": "In Listening 3, what does the correspondent say the letter contradicts?",
         "options": [
-            "For the whole nine days.",
-            "For two days.",
-            "The date has never been wrong.",
-            "Eight of the nine days."
-        ],
-        "answer": 3,
-        "why": "\"The story has been going for nine days.\" ... \"the date has been wrong for eight of them.\"",
+            "The date given on Tuesday.",
+            "The minister's statement to the paper.",
+            "The article's first paragraph.",
+            "The nine days of coverage."
+        ],        "answer": 0,
+        "why": "\"It contradicts the date you gave on Tuesday, and a reader can refute one of them with the letter.\"",
         "listenIndex": 3
     }
 ];

@@ -166,15 +166,14 @@ export const B2U22_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the chair ask the company to produce?",
+        "prompt": "In Listening 3, how long does the company have to produce the order?",
         "options": [
-            "An apology in writing to the representative.",
-            "The lawyer's notes from the first hearing.",
-            "The list and the order of the phone calls.",
-            "The settlement figure agreed in June last year."
-        ],
-        "answer": 2,
-        "why": "\"Fourteen days, the list with it, and the settlement in writing.\" The list is what the chair asks them to produce.",
+            "Fourteen days.",
+            "Seven days.",
+            "Thirty days.",
+            "Two days."
+        ],        "answer": 0,
+        "why": "\"We will produce it within fourteen days, and we will compensate the six.\"",
         "listenIndex": 3
     }
 ];
