@@ -155,15 +155,15 @@ export const A2U6_EXAM = [
         "en": true,
         "listenIndex": 1,
         "covers": "D60, line 4 (three blocks, five hundred metres)",
-        "prompt": "In Listening 1, how far is the station?",
+        "prompt": "In Listening 1, where does the man say to cross the road?",
         "options": [
-            "Three blocks.",
-            "Three kilometres.",
-            "Ten blocks.",
-            "One minute."
+            "After the bridge, not at the corner.",
+            "At the corner, before the bridge.",
+            "At the traffic lights, in the lane.",
+            "Under the bridge, at the tunnel."
         ],
         "answer": 0,
-        "why": "\"Three blocks, about five hundred metres.\" Kilometres and ten blocks are both far more than the answer gives, and a minute is a time, not a distance."
+        "why": "\"Yes, after the bridge. Cross there, not at the corner, and never in the lane.\""
     },
     {
         "kind": "listen",

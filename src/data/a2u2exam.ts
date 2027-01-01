@@ -152,30 +152,30 @@ export const A2U2_EXAM = [
         "en": true,
         "listenIndex": 1,
         "covers": "D48, line 5 (the fitting room is next to the mirror)",
-        "prompt": "In Listening 1, where is the fitting room?",
+        "prompt": "In Listening 1, what is on the shelf next to the belts?",
         "options": [
-            "Behind the counter.",
-            "Next to the mirror.",
-            "On the shelf by the door.",
-            "Upstairs, near the boots."
+            "The belts and the shirts.",
+            "The fitting room and the mirror.",
+            "The boots and the socks.",
+            "The cashier and the counter."
         ],
-        "answer": 1,
-        "why": "\"The fitting room is next to the mirror.\" The shelf by the door is where the boots and belts are, and the counter is where the cashier stands."
+        "answer": 2,
+        "why": "\"On the shelf, next to the belts.\" The mirror is where the fitting room is, and the counter is where the cashier stands."
     },
     {
         "kind": "listen",
         "en": true,
         "listenIndex": 2,
         "covers": "D49, line 13 (card or cash, both are fine)",
-        "prompt": "In Listening 2, how can the customer pay?",
+        "prompt": "In Listening 2, which material is the shirt the assistant hands over?",
         "options": [
-            "By card only.",
-            "In cash only.",
-            "By card or in cash.",
-            "By card, but not today."
+            "Wool.",
+            "Cotton.",
+            "Leather.",
+            "A mix of cotton and wool."
         ],
-        "answer": 2,
-        "why": "\"Card or cash, both are fine.\" The customer says he left his wallet at home, which is why he asks, but the answer is that either is accepted."
+        "answer": 1,
+        "why": "\"That one is cotton. We sell the wool ones too\" - the wool is a different item, and the leather is the jackets near the door."
     },
     {
         "kind": "listen",

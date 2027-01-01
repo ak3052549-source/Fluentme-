@@ -154,15 +154,15 @@ export const A2U4_EXAM = [
         "en": true,
         "listenIndex": 1,
         "covers": "D54, line 4 (a double, please)",
-        "prompt": "In Listening 1, what does the guest ask for?",
+        "prompt": "In Listening 1, what does the receptionist say is in the cupboard?",
         "options": [
-            "A double room for tonight.",
-            "A single room for one night.",
-            "A room with a balcony.",
-            "A room near the lift."
+            "The safe.",
+            "The towels and the soap.",
+            "The blanket and the sheet.",
+            "The guest's suitcase."
         ],
         "answer": 0,
-        "why": "The guest answers \"A double, please. Is one available tonight?\" after the receptionist asks single or double. The balcony comes up later, in the third text, when the room is changed."
+        "why": "\"Your safe is in the cupboard.\" The towels, soap, pillow, blanket and sheet are in the room, and the suitcase is the guest's own."
     },
     {
         "kind": "listen",

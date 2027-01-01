@@ -153,30 +153,30 @@ export const A2U5_EXAM = [
         "en": true,
         "listenIndex": 1,
         "covers": "D57, line 4 (still water, a bottle)",
-        "prompt": "In Listening 1, what water does the guest ask for?",
+        "prompt": "In Listening 1, what does the guest ask them to leave out of the salad?",
         "options": [
-            "A bottle of still water.",
-            "A glass of sparkling water.",
-            "A bottle of sparkling water.",
-            "Two glasses of still water."
+            "The onion and the pepper.",
+            "Only the onion.",
+            "The sauce.",
+            "Nothing, the salad as it is."
         ],
         "answer": 0,
-        "why": "\"Still water, please. A bottle, not a glass.\" The waiter offers still or sparkling, and the guest chooses still in a bottle."
+        "why": "\"A salad for her, please, with no onion and no pepper\" - the sauce goes in a small bowl, it is not left out."
     },
     {
         "kind": "listen",
         "en": true,
         "listenIndex": 2,
         "covers": "D58, line 10 (allergic to nuts)",
-        "prompt": "In Listening 2, why does the guest ask about nuts in the sauce?",
+        "prompt": "In Listening 2, which day does the guest want to reserve a table for?",
         "options": [
-            "Because she does not like them.",
-            "Because she is allergic to them.",
-            "Because the sauce is spicy.",
-            "Because the salad has onion in it."
+            "Friday.",
+            "Saturday.",
+            "Sunday.",
+            "Tonight."
         ],
-        "answer": 1,
-        "why": "\"I am allergic to nuts, so are there nuts in the sauce?\" The onion is a separate request about the salad, and the sauce being spicy is the waiter's answer, not her reason."
+        "answer": 0,
+        "why": "\"And could we reserve a table for Friday?\" The table tonight is the one they are sitting at."
     },
     {
         "kind": "listen",

@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-A2U2	11	D48	D48	1.000	exact	where/where	yes	In Listening 1, where is the fitting room?	Where is the fitting room?
-A2U2	12	D49	D49	0.828	0.75-0.85	how/how	yes	In Listening 2, how can the customer pay?	How can you pay?
-A2U4	11	D54	D54	1.000	exact	what/what	yes	In Listening 1, what does the guest ask for?	What does the receptionist ask for?
-A2U5	11	D57	D57	0.816	0.75-0.85	what/what	yes	In Listening 1, what water does the guest ask for?	What water does the customer want?
-A2U5	12	D58	D59	0.750	0.75-0.85	why/what	no	In Listening 2, why does the guest ask about nuts in the sauce?	What does the customer ask about the coffee?
-A2U6	11	D60	D60	1.000	exact	how/how	yes	In Listening 1, how far is the station?	How far is the station?
 A2U6	12	D61	D61	0.762	0.75-0.85	what/what	yes	In Listening 2, what is the route number of the bus?	What is the bus route number?
 A2U7	11	D63	D64	1.000	exact	where/where	no	In Listening 1, where was the water coming from?	Where was the water coming from?
 A2U7	12	D64	D63	0.862	0.85-1	when/when	no	In Listening 2, when did the repair man arrive?	When did the repair man come?
