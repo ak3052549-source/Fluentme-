@@ -89,8 +89,14 @@ def wiring():
     app = open(os.path.join(ROOT, 'src', 'App.tsx'), encoding='utf-8').read()
     fin = open(os.path.join(ROOT, 'src', 'finish.ts'), encoding='utf-8').read()
     fails = []
-    if 'next = recordClosures(next);' not in app:
-        fails.append('App.tsx: a commit does not record the closure it causes')
+    # 1 January 2027: this asserted the literal `next = recordClosures(next);`, which is a line of
+    # code and not the behaviour. It now asserts that the commit goes through the named step, so a
+    # rewrite that keeps the behaviour keeps the name and the check survives it.
+    if 'recordOnWrite(' not in app:
+        fails.append('App.tsx: a commit does not record the closure it causes - the write no longer '
+                     'goes through recordOnWrite()')
+    if 'return recordClosures(next);' not in app:
+        fails.append('App.tsx: recordOnWrite() no longer records the closure')
     if 'if (isClosed(p.closed, uId)) return 0;' not in app:
         fails.append('App.tsx: the card count still derives closure instead of reading the record')
     if 'levelUnitIds.filter((u) => isClosed(p.closed, u))' not in app:

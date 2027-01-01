@@ -60,8 +60,11 @@ def main():
     # it - which is how a re-sit came back at «١٣ / ١٣» and scored «١٤ من ١٣». 31 December.
     # 31 December: the checkpoint is written after every answered item now, the last one included, so a
     # finished sitting never leaves a position one answer behind the score on the screen.
-    if 'if (onStep) onStep(i + 1, finalScore);' not in exam:
-        fails.append('UnitExam.tsx: the position is not written when an item is checked')
+    # 1 January 2027: this asserted the call's shape. It asserts the named checkpoint now, so a
+    # rewrite that keeps the behaviour - a position written on every checked item - keeps this.
+    if 'checkpointItem(i + 1, finalScore);' not in exam:
+        fails.append('UnitExam.tsx: the position is not written when an item is checked - the item '
+                     'no longer goes through checkpointItem()')
     if 'deal = seedFrom(unitId);' not in exam:
         fails.append('UnitExam.tsx: the deal is not seeded by the unit, so a position means nothing')
 

@@ -16,6 +16,14 @@ import { isClosed, newRowKeys, rowDone, rowKeys } from './closed';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar, levelState } from './LevelBar';
 
+// The write that closes a unit records the closure, so the tick and the percentage read one fact
+// rather than deriving it twice. It has a name because the behaviour is "a commit records the
+// closure it causes", and a test that asserts this line rather than the call locks the file's shape
+// instead of its behaviour - which is how one of them came to protect a bug on 1 January.
+function recordOnWrite(next: Progress): Progress {
+    return recordClosures(next);
+}
+
 // The one place a level's held paper is settled. A unit can become finished on more than one
 // path - the unit exam's scoring, and the carry that repairs units closed under the old rule,
 // which runs at mount and again whenever a level's bank lands - so the promotion is applied
@@ -545,7 +553,7 @@ export function App() {
         // A unit that closes on this write is recorded here, once, so the tick and the percentage
         // read the same fact from the next render on. The record is written by the write that closes
         // the unit, not derived later by whoever looks.
-        next = recordClosures(next);
+        next = recordOnWrite(next);
         writePlace(next);
         // save() merges with whatever another tab has written, so the tab adopts the merged place
         // rather than the copy it started from - otherwise this tab keeps its stale picture in

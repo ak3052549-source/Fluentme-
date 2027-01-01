@@ -90,8 +90,15 @@ def main():
     if 'if (onStep && i + 1 < total)' in unit:
         fails.append('UnitExam.tsx: the last item is not checkpointed, so a finished sitting leaves a '
                      'position one answer behind')
-    if 'if (onStep) onStep(i + 1, finalScore);' not in unit:
-        fails.append('UnitExam.tsx: the checkpoint is not written after the last answer')
+    # 1 January 2027: this asserted the call's shape, which a rename of the props would break
+    # without changing the behaviour. It asserts the named checkpoint now - the behaviour is "the
+    # position is written on every checked item, the last one included" - and the line above it
+    # still refuses the older form that stopped one item early.
+    if 'checkpointItem(i + 1, finalScore);' not in unit:
+        fails.append('UnitExam.tsx: the checkpoint is not written after the last answer - the item '
+                     'no longer goes through checkpointItem()')
+    if 'function checkpointItem(' not in unit:
+        fails.append('UnitExam.tsx: checkpointItem() is gone, so the checkpoint has no single home')
     if 'practice ?' not in unit:
         fails.append('UnitExam.tsx: a second sitting is not labelled as practice')
     if 'practice={!!(p.units && p.units[examUnit]' not in app:

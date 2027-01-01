@@ -695,6 +695,13 @@ export function UnitExam({
     // belong to this paper is not a position; it is dropped and the sitting starts at item one.
     // A position that cannot belong to this paper is not a position. src/examSitting.ts decides, so the
     // rule has one home and a test can drive it.
+    // Every answered item is checkpointed, the last one included. Named so that the behaviour -
+    // "the position is written with the score on every checked item" - is what a test asserts,
+    // rather than the shape of the call.
+    function checkpointItem(at: number, score: number) {
+        if (onStep) onStep(at, score);
+    }
+
     const start = sittingStart(resume, items.length);
     const [i, setI] = useState(() => start.i);
     const [pick, setPick] = useState<number | null>(null);
@@ -929,7 +936,7 @@ export function UnitExam({
                         // ten of thirteen. The record written here is refused on open anyway, because
                         // its position is the paper's total - and the scoring below replaces it with a
                         // zeroed one.
-                        if (onStep) onStep(i + 1, finalScore);
+                        checkpointItem(i + 1, finalScore);
                         // Last item: the score cannot change after this, so the
                         // result is persisted here and the end screen only shows it.
                         if (i + 1 >= total && onScored) {
