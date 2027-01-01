@@ -49,3 +49,23 @@ about how far the rewrite reached. It is **not** a count of copies: the snapshot
 is the app's own text, and most of it was written here and never needed changing.
 Reading 187 as 187 copies would be a mistake, which is why it is written down
 here as its own number rather than as the answer to the question above.
+
+## The sources that are not compared against, and why (Ahmed, 1 January 2027)
+
+Ahmed was asked for the three image-only A2 and B1 sources so they could be read the way this
+book was read. His answer: do not compare against them at all. The rule is that **any source the
+app is built against must permit commercial use**; anything that does not is not a reference, and
+the writing and the review happen in-house instead.
+
+So those three come off the licence list. They are not unread because they were hard to read;
+they are out of scope because their terms do not allow what the app does with the text.
+
+What stays in the licence record is the standard and the evidence already gathered:
+
+- **CEFR-J** is the standard the levels are aligned to, used under its licence, with its
+  attribution shown in Settings.
+- **15,043 app sentences compared against every text-readable source: zero shared.** That is the
+  whole tree, not one level.
+- **A1's dialogue text against this book: 0 of 258 countable lines**, as set out above.
+
+That closes the licence question. Nothing else is waiting on a source read.
