@@ -32,9 +32,11 @@ hold against this book on the dialogue side.
 
 **Two card example sentences do match the book.** "You should go to the doctor"
 is a generic sentence that no one can claim. "I'm looking for a smart jacket"
-(U6-6) is distinctive enough not to argue about: it is being rewritten, and its
-sentence clip re-recorded with it, so that the record does not rest on an argument
-about how distinctive a sentence is.
+(U6-6) is distinctive enough not to argue about, so it was rewritten: the card
+now reads "He wore a jacket to the wedding." Its sentence clip was re-recorded
+with the new text by the unit generator and transcribed back to it before it was
+installed, so the record does not rest on an argument about how distinctive a
+sentence is.
 
 116 of the 374 dialogue lines and 105 of the 186 card sentences are shorter than
 the threshold and were counted nowhere.

@@ -64,8 +64,8 @@ export const U6: any[] = [
         "en": "jacket",
         "ar": "جاكيت",
         "pos": "اسم",
-        "ex_en": "I'm looking for a smart jacket.",
-        "ex_ar": "أبحث عن جاكيت أنيق.",
+        "ex_en": "He wore a jacket to the wedding.",
+        "ex_ar": "لبس جاكيت في الزفاف.",
         "src": "book p100",
         "section": "U6S1"
     },
