@@ -156,7 +156,7 @@ export const B2U1_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what has the customer already checked on her statement?",
+        "prompt": "In Listening 2, what has the customer already checked on his statement?",
         "options": [
             "The bank shows only one payment.",
             "A second payment has been refunded.",

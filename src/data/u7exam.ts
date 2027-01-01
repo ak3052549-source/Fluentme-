@@ -107,7 +107,7 @@ export const U7_EXAM = [
         "kind": "listen",
         "en": true,
         "listenIndex": 2,
-        "prompt": "In Listening 2, how often does she take the syrup?",
+        "prompt": "In Listening 2, how often do you take the syrup?",
         "options": ["Twice a day", "Once a day", "Three times a day", "Four times a day"],
         "answer": 2,
         "why": "\"Three times a day after food.\""

@@ -97,7 +97,7 @@ export const C2U20_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the tenant say he signed when he took the flat?",
+        "prompt": "In Listening 2, what does the tenant say she signed when she took the flat?",
         "options": [
             "A waiver of the survey.",
             "A notice about the roof repair.",

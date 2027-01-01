@@ -92,7 +92,7 @@ export const C2U19_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 2,
-        "prompt": "In Listening 2, what does the author say he can show about the numbers?",
+        "prompt": "In Listening 2, what does the author say she can show about the numbers?",
         "options": [
             "The date on the file.",
             "The minute of the board meeting.",

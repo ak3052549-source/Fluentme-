@@ -120,7 +120,7 @@ export const C2U24_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 1,
-        "prompt": "In Listening 1, what does the writer say he took out?",
+        "prompt": "In Listening 1, what does the writer say she took out?",
         "options": [
             "The adjectives and half of every pair.",
             "The second clause of every sentence.",
