@@ -11,10 +11,21 @@ import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun, RunningLesson } from './Lesson';
 import { savedPlace, watchStorage } from './progress';
 import { SITTING_VERSION } from './examSitting';
-import { migrateClosedUnits, examPassLevels, recordClosures } from './finish';
+import { migrateClosedUnits, examPassLevels, recordClosures, levelUnitsFinished, levelUnitsMissing, promotePaperPasses } from './finish';
 import { isClosed, newRowKeys, rowDone, rowKeys } from './closed';
 import { ThemeToggle } from './ThemeToggle';
 import { LevelBar, levelState } from './LevelBar';
+
+// The one place a level's held paper is settled. A unit can become finished on more than one
+// path - the unit exam's scoring, and the carry that repairs units closed under the old rule,
+// which runs at mount and again whenever a level's bank lands - so the promotion is applied
+// here rather than repeated at each, and a path that forgets it cannot exist. Returns the same
+// object when nothing changed, so a caller can compare identity before writing.
+function settle(p: Progress): Progress {
+    const carried = recordClosures(migrateClosedUnits(p));
+    const promoted = promotePaperPasses(carried, today());
+    return promoted ? { ...carried, levels: promoted } : carried;
+}
 import { UnitList } from './UnitList';
 import { Dictionary } from './Dictionary';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
@@ -102,7 +113,14 @@ const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
 
 export function App() {
     useEffect(() => { askPersistent(); }, []);
-    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : recordClosures(migrateClosedUnits(migrateLessons(seedFromUrl() || load())))));
+    const [p, setP] = useState<Progress>(() => {
+        if (DEMO) return seeded();
+        // The migration can finish units that the old rule had already told the learner were done.
+        // That is a second path to a finished level, so a paper held in levels[lv].paper is settled
+        // here as well as in the unit exam's scoring - otherwise a pass would be promoted on one
+        // path and not the other, which is how one fact comes to have two answers.
+        return settle(migrateLessons(seedFromUrl() || load()));
+    });
     const [saveFail, setSaveFail] = useState(false);
     // The newest progress this tab holds, readable from a callback that was bound once (a level's
     // bank landing) and would otherwise close over the value it had at mount.
@@ -192,7 +210,7 @@ export function App() {
             // bar fell back to A1 with every level above it locked. Run it again each time a bank
             // lands, and write the result only when it added something.
             const prev = latestP.current;
-            const carried = recordClosures(migrateClosedUnits(prev));
+            const carried = settle(prev);
             if (carried !== prev) commit(carried);
         });
         return off;
@@ -208,7 +226,7 @@ export function App() {
     // A learner with nothing passed fetches nothing.
     useEffect(() => {
         const prev = latestP.current;
-        const carried = recordClosures(migrateClosedUnits(prev));
+        const carried = settle(prev);
         if (carried !== prev) { commit(carried); return; }
         for (const lv of LEVEL_ORDER) {
             if (levelPassed(prev, lv) && !levelLoaded(lv)) ensureLevel(lv).catch(() => undefined);
@@ -708,13 +726,8 @@ export function App() {
                     <LevelExam
                         level={levelExam}
                         failSeed={!!seedView.levelExamFail}
-                        nextOpen={levelState({
-                            ...(p as any),
-                            levels: {
-                                ...((p as any).levels || {}),
-                                [levelExam]: { ...(((p as any).levels || {})[levelExam] || {}), passed: true, route: 'exam' },
-                            },
-                        }).currentAt > LEVEL_ORDER.indexOf(levelExam)}
+                        nextOpen={levelUnitsFinished(p, levelExam)}
+                        missing={levelUnitsMissing(p, levelExam)}
                         onExit={() => setLevelExam(null)}
                         resume={(((p.exams || {}) as any)['level:' + levelExam] || null) as any}
                         onStep={(at: number, sc: number, answers: (number | null)[]) => {
@@ -737,7 +750,7 @@ export function App() {
                             // learner - its units finished and its paper passed - so a paper passed
                             // with units still open writes nothing and the learner stays where Ahmed's
                             // rule puts them. The check lives here, once, instead of in every reader.
-                            const levels = examPassLevels(p, lv, today());
+                            const levels = examPassLevels(p, lv, today(), { score, total });
                             if (!levels) { commit({ ...p, exams }); return; }
                             commit({ ...p, levels, exams });
                         }}
@@ -792,7 +805,13 @@ export function App() {
                             // is a fact the union can keep: the next sitting starts at item one with
                             // nothing scored, and src/examSitting.ts reads it as such.
                             const exams = { ...(p.exams || {}), [u]: { i: 0, score: 0, day: today(), v: SITTING_VERSION } };
-                            commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, exams });
+                            // Closing this unit may be the one that finishes its level. If a paper
+                            // was passed before the units were done, its record has been waiting in
+                            // levels[lv].paper; this is where it becomes the level pass, so the
+                            // learner is not asked to sit the same paper twice for work they did.
+                            const promoted = promotePaperPasses({ ...p, units }, today());
+                            commit({ ...p, xp: p.xp + (firstPass ? EXAM_XP : 0), units, exams,
+                                     ...(promoted ? { levels: promoted } : {}) });
                         }}
                         onDone={(passed) => {
                             const u = examUnit;

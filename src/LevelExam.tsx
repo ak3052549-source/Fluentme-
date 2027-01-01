@@ -238,6 +238,10 @@ type Props = {
     // Whether the level after this one is open once this pass is recorded. The
     // pass screen may only promise the next level when the bar really opens it.
     nextOpen?: boolean;
+    // How many of the level's units are still open. A paper passed over open units is kept,
+    // but it does not open the next level, so the screen says what is missing instead of
+    // promising one.
+    missing?: number;
     // The paper's own position, written on every pick. The unit exam has kept one since
     // 31 December and the paper did not, so a reload in the middle of forty items threw
     // every answer away, and a pass was written only by «تم» - the X on the same screen
@@ -266,7 +270,7 @@ function sittingOf(resume: LevelSitting | null | undefined, total: number): { i:
     return { i: Math.floor(i), answers: ans.map((a) => (typeof a === 'number' ? a : null)) };
 }
 
-export function LevelExam({ level, onExit, onDone, failSeed, nextOpen, resume, onStep, onScored }: Props) {
+export function LevelExam({ level, onExit, onDone, failSeed, nextOpen, missing, resume, onStep, onScored }: Props) {
     const [items, setItems] = useState<LevelItem[]>(() => buildLevelItems(level));
     const [i, setI] = useState(() => (failSeed ? 0 : sittingOf(resume, buildLevelItems(level).length).i));
     const [answers, setAnswers] = useState<(number | null)[]>(() => {
@@ -332,8 +336,10 @@ export function LevelExam({ level, onExit, onDone, failSeed, nextOpen, resume, o
                         </div>
                         <h2 className="fm-bigh">{fmt(score)} من {fmt(total)}</h2>
                         <p className="fm-dim">
-                            {passed ? (nextOpen === false ? 'نجحت في امتحان المستوى.'
-                                                            : 'نجحت في امتحان المستوى. المستوى التالي مفتوح لك.')
+                            {passed ? (nextOpen ? 'نجحت في امتحان المستوى. المستوى التالي مفتوح لك.'
+                                                : (missing && missing > 0
+                                                    ? 'نجحت في امتحان المستوى. بقي لك ' + fmt(missing) + ' وحدة قبل أن يُفتح المستوى التالي.'
+                                                    : 'نجحت في امتحان المستوى.'))
                                     : 'لم تصل إلى ' + fmt(pass) + ' من ' + fmt(total) + '. راجع ما أخطأت فيه ثم أعد الامتحان.'}
                         </p>
                     </div>

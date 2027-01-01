@@ -150,7 +150,7 @@ export const B2U10_EXAM = [
     },    {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what should he cut to save the time?",
+        "prompt": "In Listening 2, what should be cut to save the time?",
         "options": [
             "The story and the third bullet both.",
             "The third bullet, and not the story.",

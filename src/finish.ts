@@ -135,9 +135,45 @@ export function unitFinishedLoose(p: any, unitId: string): boolean {
 // finished and its paper passed. A paper passed over untouched units writes nothing at all, so no
 // reader can be handed a pass the work did not earn - Ahmed's 27 December rule, decided here once.
 // Returns null when nothing should be written.
-export function examPassLevels(p: any, level: string, day: string): Record<string, any> | null {
-    if (!levelUnitsFinished(p, level)) return null;
-    return { ...(p.levels || {}), [level]: { passed: true, day, route: 'exam' } };
+export function examPassLevels(p: any, level: string, day: string,
+                               paper?: { score: number; total: number }): Record<string, any> | null {
+    const levels = { ...(p.levels || {}) };
+    if (!levelUnitsFinished(p, level)) {
+        // The paper was passed and the level's work is not done. Until 1 January this wrote
+        // nothing at all, so a genuine forty-item pass disappeared on the screen that had just
+        // told the learner they had passed - and the button is offered with no check on the
+        // units, so that was reachable. The pass is kept as the paper's own record: it does not
+        // open the next level (levelPassed reads `passed`, and this is not it), and it is
+        // promoted the moment the last unit closes.
+        if (!paper) return null;
+        levels[level] = { ...(levels[level] || {}), paper: { passed: true, day, score: paper.score, total: paper.total } };
+        return levels;
+    }
+    return { ...levels, [level]: { passed: true, day, route: 'exam' } };
+}
+
+// A paper passed before its units were finished is held in levels[lv].paper. This promotes it
+// to the level pass the first time the level's units are all closed, so the work done for the
+// paper is not asked for twice. Returns null when nothing changed, so a caller can skip a write.
+export function promotePaperPasses(p: any, day: string): Record<string, any> | null {
+    const levels = { ...(p.levels || {}) };
+    let changed = false;
+    for (const lv of Object.keys(levels)) {
+        const rec = levels[lv] || {};
+        if (rec.paper && rec.paper.passed && !rec.passed && levelUnitsFinished(p, lv)) {
+            levels[lv] = { ...rec, passed: true, day, route: 'exam' };
+            changed = true;
+        }
+    }
+    return changed ? levels : null;
+}
+
+// How many of a level's units are still open. The paper's result screen says this rather than
+// promising a next level the pass does not open.
+export function levelUnitsMissing(p: any, level: string): number {
+    const f = finishedMap(p);
+    const mine = ((D.units || []) as any[]).filter((u: any) => (u.level || 'A1') === level);
+    return mine.filter((u: any) => !f[u.id]).length;
 }
 
 // The migration that keeps the promise the old rule made. A unit closed under it gets its lesson
