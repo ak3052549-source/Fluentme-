@@ -1,19 +1,101 @@
-# Exam items whose prompt is the question src/listening.ts already asks about
-# the same dialogue. Written by scripts/prompt_reuse_scan.py. The rule is the
-# parent's: the same question in the same unit is reuse, whatever the options say.
-# unit	item	dialogue	prompt
-B2U40	11	D213	In Listening 1, what is the obstacle the review names?
-B2U40	13	D215	In Listening 3, what has to be signed before the work restarts?
-C1U1	11	D216	In Listening 1, why do the two notes disagree about the decision?
-C1U2	12	D220	In Listening 2, why does the reviewer say to hold off?
-C1U6	10	D233	In Listening 3, what is the short-term cost?
-C1U12	12	D250	In Listening 2, who was told to remove two rows?
-C1U14	11	D255	In Listening 1, what does the editor say a ratio beside a total does?
-C1U16	8	D261	In Listening 1, what does the speaker say the review must mention?
-C1U19	12	D271	In Listening 2, what is the only condition that reopens the decision?
-C1U22	10	D281	In Listening 3, which figure can be trusted?
-C1U23	13	D284	In Listening 3, what did the mosque keep?
-C1U29	8	D300	In Listening 1, when did the prosecutor withdraw the charge?
-C1U32	11	D309	In Listening 1, who wants paying for the clip?
-C1U32	12	D310	In Listening 2, what repeated the wrong street name?
-C2U17	11	D366	In Listening 1, what does the inspector say the runoff did?
+# Exam listening items whose prompt is the question a lesson row in the same
+# unit already asks, at or above 0.75 after stripping the "In Listening N,"
+# frame and folding role words and cast names. Written by
+# scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
+# The bar a rewrite must clear is in the script header.
+# unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
+A2U2	11	D48	D48	1.000	exact	where/where	yes	In Listening 1, where is the fitting room?	Where is the fitting room?
+A2U2	12	D49	D49	0.828	0.75-0.85	how/how	yes	In Listening 2, how can the customer pay?	How can you pay?
+A2U4	11	D54	D54	1.000	exact	what/what	yes	In Listening 1, what does the guest ask for?	What does the receptionist ask for?
+A2U5	11	D57	D57	0.816	0.75-0.85	what/what	yes	In Listening 1, what water does the guest ask for?	What water does the customer want?
+A2U5	12	D58	D59	0.750	0.75-0.85	why/what	no	In Listening 2, why does the guest ask about nuts in the sauce?	What does the customer ask about the coffee?
+A2U6	11	D60	D60	1.000	exact	how/how	yes	In Listening 1, how far is the station?	How far is the station?
+A2U6	12	D61	D61	0.762	0.75-0.85	what/what	yes	In Listening 2, what is the route number of the bus?	What is the bus route number?
+A2U7	11	D63	D64	1.000	exact	where/where	no	In Listening 1, where was the water coming from?	Where was the water coming from?
+A2U7	12	D64	D63	0.862	0.85-1	when/when	no	In Listening 2, when did the repair man arrive?	When did the repair man come?
+A2U8	11	D66	D66	0.863	0.85-1	when/what	yes	In Listening 1, when is the appointment?	What time is the appointment?
+A2U8	13	D68	D68	0.783	0.75-0.85	who/why	yes	In Listening 3, who is offered the concert ticket?	Why did he refuse the concert ticket?
+B1U1	11	D69	D69	0.750	0.75-0.85	how/what	yes	In Listening 1, how did the second speaker's test go?	What was the second speaker's result?
+B1U2	11	D72	D72	0.775	0.75-0.85	what/what	yes	In Listening 1, what did the neighbour's alarm do every morning?	What did the second speaker do every morning?
+B1U2	13	D74	D74	0.753	0.75-0.85	why/where	yes	In Listening 3, why did the second speaker move to the city?	Where did the second speaker live for twenty years?
+B1U3	12	D76	D76	1.000	exact	how/how	yes	In Listening 2, how does the shopkeeper advertise?	How does the shopkeeper advertise?
+B1U4	13	D80	D80	1.000	exact	what/what	yes	In Listening 3, what is wrong with the car?	What is wrong with the car?
+B1U5	12	D82	D82	0.761	0.75-0.85	why/why	yes	In Listening 2, why could the speaker not concentrate?	Why could the first speaker not concentrate?
+B1U7	13	D89	D89	1.000	exact	what/what	yes	In Listening 3, what is wrong with the laptop?	What is wrong with the laptop?
+B1U8	13	D92	D92	0.886	0.85-1	why/why	yes	In Listening 3, why could customers not reach the shop?	Why could customers not reach it?
+B2U1	12	D97	D97	0.805	0.75-0.85	what/what	yes	In Listening 2, what has the customer already checked on her statement?	In Listening 2, what has the customer already checked with their bank?
+B2U10	11	D123	D123	0.901	0.85-1	what/what	yes	In Listening 1, what does the man say the fourth slide should be?	In Listening 1, what does Youssef say the fourth slide should be?
+B2U10	12	D124	D124	0.877	0.85-1	what/what	yes	In Listening 2, what does the man say about the analogy?	In Listening 2, what does Youssef say about the analogy?
+B2U11	11	D126	D126	0.889	0.85-1	what/what	yes	In Listening 1, what is the incentive the man describes?	In Listening 1, what is the incentive Hassan describes?
+B2U11	12	D127	D127	0.927	0.85-1	what/what	yes	In Listening 2, what does the woman offer instead of moving the payment date?	In Listening 2, what does Farida offer instead of moving the payment date?
+B2U12	11	D129	D129	1.000	exact	why/why	yes	In Listening 1, why is the amount left smaller than last month?	Why is the amount left smaller than last month?
+B2U12	13	D131	D131	0.892	0.85-1	what/what	yes	In Listening 3, what does the adviser ask the customer to do first?	What does the adviser ask Nadia to do first?
+B2U14	11	D135	D135	1.000	exact	what/what	yes	In Listening 1, what does the man offer to keep the old price?	What does Bassem offer to keep the old price?
+B2U14	13	D137	D137	0.925	0.85-1	where/where	yes	In Listening 3, where does the woman want the discount instead?	In Listening 3, where does Hala want the discount instead?
+B2U15	13	D140	D140	0.899	0.85-1	why/why	yes	In Listening 3, why does the man accept the steel gear?	In Listening 3, why does Dalia accept the steel gear?
+B2U16	11	D141	D141	1.000	exact	why/why	yes	In Listening 1, why can the release still go on Thursday?	Why can the release still go on Thursday?
+B2U16	12	D142	D142	1.000	exact	what/what	yes	In Listening 2, what causes the slow response time?	What causes the slow response time?
+B2U16	13	D143	D143	0.837	0.75-0.85	what/what	yes	In Listening 3, what does the woman ask for?	What does Nadia ask for?
+B2U17	13	D146	D146	0.953	0.85-1	why/why	yes	In Listening 3, why does the woman put the lining in the same paper as the restriction?	In Listening 3, why does Hoda put the lining in the same paper as the restriction?
+B2U18	11	D147	D147	0.857	0.85-1	why/why	yes	In Listening 1, why does the woman tell the man not to open up the back?	In Listening 1, why does Nour tell Samir not to open up the back?
+B2U19	11	D150	D150	0.933	0.85-1	why/why	yes	In Listening 1, why are the page numbers in the woman's notes wrong?	In Listening 1, why are the page numbers in Hala's notes wrong?
+B2U19	12	D151	D151	1.000	exact	why/why	yes	In Listening 2, why does the archivist say to start a year earlier?	Why does the archivist say to start a year earlier?
+B2U20	11	D153	D153	0.897	0.85-1	why/why	yes	In Listening 1, why does the woman refuse the word thousands?	In Listening 1, why does Mariam refuse the word \"thousands\"?
+B2U21	13	D158	D158	0.761	0.75-0.85	-/how	yes	In Listening 3, for how long has the date been wrong?	How long has the story been running?
+B2U22	13	D161	D161	0.900	0.85-1	what/what	yes	In Listening 3, what does the chair ask the company to produce?	In Listening 3, what does the chair order the company to produce?
+B2U23	12	D163	D163	0.930	0.85-1	why/why	yes	In Listening 2, why does the woman move the learner from Friday to Monday?	In Listening 2, why does Hana move the learner from Friday to Monday?
+B2U23	13	D164	D164	0.936	0.85-1	what/what	yes	In Listening 3, what does the woman ask for before accepting the post?	In Listening 3, what does Hana ask for before accepting the post?
+B2U24	11	D165	D165	0.923	0.85-1	what/what	yes	In Listening 1, what does the woman ask for this week and this year?	In Listening 1, what does Nadia ask for this week and this year?
+B2U24	13	D167	D167	0.926	0.85-1	what/what	yes	In Listening 3, what does the woman ask to be written on the new sign?	In Listening 3, what does Nadia ask to be written on the new sign?
+B2U27	11	D174	D174	0.753	0.75-0.85	what/what	yes	In Listening 1, what does the director ask the woman to do at the entrance?	In Listening 1, what is the director's note about the entrance?
+B2U27	12	D175	D175	0.907	0.85-1	what/what	yes	In Listening 2, what does the woman say about a guessed cue?	In Listening 2, what does Salma say about a guessed cue?
+B2U27	13	D176	D176	0.892	0.85-1	what/what	yes	In Listening 3, what does the woman say about standing out?	In Listening 3, what does Mariam say about standing out?
+B2U29	11	D180	D180	0.907	0.85-1	what/what	yes	In Listening 1, what does the woman say the swelling is not?	In Listening 1, what does Salma say the swelling is not?
+B2U29	12	D181	D181	0.901	0.85-1	how/how	yes	In Listening 2, how does the man tell sore from damaged?	In Listening 2, how does Tarek tell sore from damaged?
+B2U30	13	D185	D185	0.895	0.85-1	what/what	yes	In Listening 3, what is the woman's objection to the motion?	In Listening 3, what is Mariam's objection to the motion?
+B2U31	11	D186	D186	0.886	0.85-1	why/why	yes	In Listening 1, why does the instructor say the warm-up comes first?	In Listening 1, why does the warm-up come first?
+B2U32	12	D190	D190	1.000	exact	why/why	yes	In Listening 2, why does the man reject the first apology?	In Listening 2, why does Rami reject the first apology?
+B2U32	13	D191	D191	0.904	0.85-1	what/what	yes	In Listening 3, what is the third thing the woman asks for?	In Listening 3, what is the third thing Nadia asks for?
+B2U33	11	D192	D192	0.843	0.75-0.85	why/why	yes	In Listening 1, why does the woman write the man's street instead of his identity number?	In Listening 1, why does Salma write the street instead of an identity number?
+B2U33	12	D193	D193	0.811	0.75-0.85	what/what	yes	In Listening 2, what does the woman say about the pipes?	In Listening 2, what does Nadia say about the frozen pipes?
+B2U34	12	D196	D196	0.870	0.85-1	how/how	yes	In Listening 2, how long does the kennel keep a dog?	In Listening 2, how long does the pound keep a dog?
+B2U35	12	D199	D199	0.833	0.75-0.85	what/what	yes	In Listening 2, what does the woman say the parsley is?	In Listening 2, what does Hoda say parsley is?
+B2U36	11	D201	D201	0.921	0.85-1	what/what	yes	In Listening 1, what does the woman call the hazard in three flats?	In Listening 1, what does Dalia call the hazard in three flats?
+B2U37	12	D205	D205	0.776	0.75-0.85	what/what	yes	In Listening 2, what did the lightning take?	In Listening 2, what did the hail take?
+B2U37	13	D206	D206	0.920	0.85-1	what/what	yes	In Listening 3, what does the man say about suing over a clause?	In Listening 3, what does Nabil say about suing over a clause?
+B2U39	11	D210	D210	0.813	0.75-0.85	why/why	yes	In Listening 1, why does the woman accept the meeting on the ferry?	In Listening 1, why does Salma let the meeting on the ferry pass?
+B2U39	13	D212	D212	0.949	0.85-1	what/what	yes	In Listening 3, what is the motive in the end?	In Listening 3, what was the motive in the end?
+B2U4	13	D107	D107	0.912	0.85-1	what/what	yes	In Listening 3, what did the nurse want to be at fifteen?	In Listening 3, what did Nour want to be at fifteen?
+B2U40	12	D214	D214	0.912	0.85-1	what/what	yes	In Listening 2, what did one adjustment save?	In Listening 2, what does one adjustment save?
+B2U6	11	D111	D111	0.919	0.85-1	what/what	yes	In Listening 1, what does the woman say is the real barrier?	In Listening 1, what does Hala say is the real barrier?
+B2U6	12	D112	D112	0.909	0.85-1	why/why	yes	In Listening 2, why does the man refuse to promise Friday?	In Listening 2, why does Omar refuse to promise Friday?
+B2U6	13	D113	D113	0.945	0.85-1	what/what	yes	In Listening 3, what does the man say the problem was with the new starters?	In Listening 3, what does Omar say the problem was with the new starters?
+B2U7	11	D114	D114	0.901	0.85-1	why/why	yes	In Listening 1, why does the woman want a shorter leaflet?	In Listening 1, why does Tarek want a shorter leaflet?
+B2U7	12	D115	D115	0.914	0.85-1	what/what	yes	In Listening 2, what will the woman do about the second driver?	In Listening 2, what will Nadia do about the second driver?
+B2U7	13	D116	D116	0.899	0.85-1	why/why	yes	In Listening 3, why does the woman refuse the photograph?	In Listening 3, why does Tarek refuse the photograph?
+B2U8	13	D119	D119	0.945	0.85-1	what/what	yes	In Listening 3, what does the woman decide about the questions and the thanks?	In Listening 3, what does Huda decide about the questions and the thanks?
+B2U9	12	D121	D121	0.870	0.85-1	why/why	yes	In Listening 2, why does the man tell the woman to be careful with one sentence?	In Listening 2, why does Nabil tell Rania to be careful with one sentence?
+C1U10	10	D245	D245	1.000	exact	what/what	yes	In Listening 3, what is the aim of the reply?	What is the aim of the reply?
+C1U11	10	D248	D248	0.807	0.75-0.85	what/what	yes	In Listening 3, what was done to the finding?	In Listening 3, what did the editor do to the finding?
+C1U12	11	D249	D249	1.000	exact	what/what	yes	In Listening 1, what did the committee see as the first problem?	What did the committee see as the first problem?
+C1U13	11	D252	D252	1.000	exact	what/what	yes	In Listening 1, what does the writer say about the second table?	In Listening 1, what does the editor say about the second table?
+C1U14	12	D256	D256	0.810	0.75-0.85	-/what	yes	In which month does the speaker say the table begins?	In Listening 2, what does the researcher say the table begins in?
+C1U18	8	D267	D267	1.000	exact	what/what	yes	In Listening 1, what does the speaker say the structural change removes?	In Listening 1, what does the manager say the structural change removes?
+C1U18	9	D268	D268	0.791	0.75-0.85	where/where	yes	In Listening 2, where does the speaker say most of the resistance was?	In Listening 2, where does the manager say the resistance came from?
+C1U2	13	D221	D221	1.000	exact	what/what	yes	In Listening 3, what does the chair say the board should be given instead of certainty?	What does the chair say the board should be given instead of certainty?
+C1U3	12	D223	D223	0.902	0.85-1	what/what	yes	In Listening 2, what does transparency mean in this case?	What does transparency mean in this report?
+C1U32	13	D311	D311	0.857	0.85-1	what/what	yes	In Listening 3, what did the paper finally give her?	In Listening 3, what did the paper finally agree to?
+C1U5	11	D228	D228	0.923	0.85-1	which/which	yes	In Listening 1, which cost does the speaker call dominant?	In Listening 1, which cost does she call dominant?
+C1U7	11	D234	D234	0.918	0.85-1	what/what	yes	In Listening 1, what does the decision cost her?	In Listening 1, what does the decision cost the manager?
+C1U7	13	D236	D236	0.844	0.75-0.85	when/when	yes	In Listening 3, when will the review go to the board?	When will it go to the board?
+C1U8	9	D238	D238	1.000	exact	what/what	yes	In Listening 2, what could not have been known?	What could not have been known?
+C1U9	11	D240	D240	1.000	exact	what/what	yes	In Listening 1, what does the analyst say compels them to decide before September?	In Listening 1, what does the manager say compels them to decide before September?
+C1U9	13	D242	D242	1.000	exact	what/what	yes	In Listening 3, what would make the recommendation wrong?	What would make the recommendation wrong?
+C2U1	10	D320	D320	0.881	0.85-1	what/what	yes	In Listening 3, what is the nuance that changes everything?	In Listening 3, what is the detail that changes everything?
+C2U11	13	D350	D350	0.882	0.85-1	what/what	yes	In Listening 3, what can the writer prove?	In Listening 3, what can he prove?
+C2U16	11	D363	D363	0.750	0.75-0.85	what/what	yes	In Listening 1, what does the supervisor say the sheet understates?	In Listening 1, what does the supervisor say the other three hours are?
+C2U19	10	D374	D374	0.885	0.85-1	what/what	yes	In Listening 3, what does the reviewer say the axis does?	In Listening 3, what does the reviewer say the chart does?
+C2U21	12	D379	D379	0.769	0.75-0.85	what/what	yes	In Listening 2, what does the widower say the garden is?	In Listening 2, what does the widower ask of the street?
+C2U24	12	D388	D388	0.806	0.75-0.85	what/what	yes	In Listening 2, what does the speaker say the jargon does?	In Listening 2, what does the speaker say the nominalisation does?
+C2U3	10	D326	D326	0.780	0.75-0.85	where/where	yes	In Listening 3, where does the rationale for the correction belong?	In Listening 3, where does the correction belong?
+C2U6	10	D335	D335	0.938	0.85-1	what/what	yes	In Listening 3, what does the member want instead of the listing?	In Listening 3, what does she want instead of the listing?
