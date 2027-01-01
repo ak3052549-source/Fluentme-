@@ -563,12 +563,24 @@ export function App() {
         // The numbers on the card are the checked ones: a first-attempt score above what
         // the lesson allows throws here rather than printing.
         const summary = lessonSummary(correct, total, returned.length);
-        const gained = correct * 10 + (correct === total ? 20 : 0);
+        // Replaying a finished lesson is allowed and pays nothing. It used to pay the full
+        // lesson bonus every time, so a row could be farmed for points by replaying it.
+        const firstTime = !(p.lessons && p.lessons[lesson.id]);
+        const gained = firstTime ? correct * 10 + (correct === total ? 20 : 0) : 0;
         const before = p.streak;
         let np = touchDay(p);
         const running = { ...(np.lessonsRunning || {}) };
-        delete running[lesson.id];
-        np = { ...np, xp: np.xp + gained, lessonsRunning: running, lessons: { ...np.lessons, [lesson.id]: { score: correct, total, day: np.lastDay } } };
+        // Zeroed rather than deleted. Deleting does not work: save() unions lessonsRunning, so the
+        // record comes back from the stored copy on the next write and a replay of a finished row
+        // opens on its last item with the score from the sitting before - the same fault the exam
+        // engine fixed by zeroing. A zeroed record is a fact the union can keep, and LessonRun
+        // reads an empty order as "start at item one".
+        running[lesson.id] = { order: [], i: 0, missed: [], right: 0, asked: [] };
+        // A replay may not lower the row's own record: the card reports this sitting, but the
+        // store keeps the best result, so a worse replay cannot reopen a finished lesson.
+        const prevRec = (p.lessons || {})[lesson.id];
+        const rec = prevRec && prevRec.score >= correct ? prevRec : { score: correct, total, day: np.lastDay };
+        np = { ...np, xp: np.xp + gained, lessonsRunning: running, lessons: { ...np.lessons, [lesson.id]: rec } };
         lesson.words.forEach((id) => {
             np = markWord(np, id, true);
         });

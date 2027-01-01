@@ -48,8 +48,14 @@ if 'resume={(p.lessonsRunning || {})[lesson.id] || null}' not in APP:
     bad.append('App.tsx does not hand the saved row to the lesson')
 if 'onProgress={(state: RunningLesson) =>' not in APP:
     bad.append('App.tsx does not store the updates')
-if 'delete running[lesson.id]' not in APP:
-    bad.append('App.tsx keeps the running row after the lesson is finished')
+# 1 January 2027: this used to look for `delete running[lesson.id]`, and that was the fault
+# wearing a check. Deleting the row does not clear it - lessonsRunning is in the merge's UNIONED
+# list, so save() puts it back from the stored copy and a replay of a finished lesson opens on
+# its last item with the old score. The row is zeroed now, the way the exam engine clears a
+# finished sitting, so the assertion is that the record is emptied rather than removed.
+if 'running[lesson.id] = { order: [], i: 0, missed: [], right: 0, asked: [] }' not in APP:
+    bad.append('App.tsx does not clear the running row after the lesson is finished - a deleted '
+               'row comes back through the union, so it has to be zeroed')
 
 if bad:
     print('lesson_resume_test: %d problem(s)' % len(bad))
