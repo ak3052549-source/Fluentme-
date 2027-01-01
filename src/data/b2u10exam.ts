@@ -134,33 +134,31 @@ export const B2U10_EXAM = [
         "answer": 2,
         "why": "Put together is separable: a pronoun goes between put and together.",
         "target": "put together"
-    },
-    {
+    },    {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the man say the fourth slide should be?",
+        "prompt": "In Listening 1, what should happen to the introduction?",
         "options": [
-            "The graph with three years on it.",
-            "One number alone.",
-            "The diagram of the process.",
-            "The list of bullets."
+            "It should keep its five minutes.",
+            "It should open with the statistics.",
+            "It should be cut to four minutes.",
+            "It should be cut to ninety seconds."
+        ],
+        "answer": 3,
+        "why": "\"Cut it to ninety seconds: the question, then the story.\"",
+        "listenIndex": 1
+    },    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, what should he cut to save the time?",
+        "options": [
+            "The story and the third bullet both.",
+            "The third bullet, and not the story.",
+            "The humour at the start of the talk.",
+            "The silence after the question."
         ],
         "answer": 1,
-        "why": "\"The room will remember one number, so let the fourth slide be that number alone.\"",
-        "listenIndex": 1
-    },
-    {
-        "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 2, what does the man say about the analogy?",
-        "options": [
-            "Drop it completely.",
-            "Use it on every slide.",
-            "Replace it with a diagram."
-        ,
-            "Use it twice, not four times."],
-        "answer": 3,
-        "why": "\"Then use the analogy twice, not four times, and drop it before it wears out.\"",
+        "why": "\"Then run through it once with the clock and cut the third bullet, not the story.\"",
         "listenIndex": 2
     },
     {

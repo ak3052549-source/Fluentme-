@@ -134,33 +134,31 @@ export const B2U11_EXAM = [
         "answer": 2,
         "why": "Back down takes on before the demand you stop insisting on.",
         "target": "back down"
-    },
-    {
+    },    {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what is the incentive the man describes?",
+        "prompt": "In Listening 1, what does the second pallet cost?",
         "options": [
-            "A lower price on the second pallet of the order.",
-            "Two per cent off if they pay within ten days.",
-            "Free delivery in May if the order is large enough.",
-            "A longer warranty on the whole order of parts."
-        ],
-        "answer": 1,
-        "why": "\"The incentive is on payment: two per cent if you pay within ten days.\"",
-        "listenIndex": 1
-    },
-    {
-        "kind": "listen",
-        "en": true,
-        "prompt": "In Listening 2, what does the woman offer instead of moving the payment date?",
-        "options": [
-            "A larger deposit.",
-            "A higher penalty.",
-            "A shorter warranty.",
-            "A lower deposit."
+            "Three thousand.",
+            "Four thousand.",
+            "Seven thousand two hundred.",
+            "Three thousand two hundred."
         ],
         "answer": 3,
-        "why": "\"Then do not move the date. Move the deposit instead.\" then \"Lower the deposit from twenty to ten per cent?\"",
+        "why": "\"One pallet is four thousand, two are seven thousand two hundred.\" then \"So the second pallet costs three thousand two hundred.\"",
+        "listenIndex": 1
+    },    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, what does she propose if they cancel in May?",
+        "options": [
+            "They pay the full order and the penalty as well.",
+            "They pay nothing at all until the goods arrive.",
+            "They pay a higher deposit and a longer warranty.",
+            "They cover the pallets' cost, not the whole order."
+        ],
+        "answer": 3,
+        "why": "\"Then write a cancellation term: we pay the expense of the pallets, not the full order.\"",
         "listenIndex": 2
     },
     {
