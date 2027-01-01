@@ -15,6 +15,22 @@ a pair in a line whose addressee the scene gives as a woman (or the feminine for
 where the addressee is a man), and reports it. Findings are listed in
 docs/second-person-backlog.tsv, which may only shrink.
 
+1 January 2027: this check read ZERO over 7,242 lines with a known cast, and an audit reading
+seven units by eye found three addresses in one clip. The zero was not a pass, it was a
+tokeniser. Two blind spots, both now closed:
+
+  Diacritics split a word. The token pattern stops at a haraka, so «تردّي» arrived as «ترد» and
+  «ي» - and the masculine form then looked present in the line, which is exactly the condition
+  that silences the rule. The table's own forms carried their diacritics too, so a form with a
+  shadda could never match the same form in the text. Both sides are stripped before comparing.
+
+  A word carries its conjunction. «فأخبرينا» is «أخبرينا» with a ف in front and a set membership
+  test cannot see it. Every token is now also tried with و ف ل ب ك or ثم removed.
+
+With both closed the same instrument found four, all addressing a man, and found nothing else
+across the tree. A zero from a check whose forms cannot match its own text is worth nothing;
+that is what this header is here to keep in front of the next person who reads a zero from it.
+
 Run: python3 tests/second_person_table_test.py [--list]
 """
 import io
@@ -41,7 +57,11 @@ def pairs():
             continue
         p = line.rstrip('\n').split('\t')
         if len(p) >= 3 and p[0] != 'kind':
-            out.append((p[0].strip(), p[1].strip(), p[2].strip()))
+            # The table's forms carry their own diacritics, and the line's are stripped before it
+            # is split into words. Both sides have to be read the same way or a form with a shadda
+            # in it never matches the same form in the text - which is how «تردّي» stayed invisible.
+            strip = lambda w: re.sub(r'[\u064B-\u0652\u0670\u0640]', '', w.strip())
+            out.append((p[0].strip(), strip(p[1]), strip(p[2])))
     return out
 
 
@@ -102,8 +122,27 @@ def main():
                 if g not in ('f', 'm'):
                     continue
                 checked += 1
-                seq = re.findall(r'[\u0621-\u064A]+', ar)
-                words = set(seq)
+                # Diacritics break a word in two. The token pattern stops at a haraka, so «تردّي»
+                # arrives as «ترد» and «ي» - and the masculine form then looks present, which is
+                # exactly the condition that silences this check. Found 1 January 2027: the audit
+                # read «لا تردّي على تلك الرسالة» by eye in a clip this test had passed. The marks
+                # are removed before the split; the letters are what carries the address.
+                seq = re.findall(r'[\u0621-\u064A]+', re.sub(r'[\u064B-\u0652\u0670\u0640]', '', ar))
+                # A word carries its conjunction: «فأخبرينا» is «أخبرينا» with a ف in front, and a
+                # set membership test on the whole token cannot see it. The audit read that line by
+                # eye in a clip this check had passed, which is what a blind spot looks like from
+                # the outside. Every token is also tried with a leading conjunction or preposition
+                # removed: و ف ل ب ك, and ثم.
+                def forms(tok):
+                    out = {tok}
+                    if len(tok) > 3 and tok[0] in 'وفلبك':
+                        out.add(tok[1:])
+                    if len(tok) > 4 and tok.startswith('ثم'):
+                        out.add(tok[2:])
+                    return out
+                words = set()
+                for tok in seq:
+                    words |= forms(tok)
                 bad = None
                 for kind, masc, fem in table:
                     # An adjective's masculine form can only be a man, so it is
