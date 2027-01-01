@@ -136,43 +136,40 @@ export const B2U27_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the director ask the woman to do at the entrance?",
+        "prompt": "In Listening 1, when does the director say notes are harder to take?",
         "options": [
-            "Take one step forward and hold it.",
-            "Stand still and let the room wait.",
-            "Whisper the first line to the room.",
-            "Wait for the laugh before moving."
-        ],
-        "answer": 1,
-        "why": "\"Stand still and let the room wait.\"",
+            "At nine, before the break.",
+            "At eleven at night.",
+            "In the morning, after sleep.",
+            "On Thursday, before the show."
+        ],        "answer": 1,
+        "why": "\"Notes are harder at eleven than at nine.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does the woman say about a guessed cue?",
+        "prompt": "In Listening 2, how many light cues are there in the second act?",
         "options": [
-            "It is better than a late one.",
-            "It is worse than a late one.",
-            "It is the same as a late one.",
-            "It is the only cue in the dark."
-        ],
-        "answer": 1,
-        "why": "\"Never guess a cue; a guessed cue is worse than a late one.\"",
+            "Seven.",
+            "Four.",
+            "Eleven.",
+            "Two."
+        ],        "answer": 2,
+        "why": "\"Eleven, and four of them are in the dark.\" Four is how many of them are in the dark, not the total.",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the woman say about standing out?",
+        "prompt": "In Listening 3, how long does the fright show for?",
         "options": [
-            "It is never the one who decided to.",
-            "It is always the loudest actor.",
-            "It happens in the rehearsal.",
-            "It is decided by the playwright."
-        ],
-        "answer": 0,
-        "why": "\"One of us always stands out, and it is never the one who decided to.\"",
+            "Three seconds.",
+            "Ten seconds.",
+            "Five minutes.",
+            "A whole scene."
+        ],        "answer": 0,
+        "why": "\"The fright shows for three seconds. Then the scene takes over.\"",
         "listenIndex": 3
     }
 ];

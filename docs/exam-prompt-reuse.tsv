@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-B2U24	11	D165	D165	0.923	0.85-1	what/what	yes	In Listening 1, what does the woman ask for this week and this year?	In Listening 1, what does Nadia ask for this week and this year?
-B2U24	13	D167	D167	0.926	0.85-1	what/what	yes	In Listening 3, what does the woman ask to be written on the new sign?	In Listening 3, what does Nadia ask to be written on the new sign?
-B2U27	11	D174	D174	0.753	0.75-0.85	what/what	yes	In Listening 1, what does the director ask the woman to do at the entrance?	In Listening 1, what is the director's note about the entrance?
-B2U27	12	D175	D175	0.907	0.85-1	what/what	yes	In Listening 2, what does the woman say about a guessed cue?	In Listening 2, what does Salma say about a guessed cue?
-B2U27	13	D176	D176	0.892	0.85-1	what/what	yes	In Listening 3, what does the woman say about standing out?	In Listening 3, what does Mariam say about standing out?
-B2U29	11	D180	D180	0.907	0.85-1	what/what	yes	In Listening 1, what does the woman say the swelling is not?	In Listening 1, what does Salma say the swelling is not?
 B2U29	12	D181	D181	0.901	0.85-1	how/how	yes	In Listening 2, how does the man tell sore from damaged?	In Listening 2, how does Tarek tell sore from damaged?
 B2U30	13	D185	D185	0.895	0.85-1	what/what	yes	In Listening 3, what is the woman's objection to the motion?	In Listening 3, what is Mariam's objection to the motion?
 B2U31	11	D186	D186	0.886	0.85-1	why/why	yes	In Listening 1, why does the instructor say the warm-up comes first?	In Listening 1, why does the warm-up come first?

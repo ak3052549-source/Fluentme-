@@ -121,13 +121,51 @@ def label_gender(label):
     label = (label or '').strip()
     if not label or label == 'أنت':
         return None
-    g = G.label_gender(label)
+    # A label carries a possessive: «صديقتك» is «صديقة» + «ك», so it does not END in ة. The gender
+    # lexicon strips the possessive and answers for «صديق» - the masculine - so asking it first
+    # returned 'm' for a label that reads "your female friend", which is how two of them sat over a
+    # 120 Hz male voice while this table agreed with the audio. The ending decides before the
+    # lexicon gets a word, and the lexicon is asked about the core, not the whole label.
+    # The HEAD word decides, not the whole label: «صاحب الحكاية» is "the owner of the story" and the
+    # ة belongs to the story, not to him. Reading the ending of the full label turned three male
+    # speakers into women on the first run of this fix.
+    head = label.split()[0]
+    # A head carries a possessive and a construct ending: «صديقتك» is «صديقة» + «ك», and the ة is
+    # written ت before the suffix, so the plain endswith('ة') test missed it - which is how two
+    # labels read "your female friend" over a 120 Hz male voice while this table agreed with the
+    # audio. Strip the possessive, then read the ending.
+    core = re.sub(r'(كما|هما|ها|هم|هن|نا|ك|ه)$', '', head)
+    if core.endswith('ة') or core.endswith('ت'):
+        return 'f'
+    if core in CL.WOMEN or core in CL.FEM_WORDS or head in CL.WOMEN or head in CL.FEM_WORDS:
+        return 'f'
+    g = G.label_gender(core)
     if g in ('f', 'm'):
         return g
-    head = label.split()[0]
-    if label in CL.WOMEN or head in CL.WOMEN or head in CL.FEM_WORDS or head.endswith('ة'):
-        return 'f'
+    g = G.label_gender(head)
+    if g in ('f', 'm'):
+        return g
     return None
+
+
+def label_vs_self(d, spk, roles):
+    """The label's gender and the self-description's gender, when both are readable.
+
+    Added 1 January 2027, after two labels read «صديقتك» - your female friend - over a 120 Hz
+    male voice, and the table recorded the expected sex as m and the verdict as agree. Nothing
+    was wrong with the pitch measurement: the expectation came from the speaker's own masculine
+    self-reference, so the label was never compared with anything. A label ending in ة recorded
+    as m is a disagreement inside the text, and it belongs in the table as its own verdict rather
+    than being resolved silently in favour of the self-description.
+    """
+    label = (roles.get(d['id']) or {}).get(spk.upper())
+    lg = label_gender(label) if label else None
+    sg = None
+    for l in [x for x in d['lines'] if x.get('who') == spk]:
+        sg = G.first_person_gender(l.get('ar', ''))
+        if sg:
+            break
+    return lg, sg
 
 
 def expected_gender(d, spk, roles):
@@ -144,11 +182,38 @@ def expected_gender(d, spk, roles):
     return None, 'none'
 
 
+def self_test():
+    """Both directions, so this cannot go green by being wrong in the same way twice."""
+    cases = [('صديقتك', 'f'), ('صديقك', 'm'), ('صديقة', 'f'), ('مديرة المالية', 'f'), ('أنت', None)]
+    bad = []
+    for label, want in cases:
+        got = label_gender(label)
+        if got != want:
+            bad.append('%r -> %r, wanted %r' % (label, got, want))
+    # Both directions through the same path the audit uses, on a synthetic row, so the assertion
+    # does not depend on any file in the tree: the planted label must read f and the fixed one m.
+    fake = {'id': 'D0', 'lines': [{'who': 'B', 'ar': 'نمت سيئًا.'}]}
+    for label, want in (('صديقتك', 'f'), ('صديقك', 'm')):
+        got, src = expected_gender(fake, 'B', {'D0': {'A': 'أنت', 'B': label}})
+        if got != want or src != 'label':
+            bad.append('expected_gender(%r) -> %r from %r, wanted %r from label' % (label, got, src, want))
+    for b in bad:
+        print('FAIL label_gender: ' + b)
+    if bad:
+        return 1
+    print('self-test: a possessive label reads its own ending, both ways - صديقتك is a woman and '
+          'صديقك is a man - through the same path the audit uses')
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--levels', default='A1,A2,B1')
     ap.add_argument('--out', default='docs/audio-gender-audit.tsv')
+    ap.add_argument('--self-test', action='store_true')
     a = ap.parse_args()
+    if a.self_test:
+        return self_test()
     want = set(a.levels.split(','))
     roles = roles_wide()
     # A1 keeps its dialogues inside core.ts rather than in a *dialogues.ts file,
@@ -199,12 +264,17 @@ def main():
                         segs.append(seg)
                 f = f0(np.concatenate(segs)) if segs else None
                 exp, src = expected_gender(d, spk, roles)
+                lg, sg = label_vs_self(d, spk, roles)
                 label = (roles.get(did) or {}).get(spk.upper(), '')
                 if exp is None or f is None:
                     verdict = 'undeterminable' if exp is None else 'unmeasured'
                 else:
                     got = 'f' if f >= 155 else 'm'
                     verdict = 'agree' if got == exp else 'disagree'
+                    if lg and sg and lg != sg:
+                        # the text contradicts itself about this speaker; the audio can only
+                        # agree with one of the two, so the row is its own finding
+                        verdict = 'label-vs-self'
                 rows.append('%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s'
                             % (lvl, did, spk, label, exp or '', src,
                                ('%.0f' % f) if f else '', verdict))

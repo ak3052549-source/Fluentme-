@@ -138,15 +138,15 @@ export const B2U24_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the woman ask for this week and this year?",
+        "prompt": "In Listening 1, how wide is the doorway?",
         "options": [
-            "The ramp this week and the door at the end of the year.",
-            "The door opened this week and the builder this year.",
-            "A new plan this week and a builder before the winter.",
-            "A sign this week and a ramp built before the winter."
+            "Ninety centimetres.",
+            "Eighty-five centimetres.",
+            "Eighty centimetres.",
+            "One hundred centimetres."
         ],
-        "answer": 1,
-        "why": "\"Then the door this week and the builder this year.\"",
+        "answer": 2,
+        "why": "\"The doorway is eighty centimetres, and a wheelchair needs ninety.\" Ninety is the plan and the requirement, and eighty-five is the chair.",
         "listenIndex": 1
     },
     {
@@ -166,15 +166,15 @@ export const B2U24_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the woman ask to be written on the new sign?",
+        "prompt": "In Listening 3, how many printers does the office upstairs have?",
         "options": [
-            "The opening hours, the ticket price for the season, and the name of the desk.",
-            "The regulation on ramp slopes, the width of the door, and the aisle width.",
-            "The door that is open, the desk that is here, and the person who will step in.",
-            "The name of the manager, the number of the office, and the opening hours."
+            "One.",
+            "Three.",
+            "Two.",
+            "None."
         ],
-        "answer": 2,
-        "why": "\"the door that is open, the desk that is here, and the person who will step in.\"",
+        "answer": 1,
+        "why": "\"The office upstairs has three, and a helper at this desk can fetch one.\"",
         "listenIndex": 3
     }
 ];

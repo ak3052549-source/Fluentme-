@@ -137,15 +137,14 @@ export const B2U29_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the woman say the swelling is not?",
+        "prompt": "In Listening 1, where is the tear?",
         "options": [
-            "The bruise.",
-            "The measure.",
-            "The strain.",
-            "The tear."
-        ],
-        "answer": 1,
-        "why": "\"The swelling is not the measure.\"",
+            "At the back of the calf.",
+            "At the front of the ankle.",
+            "In the knee joint.",
+            "In the shoulder muscle."
+        ],        "answer": 0,
+        "why": "\"The scan shows a tear at the back of the calf, and there is no wound, but the tear goes deep into the muscle.\"",
         "listenIndex": 1
     },
     {

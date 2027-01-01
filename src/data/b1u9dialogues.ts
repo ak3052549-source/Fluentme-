@@ -240,7 +240,7 @@ export const B1U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I was silent for an hour, then I wrote one line.",
-                "ar": "كنت صامتة ساعة، ثم كتبت سطرًا واحدًا."
+                "ar": "كنت صامتًا ساعة، ثم كتبت سطرًا واحدًا."
             },
             {
                 "who": "B",

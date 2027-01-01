@@ -303,7 +303,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what is the short-term cost?", options: ["Forty thousand and a week of silence.", "Twenty thousand and a suspension.", "One late payment and two dates.", "Two signatures and one date."], answer: 0, why: "\"Forty thousand and a week of silence from the regulator.\"" },
     ],
     D228: [
-        { q: "In Listening 1, which cost does she call dominant?", options: ["The wage bill.", "The levy.", "The subsidy.", "The second van."], answer: 0, why: "\"The wage bill is what dominates, and the order we cut it in gives every department a stake.\"" },
+        { q: "In Listening 1, which cost does he call dominant?", options: ["The wage bill.", "The levy.", "The subsidy.", "The second van."], answer: 0, why: "\"The wage bill is what dominates, and the order we cut it in gives every department a stake.\"" },
     ],
     D229: [
         { q: "In Listening 2, in which year does the second hire pay for itself?", options: ["Year two.", "Year one.", "Both years.", "Neither year."], answer: 0, why: "\"Only in year two, which means the saving is imaginary when we need it.\"" },
@@ -419,7 +419,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what could he not make out?", options: ["The handwriting.", "The stamp.", "The date.", "The signature."], answer: 0, why: '"There is one more page, and I could not make out the handwriting."' },
     ],
     D337: [
-        { q: "In Listening 2, what does she call the table's neatness?", options: ["Artifice.", "Evidence.", "A summary.", "A correction."], answer: 0, why: '"The table\'s neatness is artifice. Three of its columns come from different years."' },
+        { q: "In Listening 2, what does he call the table's neatness?", options: ["Artifice.", "Evidence.", "A summary.", "A correction."], answer: 0, why: '"The table\'s neatness is artifice. Three of its columns come from different years."' },
     ],
     D338: [
         { q: "In Listening 3, what does the account have instead of a second source?", options: ["Verisimilitude.", "A witness.", "A receipt.", "A recording."], answer: 0, why: '"The account has verisimilitude and not a second source."' },
@@ -440,7 +440,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, what is wrong with the saving?", options: ["It rests on a sample that was not random.", "It is too small.", "It was never published.", "It was measured last year."], answer: 0, why: '"The saving. It rests on a sample that was not random."' },
     ],
     D344: [
-        { q: "In Listening 3, which of the three lines will he drop?", options: ["The first one.", "The second one.", "The third one.", "None of them."], answer: 0, why: '"That is a real answer, and a disturbing one. I will drop the first line."' },
+        { q: "In Listening 3, which of the three lines will she drop?", options: ["The first one.", "The second one.", "The third one.", "None of them."], answer: 0, why: '"That is a real answer, and a disturbing one. I will drop the first line."' },
     ],
     D345: [
         { q: "In Listening 1, what is the review missing?", options: ["What the book claims.", "The book's title.", "The author's name.", "The publication date."], answer: 0, why: '"The review is four hundred words and it does not say what the book claims."' },
@@ -560,7 +560,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the editor say the piece exposes?", options: ["A note, not a woman.", "A minister, not a department.", "A briefing, not a document.", "A lawyer, not an office."], answer: 0, why: '"It is meant to expose a note, not a woman, and the first line should say so."' },
     ],
     D384: [
-        { q: "In Listening 1, what does the speaker say everything after his first claim rests on?", options: ["An axiom of the method.", "A figure from the file.", "A question from the room.", "A reading of the slides."], answer: 0, why: '"That claim is an axiom of the method, and everything I say afterwards rests on it."' },
+        { q: "In Listening 1, what does the speaker say everything after her first claim rests on?", options: ["An axiom of the method.", "A figure from the file.", "A question from the room.", "A reading of the slides."], answer: 0, why: '"That claim is an axiom of the method, and everything I say afterwards rests on it."' },
     ],
     D385: [
         { q: "In Listening 2, what did the third trial produce?", options: ["A counterexample.", "A second version.", "A longer abstract.", "A narrower objection."], answer: 0, why: '"Until a counterexample turns up, and one turned up in the third trial."' },
@@ -2511,7 +2511,7 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D87: { a: 'أنت', b: 'المرشد في المصنع' },
     D88: { a: 'أنت', b: 'زميلك في الشقة' },
     D89: { a: 'أنت', b: 'متطوع في المقهى' },
-    D93: { a: 'أنت', b: 'صديقتك' },
+    D93: { a: 'أنت', b: 'صديقك' },
     D94: { a: 'أنت', b: 'صديقك' },
     D95: { a: 'أنت', b: 'صديقك' },
     D96: { a: 'المشارك', b: 'موظّف الاستقبال' },
@@ -2809,7 +2809,7 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D106: { a: 'المدرّسة', b: 'التلميذة' },
     D107: { a: 'كريم', b: 'نور' },
     D90: { a: 'أنت', b: 'صديقك' },
-    D91: { a: 'أنت', b: 'صديقتك' },
+    D91: { a: 'أنت', b: 'صديقك' },
     D92: { a: 'أنت', b: 'صديقك' },
 };
 // One place that turns a speaker code into a name. Three screens read the role

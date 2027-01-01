@@ -313,6 +313,7 @@ TESTS=(
     cast_note_voice_test
     level_rule_test
     boot_guard_test
+    audio_gender_label_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
