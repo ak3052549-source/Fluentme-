@@ -176,15 +176,15 @@ export const B1U1_EXAM = [
     "en": true,
     "listenIndex": 1,
     "covers": "D69, line 4 (I failed)",
-    "prompt": "In Listening 1, how did the second speaker's test go?",
+    "prompt": "In Listening 1, how long did he study for the test?",
     "options": [
-        "He passed it.",
-        "He failed it.",
-        "He missed it.",
-        "He has not sat it yet."
+        "Two weeks, in the mornings.",
+        "A month, every evening.",
+        "A year, at weekends.",
+        "Three days, in the evenings."
     ],
     "answer": 1,
-    "why": "\"I failed. I had bad luck with the last two questions.\" Passing belongs to the first speaker, who says \"I passed\", and nothing in the text says the test was missed or not yet sat."
+    "why": "\"I studied every evening for a month. It was not enough.\""
 },
 {
     "kind": "listen",

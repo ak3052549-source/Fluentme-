@@ -170,15 +170,15 @@ export const A2U6_EXAM = [
         "en": true,
         "listenIndex": 2,
         "covers": "D61, line 10 (the route number is twelve)",
-        "prompt": "In Listening 2, what is the route number of the bus?",
+        "prompt": "In Listening 2, where can he hire a bicycle?",
         "options": [
-            "Twelve.",
-            "Ten.",
-            "Twenty.",
-            "Two."
+            "Next to the petrol station.",
+            "At the port, near the motorway.",
+            "In the square, opposite the station.",
+            "On the metro platform."
         ],
         "answer": 0,
-        "why": "\"The route number is twelve.\" Ten is the fare in the same text, which is where a learner who half-heard it will go."
+        "why": "\"There is a shop next to the petrol station.\" The port is where the guide gives a tour, and the square is where the station faces."
     },
     {
         "kind": "listen",

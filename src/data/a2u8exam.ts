@@ -158,15 +158,15 @@ export const A2U8_EXAM = [
         "en": true,
         "listenIndex": 1,
         "covers": "D66, line 4 (at six sharp)",
-        "prompt": "In Listening 1, when is the appointment?",
+        "prompt": "In Listening 1, what does the receptionist warn him about?",
         "options": [
-            "Tuesday at six.",
-            "Thursday at noon.",
-            "Monday at nine.",
-            "Friday at four."
+            "Being late.",
+            "The price.",
+            "The calendar.",
+            "The reminder."
         ],
         "answer": 0,
-        "why": "\"Yes, at six sharp\" for Tuesday. Thursday at noon is the slot in the second text, and Monday at nine and Friday at four belong to the third."
+        "why": "\"Please do not be late, the dentist is busy.\""
     },
     {
         "kind": "listen",
@@ -188,14 +188,14 @@ export const A2U8_EXAM = [
         "en": true,
         "listenIndex": 3,
         "covers": "D68, line 10 (offer the ticket to Omar)",
-        "prompt": "In Listening 3, who is offered the concert ticket?",
+        "prompt": "In Listening 3, which day is the theatre?",
         "options": [
-            "The aunt at the wedding.",
-            "The dentist at the clinic.",
-            "Omar, a friend.",
-            "The gym class on Friday."
+            "Wednesday.",
+            "Thursday.",
+            "Friday.",
+            "Sunday."
         ],
-        "answer": 2,
-        "why": "\"I will leave him a voicemail and offer the ticket to Omar.\" The aunt hosts the wedding, the dentist is the appointment, and the gym is a weekly class."
+        "answer": 0,
+        "why": "\"the theatre is on Wednesday\" - Thursday is the dentist, Friday the interview, and Sunday the flight."
     }
 ];

@@ -155,30 +155,30 @@ export const A2U7_EXAM = [
         "en": true,
         "listenIndex": 1,
         "covers": "D63, line 3 (water coming into my kitchen)",
-        "prompt": "In Listening 1, where was the water coming from?",
+        "prompt": "In Listening 1, what did she put under the leak?",
         "options": [
-            "From the neighbour's flat.",
-            "From the bathroom upstairs.",
-            "From the street.",
-            "From the roof."
+            "A towel.",
+            "A bucket.",
+            "A bowl.",
+            "A plate."
         ],
-        "answer": 0,
-        "why": "The neighbour had a leak under her tap, and the water came into the speaker's kitchen from it. Nothing is said about the street or the roof."
+        "answer": 2,
+        "why": "\"I switched off the electricity and put a bowl under the leak\" - the towel goes where the water spilled, not under the leak."
     },
     {
         "kind": "listen",
         "en": true,
         "listenIndex": 2,
         "covers": "D64, line 12 (he came at midnight)",
-        "prompt": "In Listening 2, when did the repair man arrive?",
+        "prompt": "In Listening 2, where was the torch?",
         "options": [
-            "At eight.",
-            "At ten.",
-            "At midnight.",
-            "At two."
+            "In the car.",
+            "In the kitchen.",
+            "Under the stairs.",
+            "At his daughter's."
         ],
-        "answer": 2,
-        "why": "\"He came at midnight.\" Eight is when the electricity was cut, and two is when the speaker finally slept."
+        "answer": 0,
+        "why": "\"my torch was in the car\" - he was looking for the candle when the doorbell rang, so the torch was not in the flat."
     },
     {
         "kind": "listen",
