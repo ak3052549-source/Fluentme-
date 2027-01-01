@@ -149,15 +149,14 @@ export const B2U33_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does the woman say about the pipes?",
+        "prompt": "In Listening 2, how many children are under five?",
         "options": [
-            "They will freeze tonight.",
-            "They are already frozen.",
-            "They are the real emergency."
-        ,
-            "They are a Monday problem."],
-        "answer": 3,
-        "why": "\"The pipes can wait until Monday. Tonight cannot.\"",
+            "Four.",
+            "Two.",
+            "Three.",
+            "Five."
+        ],        "answer": 0,
+        "why": "\"Four of them are children under five, two are homeless tonight for the first time.\" Two is how many are homeless for the first time.",
         "listenIndex": 2
     },
     {

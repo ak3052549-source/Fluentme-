@@ -150,15 +150,14 @@ export const B2U34_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, how long does the kennel keep a dog?",
+        "prompt": "In Listening 2, what did the dog do to the burglar?",
         "options": [
-            "Four days.",
-            "Ninety days.",
-            "Until the owner calls."
-        ,
-            "Seven days."],
-        "answer": 3,
-        "why": "\"Seven days, and the seven days start at midnight on the day he arrives.\"",
+            "Chased him down the stairs.",
+            "Bit him at the door.",
+            "Hid under the bed.",
+            "Barked until the police came."
+        ],        "answer": 0,
+        "why": "\"the dog chased him down the stairs, but the burglar got away.\"",
         "listenIndex": 2
     },
     {

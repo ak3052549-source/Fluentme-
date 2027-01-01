@@ -150,15 +150,14 @@ export const B2U35_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does the woman say the parsley is?",
+        "prompt": "In Listening 2, which job is the second one?",
         "options": [
-            "The last ingredient to go into the dish at the end.",
-            "The difference a small thing makes to a plain dish.",
-            "A waste of money that a plain dish does not need.",
-            "The reason for the bunch on the table in the first place."
-        ],
-        "answer": 1,
-        "why": "\"Parsley is the difference between a stew and a stew with parsley.\"",
+            "The bin.",
+            "The onions.",
+            "The potatoes.",
+            "The salt."
+        ],        "answer": 0,
+        "why": "\"The bin is full.\" \"Then the bin is your second job.\" The potatoes are the first job.",
         "listenIndex": 2
     },
     {

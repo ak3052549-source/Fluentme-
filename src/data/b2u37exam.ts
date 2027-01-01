@@ -152,29 +152,27 @@ export const B2U37_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what did the lightning take?",
+        "prompt": "In Listening 2, what did the frost split?",
         "options": [
-            "The greenhouse and the garden shed.",
-            "The aerial and the television.",
-            "The outside tap and the garden pipe.",
-            "The shed and the fence behind it."
-        ],
-        "answer": 1,
-        "why": "\"The lightning took the aerial and the television with it.\"",
+            "The chimney.",
+            "The loft pipe.",
+            "The outside tap.",
+            "The hedge."
+        ],        "answer": 2,
+        "why": "\"The frost had already split the outside tap, so the water had two ways in.\" The loft is where the pipe burst, not what the frost split.",
         "listenIndex": 2
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the man say about suing over a clause?",
+        "prompt": "In Listening 3, how many tiles does the builder need?",
         "options": [
-            "It is the fastest way to be paid.",
-            "It costs more than the excess.",
-            "It is covered by the policy.",
-            "It needs the builder's signature."
-        ],
-        "answer": 1,
-        "why": "\"You can sue anybody, and it costs more than the excess.\"",
+            "Forty.",
+            "Fourteen.",
+            "Four.",
+            "Two."
+        ],        "answer": 0,
+        "why": "\"Forty tiles, and he removes the broken ones first.\"",
         "listenIndex": 3
     }
 ];

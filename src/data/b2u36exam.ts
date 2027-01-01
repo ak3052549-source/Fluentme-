@@ -136,15 +136,14 @@ export const B2U36_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the woman call the hazard in three flats?",
+        "prompt": "In Listening 1, for how long does the door at the bottom protect the stairs?",
         "options": [
-            "The paint.",
-            "The chip pan.",
-            "The boiler.",
-            "The door."
-        ],
-        "answer": 1,
-        "why": "\"The chip pan is the hazard in this building, and it is in three flats.\"",
+            "An hour.",
+            "Ten minutes.",
+            "Twenty minutes.",
+            "Four minutes."
+        ],        "answer": 2,
+        "why": "\"the door at the bottom protects the stairs for twenty minutes.\"",
         "listenIndex": 1
     },
     {

@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-B2U33	12	D193	D193	0.811	0.75-0.85	what/what	yes	In Listening 2, what does the woman say about the pipes?	In Listening 2, what does Nadia say about the frozen pipes?
-B2U34	12	D196	D196	0.870	0.85-1	how/how	yes	In Listening 2, how long does the kennel keep a dog?	In Listening 2, how long does the pound keep a dog?
-B2U35	12	D199	D199	0.833	0.75-0.85	what/what	yes	In Listening 2, what does the woman say the parsley is?	In Listening 2, what does Hoda say parsley is?
-B2U36	11	D201	D201	0.921	0.85-1	what/what	yes	In Listening 1, what does the woman call the hazard in three flats?	In Listening 1, what does Dalia call the hazard in three flats?
-B2U37	12	D205	D205	0.776	0.75-0.85	what/what	yes	In Listening 2, what did the lightning take?	In Listening 2, what did the hail take?
-B2U37	13	D206	D206	0.920	0.85-1	what/what	yes	In Listening 3, what does the man say about suing over a clause?	In Listening 3, what does Nabil say about suing over a clause?
 B2U39	11	D210	D210	0.813	0.75-0.85	why/why	yes	In Listening 1, why does the woman accept the meeting on the ferry?	In Listening 1, why does Salma let the meeting on the ferry pass?
 B2U39	13	D212	D212	0.949	0.85-1	what/what	yes	In Listening 3, what is the motive in the end?	In Listening 3, what was the motive in the end?
 B2U4	13	D107	D107	0.912	0.85-1	what/what	yes	In Listening 3, what did the nurse want to be at fifteen?	In Listening 3, what did Nour want to be at fifteen?
