@@ -692,7 +692,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What did she write back to him?", options: ["that she would take the shift until March", "that she would leave at once", "that she wanted more money", "that she would not answer"], answer: 0, why: "\"I said I would take the shift until March.\"" },
     ],
     D94: [
-        { q: "What did the neighbour say about the damp?", options: ["it came from his side", "it came from the kitchen wall", "it came from the roof", "it had just appeared on the ceiling"], answer: 0, why: "\"He declared that the damp came from our side.\"" },
+        { q: "What did the neighbour and the speaker agree on?", options: ["that the damp came from the speaker's side", "that the damp came from the neighbour's side", "that nobody could prove it", "that the damp came from the roof"], answer: 0, why: "\"He had reached the same conclusion, and so had I. It is our side.\"" },
         { q: "What had his father done years ago?", options: ["fixed the wall himself", "painted the wall", "built the wall", "sold the flat"], answer: 0, why: "\"That my father had fixed it himself years ago.\"" },
         { q: "What did the neighbour say after he told him the truth?", options: ["that it did not change anything", "that he was angry", "that he wanted the money back", "that he would move out"], answer: 0, why: "\"Then he said it did not change anything.\"" },
     ],
