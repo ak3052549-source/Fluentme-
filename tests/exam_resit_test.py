@@ -113,6 +113,24 @@ def main():
         fails.append('App.tsx: the celebration card does not ask whether this sitting closed the unit')
     if 'SITTING_VERSION' not in unit and 'sittingStart' not in unit:
         fails.append('UnitExam.tsx: the sitting start does not come from src/examSitting.ts')
+    # One version, in one place. The guard and every writer must read SITTING_VERSION: a bare number in
+    # either is the silent half-failure this test exists for - widen the format and forget the guard and
+    # every learner mid-exam loses his checkpoint with nothing on screen; bump the guard and miss a writer
+    # and that path's records are always refused, which looks correct because the other writers behave.
+    # So no file may carry a version number of its own, and only examSitting.ts may define the constant.
+    import glob as _glob
+    import re as _re
+    lit = _re.compile(r'\bv:\s*\d')
+    cmp = _re.compile(r'\.v\s*(?:!==|===|!=|==)\s*\d')
+    for path in sorted(_glob.glob(os.path.join(ROOT, 'src', '**', '*.ts*'), recursive=True)):
+        src = open(path, encoding='utf-8').read()
+        rel = os.path.relpath(path, ROOT)
+        if lit.search(src):
+            fails.append('%s: writes a sitting version as a bare number; use SITTING_VERSION' % rel)
+        if cmp.search(src):
+            fails.append('%s: compares a record\'s version against a bare number; use SITTING_VERSION' % rel)
+        if rel != os.path.join('src', 'examSitting.ts') and _re.search(r'SITTING_VERSION\s*=', src):
+            fails.append('%s: defines a sitting version of its own; there is one in src/examSitting.ts' % rel)
     # A practice round has to say whether it reached the pass mark; saying only that the unit stays
     # complete answers a question nobody asked.
     if 'passCount(total)' not in unit:

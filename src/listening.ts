@@ -2333,7 +2333,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D184: [
         { q: "In Listening 2, what happens to a paper with neither written across it?", options: ["It is thrown away.", "It counts as a spoiled paper and is counted.", "It counts as a vote for the first box.", "It is sent back to the voter."], answer: 1, why: "\"it counts as a spoiled paper, and a spoiled paper is counted.\"" },
         { q: "In Listening 2, what was the majority last time?", options: ["Two votes.", "Four votes.", "Forty votes.", "Eleven votes."], answer: 1, why: "\"Four votes. Four votes out of three hundred and forty.\"" },
-        { q: "In Listening 2, why would the candidates prefer voters to stay at home?", options: ["Because a spoiled paper is a number they have to explain.", "Because the room is small.", "Because the weather is bad.", "Because the ballot is printed late."], answer: 0, why: "\"The candidates would rather you stayed at home.\"" },
+        { q: "In Listening 2, why is the second box smaller than the first?", options: ["The printer made it smaller.", "It belongs to a different question.", "It is for the spoiled papers.", "It is the older box."], answer: 0, why: "\"The second box belongs to the same question, and the printer made it smaller.\"" },
     ],
     D185: [
         { q: "In Listening 3, what is Mariam's objection to the motion?", options: ["The money is not enough.", "It does not name what the facility is.", "The district does not need a facility.", "The clerk costs too much."], answer: 1, why: "\"This one says the district gets a facility. It does not say which.\"" },
