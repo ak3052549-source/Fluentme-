@@ -1,4 +1,7 @@
 unit	clip	expected	heard	phonemes	why
+C1U30	C1U30S-26-sentence.mp3	globalisationmovedthefactoryandleftthetown	globalizationmovedthefactoryandleftthetown	word 1: 'ɡlˌoʊbələzˈeɪʃən' vs 'ɡlˌoʊbəlᵻzˈeɪʃən', 1 phoneme(s)	word; sound; the recogniser, not the voice
+C1U30	C1U30S-8-sentence.mp3	thestartuphadfourpeopleandonecustomer	thestartuphadfourpeopleandonecustomer	words 2-3 joined: 'stˈɑːɹt' + 'ˌʌp' vs 'stˈɑːɹɾʌp', 2 phoneme(s)	word; notation; the recogniser, not the voice
+C1U30	C1U30S-9-sentence.mp3	thesetupcostmorethanthefirstyearofsales	thesetupcostmorethanthefirstyearofsales	words 2-3 joined: 'sˈɛt' + 'ˌʌp' vs 'sˈɛɾʌp', 2 phoneme(s)	word; notation; the recogniser, not the voice
 C1U30	D304-02-B.mp3	Four people, one customer, and a start-up nobody would lend to.	four people, one customer, and a startup nobody would lend to.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 C1U30	D304-03-A.mp3	What did the set-up cost?	What did the setup cost?	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 C1U30	D304-04-B.mp3	About a year of sales, and we paid the set-up in instalments.	about a year of sales, and we paid the setup in installments.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

@@ -1,0 +1,99 @@
+# unit	clips	mismatches	failed clips
+B2U1	35	0	
+B2U10	35	0	
+B2U11	36	0	
+B2U12	36	0	
+B2U13	36	0	
+B2U14	36	1	FAIL B2U14S-17-sentence.mp3       expected 'onepalletholdsfortyboxesandthelorrytakestwelvepallets' got 'One palette holds 40 boxes, and the lorry takes 12 palettes.'
+B2U15	36	1	FAIL B2U15S-21-sentence.mp3       expected 'therubberunderthebaseiswhatstopsitsliding' got 'The rubber under the base is what stops its lighting.'
+B2U16	35	0	
+B2U17	36	0	
+B2U18	36	0	
+B2U19	35	2	FAIL B2U19S-2-sentence.mp3        expected 'theevidenceisthreephotographsandasignedstatement' got 'The evidence is three foregraphs and a signed statement.'; FAIL B2U19S-5-sentence.mp3        expected 'theoriginofthefigureisonesurveyfrom' got 'The origin of the figure is one survey from 2019.'
+B2U2	36	0	
+B2U20	35	0	
+B2U21	35	0	
+B2U22	36	0	
+B2U23	35	1	FAIL B2U23S-22-sentence.mp3       expected 'thepreparationtakesanhourandnobodycountsitaswork' got 'The preparation takes an hour, and nobody counts at his work.'
+B2U24	35	1	FAIL B2U24S-11-sentence.mp3       expected 'thestageisameterhighandthereisnowayupbutthefront' got 'The stage is a meter high, and there is no way up at the front.'
+B2U25	35	0	
+B2U26	35	1	FAIL B2U26S-20-sentence.mp3       expected 'ourleaguehassixclubsandthetableonthewallisalwaysoutofdate' got 'Our league has six clubs, and the table on the wall is always our date.'
+B2U27	35	1	FAIL B2U27S-22-sentence.mp3       expected 'thenervesgoatthefirstlaughandnotbefore' got 'The nerves go with the first laugh, and not before.'
+B2U28	35	0	
+B2U29	35	0	
+B2U3	35	0	
+B2U30	35	0	
+B2U31	35	1	FAIL B2U31S-18-sentence.mp3       expected 'takethepulseatthewristnotatthethroatsothattheneckstaysfree' got 'Take the pulse at the wrist, not at the throat, so that the next day is free.'
+B2U32	33	0	
+B2U33	33	0	
+B2U34	34	0	
+B2U35	33	0	
+B2U36	32	0	
+B2U37	33	0	
+B2U38	33	0	
+B2U39	33	0	
+B2U4	35	0	
+B2U40	33	0	
+B2U5	36	0	
+B2U6	35	0	
+B2U7	36	1	FAIL B2U7S-36-sentence.mp3        expected 'wereachouttoeveryhouseholdonthissideoftheroad' got 'We reach out to every household on the side of the road.'
+B2U8	35	1	FAIL B2U8S-15-sentence.mp3        expected 'wescreentheshortfilmathalfpastseven' got 'We screen the short film at half past seven.'
+B2U9	35	1	FAIL B2U9S-5-sentence.mp3         expected 'leadershipoftheteammovestohudainapril' got 'Leadership of the team moves to Hutter in April.'
+C1U1	35	0	
+C1U10	35	0	
+C1U11	35	0	
+C1U12	35	0	
+C1U13	35	0	
+C1U14	35	1	FAIL C1U14S-24-sentence.mp3       expected 'thecorporationsuppliedthenumbersitisjudgedby' got 'The corporations supply the numbers it is judged by.'
+C1U15	35	0	
+C1U16	35	0	
+C1U17	35	0	
+C1U18	35	0	
+C1U19	35	0	
+C1U2	35	0	
+C1U20	35	0	
+C1U21	35	0	
+C1U22	35	0	
+C1U23	35	0	
+C1U24	35	0	
+C1U25	35	0	
+C1U26	35	1	FAIL C1U26S-6-sentence.mp3        expected 'onedotturnsonefiveintofifteenandthepricewithit' got 'One dot turns 1.5 into 15, and the price with it.'
+C1U27	35	0	
+C1U28	35	0	
+C1U29	35	0	
+C1U3	35	0	
+C1U30	35	1	FAIL C1U30S-34-sentence.mp3       expected 'soundouttwobuyersbeforethepriceisannounced' got 'Sound out to buyers before the price is announced.'
+C1U31	35	0	
+C1U32	35	1	FAIL C1U32S-18-sentence.mp3       expected 'theserialranfornineweeksandlostitsending' got 'The cereal ran for nine weeks and lost its ending.'
+C1U33	35	0	
+C1U34	35	0	
+C1U4	35	0	
+C1U5	35	0	
+C1U6	35	0	
+C1U7	35	0	
+C1U8	35	0	
+C1U9	35	0	
+C2U1	35	0	
+C2U10	32	0	
+C2U11	31	0	
+C2U12	31	0	
+C2U13	31	0	
+C2U14	35	0	
+C2U15	35	0	
+C2U16	35	0	
+C2U17	35	0	
+C2U18	35	0	
+C2U19	35	0	
+C2U2	35	0	
+C2U20	35	0	
+C2U21	35	0	
+C2U22	35	3	FAIL C2U22S-12-sentence.mp3       expected 'itwasanappositeinterruptionandtheroomwentquiet' got 'It was an opposite interruption, and the room went quiet.'; FAIL C2U22S-23-sentence.mp3       expected 'therebuttaltooknineminutesandquotedthenotetwice' got 'The rebuttal took nine minutes and quartered the note twice.'; FAIL C2U22S-32-sentence.mp3       expected 'herripostewasonewordanditendedtheexcha
+C2U23	35	0	
+C2U24	35	2	FAIL C2U24S-30-sentence.mp3       expected 'theargotofthetradeisnottheretoexplainanythingtoareader' got 'The target of the trade is not there to explain anything to a reader.'; FAIL C2U24S-9-sentence.mp3        expected 'theperiphrasistakesninewordsandtheworditavoidstakesone' got 'The paraphrases takes nine words, and the word it avoids takes one.'
+C2U3	35	0	
+C2U4	34	0	
+C2U5	31	0	
+C2U6	29	1	FAIL C2U6S-11-sentence.mp3        expected 'thecasesarehomogeneousenoughthatoneaveragemeanssomething' got 'The cases are homogeneous, enough that when average means something.'
+C2U7	29	0	
+C2U8	28	0	
+C2U9	31	0	

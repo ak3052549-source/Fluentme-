@@ -1,2 +1,6 @@
 unit	clip	expected	heard	phonemes	why
+C2U12	C2U12S-10-sentence.mp3	theofficewillmobilisefourdepartmentsandtellnoneofthemwhy	theofficewillmobilizefourdepartmentsandtellnoneofthemwhy	word 4: 'mˈoʊbəlˌaɪz' vs 'mˈoʊbɪlˌaɪz', 1 phoneme(s)	word; sound; the recogniser, not the voice
+C2U12	C2U12S-2-sentence.mp3	thecouncilloraskedwhohaddecidedandnobodyanswered	thecounseloraskedwhohaddecidedandnobodyanswered	word 2: 'kˈaʊnsɪlɚɹ' vs 'kˈaʊnsəlɚɹ', 1 phoneme(s)	word; sound; the recogniser, not the voice
+C2U12	C2U12S-21-sentence.mp3	runthewordingbythelawyerbeforeitgoesout	runthewordingbytheliarbeforeitgoesout	word 6: 'lˈɔɪɚ' vs 'lˈaɪɚ', 1 phoneme(s)	word; sound; the recogniser, not the voice
+C2U12	C2U12S-4-sentence.mp3	thedecisionwasthecouncilsthesecretariatdidtheworkandansweredforit	thedecisionwasthecouncilsthesecretariatdidtheworkandansweredforit	words 4-5 joined: 'kˈaʊnsəl' + 'ɪz' vs 'kˈaʊnsəlz', 1 phoneme(s)	word; notation; the recogniser, not the voice
 C2U12	D351-02-B.mp3	The record says a councillor proposed it and the commissioner signed it.	The record says a counselor proposed it and the commissioner signed it.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

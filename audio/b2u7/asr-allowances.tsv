@@ -1,3 +1,4 @@
 unit	clip	expected	heard	phonemes	why
+B2U7	B2U7S-23-sentence.mp3	theequipmentlivesinthecupboardunderthestairs	theequipmentlivesinthecubbitunderthestairs	word 5: 'kˈʌbəd' vs 'kˈʌbɪt', 2 phoneme(s)	word; sound; the recogniser, not the voice
 B2U7	D114-09-A.mp3	With a photograph of the hall full of boxes?	with a photograph of the whole full of boxes.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B2U7	D114-18-B.mp3	I will team up with Samir on the doors, and you keep the table.	I will team up with Sam here on the doors and you keep the table.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

@@ -1,2 +1,3 @@
 unit	clip	expected	heard	phonemes	why
+C1U26	C1U26S-9-sentence.mp3	theambiguityproducedmonthsofchaosandtwolawyers	theambiguityproducedmonthsofchaosandtwoliars	word 9: 'lˈɔɪɚz' vs 'lˈaɪɚz', 1 phoneme(s)	word; sound; the recogniser, not the voice
 C1U26	D293-10-B.mp3	An alliance of small firms did exactly that last year.	and Alliance of Small Firms did exactly that last year.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

@@ -1,4 +1,7 @@
 unit	clip	expected	heard	phonemes	why
+B2U9	B2U9S-26-sentence.mp3	askasuperiorofficerbeforeyouchangetherota	askasuperiorofficerbeforeyouchangetheroda	word 9: 'ɹˈoʊɾə' vs 'ɹˈoʊdə', 1 phoneme(s)	word; sound; the recogniser, not the voice
+B2U9	B2U9S-31-sentence.mp3	thenewrotaisonthenoticeboardbythelift	thenewrotaisonthenoticeboardbythelift	word split or stress only, 0 phoneme(s): 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪsbˌɔːɹd baɪ ðə lˈɪft' vs 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪs bˈɔːɹd baɪ ðə lˈɪft'	word; notation; the recogniser, not the voice
+B2U9	B2U9S-7-sentence.mp3	theadministrationoftherotatakesonehouraweek	theadministrationoftherodatakesonehouraweek	word 4: 'ɹˈoʊɾə' vs 'ɹˈoʊdə', 1 phoneme(s)	word; sound; the recogniser, not the voice
 B2U9	B2U9-34-natural.mp3	thewordishandover	thewordishandover	word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'	word; notation; no phoneme differs, or only a word boundary or stress differs
 B2U9	B2U9-34-slow.mp3	thewordishandover	thewordishandover	word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'	word; notation; no phoneme differs, or only a word boundary or stress differs
 B2U9	D120-07-A.mp3	You do, to the depot, before eight. The number is on the noticeboard.	You do to the depot before 8. The number is on the notice board.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

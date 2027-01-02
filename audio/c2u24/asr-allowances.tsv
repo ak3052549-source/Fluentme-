@@ -1,3 +1,4 @@
 unit	clip	expected	heard	phonemes	why
+C2U24	C2U24S-8-sentence.mp3	everynominalisationintheparagraphhideswhodidthedeciding	everynominalizationintheparagraphhideswhodidthedeciding	word 2: 'nˌɑːmɪnələzˈeɪʃən' vs 'nˌɑːmɪnəlᵻzˈeɪʃən', 1 phoneme(s)	word; sound; the recogniser, not the voice
 C2U24	D389-05-A.mp3	Then in the next sentence there is a 'the following' and the list arrives two lines later.	Then in the next sentence, there is the following, and the list arrives two lines later.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 C2U24	D389-15-A.mp3	And the section after it goes round the decision without ever naming it.	and the section after it goes around the decision without ever naming it.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
