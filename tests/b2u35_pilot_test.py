@@ -156,7 +156,10 @@ def check(no_audio):
     for k, w in enumerate(words, 1):
         for item, field in [(mwords[(str(k), 'natural')], 'en'), (mwords[(str(k), 'slow')], 'en'),
                             (msents[(str(k), None)], 'ex_en')]:
-            assert item['text'] == w[field] and item['voice'] == 'af_heart', (w['id'], field)
+            # af_sarah, not af_heart, from 2 January: af_heart renders /stɜːr/ as «Star» and this
+            # unit teaches «stir». The unit was re-voiced whole - words and sentences - because a unit
+            # may not speak in two voices, and every clip was heard back.
+            assert item['text'] == w[field] and item['voice'] == 'af_sarah', (w['id'], field)
             expected_paths.add(item['file'])
     assert len(expected_paths) == 99, len(expected_paths)
     print('Recording script: 99 unique path/text/voice pairs, three slots, no Arabic gloss clip.')
