@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-C1U12	11	D249	D249	1.000	exact	what/what	yes	In Listening 1, what did the committee see as the first problem?	What did the committee see as the first problem?
-C1U13	11	D252	D252	1.000	exact	what/what	yes	In Listening 1, what does the writer say about the second table?	In Listening 1, what does the editor say about the second table?
-C1U14	12	D256	D256	0.810	0.75-0.85	-/what	yes	In which month does the speaker say the table begins?	In Listening 2, what does the researcher say the table begins in?
-C1U18	8	D267	D267	1.000	exact	what/what	yes	In Listening 1, what does the speaker say the structural change removes?	In Listening 1, what does the manager say the structural change removes?
-C1U18	9	D268	D268	0.791	0.75-0.85	where/where	yes	In Listening 2, where does the speaker say most of the resistance was?	In Listening 2, where does the manager say the resistance came from?
-C1U2	13	D221	D221	1.000	exact	what/what	yes	In Listening 3, what does the chair say the board should be given instead of certainty?	What does the chair say the board should be given instead of certainty?
 C1U3	12	D223	D223	0.902	0.85-1	what/what	yes	In Listening 2, what does transparency mean in this case?	What does transparency mean in this report?
 C1U32	13	D311	D311	0.857	0.85-1	what/what	yes	In Listening 3, what did the paper finally give her?	In Listening 3, what did the paper finally agree to?
 C1U5	11	D228	D228	0.938	0.85-1	which/which	yes	In Listening 1, which cost does the speaker call dominant?	In Listening 1, which cost does he call dominant?

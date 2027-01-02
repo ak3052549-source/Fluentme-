@@ -142,16 +142,15 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In which month does the speaker say the table begins?",
+        "prompt": "In Listening 2, how many years of surveillance data are kept?",
         "options": [
-            "December.",
-            "January.",
-            "June."
-        ,
-            "February."],
-        "answer": 3,
+            "Ten.",
+            "Five.",
+            "Twenty.",
+            "Two."
+        ],        "answer": 0,
         "listenIndex": 2,
-        "why": "\"Payments accelerate in December, stop in January, and the table starts in February.\""
+        "why": "\"We keep ten years of surveillance data and publish none of it.\""
     },
     {
         "kind": "listen",

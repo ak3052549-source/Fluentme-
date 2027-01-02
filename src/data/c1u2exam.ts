@@ -166,15 +166,14 @@ export const C1U2_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the chair say the board should be given instead of certainty?",
+        "prompt": "In Listening 3, when does the review start?",
         "options": [
-            "A written promise about the March launch date.",
-            "A second review of the whole plan in March.",
-            "The precedent of two launches held on time.",
-            "A new date agreed with the panel this week."
-        ],
-        "answer": 2,
-        "why": "\"Then give them the precedent instead: two launches held on time.\"",
+            "On Monday.",
+            "In March.",
+            "On Tuesday.",
+            "After the last launch."
+        ],        "answer": 0,
+        "why": "\"It means the plan goes back, and the review starts on Monday.\" March is the second review the chair undertakes to raise.",
         "listenIndex": 3
     }
 ];

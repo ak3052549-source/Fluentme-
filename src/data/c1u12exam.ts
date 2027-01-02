@@ -141,15 +141,14 @@ export const C1U12_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what did the committee see as the first problem?",
+        "prompt": "In Listening 1, how many patients were deprived of the usual treatment?",
         "options": [
-            "The consent form was much too long to read.",
-            "Work had already started when the committee first sat.",
-            "The samples were kept in a locked room.",
-            "The sponsor wrote the abstract without the committee."
-        ],
-        "answer": 1,
-        "why": "\"The clinical trial started before this committee ever met, and that is the first thing wrong.\"",
+            "Two.",
+            "Three.",
+            "One.",
+            "None."
+        ],        "answer": 0,
+        "why": "\"Two were, and the investigators claim the harm is confined to a single group.\"",
         "listenIndex": 1,
         "q": "In Listening 1, what did the committee see as the first problem?"
     },

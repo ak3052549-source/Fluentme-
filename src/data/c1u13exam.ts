@@ -137,16 +137,15 @@ export const C1U13_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the writer say about the second table?",
+        "prompt": "In Listening 1, how many examples are in section five?",
         "options": [
-            "It repeats the argument in two lines.",
-            "It is irrelevant and runs to a full page.",
-            "It names the source of the second table.",
-            "It is the only table with a figure."
-        ],
-        "answer": 1,
+            "Six.",
+            "Four.",
+            "Two.",
+            "Ten."
+        ],        "answer": 0,
         "listenIndex": 1,
-        "why": "\"The second table is irrelevant and it runs to a full page.\"",
+        "why": "\"Section five has six examples, and their number overwhelms the point.\"",
         "q": "In Listening 1, what does the writer say about the second table?"
     },
     {

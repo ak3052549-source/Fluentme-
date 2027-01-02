@@ -93,29 +93,27 @@ export const C1U18_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the speaker say the structural change removes?",
+        "prompt": "In Listening 1, when does the single record land?",
         "options": [
-            "One office.",
-            "One layer.",
-            "One budget.",
-            "One deputy."
-        ],
-        "answer": 1,
+            "In August.",
+            "In July.",
+            "In June.",
+            "In September."
+        ],        "answer": 0,
         "listenIndex": 1,
-        "why": "\"The head of the second office, and she keeps her own deputy; the change removes one layer, not one office.\""
+        "why": "\"moving the second office's files lost a month, so the single record lands in August, not July.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, where does the speaker say most of the resistance was?",
+        "prompt": "In Listening 2, when does the successor arrive?",
         "options": [
-            "The top.",
-            "The board.",
-            "The client."
-        ,
-            "The middle."],
-        "answer": 3,
+            "In September.",
+            "In June.",
+            "In July.",
+            "In January."
+        ],        "answer": 0,
         "listenIndex": 2,
-        "why": "\"Most of the resistance sat in the middle, not at the top, and some of it is fair.\""
+        "why": "\"her successor arrives in September and shadows her for a month.\""
     },
     {
         "kind": "listen",
