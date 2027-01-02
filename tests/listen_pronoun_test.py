@@ -38,9 +38,48 @@ sys.path.insert(0, HERE)
 import speaker_gender_test as S  # noqa: E402
 
 BACKLOG = os.path.join(ROOT, 'docs', 'listen-pronoun-backlog.tsv')
-EXPECTED_ROWS = 602
+EXPECTED_ROWS = 738
 FEM = {'she', 'her', 'hers'}
 MASC = {'he', 'him', 'his'}
+
+
+def objects(text):
+    """Every brace-balanced object in a block, strings respected.
+
+    The first version of this parser matched a row with one regex that required options, then
+    answer, then why, in that order and with no bracket inside the options. It read 602 of the
+    738 rows in the file and the check then asserted 602 as if that were the tree - a
+    denominator that excluded 136 rows while calling itself complete. That is the exact fault
+    this project keeps meeting, so the parser is now structural: a row is any object starting
+    with q, whatever order its keys come in and whatever its strings contain.
+    """
+    out, i, n = [], 0, len(text)
+    while i < n:
+        if text[i] == '{':
+            depth, j, instr = 0, i, False
+            while j < n:
+                c = text[j]
+                if instr:
+                    if c == '\\':
+                        j += 2
+                        continue
+                    if c == '"':
+                        instr = False
+                else:
+                    if c == '"':
+                        instr = True
+                    elif c == '{':
+                        depth += 1
+                    elif c == '}':
+                        depth -= 1
+                        if depth == 0:
+                            break
+                j += 1
+            out.append(text[i:j + 1])
+            i = j + 1
+        else:
+            i += 1
+    return out
 
 
 def listen_rows():
@@ -48,8 +87,13 @@ def listen_rows():
     out = {}
     for m in re.finditer(r"(D\d+): \[\n([\s\S]*?)\n    \],", s):
         rows = []
-        for r in re.finditer(r'\{ q: "((?:[^"\\]|\\.)*)", options: \[(.*?)\], answer: \d+, why: "((?:[^"\\]|\\.)*)" \}', m.group(2)):
-            rows.append({'q': r.group(1), 'why': r.group(3)})
+        for o in objects(m.group(2)):
+            if not o.strip().startswith('{ q:'):
+                continue
+            q = re.search(r'\{ q: "((?:[^"\\]|\\.)*)"', o)
+            w = re.search(r'why: "((?:[^"\\]|\\.)*)"', o)
+            if q:
+                rows.append({'q': q.group(1), 'why': w.group(1) if w else ''})
         if rows:
             out[m.group(1)] = rows
     return out
