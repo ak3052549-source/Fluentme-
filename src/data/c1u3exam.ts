@@ -154,15 +154,14 @@ export const C1U3_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does transparency mean in this case?",
+        "prompt": "In Listening 2, how long did the consultation run?",
         "options": [
-            "Printing the objection they turned down.",
-            "Holding the meeting in public.",
-            "Publishing the minutes of the panel.",
-            "Naming the officer who objected."
-        ],
-        "answer": 0,
-        "why": "\"Then print it too, since transparency means showing the objection we turned down.\"",
+            "Three weeks.",
+            "Three days.",
+            "A month.",
+            "Two weeks."
+        ],        "answer": 0,
+        "why": "\"The consultation ran three weeks and one clause came out different.\"",
         "listenIndex": 2
     },
     {

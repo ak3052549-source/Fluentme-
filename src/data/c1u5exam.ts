@@ -136,16 +136,15 @@ export const C1U5_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, which cost does the speaker call dominant?",
+        "prompt": "In Listening 1, what share of the budget does the second team cost?",
         "options": [
-            "The levy.",
-            "The wage bill.",
-            "The subsidy.",
-            "The second van."
-        ],
-        "answer": 1,
+            "Two thirds.",
+            "One third.",
+            "Half.",
+            "Three quarters."
+        ],        "answer": 0,
         "listenIndex": 1,
-        "why": "\"The wage bill is what dominates, and the order we cut it in gives every department a stake.\""
+        "why": "\"Two thirds of the budget, and that is the reason to look at it first.\""
     },
     {
         "kind": "listen",

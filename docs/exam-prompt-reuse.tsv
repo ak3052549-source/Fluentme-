@@ -4,12 +4,6 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-C1U3	12	D223	D223	0.902	0.85-1	what/what	yes	In Listening 2, what does transparency mean in this case?	What does transparency mean in this report?
-C1U32	13	D311	D311	0.857	0.85-1	what/what	yes	In Listening 3, what did the paper finally give her?	In Listening 3, what did the paper finally agree to?
-C1U5	11	D228	D228	0.938	0.85-1	which/which	yes	In Listening 1, which cost does the speaker call dominant?	In Listening 1, which cost does he call dominant?
-C1U7	11	D234	D234	0.918	0.85-1	what/what	yes	In Listening 1, what does the decision cost her?	In Listening 1, what does the decision cost the manager?
-C1U7	13	D236	D236	0.844	0.75-0.85	when/when	yes	In Listening 3, when will the review go to the board?	When will it go to the board?
-C1U8	9	D238	D238	1.000	exact	what/what	yes	In Listening 2, what could not have been known?	What could not have been known?
 C1U9	11	D240	D240	1.000	exact	what/what	yes	In Listening 1, what does the analyst say compels them to decide before September?	In Listening 1, what does the manager say compels them to decide before September?
 C1U9	13	D242	D242	1.000	exact	what/what	yes	In Listening 3, what would make the recommendation wrong?	What would make the recommendation wrong?
 C2U1	10	D320	D320	0.881	0.85-1	what/what	yes	In Listening 3, what is the nuance that changes everything?	In Listening 3, what is the detail that changes everything?

@@ -155,15 +155,14 @@ export const C1U32_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what did the paper finally give her?",
+        "prompt": "In Listening 3, how many letters did it take?",
         "options": [
-            "A printed apology.",
-            "A second interview.",
-            "A share.",
-            "The name of the source."
-        ],
-        "answer": 2,
+            "Four.",
+            "Two.",
+            "Six.",
+            "One."
+        ],        "answer": 0,
         "listenIndex": 3,
-        "why": "\"She will point to the letters and hold out until they offer a share.\""
+        "why": "\"It will give in after four letters and one lawyer.\""
     }
 ];

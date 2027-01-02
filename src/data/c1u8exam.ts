@@ -115,15 +115,14 @@ export const C1U8_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what could not have been known?",
+        "prompt": "In Listening 2, when did enforcement stop?",
         "options": [
-            "That the guidance had been out of date since spring.",
-            "That the printed forms had gone out a week late.",
-            "That the monthly checks had stopped back in April."
-        ,
-            "The closure of the other exchange in the same month."],
-        "answer": 3,
-        "why": "\"That the second market would close in the same month. Nobody could have known that.\"",
+            "In April.",
+            "In June.",
+            "In March.",
+            "In September."
+        ],        "answer": 0,
+        "why": "\"So enforcement stopped in April.\" \"It stopped in April and no one wrote down why.\"",
         "listenIndex": 2
     },
     {

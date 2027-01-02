@@ -136,15 +136,14 @@ export const C1U7_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the decision cost her?",
+        "prompt": "In Listening 1, how many posts does the decision save?",
         "options": [
-            "The second shift at the northern branch.",
-            "The team's trust, for a while.",
-            "Her own post, which she offered in June.",
-            "The review date she promised the room."
-        ],
-        "answer": 1,
-        "why": "\"It costs the northern branch its second shift, and it costs me your trust for a while.\"",
+            "Four.",
+            "Two.",
+            "Nine.",
+            "Six."
+        ],        "answer": 0,
+        "why": "\"It saves four posts and about nine per cent of the budget.\" Nine is the percentage, and two is the number of sites.",
         "listenIndex": 1
     },
     {
@@ -164,15 +163,14 @@ export const C1U7_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, when will the review go to the board?",
+        "prompt": "In Listening 3, what happened to the complaints while the figures improved?",
         "options": [
-            "In June.",
-            "In March.",
-            "On Thursday.",
-            "After the referendum."
-        ],
-        "answer": 2,
-        "why": "\"I will push it through the board on Thursday.\"",
+            "They held steady.",
+            "They fell sharply.",
+            "They doubled.",
+            "They were withdrawn."
+        ],        "answer": 0,
+        "why": "\"Whilst the figures improved, the complaints held steady.\"",
         "listenIndex": 3
     }
 ];
