@@ -506,7 +506,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the maker say the difference is?", options: ["Four days", "Four years", "Ten thousand cuts", "One invoice line"], answer: 0, why: '"Meticulous. There is a difference, and the difference is four days."' },
     ],
     D366: [
-        { q: "In Listening 1, what does the inspector say the runoff does?", options: ["It dates the seepage", "It dried the well in August", "It covered the second page of the report", "It carried the lime into the channel"], answer: 0, why: '"The runoff dates it, and the families were affected disproportionately." The thing it dates is the seepage the other speaker says cannot be dated to a season, and no month is given for it anywhere in the clip.' },
+        { q: "In Listening 1, what does the inspector say the runoff does?", options: ["It dates the seepage", "It dried the well below the lining", "It covered the second page of the report", "It carried the lime into the channel"], answer: 0, why: '"The runoff dates it, and the families were affected disproportionately." The thing it dates is the seepage the other speaker says cannot be dated to a season, and no month is given for it anywhere in the clip.' },
     ],
     D367: [
         { q: "In Listening 2, what does the owner say he paid for?", options: ["A yard, not a well below it", "A well, not a yard", "The survey, not the drilling", "The lining, not the permit"], answer: 0, why: '"I paid for a yard, not for a well below it."' },
@@ -1730,7 +1730,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "When should you come back to the clinic?", options: ["Only if it gets worse", "Every week", "Tomorrow", "In a month"], answer: 0, why: "\"Come back to the clinic only if it gets worse.\"" },
     ],
     D54: [
-        { q: "What does the receptionist ask for?", options: ["The passport", "The key", "The money", "The form"], answer: 0, why: "\"Here is my passport.\"" },
+        { q: "What does the guest hand over?", options: ["The passport", "The key", "The money", "The form"], answer: 0, why: "\"Here is my passport.\" The receptionist is the one who asks in that exchange, and what she asks about is the reservation." },
         { q: "Which room does the guest want?", options: ["A double", "A single", "Two singles", "A family room"], answer: 0, why: "\"A double, please.\"" },
         { q: "Is a room free tonight?", options: ["Yes, one room", "No, the hotel is full", "Only tomorrow", "Only next week"], answer: 0, why: "\"Yes, one room is free.\"" },
         { q: "Where is the lift?", options: ["Behind him, next to the stairs", "In front of the desk", "In the room", "Outside the hotel"], answer: 0, why: "\"Behind you, next to the stairs.\"" },
