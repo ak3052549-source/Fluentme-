@@ -155,7 +155,7 @@ export const A2U7_EXAM = [
         "en": true,
         "listenIndex": 1,
         "covers": "D63, line 3 (water coming into my kitchen)",
-        "prompt": "In Listening 1, what did she put under the leak?",
+        "prompt": "In Listening 1, what did he put under the leak?",
         "options": [
             "A towel.",
             "A bucket.",

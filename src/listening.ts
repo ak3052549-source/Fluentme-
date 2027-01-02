@@ -1851,7 +1851,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D71: [
         { q: "What has the second speaker won?", options: ["a prize", "a shop", "a course", "a test"], answer: 0, why: "\"Never. This is the first time, and it is a big success for me.\"" },
         { q: "When did the second speaker call the family?", options: ["immediately", "in the morning", "next year", "after lunch"], answer: 0, why: "\"I called them immediately.\"" },
-        { q: "What has the second speaker decided?", options: ["to try the competition again next year", "to stop training", "to move to the south", "to sell the shop"], answer: 0, why: "\"Yes. I have already decided.\"" },
+        { q: "What has the second speaker decided?", options: ["to try the competition again", "to stop training", "to move to the south", "to sell the shop"], answer: 0, why: "\"Yes. I have already decided.\"" },
         { q: "When is the second speaker going to celebrate?", options: ["tomorrow", "today", "next week", "after the competition"], answer: 0, why: "\"Tomorrow. I want to keep today as a memory first.\"" },
     ],
     D72: [
