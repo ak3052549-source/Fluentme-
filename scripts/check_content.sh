@@ -316,6 +316,7 @@ TESTS=(
     audio_gender_label_test
     paper_reload_proof
     phoneme_initial_schwa_test
+    clip_key_fresh_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
