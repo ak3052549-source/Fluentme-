@@ -689,7 +689,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D93: [
         { q: "Where did you hear the news first?", options: ["on a podcast", "from the manager", "in the local paper", "from a student"], answer: 0, why: "\"I heard it on the podcast.\"" },
         { q: "What did the manager say about the closing time?", options: ["they would close at seven from Sunday", "they would open later", "they would stay open all summer", "they would move to another street"], answer: 0, why: "\"He declared that we would close at seven from Sunday.\"" },
-        { q: "What did you write back to him?", options: ["that you would take the shift until March", "that she would leave at once", "that she wanted more money", "that she would not answer"], answer: 0, why: "\"I said I would take the shift until March.\"" },
+        { q: "What did you write back to him?", options: ["that you would take the shift until March", "that you would leave at once", "that you wanted more money", "that you would not answer"], answer: 0, why: "\"I said I would take the shift until March.\"" },
     ],
     D94: [
         { q: "What did the neighbour and the speaker agree on?", options: ["that the damp came from the speaker's side", "that the damp came from the neighbour's side", "that nobody could prove it", "that the damp came from the roof"], answer: 0, why: "\"He had reached the same conclusion, and so had I. It is our side.\"" },
