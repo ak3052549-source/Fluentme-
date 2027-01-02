@@ -421,14 +421,14 @@
     },
     "C1U6-28-natural.mp3": {
         "bytes": 15926,
-        "key": "9a8da320e2082be89956776ca1ea55ac",
+        "key": "fb76b9c0fac07faadb4e1a1dac9b8c82",
         "sha256": "ffd1b09f1f9a02607c11e0fbe33235a67e56bc93bb8a349db6d453c7a12e3182",
         "slot": "natural",
         "text": "short-term"
     },
     "C1U6-28-slow.mp3": {
         "bytes": 19688,
-        "key": "e24ab8f851791b5992f83f7a323f2067",
+        "key": "acd4d831c3e27924614e691939c37d6b",
         "sha256": "9c74d28df5ff9399f8779d38f182ec454d9c6d075ffcfa2d8f409e55aca7fcb4",
         "slot": "slow",
         "text": "short-term"

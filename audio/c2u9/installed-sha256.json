@@ -274,14 +274,14 @@
     },
     "C2U9-21-natural.mp3": {
         "bytes": 15926,
-        "key": "2663bc15b16fa08188c17d90ed394627",
+        "key": "6310f9122e1a6432870293a6bb2acda5",
         "sha256": "21fb6a687ac3ee9c918bef4a08a2dc0bd79e535d062d464feada7eb1cc905fd5",
         "slot": "natural",
         "text": "so-called"
     },
     "C2U9-21-slow.mp3": {
         "bytes": 19688,
-        "key": "affc2d060cdebedc6e5dc59f68cf4541",
+        "key": "24b17b9da9e8653733a63b46c6dd52b3",
         "sha256": "e61d864a4fe3689bab1e415f177bfe9dcf400d660835453add87c2f17c822458",
         "slot": "slow",
         "text": "so-called"

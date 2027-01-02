@@ -673,14 +673,14 @@
     },
     "C1U16-7-natural.mp3": {
         "bytes": 19270,
-        "key": "2ab7de7bb5ea403ccf9a17e43548d01d",
+        "key": "7ba7a4e48fc020b3a52fe40b7f7d918f",
         "sha256": "2b71378a62c387c33f0943a46816b5471cd525cce55f1ffdf4170cd6a62674b3",
         "slot": "natural",
         "text": "decision-making"
     },
     "C1U16-7-slow.mp3": {
         "bytes": 23449,
-        "key": "32769e69272d1dc0f99d3ce55ebee9de",
+        "key": "b31f7818dcd2d71b5357d6e3b2fe4a84",
         "sha256": "a22ea17131f18c7fbd5128009d5a6f83434ca9eaccb8efe29e27832b604dcdf9",
         "slot": "slow",
         "text": "decision-making"
@@ -715,14 +715,14 @@
     },
     "C1U16-9-natural.mp3": {
         "bytes": 15090,
-        "key": "c504a716beaa6323abc273dbebc33fdb",
+        "key": "bfa5f543690511fd05ba20bc5435056d",
         "sha256": "474c2957ba0d60cc20367d5565cf230bea84ca010d455c36718b64995c7df142",
         "slot": "natural",
         "text": "follow-up"
     },
     "C1U16-9-slow.mp3": {
         "bytes": 19688,
-        "key": "46165ea5dc08f0f958f69a5805879738",
+        "key": "9692504f471a7e84f6fab3e6c9cc821e",
         "sha256": "f6040c94ab66c590e0fc724931d2755bacc900e64fef0ede570f57e76b4aa2ed",
         "slot": "slow",
         "text": "follow-up"

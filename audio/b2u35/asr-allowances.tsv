@@ -1,2 +1,4 @@
 unit	clip	expected	heard	phonemes	why
+B2U35	B2U35-14-natural.mp3	thewordismakeup	thewordismakeup	word split or stress only, 0 phoneme(s): 'mˌeɪk ˈʌp' vs 'mˈeɪkʌp'	word; notation; the recogniser, not the voice
+B2U35	B2U35-4-natural.mp3	thewordisassign	thewordisasign	word split or stress only, 0 phoneme(s): 'ɐsˈaɪn' vs 'ɐ sˈaɪn'	word; sound; the recogniser, not the voice
 B2U35	D200-01-A.mp3	The tablecloth is in the bottom drawer, and it has not been used since April.	The table cloth is in the bottom drawer, and it has not been used since April.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

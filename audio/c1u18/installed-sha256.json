@@ -526,14 +526,14 @@
     },
     "C1U18-32-natural.mp3": {
         "bytes": 14254,
-        "key": "33dc1c3adc0ab07f86623f7e3a6700a0",
+        "key": "396b72867ff1511bf41aa75bca25cdd9",
         "sha256": "0b4779aa96ab19dd59043cad3befebfde3c67a7a2817e4c98351796465ccc6ad",
         "slot": "natural",
         "text": "line-up"
     },
     "C1U18-32-slow.mp3": {
         "bytes": 18852,
-        "key": "0b4bc7fceafbb81fbbb11dc5e3af09b9",
+        "key": "cbcc0be6592b3857ce6105a285d6dce1",
         "sha256": "48493733f28d89f1b54f89060866469bd2384be4fc2b5fa58851bfd25f2516c6",
         "slot": "slow",
         "text": "line-up"

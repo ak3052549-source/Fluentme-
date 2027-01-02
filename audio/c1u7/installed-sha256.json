@@ -253,14 +253,14 @@
     },
     "C1U7-20-natural.mp3": {
         "bytes": 17180,
-        "key": "bdcdd81fcce494f8bbee3ea705a4fd9e",
+        "key": "eb421ac6e6b2847c2db9a959625f8b93",
         "sha256": "cac2a94607694715b0186cad82fbf259c5bcf084fad328a1b996fbb474fdeba4",
         "slot": "natural",
         "text": "long-standing"
     },
     "C1U7-20-slow.mp3": {
         "bytes": 21359,
-        "key": "13dfcb6b6f90c1d271c2a057e2e4d7d1",
+        "key": "84b384e33bf9c2d1f1ba582ff246ec7f",
         "sha256": "9d0ce40a5d3842ff7bd6e922c8d3b005da8422d956995d95248b18716ad65a5d",
         "slot": "slow",
         "text": "long-standing"
