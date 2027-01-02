@@ -1,14 +1,14 @@
 {
     "C2U6-1-natural.mp3": {
         "bytes": 14254,
-        "key": "06467c9c04aa581a56d3f34b799c76fe",
+        "key": "1599b04d1ddd150e20c2910d2fc8a433",
         "sha256": "07a80a44825b55cdf70376cf052d4b24c59fa9cb6e7a64005315aab33b58e95f",
         "slot": "natural",
         "text": "variance"
     },
     "C2U6-1-slow.mp3": {
         "bytes": 16762,
-        "key": "7fbfe073aa870046b2ebbf603620af24",
+        "key": "8ba2401a1cb9b15f2277a395de0c272e",
         "sha256": "15fa2e62cce53693935863ec70e3a162aee44e3a13126c05bf417b5714e41862",
         "slot": "slow",
         "text": "variance"
@@ -43,14 +43,14 @@
     },
     "C2U6-11-natural.mp3": {
         "bytes": 12164,
-        "key": "1038ee5f5682bfb68726db1aae5ced5a",
+        "key": "ed848fbbe52a5050393c6e0d81792224",
         "sha256": "5371b7f7420e6788836d27e9b61b5b3ae8221f886a3222465df0340d183c3c6a",
         "slot": "natural",
         "text": "homogeneous"
     },
     "C2U6-11-slow.mp3": {
         "bytes": 15926,
-        "key": "b769ca47d10a8e18afb54d045ddf27ea",
+        "key": "ce6c51d1039933805c22834f209268a5",
         "sha256": "e2e16468b1538ec09b908cdea12e87f7ecad289b52b7ff4379ca6208994884b2",
         "slot": "slow",
         "text": "homogeneous"
@@ -232,14 +232,14 @@
     },
     "C2U6-2-natural.mp3": {
         "bytes": 14254,
-        "key": "39db3a9f83fed06dd8a3f9c761143ae6",
+        "key": "546dc3acd611038a02ea3abc0eeeeb00",
         "sha256": "a8ae3b67126a27f9bc0bb907d543c6774bb61b6cc378aa41eb8e9959244168ea",
         "slot": "natural",
         "text": "deviation"
     },
     "C2U6-2-slow.mp3": {
         "bytes": 18434,
-        "key": "c1a836db94641e30b2dfd97374ed77a1",
+        "key": "42de07acbf7aa42caca2fc3143275a98",
         "sha256": "c58b1f52286e33ee17a7de2c2356c852b2746c73096ebe2eaf23324e4b7238bc",
         "slot": "slow",
         "text": "deviation"
@@ -428,14 +428,14 @@
     },
     "C2U6-29-natural.mp3": {
         "bytes": 13000,
-        "key": "a40a7c2e4a5fed851655f5bd1803e3fe",
+        "key": "9ab49216bb126690958ada610f075f61",
         "sha256": "04533fed67dd7f0e6dd8a19773f6ed3061994d14ee13bd5473eb4304a1da9045",
         "slot": "natural",
         "text": "incremental"
     },
     "C2U6-29-slow.mp3": {
         "bytes": 16344,
-        "key": "76ad20681bc38004b286e15cc60bfb90",
+        "key": "ec67e095a839291f8eca559790f593c4",
         "sha256": "6ea24449e04c30b5bb16f1988ac6a47e69c915d376d8a6477404116d9305e1e5",
         "slot": "slow",
         "text": "incremental"
@@ -526,14 +526,14 @@
     },
     "C2U6-4-natural.mp3": {
         "bytes": 13836,
-        "key": "192ea7405c71f9cebba299aae9a44544",
+        "key": "dfdad32dec4b24cfd3f38f5881965d41",
         "sha256": "3d4698b1b7664ec4383d12d219944f5ce88581cd6d6b1334e763032f0135591b",
         "slot": "natural",
         "text": "proxy"
     },
     "C2U6-4-slow.mp3": {
         "bytes": 19270,
-        "key": "640c5fbf17b8f4244b31544a1d26c5ae",
+        "key": "f37f6ee1f60eee311475ea7802aa4432",
         "sha256": "72076ef18100309f79ab3e62729ebfe58c8993dc6062b21d63c6a971eb30e28c",
         "slot": "slow",
         "text": "proxy"
@@ -547,14 +547,14 @@
     },
     "C2U6-5-natural.mp3": {
         "bytes": 13836,
-        "key": "9f0e45669f8f6f53fe0db88acc9838bd",
+        "key": "c67e2ebc408fa898ab5a00fa182cbd61",
         "sha256": "b39391ea32bda707cba7c63b89e9c8fdcb69217671fe0bc237e69aecb80a50d8",
         "slot": "natural",
         "text": "regression"
     },
     "C2U6-5-slow.mp3": {
         "bytes": 18434,
-        "key": "5b942694085c0ae02dc3b029f9ccba92",
+        "key": "5eeae1b77c6b8f6c3eaa28accb5cf0df",
         "sha256": "c46eb48c74a3e1d07343755aad944daedb6fd246a1c9cccd7a24f5616e22bfb4",
         "slot": "slow",
         "text": "regression"
@@ -568,14 +568,14 @@
     },
     "C2U6-6-natural.mp3": {
         "bytes": 14254,
-        "key": "76d3c42ea2de7120d6ff7903fa86d856",
+        "key": "a22ee0a6a5ad6fb242a1828dc472a07f",
         "sha256": "427b48789a0a99a1219080eb1ac3c07fc977b05511da4890cb7fb50736dd5c49",
         "slot": "natural",
         "text": "confound"
     },
     "C2U6-6-slow.mp3": {
         "bytes": 18852,
-        "key": "224761990a25a03f49ab85c1c5b122fa",
+        "key": "7cb6cb7e1a76ea9f133a2a4c7526909a",
         "sha256": "0bf6d765b710878f673da12b51b2dc7f7ed88c676f2d2ed19d847e1f4074547f",
         "slot": "slow",
         "text": "confound"
@@ -589,14 +589,14 @@
     },
     "C2U6-7-natural.mp3": {
         "bytes": 13000,
-        "key": "be853b1c7119142a8492682081f4927d",
+        "key": "0f3edaa9db98efed45d292019bba6441",
         "sha256": "41d33fda9c7e122314a732d7b6e64e49a8aabc5e281228b444d37f23192ec4c3",
         "slot": "natural",
         "text": "extrapolate"
     },
     "C2U6-7-slow.mp3": {
         "bytes": 17598,
-        "key": "931d2d221204a5d2b9ced71477b1658e",
+        "key": "6f641df6538e7d27e6d88a21322020b2",
         "sha256": "52a97218f94ed899013223c81c6a1c8faad3e83757b5da42239af42f63bcd832",
         "slot": "slow",
         "text": "extrapolate"
