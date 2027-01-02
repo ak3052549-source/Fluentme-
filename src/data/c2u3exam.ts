@@ -102,17 +102,12 @@ export const C2U3_EXAM = [
         "answer": 0,
         "why": "\"The fine print is where the numbers change, isn't it? It is.\""
     },
-    {
-        "kind": "listen",
-        "listenIndex": 3,
-        "prompt": "In Listening 3, where does the rationale for the correction belong?",
-        "options": [
-            "The second paragraph.",
-            "The footnote at the end of the page.",
-            "The headline above the first column.",
-            "The other paper that printed it too."
-        ],
-        "answer": 0,
-        "why": "\"I would have you write the correction where the claim is... the rationale for the correction belongs in the second paragraph, not the footnote.\""
+        {
+      "kind": "listen",
+      "listenIndex": 3,
+      "prompt": "In Listening 3, which paragraphs hold the two sentences?",
+      "options": ["Three and eleven.", "Two and eleven.", "Three and twelve.", "Eleven and thirteen."],
+      "answer": 0,
+      "why": "\"The first says the figure was never checked; the second, that it was. Their respective paragraphs are three and eleven, respectively.\""
     }
 ];

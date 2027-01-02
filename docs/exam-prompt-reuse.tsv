@@ -4,7 +4,3 @@
 # scripts/prompt_reuse_scan.py. A candidate is not a finding: read the pair.
 # The bar a rewrite must clear is in the script header.
 # unit	item	clip	row_clip	ratio	band	wh	same_clip	prompt	row
-C2U21	12	D379	D379	0.769	0.75-0.85	what/what	yes	In Listening 2, what does the widower say the garden is?	In Listening 2, what does the widower ask of the street?
-C2U24	12	D388	D388	0.806	0.75-0.85	what/what	yes	In Listening 2, what does the speaker say the jargon does?	In Listening 2, what does the speaker say the nominalisation does?
-C2U3	10	D326	D326	0.780	0.75-0.85	where/where	yes	In Listening 3, where does the rationale for the correction belong?	In Listening 3, where does the correction belong?
-C2U6	10	D335	D335	0.938	0.85-1	what/what	yes	In Listening 3, what does the member want instead of the listing?	In Listening 3, what does she want instead of the listing?

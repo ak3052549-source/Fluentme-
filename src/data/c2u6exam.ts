@@ -117,17 +117,12 @@ export const C2U6_EXAM = [
         "answer": 3,
         "why": "\"The saving from the new till is incremental, and I counted it as one month's gain.\""
     },
-    {
-        "kind": "listen",
-        "listenIndex": 3,
-        "prompt": "In Listening 3, what does the member want instead of the listing?",
-        "options": [
-            "The appendix.",
-            "The invoice.",
-            "The ranking.",
-            "The summary."
-        ],
-        "answer": 2,
-        "why": "\"The listing is forty pages long and the ranking is three lines. I want the ranking.\""
+        {
+      "kind": "listen",
+      "listenIndex": 3,
+      "prompt": "In Listening 3, what do the parts come to?",
+      "options": ["Eleven thousand four hundred.", "Twelve thousand.", "Eight thousand.", "Eleven thousand two hundred."],
+      "answer": 0,
+      "why": "\"They come to eleven thousand four hundred, and I rounded up.\""
     }
 ];

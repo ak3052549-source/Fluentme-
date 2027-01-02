@@ -140,18 +140,13 @@ export const C2U21_EXAM = [
         "answer": 0,
         "why": "\"The epitaph is four words and we have agreed on none of them.\""
     },
-    {
-        "kind": "listen",
-        "listenIndex": 2,
-        "prompt": "In Listening 2, what does the widower say the garden is?",
-        "options": [
-            "Where he can put the day.",
-            "The last thing she planted for him.",
-            "A place the street comes to on Friday.",
-            "The only part of the house he still cleans."
-        ],
-        "answer": 0,
-        "why": "\"The garden is where I can put the day. She kept it, and I am keeping it, and that is the whole of my mourning.\""
+        {
+      "kind": "listen",
+      "listenIndex": 2,
+      "prompt": "In Listening 2, how many condolences did not name her?",
+      "options": ["Thirty.", "Ten.", "Three.", "Eleven."],
+      "answer": 0,
+      "why": "\"A condolence that names her is worth ten that do not, and I have had thirty that do not.\""
     },
     {
         "kind": "listen",

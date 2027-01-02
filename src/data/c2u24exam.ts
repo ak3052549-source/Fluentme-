@@ -130,18 +130,13 @@ export const C2U24_EXAM = [
         "answer": 0,
         "why": "\"I took out the adjectives and the second half of every pair.\""
     },
-    {
-        "kind": "listen",
-        "listenIndex": 2,
-        "prompt": "In Listening 2, what does the speaker say the jargon does?",
-        "options": [
-            "It keeps the reader outside.",
-            "It makes the argument sound decided.",
-            "It teaches the reader the register.",
-            "It names the readership the level assumed."
-        ],
-        "answer": 0,
-        "why": "\"The jargon is worse, because it is quick and it keeps the reader outside.\""
+        {
+      "kind": "listen",
+      "listenIndex": 2,
+      "prompt": "In Listening 2, how long has he been able to write in their register?",
+      "options": ["Eighteen months.", "Eight months.", "Two years.", "Eleven months."],
+      "answer": 0,
+      "why": "\"Eighteen months and I can write in their register, and I still cannot tell you what the argument was.\""
     },
     {
         "kind": "listen",
