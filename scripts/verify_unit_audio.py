@@ -966,6 +966,14 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
             # putting the currency first turns a correct clip into a word-order mismatch.
             raw_heard = re.sub(r'[$\u00a3\u20ac]\s*([\d,]+)', lambda m2: m2.group(1) + ' ' + word + ' ', raw_heard)
         heard_for_check = _spelling(_numbers(_times(raw_heard)))
+        # The mirror of the expansion above: when the line names no currency, a sign in the
+        # transcript is the recogniser's notation for a bare number, and _numbers() writes it out as
+        # «two hundred dollars». The line said «two hundred», so the invented word is dropped rather
+        # than spent on an allowance. Found by the sentence pass on 2 January: B2U13's advert clip
+        # and B2U14's pallet clip were both flagged for a word the line never said.
+        if not m_cur:
+            heard_for_check = re.sub(r'\b(dollars?|pounds?|euros?)\b', ' ', heard_for_check)
+            heard_for_check = re.sub(r'\s+', ' ', heard_for_check).strip()
         # A hyphen in a transcript is punctuation, and which side of the card it
         # belongs to decides what it means. "sign in" is two words and a
         # recogniser that writes "sign-in" has heard the same two words; the
@@ -1112,6 +1120,26 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
                     kept.append(row)
             elif len(cells) == 4 and cells[3] != 'word':
                 kept.append(row)
+    # A slot-filtered run judges one surface of a unit, and it may not write a file that describes only
+    # that surface: every row for a clip this run did not judge is carried over, whatever its source.
+    # If the merge cannot account for those rows the run stops instead of writing a shorter record - a
+    # per-unit record that silently narrows to whatever the last run looked at is the ledger fault with a
+    # different name, and the first version of this guard did exactly that by carrying over only the rows
+    # the word writer had already rejected.
+    if only_slot:
+        judged = set(n for n, _i in _clips(d, skip, limit, slot=only_slot))
+        carried = []
+        if os.path.exists(path):
+            for row in open(path, encoding='utf-8').read().splitlines()[1:]:
+                if not row.strip():
+                    continue
+                cells = row.split('\t')
+                if len(cells) < 2:
+                    raise SystemExit('%s: refusing to write the allowance file - a row has no clip name'
+                                     % os.path.basename(d))
+                if cells[1] not in judged:
+                    carried.append(row)
+        kept = carried
     with open(path, 'w', encoding='utf-8') as fh:
         fh.write('unit\tclip\texpected\theard\tphonemes\twhy\n')
         for name, want, got in allowed:
@@ -1227,6 +1255,13 @@ def verify_batch(d, size=15, skip=0, limit=0, cache_path=None, cache_only=False,
     with a fixed silence, transcribed in one pass, and split on the boundaries the
     join created. Same model, same comparison, fewer passes. The transcripts land
     in the same cache, so a unit can be checked with either path and judged once.
+
+    If this surface ever grows tenfold, the shape to build is a screen rather than a replacement: the
+    batched pass flags the clips that read differently and the single path judges only those. Two
+    attempts on 2 January showed why it cannot be a replacement - with the conditioning off and the
+    words assigned by span start, four of ten control clips still disagreed, from boundary bleed and
+    from one genuine recognition difference. The two paths differ on hard words by nature. It is not
+    built because the tree does not need it: fifty seconds a unit, under a hundred units, mechanical.
     """
     import numpy as np
     import wave
