@@ -318,6 +318,7 @@ TESTS=(
     phoneme_initial_schwa_test
     clip_key_fresh_test
     listen_pronoun_test
+    listen_option_style_test
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
