@@ -297,7 +297,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the plan put the probability at?", options: ["One in five.", "One in three.", "One in eight.", "One in twenty."], answer: 0, why: "\"One in five, and potentially worse if the second payment slips.\"" },
     ],
     D232: [
-        { q: "In Listening 2, which figure does the plan leave out?", options: ["The team's resilience.", "The third week's volume.", "The number of delays in March.", "The duration of the test."], answer: 0, why: "\"Their resilience is the variable nobody has measured, and that is the risk.\"" },
+        { q: "In Listening 2, which number is the only one the speaker is sure of?", options: ["The duration", "The number of press days", "The analyst's start date", "The launch date"], answer: 0, why: "\"Nine days. The duration is the one number I am sure of.\"" },
     ],
     D233: [
         { q: "In Listening 3, what is the short-term cost?", options: ["Forty thousand and a week of silence.", "Twenty thousand and a suspension.", "One late payment and two dates.", "Two signatures and one date."], answer: 0, why: "\"Forty thousand and a week of silence from the regulator.\"" },
@@ -506,7 +506,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does the maker say the difference is?", options: ["Four days.", "Four years.", "Ten thousand cuts.", "One invoice line."], answer: 0, why: '"Meticulous. There is a difference, and the difference is four days."' },
     ],
     D366: [
-        { q: "In Listening 1, what does the inspector say the runoff did?", options: ["It carried the lime into the channel in one week.", "It dried the well in August and nobody noticed.", "It covered the second page and the survey.", "It dated the survey to June, not to March."], answer: 3, why: '"The runoff dates it, and the families were affected disproportionately."' },
+        { q: "In Listening 1, what does the inspector say the runoff does?", options: ["It dates the seepage.", "It dried the well in August.", "It covered the second page of the report.", "It carried the lime into the channel."], answer: 0, why: '"The runoff dates it, and the families were affected disproportionately." The thing it dates is the seepage the other speaker says cannot be dated to a season, and no month is given for it anywhere in the clip.' },
     ],
     D367: [
         { q: "In Listening 2, what does the owner say he paid for?", options: ["A yard, not a well below it.", "A well, not a yard.", "The survey, not the drilling.", "The lining, not the permit."], answer: 0, why: '"I paid for a yard, not for a well below it."' },
@@ -654,7 +654,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, why did the father line the sisters up every August?", options: ["To measure their height on the wall.", "To photograph them on the same wall for their birthdays.", "To give them the trophy from the semi-final.", "To practise the school play with them."], answer: 1, why: "\"That was the summer Dad photographed us on every birthday, against the same wall.\"" },
     ],
     D106: [
-        { q: "In Listening 2, what does the teacher call the pupil's “bravery of a quiet kind”?", options: ["She spoke in front of the whole school.", "She won the assessment.", "She came back after the holiday and worked twice as hard.", "She refused to take the maths tuition."], answer: 2, why: "\"Then you came back after the holiday and worked twice as hard.\"" },
+        { q: "In Listening 2, what did the pupil do after the holiday?", options: ["She answered a different question in the assessment.", "She came back and worked twice as hard.", "She refused the maths tuition.", "She left the school before the diploma."], answer: 1, why: "\"Then you came back after the holiday and worked twice as hard.\" The assessment with four pages came earlier, the tuition was paid, and the diploma came at the end." },
     ],
     D107: [
         { q: "In Listening 3, what did Nour want to be at fifteen?", options: ["A nurse.", "A teacher.", "A photographer.", "A pilot."], answer: 2, why: "\"My aspiration at fifteen was to be a photographer.\"" },
