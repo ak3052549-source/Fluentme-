@@ -16,6 +16,12 @@ recorded is listed as uncompared, never as a pass.
   python3 scripts/synth_sweep.py --minutes 2
   python3 scripts/synth_sweep.py --unit C2U2
 Writes docs/synth-sweep.tsv: unit, clip, text, match, correlation, why.
+
+What a green here does NOT mean, added 2 January 2027 after it was mistaken for one: it does not mean
+the clip says the word. It compares a clip with a fresh synthesis of the same string, so it catches a
+wrong file, a stale file, an edited file - placement - and it reproduces the generator, so a string the
+generator renders wrongly is green here. C2U2-23 «offence» scored 0.999 while saying «I fans»; the ASR
+word pass (scripts/asr_sentence_pass.py --slot natural) is the instrument that hears pronunciation.
 """
 import argparse, io, json, os, sys, time
 

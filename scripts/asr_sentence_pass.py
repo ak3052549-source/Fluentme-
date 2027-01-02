@@ -35,15 +35,17 @@ def units():
     return out
 
 
-def sentence_clips(unit):
+def slot_clips(unit, slot):
     p = os.path.join(AUDIO, unit, 'installed-sha256.json')
     led = json.load(io.open(p, encoding='utf-8'))
-    return sorted(k for k, v in led.items() if (v or {}).get('slot') == 'sentence')
+    return sorted(k for k, v in led.items() if (v or {}).get('slot') == slot)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--minutes', type=float, default=12)
+    ap.add_argument('--slot', default='sentence',
+                    help='the install-record slot to check: sentence, natural or slow')
     ap.add_argument('--tsv', default=os.path.join(ROOT, 'docs', 'asr-sentence-report.tsv'))
     a = ap.parse_args()
     os.makedirs(CACHE, exist_ok=True)
@@ -61,7 +63,7 @@ def main():
     for unit in todo:
         if time.time() > deadline:
             break
-        want = sentence_clips(unit)
+        want = slot_clips(unit, a.slot)
         cache = os.path.join(CACHE, unit + '.json')
         got = {}
         if os.path.exists(cache):
@@ -73,7 +75,7 @@ def main():
             with io.open(a.tsv, 'a', encoding='utf-8') as f:
                 f.write('%s\t0\t0\t\n' % unit.upper())
             continue
-        r = subprocess.run([PY, VERIFY, os.path.join(AUDIO, unit), '--slot', 'sentence',
+        r = subprocess.run([PY, VERIFY, os.path.join(AUDIO, unit), '--slot', a.slot,
                             '--cache', cache, '--quiet'], capture_output=True, text=True)
         out = r.stdout + r.stderr
         fails = [l.strip() for l in out.splitlines() if l.strip().startswith('FAIL ')]

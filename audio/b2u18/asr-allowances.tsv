@@ -1,3 +1,7 @@
 unit	clip	expected	heard	phonemes	why
+B2U18	B2U18-10-natural.mp3	thewordismend	thewordismeant	word 1: 'mˈɛnd' vs 'mˈɛnt', 1 phoneme(s)	word; sound; the recogniser, not the voice
+B2U18	B2U18-11-natural.mp3	thewordisbulb	thewordisballbe	word 1: 'bˈʌlb' vs 'bˈɔːlb', 2 phoneme(s)	word; sound; the recogniser, not the voice
+B2U18	B2U18-21-natural.mp3	thewordisbreakdown	thewordisbreakdown	word split or stress only, 0 phoneme(s): 'bɹˈeɪk dˈaʊn' vs 'bɹˈeɪkdaʊn'	word; notation; the recogniser, not the voice
+B2U18	B2U18-36-natural.mp3	thewordisturnoff	thewordisturnoff	word split or stress only, 0 phoneme(s): 'tˈɜːn ˈɔf' vs 'tˈɜːnɔf'	word; notation; the recogniser, not the voice
 B2U18	D149-09-A.mp3	Patience ran out on Tuesday, and the visit was for Tuesday.	Patients ran out on Tuesday and the visit was for Tuesday.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B2U18	D149-22-B.mp3	Write the dates, not the feelings. Four calls, four dates, one appointment that did not happen.	Write the dates, not the feelings. Four calls for dates one appointment that did not happen.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

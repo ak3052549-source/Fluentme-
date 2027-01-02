@@ -314,14 +314,14 @@
             "text": "offence",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "əˈfɛns"
+            "phonemes": "ˈɒfɛns"
         },
         {
             "file": "public/wordaudio/C2U2-23-slow.mp3",
             "text": "offence",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "əˈfɛns"
+            "phonemes": "ˈɒfɛns"
         },
         {
             "file": "public/wordaudio/C2U2-24-natural.mp3",
