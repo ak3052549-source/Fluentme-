@@ -156,15 +156,15 @@ export const B2U1_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what has the customer already checked on his statement?",
+        "prompt": "In Listening 2, why did the customer think the second email was suspicious?",
         "options": [
-            "The bank shows only one payment.",
-            "A second payment has been refunded.",
-            "The delivery fee was paid separately.",
-            "The original payment was cancelled."
+            "It came from the supplier instead of the store.",
+            "It asked for the order number on the receipt.",
+            "The address it came from was not the shop's.",
+            "It arrived after the refund had already been paid."
         ],
-        "answer": 0,
-        "why": "\"No, there's just the original amount.\"",
+        "answer": 2,
+        "why": "\"It looked suspicious because the sender's address was different.\" The supplier is ruled out in the same call, and the assistant says their own payment emails always show the order number, so asking for it is not what made this one suspicious.",
         "listenIndex": 2
     },
     {

@@ -1697,7 +1697,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D49: [
         { q: "Where are the boots and the belts?", options: ["on the shelf behind you", "near the door", "in the fitting room", "at the counter"], answer: 0, why: "\"The boots and the belts are on the shelf behind you\"" },
         { q: "Is the shirt cotton or wool?", options: ["cotton", "wool", "leather", "silk"], answer: 0, why: "\"That one is cotton.\"" },
-        { q: "What is there on the second one?", options: ["a discount", "a warranty", "a receipt", "a queue"], answer: 0, why: "\"There is a discount on the second one.\"" },
+        { q: "What is there on the second one?", options: ["a discount", "a free bag", "a receipt", "a queue"], answer: 0, why: "\"There is a discount on the second one.\" A receipt is what you keep after paying and the queue is at the counter, but the warranty the assistant mentions belongs to every coat, so it cannot be the thing that is only on the second one." },
         { q: "How can you pay?", options: ["by card or in cash", "only by card", "only in cash", "with a phone"], answer: 0, why: "\"Card or cash, both are fine.\"" },
         { q: "What does the assistant say about the service?", options: ["it is slow", "it is fast", "it is free", "it is new"], answer: 0, why: "\"The service here is slow\"" },
     ],

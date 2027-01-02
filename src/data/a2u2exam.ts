@@ -166,16 +166,16 @@ export const A2U2_EXAM = [
         "kind": "listen",
         "en": true,
         "listenIndex": 2,
-        "covers": "D49, line 13 (card or cash, both are fine)",
-        "prompt": "In Listening 2, which material is the shirt the assistant hands over?",
+        "covers": "D49, line 4 (too tight around the shoulders)",
+        "prompt": "In Listening 2, why does the customer ask for a larger size?",
         "options": [
-            "Wool.",
-            "Cotton.",
-            "Leather.",
-            "A mix of cotton and wool."
+            "It is too short in the sleeves and across the back.",
+            "It is too tight around the shoulders.",
+            "The colour is not the one in the window.",
+            "The label with the size has been cut out."
         ],
         "answer": 1,
-        "why": "\"That one is cotton. We sell the wool ones too\" - the wool is a different item, and the leather is the jackets near the door."
+        "why": "\"It's too tight around the shoulders. Do you have a larger size?\" - nothing is said about the sleeves or the colour, and the assistant reads the label and the tag to find the size."
     },
     {
         "kind": "listen",

@@ -165,14 +165,15 @@ export const C1U9_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, how many options can be eliminated today?",
+        "prompt": "In Listening 3, what would settle the choice faster than another meeting?",
         "options": [
-            "Two.",
-            "One.",
-            "Four.",
-            "Three."
-        ],        "answer": 0,
-        "why": "\"Then we can eliminate two of the four options today.\"",
+            "A second meeting with the board and the finance officer.",
+            "A comparison of the two costs and the two risks.",
+            "Reading both proposals side by side.",
+            "A written condition under the recommendation."
+        ],
+        "answer": 2,
+        "why": "\"A comparative reading of both proposals would settle it faster than another meeting.\" A comparison of the costs would decide nothing, because the clip says the two remaining options are equivalent in cost.",
         "listenIndex": 3
     }
 ];
