@@ -1,0 +1,8 @@
+# Rows a lesson stem names by a pronoun its clip contradicts, found by tests/listen_pronoun_test.py.
+# This list may only shrink: a row here that no longer fails fails the check as stale, so it cannot
+# hide a new fault and cannot outlive its reason. Every row is a person the clip says is a man being
+# called «she», or the reverse; the rule reads the why's quoted line as the person the stem names.
+# Found 2 January 2027, when the check was written: 3 rows in 602, 35 of which the rule can decide.
+D90	What does she advise him to do?
+D93	Where did she hear the news first?
+D93	What did she write back to him?
