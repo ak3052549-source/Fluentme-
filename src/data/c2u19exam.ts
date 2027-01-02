@@ -105,14 +105,13 @@ export const C2U19_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what does the reviewer say the axis does?",
+        "prompt": "In Listening 3, who is the second author paid by?",
         "options": [
-            "It starts at ninety.",
-            "It stops at the second failure.",
-            "It hides the missing year entirely.",
-            "It follows the funder's own table."
-        ],
-        "answer": 0,
-        "why": "\"Then the finding is that the axis starts at ninety, and the fall looks like a third of what it is.\""
+            "The funder.",
+            "The journal.",
+            "The university.",
+            "The reviewer."
+        ],        "answer": 0,
+        "why": "\"There is also a vested interest that nobody declared: the second author is paid by the funder.\""
     }
 ];

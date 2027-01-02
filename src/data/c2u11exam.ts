@@ -156,14 +156,13 @@ export const C2U11_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what can the writer prove?",
+        "prompt": "In Listening 3, what does a vertical axis fail to show?",
         "options": [
-            "That the fault is systemic.",
-            "That the date is disputed.",
-            "That the fault is seasonal.",
-            "That the chart is wrong."
-        ],
-        "answer": 2,
-        "why": "\"I can prove seasonal. I cannot prove systemic.\""
+            "The source of the rise.",
+            "The height of the rise.",
+            "The year of the pandemic.",
+            "The number of plants."
+        ],        "answer": 0,
+        "why": "\"A vertical axis shows a rise. It does not show where the rise emanates from.\""
     }
 ];

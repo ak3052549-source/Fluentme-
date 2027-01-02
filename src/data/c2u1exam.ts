@@ -110,14 +110,13 @@ export const C2U1_EXAM = [
     {
         "kind": "listen",
         "listenIndex": 3,
-        "prompt": "In Listening 3, what is the nuance that changes everything?",
+        "prompt": "In Listening 3, which two figures disagree?",
         "options": [
-            "Who wrote the summary.",
-            "Which table is longer.",
-            "Where the numbers came from.",
-            "When the report was printed."
-        ],
-        "answer": 2,
-        "why": "\"That is the nuance that changes everything, and it is in a footnote.\""
+            "Two hundred and two hundred and forty.",
+            "Two hundred and two hundred and four.",
+            "Two hundred and forty and four hundred.",
+            "Two hundred and three hundred."
+        ],        "answer": 0,
+        "why": "\"The first table gives two hundred, the summary gives two hundred and forty.\""
     }
 ];

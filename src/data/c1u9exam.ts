@@ -138,15 +138,14 @@ export const C1U9_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the analyst say compels them to decide before September?",
+        "prompt": "In Listening 1, how many options are consolidated into two?",
         "options": [
-            "The board.",
-            "The money.",
-            "The guidance.",
-            "The trial."
-        ],
-        "answer": 1,
-        "why": "\"No, but the money compels us to decide before September.\"",
+            "Four.",
+            "Two.",
+            "Three.",
+            "Six."
+        ],        "answer": 0,
+        "why": "\"Then consolidate the four options into two.\"",
         "listenIndex": 1
     },
     {
@@ -166,15 +165,14 @@ export const C1U9_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what would make the recommendation wrong?",
+        "prompt": "In Listening 3, how many options can be eliminated today?",
         "options": [
-            "The review date moving.",
-            "The board refusing the condition.",
-            "The second payment arriving in July.",
-            "The trial costing more."
-        ],
-        "answer": 2,
-        "why": "\"If the second payment arrives in July, the pilot starts too late.\"",
+            "Two.",
+            "One.",
+            "Four.",
+            "Three."
+        ],        "answer": 0,
+        "why": "\"Then we can eliminate two of the four options today.\"",
         "listenIndex": 3
     }
 ];
