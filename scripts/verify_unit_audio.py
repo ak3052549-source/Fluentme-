@@ -715,9 +715,14 @@ def _old_verdict(slot, text, heard):
     return norm(heard) == norm(text)
 
 
-def _clips(d, skip=0, limit=0):
+def _clips(d, skip=0, limit=0, slot=None):
     ledger = json.load(open(os.path.join(d, 'installed-sha256.json'), encoding='utf-8'))
     clips = {k: v for k, v in ledger.items() if v.get('slot') != 'carrier'}
+    # A slot filter, so one surface can be checked without paying for the others. The word clips have
+    # their own instrument (the correlation pass, 9,752 clips, none disagreeing) and the dialogue clips
+    # are transcribed in docs/asr-listen; the sentence clips are the ones nothing else covers.
+    if slot:
+        clips = {k: v for k, v in clips.items() if (v or {}).get('slot') == slot}
     names = sorted(clips)[skip:(skip + limit) if limit else None]
     return [(n, clips[n]) for n in names]
 
@@ -917,7 +922,7 @@ def _bare_path(d, name):
     return os.path.join(d, name)
 
 
-def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, with_fails=False):
+def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, with_fails=False, only_slot=None):
     """Judge stored transcripts. Transcribing nothing is what makes a long unit
     checkable in pieces: the transcripts are kept, the verdict is recomputed."""
     fails, skipped, allowed, rows, pending = [], 0, [], [], []
@@ -925,7 +930,7 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
     slow_only = 0
     EXC = word_exceptions()
     used = 0
-    for name, info in _clips(d, skip, limit):
+    for name, info in _clips(d, skip, limit, slot=only_slot):
         slot = info['slot']
         if not os.path.exists(_audio_for(d, name, info)):
             skipped += 1
@@ -1131,11 +1136,11 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
     return (0, []) if with_fails else 0
 
 
-def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
+def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False, only_slot=None,
            compare=False, plant=None):
     cache = _load_cache(cache_path)
     if not cache_only:
-        for name, info in _clips(d, skip, limit):
+        for name, info in _clips(d, skip, limit, slot=only_slot):
             entry = cache.setdefault(name, {})
             # A transcript belongs to the text it was heard against. Keyed by
             # clip name alone, a re-recorded line was judged against the old
@@ -1162,7 +1167,8 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
             _save_cache(cache_path, cache)
             if not quiet:
                 print('  heard %-26s %r' % (name, entry['heard']))
-    rc, failed = judge(d, cache, skip, limit, quiet, compare, plant, with_fails=True)
+    rc, failed = judge(d, cache, skip, limit, quiet, compare, plant, with_fails=True,
+                        only_slot=only_slot)
     # One wider search before a clip is called a fault. The recogniser reads an
     # uncommon word wrongly on a narrow beam and rightly on a wide one: C2U2's
     # "cajole" came back "cudgel" at beam 1 and "cajole" at beam 5 on the same
@@ -1172,7 +1178,7 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
     if failed:
         again = []
         for name in failed:
-            info = dict((n, i) for n, i in _clips(d, skip, limit)).get(name)
+            info = dict((n, i) for n, i in _clips(d, skip, limit, slot=only_slot)).get(name)
             path = _audio_for(d, name, info) if info else None
             if not info or not path or not os.path.exists(path):
                 again.append(name)
@@ -1192,7 +1198,8 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
             _save_cache(cache_path, cache)
             if not quiet:
                 print('  re-heard %-24s %r' % (name, entry['heard']))
-        rc, failed = judge(d, cache, skip, limit, quiet, compare, plant, with_fails=True)
+        rc, failed = judge(d, cache, skip, limit, quiet, compare, plant, with_fails=True,
+                        only_slot=only_slot)
     return rc
 
 
@@ -1206,7 +1213,7 @@ def _pcm16k(path):
 
 
 def verify_batch(d, size=15, skip=0, limit=0, cache_path=None, cache_only=False,
-                 quiet=False, compare=False, plant=None):
+                 quiet=False, compare=False, plant=None, only_slot=None):
     """The same check, transcribed in batches instead of clip by clip.
 
     For word and sentence clips only. A dialogue unit is a run of short lines and
@@ -1226,7 +1233,7 @@ def verify_batch(d, size=15, skip=0, limit=0, cache_path=None, cache_only=False,
     cache = _load_cache(cache_path)
     if not cache_only:
         todo = []
-        for name, info in _clips(d, skip, limit):
+        for name, info in _clips(d, skip, limit, slot=only_slot):
             entry = cache.get(name) or {}
             path = _audio_for(d, name, info)
             if os.path.exists(path) and _fresh(entry, path, info['text']):
@@ -1277,7 +1284,7 @@ def verify_batch(d, size=15, skip=0, limit=0, cache_path=None, cache_only=False,
                 _save_cache(cache_path, cache)
             if not quiet:
                 print('  pass %d: %d clips transcribed' % (start // size + 1, len(spans)))
-    return judge(d, cache, skip, limit, quiet, compare, plant)
+    return judge(d, cache, skip, limit, quiet, compare, plant, only_slot=only_slot)
 
 
 def main():
@@ -1290,11 +1297,12 @@ def main():
     ap.add_argument('--skip', type=int, default=0)
     ap.add_argument('--cache', help='file to keep transcripts in, so a long unit can be checked in pieces')
     ap.add_argument('--cache-only', action='store_true', help='judge the stored transcripts, transcribe nothing')
+    ap.add_argument('--slot', help='only clips with this slot (word, sentence, natural, slow)')
     ap.add_argument('--compare', action='store_true', help='print the old string verdict beside the new one')
     a = ap.parse_args()
     fn = verify_batch if a.batch else verify
     kw = dict(skip=a.skip, limit=a.limit, cache_path=a.cache, cache_only=a.cache_only,
-              quiet=a.quiet, compare=a.compare, plant=a.plant)
+              quiet=a.quiet, compare=a.compare, plant=a.plant, only_slot=a.slot)
     if a.batch:
         kw['size'] = a.batch
     return fn(a.dir, **kw)

@@ -24,7 +24,9 @@ open(clip, 'wb').write(b'not real audio, the recogniser is patched')
 
 state = {'clips': [('D1-01-A.mp3', {'slot': 'sentence', 'text': 'The man got away.'})],
          'heard': 'The man got away.'}
-V._clips = lambda d, skip=0, limit=0: state['clips']
+# **kw for the same reason as the recogniser below: the verifier grew a slot filter, and a stub
+# with a narrower signature fails on a correct change to the thing it stands in for.
+V._clips = lambda d, skip=0, limit=0, **kw: state['clips']
 V._audio_for = lambda d, name, info: os.path.join(d, name)
 # The verifier re-hears a failing clip at a wider beam, so the patched recogniser
 # has to take the beam it is asked for; the point under test is the cache either way.
