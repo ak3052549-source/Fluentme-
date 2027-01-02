@@ -3,6 +3,7 @@
 # hide a new fault and cannot outlive its reason. Every row is a person the clip says is a man being
 # called «she», or the reverse; the rule reads the why's quoted line as the person the stem names.
 # Found 2 January 2027, when the check was written: 3 rows in 602, 35 of which the rule can decide.
-D90	What does she advise him to do?
-D93	Where did she hear the news first?
-D93	What did she write back to him?
+# Emptied 2 January 2027: the three rows were fixed to address the learner as «you», the way u7 item 11
+# was fixed, because A is the learner in these scenes and the app already calls that part أنت. An empty
+# list is the target state; the check fails on any new row that names a person by a pronoun the clip
+# contradicts, and on any row left here that stops failing.

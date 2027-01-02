@@ -687,9 +687,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what shows that the customer's laptop can still charge?", options: ["The cable has a split near the plug.", "The technician tests it with a spare charger and the light comes on.", "The technician agrees to order a replacement battery.", "The customer agrees to return the spare before closing."], answer: 1, why: "\"Let me try this spare charger.\" ... \"The light just came on.\"" },
     ],
     D93: [
-        { q: "Where did she hear the news first?", options: ["on a podcast", "from the manager", "in the local paper", "from a student"], answer: 0, why: "\"I heard it on the podcast.\"" },
+        { q: "Where did you hear the news first?", options: ["on a podcast", "from the manager", "in the local paper", "from a student"], answer: 0, why: "\"I heard it on the podcast.\"" },
         { q: "What did the manager say about the closing time?", options: ["they would close at seven from Sunday", "they would open later", "they would stay open all summer", "they would move to another street"], answer: 0, why: "\"He declared that we would close at seven from Sunday.\"" },
-        { q: "What did she write back to him?", options: ["that she would take the shift until March", "that she would leave at once", "that she wanted more money", "that she would not answer"], answer: 0, why: "\"I said I would take the shift until March.\"" },
+        { q: "What did you write back to him?", options: ["that you would take the shift until March", "that she would leave at once", "that she wanted more money", "that she would not answer"], answer: 0, why: "\"I said I would take the shift until March.\"" },
     ],
     D94: [
         { q: "What did the neighbour and the speaker agree on?", options: ["that the damp came from the speaker's side", "that the damp came from the neighbour's side", "that nobody could prove it", "that the damp came from the roof"], answer: 0, why: "\"He had reached the same conclusion, and so had I. It is our side.\"" },
@@ -1966,7 +1966,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What had changed when they called?", options: ["the contract", "the salary", "the city", "the manager"], answer: 0, why: "\"The contract had changed.\"" },
         { q: "What is the difficulty now?", options: ["his father's health", "the money", "the language", "the visa"], answer: 0, why: "\"The difficulty is my father's health.\"" },
         { q: "Who does he blame?", options: ["the agency", "his brother", "the manager", "himself"], answer: 0, why: "\"I blame the agency.\"" },
-        { q: "What does she advise him to do?", options: ["write to them", "call the agency", "take the other offer", "forget it"], answer: 0, why: "\"I advise you to write to them again.\"" },
+        { q: "What do you advise him to do?", options: ["write to them", "call the agency", "take the other offer", "forget it"], answer: 0, why: "\"I advise you to write to them again.\"" },
     ],
     D91: [
         { q: "Why did he not enter?", options: ["he lacked confidence", "he was too old", "the video was late", "the song was wrong"], answer: 0, why: "\"I lacked the confidence.\"" },
