@@ -1509,6 +1509,18 @@ export function App() {
                 {!persists() && (
                     <p className="fm-dim fm-warn">التقدّم هنا مؤقت في نافذة المعاينة. في التطبيق نفسه يُحفظ على الهاتف.</p>
                 )}
+                <button
+                    type="button"
+                    className="fm-aboutlink"
+                    onClick={() => {
+                        setScreen('progress');
+                        // the block sits at the foot of the progress screen; land on it rather than at the top
+                        window.setTimeout(() => {
+                            const el = document.getElementById('fm-about');
+                            if (el) el.scrollIntoView({ block: 'start' });
+                        }, 150);
+                    }}
+                >عن التطبيق</button>
             </div>
         </AppFrame>
     );

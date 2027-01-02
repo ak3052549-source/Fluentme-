@@ -529,8 +529,8 @@ export function ProgressScreen({ p, onExit, lessons }: { p: Progress; onExit: ()
                     );
                 })
             )}
-            <div className="fm-about">
-                <h3 className="fm-h3">الإعدادات</h3>
+            <div className="fm-about" id="fm-about">
+                <h3 className="fm-h3">عن التطبيق</h3>
                 <p className="fm-dim fm-small">الأصوات وُلِّدت محليًا بمحرك Kokoro 82M المفتوح المصدر (Apache 2.0).</p>
                 <p className="fm-dim fm-small">الإملاء بريطاني والنطق أمريكي (General American) عن قصد: الكلمة تُكتب كما تكتبها البريطانية وتُسمع كما تُنطق في الأمريكية.</p>
                 <p className="fm-dim fm-small">

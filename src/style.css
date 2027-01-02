@@ -1233,3 +1233,18 @@ body { font-size: 17px; }
 .fm-newline-t { font-size: 13px; font-weight: 600; color: var(--clay-d, #7A3A1E); }
 .fm-newline-btn { border: 0; border-radius: 999px; background: var(--clay, #C2643C); color: #FFFFFF; font-family: inherit; font-weight: 700; font-size: 13px; padding: 8px 16px; cursor: pointer; }
 .fm-newline-btn:active { transform: scale(.97); }
+
+/* One way to the attributions: the block lives at the foot of the progress screen,
+   and this line at the foot of the home screen is the only thing that names it. */
+.fm-aboutlink {
+    display: block;
+    margin: 18px auto 6px;
+    padding: 6px 10px;
+    background: none;
+    border: 0;
+    color: var(--fm-dim, #64748b);
+    font: inherit;
+    font-size: 13px;
+    text-decoration: underline;
+    cursor: pointer;
+}
