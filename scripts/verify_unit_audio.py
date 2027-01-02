@@ -922,7 +922,8 @@ def _bare_path(d, name):
     return os.path.join(d, name)
 
 
-def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, with_fails=False, only_slot=None):
+def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, with_fails=False,
+          only_slot=None, report=True):
     """Judge stored transcripts. Transcribing nothing is what makes a long unit
     checkable in pieces: the transcripts are kept, the verdict is recomputed."""
     fails, skipped, allowed, rows, pending = [], 0, [], [], []
@@ -1066,6 +1067,8 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None, wit
         elif not quiet:
             print('  %-26s %r' % (name, got))
     used = sum(1 for n, _ in [(r[0], 1) for r in rows] if n in EXC)
+    if not report:
+        return (0 if not fails else 1), [f[0] for f in fails]
     print('%s: %d recorded exception(s) of %d clips' % (os.path.basename(d), used, len(rows)))
     print('%s: checked %d clips, skipped %d, mismatches %d%s'
           % (os.path.basename(d), len(rows), skipped, len(fails),
@@ -1195,8 +1198,11 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False, o
             _save_cache(cache_path, cache)
             if not quiet:
                 print('  heard %-26s %r' % (name, entry['heard']))
+    # report=False: this pass exists to find which clips to hear again, and the verdict it reaches is
+    # printed by the pass after the re-hear. Printing both put every failing clip in the output twice,
+    # and a count a reader has to halve is a count that gets reported wrong.
     rc, failed = judge(d, cache, skip, limit, quiet, compare, plant, with_fails=True,
-                        only_slot=only_slot)
+                        only_slot=only_slot, report=False)
     # One wider search before a clip is called a fault. The recogniser reads an
     # uncommon word wrongly on a narrow beam and rightly on a wide one: C2U2's
     # "cajole" came back "cudgel" at beam 1 and "cajole" at beam 5 on the same

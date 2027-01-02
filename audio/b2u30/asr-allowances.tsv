@@ -1,2 +1,4 @@
 unit	clip	expected	heard	phonemes	why
+B2U30	B2U30S-17-sentence.mp3	threeshopkeepersopposetheschemeandoneofthemwrotetheletter	threeshopkeepersopposedtheschemeandoneofthemwrotetheletter	word 3: 'əpˈoʊz' vs 'əpˈoʊzd', 1 phoneme(s)	word; sound; the recogniser, not the voice
+B2U30	B2U30S-3-sentence.mp3	theyproposetoclosetheroadonsundaysandtoopenitagaininseptember	theyproposedtoclosetheroadonsundaysandtoopenitagaininseptember	word 2: 'pɹəpˈoʊz' vs 'pɹəpˈoʊzd', 1 phoneme(s)	word; sound; the recogniser, not the voice
 B2U30	D183-02-B.mp3	The letter said the road may close. The difference is the whole debate.	The latter said the road may close. The difference is the whole debate.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

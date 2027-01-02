@@ -1,3 +1,6 @@
 unit	clip	expected	heard	phonemes	why
+B2U36	B2U36S-2-sentence.mp3	thestoreroomishazardousandthesignhasbeenmissingsincemarch	thestoreroomishazardousandthesignhasbeenmissingsincemarch	words 2-3 joined: 'stˈɔːɹ' + 'ɹˈuːm' vs 'stˈɔːɹuːm', 2 phoneme(s)	word; notation; the recogniser, not the voice
+B2U36	B2U36S-21-sentence.mp3	thefirefightercameoutwiththecatandabagofpapers	thefirefightercameoutwithacatandabagofpapers	word 5 split in two: 'wɪððə' vs 'wɪð' + 'ɐ', 2 phoneme(s)	word; sound; the recogniser, not the voice
+B2U36	B2U36S-23-sentence.mp3	theladderreachedthesecondfloorandnotthethird	thelatterreachedthesecondfloorandnotthethird	word 2: 'lˈædɚ' vs 'lˈæɾɚ', 1 phoneme(s)	word; sound; the recogniser, not the voice
 B2U36	D203-19-A.mp3	Tell them the alarm worked, the stairs worked and the guard stepped up.	Tell them the alarm worked, the stairs worked, and the guards stepped up.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B2U36	D201-03-A.mp3	That is why the store room is hazardous and nobody has moved the paint.	That is why the storeroom is hazardous, and nobody has moved the paint.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

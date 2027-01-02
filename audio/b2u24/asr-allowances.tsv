@@ -1,2 +1,3 @@
 unit	clip	expected	heard	phonemes	why
+B2U24	B2U24S-16-sentence.mp3	thehelperisavolunteerwhichmeansthehelpdependsonarota	thehelperisavolunteerwhichmeansthehelpdependsonaroda	word 13: 'ɹˈoʊɾə' vs 'ɹˈoʊdə', 1 phoneme(s)	word; sound; the recogniser, not the voice
 B2U24	D165-13-A.mp3	Look at the door, not the plan, and widen the opening before the winter.	Look at the door, not the plan, and widen the opening before the winters.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

@@ -1,4 +1,5 @@
 unit	clip	expected	heard	phonemes	why
+B2U23	B2U23S-27-sentence.mp3	sheansweredconfidentlyandshewaswrongandthatisallowedonce	sheansweredconfidentlyandshewaswrongandthatisaloudonce	word split or stress only, 0 phoneme(s): 'ʃiː ˈænsɚd kˈɑːnfɪdəntli ænd ʃiː wʌz ɹˈɔŋ ænd ðæt ɪz ɐlˈaʊd wˈʌns' vs 'ʃiː ˈænsɚd kˈɑːnfɪdəntli ænd ʃiː wʌz ɹˈɔŋ ænd ðæt ɪz ɐ lˈaʊd wˈʌns'	word; sound; the recogniser, not the voice
 B2U23	D163-11-B.mp3	That is not what the rota says.	That is not what the road says.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B2U23	D164-08-A.mp3	The rota already relies on me, and it does not pay for it.	The rotor already relies on me and it does not pay for it.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B2U23	D164-09-B.mp3	Then take the post and change the rota, and show some initiative while you are at it.	Then take the post and change the RODA and show some initiative while you are at it.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
