@@ -96,7 +96,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what can the state seize?", options: ["The building.", "The records.", "The court.", "The files."], answer: 0, why: '"The building, yes. The records belong to the court."' },
     ],
     D303: [
-        { q: "In Listening 1, where did the proceeds go?", options: ["To the pension fund.", "To the bank.", "To the owners.", "To the warehouse."], answer: 0, why: '"We sold the old line in June, and the proceeds paid off the pension gap."' },
+        { q: "In Listening 1, where did the proceeds go?", options: ["To cover the pension gap.", "To repay the bank.", "To pay the owners.", "To fill the warehouse."], answer: 0, why: '"We sold the old line in June, and the proceeds paid off the pension gap."' },
     ],
     D304: [
         { q: "In Listening 2, how long did the debt last?", options: ["Ten years.", "Two years.", "Five years.", "One quarter."], answer: 0, why: '"The boom gave us two good years, and the debt gave us ten."' },
@@ -120,7 +120,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 2, what repeated the wrong street name?", options: ["The trailer for the second part.", "The correction printed on Sunday.", "The interview given in March.", "The letter from the lawyer."], answer: 0, why: '"No, and the trailer repeats the same mistake."' },
     ],
     D311: [
-        { q: "In Listening 3, what did the paper finally agree to?", options: ["A share of the advertising.", "A printed apology.", "A second interview.", "The name of the source."], answer: 0, why: '"It will give in after four letters and one lawyer."' },
+        { q: "In Listening 3, what did the paper finally agree to?", options: ["A share.", "A printed apology.", "A correction in print.", "The journalist's name."], answer: 0, why: '"She will point to the letters and hold out until they offer a share" - and the paper gives in after four letters and one lawyer. What the share is a share of is never said, so the answer is the share and nothing more."' },
     ],
     D312: [
         { q: "In Listening 1, who wrote to the archive?", options: ["A descendant, in 1994.", "A neighbour, in 2001.", "The keeper of the sanctuary.", "A cousin from the city."], answer: 0, why: '"A descendant, in 1994, and one page came back."' },
