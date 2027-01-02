@@ -104,28 +104,28 @@
             "text": "start-up",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈstɑːɹˌtʌp"
+            "phonemes": "stˈɑːɹtˈʌp"
         },
         {
             "file": "public/wordaudio/C1U30-8-slow.mp3",
             "text": "start-up",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈstɑːɹˌtʌp"
+            "phonemes": "stˈɑːɹtˈʌp"
         },
         {
             "file": "public/wordaudio/C1U30-9-natural.mp3",
             "text": "set-up",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈsɛˌtʌp"
+            "phonemes": "sˈɛtˈʌp"
         },
         {
             "file": "public/wordaudio/C1U30-9-slow.mp3",
             "text": "set-up",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈsɛˌtʌp"
+            "phonemes": "sˈɛtˈʌp"
         },
         {
             "file": "public/wordaudio/C1U30-10-natural.mp3",

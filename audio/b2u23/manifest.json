@@ -160,28 +160,28 @@
             "text": "part-time",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈpɑːɹtˌtaɪm"
+            "phonemes": "pˈɑːɹt tˈaɪm"
         },
         {
             "file": "public/wordaudio/B2U23-12-slow.mp3",
             "text": "part-time",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈpɑːɹtˌtaɪm"
+            "phonemes": "pˈɑːɹt tˈaɪm"
         },
         {
             "file": "public/wordaudio/B2U23-13-natural.mp3",
             "text": "full-time",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈfʊlˌtaɪm"
+            "phonemes": "fˈʊltˈaɪm"
         },
         {
             "file": "public/wordaudio/B2U23-13-slow.mp3",
             "text": "full-time",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈfʊlˌtaɪm"
+            "phonemes": "fˈʊltˈaɪm"
         },
         {
             "file": "public/wordaudio/B2U23-14-natural.mp3",

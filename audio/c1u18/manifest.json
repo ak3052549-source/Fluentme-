@@ -440,14 +440,14 @@
             "text": "line-up",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈlaɪˌnʌp"
+            "phonemes": "lˈaɪnˈʌp"
         },
         {
             "file": "public/wordaudio/C1U18-32-slow.mp3",
             "text": "line-up",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈlaɪˌnʌp"
+            "phonemes": "lˈaɪnˈʌp"
         },
         {
             "file": "public/wordaudio/C1U18-33-natural.mp3",

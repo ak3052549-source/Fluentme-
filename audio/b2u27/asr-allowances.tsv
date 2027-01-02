@@ -1,3 +1,5 @@
 unit	clip	expected	heard	phonemes	why
+B2U27	B2U27-34-natural.mp3	thewordisstandout	thewordisstandout	word split or stress only, 0 phoneme(s): 'stˈænd ˈaʊt' vs 'stˈændaʊt'	word; notation; the recogniser, not the voice
+B2U27	B2U27-35-natural.mp3	thewordiswalkthrough	thewordiswalkthrough	word split or stress only, 0 phoneme(s): 'wˈɔːk θɹˈuː' vs 'wˈɔːkθɹuː'	word; notation; the recogniser, not the voice
 B2U27	B2U27S-14-sentence.mp3	makeupisnotvanityherewithoutitthefacedisappearsattenmeters	makeupisnotvanityherewithoutitthefacedisappearsattenmeters	word split or stress only, 0 phoneme(s): 'mˌeɪk ˌʌp ɪz nˌɑːt vˈænᵻɾi hˈɪɹ wɪðˌaʊt ɪt ðə fˈeɪs dˌɪsɐpˈɪɹz æt tˈɛn mˈiːɾɚz' vs 'mˈeɪkʌp ɪz nˌɑːt vˈænᵻɾi hˈɪɹ wɪðˌaʊt ɪt ðə fˈeɪs dˌɪsɐpˈɪɹz æt tˈɛn mˈiːɾɚz'	word; notation; the recogniser, not the voice
 B2U27	D176-16-B.mp3	The mask is why the expression has to be in the voice, and the make-up is why the face still reads at ten metres.	The mask is why the expression has to be in the voice, and the makeup is why the face still reads at 10 meters.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

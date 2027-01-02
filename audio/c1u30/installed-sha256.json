@@ -693,16 +693,16 @@
         "text": "the word is composer"
     },
     "C1U30-8-natural.mp3": {
-        "bytes": 15508,
+        "bytes": 14672,
         "key": "bed9cd044349e0a0652b20e5ee1193de",
-        "sha256": "50dc96d2b9fdb43a05ce5987e67a0a72d7e4862c5012f5bd9dd2d0daea844abf",
+        "sha256": "063c6b97d3a34e79fd69393f0e90f215b4b71764d9ceae63d2d0c36be598199c",
         "slot": "natural",
         "text": "start-up"
     },
     "C1U30-8-slow.mp3": {
-        "bytes": 18434,
+        "bytes": 19688,
         "key": "059cf3c453b0920e10eb29da5fd36c6c",
-        "sha256": "35e2d34bf0d5fbf73d95f820766861696894d7d02aaed6144a7586271c0b3dea",
+        "sha256": "a8084e9c0f430eb86d2021b8a4bc0616c6df4f5c94b002af0cd123448d84fdfe",
         "slot": "slow",
         "text": "start-up"
     },
@@ -716,14 +716,14 @@
     "C1U30-9-natural.mp3": {
         "bytes": 14254,
         "key": "04b51f97db3ff05296a4318c42ca070b",
-        "sha256": "a1108825cc15ddb6b35c0796818ca54813672756a68fb3b29ed2b72222b8399a",
+        "sha256": "42ce516929bab152262d6487007ce32e003a8cfc253d55f684fb7c9c1a72393d",
         "slot": "natural",
         "text": "set-up"
     },
     "C1U30-9-slow.mp3": {
         "bytes": 18434,
         "key": "56dd942b547f7b48d032573f3aec66d7",
-        "sha256": "cbd5b5d45b0584e92ea13964f5b389aae64ba5a3c15187537499249497d66ef5",
+        "sha256": "f2a5e794ab7afbf4b6760967e5065340b51e738faeca21f82e03331d06e8e664",
         "slot": "slow",
         "text": "set-up"
     },

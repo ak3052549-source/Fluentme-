@@ -188,14 +188,14 @@
             "text": "make-up",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈmeɪˌkʌp"
+            "phonemes": "mˌeɪkˈʌp"
         },
         {
             "file": "public/wordaudio/B2U27-14-slow.mp3",
             "text": "make-up",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈmeɪˌkʌp"
+            "phonemes": "mˌeɪkˈʌp"
         },
         {
             "file": "public/wordaudio/B2U27-15-natural.mp3",

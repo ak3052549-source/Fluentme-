@@ -1,3 +1,5 @@
 unit	clip	expected	heard	phonemes	why
+B2U29	B2U29-27-natural.mp3	thewordisjoint	thewordisgiant	word 1: 'dʒˈɔɪnt' vs 'dʒˈaɪənt', 2 phoneme(s)	word; sound; the recogniser, not the voice
+B2U29	B2U29-29-natural.mp3	thewordiswrist	thewordisrest	word 1: 'ɹˈɪst' vs 'ɹˈɛst', 1 phoneme(s)	word; sound; the recogniser, not the voice
 B2U29	B2U29S-8-sentence.mp3	recoveryisnotarestitisajobwithhours	recoveryisnotarestitisajobwithours	word split or stress only, 0 phoneme(s): 'ɹᵻkˈʌvɚɹi ɪz nˌɑːɾɚ ɹˈɛst ɪɾ ɪz ɐ dʒˈɑːb wɪð ˈaʊɚz' vs 'ɹᵻkˈʌvɚɹi ɪz nˌɑːɾɚ ɹˈɛst ɪɾ ɪz ɐ dʒˈɑːb wɪð aʊɚz'	word; sound; the recogniser, not the voice
 B2U29	D182-06-B.mp3	Doing them badly and consistently every day beats doing them perfectly twice.	Doing them badly and consistently, everyday beats doing them perfectly twice.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

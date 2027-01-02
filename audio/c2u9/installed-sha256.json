@@ -273,16 +273,16 @@
         "text": "the word is diatribe"
     },
     "C2U9-21-natural.mp3": {
-        "bytes": 15508,
+        "bytes": 15926,
         "key": "2663bc15b16fa08188c17d90ed394627",
-        "sha256": "c8ebc36ff64ae41af4d4aacca81ab2778383b4f1251777fcf3269b1f5566c6e2",
+        "sha256": "21fb6a687ac3ee9c918bef4a08a2dc0bd79e535d062d464feada7eb1cc905fd5",
         "slot": "natural",
         "text": "so-called"
     },
     "C2U9-21-slow.mp3": {
-        "bytes": 20106,
+        "bytes": 19688,
         "key": "affc2d060cdebedc6e5dc59f68cf4541",
-        "sha256": "d691146c78cb92bf823c5c8f15d49da568827bf00d2730c440073029a2dd8d2c",
+        "sha256": "e61d864a4fe3689bab1e415f177bfe9dcf400d660835453add87c2f17c822458",
         "slot": "slow",
         "text": "so-called"
     },
