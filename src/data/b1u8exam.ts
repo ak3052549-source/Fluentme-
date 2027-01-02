@@ -158,10 +158,10 @@ export const B1U8_EXAM = [
         "covers": "D90, line 4 (they wanted more experience)",
         "prompt": "In Listening 1, why did the company not take the speaker?",
         "options": [
-            "The pay was too high.",
-            "They wanted more experience.",
-            "The office moved abroad.",
-            "The contract was signed late."
+            "The pay was too high",
+            "They wanted more experience",
+            "The office moved abroad",
+            "The contract was signed late"
         ],
         "answer": 1,
         "why": "\"The contract had changed. They wanted someone with more experience.\" The contract is what changed, not what was signed late, and nothing is said about pay or the office moving."
@@ -173,10 +173,10 @@ export const B1U8_EXAM = [
         "covers": "D91, line 4 (I lacked the confidence)",
         "prompt": "In Listening 2, why did the speaker not enter the competition?",
         "options": [
-            "The date changed.",
-            "The teacher refused.",
-            "They lacked confidence.",
-            "The rules were unfair."
+            "The date changed",
+            "The teacher refused",
+            "They lacked confidence",
+            "The rules were unfair"
         ],
         "answer": 2,
         "why": "\"I did not. I lacked the confidence.\" The teacher is the one who named the lack of confidence as the only obstacle, so the teacher did not refuse."
@@ -188,10 +188,10 @@ export const B1U8_EXAM = [
         "covers": "D92, line 5 (the path to the door was blocked)",
         "prompt": "In Listening 3, where is the unsold stock now?",
         "options": [
-            "In his garage.",
-            "In the shop.",
-            "At his brother's.",
-            "With the supplier."
+            "In his garage",
+            "In the shop",
+            "At his brother's",
+            "With the supplier"
         ],
         "answer": 0,
         "why": "\"Some of it remains in my garage.\" The shop is where it used to be sold, and the brother is only named as a partner."

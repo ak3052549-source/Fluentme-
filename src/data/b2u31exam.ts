@@ -139,10 +139,10 @@ export const B2U31_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how long is the warm-up?",
         "options": [
-            "Eight minutes.",
-            "Six minutes.",
-            "Ten minutes.",
-            "Two minutes."
+            "Eight minutes",
+            "Six minutes",
+            "Ten minutes",
+            "Two minutes"
         ],        "answer": 0,
         "why": "\"Eight minutes of warm-up, so that the first movement is not the injury.\"",
         "listenIndex": 1
@@ -152,10 +152,10 @@ export const B2U31_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, when does the instructor want the learner to come back?",
         "options": [
-            "On Thursday.",
-            "The following month.",
-            "Once the pain has gone.",
-            "He is not asked to return."
+            "On Thursday",
+            "The following month",
+            "Once the pain has gone",
+            "He is not asked to return"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -166,10 +166,10 @@ export const B2U31_EXAM = [
         "en": true,
         "prompt": "In Listening 3, where does the instructor say to take the pulse?",
         "options": [
-            "At the wrist.",
-            "At the throat.",
-            "Behind the knee.",
-            "At the chest."
+            "At the wrist",
+            "At the throat",
+            "Behind the knee",
+            "At the chest"
         ],
         "answer": 0,
         "why": "\"Take it at the wrist, not the throat, so that the neck is left alone.\"",

@@ -131,10 +131,10 @@ export const C1U15_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does each of the two teams want?",
         "options": [
-            "One wants time, and the other wants money.",
-            "Both want the same thing, said twice.",
-            "One wants a new manager, the other a date.",
-            "Neither of them has asked for anything."
+            "One wants time, and the other wants money",
+            "Both want the same thing, said twice",
+            "One wants a new manager, the other a date",
+            "Neither of them has asked for anything"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -145,10 +145,10 @@ export const C1U15_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the speaker say the two teams work from?",
         "options": [
-            "A different mindset about risk.",
-            "The same schedule, read differently.",
-            "A shared reading of the facts.",
-            "The minutes of the last meeting."
+            "A different mindset about risk",
+            "The same schedule, read differently",
+            "A shared reading of the facts",
+            "The minutes of the last meeting"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -159,10 +159,10 @@ export const C1U15_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the speaker say the argument has evolved into?",
         "options": [
-            "A question of respect.",
-            "A dispute about the schedule.",
-            "A matter of money.",
-            "A question of who presides."
+            "A question of respect",
+            "A dispute about the schedule",
+            "A matter of money",
+            "A question of who presides"
         ],
         "answer": 0,
         "listenIndex": 3,

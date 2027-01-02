@@ -122,10 +122,10 @@ export const C2U23_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the speaker say the abstract is?",
         "options": [
-            "A conjecture, not a finding.",
-            "A postulate with four steps after it.",
-            "A syllogism with two premises.",
-            "A table anyone can check."
+            "A conjecture, not a finding",
+            "A postulate with four steps after it",
+            "A syllogism with two premises",
+            "A table anyone can check"
         ],
         "answer": 0,
         "why": "\"The abstract is a conjecture dressed as a finding, and the difference is the entailment you did not spell out.\""
@@ -135,10 +135,10 @@ export const C2U23_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the speaker say the first version was?",
         "options": [
-            "Speculative, and he knew it.",
-            "Falsified by the third trial.",
-            "Sound but not rigorous.",
-            "Provisional and unfalsifiable."
+            "Speculative, and he knew it",
+            "Falsified by the third trial",
+            "Sound but not rigorous",
+            "Provisional and unfalsifiable"
         ],
         "answer": 0,
         "why": "\"So the first version was speculative, and you knew it when you sent it.\""
@@ -148,10 +148,10 @@ export const C2U23_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, where does the speaker say the burden of proof is?",
         "options": [
-            "On the one who says the old reading is wrong.",
-            "On the reader who checks the figures.",
-            "On the review that raised the objection.",
-            "On the department that paid for the survey."
+            "On the one who says the old reading is wrong",
+            "On the reader who checks the figures",
+            "On the review that raised the objection",
+            "On the department that paid for the survey"
         ],
         "answer": 0,
         "why": "\"The burden of proof is on me, since I am the one saying the old reading is wrong.\""

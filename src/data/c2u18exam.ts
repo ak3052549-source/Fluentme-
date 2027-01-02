@@ -96,10 +96,10 @@ export const C2U18_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the speaker say they ask for first?",
         "options": [
-            "The ledger.",
-            "The clock in the hall.",
-            "The agent's particulars.",
-            "A copy of the second page."
+            "The ledger",
+            "The clock in the hall",
+            "The agent's particulars",
+            "A copy of the second page"
         ],
         "answer": 0,
         "why": "\"Then we ask for the ledger first and the clock second, and you do not sign today.\""
@@ -109,10 +109,10 @@ export const C2U18_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the worker say his name in the record comes to?",
         "options": [
-            "Once, in 1974.",
-            "Twice, a season apart.",
-            "In the other register.",
-            "Not at all, under any year."
+            "Once, in 1974",
+            "Twice, a season apart",
+            "In the other register",
+            "Not at all, under any year"
         ],
         "answer": 0,
         "why": "\"You worked that land for forty years, and the record has your name once, in 1974.\""
@@ -122,10 +122,10 @@ export const C2U18_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the speaker want put on the ninth page as a vestige?",
         "options": [
-            "The key his grandmother kept.",
-            "The fair and the year it stopped.",
-            "The minutes of the defunct society.",
-            "The roof, as the remnant of the manor."
+            "The key his grandmother kept",
+            "The fair and the year it stopped",
+            "The minutes of the defunct society",
+            "The roof, as the remnant of the manor"
         ],
         "answer": 0,
         "why": "\"A key is what is left when the rank is gone. Put it on the ninth page as a vestige of the household.\""

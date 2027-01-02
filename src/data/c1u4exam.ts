@@ -141,10 +141,10 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the speaker want said about the file?",
         "options": [
-            "The drawer, and who had the key.",
-            "That nobody tried to conceal it.",
-            "That the inspection was missed twice.",
-            "That the panel will blame us for the delay."
+            "The drawer, and who had the key",
+            "That nobody tried to conceal it",
+            "That the inspection was missed twice",
+            "That the panel will blame us for the delay"
         ],
         "answer": 0,
         "why": "\"That is worse. Say the drawer, and say who had the key.\"",
@@ -155,10 +155,10 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the speaker say a single letter would have done?",
         "options": [
-            "Explained the delay.",
-            "Saved the second contract.",
-            "Prevented the second payment.",
-            "Ended the panel's questions."
+            "Explained the delay",
+            "Saved the second contract",
+            "Prevented the second payment",
+            "Ended the panel's questions"
         ],
         "answer": 0,
         "why": "\"A single letter would have explained the delay, and they covered it up instead.\"",
@@ -169,10 +169,10 @@ export const C1U4_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the speaker say a pledge without a date is?",
         "options": [
-            "Just a sentence.",
-            "A trick of the letter.",
-            "An apology without dates.",
-            "A promise the panel ignores."
+            "Just a sentence",
+            "A trick of the letter",
+            "An apology without dates",
+            "A promise the panel ignores"
         ],
         "answer": 0,
         "why": "\"Without a date, a pledge is just a sentence.\"",

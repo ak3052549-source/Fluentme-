@@ -100,10 +100,10 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the editor say the page does not say about itself?",
         "options": [
-            "That it is opinion.",
-            "Who paid for the page.",
-            "That the claim is anonymous.",
-            "Which paper printed it."
+            "That it is opinion",
+            "Who paid for the page",
+            "That the claim is anonymous",
+            "Which paper printed it"
         ],
         "answer": 0,
         "why": "\"The page you are reading carries a columnist's name, and nothing on the page says opinion.\"",
@@ -114,10 +114,10 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the brief tell the writer about?",
         "options": [
-            "A group inside it, not the whole party.",
-            "The party's full membership, in detail.",
-            "The paper's own editor and owner.",
-            "Nothing at all, as it happens."
+            "A group inside it, not the whole party",
+            "The party's full membership, in detail",
+            "The paper's own editor and owner",
+            "Nothing at all, as it happens"
         ],
         "answer": 0,
         "why": "\"So the brief tells me about that faction, and nothing about the party.\"",
@@ -128,10 +128,10 @@ export const C1U11_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how long did the second source take to find?",
         "options": [
-            "Three weeks.",
-            "Three days.",
-            "One week.",
-            "Two months."
+            "Three weeks",
+            "Three days",
+            "One week",
+            "Two months"
         ],        "answer": 0,
         "why": "\"The pursuit of the second source cost three weeks and changed the story twice.\"",
         "listenIndex": 3

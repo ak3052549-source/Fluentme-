@@ -147,10 +147,10 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what did the chair not do, though he could have?",
         "options": [
-            "Postpone the vote to April.",
-            "Rewrite the budget himself.",
-            "Invoke the auditor.",
-            "Ask both note-takers to leave."
+            "Postpone the vote to April",
+            "Rewrite the budget himself",
+            "Invoke the auditor",
+            "Ask both note-takers to leave"
         ],
         "answer": 2,
         "why": "\"He did not invoke the auditor, though he could have.\"",
@@ -161,10 +161,10 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the editor want the headline changed?",
         "options": [
-            "The auditor would not confirm the figure in writing.",
-            "The council asked for the figure to be taken out.",
-            "The reporter could not say where the figure came from.",
-            "The number takes in far more than the one project."
+            "The auditor would not confirm the figure in writing",
+            "The council asked for the figure to be taken out",
+            "The reporter could not say where the figure came from",
+            "The number takes in far more than the one project"
         ],
         "answer": 3,
         "why": "\"So the figure covers three years and four projects, not the one in the headline.\"",
@@ -175,10 +175,10 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the lecturer say the finding is worth?",
         "options": [
-            "It proves the assumption the study started from.",
-            "It should be withdrawn until the sample is larger.",
-            "Its reach stops at the period the study looked at.",
-            "It settles the question the paper's title raises."
+            "It proves the assumption the study started from",
+            "It should be withdrawn until the sample is larger",
+            "Its reach stops at the period the study looked at",
+            "It settles the question the paper's title raises"
         ],
         "answer": 2,
         "why": "\"It holds for the two years it measured and no further.\"",

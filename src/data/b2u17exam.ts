@@ -139,10 +139,10 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why does the ration change today rather than on Sunday?",
         "options": [
-            "The council voted on it overnight and changed it.",
-            "The reservoir is lower than the model predicted.",
-            "The tankers arrived early with the first load.",
-            "The farmers asked for it at the meeting on Sunday."
+            "The council voted on it overnight and changed it",
+            "The reservoir is lower than the model predicted",
+            "The tankers arrived early with the first load",
+            "The farmers asked for it at the meeting on Sunday"
         ],
         "answer": 1,
         "why": "\"The reservoir is at eighteen per cent, and the model said twenty-two.\"",
@@ -153,10 +153,10 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the inspector say is missing from the drawing?",
         "options": [
-            "The tank on the roof.",
-            "The meter room door.",
-            "The panels on the roof.",
-            "The pump's energy bill."
+            "The tank on the roof",
+            "The meter room door",
+            "The panels on the roof",
+            "The pump's energy bill"
         ],
         "answer": 2,
         "why": "\"I will note that the solar panels on the roof are not on the drawing.\"",
@@ -167,10 +167,10 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how much bigger is the greenhouse's yield than the field's?",
         "options": [
-            "Three times.",
-            "Two times.",
-            "Ten times.",
-            "Half as much."
+            "Three times",
+            "Two times",
+            "Ten times",
+            "Half as much"
         ],
         "answer": 0,
         "why": "\"The greenhouse pays for itself in one season, and the yield is three times the field.\"",

@@ -137,10 +137,10 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why should the photograph be taken in the morning?",
         "options": [
-            "The shelves arrive on Thursday.",
-            "The council photographer is free then.",
-            "The hall faces east.",
-            "The light is better after noon."
+            "The shelves arrive on Thursday",
+            "The council photographer is free then",
+            "The hall faces east",
+            "The light is better after noon"
         ],
         "answer": 2,
         "why": "\"Take it in the morning. The hall faces east.\"",
@@ -150,10 +150,10 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why is a second driver needed for the last half hour?",
         "options": [
-            "The van is booked until ten.",
-            "The first driver leaves at nine thirty.",
-            "The route takes half an hour longer.",
-            "Registration needs two drivers."
+            "The van is booked until ten",
+            "The first driver leaves at nine thirty",
+            "The route takes half an hour longer",
+            "Registration needs two drivers"
         ],
         "answer": 1,
         "why": "\"I can drive, but I have to leave at nine thirty for my mother.\"",
@@ -163,10 +163,10 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how is the milk shared out when it will not reach everyone?",
         "options": [
-            "Two litres each, as before.",
-            "Half a litre each, with no explanation.",
-            "Whatever is left at the gate.",
-            "A litre each, with the reason told to them."
+            "Two litres each, as before",
+            "Half a litre each, with no explanation",
+            "Whatever is left at the gate",
+            "A litre each, with the reason told to them"
         ],
         "answer": 3,
         "why": "\"Then we split the packets: one litre each instead of two, and say why.\"",

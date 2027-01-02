@@ -95,10 +95,10 @@ export const C1U25_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how is the book built?",
         "options": [
-            "Four parts, one for each quarter of the year.",
-            "Two equal halves, split across the year.",
-            "Twelve short chapters, one per month.",
-            "One long unbroken chapter with no divisions."
+            "Four parts, one for each quarter of the year",
+            "Two equal halves, split across the year",
+            "Twelve short chapters, one per month",
+            "One long unbroken chapter with no divisions"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -108,10 +108,10 @@ export const C1U25_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what is wrong with the opening?",
         "options": [
-            "It feels rushed at the start.",
-            "It is far too long.",
-            "It repeats the ending.",
-            "It names too many people."
+            "It feels rushed at the start",
+            "It is far too long",
+            "It repeats the ending",
+            "It names too many people"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -121,10 +121,10 @@ export const C1U25_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does she say the book is worth?",
         "options": [
-            "Quoting, not reading.",
-            "Neither reading nor quoting.",
-            "Reading, not quoting.",
-            "Both, equally."
+            "Quoting, not reading",
+            "Neither reading nor quoting",
+            "Reading, not quoting",
+            "Both, equally"
         ],
         "answer": 2,
         "listenIndex": 3,

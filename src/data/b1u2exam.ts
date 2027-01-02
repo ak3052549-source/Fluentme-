@@ -164,10 +164,10 @@ export const B1U2_EXAM = [
         "covers": "D72, line 2 (my alarm rang at five)",
         "prompt": "In Listening 1, what did the second speaker earn before he retired?",
         "options": [
-            "A small salary.",
-            "A large salary.",
-            "Nothing at all.",
-            "A pension."
+            "A small salary",
+            "A large salary",
+            "Nothing at all",
+            "A pension"
         ],
         "answer": 0,
         "why": "\"I earned a small salary before I retired.\""
@@ -179,10 +179,10 @@ export const B1U2_EXAM = [
         "covers": "D73, line 8 (I worked in a shop and shared a room)",
         "prompt": "In Listening 2, what did the speaker do as a teenager?",
         "options": [
-            "Studied at night and lived alone.",
-            "A shop job and a shared room.",
-            "Worked in a factory and swam regularly.",
-            "Stayed at home and did not work."
+            "Studied at night and lived alone",
+            "A shop job and a shared room",
+            "Worked in a factory and swam regularly",
+            "Stayed at home and did not work"
         ],
         "answer": 1,
         "why": "\"I worked in a shop and shared a room with my brother.\" The factory and the swimming come earlier in the text, and the studying at night comes later, after the career had started."
@@ -194,10 +194,10 @@ export const B1U2_EXAM = [
         "covers": "D74, line 14 (I moved here for work)",
         "prompt": "In Listening 3, which animal does he rarely see?",
         "options": [
-            "A dog.",
-            "A cat.",
-            "A bird.",
-            "A horse."
+            "A dog",
+            "A cat",
+            "A bird",
+            "A horse"
         ],
         "answer": 0,
         "why": "\"Do they allow dogs in your building?\" \"No. I rarely see a dog here.\""

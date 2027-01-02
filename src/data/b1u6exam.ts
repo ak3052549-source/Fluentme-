@@ -159,10 +159,10 @@ export const B1U6_EXAM = [
         "covers": "D84, line 4 (confused about the new job)",
         "prompt": "In Listening 1, what is the speaker confused about?",
         "options": [
-            "The new job.",
-            "The breakfast.",
-            "The weather.",
-            "The rent."
+            "The new job",
+            "The breakfast",
+            "The weather",
+            "The rent"
         ],
         "answer": 0,
         "why": "\"I'm confused about the new job, and I can't sleep.\" Breakfast is what the other speaker asks about and is told was eaten, and the weather and the rent are not mentioned."
@@ -174,10 +174,10 @@ export const B1U6_EXAM = [
         "covers": "D85, line 9 (careless with keys)",
         "prompt": "In Listening 2, what is the new flatmate careless with?",
         "options": [
-            "Money.",
-            "Keys.",
-            "Rent.",
-            "Time."
+            "Money",
+            "Keys",
+            "Rent",
+            "Time"
         ],
         "answer": 1,
         "why": "\"He's careful with money, but he's careless with keys.\" Money is the thing he is careful with, and rent is paid on time."
@@ -189,10 +189,10 @@ export const B1U6_EXAM = [
         "covers": "D86, line 3 (frightened of him)",
         "prompt": "In Listening 3, why does the speaker not want to ask the manager?",
         "options": [
-            "The manager is cruel to everyone.",
-            "The manager is cheerful with him.",
-            "He frightens the speaker.",
-            "The speaker was late again."
+            "The manager is cruel to everyone",
+            "The manager is cheerful with him",
+            "He frightens the speaker",
+            "The speaker was late again"
         ],
         "answer": 2,
         "why": "\"No. I'm frightened of him, honestly.\" The other speaker says he is not frightening and calls him quiet, and neither cruelty nor lateness is mentioned."

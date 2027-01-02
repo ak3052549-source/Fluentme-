@@ -46,12 +46,12 @@ export const C2U16_EXAM = [
                   "The work being done, she counted the trays and left."], "answer": 2,
       "why": "The absolute puts a past participle before the clause that follows it.", "target": "the work done" },
     { "kind": "listen", "listenIndex": 1, "prompt": "In Listening 1, how many trays are on the piecework line?",
-      "options": [ "Four hundred.", "Forty.", "Eleven.", "Three."], "answer": 0,
+      "options": [ "Four hundred", "Forty", "Eleven", "Three"], "answer": 0,
       "why": "\"Four hundred trays at a rate set in March, and the rate has not moved.\"" },
     { "kind": "listen", "listenIndex": 2, "prompt": "In Listening 2, what does the porter say about the repetitive motion?",
-      "options": [ "It hurts less as you get the knack.", "It stops after the first year on the floor.", "It is the reason the shift ends early.", "It is checked by the supervisor each night."], "answer": 0,
+      "options": [ "It hurts less as you get the knack", "It stops after the first year on the floor", "It is the reason the shift ends early", "It is checked by the supervisor each night"], "answer": 0,
       "why": "\"It does not stop. You get the knack and it hurts less.\"" },
     { "kind": "listen", "listenIndex": 3, "prompt": "In Listening 3, what does the invoice's second line say?",
-      "options": [ "That the work was painstaking.", "That the join took four years to make.", "That the price covered the materials.", "That the buyer had read the whole invoice."], "answer": 0,
+      "options": [ "That the work was painstaking", "That the join took four years to make", "That the price covered the materials", "That the buyer had read the whole invoice"], "answer": 0,
       "why": "\"The second line says the work was painstaking.\"" }
 ];

@@ -158,10 +158,10 @@ export const B2U1_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why did the customer think the second email was suspicious?",
         "options": [
-            "It came from the supplier instead of the store.",
-            "It asked for the order number on the receipt.",
-            "The address it came from was not the shop's.",
-            "It arrived after the refund had already been paid."
+            "It came from the supplier instead of the store",
+            "It asked for the order number on the receipt",
+            "The address it came from was not the shop's",
+            "It arrived after the refund had already been paid"
         ],
         "answer": 2,
         "why": "\"It looked suspicious because the sender's address was different.\" The supplier is ruled out in the same call, and the assistant says their own payment emails always show the order number, so asking for it is not what made this one suspicious.",
@@ -172,10 +172,10 @@ export const B2U1_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how long may the customer keep the spare charger?",
         "options": [
-            "Until the replacement arrives.",
-            "Until the shop closes today.",
-            "For a week while it is ordered.",
-            "Until tomorrow afternoon."
+            "Until the replacement arrives",
+            "Until the shop closes today",
+            "For a week while it is ordered",
+            "Until tomorrow afternoon"
         ],
         "answer": 1,
         "why": "\"You can borrow it for today ... you'll need to bring it back before we close.\"",

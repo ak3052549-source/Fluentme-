@@ -138,10 +138,10 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the review need before the invoices go out?",
         "options": [
-            "A second reviewer for the client calls.",
-            "Someone to cover while he supervises.",
-            "A longer deadline from the client.",
-            "Ten invoices cleared every morning."
+            "A second reviewer for the client calls",
+            "Someone to cover while he supervises",
+            "A longer deadline from the client",
+            "Ten invoices cleared every morning"
         ],
         "answer": 1,
         "why": "\"I do, but there is no backup for me while I supervise the new starters.\"",
@@ -151,10 +151,10 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what will loading the new format cost?",
         "options": [
-            "One hour, once the format is agreed.",
-            "Two days, because both formats are loaded.",
-            "Half a day that was not planned.",
-            "Nothing, because the consultant will convert them."
+            "One hour, once the format is agreed",
+            "Two days, because both formats are loaded",
+            "Half a day that was not planned",
+            "Nothing, because the consultant will convert them"
         ],
         "answer": 2,
         "why": "\"Then loading them will take half a day that I have not planned.\"",
@@ -164,10 +164,10 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what did the client's feedback save him?",
         "options": [
-            "Two days on the data clean, because the format changed.",
-            "An hour of supervision every morning, as before.",
-            "Nothing, because the format changed again at short notice.",
-            "One day, because the outline became the template."
+            "Two days on the data clean, because the format changed",
+            "An hour of supervision every morning, as before",
+            "Nothing, because the format changed again at short notice",
+            "One day, because the outline became the template"
         ],
         "answer": 3,
         "why": "\"Her feedback on the outline saved me a day, and the outline is now the template.\"",

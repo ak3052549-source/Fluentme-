@@ -138,10 +138,10 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what is the first decision?",
         "options": [
-            "To postpone the reset to Monday.",
-            "To sign the invoice today.",
-            "To count the delay in days.",
-            "To end the review early."
+            "To postpone the reset to Monday",
+            "To sign the invoice today",
+            "To count the delay in days",
+            "To end the review early"
         ],
         "answer": 2,
         "why": "\"The first decision is to quantify the delay in days.\"",
@@ -152,10 +152,10 @@ export const B2U40_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how many people are on the team?",
         "options": [
-            "Six.",
-            "Sixteen.",
-            "Ten.",
-            "Four."
+            "Six",
+            "Sixteen",
+            "Ten",
+            "Four"
         ],        "answer": 0,
         "listenIndex": 2,
         "why": "\"Six people is lean, and when it goes wrong there is nobody else to point at.\""
@@ -165,10 +165,10 @@ export const B2U40_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, how do they measure now?",
         "options": [
-            "In percentages, not days.",
-            "In days, not percentages.",
-            "In weeks, not days.",
-            "They no longer measure."
+            "In percentages, not days",
+            "In days, not percentages",
+            "In weeks, not days",
+            "They no longer measure"
         ],
         "answer": 1,
         "listenIndex": 3,

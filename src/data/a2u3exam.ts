@@ -155,10 +155,10 @@ export const A2U3_EXAM = [
         "covers": "D51, line 3 (wait in reception)",
         "prompt": "In Listening 1, where does the nurse tell the patient to wait?",
         "options": [
-            "In the doctor's room.",
-            "In reception.",
-            "At the pharmacy.",
-            "Outside the clinic."
+            "In the doctor's room",
+            "In reception",
+            "At the pharmacy",
+            "Outside the clinic"
         ],
         "answer": 1,
         "why": "\"Please wait in reception. The nurse will call you.\" The pharmacy is mentioned in the second text, not here, and the patient does not go straight into the doctor's room."
@@ -170,10 +170,10 @@ export const A2U3_EXAM = [
         "covers": "D52, line 7 (blood pressure is fine)",
         "prompt": "In Listening 2, what does the doctor say about the patient's blood pressure?",
         "options": [
-            "It is high.",
-            "It is low.",
-            "It is fine.",
-            "It is not checked."
+            "It is high",
+            "It is low",
+            "It is fine",
+            "It is not checked"
         ],
         "answer": 2,
         "why": "\"Your temperature is high, but your blood pressure is fine.\" It is the temperature that is high, and the pressure was checked."
@@ -185,10 +185,10 @@ export const A2U3_EXAM = [
         "covers": "D53, line 8 (keep the rest one more week)",
         "prompt": "In Listening 3, how long must the patient keep resting?",
         "options": [
-            "Two more days.",
-            "One more week.",
-            "One more month.",
-            "Until Friday next week."
+            "Two more days",
+            "One more week",
+            "One more month",
+            "Until Friday next week"
         ],
         "answer": 1,
         "why": "\"Keep the rest for one more week, and sleep eight hours.\" Two days was the first visit's advice, and nothing is said about a month."

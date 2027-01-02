@@ -140,10 +140,10 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the worker say the letter gives him after nine years?",
         "options": [
-            "Four months of pay.",
-            "Four weeks of notice.",
-            "Nine weeks of notice.",
-            "A written apology from the employer."
+            "Four months of pay",
+            "Four weeks of notice",
+            "Nine weeks of notice",
+            "A written apology from the employer"
         ],
         "answer": 1,
         "why": "\"Nine years in this workplace and the notice is four weeks.\"",
@@ -154,11 +154,11 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why is the manager a problem?",
         "options": [
-            "He refused to attend the meeting on Friday.",
-            "He wrote the list himself and signed it that night.",
-            "He is not a member at all, and never was."
+            "He refused to attend the meeting on Friday",
+            "He wrote the list himself and signed it that night",
+            "He is not a member at all, and never was"
         ,
-            "He is a member and he sits in both rooms."],
+            "He is a member and he sits in both rooms"],
         "answer": 3,
         "why": "\"The manager, and the manager is a member, which is the problem.\"",
         "listenIndex": 2
@@ -168,10 +168,10 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how long does the company have to produce the order?",
         "options": [
-            "Fourteen days.",
-            "Seven days.",
-            "Thirty days.",
-            "Two days."
+            "Fourteen days",
+            "Seven days",
+            "Thirty days",
+            "Two days"
         ],        "answer": 0,
         "why": "\"We will produce it within fourteen days, and we will compensate the six.\"",
         "listenIndex": 3

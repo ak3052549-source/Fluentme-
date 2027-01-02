@@ -132,10 +132,10 @@ export const C2U9_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does she want to take issue with?",
         "options": [
-            "The decision in all of its parts.",
-            "One line of the decision.",
-            "The way the meeting was run.",
-            "The date the rota was published."
+            "The decision in all of its parts",
+            "One line of the decision",
+            "The way the meeting was run",
+            "The date the rota was published"
         ],
         "answer": 1,
         "why": "\"I want to take issue with one line of the decision, not with all of it.\""
@@ -145,10 +145,10 @@ export const C2U9_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, why does the claim become untenable?",
         "options": [
-            "The figure was too small.",
-            "The note was too long.",
-            "The review was independent.",
-            "The sample was not random."
+            "The figure was too small",
+            "The note was too long",
+            "The review was independent",
+            "The sample was not random"
         ],
         "answer": 3,
         "why": "\"It rests on a sample that was not random.\""
@@ -158,10 +158,10 @@ export const C2U9_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does he say he will dispel?",
         "options": [
-            "A rumour.",
-            "A doubt.",
-            "A myth.",
-            "A rule."
+            "A rumour",
+            "A doubt",
+            "A myth",
+            "A rule"
         ],
         "answer": 2,
         "why": "\"And I will dispel a myth while I am there: nobody was overruled.\""

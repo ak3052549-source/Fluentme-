@@ -91,10 +91,10 @@ export const C2U14_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the treasurer say the four single-signature payments are?",
         "options": [
-            "A filing problem.",
-            "A theft.",
-            "A duty.",
-            "A mistake in the minutes."
+            "A filing problem",
+            "A theft",
+            "A duty",
+            "A mistake in the minutes"
         ],
         "answer": 2,
         "why": "\"The procurement file is a filing problem. Four payments with one signature is a duty.\""
@@ -104,10 +104,10 @@ export const C2U14_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the volunteer say he did when he watched somebody skim the takings?",
         "options": [
-            "He reported it to the board.",
-            "He said nothing.",
-            "He paid the forty back.",
-            "He kept the cash box at home."
+            "He reported it to the board",
+            "He said nothing",
+            "He paid the forty back",
+            "He kept the cash box at home"
         ],
         "answer": 1,
         "why": "\"I watched somebody skim the takings and I said nothing.\""
@@ -117,10 +117,10 @@ export const C2U14_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the treasurer say happened to the first payment?",
         "options": [
-            "The director misappropriated it and called it a loan.",
-            "It went into the escrow account and stayed there.",
-            "It was paid back in small instalments over a year.",
-            "It was never made, and the file says it was."
+            "The director misappropriated it and called it a loan",
+            "It went into the escrow account and stayed there",
+            "It was paid back in small instalments over a year",
+            "It was never made, and the file says it was"
         ],
         "answer": 0,
         "why": "\"The director misappropriated the first payment and called it a loan.\""

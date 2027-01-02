@@ -132,10 +132,10 @@ export const C2U21_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what have the family not agreed on for the stone?",
         "options": [
-            "The four words of the epitaph.",
-            "The date to cut into the bench.",
-            "Who should pay for the plate.",
-            "Whether the stone should be granite."
+            "The four words of the epitaph",
+            "The date to cut into the bench",
+            "Who should pay for the plate",
+            "Whether the stone should be granite"
         ],
         "answer": 0,
         "why": "\"The epitaph is four words and we have agreed on none of them.\""
@@ -144,7 +144,7 @@ export const C2U21_EXAM = [
       "kind": "listen",
       "listenIndex": 2,
       "prompt": "In Listening 2, how many condolences did not name her?",
-      "options": ["Thirty.", "Ten.", "Three.", "Eleven."],
+      "options": ["Thirty", "Ten", "Three", "Eleven"],
       "answer": 0,
       "why": "\"A condolence that names her is worth ten that do not, and I have had thirty that do not.\""
     },
@@ -153,10 +153,10 @@ export const C2U21_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the nurse say the hospice keeps for seven years?",
         "options": [
-            "The notes.",
-            "The condolence cards.",
-            "The record of the visits.",
-            "The names of the night shift."
+            "The notes",
+            "The condolence cards",
+            "The record of the visits",
+            "The names of the night shift"
         ],
         "answer": 0,
         "why": "\"The hospice keeps the notes for seven years, and you can ask for them, and you should.\""

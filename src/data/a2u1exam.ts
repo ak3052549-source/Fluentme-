@@ -155,10 +155,10 @@ export const A2U1_EXAM = [
         "covers": "D45, line 5 (in a meeting until eleven)",
         "prompt": "In Listening 1, where is the manager?",
         "options": [
-            "In a meeting until eleven.",
-            "At reception on the first floor.",
-            "In the office behind the entrance.",
-            "At the door, waiting for a visitor."
+            "In a meeting until eleven",
+            "At reception on the first floor",
+            "In the office behind the entrance",
+            "At the door, waiting for a visitor"
         ],
         "answer": 0,
         "why": "\"He is in a meeting until eleven.\" Reception and the entrance are places Omar names, not places the manager is."
@@ -170,10 +170,10 @@ export const A2U1_EXAM = [
         "covers": "D46, line 11 (I can lend you mine)",
         "prompt": "In Listening 2, what does the man lend her?",
         "options": [
-            "His pen.",
-            "His badge.",
-            "A photocopy.",
-            "The form."
+            "His pen",
+            "His badge",
+            "A photocopy",
+            "The form"
         ],
         "answer": 0,
         "why": "\"I can lend you mine, but don't lose it\" - he lends her his pen, because she has nothing to write with. The photocopy is something reception makes for her, and the form is the one she already has."
@@ -185,10 +185,10 @@ export const A2U1_EXAM = [
         "covers": "D47, line 5 (I sent it yesterday)",
         "prompt": "In Listening 3, who was the email sent to?",
         "options": [
-            "The customer.",
-            "The boss.",
-            "The staff at reception.",
-            "The visitor from yesterday."
+            "The customer",
+            "The boss",
+            "The staff at reception",
+            "The visitor from yesterday"
         ],
         "answer": 0,
         "why": "\"Could you send the email to the customer\" and the answer is that it went yesterday. The boss wants the form, and the visitor wants a photocopy."

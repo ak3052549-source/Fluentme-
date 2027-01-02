@@ -131,10 +131,10 @@ export const C1U17_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the speaker say decides when he left?",
         "options": [
-            "The staff record, rather than the letter.",
-            "The memo written on the seventh of May.",
-            "The contractor's own written account.",
-            "Nobody, since the file was never found."
+            "The staff record, rather than the letter",
+            "The memo written on the seventh of May",
+            "The contractor's own written account",
+            "Nobody, since the file was never found"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -144,11 +144,11 @@ export const C1U17_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what did the page say while the line was down?",
         "options": [
-            "The date.",
-            "The fee.",
-            "An apology."
+            "The date",
+            "The fee",
+            "An apology"
         ,
-            "Nothing, for a day."],
+            "Nothing, for a day"],
         "answer": 3,
         "listenIndex": 2,
         "why": "\"The page said nothing for a day while the line was down, which hit the second desk severely before it closed.\"",
@@ -158,10 +158,10 @@ export const C1U17_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what is refunded, and when?",
         "options": [
-            "The charge, within the week.",
-            "The deposit, next month.",
-            "Nothing is refunded at all.",
-            "The whole contract price."
+            "The charge, within the week",
+            "The deposit, next month",
+            "Nothing is refunded at all",
+            "The whole contract price"
         ],
         "answer": 0,
         "listenIndex": 3,

@@ -131,10 +131,10 @@ export const C1U23_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what decided when the year began?",
         "options": [
-            "The gathering in of the crop.",
-            "The printed almanac of the town.",
-            "The elders, sitting together.",
-            "The first heavy rainfall."
+            "The gathering in of the crop",
+            "The printed almanac of the town",
+            "The elders, sitting together",
+            "The first heavy rainfall"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -144,11 +144,11 @@ export const C1U23_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what pays for the roof on that street?",
         "options": [
-            "The council.",
-            "The tribe.",
-            "The parents."
+            "The council",
+            "The tribe",
+            "The parents"
         ,
-            "The tourists."],
+            "The tourists"],
         "answer": 3,
         "listenIndex": 2,
         "why": "\"The council decides now, not the tribe and not the parents. And the tourists find it exotic, which pays for the roof.\""
@@ -157,10 +157,10 @@ export const C1U23_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what carried the recipe through?",
         "options": [
-            "A book kept behind glass.",
-            "The voice, not a book.",
-            "A rented hall.",
-            "The newspaper photograph."
+            "A book kept behind glass",
+            "The voice, not a book",
+            "A rented hall",
+            "The newspaper photograph"
         ],
         "answer": 1,
         "listenIndex": 3,

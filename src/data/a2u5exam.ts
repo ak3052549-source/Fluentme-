@@ -155,10 +155,10 @@ export const A2U5_EXAM = [
         "covers": "D57, line 4 (still water, a bottle)",
         "prompt": "In Listening 1, what does the guest ask them to leave out of the salad?",
         "options": [
-            "The onion and the pepper.",
-            "Only the onion.",
-            "The sauce.",
-            "Nothing, the salad as it is."
+            "The onion and the pepper",
+            "Only the onion",
+            "The sauce",
+            "Nothing, the salad as it is"
         ],
         "answer": 0,
         "why": "\"A salad for her, please, with no onion and no pepper\" - the sauce goes in a small bowl, it is not left out."
@@ -170,10 +170,10 @@ export const A2U5_EXAM = [
         "covers": "D58, line 10 (allergic to nuts)",
         "prompt": "In Listening 2, which day does the guest want to reserve a table for?",
         "options": [
-            "Friday.",
-            "Saturday.",
-            "Sunday.",
-            "Tonight."
+            "Friday",
+            "Saturday",
+            "Sunday",
+            "Tonight"
         ],
         "answer": 0,
         "why": "\"And could we reserve a table for Friday?\" The table tonight is the one they are sitting at."
@@ -185,10 +185,10 @@ export const A2U5_EXAM = [
         "covers": "D59, line 14 (twelve dollars)",
         "prompt": "In Listening 3, what does the bill come to?",
         "options": [
-            "Ten dollars.",
-            "Twenty dollars.",
-            "Twelve dollars.",
-            "Twelve dollars without the tip."
+            "Ten dollars",
+            "Twenty dollars",
+            "Twelve dollars",
+            "Twelve dollars without the tip"
         ],
         "answer": 2,
         "why": "\"Twelve dollars, and the tip is in the bill.\" The tip is already inside the twelve, so it is not added on top."

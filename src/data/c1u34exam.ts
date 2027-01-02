@@ -95,10 +95,10 @@ export const C1U34_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, where did the career start?",
         "options": [
-            "In a stockroom.",
-            "At the head of a large company.",
-            "Travelling with the sales team.",
-            "In a bank, at a desk."
+            "In a stockroom",
+            "At the head of a large company",
+            "Travelling with the sales team",
+            "In a bank, at a desk"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -108,10 +108,10 @@ export const C1U34_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how did she fight the departures?",
         "options": [
-            "By laying out a larger parking area.",
-            "By cutting every price in the list.",
-            "By hiring many more people.",
-            "She did not fight them at all."
+            "By laying out a larger parking area",
+            "By cutting every price in the list",
+            "By hiring many more people",
+            "She did not fight them at all"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -121,10 +121,10 @@ export const C1U34_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, how many people were in it with her?",
         "options": [
-            "A group of four, all told.",
-            "Two, in a small office.",
-            "A dozen, in an arena.",
-            "Nobody else at all."
+            "A group of four, all told",
+            "Two, in a small office",
+            "A dozen, in an arena",
+            "Nobody else at all"
         ],
         "answer": 0,
         "listenIndex": 3,

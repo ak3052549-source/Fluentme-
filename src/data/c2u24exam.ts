@@ -122,10 +122,10 @@ export const C2U24_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the writer say she took out?",
         "options": [
-            "The adjectives and half of every pair.",
-            "The second clause of every sentence.",
-            "The ornament and the middle section.",
-            "The claim and the sentence that carries it."
+            "The adjectives and half of every pair",
+            "The second clause of every sentence",
+            "The ornament and the middle section",
+            "The claim and the sentence that carries it"
         ],
         "answer": 0,
         "why": "\"I took out the adjectives and the second half of every pair.\""
@@ -134,7 +134,7 @@ export const C2U24_EXAM = [
       "kind": "listen",
       "listenIndex": 2,
       "prompt": "In Listening 2, how long has he been able to write in their register?",
-      "options": ["Eighteen months.", "Eight months.", "Two years.", "Eleven months."],
+      "options": ["Eighteen months", "Eight months", "Two years", "Eleven months"],
       "answer": 0,
       "why": "\"Eighteen months and I can write in their register, and I still cannot tell you what the argument was.\""
     },
@@ -143,10 +143,10 @@ export const C2U24_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the reader say about the word 'this'?",
         "options": [
-            "It points at nothing.",
-            "It repeats the claim above it.",
-            "It names the list that follows.",
-            "It hides the verb in the clause."
+            "It points at nothing",
+            "It repeats the claim above it",
+            "It names the list that follows",
+            "It hides the verb in the clause"
         ],
         "answer": 0,
         "why": "\"Here, where the third paragraph starts with 'this' and I cannot find what it points to.\""

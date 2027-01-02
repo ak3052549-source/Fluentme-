@@ -160,10 +160,10 @@ export const A2U8_EXAM = [
         "covers": "D66, line 4 (at six sharp)",
         "prompt": "In Listening 1, what does the receptionist warn him about?",
         "options": [
-            "Being late.",
-            "The price.",
-            "The calendar.",
-            "The reminder."
+            "Being late",
+            "The price",
+            "The calendar",
+            "The reminder"
         ],
         "answer": 0,
         "why": "\"Please do not be late, the dentist is busy.\""
@@ -175,10 +175,10 @@ export const A2U8_EXAM = [
         "covers": "D67, line 11 (accept the wedding, refuse the concert)",
         "prompt": "In Listening 2, which event does the speaker choose to attend?",
         "options": [
-            "The concert.",
-            "The wedding.",
-            "The match.",
-            "The theatre."
+            "The concert",
+            "The wedding",
+            "The match",
+            "The theatre"
         ],
         "answer": 1,
         "why": "\"I will accept the invitation and refuse the concert ticket.\" The concert is the one that clashes with the wedding, and the match and the theatre are later in the same week."
@@ -190,10 +190,10 @@ export const A2U8_EXAM = [
         "covers": "D68, line 10 (offer the ticket to Omar)",
         "prompt": "In Listening 3, which day is the theatre?",
         "options": [
-            "Wednesday.",
-            "Thursday.",
-            "Friday.",
-            "Sunday."
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Sunday"
         ],
         "answer": 0,
         "why": "\"the theatre is on Wednesday\" - Thursday is the dentist, Friday the interview, and Sunday the flight."

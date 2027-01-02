@@ -95,10 +95,10 @@ export const C1U18_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, when does the single record land?",
         "options": [
-            "In August.",
-            "In July.",
-            "In June.",
-            "In September."
+            "In August",
+            "In July",
+            "In June",
+            "In September"
         ],        "answer": 0,
         "listenIndex": 1,
         "why": "\"moving the second office's files lost a month, so the single record lands in August, not July.\""
@@ -107,10 +107,10 @@ export const C1U18_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, when does the successor arrive?",
         "options": [
-            "In September.",
-            "In June.",
-            "In July.",
-            "In January."
+            "In September",
+            "In June",
+            "In July",
+            "In January"
         ],        "answer": 0,
         "listenIndex": 2,
         "why": "\"her successor arrives in September and shadows her for a month.\""
@@ -119,10 +119,10 @@ export const C1U18_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, how long does the integration run?",
         "options": [
-            "Through the year, in stages.",
-            "The first of June only.",
-            "Later, with the older office.",
-            "It has no end date."
+            "Through the year, in stages",
+            "The first of June only",
+            "Later, with the older office",
+            "It has no end date"
         ],
         "answer": 0,
         "listenIndex": 3,

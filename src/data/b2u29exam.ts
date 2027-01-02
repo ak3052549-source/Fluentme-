@@ -139,10 +139,10 @@ export const B2U29_EXAM = [
         "en": true,
         "prompt": "In Listening 1, where is the tear?",
         "options": [
-            "At the back of the calf.",
-            "At the front of the ankle.",
-            "In the knee joint.",
-            "In the shoulder muscle."
+            "At the back of the calf",
+            "At the front of the ankle",
+            "In the knee joint",
+            "In the shoulder muscle"
         ],        "answer": 0,
         "why": "\"The scan shows a tear at the back of the calf, and there is no wound, but the tear goes deep into the muscle.\"",
         "listenIndex": 1
@@ -152,10 +152,10 @@ export const B2U29_EXAM = [
         "en": true,
         "prompt": "In Listening 2, by how much has the mobility improved?",
         "options": [
-            "From forty to sixty degrees.",
-            "From sixty to forty degrees.",
-            "From twenty to forty degrees.",
-            "From sixty to eighty degrees."
+            "From forty to sixty degrees",
+            "From sixty to forty degrees",
+            "From twenty to forty degrees",
+            "From sixty to eighty degrees"
         ],        "answer": 0,
         "why": "\"Yours went from forty degrees to sixty.\"",
         "listenIndex": 2
@@ -165,10 +165,10 @@ export const B2U29_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the clinician tell the patient to do about the four kilometres?",
         "options": [
-            "Run them twice a week and no further.",
-            "Run five kilometres instead of four.",
-            "Stay away from them for three weeks.",
-            "Stop running altogether for a month."
+            "Run them twice a week and no further",
+            "Run five kilometres instead of four",
+            "Stay away from them for three weeks",
+            "Stop running altogether for a month"
         ],
         "answer": 2,
         "why": "\"Stay away from the four kilometres for three weeks.\"",

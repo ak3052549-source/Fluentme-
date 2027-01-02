@@ -138,10 +138,10 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how long does the approval take?",
         "options": [
-            "A week.",
-            "Two days.",
-            "A month.",
-            "An hour."
+            "A week",
+            "Two days",
+            "A month",
+            "An hour"
         ],
         "answer": 0,
         "why": "\"Two lines, and it needs approval, which takes a week.\"",
@@ -152,10 +152,10 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what did the response time rise to?",
         "options": [
-            "Four hundred milliseconds.",
-            "Two hundred milliseconds.",
-            "Six hundred milliseconds.",
-            "One hundred milliseconds."
+            "Four hundred milliseconds",
+            "Two hundred milliseconds",
+            "Six hundred milliseconds",
+            "One hundred milliseconds"
         ],
         "answer": 0,
         "why": "\"From two hundred milliseconds to four hundred.\" Two hundred is where it started, not where it rose to.",
@@ -166,10 +166,10 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how many faults get a permanent fix?",
         "options": [
-            "Two.",
-            "Three.",
-            "One.",
-            "None."
+            "Two",
+            "Three",
+            "One",
+            "None"
         ],
         "answer": 0,
         "why": "\"Two get a permanent fix in the next release, and one stays open.\"",

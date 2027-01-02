@@ -157,10 +157,10 @@ export const A2U7_EXAM = [
         "covers": "D63, line 3 (water coming into my kitchen)",
         "prompt": "In Listening 1, what did he put under the leak?",
         "options": [
-            "A towel.",
-            "A bucket.",
-            "A bowl.",
-            "A plate."
+            "A towel",
+            "A bucket",
+            "A bowl",
+            "A plate"
         ],
         "answer": 2,
         "why": "\"I switched off the electricity and put a bowl under the leak\" - the towel goes where the water spilled, not under the leak."
@@ -172,10 +172,10 @@ export const A2U7_EXAM = [
         "covers": "D64, line 12 (he came at midnight)",
         "prompt": "In Listening 2, where was the torch?",
         "options": [
-            "In the car.",
-            "In the kitchen.",
-            "Under the stairs.",
-            "At his daughter's."
+            "In the car",
+            "In the kitchen",
+            "Under the stairs",
+            "At his daughter's"
         ],
         "answer": 0,
         "why": "\"my torch was in the car\" - he was looking for the candle when the doorbell rang, so the torch was not in the flat."
@@ -187,10 +187,10 @@ export const A2U7_EXAM = [
         "covers": "D65, line 2 (awake until two)",
         "prompt": "In Listening 3, why is the man tired?",
         "options": [
-            "He was awake until two.",
-            "He worked all night.",
-            "He walked to work.",
-            "He was at a party."
+            "He was awake until two",
+            "He worked all night",
+            "He walked to work",
+            "He was at a party"
         ],
         "answer": 0,
         "why": "\"I was awake until two.\" The repair man worked for an hour, not all night, and the walking is the next morning's problem, not the reason he is tired."

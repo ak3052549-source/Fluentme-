@@ -96,10 +96,10 @@ export const C2U5_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the speaker say the body does?",
         "options": [
-            "It signs off the charges it was created to supervise.",
-            "It audits the office that sets those charges.",
-            "It publishes a report and decides nothing at all.",
-            "It waits for the ministry before doing anything."
+            "It signs off the charges it was created to supervise",
+            "It audits the office that sets those charges",
+            "It publishes a report and decides nothing at all",
+            "It waits for the ministry before doing anything"
         ],
         "answer": 0,
         "why": "\"So the description amounts to this: a body that approves what it exists to check.\""
@@ -109,10 +109,10 @@ export const C2U5_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what should be done with the claim of independence in paragraph three?",
         "options": [
-            "Call it a pretence.",
-            "Leave the paragraph as it stands.",
-            "Have the funder approve the wording.",
-            "Move it down to the schedule."
+            "Call it a pretence",
+            "Leave the paragraph as it stands",
+            "Have the funder approve the wording",
+            "Move it down to the schedule"
         ],
         "answer": 0,
         "why": "\"Call it a pretence and the reader will know what to do with it.\""
@@ -122,10 +122,10 @@ export const C2U5_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, why does the speaker accept a month of correspondence?",
         "options": [
-            "It will still be true a year from now.",
-            "The meeting notes already record the change.",
-            "The funder has asked for the correction.",
-            "The schedule can be rewritten before it goes out."
+            "It will still be true a year from now",
+            "The meeting notes already record the change",
+            "The funder has asked for the correction",
+            "The schedule can be rewritten before it goes out"
         ],
         "answer": 0,
         "why": "\"It will cost a month, and it will still be true in a year.\""

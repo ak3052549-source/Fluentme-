@@ -138,10 +138,10 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how old are the two children?",
         "options": [
-            "Nine and four.",
-            "Six and four.",
-            "Nine and two.",
-            "Eleven and four."
+            "Nine and four",
+            "Six and four",
+            "Nine and two",
+            "Eleven and four"
         ],        "answer": 0,
         "why": "\"The boy is nine and the girl is four.\"",
         "listenIndex": 1
@@ -151,10 +151,10 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how many children are under five?",
         "options": [
-            "Four.",
-            "Two.",
-            "Three.",
-            "Five."
+            "Four",
+            "Two",
+            "Three",
+            "Five"
         ],        "answer": 0,
         "why": "\"Four of them are children under five, two are homeless tonight for the first time.\" Two is how many are homeless for the first time.",
         "listenIndex": 2
@@ -164,10 +164,10 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "In Listening 3, why does the woman refuse to break the cupboard open?",
         "options": [
-            "The blankets are not in it any more, she says.",
-            "The key is with her, in the pocket of her coat.",
-            "It takes an hour and it keeps the cupboard.",
-            "The caretaker is coming at seven with the key."
+            "The blankets are not in it any more, she says",
+            "The key is with her, in the pocket of her coat",
+            "It takes an hour and it keeps the cupboard",
+            "The caretaker is coming at seven with the key"
         ],
         "answer": 2,
         "why": "\"It takes an hour and it keeps the cupboard.\"",

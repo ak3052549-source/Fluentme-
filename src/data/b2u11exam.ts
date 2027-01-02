@@ -139,10 +139,10 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the second pallet cost?",
         "options": [
-            "Three thousand.",
-            "Four thousand.",
-            "Seven thousand two hundred.",
-            "Three thousand two hundred."
+            "Three thousand",
+            "Four thousand",
+            "Seven thousand two hundred",
+            "Three thousand two hundred"
         ],
         "answer": 3,
         "why": "\"One pallet is four thousand, two are seven thousand two hundred.\" then \"So the second pallet costs three thousand two hundred.\"",
@@ -152,10 +152,10 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does she propose if they cancel in May?",
         "options": [
-            "They pay the full order and the penalty as well.",
-            "They pay nothing at all until the goods arrive.",
-            "They pay a higher deposit and a longer warranty.",
-            "They cover the pallets' cost, not the whole order."
+            "They pay the full order and the penalty as well",
+            "They pay nothing at all until the goods arrive",
+            "They pay a higher deposit and a longer warranty",
+            "They cover the pallets' cost, not the whole order"
         ],
         "answer": 3,
         "why": "\"Then write a cancellation term: we pay the expense of the pallets, not the full order.\"",
@@ -166,10 +166,10 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what did they give up to keep the date?",
         "options": [
-            "The fifteen-day payment date.",
-            "The one-year warranty on parts.",
-            "A penalty of one per cent a week.",
-            "The ten per cent deposit."
+            "The fifteen-day payment date",
+            "The one-year warranty on parts",
+            "A penalty of one per cent a week",
+            "The ten per cent deposit"
         ],
         "answer": 2,
         "why": "\"The penalty. It stays at one per cent a week.\"",

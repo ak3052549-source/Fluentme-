@@ -138,10 +138,10 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how many people came to the meeting?",
         "options": [
-            "Forty.",
-            "Nine.",
-            "Four hundred.",
-            "Two hundred."
+            "Forty",
+            "Nine",
+            "Four hundred",
+            "Two hundred"
         ],
         "answer": 1,
         "why": "\"Four hundred households, and nine of them turned up.\"",
@@ -152,11 +152,11 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what happens to a spoiled paper?",
         "options": [
-            "It is thrown away.",
-            "It goes into the second box.",
-            "It is checked by the printer."
+            "It is thrown away",
+            "It goes into the second box",
+            "It is checked by the printer"
         ,
-            "It is counted."],
+            "It is counted"],
         "answer": 3,
         "why": "\"It counts as a spoiled paper, and a spoiled paper is counted.\"",
         "listenIndex": 2
@@ -166,10 +166,10 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what was the playground built with?",
         "options": [
-            "The library money.",
-            "The council's reserve.",
-            "The pool's budget.",
-            "A private donation."
+            "The library money",
+            "The council's reserve",
+            "The pool's budget",
+            "A private donation"
         ],        "answer": 0,
         "why": "\"The playground was built with the library money.\"",
         "listenIndex": 3

@@ -160,10 +160,10 @@ export const B1U3_EXAM = [
         "covers": "D75, line 2 (I quit my old job)",
         "prompt": "In Listening 1, what did the speaker do about the old job?",
         "options": [
-            "Left it because the hours were long.",
-            "Kept it and worked longer hours.",
-            "Lost it when the company closed.",
-            "Moved to a bigger company."
+            "Left it because the hours were long",
+            "Kept it and worked longer hours",
+            "Lost it when the company closed",
+            "Moved to a bigger company"
         ],
         "answer": 0,
         "why": "\"I quit my old job. The hours were too long.\" Nothing in the text says the company closed or that the speaker stayed."
@@ -175,10 +175,10 @@ export const B1U3_EXAM = [
         "covers": "D76, line 8 (I keep advertising online)",
         "prompt": "In Listening 2, how long has the employee worked there?",
         "options": [
-            "Two years.",
-            "Three years.",
-            "One year.",
-            "Ten years."
+            "Two years",
+            "Three years",
+            "One year",
+            "Ten years"
         ],
         "answer": 0,
         "why": "\"One employee. She has worked here for two years.\" Three years is when he opened the shop."
@@ -190,10 +190,10 @@ export const B1U3_EXAM = [
         "covers": "D77, line 6 (I disliked working nights)",
         "prompt": "In Listening 3, why did the applicant leave the old paper?",
         "options": [
-            "The pay was low.",
-            "The paper closed.",
-            "Because of the night work.",
-            "Because the office moved."
+            "The pay was low",
+            "The paper closed",
+            "Because of the night work",
+            "Because the office moved"
         ],
         "answer": 2,
         "why": "\"I disliked working nights, so I quit.\" Pay is not given as the reason, and nothing in the text says the paper closed or that the office moved."

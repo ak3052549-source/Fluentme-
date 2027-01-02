@@ -138,10 +138,10 @@ export const B2U27_EXAM = [
         "en": true,
         "prompt": "In Listening 1, when does the director say notes are harder to take?",
         "options": [
-            "At nine, before the break.",
-            "At eleven at night.",
-            "In the morning, after sleep.",
-            "On Thursday, before the show."
+            "At nine, before the break",
+            "At eleven at night",
+            "In the morning, after sleep",
+            "On Thursday, before the show"
         ],        "answer": 1,
         "why": "\"Notes are harder at eleven than at nine.\"",
         "listenIndex": 1
@@ -151,10 +151,10 @@ export const B2U27_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how many light cues are there in the second act?",
         "options": [
-            "Seven.",
-            "Four.",
-            "Eleven.",
-            "Two."
+            "Seven",
+            "Four",
+            "Eleven",
+            "Two"
         ],        "answer": 2,
         "why": "\"Eleven, and four of them are in the dark.\" Four is how many of them are in the dark, not the total.",
         "listenIndex": 2
@@ -164,10 +164,10 @@ export const B2U27_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how long does the fright show for?",
         "options": [
-            "Three seconds.",
-            "Ten seconds.",
-            "Five minutes.",
-            "A whole scene."
+            "Three seconds",
+            "Ten seconds",
+            "Five minutes",
+            "A whole scene"
         ],        "answer": 0,
         "why": "\"The fright shows for three seconds. Then the scene takes over.\"",
         "listenIndex": 3

@@ -138,10 +138,10 @@ export const B2U12_EXAM = [
         "en": true,
         "prompt": "In Listening 1, by how much did the electricity bill go up?",
         "options": [
-            "Forty pounds.",
-            "Four hundred pounds.",
-            "Three hundred pounds.",
-            "Four thousand two hundred."
+            "Forty pounds",
+            "Four hundred pounds",
+            "Three hundred pounds",
+            "Four thousand two hundred"
         ],
         "answer": 0,
         "why": "\"The increase was forty pounds, and the water came with it.\" Three hundred is the taxi, and four thousand two hundred is what is left.",
@@ -152,10 +152,10 @@ export const B2U12_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the man owe six hundred on the card?",
         "options": [
-            "Two charges came after he paid the amount he saw.",
-            "He forgot to pay the card at all this month.",
-            "The bank charged him twice for the washing machine loan.",
-            "He used the card abroad and the rate changed."
+            "Two charges came after he paid the amount he saw",
+            "He forgot to pay the card at all this month",
+            "The bank charged him twice for the washing machine loan",
+            "He used the card abroad and the rate changed"
         ],
         "answer": 0,
         "why": "\"You paid the amount you saw, and two charges came after it.\"",
@@ -166,10 +166,10 @@ export const B2U12_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how long does the fund stay closed?",
         "options": [
-            "Two months.",
-            "One year.",
-            "One month.",
-            "Five years."
+            "Two months",
+            "One year",
+            "One month",
+            "Five years"
         ],
         "answer": 1,
         "why": "\"Five hundred a month, and the fund stays closed for the first year.\" Two months is when she says she would stop, and one month is the receipts.",

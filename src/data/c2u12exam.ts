@@ -117,10 +117,10 @@ export const C2U12_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the councillor say the edict is?",
         "options": [
-            "A rule for the council's own streets.",
-            "An order announced with no one asked.",
-            "A ruling pronounced in court.",
-            "A vote taken twice."
+            "A rule for the council's own streets",
+            "An order announced with no one asked",
+            "A ruling pronounced in court",
+            "A vote taken twice"
         ],
         "answer": 1,
         "why": "\"An edict is announced and nobody is asked. A decree is pronounced by a court.\""
@@ -130,10 +130,10 @@ export const C2U12_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, who sent the order on Monday?",
         "options": [
-            "The embassy.",
-            "The parish office.",
-            "The contractor.",
-            "The secretariat."
+            "The embassy",
+            "The parish office",
+            "The contractor",
+            "The secretariat"
         ],
         "answer": 3,
         "why": "\"The secretariat sent the order on Monday and nobody has run it by legal.\""
@@ -143,10 +143,10 @@ export const C2U12_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what shaped the closure?",
         "options": [
-            "The safety report.",
-            "The press.",
-            "The budget.",
-            "The therapy service."
+            "The safety report",
+            "The press",
+            "The budget",
+            "The therapy service"
         ],
         "answer": 2,
         "why": "\"The closure was shaped by the budget, not by anybody's preference.\""

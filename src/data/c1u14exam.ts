@@ -131,10 +131,10 @@ export const C1U14_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what sits above the median?",
         "options": [
-            "The sample size.",
-            "The fourth region.",
-            "The average.",
-            "The second column."
+            "The sample size",
+            "The fourth region",
+            "The average",
+            "The second column"
         ],
         "answer": 2,
         "listenIndex": 1,
@@ -144,10 +144,10 @@ export const C1U14_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how many years of surveillance data are kept?",
         "options": [
-            "Ten.",
-            "Five.",
-            "Twenty.",
-            "Two."
+            "Ten",
+            "Five",
+            "Twenty",
+            "Two"
         ],        "answer": 0,
         "listenIndex": 2,
         "why": "\"We keep ten years of surveillance data and publish none of it.\""
@@ -156,10 +156,10 @@ export const C1U14_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the demonstration actually cover?",
         "options": [
-            "One month, though shown as a year.",
-            "A full twelve months of figures.",
-            "Two quarters of the year.",
-            "A single week in the spring."
+            "One month, though shown as a year",
+            "A full twelve months of figures",
+            "Two quarters of the year",
+            "A single week in the spring"
         ],
         "answer": 0,
         "listenIndex": 3,

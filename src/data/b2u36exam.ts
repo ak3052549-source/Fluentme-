@@ -138,10 +138,10 @@ export const B2U36_EXAM = [
         "en": true,
         "prompt": "In Listening 1, for how long does the door at the bottom protect the stairs?",
         "options": [
-            "An hour.",
-            "Ten minutes.",
-            "Twenty minutes.",
-            "Four minutes."
+            "An hour",
+            "Ten minutes",
+            "Twenty minutes",
+            "Four minutes"
         ],        "answer": 2,
         "why": "\"the door at the bottom protects the stairs for twenty minutes.\"",
         "listenIndex": 1
@@ -151,10 +151,10 @@ export const B2U36_EXAM = [
         "en": true,
         "prompt": "In Listening 2, which floor does the ladder reach?",
         "options": [
-            "The third.",
-            "The second.",
-            "The first.",
-            "The top floor."
+            "The third",
+            "The second",
+            "The first",
+            "The top floor"
         ],
         "answer": 1,
         "why": "\"The ladder reaches the second floor, and the third is reached by the stairs.\"",
@@ -165,10 +165,10 @@ export const B2U36_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, how long did the operator keep the line open?",
         "options": [
-            "Under a quarter of an hour.",
-            "A couple of minutes, no more.",
-            "Half an hour, or slightly longer.",
-            "Nobody kept it open at all."
+            "Under a quarter of an hour",
+            "A couple of minutes, no more",
+            "Half an hour, or slightly longer",
+            "Nobody kept it open at all"
         ],
         "answer": 0,
         "listenIndex": 3,

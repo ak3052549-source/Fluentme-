@@ -131,10 +131,10 @@ export const C2U4_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the landlord want before the work starts?",
         "options": [
-            "The rent.",
-            "The deposit.",
-            "A signature.",
-            "A receipt."
+            "The rent",
+            "The deposit",
+            "A signature",
+            "A receipt"
         ],
         "answer": 1,
         "why": "The landlord wants the deposit before the work starts, which is not what was agreed.",
@@ -144,11 +144,11 @@ export const C2U4_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the agreement say about ending it?",
         "options": [
-            "No notice at all.",
-            "A year's notice.",
-            "Only the builder may end it."
+            "No notice at all",
+            "A year's notice",
+            "Only the builder may end it"
         ,
-            "Thirty days' notice."],
+            "Thirty days' notice"],
         "answer": 3,
         "why": "The termination clause gives either side thirty days and needs no reason.",
         "listenIndex": 2
@@ -157,10 +157,10 @@ export const C2U4_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the subscriber ask for in the letter?",
         "options": [
-            "A new router.",
-            "A discount.",
-            "The call record.",
-            "A written apology."
+            "A new router",
+            "A discount",
+            "The call record",
+            "A written apology"
         ],
         "answer": 2,
         "why": "The subscriber asks for the call record in the same letter, with no strings attached.",

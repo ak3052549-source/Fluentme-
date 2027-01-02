@@ -138,10 +138,10 @@ export const B2U28_EXAM = [
         "en": true,
         "prompt": "In Listening 1, when was the piece repaired?",
         "options": [
-            "In 1750, by the first hand.",
-            "In the eighteenth century.",
-            "In 1950, by the third hand.",
-            "It has never been repaired."
+            "In 1750, by the first hand",
+            "In the eighteenth century",
+            "In 1950, by the third hand",
+            "It has never been repaired"
         ],
         "answer": 2,
         "why": "\"Three hands. The third one repaired it in 1950 and signed nothing.\"",
@@ -152,11 +152,11 @@ export const B2U28_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why is the frame not to be polished?",
         "options": [
-            "The polish is too expensive for the museum's budget this year.",
-            "The board has forbidden any work until the audit is finished.",
-            "The wood is too new to take the polish without damage."
+            "The polish is too expensive for the museum's budget this year",
+            "The board has forbidden any work until the audit is finished",
+            "The wood is too new to take the polish without damage"
         ,
-            "A broken frame is a document, and a rebuilt one is furniture."],
+            "A broken frame is a document, and a rebuilt one is furniture"],
         "answer": 3,
         "why": "\"A broken frame from 1780 is a document, and a rebuilt one is furniture.\"",
         "listenIndex": 2
@@ -166,10 +166,10 @@ export const B2U28_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the woman want the museum to do?",
         "options": [
-            "Open the archive on Wednesdays for the school.",
-            "Give her the photograph of the panel.",
-            "Bring back the panel with the two names.",
-            "Rewrite the guide for the new wing."
+            "Open the archive on Wednesdays for the school",
+            "Give her the photograph of the panel",
+            "Bring back the panel with the two names",
+            "Rewrite the guide for the new wing"
         ],
         "answer": 2,
         "why": "\"I want the two names back on the wall\" and she asks them to bring back the panel.",

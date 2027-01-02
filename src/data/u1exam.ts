@@ -158,10 +158,10 @@ export const U1_EXAM = [
         "covers": "D16, last line (the bakery at the corner, opens at six)",
         "prompt": "In Listening 2, what is the new neighbour told about buying bread?",
         "options": [
-            "The supermarket, which closes at six.",
-            "The bakery at the corner, which opens at six.",
-            "There is nowhere to buy bread nearby.",
-            "He can buy bread from Samir in the morning."
+            "The supermarket, which closes at six",
+            "The bakery at the corner, which opens at six",
+            "There is nowhere to buy bread nearby",
+            "He can buy bread from Samir in the morning"
         ],
         "answer": 1,
         "why": "\"The bakery at the corner, it opens at six.\""
@@ -173,10 +173,10 @@ export const U1_EXAM = [
         "covers": "D43, lines 3-10 (sign for the parcel, it is paid)",
         "prompt": "In Listening 5, what does the man at the door ask the neighbour to do?",
         "options": [
-            "Pay for the parcel.",
-            "Carry the parcel upstairs.",
-            "Sign for the parcel.",
-            "Open the parcel for him."
+            "Pay for the parcel",
+            "Carry the parcel upstairs",
+            "Sign for the parcel",
+            "Open the parcel for him"
         ],
         "answer": 2,
         "why": "\"Can you sign here?\" and then \"No, it's paid\" - so nothing to pay, and the parcel is light, so nothing to carry."

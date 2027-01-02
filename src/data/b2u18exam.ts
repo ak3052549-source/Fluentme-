@@ -138,10 +138,10 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what is the usual reason the water does not drain?",
         "options": [
-            "A jam in the filter.",
-            "A belt that has worn smooth.",
-            "A plug that worked loose.",
-            "A seal the owner damaged."
+            "A jam in the filter",
+            "A belt that has worn smooth",
+            "A plug that worked loose",
+            "A seal the owner damaged"
         ],
         "answer": 0,
         "why": "\"the water is not draining, and a jam in the filter is the usual reason.\" The belt stops the drum, the plug was the kettle, and the seal is what a guarantee covers.",
@@ -153,11 +153,11 @@ export const B2U18_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the engineer say about the screen that freezes?",
         "options": [
-            "It is the belt, and it stops the drum.",
-            "It is the filter, and it is the cheapest fault to end.",
-            "It is the bulb, and it is a two-minute job."
+            "It is the belt, and it stops the drum",
+            "It is the filter, and it is the cheapest fault to end",
+            "It is the bulb, and it is a two-minute job"
         ,
-            "It is the board, and the same visit covers it."],
+            "It is the board, and the same visit covers it"],
         "answer": 3,
         "why": "\"A screen that freezes is a board, not a belt\" and \"A second fault under the same guarantee, and the same visit covers it\"."
     },
@@ -166,10 +166,10 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the speaker say the second letter should contain?",
         "options": [
-            "A formal complaint to the engineer.",
-            "An apology for the first letter.",
-            "A request for a new machine.",
-            "The dates, not the feelings."
+            "A formal complaint to the engineer",
+            "An apology for the first letter",
+            "A request for a new machine",
+            "The dates, not the feelings"
         ],
         "answer": 3,
         "why": "\"Write the dates, not the feelings. Four calls, four dates, one appointment that did not happen.\"",

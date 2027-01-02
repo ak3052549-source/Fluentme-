@@ -95,10 +95,10 @@ export const C1U31_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how long is the theoretical part?",
         "options": [
-            "Three pages in all.",
-            "A single short paragraph.",
-            "Ten pages, with figures.",
-            "It is not written down."
+            "Three pages in all",
+            "A single short paragraph",
+            "Ten pages, with figures",
+            "It is not written down"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -108,10 +108,10 @@ export const C1U31_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how many samples did not arrive?",
         "options": [
-            "A pair of them went missing.",
-            "None; the batch was complete.",
-            "Half the batch was lost.",
-            "Three, according to the notes."
+            "A pair of them went missing",
+            "None; the batch was complete",
+            "Half the batch was lost",
+            "Three, according to the notes"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -121,10 +121,10 @@ export const C1U31_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what would make the finding believable?",
         "options": [
-            "A longer introduction and a second author.",
-            "A different journal and a shorter abstract.",
-            "A second site and a number that repeats.",
-            "A second author and a corrected appendix."
+            "A longer introduction and a second author",
+            "A different journal and a shorter abstract",
+            "A second site and a number that repeats",
+            "A second author and a corrected appendix"
         ],
         "answer": 2,
         "listenIndex": 3,

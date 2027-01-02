@@ -138,10 +138,10 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "In Listening 1, when is the next train?",
         "options": [
-            "At eleven.",
-            "At nine.",
-            "At half past ten.",
-            "There is no next train today."
+            "At eleven",
+            "At nine",
+            "At half past ten",
+            "There is no next train today"
         ],
         "answer": 0,
         "why": "\"The connection is gone and the next one is at eleven.\"",
@@ -152,10 +152,10 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how much time does the diversion add?",
         "options": [
-            "Ten minutes, and one photograph.",
-            "Two hours, at the bridge.",
-            "Forty minutes, and into rush hour.",
-            "Nothing; the road is open."
+            "Ten minutes, and one photograph",
+            "Two hours, at the bridge",
+            "Forty minutes, and into rush hour",
+            "Nothing; the road is open"
         ],
         "answer": 2,
         "why": "\"Then the diversion adds how long?\" ... \"Forty minutes, and it runs into rush hour.\"",
@@ -166,10 +166,10 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does stormy mean for the crossing?",
         "options": [
-            "The crossing is cancelled.",
-            "Two hours instead of one.",
-            "One hour instead of two.",
-            "Three hours, with a delay at the port."
+            "The crossing is cancelled",
+            "Two hours instead of one",
+            "One hour instead of two",
+            "Three hours, with a delay at the port"
         ],
         "answer": 1,
         "why": "\"What does stormy mean here?\" ... \"It means two hours instead of one.\"",

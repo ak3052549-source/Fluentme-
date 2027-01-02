@@ -138,10 +138,10 @@ export const B2U20_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how long is the clip the media desk sent?",
         "options": [
-            "Eleven seconds.",
-            "Two hours.",
-            "Two minutes.",
-            "Forty seconds."
+            "Eleven seconds",
+            "Two hours",
+            "Two minutes",
+            "Forty seconds"
         ],        "answer": 0,
         "why": "\"The clip is eleven seconds of a two-hour morning, and it was on every broadcast by nine.\"",
         "listenIndex": 1
@@ -151,11 +151,11 @@ export const B2U20_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how does the woman who checked the footage know it is not from here?",
         "options": [
-            "The account has no name on it and was created only this week.",
-            "The caption under the video says it was filmed in another city.",
-            "A witness recognised the street and the shop behind the crowd."
+            "The account has no name on it and was created only this week",
+            "The caption under the video says it was filmed in another city",
+            "A witness recognised the street and the shop behind the crowd"
         ,
-            "The shadows are two hours out and the ground is dry after rain."],
+            "The shadows are two hours out and the ground is dry after rain"],
         "answer": 3,
         "why": "\"The shadow is wrong by two hours, which means another city.\" and \"It rained here that day. In the clip the ground is dry.\"",
         "listenIndex": 2
@@ -165,10 +165,10 @@ export const B2U20_EXAM = [
         "en": true,
         "prompt": "In Listening 3, why does the woman say \"officially\" is not a correction?",
         "options": [
-            "The ministry never used the word in any statement it made that day.",
-            "The paper never printed the figure at all, in the first edition or later.",
-            "It passed on a figure without checking it, and left the error standing.",
-            "The correction was written too late to print in the same edition."
+            "The ministry never used the word in any statement it made that day",
+            "The paper never printed the figure at all, in the first edition or later",
+            "It passed on a figure without checking it, and left the error standing",
+            "The correction was written too late to print in the same edition"
         ],
         "answer": 2,
         "why": "\"We ran it with the word 'officially' in front of it.\" then \"'Officially' is not a correction.\"",

@@ -134,10 +134,10 @@ export const C1U20_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, who ends up carrying the cost?",
         "options": [
-            "The taxpayer, and no bill in writing.",
-            "The two outer districts, in the end.",
-            "The drug budget on its own.",
-            "The staff who run the ward."
+            "The taxpayer, and no bill in writing",
+            "The two outer districts, in the end",
+            "The drug budget on its own",
+            "The staff who run the ward"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -147,10 +147,10 @@ export const C1U20_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what did fundraising fail to cover?",
         "options": [
-            "Staff pay, which it cannot cover.",
-            "The newer building, entirely.",
-            "The printed handouts and the posters.",
-            "The screening schedule, in full."
+            "Staff pay, which it cannot cover",
+            "The newer building, entirely",
+            "The printed handouts and the posters",
+            "The screening schedule, in full"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -160,10 +160,10 @@ export const C1U20_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the page say would stop the money?",
         "options": [
-            "Another surge of cases.",
-            "A number that does not fall.",
-            "A change at the front desk.",
-            "A shorter waiting list."
+            "Another surge of cases",
+            "A number that does not fall",
+            "A change at the front desk",
+            "A shorter waiting list"
         ],
         "answer": 0,
         "listenIndex": 3,

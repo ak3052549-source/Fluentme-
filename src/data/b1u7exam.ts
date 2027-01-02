@@ -129,7 +129,7 @@ export const B1U7_EXAM = [
         "listenIndex": 1,
         "covers": "D87, line 6 (small parts are picked up)",
         "prompt": "In Listening 1, what does the robot do?",
-        "options": ["It cuts the metal.", "It picks up small parts.", "It drives the machines.", "It checks the boxes."],
+        "options": ["It cuts the metal", "It picks up small parts", "It drives the machines", "It checks the boxes"],
         "answer": 1,
         "why": "\"Small parts are picked up and put into boxes.\" The cutting and the driving are not in the text, and the boxes are what the parts go into rather than what the robot inspects."
     },
@@ -139,7 +139,7 @@ export const B1U7_EXAM = [
         "listenIndex": 2,
         "covers": "D88, line 3 (made in Italy)",
         "prompt": "In Listening 2, where was the coffee machine made?",
-        "options": ["In Italy.", "In Germany.", "In Spain.", "In France."],
+        "options": ["In Italy", "In Germany", "In Spain", "In France"],
         "answer": 0,
         "why": "\"It was made in Italy, and it was half price.\" No other country is named in the text."
     },
@@ -149,7 +149,7 @@ export const B1U7_EXAM = [
         "listenIndex": 3,
         "covers": "D89, line 3 (the keyboard doesn't work)",
         "prompt": "In Listening 3, when are the tables cleaned?",
-        "options": ["At four.", "At five.", "At six.", "At noon."],
+        "options": ["At four", "At five", "At six", "At noon"],
         "answer": 0,
         "why": "\"The tables are cleaned at four, and the tools are put back in the boxes.\""
     }

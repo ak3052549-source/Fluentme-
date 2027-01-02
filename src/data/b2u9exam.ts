@@ -140,10 +140,10 @@ export const B2U9_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, who does the rule about the codes come from?",
         "options": [
-            "The administration.",
-            "The previous holder of the post.",
-            "The manager at the depot.",
-            "Nobody; it is only a habit."
+            "The administration",
+            "The previous holder of the post",
+            "The manager at the depot",
+            "Nobody; it is only a habit"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -153,10 +153,10 @@ export const B2U9_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does he decide to say instead of that sentence?",
         "options": [
-            "That the rota changes from Monday with the title.",
-            "That the deputy will hold the rota while he is on leave.",
-            "That the trainees will shadow the rota for two weeks.",
-            "That he will not change the rota without asking first."
+            "That the rota changes from Monday with the title",
+            "That the deputy will hold the rota while he is on leave",
+            "That the trainees will shadow the rota for two weeks",
+            "That he will not change the rota without asking first"
         ],
         "answer": 3,
         "why": "\"I will not change the rota without asking each of you first.\"",
@@ -167,10 +167,10 @@ export const B2U9_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, when does the replacement take over?",
         "options": [
-            "On the first.",
-            "A week ahead of the changeover.",
-            "At the end of the quarter.",
-            "Nobody has been named."
+            "On the first",
+            "A week ahead of the changeover",
+            "At the end of the quarter",
+            "Nobody has been named"
         ],
         "answer": 0,
         "listenIndex": 3,

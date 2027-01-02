@@ -139,10 +139,10 @@ export const C1U13_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how many examples are in section five?",
         "options": [
-            "Six.",
-            "Four.",
-            "Two.",
-            "Ten."
+            "Six",
+            "Four",
+            "Two",
+            "Ten"
         ],        "answer": 0,
         "listenIndex": 1,
         "why": "\"Section five has six examples, and their number overwhelms the point.\"",
@@ -152,10 +152,10 @@ export const C1U13_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the editor call the wrong trade?",
         "options": [
-            "Dropping the parallel case for the anecdote.",
-            "Cutting the table and keeping the figure.",
-            "Naming the source and cutting the line.",
-            "Shortening the opening and keeping the list."
+            "Dropping the parallel case for the anecdote",
+            "Cutting the table and keeping the figure",
+            "Naming the source and cutting the line",
+            "Shortening the opening and keeping the list"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -166,10 +166,10 @@ export const C1U13_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the second quotation do to the claim?",
         "options": [
-            "It undoes it.",
-            "It repeats it.",
-            "It dates it.",
-            "It shortens it."
+            "It undoes it",
+            "It repeats it",
+            "It dates it",
+            "It shortens it"
         ],
         "answer": 0,
         "listenIndex": 3,

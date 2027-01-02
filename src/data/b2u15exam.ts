@@ -138,10 +138,10 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the standard require of the lid?",
         "options": [
-            "It must be sealed with glue before the test.",
-            "It has to stay closed when the box is full.",
-            "It must open with one hand from the side.",
-            "It must pass a drop test on the corner."
+            "It must be sealed with glue before the test",
+            "It has to stay closed when the box is full",
+            "It must open with one hand from the side",
+            "It must pass a drop test on the corner"
         ],
         "answer": 1,
         "why": "\"The standard says the lid must hold with the box full.\"",
@@ -152,10 +152,10 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the steel gear cost, and how long does it last?",
         "options": [
-            "It doubles the cost and lasts four times longer.",
-            "It costs the same and lasts longer.",
-            "It costs four times and lasts twice as long.",
-            "It costs less and lasts a season."
+            "It doubles the cost and lasts four times longer",
+            "It costs the same and lasts longer",
+            "It costs four times and lasts twice as long",
+            "It costs less and lasts a season"
         ],
         "answer": 0,
         "why": "\"Steel costs twice and holds four times. That is in the trial notes.\"",
@@ -166,10 +166,10 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how long does the mould take?",
         "options": [
-            "A week.",
-            "A month.",
-            "Two days.",
-            "A year."
+            "A week",
+            "A month",
+            "Two days",
+            "A year"
         ],
         "answer": 0,
         "why": "\"The mould takes a week and costs what the first order pays.\"",

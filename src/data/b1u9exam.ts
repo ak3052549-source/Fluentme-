@@ -164,10 +164,10 @@ export const B1U9_EXAM = [
         "covers": "D93, line 11 (he declared that we would close at seven from Sunday)",
         "prompt": "In Listening 1, what did the manager declare?",
         "options": [
-            "That closing time would move to seven from Sunday.",
-            "That the building had been sold to a new owner.",
-            "That the last part of the series was the best.",
-            "That the story in the episode was very thin."
+            "That closing time would move to seven from Sunday",
+            "That the building had been sold to a new owner",
+            "That the last part of the series was the best",
+            "That the story in the episode was very thin"
         ],
         "answer": 0,
         "why": "\"He declared that we would close at seven from Sunday.\" The building being sold is what the podcast said, not the manager, and the series and its story belong to the other two conversations."
@@ -179,10 +179,10 @@ export const B1U9_EXAM = [
         "covers": "D94, line 4 (he declared that the damp came from our side)",
         "prompt": "In Listening 2, where did the neighbour say the damp came from?",
         "options": [
-            "From the roof above the flat.",
-            "From the speaker's side of the wall.",
-            "From the street outside the building.",
-            "From the neighbour's own side of the wall."
+            "From the roof above the flat",
+            "From the speaker's side of the wall",
+            "From the street outside the building",
+            "From the neighbour's own side of the wall"
         ],
         "answer": 1,
         "why": "He said the damp came from our side, and the speaker then agrees it is their side. His own side is the opposite of what he said, and the roof and the street are not mentioned."
@@ -194,10 +194,10 @@ export const B1U9_EXAM = [
         "covers": "D95, line 7 (two samples, one upstream and one downstream)",
         "prompt": "In Listening 3, how did they show the factory was the cause?",
         "options": [
-            "With a photograph of the factory.",
-            "With the owner's written statement.",
-            "With two samples taken from the river.",
-            "With the rainfall figures for June."
+            "With a photograph of the factory",
+            "With the owner's written statement",
+            "With two samples taken from the river",
+            "With the rainfall figures for June"
         ],
         "answer": 2,
         "why": "Two samples, one upstream and one downstream, were the proof. The owner refused to speak, so there is no statement, and neither a photograph nor rainfall is mentioned."

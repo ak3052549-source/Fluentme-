@@ -95,10 +95,10 @@ export const C1U22_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, when did the legislation for two targets arrive?",
         "options": [
-            "Two years afterwards, not before.",
-            "The same month, promptly.",
-            "Four years afterwards, at last.",
-            "It never arrived at all."
+            "Two years afterwards, not before",
+            "The same month, promptly",
+            "Four years afterwards, at last",
+            "It never arrived at all"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -108,10 +108,10 @@ export const C1U22_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the methodology get?",
         "options": [
-            "A brief note at the bottom.",
-            "A whole page of detail.",
-            "Nothing at all.",
-            "A named author."
+            "A brief note at the bottom",
+            "A whole page of detail",
+            "Nothing at all",
+            "A named author"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -121,10 +121,10 @@ export const C1U22_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, where did the stimulus stop?",
         "options": [
-            "At the workshops.",
-            "At the ministry.",
-            "At the treasury.",
-            "At the branch."
+            "At the workshops",
+            "At the ministry",
+            "At the treasury",
+            "At the branch"
         ],
         "answer": 3,
         "listenIndex": 3,

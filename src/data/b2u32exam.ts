@@ -138,10 +138,10 @@ export const B2U32_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what did the group actually hear about the job?",
         "options": [
-            "That she had got the job.",
-            "That she had an interview.",
-            "That she had told her mother.",
-            "That she wanted space."
+            "That she had got the job",
+            "That she had an interview",
+            "That she had told her mother",
+            "That she wanted space"
         ],
         "answer": 1,
         "why": "\"I told them you had an interview. Not that you got it.\"",
@@ -152,10 +152,10 @@ export const B2U32_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how many attempts did the apology take?",
         "options": [
-            "Four.",
-            "Two.",
-            "Three.",
-            "One."
+            "Four",
+            "Two",
+            "Three",
+            "One"
         ],        "answer": 2,
         "why": "\"Now it is sincere. It took you three attempts.\"",
         "listenIndex": 2
@@ -165,10 +165,10 @@ export const B2U32_EXAM = [
         "en": true,
         "prompt": "In Listening 3, when does she read the late messages?",
         "options": [
-            "At three.",
-            "At eleven.",
-            "In the morning.",
-            "At midnight."
+            "At three",
+            "At eleven",
+            "In the morning",
+            "At midnight"
         ],        "answer": 0,
         "why": "\"I read them at three, and then I am awake.\" Eleven is when they are sent.",
         "listenIndex": 3

@@ -138,10 +138,10 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "In Listening 1, when was the rota rearranged?",
         "options": [
-            "On Friday.",
-            "On Monday.",
-            "On Thursday.",
-            "On Sunday."
+            "On Friday",
+            "On Monday",
+            "On Thursday",
+            "On Sunday"
         ],
         "answer": 3,
         "why": "\"The sheet was rearranged on Sunday.\"",
@@ -152,10 +152,10 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how long before the work feels normal?",
         "options": [
-            "Four months.",
-            "Three weeks.",
-            "One week.",
-            "A month."
+            "Four months",
+            "Three weeks",
+            "One week",
+            "A month"
         ],        "answer": 0,
         "why": "\"Four months. Nobody tells you that in the first week.\" Three weeks is the hours, not the work.",
         "listenIndex": 2
@@ -165,10 +165,10 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what would she be doing instead of working on the floor?",
         "options": [
-            "Sitting in meetings.",
-            "Covering two full weeks.",
-            "Training the learner.",
-            "Writing the rota."
+            "Sitting in meetings",
+            "Covering two full weeks",
+            "Training the learner",
+            "Writing the rota"
         ],        "answer": 0,
         "why": "\"I would be sitting in meetings instead of on the floor.\" The two full weeks are what she already covers.",
         "listenIndex": 3

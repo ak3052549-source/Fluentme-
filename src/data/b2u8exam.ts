@@ -138,10 +138,10 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "In Listening 1, where does the book stall move to?",
         "options": [
-            "Outside the north door, where the queue is.",
-            "Into the front rows.",
-            "To the small table at the door.",
-            "Into the back room, next to the food."
+            "Outside the north door, where the queue is",
+            "Into the front rows",
+            "To the small table at the door",
+            "Into the back room, next to the food"
         ],
         "answer": 3,
         "why": "\"Move the stall to the back room, beside the refreshments.\"",
@@ -152,10 +152,10 @@ export const B2U8_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, where is the second copy of the register put?",
         "options": [
-            "At the north door.",
-            "On the front row of seats kept for the guests.",
-            "At the table where the speakers are sitting.",
-            "It is not moved anywhere in the room at all."
+            "At the north door",
+            "On the front row of seats kept for the guests",
+            "At the table where the speakers are sitting",
+            "It is not moved anywhere in the room at all"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -165,10 +165,10 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what goes into the note for next month?",
         "options": [
-            "The number of feedback forms that came back to the door.",
-            "The loose cable under the stage and the lighting problem.",
-            "The two volunteers who said they would help out again.",
-            "The amplifier that was left on the stage at the end."
+            "The number of feedback forms that came back to the door",
+            "The loose cable under the stage and the lighting problem",
+            "The two volunteers who said they would help out again",
+            "The amplifier that was left on the stage at the end"
         ],
         "answer": 1,
         "why": "\"Write it in the note for next month, with the lighting problem.\"",

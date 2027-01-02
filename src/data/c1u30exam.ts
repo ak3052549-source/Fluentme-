@@ -95,10 +95,10 @@ export const C1U30_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how many records does each transaction leave?",
         "options": [
-            "Two records, one for each side of it.",
-            "A single entry, with no copy kept.",
-            "Three, one for every party involved.",
-            "None at all, in this accounting."
+            "Two records, one for each side of it",
+            "A single entry, with no copy kept",
+            "Three, one for every party involved",
+            "None at all, in this accounting"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -108,10 +108,10 @@ export const C1U30_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what did the set-up cost?",
         "options": [
-            "Roughly twelve months of sales.",
-            "Two full years of profit.",
-            "A single month's takings.",
-            "Nothing; it was all donated."
+            "Roughly twelve months of sales",
+            "Two full years of profit",
+            "A single month's takings",
+            "Nothing; it was all donated"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -121,10 +121,10 @@ export const C1U30_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, who noticed the flavour change first?",
         "options": [
-            "The paying readers, in about a week.",
-            "The people who sold it to us, at once.",
-            "The staff behind the counter.",
-            "Nobody noticed at all."
+            "The paying readers, in about a week",
+            "The people who sold it to us, at once",
+            "The staff behind the counter",
+            "Nobody noticed at all"
         ],
         "answer": 0,
         "listenIndex": 3,

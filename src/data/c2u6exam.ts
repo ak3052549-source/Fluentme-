@@ -96,10 +96,10 @@ export const C2U6_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the manager want placed beside the average?",
         "options": [
-            "The survey.",
-            "The variance.",
-            "The ranking.",
-            "The listing."
+            "The survey",
+            "The variance",
+            "The ranking",
+            "The listing"
         ],
         "answer": 1,
         "why": "\"Flat averages hide a variance, and I want the variance beside it.\""
@@ -109,10 +109,10 @@ export const C2U6_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what was counted as a single month's gain?",
         "options": [
-            "A price change.",
-            "A new shop.",
-            "A supplier's invoice.",
-            "An incremental saving."
+            "A price change",
+            "A new shop",
+            "A supplier's invoice",
+            "An incremental saving"
         ],
         "answer": 3,
         "why": "\"The saving from the new till is incremental, and I counted it as one month's gain.\""
@@ -121,7 +121,7 @@ export const C2U6_EXAM = [
       "kind": "listen",
       "listenIndex": 3,
       "prompt": "In Listening 3, what do the parts come to?",
-      "options": ["Eleven thousand four hundred.", "Twelve thousand.", "Eight thousand.", "Eleven thousand two hundred."],
+      "options": ["Eleven thousand four hundred", "Twelve thousand", "Eight thousand", "Eleven thousand two hundred"],
       "answer": 0,
       "why": "\"They come to eleven thousand four hundred, and I rounded up.\""
     }

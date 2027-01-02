@@ -159,10 +159,10 @@ export const B1U5_EXAM = [
         "covers": "D81, line 7 (I want to teach)",
         "prompt": "In Listening 1, what does the speaker want to do?",
         "options": [
-            "Study medicine.",
-            "Teach.",
-            "Work in a library.",
-            "Study physics."
+            "Study medicine",
+            "Teach",
+            "Work in a library",
+            "Study physics"
         ],
         "answer": 1,
         "why": "\"I don't want medicine. I want to teach, so education is the course for me.\" Medicine is what the other speaker suggests and then hears refused, and physics is what a classmate chose."
@@ -174,10 +174,10 @@ export const B1U5_EXAM = [
         "covers": "D82, line 3 (the room was too hot)",
         "prompt": "In Listening 2, which subject does the speaker say is hardest?",
         "options": [
-            "Biology.",
-            "Chemistry.",
-            "History.",
-            "Geography."
+            "Biology",
+            "Chemistry",
+            "History",
+            "Geography"
         ],
         "answer": 0,
         "why": "\"Biology, for most people. The vocabulary alone is a language.\" Chemistry is what he takes next year, and the other two are what a classmate does."
@@ -189,10 +189,10 @@ export const B1U5_EXAM = [
         "covers": "D83, line 8 (the pupil who learns two languages)",
         "prompt": "In Listening 3, what did the speaker write the essay about?",
         "options": [
-            "A chemistry exam in the first term.",
-            "A library and its books.",
-            "A pupil with two languages.",
-            "A professor and her lectures."
+            "A chemistry exam in the first term",
+            "A library and its books",
+            "A pupil with two languages",
+            "A professor and her lectures"
         ],
         "answer": 2,
         "why": "\"I wrote about the pupil who learns two languages at once.\" The library is where the books came from, and the professor and the chemistry exam are not the essay's subject."

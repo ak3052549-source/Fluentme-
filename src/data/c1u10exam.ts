@@ -100,10 +100,10 @@ export const C1U10_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the speaker want sent to the clerk first?",
         "options": [
-            "A letter of appreciation.",
-            "A copy of the minutes.",
-            "The first draft of the reply.",
-            "A note on the tone of the meeting."
+            "A letter of appreciation",
+            "A copy of the minutes",
+            "The first draft of the reply",
+            "A note on the tone of the meeting"
         ],
         "answer": 0,
         "why": "\"I want to send the clerk a letter of appreciation before we publish anything.\"",
@@ -114,10 +114,10 @@ export const C1U10_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what would an outside observer have spotted?",
         "options": [
-            "The omission, as early as April.",
-            "The cost, once it was published.",
-            "Nothing; the review was clean.",
-            "The paperwork, in May."
+            "The omission, as early as April",
+            "The cost, once it was published",
+            "Nothing; the review was clean",
+            "The paperwork, in May"
         ],
         "answer": 0,
         "why": "\"An observer from outside would have spotted the gap back in April.\"",
@@ -128,10 +128,10 @@ export const C1U10_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the rule prohibit before June?",
         "options": [
-            "Paying twice.",
-            "Publishing the tables.",
-            "Correcting a figure.",
-            "Crediting the clerk."
+            "Paying twice",
+            "Publishing the tables",
+            "Correcting a figure",
+            "Crediting the clerk"
         ],        "answer": 0,
         "why": "\"The rule prohibits paying twice before June, and that is the whole constraint.\"",
         "listenIndex": 3

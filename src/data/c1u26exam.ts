@@ -95,10 +95,10 @@ export const C1U26_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how many readings does the speaker count in the end?",
         "options": [
-            "Three, and most of them are ours.",
-            "Two of the three, one for each side.",
-            "Four, one for every clause in turn.",
-            "None that anyone would accept."
+            "Three, and most of them are ours",
+            "Two of the three, one for each side",
+            "Four, one for every clause in turn",
+            "None that anyone would accept"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -108,10 +108,10 @@ export const C1U26_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how many days of rent does the strange result give?",
         "options": [
-            "Four, and nobody stays.",
-            "A full month of rent.",
-            "Two days, unpaid.",
-            "Nothing at all."
+            "Four, and nobody stays",
+            "A full month of rent",
+            "Two days, unpaid",
+            "Nothing at all"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -121,10 +121,10 @@ export const C1U26_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, who is left to turn the figures into dollars?",
         "options": [
-            "The last person to read it.",
-            "The accountant, alone and late.",
-            "The dealer who signed first.",
-            "Nobody, it is already done."],
+            "The last person to read it",
+            "The accountant, alone and late",
+            "The dealer who signed first",
+            "Nobody, it is already done"],
         "answer": 0,
         "listenIndex": 3,
         "why": "\"As a commodity, and the advice as a service; the conversion into dollars was left to whoever reads last.\""

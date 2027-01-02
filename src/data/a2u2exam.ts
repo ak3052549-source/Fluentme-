@@ -154,10 +154,10 @@ export const A2U2_EXAM = [
         "covers": "D48, line 5 (the fitting room is next to the mirror)",
         "prompt": "In Listening 1, what is on the shelf next to the belts?",
         "options": [
-            "The belts and the shirts.",
-            "The fitting room and the mirror.",
-            "The boots and the socks.",
-            "The cashier and the counter."
+            "The belts and the shirts",
+            "The fitting room and the mirror",
+            "The boots and the socks",
+            "The cashier and the counter"
         ],
         "answer": 2,
         "why": "\"On the shelf, next to the belts.\" The mirror is where the fitting room is, and the counter is where the cashier stands."
@@ -169,10 +169,10 @@ export const A2U2_EXAM = [
         "covers": "D49, line 4 (too tight around the shoulders)",
         "prompt": "In Listening 2, why does the customer ask for a larger size?",
         "options": [
-            "It is too short in the sleeves and across the back.",
-            "It is too tight around the shoulders.",
-            "The colour is not the one in the window.",
-            "The label with the size has been cut out."
+            "It is too short in the sleeves and across the back",
+            "It is too tight around the shoulders",
+            "The colour is not the one in the window",
+            "The label with the size has been cut out"
         ],
         "answer": 1,
         "why": "\"It's too tight around the shoulders. Do you have a larger size?\" - nothing is said about the sleeves or the colour, and the assistant reads the label and the tag to find the size."
@@ -184,10 +184,10 @@ export const A2U2_EXAM = [
         "covers": "D50, line 2 (do you have the receipt)",
         "prompt": "In Listening 3, what does the shop ask for before it takes the jacket back?",
         "options": [
-            "The receipt.",
-            "The warranty.",
-            "The label.",
-            "The bag."
+            "The receipt",
+            "The warranty",
+            "The label",
+            "The bag"
         ],
         "answer": 0,
         "why": "\"Do you have the receipt?\" and the customer answers \"Yes, here it is.\" The warranty is mentioned later, about the coats, and not as something to hand over."

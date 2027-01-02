@@ -95,10 +95,10 @@ export const C1U29_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, when does the defence say the addiction began?",
         "options": [
-            "Before the injury.",
-            "While he was in custody.",
-            "After the injury.",
-            "After the acid was tested."
+            "Before the injury",
+            "While he was in custody",
+            "After the injury",
+            "After the acid was tested"
         ],
         "answer": 2,
         "listenIndex": 1,
@@ -108,10 +108,10 @@ export const C1U29_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, when did a parliamentary committee ask to see the files?",
         "options": [
-            "Early in the spring parliamentary session.",
-            "At the very end of that same calendar year.",
-            "Shortly after the order had been signed.",
-            "Never; nobody ever asked to see them."
+            "Early in the spring parliamentary session",
+            "At the very end of that same calendar year",
+            "Shortly after the order had been signed",
+            "Never; nobody ever asked to see them"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -121,10 +121,10 @@ export const C1U29_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what happened to the judge who signed the order?",
         "options": [
-            "He stepped aside while it was examined.",
-            "He was promoted shortly afterwards.",
-            "He retired at the end of that year.",
-            "He was never named in public."
+            "He stepped aside while it was examined",
+            "He was promoted shortly afterwards",
+            "He retired at the end of that year",
+            "He was never named in public"
         ],
         "answer": 0,
         "listenIndex": 3,

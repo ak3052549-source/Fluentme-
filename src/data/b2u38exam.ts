@@ -138,10 +138,10 @@ export const B2U38_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how many cars do they take?",
         "options": [
-            "Two.",
-            "Three.",
-            "One.",
-            "Four."
+            "Two",
+            "Three",
+            "One",
+            "Four"
         ],
         "answer": 0,
         "why": "\"We carpool from the station, so there are two cars and not three.\"",
@@ -152,10 +152,10 @@ export const B2U38_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how many of them have no water?",
         "options": [
-            "Two.",
-            "Four.",
-            "Six.",
-            "All of them."
+            "Two",
+            "Four",
+            "Six",
+            "All of them"
         ],
         "answer": 2,
         "why": "\"Two people have water and six have none.\"",
@@ -166,10 +166,10 @@ export const B2U38_EXAM = [
         "en": true,
         "prompt": "In Listening 3, where did he slip?",
         "options": [
-            "At the fence by the cliff.",
-            "Where the plank was wet.",
-            "On the stepping stones.",
-            "At the gate."
+            "At the fence by the cliff",
+            "Where the plank was wet",
+            "On the stepping stones",
+            "At the gate"
         ],
         "answer": 1,
         "why": "\"He slipped where the plank was wet, and the flask went over the rail.\"",

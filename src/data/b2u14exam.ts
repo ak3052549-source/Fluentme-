@@ -140,10 +140,10 @@ export const B2U14_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how long will he store the pallet?",
         "options": [
-            "Two months.",
-            "One month.",
-            "Six months.",
-            "A year."
+            "Two months",
+            "One month",
+            "Six months",
+            "A year"
         ],
         "answer": 0,
         "why": "\"Then the price is today's, and the storage is mine for two months.\"",
@@ -154,11 +154,11 @@ export const B2U14_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the shop owner say is the real problem with the stock?",
         "options": [
-            "The quantity on the shelf.",
-            "The distributor's delivery day.",
-            "The price of the canned goods."
+            "The quantity on the shelf",
+            "The distributor's delivery day",
+            "The price of the canned goods"
         ,
-            "The writing down, not the quantity."],
+            "The writing down, not the quantity"],
         "answer": 3,
         "why": "\"Then the quantity is not the problem. The writing is.\"",
         "listenIndex": 2
@@ -168,10 +168,10 @@ export const B2U14_EXAM = [
         "en": true,
         "prompt": "In Listening 3, when will the manufacturer send another offer?",
         "options": [
-            "In the spring.",
-            "In the autumn.",
-            "Tonight.",
-            "Next month."
+            "In the spring",
+            "In the autumn",
+            "Tonight",
+            "Next month"
         ],
         "answer": 0,
         "why": "\"the manufacturer will send another offer in the spring, after the export season.\" Tonight is when she ends the current offer.",

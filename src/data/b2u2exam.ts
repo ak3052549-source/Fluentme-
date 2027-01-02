@@ -147,10 +147,10 @@ export const B2U2_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how long must the tenancy run at least?",
         "options": [
-            "A year.",
-            "Three months.",
-            "As long as the tenant likes.",
-            "Six months."
+            "A year",
+            "Three months",
+            "As long as the tenant likes",
+            "Six months"
         ],
         "answer": 3,
         "why": "\"No pets, and no tenancies under six months.\"",
@@ -161,10 +161,10 @@ export const B2U2_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the agent say needs the owner's agreement in writing?",
         "options": [
-            "Putting up small shelves in the hall.",
-            "Drilling into the wall.",
-            "Keeping the previous tenant's router.",
-            "Signing the paper copy of the lease."
+            "Putting up small shelves in the hall",
+            "Drilling into the wall",
+            "Keeping the previous tenant's router",
+            "Signing the paper copy of the lease"
         ],
         "answer": 1,
         "why": "\"Drilling into the wall needs the owner's agreement in writing.\"",
@@ -175,10 +175,10 @@ export const B2U2_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how much notice must the tenant give before moving out early?",
         "options": [
-            "One month.",
-            "Six weeks.",
-            "Two months.",
-            "No notice is needed."
+            "One month",
+            "Six weeks",
+            "Two months",
+            "No notice is needed"
         ],
         "answer": 2,
         "why": "\"If you decide to move out early, tell me two months before.\"",

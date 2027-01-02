@@ -160,10 +160,10 @@ export const U2_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, why is the speaker late?",
         "options": [
-            "The traffic was terrible.",
-            "The bus did not come.",
-            "They forgot the time.",
-            "It was raining heavily."
+            "The traffic was terrible",
+            "The bus did not come",
+            "They forgot the time",
+            "It was raining heavily"
         ],
         "answer": 0,
         "why": "\"Sorry I'm late. The traffic was terrible.\""

@@ -139,10 +139,10 @@ export const B2U35_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, how does the man say the shopping list should be made?",
         "options": [
-            "From the recipes, not from memory.",
-            "From the number of chairs in the hall.",
-            "From last week's list, with two added.",
-            "From the shopping the driver has already done."
+            "From the recipes, not from memory",
+            "From the number of chairs in the hall",
+            "From last week's list, with two added",
+            "From the shopping the driver has already done"
         ],
         "answer": 0,
         "why": "\"Then make up the list from the recipes, not from memory.\""
@@ -152,10 +152,10 @@ export const B2U35_EXAM = [
         "en": true,
         "prompt": "In Listening 2, which job is the second one?",
         "options": [
-            "The bin.",
-            "The onions.",
-            "The potatoes.",
-            "The salt."
+            "The bin",
+            "The onions",
+            "The potatoes",
+            "The salt"
         ],        "answer": 0,
         "why": "\"The bin is full.\" \"Then the bin is your second job.\" The potatoes are the first job.",
         "listenIndex": 2
@@ -165,10 +165,10 @@ export const B2U35_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what is wrong with the sauce?",
         "options": [
-            "It is too sour.",
-            "It is too sweet.",
-            "It is too hot.",
-            "It is too salty."
+            "It is too sour",
+            "It is too sweet",
+            "It is too hot",
+            "It is too salty"
         ],
         "answer": 3,
         "why": "\"The sauce is salty and nobody will say it.\"",

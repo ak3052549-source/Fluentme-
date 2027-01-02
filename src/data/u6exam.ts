@@ -117,7 +117,7 @@ export const U6_EXAM = [
         "en": true,
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the shop assistant say about the brown one?",
-        "options": ["It is cheaper and smaller.", "It is bigger and made of leather.", "It is the same price as the black one.", "It is the only one left in the shop."],
+        "options": ["It is cheaper and smaller", "It is bigger and made of leather", "It is the same price as the black one", "It is the only one left in the shop"],
         "answer": 1,
         "why": "\"It's bigger, and it's made of leather.\" The black one is the cheaper of the two, and the assistant says the brown one costs more, not the same."
     }

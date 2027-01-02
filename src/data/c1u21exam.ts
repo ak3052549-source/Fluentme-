@@ -131,10 +131,10 @@ export const C1U21_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the leaflet boast?",
         "options": [
-            "A single finding, from a tiny trial.",
-            "Three findings, from two trials.",
-            "No evidence at all.",
-            "A regulator's approval."
+            "A single finding, from a tiny trial",
+            "Three findings, from two trials",
+            "No evidence at all",
+            "A regulator's approval"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -144,11 +144,11 @@ export const C1U21_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the layout induce?",
         "options": [
-            "A refund.",
-            "A delay.",
-            "A visit."
+            "A refund",
+            "A delay",
+            "A visit"
         ,
-            "A click."],
+            "A click"],
         "answer": 3,
         "listenIndex": 2,
         "why": "\"The layout induces a click before a single word is read.\""
@@ -157,10 +157,10 @@ export const C1U21_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what tells you who owns the name?",
         "options": [
-            "The registration mark.",
-            "The public records office.",
-            "The shop's own label.",
-            "The printed price."
+            "The registration mark",
+            "The public records office",
+            "The shop's own label",
+            "The printed price"
         ],
         "answer": 0,
         "listenIndex": 3,

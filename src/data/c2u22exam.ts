@@ -132,10 +132,10 @@ export const C2U22_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the adviser say the tacit arrangement is?",
         "options": [
-            "Nobody discusses the first briefing.",
-            "The note is never quoted in the paper.",
-            "The figure is released on the same day.",
-            "The minister answers in writing only."
+            "Nobody discusses the first briefing",
+            "The note is never quoted in the paper",
+            "The figure is released on the same day",
+            "The minister answers in writing only"
         ],
         "answer": 0,
         "why": "\"The tacit arrangement with the department is that the first briefing is not discussed.\""
@@ -145,10 +145,10 @@ export const C2U22_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the reporter say she can check?",
         "options": [
-            "The time on the note and the minute.",
-            "The figure the minister used at the briefing.",
-            "The date the editor ran the first story.",
-            "The name of the civil servant who wrote it."
+            "The time on the note and the minute",
+            "The figure the minister used at the briefing",
+            "The date the editor ran the first story",
+            "The name of the civil servant who wrote it"
         ],
         "answer": 0,
         "why": "\"I can check it. The note has a time on it and the move has a minute.\""
@@ -158,10 +158,10 @@ export const C2U22_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, where does the editor want the two undercutting sentences?",
         "options": [
-            "In the third paragraph.",
-            "In the first line of the piece.",
-            "In the letter to the office.",
-            "In the reply they never got."
+            "In the third paragraph",
+            "In the first line of the piece",
+            "In the letter to the office",
+            "In the reply they never got"
         ],
         "answer": 0,
         "why": "\"Then quote it, and put the two sentences that undercut the minister's account in the third paragraph.\""

@@ -81,10 +81,10 @@ export const C2U3_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the summary hide?",
         "options": [
-            "The absence of any review.",
-            "The name of the author.",
-            "The date of the report.",
-            "The length of the preamble."
+            "The absence of any review",
+            "The name of the author",
+            "The date of the report",
+            "The length of the preamble"
         ],
         "answer": 0,
         "why": "\"The absence of any review is the content, and the summary hides it.\""
@@ -94,10 +94,10 @@ export const C2U3_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, where does the speaker say the numbers change?",
         "options": [
-            "In the fine print.",
-            "In the first sentence.",
-            "In the summary.",
-            "In the headline."
+            "In the fine print",
+            "In the first sentence",
+            "In the summary",
+            "In the headline"
         ],
         "answer": 0,
         "why": "\"The fine print is where the numbers change, isn't it? It is.\""
@@ -106,7 +106,7 @@ export const C2U3_EXAM = [
       "kind": "listen",
       "listenIndex": 3,
       "prompt": "In Listening 3, which paragraphs hold the two sentences?",
-      "options": ["Three and eleven.", "Two and eleven.", "Three and twelve.", "Eleven and thirteen."],
+      "options": ["Three and eleven", "Two and eleven", "Three and twelve", "Eleven and thirteen"],
       "answer": 0,
       "why": "\"The first says the figure was never checked; the second, that it was. Their respective paragraphs are three and eleven, respectively.\""
     }

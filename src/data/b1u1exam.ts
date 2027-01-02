@@ -178,10 +178,10 @@ export const B1U1_EXAM = [
     "covers": "D69, line 4 (I failed)",
     "prompt": "In Listening 1, how long did he study for the test?",
     "options": [
-        "Two weeks, in the mornings.",
-        "A month, every evening.",
-        "A year, at weekends.",
-        "Three days, in the evenings."
+        "Two weeks, in the mornings",
+        "A month, every evening",
+        "A year, at weekends",
+        "Three days, in the evenings"
     ],
     "answer": 1,
     "why": "\"I studied every evening for a month. It was not enough.\""
@@ -193,10 +193,10 @@ export const B1U1_EXAM = [
     "covers": "D70, line 4 (twelve years ago)",
     "prompt": "In Listening 2, when did the speaker move to this city?",
     "options": [
-        "Twelve years ago.",
-        "In 2019.",
-        "Two years ago.",
-        "Last year."
+        "Twelve years ago",
+        "In 2019",
+        "Two years ago",
+        "Last year"
     ],
     "answer": 0,
     "why": "\"I moved here twelve years ago. Before that I lived in the south.\" 2019 is when he started at the shop, and the other two times are not in the text."
@@ -208,10 +208,10 @@ export const B1U1_EXAM = [
     "covers": "D71, line 4 (this is the first time)",
     "prompt": "In Listening 3, what has the speaker just won?",
     "options": [
-        "A new job.",
-        "A place on a course.",
-        "A competition entry.",
-        "A prize."
+        "A new job",
+        "A place on a course",
+        "A competition entry",
+        "A prize"
     ],
     "answer": 3,
     "why": "\"Have you won a prize before?\" \"Never. This is the first time.\" The competition is mentioned only as something he will try again, and no job or course place is offered."

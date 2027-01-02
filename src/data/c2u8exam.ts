@@ -96,10 +96,10 @@ export const C2U8_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what should be written beside the quorum in the form?",
         "options": [
-            "When the rule was laid down.",
-            "The name of the committee that meets.",
-            "The number of bookings already taken.",
-            "The hours the hall is open to the public."
+            "When the rule was laid down",
+            "The name of the committee that meets",
+            "The number of bookings already taken",
+            "The hours the hall is open to the public"
         ],
         "answer": 0,
         "why": "\"Put it in, and put the date it was laid down beside it.\""
@@ -109,10 +109,10 @@ export const C2U8_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, why does the tenant raise the boiler?",
         "options": [
-            "He has been paying for a repair.",
-            "The flat has been cold since October.",
-            "The rent went up without any notice.",
-            "The boiler is older than the lease."
+            "He has been paying for a repair",
+            "The flat has been cold since October",
+            "The rent went up without any notice",
+            "The boiler is older than the lease"
         ],
         "answer": 0,
         "why": "\"Then read me the clause because I have been paying for a repair I did not ask for.\""
@@ -122,10 +122,10 @@ export const C2U8_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, why do the goods in transit keep the old wording?",
         "options": [
-            "They were ordered under the old wording.",
-            "The buyer has not signed the new order yet.",
-            "The supplier shipped them before the grades.",
-            "The new wording only covers full lorries."
+            "They were ordered under the old wording",
+            "The buyer has not signed the new order yet",
+            "The supplier shipped them before the grades",
+            "The new wording only covers full lorries"
         ],
         "answer": 0,
         "why": "\"Then the old wording has to be revived for them, or they arrive under no condition at all.\""

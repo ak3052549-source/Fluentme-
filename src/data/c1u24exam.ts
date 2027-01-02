@@ -131,10 +131,10 @@ export const C1U24_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what do they decide to leave untouched?",
         "options": [
-            "The starting point they already share.",
-            "His settled view of trade.",
-            "The numbers his own staff supplied.",
-            "The limit set on the argument."
+            "The starting point they already share",
+            "His settled view of trade",
+            "The numbers his own staff supplied",
+            "The limit set on the argument"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -144,10 +144,10 @@ export const C1U24_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, who raised the issue in his own department?",
         "options": [
-            "The doubter himself.",
-            "A junior colleague.",
-            "The person chairing the meeting.",
-            "Nobody on his own team."
+            "The doubter himself",
+            "A junior colleague",
+            "The person chairing the meeting",
+            "Nobody on his own team"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -157,10 +157,10 @@ export const C1U24_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what did the story about the family do?",
         "options": [
-            "Stirred feeling, settled nothing.",
-            "Answered every objection.",
-            "Made the report shorter.",
-            "Named the source of the data."
+            "Stirred feeling, settled nothing",
+            "Answered every objection",
+            "Made the report shorter",
+            "Named the source of the data"
         ],
         "answer": 0,
         "listenIndex": 3,

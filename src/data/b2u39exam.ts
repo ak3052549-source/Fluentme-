@@ -139,10 +139,10 @@ export const B2U39_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the conflict start over?",
         "options": [
-            "A letter.",
-            "The inheritance.",
-            "A borrowed ladder.",
-            "The ferry ticket."
+            "A letter",
+            "The inheritance",
+            "A borrowed ladder",
+            "The ferry ticket"
         ],        "answer": 2,
         "why": "\"The conflict starts over a borrowed ladder and ends over the inheritance.\" The inheritance is where it ends.",
         "listenIndex": 1
@@ -152,10 +152,10 @@ export const B2U39_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the fire lead up to?",
         "options": [
-            "Nothing, which is the point.",
-            "The wedding the genre promised.",
-            "The climax in the kitchen.",
-            "The letter coming back."
+            "Nothing, which is the point",
+            "The wedding the genre promised",
+            "The climax in the kitchen",
+            "The letter coming back"
         ],
         "answer": 0,
         "why": "\"The fire leads up to nothing, which is the point.\"",
@@ -166,10 +166,10 @@ export const B2U39_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how many copies did it sell?",
         "options": [
-            "Four hundred.",
-            "Four thousand.",
-            "Forty.",
-            "Six."
+            "Four hundred",
+            "Four thousand",
+            "Forty",
+            "Six"
         ],        "answer": 0,
         "why": "\"It sold four hundred copies and was called a masterpiece in its twentieth year.\" Six is how many pages the ending takes.",
         "listenIndex": 3

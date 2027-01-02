@@ -132,10 +132,10 @@ export const C2U13_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the spokesperson say happened to the clinic?",
         "options": [
-            "It was built and opened before the vote.",
-            "It was walked back in the first month.",
-            "It was never written into the manifesto.",
-            "It was paid for out of the levy money."
+            "It was built and opened before the vote",
+            "It was walked back in the first month",
+            "It was never written into the manifesto",
+            "It was paid for out of the levy money"
         ],
         "answer": 1,
         "why": "\"The clinic was walked back in the first month. We said so.\""
@@ -145,11 +145,11 @@ export const C2U13_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the candidate refuse to do?",
         "options": [
-            "Give a firm date for the building and the staff.",
-            "Roll back the levy in the next budget and say so.",
-            "Name the activist on the corner who kept the leaflet."
+            "Give a firm date for the building and the staff",
+            "Roll back the levy in the next budget and say so",
+            "Name the activist on the corner who kept the leaflet"
         ,
-            "Back away from the clinic now that the file is his."],
+            "Back away from the clinic now that the file is his"],
         "answer": 3,
         "why": "\"And I am not going to back away from it now that the file is mine.\""
     },
@@ -158,10 +158,10 @@ export const C2U13_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what happened to the organisers?",
         "options": [
-            "They were charged and released within a week.",
-            "They left the district before the vote was counted.",
-            "They were imprisoned, and it is in the court record.",
-            "They were named in the manifesto as supporters."
+            "They were charged and released within a week",
+            "They left the district before the vote was counted",
+            "They were imprisoned, and it is in the court record",
+            "They were named in the manifesto as supporters"
         ],
         "answer": 2,
         "why": "\"The organisers were imprisoned, and the imprisonment is in the court record.\""

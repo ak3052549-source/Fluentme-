@@ -96,10 +96,10 @@ export const C2U2_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what did the report leave out?",
         "options": [
-            "The name, and the earlier harassment.",
-            "The date of the meeting that was called.",
-            "The name of the committee that sat on it.",
-            "The camera in the corridor outside."
+            "The name, and the earlier harassment",
+            "The date of the meeting that was called",
+            "The name of the committee that sat on it",
+            "The camera in the corridor outside"
         ],
         "answer": 0,
         "why": "\"The report describes an assault in the corridor, and it names no one... He also left out the harassment that came before it, three times.\""
@@ -109,10 +109,10 @@ export const C2U2_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, who else will hear the apology?",
         "options": [
-            "The two people who left.",
-            "The whole team at the Thursday meeting.",
-            "The committee that is hearing the case.",
-            "Nobody else at all, he asks."
+            "The two people who left",
+            "The whole team at the Thursday meeting",
+            "The committee that is hearing the case",
+            "Nobody else at all, he asks"
         ],
         "answer": 0,
         "why": "\"the apology goes to the two people who left as well. They will hear it from me on Thursday in the same words.\""
@@ -122,10 +122,10 @@ export const C2U2_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, how long does the file stay open?",
         "options": [
-            "Until the summer.",
-            "Until Monday.",
-            "Until the apology is made.",
-            "Until the committee meets."
+            "Until the summer",
+            "Until Monday",
+            "Until the apology is made",
+            "Until the committee meets"
         ],
         "answer": 0,
         "why": "\"it is the reason the file stays open until the summer.\""

@@ -90,10 +90,10 @@ export const C2U7_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the file establish?",
         "options": [
-            "Who read the letter.",
-            "That a letter arrived.",
-            "Who wrote the minute.",
-            "When the meeting ended."
+            "Who read the letter",
+            "That a letter arrived",
+            "Who wrote the minute",
+            "When the meeting ended"
         ],
         "answer": 1,
         "why": "The clerk says the file establishes that the letter arrived and does not establish who read it.",
@@ -103,10 +103,10 @@ export const C2U7_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the minute permit but not say?",
         "options": [
-            "That the file is complete in every part and every month.",
-            "That the clerk wrote the minute himself.",
-            "That the figures were wrong on the page.",
-            "That a decision was taken that morning."
+            "That the file is complete in every part and every month",
+            "That the clerk wrote the minute himself",
+            "That the figures were wrong on the page",
+            "That a decision was taken that morning"
         ],
         "answer": 3,
         "why": "The investigator separates what the record permits from what it says, and the inference about the morning is the one it permits.",
@@ -116,10 +116,10 @@ export const C2U7_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the second file do?",
         "options": [
-            "It hides the payment.",
-            "It renumbers the index.",
-            "It vindicates the officer.",
-            "It dates the minute."
+            "It hides the payment",
+            "It renumbers the index",
+            "It vindicates the officer",
+            "It dates the minute"
         ],
         "answer": 2,
         "why": "The secretary says the second file vindicates the officer and that nobody has read it.",

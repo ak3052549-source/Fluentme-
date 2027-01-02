@@ -86,10 +86,10 @@ export const C2U20_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what happened to the decree of 1961?",
         "options": [
-            "It was signed but never published.",
-            "It was published but never signed.",
-            "It was withdrawn by the committee in 1998.",
-            "It was printed and then recalled from the archive."
+            "It was signed but never published",
+            "It was published but never signed",
+            "It was withdrawn by the committee in 1998",
+            "It was printed and then recalled from the archive"
         ],
         "answer": 0,
         "why": "\"Never promulgated. It was signed, assent was given, and the text was never printed anywhere.\""
@@ -99,10 +99,10 @@ export const C2U20_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the tenant say she signed when she took the flat?",
         "options": [
-            "A waiver of the survey.",
-            "A notice about the roof repair.",
-            "A copy of the bylaw for the yard.",
-            "A register entry for the council."
+            "A waiver of the survey",
+            "A notice about the roof repair",
+            "A copy of the bylaw for the yard",
+            "A register entry for the council"
         ],
         "answer": 0,
         "why": "\"I signed a waiver of the survey when I took the flat, and I did not know what I was signing.\""
@@ -112,10 +112,10 @@ export const C2U20_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the clerk say she cannot put in the minutes?",
         "options": [
-            "What was never said in the room.",
-            "The note from the council's lawyer.",
-            "The report of the inspection.",
-            "The number of yards in the valley."
+            "What was never said in the room",
+            "The note from the council's lawyer",
+            "The report of the inspection",
+            "The number of yards in the valley"
         ],
         "answer": 0,
         "why": "\"I can put the note in. I cannot put in what the committee did not say.\""

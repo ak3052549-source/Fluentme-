@@ -86,10 +86,10 @@ export const C2U1_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, how does the speaker describe the accumulation of sources?",
         "options": [
-            "Ostensible rather than real.",
-            "Thorough and checkable.",
-            "Balanced across three studies.",
-            "Recent and independent."
+            "Ostensible rather than real",
+            "Thorough and checkable",
+            "Balanced across three studies",
+            "Recent and independent"
         ],
         "answer": 0,
         "why": "\"Which means the accumulation of sources is ostensible, rather than real.\""
@@ -99,10 +99,10 @@ export const C2U1_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the fourth sentence say that the third does not?",
         "options": [
-            "Who is responsible.",
-            "What happened.",
-            "When it happened.",
-            "How much it cost."
+            "Who is responsible",
+            "What happened",
+            "When it happened",
+            "How much it cost"
         ],
         "answer": 0,
         "why": "\"The third says what happened. The fourth says who is responsible.\""
@@ -112,10 +112,10 @@ export const C2U1_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, which two figures disagree?",
         "options": [
-            "Two hundred and two hundred and forty.",
-            "Two hundred and two hundred and four.",
-            "Two hundred and forty and four hundred.",
-            "Two hundred and three hundred."
+            "Two hundred and two hundred and forty",
+            "Two hundred and two hundred and four",
+            "Two hundred and forty and four hundred",
+            "Two hundred and three hundred"
         ],        "answer": 0,
         "why": "\"The first table gives two hundred, the summary gives two hundred and forty.\""
     }

@@ -140,10 +140,10 @@ export const B2U37_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how many of the four quotes refuse to cover the shed?",
         "options": [
-            "One.",
-            "Three.",
-            "None of them.",
-            "Two."
+            "One",
+            "Three",
+            "None of them",
+            "Two"
         ],
         "answer": 3,
         "why": "\"A comparison of four quotes, and two of them refuse to cover the shed.\"",
@@ -154,10 +154,10 @@ export const B2U37_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what did the frost split?",
         "options": [
-            "The chimney.",
-            "The loft pipe.",
-            "The outside tap.",
-            "The hedge."
+            "The chimney",
+            "The loft pipe",
+            "The outside tap",
+            "The hedge"
         ],        "answer": 2,
         "why": "\"The frost had already split the outside tap, so the water had two ways in.\" The loft is where the pipe burst, not what the frost split.",
         "listenIndex": 2
@@ -167,10 +167,10 @@ export const B2U37_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how many tiles does the builder need?",
         "options": [
-            "Forty.",
-            "Fourteen.",
-            "Four.",
-            "Two."
+            "Forty",
+            "Fourteen",
+            "Four",
+            "Two"
         ],        "answer": 0,
         "why": "\"Forty tiles, and he removes the broken ones first.\"",
         "listenIndex": 3

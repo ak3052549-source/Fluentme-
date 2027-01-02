@@ -143,10 +143,10 @@ export const B2U3_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what do they agree about music in the flat?",
         "options": [
-            "It may play until eleven, then headphones.",
-            "It may play until midnight on Fridays.",
-            "It is allowed only at the weekend.",
-            "It is never allowed in the kitchen."
+            "It may play until eleven, then headphones",
+            "It may play until midnight on Fridays",
+            "It is allowed only at the weekend",
+            "It is never allowed in the kitchen"
         ],
         "answer": 0,
         "why": "\"I can tolerate music until eleven ... After that, headphones.\"",
@@ -157,10 +157,10 @@ export const B2U3_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why is the man glad that the woman knocked on his door?",
         "options": [
-            "He would rather hear it from her than find another note.",
-            "He had not heard the television because the sound was already off.",
-            "He wanted her to come in and join him for the rest of the evening.",
-            "He was waiting for the other two to come back before he answered."
+            "He would rather hear it from her than find another note",
+            "He had not heard the television because the sound was already off",
+            "He wanted her to come in and join him for the rest of the evening",
+            "He was waiting for the other two to come back before he answered"
         ],
         "answer": 0,
         "why": "\"I would rather hear it from you than find another note.\"",
@@ -171,10 +171,10 @@ export const B2U3_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what limit do the two speakers agree for the guest?",
         "options": [
-            "She can stay as long as she needs to find a flat of her own.",
-            "She must leave that night and come back at the weekend.",
-            "She can stay two more nights, until Thursday.",
-            "She can stay until the end of the month if she asks him."
+            "She can stay as long as she needs to find a flat of her own",
+            "She must leave that night and come back at the weekend",
+            "She can stay two more nights, until Thursday",
+            "She can stay until the end of the month if she asks him"
         ],
         "answer": 2,
         "why": "\"Two more nights, until Thursday, and then she looks for somewhere else.\"",

@@ -98,10 +98,10 @@ export const C1U6_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the speaker say the difficulty was?",
         "options": [
-            "The counting.",
-            "The odds.",
-            "The second payment.",
-            "The last report."
+            "The counting",
+            "The odds",
+            "The second payment",
+            "The last report"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -111,11 +111,11 @@ export const C1U6_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, which thing has nobody measured?",
         "options": [
-            "The third week's volume.",
-            "The number of delays in March.",
-            "The duration of the test."
+            "The third week's volume",
+            "The number of delays in March",
+            "The duration of the test"
         ,
-            "The team's resilience."],
+            "The team's resilience"],
         "answer": 3,
         "listenIndex": 2,
         "why": "\"Their resilience is the variable nobody has measured, and that is the risk.\""
@@ -124,10 +124,10 @@ export const C1U6_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, which part of the operation does the review cover most closely?",
         "options": [
-            "The third week of the reconstruction.",
-            "The second of the two lines.",
-            "The drivers' hours alone.",
-            "The March date."
+            "The third week of the reconstruction",
+            "The second of the two lines",
+            "The drivers' hours alone",
+            "The March date"
         ],
         "answer": 1,
         "listenIndex": 3,

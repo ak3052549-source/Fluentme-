@@ -36,12 +36,12 @@ export const C2U17_EXAM = [
                   "Even so landed the cost on the families."], "answer": 2,
       "why": "Even so takes a comma and a full clause.", "target": "even so" },
     { "kind": "listen", "listenIndex": 1, "prompt": "In Listening 1, what was the mitigation?",
-      "options": [ "Two tankers a day.", "One tanker a week.", "A new well for the families.", "An indemnity and no finding."], "answer": 1,
+      "options": [ "Two tankers a day", "One tanker a week", "A new well for the families", "An indemnity and no finding"], "answer": 1,
       "why": "\"Seepage takes years. You cannot date it to a season, and mitigation was one tanker a week.\"" },
     { "kind": "listen", "listenIndex": 2, "prompt": "In Listening 2, what does the owner say happened in August?",
-      "options": [ "His well ran dry.", "The yard above it was sold.", "The contractor was dismissed.", "The lining was finally fitted."], "answer": 0,
+      "options": [ "His well ran dry", "The yard above it was sold", "The contractor was dismissed", "The lining was finally fitted"], "answer": 0,
       "why": "\"My well ran dry in August, and the yard above it is yours.\"" },
     { "kind": "listen", "listenIndex": 3, "prompt": "In Listening 3, what does the caseworker say the form has no box for?",
-      "options": [ "A well.", "The dates of the loss.", "The cost of the water.", "The name of the family."], "answer": 0,
+      "options": [ "A well", "The dates of the loss", "The cost of the water", "The name of the family"], "answer": 0,
       "why": "\"A well is not a crop. The form has no box for it.\"" }
 ];

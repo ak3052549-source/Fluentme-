@@ -103,10 +103,10 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how long was the diagnosis wrong?",
         "options": [
-            "Four weeks.",
-            "Four months.",
-            "A year.",
-            "Two years."
+            "Four weeks",
+            "Four months",
+            "A year",
+            "Two years"
         ],
         "answer": 1,
         "why": "\"We did, and the diagnosis was wrong for four months.\"",
@@ -117,10 +117,10 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "In Listening 2, when did enforcement stop?",
         "options": [
-            "In April.",
-            "In June.",
-            "In March.",
-            "In September."
+            "In April",
+            "In June",
+            "In March",
+            "In September"
         ],        "answer": 0,
         "why": "\"So enforcement stopped in April.\" \"It stopped in April and no one wrote down why.\"",
         "listenIndex": 2
@@ -130,10 +130,10 @@ export const C1U8_EXAM = [
         "en": true,
         "prompt": "In Listening 3, which of the three could have been prevented?",
         "options": [
-            "The fact, and not the faults.",
-            "None of the three at all.",
-            "The two faults, not the fact.",
-            "The market closing in June."
+            "The fact, and not the faults",
+            "None of the three at all",
+            "The two faults, not the fact",
+            "The market closing in June"
         ],
         "answer": 2,
         "why": "\"Then the report separates them: a fault in design, a fault in delivery, and a fact.\"",

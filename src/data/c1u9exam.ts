@@ -140,10 +140,10 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how many options are consolidated into two?",
         "options": [
-            "Four.",
-            "Two.",
-            "Three.",
-            "Six."
+            "Four",
+            "Two",
+            "Three",
+            "Six"
         ],        "answer": 0,
         "why": "\"Then consolidate the four options into two.\"",
         "listenIndex": 1
@@ -153,11 +153,11 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the recommendation still need?",
         "options": [
-            "A larger budget.",
-            "A second site.",
-            "A new system."
+            "A larger budget",
+            "A second site",
+            "A new system"
         ,
-            "A precise condition."],
+            "A precise condition"],
         "answer": 3,
         "why": "\"The recommendation still needs a precise condition.\"",
         "listenIndex": 2
@@ -167,10 +167,10 @@ export const C1U9_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what would settle the choice faster than another meeting?",
         "options": [
-            "A second meeting with the board and the finance officer.",
-            "A comparison of the two costs and the two risks.",
-            "Reading both proposals side by side.",
-            "A written condition under the recommendation."
+            "A second meeting with the board and the finance officer",
+            "A comparison of the two costs and the two risks",
+            "Reading both proposals side by side",
+            "A written condition under the recommendation"
         ],
         "answer": 2,
         "why": "\"A comparative reading of both proposals would settle it faster than another meeting.\" A comparison of the costs would decide nothing, because the clip says the two remaining options are equivalent in cost.",

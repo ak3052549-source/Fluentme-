@@ -139,10 +139,10 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "In Listening 1, by how many pages are her notes out?",
         "options": [
-            "Six.",
-            "Four.",
-            "Two.",
-            "Ten."
+            "Six",
+            "Four",
+            "Two",
+            "Ten"
         ],
         "answer": 0,
         "why": "\"They are wrong by six pages, which is not nothing.\" Four is the hour the librarian is back.",
@@ -153,10 +153,10 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how many letters are in the box?",
         "options": [
-            "Four hundred.",
-            "A thousand.",
-            "Forty.",
-            "Eleven."
+            "Four hundred",
+            "A thousand",
+            "Forty",
+            "Eleven"
         ],        "answer": 0,
         "why": "\"One box, four hundred letters, no catalogue beyond a list of years.\"",
         "listenIndex": 2
@@ -166,10 +166,10 @@ export const B2U19_EXAM = [
         "en": true,
         "prompt": "In Listening 3, by how much has the figure moved?",
         "options": [
-            "Ten per cent, in the other direction.",
-            "By two per cent, and moving the same way.",
-            "Two points, in the other direction.",
-            "It has not moved at all."
+            "Ten per cent, in the other direction",
+            "By two per cent, and moving the same way",
+            "Two points, in the other direction",
+            "It has not moved at all"
         ],
         "answer": 1,
         "why": "\"Two per cent, in the same direction.\"",

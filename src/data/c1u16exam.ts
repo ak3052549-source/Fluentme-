@@ -97,10 +97,10 @@ export const C1U16_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how many of the four reports name him as a contributor?",
         "options": [
-            "One of them.",
-            "Three of them.",
-            "All four.",
-            "Two of them."
+            "One of them",
+            "Three of them",
+            "All four",
+            "Two of them"
         ],
         "answer": 3,
         "listenIndex": 1,
@@ -110,10 +110,10 @@ export const C1U16_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what did the audit do?",
         "options": [
-            "It finished ahead of schedule.",
-            "It ran a month late.",
-            "It was never completed.",
-            "It was handed to another team."
+            "It finished ahead of schedule",
+            "It ran a month late",
+            "It was never completed",
+            "It was handed to another team"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -123,10 +123,10 @@ export const C1U16_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, when did productivity improve?",
         "options": [
-            "During June, and not July.",
-            "In July, after a slow June.",
-            "It never improved at all.",
-            "In both months equally."
+            "During June, and not July",
+            "In July, after a slow June",
+            "It never improved at all",
+            "In both months equally"
         ],
         "answer": 0,
         "listenIndex": 3,

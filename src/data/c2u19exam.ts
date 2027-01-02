@@ -81,10 +81,10 @@ export const C2U19_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the editor say the endowment pays for?",
         "options": [
-            "Two of the paper's colleagues.",
-            "The survey and the sample it chose.",
-            "The lawyer's fees for the year.",
-            "The printing of the second paragraph."
+            "Two of the paper's colleagues",
+            "The survey and the sample it chose",
+            "The lawyer's fees for the year",
+            "The printing of the second paragraph"
         ],
         "answer": 0,
         "why": "\"An endowment is money held so that its income pays, and his income pays two of your colleagues; that is patronage with a receipt.\""
@@ -94,10 +94,10 @@ export const C2U19_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the author say she can show about the numbers?",
         "options": [
-            "The date on the file.",
-            "The minute of the board meeting.",
-            "The timetable they used last time.",
-            "The contract with the funder."
+            "The date on the file",
+            "The minute of the board meeting",
+            "The timetable they used last time",
+            "The contract with the funder"
         ],
         "answer": 0,
         "why": "\"The position is that the numbers were precooked. I can show you the date on the file.\""
@@ -107,10 +107,10 @@ export const C2U19_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, who is the second author paid by?",
         "options": [
-            "The funder.",
-            "The journal.",
-            "The university.",
-            "The reviewer."
+            "The funder",
+            "The journal",
+            "The university",
+            "The reviewer"
         ],        "answer": 0,
         "why": "\"There is also a vested interest that nobody declared: the second author is paid by the funder.\""
     }

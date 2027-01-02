@@ -143,10 +143,10 @@ export const B2U4_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how long did the speaker think before deciding to teach maths?",
         "options": [
-            "A few days.",
-            "About a year.",
-            "Two years.",
-            "He decided on impulse."
+            "A few days",
+            "About a year",
+            "Two years",
+            "He decided on impulse"
         ],
         "answer": 1,
         "why": "\"After a long think. I pondered it for a year.\"",
@@ -157,10 +157,10 @@ export const B2U4_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the teacher say the student did after the holiday that changed her?",
         "options": [
-            "She spoke in front of the whole school at the end of term.",
-            "She passed the assessment even though she had answered the wrong question.",
-            "She came back after the holiday and worked twice as hard.",
-            "She refused to take the maths tuition her parents paid for."
+            "She spoke in front of the whole school at the end of term",
+            "She passed the assessment even though she had answered the wrong question",
+            "She came back after the holiday and worked twice as hard",
+            "She refused to take the maths tuition her parents paid for"
         ],
         "answer": 2,
         "why": "\"Then you came back after the holiday and worked twice as hard.\"",
@@ -171,10 +171,10 @@ export const B2U4_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the first speaker do now?",
         "options": [
-            "He fixes computers.",
-            "He flies aeroplanes.",
-            "He teaches chemistry.",
-            "He runs a bakery."
+            "He fixes computers",
+            "He flies aeroplanes",
+            "He teaches chemistry",
+            "He runs a bakery"
         ],        "answer": 0,
         "why": "\"And now you do something with computers, I heard.\" \"I fix them.\" The aeroplanes were the drawings, not the job.",
         "listenIndex": 3

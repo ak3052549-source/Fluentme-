@@ -140,10 +140,10 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the speaker say would mitigate most of the cost?",
         "options": [
-            "Two more days.",
-            "A second review in June.",
-            "Keeping the second team.",
-            "A smaller launch."
+            "Two more days",
+            "A second review in June",
+            "Keeping the second team",
+            "A smaller launch"
         ],
         "answer": 0,
         "why": "\"Two more days would mitigate most of it.\"",
@@ -154,10 +154,10 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what did the supplier lose over two dates?",
         "options": [
-            "The second licence and the drivers' hours.",
-            "Nothing; the supplier kept both.",
-            "The file and the covering note.",
-            "The order and the account."
+            "The second licence and the drivers' hours",
+            "Nothing; the supplier kept both",
+            "The file and the covering note",
+            "The order and the account"
         ],
         "answer": 3,
         "why": "\"That supplier lost the order, and consequently the account, over two dates.\"",
@@ -168,10 +168,10 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "In Listening 3, when does the review start?",
         "options": [
-            "On Monday.",
-            "In March.",
-            "On Tuesday.",
-            "After the last launch."
+            "On Monday",
+            "In March",
+            "On Tuesday",
+            "After the last launch"
         ],        "answer": 0,
         "why": "\"It means the plan goes back, and the review starts on Monday.\" March is the second review the chair undertakes to raise.",
         "listenIndex": 3

@@ -157,10 +157,10 @@ export const A2U6_EXAM = [
         "covers": "D60, line 4 (three blocks, five hundred metres)",
         "prompt": "In Listening 1, where does the man say to cross the road?",
         "options": [
-            "After the bridge, not at the corner.",
-            "At the corner, before the bridge.",
-            "At the traffic lights, in the lane.",
-            "Under the bridge, at the tunnel."
+            "After the bridge, not at the corner",
+            "At the corner, before the bridge",
+            "At the traffic lights, in the lane",
+            "Under the bridge, at the tunnel"
         ],
         "answer": 0,
         "why": "\"Yes, after the bridge. Cross there, not at the corner, and never in the lane.\""
@@ -172,10 +172,10 @@ export const A2U6_EXAM = [
         "covers": "D61, line 10 (the route number is twelve)",
         "prompt": "In Listening 2, where can he hire a bicycle?",
         "options": [
-            "Next to the petrol station.",
-            "At the port, near the motorway.",
-            "In the square, opposite the station.",
-            "On the metro platform."
+            "Next to the petrol station",
+            "At the port, near the motorway",
+            "In the square, opposite the station",
+            "On the metro platform"
         ],
         "answer": 0,
         "why": "\"There is a shop next to the petrol station.\" The port is where the guide gives a tour, and the square is where the station faces."
@@ -187,10 +187,10 @@ export const A2U6_EXAM = [
         "covers": "D62, line 4 (twenty dollars for one person)",
         "prompt": "In Listening 3, how much is the fare for one person?",
         "options": [
-            "Five dollars.",
-            "Twenty dollars.",
-            "Twenty-five dollars.",
-            "Forty dollars."
+            "Five dollars",
+            "Twenty dollars",
+            "Twenty-five dollars",
+            "Forty dollars"
         ],
         "answer": 1,
         "why": "\"Twenty dollars for one person, and a bicycle is five more.\" Five is the bicycle, twenty-five is the two together, and forty is the minutes the trip takes."

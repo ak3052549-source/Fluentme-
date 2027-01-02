@@ -96,10 +96,10 @@ export const C2U15_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the editor say the minister actually did?",
         "options": [
-            "Read it, then climb down from it.",
-            "Wrote the sentence himself and denied it.",
-            "Printed a retraction in the paper.",
-            "Refused to speak to the paper at all."
+            "Read it, then climb down from it",
+            "Wrote the sentence himself and denied it",
+            "Printed a retraction in the paper",
+            "Refused to speak to the paper at all"
         ],
         "answer": 0,
         "why": "\"What he did was read a sentence, climb down from it, and walk it back.\""
@@ -109,10 +109,10 @@ export const C2U15_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what does the minister say he will do on Monday?",
         "options": [
-            "Say it in the chamber.",
-            "Resign from the office before lunch.",
-            "Write a statement for the papers.",
-            "Ask the chair to withdraw the minutes."
+            "Say it in the chamber",
+            "Resign from the office before lunch",
+            "Write a statement for the papers",
+            "Ask the chair to withdraw the minutes"
         ],
         "answer": 0,
         "why": "\"I will say it in the chamber on Monday, and the minutes will record it.\""
@@ -122,10 +122,10 @@ export const C2U15_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the member say the clerk got wrong?",
         "options": [
-            "The vote was not unanimous.",
-            "The meeting was held in the wrong room.",
-            "The letters were never sent to the office.",
-            "The correction was promised in March."
+            "The vote was not unanimous",
+            "The meeting was held in the wrong room",
+            "The letters were never sent to the office",
+            "The correction was promised in March"
         ],
         "answer": 0,
         "why": "\"The minutes say the vote was unanimous, it was not.\""

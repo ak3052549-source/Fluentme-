@@ -132,10 +132,10 @@ export const C2U11_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, where did the failure break the structure?",
         "options": [
-            "At the intake.",
-            "At the spine.",
-            "At the pump.",
-            "At the weld."
+            "At the intake",
+            "At the spine",
+            "At the pump",
+            "At the weld"
         ],
         "answer": 1,
         "why": "\"It broke at the spine of the structure, where the load turns.\""
@@ -145,10 +145,10 @@ export const C2U11_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what is the cause rather than the condition?",
         "options": [
-            "The hurry.",
-            "The weld.",
-            "The bench.",
-            "The pressure."
+            "The hurry",
+            "The weld",
+            "The bench",
+            "The pressure"
         ],
         "answer": 3,
         "why": "\"A condition. The cause is the pressure that found it.\""
@@ -158,10 +158,10 @@ export const C2U11_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does a vertical axis fail to show?",
         "options": [
-            "The source of the rise.",
-            "The height of the rise.",
-            "The year of the pandemic.",
-            "The number of plants."
+            "The source of the rise",
+            "The height of the rise",
+            "The year of the pandemic",
+            "The number of plants"
         ],        "answer": 0,
         "why": "\"A vertical axis shows a rise. It does not show where the rise emanates from.\""
     }

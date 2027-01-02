@@ -156,10 +156,10 @@ export const B1U4_EXAM = [
         "covers": "D78, line 4 (the weather is bad)",
         "prompt": "In Listening 1, why is the flight late?",
         "options": [
-            "Because of the crew.",
-            "Because of the weather.",
-            "Because of customs.",
-            "Because the gate changed."
+            "Because of the crew",
+            "Because of the weather",
+            "Because of customs",
+            "Because the gate changed"
         ],
         "answer": 1,
         "why": "\"Twenty minutes, the screen says. The weather is bad.\" The crew is mentioned as the condition for taking off, customs is where the visa is shown on arrival, and the gate is given as a number rather than a reason."
@@ -171,10 +171,10 @@ export const B1U4_EXAM = [
         "covers": "D79, line 3 (a room with a view of the harbour)",
         "prompt": "In Listening 2, what did the guest book?",
         "options": [
-            "A tent at the campsite.",
-            "A room with a harbour view.",
-            "A room at the hostel.",
-            "A table at the resort."
+            "A tent at the campsite",
+            "A room with a harbour view",
+            "A room at the hostel",
+            "A table at the resort"
         ],
         "answer": 1,
         "why": "\"I booked a room with a view of the harbour.\" The campsite, the hostel and the resort are all mentioned as separate places nearby, not as what was booked."
@@ -186,10 +186,10 @@ export const B1U4_EXAM = [
         "covers": "D80, line 10 (the brakes)",
         "prompt": "In Listening 3, how much is the delivery fee?",
         "options": [
-            "Ten euros.",
-            "Five euros.",
-            "Twenty pounds.",
-            "Nothing."
+            "Ten euros",
+            "Five euros",
+            "Twenty pounds",
+            "Nothing"
         ],
         "answer": 0,
         "why": "\"Ten euros. You can pay by card, can't you?\" Five is the hour the branch closes."

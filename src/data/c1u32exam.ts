@@ -131,10 +131,10 @@ export const C1U32_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, how long did her debut last?",
         "options": [
-            "Four minutes.",
-            "Two hours.",
-            "Nine weeks.",
-            "One evening."
+            "Four minutes",
+            "Two hours",
+            "Nine weeks",
+            "One evening"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -144,10 +144,10 @@ export const C1U32_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how long did the serial run?",
         "options": [
-            "Two weeks.",
-            "Nine weeks.",
-            "One month.",
-            "A year."
+            "Two weeks",
+            "Nine weeks",
+            "One month",
+            "A year"
         ],
         "answer": 1,
         "listenIndex": 2,
@@ -157,10 +157,10 @@ export const C1U32_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, how many letters did it take?",
         "options": [
-            "Four.",
-            "Two.",
-            "Six.",
-            "One."
+            "Four",
+            "Two",
+            "Six",
+            "One"
         ],        "answer": 0,
         "listenIndex": 3,
         "why": "\"It will give in after four letters and one lawyer.\""

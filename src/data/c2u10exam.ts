@@ -127,10 +127,10 @@ export const C2U10_EXAM = [
         "listenIndex": 1,
         "prompt": "In Listening 1, what does the writer want stated in one sentence?",
         "options": [
-            "What the book cost.",
-            "What the book claims.",
-            "Who the book is for.",
-            "When the book was written."
+            "What the book cost",
+            "What the book claims",
+            "Who the book is for",
+            "When the book was written"
         ],
         "answer": 1,
         "why": "\"The review is four hundred words and it does not say what the book claims.\""
@@ -140,10 +140,10 @@ export const C2U10_EXAM = [
         "listenIndex": 2,
         "prompt": "In Listening 2, what is the student afraid of doing?",
         "options": [
-            "Compiling six years of notes.",
-            "Cutting the appendix.",
-            "Diverting into a second archive.",
-            "Elevating a small finding."
+            "Compiling six years of notes",
+            "Cutting the appendix",
+            "Diverting into a second archive",
+            "Elevating a small finding"
         ],
         "answer": 3,
         "why": "\"I am afraid of elevating a small finding into the whole thesis.\""
@@ -153,10 +153,10 @@ export const C2U10_EXAM = [
         "listenIndex": 3,
         "prompt": "In Listening 3, what does the second speaker say the book is seminal in?",
         "options": [
-            "Both fields.",
-            "Neither field.",
-            "One field only.",
-            "The general reader's field."
+            "Both fields",
+            "Neither field",
+            "One field only",
+            "The general reader's field"
         ],
         "answer": 2,
         "why": "\"It is seminal in one field and derivative in the other.\""

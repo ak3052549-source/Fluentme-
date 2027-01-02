@@ -138,10 +138,10 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what is the form called?",
         "options": [
-            "The exception, not the rule.",
-            "The burden, not the loss.",
-            "A waste of four pages.",
-            "The only thing that decides anything."
+            "The exception, not the rule",
+            "The burden, not the loss",
+            "A waste of four pages",
+            "The only thing that decides anything"
         ],
         "answer": 1,
         "why": "\"The form is the burden, not the loss.\"",
@@ -152,10 +152,10 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what did the dog do to the burglar?",
         "options": [
-            "Chased him down the stairs.",
-            "Bit him at the door.",
-            "Hid under the bed.",
-            "Barked until the police came."
+            "Chased him down the stairs",
+            "Bit him at the door",
+            "Hid under the bed",
+            "Barked until the police came"
         ],        "answer": 0,
         "why": "\"the dog chased him down the stairs, but the burglar got away.\"",
         "listenIndex": 2
@@ -165,10 +165,10 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the woman say the hole in the scarf is?",
         "options": [
-            "The reason it cannot be claimed.",
-            "A mistake in the description.",
-            "The detail that helps.",
-            "The thing that makes it worthless."
+            "The reason it cannot be claimed",
+            "A mistake in the description",
+            "The detail that helps",
+            "The thing that makes it worthless"
         ],
         "answer": 2,
         "why": "\"The hole is the detail that helps. Nobody describes the hole.\"",

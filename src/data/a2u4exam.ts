@@ -156,10 +156,10 @@ export const A2U4_EXAM = [
         "covers": "D54, line 4 (a double, please)",
         "prompt": "In Listening 1, what does the receptionist say is in the cupboard?",
         "options": [
-            "The safe.",
-            "The towels and the soap.",
-            "The blanket and the sheet.",
-            "The guest's suitcase."
+            "The safe",
+            "The towels and the soap",
+            "The blanket and the sheet",
+            "The guest's suitcase"
         ],
         "answer": 0,
         "why": "\"Your safe is in the cupboard.\" The towels, soap, pillow, blanket and sheet are in the room, and the suitcase is the guest's own."
@@ -171,10 +171,10 @@ export const A2U4_EXAM = [
         "covers": "D55, line 19 (the last bus is at nine)",
         "prompt": "In Listening 2, when is the last bus to the airport?",
         "options": [
-            "At one.",
-            "At noon.",
-            "At nine.",
-            "At six."
+            "At one",
+            "At noon",
+            "At nine",
+            "At six"
         ],
         "answer": 2,
         "why": "\"The last bus is at nine.\" One o'clock is the next bus, noon is check out, and six is when the manager leaves."
@@ -186,10 +186,10 @@ export const A2U4_EXAM = [
         "covers": "D56, line 6 (I can change your room)",
         "prompt": "In Listening 3, what does the clerk offer to do about the curtain?",
         "options": [
-            "Fix the curtain.",
-            "Change the room.",
-            "Send the cleaner at nine.",
-            "Cancel the extra night."
+            "Fix the curtain",
+            "Change the room",
+            "Send the cleaner at nine",
+            "Cancel the extra night"
         ],
         "answer": 1,
         "why": "\"I can change your room. It has a balcony and a view of the garden.\" The lamp is what he offers to fix, and the cleaner and the extra night are mentioned later in the text."

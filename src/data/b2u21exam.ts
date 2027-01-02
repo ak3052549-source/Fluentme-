@@ -138,10 +138,10 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how far apart does the interviewer say the two dates are?",
         "options": [
-            "Four days.",
-            "Two days.",
-            "One week.",
-            "They are the same day."
+            "Four days",
+            "Two days",
+            "One week",
+            "They are the same day"
         ],
         "answer": 0,
         "why": "\"They are four days apart, and that is the argument I am making.\"",
@@ -152,10 +152,10 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how long has the correspondent worked on the file?",
         "options": [
-            "Four years.",
-            "Nine months.",
-            "Nine years.",
-            "He took the file on last month."
+            "Four years",
+            "Nine months",
+            "Nine years",
+            "He took the file on last month"
         ],
         "answer": 2,
         "why": "\"Nine years on this file as its correspondent, and I have the letter.\"",
@@ -166,10 +166,10 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the correspondent say the letter contradicts?",
         "options": [
-            "The date given on Tuesday.",
-            "The minister's statement to the paper.",
-            "The article's first paragraph.",
-            "The nine days of coverage."
+            "The date given on Tuesday",
+            "The minister's statement to the paper",
+            "The article's first paragraph",
+            "The nine days of coverage"
         ],        "answer": 0,
         "why": "\"It contradicts the date you gave on Tuesday, and a reader can refute one of them with the letter.\"",
         "listenIndex": 3

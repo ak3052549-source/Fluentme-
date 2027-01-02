@@ -138,10 +138,10 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how many posts does the decision save?",
         "options": [
-            "Four.",
-            "Two.",
-            "Nine.",
-            "Six."
+            "Four",
+            "Two",
+            "Nine",
+            "Six"
         ],        "answer": 0,
         "why": "\"It saves four posts and about nine per cent of the budget.\" Nine is the percentage, and two is the number of sites.",
         "listenIndex": 1
@@ -151,11 +151,11 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "In Listening 2, which quarter does the gain arrive in?",
         "options": [
-            "This one.",
-            "The first.",
-            "Never."
+            "This one",
+            "The first",
+            "Never"
         ,
-            "Probably the third."],
+            "Probably the third"],
         "answer": 3,
         "why": "\"Not this one. Probably the third.\"",
         "listenIndex": 2
@@ -165,10 +165,10 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what happened to the complaints while the figures improved?",
         "options": [
-            "They held steady.",
-            "They fell sharply.",
-            "They doubled.",
-            "They were withdrawn."
+            "They held steady",
+            "They fell sharply",
+            "They doubled",
+            "They were withdrawn"
         ],        "answer": 0,
         "why": "\"Whilst the figures improved, the complaints held steady.\"",
         "listenIndex": 3

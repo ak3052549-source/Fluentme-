@@ -143,10 +143,10 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how many patients were deprived of the usual treatment?",
         "options": [
-            "Two.",
-            "Three.",
-            "One.",
-            "None."
+            "Two",
+            "Three",
+            "One",
+            "None"
         ],        "answer": 0,
         "why": "\"Two were, and the investigators claim the harm is confined to a single group.\"",
         "listenIndex": 1,
@@ -157,10 +157,10 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why were there two consent forms?",
         "options": [
-            "The committee asked for a second version.",
-            "The two sites never coordinated them.",
-            "The participants lost the first one.",
-            "The sponsor rewrote the form in June."
+            "The committee asked for a second version",
+            "The two sites never coordinated them",
+            "The participants lost the first one",
+            "The sponsor rewrote the form in June"
         ],
         "answer": 1,
         "why": "\"The consent forms were never coordinated across the two sites, so there were two of them.\"",
@@ -171,10 +171,10 @@ export const C1U12_EXAM = [
         "en": true,
         "prompt": "In Listening 3, where should the statement that leaving costs nothing be written?",
         "options": [
-            "In the last paragraph.",
-            "In the attachment.",
-            "In the second paragraph.",
-            "In the abstract."
+            "In the last paragraph",
+            "In the attachment",
+            "In the second paragraph",
+            "In the abstract"
         ],
         "answer": 2,
         "why": "\"Then the promise goes in the second paragraph, not the last.\"",

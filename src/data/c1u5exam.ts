@@ -138,10 +138,10 @@ export const C1U5_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what share of the budget does the second team cost?",
         "options": [
-            "Two thirds.",
-            "One third.",
-            "Half.",
-            "Three quarters."
+            "Two thirds",
+            "One third",
+            "Half",
+            "Three quarters"
         ],        "answer": 0,
         "listenIndex": 1,
         "why": "\"Two thirds of the budget, and that is the reason to look at it first.\""
@@ -150,10 +150,10 @@ export const C1U5_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what breaks first if they cut back on travel?",
         "options": [
-            "It meets nobody for two quarters.",
-            "The training budget disappears at once.",
-            "The service deteriorates in the first quarter.",
-            "The contract is cancelled in the spring."
+            "It meets nobody for two quarters",
+            "The training budget disappears at once",
+            "The service deteriorates in the first quarter",
+            "The contract is cancelled in the spring"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -163,10 +163,10 @@ export const C1U5_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the speaker say the workforce already knows?",
         "options": [
-            "That a third are on temporary contracts.",
-            "That the review starts in April.",
-            "That the gap is four hundred thousand.",
-            "That the freeze was his signature."
+            "That a third are on temporary contracts",
+            "That the review starts in April",
+            "That the gap is four hundred thousand",
+            "That the freeze was his signature"
         ],
         "answer": 0,
         "listenIndex": 3,

@@ -95,10 +95,10 @@ export const C1U27_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, who decides the big things?",
         "options": [
-            "The person running the team.",
-            "A form signed by the manager.",
-            "The newest joiner on the team.",
-            "The joiners, all together."],
+            "The person running the team",
+            "A form signed by the manager",
+            "The newest joiner on the team",
+            "The joiners, all together"],
         "answer": 0,
         "listenIndex": 1,
         "why": "\"The big ones come to me, with a note of encouragement attached.\""
@@ -107,10 +107,10 @@ export const C1U27_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how many loops need people from outside?",
         "options": [
-            "Four of the nine.",
-            "Two, before Friday.",
-            "All nine of them.",
-            "None; they are internal."
+            "Four of the nine",
+            "Two, before Friday",
+            "All nine of them",
+            "None; they are internal"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -120,10 +120,10 @@ export const C1U27_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, when will the team hear from the speaker?",
         "options": [
-            "By early evening, whatever happens.",
-            "Only when there is real news.",
-            "After the Monday meeting ends.",
-            "At the end of the working week."],
+            "By early evening, whatever happens",
+            "Only when there is real news",
+            "After the Monday meeting ends",
+            "At the end of the working week"],
         "answer": 0,
         "listenIndex": 3,
         "why": "\"You will hear from me by six, even if I have nothing.\""

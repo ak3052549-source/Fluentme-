@@ -131,10 +131,10 @@ export const C1U19_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, when did the board devise the rule?",
         "options": [
-            "Following a second review.",
-            "Before any review at all.",
-            "During the first audit.",
-            "At the March meeting."
+            "Following a second review",
+            "Before any review at all",
+            "During the first audit",
+            "At the March meeting"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -144,10 +144,10 @@ export const C1U19_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what does the speaker say about an appeal after this stage?",
         "options": [
-            "It goes to the board.",
-            "It is heard by the second office.",
-            "There is none after this stage.",
-            "It must be filed within a month."
+            "It goes to the board",
+            "It is heard by the second office",
+            "There is none after this stage",
+            "It must be filed within a month"
         ],
         "answer": 2,
         "listenIndex": 2,
@@ -157,10 +157,10 @@ export const C1U19_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what does the rule cost?",
         "options": [
-            "Four weeks for each case.",
-            "A fortnight annually, saved.",
-            "Nothing measurable at all.",
-            "A month once a year."
+            "Four weeks for each case",
+            "A fortnight annually, saved",
+            "Nothing measurable at all",
+            "A month once a year"
         ],
         "answer": 0,
         "listenIndex": 3,

@@ -72,10 +72,10 @@ export const C1U33_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what will the family not sell?",
         "options": [
-            "The old house.",
-            "The land surrounding it.",
-            "A page from the archive.",
-            "Nothing; they sold it all."
+            "The old house",
+            "The land surrounding it",
+            "A page from the archive",
+            "Nothing; they sold it all"
         ],
         "answer": 0,
         "listenIndex": 1,
@@ -85,10 +85,10 @@ export const C1U33_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how long did one branch wait for an answer?",
         "options": [
-            "Three quarters of a year.",
-            "A few weeks at most.",
-            "A stretch of seven hundred days.",
-            "They never asked at all."
+            "Three quarters of a year",
+            "A few weeks at most",
+            "A stretch of seven hundred days",
+            "They never asked at all"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -98,10 +98,10 @@ export const C1U33_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what replaced the street for the youngest?",
         "options": [
-            "Games played over a connection.",
-            "Letters sent by post.",
-            "Family gatherings in person.",
-            "Nothing; they do not meet."
+            "Games played over a connection",
+            "Letters sent by post",
+            "Family gatherings in person",
+            "Nothing; they do not meet"
         ],
         "answer": 0,
         "listenIndex": 3,

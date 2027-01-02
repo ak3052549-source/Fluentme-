@@ -139,10 +139,10 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what should happen to the introduction?",
         "options": [
-            "It should keep its five minutes.",
-            "It should open with the statistics.",
-            "It should be cut to four minutes.",
-            "It should be cut to ninety seconds."
+            "It should keep its five minutes",
+            "It should open with the statistics",
+            "It should be cut to four minutes",
+            "It should be cut to ninety seconds"
         ],
         "answer": 3,
         "why": "\"Cut it to ninety seconds: the question, then the story.\"",
@@ -152,10 +152,10 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what should be cut to save the time?",
         "options": [
-            "The story and the third bullet both.",
-            "The third bullet, and not the story.",
-            "The humour at the start of the talk.",
-            "The silence after the question."
+            "The story and the third bullet both",
+            "The third bullet, and not the story",
+            "The humour at the start of the talk",
+            "The silence after the question"
         ],
         "answer": 1,
         "why": "\"Then run through it once with the clock and cut the third bullet, not the story.\"",
@@ -166,10 +166,10 @@ export const B2U10_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, how many people answered the questionnaire?",
         "options": [
-            "Three quarters of the people who were asked.",
-            "Every single one of them replied in time.",
-            "Fewer than half of the people replied.",
-            "Nobody replied to it at all, in the end."
+            "Three quarters of the people who were asked",
+            "Every single one of them replied in time",
+            "Fewer than half of the people replied",
+            "Nobody replied to it at all, in the end"
         ],
         "answer": 0,
         "listenIndex": 3,

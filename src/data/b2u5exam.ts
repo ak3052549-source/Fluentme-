@@ -143,10 +143,10 @@ export const B2U5_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 1, what does the reduced fee depend on?",
         "options": [
-            "The student's age.",
-            "How much the student earns.",
-            "The course chosen.",
-            "Where the student was born."
+            "The student's age",
+            "How much the student earns",
+            "The course chosen",
+            "Where the student was born"
         ],
         "answer": 1,
         "listenIndex": 1,
@@ -157,10 +157,10 @@ export const B2U5_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, what must the student have ready at the desk?",
         "options": [
-            "A printed timetable.",
-            "Where the session is held.",
-            "A personal reference code.",
-            "A passport photograph."
+            "A printed timetable",
+            "Where the session is held",
+            "A personal reference code",
+            "A passport photograph"
         ],
         "answer": 2,
         "listenIndex": 2,
@@ -171,10 +171,10 @@ export const B2U5_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 3, what can a student who works nights do?",
         "options": [
-            "Attend a weekend class instead.",
-            "Miss those weeks entirely, with no notice.",
-            "Pay a smaller fee for the whole course.",
-            "Ask to join a later course instead."
+            "Attend a weekend class instead",
+            "Miss those weeks entirely, with no notice",
+            "Pay a smaller fee for the whole course",
+            "Ask to join a later course instead"
         ],
         "answer": 0,
         "listenIndex": 3,

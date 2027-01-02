@@ -140,10 +140,10 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "In Listening 1, how wide is the doorway?",
         "options": [
-            "Ninety centimetres.",
-            "Eighty-five centimetres.",
-            "Eighty centimetres.",
-            "One hundred centimetres."
+            "Ninety centimetres",
+            "Eighty-five centimetres",
+            "Eighty centimetres",
+            "One hundred centimetres"
         ],
         "answer": 2,
         "why": "\"The doorway is eighty centimetres, and a wheelchair needs ninety.\" Ninety is the plan and the requirement, and eighty-five is the chair.",
@@ -154,10 +154,10 @@ export const B2U24_EXAM = [
         "kind": "listen",
         "prompt": "In Listening 2, how many stairs are at the side of the stage?",
         "options": [
-            "Just over ten of them.",
-            "Four, with a ramp beside.",
-            "None; there is a lift.",
-            "Two, one on each side."
+            "Just over ten of them",
+            "Four, with a ramp beside",
+            "None; there is a lift",
+            "Two, one on each side"
         ],
         "answer": 0,
         "listenIndex": 2,
@@ -168,10 +168,10 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "In Listening 3, how many printers does the office upstairs have?",
         "options": [
-            "One.",
-            "Three.",
-            "Two.",
-            "None."
+            "One",
+            "Three",
+            "Two",
+            "None"
         ],
         "answer": 1,
         "why": "\"The office upstairs has three, and a helper at this desk can fetch one.\"",

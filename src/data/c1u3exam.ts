@@ -142,10 +142,10 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "In Listening 1, who designated the reviewer?",
         "options": [
-            "The board.",
-            "The panel.",
-            "The director himself.",
-            "The finance officer."
+            "The board",
+            "The panel",
+            "The director himself",
+            "The finance officer"
         ],
         "answer": 0,
         "why": "\"Yes: the board designated one director, and name him.\"",
@@ -156,10 +156,10 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how long did the consultation run?",
         "options": [
-            "Three weeks.",
-            "Three days.",
-            "A month.",
-            "Two weeks."
+            "Three weeks",
+            "Three days",
+            "A month",
+            "Two weeks"
         ],        "answer": 0,
         "why": "\"The consultation ran three weeks and one clause came out different.\"",
         "listenIndex": 2
@@ -169,10 +169,10 @@ export const C1U3_EXAM = [
         "en": true,
         "prompt": "In Listening 3, who measures the numbers the report needs?",
         "options": [
-            "The director.",
-            "The board.",
-            "The panel.",
-            "The finance officer."
+            "The director",
+            "The board",
+            "The panel",
+            "The finance officer"
         ],
         "answer": 2,
         "why": "\"The panel measures it, and the report comes in July.\"",

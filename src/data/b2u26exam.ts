@@ -138,10 +138,10 @@ export const B2U26_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the woman say about the bowls that are not straight?",
         "options": [
-            "She keeps them, and a collector would keep neither.",
-            "She gives them to the society at the end of the year.",
-            "The kiln broke them in the second firing of the week.",
-            "She has no cupboard left in the workshop for them."
+            "She keeps them, and a collector would keep neither",
+            "She gives them to the society at the end of the year",
+            "The kiln broke them in the second firing of the week",
+            "She has no cupboard left in the workshop for them"
         ],
         "answer": 0,
         "why": "\"The straight ones are in the cupboard. These are the ones I keep, and a collector would keep neither.\"",
@@ -152,10 +152,10 @@ export const B2U26_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the man say about the first evening at the club?",
         "options": [
-            "It costs thirty.",
-            "It is free.",
-            "It is on Wednesday.",
-            "It is a tournament."
+            "It costs thirty",
+            "It is free",
+            "It is on Wednesday",
+            "It is a tournament"
         ],
         "answer": 1,
         "why": "\"Thirty a year, and the first evening is free.\"",
@@ -166,10 +166,10 @@ export const B2U26_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the man say the woman would rather do than sit at home?",
         "options": [
-            "Walk round the market.",
-            "Sleep in until nine.",
-            "Go to the coast with the club.",
-            "Stay at home and rest."
+            "Walk round the market",
+            "Sleep in until nine",
+            "Go to the coast with the club",
+            "Stay at home and rest"
         ],
         "answer": 0,
         "why": "\"You would rather walk round the market with your money than sit at home.\"",
