@@ -43,11 +43,11 @@ export const A2U8_DIALOGUES = [
             { "who": "A", "en": "The wedding. I will accept the invitation and refuse the concert ticket, and invite a friend instead.", "ar": "الزفاف. سأقبل الدعوة وأرفض تذكرة الحفل، وأدعو صديقًا بدلًا من ذلك." },
             { "who": "B", "en": "Good. Do you want me to postpone the haircut to the Friday?", "ar": "جيد. تريد أن أؤجّل الحلاقة إلى الجمعة؟" },
             { "who": "A", "en": "Yes, please. And reschedule the interview? No, that one I cannot move.", "ar": "نعم من فضلك. وأعيد تحديد موعد المقابلة؟ لا، هذا لا أستطيع تحريكه." },
-            { "who": "B", "en": "Right. The interview on Monday is at nine sharp, and my flight abroad leaves at four.", "ar": "صحيح. المقابلة يوم الاثنين في التاسعة بالضبط، ورحلتي إلى الخارج تنطلق في الرابعة." },
+            { "who": "B", "en": "Right. The interview on Monday is at nine sharp, and your flight abroad leaves at four.", "ar": "صحيح. المقابلة يوم الاثنين في التاسعة بالضبط، ورحلتك إلى الخارج تنطلق في الرابعة." },
             { "who": "A", "en": "Then I need to plan the week carefully. My diary is a mess.", "ar": "إذن أحتاج أن أخطّط الأسبوع بعناية. مفكّرة مواعيدي فوضى." },
             { "who": "B", "en": "Let me help. I will make you a schedule and check every booking.", "ar": "دعني أساعدك. سأضع لك جدولًا بالأعمال وأراجع كل حجز." },
             { "who": "A", "en": "Good. The theatre on Wednesday, the match on Thursday, and the gym on Friday.", "ar": "جيد. المسرح الأربعاء، والمباراة الخميس، والصالة الرياضية الجمعة." },
-            { "who": "B", "en": "That is a lot, and the venue is far. My gym class runs weekly, the gallery visit is monthly, and the concert is annual, so this week is unusual.", "ar": "هذا كثير، والمكان بعيد. درس الصالة عندي أسبوعي، وزيارة صالة العرض شهرية، والحفل الموسيقي سنوي، فهذا الأسبوع غير معتاد." },
+            { "who": "B", "en": "That is a lot, and the venue is far. Your gym class runs weekly, the gallery visit is monthly, and the concert is annual, so this week is unusual.", "ar": "هذا كثير، والمكان بعيد. درس الصالة عندك أسبوعي، وزيارة صالة العرض شهرية، والحفل الموسيقي سنوي، فهذا الأسبوع غير معتاد." },
             { "who": "A", "en": "I know. And the ceremony on Saturday is the important one. If the train is delayed, I will be late for the theatre.", "ar": "أعرف. والمراسم يوم السبت هي المهمة. إن تأخّر القطار، سأتأخر على المسرح." },
             { "who": "B", "en": "Then travel in advance and hold a seat in the front row. And do not forget the anniversary on Sunday.", "ar": "إذن سافري مسبقًا واحتفظي بمقعد في الصف الأول. ولا تنسَي الذكرى السنوية يوم الأحد." }
         ]
