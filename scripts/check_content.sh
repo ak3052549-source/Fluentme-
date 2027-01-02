@@ -314,6 +314,7 @@ TESTS=(
     level_rule_test
     boot_guard_test
     audio_gender_label_test
+    paper_reload_proof
 )
 
 # The list is one array so that the count cannot drift from what actually runs.
